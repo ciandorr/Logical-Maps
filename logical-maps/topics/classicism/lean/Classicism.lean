@@ -92,6 +92,8 @@ import Classicism.Strict.Audit
 import Classicism.Strict.Tests
 import Classicism.Statements
 import Classicism.Map
+-- The earlier unary proof of the Strong Possibility exports, kept compiling
+import Classicism.StrongPossibility.UnaryInconsistent
 import Classicism.MapAtoms
 import Classicism.Results.Research.SelfAtomsUnderNecessity
 import Classicism.Results.Research.MixedAtomicity

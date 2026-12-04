@@ -198,5 +198,82 @@ theorem kinds_paired {r : RecW O q} {a : Prp (R) (.upper (recd r))}
         𝟙 (Site.upper (π := PJ) (recd r)) from thin O q _ _]
       exact hq'
 
+/-! ### The root -/
+
+variable (hw : SNR O O.W₀) (hq : ∀ (z : C) (l : O.W₀ ⟶ z), At O (pr O q) l → SNR O z)
+
+/-- The recorder above the base itself. -/
+def baseRec : RecW O q := ⟨⟨O.W₀, 𝟙 O.W₀⟩, false, hw, fun h => absurd h Bool.false_ne_true⟩
+
+/-- A proposition with no upper rows. -/
+abbrev lowOnly (m : O.Dom O.W₀ P) : (R).Dom (.upper root) P := mkUp PJ O root (𝟙 O.W₀) ∅ m
+
+/-- The genuine flag `o`: the set of old worlds. -/
+def genuine : (R).Dom (.upper root) P := lowOnly (topAt O M (𝟙 O.W₀))
+
+/-- The recorded proposition, at the root. -/
+def qhat : (R).Dom (.upper root) P := lowOnly q
+
+theorem rec_not_at {V : Site PJ} (X : Prp (R) V) (h : SRec (R) X) : ¬ At (R) X (𝟙 V) := by
+  rcases h with h | h
+  · exact h.1.1
+  · exact h.1
+
+include M in
+/-- Nothing at the root is a recorder for a proposition false at the base recorder. -/
+theorem root_not_rec {a : Prp (R) (.upper root)}
+    (ha : ¬ At (R) a (Site.up PJ (toRec O q (baseRec hw)))) : ¬ SRec (R) a := by
+  let q' := onlyAt (v := (root : Up O q)) root (botAt O M (𝟙 O.W₀))
+  have bot := pr_botAt O M (𝟙 O.W₀)
+  have off : ¬ At (R) (pr (R) q') (Site.up PJ (toRec O q (baseRec hw))) := by
+    intro h
+    have e : (recd (baseRec hw) : Up O q) = root := h
+    cases e
+  rintro (h | h)
+  · exact off (h.1.2 q' rfl _ _ ha)
+  · obtain ⟨U, l, hl⟩ := h.2.2.1 q' rfl _ _ ha
+    cases U with
+    | lower z =>
+      have : At O (pr O (botAt O M (𝟙 O.W₀))) ((PJ).map (toRec O q (baseRec hw)) ≫ l) := hl
+      rw [bot] at this; exact this
+    | upper x =>
+      have e : x = root := hl
+      subst e
+      exact (leOfHom (show (recd (baseRec hw) : Up O q) ⟶ root from l)).elim
+
+theorem genuine_oldFlag : OldFlag (pr (R) (genuine M)) := by
+  refine ⟨fun x j h => h, fun V k hk U l => ?_⟩
+  cases V with
+  | upper x => exact hk.elim
+  | lower z =>
+    cases U with
+    | upper _ => exact PEmpty.elim l
+    | lower w =>
+      change At O (pr O (topAt O M (𝟙 O.W₀))) (k ≫ l)
+      rw [pr_topAt]; trivial
+
+theorem genuine_cross {z : C} (l : O.W₀ ⟶ z) : At (R) (pr (R) (genuine M)) (Site.cross PJ l) := by
+  change At O (pr O (topAt O M (𝟙 O.W₀))) l
+  rw [pr_topAt]; trivial
+
+include hw in
+/-- The Kinds Lemma at the root: the genuine flag is a flag. -/
+theorem flag_genuine : SFlag (R) (pr (R) (genuine M)) := by
+  refine ⟨fun h => h, (genuine_oldFlag M).2, root_not_rec M hw (fun h => h), ?_⟩
+  intro y H V k hk
+  cases V with
+  | upper x => exact hk.elim
+  | lower z =>
+    let r := baseRec (q := q) hw
+    let j := Site.up PJ (toRec O q r)
+    have old := oldAt_of_flag (genuine_oldFlag M) r (genuine_cross M _)
+    have isRec : SRec (R) (mp (R) j (pr (R) (genuine M))) := by
+      by_cases hq0 : At O (pr O q) r.s.2
+      · exact Or.inl (kinds_single M old hq0)
+      · exact Or.inr (kinds_paired M old hq0).1
+    have := H _ j isRec (.lower z) (Site.cross PJ k) (genuine_cross M _)
+    have e : (𝟙 O.W₀ ≫ (k : O.W₀ ⟶ z)) = k := Category.id_comp _
+    exact e ▸ this
+
 end
 end Classicism.Meta.StrongPossibility.ParamFree

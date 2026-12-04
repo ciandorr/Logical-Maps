@@ -312,3 +312,19 @@ theorem at_op (h : A.W₀ ⟶ W) (F : A.Dom W (.rel Tst)) {V : C} (k : W ⟶ V) 
   rw [A.incl_map]
 
 end Classicism.Meta.StrongPossibility.ParamFree
+
+namespace Classicism.Meta.StrongPossibility.ParamFree
+open CategoryTheory Intensional Term
+variable {Sig : Signature} {C : Type} [SmallCategory C] (A : Premodel Sig C) (M : A.IsModel)
+include M
+
+/-- `QG` holds iff the reading of the body holds of the value of `G`. -/
+theorem holds_app_op {W : C} (h : A.W₀ ⟶ W) (G : Term Sig [] (.rel Tst)) :
+    A.Holds h (.app op G) .nil ↔ SBody A (A.sem h G .nil) := by
+  obtain ⟨F, hF⟩ := M h G .nil
+  unfold Premodel.Holds
+  change At A (A.apply (A.sem h op .nil) (A.sem h G .nil)) (𝟙 W) ↔ _
+  rw [A.apply_eq _ hF, at_op A M h F (𝟙 W), Intension.map_id]
+  rw [← hF]; rfl
+
+end Classicism.Meta.StrongPossibility.ParamFree

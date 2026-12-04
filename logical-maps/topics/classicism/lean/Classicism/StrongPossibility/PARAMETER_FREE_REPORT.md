@@ -112,8 +112,35 @@ following differences of formulation.
 
 Machine: 4 CPUs, 15 GiB RAM, no swap. Lean 4.33.1, Mathlib `v4.33.1` from the cache.
 
-BUILD_PLACEHOLDER
+- Full library: `lake build Classicism` succeeded (2441 jobs) in 36 min 30 s wall clock
+  (73 min user), after the 1040 modules imported by the unary files had already been built
+  in this session (2 min 45 s), so almost all of the library was compiled in this run.
+  Lake's default parallelism (4 jobs) was used. Peak system memory in use, sampled every
+  5 s, was 13.8 GiB of 15.7 GiB (the sampler missed the first few minutes); there was no
+  out-of-memory failure. The build log has no warnings from the new files.
+- Single files (`lake env lean`, dependencies built): `ParameterFreeReading` 3 s,
+  `ParameterFreeLayer`, `ParameterFreeRecorders` and `ParameterFreeSeparation` a few seconds
+  each, `ParameterFreeLicences` 12 s (most of it the kernel checking conversions that unfold
+  the quoted guard law with `Q` substituted).
+- `lake env lean scripts/StrongPossibility.lean` (13.8 s) reports for both exports:
+  "uses the parameter-free separation property and both pure permanence licences, and
+  nothing from the unary proof", and
+  `depends on axioms: [propext, Classical.choice, Quot.sound]`.
 
 ## `pmap.py lean-check classicism`
 
-LEANCHECK_PLACEHOLDER
+`python3 scripts/pmap.py lean-check classicism` exited 0 with the verdict
+`classicism: OK (pending proofs remain)`:
+
+- principle definitions 148/153; generated statements 774/1152; verified proofs 607/1152;
+  variants 67/95 stated, 62 verified; model verdicts 727 stated, 727 verified; argument
+  verdicts 61 stated, 61 verified.
+- `strong-possibility-r-inconsistent` and `strong-possibility-signature-r-inconsistent`:
+  **verified**.
+- The remaining lines are 378 `definition missing` and 167 `stated / proof pending`
+  entries for other records (models and results not yet formalized). They were not caused by
+  this change: no statement or record was touched. lean-check found no failure, `sorry`, or
+  disallowed axiom.
+- lean-check regenerated `lean/map/index.json`. The only change is the line ranges of the two
+  proofs in `StrongPossibilityMap.lean`, which moved because of the longer module docstring.
+  That file is committed with this work.

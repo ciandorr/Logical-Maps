@@ -275,5 +275,201 @@ theorem flag_genuine : SFlag (R) (pr (R) (genuine M)) := by
     have e : (𝟙 O.W₀ ≫ (k : O.W₀ ⟶ z)) = k := Category.id_comp _
     exact e ▸ this
 
+include M in
+/-- `AtSource` at a recorder reads the transported proposition at the recorder's source. -/
+theorem atSource_rec {r : RecW O q} {a : Prp (R) (.upper (recd r))}
+    (ha : OldAt PJ O root (𝟙 O.W₀) a) (p : (R).Dom (.upper root) P) :
+    SAtSource (R) (mp (R) (Site.up PJ (toRec O q r)) (pr (R) p)) a ↔
+      At (R) (pr (R) p) (Site.cross PJ r.s.2) := by
+  obtain ⟨N, hN⟩ := nrWit r
+  rw [← pr_map, atSource_iff M r.s.2 hN ha]
+  erw [map_up_lowerPart, pr_map]
+  rw [at_mp, Category.comp_id]
+  rfl
+
+theorem genuine_lower {z : C} (k : Site.upper (π := PJ) root ⟶ .lower z) :
+    At (R) (mp (R) k (pr (R) (genuine M))) (𝟙 _) := by
+  rw [at_mp, Category.comp_id]; exact genuine_cross M k
+
+include hw hq in
+/-- The Code Lemma: the recorded proposition is coded relative to the genuine flag. -/
+theorem code_genuine : SCode (R) (pr (R) (qhat (q := q))) (pr (R) (genuine M)) := by
+  refine ⟨fun V k ⟨ho, hp⟩ => ?_, fun V k hs => ?_, fun V k hs => ?_⟩
+  · cases V with
+    | upper x => exact ho.elim
+    | lower z => exact (snr_lower PJ O root (𝟙 O.W₀) M k).2 (hq z k hp)
+  · cases V with
+    | lower z => exact absurd (genuine_lower M k) hs.1.1
+    | upper x =>
+      cases x with
+      | root =>
+        obtain rfl : k = 𝟙 (Site.upper (π := PJ) root) := thin O q _ _
+        rw [mp, Intension.map_id] at hs
+        exact absurd (Or.inl hs) (root_not_rec M hw (fun h => h))
+      | recd r =>
+        obtain rfl : k = Site.up PJ (toRec O q r) := thin O q _ _
+        have old := oldAt_of_flag (genuine_oldFlag M) r (genuine_cross M _)
+        rw [atSource_rec M old]
+        by_cases hr : At O (pr O q) r.s.2
+        · exact hr
+        · exact absurd hs (kinds_paired M old hr).2
+  · cases V with
+    | lower z => exact absurd (genuine_lower M k) hs.1
+    | upper x =>
+      cases x with
+      | root =>
+        obtain rfl : k = 𝟙 (Site.upper (π := PJ) root) := thin O q _ _
+        rw [mp, Intension.map_id] at hs
+        exact absurd (Or.inr hs) (root_not_rec M hw (fun h => h))
+      | recd r =>
+        obtain rfl : k = Site.up PJ (toRec O q r) := thin O q _ _
+        have old := oldAt_of_flag (genuine_oldFlag M) r (genuine_cross M _)
+        rw [atSource_rec M old]
+        by_cases hr : At O (pr O q) r.s.2
+        · exact absurd (kinds_single M old hr).1 hs.2.1
+        · exact hr
+
+/-! ### The No Fake Flags Lemma -/
+
+
+include M in
+/-- A flag holds only at old worlds. -/
+theorem fake_flag_old {a : (R).Dom (.upper root) P} (hf : SFlag (R) (pr (R) a)) :
+    ∀ (x : Up O q) (j : (root : Up O q) ⟶ x), ¬ At (R) (pr (R) a) (Site.up PJ j) := by
+  intro x j hj
+  cases x with
+  | root =>
+    obtain rfl : j = 𝟙 (root : Up O q) := thin O q _ _
+    exact hf.1 hj
+  | recd t =>
+    let y : (R).Dom (.upper root) P :=
+      mkUp PJ O root (𝟙 O.W₀) {r | r.1 ≠ recd t} (topAt O M (𝟙 O.W₀))
+    have miss : ¬ At (R) (pr (R) y) (Site.up PJ j) := fun h => h rfl
+    apply miss
+    refine hf.2.2.2 y ?_ _ _ hj
+    intro V k hrec U l hl
+    cases U with
+    | lower w =>
+      cases V with
+      | upper x' =>
+        change At O (pr O (topAt O M (𝟙 O.W₀))) _
+        rw [pr_topAt]; trivial
+      | lower z =>
+        change At O (pr O (topAt O M (𝟙 O.W₀))) _
+        rw [pr_topAt]; trivial
+    | upper u' =>
+      cases V with
+      | lower z => exact PEmpty.elim l
+      | upper x' =>
+        intro (e : u' = recd t)
+        subst e
+        cases x' with
+        | root =>
+          obtain rfl : k = 𝟙 (Site.upper (π := PJ) root) := thin O q _ _
+          rw [mp, Intension.map_id] at hrec
+          exact hf.2.2.1 hrec
+        | recd t' =>
+          have back : (recd t : Up O q) ⟶ recd t' :=
+            homOfLE (show t.s = t'.s from (leOfHom (show (recd t' : Up O q) ⟶ recd t from l)).symm)
+          have hk : At (R) (pr (R) a) k := by
+            have := hf.2.1 _ _ hj _ (Site.up PJ back)
+            rwa [show (Site.up PJ j ≫ Site.up PJ back : Site.upper (π := PJ) root ⟶ _) = k
+              from thin O q _ _] at this
+          exact rec_not_at _ hrec (by simpa [mp] using hk)
+
+include M hq in
+/-- A coded proposition agrees with `q` wherever a flag holds. -/
+theorem fake_flag_code {a p : (R).Dom (.upper root) P} (hf : SFlag (R) (pr (R) a))
+    (hc : SCode (R) (pr (R) p) (pr (R) a)) {z : C} (l : O.W₀ ⟶ z)
+    (hl : At (R) (pr (R) a) (Site.cross PJ l)) :
+    At (R) (pr (R) p) (Site.cross PJ l) ↔ At O (pr O q) l := by
+  by_cases hz : SNR O z
+  · let r : RecW O q := ⟨⟨z, l⟩, false, hz, fun h => absurd h Bool.false_ne_true⟩
+    have old := oldAt_of_flag (a := pr (R) a) ⟨fake_flag_old M hf, hf.2.1⟩ r hl
+    have hrp := atSource_rec M old p
+    by_cases hql : At O (pr O q) l
+    · exact iff_of_true (hrp.1 (hc.2.1 _ _ (kinds_single M old hql))) hql
+    · exact iff_of_false (fun h => hc.2.2 _ _ (kinds_paired M old hql).1 (hrp.2 h)) hql
+  · have : ¬ At (R) (pr (R) p) (Site.cross PJ l) := fun hp =>
+      hz ((snr_lower PJ O root (𝟙 O.W₀) M l).1 (hc.1 _ _ ⟨hl, hp⟩))
+    exact iff_of_false this (fun h => hz (hq z l h))
+
+include M hq in
+/-- Below a flagged old world, a coded proposition is the recorded one. -/
+theorem fake_flag_transport {a p : (R).Dom (.upper root) P} (hf : SFlag (R) (pr (R) a))
+    (hc : SCode (R) (pr (R) p) (pr (R) a)) {z : C} (l : O.W₀ ⟶ z)
+    (hl : At (R) (pr (R) a) (Site.cross PJ l)) :
+    ((R).inner P).map (Site.cross PJ l) p = (O.inner P).map l q := by
+  change (O.inner P).map l (lowerPart PJ O root (𝟙 O.W₀) p) = _
+  apply O.incl_injective RTy.t z
+  change pr O _ = pr O _
+  erw [pr_map, pr_map]
+  ext ⟨V, ⟨⟩, l'⟩
+  change At O (pr O (lowerPart PJ O root (𝟙 O.W₀) p)) (l ≫ l') ↔ At O (pr O q) (l ≫ l')
+  exact fake_flag_code M hq hf hc (l ≫ l') (hf.2.1 _ _ hl (.lower V) (Site.down PJ l'))
+
+/-! ### The Reading Lemma -/
+
+
+/-- The rows of a closed tester at a lower world are its old rows. -/
+theorem tester_lower (G : Term Sig [] (.rel Tst)) {z : C} (l : O.W₀ ⟶ z) (x : O.Dom z P) :
+    (⟨.lower z, (x, PUnit.unit), Site.cross PJ l⟩ : Tuple (R).inner Tst (.upper root)) ∈
+        (R).sem (𝟙 _) G .nil ↔
+      (⟨z, (x, PUnit.unit), 𝟙 z⟩ : Tuple O.inner Tst z) ∈ O.sem l G .nil := by
+  let c : Site.upper (π := PJ) root ⟶ .lower z := Site.cross PJ l
+  have push : (R).sem c G .nil = Intension.map (R).inner c ((R).sem (𝟙 _) G .nil) := by
+    have := (R).sem_push (𝟙 _) G .nil c
+    erw [Category.id_comp] at this
+    exact this
+  have step : (⟨.lower z, (x, PUnit.unit), c⟩ : Tuple (R).inner Tst (.upper root)) ∈
+      (R).sem (𝟙 _) G .nil ↔
+      (⟨.lower z, (x, PUnit.unit), 𝟙 _⟩ : Tuple (R).inner Tst (.lower z)) ∈ (R).sem c G .nil := by
+    rw [push]
+    show _ ↔ (⟨.lower z, (x, PUnit.unit), c ≫ 𝟙 _⟩ : Tuple (R).inner Tst (.upper root)) ∈
+      (R).sem (𝟙 _) G .nil
+    simp only [Category.comp_id]
+  refine step.trans ?_
+  have := mem_lower PJ O root (𝟙 O.W₀) (ρ := Tst) l G (x, PUnit.unit)
+  erw [Category.id_comp] at this
+  exact this
+
+theorem holds_tester (G : Term Sig [] (.rel Tst)) (d : Term Sig [] P)
+    (hd : O.sem (𝟙 _) d .nil = pr O q) {z : C} (l : O.W₀ ⟶ z) :
+    O.Holds l (.app G d) .nil ↔
+      (⟨z, ((O.inner P).map l q, PUnit.unit), 𝟙 z⟩ : Tuple O.inner Tst z) ∈ O.sem l G .nil := by
+  refine O.holds_app l .nil G d ?_
+  change pr O _ = _
+  rw [pr_map, ← hd]
+  have := O.sem_push (𝟙 _) d .nil l
+  rw [Category.id_comp] at this
+  exact this.symm
+
+include M hw hq in
+/-- The Reading Lemma: at the root of `O⟨q⟩`, `QG` says that `G` fails of `q` at some
+old world. -/
+theorem reading (G : Term Sig [] (.rel Tst)) (d : Term Sig [] P)
+    (hd : O.sem (𝟙 _) d .nil = pr O q) :
+    (R).HoldsSentence (.app op G) ↔ ∃ (z : C) (l : O.W₀ ⟶ z), ¬ O.Holds l (.app G d) .nil := by
+  have MR : (R).IsModel := isModel_layer PJ O root (𝟙 O.W₀) M
+  unfold Premodel.HoldsSentence
+  rw [holds_app_op (R) MR]
+  constructor
+  · rintro ⟨-, a, hf, p, hc, V, k, hak, hrej⟩
+    cases V with
+    | upper x => exact absurd hak (fake_flag_old M hf x k)
+    | lower z =>
+      refine ⟨z, k, fun h => hrej ?_⟩
+      let k' : O.W₀ ⟶ z := k
+      have e := fake_flag_transport M hq hf hc k' hak
+      change (⟨.lower z, (((R).inner P).map (Site.cross PJ k) p, PUnit.unit), Site.cross PJ k⟩ :
+        Tuple (R).inner Tst (.upper root)) ∈ (R).sem (𝟙 _) G .nil
+      rw [e]
+      exact (tester_lower (O := O) (q := q) G k' _).2 ((holds_tester G d hd k').1 h)
+  · rintro ⟨z, l, fail⟩
+    refine ⟨snr_upper M (𝟙 O.W₀) (thin O q) (fun x _ h => le_root (leOfHom h)),
+      genuine M, flag_genuine M hw, qhat (q := q), code_genuine M hw hq, .lower z, Site.cross PJ l,
+      genuine_cross M l, fun h => fail ?_⟩
+    exact (holds_tester G d hd l).2 ((tester_lower G l _).1 h)
+
 end
 end Classicism.Meta.StrongPossibility.ParamFree

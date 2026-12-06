@@ -1,5 +1,6 @@
 import Classicism.Certified.Signatures
 import Classicism.Certified.Arithmetic
+import Classicism.Certified.Analysis
 import Classicism.Coalesced.StoneCatalogueModel
 import Classicism.Semantics.IntensionalTheory
 import Classicism.Models.Permutations

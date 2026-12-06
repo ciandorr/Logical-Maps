@@ -23,7 +23,7 @@ namespace Classicism.Meta.StrongPossibility.Coding
 open CategoryTheory Intensional Term Layers
 open Classicism.Meta.StrongPossibility.ParamFree (P Tst Prp At pr mp at_mp pr_map SAW SNR NRWit
   aw_decides botAt topAt pr_botAt pr_topAt layer isModel_layer mkUp rows lowerPart
-  map_up_lowerPart OldAt dia_cross snr_upper snr_lower holds_lower)
+  map_up_lowerPart OldAt dia_cross snr_upper snr_lower holds_lower at_sem)
 
 noncomputable section
 
@@ -468,6 +468,82 @@ theorem code_iff (hA : ∀ (z : C) (l : O.W₀ ⟶ z), At O (pr O q) l → SNR O
   · rintro ⟨e, H⟩
     rw [e]
     exact ⟨snr_root M, old_genuine M, (fits_iff M hA p).2 H⟩
+
+/-! ### `(Φ)` and `(Ψ)` at the root -/
+
+section Theorem
+
+variable {φA : Sentence Sig} (hq : ∀ {z : C} (l : O.W₀ ⟶ z), At O (pr O q) l ↔ O.Holds l φA .nil)
+
+include hq in
+/-- At an old world, `A` holds in `O⟨A⟩` iff it holds in `O` (Lower Extension Lemma (a)). -/
+theorem lowerA {z : C} (l : O.W₀ ⟶ z) :
+    (R).Holds (Site.cross PJ l) φA .nil ↔ At O (pr O q) l := by
+  rw [holds_lower PJ O root (𝟙 O.W₀) l φA, hq]
+  change O.Holds (𝟙 O.W₀ ≫ l) φA .nil ↔ O.Holds l φA .nil
+  rw [Category.id_comp]
+
+include hq in
+/-- What `A` denotes at the root agrees with `q` on the old worlds (Lower Extension Lemma). -/
+theorem semA_cross {z : C} (l : O.W₀ ⟶ z) :
+    At (R) ((R).sem (𝟙 (R).W₀) φA .nil) (Site.cross PJ l) ↔ At O (pr O q) l := by
+  have h1 := at_sem (R) (𝟙 (R).W₀) .nil φA (Site.cross PJ l)
+  have e : (𝟙 (R).W₀ ≫ Site.cross PJ l : (R).W₀ ⟶ Site.lower z) = Site.cross PJ l :=
+    Category.id_comp _
+  rw [e] at h1
+  exact h1.trans (lowerA hq l)
+
+include M hq in
+/-- `(Ψ)` holds at the root: every code is `A` at every world of its flag. -/
+theorem psi_root (hA : ∀ (z : C) (l : O.W₀ ⟶ z), At O (pr O q) l → SNR O z) :
+    (R).HoldsSentence (psi φA) := by
+  have MR : (R).IsModel := isModel_layer PJ O root (𝟙 O.W₀) M
+  unfold Premodel.HoldsSentence
+  rw [holds_psi (R) MR]
+  intro p a hc V k hk
+  obtain ⟨e, H⟩ := (code_iff M hA p a).1 hc
+  have hk' : At (R) (pr (R) (genuine M)) k := e ▸ hk
+  cases V with
+  | upper x => exact (genuine_not_up M k hk').elim
+  | lower z =>
+    rw [pr_map, show (R).sem (𝟙 (R).W₀ ≫ k) φA .nil =
+      Outer.map (R).inner P k ((R).sem (𝟙 _) φA .nil) from (R).sem_push (𝟙 _) φA .nil k]
+    ext ⟨V', ⟨⟩, m⟩
+    cases V' with
+    | upper _ => exact PEmpty.elim m
+    | lower w =>
+      let k' : O.W₀ ⟶ z := k
+      let m' : z ⟶ w := m
+      have hc : ∀ X : Prp (R) (R).W₀, (⟨Site.lower w, PUnit.unit, m⟩ : Tuple (R).inner RTy.t _) ∈
+          Intension.map (R).inner k X ↔ At (R) X (Site.cross PJ (k' ≫ m')) :=
+        fun X => Iff.rfl
+      rw [Outer.map_rel, hc, hc]
+      exact (H w (k' ≫ m')).trans (semA_cross hq (k' ≫ m')).symm
+
+include M hq in
+/-- `(Φ)` holds at the root, with the flag `o`, for every `B` true at the base of `O`. -/
+theorem phi_root (hA : ∀ (z : C) (l : O.W₀ ⟶ z), At O (pr O q) l → SNR O z)
+    {φB : Sentence Sig} (hB : O.HoldsSentence φB) : (R).HoldsSentence (phi φA φB) := by
+  have MR : (R).IsModel := isModel_layer PJ O root (𝟙 O.W₀) M
+  obtain ⟨pA, hpA'⟩ := MR (𝟙 (R).W₀) φA .nil
+  have hpA : pr (R) pA = (R).sem (𝟙 (R).W₀) φA .nil := hpA'
+  have agree : ∀ (z : C) (l : O.W₀ ⟶ z),
+      At (R) (pr (R) pA) (Site.cross PJ l) ↔ At O (pr O q) l := fun z l =>
+    (congrArg (fun X : Prp (R) (R).W₀ => At (R) X (Site.cross PJ l)) hpA).to_iff.trans
+      (semA_cross hq l)
+  unfold Premodel.HoldsSentence
+  rw [holds_phi (R) MR]
+  refine ⟨genuine M, ?_, .lower O.W₀, Site.cross PJ (𝟙 O.W₀), genuine_cross M _, ?_⟩
+  · rw [← hpA]
+    exact (code_iff M hA pA (genuine M)).2 ⟨rfl, agree⟩
+  · have e : (𝟙 (R).W₀ ≫ Site.cross PJ (𝟙 O.W₀) : (R).W₀ ⟶ Site.lower O.W₀) =
+        Site.cross PJ (𝟙 O.W₀) := Category.id_comp _
+    rw [e, holds_lower PJ O root (𝟙 O.W₀) (𝟙 O.W₀) φB]
+    change O.Holds (𝟙 O.W₀ ≫ 𝟙 O.W₀) φB .nil
+    rw [Category.id_comp]
+    exact hB
+
+end Theorem
 
 end
 end Classicism.Meta.StrongPossibility.Coding

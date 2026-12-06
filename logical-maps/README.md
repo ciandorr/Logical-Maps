@@ -53,6 +53,7 @@ topics/<topic>/groups/<id>.yaml       a model group: shared definition and share
 topics/<topic>/conditions.yaml        conditions a model may meet, which general arguments require
 topics/<topic>/arguments/<id>.yaml    a general argument: any model record meeting its conditions gets it
 topics/<topic>/papers.yaml           source-paper catalogue and external links
+topics/<topic>/ratings.yaml          optional interest ratings (0–3 stars) for models and results
 topics/<topic>/sources/              documents authorised for redistribution
 schema/                               JSON schemas
 scripts/pmap.py                       validate · build · bundle · status · lynchpins · new-topic · new-principle · new-result · new-model · selftest
@@ -109,6 +110,21 @@ shows citations, external links, links to any copy in `sources/`, and the
 principles/results/models referencing each paper. Record `references` distinguish origins, formulations, proofs,
 background, and related work. They do not change arrow-source filters or proof
 status. See [the data-format guide](starter/DATA_FORMAT.md#source-paper-catalogue).
+
+Rate records in `topics/<topic>/ratings.yaml`, which maps ids under `models:` and `results:`
+(conjectures included) to whole numbers from 0 to 3. The viewer shows them as stars in the
+Theory Explorer, group grids, the Results tab, principle pages and record pages, and offers a
+filter by rating. Stars are blue for a record from the literature, meaning its direct source
+(`certificate.source_id`), or a paper one of its `references` gives the role `origin`, has
+`kind: published-paper` in the topic's `source_catalog`, and amber
+for one new on the map; a generated variant is never literature. Validate checks that every
+rated id exists. A refuted conjecture stays in the records, and the viewer strikes it through
+using the build's conjecture analysis; one since proved from other results is marked as such.
+The hover text glosses a rating as Routine, Incremental, Significant or Landmark (0–3), and a
+record still conjectured as Completist, Interesting, Urgent or Crucial. The Conjectures section of
+the Conjectures tab can list every recorded conjecture, whatever became of it, with the proof or
+the model that settled it. A conjectured non-implication (A ⇏ B) is recorded as a model whose
+`construction` is `standing: conjectured`, with A holding and B failing.
 
 Only place documents intended and authorised for redistribution in
 `topics/<topic>/sources/`: the builder copies that entire folder into the
@@ -313,7 +329,7 @@ The arguments the admission supplied name the file in `provenance`.
 
 Optional principle categories are declared in topic order as `principle_categories: [{id, name}, ...]`. Set each principle's `category` to one of these ids. The graph sidebar groups its checkboxes with one show-or-hide control per category; these only control visibility. Topics without categories retain the flat list.
 
-A category with `hidden_by_default: true` starts hidden in the graph and conjecture lists. The usual show/hide controls can reveal it. Classicism uses this for signature schemata (Σ).
+A category with `hidden_by_default: true` starts hidden in the graph and conjecture lists. The usual show/hide controls can reveal it.
 
 Each category is collapsible in the three lists that show them: the graph sidebar, the lattice sidebar and the theory explorer. One set of open categories serves all three, so a category opened in one is open in the others. A category's summary carries its name, its count and, on the graph and the lattice, one control that acts on the whole category: **hide** while any of it is showing, **show positive** while none of it is. A closed category can therefore still be shown or hidden without opening it, and still reports how much of it is in play: how many of its principles are shown on the graph, how many are chosen on the lattice, and how many are assumed in the explorer. Categories start closed when a topic declares more than one and has more than `CATEGORY_COLLAPSE_MIN` (16) principles, and open otherwise; searching for a principle opens the category it is in.
 
@@ -342,6 +358,9 @@ arguments:
 - holds: [transversal-r]
   text: …
   standing: conjectured             # optional tier; withdrawn: {date, by, reason}
+- can_hold: [rigid-power-r]         # and/or can_fail: [...]: true in SOME way of filling in
+  can_fail: [rigid-power-r]         # what the definition leaves open (both: it depends)
+  text: …
 notes: …                            # text that supports no verdict
 history: [...]                      # the old changes log, frozen when the record was migrated
 construction: {standing: conjectured, text: …}   # optional doubt about the model itself
@@ -357,7 +376,20 @@ instead. Certificates, sources and references pass through. The engine explains 
 derived failure by the first recorded failure it reaches, so the order of the
 arguments can change which explanation is shown, though never a verdict.
 
-`validate` rejects an argument without holds or fails, or without a reason; an
+Where the definition leaves details open, `can_hold` and `can_fail` say that a principle
+holds, or fails, in some way of filling them in, not claiming every way; with both, from
+one argument or two, the verdict depends on the filling-in. They become the model's
+`can_satisfy` and `can_violate`, which the engine never reads, since two of them need not
+share a filling-in: they settle no question and witness no independence. Each is closed on
+its own with the model's verdicts, and what follows (the build's `possible_hold` and
+`possible_fail`) splits the viewer's Unsettled verdicts four ways: depends on the filling-in
+(±), can hold (✓?), can fail (✗?), unknown (?). `validate` rejects one the
+model's verdicts exclude, and notes one that already holds, or fails, in every filling-in.
+The background set theory counts as a detail left open, and so does the signature, or its
+interpretation, where a record leaves it open within its `sigma_scope`: the record's holds and
+fails are then true for every such choice, its `can_hold` and `can_fail` for some.
+
+`validate` rejects an argument without holds, fails, can_hold or can_fail, or without a reason; an
 unknown principle, paper, write-up, `like` target or provenance sidecar; a missing
 definition; and a principle both held and failed, directly or after closure (named
 with its arguments). Its notices never fail: verdicts supported by a citation alone,
@@ -446,6 +478,8 @@ verdicts. Moving arguments into a group must leave every closure unchanged:
 `check_flattening.py --closure`, against the revision before the move. `like` may name a
 shared argument as `<group>#<id>`. The viewer lists a member's own arguments, then the
 shared arguments that apply to it, and gives each group a page with its shared arguments and members.
+A group's optional `about` is a plain-language account of what holds it together, shown first on
+that page; `order` lists its members in reading order; a member's `purpose` says what it was built to show.
 
 A parameter marked `generate` also makes variants. The member's own setting (or the
 parameter's `default`) gives the member itself; every other value whose `requires` the
@@ -933,6 +967,8 @@ filters and the fixed framework, so redundant premises such as Archimedean
 Outcomes in a record already assuming Simple EU need not be repeated. The
 selected background and conjectures never supply missing premises for an abbreviation. Result pop-ups offer
 **Show full conjunction**, and result write-ups retain every exact premise.
+A topic can set `abbreviate_results: false` in `topic.yaml` to keep result
+statements unabbreviated while still abbreviating model summaries; Classicism does.
 
 Implications to **⊥** appear as arrows to one special logical node.
 A principle ruled out by the selected background has a red outline; its

@@ -9,7 +9,7 @@ certificate:
   - Independent OpenAI Codex review of signature substitution, preservation of pure schemata and their side
     conditions, 26 November 2026
   date: '2026-11-26'
-  lean: none
+  lean: stated
 sources:
 - Underlying construction and pure verdicts in [[iterated-ultrafilter-fronts]]. OpenAI Codex (GPT-6), prompted
   by Daniel Kodsi, 26 November 2026.
@@ -21,9 +21,14 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: §2.5, pp. 37–39, pure and signature schemata.
-group: top-interpretations-of-pure-reducts
+purpose: >-
+  The counterpart of [[iterated-ultrafilter-fronts]] with its one propositional constant
+  denoting top: its pure verdicts carry over, and the signature verdicts are those that the top
+  interpretation settles.
+group: expansions-of-pure-reducts
 settings:
-  reduct: Start with [[iterated-ultrafilter-fronts]].
+  source: {text: 'Start with [[iterated-ultrafilter-fronts]].'}
+  expansion: top-constant
 arguments:
 - id: pure-reduct
   holds: [modal-well-ordering-r, necessary-axiom-of-infinity-e, necessary-axiom-of-infinity-t, necessary-barcan-relational,
@@ -42,7 +47,7 @@ arguments:
   writeup: countable-bases-and-mathematical-possibilism
   text: >-
     At the empty front the individual set is infinite and an arbitrary
-    current row has the representative with all proper-address rows
+    actual extension has the representative with all proper-address extensions
     empty. The ordinal thresholds therefore give a countable sequence
     in the benchmark, and the regular-open algebra of Cantor space has
     a small complete presentation. Strong Atomicity ensures that every

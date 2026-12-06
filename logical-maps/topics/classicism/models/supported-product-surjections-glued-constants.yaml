@@ -25,23 +25,58 @@ references:
   role: background
   locator: Appendix A.3
   note: Gluing the interpretations of Σ at fresh arrows, as in the glued free-monoid models.
-group: supported-products
+group: finite-support-one-object
 settings:
-  individuals: surjections
+  frame: supported-product
+  category: >-
+    This is [[supported-product-free-monoids-glued-constants]] with infinitely many individuals, moved by
+    surjections (Astra's note, §11). Here $\kappa\ge\max(|\Sigma|,2^{\aleph_0})$, and $U$ is a set of size
+    $\kappa^+$. The arrows are the pairs $(m,s)$ with $m\in L^I$ and $s$ a surjection $U\to U$, composed by
+    $(m,s)(m^{\prime},s^{\prime}):=(mm^{\prime},s\circ s^{\prime})$, with identity $(\varepsilon,\mathrm{id})$. The
+    members of $U$ are points too, on which $(m,s)$ acts by $s$, and every set of them may be added to a
+    pinning set: a profile may depend arbitrarily on $s$.
+  individuals:
+    text: The individuals are the members of $U$, with $(m,s)\cdot a:=s(a)$.
+  sigma:
+    sigma_scope: "any set-sized Σ"
+    text: >-
+      Interpretation of Σ, fixed for this record: each relational constant of Σ denotes the gluing, at a
+      coordinate outside every support involved, of chosen interpretations $J_\alpha(c)$, one for each
+      $\mathcal L(\Sigma)$-sentence satisfiable over the pure model (the members' write-ups); an individual
+      constant, if any, denotes the only individual, or with many individuals a distinct individual $a_c$.
+purpose: >-
+  The variant of [[supported-product-free-monoids-glued-constants]] with infinitely many
+  individuals: it adds the Axioms of Infinity at $e$ and $t$ to [[logical-necessity-r]], □BF and
+  □Relational Choice, without Actuality, and unlike the base model fails
+  [[truths-are-nd-necessary]].
 
 # 29 October 2026: its arguments "as in the base model" (Atomlessness, □Countable Boolean Completeness,
 # the failures of Vicinity, Weakly Inextensible Comprehension, Rigid Power and Boolean Completeness at t,
 # □Tame Rigidity, the choice principles, Arithmetic Necessitism and □Rigid Rigidity) are the
 # supported-products group's.
 meets:
-  infinitely-many-individuals-everywhere: >-
-    There is one object, whose individuals are the $\kappa^+$ members of $U$.
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
+  # independent-pair.
+  independent-pair: >-
+    For distinct letters $x,y,z$, let $p$ and $q$ be the propositions that the word coordinate at a
+    fixed index point $i$ ends in $x$, resp. $y$: disjoint, nonempty, supported by $\{i\}$ and
+    depending on that coordinate alone. A composite $j\circ k$ ends in the last letter of $k$'s word
+    when that is nonempty, so along an arrow whose word is the one letter $u$ (other coordinates
+    trivial) a proposition of this kind goes to everything if it asks for $u$ and to $\varnothing$
+    otherwise. So $k,k'$ with words $y,z$ agree on $p$ ($\varnothing$) and differ on $q$, and $l,l'$
+    with words $x,z$ agree on $q$ and differ on $p$. Take the surjection coordinates to be the
+    identity.
+  infinitely-many-individuals-everywhere:
+    when: {individuals: own}
+    text: >-
+      There is one object, whose individuals are the $\kappa^+$ members of $U$.
   finite-extension-properties-everywhere: >-
     There is one object. The constant profile whose value is the set of entities of type $\sigma t$ with
     finite extension at the identity has support $\varnothing$, so it is in the domain; the haecceity
     $k\mapsto\{k\cdot x\}$ of an entity $x$ has the support of $x$, so identity is literal.
 arguments:
-- holds: [logical-necessity-r]
+- when: {individuals: own, sigma: own}
+  holds: [logical-necessity-r]
   choice: uses
   writeup: supported-product-surjections-glued-constants
   text: >-
@@ -51,14 +86,16 @@ arguments:
     at a fresh coordinate $j$ as in the base model, give an arrow $h_\alpha$ at which every constant
     takes its $J_\alpha$-value at once. So a $\Sigma$-sentence is possible iff it is true under some
     interpretation, which gives Logical Necessity.
-- holds: [axiom-of-infinity-e]
+- when: {individuals: own}
+  holds: [axiom-of-infinity-e]
   choice: free
   writeup: supported-product-surjections-glued-constants
   text: >-
     The finite cardinalities are the standard numerals, and each holds exactly of the properties with that
     many actual instances. The universal property of individuals has $\kappa^+$ of them, so it has no finite
     cardinality. The axiom is closed and pure, so it holds necessarily.
-- fails: [analytic-necessitism]
+- when: {individuals: own}
+  fails: [analytic-necessitism]
   choice: free
   writeup: supported-product-surjections-glued-constants
   text: >-
@@ -72,7 +109,8 @@ arguments:
     note: >-
       Reworded for real number structures as numbers and reals with a membership relation (Background,
       Analysis), in place of complete ordered fields. The verdict is unchanged.
-- holds: [necessary-two-hat-implies-nd-necessity, necessary-five-implies-nd-necessity, necessary-five-implies-two-hat-necessity]
+- when: {individuals: own}
+  holds: [necessary-two-hat-implies-nd-necessity, necessary-five-implies-nd-necessity, necessary-five-implies-two-hat-necessity]
   choice: free
   writeup: supported-product-surjections-glued-constants
   text: >-
@@ -82,7 +120,8 @@ arguments:
     $\Diamond_{\ne}q$ holds at $(m,s)$ iff $(m,\pi\circ s)\in q$ for some permutation $\pi$, and again some truth $q$
     has $\Box(\Diamond_{\ne}q\to p)$ iff $V_S\le p$ for some $S$. So $\Box_{\ne}$ is identical to its hat, and
     therefore to $\Box_5$ (Background, Hats). The principles are closed and pure.
-- fails: [truths-are-nd-necessary]
+- when: {individuals: own}
+  fails: [truths-are-nd-necessary]
   choice: free
   writeup: supported-product-surjections-glued-constants
   text: >-

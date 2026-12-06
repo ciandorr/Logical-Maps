@@ -46,6 +46,10 @@ definition: 'An intensional action model with one individual. The objects are th
   is any choice of truth values at $o$, $s$ and the $n$s, with its value at $u$ fixed as the limit. Evaluation
   point: the root. Interpretation of Σ, fixed for this record: every constant of Σ is relational, and
   each denotes the top element of its type.'
+purpose: >-
+  Branden Fitelson's counterexample to Proposition 2.11 of Classicism, recorded as the conjecture
+  [[necessary-atomicity-completeness-bf-imply-rigid-comprehension]]: □Atomicity, □Boolean
+  Completeness and □BF hold, and [[rigid-comprehension-r]] fails.
 meets:
   boundedly-many-propositions-somewhere: >-
     The terminal object $u$, reached by $h_u$, has the finite full type structure $M$ as its domains,
@@ -67,6 +71,7 @@ meets:
   actual-world-isolated: The proposition true at $o$ alone (false at $s$, at every $n$, and so in the
     limit at $u$) is in the root domain and entails every truth, every true proposition being true at
     $o$; no world other than $o$ sees $o$.
+sigma_scope: "any Σ all of whose constants are relational"
 arguments:
 - fails:
   - self-atoms-are-atoms-t
@@ -197,7 +202,7 @@ arguments:
   writeup: countable-bases-and-mathematical-possibilism
   text: >-
     Singleton individuals at every object bound the ordinal benchmark by
-    three. Root rows are unrestricted, so an infinite complete Boolean
+    three. Root extensions are unrestricted, so an infinite complete Boolean
     algebra contains a countably infinite power-closed set exceeding that
     benchmark. Finite algebras are represented by the separately addressable
     terminal atoms.

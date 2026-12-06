@@ -14,10 +14,29 @@ references:
 # at the independent interpretation of Σ. The members' own arguments for Extensionality, the Fregean
 # Axiom, Functional Choice and the Infinity principles at type e gave way to the shared arguments below
 # and the topic's arguments for extensionally full models; a finite member was added.
+#
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): `about` added; parameter texts
+# clarified, and the definition says that this is the one-world full action model.
+
+about: >-
+  The one-world models of C: the full Henkin interpretation of Classicism (Definition 3.6), in which
+  every type holds every function between the domains of lower types, built over a chosen domain of
+  individuals, so a model of C by Proposition 3.7. As an [[action-model|action model]] it is the
+  full one on the category with one object and only its identity arrow: there is one world, so
+  $\Box p$ says that $p$ is true, and identity is genuine identity. These are the classical
+  extensional models of higher-order logic.
+
+
+  The members differ in the domain of individuals (one, finitely many, countably many) and in the
+  metatheory: one is read in ZF with a serial relation that has no functional subrelation, as in
+  Classicism, §2.3, n. 46. Σ is interpreted as top, and, when there are at least two individuals,
+  a variant is generated in which each constant denotes something built from individuals reserved
+  for it.
 
 definition: >-
   {{construction}} There is one world, so $\Box p$ is $p=\top$, and identity is genuine identity: a
-  full Henkin interpretation (Classicism, Definition 3.6), a model of C by Proposition 3.7.
+  full Henkin interpretation (Classicism, Definition 3.6), a model of C by Proposition 3.7. As an
+  [[action-model|action model]], it is the full one on the category with one object and one arrow.
 
 
   {{metatheory}}
@@ -27,9 +46,9 @@ definition: >-
 
 parameters:
   construction:
-    text: The individual domain, as the member gives it.
+    text: The domain of individuals, as the member gives it.
   metatheory:
-    text: The metatheory in which the construction is carried out, as the member gives it.
+    text: The metatheory in which the construction is carried out (not generated).
     values:
       zfc:
         text: 'Metatheory, fixed for this record: ZFC.'
@@ -49,6 +68,7 @@ parameters:
     default: top
     values:
       top:
+        sigma_scope: "any Σ all of whose constants are relational"
         text: >-
           Interpretation of Σ, fixed for this record: every constant of Σ is relational, and each
           denotes the top element of its type.
@@ -57,6 +77,9 @@ parameters:
         meets:
           sigma-top: This is the interpretation.
       independent:
+        sigma_scope: >-
+          any finite Σ whose constants' types all contain $e$, and any countable such Σ when the
+          individuals are $\mathbb N$
         text: >-
           Interpretation of Σ, fixed for this record: Σ is any signature every constant of which has a
           type in which $e$ occurs, with individuals enough to give each individual constant one and
@@ -68,6 +91,15 @@ parameters:
         label: Σ independent
         brief: each constant denotes something built from individuals of its own
         requires: [several-individuals]
+
+# Revised 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): members ordered: the two read
+# from Classicism (n. 18, p. 16; n. 46, p. 32), then the countable and finite domains; purposes and
+# a cross-reference added.
+order:
+- full-henkin-singleton-base
+- henkin-without-relational-choice
+- full-henkin-infinite-base
+- full-henkin-finite-base
 
 meets:
   extensionally-full: Every relational type holds every function between its domains, and there is one

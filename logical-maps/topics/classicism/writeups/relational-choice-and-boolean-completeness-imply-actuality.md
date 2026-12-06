@@ -30,7 +30,7 @@ $$
 and two propositions are *same or disjoint* when
 
 $$
-\operatorname{SameOrDisjoint}(x,y):=x=y\lor x\land y=\bot.
+\operatorname{SameOrDisjoint}(x,y)\,:=\,x=y\lor (x\land y)=\bot.
 $$
 
 A property $A^{tt}$ is *pairwise disjoint* when
@@ -80,7 +80,7 @@ Jx\land Jy\le\operatorname{SameOrDisjoint}(x,y). \tag{1}
 $$
 
 Let $a,b$ be members of $A$. Then $\operatorname{SameOrDisjoint}(a,b)$, and as a
-disjunction of identities it is necessary. Since
+disjunction of identities, this is necessary. Since
 $x=a\land y=b\land\operatorname{SameOrDisjoint}(a,b)\to\operatorname{SameOrDisjoint}(x,y)$
 is a theorem of C, its necessitation gives the first line of
 

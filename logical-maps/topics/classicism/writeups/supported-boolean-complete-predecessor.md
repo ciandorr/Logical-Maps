@@ -57,7 +57,7 @@ algebra of its Stone space.
 - So the propositions of the component are the sets $\hat b$, a copy of $B$.
 
 **The root.** A root $r$ is added, with one arrow to each world and none back. A root entity is a pair
-$(R,a)$ of an arbitrary current extension $R$ and a component entity $a$. So the propositions at $r$
+$(R,a)$ of an arbitrary actual extension $R$ and a component entity $a$. So the propositions at $r$
 are the pairs $(\varepsilon,\hat b)$, a copy of $2\times B$, and $r$ sees itself and every world.
 
 **Closure.** The domains contain the denotations of all terms, so the structure is a model of C.
@@ -70,7 +70,7 @@ are the pairs $(\varepsilon,\hat b)$, a copy of $2\times B$, and $r$ sees itself
   finite intersection, so it is again $\hat b$ for $b=\bigwedge_xb_x$, and likewise for the union.
 
 Without finite support, the intersection of infinitely many clopen sets needn't be clopen, and the
-domains wouldn't be closed. At the root, current extensions are arbitrary and the component parts are
+domains wouldn't be closed. At the root, actual extensions are arbitrary and the component parts are
 component entities, so the same holds there, as for the coalesced roots.
 
 ## Verdicts
@@ -80,8 +80,8 @@ component entities, so the same holds there, as for the coalesced roots.
   - *At $r$.* A family of root propositions $(\varepsilon_i,\hat b_i)$ is arbitrary, and its least upper bound is $(\bigvee\varepsilon_i,\widehat{\bigvee b_i})$, with the join taken in the complete algebra $B$. This is where completeness of $B$ is needed: a union of clopen sets needn't be clopen, but the least clopen set containing it exists.
 - **BF, necessarily.**
   - In the component, the same entities are available at every world, so BF holds trivially.
-  - At $r$, every component entity is the transport of a root entity, the one with empty current extension.
-- **Relational Choice.** For a serial $U$ at $r$, choose, in the metatheory, a functional subrelation of its current extension, and pair it with the empty component entity.
+  - At $r$, every component entity is the transport of a root entity, the one with empty actual extension.
+- **Relational Choice.** For a serial $U$ at $r$, choose, in the metatheory, a functional subrelation of its actual extension, and pair it with the empty component entity.
 - **Actuality.** At $r$, the proposition true at $r$ alone is true and below every truth.
 - **No Actuality in the component.** At a world $U$, an actual-world proposition would be some $\hat b$ with $b\in U$ and $\hat b\subseteq\hat c$ for every $c\in U$. Then $b$ would be an atom of $B$, and $B$ is atomless. So Actuality is false at every world of the component, and □Actuality fails at $r$.
 - **No Atomicity (type $t$) at $r$.** Below a nonzero $(0,\hat b)$, every $(0,\hat c)$ with $c<b$ is again nonzero.

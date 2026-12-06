@@ -20,6 +20,10 @@ settings:
   construction: Use two objects with one nonidentity arrow from W0 to W1, evaluated at W0.
   individuals: singleton
   sigma: top
+# Purpose added 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr).
+purpose: >-
+  One of the examples of full action models in Classicism (§3.5, p. 59, fourth paragraph): the
+  simplest category in which a world sees a world that cannot see it back.
 meets:
   comparable-free-arrows-everywhere: >-
     Out of $W_0$ the arrows are $1$ and $h=h\circ1$; out of $W_1$ only $1$.
@@ -34,6 +38,7 @@ meets:
     on the individuals every arrow is the identity.
   finitely-many-propositions-everywhere: $W_0$ has four propositions and $W_1$ two.
   sigma-apart: The construction does not mention Σ.
+  individuals-apart: The construction does not specify the individuals.
   finitely-many-propositions: The propositions at the evaluation object are the subsets of the two arrows
     out of it, four in all.
   actual-world-isolated: The actual-world proposition, the singleton of the identity, is in the domain,

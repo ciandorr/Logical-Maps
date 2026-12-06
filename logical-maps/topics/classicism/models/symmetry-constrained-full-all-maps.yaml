@@ -35,11 +35,23 @@ group: symmetry-constrained-full
 settings:
   construction: >-
     The arrows are all $27$ maps from $X$ to itself, so that the permutations are arrows and the
-    symmetry condition is Dorr's; the collapses are the three constant maps.
+    symmetry condition is Dorr's; the collapses are the three constant maps. This extends
+    [[symmetry-constrained-full-collapse]] to every map of $X$.
   objects: one
   individuals: three
   sigma: top
+purpose: >-
+  Cian Dorr's extension of [[symmetry-constrained-full-collapse]] to all maps, so that
+  [[intensional-choice-r]] fails also for properties of propositions, and still in the variant with
+  one individual.
 meets:
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
+  # independent-pair.
+  independent-pair: >-
+    Let $p$ and $q$ be the maps with kernel exactly $\{\{0,1\},\{2\}\}$, resp. $\{\{0,2\},\{1\}\}$:
+    symmetric, disjoint, nonempty. As $\ker(j\circ g)=g^{-1}[\ker j]$ for a permutation $g$, with
+    $k:=l:=1$, $k':=(0\,1)$ and $l':=(0\,2)$: $k'\cdot p=p$ while $k'\cdot q$ is the maps with
+    kernel $\{\{1,2\},\{0\}\}$; $l'\cdot q=q$ while $l'\cdot p$ is that set too.
   sigma-apart: The construction does not mention Σ.
   absorbed-arrow: A collapse $c_i$ is absorbed by itself, $c_i\circ c_i=c_i$, and is not a permutation.
 

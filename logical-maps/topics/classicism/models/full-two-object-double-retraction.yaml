@@ -24,9 +24,13 @@ settings:
     subject to $j_1\circ h=j_2\circ h=1_{W_0}$, evaluated at $W_0$. Its arrows are $1_{W_0}$; $h$; $j_1,j_2$;
     and $1_{W_1}$ with the idempotents $e_i:=h\circ j_i$, which compose by $e_i\circ e_k=e_k$, $j_i\circ
     e_k=j_k$ and $e_i\circ h=h$ (the rewriting $j_i\circ h\mapsto1$ has no overlaps, so these normal forms
-    are distinct).
+    are distinct). It varies [[full-two-object-retract]], giving $h$ two retractions in place of one.
   individuals: singleton
   sigma: top
+purpose: >-
+  Proposed by Cian Dorr to separate [[strong-actuality]] from [[actuality]]: being full, the model
+  has [[necessary-actuality]], while the two retractions of $h$ keep every true proposition from
+  being a strong atom.
 meets:
   boundedly-many-propositions: >-
     $W_0$ has four propositions and $W_1$ thirty-two, and there is no other object.
@@ -48,6 +52,7 @@ meets:
   separated-retractions: $h$ has the retractions $j_1\ne j_2$, and $\{j_1\}$, in the domain at $W_1$ since
     the model is full, separates them.
   sigma-apart: The construction does not mention Σ.
+  individuals-apart: The construction does not specify the individuals.
   noninvertible-retracted-arrow: $h$ is retracted by $j_1$ and $j_2$ but has no inverse, since $h\circ
     j_i=e_i\ne 1_{W_1}$.
   trivial-isomorphisms-everywhere: Out of $W_0$ only the identity is invertible; out of $W_1$, $j_i$ has

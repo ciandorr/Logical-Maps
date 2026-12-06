@@ -1,0 +1,202 @@
+id: paired-sites-with-absorbing-exits
+name: Paired index points with absorbing entrances
+about: >-
+  Dorr's paired-individuals construction ([[paired-individuals-two-object]]) distinguishes modalities by
+  arrows that may collapse a pair of points to one. Here the pairs are not individuals but auxiliary
+  [[words-and-coefficients|index points]] (older records: sites), which serve only to index relational
+  tables in a [[core-and-stages|core]] of one or two coordinates; a core entity's table is
+  [[pinning|finitely pinned]] on them. Every core object is then given [[loops-and-returns|absorbing]]
+  [[roots-and-entrances|entrances]] into old models: a relation also has independent whole values there,
+  which core arrows cannot move. The core supplies the modal behaviour, the old models the individuals and
+  the interpretation of Σ.
+
+
+  The members vary the core (two independent coordinates, or one coordinate whose arrows fix or collapse
+  each pair), the old models entered (the signature-definable point, the complete family of the
+  finite-descriptor-support model, or a Cantor family of copies of the pinned-substitution root, whose
+  values then form a [[terminals|locally constant section]]), whether a [[terminals|Stone catalogue]] of
+  one-individual terminals is added, as in [[stone-terminal-maximalist]], and an optional further entrance
+  into a one-individual model with an idempotent arrow.
+sigma_scope: "Σ consisting of a single propositional constant"
+definition: >-
+  The core is built from paired [[words-and-coefficients|index points]], in the manner of Dorr's
+  [[paired-individuals-two-object]]: at W the index points form countably many disjoint pairs and V adds one
+  singleton block. {{core}} The index points only support relational tables; the individuals are those of
+  the old components, and core arrows act identically on them. From every core object add
+  [[loops-and-returns|absorbing]] [[roots-and-entrances|entrances]], with all their old continuations, as
+  follows. {{old}} {{stone}} {{extra}} A core relational value has an arbitrary table of
+  [[core-and-stages|extensions at core arrows]] with a finite [[pins-and-supports|pin]] of source index points, together
+  with its whole values at the entrances, all parts independent. Core transport precomposes the table and
+  fixes the entrance values. Use one public proposition name, with its old interpretation, constant core
+  extensions and constant values at the other entrances.
+# Created 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): the six paired-site models with
+# absorbing exits, recorded separately on 27 November 2026, as members. Their identical arguments became
+# shared: the strict modal separations of the two-coordinate core (five-and-two-hat, two-hat-and-nd,
+# merging the texts of strict-modalities and modal-tests), the Possibility+ transfer
+# (inherited-possibilities), current well-orders (current-graphs), and the Stone self-atom
+# (terminal-self-atom, merging stone-self-atom); the arguments common to the two signature-definable
+# members (small-algebras, old-missing-join, one-individual) are shared under old: definable. The same
+# paired sites with symmetric ideally full profiles are symmetric-paired-sites-at-v and
+# symmetric-paired-sites-at-w.
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): kept as its own group rather than
+# merged with stone-terminal-roots, since its shared arguments concern the paired core; about added;
+# display name, template and parameter texts now say "index point" for a site and "entrance" for an
+# exit, with glossary links; member names say "entrance".
+order:
+- stone-terminals-paired-sites
+- stone-terminals-paired-sites-at-v
+- paired-descriptor-sites
+- paired-descriptor-sites-with-an-idempotent
+- paired-sites-with-barcan
+- paired-sites-with-barcan-and-stone-terminals
+parameters:
+  core:
+    text: The core objects and arrows, and the evaluation point.
+    values:
+      two-coordinate:
+        text: >-
+          The four core objects are the ordered pairs of members of {W, V}. A core arrow is a pair of functions on
+          the corresponding sets of index points, each sending every block into a block (so a pair may
+          collapse). Compose coordinatewise. Evaluate at (W, V), with a singleton in the second coordinate only.
+        brief: Two independent coordinates of all block-preserving maps, evaluated at (W, V).
+      one-coordinate:
+        text: >-
+          The two core objects are W and V. A core arrow fixes each ordinary pair pointwise or collapses it to one
+          point, and may send the singleton to any target index point. Evaluate at V.
+        brief: One coordinate of fixed-or-collapsed pairs and a free singleton, evaluated at V.
+  old:
+    text: The entrances into old models.
+    values:
+      definable:
+        text: >-
+          One entrance to the signature-definable coalesced point w ([[coalesced-definable-root-signature]]) for
+          the signature, with its single individual. A relation has an independent whole old value there.
+        brief: One entrance to the signature-definable coalesced point.
+      descriptor:
+        text: >-
+          An entrance into each designated old point of the complete family of the finite descriptor
+          support model ([[coalesced-finite-support-rigid-root]]), its language enlarged by an auxiliary
+          individual name and infinitely many free propositional names. Core individuals are the individual
+          names, which each old entrance evaluates in its component. A relation has one closed
+          [[descriptors-and-traces|descriptor]] for all its old values; the name has its own descriptor.
+        brief: Entrances to the family of the finite descriptor support model, a relation carrying one closed descriptor.
+      cantor-pinned:
+        text: >-
+          Entrances to a Cantor space of copies of Dorr's pinned substitution root
+          ([[coalesced-pinned-substitutions-root]]) for the signature, acting identically on its individuals. A
+          relation has a [[terminals|locally constant section]] of whole old entities over the Cantor space.
+        brief: A Cantor family of copies of the pinned substitution root.
+  stone:
+    text: Whether a Stone catalogue of terminals is added.
+    values:
+      homogeneous:
+        text: >-
+          Also add, for each point of the Stone space of the product of the complete Boolean algebras chosen in the
+          proofs, an entrance to the full one-world model with a single individual (a [[terminals|Stone
+          catalogue]]); a relation has a locally constant section into the finite terminal type.
+        brief: Homogeneous one-individual Stone terminals.
+      none:
+        text: There are no Stone terminals.
+        brief: No Stone terminals.
+  extra:
+    text: A further entrance.
+    values:
+      none:
+        text: There are no further entrances.
+        brief: None.
+      idempotent:
+        text: >-
+          Add a further independent entrance into a full one-object model with one individual and arrow monoid
+          {1, z}, z² = z, with unrestricted typed arrow tables; a relation has an arbitrary whole value there.
+        brief: A full one-object, one-individual model with an idempotent.
+arguments:
+- id: inherited-possibilities
+  holds: [possibility-plus-signature-r]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  choice: uses
+  writeup: stone-terminals-paired-sites
+  text: >-
+    At the entrance to the signature-definable point the individual carrier and named individual values are
+    preserved. Every eligible tuple retains its old possibility witness by composition, including the empty-tuple
+    instances. With the descriptor family, the complete old components witness each eligible individual tuple;
+    with the Cantor copies, each old entrance preserves the individual tuple and public signature interpretation.
+- id: current-graphs
+  holds: [well-ordering-r]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  choice: uses
+  writeup: stone-terminals-paired-sites
+  text: >-
+    Every current graph is admitted: choose it as the extension on every core arrow into the current target and
+    empty extensions elsewhere. Apply this to an external well-order of the current domain.
+- id: five-and-two-hat
+  when: {core: two-coordinate}
+  fails: [five-implies-two-hat-necessity]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  choice: free
+  writeup: stone-terminals-paired-sites
+  text: >-
+    Use the proposition true on exits and at core targets with no first-coordinate singleton.
+    Inclusion into a target with that singleton defeats every two-hat guard,
+    by returning the singleton to a fresh pair outside the next test's pin. Every
+    current proposition two-hat necessarily admits a pin omitting that singleton
+    wherever it exists, because a return fixing both partners prevents collapse onto
+    the singleton. The Barcan formula for 5-necessity gives the desired universal.
+    The paired-site tests and their decisive returns use only core arrows, while their guards vanish at every exit.
+- id: two-hat-and-nd
+  when: {core: two-coordinate}
+  fails: [two-hat-implies-nd-necessity]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  choice: free
+  writeup: stone-terminals-paired-sites
+  text: >-
+    Use the proposition true on exits and at targets with a second-coordinate singleton.
+    A loop guard fixes that singleton. If it maps into a pair, returning it collapses
+    the pair, so a true test fixing both members defeats distinctness-preserving
+    possibility of the guard. To defeat any ND guard, send the singleton into a fresh
+    pair outside its pin and collapse the pair back. These tests and returns use core arrows only.
+- id: terminal-self-atom
+  when: {stone: homogeneous}
+  fails: [self-atoms-are-atoms-t, atomicity-t]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  choice: uses
+  writeup: stone-terminals-paired-sites
+  text: >-
+    The isolated unit of the complete atomless regular-open Cantor algebra factor has
+    no atom below it. Wherever it holds it is top at a full two-valued terminal, so it gives
+    a nonzero self-atom interval without any atom below its unit.
+- id: small-algebras
+  when: {old: definable, stone: homogeneous}
+  holds: [forcing-possibilism]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  choice: uses
+  writeup: stone-terminals-paired-sites
+  text: >-
+    Inexact ordinals have extension-invariant extensions at every core arrow and constant
+    terminal section. At the rigid limit step the empty-pinned tester assigning to
+    each core target its set of such entities controls all future members, and a
+    separate terminal tester forces a common terminal extension. This bounds the
+    ordinals before choosing the Stone space. Each revised-small CBA occurs as a
+    principal interval supported on its factor.
+- id: old-missing-join
+  when: {old: definable}
+  fails: [boolean-completeness-t]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  choice: uses
+  writeup: stone-terminals-paired-sites
+  text: >-
+    The old proposition algebra is a principal interval. Its family with no join is
+    currently available. A root join would lie in that interval and give an old join.
+- id: one-individual
+  when: {old: definable}
+  fails: [infinity-e]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  choice: free
+  text: The sole individual is the individual of the old coalesced point.

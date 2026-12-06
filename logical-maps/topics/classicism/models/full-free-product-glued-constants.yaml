@@ -45,7 +45,13 @@ settings:
     job (write-up, §4): the free generators are the gluing sites that give Logical Necessity; the idempotent
     $e$ is a non-epic arrow, so BF fails; $b$ is retracted by $c$ but not invertible, so ND-necessity and
     two-hat necessity come apart; $s$ is a non-identity unit, so some truth is not 5-necessary.'
+purpose: >-
+  Built to separate Logical Necessity from what the glued free-monoid models also satisfy: each factor of
+  the free product with the sites of [[full-free-monoid-glued-constants]] contributes one failure (BF;
+  ND-necessity against two-hat necessity; 5-necessity of every truth).
 meets:
+  pure-reduct-top-recorded: >-
+    Recorded as full-free-product-glued-constants-top by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.
   fixed-arrow: >-
     The idempotent $e$: $e\cdot e=e$.
   incomparable-free-arrows: >-
@@ -82,6 +88,7 @@ meets:
     necessarily weakly rigid ones, are exactly these, as in the group of full action models.
 arguments:
 - id: logical-necessity
+  when: {sigma: glued}
   holds:
   - logical-necessity-r
   writeup: full-free-product-glued-constants
@@ -109,6 +116,7 @@ history:
     is not a member of the full-action-models group, whose shared conditions would otherwise have supplied
     these.
 lean:
+  own_signature: true
   param: Classicism.Meta.Intensional.freeProductSites
   meets:
     one-object-action-model: Classicism.Meta.Intensional.FreeProductSites.oneObject

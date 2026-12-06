@@ -19,6 +19,8 @@
   --open: #e2e5d9;
   --open-ink: #65705f;
   --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
   --node-fill: #f8f7f0;
   --node-stroke: #98a68b;
   --junction: #52634b;
@@ -58,6 +60,8 @@
   --open: #243327;
   --open-ink: #a2b398;
   --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
   --node-fill: #19261c;
   --node-stroke: #627957;
   --junction: #b3c1a7;

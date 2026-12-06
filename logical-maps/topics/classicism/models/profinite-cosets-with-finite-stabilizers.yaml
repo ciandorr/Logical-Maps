@@ -18,12 +18,20 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendix D, action models.
-definition: >-
-  Use one S5 cluster with one individual. The countable product of two-element
-  groups acts on the world set, comprising its regular orbit and the coset space
-  of its nth order-two subgroup for each n. Shared relational domains are all
-  profiles invariant under some tail group, acting jointly on worlds and
-  arguments; transport between sites is the identity. Evaluate in the regular orbit.
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): moved with its group
+# profinite-s5-boolean-algebras into externally-supported-action-models, at the frame `profinite`; its
+# settings worlds: cosets and point: free became its details and the conditions it meets.
+group: externally-supported-action-models
+settings:
+  frame: profinite
+  details: >-
+    Worlds consist of one regular group orbit and, for each n, the coset space of the nth order-two subgroup. Evaluate at the identity of the regular group orbit.
+meets:
+  profinite-regular-point: The evaluation world is the identity of the regular orbit.
+purpose: >-
+  Varies the worlds of [[profinite-s5-regular-world]] so that every world has a well-order of every
+  type and a transversal of every equivalence relation, necessarily, while Intensional Choice fails:
+  a necessarily inhabited property of propositions has no necessarily single-valued subproperty.
 arguments:
 - id: all-current-graphs
   holds: [necessary-well-ordering-r, necessary-transversal-choice-r, necessary-relational-choice-r, necessary-barcan-r]
@@ -32,7 +40,7 @@ arguments:
   text: >-
     At each core point a sufficiently deep tail group acts freely on its orbit,
     so every external set of current tuples extends equivariantly there. These
-    rows give local well-orders and selectors at every stage. Every transport
+    extensions give local well-orders and selectors at every stage. Every transport
     is onto at every type.
 - id: incompatible-local-choices
   fails: [intensional-choice-r, modal-well-ordering-r]
@@ -61,4 +69,4 @@ arguments:
     Unions of the countably many components supply continuum many pointwise
     fixed codes at every relational type. Constant-world relations on them
     present the full real structure and its rigid finite-arity powers. Current
-    rows also supply the standard Frege numeral cut on the infinite proposition sort.
+    extensions also supply the standard Frege numeral cut on the infinite proposition sort.

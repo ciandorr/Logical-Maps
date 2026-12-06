@@ -1,5 +1,5 @@
 id: boolean-retraction-fixed-ch
-name: Boolean retraction with fixed CH and disagreement on arithmetic
+name: Universal Boolean retraction with standard and nonstandard terminals sharing the sign of CH
 certificate:
   source_id: misc
   produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
@@ -18,7 +18,22 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendices D and E, action models and coalesced components
-group: boolean-retractions-with-arithmetic-terminals
+group: reduced-power-retractions
 settings:
+  ground: universe
+  bound:
+    text: >-
+      Fix a strong-limit $\mu>2^{2^{\aleph_0}}$ and form the product $L$ of all nontrivial complete Boolean algebras of size below $\mu$ up to isomorphism. Represent $L=\mathcal P(A)/K$ by Sikorski's theorem. The entrance indices are $A\sqcup B$ with $B$ disjoint and countably infinite, and $J=K\oplus\mathrm{Fin}(B)$.
+  entrances: all-ultrafilters
+  return: deterministic
+  excursion: none
   terminals: fixed
+  individuals: naturals
+  names: independent
+purpose: >-
+  Varies the terminals of [[boolean-retraction-disagreeing-arithmetic]] so that all agree on CH
+  while still disagreeing on a consistency statement: Non-contingency of CH without Necessity of
+  Arithmetic.
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): settings rewritten for the merged
+# group reduced-power-retractions; same construction.
 arguments: []

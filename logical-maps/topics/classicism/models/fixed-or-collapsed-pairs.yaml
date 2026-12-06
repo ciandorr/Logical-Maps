@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Independently reviewed by a second OpenAI Codex (GPT-6) agent prompted by Daniel Kodsi.
   date: '2026-11-26'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, fixed-or-collapsed pair restriction, 26 November 2026.
 - Cian Dorr and Claude Fable 5.1 (Anthropic), paired-individuals necessity separation, 14 October 2026.
@@ -20,22 +20,48 @@ references:
 - paper: bounds-of-possibility
   role: background
   locator: Appendix D, the hat operation and Barcan for 5-necessity.
-definition: >-
-  At integer stage $n$, each integer-labelled coordinate has uncountably many
-  ordinary pairs and precisely those coordinates with label at most $n$ have a
-  singleton. Give every arrow a free-monoid word. Its individual map preserves
-  labels, fixes each ordinary pair pointwise or collapses it to one point, and
-  sends a singleton to any point in its target coordinate. A profile has a row
-  of argument tuples at every arrow, determined among arrows with common word
-  and target by the images of a countable pin. Evaluate at stage zero.
-  Give a single propositional name its last-letter interpretation in the pure model.
+# Moved 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr) into the group integer-stages, formed from
+# paired-integer-stages and integer-stages-with-new-markers; its settings were renamed to the new parameters.
+group: integer-stages
+settings:
+  coordinates: doublets-and-singletons
+  individuals: points
+  arrows: fix-or-collapse
+  words: free-words
+  pins: countable
+  equivariance: none
+  sigma: glued-name
+purpose: >-
+  Restricts the arrows of [[integer-stages-paired-individuals-glued-constants]] to those fixing or
+  collapsing each ordinary pair, which makes every truth 5-necessary while both separations of
+  the intermediate necessities stay strict.
+# Joined the group paired-integer-stages on 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr):
+# its definition is the group's at these settings; its Logical Necessity argument and its two
+# singleton tests are now the group's shared arguments logical-necessity and modal-separations.
 meets:
+  pure-reduct-top-recorded: >-
+    Recorded as fixed-or-collapsed-pairs-top by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.
   integer-stages-with-countably-pinned-pair-profiles: >-
     Each ordinary pair is fixed pointwise or collapsed, and all profiles with a countable pin are admitted.
 arguments:
+# Kept on 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr) from the pure-reduct argument of
+# fixed-or-collapsed-pairs-top, now this member's variant at `sigma: top`, restricted to the verdicts the variant would
+# otherwise lack: this member has them, but derives them from verdicts on the signature schemata, which
+# do not carry over. The record's other pure-reduct verdicts were dropped, being this member's.
+- id: pure-reduct
+  when: {sigma: top}
+  holds: [no-pure-contingency-r]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi; consolidated by Claude Opus 5.5, prompted by Cian Dorr, 1 December 2026
+  date: '2026-11-26'
+  text: >-
+    The two singleton tests, the loop guard fixing a truth's pin with its partners, countable unions of pins,
+    target-chosen well-orders, the fresh-pair splitting and the integer-stage Barcan lift of [[fixed-or-
+    collapsed-pairs]] concern only the pure typed structure; translation of stages and coordinate labels gives
+    pure homogeneity. The pure verdicts below are those of the source or consequences of its recorded verdicts
+    over C. They transfer by the pure term induction in the group definition.
 - id: five-necessity-of-truth
   holds: [necessary-truth-implies-five-necessity]
-  fails: [five-implies-two-hat-necessity, two-hat-implies-nd-necessity]
   choice: uses
   writeup: fixed-or-collapsed-pairs
   text: >-
@@ -52,16 +78,10 @@ arguments:
   choice: uses
   writeup: fixed-or-collapsed-pairs
   text: >-
-    Current rows are unrestricted, countable unions preserve countable pins, and
+    Actual extensions are unrestricted, countable unions preserve countable pins, and
     well-orders can be chosen by target. The individual domains are uncountable.
     A test of the image of one member of a pair outside the pin splits any nonzero
     proposition; alternative arrows may collapse that pair to either of two points.
-- id: signature
-  holds: [logical-necessity-r]
-  choice: uses
-  writeup: fixed-or-collapsed-pairs
-  text: >-
-    Translation of stage and coordinate labels preserves the arrow restriction, giving pure homogeneity. Distinct word letters realize every chosen witness for a satisfiable pure matrix on the proposition name. The countable union of the witness pins pins the name.
 - id: ordinary-barcan
   holds: [necessary-barcan-r]
   fails: [boolean-completeness-t]

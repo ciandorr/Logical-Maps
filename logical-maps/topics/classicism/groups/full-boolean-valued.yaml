@@ -5,6 +5,27 @@ references:
   role: proof
   locator: Online appendix §B.2, pp. 7–9 (PDF pp. 41–43)
 
+about: >-
+  Bacon's full Boolean-valued models (Could the truths of mathematics have been different?, online
+  appendix §B.2). These are not [[action-model|action models]]: every type has a single domain, the
+  full function-space hierarchy over the individuals with the propositions the elements of a complete
+  Boolean algebra $B=\mathbf 2\times A$, quantifiers taking meets and joins and identity crisp; $\Box p$
+  is the claim that $p$ is top. Truth is evaluated at the atom $(1,0_A)$, so the model looks from a
+  two-valued point, where the set theory is that of the universe the construction is carried out in,
+  towards the possibilities of $A$, where it is that of the forcing extension by $A$. So claims about the
+  reals that the forcing changes, such as CH or the constructibility of every real, can be made
+  contingent.
+
+
+  The members vary the algebra $A$ (Bacon's, chosen by cases on CH so as to reverse it; the Cohen
+  algebra; countably closed algebras that add no reals), the individuals (one, or countably many), and
+  the universe the construction is carried out in (an arbitrary model of ZFC, a stated extension of $L$,
+  or Gödel's $L$, given as a generated variant where it is new). The clouds of
+  [[modalized-atomless-cloud]] carry the same Boolean-valued models below an isolated root, and
+  [[stone-terminal-root]] is an action model with the same propositions $\mathbf 2\times A$, though fewer
+  entities of higher type.
+
+
 # Bacon's full Boolean-valued models (Could the truths of mathematics have been different?, online
 # appendix §B.2). Made a group on 25 October 2026 by Claude Opus 5.5 (Anthropic), prompted by Cian
 # Dorr, so that the universe in which a member is built can be varied: each member is recorded as a
@@ -22,8 +43,9 @@ parameters:
   construction:
     text: The algebra, the domains and the evaluation point, as the member's source gives them.
   universe:
-    text: Where the construction is carried out. Each member is recorded as a construction in ZFC;
-      its variant carried out inside $L$ is generated.
+    text: Where the construction is carried out. A member is recorded as a construction in ZFC, or in a
+      universe of its own stated in its setting; its variants carried out in an arbitrary model of ZFC
+      and inside $L$ are generated where they are new.
     generate: true
     default: zfc
     values:
@@ -33,6 +55,7 @@ parameters:
           ZFC.
         label: in ZFC
         brief: built in an arbitrary model of ZFC
+        requires: [new-in-zfc]
       constructible:
         text: >-
           Universe, fixed for this record: the construction is carried out inside Gödel's
@@ -46,6 +69,39 @@ parameters:
           particular $L\models\mathrm{CH}$, so an algebra chosen by cases on CH is the one for CH.
         label: built in L
         brief: built inside L, where CH holds
+        requires: [new-in-l]
+
+# Revised 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): the group takes the two
+# countably closed members, boolean-valued-collapse-without-new-reals (over a ground where CH fails,
+# its own setting for `universe`) and boolean-valued-cohen-with-fixed-analysis (over L with ω Cohen
+# subsets of ω₁ added); boolean-valued-cohen-over-the-constructible-universe, the latter's
+# construction carried out in L, is folded into it as its variant built in L. The values of
+# `universe` now require new-in-zfc and new-in-l, so that no variant duplicates another record: in
+# a universe where CH holds the collapse of the continuum to ω₁ is a countably closed forcing of size
+# ℵ₁, whose regular-open algebra is that of the countable partial functions from ω₁ to 2. The
+# shared argument necessity-of-analysis-constructible, which uses a Cohen real, now requires
+# adds-a-real. Members ordered: Bacon's §B.2 model first, then the Cohen-real algebra, then the two
+# countably closed algebras.
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): added `about`.
+order:
+- full-boolean-valued-atom-and-atomless
+- full-boolean-valued-atom-and-cohen-real
+- boolean-valued-collapse-without-new-reals
+- boolean-valued-cohen-with-fixed-analysis
+
+conditions:
+- id: adds-a-real
+  text: >-
+    Forcing with $A$ adds a real: some subset of $\omega$ in $V^A$ is not in the universe of the
+    construction.
+- id: new-in-zfc
+  text: >-
+    The member's construction, carried out in an arbitrary model of ZFC, is not, up to isomorphism,
+    the construction of another record of the group; so its variant built in ZFC is generated.
+- id: new-in-l
+  text: >-
+    The member's construction, carried out inside $L$, is not, up to isomorphism, the construction of
+    another record of the group; so its variant built in $L$ is generated.
 
 arguments:
 
@@ -81,6 +137,7 @@ arguments:
 
 - id: necessity-of-analysis-constructible
   when: {universe: constructible}
+  requires: [adds-a-real]
   fails: [necessity-of-analysis]
   choice: free
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
@@ -113,3 +170,8 @@ arguments:
     note: >-
       Reworded for real number structures as numbers and reals with a membership relation (Background,
       Analysis), in place of complete ordered fields. The verdict is unchanged.
+  - date: '2026-12-01'
+    by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+    note: >-
+      Now requires adds-a-real: the argument uses a Cohen real over $L$, and the group's countably
+      closed members add no reals.

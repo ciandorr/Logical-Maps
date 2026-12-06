@@ -26,7 +26,7 @@ $(v,t)(w,s)=(vw,ts)$. Individuals transport by $s$.
 At a relational type $\tau$, an entity $X$ assigns a set of admitted
 argument tuples $X_{(w,s)}$ to every arrow. It must satisfy two conditions.
 
-- Some $P\subseteq A$, $|P|\le\kappa$, pins $X$: for fixed $w$ the row
+- Some $P\subseteq A$, $|P|\le\kappa$, pins $X$: for fixed $w$ the extension
   depends only on $s|_P$. The same $P$ works for every word.
 - $X_{(w,gs)}=g[X_{(w,s)}]$ for $g\in G$, with the componentwise action
   on argument tuples. Here $g$ denotes transport by $(\varepsilon,g)$.
@@ -55,8 +55,8 @@ $(\varepsilon,s)((\varepsilon,u)X)=X$. Transport by $u$ is admissible
 for every permutation of $A$, even one which fails to preserve the classes:
 all surjections are arrows, and the preceding term-closure argument
 distinguishes those arrows from the symmetry group $G$. Along a word $w$
-lift $X$ by placing its row at $(v,t)$ into the row at $(vw,t)$, with empty
-rows off that suffix. Right cancellation makes this well-defined. The lift
+lift $X$ by placing its extension at $(v,t)$ into the extension at $(vw,t)$, with empty
+extensions off that suffix. Right cancellation makes this well-defined. The lift
 has the original pin and symmetry. In particular ordinary BF holds at
 every type at every point.
 
@@ -67,8 +67,8 @@ Choose a surjection $s_j$ taking these individuals to their chosen values
 for the given sentence; at most $\kappa$ prescriptions leave $\kappa^+$
 points free. For each relational name $c$, lift the chosen value to
 $B_{j,c}$ along $(\varepsilon,s_j)$. In the designated interpretation put
-the row of $c$ at $(vj,t)$ equal to the $(v,t)$-row of $B_{j,c}$ and use
-empty rows elsewhere. The union of the pins for $B_{j,c}$ has size at most
+the extension of $c$ at $(vj,t)$ equal to the extension at $(v,t)$ of $B_{j,c}$ and use
+empty extensions elsewhere. The union of the pins for $B_{j,c}$ has size at most
 $\kappa$, and each profile is symmetric. Transport along $(j,s_j)$
 simultaneously realizes the chosen assignment on the sentence's constants.
 Conversely, truth at any arrow gives truth under the transported assignment
@@ -88,12 +88,12 @@ word $Y_{(w,s)}=Y_{(w,u)}=Y_{(w,t)}$.
 Suppose that $F$ selects exactly one individual property from each
 current coextension class, and let $P$ pin $F$. Take a class $C$ disjoint
 from $P$ and $a\in C$. The profile $X_a(w,s)=[s(a)]_\sim$ is symmetric,
-pinned by $\{a\}$, and has current row $C$. Let $Y$ be the unique
-$F$-selected representative with this row, and choose a pin $T$ for $Y$.
+pinned by $\{a\}$, and has actual extension $C$. Let $Y$ be the unique
+$F$-selected representative with this extension, and choose a pin $T$ for $Y$.
 Write $H$ for the subgroup fixing $P$ pointwise and $C$ as a set.
 
 For $g\in H$, pinning gives $gF=F$ and symmetry takes the current
-membership of $Y$ to that of $gY$. The current row of $gY$ is $gC=C$, so
+membership of $Y$ to that of $gY$. The actual extension of $gY$ is $gC=C$, so
 uniqueness gives $gY=Y$ as entire entities. Choose $g\in H$ moving
 every element of $T\setminus P$ outside $T\cup P$. This is possible by
 transposing those elements with fresh individuals in their own classes;
@@ -101,7 +101,7 @@ each class has size $\kappa^+$, and the forbidden set has size at most
 $\kappa$. The set $g[T]$ pins $gY=Y$. The intersection lemma gives a
 pin $T\cap g[T]\subseteq P$ for $Y$. Hence $P$ pins $Y$.
 
-Every automorphism fixing $P$ now fixes $Y$ and its current row $C$.
+Every automorphism fixing $P$ now fixes $Y$ and its actual extension $C$.
 Choose another class disjoint from $P$ and swap the two classes by a
 bijection, fixing their complement. This contradicts invariance of $C$.
 Thus Transversal itself fails. Its unboxed and necessary forms both fail
@@ -113,7 +113,7 @@ The [symmetric surjection product](symmetric-surjection-products.html),
 §§4–8, supplies the proofs of the following positive verdicts. We spell
 out where restricting the symmetry group matters.
 
-- **Necessary Boolean Completeness.** Given the actual row $E$ of a
+- **Necessary Boolean Completeness.** Given the actual extension $E$ of a
   $P$-pinned family, form the rowwise union of $a_{(w,t)}$ over $a\in E$
   and $t|_P=s|_P$ at $(w,s)$. This is symmetric and $P$-pinned. For a
   proposed upper bound with pin $Q$, and member $a\in E$ with pin $L$,
@@ -137,9 +137,9 @@ out where restricting the symmetry group matters.
 - **Atomlessness and both Axioms of Infinity.** Split a nonzero
   proposition by whether a surjection identifies two individuals outside
   its pin. Both choices extend to surjections agreeing on the pin, and
-  the splitting condition is symmetric. The profile whose rows are all
+  the splitting condition is symmetric. The profile whose extensions are all
   the sets of standard numeral denotations at the indicated type is
-  symmetric and empty-pinned. Its current row is inductive, and every
+  symmetric and empty-pinned. Its actual extension is inductive, and every
   inductive property contains those numerals. The infinite individual
   and proposition domains therefore have no finite Frege count.
 - **Failure of Relational and Intensional Choice.** A selector for

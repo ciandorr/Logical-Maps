@@ -1,5 +1,5 @@
 id: symmetric-cohen-classes-with-new-numbers
-name: Generic labelled classes with new Frege numbers
+name: Generic labelled classes with an ultrapower entrance
 certificate:
   source_id: misc
   produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
@@ -19,16 +19,12 @@ references:
 - paper: barton-goodsell-continuum-contingency
   role: background
   locator: §5.8, eq. (29)
-definition: >-
-  Finite diagrams on a set of labels force a partition with a Cohen real on each class.
-  Take the finitely supported ground regular opens $B$, and a ground-generic filter for
-  current truth. In an auxiliary one-object model the finite permutations act on all
-  supported $B$-valued relations on the lower sorts. At the source pair such a current
-  row on source arguments with the germ, modulo a ground nonprincipal ultrafilter $U$,
-  of a supported ground sequence of auxiliary relations. The proper arrows read this
-  sequence in an external ultrapower of the auxiliary model by an ultrafilter extending
-  $U$, followed by any ultrapower permutation. Individuals form a singleton, all individual
-  names denote it, and relational names denote bottom.
+purpose: >-
+  Built to show Second-Order Analytic Necessitism and necessary Axiom of Infinity at type $t$ with
+  Arithmetic Necessitism failing: no world has a real number structure at any type, the Frege numbers
+  at the source are standard, and the ultrapower successor has a new one.
+group: generic-labelled-classes
+settings: {entrances: ultrapower, individuals: singleton, sigma: bottom}
 arguments:
 - id: no-real-structures
   holds: [second-order-analytic-necessitism]
@@ -36,7 +32,7 @@ arguments:
   writeup: symmetric-cohen-classes-with-new-numbers
   text: >-
     If a real number structure had finite support $F$, its standard successor orbit
-    would be an admitted inductive current row. Swaps within each infinite generic
+    would be an admitted inductive actual extension. Swaps within each infinite generic
     class that fix $F$ fix every number, then every real by extensionality. Thus
     their least supports lie inside $F$. The membership trace of any such representative
     belongs to the extension restricted to $F$, by homogeneity outside $F$. A
@@ -50,9 +46,9 @@ arguments:
   writeup: symmetric-cohen-classes-with-new-numbers
   text: >-
     Standard numerals exhaust the numbers at the source and auxiliary point, where
-    their set is an admitted inductive row. No numeral counts the infinite proposition
+    their set is an admitted inductive extension. No numeral counts the infinite proposition
     carrier. Each fixed guarded arithmetical sentence has its standard truth, also
-    at the terminal by Łoś. A source tester with full current row and $i$th tail
+    at the terminal by Łoś. A source tester with full actual extension and $i$th tail
     excluding the $i$th auxiliary numeral holds necessarily of every current number.
     The successor's number given by the sequence of these numerals fails the tester.
 - id: atomlessness
@@ -68,8 +64,8 @@ arguments:
     form a ground disjoint sequence. Select their current subfamily by the bits of a Cohen real.
     The ground graph pairing each cylinder with its standard Frege numeral witnesses countability.
     A supremum would recover the entire sequence of selected bits by ground Boolean comparisons.
-    At every relational type a fresh bit also splits any nonzero row, using a witnessing tuple
-    moved off the fresh label while fixing the row support. One bit splits every nonzero row
+    At every relational type a fresh bit also splits any nonzero extension, using a witnessing tuple
+    moved off the fresh label while fixing the extension support. One bit splits every nonzero extension
     of a uniformly supported sequence, hence each nonzero germ.
 - id: numeral-trace
   fails: [plenitude-r, weak-rigid-comprehension-r]
@@ -93,9 +89,40 @@ arguments:
     subrelation selected one output per input, a swap in a class outside its support could
     move a selected output while fixing its input, the selection and the generic.
 - id: singleton-individual
+  when: {individuals: singleton}
   fails: [potential-infinity-e]
   choice: free
   writeup: symmetric-cohen-classes-with-new-numbers
   text: >-
     The numeral for one counts all individuals everywhere, and the numeral for two
     cannot count an individual property at any possible point.
+# The arguments below were those of symmetric-cohen-classes-infinite-individuals, folded into this record
+# on 1 December 2026 as its variant with individuals labels; texts unchanged.
+- id: numbers-and-analysis
+  when: {individuals: labels}
+  holds: [second-order-analytic-necessitism, necessary-axiom-of-infinity-e, necessity-of-arithmetic]
+  fails: [arithmetic-necessitism]
+  choice: uses
+  writeup: symmetric-cohen-classes-with-new-numbers
+  text: >-
+    Every individual sort is now infinite. The standard numerals exhaust the numbers at
+    the source and auxiliary points and none counts the whole individual carrier. The
+    corresponding guarded arithmetical truths transfer to the terminal. The terminal
+    has new Frege numbers excluded by a tester that necessarily holds of each source
+    number. All sorts still carry finite label supports. A real structure pinned by
+    finitely many labels would have to represent a fresh class's real by the trace
+    of an object supported on those pins, contrary to relative homogeneity.
+- id: supported-relations
+  when: {individuals: labels}
+  holds: [necessary-atomlessness]
+  fails: [boolean-completeness-t, countable-boolean-completeness-r, plenitude-r,
+    weak-rigid-comprehension-r, relational-choice-r]
+  choice: uses
+  writeup: symmetric-cohen-classes-with-new-numbers
+  text: >-
+    A fresh bit splits each nonzero supported Boolean extension and each germ. The first-one
+    cylinders selected by a fresh real make a countable scalar family without a
+    supremum. The same fresh numeral trace refutes Plenitude and Weak Rigid
+    Comprehension by comparison with ground top values. A supported selection of a
+    distinct class mate for every label code contradicts a within-class swap. The
+    constructions use the same sorts and numerals as in the singleton case.

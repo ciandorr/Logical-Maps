@@ -1,0 +1,64 @@
+id: symmetric-surjections-free-words-glued-monoid-words-idempotent
+name: 'Symmetric surjection product: κ-pinned surjections and free words with an idempotent, glued constants'
+certificate:
+  source_id: misc
+  produced_by: GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 22 October 2026
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 28 October 2026
+  checked_by: []
+  date: '2026-10-28'
+  lean: none
+sources:
+- >-
+  GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, Symmetric surjection model with free-word gluing, research
+  note of 22 October 2026, §§1–9 (unpaginated), in Daniel Kodsi's submission of 24 October 2026 (branch
+  classicism-results-2026-10-24 of github.com/dkodsi/Logical-Maps), listed in his pull request #18 of 26
+  October 2026.
+source_names:
+- Astra via Kodsi 22 Oct
+# Recorded 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr) as a member of its own, keeping its id:
+# until then it was the generated variant at `monoid: words-idempotent` of
+# symmetric-surjections-free-words-glued in the group symmetric-surjection-products, which merged into
+# symmetric-ideally-full, where the monoid factor is part of the member's construction. Its arguments are
+# the group's shared ones, as before.
+group: symmetric-ideally-full
+settings:
+  frame: surjection-product
+  construction: >-
+    $K$ is $W\times\{1,d\}$, with $W$ the free monoid of finite words on an alphabet of size $\kappa$ and
+    $d^2=d\ne1$, so that $K$ is not right cancellative; and $G=\operatorname{Sym}(U)$.
+  individuals: singleton
+  sigma:
+    sigma_scope: "any set-sized Σ"
+    text: >-
+      Interpretation of Σ, fixed for this record, by gluing: individual constants denote distinct
+      individuals (or the only one), and each relational constant glues, along fresh final letters of
+      the word coordinate, chosen interpretations witnessing every satisfiable $\mathcal L(\Sigma)$-sentence
+      (see the write-up).
+definition: >-
+  This is [[symmetric-surjections-free-words-glued]] with an idempotent adjoined to its monoid factor.
+purpose: >-
+  The variant of [[symmetric-surjections-free-words-glued]] whose monoid factor has an idempotent, so that
+  it is not right cancellative: it keeps that model's package, Logical Necessity with □Boolean
+  Completeness and □Weakly Rigid Power, but BF fails at type $t$.
+meets:
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
+  # independent-pair.
+  independent-pair: >-
+    For distinct letters $x,y,z$, let $p$ and $q$ be the propositions that the word coordinate $w$
+    of an arrow $((w,\varepsilon),s)$ ends in $x$, resp. $y$: disjoint, nonempty, symmetric (the
+    symmetries move only $s$), pinned down by $\varnothing$, and depending on that coordinate alone.
+    A composite $j\circ k$ ends in the last letter of $k$'s word when that is nonempty, so along an
+    arrow whose word is the one letter $u$ (other coordinates trivial) a proposition of this kind
+    goes to everything if it asks for $u$ and to $\varnothing$ otherwise. So $k,k'$ with words $y,z$
+    agree on $p$ ($\varnothing$) and differ on $q$, and $l,l'$ with words $x,z$ agree on $q$ and
+    differ on $p$. Take $\varepsilon:=1$ and the surjection coordinates to be the identity.
+  word-glued-sigma:
+    when: {sigma: own}
+    text: This is the interpretation of Σ.
+  full-symmetric-group: Every permutation of $U$ is a symmetry.
+  idempotent-factor: $K$ has the idempotent $d_0:=(\varepsilon,d)\ne1_K$, with $1_Kd_0=d_0d_0$.
+  infinite-base: The base $U$ has $\kappa^+$ members.
+  moving-individuals:
+    when: {individuals: base}
+    text: The individuals are the members of $U$, moved by the surjections.
+arguments: []

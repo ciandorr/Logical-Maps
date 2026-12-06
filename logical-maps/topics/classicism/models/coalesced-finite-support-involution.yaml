@@ -12,22 +12,26 @@ sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, involution variant of the coalesced model with finite descriptor support, 26 November 2026.
 source_names:
 - Codex via Kodsi, 26 Nov
+purpose: >-
+  Adds a root involution to [[coalesced-finite-support-rigid-root]], keeping Possibility+ for
+  the signature and Weakly Rigid Power while refuting ND-necessity of truths and BF at $t$.
 group: coalesced-sums
 settings:
   root-arrows: absorbed-involution
   sigma: construction
   construction: >-
-    Use the public signature, auxiliary pointed theory, individuals and complete family of
+    Use the public signature, auxiliary theory, individuals and complete family of
     old components of [[coalesced-finite-support-rigid-root]]. Evaluate at the identity
     of the new root. Give each auxiliary predicate empty extension at both root loops.
   domains:
     text: >-
       At a relational type, choose a separate arbitrary tuple extension at each of the
       two loops and one closed auxiliary-language descriptor shared by all proper exits.
-      A loop translates the loop rows and fixes the descriptor.
+      A loop translates the extensions at the loops and fixes the descriptor.
 meets:
-  free-root-component: The identity row is unrestricted at each relational type.
+  free-root-component: The actual extension is unrestricted at each relational type.
   complete-components: Every public consistent sentence is witnessed in an old component by interpreting all auxiliary predicates as bottom.
+sigma_scope: "any Σ"
 arguments:
 - id: maximalism-powers-and-barcan
   holds: [possibility-plus-signature-r, weakly-rigid-power-r]
@@ -36,12 +40,12 @@ arguments:
   date: '2026-11-26'
   writeup: coalesced-finite-support-involution
   text: >-
-    The auxiliary nonmembership tests still have empty rows at every root loop. The fresh
+    The auxiliary nonmembership tests still have empty extensions at every root loop. The fresh
     predicate argument gives finite descriptor support at proper exits. At a loop $g$,
-    a tester with $g$-row the image of the current extension shows that a weakly rigid
+    a tester with extension at $g$ the image of the actual extension shows that a weakly rigid
     bound has exactly that image there. Rigid subrelations lift at loops by the inverse,
     and at proper exits by finite unions of tuple haecceities. The unary auxiliary test
-    that refutes Barcan at propositions has empty rows at both loops.
+    that refutes Barcan at propositions has empty extensions at both loops.
 - id: necessities-at-the-root
   holds: [five-implies-nd-necessity]
   fails: [truths-are-nd-necessary]

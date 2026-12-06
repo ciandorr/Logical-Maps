@@ -19,44 +19,82 @@ references:
   role: background
   locator: Appendix D, pp. 73–74
   note: The ideally full finitely pinned action models over a category of sets.
-group: finite-support-two-object
-settings: {}
-definition: >-
-  $W_0$ has individuals $\mathbb N$ and $W_1$ has individuals $\mathbb N\times\{0,1\}$; write $\pi_0$ for the
-  projection onto $\mathbb N$. The arrows are: $W_0\to W_0$, the permutations of $\mathbb N$; $W_1\to W_0$, the
-  maps $g\circ\pi_0$ with $g$ a permutation; $W_0\to W_1$, the maps $h$ with $\pi_0\circ h$ a permutation;
-  and $W_1\to W_1$, the maps $f$ with $\pi_0\circ f=g\circ\pi_0$ for some permutation $g$. These are closed
-  under composition: whatever the arrows, the first coordinate of a composite is a permutation applied
-  after $\pi_0$ or not. The evaluation point is the identity of $W_0$.
+group: finite-support-one-object
+settings:
+  frame: finite-pins
+  individuals:
+    text: The individuals at each object are its points, moved by the arrows as described.
+  sigma: top
+  category: >-
+    $W_0$ has individuals $\mathbb N$ and $W_1$ has individuals $\mathbb N\times\{0,1\}$; write
+    $\pi_0$ for the projection onto $\mathbb N$. The arrows are: $W_0\to W_0$, the permutations of
+    $\mathbb N$; $W_1\to W_0$, the maps $g\circ\pi_0$ with $g$ a permutation; $W_0\to W_1$, the maps
+    $h$ with $\pi_0\circ h$ a permutation; and $W_1\to W_1$, the maps $f$ with $\pi_0\circ
+    f=g\circ\pi_0$ for some permutation $g$. These are closed under composition: whatever the
+    arrows, the first coordinate of a composite is a permutation applied after $\pi_0$ or not. The
+    evaluation point is the identity of $W_0$. The objects and individuals are those of
+    [[finite-support-sections-and-projection]]; the arrows here permute the first coordinate.
+purpose: >-
+  Cian Dorr's model of [[atomlessness]] with ND at every type but not □ND at type $t$ (so BF fails
+  at $t$), replacing GPT-6 Astra's Ω-valued model with current distinctness, which witnessed the
+  same separations.
 meets:
-  infinitely-many-individuals-everywhere: >-
-    The individuals are $\mathbb N$ at $W_0$ and $\mathbb N\times\{0,1\}$ at $W_1$.
-  finitely-pinned-domains: >-
-    Ideally full with the ideal of finite sets at both objects: every intension pinned down by a finite set
-    is in the domain, and every entity in a domain is one.
-  infinitely-many-individuals: The individuals at $W_0$ are the natural numbers.
-  infinitely-many-propositions-everywhere: >-
-    At either object, for distinct $m,n\in\mathbb N$, the propositions that the arrow's first coordinate
-    sends the point over $m$ (at $W_1$, the point $(m,0)$) below the point over $n$ are pinned down by two
-    points and pairwise distinct.
-  infinitely-many-propositions: As for infinitely-many-propositions-everywhere, at $W_0$.
-  no-atoms-anywhere: >-
-    At both objects every nonzero proposition is split by one of the order propositions (argument
-    atomlessness).
-  extensionally-full: >-
-    The model is ideally full, hence extensionally full at both objects (Appendix D, the remark after
-    Definition D.3): for a set $R$ of tuples from the domains at an object $V$, the intension with value
-    $R$ at every arrow out of $V$ into $V$ and $\varnothing$ at the arrows into the other object depends
-    only on the codomain, so is pinned down by $\varnothing$; it is in the domain with extension $R$ at $1_V$.
-  codomain-intensions: >-
-    The model is ideally full at both objects, and an intension whose value at an arrow depends only on
-    the arrow's codomain is pinned down by $\varnothing$ (Appendix D, the remark after Definition D.3).
-  finitely-determined-left-inverses: >-
-    A permutation $\sigma$ has the left inverse $\sigma^{-1}$, and an arrow $h:W_0\to W_1$ with $\pi_0\circ h=\sigma$
-    the left inverse $\sigma^{-1}\circ\pi_0$; on a finite set $P$ of points it depends only on $\sigma^{-1}$ on the
-    finitely many first coordinates of $P$, so only on $u$ on their $\sigma$-preimages.
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
+  # independent-pair.
+  independent-pair: >-
+    Among the arrows $W_0\to W_0$, the permutations: $p:=\{h:h0=0\}$ and $q:=\{h:h1=0\}$, pinned
+    down by $\{0\}$ and $\{1\}$, disjoint by injectivity. $k:=(0\,1)$ and $k':=(0\,1\,2)$ (sending
+    $0\mapsto1\mapsto2\mapsto0$) agree at $0$, so $k\cdot p=k'\cdot p$ (arrows agreeing on a set
+    that pins a proposition down transport it alike, every $j\circ k$ agreeing with $j\circ k'$
+    there), and $k\in q\not\ni k'$; $l:=1$ and $l':=(0\,2)$ agree at $1$, so $l\cdot q=l'\cdot q$,
+    and $l\in p\not\ni l'$. An arrow into $W_1$, or a composite with it, is in neither.
+  infinitely-many-individuals-everywhere:
+    when: {individuals: own}
+    text: >-
+      The individuals are $\mathbb N$ at $W_0$ and $\mathbb N\times\{0,1\}$ at $W_1$.
+  finitely-pinned-domains:
+    when: {individuals: own}
+    text: >-
+      Ideally full with the ideal of finite sets at both objects: every intension pinned down by a finite set
+      is in the domain, and every entity in a domain is one.
+  infinitely-many-individuals:
+    when: {individuals: own}
+    text: The individuals at $W_0$ are the natural numbers.
+  infinitely-many-propositions-everywhere:
+    when: {individuals: own}
+    text: >-
+      At either object, for distinct $m,n\in\mathbb N$, the propositions that the arrow's first coordinate
+      sends the point over $m$ (at $W_1$, the point $(m,0)$) below the point over $n$ are pinned down by two
+      points and pairwise distinct.
+  infinitely-many-propositions:
+    when: {individuals: own}
+    text: As for infinitely-many-propositions-everywhere, at $W_0$.
+  no-atoms-anywhere:
+    when: {individuals: own}
+    text: >-
+      At both objects every nonzero proposition is split by one of the order propositions (argument
+      atomlessness).
+  extensionally-full:
+    when: {individuals: own}
+    text: >-
+      The model is ideally full, hence extensionally full at both objects (Appendix D, the remark after
+      Definition D.3): for a set $R$ of tuples from the domains at an object $V$, the intension with value
+      $R$ at every arrow out of $V$ into $V$ and $\varnothing$ at the arrows into the other object depends
+      only on the codomain, so is pinned down by $\varnothing$; it is in the domain with extension $R$ at $1_V$.
+  codomain-intensions:
+    when: {individuals: own}
+    text: >-
+      The model is ideally full at both objects, and an intension whose value at an arrow depends only on
+      the arrow's codomain is pinned down by $\varnothing$ (Appendix D, the remark after Definition D.3).
+  finitely-determined-left-inverses:
+    when: {individuals: own}
+    text: >-
+      A permutation $\sigma$ has the left inverse $\sigma^{-1}$, and an arrow $h:W_0\to W_1$ with $\pi_0\circ h=\sigma$
+      the left inverse $\sigma^{-1}\circ\pi_0$; on a finite set $P$ of points it depends only on $\sigma^{-1}$ on the
+      finitely many first coordinates of $P$, so only on $u$ on their $\sigma$-preimages.
 arguments:
-- id: distinctness-at-root
+- when: {individuals: own}
+  id: distinctness-at-root
   holds: [distinctness-necessary-r]
   choice: free
   by: Cian Dorr, with Claude Opus 5.5 (Anthropic)
@@ -65,7 +103,8 @@ arguments:
     At every type. Every arrow out of $W_0$ has a left inverse: a permutation is invertible, and an arrow
     $h:W_0\to W_1$ with $\pi_0\circ h=\sigma$ has the left inverse $\sigma^{-1}\circ\pi_0$. So transport along
     it is injective at every type.
-- id: collapse-at-doubled-object
+- when: {individuals: own}
+  id: collapse-at-doubled-object
   fails: [necessary-distinctness-necessary-t]
   choice: free
   by: Cian Dorr, with Claude Opus 5.5 (Anthropic)
@@ -75,7 +114,8 @@ arguments:
     $\top$, the identity separating the two points; but every arrow after $\pi_0$ collapses them, so the
     transports of $p$ and $\top$ along $\pi_0$ are both $\top$. So ND at type $t$ fails at $W_1$, which $W_0$
     sees.
-- id: atomlessness
+- when: {individuals: own}
+  id: atomlessness
   holds: [atomlessness, necessary-atomlessness]
   choice: free
   by: Cian Dorr, with Claude Opus 5.5 (Anthropic)
@@ -87,7 +127,8 @@ arguments:
     point over $b$ in the first coordinate and one above, the permutation part being free off a finite set;
     both lie in $p$. So the proposition that the point over $a$ goes below that over $b$, pinned down by
     finitely many points, splits $p$.
-- id: haecceities-no-join
+- when: {individuals: own}
+  id: haecceities-no-join
   fails: [countable-boolean-completeness-r]
   choice: free
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic),
@@ -105,7 +146,8 @@ arguments:
     numerals at $e$ are the finite cardinalities and pairwise distinct, the individuals being infinitely
     many, and extensional fullness puts in the domain $H$ and the relation pairing the haecceity of $n$
     with the $n$-th numeral.
-- id: necessity-of-arithmetic
+- when: {individuals: own}
+  id: necessity-of-arithmetic
   holds: [necessity-of-arithmetic]
   choice: free
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic),
@@ -115,7 +157,8 @@ arguments:
     Both objects are extensionally full with infinitely many individuals and propositions, so at each
     the numbers at every type are the distinct numerals with standard sum and product, and an
     arithmetical sentence holds at every world iff it is true.
-- id: collapse-blocks-vicinity
+- when: {individuals: own}
+  id: collapse-blocks-vicinity
   fails: [necessary-vicinity]
   choice: free
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic),
@@ -128,7 +171,8 @@ arguments:
     $q$ that the arrow goes into $W_1$ and separates $(m,0)$ and $(m,1)$ is pinned down by those two
     points and true; but every arrow after $k$ identifies them, so $\Diamond q$ fails at $k$, and $p$ does
     not entail $\Diamond q$.
-- id: two-hat-necessity-at-root
+- when: {individuals: own}
+  id: two-hat-necessity-at-root
   fails: [truth-implies-two-hat-necessity, two-hat-implies-nd-necessity]
   choice: free
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic),
@@ -147,7 +191,8 @@ arguments:
     $\hat{\hat\Box}p$ iff $w_0\subseteq p$. Hence $w_0$ is two-hat necessary but not necessary, so not
     ND-necessary; and the truth that the first coordinate of the arrow fixes $0$, pinned down by $\{0\}$,
     is not two-hat necessary.
-- id: five-is-two-hat
+- when: {individuals: own}
+  id: five-is-two-hat
   holds: [necessary-five-implies-two-hat-necessity]
   choice: free
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic),

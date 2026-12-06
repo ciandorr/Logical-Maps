@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Two independent OpenAI Codex (GPT-6) reviews, 27 November 2026
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - GPT-6 Astra at Daniel Kodsi's direction, 22 October 2026, extending Cian Dorr's symmetric all-surjections model. Claude Opus 5.5 checked and presented the symmetric surjection products on 28 October.
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026, the entrance restricted to invariant traces, its external joins and power lifting.
@@ -19,14 +19,57 @@ references:
   role: background
   locator: Definitions 15–18 and Proposition 20
   note: Symmetric action profiles in the old component.
-definition: >-
-  Prepend an isolated-identity root to the symmetric surjection product
-  with free words and singleton individuals. The coefficients are
-  surjections on a set of size $\kappa^+$ and pins have size at most
-  $\kappa$. All exits are the new entrance followed by an old arrow.
-  Each root relation consists of an unrestricted current row and one
-  old whole entity fixed by every permutation of the coefficient set.
-  Interpret relational signature symbols as top.
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): made a member of
+# symmetric-ideally-full. The restriction of the root's old values to traces fixed by every permutation is
+# pinning by the root's own ideal, which holds no member of U, together with the old object's symmetry
+# under all permutations, which root entities meet anyway; so no wider notion of symmetry is needed. The
+# definition moved into the settings, its reference to the dissolved group
+# isolated-entrances-to-existing-components now to coalesced-sums.
+group: symmetric-ideally-full
+settings:
+  frame:
+    text: >-
+      A symmetric ideally-full model with two objects and pinning sets of size at most $\kappa$: an
+      isolated-identity [[roots-and-entrances|root]] $R$, whose only arrow to itself is its identity,
+      with one [[roots-and-entrances|entrance]] $e$ into the one object $O$ of a κ-pinned surjection
+      product (the frame surjection-product, with free words and all permutations), every arrow out of
+      $R$ other than $1_R$ being $e$ followed by an arrow of $O$. $O$ keeps its points, pinning sets and
+      symmetries $\{1_K\}\times\operatorname{Sym}(U)$; $R$ has only its identity as symmetry, $e$ acts on the
+      points as the identity, and the pinning sets at $R$ contain no member of $U$. So a root entity's
+      extension at $(k,s)\circ e$ depends only on the word $k$, and by symmetry is invariant under every
+      permutation of $U$: its old value is an old entity fixed by every permutation.
+  construction: >-
+    Prepend an isolated-identity root to the symmetric surjection product
+    with free words and singleton individuals. The coefficients are
+    surjections on a set of size $\kappa^+$ and pins have size at most
+    $\kappa$. All exits are the new entrance followed by an old arrow.
+    Each root relation consists of an unrestricted actual extension and one
+    old whole entity fixed by every permutation of the coefficient set.
+    The old object is [[symmetric-surjections-free-words-glued]] with Σ top; compare the roots with a
+    single entrance in [[coalesced-sums]], whose entities are not restricted to invariant traces.
+  individuals: singleton
+  sigma: top
+meets:
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
+  # independent-pair.
+  independent-pair: >-
+    For distinct letters $x,y,z$, let $p$ and $q$ be the sets of arrows $(w,s)\circ e$ out of $R$
+    whose word $w$ ends in $x$, resp. $y$: root propositions whose extension at $(w,s)\circ e$
+    depends on the word alone and is fixed by every permutation, so admitted; disjoint and nonempty.
+    As $j\circ(w,s)\circ e$ has a word ending in the last letter of $w$ when $w$ is nonempty, along
+    $(u,1)\circ e$ with $u$ one letter a proposition of this kind goes to everything if it asks for
+    $u$ and to $\varnothing$ otherwise. So $k,k':=(y,1)\circ e,(z,1)\circ e$ agree on $p$ and differ
+    on $q$, and $l,l':=(x,1)\circ e,(z,1)\circ e$ agree on $q$ and differ on $p$.
+  actuality-contingent: >-
+    The actual-world proposition $\{1_R\}$ is in the domain, actual extensions being unrestricted and its old
+    value empty; it is necessary at no world, since the entrance carries it to $\bot$, and the entrance does
+    not fix it.
+# Revised 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): purpose and cross-references added.
+purpose: >-
+  Built to show that Relational Choice and necessary Boolean Completeness do not entail necessary
+  Actuality: the root, whose relations pass only traces fixed by every permutation into
+  [[symmetric-surjections-free-words-glued]], has Well-Ordering, Rigid Comprehension, Strong Actuality and
+  Mathematical Possibilism, while its successor is atomless.
 arguments:
 - id: old-cone-necessity-and-transversal
   holds: [necessary-truths-are-nd-necessary, necessary-transversal-r]
@@ -35,7 +78,7 @@ arguments:
   date: '2026-11-27'
   writeup: fixed-traces-before-symmetric-surjections
   text: >-
-    The source has a true identity-only atom and arbitrary current rows. At the old object
+    The source has a true identity-only atom and arbitrary actual extensions. At the old object
     every truth with pin P has the guard that the coefficient is injective on P and the word
     is empty. Any arrow that can reach this guard already agrees with a permutation on P
     and has empty word, so it satisfies the truth. The old component also has necessary
@@ -53,7 +96,7 @@ arguments:
     These admit all unions. The root algebra is the product with a
     free current power set and is atomic, with word-and-orbit atoms in
     its old factor. Its current-only true atom witnesses ND-necessity,
-    and current rows admit well-orders. The old point is atomless.
+    and actual extensions admit well-orders. The old point is atomless.
     No self-atom can lie below a nonzero old-only proposition, since such
     a self-atom would be instantiated at an atomless old point. A tester
     for invariant old propositions excludes a noninvariant collision test.
@@ -66,7 +109,7 @@ arguments:
     Each tuple projected from the root remains fixed and depends only
     on the word. Its arbitrary image sets give an admitted rigid relation.
     Weak rigidity forces exactly those images. Every weakly rigid or rigid
-    future subrelation of a root bound lifts using the preimage of its row
+    future subrelation of a root bound lifts using the preimage of its extension
     inside that bound; the old component supplies both hereditary powers.
     The old haecceity of a noninvariant proposition is rigid and fails the
     tester for invariant entities which necessarily accepts all root inputs.
@@ -76,6 +119,6 @@ arguments:
   writeup: fixed-traces-before-symmetric-surjections
   text: >-
     Singleton individuals bound the ordinal benchmark by finitely many
-    thresholds. Free current rows make every countably infinite subset
+    thresholds. Free actual extensions make every countably infinite subset
     power-closed, so only finite carriers are revised-small. A suitable
     finite union of word atoms supplies every finite Boolean interval.

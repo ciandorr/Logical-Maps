@@ -18,24 +18,28 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Section 3.6 and Appendix E, Henkin completeness and coalesced sums.
+purpose: >-
+  [[coalesced-definable-root-signature]] with one individual name and infinitely many unary
+  predicates, where Rigid Power holds with Possibility+ for the signature and BF at $t$.
 group: coalesced-sums
 settings:
-  root-arrows: pointed-exits
+  root-arrows: component-entrances
   sigma: construction
   construction: >-
     Take [[coalesced-definable-root-signature]] with exactly one individual
     name and countably infinitely many unary individual predicate names.
-    Evaluate at the new root of any family of pointed components complete
-    for this signature. The current extensions of its predicate names are
+    Evaluate at the new root of any family of components complete
+    for this signature. The actual extensions of its predicate names are
     arbitrary and their old descriptors are the names themselves.
   domains:
     text: >-
-      The sole individual is its name. Each relation has any current row
+      The sole individual is its name. Each relation has any actual extension
       on the root domains and the old trace of a closed public term at
       every component exit and its postcomposites.
 meets:
   complete-components: Every consistent public sentence has a designated component.
-  free-root-component: The current row at the identity is unrestricted for each descriptor.
+  free-root-component: The actual extension at the identity is unrestricted for each descriptor.
+sigma_scope: "Σ consisting of one individual constant and countably infinitely many constants of type $et$"
 arguments:
 - id: signature-root-properties
   holds: [possibility-plus-signature-r, barcan-t]

@@ -17,9 +17,10 @@ references:
   role: background
   locator: §3.5, pp. 58–61
   note: Action models.
-group: supported-s5-components
+group: externally-supported-action-models
 settings:
-  component: >-
+  frame: s5-component
+  details: >-
     The worlds are the points of Cantor space $W=2^{\mathbb N}$, which are the ultrafilters of its
     clopen algebra $B$, and $D$ is a single individual. The group is $\Gamma=\bigcup_r\Gamma_r$, where
     $\Gamma_r$ permutes the binary strings of length $r$ as prefixes, acting trivially on later
@@ -28,8 +29,13 @@ settings:
     $n$. The support points are the elements of $B$ and the cosets $\Gamma/K_n$; since $\Gamma_r$
     commutes with $K_n$ for $n\ge r$, a relation is supported by a finite set of them iff it is fixed by
     some $K_n$. A relation is admitted only if its fibres are clopen.
-  root: none
+    No root is attached; the evaluation point is a world of the component.
+purpose: >-
+  Shrinks the symmetry group of [[supported-boolean-complete-component]] to diagonal tail
+  permutations of Cantor space, so that Intensional Choice holds necessarily while Transversal
+  fails: Intensional Choice does not imply Transversal.
 meets:
+  component-evaluation: The evaluation point is a world of the component, and no root is attached.
   one-individual: There is a single individual.
   stone-worlds: The points of Cantor space are the ultrafilters of $B$, the fibres are clopen, and the
     elements of $B$ are support points.

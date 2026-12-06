@@ -27,8 +27,8 @@ atom support. Denotations of terms belong to these domains: $G$ preserves
 application, equality, truth, quantification over the indicated invariant
 domains and arrow composition; the union of the finitely many parameter
 supports therefore supports the full profile of a lambda. The current
-row of a relational entity has its support too. Conversely any supported
-subset of the local tuple domain occurs as a current row, for instance in
+extension of a relational entity has its support too. Conversely any supported
+subset of the local tuple domain occurs as an actual extension, for instance in
 a constant profile. This gives a C action interpretation.
 
 The free monoid uses the usual
@@ -44,8 +44,8 @@ choose one witnessing tuple at that object. There are countably many such
 choices. Use an alphabet of size at least $\max(\aleph_0,|\Sigma|)$, supplying a
 separate last letter for each instance with distinct matching constant
 names. Interpret a participating relational constant on a word $v j$ by
-the row at $v$ of its witness for that matrix, where $j$ labels the
-instance; take unused rows empty. Each constant uses at most countably many
+the extension at $v$ of its witness for that matrix, where $j$ labels the
+instance; take unused extensions empty. Each constant uses at most countably many
 different witness supports, so their union supports its interpretation.
 Transport along $j$ gives the whole witness entity. Thus every existential
 pure instance true at the object is possible at the named tuple. Any
@@ -69,7 +69,7 @@ witnesses themselves all have empty support.
 
 ## Rigid comprehension and rigid power
 
-Let $E$ be the current row of an admitted relation of type $\tau$. Define
+Let $E$ be the actual extension of an admitted relation of type $\tau$. Define
 $R_E$ by
 
 $$
@@ -78,15 +78,15 @@ $$
 
 where $w$ transports each component of an argument tuple. The set $E$
 has a countable support; the same set supports $R_E$ since arrow transport
-commutes with $G$. The current row is $E$. At every history $h$, the
-future row at $v$ is $v[h[E]]$. Thus current members persist. If a tester
+commutes with $G$. The actual extension is $E$. At every history $h$, the
+future extension at $v$ is $v[h[E]]$. Thus current members persist. If a tester
 $Y$ is necessarily true of each current member of $h[E]$, every member of
-the row at $v$ is the $v$-image of such a member and satisfies $Y$ there.
+the extension at $v$ is the $v$-image of such a member and satisfies $Y$ there.
 This is weak inextensibility at every history. Hence $R_E$ is rigid.
-Applying this construction to the current row of every relation gives
+Applying this construction to the actual extension of every relation gives
 necessary Rigid Comprehension.
 
-Conversely a rigid relation with current row $E$ is $R_E$, by uniqueness
+Conversely a rigid relation with actual extension $E$ is $R_E$, by uniqueness
 of rigid coextensions (mutual inclusion from persistence and
 inextensibility). If $F=R_E$ and a rigid $R_U$ at history $h$ lies below
 $h\cdot F$, then $U\subseteq h[E]$. The set
@@ -95,18 +95,18 @@ $h[E']=U$. Hence $R_{E'}$ is a rigid subrelation of $F$ and
 $h\cdot R_{E'}=R_U$ as entire profiles. In the other direction every
 image of a current rigid subrelation of $F$ is a rigid subrelation of
 $h\cdot F$. The property of being a rigid subrelation of $F$ therefore
-has at every history exactly the images of its current row. It is rigid
+has at every history exactly the images of its actual extension. It is rigid
 by the same characterization, giving necessary Rigid Power.
 
 ## Barcan, atoms and infinity
 
 Every arrow transport is onto at every type. It is identity on individuals.
 Given a relational entity $F$ and a word $h$, prescribe $H_{vh}=F_v$,
-using the empty row at words outside that suffix. Right cancellation
-makes the rows consistent, and $H$ retains an atom support of $F$.
+using the empty extension at words outside that suffix. Right cancellation
+makes the extensions consistent, and $H$ retains an atom support of $F$.
 Then $h\cdot H=F$. Quantifier surjectivity gives ordinary BF necessarily.
 
-A profile with one tuple at one word $w$ and empty rows elsewhere is
+A profile with one tuple at one word $w$ and empty extensions elsewhere is
 admitted: the tuple has countable support. Under any transport it has
 one tuple at one word or is bottom, by right cancellation. Thus it is a
 strong atom, deciding each local relation or its complement at every
@@ -128,14 +128,14 @@ count at any stage.
 Let two individuals be equivalent just when they are in the same pair.
 Its constant-profile graph is equivariant with empty support. For any
 proposed transversal, take its countable support and flip a pair disjoint
-from that support. The flip preserves the current row and interchanges the
-two members of that pair, so the row cannot contain exactly one. Thus
+from that support. The flip preserves the actual extension and interchanges the
+two members of that pair, so the extension cannot contain exactly one. Thus
 Transversal Choice fails.
 
 For Relational Choice consider the serial membership relation from
 individual properties to individuals, permitting every output on an
 empty property. If a functional subrelation selected from it, its current
-row would be fixed by the flip of some unsupported pair. The constant
+extension would be fixed by the flip of some unsupported pair. The constant
 profile of that pair as an individual property is itself fixed by the flip.
 The selected output must belong to the pair and be fixed by the flip,
 which is impossible. Likewise no supported linear ordering of the
@@ -153,7 +153,7 @@ in both cases.
 Suppose first that the alphabet is countable. Its set of finite words is
 countable. If $F$ is necessarily instantiated, use countable choice in the
 metatheory to select $a_w\in F_w$ at every word $w$. At each word give $Y$
-the row $\{a_w\}$. The union of countably many countable supports of the
+the extension $\{a_w\}$. The union of countably many countable supports of the
 $a_w$ supports this entire profile, since the flips fix the words. Thus
 $Y\le F$ and $Y$ is necessarily uniquely instantiated. This works also
 for tuples, taking the union of the finitely many component supports. The
@@ -162,7 +162,7 @@ argument applies at the unique object under every assignment.
 For an uncountable alphabet, index the pairs by $i<\omega_1$, write them
 as $C_i$, and fix distinct letters $j_i$. Define an individual property
 $F$ by $F_{j_i}=C_i$ and $F_w=A$ at every other word. Every flip fixes
-$F$, and all its rows are nonempty. If $Y\le F$ were necessarily uniquely
+$F$, and all its extensions are nonempty. If $Y\le F$ were necessarily uniquely
 instantiated, a countable support of $Y$ would miss both members of some
 $C_i$. The transposition of those two members fixes $Y$ and fixes the word
 $j_i$. It exchanges the two elements of $C_i$, although it must preserve the
@@ -171,7 +171,7 @@ at the individual input type.
 
 ## Boolean completeness at every type
 
-Let $E$ be the current extension of an admitted family of relations. The
+Let $E$ be the actual extension of an admitted family of relations. The
 pointwise stabilizer of the family's countable support preserves $E$ as a
 set of entities. Define $L_w=\bigcup_{F\in E} F_w$ at every word. Each
 permutation in this stabilizer fixes $w$ and permutes the relations in $E$,

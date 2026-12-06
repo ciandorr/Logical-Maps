@@ -20,6 +20,5 @@ source_names:
 - Codex via Kodsi, 27 Nov
 - Dorr and Opus, 30 Oct
 proof: >-
-  Apply the local implication at every accessible point to the two necessarily available premises.
-notes: >-
-  The local result is [[atoms-are-self-atoms-r-and-atoms-are-strong-atoms-t-imply-atoms-are-strong-atoms-r]].
+  As for [[atoms-are-self-atoms-r-and-atoms-are-strong-atoms-t-imply-atoms-are-strong-atoms-r]], under □: its proof derives the conclusion from the premises in C,
+  so by necessitation and K the boxed premises give the boxed conclusion.

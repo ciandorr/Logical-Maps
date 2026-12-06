@@ -28,11 +28,16 @@ definition: >-
   Objects are well-founded trees with deterministic labelled edges and countably branching
   ultrafilter nodes. Arrows substitute arbitrary such trees at their leaves. At the trivial
   tree local individuals form an infinite set, and raw relational profiles have arbitrary
-  rows on finite paths. Identify two profiles when their rows agree on almost all leaves
+  extensions on finite paths. Identify two profiles when their extensions agree on almost all leaves
   of every tree under its iterated ultrafilter. At each tree take the corresponding
   ultrapower of the local sorts. Refinements transport relations by sections at leaf paths.
   The designated point is the trivial tree with signature witnesses glued at deterministic
   letters; arbitrary set-sized signatures are permitted.
+purpose: >-
+  Built to show that Logical Necessity does not imply Arithmetic Necessitism: for each admissible
+  set-sized signature, $\Box I^*_e$ holds while the property of natural numbers is not weakly
+  inextensible at the designated point.
+sigma_scope: "any set-sized Σ"
 arguments:
 - id: logical-necessity
   holds: [logical-necessity-r]
@@ -49,7 +54,7 @@ arguments:
   choice: uses
   writeup: iterated-ultrafilter-fronts
   text: >-
-    The root admits the standard numerals as an inductive current row, and both individual
+    The root admits the standard numerals as an inductive actual extension, and both individual
     and proposition domains are infinite. Hence $\Box I^*_e$. A root tester excludes the
     $i$th numeral only at the one-edge branching path $i$. Every fixed numeral necessarily
     satisfies it, while the ultrapower number $[i\mapsto i]$ fails it at the one-step front.
@@ -69,7 +74,7 @@ arguments:
   choice: uses
   writeup: iterated-ultrafilter-fronts
   text: >-
-    The constant raw rows of a well-order of any base sort have the same well-order as every
+    The constant raw extensions of a well-order of any base sort have the same well-order as every
     section. Łoś gives its well-ordering property at every future tree.
 - id: strong-actuality
   holds: [necessary-strong-actuality]
@@ -111,7 +116,7 @@ arguments:
   choice: uses
   writeup: iterated-ultrafilter-fronts
   text: >-
-    If a future tuple at a front is outside the transported current extension, its singleton
+    If a future tuple at a front is outside the transported actual extension, its singleton
     profile on the leaves of that front gives, by complementation, a weak inextensibility
     tester. Weakly rigid relations thus have exact transported images. Those images compose,
     giving full rigidity.
@@ -133,7 +138,7 @@ arguments:
   writeup: iterated-ultrafilter-fronts
   text: >-
     At every relational type a current real number structure exists by unrestricted current
-    rows and the injection of the ordinary continuum into propositions. Its Peano number
+    extensions and the injection of the ordinary continuum into propositions. Its Peano number
     domain is externally countably infinite by current induction. If its members were
     necessarily distinct, the one-step ultrafilter would yield a number distinct from every
     transported old member. The exact-image criterion therefore excludes the required rigidity.
@@ -145,7 +150,7 @@ arguments:
   writeup: countable-bases-and-mathematical-possibilism
   text: >-
     At the empty front the individual set is infinite and an arbitrary
-    current row has the representative with all proper-address rows
+    actual extension has the representative with all proper-address extensions
     empty. The ordinal thresholds therefore give a countable sequence
     in the benchmark, and the regular-open algebra of Cantor space has
     a small complete presentation. Strong Atomicity ensures that every

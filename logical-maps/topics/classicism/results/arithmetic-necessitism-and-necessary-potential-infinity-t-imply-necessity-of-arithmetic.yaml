@@ -11,7 +11,7 @@ certificate:
   checked_by:
   - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, two independent reviews of the ordinary proof
   date: '2026-11-26'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, rigidity of Frege arithmetic and cross-type Peano comparison, 26 November 2026.
 source_names:
@@ -21,13 +21,14 @@ references:
   role: background
   locator: Definitions 3–9, Frege arithmetical sentences
 proof: >-
-  The necessarily Peano Frege numbers at the indicated type are rigid with necessarily
-  distinct current instances. The positive sum and product graphs persist. For a false
-  operation equation transport the true output and use necessary distinctness and Peano
-  functionality. Induct through guarded quantification using weak inextensibility for a
-  true universal and a transported old counterexample for a false one. This fixes the
-  truth of every arithmetical sentence at the indicated type throughout the cone. At
-  any other counting type with the local Peano guard, the least zero- and successor-matching
-  relation gives an internal Peano isomorphism with those numbers, preserving the sentence.
+  At this counting type the Frege numbers are necessarily Peano, so Arithmetic Necessitism makes
+  them rigid, and distinct numbers are necessarily distinct. True sum and product equations
+  persist; a false one stays false, since the correct output persists and differs necessarily from
+  the wrong one. Induction on arithmetical formulas then makes every arithmetical sentence at this
+  type necessarily true or necessarily false: a true universal stays true by weak inextensibility
+  of the numbers, and a false one keeps its counterexample. Wherever the guard $I_\sigma$ holds at
+  another type $\sigma$, the least relation matching zeros and successors is a Peano isomorphism
+  between the two kinds of number, and it carries the truth value to the same sentence at
+  $\sigma$.
 notes: >-
   Any one necessarily Peano counting type suffices. This instance uses type t.

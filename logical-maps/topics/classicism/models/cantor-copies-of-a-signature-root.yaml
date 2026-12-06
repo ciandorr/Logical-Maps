@@ -1,5 +1,5 @@
 id: cantor-copies-of-a-signature-root
-name: An atomless signature-Maximalist root with Cantor copies of its exits
+name: Cantor root loops with entrances to Cantor-many copies of an old model
 certificate:
   source_id: misc
   produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - An independent OpenAI Codex (GPT-6) researcher checked the locally constant whole-entity sections, signature transfer and atomless scalar order.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, independent Cantor parameters for loops and copies of a signature Possibility+ entrance, 27 November 2026.
 source_names:
@@ -16,12 +16,21 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendices D and E, action models and coalescences.
+group: stone-terminal-roots
+settings:
+  catalogue: cantor-copies
+  terminals: none
+  components: none
+  loops: cantor
+  names:
+    text: The public names have their old values at every entrance.
 definition: >-
-  Add Cantor-group loops and Cantor-many absorbing entrances to identical
-  copies of a fixed signature Possibility+ model. A relational profile has
-  independently locally constant loop rows and a locally constant section
-  of whole old entities. Individuals and public names have their old
-  entrance values.
+  The copies are of a fixed signature Possibility+ model, for instance the signature-definable root
+  [[coalesced-definable-root-signature]]; the loops are those of [[stone-terminal-cantor]].
+purpose: >-
+  Built to show signature Possibility+ with Atomlessness (so with Actuality failing), together with failures of
+  Boolean Completeness at t and Countable Boolean Completeness.
+sigma_scope: "any Σ"
 arguments:
 - id: two-clopen-splittings
   holds: [possibility-plus-signature-r, atomlessness, well-ordering-r]
@@ -31,5 +40,5 @@ arguments:
   text: >-
     Any nonzero loop patch or old section splits on two disjoint nonempty
     clopen subsets. The loop cylinders also have a countable family lacking
-    a join. Full current rows admit well-orders, and the identity on
+    a join. Full actual extensions admit well-orders, and the identity on
     individuals at each old entrance preserves every eligible named tuple.

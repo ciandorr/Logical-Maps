@@ -1,5 +1,5 @@
 id: symmetric-cohen-classes-disagreeing-arithmetic
-name: Generic classes over two disagreeing arithmetics
+name: Generic labelled classes with entrances to two disagreeing arithmetics
 certificate:
   source_id: misc
   produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
@@ -18,14 +18,16 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendices D and E, action models and coalesced sums.
+purpose: >-
+  Varies [[symmetric-cohen-classes-with-new-numbers]] by replacing its entrance into an ultrapower with entrances to
+  two group components that disagree about arithmetic: Second-Order Analytic Necessitism holds with
+  necessary Barcan and necessary Infinity at type $t$, while Necessity of Arithmetic fails.
+group: generic-labelled-classes
+settings: {entrances: two-arithmetics, individuals: singleton, sigma: top}
 definition: >-
-  Two countable one-object group components with singleton individuals and no
-  real structures disagree on the consistency of the arithmetical consequences
-  of a fixed recursive action theory at propositional type. Put their codes in
-  a fresh ground and use its generic labelled equivalence classes to evaluate
-  finitely supported Boolean-valued current rows at the source. Add the two
-  old coordinates independently and let source permutation loops fix them.
-  Interpret relational names by top and individual names by the sole individual.
+  The source of [[symmetric-cohen-classes-with-new-numbers]], with entrances into two arithmetic
+  components in place of its ultrapower; the same two components are entered in
+  [[coalesced-analytic-agreement-disagreeing-arithmetic]].
 arguments:
 - id: generic-current-analysis
   holds: [second-order-analytic-necessitism, necessary-axiom-of-infinity-t, necessary-barcan-r]

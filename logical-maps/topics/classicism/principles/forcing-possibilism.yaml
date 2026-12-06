@@ -9,7 +9,7 @@ formal: $\forall B^{\sigma t}E^{\sigma\sigma t}\, .\,(\operatorname{CBA}(B,E)\la
 definitions: $q\preceq_t r$ means $\Box(q\to r)$ and $D_p(q)$ means $q\preceq_t p$. Small means $\neg\exists Y^{\sigma
   t}(Y\subseteq B\land H<Y\land\operatorname{PowerClosed}(Y))$. PowerClosed(Y) means that every $A\subseteq Y$
   with $A<Y$ has $C\subseteq Y$ with $C<Y$ and Pow(C,A). Pow uses a typed relation with unique codes for coextensive
-  rows and a code for every subcollection of A, including nonrigid subcollections. Comparisons use actual relational
+  extensions and a code for every subcollection of A, including nonrigid subcollections. Comparisons use actual relational
   injections, and subsethood is pointwise. H is the inexact inductive Ordinal_e at type rho = (e -> e -> t) ->
   (e -> t) -> t, closed under zero, successor and limits of rigid subcollections. Successor evaluates a property
   on a restricted initial-segment relation. The full chain of definitions is in the cardinal CH proof and its

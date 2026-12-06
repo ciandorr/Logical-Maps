@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Independent OpenAI Codex (GPT-6) researchers, prompted by Daniel Kodsi, checked the set-theoretic construction, higher-type admission, arithmetic guards and local choice.
   date: '2026-11-28'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, recurrent two-world arithmetic countermodel and independent mathematical review, 27–28 November 2026.
 source_names:
@@ -16,11 +16,15 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendix E, action-model semantics.
+purpose: >-
+  Built to show that Necessity of Arithmetic can fail at a point where Gallin Extensional
+  Comprehension, local Well-Ordering and Necessary Distinctness hold, with B for pure and signature
+  sentences: the two worlds see each other, so either arithmetic verdict stays reachable.
 definition: >-
   Two mutually accessible worlds carry Peano presentations on the individuals.
   Their set universes disagree on one fixed arithmetic consistency statement.
   The return to the positive world acts by an elementary map. Relations have
-  a current row and a description of their behaviour on future arguments.
+  an actual extension and a description of their behaviour on future arguments.
   At the negative world a relation reads one set of numerical answers from
   a table in the presented positive successor. Countable saturation inside
   the negative universe gives comprehension at every finite relational type.
@@ -32,7 +36,7 @@ arguments:
   choice: uses
   writeup: recurrent-worlds-with-disagreeing-arithmetic
   text: >-
-    At both worlds local induction holds for every admitted numerical row.
+    At both worlds local induction holds for every admitted numerical extension.
     The mixed successor relation identifies each local Peano presentation
     with the Frege arithmetic at counting type $e$. Both guards hold, and
     after every move either arithmetic verdict is reachable.
@@ -41,8 +45,8 @@ arguments:
   choice: uses
   writeup: recurrent-worlds-with-disagreeing-arithmetic
   text: >-
-    Keep the given positive row. At negative, test the elementary image
-    of that row on the arguments projected to the positive return. The
+    Keep the given positive extension. At negative, test the elementary image
+    of that extension on the arguments projected to the positive return. The
     negative table implements this test on fresh arguments too. Both
     membership and nonmembership persist.
 - id: well-ordering-at-the-positive-world
@@ -52,8 +56,8 @@ arguments:
   text: >-
     In the positive set universe well-order the quotient of admissible
     representatives by whole identity at each type. Pull the order back
-    to the representatives for its current row and use a constantly false
-    outgoing program. Every inhabited admitted row has a least member.
+    to the representatives for its actual extension and use a constantly false
+    outgoing program. Every inhabited admitted extension has a least member.
 - id: no-operation-for-the-truth-tests
   fails: [plenitude-r]
   choice: uses

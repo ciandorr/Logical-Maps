@@ -1,9 +1,16 @@
 id: finite-support-one-object
-name: 'Finite-support action models on one object'
+name: 'Ideally full (pinned) action models'
 references:
 - paper: bacon-dorr-classicism
   role: proof
-  locator: Appendix D, Definitions D.1–D.3 and Proposition D.5, pp. 73–79
+  locator: Appendix D, Definitions D.1–D.3 and Propositions D.4–D.5, pp. 73–79
+  note: Ideally full action models over a category whose arrows act on sets of points, models of C by
+    Proposition D.4; the eight one-object models of Proposition D.5, and on p. 79 the two-object model
+    with all maps.
+- paper: bacon-2020
+  role: background
+  locator: Appendix A.3
+  note: Gluing the interpretations of Σ at fresh arrows, as in the supported-product members.
 
 # The eight one-object models of Proposition D.5. Each member keeps its own file, id and the
 # arguments that are its alone. An argument that more than one member gave in substance is here,
@@ -20,23 +27,140 @@ references:
 # revision (2 October, Claude Opus 5.5, at Cian Dorr's direction): "individuals" became "numbers"
 # where the pinning sets are meant, and what the individuals are became the parameter
 # `individuals`, its value `naturals` restoring the old wording.
+
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): widened from the one-object models
+# of Proposition D.5 to every ideally full action model, the group for Classicism's method of
+# restricting domains by pinning alone. It absorbed the members of finite-support-two-object (formed 16
+# October 2026; its condition finitely-determined-left-inverses and argument
+# weakly-rigid-power-left-inverses are here unchanged) and of supported-products (formed 29 October
+# 2026 from GPT-6 Astra's models, prompted by Daniel Kodsi: one-object models pinned by sets of at most
+# κ index points, Σ glued; their shared arguments are here with the prefix `kappa-`, texts unchanged).
+# Both former group files were deleted. The new parameter `frame` (not generated) says which family a
+# member belongs to, `monoid` became `category`, and the definition was rewritten around them, its
+# content for the old members unchanged. The Lean block and the Lean-certified shared arguments cover
+# only `frame: monoid-on-naturals` (a monoid acting faithfully on ℕ); actual-world, collapsing-atomless,
+# barcan-positive and axiom-of-infinity-t are gated to it, and lean.meets' one-object-action-model moved
+# to the members' own lean blocks, being now met through that frame value rather than by every member.
+# The group-wide meets became the frame value's, except extensionally-full, which every ideally full
+# model meets. The newcomers' own arguments and reasons are gated to their own individuals, so that
+# their generated one-individual variants inherit nothing that needs many individuals; the members with
+# an isolated actual world also get the true-atom interpretation of Σ, their Σ-sensitive arguments (none
+# so far) gated to Σ top.
+
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): the `sigma` value independent-pair,
+# two propositional constants for propositions $p,q$ that the member names under the topic condition
+# independent-pair; the general argument independent-pair gives Independence (signature Σ) and the
+# failures of Modal Freedom and No Contingency (signature Σ). Members without such a pair have no such
+# variant; arguments whose Σ-verdicts assumed Σ top were gated to it.
+about: >-
+  These are the [[pinning|ideally full]] action models of Classicism's Appendix D: the domains are
+  restricted by pinning alone. The arrows out of each object act on a set of points (usually the
+  individuals), each object carries an ideal of pinning sets, and the domains hold exactly the entities
+  pinned down by a set in the ideal, so that a proposition is a set of arrows whose membership depends
+  only on the arrows' values on that set. By Proposition D.4 every such model is a model of C, and it is
+  extensionally full. Nothing else is restricted: there is no symmetry requirement (compare
+  [[symmetric-ideally-full]] and [[symmetry-constrained-full]]) and no external group (compare
+  [[externally-supported-action-models]]).
+
+
+  The members vary the category and its action. Most are one-object models of a monoid acting on
+  $\mathbb N$ with finite pinning sets, the eight models of Proposition D.5 among them; others have two
+  objects, among them the all-maps model on p. 79 of Appendix D and the map's models with
+  [[roots-and-entrances|entrances]], [[loops-and-returns|retractions]] or [[terminals|terminal]] worlds;
+  and the supported products of GPT-6 Astra pin by sets of at most $\kappa$
+  [[words-and-coefficients|index points]] of free-word coordinates, with the constants of Σ
+  [[gluing|glued]]. Each member is recorded with its own individuals, and its variant with a single
+  individual, the arrows still acting on the points, is generated, as is the variant with Σ denoting the
+  true atom where the actual world is pinned.
+
 definition: >-
-  {{monoid}} In every part, $W_0^\ddagger$ is the set of finite subsets of $\mathbb N$ and the model
-  is ideally full: a proposition is a set of arrows whose membership depends only on the arrows’
-  values on some finite set of numbers (it is pinned down by that set), and an entity of a higher
-  type is an applicative behaviour profile pinned down by a finite set in the same sense.
-  {{individuals}} Propositions and properties are thus about finitely many numbers and indifferent
-  to how the arrows treat the rest. Evaluation point: the sole object, at the identity arrow.
+  An ideally full action model in the sense of Classicism, Appendix D (Definitions D.1–D.3): the arrows
+  out of each object act on a set of points, each object carries an ideal of pinning sets of points, and
+  an entity at an object is in the domain just when it is [[pinning|pinned down]] by a set in the ideal.
+  A proposition is thus a set of arrows whose membership depends only on the arrows’ values on some
+  pinning set, and an entity of a higher type is an applicative behaviour profile pinned down by one in
+  the same sense. By Proposition D.4 it is a model of C. {{frame}}
+
+
+  {{category}} {{individuals}}
 
 
   {{sigma}}
 
 parameters:
-  monoid:
-    text: The monoid of arrows, as the member's part of Proposition D.5 gives it.
+  frame:
+    text: The family the member belongs to, fixing its objects, its points and its pinning sets. Not
+      generated.
+    values:
+      monoid-on-naturals:
+        text: >-
+          There is one object, whose arrows form a monoid acting faithfully on the points $\mathbb N$, and
+          the pinning sets are the finite subsets of $\mathbb N$ ($W_0^\ddagger$ in the source's notation).
+          Propositions and properties are thus about finitely many numbers and indifferent to how the
+          arrows treat the rest. Evaluation point: the sole object, at the identity arrow.
+        label: one object, monoid on ℕ
+        brief: one object, a monoid acting on ℕ, finite pinning sets
+        meets:
+          naturals-points: The points are the natural numbers, acted on by the monoid.
+          one-object-action-model: >-
+            Each such model is a one-object category acting on $\mathbb N$ (Appendix D, Definitions
+            D.1–D.3).
+          finitely-pinned-domains: >-
+            The model is ideally full: every entity is pinned down by a finite set of numbers, and every
+            intension pinned down by one is in the domain (Definitions D.1–D.3).
+          infinitely-many-propositions: >-
+            The propositions that a given number is fixed by the arrow, one for each number, are pairwise
+            distinct, each pinned down by that number (the shared argument axiom-of-infinity-t).
+          infinitely-many-propositions-everywhere: >-
+            The evaluation object is the only object, and its propositions are infinitely many (as for
+            infinitely-many-propositions).
+          finite-extension-properties-everywhere: >-
+            The evaluation object is the only object. The model is ideally full, so it contains every
+            intension pinned down by $\emptyset$, among them the constant intensions, which give any
+            extension at $1$; and the haecceity of an entity is pinned down by the set pinning the entity,
+            so identity is literal.
+          codomain-intensions: >-
+            With one object such an intension is constant, so it is pinned down by $\emptyset$, and the
+            domain holds every finitely pinned intension.
+      finite-pins:
+        text: >-
+          The category, its objects and its evaluation point are the member's. Its arrows are functions
+          between the objects' sets of points, which are the individuals there unless the member says
+          otherwise, and the pinning sets at each object are its finite sets of points.
+        label: several objects, finite pins
+        brief: a category of sets and functions with several objects, finite pinning sets
+        meets:
+          # From finite-support-two-object's group meets (16 October 2026).
+          finite-extension-properties-everywhere: >-
+            At each object the domain holds every intension pinned down by a finite set, among them those
+            that depend only on the arrow's codomain, pinned down by $\emptyset$, which give any extension
+            at the identity arrow; the haecceity of an entity is pinned down by the set pinning the entity,
+            so identity is literal.
+      supported-product:
+        text: >-
+          There is one object, and the evaluation point is its identity. Fix an infinite cardinal $\kappa$,
+          a set $I$ of size $\kappa^+$ of index points, and the free monoid $L$ of finite words on an
+          alphabet of size $\kappa$. Each arrow has a coordinate $m\in L^I$, and arrows compose
+          coordinatewise by concatenation; write $m$ for an arrow's $L^I$-coordinate. Among the points are
+          the pairs $(i,w)\in I\times L$, on which an arrow acts by $(i,w)\mapsto(i,m_iw)$, so that two
+          arrows agree on $\{i\}\times L$ just when their coordinates agree at $i$; the pinning sets are
+          those meeting at most $\kappa$ of the sets $\{i\}\times L$. So the domain at a relational type
+          consists of the profiles $F$ on the arrows with a support: a set $S\subseteq I$ of size at most
+          $\kappa$ such that $F$ takes the same value at arrows whose $L^I$-coordinates agree on $S$ (and
+          whose other coordinates, if any, agree). Transport is $(h\cdot F)_k:=F_{kh}$, with the usual
+          action-model semantics.
+        label: κ-supported product
+        brief: one object; arrows carry free words at κ⁺ index points, and entities depend on at most κ of them
+        meets:
+          one-object-action-model: There is one object.
+          no-actuality-anywhere: >-
+            One object, so Actuality, a closed pure sentence, holds at every world iff at the identity,
+            where it fails (recorded in the members' verdicts).
+  category:
+    text: The category and its action on the points, as the member's source gives them.
   individuals:
-    text: What the individuals are. Each member is a model with the natural numbers; its variant
-      with a single individual is generated.
+    text: What the individuals are. Each member is recorded with its own individuals; its variant with a
+      single individual, the arrows still acting on the points, is generated.
     generate: true
     default: naturals
     values:
@@ -44,21 +168,25 @@ parameters:
       # constants. The value "Σ one constant for ⊤" went, its verdicts never differing from these;
       # the individual constants that `top` and `true-atom` had left verdicts unknown where the
       # individuals are not homogeneous, and settled none differently.
+      # Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): `naturals` requires
+      # naturals-points, met by the frame monoid-on-naturals, so that it is generated for no other
+      # member; `singleton` speaks of the points rather than of ℕ.
       naturals:
         text: The individuals are the natural numbers, acted on by the arrows themselves.
         label: individuals ℕ
         brief: the individuals are the natural numbers, moved by the arrows
+        requires: [naturals-points]
         meets:
           infinitely-many-individuals: The individuals are the natural numbers.
           infinitely-many-individuals-everywhere: The individuals at the sole object are the natural numbers.
       singleton:
         text: >-
-          There is a single individual, which every arrow fixes; the arrows still act on
-          $\mathbb N$, which supplies the pinning sets.
+          There is a single individual, which every arrow fixes; the arrows still act on the points
+          (on $\mathbb N$, in a one-object model of a monoid on $\mathbb N$), which supply the pinning sets.
         label: one individual
-        brief: a single individual, fixed by every arrow; the arrows still act on ℕ
+        brief: a single individual, fixed by every arrow; the arrows still act on the points
         meets:
-          one-individual: The only individual is fixed by every arrow, at the sole object.
+          one-individual: The only individual is fixed by every arrow, at every object.
   sigma:
     text: The interpretation of Σ. Each member fixes one; its variants with the others are
       generated.
@@ -68,6 +196,7 @@ parameters:
       # actual-world proposition by their identity arrow ($\{1_{\mathbb N}\}$, $\{f_1\}$,
       # $\{k_0\}$); here it is described instead.
       top:
+        sigma_scope: "any Σ all of whose constants are relational"
         text: >-
           Interpretation of Σ, fixed for this record: every constant of Σ is relational, and each
           denotes the top element of its type.
@@ -75,54 +204,87 @@ parameters:
         brief: every constant of Σ denotes the top element of its type
         meets:
           sigma-top: This is the interpretation.
+      # Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): a second designated constant
+      # denotes the negated true atom, so that Modal Freedom (signature Σ) fails (general argument
+      # sigma-true-atom-modal-freedom); every Σ-sentence means what one without it would.
       true-atom:
+        sigma_scope: "any Σ of at least three relational constants, two of them of a common type"
         text: >-
           Interpretation of Σ, fixed for this record: one designated relational constant $c$ of type
           $\tau=\bar\sigma t$ denotes $\lambda\bar x\, .\,a$, where $a$ is the unique true atom of
-          the model, the actual-world proposition, whose only member is the identity arrow; every
-          other constant of Σ, of which there is at least one, is relational and denotes the top
-          element of its type.
+          the model, the actual-world proposition, whose only member is the identity arrow of the
+          evaluation object; a second designated constant $d$ of the same type denotes
+          $\lambda\bar x\, .\,\neg a$; every other constant of Σ, of which there is at least one, is relational
+          and denotes the top element of its type.
         label: Σ true atom
-        brief: one constant denotes the true atom (as a constant relation), the others top
+        brief: two constants denote the true atom and its negation (as constant relations), the others top
         requires: [actual-world-pinned]
         meets:
           sigma-true-atom: This is the interpretation.
 
+      # Added 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): two propositional constants for
+      # disjoint possible propositions, neither definable from the other by a closed pure term (general
+      # argument independent-pair); each member meeting the condition independent-pair names them.
+      independent-pair:
+        sigma_scope: "Σ consisting of exactly two propositional constants"
+        text: >-
+          Interpretation of Σ, fixed for this record: Σ is two propositional constants $c, d$ denoting
+          the propositions $p, q$ given for this record under the condition independent-pair.
+        label: Σ independent pair
+        brief: two propositional constants for disjoint possible propositions, neither a pure function of the other
+        requires: [independent-pair]
+        meets:
+          sigma-independent-pair: This is the interpretation.
+
 # The construction in Lean (Models/MonoidModel.lean): the ideally full model over a monoid acting
 # faithfully on the individuals ℕ, with no constants. A member gives its monoid as lean.param. The
 # shared arguments proved in Lean are theorems over every such monoid meeting their conditions.
+# Revised 2 December 2026: the Lean family is `frame: monoid-on-naturals` with individuals ℕ; its
+# one-object-action-model proof is now in each such member's own lean.meets.
 lean:
   binder: '(M : Type) [Monoid M] [MulAction M ℕ] [FaithfulSMul M ℕ]'
   var: M
   model: Classicism.Meta.Intensional.MonoidModel.model {param}
   is_model: Classicism.Meta.Intensional.MonoidModel.model_isModel {param}
-  settings: {individuals: naturals}
+  settings: {individuals: naturals, frame: monoid-on-naturals}
   meets:
-    one-object-action-model: Classicism.Meta.Intensional.MonoidModel.oneObject {param}
     extensionally-full: Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _
+
+# Revised 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): members ordered by their parts
+# of Proposition D.5 (1–8), then Cian Dorr's pair-preserving injections and collapses; a purpose and
+# a cross-reference added.
+# Revised 2 December 2026: then the two-object model of Classicism p. 79 and its re-rooting, the map's
+# two-object models (as finite-support-two-object ordered them), and Astra's supported products.
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): supported-product-surjections-glued-constants-top
+# (OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026, in expansions-of-pure-reducts), the pure
+# reduct of supported-product-surjections-glued-constants with one propositional constant denoting top, was
+# deleted as a duplicate of the generated variant supported-product-surjections-glued-constants-sigma-top,
+# which already had all of its verdicts; its one argument listed verdicts of the member.
+order:
+- finite-support-permutations
+- finite-support-monotone-surjections
+- finite-support-monotone-maps
+- finite-support-identity-or-collapse
+- finite-support-identity-or-collapse-surjections
+- finite-support-truncations
+- finite-support-dyadic-roundings
+- finite-support-truncated-shifts
+- finite-support-two-object-all-maps
+- finite-support-pair-injections-or-collapses
+- finite-support-two-object-all-maps-at-singleton
+- finite-support-sections-and-projection
+- finite-support-single-flip-sections
+- finite-support-permutations-and-doubled-points
+- paired-individuals-two-object
+- paired-individuals-two-object-surjective
+- paired-individuals-two-object-surjective-at-v
+- finite-support-cantor-fan
+- supported-product-free-monoids-glued-constants
+- supported-product-surjections-glued-constants
 
 # Conditions of the topic (conditions.yaml) that every member meets; members meet others under their
 # own `meets`, and parameter values under theirs.
 meets:
-  finitely-pinned-domains: >-
-    The model is ideally full: every entity is pinned down by a finite set of numbers, and every
-    intension pinned down by one is in the domain (Definitions D.1–D.3).
-  infinitely-many-propositions: >-
-    The propositions that a given number is fixed by the arrow, one for each number, are pairwise
-    distinct, each pinned down by that number (the shared argument axiom-of-infinity-t).
-  infinitely-many-propositions-everywhere: >-
-    The evaluation object is the only object, and its propositions are infinitely many (as for
-    infinitely-many-propositions).
-  finite-extension-properties-everywhere: >-
-    The evaluation object is the only object. The model is ideally full, so it contains every intension
-    pinned down by $\emptyset$, among them the constant intensions, which give any extension at $1$;
-    and the haecceity of an entity is pinned down by the set pinning the entity, so identity is literal.
-  codomain-intensions: >-
-    With one object such an intension is constant, so it is pinned down by $\emptyset$, and the
-    domain holds every finitely pinned intension.
-  one-object-action-model: >-
-    Each part of Proposition D.5 is a one-object category acting on $\mathbb N$ (Appendix D,
-    Definitions D.1–D.3).
   extensionally-full: >-
     The model is ideally full, hence extensionally full at every object (Appendix D, the remark
     after Definition D.3): for any set $R$ of tuples from the domains at an object $V$, the
@@ -149,6 +311,12 @@ meets:
 
 conditions:
 
+- id: naturals-points
+  # Claude Opus 5.5, 2 December 2026: bookkeeping, so that the value individuals: naturals is generated
+  # only for the one-object models of a monoid on ℕ.
+  text: >-
+    There is one object, and the points on which its arrows act are the natural numbers.
+
 - id: evens-avoidable
   # Cian Dorr and Claude Opus 5.5, 2 October 2026: the condition the members' failures of Weakly
   # Inextensible Comprehension used, each with its own witness.
@@ -159,7 +327,7 @@ conditions:
 
 - id: actual-world-pinned
   text: >-
-    The singleton of the identity arrow is pinned down by a finite set.
+    The singleton of the identity arrow (of the evaluation object) is pinned down by a finite set.
   lean: Classicism.Meta.Intensional.MonoidModel.ActualWorldPinned
 
 - id: non-identity-non-injective
@@ -208,6 +376,13 @@ conditions:
   text: >-
     Every arrow other than the identity is finitely determined: its singleton is a proposition
     pinned down by a finite set.
+
+# From finite-support-two-object (Claude Opus 5.5, prompted by Cian Dorr, 29 October 2026).
+- id: finitely-determined-left-inverses
+  text: >-
+    Every arrow $u$ out of the evaluation object $W_0$ has a left inverse $r_u$ ($r_u\circ u=1_{W_0}$) such that,
+    for every finite set $P$ of points at the codomain of $u$, there is a finite set $N$ of points at $W_0$ with
+    $r_{u'}$ agreeing with $r_u$ on $P$ whenever $u'$ has the same codomain as $u$ and agrees with $u$ on $N$.
 
 arguments:
 
@@ -290,6 +465,7 @@ arguments:
     note: Split from the argument for both types; the type-$t$ half, which does not need infinitely many individuals, is axiom-of-infinity-t.
 
 - id: axiom-of-infinity-t
+  when: {frame: monoid-on-naturals}
   holds: [axiom-of-infinity-t]
   by: Claude Fable 5.1 (Anthropic), at Cian Dorr's direction
   date: '2026-09-20'
@@ -310,6 +486,7 @@ arguments:
 
 
 - id: actual-world
+  when: {frame: monoid-on-naturals}
   requires: [actual-world-pinned]
   holds: [actuality]
   source: {paper: bacon-dorr-classicism, locator: 'Proposition D.5, parts 4, 5, 7 and 8, pp. 78–79'}
@@ -341,6 +518,7 @@ arguments:
     note: Stated once for the group; each member's pinning sets moved to the condition pinned-atoms.
 
 - id: collapsing-atomless
+  when: {frame: monoid-on-naturals}
   requires: [collapse-unpinned]
   fails: [atomicity-r, atomicity-t]
   source: {paper: bacon-dorr-classicism, locator: 'Proposition D.5(4), p. 78'}
@@ -364,7 +542,7 @@ arguments:
 
 
 - id: barcan-positive
-  when: {individuals: naturals}
+  when: {individuals: naturals, frame: monoid-on-naturals}
   requires: [positive-preserving]
   fails: [barcan-r]
   source: {paper: bacon-dorr-classicism, locator: 'Proposition D.5, parts 3 and 4, pp. 77–78'}
@@ -501,7 +679,7 @@ arguments:
     four members meeting this condition. Permutations separate two indices
     by opposite parities. For $i<j$ the monotone surjection $u(k)=\max(0,k-j+1)$
     sends $i,j$ to $0,1$, and the truncation at $i+1$ sends them to $i,i+1$.
-    The current set $D=\{p_i:i\text{ even}\}$ is admitted by a constant row.
+    The current set $D=\{p_i:i\text{ even}\}$ is admitted by a constant extension.
     If a coextension has pin $N_0$, use the condition's arrow $h$ fixing that
     pin and its even $b$ and larger pin $N'$. The coextension still contains
     $p_b$ at $h$. A tester omits $p_b$ on the cylinder of maps agreeing with
@@ -517,7 +695,7 @@ arguments:
   writeup: countable-bases-and-mathematical-possibilism
   text: >-
     The closed finite ordinal thresholds embed the naturals in the inexact
-    ordinal carrier. Full constant rows provide current codes and graphs
+    ordinal carrier. Full constant extensions provide current codes and graphs
     for the small atomless complete algebra of regular open sets of Cantor
     space. In any nonzero scalar interval choose an arrow realizing its
     top. Its restrictions to the initial finite sets of natural sites
@@ -533,8 +711,183 @@ arguments:
   writeup: countable-bases-and-mathematical-possibilism
   text: >-
     There are at most three inexact ordinal thresholds with one individual
-    throughout. Full current rows make any countably infinite subset
+    throughout. Full actual extensions make any countably infinite subset
     power-closed, so only finite complete Boolean algebras are small.
     The scalar algebra is infinite and atomic, and the join of any
     chosen finite list of its distinct atoms represents the finite
     Boolean algebra with that number of atoms.
+
+# From finite-support-two-object, unchanged (2 December 2026).
+- id: weakly-rigid-power-left-inverses
+  requires: [finitely-determined-left-inverses]
+  holds: [weakly-rigid-power-r]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by
+    Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-10-29'
+  text: >-
+    At $W_0$, at every type. Write a relation $Y$ as its intension $k\mapsto Y_k$, put $X_0(E)_k:=k\cdot E$, and
+    let $B_N(E)_k$ be the union of the $k^{\prime}\cdot E$ for $k^{\prime}$ agreeing with $k$ on $N$ and having its
+    codomain; $B_N(E)$ is pinned down by $N$, so in the domain at either object. (1) An $X_0(E)$ in the domain
+    is rigid: its transports are $X_0$ of the transported extensions, persistent and below whatever holds
+    necessarily of their members. (2) A weakly rigid $Y$ with extension $E$ has $X_0(E)\le Y\le B_N(E)$ for every
+    finite $N$, by weak persistence and weak inextensibility. (3) If $x$ is in $B_N(E)_u$ for every $N$, then
+    $x=u\cdot a$ for some $a\in E$: for $N$ large, $x=u^{\prime}\cdot a_N$ with $u^{\prime}$ agreeing with $u$ on
+    $N$ and $r_{u^{\prime}}$ agreeing with $r_u$ on a pin of $x$, so $a_N=r_{u^{\prime}}\cdot x=r_u\cdot x=:a$, and
+    taking $N$ to contain a pin of $a$ also, $x=u^{\prime}\cdot a=u\cdot a$. So a weakly rigid relation at $W_0$
+    is $X_0$ of its extension, and rigid: Tame Rigidity. (4) Let $F=X_0(E)$, $h$ an arrow out of $W_0$, and $X$
+    weakly rigid at its target with $X\le h\cdot F$ and extension $D$. Applying (2) at the target and (3) to
+    the arrows $k\circ h$, $X=X_0(D)$, and $D=h\cdot A$ for $A:=\{a\in E:h\cdot a\in D\}$; $X_0(A)$, the transport of
+    $X$ along $r_h$, is in the domain, weakly rigid and below $F$, with $h\cdot X_0(A)=X$. So the property of
+    being weakly rigid and below $F$ has at each world the transports of its extension at the identity: it is
+    $X_0$ of that extension, which is rigid by (1). Weakly Rigid Power holds at $W_0$.
+
+# From supported-products (2 December 2026): its shared arguments, ids prefixed kappa-, gated to the frame.
+
+- id: kappa-atomlessness
+  when: {frame: supported-product}
+  holds: [atomlessness]
+  choice: free
+  writeup: supported-product-free-monoids-glued-constants
+  by: GPT-6 Astra (OpenAI), prompted by Daniel Kodsi; checked and recorded by Claude Opus 5.5 (Anthropic),
+    prompted by Cian Dorr
+  date: '2026-10-24'
+  text: >-
+    With $q_j$ the arrows whose $L^I$-coordinate is empty at $j$, for $j$ outside the support of $p\ne\bot$,
+    $\bot\ne p\land q_j<p$.
+
+- id: kappa-countable-boolean-completeness
+  when: {frame: supported-product}
+  holds: [necessary-countable-boolean-completeness-r]
+  choice: free
+  writeup: supported-product-free-monoids-glued-constants
+  by: GPT-6 Astra (OpenAI), prompted by Daniel Kodsi; checked and recorded by Claude Opus 5.5 (Anthropic),
+    prompted by Cian Dorr
+  date: '2026-10-24'
+  text: >-
+    The finite cardinalities at each type are exactly the standard numerals, so a countable property has
+    countably many actual instances; their pointwise union is supported by the union of their supports and
+    is their least upper bound. The schema is closed and pure, so it holds necessarily.
+
+- id: kappa-vicinity
+  when: {frame: supported-product}
+  fails: [vicinity]
+  choice: free
+  writeup: supported-product-free-monoids-glued-constants
+  by: GPT-6 Astra (OpenAI), prompted by Daniel Kodsi; checked and recorded by Claude Opus 5.5 (Anthropic),
+    prompted by Cian Dorr
+  date: '2026-10-24'
+  text: >-
+    $\Diamond q_j=q_j$, the free monoid having no inverses. For a truth $p$ with support $S$ and $j\notin S$,
+    the arrow with one letter at $j$ (and identity in any other coordinate) satisfies $p$ and not
+    $\Diamond q_j$, though $q_j$ is true.
+
+- id: kappa-weakly-inextensible-comprehension
+  when: {frame: supported-product}
+  fails: [weakly-inextensible-comprehension-r]
+  choice: free
+  writeup: supported-product-free-monoids-glued-constants
+  by: GPT-6 Astra (OpenAI), prompted by Daniel Kodsi; checked and recorded by Claude Opus 5.5 (Anthropic),
+    prompted by Cian Dorr
+  date: '2026-10-24'
+  text: >-
+    At $tt$, for the constant property $\{q_i:i\in I\}$: a coextensive $Y$ with support $S$, $j\notin S$,
+    keeps $q_j$ at the arrow $h$ with one letter at $j$, while $Z$, all propositions where $m_j=\varepsilon$
+    and all but $q_j$ elsewhere, necessarily holds of each actual instance and omits $q_j$ at $h$. The $q_i$
+    ignore any other coordinate.
+
+- id: kappa-rigid-power
+  when: {frame: supported-product}
+  fails: [rigid-power-r]
+  choice: free
+  writeup: supported-product-free-monoids-glued-constants
+  by: GPT-6 Astra (OpenAI), prompted by Daniel Kodsi; checked and recorded by Claude Opus 5.5 (Anthropic),
+    prompted by Cian Dorr
+  date: '2026-10-24'
+  text: >-
+    At type $(tt)t$. Weakly rigid relations are exactly the exact images $h\mapsto h\cdot E$ of their actual
+    extensions (the exact-image lemma, adapted to moving individuals in that variant's write-up); a family
+    $e_{z,j}$ of properties of propositions, shifted in $z$ by the $j$th coordinate and marked by the squares,
+    has a supported exact image $F$, but the rigid relation $X\le a\cdot F$ formed from the $y_j$ lifts to no
+    rigid $Y\le F$, so the power property of $F$ is not weakly rigid.
+
+- id: kappa-tame-rigidity
+  when: {frame: supported-product}
+  holds: [necessary-tame-rigidity-r]
+  choice: free
+  writeup: supported-product-free-monoids-glued-constants
+  by: GPT-6 Astra (OpenAI), prompted by Daniel Kodsi; checked and recorded by Claude Opus 5.5 (Anthropic),
+    prompted by Cian Dorr
+  date: '2026-10-25'
+  text: >-
+    By the exact-image lemma (with the auxiliary profiles taken with the surjection fixed, for moving
+    individuals), a weakly rigid relation is the profile $h\mapsto h\cdot E$ of its actual extension $E$, and
+    such a relation, with all its transports, is rigid. The schema is closed and pure.
+
+- id: kappa-transversal-choice
+  when: {frame: supported-product}
+  holds: [necessary-transversal-choice-r, modal-well-ordering-r]
+  choice: uses
+  writeup: supported-product-free-monoids-glued-constants
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-10-25'
+  text: >-
+    The constant profile of any set of tuples has empty support and is fixed by every arrow. So a
+    transversal of an actual equivalence relation, chosen in the metatheory, is the extension of an entity;
+    and the constant profile of a well-order of a type's domain, chosen in the metatheory, well-orders the
+    type at every arrow, every property's extension at an arrow being a subset of that domain. Transversal
+    Choice is closed and pure, so it holds necessarily.
+
+- id: kappa-intensional-choice
+  when: {frame: supported-product}
+  holds: [necessary-intensional-choice-r, necessary-modalized-relational-choice-r]
+  choice: uses
+  writeup: supported-product-free-monoids-glued-constants
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-10-25'
+  text: >-
+    If $\Box\exists x\, .\,Fx$ and $F$ has support $S$, choose for each arrow $h$ an element $g(h)\in F_h$
+    depending only on the restriction of its $L^I$-coordinate to $S$ (and on its other coordinates); then
+    $G_h:=\{g(h)\}$ has support $S$, $G\le F$, and $G$ has exactly one instance at every arrow. Likewise, for
+    $R$ necessarily serial with support $S$, a functional graph chosen inside each $R_h$. Both principles
+    are closed and pure, so they hold necessarily.
+
+- id: kappa-arithmetic-necessitism
+  when: {frame: supported-product}
+  holds: [arithmetic-necessitism]
+  choice: free
+  writeup: supported-product-free-monoids-glued-constants
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-10-25'
+  text: >-
+    $\mathbb N_\sigma$ and the numerals are closed pure terms, so their profiles are constant and fixed by
+    every arrow: $\mathbb N_\sigma$ is rigid with necessarily distinct instances.
+
+- id: kappa-boolean-completeness-t
+  when: {frame: supported-product}
+  fails: [necessary-boolean-completeness-t, boolean-completeness-t]
+  choice: uses
+  writeup: supported-product-free-monoids-glued-constants
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-10-25'
+  text: >-
+    Fix $C\subseteq I$ of size $\kappa$, a set $P$ of $\kappa^+$ maps $x:C\to L$, and distinct coordinates
+    $j_x\notin C$, and let $p_x$ be the arrows whose $L^I$-coordinate $n$ has $n|_C\ne x$ or $n_{j_x}=\varepsilon$,
+    with support $C\cup\{j_x\}$. A greatest lower bound of the constant property $\{p_x:x\in P\}$ would be
+    the union of the supported subsets of $\bigcap_xp_x$, the arrows with $m|_C\notin P$ or with $m|_C=x\in P$
+    and $m_{j_x}=\varepsilon$, which depends on every coordinate $j_x$, so has no support.
+
+- id: kappa-rigid-rigidity
+  when: {frame: supported-product}
+  holds: [necessary-rigid-rigidity-r]
+  choice: uses
+  writeup: supported-product-free-monoids-glued-constants
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-10-25'
+  text: >-
+    Every rigid $Y$ is, for every arrow $k$, the transport along $k$ of a rigid relation: with $Y$ the exact
+    image of $D$ with support $S$, the members of $D$ lifted along $k$, by stripping $k$'s suffixes on $S$
+    (and, with moving individuals, peeling $k$'s surjection off and replacing each individual by a preimage
+    chosen by a fixed section of it), have a supported exact image. So the constant property of being rigid,
+    which is persistent, is weakly inextensible: a test necessarily holding of every rigid $X$ holds at $k$
+    of every $k\cdot X$, that is, of every rigid relation. The principle is closed and pure.

@@ -1,5 +1,5 @@
 id: separate-exits-for-pure-and-named-witnesses
-name: Separate exits for pure and named witnesses
+name: Separate entrances for pure and named witnesses
 certificate:
   source_id: misc
   produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Independent GPT-6 researchers checked the action model, the gluing of named tuples and the failed binary instance, 27 November 2026.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.
 - The map's coalesced-definable-root model for a family of components complete for C and full-free-monoid-glued-constants model for gluing on independent word sectors.
@@ -18,13 +18,31 @@ references:
 - paper: bacon-dorr-classicism
   role: formulation
   locator: §§2.5–2.6, pp. 37–41
-definition: >-
-  A free-word root has one set of entrances realizing every consistent pure
-  individual matrix on every distinct root tuple, and another set of entrances
-  accepting arbitrarily prescribed finite named tuples. Every nonempty word
-  and every entrance of the second kind identifies two fixed unnamed individuals.
-  Give the root arbitrary word rows and a whole old entity independently at
-  every word and entrance. Evaluate at the identity.
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): joined the group coalesced-sums;
+# the definition's prose is split between the settings ("exits" became "entrances", in the name too).
+# The construction is unchanged.
+group: coalesced-sums
+settings:
+  construction: >-
+    The components are those of [[coalesced-definable-root]], a family complete for C. Every nonempty
+    word and every entrance of the second kind below identifies two fixed unnamed individuals of the
+    root. The signature's interpretations are [[gluing|glued]] on independent word sectors, as in
+    [[full-free-monoid-glued-constants]]. Evaluation point: the identity at the root.
+  root-arrows:
+    text: >-
+      The root's [[loops-and-returns|loops]] form a free monoid of [[words-and-coefficients|words]].
+      There are two sets of entrances into the components: one realizing every consistent pure
+      individual matrix on every distinct root tuple, and another accepting arbitrarily prescribed
+      finite named tuples.
+  domains:
+    text: >-
+      A root entity has arbitrary extensions at the words, and a whole old entity, chosen independently, at
+      every word and every entrance.
+  sigma: construction
+purpose: >-
+  Built to show that pure Possibility+, Possibly Witnessed Possibility and signature Maximalism can hold while
+  signature Possibility+ fails.
+sigma_scope: "any countable Σ"
 arguments:
 - id: the-two-gluings
   holds: [possibility-plus-r, possibly-witnessed-possibility-r]

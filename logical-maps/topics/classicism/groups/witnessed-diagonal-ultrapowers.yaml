@@ -1,18 +1,71 @@
 id: witnessed-diagonal-ultrapowers
-name: Named witnesses before diagonal ultrapowers
+name: Diagonal ultrapowers after a base and its middle points
+
+# Revised 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): joined by
+# three-object-diagonal-ultrapower, the height-zero case of the tree construction (new shape value
+# `chain`). The sentence fixing the one-proposition signature moved from the definition into the
+# shape values, since the chain interprets individual constants by zero and relational ones by
+# top. `witnesses-and-extensions` and `powers`, written for the tree and word bases, are gated to them;
+# the nonstandard grounds require a witness base, so the chain generates no ground variants (its
+# own arguments use the full ground). Name changed from "Named witnesses before diagonal
+# ultrapowers", which no longer fits every member; members ordered, with purposes.
+#
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): `about` added; the template's
+# terms ("diagonal", "position", "middle point", "whole terminal coordinate") explained and linked
+# to the Background page "Models", "exits" → entrances; no mathematical change. Kept apart from
+# reduced-power-retractions (no return leads back from the ultrapower) and from the standalone
+# iterated-ultrafilter-fronts (ultrapowers along trees of ultrafilters, no diagonal restriction),
+# both cross-referenced in `about`. The generated `ground` stays confined to the witness bases.
+about: >-
+  These models end in a single ultrapower. A one-world [[terminals|terminal]] carries the
+  ultrapower ${}^*H$ of a classical type hierarchy $H$ over a free ultrafilter on the naturals. In
+  front of it, each object of a base (a *position*) has a *middle point*, whose entities may take
+  any value in ${}^*H$ at the terminal, while entities at the position itself may only take
+  *diagonal* values there, images of entities of $H$ under the diagonal embedding. Restricting the
+  base in this way keeps what a base entity does at the terminal standard, while one step later,
+  at a middle point, nonstandard entities of the ultrapower become available.
+
+
+  The members differ in the base: a single position, giving the thin chain
+  [[three-object-diagonal-ultrapower]]; a finite binary tree; or free words, the last two carrying
+  [[gluing|named witnesses]] for the signature. For the witness bases the ground hierarchy is
+  generated: the full hierarchy over the standard naturals, or the internal hierarchy of a
+  countable model of Zermelo set theory with Choice, with the actual or the opposite sign of CH.
+  All are by OpenAI Codex (GPT-6), prompted by Daniel Kodsi. Related: [[reduced-power-retractions]]
+  also pass through ultrapowers, but return from them; [[iterated-ultrafilter-fronts]] takes
+  ultrapowers along whole trees of ultrafilters.
 definition: >-
-  Use the one-proposition signature. Form the external ultrapower of the ground classical hierarchy H over a free ultrafilter on the naturals.
-  Each base position has an attached middle point with unrestricted current rows and unrestricted whole terminal ultrapower coordinates.
-  On the base, give a relational entity independent full current and middle rows and a diagonal terminal coordinate at each position.
-  Individuals at base and middle points agree and transport diagonally to each terminal. {{shape}} {{ground}}
+  Form the external ultrapower ${}^*H$ of the ground classical hierarchy $H$ over a free ultrafilter
+  on the naturals, and make it a one-world [[terminals|terminal]]; its *diagonal* entities are the
+  images of entities of $H$ under the diagonal embedding. Each object of the base (a *position*)
+  has an attached *middle point*, an object between it and the terminal, at which a relational
+  entity has an unrestricted actual extension and an unrestricted whole value at the terminal (any
+  entity of ${}^*H$). At a position, give a relational entity independent unrestricted current and
+  middle-point extensions and a diagonal whole value at the terminal. Individuals at positions and
+  middle points agree and transport diagonally to the terminal. {{shape}} {{ground}}
 parameters:
   shape:
-    text: The base and the single named scalar.
+    text: The base and the signature.
     values:
+      chain:
+        sigma_scope: "any Σ"
+        text: >-
+          The base is a single position $r$, followed by its middle point $s$ and the terminal: the
+          thin chain $r\to s\to t$, the height-zero tree. Individual constants denote $0$ or its
+          image, and relational constants denote top. Evaluate at $r$.
+        brief: one base position, so a chain of three objects
       tree:
-        text: Use a Henkin compactness model of the common signed verdicts and the Possibly Witnessed Possibility schema. Finitely many instances are realized by placing their named scalar witnesses on disjoint subtrees or attachments in a finite full binary tree.
+        sigma_scope: "Σ consisting of a single propositional constant"
+        text: Use the one-proposition signature. Use a Henkin compactness model of the common signed verdicts and the Possibly Witnessed Possibility schema. Finitely many instances are realized by placing their named scalar witnesses on disjoint subtrees or attachments in a finite full binary tree.
+        brief: a finite binary tree carrying named witnesses
+        meets:
+          witness-base: The base carries the named scalar witnesses.
       words:
-        text: Use countably many free word generators at a single base point. Glue whole base witnesses below fresh final letters and assign old scalar witnesses on separate fresh exits.
+        sigma_scope: "Σ consisting of a single propositional constant"
+        text: Use the one-proposition signature. Use countably many free word generators at a single base point. [[gluing|Glue]] whole base witnesses below fresh final letters and assign old scalar witnesses on separate fresh entrances.
+        brief: free words carrying named witnesses
+        meets:
+          witness-base: The base carries the named scalar witnesses.
   ground:
     text: The ground hierarchy for the diagonal ultrapower.
     generate: true
@@ -24,11 +77,24 @@ parameters:
       fixed-ch:
         text: Use the internal hierarchy on the naturals of a countable model of Zermelo set theory with Choice, the ambient CH sign and an internal proof of contradiction in that theory.
         label: nonstandard arithmetic and fixed CH
+        requires: [witness-base]
       changed-ch:
         text: Use the internal hierarchy on the naturals of a countable model of Zermelo set theory with Choice, the opposite CH sign and an internal proof of contradiction in that theory.
         label: nonstandard arithmetic and changed CH
+        requires: [witness-base]
+conditions:
+- id: witness-base
+  text: The base is a tree or word base carrying named scalar witnesses.
+
+# Ordered 1 December 2026: none is from the literature. The chain first, as the height-zero case
+# the other two build on; then the finite trees, then the free words.
+order:
+- three-object-diagonal-ultrapower
+- finite-witness-trees-over-diagonal-ultrapowers
+- free-witness-words-over-diagonal-ultrapowers
 arguments:
-- id: witnesses-and-rows
+- id: witnesses-and-extensions
+  when: {shape: [tree, words]}
   holds: [possibly-witnessed-possibility-r, necessary-strong-atomicity-r, necessary-strong-actuality, necessary-truths-are-nd-necessary, necessary-boolean-completeness-t, necessary-barcan-t, modal-well-ordering-r, necessary-axiom-of-infinity-e, necessary-inextensible-comprehension-r]
   fails: [barcan-relational, arithmetic-necessitism, analytic-necessitism]
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
@@ -36,11 +102,12 @@ arguments:
   choice: uses
   writeup: witnessed-possibility-before-diagonal-ultrapowers
   text: >-
-    The independent positions realize the scalar matrices. A singleton at a position is strong, including a diagonal singleton in any occupied terminal root row.
-    Whole scalar transports are onto. Use external current orders and diagonal terminal orders. Identity-only rows give inextensible coextensions.
+    The independent positions realize the scalar matrices. A singleton at a position is strong, including a diagonal singleton in any occupied terminal extension at the root.
+    Whole scalar transports are onto. Use external current orders and diagonal terminal orders. Identity-only extensions give inextensible coextensions.
     The middle numeral tester misses a new terminal number, while all points satisfy individual Infinity. A root property tester detects a nondiagonal
     terminal singleton in a middle property. An actual real structure at individual-property type cannot have a rigid number predicate that remains a Peano domain at the terminal.
 - id: powers
+  when: {shape: [tree, words]}
   holds: [necessary-rigid-power-r]
   fails: [tame-rigidity-r]
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
@@ -48,10 +115,10 @@ arguments:
   choice: uses
   writeup: witnessed-possibility-before-diagonal-ultrapowers
   text: >-
-    Single-tuple holes at each tree or word and middle position, followed by unrestricted internal holes from that middle point, make every row of a rigid base bound
-    an exact direct image. Each diagonal terminal row of the bound consequently contains only diagonal tuples and must be externally finite.
-    Every subset of the base row has an admitted rigid exact-image profile because each of its terminal images is a finite set of diagonal tuples.
-    Pulling back the current row of a future rigid subrelation gives the required rigid lift. Middle and terminal powers use the single-exit and classical arguments.
+    Single-tuple holes at each tree or word and middle position, followed by unrestricted internal holes from that middle point, make every extension of a rigid base bound
+    an exact direct image. Each diagonal extension at the terminal of the bound consequently contains only diagonal tuples and must be externally finite.
+    Every subset of the base extension has an admitted rigid exact-image profile because each of its terminal images is a finite set of diagonal tuples.
+    Pulling back the actual extension of a future rigid subrelation gives the required rigid lift. Middle and terminal powers use the single-exit and classical arguments.
     The universal individual predicate is weakly rigid at the base but loses weak inextensibility at the middle point.
 - id: full-ground
   when: {ground: full}
@@ -72,8 +139,8 @@ arguments:
   choice: uses
   writeup: witnessed-possibility-before-diagonal-ultrapowers
   text: >-
-    The base and middle current rows give standard arithmetic. The terminal has the arithmetical theory of the countable ground model.
-    Distinct standard singleton entries have no join since its terminal row would be the standard cut. Omission of each unwanted ground singleton
+    The base and middle actual extensions give standard arithmetic. The terminal has the arithmetical theory of the countable ground model.
+    Distinct standard singleton entries have no join since its extension at the terminal would be the standard cut. Omission of each unwanted ground singleton
     also precludes a weakly rigid coextension of that cut at the base.
 - id: fixed-ch
   when: {ground: fixed-ch}
@@ -111,4 +178,4 @@ arguments:
   choice: uses
   writeup: witnessed-possibility-before-diagonal-ultrapowers
   text: >-
-    The base has unrestricted current rows and distinct scalar word markers, so its standard numeral cut contains no numeral counting the propositions.
+    The base has unrestricted actual extensions and distinct scalar word markers, so its standard numeral cut contains no numeral counting the propositions.

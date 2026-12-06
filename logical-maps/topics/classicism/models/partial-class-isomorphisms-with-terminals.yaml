@@ -1,5 +1,5 @@
 id: partial-class-isomorphisms-with-terminals
-name: Surjective partial class isomorphisms with terminal exits
+name: Surjective partial class isomorphisms with terminal entrances
 certificate:
   source_id: misc
   produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Independent OpenAI Codex (GPT-6) reviews of the partial-map lifts, exact images, modal guard, two-pin obstruction and terminal extension, 27 November 2026
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - Cian Dorr's symmetric ideally-full models and the truth-collapse proof for symmetric-class-reflecting-surjections.
 - The two-pin coextension obstruction of bounded-partial-injections.
@@ -21,15 +21,15 @@ references:
   role: background
   locator: Definitions 15–18 and Proposition 20
   note: Symmetric pinned profiles and their semantics.
+group: partial-class-isomorphisms-with-maximalist-exits
+settings: {core: class-isomorphisms, exits: terminals}
 definition: >-
-  The auxiliary sites form $\kappa^+$ equivalence classes of size
-  $\kappa^+$ with $\kappa$ infinite. An ordinary loop maps some subset
-  of each class bijectively onto the entire corresponding target class,
-  under a permutation of the classes. Compose partial injections. Add
-  countably many independent classical terminal exits absorbing the loops,
-  with singleton individuals everywhere. Relations have ordinary
-  left-equivariant profiles with pins of size at most $\kappa$ and
-  arbitrary terminal values. Evaluate at the loop identity.
+  Its two-pin obstruction to a transversal is that of [[bounded-partial-injections]], and its guard for
+  ND-necessity adapts Dorr's argument for [[symmetric-class-reflecting-surjections]].
+purpose: >-
+  Built to combine Mathematical Possibilism and the necessary forms of Barcan, Tame Rigidity, Inextensible
+  Comprehension and ND-necessity of every truth, with every atom strong, while no property selects a representative
+  of each coextension class of propositional properties.
 arguments:
 - id: barcan-and-guards
   holds: [necessary-barcan-r, necessary-truths-are-nd-necessary]
@@ -49,12 +49,12 @@ arguments:
   text: >-
     Enlarge a weakly rigid relation's pin by a live reference in each
     of its classes for the coefficient under consideration. Persistence
-    and weak inextensibility compare its row with images under all maps
+    and weak inextensibility compare its extension with images under all maps
     agreeing on that pin. Pull each such image back through the coefficient
     by a class-isomorphic prescription fixing the original pin. This gives
     exact images at all arrows. For Inextensible Comprehension transport
     a current set along group elements while its pin survives, and use
-    empty rows after its loss and at the terminals. A group element
+    empty extensions after its loss and at the terminals. A group element
     matching the live inverse on the tuple support gives each required
     preimage.
 - id: selection-and-atoms
@@ -67,7 +67,7 @@ arguments:
     representative carrying two almost disjoint pins outside a selector
     pin. Preserve one and erase the other on a surjective partial map;
     swapping classes then contradicts equivariance. Fresh transpositions
-    prevent selecting a classmate. Every occupied ordinary row splits on
+    prevent selecting a classmate. Every occupied ordinary extension splits on
     a fresh liveness bit, so all atoms are terminal tuple singletons and
     no scalar atom is true at the source.
 - id: finite-intervals

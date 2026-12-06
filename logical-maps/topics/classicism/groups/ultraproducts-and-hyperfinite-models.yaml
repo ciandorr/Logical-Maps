@@ -1,0 +1,162 @@
+id: ultraproducts-and-hyperfinite-models
+name: 'Ultraproducts and hyperfinite models'
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §3.5, pp. 58–61
+  note: Full action models; the factors are full action models on small categories.
+
+# GPT-6 Astra's ultraproducts (prompted by Daniel Kodsi, research note of 23 October 2026): an
+# ultraproduct over a nonprincipal ultrafilter of full S5 models with n individuals, n = 1, 2, ..., a
+# Henkin structure that is not full, separating the Infinity Schemata from the Axioms of Infinity.
+# Formed on 29 October 2026 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, as s5-ultraproducts,
+# from ultraproduct-finite-full-s5 and ultraproduct-countable-full-s5-finite-individuals, whose transfer
+# argument and type-e Infinity arguments are the group's.
+# Revised 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): members ordered, with purposes.
+
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): renamed from s5-ultraproducts and
+# widened to every model whose domains are internal to an ultraproduct of full action models:
+# ultraproduct-finite-binary-trees, hyperfinite-retracts-of-infinite-sites (whole ultraproducts),
+# absorbing-entrance-hyperfinite-group (the ultraproduct as an old component behind a root) and
+# increasing-hyperfinite-stages (internal ultraproducts inside a chain of elementary extensions) joined.
+# The parameters `assembly` and `sigma` are new; the S5 members' Σ interpretation, formerly a group-level
+# `meets`, is the value `sigma: top`. The S5-specific shared arguments are gated to the two S5 values of
+# `factors`. iterated-ultrafilter-fronts was examined and left out: its local sorts are ultrapowers of an
+# infinite set along well-founded trees of ultrafilters, not internal to an ultraproduct of models.
+about: >-
+  These models are built by transfer from simple full models. Take a family of [[full-action-models|full
+  action models]] $M_i$, usually finite, regard each as a many-sorted first-order structure, and form the
+  ultraproduct over an ultrafilter $U$ on the index set. By Łoś's theorem a sentence of the object language,
+  and each condition a model of C must meet, holds in the ultraproduct just when it holds in $U$-many
+  factors. The result is a Henkin model of C that is not full: its domains are the *internal* entities,
+  which are *hyperfinite* (finite in the sense of the ultraproduct) when the factors are finite. Such a model
+  makes every fixed schema instance true that the factors make true, while principles whose instances
+  depend on the size of the factor, the Infinity Schemata and the Axioms of Infinity above all, come apart.
+
+
+  The members vary the factors (full S5 models of growing size, finite binary trees, cyclic groups, a split
+  retraction) and the way the model is assembled: the ultraproduct itself, a root with an
+  [[roots-and-entrances|entrance]] into it, or a chain of [[core-and-stages|stages]] built inside elementary
+  extensions of the set-theoretic universe. The first members are GPT-6 Astra's ultraproducts of finite full
+  S5 models ([[ultraproduct-finite-full-s5]]).
+definition: >-
+  {{factors}} Regard each factor as a many-sorted first-order structure, with sorts for the arrows and for
+  each type, composition, transport, application, the logical constants, the constants of Σ, and a predicate
+  on the sort of $t$ for truth at the evaluation point. By Łoś's theorem a first-order sentence holds in the
+  ultraproduct of the factors over $U$ iff it holds in $U$-many factors. The conditions on a model of C
+  (closure under each fixed term among them) and the truth of each fixed sentence of the object language are
+  such sentences, one at a time, so the ultraproduct is a Henkin model of C, and a sentence of the object
+  language is true in it iff it is true in $U$-many factors (see the write-ups). It is not full: its domains
+  consist of the internal entities, hyperfinite where the factors are finite. {{assembly}}
+
+
+  {{sigma}}
+
+parameters:
+  factors:
+    text: The factors, their index set and the ultrafilter $U$.
+    values:
+      finite-worlds:
+        text: >-
+          For $n\ge1$ let $M_n$ be the full S5 model with $n$ worlds and $n$ individuals: the full action
+          model on a category with $n$ objects and exactly one arrow between any two of them, with the same
+          $n$ individuals at every object, fixed by every arrow, evaluated at one object. $U$ is a
+          nonprincipal ultrafilter on the positive integers.
+        label: n worlds
+        brief: full S5 models with n worlds and n individuals
+      countable-worlds:
+        text: >-
+          For $n\ge1$ let $M_n$ be the full S5 model with the worlds $\mathbb N$ and $n$ individuals: the
+          full action model on a category with the objects $\mathbb N$ and exactly one arrow between any two
+          of them, with the same $n$ individuals at every object, fixed by every arrow, evaluated at one
+          object. $U$ is a nonprincipal ultrafilter on the positive integers.
+        label: countably many worlds
+        brief: full S5 models with countably many worlds and n individuals
+  assembly:
+    text: How the model is built from the ultraproduct, and where it is evaluated.
+    values:
+      ultraproduct:
+        text: >-
+          The model is the ultraproduct $M$ of the factors over $U$ itself, its evaluation point being the class
+          of the factors' evaluation points.
+        brief: the ultraproduct itself, at the class of the factors' evaluation points
+  sigma:
+    text: The interpretation of Σ.
+    values:
+      top:
+        sigma_scope: "any Σ all of whose constants are relational"
+        text: >-
+          Interpretation of Σ, fixed for these records: every constant of Σ is relational, and each denotes
+          the top element of its type in every factor, hence in $M$.
+        brief: every constant of Σ denotes the top element of its type
+        meets:
+          sigma-top: This is the interpretation.
+
+# Ordered 2 December 2026: Astra's finite-world ultraproduct first, then the countable-world variant; then
+# the Codex models of 26–27 November: the binary trees, the retracts (whose transfer follows the trees), the
+# absorbing entrance, and the stages built from it.
+order:
+- ultraproduct-finite-full-s5
+- ultraproduct-countable-full-s5-finite-individuals
+- ultraproduct-finite-binary-trees
+- hyperfinite-retracts-of-infinite-sites
+- absorbing-entrance-hyperfinite-group
+- increasing-hyperfinite-stages
+
+arguments:
+
+- id: transfer
+  when: {factors: [finite-worlds, countable-worlds]}
+  holds: [necessary-functional-choice-r, necessary-intensional-choice-r, necessary-barcan-r,
+    necessary-distinctness-necessary-r, necessary-atomicity-r, necessary-actuality,
+    necessary-rigid-comprehension-r, necessary-strong-atomicity-r, necessary-well-ordering-r,
+    no-pure-contingency-r]
+  choice: uses
+  writeup: ultraproduct-finite-full-s5
+  by: GPT-6 Astra (OpenAI), prompted by Daniel Kodsi; checked and recorded by Claude Opus 5.5 (Anthropic),
+    prompted by Cian Dorr
+  date: '2026-10-25'
+  text: >-
+    Each instance of each of these schemata is a sentence true in every factor, so true in $M$. The full
+    domains contain every function, which gives the choice principles, Rigid Comprehension and
+    Well-Ordering; constant domains give BF; identity is crisp, which gives ND; the algebras are atomic, the
+    worlds being the atoms and every true proposition entailed by the actual one; and any two worlds are
+    related by an automorphism, so a true pure sentence is necessary. All of this holds at every world.
+
+- id: necessary-axiom-of-infinity-t
+  when: {factors: countable-worlds}
+  holds: [necessary-axiom-of-infinity-t]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-10-31'
+  text: >-
+    In each factor, the full S5 model on the worlds $\mathbb N$, every object is reachable, has a
+    proposition for every set of worlds, infinitely many, and is full, so the topic argument
+    necessary-axiom-of-infinity-propositions gives $\Box$ of the Axiom of Infinity at type $t$ there. It is
+    a sentence true in every factor, so true in $M$.
+
+- id: infinity-e
+  when: {factors: [finite-worlds, countable-worlds]}
+  holds: [infinity-e]
+  choice: free
+  writeup: ultraproduct-finite-full-s5
+  by: GPT-6 Astra (OpenAI), prompted by Daniel Kodsi; checked and recorded by Claude Opus 5.5 (Anthropic),
+    prompted by Cian Dorr
+  date: '2026-10-25'
+  text: >-
+    The instance of the Infinity Schema (type $e$) asking for $k$ distinct individuals holds in $M_n$ for
+    $n\ge k$, a cofinite set of $n$, hence in $U$.
+
+- id: possible-infinity-e
+  when: {factors: [finite-worlds, countable-worlds]}
+  fails: [possible-infinity-e]
+  choice: free
+  writeup: ultraproduct-finite-full-s5
+  by: GPT-6 Astra (OpenAI), prompted by Daniel Kodsi; checked and recorded by Claude Opus 5.5 (Anthropic),
+    prompted by Cian Dorr
+  date: '2026-10-25'
+  text: >-
+    In $M_n$, at every world, the domains being full, the finite cardinalities are the standard ones, and
+    the $n$-th counts the universal property of individuals. So $\Box\exists Z\,
+    .\,\operatorname{FiniteCardinality}_e(Z)\land Z(\lambda u\, .\,\top)$ is true in every factor, hence in
+    $M$, where the witnessing cardinality is nonstandard.

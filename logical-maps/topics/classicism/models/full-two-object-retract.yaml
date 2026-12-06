@@ -21,6 +21,11 @@ settings:
   construction: Use the source’s category with h:W0→W1, j:W1→W0 and k:W1→W1, evaluated at W0.
   individuals: singleton
   sigma: top
+# Purpose added 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr).
+purpose: >-
+  One of the examples of full action models in Classicism (§3.5, p. 59, fifth paragraph): a world
+  sees a world that sees it back by a retraction, together with an idempotent loop at the second
+  object.
 meets:
   boundedly-many-propositions: >-
     $W_0$ has four propositions and $W_1$ eight, and there is no other object.
@@ -47,6 +52,7 @@ meets:
   finitely-many-propositions-everywhere: $W_0$ has four propositions and $W_1$ eight, the sets of its
     three arrows out.
   sigma-apart: The construction does not mention Σ.
+  individuals-apart: The construction does not specify the individuals.
   noninvertible-retracted-arrow: $h$ is retracted by $j$ but $h\circ j=k\ne 1_{W_1}$.
   trivial-isomorphisms-everywhere: Out of $W_0$ only the identity is invertible; out of $W_1$, $j$ has
     no inverse and $k$ is a non-identity idempotent.

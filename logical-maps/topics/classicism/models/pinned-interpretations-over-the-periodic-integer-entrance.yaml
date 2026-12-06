@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - A second OpenAI Codex (GPT-6) agent, prompted by Daniel Kodsi, independently checked the finite-pin witness, the finite-orbit countertester at individual-property type, and the scalar transports on 27 November 2026.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - Cian Dorr's finitely pinned interpretation root, 19 October 2026.
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, periodic integer entrance and its Barcan witnesses, 27 November 2026.
@@ -20,6 +20,9 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendix D, Proposition D.4, and Appendix E, Definition E.2.
+purpose: >-
+  The root of [[coalesced-pinned-interpretations-root]] over [[periodic-integer-entrance]]: BF
+  and □BF at $t$ hold at the root, while relational BF fails necessarily.
 group: coalesced-sums
 settings:
   root-arrows: interpretations
@@ -29,15 +32,15 @@ settings:
     component. Adjoin the root of [[coalesced-pinned-interpretations-root]]
     with interpretation arrows for an expanded signature having infinitely
     many names at every type. Each individual name denotes itself at the
-    root. Each relational name has empty root row and projects to its
+    root. Each relational name has empty extension at the root and projects to its
     interpreted whole entity at every entrance. Evaluate at the new root.
   domains:
     text: >-
       The root individuals are the expanded signature's individual names.
-      A relational profile has arbitrary identity row, a finite pin of names,
+      A relational profile has arbitrary actual extension, a finite pin of names,
       and transports belonging to the original component domains.
 meets:
-  free-root-component: Every set of current tuples occurs at the identity with empty rows at every entrance.
+  free-root-component: Every set of current tuples occurs at the identity with empty extensions at every entrance.
 arguments:
 - id: barcan-scopes
   holds: [barcan-r, necessary-barcan-t, necessary-strong-actuality]

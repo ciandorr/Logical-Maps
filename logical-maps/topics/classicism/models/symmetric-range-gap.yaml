@@ -20,11 +20,15 @@ references:
 # migration: the definition is the old description's first paragraph without its verdict sentence,
 # then the notes' interpretation of Σ, in which "described above" becomes ", the symmetry group",
 # the Actuality witness of the argument below.
+purpose: >-
+  The first of Dorr's variants in which BF fails; Actuality and the range deficiency come from
+  the same finite test.
 group: symmetric-ideally-full
 # migration (2 October): the old definition is the group's, completed by these settings: `construction`
 # is its first paragraph, verbatim; its interpretation of Σ is one of the group's values.
 # migration (3 October): recorded at the group's defaults, Σ top and the base as the individuals; Σ true atom, until then the record's, is now a variant.
 settings:
+  frame: finite-pins
   construction: >-
     A symmetric ideally-full intensional action model over one object, the set of natural numbers.
     Its symmetry group is the permutations fixing a distinguished individual, and its arrows are
@@ -33,6 +37,16 @@ settings:
   individuals: base
   sigma: top
 meets:
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
+  # independent-pair.
+  independent-pair: >-
+    For four points $a,b,c,d$ other than the distinguished individual: $p:=\{h:ha=hb=hc\ne hd\}$ and
+    $q:=\{h:ha=hc=hd\ne hb\}$, among the arrows out of the evaluation object, are symmetric (a
+    symmetry is injective), pinned down by $\{a,b,c,d\}$, and disjoint. With $k:=l:=1$, $k':=\sigma$
+    exchanging $a,b$ and $l':=\tau$ exchanging $c,d$: $j\circ\sigma\in p$ iff $j\in p$, so
+    $\sigma\cdot p=p$, while $h\circ\sigma\notin q$ for $h\in q$, so $\sigma\cdot q\ne q$; likewise
+    $\tau\cdot q=q$ and $\tau\cdot p\ne p$. $\sigma,\tau$ fix it, so are arrows, and functions
+    omitting it with either pattern exist.
   finite-extension-properties-everywhere: >-
     The evaluation object is the only object, and its domains hold every symmetric intension pinned
     down by a finite set. The intension holding at each arrow, into $U$, of exactly the entities of

@@ -6,6 +6,7 @@ certificate:
   recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
   checked_by:
   - A second OpenAI Codex (GPT-6) agent, prompted by Daniel Kodsi, checked the shifted component semantics, new and old Frege numbers, rigid lifts and power failures, and the Boolean and ordinal arguments on 27 November 2026.
+  - 'For the single-individual version (formerly the model free-words-over-infinite-arithmetic-shifts-one-individual): A second OpenAI Codex (GPT-6) agent, prompted by Daniel Kodsi, checked the singleton ordinal bound and revised Mathematical Possibilism, the scalar arithmetic and CH witnesses, and the rigid lifting and power arguments on 27 November 2026.'
   date: '2026-11-27'
   lean: none
 sources:
@@ -18,16 +19,32 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendices D and E, action models and coalescences.
+# Revised 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): made a member of
+# free-word-roots-over-arithmetic-components; its definition is the group's at these settings. The model
+# free-words-over-infinite-arithmetic-shifts-one-individual (Codex via Kodsi, 27 November 2026, the same
+# write-up) is now its generated variant at `individuals: singleton`: that model's arguments follow this
+# one's, their ids suffixed -one-individual, marked `when: {individuals: singleton}`, texts unchanged; this
+# model's own are marked `when: {individuals: arrays}`.
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): its group was merged into
+# roots-over-internal-hierarchies; its definition there is the same text.
+group: roots-over-internal-hierarchies
+settings:
+  components: additive-shifts
+  root: free-words
+  individuals: arrays
+  continuum:
+    text: CH is not chosen separately; the two models of ZC disagree on it.
 definition: >-
-  At each of the four arithmetic and CH components of the free-word model, use its
-  full action on its own additive monoid of natural numbers. The monoid acts
-  trivially on its individuals. Each root word has an independent entrance to
-  each component, followed by any of its internal shifts. A root entity has an
-  unrestricted tuple row at each word and one whole component entity at each
-  word and component. Root individuals are arrays with one individual entry
-  at each such coordinate. Choose names on disjoint final-letter sectors.
+  [[free-words-over-disagreeing-arithmetics]] with each terminal replaced by its interpretation's internal
+  action on its own additive monoid of natural numbers.
+purpose: >-
+  Varies [[free-words-over-disagreeing-arithmetics]] so that both Axioms of Infinity hold necessarily while
+  the accessible components still disagree on arithmetic and CH; the larger supply of propositions makes a
+  countable family of scalar atoms at the root lack a join, so Countable Boolean Completeness fails. With a
+  single individual, Mathematical Possibilism holds.
 arguments:
 - id: named-possibilities
+  when: {individuals: arrays}
   holds: [possibly-witnessed-possibility-r]
   choice: uses
   writeup: free-words-over-infinite-arithmetic-shifts
@@ -36,6 +53,7 @@ arguments:
     witness copy its entire word and component profiles there. A witness at
     a component can be prescribed at its zero-shift entrance as a whole entity.
 - id: infinite-sorts-and-disagreement
+  when: {individuals: arrays}
   holds: [necessary-axiom-of-infinity-e, necessary-axiom-of-infinity-t]
   fails: [necessity-of-arithmetic, arithmetic-necessitism, necessity-of-analysis, non-contingency-of-ch, pure-b-r]
   choice: uses
@@ -48,6 +66,7 @@ arguments:
     disagree on arithmetic and structural CH. Their closed arithmetical
     truths are invariant under their loops.
 - id: singletons-and-shifts
+  when: {individuals: arrays}
   holds: [necessary-barcan-r, necessary-strong-atomicity-r, necessary-truths-are-nd-necessary]
   fails: [self-atoms-are-atoms-t]
   choice: free
@@ -60,24 +79,27 @@ arguments:
     A truth supported at two distinct component entrances, on their
     zero shifts only, is a self-atom with two nonzero parts at the root.
 - id: well-orders
+  when: {individuals: arrays}
   holds: [modal-well-ordering-r]
   choice: uses
   writeup: free-words-over-infinite-arithmetic-shifts
   text: >-
-    Use fixed external well-orders on all root word rows and fixed
-    internal well-orders on the rows at all shifts of each component.
+    Use fixed external well-orders on all root extensions at the words and fixed
+    internal well-orders on the extensions at all shifts of each component.
 - id: lifting-rigid-relations
+  when: {individuals: arrays}
   holds: [necessary-rigid-rigidity-r, necessary-weakly-rigid-weak-rigidity-r]
   choice: uses
   writeup: free-words-over-infinite-arithmetic-shifts
   text: >-
     The tester excluding one tuple at one arrow makes weak rigidity
-    equivalent to exact image rows. A rigid relation at a word lifts by
+    equivalent to exact image extensions. A rigid relation at a word lifts by
     copying its arguments onto the word suffix. At a component entrance
     vary just that whole coordinate; at a component shift use its internal
-    suffix section. Exact image rows of these lifted tuple sets are
-    admitted. Thus the rigidity predicates also have exact image rows.
+    suffix section. Exact image extensions of these lifted tuple sets are
+    admitted. Thus the rigidity predicates also have exact image extensions.
 - id: missing-subfamilies
+  when: {individuals: arrays}
   fails: [rigid-power-r, weakly-rigid-power-r, boolean-completeness-t, countable-boolean-completeness-r]
   choice: uses
   writeup: free-words-over-infinite-arithmetic-shifts
@@ -85,10 +107,11 @@ arguments:
     Correlate an independent nonstandard component coordinate with a
     word shift by a surjection, carrying countably many word tags to
     the individual haecceities of the standard numbers. Their external
-    family cannot be a row in the nonstandard component. The same
+    family cannot be an extension in the nonstandard component. The same
     standard cut indexes a countable family of component single-arrow
     scalar atoms whose missing union prevents a least upper bound.
 - id: small-atomless-algebra
+  when: {individuals: arrays}
   fails: [forcing-possibilism]
   choice: uses
   writeup: free-words-over-infinite-arithmetic-shifts
@@ -97,3 +120,46 @@ arguments:
     Its finite ordinal thresholds make the regular-open algebra of
     Cantor space revised-small. Every nontrivial principal scalar
     interval is atomic, so none represents that atomless algebra.
+- id: same-transports-one-individual
+  when: {individuals: singleton}
+  holds: [possibly-witnessed-possibility-r, necessary-barcan-r, necessary-strong-atomicity-r, necessary-truths-are-nd-necessary, modal-well-ordering-r, necessary-rigid-rigidity-r, necessary-weakly-rigid-weak-rigidity-r]
+  fails: [self-atoms-are-atoms-t]
+  choice: uses
+  writeup: free-words-over-infinite-arithmetic-shifts
+  text: >-
+    The word and component sections on individuals are now the unique maps
+    of a singleton. The same suffix copies, isolated arrows, direct image
+    extensions and extension well-orders give these conclusions at the stated scopes.
+- id: scalar-arithmetic-one-individual
+  when: {individuals: singleton}
+  holds: [necessary-axiom-of-infinity-t]
+  fails: [potential-infinity-e, necessity-of-arithmetic, arithmetic-necessitism, necessity-of-analysis, non-contingency-of-ch, pure-b-r]
+  choice: uses
+  writeup: free-words-over-infinite-arithmetic-shifts
+  text: >-
+    At each component the scalars form its powerset of its naturals.
+    Its Frege numbers counted there and its tagged scalar copies of the
+    numbers and their subsets witness the disagreements. The root has the
+    standard Frege numbers at scalar type. At individual type two is a
+    number which no property can ever realize.
+- id: missing-subfamilies-one-individual
+  when: {individuals: singleton}
+  fails: [rigid-power-r, weakly-rigid-power-r, boolean-completeness-t, countable-boolean-completeness-r]
+  choice: uses
+  writeup: free-words-over-infinite-arithmetic-shifts
+  text: >-
+    In the correlation take the unary predicates of the sole individual
+    supported at one standard shift in the nonstandard component. Their
+    external family would define the standard cut. The scalar atoms at
+    those shifts have no least upper bound at the root.
+- id: finite-ordinal-benchmark-one-individual
+  when: {individuals: singleton}
+  holds: [forcing-possibilism]
+  choice: uses
+  writeup: free-words-over-infinite-arithmetic-shifts
+  text: >-
+    Uniform extensional tables on an order and a field on the single
+    individual form a finite inductive bound on the inexact ordinals.
+    Every infinite actual carrier has a countably infinite power-closed
+    subset exceeding that bound. Each finite Boolean algebra is represented
+    below the union of the appropriate finite number of scalar atoms.

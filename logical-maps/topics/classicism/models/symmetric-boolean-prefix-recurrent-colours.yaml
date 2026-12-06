@@ -23,8 +23,13 @@ references:
   role: background
   locator: Definitions 15–18, p. 8
   note: Symmetric ideally-full models, of which this is one.
+purpose: >-
+  Separates Rigid Comprehension, □BF and □Rigid Power from Weakly Rigid Power and □Tame
+  Rigidity, strengthening [[symmetric-recurrent-colours]], which has Tame Rigidity in place of
+  Rigid Comprehension.
 group: symmetric-ideally-full
 settings:
+  frame: finite-pins
   construction: 'A symmetric ideally-full model with a prefix object $A$, whose base is the countable
     atomless Boolean algebra $B$, and tail objects $V_m$ ($m\ge0$) and $V_\infty$, whose bases are countable
     atomless Boolean algebras with colour subalgebras: at $V_m$, free on $c_0,\dots,c_{m-1},d_0,d_1,\dots$,
@@ -37,6 +42,23 @@ settings:
     tail object. Every object carries the ideal of finite sets. Evaluation point: $1_A$.'
   sigma: top
 meets:
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 3 December 2026, checking a survey's proposal:
+  # with it the group derives full-continuum-everywhere, and the general argument
+  # second-order-analysis-full-continuum applies.
+  infinitely-many-orbits-everywhere:
+    when: {individuals: base}
+    text: >-
+      Every object's individuals are a countable atomless Boolean algebra. Identity is literal (finite-extension-properties-everywhere), so a finite union of haecceities has exactly its $n$ entities as its extension at the object's identity, for every $n$; a symmetry preserves the size of that extension, so these properties lie in infinitely many orbits.
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
+  # independent-pair.
+  independent-pair: >-
+    Present $B$ as free on $a_0,a_1,\ldots$. $p:=\{h:ha_0=ha_1=ha_2=0\ne ha_3\}$ and
+    $q:=\{h:ha_0=ha_2=ha_3=0\ne ha_1\}$ are symmetric, pinned down by $\{a_0,\ldots,a_3\}$, and
+    disjoint; homomorphisms onto $V_0$ killing three of these generators and infinitely many others,
+    and sending the rest onto the generators, are arrows (as for separable-collapses), so both are
+    nonempty. With $k:=l:=1$, $k':=\sigma$ and $l':=\tau$ the automorphisms exchanging $a_0,a_1$,
+    resp. $a_2,a_3$: $\sigma\cdot p=p$, while $h\circ\sigma\notin q$ for $h\in q$; likewise
+    $\tau\cdot q=q$ and $\tau\cdot p\ne p$.
   infinitely-many-individuals-everywhere:
     when: {individuals: base}
     text: >-

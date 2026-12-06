@@ -58,6 +58,9 @@ settings:
     so coalesced sums of Σ-models over it are again Σ-models over it. Enumerate the Σ-sentences
     satisfiable in some Σ-model over the frame, choose a model of each, and glue them by the book’s
     Definition 18.15. Evaluation point: the root.
+purpose: >-
+  Bacon's model of Logical Necessity (Logical Combinatorialism, Appendix A), with the individual domain
+  chosen self-similar so that the gluing theorem covers type e.
 meets:
   infinitely-many-individuals-everywhere: >-
     There is one object, and its individuals, the functions from the infinite branches of the tree

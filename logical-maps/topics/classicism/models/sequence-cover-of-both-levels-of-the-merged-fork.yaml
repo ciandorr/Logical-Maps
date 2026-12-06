@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Independent OpenAI Codex researchers checked the old atom, root density and modal scopes.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, full three-object fork, 25 October 2026.
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, sequence cover, 27 November 2026.
@@ -18,12 +18,15 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendix D, intensional action models.
-definition: >-
-  Use [[full-three-object-fork]]. Add a new root with one entrance to its
-  initial object and countably many independent entrances to each of its two
-  other objects. For each such object the corresponding whole entities must
-  agree cofinitely with the projection of the initial-object entity there.
-  Take arbitrary current rows, singleton individuals and top relational names.
+group: sequence-covers
+settings:
+  base: >-
+    The old model is [[full-three-object-fork]], with $u$ its initial object and two targets, its
+    other two objects, each with the old arrow to it from $u$. Individuals are singletons.
+purpose: >-
+  The counterpart of [[sequence-cover-of-a-swapped-terminal-pair]] over
+  [[full-three-object-fork]]: Strong Atomicity at every type at the root, and necessarily every
+  atom is a self-atom, while an accessible scalar atom fails to be strong.
 arguments:
 - id: atom-scopes
   holds: [strong-atomicity-r, necessary-atomicity-r, necessary-self-atomicity-r, necessary-atoms-are-self-atoms-r, necessary-strong-actuality, barcan-r]
@@ -31,7 +34,7 @@ arguments:
   choice: free
   writeup: sequence-covers-of-a-pair-and-a-fork
   text: >-
-    A nonempty middle or terminal row now occurs at an isolated copy, and
+    A nonempty middle or extension at the terminal now occurs at an isolated copy, and
     every middle-object atom is strong. These and current singletons give
     strong atoms densely at the new root. Every possible witness beyond
     the root lifts directly or on another entrance with the same tester.
@@ -43,7 +46,7 @@ arguments:
   date: '2026-11-27'
   writeup: countable-bases-and-mathematical-possibilism
   text: >-
-    Individuals are singletons throughout. Full current rows make infinite
+    Individuals are singletons throughout. Full actual extensions make infinite
     algebras large relative to the finite ordinal benchmark; the independent
     isolated sequence indices provide enough scalar atoms to represent every
     finite algebra.

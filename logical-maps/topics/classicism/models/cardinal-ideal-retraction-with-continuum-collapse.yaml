@@ -1,11 +1,11 @@
 id: cardinal-ideal-retraction-with-continuum-collapse
-name: Cardinal-ideal retraction with a continuum-collapse return
+name: Cardinal-ideal retraction with a continuum-collapse excursion
 certificate:
   source_id: misc
   produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
   recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
   checked_by:
-  - Two other OpenAI Codex researchers checked the forced row names, hereditary rigid real structures, powers and countable joins. The forcing-site Tame proof uses a separate ground inequality tester for each omitted tuple.
+  - Two other OpenAI Codex researchers checked the forced extension names, hereditary rigid real structures, powers and countable joins. The forcing-site Tame proof uses a separate ground inequality tester for each omitted tuple.
   date: '2026-11-27'
   lean: none
 sources:
@@ -21,16 +21,14 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendix D, intensional action models.
-definition: >-
-  Use [[countable-ideal-retraction]] with the continuum as the ideal
-  bound, starting in a ground structure satisfying the negation of CH.
-  Add to each root relation a forcing name for its current row in a
-  countably closed collapse of the continuum. At a forcing site use
-  extension-current rows with whole ground root entities as return
-  coordinates. The added entrance evaluates its name and keeps its
-  source entity for the deterministic return. The other entrances are
-  the elementary generic ultrapowers for the cardinal ideal. Evaluate
-  at the first root with zero individual names and top relational names.
+group: reduced-power-retractions
+settings: {ground: not-ch, bound: continuum, entrances: generic, return: deterministic, excursion: collapse, terminals: none, individuals: internal-naturals, names: zero-top}
+purpose: >-
+  Adds to [[countable-ideal-retraction]] at the continuum bound a second excursion, a countably
+  closed collapse that changes CH without adding reals: Functional Choice and Analytic Necessitism
+  hold at the designated point, both rigid powers fail, and CH is contingent.
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): now in reduced-power-retractions;
+# name says "excursion" (a further forcing entrance with deterministic return), as the group does.
 arguments:
 - id: bounds-and-selection
   holds: [functional-choice-r, gallin-extensional-comprehension-r, modal-well-ordering-r, necessary-tame-rigidity-r]
@@ -40,7 +38,7 @@ arguments:
   text: >-
     The return tags allow coherent selectors. Ground sets up to the
     continuum have rigid exact-image representatives through both kinds
-    of excursion. A larger row is excluded by the high-index omission
+    of excursion. A larger extension is excluded by the high-index omission
     argument. One new subset of the continuum at a high entrance is a
     rigid subrelation missed by a ground tester.
 - id: changing-continuum
@@ -51,7 +49,7 @@ arguments:
   text: >-
     The high embeddings map the old real labels onto the new ones. The
     forcing excursions add no reals. The number, real, successor and
-    membership rows are rigid through either step. Structural CH changes
+    membership extensions are rigid through either step. Structural CH changes
     from false at the root to true in the collapse, with real structures
     present at both points.
 - id: countable-joins-and-atoms

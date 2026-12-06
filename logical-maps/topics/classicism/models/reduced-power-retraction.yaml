@@ -18,15 +18,23 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: §§3.4–3.5, pp. 55–61, typed intensional action models
-definition: >-
-  Stages alternate between two sorts of base structures. At $r$ an entity of relational type
-  consists of a full current row and a sequence of entrance rows on $s$-arguments modulo
-  eventual equality of whole rows. At $s$ it consists of a full current row and a return
-  coordinate in the corresponding $r$-sort. A step from $r$ evaluates the sequence after a
-  free-ultrafilter extension, chosen per current index. A step from $s$ projects to the return
-  coordinate. The designated point is the initial $r$-stage. Its individual domain is a
-  singleton. The $s$-domain has an additional individual. The signature has one propositional
-  name whose root denotation differs from that of every closed pure term.
+group: reduced-power-retractions
+settings:
+  ground: universe
+  bound:
+    text: >-
+      The entrance indices are the natural numbers and $J$ is the ideal of finite sets, so the entrance ultrafilters are the free ones.
+  entrances: all-ultrafilters
+  return: deterministic
+  excursion: none
+  terminals: none
+  individuals: one-two
+  names: independent
+purpose: >-
+  Built for Functional Choice with the Barcan Formula failing at every input type, while
+  necessarily every atom is strong and there is a true strong atom.
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): settings rewritten for the merged
+# group reduced-power-retractions; same construction.
 arguments:
 - id: functional-choice
   holds: [functional-choice-r]
@@ -35,8 +43,8 @@ arguments:
   text: >-
     Choose an output $Y_a$ for each current input of the serial relation.
     Each representative entrance map $h_i$ has common left inverse $j$.
-    Prescribe the selector's $i$th row on $h_i a$ by the current row of
-    $h_iY_a$, and similarly prescribe its current row on $a$. The resulting
+    Prescribe the selector's $i$th extension on $h_i a$ by the actual extension of
+    $h_iY_a$, and similarly prescribe its actual extension on $a$. The resulting
     operation returns each selected output as an entire entity.
 - id: strong-atoms
   holds: [necessary-atoms-are-strong-atoms-r, necessary-strong-actuality]
@@ -44,7 +52,7 @@ arguments:
   writeup: reduced-power-retraction
   text: >-
     Every nonzero sequence class splits on two infinite sets of indices.
-    The only $r$-atoms are singletons in the current row. At an entrance each
+    The only $r$-atoms are singletons in the actual extension. At an entrance each
     becomes a singleton on the return coordinate and projecting carries it back.
     At $s$ every atom is a current singleton, which projects to bottom, or a
     return-coordinate atom. These computations pass to every iterated stage by
@@ -54,10 +62,10 @@ arguments:
   choice: uses
   writeup: reduced-power-retraction
   text: >-
-    At any input type let the root tester have full current row and $i$th entrance
-    row the image of $h_i$. Every current input necessarily satisfies it through
+    At any input type let the root tester have full actual extension and $i$th entrance
+    extension the image of $h_i$. Every current input necessarily satisfies it through
     all entrance and return steps. At each index some target entity lies outside
-    the image: at a relational type choose a different current row above a
+    the image: at a relational type choose a different actual extension above a
     fixed return coordinate, and at $e$ use the extra individual. An ultrapower
     family of those entities fails the tester at the first entrance. Thus BF
     fails at each input type, including $t$.
@@ -67,17 +75,17 @@ arguments:
   writeup: reduced-power-retraction
   text: >-
     If a weakly rigid root bound contains distinct tuples $x_n$ for all standard $n$,
-    persistence puts $h_i x_n$ in the entrance row on a cofinite set for each fixed $n$.
+    persistence puts $h_i x_n$ in the extension at the entrance on a cofinite set for each fixed $n$.
     Choose $k(i)$ tending to infinity with $h_i x_{k(i)}$ in the bound on a cofinite set.
-    Excluding just that tuple in the $i$th tester row preserves necessary membership
+    Excluding just that tuple in the $i$th tester extension preserves necessary membership
     for every old tuple by injectivity of $h_i$, but the first ultrapower has a
     counterexample to weak inextensibility. Root weak bounds are therefore finite
     haecceity unions; they and their two canonical powers are rigid. At $s$ a
     weakly rigid relation has a rigid return coordinate whose finite current
-    row is exactly the return image of its $s$-row. This follows by lifting
-    return testers with full current row. Any later weakly rigid subrelation
+    extension is exactly the return image of its extension at $s$. This follows by lifting
+    return testers with full actual extension. Any later weakly rigid subrelation
     selects finitely many of those tuple images, and lifts by selecting their
-    preimages in the $s$-row. Thus Tame Rigidity and both powers hold at both
+    preimages in the extension at $s$. Thus Tame Rigidity and both powers hold at both
     base kinds and necessarily by Łoś.
 - id: inextensible-coextensions
   holds: [necessary-weakly-inextensible-comprehension-r]
@@ -85,13 +93,13 @@ arguments:
   choice: uses
   writeup: reduced-power-retraction
   text: >-
-    At a return, weak inextensibility requires the return row to lie in the
-    projection of the current row. At every first entrance, full inextensibility
+    At a return, weak inextensibility requires the extension at the return to lie in the
+    projection of the actual extension. At every first entrance, full inextensibility
     therefore requires this containment on a cofinite set of indices. If the
     root extension is infinite, choose entrance members with distinct projections
-    and exclude one per tester row. All old tuples necessarily pass, contradicting
+    and exclude one per tester extension. All old tuples necessarily pass, contradicting
     weak inextensibility at the root. Exactly the finite extensions have
-    inextensible coextensions. A current row with all entrance rows empty at
+    inextensible coextensions. An actual extension with all extensions at the entrances empty at
     $r$, or with bottom return at $s$, always gives a weakly inextensible coextension.
 - id: numbers-and-reals
   holds: [necessary-axiom-of-infinity-t, necessity-of-arithmetic, necessity-of-second-order-analysis]
@@ -99,12 +107,12 @@ arguments:
   choice: uses
   writeup: reduced-power-retraction
   text: >-
-    Both base kinds admit all current extensions. At each, the standard Frege
+    Both base kinds admit all actual extensions. At each, the standard Frege
     numerals exhaust the numbers, and at proposition type all standard finite
     sizes occur. The Peano guard at $t$ thus holds throughout. The root number
-    row is infinite and cannot be weakly rigid. The continuum-sized root
+    extension is infinite and cannot be weakly rigid. The continuum-sized root
     proposition sort also carries a real number structure, but every such
-    structure has an infinite number row. For the sentence schemata, every
+    structure has an infinite number extension. For the sentence schemata, every
     guarded arithmetic at either base kind is standard, and every real
     structure there has the ordinary natural numbers, their full powerset and
     all external relations on them. Each fixed sentence transfers by Łoś.

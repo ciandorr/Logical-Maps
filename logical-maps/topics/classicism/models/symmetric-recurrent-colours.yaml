@@ -6,7 +6,7 @@ certificate:
   recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 28 October 2026
   checked_by: []
   date: '2026-10-28'
-  lean: stated
+  lean: none
 sources:
 - >-
   GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, Symmetric ideally-full model: recurrent finite colour
@@ -22,8 +22,12 @@ references:
   role: background
   locator: Definitions 15–18, p. 8; Theorem 36 and Corollary 37, pp. 18–19
   note: Symmetric ideally-full models, of which this is one, and the hull theorem for Boolean Completeness.
+purpose: >-
+  Separates □BF, □Rigid Power, □Boolean Completeness and Tame Rigidity from Weakly Rigid Power
+  and □Tame Rigidity, strengthening [[symmetric-finite-compression-entrance]].
 group: symmetric-ideally-full
 settings:
+  frame: finite-pins
   construction: 'A symmetric ideally-full model with an object $W_m$ for each positive integer $m$ and an
     object $W_\infty$, each with base a copy of $\mathbb N$ in which a set $E_V$ of coloured points is
     fixed: $m$ of them at $W_m$, an infinite coinfinite set at $W_\infty$. The arrows $V\to W$, for every
@@ -32,6 +36,23 @@ settings:
     sets. Evaluation point: $1_{W_1}$.'
   sigma: top
 meets:
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 3 December 2026, checking a survey's proposal:
+  # with it the group derives full-continuum-everywhere, and the general argument
+  # second-order-analysis-full-continuum applies.
+  infinitely-many-orbits-everywhere:
+    when: {individuals: base}
+    text: >-
+      Every object's individuals are a copy of $\mathbb N$. Identity is literal (finite-extension-properties-everywhere), so a finite union of haecceities has exactly its $n$ entities as its extension at the object's identity, for every $n$; a symmetry preserves the size of that extension, so these properties lie in infinitely many orbits.
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
+  # independent-pair.
+  independent-pair: >-
+    For four uncoloured points $a,b,c,d$ of $W_1$: $p:=\{h:ha=hb=hc\ne hd\}$ and $q:=\{h:ha=hc=hd\ne
+    hb\}$, among the arrows out of the evaluation object, are symmetric (a symmetry is injective),
+    pinned down by $\{a,b,c,d\}$, and disjoint. With $k:=l:=1$, $k':=\sigma$ exchanging $a,b$ and
+    $l':=\tau$ exchanging $c,d$: $j\circ\sigma\in p$ iff $j\in p$, so $\sigma\cdot p=p$, while
+    $h\circ\sigma\notin q$ for $h\in q$, so $\sigma\cdot q\ne q$; likewise $\tau\cdot q=q$ and
+    $\tau\cdot p\ne p$. $\sigma,\tau$ fix the coloured point, so are arrows $W_1\to W_1$, and
+    surjections fixing it with either pattern exist.
   infinitely-many-individuals-everywhere:
     when: {individuals: base}
     text: >-
@@ -131,7 +152,10 @@ arguments:
     At type $et$, for $\lambda x\, .\,x\ne a$ with $a$ the coloured point of $W_1$. A weakly rigid coextensive
     $G$, pinned down by a finite $S\ni a$, holds of an uncoloured $x\notin S$; an endomorphism fixing $S$ and
     sending $x$ to $a$ fixes $G$, so weak persistence puts $a$ in $G$'s extension.
+# Gated to Σ top 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): its Σ clause assumes it, and the
+# variant at Σ independent pair has non-pure constants.
 - id: signature-b
+  when: {sigma: top}
   holds: [signature-b-r, pure-b-r]
   choice: free
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
@@ -139,6 +163,15 @@ arguments:
   text: >-
     There are arrows between every pair of objects, so a closed sentence true anywhere is possible
     everywhere; with Σ top the same holds of Σ-sentences.
+- id: pure-b
+  when: {sigma: independent-pair}
+  holds: [pure-b-r]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-02'
+  text: >-
+    There are arrows between every pair of objects, so a closed pure sentence true anywhere is
+    possible everywhere (the pure half of the argument signature-b).
 - id: two-hat-not-nd
   fails: [two-hat-implies-nd-necessity]
   choice: free

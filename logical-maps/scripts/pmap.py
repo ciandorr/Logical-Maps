@@ -108,6 +108,43 @@ def name_sort_key(s: str) -> tuple:
     return (rest.casefold(), rest, prefix)
 
 
+def order_group_members(models: list, groups_by_id: dict) -> None:
+    """Within each group, put the members in the group's `order`, each member's variants and
+    companions right after it; the group's models keep the places they held. Members the order
+    does not list follow, alphabetically. Models outside groups do not move."""
+    slots: dict = {}
+    for i, m in enumerate(models):
+        if m.get("group") in groups_by_id:
+            slots.setdefault(m["group"], []).append(i)
+    for gid, idx in slots.items():
+        rank = {mid: n for n, mid in enumerate((groups_by_id[gid] or {}).get("order") or [])}
+        def key(i, rank=rank):
+            m = models[i]
+            member = m.get("variant_of") or m.get("_companion_of") or m.get("id")
+            return (rank.get(member, len(rank)), member, 0 if m.get("id") == member else 1, i)
+        ordered = [models[i] for i in sorted(idx, key=key)]
+        for i, m in zip(idx, ordered):
+            models[i] = m
+
+
+def top_level_entry(m: dict, groups_by_id: dict) -> str:
+    """The entry of the top-level model list a model sits under: its group, else the model a
+    variant or companion belongs to, else itself."""
+    if m.get("group") in groups_by_id:
+        return m["group"]
+    return m.get("variant_of") or m.get("_companion_of") or m.get("id")
+
+
+def order_top_level(models: list, groups_by_id: dict, model_order: list) -> None:
+    """Order the top-level list by the topic's `model_order` (group ids and ungrouped model ids);
+    unlisted entries follow, in their current order. Order within an entry is kept."""
+    if not model_order:
+        return
+    rank = {e: n for n, e in enumerate(model_order)}
+    keyed = [(rank.get(top_level_entry(m, groups_by_id), len(rank)), i, m) for i, m in enumerate(models)]
+    models[:] = [m for _, _, m in sorted(keyed, key=lambda t: (t[0], t[1]))]
+
+
 def load_topic(topic_id: str) -> dict:
     """Load a topic directory into a plain dict. Does not validate."""
     tdir = TOPICS / topic_id
@@ -164,13 +201,16 @@ def load_topic(topic_id: str) -> dict:
             lst.append(d)
     # A generated companion takes the place a file with its id would have.
     models.sort(key=lambda m: str(m.get("id")) + ".yaml" if m.get("_companion_of") else Path(m["_file"]).name)
+    order_group_members(models, groups_by_id)
+    order_top_level(models, groups_by_id, topic.get("model_order") or [])
     provenance = []
     for p in sorted((tdir / "provenance").glob("*.yaml")):
         d = _load_yaml(p)
         d["_file"] = str(p.relative_to(ROOT))
         provenance.append(d)
     papers = _load_yaml(tdir / "papers.yaml") if (tdir / "papers.yaml").exists() else {"papers": []}
-    return {"topic": topic, "principles": principles, "results": results, "models": models, "paper_catalogue": papers, "papers": papers.get("papers", []) if isinstance(papers, dict) else [],
+    ratings = _load_yaml(tdir / "ratings.yaml") if (tdir / "ratings.yaml").exists() else {}
+    return {"ratings": ratings if isinstance(ratings, dict) else {},"topic": topic, "principles": principles, "results": results, "models": models, "paper_catalogue": papers, "papers": papers.get("papers", []) if isinstance(papers, dict) else [],
             "model_sources": sources, "retired_models": retired, "provenance": provenance, "groups": groups,
             "conditions": conditions, "general_arguments": general, "conditions_file": str((tdir / "conditions.yaml").relative_to(ROOT)),
             "background": load_background(tdir, topic)}
@@ -203,7 +243,7 @@ def load_topic(topic_id: str) -> dict:
 import re as _re
 
 BACKGROUND_KINDS = ("definition", "lemma", "proposition", "theorem", "corollary", "fact", "remark")
-BACKGROUND_ITEM_KEYS = ("title", "lean", "credit", "sources")
+BACKGROUND_ITEM_KEYS = ("title", "lean", "credit", "sources", "writeup")
 BACKGROUND_BLOCK = _re.compile(r"^:::[ \t]*(?P<kind>[a-z]+)[ \t]*\{#(?P<id>[^}\s]*)\}[ \t]*\n(?P<content>.*?)^:::[ \t]*$",
                                _re.M | _re.S)
 _BACKGROUND_HEADER = _re.compile(r"\A(?P<header>(?:[a-z_]+:.*\n(?:[ \t]+.*\n)*)+)---[ \t]*\n")
@@ -256,6 +296,8 @@ def load_background(tdir: Path, topic: dict) -> dict:
                           "lean": listed(header.get("lean")) if isinstance(header, dict) else [],
                           "credit": header.get("credit", "") if isinstance(header, dict) else "",
                           "sources": listed(header.get("sources")) if isinstance(header, dict) else [],
+                          # a free-standing write-up the item links to, published with the records' ones
+                          "writeup": header.get("writeup", "") if isinstance(header, dict) else "",
                           "body": content.strip(), "_header": header})
         pages.append({"id": pid, "title": title, "md": body.strip(), "file": rel,
                       "lean_inline": background_inline_lean(body)})
@@ -313,9 +355,12 @@ def background_errors(data: dict, linkable: set) -> list[str]:
         for k in header:
             if k not in BACKGROUND_ITEM_KEYS:
                 errors.append(f"{where}: unknown header key '{k}' (one of {', '.join(BACKGROUND_ITEM_KEYS)})")
-        for k in ("title", "credit"):
+        for k in ("title", "credit", "writeup"):
             if k in header and not isinstance(header[k], str):
                 errors.append(f"{where}: {k} is not a string")
+        if isinstance(header.get("writeup"), str) and header["writeup"]:
+            if not (ROOT / i["file"]).parent.parent.joinpath("writeups", header["writeup"] + ".md").exists():
+                errors.append(f"{where}: no write-up writeups/{header['writeup']}.md")
         for k in ("lean", "sources"):
             v = header.get(k)
             if v is not None and not (isinstance(v, str) or isinstance(v, list) and all(isinstance(s, str) for s in v)):
@@ -556,6 +601,19 @@ def expand_member(rec: dict, groups: dict, settings: dict | None = None, library
         texts.update({c.get("id"): c for c in group.get("conditions") or [] if isinstance(c, dict)})
     else:
         settings = {}
+    # The signatures for which its Σ-verdicts are established: the scope of the setting that interprets
+    # Σ (prose of the record's own, or a named value), else the record's own, else its group's. A setting
+    # comes first so that a variant at another interpretation does not inherit its member's scope.
+    if isinstance(group, dict):
+        scope = None
+        for name, value in settings.items():
+            scope = (value.get("sigma_scope") if isinstance(value, dict)
+                     else value_entry((group.get("parameters") or {}).get(name), value).get("sigma_scope") if isinstance(value, str) else None)
+            if scope:
+                break
+        scope = scope or rec.get("sigma_scope") or group.get("sigma_scope")
+        if scope:
+            out["sigma_scope"] = scope
     met = conditions_met(rec, group, settings)
     out["met"] = met  # every condition the record meets at these settings, with its reason
     own = [a for a in rec.get("arguments") or [] if not isinstance(a, dict) or settings_match(a.get("when"), settings)]
@@ -639,6 +697,11 @@ def flatten_model(rec: dict, raw: dict | None = None) -> list[dict]:
         return [base]
     satisfies, violates = _settled(established, "holds"), _settled(established, "fails")
     base.update(satisfies=satisfies, violates=violates, status="proved")
+    # Verdicts true in some filling-in of what the definition leaves open: kept beside the
+    # engine's lists, which they never enter, since two of them need not share a filling.
+    for key, field in (("can_hold", "can_satisfy"), ("can_fail", "can_violate")):
+        if _settled(established, key):
+            base[field] = _settled(established, key)
     extra_sat = [p for p in _settled(conjectured, "holds") if p not in satisfies]
     extra_vio = [p for p in _settled(conjectured, "fails") if p not in violates]
     if not (extra_sat or extra_vio):
@@ -826,6 +889,30 @@ class Engine:
                     facts.add(concl)
                     todo.append(concl)
         return False
+
+    def possibilities(self, m):
+        """For a model whose definition leaves details open: the principles that hold, and that fail,
+        in some filling-in, by its can_satisfy / can_violate verdicts, beyond those that hold or
+        fail in every one; and what is wrong with those verdicts. Each such verdict is closed on
+        its own with the model's satisfies and violates, since two need not share a filling-in."""
+        sat, vio = list(m["satisfies"]), list(m["violates"])
+        reach = lambda S, V: ({c for c in self.cl(S)[0] if c != FALSE}, {c for c in self.ids if self._reaches(S, c, V)})
+        base_h, base_f = reach(sat, vio)
+        hold, fail, problems, notes = set(), set(), [], []
+        for word, key, here, there in (("hold", "can_satisfy", base_h, base_f), ("fail", "can_violate", base_f, base_h)):
+            for p in m.get(key) or []:
+                S, V = (sat + [p], vio) if word == "hold" else (sat, vio + [p])
+                hit = self.conflict(S, V)
+                if p in there or hit is not None:
+                    problems.append(f"{p} can {word} in some filling-in, but the model's verdicts exclude it"
+                                    + (f": {hit['target']} follows via {hit['via']}" if hit else ""))
+                    continue
+                if p in here:
+                    notes.append(f"{p} can {word} in some filling-in: it does so in every one")
+                h, f = reach(S, V)
+                hold |= h - base_h
+                fail |= f - base_f
+        return {"hold": sorted(hold), "fail": sorted(fail), "problems": problems, "notes": notes}
 
     def conflict(self, seed, violates=()):
         """A proof of False, or a fact forbidden by this model/filter; None means unknown."""
@@ -2454,11 +2541,15 @@ def _argument_checks(a: dict, where: str, ids, papers, writeups: Path, data: dic
     errors = []
     holds = a.get("holds") if isinstance(a.get("holds"), list) else []
     fails = a.get("fails") if isinstance(a.get("fails"), list) else []
-    if not holds and not fails:
-        errors.append(f"{where}: settles nothing; give holds or fails")
+    can_hold = a.get("can_hold") if isinstance(a.get("can_hold"), list) else []
+    can_fail = a.get("can_fail") if isinstance(a.get("can_fail"), list) else []
+    if not holds and not fails and not can_hold and not can_fail:
+        errors.append(f"{where}: settles nothing; give holds, fails, can_hold or can_fail")
+    for pid in set(holds) & set(can_fail) | set(fails) & set(can_hold):
+        errors.append(f"{where}: '{pid}' cannot both hold (or fail) in every filling-in and fail (or hold) in some")
     if not any(a.get(k) for k in ARGUMENT_REASONS):
         errors.append(f"{where}: gives no reason; give text, source, writeup or like")
-    for pid in holds + fails:
+    for pid in holds + fails + can_hold + can_fail:
         if pid not in ids:
             errors.append(f"{where}: unknown principle '{pid}'")
     if isinstance(a.get("source"), dict) and a["source"].get("paper") not in papers:
@@ -2612,7 +2703,7 @@ def group_errors(data: dict, ids) -> list[str]:
 def argument_errors(data: dict, ids) -> list[str]:
     """The errors of argument-format model records that need no engine. A group's shared arguments are
     checked once, in group_errors; here they count only towards a member's clashes."""
-    errors = group_errors(data, ids)
+    errors = group_errors(data, ids) + rating_errors(data)
     papers = {p.get("id") for p in data["papers"] if isinstance(p, dict)}
     sidecars = {s.get("id"): s for s in data.get("provenance", [])}
     for rec in data.get("model_sources", []):
@@ -2956,8 +3047,16 @@ def validate_topic(topic_id: str, *, quiet=False) -> bool:
     errors += argument_errors(data, ids)
     for side in data.get("provenance", []):
         check(_schema("provenance"), side, side["_file"])
+    top_entries = {g.get("id") for g in data.get("groups", [])} | {m.get("id") for m in data.get("model_sources", []) if not m.get("group")} | {m.get("id") for m in data["models"] if not m.get("group") and not m.get("variant_of") and not m.get("_companion_of")}
+    for e in data["topic"].get("model_order") or []:
+        if e not in top_entries:
+            errors.append(f"topic.yaml: model_order lists '{e}', which is neither a group nor a model in no group")
     for g in data.get("groups", []):
         check(_schema("group"), g, g["_file"])
+        members = {m.get("id") for m in data.get("model_sources", []) if m.get("group") == g.get("id")}
+        for mid in g.get("order") or []:
+            if mid not in members:
+                errors.append(f"{g['_file']}: order lists '{mid}', which is not a member of the group")
     for c in data.get("general_arguments", []):
         check(_schema("general-argument"), c, c["_file"])
 
@@ -2971,6 +3070,11 @@ def validate_topic(topic_id: str, *, quiet=False) -> bool:
             errors.append(f"CONTRADICTION: {p}" + (f" (arguments: {', '.join(args)})" if args else ""))
         warnings += an["infos"]
         warnings += [f"{c['file']}: {n}" for c in model_coverage(data, an) for n in c["notices"]]
+        for m in data["models"]:
+            if m["status"] == "proved" and (m.get("can_satisfy") or m.get("can_violate")):
+                ps = an["engine"].possibilities(m)
+                errors += [f"{m['_file']}: {m['id']}: {x}" for x in ps["problems"]]
+                warnings += [f"{m['_file']}: {m['id']}: {x}" for x in ps["notes"]]
         # An argument's verdict proved in Lean must be one of its verdicts; a condition proved for a
         # model or a group must be one it meets.
         for a in lean_arguments(data):
@@ -3042,6 +3146,41 @@ def validate_topic(topic_id: str, *, quiet=False) -> bool:
 # Build
 # ----------------------------------------------------------------------------
 
+def _possible_export(E, m) -> dict:
+    """possible_hold / possible_fail: what holds, or fails, in some filling-in of a model's open details
+    and not in every one (its can_satisfy / can_violate verdicts and what follows from each)."""
+    if m["status"] != "proved" or not (m.get("can_satisfy") or m.get("can_violate")):
+        return {}
+    ps = E.possibilities(m)
+    return {k: v for k, v in (("possible_hold", ps["hold"]), ("possible_fail", ps["fail"])) if v}
+
+
+def _stars(data: dict, kind: str, x: dict) -> dict:
+    """A record's interest rating from ratings.yaml, 0–3, when it has one."""
+    v = ((data.get("ratings") or {}).get(kind) or {}).get(x.get("id"))
+    return {"stars": v} if isinstance(v, int) else {}
+
+
+def rating_errors(data: dict) -> list[str]:
+    """ratings.yaml: models and results maps from existing ids to whole numbers 0–3."""
+    ratings, errors, where = data.get("ratings") or {}, [], "ratings.yaml"
+    known = {"models": {m["id"] for m in data["models"]}, "results": {r["id"] for r in data["results"]}}
+    for k in ratings:
+        if k not in known:
+            errors.append(f"{where}: unknown section '{k}' (models, results)")
+    for kind, ids in known.items():
+        section = ratings.get(kind) or {}
+        if not isinstance(section, dict):
+            errors.append(f"{where}: {kind} must map ids to ratings")
+            continue
+        for rid, v in section.items():
+            if rid not in ids:
+                errors.append(f"{where}: {kind}: no record '{rid}'")
+            if not (isinstance(v, int) and not isinstance(v, bool) and 0 <= v <= 3):
+                errors.append(f"{where}: {kind}: {rid}: a rating is a whole number from 0 to 3, not {v!r}")
+    return errors
+
+
 def export_json(topic_id: str, *, data: dict | None = None, an: dict | None = None) -> dict:
     """The topic's records and analysis. A build passes the data and analysis it already has, so
     the rankings, which cost minutes, are computed once per build."""
@@ -3052,8 +3191,8 @@ def export_json(topic_id: str, *, data: dict | None = None, an: dict | None = No
         "topic": data["topic"],
         "papers": data["papers"],
         "principles": [clean(p) | {"file": p["_file"]} for p in data["principles"]],
-        "results": [clean(r) | {"file": r["_file"]} for r in data["results"]],
-        "models": [clean(m) | {"file": m["_file"]} for m in data["models"]],
+        "results": [clean(r) | {"file": r["_file"]} | _stars(data, "results", r) for r in data["results"]],
+        "models": [clean(m) | {"file": m["_file"]} | _possible_export(an["engine"], m) | _stars(data, "models", m) for m in data["models"]],
         "provenance": [provenance_export(x) for x in data.get("provenance", [])],
         "groups": [clean(g) | {"file": g["_file"]} for g in data.get("groups", [])],
         "conditions": data.get("conditions", []),
@@ -3540,6 +3679,37 @@ def _markdown_fallback(md: str) -> str:
     return re.sub(marker + r'(\d+)ENDTOKEN', lambda m: saved[int(m[1])], html)
 
 
+def _writeup_xrefs(md: str, data: dict, bg: dict) -> str:
+    """A write-up's [[id]] and [[id|text]] as links: in the published page to the viewer, or to
+    another write-up; the viewer, loading the page, turns them back into its own cross-references
+    (class `xref`, `data-xref`; `data-default` when the label is the build's, not the author's)."""
+    from html import escape
+    names = {p["id"]: p["name"] for p in data["principles"]}
+    results = {r["id"]: r for r in data["results"]}
+    models = {m["id"]: m for m in data["models"]}
+    groups = {g["id"]: g for g in data.get("groups", [])}
+    items = {i["id"]: i for i in bg.get("items", [])}
+    pages = {p["id"]: p for p in bg.get("pages", [])}
+    arguments = {a["id"] for a in data.get("general_arguments", []) if isinstance(a, dict) and a.get("id")}
+    hand = TOPICS / data["topic"]["id"] / "writeups"
+    stmt = lambda r: " ∧ ".join(names.get(x, x) for x in r["premises"]) + " ⇒ " + ("⊥" if r["conclusion"] == FALSE else names.get(r["conclusion"], r["conclusion"]))
+    def link(m):
+        rid, text = m[1], m[2]
+        if rid in names: href, label = f"../index.html#principle/{rid}", names[rid]
+        elif rid in results: href, label = (f"{rid}.html" if (hand / f"{rid}.md").exists() else f"../index.html#result/{rid}"), stmt(results[rid])
+        elif rid in models: href, label = f"{rid}.html", models[rid].get("name", rid)
+        elif rid in groups: href, label = f"../index.html#group/{rid}", groups[rid].get("name", rid)
+        elif rid in items:
+            i = items[rid]
+            href, label = f"../index.html#background/{i['page']}/{rid}", i["kind"].capitalize() + (f" ({i['title']})" if i.get("title") else "")
+        elif rid in pages: href, label = f"../index.html#background/{rid}", pages[rid]["title"]
+        elif rid in arguments: href, label = f"../index.html#argument/{rid}", rid
+        else: return m[0]
+        default = "" if text else ' data-default="1"'
+        return f'<a class="xref" data-xref="{rid}"{default} href="{escape(href)}">{escape(text or label)}</a>'
+    return _CROSS_REF_TEXT.sub(link, md)
+
+
 def render_writeups(topic_id: str, data: dict, outdir: Path) -> dict:
     """Write build/<topic>/writeups/<id>.{md,html}; return {id: {md, html, handwritten}}."""
     from html import escape
@@ -3548,8 +3718,13 @@ def render_writeups(topic_id: str, data: dict, outdir: Path) -> dict:
     src = TOPICS / topic_id / "writeups"
     files = {}
     # A write-up an argument names need not belong to a record of its own; it is published too.
-    named = {a["writeup"]: {"id": a["writeup"]} for s in data.get("model_sources", []) for _, a in _arguments(s)
+    named = {a["writeup"]: {"id": a["writeup"]} for s in data.get("model_sources", []) + data.get("groups", []) for _, a in _arguments(s)
              if isinstance(a, dict) and a.get("writeup")}
+    # So is one a Background item links to.
+    bg = load_background(TOPICS / topic_id, data["topic"])
+    for i in bg["items"]:
+        if i.get("writeup"):
+            named.setdefault(i["writeup"], {"id": i["writeup"]})
     records = {x["id"] for x in data["results"] + data["models"]}
     for item in data["results"] + data["models"] + [x for i, x in named.items() if i not in records]:
         iid = item["id"]
@@ -3560,7 +3735,7 @@ def render_writeups(topic_id: str, data: dict, outdir: Path) -> dict:
             md = md.rstrip() + "\n\n## Paper references\n\n" + refs + "\n"
         title = md.splitlines()[0].lstrip("# ").strip() if md.startswith("#") else iid
         (wdir / f"{iid}.md").write_text(md, encoding="utf-8")
-        body = _md_to_html(md.split("\n", 1)[1] if md.startswith("#") else md)   # heading stripped; the page header carries the title
+        body = _md_to_html(_writeup_xrefs(md.split("\n", 1)[1] if md.startswith("#") else md, data, bg))   # heading stripped; the page header carries the title
         (wdir / f"{iid}.html").write_text(
             f'<!doctype html><html lang="en"><head><meta charset="utf-8">'
             f'<meta name="viewport" content="width=device-width, initial-scale=1">'
@@ -3967,6 +4142,13 @@ def lean_coverage(data: dict) -> dict:
     defs = {p["id"]: p["lean_def"] for p in data["principles"] if p.get("lean_def")}
     ready, blocked = [], {}
     for item in data["results"] + data["models"]:
+        if "premises" not in item and (item.get("certificate") or {}).get("lean_scope") == "own":
+            # A whole-model certificate proving only the record's own arguments' verdicts: its statement
+            # leaves out what a group's shared or a general argument adds.
+            own = [a for a in item.get("arguments") or [] if isinstance(a, dict) and not a.get("withdrawn")
+                   and not a.get("group") and not a.get("general")]
+            item = {**item, "satisfies": [p for p in item["satisfies"] if any(p in (a.get("holds") or []) for a in own)],
+                    "violates": [p for p in item["violates"] if any(p in (a.get("fails") or []) for a in own)]}
         used = (item["premises"] + [item["conclusion"]]) if "premises" in item \
             else (item["satisfies"] + item["violates"])
         missing = sorted({x for x in used if x != FALSE and x not in defs})
@@ -4023,7 +4205,8 @@ def lean_block(m: dict, data: dict, cfg: dict | None = None) -> dict | None:
         return None
     key = lean_variant_key(group, member, m, cfg or lean_config(data))
     if not key:
-        return {**base, "inherited": member["id"]}
+        # A model with a signature of its own has no pure-signature form for the relative model to start from.
+        return None if base.get("own_signature") else {**base, "inherited": member["id"]}
     entry = (base.get("variants") or {}).get(key)
     if not isinstance(entry, dict):
         return None
@@ -4570,19 +4753,60 @@ def lean_check(topic_id: str, update: bool = False) -> bool:
     probe += ["end PmapAudit"]
     verdicts, bad = {}, []
     if references or variant_wrappers or verdict_wrappers or argument_wrappers:
-        with tempfile.NamedTemporaryFile(mode="w", suffix=".lean", prefix="_pmap_audit_", dir=root, delete=False) as f:
-            f.write("\n".join(probe) + "\n")
-            pf = Path(f.name)
-        try:
-            result = subprocess.run(["lake", "env", "lean", str(pf)], cwd=root, capture_output=True, text=True)
-        finally:
-            pf.unlink(missing_ok=True)
-        output = result.stdout + result.stderr
-        verdicts = lean_probe_verdicts(result.returncode, output,
-                                       list(wrappers.values()) + list(variant_wrappers.values())
-                                       + list(verdict_wrappers.values()) + list(argument_wrappers.values()))
-        if result.returncode:
-            print(output[-10000:])
+        all_names = (list(wrappers.values()) + list(variant_wrappers.values())
+                     + list(verdict_wrappers.values()) + list(argument_wrappers.values()))
+        # Who each audit declaration speaks for, for error messages.
+        owner = {w: k for k, w in wrappers.items()}
+        owner.update({w: f"{p}#{v} (form)" for (p, v), w in variant_wrappers.items()})
+        owner.update({w: f"{m}: verdict on {c}" for (m, c), w in verdict_wrappers.items()})
+        owner.update({w: f"{g}#{a}: verdict on {c}" for (g, a, c), w in argument_wrappers.items()})
+
+        def run_probe(lines: list[str]):
+            with tempfile.NamedTemporaryFile(mode="w", suffix=".lean", prefix="_pmap_audit_", dir=root, delete=False) as f:
+                f.write("\n".join(lines) + "\n")
+                pf = Path(f.name)
+            try:
+                r = subprocess.run(["lake", "env", "lean", str(pf)], cwd=root, capture_output=True, text=True)
+            finally:
+                pf.unlink(missing_ok=True)
+            return r.returncode, r.stdout + r.stderr
+
+        def probe_errors(lines: list[str], output: str) -> dict[str, list[str]]:
+            """Each erroring audit declaration, with its error messages; '' collects errors outside any."""
+            errs: dict[str, list[str]] = {}
+            for m in re.finditer(r"^[^\n]*?\.lean:(\d+):\d+: error: ([^\n]*(?:\n(?![^\n]*\.lean:\d+:\d+: )(?!'PmapAudit)[^\n]*)*)", output, re.M):
+                line = int(m.group(1))
+                name = ""
+                for k in range(min(line, len(lines)) - 1, -1, -1):
+                    hit = re.match(r"theorem (\S+) ", lines[k])
+                    if hit:
+                        name = "PmapAudit." + hit.group(1)
+                        break
+                errs.setdefault(name, []).append(m.group(2).strip())
+            return errs
+
+        code, output = run_probe(probe)
+        verdicts = lean_probe_verdicts(code, output, all_names)
+        if code:
+            # The batch fails closed, so one bad declaration would sink every certificate in it. Name the
+            # failures, then audit the rest again without them: they stay unverified, the others are judged.
+            errs = probe_errors(probe, output)
+            print(f"{topic_id}: Lean audit errors in {len(errs)} declaration(s):", file=sys.stderr)
+            for name, msgs in errs.items():
+                print(f"  {owner.get(name, name or 'outside any audit declaration')}:", file=sys.stderr)
+                for msg in msgs[:3]:
+                    print("    " + "\n    ".join(msg.splitlines()[:12]), file=sys.stderr)
+            failed = {n.split(".", 1)[1] for n in errs if n}
+            if "" not in errs and failed:
+                keep = [l for l in probe if not any(re.match(rf"(theorem|#print axioms) {re.escape(f)}\b", l) for f in failed)]
+                code2, output2 = run_probe(keep)
+                if code2 == 0:
+                    verdicts = lean_probe_verdicts(0, output2, all_names)
+                    for n in errs:
+                        verdicts[n] = False
+                else:
+                    print(f"{topic_id}: the audit still fails without them; nothing in it is verified.", file=sys.stderr)
+                    print(output2[-4000:], file=sys.stderr)
         for item in references:
             if not verdicts.get(wrappers[item["id"]], False):
                 bad.append(f"{item['id']}: proof failed its generated type or axiom audit")
@@ -4611,6 +4835,11 @@ def lean_check(topic_id: str, update: bool = False) -> bool:
     for item in records:
         state = item["certificate"].get("lean", "none")
         if state in ("stated", "verified") and item["id"] not in ready:
+            # A generated variant carries its member's certificate; when its own statement cannot be
+            # generated (a principle it settles has no lean_def) the claim is the member's, not its own,
+            # as `--update` already treats it ("no certificate lean field of its own").
+            if state == "stated" and item.get("variant_of"):
+                continue
             bad.append(f"{item['id']}: claims {state} but has no generated statement")
         if state == "verified" and not verdicts.get(wrappers.get(item["id"]), False):
             bad.append(f"{item['id']}: claims verified but has no checked proof")
@@ -5734,6 +5963,24 @@ def _selftest_arguments():
         and any("a record has two entries" in e for e in errors), errors
 
 
+def _selftest_possibilities():
+    """can_hold / can_fail: flattened beside satisfies/violates, closed one at a time, never fed to the engine."""
+    rec = {"id": "m", "definition": "d", "arguments": [{"holds": ["a"], "fails": ["d"], "text": "t"},
+                                                      {"can_hold": ["b"], "can_fail": ["b", "e"], "text": "u"}]}
+    m = flatten_model(rec)[0]
+    assert (m["satisfies"], m["violates"], m["can_satisfy"], m["can_violate"]) == (["a"], ["d"], ["b"], ["b", "e"]), m
+    rules = [{"id": "ab-c", "premises": ["a", "b"], "conclusion": "c"}, {"id": "f-e", "premises": ["f"], "conclusion": "e"},
+             {"id": "c-d", "premises": ["c"], "conclusion": "d"}]
+    E = Engine(list("abcdef"), rules, [m])
+    ps = E.possibilities(m)
+    # b can hold, but with a it gives c, hence d, which fails: so that filling-in is excluded.
+    assert any(x.startswith("b can hold") for x in ps["problems"]), ps
+    E2 = Engine(list("abcdef"), rules[1:], [m])
+    ps = E2.possibilities(m)
+    assert ps["problems"] == [] and ps["hold"] == ["b"] and ps["fail"] == ["b", "e", "f"], ps
+    assert E2.holds["m"] == {"a"} and E2.fails["m"] == {"c", "d"}, "the engine ignores can_* verdicts"
+
+
 def _selftest_groups():
     """Expansion and validation of a group's members."""
     import copy
@@ -5910,6 +6157,7 @@ def _selftest_groups():
 
 def selftest():
     _selftest_arguments()
+    _selftest_possibilities()
     _selftest_groups()
     P = lambda i: {"id": i, "name": i}
     R = lambda i, prem, c: {"id": i, "premises": prem, "conclusion": c, "status": "proved", "certificate": {"provenance": "human", "lean": "none"}}

@@ -1,21 +1,108 @@
 id: partial-class-isomorphisms-with-maximalist-exits
-name: Partial class isomorphisms with Maximalist exits
+name: Partial-injection cores with absorbing entrances
+about: >-
+  The [[core-and-stages|core]] is a single new point whose loops are partial injections of a large index set:
+  κ⁺ classes, each of κ⁺ [[words-and-coefficients|index points]], for an infinite κ. The loops leave the
+  individuals fixed and act only on relational tables. A core relation's profile is
+  [[pins-and-supports|pinned]] by at most κ index points and invariant under the automorphisms of the
+  classes. Since a loop may be undefined on some index points, a pin can be lost along a loop, and whether a
+  pin is still [[words-and-coefficients|live]] is the information the core arguments exploit. To this
+  core are added [[loops-and-returns|absorbing]] [[roots-and-entrances|entrances]] to old models or
+  [[terminals|terminals]]; a relation's whole values there are independent of its extensions at core arrows and fixed by
+  core transport.
+
+
+  The members vary the core (surjective partial class isomorphisms, introduced with
+  [[partial-class-isomorphisms-with-terminals]], or the tagged bounded partial injections and words of
+  [[bounded-partial-injections]]) and the entrances: countably many classical terminals; a Cantor family of
+  copies of the pinned-substitution root [[coalesced-pinned-substitutions-root]], with
+  [[terminals|locally constant sections]]; that family together with a [[terminals|Stone catalogue]] as in
+  [[stone-terminal-maximalist]]; or one old Possibility+ point with a Stone catalogue.
 definition: >-
-  The core loops are surjective partial class isomorphisms on κ⁺ auxiliary classes of size
-  κ⁺, with left-equivariant relation profiles pinned on at most κ sites. Core individuals are
-  the countably many individuals of the coalesced pinned-substitutions point w, with all
-  loops acting identically. Add an independent copy of w and its successors for each point
-  of Cantor space. Relations have a locally constant section of whole w-entities. All
-  entrances absorb the core loops. The single proposition name has its inherited constant
-  old section and empty other coordinates. Evaluate at the core identity. {{terminals}}
+  A new point has [[core-and-stages|core]] loops built from partial injections of κ⁺ auxiliary classes of
+  size κ⁺ of [[words-and-coefficients|index points]], for an infinite κ. {{core}} Core relation profiles are
+  left-equivariant under the class automorphisms and [[pins-and-supports|pinned]] on at most κ index points.
+  All core loops act identically on the individuals. Each [[roots-and-entrances|entrance]]
+  [[loops-and-returns|absorbs]] the core loops, and at each relational type the entrance coordinates of a
+  relation are independent of its extensions at core arrows and are fixed by core transport. {{exits}} Evaluate at the core
+  identity.
+# Revised 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): widened from the two Cantor-exit
+# models to partial-injection cores with absorbing exits. The parameter terminals became exits (values
+# cantor-old-and-stone and cantor-old, as before, plus terminals and old-and-stone), and a parameter
+# core was added (class-isomorphisms, as before, or bounded-tagged injections). Members
+# partial-class-isomorphisms-with-terminals and stone-terminals-over-bounded-partial-injections joined
+# with their own arguments. The shared arguments were gated to the core and exits they use; live-pins
+# now also applies to the terminal-exit member, where its verdicts were already recorded.
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): kept as its own group rather than
+# merged with stone-terminal-roots, since its shared arguments concern the partial-injection core; about
+# added; template and parameter texts say "index point" for a site and "entrance" for an exit (the
+# parameter keeps its id exits), with glossary links; display names and member names say "entrance".
+# The standalone profinite-cosets-with-finite-stabilizers-and-terminals, whose core is a profinite coset
+# cluster rather than partial injections, was not brought in.
+order:
+- partial-class-isomorphisms-with-terminals
+- partial-class-isomorphisms-with-atomless-maximalist-exits
+- partial-class-isomorphisms-with-maximalist-and-stone-exits
+- stone-terminals-over-bounded-partial-injections
 parameters:
-  terminals:
-    text: Additional classical terminal entrances.
+  core:
+    text: The core loops.
     values:
-      stone: Include a full singleton-individual terminal at every point of the Stone space of a product of all complete Boolean algebras below a strong limit μ. Use locally constant terminal sections. Choose μ above the ordinal bound in the proof and κ at least μ.
-      none: Use just the Cantor family of old entrances. Any infinite κ suffices.
+      class-isomorphisms:
+        text: >-
+          The core loops are the surjective partial class isomorphisms: a loop maps its live subset of each class
+          bijectively onto the whole of the corresponding target class, under a permutation of the classes. Compose
+          partial maps, lost inputs staying lost.
+        brief: Surjective partial class isomorphisms, as in partial-class-isomorphisms-with-terminals.
+      bounded-tagged:
+        text: >-
+          A core loop is a partial injection of the index points, a tag in the naturals with infinity adjoined, at
+          most k inputs being live at finite tag k, and a word on a countably infinite alphabet. Compose the
+          partial injections and the words and take the minimum of the tags. A profile reads the tag truncated at
+          a finite bound.
+        brief: The tagged bounded partial injections and words of bounded-partial-injections, with pins of size at most κ.
+  exits:
+    text: The absorbing entrances, the individuals and the proposition name.
+    values:
+      cantor-old:
+        sigma_scope: "Σ consisting of a single propositional constant"
+        text: >-
+          The individuals are the countably many individuals of the coalesced pinned-substitutions point w. Add an
+          independent copy of w and its successors for each point of Cantor space, entered by the identity on
+          individuals. Relations have a [[terminals|locally constant section]] of whole w-entities. The single
+          proposition name has its inherited constant old section and empty other coordinates. Any infinite κ
+          suffices.
+        label: Cantor family of old entrances
+      cantor-old-and-stone:
+        sigma_scope: "Σ consisting of a single propositional constant"
+        text: >-
+          The individuals are the countably many individuals of the coalesced pinned-substitutions point w. Add an
+          independent copy of w and its successors for each point of Cantor space, entered by the identity on
+          individuals, and a full singleton-individual terminal at every point of the Stone space of a product of all
+          complete Boolean algebras below a strong limit μ ([[terminals|Stone catalogue]]). Relations have a
+          locally constant section of whole w-entities and a locally constant terminal section. The single
+          proposition name has its inherited constant old section and empty other coordinates. Choose μ above the
+          ordinal bound in the proof and κ at least μ.
+        label: Cantor family of old entrances and Stone terminals
+      terminals:
+        text: >-
+          The individual sort is a singleton everywhere. Add countably many classical [[terminals|terminals]], each
+          carrying the full extensional hierarchy over one individual, with an arbitrary whole value of each
+          relation at each terminal.
+        label: countably many classical terminals
+      old-and-stone:
+        sigma_scope: "any Σ"
+        text: >-
+          Fix an old signature Possibility+ point v, such as the signature-definable root, whose individuals are the
+          individuals. Add one entrance to v, the identity on individuals, and homogeneous ordinary Stone terminals,
+          full and with singleton individuals. A relation has one whole old value at v and a locally constant
+          terminal section. A relational name has its prescribed old value, constant terminal value and bottom core
+          extensions. Choose a strong limit μ above the ordinal table bound before choosing κ at least μ or the catalogue
+          of Boolean algebra factors.
+        label: one old entrance and Stone terminals
 arguments:
 - id: old-possibility-and-barcan
+  when: {core: class-isomorphisms, exits: [cantor-old, cantor-old-and-stone]}
   holds: [possibility-plus-signature-r, barcan-r]
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
   date: '2026-11-27'
@@ -27,6 +114,7 @@ arguments:
     pin. Constant sections lift every value at each entrance. Local BF at the old point
     then establishes acceptance of every argument at its further successors.
 - id: live-pins
+  when: {core: class-isomorphisms}
   holds: [inextensible-comprehension-r, truths-are-nd-necessary]
   fails: [transversal-r, relational-choice-r, actuality]
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
@@ -34,12 +122,13 @@ arguments:
   choice: uses
   writeup: partial-class-isomorphisms-with-maximalist-exits
   text: >-
-    Transport a current extension along units while its pin survives and take bottom at
+    Transport an actual extension along units while its pin survives and take bottom at
     the exits. Every member then has a preimage and after losing the pin the relation stays
     empty. Liveness of a truth's pin witnesses its ND-necessity. Site-liveness codes in a
     fresh class obstruct Transversal and Relational Choice. Every true scalar splits by a
     fresh liveness test.
 - id: individuals
+  when: {exits: [cantor-old, cantor-old-and-stone]}
   holds: [axiom-of-infinity-e]
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
   date: '2026-11-27'
@@ -50,6 +139,7 @@ arguments:
     subset of the countably infinite individual carrier is available, and no numeral
     counts the entire carrier.
 - id: alternating-cylinders
+  when: {exits: [cantor-old, cantor-old-and-stone]}
   fails: [countable-boolean-completeness-r, boolean-completeness-t, weak-rigid-comprehension-r]
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
   date: '2026-11-27'
@@ -61,7 +151,7 @@ arguments:
     point. For a weakly rigid coextension, persistence at the even cylinders and the
     bottom-haecceity tester at each odd cylinder give the same obstruction.
 - id: represented-intervals
-  when: {terminals: stone}
+  when: {core: class-isomorphisms, exits: cantor-old-and-stone}
   holds: [forcing-possibilism]
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
   date: '2026-11-27'
@@ -74,12 +164,12 @@ arguments:
     algebras have external size below μ and occur as complete principal intervals of
     the independent Stone factor, with an admitted isomorphism graph.
 - id: no-terminal-atoms
-  when: {terminals: none}
+  when: {exits: cantor-old}
   holds: [atomlessness]
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: free
   writeup: partial-class-isomorphisms-with-maximalist-exits
   text: >-
-    A nonempty ordinary row splits on a fresh liveness bit, and a nonzero locally
+    A nonempty ordinary extension splits on a fresh liveness bit, and a nonzero locally
     constant old section splits over disjoint clopen pieces of an occupied neighbourhood.

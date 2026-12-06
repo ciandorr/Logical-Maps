@@ -1,9 +1,9 @@
 # Local Modal B and the Barcan formula
 
-At a point, Modal B is equivalent to the assertion that distinctness-preserving necessity entails ordinary necessity for every proposition. If a true $q$ witnesses $\Box_{\ne}p$, B gives $\Box\Diamond q$. The witness supplies $\Box(\Diamond q\to p)$, so $\Box p$. Conversely, for any true $q$ the very same $q$ witnesses $\Box_{\ne}\Diamond q$. The asserted entailment now gives $\Box\Diamond q$, the instance of B.
+Modal B is equivalent in C to $\forall p.\,\Box_{\ne}p\to\Box p$. If a true $q$ witnesses $\Box_{\ne}p$, B gives $\Box\Diamond q$; the witness supplies $\Box(\Diamond q\to p)$, so $\Box p$. Conversely, any true $q$ witnesses $\Box_{\ne}\Diamond q$, and the implication gives $\Box\Diamond q$, the instance of B.
 
-Consequently if also $\Box_5p\to\Box_{\ne}p$ for each current $p$, all three operators agree at that point. For an admitted $F^{\sigma t}$, ordinary necessity of $F(x)$ for every current $x$ implies 5-necessity of each $F(x)$. The Barcan formula for $\Box_5$ then gives $\Box_5(\forall x\,F(x))$. The local agreement gives $\Box(\forall x\,F(x))$. This proves the Barcan formula at every input type $\sigma$. [The Barcan formula for 5-necessity](../index.html#background/varieties/box5-barcan)
+So if also $\Box_5p\to\Box_{\ne}p$ for every $p$, then, since $\Box\le\Box_{\ne}\le\Box_5$ in C, the three operators are coextensive. Now let $F^{\sigma t}$ be a property, and suppose $\Box F(x)$ for every $x$. Then $\Box_5F(x)$ for every $x$, and [the Barcan formula for 5-necessity](../index.html#background/varieties/box5-barcan) gives $\Box_5\forall x.\,F(x)$, hence $\Box\forall x.\,F(x)$. This is the Barcan formula at every input type $\sigma$.
 
-C proves the equivalence of B and ND at type $t$. Plenitude entails ND, and Functional Choice entails Plenitude. Each can therefore replace B in this result. Neither premise requires an outer box.
+C proves B equivalent to ND at type $t$; Plenitude entails ND, and Functional Choice entails Plenitude, so each can replace B here. Neither premise needs to hold necessarily.
 
 Ordinary proof by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, independently checked by two other GPT-6 research agents on 26 November 2026.

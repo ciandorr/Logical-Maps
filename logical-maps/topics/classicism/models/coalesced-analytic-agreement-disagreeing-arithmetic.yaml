@@ -1,5 +1,5 @@
 id: coalesced-analytic-agreement-disagreeing-arithmetic
-name: Actual reals with agreement on analysis and disagreement on arithmetic
+name: Coalesced root over two disagreeing arithmetical group models and a full countable S5 model
 certificate:
   source_id: misc
   produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
@@ -18,12 +18,28 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendices D and E, action models and coalesced sums.
-definition: >-
-  Coalesce three components at a new fullest root with singleton individuals.
-  Two are countable one-object group models with no real number structures,
-  necessarily infinitely many propositions and differing arithmetical theories.
-  The third is a full standard S5 model on countably infinitely many worlds,
-  with one individual and identity transports. Relational names are top.
+group: coalesced-sums
+settings:
+  construction: >-
+    Three components, each with a single individual, coalesced at a new root with a singleton
+    individual: two countable one-object group models $K_0$ and $K_1$ with no real number
+    structures, necessarily infinitely many propositions and differing arithmetical theories
+    (compare [[coalesced-two-extensional-arithmetics-root]], whose arithmetical components are
+    one-world extensional models); and the full standard S5 model on countably infinitely many
+    worlds, with constant domains and identity transports (as in [[full-infinite-s5]]). The root
+    is the ordinary fullest coalesced root of [[coalesced-two-extensional-ch-models-root]].
+    Evaluation point: the root, at its identity.
+  root-arrows: distinguished
+  domains: fullest
+  sigma: top
+purpose: >-
+  Makes Necessity of Second-Order Analysis non-vacuous, with actual real number structures, while
+  Necessity of Arithmetic and Arithmetic Necessitism fail through components disagreeing on
+  arithmetic; Mathematical Possibilism holds through the S5 component.
+meets:
+  free-root-component: The root domains are the fullest.
+# Joined the group coalesced-sums on 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr); its
+# definition is the group's at these settings.
 arguments:
 - id: nonvacuous-analysis
   holds: [necessity-of-second-order-analysis, necessary-axiom-of-infinity-t, necessary-barcan-r, well-ordering-r, strong-actuality]
@@ -45,7 +61,7 @@ arguments:
   writeup: analysis-with-disagreeing-arithmetic
   text: >-
     With a singleton individual throughout, uniform extensional order and
-    field tables give the finite ordinal bound. Free current rows make any
+    field tables give the finite ordinal bound. Free actual extensions make any
     countably infinite subset of a carrier power-closed. Each finite Boolean
     algebra occurs below a finite union of single-world atoms in the S5
     coordinate with the other coordinates bottom.
@@ -56,4 +72,4 @@ arguments:
   choice: uses
   writeup: analysis-with-disagreeing-arithmetic
   text: >-
-    Its first generic-class component has a serial scalar relation asking for a different classmate. A transposition fixing a selector pin and its input exchanges the chosen output with a fresh member. The unrestricted current row at the outer source gives local choice. The accessible failure prevents both boxed and modalized Relational Choice.
+    Its first generic-class component has a serial scalar relation asking for a different classmate. A transposition fixing a selector pin and its input exchanges the chosen output with a fresh member. The unrestricted actual extension at the outer source gives local choice. The accessible failure prevents both boxed and modalized Relational Choice.

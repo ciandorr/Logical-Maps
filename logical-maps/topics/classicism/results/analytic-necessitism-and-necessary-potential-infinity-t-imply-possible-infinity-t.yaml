@@ -19,25 +19,22 @@ source_names:
 - Kodsi and Codex, 27 Nov
 - Goodsell, 24–25 Nov
 proof: >-
-  We prove the stronger $\Box\Diamond\operatorname{AxInf}_t$. First, whenever the
-  propositions are Frege-finite there is Actuality. By Frege induction on $n$, for
-  each family $X$ counted by $n$ there is a true proposition $q$ entailing every
-  currently true member of $X$. For zero take top. For successor take a removed member
-  $a$ and apply induction to the remaining family. If $a$ is true, meet the resulting
-  $q$ with $a$; otherwise keep $q$. Apply this to the universal family to obtain
-  Actuality. Now suppose some accessible point has no possibility of the Axiom of
-  Infinity at $t$. Its propositions are Frege-finite there, so Actuality is possible
-  from the starting point. The possible-Actuality argument in
-  [[analytic-necessitism-and-transversal-imply-arithmetic-necessitism]] supplies
-  Arithmetic Necessitism at that starting point. Its necessary Peano antecedent at
-  $t$ holds by [[potential-infinity-forms]]. The Frege numbers at $t$ are therefore
-  rigid, in particular weakly inextensible at every accessible point. Potential Infinity
-  holds at each of those points by hypothesis. Goodsell's argument
-  [[potential-infinity-and-possible-infinity]] gives Possible Infinity at the very
-  point assumed to lack it. This proves the stronger conclusion and hence the stated one.
+  We prove the stronger $\Box\Diamond\operatorname{AxInf}_t$. First, if there are only finitely
+  many propositions, Actuality holds. By induction on $n$: for each property $X$ of propositions
+  counted by $n$, some true proposition $q$ entails every true instance of $X$. For zero take
+  $\top$. For a successor, remove an instance $a$ and apply the induction hypothesis to the rest;
+  if $a$ is true, take $q\land a$, and otherwise $q$. Applied to the universal property, this
+  gives Actuality. Now suppose that Possible Infinity at $t$ could fail, and take a world $w$
+  where it does. At $w$ there are only finitely many propositions, so Actuality holds there. So
+  Actuality is possible, and Analytic Necessitism gives Arithmetic Necessitism
+  ([[analytic-necessitism-and-transversal-imply-arithmetic-necessitism]], with possible Actuality
+  giving possible Transversal). Necessary Potential Infinity at $t$ gives $\Box I^*_t$
+  ([[potential-infinity-forms]]), so the numbers at $t$ are rigid, and in particular necessarily
+  weakly inextensible. So at $w$ Potential Infinity holds and the numbers are weakly inextensible,
+  and Goodsell's argument ([[potential-infinity-and-possible-infinity]]) gives Possible Infinity
+  at $w$, a contradiction.
 notes: >-
-  The model [[increasing-hyperfinite-stages]] separates necessary Potential Infinity
-  from Possible Infinity in C alone. More generally any counterexample to Analytic
-  Necessitism implying Arithmetic Necessitism must satisfy the necessary Axiom of
-  Infinity at propositional type, since even one reachable Frege-finite scalar domain
-  supplies possible Actuality.
+  The model [[increasing-hyperfinite-stages]] separates necessary Potential Infinity from Possible
+  Infinity in C alone. More generally, in any model of Analytic Necessitism where Arithmetic
+  Necessitism fails, $\Box\operatorname{AxInf}_t$ holds: if there could be only finitely many
+  propositions, Actuality would be possible.

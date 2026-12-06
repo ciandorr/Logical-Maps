@@ -32,35 +32,34 @@ source_names:
 - Classicism
 - Codex via Kodsi
 proof: >-
-  Let K say that any two distinct individuals can become permanently distinct.
-  Strong possibility of K implies K. Ask for the present distinction to be
-  restored after a visit to K. The two individuals must still differ at the
-  visit, so K supplies a continuation where they remain distinct forever.
-  An ordinary Maximalist root whose individuals are names satisfies K.
-  Now give every name two representatives that merge on every proper exit.
-  This root is still Maximalist and satisfies a second pure sentence H(K).
-  It says that a tester sharing the Russell tester's unary output must accept
-  that output wherever K holds. A second copy of an individual records a
-  false predicate value, letting one distinguish any closed tester that would
-  violate the law from Russell's tester. Strong possibility of the law brings
-  it back to the starting world. Since some tester shares the output and
-  rejects it there, the law gives the negation of K.
+  The case of the empty signature of [[strong-possibility-signature-r-inconsistent]], whose proof
+  applies to every signature.
 references:
 - paper: bacon-dorr-classicism
-  role: background
+  role: origin
   locator: §2.6, pp. 41–42
-  note: Strong Possibility and the distinctness-preserving modality; its consistency is left open there.
+  note: Strong Possibility and the distinctness-preserving modality; its consistency is left open there,
+    among the main questions the paper raises. Credited to Classicism as the source of the question, per
+    Cian Dorr, 4 December 2026.
 notes: >-
-  Zachary Goodsell proposed and ranked the pure conjecture on 26 November 2026.
-  The very same two pure sentences resolve [[strong-possibility-signature-r-inconsistent]].
-  The write-up also preserves the earlier six-place proof. Cian Dorr’s earlier approach is recorded
-  in the write-up for that signature result. Earlier necessary conditions on any putative pure model
-  were established in [[strong-possibility-and-infinity-e-incompatible]],
-  [[strong-possibility-incompatible-with-barcan-t]], [[strong-possibility-and-strong-actuality-incompatible]],
+  Zachary Goodsell proposed and ranked the pure conjecture on 26 November 2026. Earlier necessary
+  conditions on any putative pure model were established in
+  [[strong-possibility-and-infinity-e-incompatible]], [[strong-possibility-incompatible-with-barcan-t]],
+  [[strong-possibility-and-strong-actuality-incompatible]],
   [[strong-possibility-and-truths-are-nd-necessary-incompatible]],
   [[strong-possibility-and-two-hat-implies-nd-incompatible]] and
   [[maximalism-signature-incompatible-with-strong-possibility-pure]].
 changes:
+- date: '2026-12-04'
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  summary: Now presented as the special case Σ = ∅ of [[strong-possibility-signature-r-inconsistent]]; its
+    write-up (the unary and six-place proofs, and results on fragments realized under ordinary Maximalism)
+    was retired, the history of the proofs moving to that record's write-up.
+- date: '2026-12-04'
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  summary: Credited to Classicism, which raised the question (its reference's role changed from background
+    to origin).
+  minor: true
 - date: '2026-11-27'
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
   summary: Recorded the full inconsistency proof using a closed pure six-place test and

@@ -18,20 +18,29 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: §3.5, pp. 58–61, typed action semantics
-definition: >-
-  The worlds of a single constant-domain S5 cluster form the disjoint sum of
-  Cantor space, countably many isolated fixed worlds, a discrete regular group orbit, and induced action
-  spaces for small Boolean algebras. The group permutes finite binary
-  prefixes on Cantor space. Its subgroup $K_n$ acts by the same tail
-  permutation on all length-$n$ cylinders. For each countable smooth
-  $K_n$-Boolean algebra with finite deeper fixed algebras and joins for the
-  corresponding element orbits, take its Stone space restricted to an
-  invariant dense Baire subspace where the deeper orbits are dense in fixed
-  clopen cells; induce this space to the full group. Relations have clopen
-  fibres and are supported by some $K_n$. All transports are the identity
-  and there is one individual. Evaluate at an isolated fixed world $\star$.
-  Interpret all relational signature names as top.
+group: externally-supported-action-models
+settings:
+  frame: s5-component
+  details: >-
+    As in [[supported-diagonal-tail-permutations]], but larger: the worlds $W$ are the disjoint sum of
+    Cantor space, countably many isolated fixed worlds, a discrete regular group orbit, and induced
+    action spaces for small Boolean algebras, and $D$ is a single individual. The group permutes
+    finite binary prefixes on Cantor space. Its subgroup $K_n$ acts by the same tail permutation on
+    all length-$n$ cylinders. For each countable smooth $K_n$-Boolean algebra with finite deeper fixed
+    algebras and joins for the corresponding element orbits, take its Stone space restricted to an
+    invariant dense Baire subspace where the deeper orbits are dense in fixed clopen cells; induce
+    this space to the full group. The support points are the clopen sets and the cosets of the
+    $K_n$, so that a relation is supported just if it is fixed by some $K_n$. A relation is admitted
+    only if its fibres are clopen.
+    No root is attached; the evaluation point is a world of the component.
+definition: The evaluation point is an isolated fixed world $\star$.
+purpose: >-
+  Enlarges the S5 cluster of [[supported-diagonal-tail-permutations]] so that at an isolated fixed
+  world Actuality, Rigid Comprehension, Boolean Completeness at all relational types and Mathematical
+  Possibilism hold, while Transversal fails at another world of the cluster and Transversal Choice,
+  Relational Choice and Intensional Choice fail already at the designated world.
 meets:
+  component-evaluation: The evaluation point is a world of the component, and no root is attached.
   one-individual: The singleton domain is shared by all worlds.
   sigma-top: Every designated relational name is interpreted by the full relation.
 arguments:
@@ -41,7 +50,7 @@ arguments:
   writeup: universal-actual-diagonal-tails
   text: >-
     The fixed isolated singleton is a true atom. A $K_n$-supported relation
-    has a $K_n$-invariant row at $\star$, whose constant profile is an
+    has a $K_n$-invariant extension at $\star$, whose constant profile is an
     admitted rigid coextension. The class of constant profiles selects one
     from each coextension class there. For a supported current family its
     pointwise union has open fibres, invariant under a deeper subgroup
@@ -67,7 +76,7 @@ arguments:
   writeup: universal-actual-diagonal-tails
   text: >-
     At the all-zero Cantor world, a proposed $K_n$-supported selector must
-    represent the evaluation row of the world obtained by flipping digit
+    represent the evaluation extension of the world obtained by flipping digit
     $n+1$. Uniqueness fixes that representative under the stabilizer of
     both worlds. A deeper tail flip and a conjugated finite-prefix swap
     then fix the current world and the chosen representative while moving
@@ -107,11 +116,11 @@ arguments:
   writeup: universal-actual-diagonal-tails
   text: >-
     At the identity of the regular discrete orbit, any tuple set is an
-    admitted current row by transporting that row equivariantly along
+    admitted actual extension by transporting that extension equivariantly along
     the orbit. There the family of Cantor cylinders $[0^{2n}1]$ is
     countably indexed by the standard Frege numerals at $t$ but has no
     join: every clopen upper bound contains a neighborhood of the all-zero
     sequence, hence a removable deep odd cylinder. The globally invariant
-    standard numeral set exhausts the numbers at $t$ via its constant-row
+    standard numeral set exhausts the numbers at $t$ via its constant-extension
     inductive test, and no standard finite count exhausts the proposition
     carrier. The single individual is fixed and each relational name denotes top.

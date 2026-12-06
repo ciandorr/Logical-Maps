@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Two other OpenAI Codex (GPT-6) agents, prompted by Daniel Kodsi, independently checked the two projection tests, typed lambda closure and rigidity arguments, 27 November 2026.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, two split projections and an unsupported image of a rigid subrelation, 27 November 2026.
 source_names:
@@ -16,13 +16,21 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendix D, action models.
-definition: >-
-  The arrow from $w$ to $v$ has two left inverses and these generate the category. Individuals
-  at $w$ are countably many pairs and at $v$ are ordered pairs of those individuals. The maps
-  are the diagonal and the two projections. Relations at $w$ have a current row and a
-  successor row jointly supported by finitely many individual pairs under independent flips.
-  At $v$ the current row is unrestricted, and the two return coordinates are arbitrary
-  entities at $w$. Evaluate at $w$. Original relational names may denote top.
+group: externally-supported-action-models
+settings:
+  frame:
+    text: >-
+      The arrow from $w$ to $v$ has two left inverses and these generate the category. Individuals
+      at $w$ are countably many pairs and at $v$ are ordered pairs of those individuals. The maps
+      are the diagonal and the two projections.
+  details: >-
+    Relations at $w$ have an actual extension and an extension at the successor jointly supported by finitely many
+    individual pairs under independent flips. At $v$ the actual extension is unrestricted, and the two
+    return coordinates are arbitrary entities at $w$. Evaluate at $w$. Original relational names may
+    denote top.
+purpose: >-
+  Built to show that necessity of distinctness, Actuality, Transversal and both rigid powers can hold at a point
+  while Rigid Power and Weakly Rigid Power fail at a successor.
 arguments:
 - id: injective-entrance
   holds: [distinctness-necessary-r, actuality, transversal-r]
@@ -31,7 +39,7 @@ arguments:
   text: >-
     The only nonidentity outgoing arrow has a left inverse at every type, so preserves every
     inequality. The identity-only proposition is a true atom. Each represented current extent
-    has the canonical representative with empty successor row; the family of these representatives
+    has the canonical representative with empty extension at the successor; the family of these representatives
     is invariant under all flips, so is an admitted transversal of coextension.
 - id: correlated-projections
   fails: [necessary-rigid-power-r, necessary-weakly-rigid-power-r]
@@ -39,7 +47,7 @@ arguments:
   writeup: supported-source-with-two-projections
   text: >-
     At the successor take the graph of a bijection sending the union of the even-indexed
-    individual pairs onto a set containing one member of every pair. Its two return rows are
+    individual pairs onto a set containing one member of every pair. Its two extensions at the returns are
     the full individual domain, and it is rigid by exact images. A weakly rigid subrelation
     projecting to the even-indexed part on the first return must project to the unsupported
     set on the second return. Testers that exclude a single individual on just one return
@@ -51,8 +59,8 @@ arguments:
   text: >-
     Every weakly rigid source relation has exactly the images of its current members at
     each arrow. Below the image of such a bound, the two projections of a weakly rigid
-    successor subrelation coincide. Single-tuple testers determine its rows on each
+    successor subrelation coincide. Single-tuple testers determine its extensions on each
     return and each composite. The common projection therefore gives a rigid source
     subrelation lifting it. Both powers have exact images at the source. The union
-    of a supported current family of source relations is supported in both rows,
+    of a supported current family of source relations is supported in both extensions,
     giving Boolean Completeness.

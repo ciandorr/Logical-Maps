@@ -15,6 +15,10 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendices D and E, action models and intensional extensionality.
-group: principal-entrances-with-an-ultrafilter-return
-settings: {setting: single}
+group: principal-entrances
+settings: {return: ultrafilter, setting: single}
+purpose: >-
+  Fixes one ultrafilter for the returns of [[principal-entrances-with-generic-returns]], so that
+  each site has a unique return: Rigid Power then holds necessarily, while Rigid Rigidity and
+  Weakly Rigid Weak Rigidity fail.
 arguments: []

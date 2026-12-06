@@ -1,5 +1,5 @@
 id: countably-pinned-partial-injections
-name: Mathematical Possibilism without Transversal on countably pinned sites
+name: Countably pinned partial injections with rank cutoffs
 certificate:
   source_id: misc
   produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
@@ -16,32 +16,23 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendix D, action models.
+group: partial-embeddings-of-infinite-classes
+settings: {coefficients: arbitrary, observations: countable-cutoff, names: glued}
 definition: >-
-  In the bounded partial-injection word model take a singleton individual
-  domain and auxiliary sites in aleph-one classes of size aleph-one. Allow
-  countable source pins, keeping the finite observation bound on the rank
-  tag. The infinite tag places no restriction on the domain of a partial
-  injection. Take a pointed model of its complete pure theory and Logical
-  Necessity for the chosen signature, using finite last-letter gluing.
+  Varies [[bounded-partial-injections-logical-necessity]]: the auxiliary sites form aleph-one classes of size
+  aleph-one and source pins may be countable, keeping the finite observation bound on the rank tag.
+purpose: >-
+  Varies [[bounded-partial-injections-logical-necessity]] by allowing countable pins, so that revised
+  Mathematical Possibilism holds while Transversal, Transversal Choice, Relational Choice and both forms
+  of Boolean Completeness still fail.
 arguments:
-- id: modal-comparison-on-permutation-units
-  holds: [necessary-five-implies-nd-necessity]
-  fails: [truth-implies-five-necessity]
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
-  date: '2026-11-27'
-  choice: uses
-  writeup: partial-embeddings-of-infinite-classes
-  text: >-
-    Quantifying over the entire subgroup of permutation units gives an admitted S5 operator. The guard requiring a live injective
-    restriction to the pin, the empty word and, when present, a sufficiently high tag ensures agreement on the pin with a permutation.
-    This makes every 5-necessity ND-necessary. An invertible change of the class pattern of two outputs refutes 5-necessity of their original pattern.
 - id: finite-small-algebras
   holds: [forcing-possibilism, logical-necessity-r]
   choice: uses
   writeup: bounded-partial-injections
   text: >-
     Countably many entities are fixed pointwise by one pin stabilizer. Every
-    set of tuples invariant under that stabilizer is an admitted current row,
+    set of tuples invariant under that stabilizer is an admitted actual extension,
     by extending its images on coefficient restrictions matching a permutation.
     Every infinite algebra carrier therefore contains a countable power-closed
     set exceeding the finite singleton-individual ordinal bound. Every finite

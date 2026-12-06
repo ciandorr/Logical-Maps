@@ -1,5 +1,5 @@
 id: gallin-root-over-transformation-monoids
-name: A Gallin comprehension root over full transformation monoids
+name: A split root over full transformation monoids
 certificate:
   source_id: misc
   produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Two other OpenAI Codex researchers independently checked Gallin coextensions and the ordinary-only self-atom at the accessible site.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.
 source_names:
@@ -16,22 +16,25 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendix D, intensional action models.
+group: atomic-partial-injection-and-multiset-returns
+settings:
+  stages: transformation-monoid
+  coefficients: {text: There are no partial-injection coefficients.}
+  returns: one
+  point: root
 definition: >-
-  At each of countably many sites use the ordinary monoid of all maps on
-  the natural numbers with the permutation group as symmetries, and a
-  separate entrance and return to a common root. Their composite at the
-  root is the identity. Ordinary maps absorb the entrance and preserve
-  the return. Every individual domain is a singleton. Root relations have
-  an arbitrary current row and an invariant row at each site. Site
-  relations have an equivariant ordinary profile and an independent whole
-  root entity as their return. Evaluate at the root with relational names top.
+  The split construction of [[functional-choice-over-supported-stages]] with full transformation monoids as its stages.
+purpose: >-
+  Built to show Gallin Extensional Comprehension, with Functional Choice, both rigid powers, Boolean Completeness,
+  Atomicity and Mathematical Possibilism, at a point from which a self-atom that splits is accessible, so that
+  necessarily self-atoms need not be atoms or strong atoms.
 arguments:
 - id: split-root
   holds: [gallin-extensional-comprehension-r, functional-choice-r, rigid-comprehension-r, tame-rigidity-r, rigid-power-r, weakly-rigid-power-r, boolean-completeness-r, atomicity-r, forcing-possibilism]
   choice: uses
   writeup: gallin-root-over-transformation-monoids
   text: >-
-    Pull the current row back along each return for its Gallin coextension.
+    Pull the actual extension back along each return for its Gallin coextension.
     Injective entrances realize selectors, and exact images of all current
     subsets give both rigid powers. The singleton individual domain bounds
     the inexact ordinal benchmark by finitely many uniform tables. Distinct

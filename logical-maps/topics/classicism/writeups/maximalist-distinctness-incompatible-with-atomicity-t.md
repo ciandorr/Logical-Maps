@@ -97,11 +97,11 @@ $$
 
 This is the standard verification (Bacon, *Could the truths of mathematics have been different?*, online appendix §B.2; see also [the full Boolean-valued model](full-boolean-valued-atom-and-atomless.html), §2, whose argument does not depend on the particular algebra). In brief: the axioms of H have value $1$ and its rules preserve value $1$; and if $A\leftrightarrow A'$ has value $1$ under every assignment, then $\llbracket A\rrbracket=\llbracket A'\rrbracket$ under every assignment, so $\lambda\bar x\, .\,A$ and $\lambda\bar x\, .\,A'$ denote the same function and Logical Equivalence holds.
 
-Call a formula an **identity formula** if it is built from identities $a=b$ (between arbitrary terms) by connectives and quantifiers. Let $\mathfrak D$ be the classical many-sorted structure with domains $D_\sigma$, application, and identity.
+Call a formula an **identity formula** if it is built from identities $a=b$ (between arbitrary terms) by connectives and quantifiers. Let $\mathfrak D$ be the two-valued many-sorted first-order structure with domains $D_\sigma$, application, and identity.
 
 **Lemma 3.** For an identity formula $\varphi$ and every assignment $g$, $\llbracket\varphi\rrbracket_g\in\{0,1\}$, and $\llbracket\varphi\rrbracket_g=1$ iff $\mathfrak D\models\varphi[g]$.
 
-*Proof.* Induction on $\varphi$: identities have values in $\{0,1\}$; Boolean operations on $\{0,1\}$ are the classical ones; a meet (join) of a family from $\{0,1\}$ is $1$ iff every (some) member is $1$. $\square$
+*Proof.* Induction on $\varphi$: identities have values in $\{0,1\}$; Boolean operations on $\{0,1\}$ are the two-valued truth functions; a meet (join) of a family from $\{0,1\}$ is $1$ iff every (some) member is $1$. $\square$
 
 For $X$ of type $\sigma t$ write
 
@@ -109,7 +109,7 @@ $$
 x\mathrel{\varepsilon}X\ :=\ Xx=\top,\qquad \operatorname{ext}(X):=\{d\in D_\sigma:X(d)=1\}.
 $$
 
-Every subset of $D_\sigma$ is $\operatorname{ext}(X)$ for some $X\in D_{\sigma t}$, namely its $\{0,1\}$-valued characteristic function. So, restricted to identity formulas, the full model is full classical higher-order logic over the set $B$.
+Every subset of $D_\sigma$ is $\operatorname{ext}(X)$ for some $X\in D_{\sigma t}$, namely its $\{0,1\}$-valued characteristic function. So, restricted to identity formulas, the full model is a two-valued, functionally full type structure with $B$ as a base sort, in which every subset of each $D_\sigma$ is represented.
 
 ## 3. The Jech–Shelah algebra
 

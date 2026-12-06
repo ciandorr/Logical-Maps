@@ -27,6 +27,9 @@ settings:
     h$. Evaluated at $W_0$. Every endomorphism monoid is trivial and no arrow leads back towards $W_0$.
   individuals: singleton
   sigma: top
+purpose: >-
+  Built to separate Self-Atomicity from Strong Atomicity: every singleton is a self-atom, but $h$ is
+  not epic, so [[self-atomicity-t]] holds and [[strong-atomicity-t]] fails.  □Strong Actuality and Rigid Power hold.
 meets:
   boundedly-many-propositions: >-
     Eight propositions at $W_0$ and at $V$, two at $U$, and there is no other object.
@@ -34,6 +37,7 @@ meets:
   finitely-many-propositions-everywhere: Eight propositions at $W_0$ and at $V$, two at $U$.
   finitely-many-propositions: Eight propositions at $W_0$, the subsets of $\{1,h,d\}$.
   sigma-apart: The construction does not mention Σ.
+  individuals-apart: The construction does not specify the individuals.
   nonepic-arrow: $g_1\circ h=g_2\circ h$ with $g_1\ne g_2$.
   nonidentity-arrow: $h$.
   unretracted-arrow: No arrow leads into $W_0$ but its identity, so $h$ has no retraction.

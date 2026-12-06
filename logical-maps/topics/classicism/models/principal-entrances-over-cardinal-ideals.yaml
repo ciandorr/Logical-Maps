@@ -5,7 +5,7 @@ certificate:
   produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
   recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
   checked_by:
-  - Two independent GPT-6 researchers checked the generic partition argument, the bound on inextensible rows, the missing rigid subproperty and the analytic representations.
+  - Two independent GPT-6 researchers checked the generic partition argument, the bound on inextensible extensions, the missing rigid subproperty and the analytic representations.
   date: '2026-11-27'
   lean: none
 sources:
@@ -15,6 +15,12 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendices D and E, action models and intensional extensionality.
-group: principal-entrances-over-cardinal-ideals
-settings: {setting: countable}
+group: principal-entrances
+settings: {return: cardinal-ideal, setting: countable}
+purpose: >-
+  Replaces the finite ideal in the returns of [[principal-entrances-with-generic-returns]] by an
+  ideal of sets of size at most $\lambda$, so that both rigid powers and Tame Rigidity fail
+  while Boolean Completeness and Weak Rigid Comprehension hold; its variants at larger $\lambda$
+  settle Analytic Necessitism and its second-order form, and the collapse variant makes CH
+  contingent.
 arguments: []

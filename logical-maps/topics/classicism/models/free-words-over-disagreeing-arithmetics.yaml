@@ -20,16 +20,26 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendix E, Definition E.2, pp. 80–83
+# Revised 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): made a member of
+# free-word-roots-over-arithmetic-components; its definition is the group's at these settings.
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): its group was merged into
+# roots-over-internal-hierarchies; its definition there is the same text.
+group: roots-over-internal-hierarchies
+settings:
+  components: terminals
+  root: free-words
+  individuals: arrays
+  continuum:
+    text: CH is not chosen separately; the two models of ZC disagree on it.
 definition: >-
-  The root has a free monoid of words acting by suffix shifts on its
-  arrays of terminal individuals. At every word there is an independent entrance to each of
-  four extensional terminals, comprising the standard hierarchy on the natural numbers, the
-  internally full hierarchy of a countable model of Zermelo set theory with
-  Choice and its own inconsistency, and two further such hierarchies that
-  disagree on CH.
-  A root relation has an unrestricted current tuple row at each word and one
-  whole terminal coordinate at each entrance. Evaluate at the root with the
-  given signature glued on disjoint final-letter sectors.
+  Cian Dorr's [[coalesced-two-extensional-arithmetics-root]], with four terminals instead of two and a
+  free-word root as in [[full-free-monoid-glued-constants]].
+purpose: >-
+  Built to show that Possibly Witnessed Possibility for every set-sized signature is compatible with the
+  failure of Necessity of Arithmetic at the individual type, together with necessary Strong Atomicity,
+  necessary Barcan, necessary propositional Boolean Completeness, necessary individual Infinity and Modal
+  Well-Ordering. Its near sibling [[stone-words-disagreeing-arithmetic]] puts the same Zermelo
+  components under free words as Stone terminals.
 arguments:
 - id: possible-witnesses
   holds: [possibly-witnessed-possibility-r]
@@ -87,7 +97,7 @@ arguments:
   writeup: free-words-over-disagreeing-arithmetics
   text: >-
     Correlate a word image with the independent nonstandard terminal coordinate
-    by a surjection. The resulting bound is rigid with full future rows. A rigid
+    by a surjection. The resulting bound is rigid with full future extensions. A rigid
     subrelation at the chosen word encodes countably many word tags; any eligible
     root lift would have to project onto the external family of singleton
     standard numbers at the nonstandard terminal. A tester omitting just the

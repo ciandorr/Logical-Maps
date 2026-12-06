@@ -1,37 +1,238 @@
 id: stone-terminal-roots
-name: Coalesced roots with homogeneous Stone terminals
+name: Roots with Stone catalogues of terminals
+about: >-
+  A new world, the [[roots-and-entrances|root]], is placed in front of a large family of very simple
+  worlds: one classical [[terminals|terminal]] for each point of the Stone space of a Boolean algebra,
+  usually a product of many complete Boolean algebras. A root entity's values at the terminals must form a
+  [[terminals|locally constant section]] over the Stone space, so the root's propositions contain a copy
+  of that algebra; in particular every small complete Boolean algebra a construction needs can be found
+  as a principal interval. Beside the terminals the root may have [[roots-and-entrances|entrances]] to
+  old models, whose values a root entity chooses independently, and [[loops-and-returns|loops]], which
+  the entrances absorb.
+
+
+  The members vary the catalogue (representatives of all small complete algebras, a bounded catalogue
+  certified in Lean, one fixed algebra, or Cantor space indexing copies of an old model in place of
+  terminals), the terminals (one individual, or the full hierarchy over the naturals), the old components
+  (signature-definable points, a permutation model, nonstandard arithmetics), the root loops (none, an
+  involution, successor with two left inverses, the Cantor group, or free words) and the interpretation of
+  Σ. The basic construction, a root that sees only the Stone terminals of one complete
+  atomless algebra, is [[stone-terminal-root]]: its propositions form $\mathbf 2\times A$, as in Bacon's
+  [[full-boolean-valued|full Boolean-valued models]], though it has fewer entities of higher type.
 definition: >-
-  Add a root to the specified old components and a full singleton-individual terminal for each
-  ultrafilter of the product of representatives of the nontrivial complete Boolean algebras of
-  size below μ. Choose the strong limit μ after fixing the old components, individual carrier
-  and root loops, as in the construction proof. At each relational type take independent loop
-  rows, whole old-component values, and a locally constant family of terminal values.
-  Every exit absorbs precomposition by a root loop. The designated root symmetry group and
-  the action of the loops on root individuals are trivial. Evaluate at the identity of the root.
-  {{loops}} {{core}} {{names}}
+  Add a [[roots-and-entrances|root]] in front of the old components and of a [[terminals|Stone
+  catalogue]]: for each ultrafilter of a Boolean algebra, usually a product of complete Boolean algebras,
+  one [[roots-and-entrances|entrance]] to a full one-world [[terminals|terminal]] (unless the catalogue says
+  otherwise). {{catalogue}} {{terminals}}
+  {{components}} {{loops}} At each relational type a root entity consists of its extensions at the root
+  loops, a whole value at each old component, and whole values at the terminals forming a locally
+  constant section, all chosen independently. {{names}} Evaluate at the identity of the root.
+# Revised 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): new parameter catalogue (the
+# representatives of all nontrivial complete Boolean algebras below μ, as before, or the bounded
+# catalogue of the Lean-certified stone-terminal-bounded-catalogue, which joined as a member rather
+# than being folded into stone-terminal-maximalist, because it has Lean verdicts) and new core value
+# correlated-pairs, for stone-terminals-with-correlated-haecceities, which joined with its own
+# arguments. old-missing-join applies to it: its pinned substitution exit has a propositional family
+# with no join, and the old algebra is a principal interval of the root's. The bounded-catalogue member
+# has its own core value canonical (the Lean model's old component, not known to be the signature-definable
+# point), so the arguments about the named core and old-missing-join do not apply to it. Members ordered.
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): merged with the group
+# stone-terminals-infinite-individuals (same method: a root, a Stone catalogue of classical terminals,
+# root entities' terminal values a locally constant section), whose six members joined with
+# terminals: naturals, catalogue: representatives, its frame becoming loops (identity, or the new value
+# words) and names (the new values relational-top and glued), its components values standard (renamed none), mixed and
+# fixed joining the parameter components. The parameter core was renamed components (it names the old
+# components, not the core in the Background's sense); the new parameter terminals says what the
+# terminals carry. The standalone models stonean-finite-terminals, supported-stone-pairs and
+# cantor-copies-of-a-signature-root joined with their own arguments and prose settings (the last with
+# the new catalogue value cantor-copies, whose entrances lead to copies of an old model rather than to
+# terminals). Every shared argument of either old group was gated to the settings of the members it
+# applied to before (catalogue representatives or bounded, with the matching terminals), so no
+# newcomer inherits one. The sentences on absorption and the trivial symmetry group moved from the
+# template into the loop values they describe; "exit" became "entrance"; about added.
+# Revised 3 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): new first member stone-terminal-root,
+# the basic construction with nothing bolted on (one complete atomless algebra, singleton terminals, no
+# old components, identity loop, Σ top), added at Cian Dorr's request so that the group shows where its
+# members come from; the about now points to it rather than to stone-terminal-maximalist.
+order:
+- stone-terminal-root
+- stone-terminal-maximalist
+- stone-terminal-bounded-catalogue
+- stonean-finite-terminals
+- stone-terminal-permutation
+- stone-terminals-with-correlated-haecceities
+- supported-stone-pairs
+- stone-terminals-standard-arithmetic
+- stone-words-standard-arithmetic
+- stone-terminals-disagreeing-arithmetic
+- stone-words-disagreeing-arithmetic
+- stone-terminals-fixed-ch
+- stone-words-fixed-ch
+- stone-terminal-involution
+- stone-terminal-involution-fixed-name
+- stone-terminal-left-inverses
+- stone-terminal-cantor
+- stone-terminal-cantor-paired
+- stone-terminal-cantor-finite-rigid-support
+- stone-terminal-cantor-permutation
+- cantor-copies-of-a-signature-root
 parameters:
-  loops:
-    text: Root endomorphisms and their admitted relation rows.
+  catalogue:
+    text: The Boolean algebra whose Stone space indexes the terminals, and what the entrances lead to.
     values:
-      identity: Only the identity loop is present. Its extension is unrestricted.
-      involution: The root has a two-element group of loops and an unrestricted row at each loop.
-      left-inverses: The loops are the transformation monoid generated by successor on the naturals and its two left inverses which send zero to zero and one respectively. Every loop row is unrestricted.
-      cantor: The loops form the product of countably many two-element groups. The entire table of root rows for any one relation depends on a finite prefix of the loop.
-  core:
-    text: Old pointed components, with one entrance into each.
+      representatives:
+        text: >-
+          The algebra is the product of representatives of all the nontrivial complete Boolean algebras of
+          size below a strong limit μ, chosen after the old components, individual carrier and root loops
+          are fixed, as in the construction proof.
+        brief: All nontrivial complete Boolean algebras below a strong limit μ.
+      bounded:
+        text: >-
+          Take μ to be the beth strong limit above the fixed ordinal bound, and one factor for each Boolean algebra
+          structure on each subset of the chosen type representing μ; label the terminals by the prime spectrum of
+          the Boolean ring of the product, with its Stone topology.
+        brief: One factor per Boolean algebra structure on a subset of a fixed type (the Lean-certified bounded catalogue).
+      cantor-copies:
+        text: >-
+          The Stone space is Cantor space, and its entrances lead not to terminals but to identical copies of one
+          old model and its successors, each entered by the identity on individuals; the locally constant
+          section then consists of whole old entities.
+        brief: Cantor space, indexing copies of an old model instead of terminals.
+  terminals:
+    text: What each terminal carries, and how root individuals reach it.
     values:
-      named: Use the signature-definable coalesced root for a signature with a proposition name and no individual names. Its root individual carrier is a singleton.
-      paired: Use that signature-definable point and an independent copy of the pure definable root that fails propositional Barcan. Its signature expansion sends the proposition name to top. Both entrances preserve the sole individual.
-      abundant: Use the signature-definable coalesced point with infinitely many free constants of every admitted type. Take its individuals as the new root individuals, with identity entrance.
+      singleton:
+        text: >-
+          Each terminal has the full type hierarchy over a single individual, to which every root individual goes.
+        brief: One individual at each terminal.
+      naturals:
+        text: >-
+          Each terminal has the full type hierarchy over the naturals. A root individual is a tuple of one
+          natural and one individual of each old component, and each entrance projects it to its coordinate.
+        brief: The full hierarchy over the naturals at each terminal.
+      none:
+        text: There are no terminals.
+        brief: None (the catalogue leads to copies of an old model).
+  components:
+    text: The old components beside the catalogue, with one entrance into each.
+    values:
+      named:
+        text: Use the signature-definable coalesced root for a signature with a proposition name and no individual names. Its root individual carrier is a singleton.
+        sigma_scope: "any Σ with a propositional constant and no individual constants"
+      paired:
+        text: Use that signature-definable point and an independent copy of the pure definable root that fails propositional Barcan. Its signature expansion sends the proposition name to top. Both entrances preserve the sole individual.
+        sigma_scope: "Σ consisting of a single propositional constant"
+      abundant:
+        text: Use the signature-definable coalesced point with infinitely many free constants of every admitted type. Take its individuals as the new root individuals, with identity entrance.
+        sigma_scope: "any Σ with infinitely many constants of every admitted type"
       finite-support-rigid: Use the signature-Maximalist coalesced point where every weakly rigid bound has finite descriptor support. Take its individuals as root individuals, with identity entrance.
       permutation: Use the one-object finite-support permutation model on the naturals with its given signature interpretation. Take its individuals as root individuals, with identity entrance.
-  names:
-    text: Interpretation of the free constants in the assembled model.
+      canonical:
+        text: >-
+          Use the map's canonical Maximalist model, the coalesced sum of the canonical family of the Lean library,
+          for the signature with one proposition name, with identity entrance on individuals.
+        sigma_scope: "Σ consisting of a single propositional constant"
+      correlated-pairs:
+        text: >-
+          Use three independent components on the individuals A = ℕ × {0, 1}, each entered by the identity on
+          individuals: the finitely pinned substitution root for a signature with one proposition name
+          ([[coalesced-pinned-substitutions-root]]), with its individuals identified with A, and two extensional
+          one-world models on A, one with full types and one whose types are the sets of tuples invariant under all
+          flips of the pairs outside finitely many. Take A as the root individuals.
+        sigma_scope: "Σ consisting of a single propositional constant"
+      none:
+        text: There are no old components outside the catalogue.
+        brief: None outside the catalogue.
+      mixed:
+        text: >-
+          Add three isolated one-world classical Henkin components, the hierarchies computed over the internal
+          naturals of countable models of Zermelo set theory with Choice. One model believes that this set
+          theory proves a contradiction. Two other models disagree on structural CH.
+        brief: Three nonstandard arithmetics, two disagreeing on CH.
+      fixed:
+        text: >-
+          Put T equal to Zermelo set theory with Choice plus the ambient CH sign. Add three isolated one-world
+          components, copies of the classical finite-type hierarchy over the naturals of a countable model of
+          T + ¬Con(T).
+        brief: Three copies of one nonstandard arithmetic with the ambient sign of CH.
+  loops:
+    text: The root's loops and the extensions a relation may have at them.
     values:
-      inherited: Use the prescribed old coordinates for the signature constants, constant loop tables, and homogeneous terminal interpretations. Send individuals to the sole terminal individual.
-      top: Take the pure reduct of the indicated two-branch model and interpret the proposition name as logical top everywhere.
+      identity: Only the identity loop is present. Its extension is unrestricted.
+      involution: >-
+        The root has a two-element group of loops and an unrestricted extension at each loop. Every entrance absorbs
+        the loops, which act trivially on the root individuals; the root's designated symmetry group is trivial.
+      left-inverses: >-
+        The loops are the transformation monoid generated by successor on the naturals and its two left inverses
+        which send zero to zero and one respectively. Every extension at the loop is unrestricted. Every entrance absorbs the
+        loops, which act trivially on the root individuals; the root's designated symmetry group is trivial.
+      cantor: >-
+        The loops form the product of countably many two-element groups. The entire table of extensions at the root for any
+        one relation depends on a finite prefix of the loop. Every entrance absorbs the loops, which act
+        trivially on the root individuals; the root's designated symmetry group is trivial.
+      words:
+        text: >-
+          The loops are the words of the free monoid on at least as many letters as there are syntactic
+          instances in the signature; the identity is the empty word. Individuals are arrays, indexed by words,
+          of the individuals described above, and word transport shifts suffixes. The entrances do not absorb
+          the words: at each word a relation has its own unrestricted extension, terminal section and component values.
+        brief: Free words, not absorbed by the entrances.
+  names:
+    text: Interpretation of the constants of Σ.
+    generate: true
+    values:
+      inherited:
+        text: Use the prescribed old coordinates for the signature constants, constant loop tables, and homogeneous terminal interpretations.
+        requires: [interpretation-not-generated]
+      top:
+        sigma_scope: "Σ consisting of a single propositional constant"
+        text: >-
+          In place of any interpretation of the names given above, take the pure reduct of the model so
+          described, with the same arrow action, domains and evaluation point, and let Σ be a single
+          proposition name, interpreted as logical top everywhere. A pure formula denotes what it did, by
+          induction on terms.
+        label: Σ top
+        brief: the pure reduct, with one proposition name denoting top
+        requires: [pure-reduct-top-recorded]
+        meets:
+          sigma-top: The sole constant is propositional and denotes top.
+      relational-top:
+        sigma_scope: "any Σ all of whose constants are relational"
+        text: Interpret each relational name by top.
+        brief: Every relational name is top.
+        requires: [interpretation-not-generated]
+      glued:
+        sigma_scope: "any Σ"
+        text: >-
+          The constants realize their possible witnesses on disjoint last-letter coordinates
+          ([[gluing|glued constants]]).
+        brief: Glued on final-letter sectors of the words.
+        requires: [interpretation-not-generated]
+
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): `names` is now generated, but only at
+# `top` and only for the members meeting `pure-reduct-top-recorded`, whose pure reducts with one proposition
+# name denoting top were recorded until this date as models of their own in expansions-of-pure-reducts
+# (stone-terminals-disagreeing-arithmetic-top and stone-terminal-cantor-finite-rigid-support-top, now the
+# variants <member>-names-top). The other values require `interpretation-not-generated`, which no member
+# meets. The value `top`, formerly "Take the pure reduct of the indicated two-branch model and interpret the
+# proposition name as logical top everywhere." (stone-terminal-involution-fixed-name, whose own definition
+# names that model), now says the same of whatever model the settings describe, and meets sigma-top, so
+# stone-terminal-involution-fixed-name also gets the topic's sigma-top arguments. The shared argument
+# witnesses-in-the-signature is gated to `names: glued`, the interpretation its members have and its text
+# uses (old-signature-witnesses was already gated to `names: inherited`).
+conditions:
+- id: pure-reduct-top-recorded
+  text: >-
+    The map records this member's pure reduct with one proposition name denoting top, as its variant at
+    `names: top` (until 2 December 2026 a model of its own in expansions-of-pure-reducts). Only such members
+    have that variant.
+- id: interpretation-not-generated
+  text: >-
+    Met by no member: an interpretation of the names given by a construction is part of it, so no member has
+    a variant at another member's.
 arguments:
 - id: small-algebra-intervals
+  when: {catalogue: [representatives, bounded], terminals: singleton}
   holds: [forcing-possibilism]
   choice: uses
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
@@ -42,13 +243,15 @@ arguments:
     ordinal closure test bounds the root inexact ordinals before the terminal space is chosen.
     Every revised-small algebra then has size below μ and occurs as its own principal interval.
 - id: current-graphs
+  when: {catalogue: [representatives, bounded], terminals: singleton}
   holds: [well-ordering-r]
   choice: uses
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
   date: '2026-11-26'
   writeup: stone-terminal-maximalist
-  text: The current graph of an external well-order at any type is admitted with constant loop table and empty exit coordinates.
+  text: The current graph of an external well-order at any type is admitted with constant loop table and empty entrance coordinates.
 - id: terminal-self-atom
+  when: {catalogue: [representatives, bounded], terminals: singleton}
   fails: [self-atoms-are-atoms-t, atomicity-t]
   choice: uses
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
@@ -56,7 +259,7 @@ arguments:
   writeup: stone-terminal-maximalist
   text: The proposition supported on the regular-open Cantor algebra factor has no atom below it. Wherever it is true it is the top of a two-valued terminal, so it is a self-atom.
 - id: old-missing-join
-  when: {loops: [identity, involution, left-inverses]}
+  when: {catalogue: [representatives, bounded], terminals: singleton, loops: [identity, involution, left-inverses], components: [named, paired, abundant, finite-support-rigid, permutation, correlated-pairs]}
   fails: [boolean-completeness-t]
   choice: uses
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
@@ -64,7 +267,7 @@ arguments:
   writeup: stone-terminal-maximalist
   text: An old propositional algebra lacking a join is a principal interval of the root algebra. Its offending family is admitted as a current property.
 - id: old-signature-witnesses
-  when: {core: [named, paired, abundant, finite-support-rigid], names: inherited}
+  when: {catalogue: [representatives, bounded], terminals: singleton, components: [named, paired, abundant, finite-support-rigid], names: inherited}
   holds: [possibility-plus-signature-r]
   choice: uses
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
@@ -72,40 +275,40 @@ arguments:
   writeup: stone-terminal-maximalist
   text: The entrance into the signature-definable point preserves the individuals and their named values. Each eligible tuple there retains its Possibility+ witness by composition.
 - id: one-current-individual
-  when: {core: [named, paired]}
+  when: {catalogue: [representatives, bounded], terminals: singleton, components: [named, paired]}
   fails: [infinity-e]
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
   date: '2026-11-26'
   text: There is exactly one individual at the root.
 - id: lifted-barcan-failure
-  when: {core: paired}
+  when: {catalogue: [representatives, bounded], terminals: singleton, components: paired}
   fails: [barcan-t]
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
   date: '2026-11-26'
   writeup: stone-terminal-maximalist
   text: Lift the old dual Barcan counterexample on the second branch with every other coordinate empty. Its possible instance survives and no new current argument can witness it possibly.
 - id: isolated-identity
-  when: {loops: [identity, involution]}
+  when: {catalogue: [representatives, bounded], terminals: singleton, loops: [identity, involution]}
   holds: [strong-actuality]
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
   date: '2026-11-26'
   writeup: stone-terminal-maximalist
-  text: The proposition supported at the identity loop is true and a strong atom. Along each loop it remains a singleton and on every exit it becomes bottom.
+  text: The proposition supported at the identity loop is true and a strong atom. Along each loop it remains a singleton and on every entrance it becomes bottom.
 - id: isolated-truths
-  when: {loops: identity}
+  when: {catalogue: [representatives, bounded], terminals: singleton, loops: identity}
   holds: [truths-are-nd-necessary]
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
   date: '2026-11-26'
   text: The identity-only proposition witnesses the distinctness-preserving necessity of each current truth. Outside the root it cannot return to truth.
 - id: returning-loop
-  when: {loops: [involution, cantor]}
+  when: {catalogue: [representatives, bounded], terminals: singleton, loops: [involution, cantor]}
   fails: [truths-are-nd-necessary]
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
   date: '2026-11-26'
   writeup: stone-terminal-cantor
   text: Choose a truth false at another loop. Every proposed true guard becomes possibly true there, by returning along the inverse loop.
 - id: cantor-neighbourhood
-  when: {loops: cantor}
+  when: {catalogue: [representatives, bounded], terminals: singleton, loops: cantor}
   holds: [vicinity]
   fails: [actuality, countable-boolean-completeness-r, boolean-completeness-t]
   choice: uses
@@ -114,7 +317,7 @@ arguments:
   writeup: stone-terminal-cantor
   text: The whole loop region entails the possibility of every truth. Every neighbourhood of the identity splits at a fresh bit, and alternating first-one cylinders have no least clopen upper bound.
 - id: onto-permutation-branch
-  when: {core: permutation}
+  when: {catalogue: [representatives, bounded], terminals: singleton, components: permutation}
   holds: [necessary-barcan-r, necessary-atoms-are-strong-atoms-r, necessary-rigid-rigidity-r, necessary-tame-rigidity-r, necessary-weakly-rigid-power-r]
   fails: [necessary-actuality]
   choice: uses
@@ -123,9 +326,10 @@ arguments:
   writeup: stone-terminal-permutation
   text: >-
     The old group has invertible transports and fails Actuality. All entrances are onto.
-    Exact old images of rigid rows and clopen closures of their terminal images give the
+    Exact old images of rigid extensions and clopen closures of their terminal images give the
     rigid lifts and the power property. Atoms transport to atoms or to bottom.
 - id: finite-terminal-carriers
+  when: {catalogue: [representatives, bounded], terminals: singleton}
   holds: [axiom-of-infinity-t]
   fails: [necessary-potential-infinity-e, necessary-potential-infinity-t, pure-b-r]
   choice: uses
@@ -133,8 +337,197 @@ arguments:
   date: '2026-11-26'
   writeup: stone-terminal-maximalist
   text: >-
-    Current rows admit the standard-numeral cut, and the Stone algebra gives
+    Actual extensions admit the standard-numeral cut, and the Stone algebra gives
     infinitely many root propositions. At an ordinary terminal there is one
     individual and there are two propositions. The second and third Frege
     numerals respectively count nothing even possibly. A contingent truth exists
     at the root, but its existence is impossible at that terminal.
+- id: represent-small-algebras
+  when: {terminals: naturals}
+  holds: [forcing-possibilism]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  writeup: stone-terminals-infinite-individuals
+  text: >-
+    Take the inductive test of ordinal codes with extension-invariant current application
+    and constant ordinary terminal value. A homogeneous tester for the terminal values of
+    a rigid family's current members keeps its limit inside the test. The bound on codes
+    is independent of the Stone factor. Every revised-small complete algebra then has size
+    below the cut and is represented by its own principal interval.
+- id: completeness
+  when: {terminals: naturals}
+  holds: [necessary-boolean-completeness-t]
+  fails: [countable-boolean-completeness-r]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  writeup: stone-terminals-infinite-individuals
+  text: >-
+    The root proposition algebra is a Boolean product of complete algebras and each terminal
+    is classical. At individual-property type take the countable family whose nth member
+    is the singleton of n at its own isolated Stone point and empty elsewhere. A join would
+    take infinitely many distinct terminal values. Compactness gives every section finite range.
+- id: individual-infinity
+  when: {terminals: naturals}
+  holds: [necessary-axiom-of-infinity-e, axiom-of-infinity-t, necessary-barcan-r]
+  fails: [necessary-potential-infinity-t]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  writeup: stone-terminals-infinite-individuals
+  text: >-
+    Full current tests give just the external standard Frege numerals at the root. Every
+    terminal satisfies its internal individual infinity assertion. The root proposition carrier
+    is infinite. At an ordinary terminal the third Frege numeral counts nothing, even possibly,
+    since the terminal has just two propositions. Constant ordinary sections,
+    independent isolated coordinates and the projections on individuals give surjectivity
+    at every type.
+- id: well-orders
+  when: {terminals: naturals}
+  holds: [modal-well-ordering-r]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  writeup: stone-terminals-infinite-individuals
+  text: >-
+    Choose a current well-order, one constant well-order for all ordinary terminals, and an
+    internal well-order from each isolated component. Together they necessarily well-order the type.
+- id: rigidity-at-terminals
+  when: {terminals: naturals}
+  holds: [necessary-tame-rigidity-r, necessary-inextensible-comprehension-r]
+  choice: free
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  writeup: stone-terminals-infinite-individuals
+  text: >-
+    Use the prescribed actual extension and bottom at every other coordinate for an inextensible
+    coextension. Word extensions of a weakly rigid relation are exact images of its actual extension.
+    Copying a tester into a suffix extends the weak inextensibility argument to every word.
+    All other targets have only their identity arrow.
+- id: atomic-profiles
+  when: {terminals: naturals}
+  holds: [necessary-strong-actuality, necessary-atoms-are-strong-atoms-r]
+  fails: [atomicity-t, self-atoms-are-atoms-t]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  writeup: stone-terminals-infinite-individuals
+  text: >-
+    Every atom is a singleton in one coordinate. An atomic section must live on a single
+    isolated Stone point since clopens separate points. Its transports are atoms or bottom.
+    The isolated identity is a true strong atom. The proposition supporting the regular-open
+    Cantor factor is a self-atom with no atom below it.
+- id: no-necessary-continuum-on-propositions
+  when: {terminals: naturals}
+  fails: [analytic-necessitism, second-order-analytic-necessitism]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  writeup: stone-terminals-infinite-individuals
+  text: >-
+    The powerset-of-naturals factor provides a continuum of root propositions, and all current
+    relations for a real number structure are available. No ordinary terminal has three
+    distinct propositions.
+- id: agreement
+  when: {terminals: naturals, components: none}
+  holds: [arithmetic-necessitism, necessity-of-arithmetic, necessity-of-second-order-analysis]
+  choice: free
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  writeup: stone-terminals-infinite-individuals
+  text: >-
+    With the Peano condition the numbers are the distinct standard numerals. When it is
+    necessary, they transport exactly onto every future number set and remain distinct.
+    Every real number structure has the ground natural numbers and their entire powerset,
+    with all relations on its carriers admitted at the point.
+- id: disagreement
+  when: {terminals: naturals, components: mixed}
+  fails: [necessity-of-arithmetic, arithmetic-necessitism, necessity-of-analysis, non-contingency-of-ch]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  writeup: stone-terminals-infinite-individuals
+  text: >-
+    An ordinary terminal and the nonstandard component disagree on the arithmetical
+    consistency sentence. A tester full except for one nonstandard Frege number there
+    refutes inextensibility of the numbers. At individual-property type each isolated
+    component has its internal real number structure. Two such components disagree on CH.
+- id: lifting-rigid-relations
+  when: {terminals: naturals}
+  holds: [necessary-rigid-rigidity-r, necessary-weakly-rigid-weak-rigidity-r]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  writeup: stone-terminals-infinite-individuals
+  text: >-
+    For each relation at a terminal, lift its argument tuples while fixing every
+    other independent component. The root relation with these current tuples
+    and their exact terminal images is rigid. Every terminal relation therefore
+    has a rigid lift, giving rigidity of the rigidity predicate. All terminal
+    relations are weakly rigid as well, and root weak rigidity implies rigidity.
+- id: isolated-terminal-swaps
+  when: {terminals: naturals}
+  fails: [weakly-rigid-power-r, rigid-power-r]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  writeup: stone-terminals-infinite-individuals
+  text: >-
+    At infinitely many isolated terminals interchange a different pair of labels.
+    The family of all labels has constant image and forms a rigid bound. Its even
+    labels at a further isolated terminal determine all the current members of
+    any weakly rigid lift below the bound. Their forced images at the swap
+    terminals take infinitely many different values, violating compactness.
+- id: correlated-subrelations
+  when: {terminals: naturals, components: mixed}
+  fails: [weakly-rigid-power-r, rigid-power-r]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  writeup: stone-terminals-infinite-individuals
+  text: >-
+    Correlate the ordinary and nonstandard coordinates of root individuals by an
+    external bijection. This bound's entire image is present at both terminals.
+    A rigid subcollection at an isolated ordinary terminal can have noninternal
+    image under the bijection. Lifting it would require a root weakly rigid
+    subrelation with precisely that noninternal image in the nonstandard component.
+- id: identity-guard
+  when: {terminals: naturals}
+  holds: [necessary-truths-are-nd-necessary]
+  fails: [pure-b-r]
+  choice: free
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  writeup: stone-terminals-witnessed-possibility
+  text: >-
+    The proposition true only at the identity word cannot return to truth after any
+    nonidentity arrow. It witnesses ND-necessity for each truth at a root, and every
+    terminal is classical. A pure sentence asserting the existence of a contingent
+    truth holds at the root and is impossible at an ordinary terminal.
+- id: witnesses-in-the-signature
+  when: {terminals: naturals, loops: words, names: glued}
+  holds: [possibly-witnessed-possibility-r]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  writeup: stone-terminals-witnessed-possibility
+  text: >-
+    Each possibly witnessed matrix and tuple of distinct constants gets its own last
+    letter. Copy a root witness into a suffix, or install a terminal witness at that
+    letter's entrance into the relevant component. The ordinary section for any
+    terminal prescription can be constant. All assignments are disjoint.
+- id: fixed-ch-and-disagreeing-arithmetic
+  when: {terminals: naturals, components: fixed}
+  holds: [non-contingency-of-ch]
+  fails: [necessity-of-arithmetic, arithmetic-necessitism, necessity-of-analysis]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  writeup: fixed-ch-and-disagreeing-arithmetic
+  text: >-
+    The ordinary and isolated terminals agree about CH at every real structure
+    and disagree on Con(T) at the Peano numbers and at their internal reals.
+    Each root has full actual extensions, so its real structures also have the
+    ambient CH sign. An isolated terminal's new nonstandard Frege number can
+    be omitted alone by the tester from the mixed case.

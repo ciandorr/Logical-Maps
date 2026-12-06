@@ -17,6 +17,20 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendices D and E, action models and coalesced sums.
-group: entrances-to-one-nonstandard-arithmetic
-settings: {component: classical, continuum: changed}
+purpose: >-
+  Built to show necessary Barcan, necessary Rigid Power and necessary Weakly Rigid Power with
+  disagreement about arithmetic at individual type: with a single entrance a rigid subrelation lifts
+  whole, which fails in Dorr's two-component model [[coalesced-two-extensional-arithmetics-root]].
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): its group was merged into
+# roots-over-internal-hierarchies; its definition there is the same text.
+group: roots-over-internal-hierarchies
+settings:
+  components: classical
+  root: none
+  continuum: changed
+  individuals:
+    text: Individuals project identically.
+definition: >-
+  The single-entrance counterpart of Dorr's two-component model
+  [[coalesced-two-extensional-arithmetics-root]].
 arguments: []

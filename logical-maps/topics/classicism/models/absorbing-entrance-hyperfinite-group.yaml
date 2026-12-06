@@ -22,15 +22,37 @@ references:
   role: background
   locator: §4, Definitions 3–5 and 8, pp. 11–13, 19
   note: The Frege cardinalities and the internal numbers.
-definition: >-
-  Fix a nonprincipal ultrafilter on the positive integers. The object $s$ is the many-sorted ultraproduct
-  of the one-object full action models on the cyclic groups $G_j$ of order $j$, with the group, typed
-  carriers, actions and tagged incidence in the ultraproduct signature. Its endomorphisms form
-  $G=\prod_j G_j/U$. Add an object $r$ with exactly two outgoing arrows, $1_r$ and $h:r\to s$, and set
-  $g\circ h=h$ for all $g\in G$. Individuals are singletons. At each relational type a root entity
-  consists of an arbitrary extension over the root argument domains and an admitted entity at $s$ fixed
-  by every $g\in G$. These are its identity row and its transport along $h$, respectively. Evaluate at
-  $1_r$. Every individual constant denotes the sole individual and every relational constant denotes top.
+# Joined ultraproducts-and-hyperfinite-models on 2 December 2026 (Claude Opus 5.5, prompted by Cian
+# Dorr). Its definition, formerly its own, now fills the group's slots; the text before the move was:
+#   Fix a nonprincipal ultrafilter on the positive integers. The object $s$ is the many-sorted ultraproduct
+#   of the one-object full action models on the cyclic groups $G_j$ of order $j$, with the group, typed
+#   carriers, actions and tagged incidence in the ultraproduct signature. Its endomorphisms form
+#   $G=\prod_j G_j/U$. Add an object $r$ with exactly two outgoing arrows, $1_r$ and $h:r\to s$, and set
+#   $g\circ h=h$ for all $g\in G$. Individuals are singletons. At each relational type a root entity
+#   consists of an arbitrary extension over the root argument domains and an admitted entity at $s$ fixed
+#   by every $g\in G$. These are its actual extension and its transport along $h$, respectively. Evaluate at
+#   $1_r$. Every individual constant denotes the sole individual and every relational constant denotes top.
+group: ultraproducts-and-hyperfinite-models
+settings:
+  factors:
+    text: >-
+      For each positive integer $j$, the factor $M_j$ is the one-object full action model on the cyclic group
+      $G_j$ of order $j$, with one individual. $U$ is a nonprincipal ultrafilter on the positive integers.
+  assembly:
+    text: >-
+      The ultraproduct is an old component, not the whole model: an object $s$ whose endomorphisms form
+      $G=\prod_jG_j/U$, with the typed carriers, actions and tagged incidence of the ultraproduct. Add a root
+      $r$ with exactly two outgoing arrows, $1_r$ and an [[roots-and-entrances|entrance]] $h:r\to s$, and set
+      $g\circ h=h$ for all $g\in G$. Individuals are singletons. At each relational type a root entity
+      consists of an arbitrary extension over the root argument domains and an admitted entity at $s$ fixed by
+      every $g\in G$: its [[tagged-tuples|actual extension]] and its transport along $h$. Evaluate at $1_r$.
+  sigma:
+    text: >-
+      Interpretation of Σ: every individual constant denotes the sole individual and every relational constant
+      denotes top.
+purpose: >-
+  Built for Potential Infinity at type $t$ without Possible Infinity at type $t$, with necessary
+  Boolean Completeness at type $t$.
 arguments:
 - id: potential-infinity
   holds: [potential-infinity-t]
@@ -75,7 +97,7 @@ arguments:
   writeup: absorbing-entrance-hyperfinite-group
   text: >-
     At $s$ every fixed type inherits the failure of the Peano condition and the absence of any
-    real structure from finite factors. The root admits every current row, so its Peano systems
+    real structure from finite factors. The root admits every actual extension, so its Peano systems
     are standard and its real structures carry the usual full second-order analysis. A continuum
     of group-fixed old properties of propositions, distinguished by which standard finite
     cardinalities of subsets of $G_j$ they accept, supplies a real structure at type $tt$ at the
@@ -88,12 +110,12 @@ arguments:
   date: '2026-11-27'
   writeup: absorbing-entrance-hyperfinite-group
   text: >-
-    A nonzero fixed group table has a fixed singleton-row table below it, but can be split in
+    A nonzero fixed group table has a fixed singleton-extension table below it, but can be split in
     the unrestricted algebra by restricting to one arrow. Thus the root algebra is atomic.
     A self-atom there has empty old trace and is a singleton current tuple, hence strong.
     The atom with empty current bit and true old trace has no self-atom below it.
     A true strong atom is given by the current identity at either object.
-- id: fixed-rows-and-rigidity
+- id: fixed-extensions-and-rigidity
   holds: [necessary-tame-rigidity-r, necessary-rigid-power-r, necessary-weakly-rigid-power-r, necessary-inextensible-comprehension-r]
   fails: [rigid-rigidity-r, weakly-rigid-weak-rigidity-r]
   choice: free
@@ -101,10 +123,10 @@ arguments:
   date: '2026-11-27'
   writeup: absorbing-entrance-hyperfinite-group
   text: >-
-    A weakly rigid source relation with row $A$ has old row exactly $h[A]$, by testing against
+    A weakly rigid source relation with extension $A$ has old extension exactly $h[A]$, by testing against
     constant old tables deleting one tuple. Since all its members are individually fixed,
-    every old rigid subrelation with row $V$ lifts rigidly on $A\cap h^{-1}[V]$. Current
-    rows paired with empty old rows supply Inextensible Comprehension. At the old object a
+    every old rigid subrelation with extension $V$ lifts rigidly on $A\cap h^{-1}[V]$. Current
+    extensions paired with empty old extensions supply Inextensible Comprehension. At the old object a
     nonfixed proposition has a nonfixed rigid haecceity, unreachable from every source
     entity, so both rigidity predicates fail weak inextensibility at the root.
 - id: orders-and-truth-guards

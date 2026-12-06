@@ -4,7 +4,7 @@ The strict-smallness argument below concerns the earlier axiom. The
 model argument mathematical-possibilism of 16 November 2026, by OpenAI
 Codex (GPT-6), prompted by Andrew Bacon, refutes the revised Mathematical
 Possibilism. The current ordinal benchmark contains the distinct standard
-finite thresholds. At every relation type the current row can be any
+finite thresholds. At every relation type the actual extension can be any
 subset of the argument tuples with bottom as descriptor, so the root
 admits the Cantor regular-open algebra, all its subcollections, and all
 the required graphs. Its continuum-sized carrier is small by the

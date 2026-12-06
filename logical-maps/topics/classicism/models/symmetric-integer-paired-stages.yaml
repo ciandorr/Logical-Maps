@@ -21,26 +21,52 @@ references:
   role: background
   locator: Appendix D, pp. 400–409
   note: Two-hat necessity, 5-necessity and the Barcan formula for 5-necessity.
-definition: >-
-  At integer stage $n$ the individuals have coordinates $i\in\mathbb Z$, each
-  with $\aleph_1$ doublets and also a singleton if $i\le n$. Arrows are all
-  coordinate-preserving maps sending each block into a block, with a free-word
-  label. At a relational type require a common countable pin of source
-  individuals for all profile rows at fixed target and word. In addition,
-  postcomposing a map with a coordinate-preserving block automorphism must
-  transport its row by that automorphism. Transport is precomposition.
-  Evaluate at stage zero. For Logical Necessity use one proposition name or
-  the purely relational signature interpretation in the write-up.
+# Moved 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr) into the group integer-stages, formed from
+# paired-integer-stages and integer-stages-with-new-markers; its settings were renamed to the new parameters.
+group: integer-stages
+settings:
+  coordinates: doublets-and-singletons
+  individuals: points
+  arrows: block-maps
+  words: free-words
+  pins: countable
+  equivariance: block-automorphisms
+  sigma: glued-signature
+purpose: >-
+  The equivariant version of [[integer-stages-paired-individuals-glued-constants]]: requiring extensions
+  to be transported by target block automorphisms adds Boolean completeness, inextensible
+  comprehension, Tame Rigidity, both rigid powers and 5-necessity of every truth, while both
+  separations of the intermediate necessities remain strict.
+# Joined the group paired-integer-stages on 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr):
+# its definition is the group's at these settings; its Logical Necessity argument and its two
+# singleton tests are now the group's shared arguments logical-necessity and modal-separations.
 meets:
+  pure-reduct-top-recorded: >-
+    Recorded as symmetric-integer-paired-stages-top by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.
   infinitely-many-individuals-everywhere: Each stage contains infinitely many doublets in every coordinate.
   infinitely-many-propositions-everywhere: For every word the proposition true at exactly the arrows bearing that word has empty pin; these propositions are all distinct.
   finite-extension-properties-everywhere: >-
-    For $\sigma=e,t$, use at an arrow to $v$ the row of properties whose current
+    For $\sigma=e,t$, use at an arrow to $v$ the extension of properties whose current
     extension at $v$ is finite. It depends only on $v$ and is preserved by
     target automorphisms, which act by bijections. This is an empty-pinned
     profile; equality at each identity is literal. Equivalently, the targetwise
-    row of the external standard closed Frege numerals is admitted and inductive.
+    extension of the external standard closed Frege numerals is admitted and inductive.
 arguments:
+# Kept on 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr) from the pure-reduct argument of
+# symmetric-integer-paired-stages-top, now this member's variant at `sigma: top`, restricted to the verdicts the variant would
+# otherwise lack: this member has them, but derives them from verdicts on the signature schemata, which
+# do not carry over. The record's other pure-reduct verdicts were dropped, being this member's.
+- id: pure-reduct
+  when: {sigma: top}
+  holds: [no-pure-contingency-r]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  text: >-
+    The coordinate inclusion and partial returns separate 5-necessity from two-hat necessity, and two-hat
+    necessity from ND-necessity. Simultaneous translation of stages and labels preserves pure truth. The pure
+    verdicts below are those of the source or consequences of its recorded verdicts over C. They transfer by
+    the pure term induction in the group definition.
 - id: boolean-joins
   holds: [necessary-boolean-completeness-r]
   choice: uses
@@ -48,7 +74,7 @@ arguments:
   text: >-
     Pin a current family by a countable block-closed set $N$ containing all
     source singletons. At each target, word and map take the union of the
-    members' rows over maps agreeing there on $N$. The union is pinned and
+    members' extensions over maps agreeing there on $N$. The union is pinned and
     equivariant. For any upper bound, move the additional pin doublets of a
     chosen member off the upper bound's pin by an automorphism fixing $N$,
     then amalgamate the two prescribed restrictions on whole blocks. The
@@ -64,20 +90,6 @@ arguments:
     fresh source doublet to supply its section. Transport along the section
     lifts any typed entity, and stripping a word suffix lifts the remaining
     word coordinate. This yields Barcan at every stage and all types.
-- id: modal-separations
-  fails: [five-implies-two-hat-necessity, necessary-five-implies-two-hat-necessity, two-hat-implies-nd-necessity, necessary-two-hat-implies-nd-necessity]
-  choice: free
-  writeup: symmetric-integer-paired-stages
-  text: >-
-    The coordinate inclusion and its approximate returns defeat two-hat
-    necessity of the proposition that coordinate one lacks a singleton. For
-    5-necessity, use the equivariant property of admitting a pin omitting
-    that singleton. Each current proposition passes its test two-hat
-    necessarily: require a possible return injective on the original pin
-    and its partners. The Barcan formula for 5-necessity gives the result.
-    For the reverse separation use the coordinate-zero singleton and test
-    distinctness of the images of its replacement doublet. Translation
-    repeats both separations at every stage.
 - id: atomlessness
   holds: [necessary-atomlessness]
   choice: free
@@ -87,29 +99,19 @@ arguments:
     At a fresh ordinary doublet one may send the two inputs to distinct
     or coinciding values. Testing their distinctness is equivariant and
     splits the original proposition into two nonempty parts at every stage.
-- id: logical-necessity
-  holds: [logical-necessity-r]
-  choice: uses
-  writeup: symmetric-integer-paired-stages
-  text: >-
-    Translating stages and coordinate labels preserves the symmetry and all
-    pure sentences. Assign the constants a realizing tuple for each possible
-    pure matrix on its designated final letter. Equivariance is preserved
-    separately on each last-letter sector. Sharing the tuples across choices
-    of names keeps the pin of each constant countable.
 - id: inextensible-comprehension
   holds: [necessary-inextensible-comprehension-r]
   choice: uses
   writeup: symmetric-integer-paired-stages
   text: >-
-    Enlarge the pin of a current row to a union of blocks containing all
-    source singletons. Use empty nonempty-word rows; otherwise take images
+    Enlarge the pin of an actual extension to a union of blocks containing all
+    source singletons. Use empty nonempty-word extensions; otherwise take images
     of current members under maps agreeing on that pin and embedding a
     countable block support of the member. At the identity each such partial
     embedding extends to a block automorphism fixing the pin, giving the
-    original row. To test inextensibility after any arrow, factor a witnessing
+    original extension. To test inextensibility after any arrow, factor a witnessing
     map through fresh intermediate doublets outside the later tester's pin.
-    The second map can then keep its tester row and still send the intermediate
+    The second map can then keep its tester extension and still send the intermediate
     member to the prescribed future tuple.
 - id: tame-rigidity
   holds: [necessary-tame-rigidity-r]
@@ -130,12 +132,12 @@ arguments:
   text: >-
     Replace a witnessing arrow, on the pins of the bound and tester, by a split
     epimorphism $j$ that is a block isomorphism off countable exception sets.
-    A future rigid subrelation with current row $D$ lifts to the rigid relation
+    A future rigid subrelation with actual extension $D$ lifts to the rigid relation
     formed by saturating $\{a\in F_{\rm current}:ja\in D\}$ under maps
     agreeing on the source exception set. Closure under endomaps fixing that
     set follows by factoring them across $j$ to endomaps fixing the target
     subrelation's pin. The lift lies below $F$ and its image under $j$ has
-    exactly row $D$. Rigid coextension makes it the desired subrelation as an
+    exactly extension $D$. Rigid coextension makes it the desired subrelation as an
     entity, so it passes every power tester. Tame Rigidity identifies the
     two candidate power properties at each stage.
 - id: represented-powers-of-the-reals
@@ -143,7 +145,7 @@ arguments:
   choice: free
   writeup: symmetric-integer-paired-stages
   text: >-
-    At each relational type the profiles testing membership of the target stage in a subset of the integers give continuum-many labels preserved distinctly by every transport. Arbitrary sets of labelled tuples and all their powers have equivariant target-only rows with empty pin, giving a rigid real number structure and its represented powers. At individual type a countable pin for any proposed structure, enlarged by partners and all singletons, contains every individual fixed by its pointwise block stabilizer. It contains the standard successor iterates, whose set is an admitted inductive property, so these are all the numbers. The stabilizer fixes every real by extensionality. Fullness would put a different individual in the countable pin for every subset of the numbers, since every such subset is an admitted current row.
+    At each relational type the profiles testing membership of the target stage in a subset of the integers give continuum-many labels preserved distinctly by every transport. Arbitrary sets of labelled tuples and all their powers have equivariant target-only extensions with empty pin, giving a rigid real number structure and its represented powers. At individual type a countable pin for any proposed structure, enlarged by partners and all singletons, contains every individual fixed by its pointwise block stabilizer. It contains the standard successor iterates, whose set is an admitted inductive property, so these are all the numbers. The stabilizer fixes every real by extensionality. Fullness would put a different individual in the countable pin for every subset of the numbers, since every such subset is an admitted actual extension.
 - id: necessary-individual-infinity
   holds: [necessary-axiom-of-infinity-e]
   choice: free
@@ -151,10 +153,10 @@ arguments:
   date: '2026-11-27'
   text: >-
     At each target stage take the set of the denotations of the standard
-    Frege numerals counting individuals. These target-only rows have empty
+    Frege numerals counting individuals. These target-only extensions have empty
     pin and are equivariant, since every target block automorphism fixes
     the denotation of every closed numeral. The resulting current inductive
-    row contains zero and all successors of its members, so every current
+    extension contains zero and all successors of its members, so every current
     finite cardinality belongs to that set. No standard numeral counts the
     universal property of the uncountable individual domain. This proves the
     Axiom of Infinity at $e$ at every accessible stage.
@@ -188,11 +190,11 @@ arguments:
   date: '2026-11-27'
   writeup: transversals-from-intersecting-supports
   text: >-
-    Two pointwise supports for a current extension have an intersection which
+    Two pointwise supports for an actual extension have an intersection which
     still supports it, by extending permutations on spare blocks. Take the
     union of the images of the extension by all automorphisms agreeing with
     the coefficient on some support, using the identity monoid coordinate
     and the current target. Intersecting supports shows that each support
     pins this representative. Its assignment is equivariant and its current
-    row recovers the extension. The family of these representatives is thus
-    an invariant current row selecting one entity per coextension class.
+    extension recovers the extension. The family of these representatives is thus
+    an invariant actual extension selecting one entity per coextension class.

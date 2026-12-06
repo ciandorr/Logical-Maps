@@ -1,0 +1,111 @@
+id: generic-labelled-classes
+name: Generic labelled classes
+
+about: >-
+  A [[roots-and-entrances|root]], here called the source, whose propositions come from forcing. Over a
+  countable transitive ground, finite conditions force a partition of a countably infinite set of labels
+  into infinitely many infinite classes, each carrying a Cohen real. A source entity's
+  [[tagged-tuples|actual extension]] takes values in the algebra of regular open sets
+  [[pins-and-supports|supported]] by finitely many labels, read at a generic filter, and the finite
+  permutations of the labels act as [[loops-and-returns|loops]] at the source. Besides its actual extension, a source entity has coordinates at the targets
+  of the source's [[roots-and-entrances|entrances]].
+
+
+  The members vary those entrances: into an external ultrapower of an auxiliary permutation model, or
+  into two group components that disagree about arithmetic (as in
+  [[coalesced-analytic-agreement-disagreeing-arithmetic]]); the individuals (one, or the labels and a
+  fixed point, a generated variant); and the interpretation of Σ. The construction is OpenAI Codex's
+  (GPT-6), prompted by Daniel Kodsi. Compare [[roots-over-internal-hierarchies]], whose roots enter
+  components with disagreeing arithmetic without the forcing.
+
+
+# Made a group on 1 December 2026 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, from
+# symmetric-cohen-classes-with-new-numbers and symmetric-cohen-classes-disagreeing-arithmetic, which
+# share the source: finitely supported Boolean-valued actual extensions over a generic partition of
+# labels into Cohen-real-labelled classes, with the finite label permutations as loops. They differ in
+# their exits (an ultrapower of the auxiliary model, or two arithmetic components) and in Σ.
+# symmetric-cohen-classes-infinite-individuals, the first construction with labels and a fixed point
+# for individuals (its write-up's last section), is folded into the first member as its variant with
+# individuals labels. The members' arguments, each specific to its exits, stay their own. Members
+# ordered: the one-exit construction first, the other being built on it.
+
+definition: >-
+  Choose a countable transitive ground by collapsing a countable elementary substructure of a large
+  $H_\kappa$. Finite diagrams on a countably infinite set $A$ of labels force a partition into
+  infinitely many infinite classes with a Cohen real on each class. Take the finitely supported ground
+  regular opens $B$, and a ground-generic filter for current truth. The
+  [[loops-and-returns|loops]] at the source, the model's [[roots-and-entrances|root]], are the finite
+  permutations of the labels. At a relational type a source entity has a ground finitely
+  [[pins-and-supports|supported]] [[tagged-tuples|actual extension]] on source arguments with values in $B$,
+  read at the generic, on which the loops act; and further coordinates for the
+  [[roots-and-entrances|entrances]], which the loops act on or fix as stated.
+  {{entrances}} {{individuals}} {{sigma}} Evaluate at the source.
+
+parameters:
+  entrances:
+    text: What the source's entrances lead to, and what a source entity has there besides its current
+      extension.
+    values:
+      ultrapower:
+        text: >-
+          In an auxiliary one-object model the finite permutations act on all supported $B$-valued
+          relations on the lower sorts. At the source pair an actual extension with the germ, modulo a ground
+          nonprincipal ultrafilter $U$, of a supported ground sequence of auxiliary relations. The
+          proper arrows read this sequence in an external ultrapower of the auxiliary model by an
+          ultrafilter extending $U$, followed by any ultrapower permutation.
+        brief: one entrance, into an external ultrapower of the auxiliary permutation model
+        meets:
+          entrances-take-the-labels: >-
+            The auxiliary model and its ultrapower can take the labels and a fixed point for their
+            individuals, the ultrapower receiving them diagonally.
+      two-arithmetics:
+        text: >-
+          Two countable one-object group components with singleton individuals and no real structures
+          disagree on the consistency of the arithmetical consequences of a fixed recursive action
+          theory at propositional type; their codes are put in the ground before the generic is chosen.
+          A source entity adds the two old coordinates independently, and the source permutation loops
+          fix them. There is an entrance to each component, absorbing the source loops.
+        brief: entrances to two group components disagreeing about arithmetic
+  individuals:
+    text: The individuals.
+    generate: true
+    default: singleton
+    values:
+      singleton:
+        text: Individuals form a singleton at every point.
+        label: one individual
+        brief: a single individual everywhere
+      labels:
+        text: >-
+          The source and auxiliary individual sort is all labels and one fixed point. The group permutes
+          the labels and fixes the point, and the proper map on individuals is diagonal.
+        label: labels and a fixed point as individuals
+        brief: the labels and one fixed point, so infinitely many individuals
+        requires: [entrances-take-the-labels]
+  sigma:
+    text: The interpretation of Σ.
+    values:
+      bottom: Individual names denote the fixed individual and relational names denote bottom.
+      top: Relational names denote top and individual names the sole individual.
+
+conditions:
+- id: entrances-take-the-labels
+  text: >-
+    The entrances lead into models whose individual sort can be the labels and a fixed point, with the
+    label permutations acting on it.
+
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: Appendix D, Definitions D.1–D.3 and Proposition D.4; Appendix E, coalesced sums
+
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): added `about`; "exit" is now
+# "entrance" throughout the definition (parameter `exits` renamed `entrances`, condition
+# exits-take-the-labels renamed entrances-take-the-labels), with glossary links. Kept separate from
+# stitched-forcing and homogeneous-forcing-with-free-words: the forcing here supplies the scalars of one
+# source object rather than moving between universes.
+order:
+- symmetric-cohen-classes-with-new-numbers
+- symmetric-cohen-classes-disagreeing-arithmetic
+
+arguments: []

@@ -16,24 +16,28 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendix D, action models.
-definition: >-
-  In the periodic integer entrance take the same countable individual domain
-  at both objects, with a distinguished fixed point and one cyclic orbit of
-  each order at least two. The entrance acts identically on individuals.
-  The source has periodic pairs of rows and the terminal is full and classical.
+group: periodic-integer-entrances
+settings:
+  individuals: finite-cycles
+purpose: >-
+  The variant of [[periodic-integer-entrance]] with the same countable domain of finite cycles at
+  both objects: the atom, union and rigidity verdicts are unchanged, and individual Infinity and
+  Second-Order Analytic Necessitism now hold.
+# Joined the group periodic-integer-entrances on 1 December 2026 (Claude Opus 5.5, prompted by
+# Cian Dorr); its definition is the group's at this setting.
 arguments:
-- id: periodic-rows
+- id: periodic-extensions
   holds: [necessary-atoms-are-strong-atoms-r, necessary-self-atoms-are-strong-atoms-r, necessary-strong-atomicity-t, necessary-strong-actuality, necessary-truths-are-nd-necessary, necessary-boolean-completeness-r, necessary-rigid-comprehension-r, necessary-tame-rigidity-r, necessary-barcan-t, necessary-transversal-r]
   fails: [self-atomicity-r, atomicity-r, rigid-power-r, weakly-rigid-power-r, rigid-rigidity-r, weakly-rigid-weak-rigidity-r, barcan-relational, transversal-choice-r, relational-choice-r]
   choice: free
   writeup: periodic-integer-entrance
   text: >-
-    Both rows have finite orbit. Every nonsingleton orbit splits under a
+    Both extensions have finite orbit. Every nonsingleton orbit splits under a
     smaller finite-index subgroup, so the atoms remain strong. The subset
     choosing the zero element of every terminal cycle has an infinite orbit.
     That orbit admits no self-atom, and the subset itself is a new rigid
     subproperty of the transported universal individual property. Families
-    have periodic unions and exact image rows give rigid comprehension.
+    have periodic unions and exact image extensions give rigid comprehension.
 - id: fixed-labels
   holds: [necessary-axiom-of-infinity-e, second-order-analytic-necessitism, arithmetic-necessitism, necessity-of-arithmetic]
   fails: [forcing-possibilism]
@@ -42,7 +46,7 @@ arguments:
   text: >-
     Unions of whole cycles give continuum many distinct fixed labels,
     which pass up the relational types. Their source copies project to the
-    corresponding labels and every relation on them has exact rigid rows.
+    corresponding labels and every relation on them has exact rigid extensions.
     These provide an ordinary continuum with all its represented powers.
     Both countable individual domains are infinite and their current Frege
     numbers are standard. The finite scalar algebra still omits a small

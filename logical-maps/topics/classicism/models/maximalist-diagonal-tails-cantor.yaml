@@ -1,5 +1,5 @@
 id: maximalist-diagonal-tails-cantor
-name: Diagonal tails with Maximalist exits at a Cantor point
+name: Diagonal-tail core with absorbing entrances, evaluated at a Cantor point
 certificate:
   source_id: misc
   produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Additional GPT-6 researchers independently checked the choice obstructions, componentwise semantics and representation of small Boolean algebras.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, supported diagonal-tail core with Maximalist and Boolean-valued exits.
 - GPT-6 Astra (OpenAI), prompted by Cian Dorr, on supported diagonal tail permutations, 30 October 2026.
@@ -26,4 +26,7 @@ references:
 group: diagonal-tails-with-maximalist-exits
 settings:
   point: cantor
+purpose: >-
+  The same interpretation as [[maximalist-diagonal-tails-fixed]] at a Cantor point, where signature
+  Possibility+ holds while even Transversal fails.
 arguments: []

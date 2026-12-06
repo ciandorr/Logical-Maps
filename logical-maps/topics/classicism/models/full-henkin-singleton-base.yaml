@@ -14,7 +14,7 @@ source_names:
 - Classicism
 references:
 - paper: bacon-dorr-classicism
-  role: proof
+  role: origin
   locator: §3.2, Definition 3.6 and Proposition 3.7, pp. 47–48; §1.4, n. 18, p. 16
 
 group: henkin

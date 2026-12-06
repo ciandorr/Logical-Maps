@@ -20,24 +20,19 @@ references:
 - paper: bacon-modalized-domains-2026
   role: proof
   locator: Theorem C; Theorem 6.8 and Corollary 6.9, p. 29
+purpose: >-
+  Varies [[modalized-cohen-cloud]] by a cloud over every complete Boolean algebra below a singular
+  strong limit, giving arbitrarily large models (Corollary 6.9) with the same choice and comprehension
+  principles; CH is contingent, and revised Mathematical Possibilism, once conjectured here, fails.
 group: modalized-atomless-cloud
+meets:
+  cohen-factor: The family contains the Cohen algebra, of cardinality $2^{\aleph_0}<\mu$.
 settings:
-  family: Fix a strong limit cardinal μ>ω with cf(μ)=ω. Use one representative of every nontrivial complete
+  assembly: cloud
+  family: In place of the Cohen algebra of [[modalized-cohen-cloud]], fix a strong limit cardinal μ>ω with cf(μ)=ω. Use one representative of every nontrivial complete
     Boolean algebra of cardinality <μ (Definition 6.4).
+# necessity-of-analysis-constructible: merged on 1 December 2026 into the group's shared argument.
 arguments:
-- id: necessity-of-analysis-constructible
-  when: {universe: constructible}
-  fails: [necessity-of-analysis]
-  choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, independently checked by a second GPT-6 agent
-  date: '2026-11-26'
-  writeup: modalized-cloud-analysis
-  text: >-
-    The Cohen algebra has size below the strong limit $\mu$ and occurs as a factor. The parameter-free analytical
-    sentence that every real is constructible holds at the isolated root built in $L$.
-    The Cohen factor forces a nonconstructible real. At type $et$ there is a real number
-    structure at the root and a forced one in that factor, so neither necessity disjunct
-    holds. In an arbitrary ground universe the verdict depends on its analytical theory.
 - id: mathematical-possibilism
   holds: [forcing-possibilism]
   by: OpenAI Codex (GPT-6), prompted by Andrew Bacon
@@ -48,10 +43,12 @@ arguments:
     date: '2026-11-26'
     by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
     reason: >-
-      The ordinal thresholds below give the reverse cardinal bound. The original named conjecture
-      and its resolution are retained in [[modalized-lottery-cloud-conjectured]].
+      The ordinal thresholds below give the reverse cardinal bound. The conjecture that the model
+      satisfies revised Mathematical Possibilism (Andrew Bacon and Claude Opus 5.5, 21 October 2026,
+      recorded as a separate conjectured model) is thereby refuted; that record was removed on
+      1 December 2026.
   text: >-
-    The lottery represents all complete Boolean algebras of size below μ. To obtain the revised verdict it suffices to prove that the root inexact ordinal carrier has size below μ. Then any carrier of size at least μ contains a subset of size μ, strictly larger than H and power-closed by strong limit and full current extensions. The strict-propositional-smallness calculation alone does not give the ordinal bound.
+    The lottery represents all complete Boolean algebras of size below μ. To obtain the revised verdict it suffices to prove that the root inexact ordinal carrier has size below μ. Then any carrier of size at least μ contains a subset of size μ, strictly larger than H and power-closed by strong limit and full actual extensions. The strict-propositional-smallness calculation alone does not give the ordinal bound.
 
 - id: revised-small-unrepresentable
   fails: [forcing-possibilism]
@@ -79,6 +76,40 @@ arguments:
     there iff the point forces it. The points of the first component force a real number structure of
     sets of naturals satisfying $\neg\mathrm{CH}$, those of the second one satisfying CH; the root sees
     both, so neither disjunct of Non-contingency of CH holds at type $e\to t$.
+# Added 3 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): the record leaves open the ground
+# universe, and the analytical verdicts depend on it.
+- id: analysis-depends-on-the-universe
+  when: {universe: zfc}
+  can_hold: [necessity-of-analysis]
+  can_fail: [necessity-of-analysis]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-03'
+  text: >-
+    The ground universe $V$ is an arbitrary model of ZFC, and $\mu$ any strong limit of countable
+    cofinality there. At the root, every actual extension on the identity classes of the existing
+    entities is available, so the root read at the root is the full hierarchy of $V$ over its
+    domains; at a point of the component with algebra $B$ the model is the full $B$-valued model over
+    $\omega$, whose type hierarchy is that of $V^B$, so a formula about real number structures holds
+    there iff the point forces it (see the argument ch-contingent). So a first-order analytical
+    sentence holds in every real number structure at the root, or in none, according as it holds in
+    the second-order arithmetic of $V$, and at a point according as the point forces it to hold in
+    that of $V^B$. Built in $L$, Necessity of Analysis fails: that is
+    [[modalized-lottery-cloud-universe-constructible]], by the group's argument
+    necessity-of-analysis-constructible. Built in a universe with a proper class of Woodin cardinals,
+    if there is such a model of ZFC, it holds: every first-order analytical sentence is projective, and
+    by Woodin's projective absoluteness has the same truth value in $V$ and in every set-generic
+    extension, so it is forced by $1$ in each component exactly when it is true in $V$, and each
+    instance holds at the root and at every cloud point.
+- id: infinity-t
+  holds: [axiom-of-infinity-t]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, checking a proposal made in a survey of filling-in
+    verdicts the same day
+  date: '2026-12-03'
+  text: >-
+    As in [[modalized-cohen-cloud]]'s argument infinity-t, with the $2^\mu$ propositions at the root,
+    whose identity there is literal.
 notes: There are 2^μ propositions at the root and 2^ℵ₀ rigid properties of individuals up to root identity.
   Choosing μ above any prescribed cardinal gives the unbounded-size assertion of Corollary 6.9. The original source uses strict propositional smallness. This model implements
   the paper’s full modalized-domain semantics. Bacon’s handout of 19 October 2026 presents the same frame,

@@ -19,31 +19,38 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: §3.6 and Appendix E, pp. 62–64 and 80–83
+purpose: >-
+  Combines Possibility+ for the signature and Weakly Rigid Power, from the finite descriptor
+  support of [[coalesced-finite-support-rigid-root]], with swappable pairs that refute Relational
+  Choice; Boolean Completeness at $t$ fails.
 group: coalesced-sums
 settings:
-  root-arrows: pointed-exits
+  root-arrows: component-entrances
   sigma: construction
   construction: >-
     Extend the public signature by a label and two option names for each natural number, and the
     fresh auxiliary predicates of the finite descriptor support construction, as well as
-    countably many free auxiliary proposition names. The pointed theory
-    $T$ requires each auxiliary predicate to miss every matching closed tuple necessarily. Use a
-    $T$-complete family of old components closed under all independent swaps of option names.
-    Include full two-world S5 components of each positive finite individual size, with all
-    individual names coinciding and all relational names bottom.
-    The root individuals are the individual names. Every relational symbol has its own old
-    descriptor and empty current row. Evaluate at the root in the public reduct.
+    countably many free auxiliary proposition names. The theory $T$ requires each
+    auxiliary predicate to miss every matching closed tuple necessarily. Use a $T$-complete
+    family of old components closed under all independent swaps of option names. Include full
+    two-world S5 components of each positive finite individual size, with all individual names
+    coinciding and all relational names bottom. The root individuals are the individual names.
+    Every relational symbol has its own old descriptor and empty actual extension. Evaluate at the
+    root in the public reduct. It combines the finite descriptor support of
+    [[coalesced-finite-support-rigid-root]] with the swappable pairs of
+    [[coalesced-swappable-pairs-root]].
   domains:
     text: >-
-      Pair each closed old descriptor with any current tuple row fixed by all swaps that fix
+      Pair each closed old descriptor with any actual extension fixed by all swaps that fix
       some finite set of pair indices. Permuting option names acts on descriptors and permutes
-      the copies of the components. Each lambda has a finitely supported current row by
+      the copies of the components. Each lambda has a finitely supported actual extension by
       equivariance, and its trace on old arrows is given by substitution of its parameters'
       descriptors.
 meets:
   complete-components: >-
     All auxiliary predicates can be bottom and the additional individual names are free; every
     consistent public sentence occurs at a designated point.
+sigma_scope: "any Σ"
 arguments:
 - id: signature-possibility
   holds: [possibility-plus-signature-r]
@@ -59,7 +66,7 @@ arguments:
   date: '2026-11-27'
   writeup: supported-pairs-descriptor-powers
   text: >-
-    The empty-row ghosts, full-row tests and finite unions of tuple-haecceities used in the
+    The empty-extension ghosts, full-extension tests and finite unions of tuple-haecceities used in the
     finite descriptor support proof are all finitely supported. The unrestricted secondary
     root still witnesses the required consistent sentences. The local power proof and the
     unary-ghost counterexample to propositional Barcan therefore apply.
@@ -73,7 +80,7 @@ arguments:
     A supported choice from the two options at each label would be fixed by a swap outside
     its support, contradicting uniqueness. At each property type the properties with bottom
     old descriptor furnish an invariant set of representatives for coextension. The standard
-    numerals form an invariant inductive current row and none counts all current individuals.
+    numerals form an invariant inductive actual extension and none counts all current individuals.
 - id: missing-non-fregean-join
   fails: [boolean-completeness-t]
   by: OpenAI GPT-6, prompted by Daniel Kodsi
@@ -92,7 +99,7 @@ arguments:
   writeup: supported-pairs-descriptor-powers
   text: >-
     Conjunction with a fresh free propositional name or its complement splits any nonzero
-    old descriptor at every relational type. Thus each root atom is a singleton current row
+    old descriptor at every relational type. Thus each root atom is a singleton actual extension
     with bottom old trace, so it is strong. The propositional algebra has only one atom and
     no four-element principal interval. The four-element Boolean algebra on fixed individual
     labels is revised-small: a nonempty finite collection of size $k$ cannot code all the

@@ -1,5 +1,5 @@
 id: stone-terminals-standard-arithmetic
-name: 'Stone terminals with infinite individuals and standard arithmetic'
+name: Stone terminals with infinite individuals and ordinary terminals only
 certificate:
   source_id: misc
   produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
@@ -18,8 +18,15 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendices D and E, action models and coalesced sums.
-group: stone-terminals-infinite-individuals
+group: stone-terminal-roots
 settings:
-  frame: identity
-  components: standard
+  catalogue: representatives
+  terminals: naturals
+  components: none
+  loops: identity
+  names: relational-top
+purpose: >-
+  A model of [[forcing-possibilism]] in which individuals are necessarily infinite and propositional
+  Boolean Completeness and the Barcan Formula are necessary, while [[arithmetic-necessitism]] and
+  [[necessity-of-second-order-analysis]] hold.
 arguments: []

@@ -21,13 +21,19 @@ references:
   role: background
   locator: Definitions 15–18, p. 8; Proposition 20
   note: Symmetric ideally-full models, of which this is one.
+purpose: >-
+  An entrance to [[symmetric-qualitative-links]] showing that Rigid Comprehension, Weakly Rigid
+  Power, Atomicity, Relational Choice and □Strong Actuality do not make Tame Rigidity necessary.
 group: symmetric-ideally-full
 settings:
-  construction: 'A symmetric ideally-full model on two objects. The tail $B$ has the pinning base, arrows and
-    symmetry group of symmetric-qualitative-links, together with one further point $d$, fixed by every arrow
-    and every symmetry and in the image of no other point. The entrance $A$ has pinning base $\{*\}$, trivial
-    symmetry group and the ideal of finite sets, and one arrow $i:A\to B$, sending $*$ to $d$, so that
-    $m\circ i=i$ for every arrow $m$ out of $B$; there are no arrows from $B$ to $A$. Evaluation point: $1_A$.'
+  frame: finite-pins
+  construction: >-
+    A symmetric ideally-full model on two objects. The tail $B$ has the pinning base, arrows and
+    symmetry group of [[symmetric-qualitative-links]], together with one further point $d$,
+    fixed by every arrow and every symmetry and in the image of no other point. The entrance $A$
+    has pinning base $\{*\}$, trivial symmetry group and the ideal of finite sets, and one arrow
+    $i:A\to B$, sending $*$ to $d$, so that $m\circ i=i$ for every arrow $m$ out of $B$; there
+    are no arrows from $B$ to $A$. Evaluation point: $1_A$.
   individuals: singleton
   sigma: top
 meets:

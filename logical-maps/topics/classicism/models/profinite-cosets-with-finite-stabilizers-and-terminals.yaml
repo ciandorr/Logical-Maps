@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Two other OpenAI Codex (GPT-6) agents, prompted by Daniel Kodsi, independently checked the free tail orbits, absence of a necessary selector and the terminal extension, 27 November 2026.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, free tail orbits with stabilizers moving the required choice at unbounded bits, 27 November 2026.
 - The profinite Boolean models provide the supported S5 type interpretation and the fixed-code real structures.
@@ -18,11 +18,28 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendix D, action models.
-definition: >-
-  Extend the profinite coset cluster with one independent classical
-  singleton-individual terminal for each natural number. Every core world
-  has one entrance to every terminal. Each core relation has its supported
-  core table and an arbitrary whole value at each terminal. Evaluate in the regular orbit.
+# Revised 3 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): moved from the standalone models
+# into externally-supported-action-models, with a frame of its own (its terminals break the one-cluster
+# premises of the `profinite` frame's shared arguments, all of which are gated to that frame); its
+# definition became the frame and details settings.
+group: externally-supported-action-models
+settings:
+  frame:
+    text: >-
+      The worlds of [[profinite-cosets-with-finite-stabilizers]] (one regular orbit of the Cantor group
+      and, for each $n$, the coset space of the $n$th order-two subgroup) form the core, an S5 cluster
+      with one individual and exactly one arrow between any two of its worlds. Add, for each natural
+      number, one independent classical [[terminals|terminal]] with a single individual, and give every
+      core world one entrance to every terminal. The Cantor group acts on the core worlds as in
+      [[profinite-cosets-with-finite-stabilizers]] and fixes the terminals.
+  details: >-
+    A core relation is admitted when its extension at the core arrows is supported by finitely many
+    bits, as in [[profinite-cosets-with-finite-stabilizers]]; its extension at each terminal is
+    arbitrary. Evaluate at the identity of the regular orbit.
+purpose: >-
+  Adds classical exits to [[profinite-cosets-with-finite-stabilizers]], keeping its necessary
+  well-orders, transversals and failure of Intensional Choice while adding genuine strong atoms at
+  every relational type and revised Mathematical Possibilism.
 arguments:
 - id: all-current-graphs
   holds: [necessary-well-ordering-r, necessary-transversal-choice-r, necessary-relational-choice-r, necessary-barcan-r]
@@ -31,7 +48,7 @@ arguments:
   text: >-
     At each core point a sufficiently deep tail group acts freely on its orbit,
     so every external set of current tuples extends equivariantly there. These
-    rows give local well-orders and selectors at every stage. Every transport
+    extensions give local well-orders and selectors at every stage. Every transport
     is onto at every type.
 - id: incompatible-local-choices
   fails: [intensional-choice-r, modal-well-ordering-r]
@@ -58,6 +75,6 @@ arguments:
   writeup: free-tail-orbits-and-intensional-choice
   text: >-
     Single-tuple deletion tests force every weakly rigid relation to have the
-    same core row at every site and exactly its projection at each terminal.
+    same extension at core arrows at every site and exactly its projection at each terminal.
     For a subrelation at one terminal, take its inverse image in that supported
-    core row and use exact terminal projections. This supplies a rigid lift.
+    extension at core arrows and use exact terminal projections. This supplies a rigid lift.

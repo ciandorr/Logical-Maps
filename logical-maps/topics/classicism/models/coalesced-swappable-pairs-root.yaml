@@ -22,6 +22,9 @@ references:
   role: background
   locator: Appendix E, Definition E.2, pp. 80–83
   note: The coalesced sum, here of a single one-world component.
+purpose: >-
+  Separates Relational Choice with Intensional Choice from Modalized Relational Choice: choice
+  holds at the free root while the choice-free component refutes it.
 group: coalesced-sums
 settings:
   root-arrows: distinguished

@@ -18,22 +18,44 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: §3.5, pp. 59–61
-definition: >-
-  At a fixed set-sized signature take the product of the two-object retraction
-  $r\mathop{\longrightarrow}^{h}s\mathop{\longrightarrow}^{j}r$, $jh=1_r$ and
-  $hj\ne1_s$, with the direct sum of one group of order two per constant.
-  At $r$ the individuals are a fixed element and a disjoint pair for each individual
-  name. At $s$ add one new element which $j$ sends to the fixed element.
-  The group generators exchange their own individual pair when present.
-  Relations at each object have unrestricted rows at every outgoing arrow.
-  Evaluate at $r$, with the interpretation of the signature in the write-up.
+group: full-action-models
+# Joined the group full-action-models on 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr):
+# its definition, which was
+#   At a fixed set-sized signature take the product of the two-object retraction
+#   $r\mathop{\longrightarrow}^{h}s\mathop{\longrightarrow}^{j}r$, $jh=1_r$ and $hj\ne1_s$, with the
+#   direct sum of one group of order two per constant. At $r$ the individuals are a fixed element and
+#   a disjoint pair for each individual name. At $s$ add one new element which $j$ sends to the fixed
+#   element. The group generators exchange their own individual pair when present. Relations at each
+#   object have unrestricted extensions at every outgoing arrow. Evaluate at $r$, with the interpretation of
+#   the signature in the write-up.
+# became the settings below, the interpretation of Σ taken from the write-up; the full-model
+# conditions are the group's. Its category is built from its signature, so it has no variants.
+settings:
+  construction: >-
+    Fix a set-sized signature Σ. The category is the product of the two-object retraction
+    $r\mathop{\longrightarrow}^{h}s\mathop{\longrightarrow}^{j}r$, with $jh=1_r$ and $hj\ne1_s$ (the
+    category of [[full-two-object-retract]]), with the one-object group
+    $G=\bigoplus_{c\in\Sigma}C_2$, one group of order two per constant: arrows carry a group element,
+    and composition adds the labels. Evaluated at $r$.
+  individuals:
+    text: >-
+      Individuals, fixed for this record: at $r$, a fixed base element and a disjoint pair of
+      partners for each individual name; at $s$, these together with one new individual $*$, $h$
+      including the old ones and $j$ sending $*$ to the base element. The generator of $G$ for an
+      individual name exchanges that name's two partners and fixes everything else.
+  sigma:
+    text: >-
+      Interpretation of Σ, fixed for this record (write-up): an individual name denotes its first
+      partner at $r$; a relational name $c$ denotes the entity whose extension is full at the arrows whose
+      label has $c$-bit one and empty at the others.
+purpose: >-
+  Built for Independence and Functional Choice, for every admitted set-sized signature, at a point
+  where the Barcan Formula fails at individual type and distinctness is necessary at every type.
 meets:
-  full-action-model: Every relational type contains all profiles of rows on outgoing arrows at both objects.
-  full-model: All typed intensions are present at both objects.
-  extensionally-full: Each current set of tuples can be assigned as the identity row.
   retractions: Every arrow out of the designated root is a split monomorphism, including each with a group label.
   noninvertible-retracted-arrow: The entrance with the neutral group label has left inverse $j$ and its other composite is the proper idempotent $hj$.
   nonepic-arrow: The distinct target maps $1_s$ and $hj$, both with neutral group label, agree after $h$.
+sigma_scope: "any set-sized Σ"
 arguments:
 - id: independent-constants
   holds: [independence-signature-r]
@@ -50,8 +72,8 @@ arguments:
   text: >-
     Choose an output for each current input of a serial relation. Each outgoing
     arrow injects the current inputs, since it has a left inverse. In the
-    operation's row at that arrow prescribe the transported output for each
-    such transported input. These rows yield a full operation returning the
+    operation's extension at that arrow prescribe the transported output for each
+    such transported input. These extensions yield a full operation returning the
     chosen outputs as entities.
 - id: barcan
   fails: [barcan-r]
@@ -59,5 +81,5 @@ arguments:
   writeup: full-retraction-independent-constants
   text: >-
     At each arrow let an individual property have exactly the transported root
-    individuals as its row. Each current individual necessarily satisfies it,
+    individuals as its extension. Each current individual necessarily satisfies it,
     but the new individual at $s$ fails it at $h$.

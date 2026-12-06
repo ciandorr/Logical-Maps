@@ -22,25 +22,31 @@ references:
   locator: Theorem 3.23, §3.4, p. 57; Appendix D, pp. 73–74; Appendix E, pp. 80–83
   note: Soundness and completeness of action models for C (Theorem 3.23) supply the consistency of T and the component; the root is pinned down by finite sets
     of constants as in coalesced-pinned-substitutions-root.
+purpose: >-
+  Shows that □Atomlessness does not give the Necessity of Arithmetic or of Analysis, the one
+  atomless component disagreeing with the root about arithmetic and BF.
 group: coalesced-sums
 settings:
   root-arrows: interpretations-and-substitutions
   sigma: construction
   construction: >-
     Let $T$ be C together with $\Box$Atomlessness, $\Box I^*_e$ and $\Box\neg$BF at type $t$, a
-    recursively axiomatized theory. $T$ holds in finite-support-monotone-maps, which is atomless, fails BF at
-    type $t$, and has infinitely many individuals and the standard numerals as its numbers at $e$ (the property
-    of being a numeral is pinned down by $\emptyset$); it has one object, so its boxes are idle. So $T$ is
-    consistent, by soundness. $T$ proves $I^*_e$, and so the Peano axioms for its numbers at $e$, so by Gödel's
-    second incompleteness theorem $T+\neg\operatorname{Con}(T)$ is consistent, and by the completeness of action
-    models for C (Classicism, Theorem 3.23: every formula consistent with C holds at some world of some action
-    model) it holds at an object $V_2$ of some action model. The single component is that model cut down to the
-    objects reachable from $V_2$, so that every closed sentence keeps its truth value at each object. The root
-    $W_0$ is built over it exactly as in coalesced-pinned-substitutions-root: an arrow $\langle V,I\rangle$ into
-    each object $V$ of the component for each interpretation $I$ of $\Sigma^+$ there, and an arrow from $W_0$ to
-    itself for each type-preserving map of the constants of $\Sigma^+$. Evaluation point: $W_0$, at its identity
-    arrow. Interpretation of Σ as there. The write-up's argument that the root is a model of C does not use the
-    completeness of the family of components, only that each is an action model of C.
+    recursively axiomatized theory. $T$ holds in [[finite-support-monotone-maps]], which is
+    atomless, fails BF at type $t$, and has infinitely many individuals and the standard
+    numerals as its numbers at $e$ (the property of being a numeral is pinned down by
+    $\emptyset$); it has one object, so its boxes are idle. So $T$ is consistent, by soundness.
+    $T$ proves $I^*_e$, and so the Peano axioms for its numbers at $e$, so by Gödel's second
+    incompleteness theorem $T+\neg\operatorname{Con}(T)$ is consistent, and by the completeness
+    of action models for C (Classicism, Theorem 3.23: every formula consistent with C holds at
+    some world of some action model) it holds at an object $V_2$ of some action model. The
+    single component is that model cut down to the objects reachable from $V_2$, so that every
+    closed sentence keeps its truth value at each object. The root $W_0$ is built over it
+    exactly as in [[coalesced-pinned-substitutions-root]]: an arrow $\langle V,I\rangle$ into
+    each object $V$ of the component for each interpretation $I$ of $\Sigma^+$ there, and an
+    arrow from $W_0$ to itself for each type-preserving map of the constants of $\Sigma^+$.
+    Evaluation point: $W_0$, at its identity arrow. Interpretation of Σ as there. The write-up's
+    argument that the root is a model of C does not use the completeness of the family of
+    components, only that each is an action model of C.
   domains:
     text: >-
       As in coalesced-pinned-substitutions-root, intensions over the arrows out of $W_0$ pinned down
@@ -53,6 +59,7 @@ meets:
     BF at type $t$. It holds at $W_0$ by the group's argument substitution-root, and it fails at every
     object of the component, by $\Box\neg$BF (type t) at $V_2$, every object of the component being
     reachable from $V_2$.
+sigma_scope: "any countable Σ"
 arguments:
 - id: atomlessness
   holds:

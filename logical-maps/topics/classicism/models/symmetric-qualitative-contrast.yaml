@@ -28,11 +28,16 @@ references:
 
 # migration: the definition is the old description without its verdict sentence, then the notes'
 # interpretation of Σ.
+purpose: >-
+  Bacon and Dorr's precursor of the symmetric ideally-full models, recorded for the failure of
+  Relational and Functional Choice at $W_0$ under C5, Rigid Comprehension and Boolean
+  Completeness, separating Plenitude from Functional Choice.
 group: symmetric-ideally-full
 # migration (2 October): the old definition is the group's, completed by these settings: `construction`
 # is its first paragraph, verbatim; its interpretation of Σ is one of the group's values.
 # migration (3 October): recorded at the group's defaults, Σ top and the base as the individuals; the individuals were the base already.
 settings:
+  frame: finite-pins
   construction: >-
     Appendix D, p. 79, the final construction, the paper’s precursor of the symmetric ideally-full
     models of Dorr’s draft (Definitions 15–18, p. 8): the base has two objects $W_0$ and $W_1$, both
@@ -48,6 +53,16 @@ settings:
   individuals: base
   sigma: top
 meets:
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
+  # independent-pair.
+  independent-pair: >-
+    Among the arrows $W_0\to W_1$, permutations, at whose target the symmetry group is trivial:
+    $p:=\{h:h0=0\}$ and $q:=\{h:h1=0\}$, pinned down by $\{0\}$ and $\{1\}$, disjoint by
+    injectivity. $k:=(0\,1)$ and $k':=(0\,1\,2)$ (sending $0\mapsto1\mapsto2\mapsto0$) agree at $0$,
+    so $k\cdot p=k'\cdot p$ (arrows agreeing on a set that pins a proposition down transport it
+    alike, every $j\circ k$ agreeing with $j\circ k'$ there), and $k\in q\not\ni k'$; $l:=1$ and
+    $l':=(0\,2)$ agree at $1$, so $l\cdot q=l'\cdot q$, and $l\in p\not\ni l'$. Here $k,k',l,l'$ are
+    arrows $W_0\to W_1$; an arrow into $W_0$, or a composite with it, is in neither.
   infinitely-many-individuals-everywhere:
     when: {individuals: base}
     text: >-
@@ -89,8 +104,8 @@ arguments:
   text: >-
     Actuality gives Transversal at the fully symmetric object. At the other object the
     symmetry group is trivial. An externally selected transversal of current coextension
-    is the row of the empty-pin profile using this row at every arrow into that object and
-    the empty row at the symmetric one. Thus both objects satisfy every instance, as in
+    is the extension of the empty-pin profile using this extension at every arrow into that object and
+    the empty extension at the symmetric one. Thus both objects satisfy every instance, as in
     the transfer-boxed argument of symmetric-qualitative-contrast-at-w1. Both choices of
     individual domain have the same two symmetry groups, and the assertion is pure.
 

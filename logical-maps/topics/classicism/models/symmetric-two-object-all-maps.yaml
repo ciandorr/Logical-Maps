@@ -7,7 +7,7 @@ certificate:
   recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 29 October 2026
   checked_by: []
   date: '2026-10-29'
-  lean: stated
+  lean: none
 sources:
 - Cian Dorr, construction of 29 October 2026, in conversation with Claude Opus 5.5 (Anthropic).
 - Andrew Bacon and Cian Dorr, Classicism, draft of 16 May 2023, Appendix D, p. 79 (the unsymmetric model).
@@ -22,14 +22,38 @@ references:
   role: background
   locator: Definitions 15–18, p. 8; Theorem 36, p. 18
   note: Symmetric ideally-full models and the hull theorem.
+purpose: >-
+  Separates Boolean Completeness at every type, □Boolean Completeness at $t$ and BF from □BF at
+  $t$.
 group: symmetric-ideally-full
 settings:
-  construction: 'A symmetric ideally-full model on two objects, $W_0$ with base $\mathbb N$ and $W_1$ with base
-    $\{0\}$, the arrows being all maps between the bases; write $!$ for the arrow $W_0\to W_1$ and $c_n$ for the
-    arrow $W_1\to W_0$ with value $n$. The symmetry group is $\operatorname{Sym}(\mathbb N)$ at $W_0$ and trivial
-    at $W_1$. Both objects carry the ideal of finite sets. Evaluation point: $1_{W_0}$.'
+  frame: finite-pins
+  construction: >-
+    A symmetric ideally-full model on two objects, $W_0$ with base $\mathbb N$ and $W_1$ with
+    base $\{0\}$, the arrows being all maps between the bases; write $!$ for the arrow $W_0\to
+    W_1$ and $c_n$ for the arrow $W_1\to W_0$ with value $n$. The symmetry group is
+    $\operatorname{Sym}(\mathbb N)$ at $W_0$ and trivial at $W_1$. Both objects carry the ideal
+    of finite sets. Evaluation point: $1_{W_0}$. Without the symmetry this is
+    [[finite-support-two-object-all-maps]].
   sigma: top
 meets:
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 3 December 2026, checking a survey's proposal:
+  # with it the group derives full-continuum-everywhere, and the general argument
+  # second-order-analysis-full-continuum applies.
+  infinitely-many-orbits-everywhere:
+    when: {individuals: base}
+    text: >-
+      At $W_0$ the individuals are $\mathbb N$. At $W_1$, whose symmetry group is trivial, type $(et)t$ is infinite: an entity's value at $c_n$ may be any set of finitely pinned entities of type $et$ at $W_0$ invariant under the stabilizer of $n$, a union of its orbits, which are infinitely many (by the size of a finite extension). Identity is literal (finite-extension-properties-everywhere), so a finite union of haecceities has exactly its $n$ entities as its extension at the object's identity, for every $n$; a symmetry preserves the size of that extension, so these properties lie in infinitely many orbits.
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
+  # independent-pair.
+  independent-pair: >-
+    For four points $a,b,c,d$ of $\mathbb N$: $p:=\{h:ha=hb=hc\ne hd\}$ and $q:=\{h:ha=hc=hd\ne
+    hb\}$, among the arrows out of the evaluation object, are symmetric (a symmetry is injective),
+    pinned down by $\{a,b,c,d\}$, and disjoint. With $k:=l:=1$, $k':=\sigma$ exchanging $a,b$ and
+    $l':=\tau$ exchanging $c,d$: $j\circ\sigma\in p$ iff $j\in p$, so $\sigma\cdot p=p$, while
+    $h\circ\sigma\notin q$ for $h\in q$, so $\sigma\cdot q\ne q$; likewise $\tau\cdot q=q$ and
+    $\tau\cdot p\ne p$. $\sigma,\tau$ and maps of $\mathbb N$ with either pattern are arrows $W_0\to
+    W_0$.
   infinitely-many-individuals-eventually-everywhere:
     when: {individuals: base}
     text: >-

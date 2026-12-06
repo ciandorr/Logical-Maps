@@ -1,5 +1,5 @@
 id: functional-choice-over-supported-stages
-name: A Functional Choice root over supported choice and power counterexamples
+name: A split root over bounded partial-injection and permutation stages
 certificate:
   source_id: misc
   produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
@@ -16,12 +16,18 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendix D, action models.
+group: atomic-partial-injection-and-multiset-returns
+settings:
+  stages: supported
+  coefficients: {text: The partial-injection stages allow every partial injection.}
+  returns: one
+  point: root
 definition: >-
-  Individuals are singletons. The root retracts from each of countably many
-  copies of the bounded partial-injection site stage. Two further stages
-  share a permutation group and have an ordinary arrow from its
-  finite-pin stage to its unrestricted stage. Ordinary arrows absorb
-  precomposition by each entrance and postcomposition by each return.
+  The bounded partial-injection stages are those of [[bounded-partial-injections]].
+purpose: >-
+  Built to show Functional Choice at a point from which a point failing Relational Choice, Transversal Choice and
+  Transversal, and another failing both Rigid Power and Weakly Rigid Power, are accessible, with Strong Actuality,
+  Mathematical Possibilism and every self-atom necessarily strong.
 arguments:
 - id: selections-and-local-algebra
   holds: [functional-choice-r, boolean-completeness-r, atomicity-r, strong-actuality, well-ordering-r]
@@ -45,7 +51,7 @@ arguments:
     with infinite coinfinite support pattern. Every transported property
     from the earlier stage is fixed by a finite-set stabilizer. A tester
     for that condition excludes the new rigid subset and passes all old ones.
-- id: countably-many-site-rows
+- id: countably-many-site-extensions
   holds: [forcing-possibilism, second-order-analytic-necessitism, arithmetic-necessitism, necessary-axiom-of-infinity-t]
   choice: uses
   writeup: functional-choice-over-supported-stages
@@ -53,7 +59,7 @@ arguments:
     The singleton-individual ordinal tables give a finite bound. Full root
     extensions detect a power-closed countably infinite subset of every
     infinite carrier. The site atoms realize all finite Boolean algebras.
-    At every relational type the site rows give continuum many distinct
+    At every relational type the extensions at the sites give continuum many distinct
     root labels. Every arrow transports their copies coherently, and sets
     of these labels and all their relations have exact rigid profiles.
 - id: exact-root-images
@@ -62,9 +68,9 @@ arguments:
   writeup: functional-choice-over-supported-stages
   text: >-
     For each current tuple set take its exact direct images at all stages.
-    Transported root labels are pointwise fixed, so these rows are admitted.
+    Transported root labels are pointwise fixed, so these extensions are admitted.
     Every weakly rigid relation is the exact relation on its extension. The
-    current row of a future weakly rigid subrelation of a source bound pulls
+    actual extension of a future weakly rigid subrelation of a source bound pulls
     back to a source tuple set, whose exact images give that very subrelation
     by uniqueness of weakly rigid coextensions.
 - id: all-self-atoms-are-strong
@@ -78,6 +84,6 @@ arguments:
     Root self-atoms are current-only singletons, and a nonzero return coordinate
     in a self-atom elsewhere is a pure return of such a singleton.
     At the partial-injection sites, two finite tags split each occupied identity
-    row. At the supported permutation site an occupied exit splits by two group
+    extension. At the supported permutation site an occupied exit splits by two group
     addresses at the unrestricted site. The remaining ordinary self-atoms
     only undergo invertible transports or become bottom.

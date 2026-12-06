@@ -19,6 +19,8 @@ references:
   role: background
   locator: Appendix E, Definition E.2, pp. 80–83
   note: The coalesced sum, here of two components.
+purpose: >-
+  A small model of the boxed Strong Atomicity and □BF without the Necessity of Arithmetic.
 group: coalesced-sums
 settings:
   root-arrows: distinguished
@@ -29,9 +31,7 @@ settings:
     theorem so is $T+\neg\operatorname{Con}(T)$. Take one-world Henkin models $M_1$ of
     $T+\operatorname{Con}(T)$ and $M_2$ of $T+\neg\operatorname{Con}(T)$, as action models with one object
     and only its identity arrow, and coalesce them at a new root as in Definition E.2. The root''s
-    individuals are the pairs of an individual of $M_1$ and one of $M_2$. Evaluation point: the root.
-    Interpretation of Σ, fixed for this record: every constant of Σ is relational, and each denotes the
-    top element of its type.'
+    individuals are the pairs of an individual of $M_1$ and one of $M_2$. Evaluation point: the root.'
   domains: fullest
 meets:
   two-actual-components: >-
@@ -439,6 +439,33 @@ arguments:
     parts, and quantifiers at the root range over root entities; it holds of $\mathbf 0_e$, passes to
     successors, identity at the root being literal, and excludes the universal property, the root
     individuals being the infinitely many pairs. So the Axiom holds at every world.
+# Added 3 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): the record leaves open which Henkin
+# models of T + Con(T) and of T + ¬Con(T) are taken; some choice of them refutes Non-contingency of CH.
+- id: ch-depends-on-the-components
+  can_fail: [non-contingency-of-ch]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-03'
+  text: >-
+    The record leaves open which one-world Henkin models $M_1$ of $T+\operatorname{Con}(T)$ and $M_2$ of
+    $T+\neg\operatorname{Con}(T)$ are taken, and some choice of them makes CH contingent at the type
+    $\sigma:=((et)t)t$. Let $X$ be the sentence $\forall\mathfrak R\,.\,\operatorname{Real}_\sigma(\mathfrak
+    R)\to\operatorname{CH}(\mathfrak R)$. First, $T+\operatorname{Con}(T)+X$ and
+    $T+\operatorname{Con}(T)+\neg X$ are both consistent: the full standard model on $\mathbb N$, built in
+    $L$, satisfies $T$ (choice holding in $L$), $\operatorname{Con}(T)$ (its numbers being standard) and
+    $X$ (its real number structures at $\sigma$ being isomorphic to the true one, so that $X$ there is CH,
+    true in $L$); built in a Cohen extension where CH fails, it satisfies $\neg X$ instead; and
+    consistency, being arithmetical, is absolute between $V$, $L$ and a forcing extension. Second, $T$
+    does not prove $\operatorname{Con}(T)$ (Gödel's second theorem; $T$ is consistent and recursively
+    axiomatized), so $T+X$ and $T+\neg X$ do not both prove it: for one of them, say $T+Y$ with $Y$ one of
+    $X$ and $\neg X$, the theory $T+\neg\operatorname{Con}(T)+Y$ is consistent. Take $M_2$ a Henkin model
+    of it and $M_1$ a Henkin model of $T+\operatorname{Con}(T)+\neg Y$. Each component has a real number
+    structure at $\sigma$, as in the argument for the failure of the Necessity of Analysis, and all of
+    them at one world are isomorphic, so they agree on CH. The root sees both component worlds; at one
+    of them some real number structure satisfies CH and at the other some falsifies it, so neither
+    $\Box\forall\mathfrak R\,.\,\operatorname{Real}_\sigma(\mathfrak R)\to\operatorname{CH}(\mathfrak R)$
+    nor its negative counterpart holds at the root. Whether some choice of components makes CH
+    non-contingent depends also on the root's own real number structures and has not been checked.
 notes: 'Suggested by Cian Dorr on 19 October 2026 as a small model of the boxed Strong Atomicity
   and □BF without the Necessity of Arithmetic. The root has three atoms, the singletons of its three worlds,
   all strong atoms. The components are one-world extensional Henkin models, and they satisfy Well-Ordering

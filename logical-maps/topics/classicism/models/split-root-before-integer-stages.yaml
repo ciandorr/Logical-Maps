@@ -19,14 +19,18 @@ references:
   role: background
   locator: Appendix D, pp. 400–409
   note: Two-hat necessity and the Barcan formula for 5-necessity.
+group: atomic-partial-injection-and-multiset-returns
+settings:
+  stages: integer
+  coefficients: {text: The stages have no partial-injection coefficients.}
+  returns: one
+  point: root
 definition: >-
-  Take the symmetric integer stages with their paired coefficient sets and
-  one actual individual. At a new source $r$ every old stage has an entrance
-  $h_v$ and a return $j_v$ splitting that entrance. Old arrows absorb
-  entrances on the right and returns on the left. A root relation consists
-  of an unrestricted actual row and one invariant row at each entrance.
-  A relation at an upper stage has the usual ordinary pinned and equivariant
-  profile plus an independent reset value at the root.
+  The stages are those of [[symmetric-integer-paired-stages]], with their modal tests; the root is the split root
+  of [[functional-choice-over-supported-stages]].
+purpose: >-
+  Built to combine Functional Choice, full necessity of distinctness and Strong Actuality with an accessible
+  5-necessity that fails two-hat necessity and a two-hat necessity that fails ND-necessity.
 arguments:
 - id: source-choice-and-actuality
   holds: [functional-choice-r, distinctness-necessary-r, strong-actuality, truth-implies-two-hat-necessity, well-ordering-r]
@@ -36,9 +40,9 @@ arguments:
     Every entrance has a left inverse and fixes its parameters under the
     entire target symmetry group. Specify an operation separately at the
     injected source inputs in each target and at the unrestricted current
-    row. The identity-only source truth transports to the sole-return
+    extension. The identity-only source truth transports to the sole-return
     atom, and any upper entrance has a true ordinary test permanently
-    extinguished by that return. Current row fullness admits well-orders.
+    extinguished by that return. Actual extension fullness admits well-orders.
 - id: upper-modal-separations
   fails: [necessary-five-implies-two-hat-necessity, necessary-two-hat-implies-nd-necessity]
   choice: free
@@ -62,7 +66,7 @@ arguments:
     orbit-deletion tester. A future weakly rigid subrelation of a source
     bound pulls back to a source subset with identical transported
     extension, hence with identical transported entity. Joins are ordinary
-    coordinate unions of invariant rows. The scalar testing words at an
+    coordinate unions of invariant extensions. The scalar testing words at an
     upper stage is absent from the entrance image.
 - id: mathematical-possibilism
   holds: [forcing-possibilism]
@@ -82,7 +86,7 @@ arguments:
   text: >-
     At an ordinary upper occurrence the instantiated relation splits on
     whether two fresh points have the same image, without changing the
-    row on its pin. A self-atom therefore has no ordinary occurrence.
+    extension on its pin. A self-atom therefore has no ordinary occurrence.
     At the root it must be a root-only tuple singleton; at an upper
     stage it must be the sole-return copy of that singleton. These
     are atoms at every point where they survive.

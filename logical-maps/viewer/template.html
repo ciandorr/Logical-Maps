@@ -386,6 +386,30 @@
   .badge.lean { background: transparent; color: var(--ink-2); border: 1px solid var(--line-strong); }
   .badge.lean.verified { border-color: var(--ink); color: var(--ink); font-weight: 600; }
   .badge.conj { background: var(--conj); color: var(--badge-ink); }
+  /* Interest stars: a fixed slot, amber for new on the map, blue for in the literature. */
+  .stars { display: inline-block; flex: none; width: 3.3em; margin-right: 4px; font-size: 11px; line-height: 1; letter-spacing: -0.5px; white-space: nowrap; color: var(--star-new); vertical-align: 0.05em; cursor: default; }
+  .stars.lit { color: var(--star-lit); }
+  .star-filter { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; color: var(--ink-3); margin: 4px 0 6px; }
+  .star-filter select { font: inherit; color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 4px; padding: 1px 4px; }
+  .theorems-controls .star-filter { margin: 0 8px; }
+  .ex-mfind .star-filter { margin: 0 0 0 12px; vertical-align: middle; }
+  .stars .star-off { opacity: .3; }
+  .stars.none { visibility: hidden; }
+  td.stars-cell { width: 3.6em; padding-right: 0; white-space: nowrap; }
+  .badges .stars { width: auto; font-size: 14px; margin-right: 8px; }
+  .growlab .stars { margin-right: 6px; }
+  /* A refuted conjecture is kept for the record, struck through. */
+  .conj-refuted .stmt, .conj-refuted > .lnk.stmt, h1.conj-refuted .stmt { text-decoration: line-through; text-decoration-thickness: 2px; text-decoration-color: var(--indep); opacity: .75; }
+  .badge.refuted { background: var(--indep); color: var(--badge-ink); }
+  .badge.since-proved { background: var(--derived); color: var(--badge-ink); }
+  .conj-scope { display: block; margin: 6px 0 4px; font-size: 13px; color: var(--ink-2); cursor: pointer; }
+  table.conj-catalogue td { vertical-align: top; }
+  table.conj-catalogue td.fate { white-space: nowrap; font-size: 12.5px; color: var(--ink-3); }
+  table.conj-catalogue td.fate-refuted { color: var(--indep); font-weight: 600; }
+  table.conj-catalogue td.fate-since-proved, table.conj-catalogue td.fate-proved, table.conj-catalogue td.fate-confirmed { color: var(--derived); }
+  table.conj-catalogue td.settled { font-size: 12.5px; }
+  .more-refuters summary { cursor: pointer; color: var(--ink-3); font-size: 12px; }
+  .more-refuters { margin-top: 2px; }
   .badge.kind { background: var(--panel-2); color: var(--ink-2); }
   .badge.indep { background: var(--indep); }
 
@@ -552,8 +576,17 @@
   .page .gcell.h.d { background: transparent; border-color: var(--rel-entailed); font-weight: 400; }
   .page .gcell.f.d { background: transparent; border-color: var(--rel-excluded); font-weight: 400; }
   .page .gcell.u { background: var(--panel-2); color: var(--ink-3); }
+  .page .gcell.pa { background: linear-gradient(135deg, var(--rel-entailed) 50%, var(--rel-excluded) 50%); }
+  .page .gcell.ph, .page .gcell.pf { background: var(--panel-2); border-style: dashed; font-size: 11px; letter-spacing: -1px; }
+  .page .gcell.ph { border-color: var(--rel-entailed); } .page .gcell.pf { border-color: var(--rel-excluded); }
+  .page .gcell.pa.d, .page .gcell.ph.d, .page .gcell.pf.d { font-weight: 400; }
+  .verdict-sub { display: flex; align-items: center; gap: 6px; margin: 10px 0 4px; font: 600 13px var(--sans); color: var(--ink-2); }
+  .verdict-sub .gcell { display: inline-grid; place-items: center; width: 22px; height: 18px; border-radius: 4px; border: 1.5px solid transparent; font-size: 11px; }
   .page .gcell[aria-pressed="true"] { outline: 2px solid var(--accent); outline-offset: 1px; }
   .page .group-detail { border-top: 1px solid var(--line); margin-top: 10px; padding-top: 8px; }
+  .page .purpose { font-style: italic; margin: 0 0 8px; }
+  .group-about { margin: 6px 0 14px; }
+  .slot { color: var(--accent, #2a6fb0); cursor: help; border-bottom: 1px dotted currentColor; }
   .page .group-detail h3 { font: 600 15px var(--sans); margin: 4px 0 6px; }
   .page .group-param { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 16px; border-top: 1px solid var(--line); padding: 8px 0; }
   .page .group-param > button { grid-column: 2; align-self: start; }
@@ -622,6 +655,7 @@
   .bg-item { border-left: 3px solid var(--line); padding: 2px 0 2px 14px; margin: 14px 0; }
   .bg-item.bg-lemma, .bg-item.bg-proposition, .bg-item.bg-theorem, .bg-item.bg-corollary { border-left-color: var(--accent); }
   .bg-item.flash { background: var(--hl); }
+  #bg-back { position: sticky; top: 0; z-index: 3; margin-bottom: 8px; }
   .bg-item-head { margin: 0 0 6px; }
   .bg-kind { font-weight: 600; }
   .bg-meta, .bg-item-foot { font-size: 13px; color: var(--ink-2); }
@@ -660,7 +694,7 @@
   .background-presets:empty { display: none; }
   .background-dock .background-presets { margin: 0; flex-shrink: 0; }
   .background-dock .background-presets .btn { padding: 2px 5px; font-size: 11px; }
-  .ex { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 40px; }
+  .ex { grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr); gap: 4px 40px; }
   .ex-p { grid-template-columns: auto minmax(0, 1fr); gap: 8px; padding: 5px 6px; border-radius: 0; border-bottom: 1px solid var(--line); }
   .principle-line { min-width: 0; line-height: 1.6; }
   .principle-line > .lnk { display: inline; max-width: 100%; text-align: left; overflow-wrap: normal; }
@@ -711,7 +745,8 @@
   .ex-p:has(> .principle-line > .why[open]) > .seg { margin-top: 2px; }
   .page .verdict-list .why { margin-left: 6px; }
   .ex-assumptions .empty { color: var(--ink-3); font-size: 13px; margin: 0 0 10px; }
-  .ex-status { font-size: 12.5px; color: var(--ink-2); margin: 4px 0 18px; }
+  .ex-status { font-size: 12.5px; color: var(--ink-2); margin: 4px 0 6px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 24px; align-items: start; }
+  @media (max-width: 700px) { .ex-status { grid-template-columns: minmax(0, 1fr); } }
   .ex-follow { margin: 2px 0; }
   .ex-follow > summary { cursor: pointer; }
   .ex-follow ul { list-style: none; margin: 4px 0 8px 14px; padding: 0; }
@@ -727,8 +762,16 @@
   .ex-find-list li[aria-selected="true"] { background: var(--hl); }
   .ex-find-list .ex-find-cat { color: var(--ink-3); font-size: 11px; white-space: nowrap; }
   .ex-find-list .ex-find-none { color: var(--ink-3); cursor: default; }
+  /* Model names are long and group names longer: a wider list, the name taking most of it and the
+     group wrapping in the rest. */
+  .ex-mfind .ex-find-list { width: min(600px, calc(100vw - 48px)); }
+  .ex-mfind .ex-find-list li > span:first-child { flex: 1 1 62%; min-width: 0; }
+  .ex-mfind .ex-find-list .ex-find-cat { flex: 0 1 38%; min-width: 0; white-space: normal; text-align: right; }
   #model-principles .model-category > summary { scroll-margin-top: 64px; }
   .ex-p.found { outline: 2px solid var(--focus); outline-offset: 1px; border-radius: 3px; }
+  .ex-m.found > .model-heading { outline: 2px solid var(--focus); outline-offset: -1px; }
+  .ex-mfind-status { display: block; margin-top: 4px; color: var(--ink-3); font-size: 12px; }
+  .ex-mfind-status:empty { display: none; }
   #model-principles .model-category h3 { margin-bottom: 5px; }
   #model-principles .model-category > summary h3 { margin: 0; }
   #model-principles .ex-list { margin-bottom: 10px; }
@@ -742,6 +785,9 @@
   .ex-m > .model-heading[data-ex-inspect]:hover { background: color-mix(in srgb, var(--ink) 5%, transparent); }
   .ex-m > .model-heading[data-ex-inspect]:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
   .ex-m.sel > .model-heading[data-ex-inspect] { background: var(--hl); }
+  /* Only the name opens the page; the rest of an inspectable row, to its right, inspects it. */
+  .ex-m > .model-heading[data-ex-inspect] > .lnk { flex: 0 1 auto; }
+  .ex-m.sel > .model-heading[data-ex-inspect] { outline: 2px solid var(--focus); outline-offset: -1px; }
   .ex-p .family-verdict { font-size: 11.5px; margin-left: 6px; font-variant-numeric: tabular-nums; }
   .ex-m .twisty { flex: none; align-self: center; width: 18px; height: 18px; margin: -4px 2px -4px -4px; padding: 0; border: 0; border-radius: 4px; background: none; color: var(--ink-3); font-size: 10px; line-height: 18px; cursor: pointer; transition: transform .12s; }
   .ex-m .twisty:hover { color: var(--ink); background: color-mix(in srgb, var(--ink) 8%, transparent); }
@@ -910,10 +956,6 @@
       <div id="lat-controls">
         <h2>Lattice <button class="lnk dim" id="lat-from-graph" title="Draw the lattice of whatever the graph is showing.">from the graph</button></h2>
         <p id="lat-count" class="lat-count" role="status" aria-live="polite"></p>
-      </div>
-      <div id="conjecture-options">
-        <h2>Conjectures</h2>
-        <div class="ctl"><label><input type="checkbox" id="show-resolved">Show resolved</label></div>
       </div>
       <div id="source-controls">
         <h2 id="source-filter-heading" title="Filter displayed arrows. Background consequences always use all recorded proofs.">Arrow sources</h2>
@@ -1268,6 +1310,71 @@ const negate = literal => isNegative(literal) ? baseId(literal) : '!' + literal;
 const sourceCatalog = [...(T.source_catalog || [])];
 if (!sourceCatalog.some(s => s.id === 'misc')) sourceCatalog.push({ id: 'misc', name: 'Misc.', kind: 'misc' });
 const sourceOf = x => sourceCatalog.find(s => s.id === x.certificate?.source_id) || sourceCatalog.find(s => s.id === 'misc');
+// Interest stars, 0–3 from the topic's ratings.yaml: filled up to the rating, faint after, in a slot
+// of fixed width (kept, empty, for an unrated record) so names line up. Blue for a record a reader
+// can also read about in the literature (its direct source a published paper), amber for one new
+// on this map: its direct source, or a paper its references name as its origin, is a published
+// paper in the source catalogue. A generated variant is never literature.
+const publishedSource = id => sourceCatalog.find(s => s.id === id && s.kind === 'published-paper');
+const literatureSource = x => !x || x.variant_of ? null
+  : publishedSource(x.certificate?.source_id) || (x.references || []).filter(r => r.role === 'origin').map(r => publishedSource(r.paper)).find(Boolean) || null;
+const isLiterature = x => !!literatureSource(x);
+const STAR_WORDS = ['Routine', 'Incremental', 'Significant', 'Landmark'];
+// A conjecture still standing as one is rated for how much its answer matters.
+const CONJECTURE_STAR_WORDS = ['Completist', 'Interesting', 'Urgent', 'Crucial'];
+// When a record (a variant: its member) was added to the map, spelled out: ": 3 December 2026".
+function addedOn(x) {
+  const c = (x?.variant_of ? byMid.get(x.variant_of) : x)?.certificate || {};
+  const d = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(c.date || ''));
+  return d ? `: ${+d[3]} ${MONTHS[+d[2] - 1]} ${d[1]}` : '';
+}
+function starsHtml(x, n = x?.stars, note = '', src = literatureSource(x)) {
+  if (!Number.isInteger(n)) return '<span class="stars none" aria-hidden="true"></span>';
+  const lit = !!src, title = `${(x?.status === 'conjectured' ? CONJECTURE_STAR_WORDS : STAR_WORDS)[n]} · ${lit ? src.name : 'New' + addedOn(x)}${note}`;
+  return `<span class="stars ${lit ? 'lit' : 'new'}" title="${esc(title)}" role="img" aria-label="${esc(title)}">${'★'.repeat(n)}<span class="star-off">${'☆'.repeat(3 - n)}</span></span>`;
+}
+// The stars of the best-rated of some records (a group's members, a question's conjectures),
+// blue when any of them is from the literature: a group is then a known way of building models.
+// The colour may be decided by a wider set (a group's members, of which only some are listed).
+function bestStarsHtml(xs, what, all = xs) {
+  const rated = xs.filter(x => Number.isInteger(x?.stars));
+  if (!rated.length) return starsHtml(null);
+  const best = rated.reduce((a, b) => b.stars > a.stars ? b : a);
+  const lit = isLiterature(best) ? best : all.find(isLiterature);
+  return starsHtml(best, best.stars, ` (${what}: ${best.name || best.id})`, lit ? literatureSource(lit) : null);
+}
+const groupIsLiterature = g => groupMembers(g).some(isLiterature);
+// Narrowing a list by interest: all, at least n stars, or in the literature. Offered only where
+// some record of the kind is rated.
+const STAR_FILTERS = [['all', 'All'], ['1', '★ and up'], ['2', '★★ and up'], ['3', '★★★'], ['lit', 'In the literature'], ['new', 'New to the map']];
+const STAR_HELP = {
+  models: 'Models are rated by the interest of the consistency facts they establish, relative to earlier or simpler models: ★★★ landmark, ★★ significant, ★ incremental, none routine. Blue stars: in the literature; amber: new to the map.',
+  results: 'Results are rated by the interest of what they show: ★★★ landmark, ★★ significant, ★ incremental, none routine. Blue stars: in the literature; amber: new to the map.'};
+const starFilter = { models: 'all', results: 'all' };
+// A variant is filtered with its member: by the member's literature status, and by the member's
+// rating unless it has its own.
+const passesStars = (x, f) => {
+  if (f === 'all') return true;
+  const base = x.variant_of ? byMid.get(x.variant_of) || x : x;
+  if (f === 'lit' || f === 'new') return isLiterature(base) === (f === 'lit');
+  return (Number.isInteger(x.stars) ? x.stars : base.stars ?? -1) >= +f;
+};
+const RATED = { models: MODELS.some(x => Number.isInteger(x.stars)), results: R.some(x => Number.isInteger(x.stars)) };
+const anyRated = kind => RATED[kind];
+// A result table's stars column, left out while no result is rated.
+const starsCell = r => RATED.results ? `<td class="stars-cell">${starsHtml(r)}</td>` : '';
+const starSelect = kind => anyRated(kind) ? `<label class="star-filter" title="${esc(STAR_HELP[kind])}">Show <select data-star-filter="${kind}">${STAR_FILTERS.map(([v, l]) => `<option value="${v}"${starFilter[kind] === v ? ' selected' : ''}>${l}</option>`).join('')}</select></label>` : '';
+// A conjecture's fate on all the recorded evidence, from the build's analysis: refuted (a model),
+// proved (other results), or open. Refuted conjectures are kept for the record, struck through.
+const CONJ_FATE = DATA.server_analysis?.conjectures || {};
+const conjectureFate = r => r?.status === 'conjectured' ? (CONJ_FATE[r.id]?.status || 'open') : null;
+const fateClass = r => ({ refuted: ' conj-refuted', proved: ' conj-proved' })[conjectureFate(r)] || '';
+function fateBadge(r) {
+  const fate = conjectureFate(r), a = CONJ_FATE[r?.id] || {};
+  if (fate === 'refuted') return `<span class="badge refuted" title="${esc('Refuted' + (a.models?.length ? ' by the model ' + (byMid.get(a.models[0])?.name || a.models[0]) + (a.models.length > 1 ? ` and ${a.models.length - 1} more` : '') : ''))}">refuted</span>`;
+  if (fate === 'proved') return '<span class="badge since-proved" title="Since proved from other recorded results">since proved</span>';
+  return '';
+}
 // Named sources keep their colour when the catalog is reordered or filtered.
 const sourcePalette = ['forest', 'rust', 'ochre', 'slate', 'berry', 'olive'];
 const sourceHues = { 'decision-theory-unbound': 'forest', 'symmetries-of-value': 'rust', 'unpublished-background-risk': 'ochre', 'seidenfeld-schervish-kadane-2009': 'slate', 'russell-isaacs-2021': 'olive', 'wilkinson-2025': 'berry', misc: 'misc' };
@@ -2843,7 +2950,10 @@ function verdictButton(m, c, e, compact = false, showValue = true) {
   // A list already sorted by verdict says it once in its heading, so there the
   // mark is dropped and only the derivation and the sources are left to report.
   const flag = [showValue ? (e.value ? '✓' : '✗') : '', e.direct ? '' : 'derived'].filter(Boolean).join(' ');
-  return `<button class="verdict" data-verdict="${c}" data-verdict-model="${m.id}" title="View evidence for ${esc(name(c))}" aria-label="${esc(name(c))}: ${e.value ? 'satisfied' : 'violated'}${e.direct ? '' : ', derived'}; view evidence"><span class="model-flag">${flag}</span> ${compact ? '<span class="evidence-link">evidence ↗</span>' : evidenceBadges(e, m, c)}</button>`;
+  // The compact form (the Theory Explorer's inspected model) goes straight to the argument for the
+  // verdict on the model's page; the full form opens the verdict's summary first.
+  if (compact) return `<button class="verdict" data-open-arg="${m.id}" data-arg-principle="${c}" title="Open the argument for ${esc(name(c))} on the model's page" aria-label="${esc(name(c))}: ${e.value ? 'satisfied' : 'violated'}${e.direct ? '' : ', derived'}; open its argument"><span class="model-flag">${flag}</span> <span class="evidence-link">evidence ↗</span></button>`;
+  return `<button class="verdict" data-verdict="${c}" data-verdict-model="${m.id}" title="View evidence for ${esc(name(c))}" aria-label="${esc(name(c))}: ${e.value ? 'satisfied' : 'violated'}${e.direct ? '' : ', derived'}; view evidence"><span class="model-flag">${flag}</span> ${evidenceBadges(e, m, c)}</button>`;
 }
 function principleGroups() {
   const sorted = [...P].sort((a, b) => compareNames(a.name, b.name));
@@ -3074,6 +3184,96 @@ function wireExFind(el) {
     if (option) pickFound(option.dataset.find);
   });
 }
+// The Theory Explorer's model box: finds any model or group the source filter allows, whether or
+// not it fits the assumptions. Choosing one inspects it, as clicking its row does, and opens its
+// group (and, for a variant, its member's variants) so that its row shows; one the lists leave out,
+// because it does not fit, is still inspected and the box says why it is not listed.
+const exModelFind = { query: '', options: [], active: 0, open: false, found: null, note: '' };
+const modelVisible = m => passes(m) && (m.status === 'proved' || state.showConj) && !m.companion_of;
+function exModelFindOptions(value) {
+  const q = findText(value);
+  if (!q) return [];
+  const terms = q.split(' '), out = [];
+  const consider = (kind, id, label, where) => {
+    if (!terms.every(t => findText(label + ' ' + id).includes(t))) return;
+    const n = findText(label), words = n.split(' ');
+    const rank = (n === q ? 0 : n.startsWith(q) ? 1 : terms.every(t => words.some(w => w.startsWith(t))) ? 2 : 3) + (kind === 'variant' ? 4 : 0);
+    out.push({ kind, id, name: label, where, rank });
+  };
+  for (const g of byGid.values()) if (groupFamily(g.id).length) consider('group', g.id, g.name, 'group');
+  for (const m of MODELS) if (modelVisible(m)) consider(m.variant_of ? 'variant' : 'model', m.id, m.name, m.group ? (m.variant_of ? 'variant in ' : 'in ') + (byGid.get(m.group)?.name || m.group) : '');
+  return out.sort((a, b) => a.rank - b.rank || a.name.length - b.name.length || compareNames(a.name, b.name)).slice(0, 80);
+}
+function drawExModelFind() {
+  const input = document.getElementById('ex-mfind'), list = document.getElementById('ex-mfind-list'), status = document.getElementById('ex-mfind-status');
+  if (!input || !list) return;
+  if (status) status.textContent = exModelFind.note;
+  const shown = exModelFind.open && exModelFind.query.trim();
+  list.hidden = !shown; input.setAttribute('aria-expanded', String(!!shown));
+  if (!shown) { input.removeAttribute('aria-activedescendant'); return; }
+  list.innerHTML = exModelFind.options.length
+    ? exModelFind.options.map((o, i) => `<li role="option" id="ex-mfind-${i}" data-mfind="${esc(o.id)}" data-kind="${o.kind}" aria-selected="${i === exModelFind.active}"><span>${esc(o.name)}</span><span class="ex-find-cat">${esc(o.where)}</span></li>`).join('')
+    : '<li class="ex-find-none" role="presentation">No matching models or groups</li>';
+  if (exModelFind.options.length) { input.setAttribute('aria-activedescendant', 'ex-mfind-' + exModelFind.active); list.querySelector('[aria-selected="true"]')?.scrollIntoView?.({block: 'nearest'}); }
+}
+function markModelFound() {
+  document.querySelectorAll('#models .ex-m').forEach(li => li.classList.toggle('found', !!exModelFind.found && (state.modelId === exModelFind.found || state.groupId === exModelFind.found) && li.querySelector(':scope > [data-ex-inspect]')?.dataset.id === exModelFind.found));
+}
+function pickModelFound(kind, id) {
+  const group = kind === 'group';
+  state.modelId = group ? null : id; state.groupId = group ? id : null;
+  if (!group) {
+    const m = byMid.get(id);
+    if (m.group) state.openGroups.add(m.group);
+    if (m.variant_of) state.variantsOpen.set(m.variant_of, { key: [...theory.positive].sort().join() + '|' + [...theory.negative].sort().join(), open: true });
+  }
+  Object.assign(exModelFind, { found: id, query: group ? byGid.get(id).name : byMid.get(id).name, open: false, note: '' });
+  renderModels();
+  const row = document.querySelector(`#models .explorer-models [data-ex-inspect][data-id="${CSS.escape(id)}"]`);
+  if (row) row.scrollIntoView?.({ block: 'center' });
+  else {
+    exModelFind.note = theoryE.conflict([]) ? 'Inspecting it; the assumptions are inconsistent, so no model is listed.'
+      : `Inspecting it; it is not listed below because ${group ? 'none of its models fits' : 'it does not fit'} the assumptions.`;
+    drawExModelFind();
+  }
+}
+function clearModelFound() {
+  Object.assign(exModelFind, { query: '', options: [], active: 0, open: false, found: null, note: '' });
+  const input = document.getElementById('ex-mfind');
+  if (input) input.value = '';
+  drawExModelFind(); markModelFound();
+}
+function wireExModelFind(el) {
+  const input = el.querySelector('#ex-mfind'), list = el.querySelector('#ex-mfind-list');
+  if (!input) return;
+  input.addEventListener('input', () => {
+    Object.assign(exModelFind, { query: input.value, options: exModelFindOptions(input.value), active: 0, open: true, note: '' });
+    if (!input.value.trim()) { exModelFind.found = null; markModelFound(); }
+    drawExModelFind();
+  });
+  input.addEventListener('keydown', e => {
+    const n = exModelFind.options.length;
+    if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && n) {
+      e.preventDefault();
+      if (!exModelFind.open) exModelFind.open = true;
+      else exModelFind.active = (exModelFind.active + (e.key === 'ArrowDown' ? 1 : -1) + n) % n;
+      drawExModelFind();
+    } else if (e.key === 'Enter') {
+      e.preventDefault();
+      if (exModelFind.open && n) { const o = exModelFind.options[exModelFind.active]; pickModelFound(o.kind, o.id); }
+    } else if (e.key === 'Escape') {
+      e.preventDefault();
+      if (exModelFind.open && exModelFind.query.trim()) { exModelFind.open = false; drawExModelFind(); } else clearModelFound();
+    }
+  });
+  input.addEventListener('focus', () => { if (exModelFind.query.trim() && exModelFind.found == null) { exModelFind.open = true; drawExModelFind(); } });
+  input.addEventListener('blur', () => setTimeout(() => { if (document.activeElement !== input) { exModelFind.open = false; drawExModelFind(); } }, 120));
+  list.addEventListener('mousedown', e => {
+    const option = e.target.closest('[data-mfind]');
+    e.preventDefault();
+    if (option) pickModelFound(option.dataset.kind, option.dataset.mfind);
+  });
+}
 // One disclosure for every derivation in the map, opening in place to the facts it starts
 // from and the results it goes through. The Assumptions box's "also follows", the explorer's
 // rows that follow or are ruled out, and a model's derived verdicts all use it.
@@ -3200,8 +3400,13 @@ function renderModels() {
     }
     h += '</ul></details>';
   }
-  h += '</div>' + (backgroundPresets.length ? `<div class="explorer-actions explorer-packages">${backgroundPresets.map(p => `<button class="btn small" data-theory-preset="${esc(p.id)}">Assume ${esc(p.name)}</button>`).join('')}</div>` : '') + '</div>' + assumptionsBox(conflict, implied) + '<div class="ex-col explorer-models">';
-  const ms = MODELS.filter(m => passes(m) && (m.status === 'proved' || state.showConj));
+  h += '</div>' + (backgroundPresets.length ? `<div class="explorer-actions explorer-packages">${backgroundPresets.map(p => `<button class="btn small" data-theory-preset="${esc(p.id)}">Assume ${esc(p.name)}</button>`).join('')}</div>` : '') + '</div>' + assumptionsBox(conflict, implied) + '<div class="ex-col explorer-models">'
+    + `<div class="ex-find ex-mfind"><input class="search" id="ex-mfind" type="search" role="combobox" placeholder="Find a model…" aria-label="Find a model or group" aria-autocomplete="list" aria-controls="ex-mfind-list" aria-expanded="false" autocomplete="off" spellcheck="false" value="${esc(exModelFind.query)}"><ul class="ex-find-list" id="ex-mfind-list" role="listbox" aria-label="Matching models and groups" hidden></ul>${starSelect('models')}<span class="ex-mfind-status" id="ex-mfind-status" role="status" aria-live="polite"></span></div>`;
+  const msAll = MODELS.filter(m => passes(m) && (m.status === 'proved' || state.showConj));
+  const ms = msAll.filter(m => passesStars(m, starFilter.models));
+  // When the interest filter, not the assumptions, empties a list, say so and offer to clear it.
+  const filteredOut = fit => starFilter.models !== 'all' && msAll.some(m => modelFit(m, IN, OUT) === fit)
+    ? `<li class="empty">No models matching the current filter. <button class="lnk" data-clear-star-filter>Show all</button></li>` : '';
   const known = ms.filter(m => modelFit(m, IN, OUT) === 'known'), unknown = ms.filter(m => modelFit(m, IN, OUT) === 'potential');
   // A group is listed once: under Matching when some of its models are known to fit, else under
   // Potential; its row counts the models that fit and says which they are.
@@ -3209,8 +3414,8 @@ function renderModels() {
   const unknownEntries = familyEntries(unknown).filter(e => !e.g || !groupsKnown.has(e.g.id));
   const potentialOf = gid => unknown.filter(m => m.group === gid);
   const twisty = (kind, id, open, label) => `<button class="twisty" data-ex-twisty="${kind}" data-id="${esc(id)}" aria-expanded="${open}" aria-label="${esc(label)}" title="${esc(label)}">▶</button>`;
-  const inspector = (kind, id, sel) => `class="model-heading" data-ex-inspect="${kind}" data-id="${esc(id)}" role="button" tabindex="0" aria-pressed="${sel}" title="Inspect: tint the principles by its verdicts"`;
-  const modelRow = (m, inner = false, label = null) => `<li class="ex-m${inner ? ' ex-inner' : ''}${m.variant_of ? ' ex-variant' : ''}${state.modelId === m.id ? ' sel' : ''}"><div ${inspector('model', m.id, state.modelId === m.id)}><span class="twisty-gap"></span><button class="lnk" data-open-model="${m.id}">${esc(label || (inner && m.group ? shortName(byGid.get(m.group), m) : m.name))}</button><span class="via ex-sum">${m.satisfies.length}✓ ${m.violates.length}✗</span></div></li>`;
+  const inspector = (kind, id, sel) => `class="model-heading" data-ex-inspect="${kind}" data-id="${esc(id)}" role="button" tabindex="0" aria-pressed="${sel}" title="Click the row (not the name) to inspect it: tint the principles by its verdicts. Click again to stop."`;
+  const modelRow = (m, inner = false, label = null) => `<li class="ex-m${inner ? ' ex-inner' : ''}${m.variant_of ? ' ex-variant' : ''}${state.modelId === m.id ? ' sel' : ''}"><div ${inspector('model', m.id, state.modelId === m.id)}><span class="twisty-gap"></span>${starsHtml(m)}<button class="lnk" data-open-model="${m.id}">${esc(label || (inner && m.group ? shortName(byGid.get(m.group), m) : m.name))}</button><span class="via ex-sum">${m.satisfies.length}✓ ${m.violates.length}✗</span></div></li>`;
   // A group lists its members; each member's fitting variants are tucked under it, and open of
   // themselves when an assumed principle tells a variant apart from its member, or when the member
   // itself does not fit. The reader's own opening or closing holds until the assumptions change.
@@ -3224,25 +3429,27 @@ function renderModels() {
     const label = v => variantDiff(g, v, m).map(k => valueLabel(g.parameters[k], (v.settings || {})[k])).join(' · ') || shortName(g, v);
     const count = `${vs.length} variant${vs.length === 1 ? '' : 's'}`, note = [fit, vs.length ? '+' + count : ''].filter(Boolean).join(' · ');
     const variants = vs.length ? `<div class="ex-sub" data-ex-variants="${esc(m.id)}"${open ? '' : ' hidden'}><ul class="ex-list">${vs.map(v => modelRow(v, true, label(v))).join('')}</ul></div>` : '';
-    return `<li class="ex-m ex-inner${fit ? ' ex-unfit' : ''}${state.modelId === m.id ? ' sel' : ''}"><div ${inspector('model', m.id, state.modelId === m.id)}>${vs.length ? twisty('variants', m.id, open, 'Its ' + count) : '<span class="twisty-gap"></span>'}<button class="lnk" data-open-model="${m.id}">${esc(shortName(g, m))}</button>${note ? `<span class="fit-note">${note}</span>` : ''}<span class="via ex-sum">${m.satisfies.length}✓ ${m.violates.length}✗</span></div>${variants}</li>`;
+    return `<li class="ex-m ex-inner${fit ? ' ex-unfit' : ''}${state.modelId === m.id ? ' sel' : ''}"><div ${inspector('model', m.id, state.modelId === m.id)}>${vs.length ? twisty('variants', m.id, open, 'Its ' + count) : '<span class="twisty-gap"></span>'}${starsHtml(m)}<button class="lnk" data-open-model="${m.id}">${esc(shortName(g, m))}</button>${note ? `<span class="fit-note">${note}</span>` : ''}<span class="via ex-sum">${m.satisfies.length}✓ ${m.violates.length}✗</span></div>${variants}</li>`;
   };
   const groupRow = e => {
     const extra = groupsKnown.has(e.g.id) ? potentialOf(e.g.id).length : 0, sel = state.groupId === e.g.id && !inspected;
     const open = state.openGroups.has(e.g.id);
-    return `<li class="ex-m ex-group${sel ? ' sel' : ''}"><div ${inspector('group', e.g.id, sel)}>${twisty('members', e.g.id, open, 'Its models')}<button class="lnk" data-open-group="${esc(e.g.id)}">${esc(e.g.name)}</button><span class="via ex-sum">${groupCount(e.g, e.fits)}${extra ? ` +${extra} potential` : ''}</span></div>`
+    return `<li class="ex-m ex-group${sel ? ' sel' : ''}"><div ${inspector('group', e.g.id, sel)}>${twisty('members', e.g.id, open, 'Its models')}${bestStarsHtml([...new Set(e.fits.map(m => Number.isInteger(m.stars) || !m.variant_of ? m : byMid.get(m.variant_of) || m))], 'its best-rated model listed', groupMembers(e.g))}<button class="lnk" data-open-group="${esc(e.g.id)}">${esc(e.g.name)}</button><span class="via ex-sum">${groupCount(e.g, e.fits)}${extra ? ` +${extra} potential` : ''}</span></div>`
       + `<div class="ex-sub" data-ex-members="${esc(e.g.id)}"${open ? '' : ' hidden'}><ul class="ex-list">${groupMembers(e.g).map(m => memberRow(e.g, m, e.fits)).join('')}</ul></div></li>`;
   };
+  // A group's stars are those of the best of its models listed here, under the assumptions and the
+  // interest filter, a variant counting with its member's rating unless it has its own.
   const row = e => e.g ? groupRow(e) : modelRow(e.m);
 
   if (conflict) h += `<h2 class="ex-head">Matching models <span class="n">—</span></h2><ul class="ex-list"><li class="empty">—</li></ul>`;
   else {
-    h += `<h2 class="ex-head">Matching models <span class="n">${knownEntries.length}</span></h2><ul class="ex-list">${knownEntries.map(row).join('') || '<li class="empty">No known matching model.</li>'}</ul>`;
-    h += `<h2 class="ex-head">Potential models <span class="n">${unknownEntries.length}</span></h2><ul class="ex-list">${unknownEntries.map(row).join('') || '<li class="empty">—</li>'}</ul>`;
+    h += `<h2 class="ex-head">Matching models <span class="n">${knownEntries.length}</span></h2><ul class="ex-list">${knownEntries.map(row).join('') || filteredOut('known') || '<li class="empty">No known matching model.</li>'}</ul>`;
+    h += `<h2 class="ex-head">Potential models <span class="n">${unknownEntries.length}</span></h2><ul class="ex-list">${unknownEntries.map(row).join('') || filteredOut('potential') || '<li class="empty">—</li>'}</ul>`;
   }
   h += '</div></div>';
   const el = document.getElementById('models');
   const focused = el.contains(document.activeElement) ? ['data-assume-positive', 'data-assume-negative'].map(a => [a, document.activeElement.getAttribute(a)]).find(([,id]) => id) : null;
-  const finding = document.activeElement?.id === 'ex-find';
+  const finding = document.activeElement?.id === 'ex-find', mfinding = document.activeElement?.id === 'ex-mfind';
   // The box's open disclosures stay open across a change of assumptions.
   const disclosure = d => d.dataset.why || 'list:' + d.dataset.exList;
   const opened = new Set([...el.querySelectorAll('details[open][data-why], details[open][data-ex-list]')].map(disclosure));
@@ -3260,6 +3467,10 @@ function renderModels() {
   });
   wireExFind(el);
   if (finding) el.querySelector('#ex-find').focus({preventScroll: true});
+  wireExModelFind(el);
+  el.querySelector('[data-star-filter="models"]')?.addEventListener('change', ev => { starFilter.models = ev.target.value; renderModels(); });
+  el.querySelectorAll('[data-clear-star-filter]').forEach(b => b.addEventListener('click', () => { starFilter.models = 'all'; renderModels(); }));
+  if (mfinding) el.querySelector('#ex-mfind').focus({preventScroll: true});
   wireAssumptions(el, setTheoryAssumption, theory.positive, theory.negative);
   el.querySelectorAll('[data-theory-preset]').forEach(button => { button.disabled = backgroundPresets.find(p => p.id === button.dataset.theoryPreset).principles.every(id => theory.positive.has(id)); button.addEventListener('click', () => addTheoryPreset(button.dataset.theoryPreset)); });
   wireCategories(el.querySelector('#model-principles'));
@@ -3290,14 +3501,14 @@ function renderModels() {
   }));
   wire(el);
   if (focused) el.querySelector(`[${focused[0]}="${focused[1]}"]`)?.focus({preventScroll: true});
-  drawExFind(); markFound();
+  drawExFind(); markFound(); drawExModelFind(); markModelFound();
 }
 
 function certBadges(r, menu = false) {
   const c = r.certificate, n = leanVerdicts(r).length;
   const lean = c.lean === 'verified' ? leanBadge({note: 'Proved in Lean, passing the check of a shallow proof', links: menu ? r.lean_links : []})
     : n ? `<span class="badge lean" title="${n} of its verdicts proved in Lean">Lean: ${n} verdict${n === 1 ? '' : 's'}</span>` : '';
-  return `${sourceBadge(sourceOf(r))}${lean}${r.status === 'conjectured' ? '<span class="badge conj">conjecture</span>' : ''}`;
+  return `${sourceBadge(sourceOf(r))}${lean}${r.status === 'conjectured' ? '<span class="badge conj">conjecture</span>' + fateBadge(r) : ''}`;
 }
 // A model's verdicts proved one by one in Lean (its record's lean.verdicts), once verified.
 const leanVerdicts = m => ((m.lean || {}).verdicts || []).filter(v => v.status === 'verified');
@@ -3341,10 +3552,13 @@ function conjunctionStmt(positiveIds, negativeIds = [], abbreviated = true) {
     ...negativeIds.map(id => '¬' + esc(name(id)))
   ].join(' ∧ ') || '⊤';
 }
-function resultStmt(r, abbreviated = true) { return `${conjunctionStmt(r.premises, [], abbreviated)} ⇒ ${esc(name(r.conclusion))}`; }
+// A topic may keep result premises unabbreviated (topic.yaml abbreviate_results: false).
+const ABBREVIATE_RESULTS = T.abbreviate_results !== false;
+function resultStmt(r, abbreviated = true) { return `${conjunctionStmt(r.premises, [], abbreviated && ABBREVIATE_RESULTS)} ⇒ ${esc(name(r.conclusion))}`; }
 function modelStmt(m, abbreviated = true) { return conjunctionStmt(m.satisfies, m.violates, abbreviated); }
 function fullConjunctionDetails(x) {
   const isResult = Array.isArray(x.premises);
+  if (isResult && !ABBREVIATE_RESULTS) return '';
   const grouped = abbreviateConjunction(isResult ? x.premises : x.satisfies);
   if (!grouped.abbreviated) return '';
   const statement = isResult ? resultStmt(x, false) : modelStmt(x, false);
@@ -3758,10 +3972,11 @@ function theoremsControls(el) {
   if (kept) return kept;
   const roles = [['either', 'anywhere', 'Results whose statement contains the text, in any principle’s name.'], ['conclusion', 'concluding it', 'Results concluding exactly this principle.'], ['premise', 'using it', 'Results with exactly this principle among their premises.']];
   el.innerHTML = `<div class="theorems-controls"><input class="search" id="theorems-find" type="search" list="theorems-principles" placeholder="A principle, or words of a result…" aria-label="Find results" autocomplete="off" spellcheck="false" value="${esc(theoremsView.query)}"><datalist id="theorems-principles">${[...P].sort((a, b) => compareNames(a.name, b.name)).map(p => `<option value="${esc(p.name)}"></option>`).join('')}</datalist>`
-    + `<span class="seg theorems-role" role="group" aria-label="How the text narrows the list">${roles.map(([k, l, t]) => `<button data-theorems-role="${k}" title="${esc(t)}">${l}</button>`).join('')}</span><span class="theorems-count"></span></div><div class="theorems-list"></div>`;
+    + `<span class="seg theorems-role" role="group" aria-label="How the text narrows the list">${roles.map(([k, l, t]) => `<button data-theorems-role="${k}" title="${esc(t)}">${l}</button>`).join('')}</span>${starSelect('results')}<span class="theorems-count"></span></div><div class="theorems-list"></div>`;
   const input = el.querySelector('#theorems-find');
   input.addEventListener('input', () => { theoremsView.query = input.value; clearTimeout(theoremsView.timer); theoremsView.timer = setTimeout(flushTheorems, 200); });
   el.querySelectorAll('[data-theorems-role]').forEach(b => b.addEventListener('click', () => { theoremsView.role = b.dataset.theoremsRole; flushTheorems(); }));
+  el.querySelector('[data-star-filter="results"]')?.addEventListener('change', ev => { starFilter.results = ev.target.value; flushTheorems(); });
   return el.querySelector('.theorems-controls');
 }
 function flushTheorems() { clearTimeout(theoremsView.timer); theoremsView.timer = null; renderTheorems(); }
@@ -3770,10 +3985,12 @@ function renderTheorems() {
   const controls = theoremsControls(el), listEl = el.querySelector('.theorems-list');
   const q = theoremsView.query.trim(), qf = findText(q);
   const picked = q ? P.find(p => p.name === q) || P.find(p => findText(p.name) === qf) : null;
-  let rows = R.filter(r => r.status === 'proved' && passes(r) && theoremShown(r.conclusion) && r.premises.every(theoremShown));
   const exact = picked && theoremsView.role !== 'either';
-  if (exact) rows = rows.filter(r => theoremsView.role === 'conclusion' ? r.conclusion === picked.id : r.premises.includes(picked.id));
-  else if (q) rows = rows.filter(r => findText(resultStmt(r, false).replace(/<[^>]*>/g, '')).includes(qf));
+  const asked = r => r.status === 'proved' && (exact ? (theoremsView.role === 'conclusion' ? r.conclusion === picked.id : r.premises.includes(picked.id))
+    : !q || findText(resultStmt(r, false).replace(/<[^>]*>/g, '')).includes(qf));
+  // The filters: the evidence sources (and Lean-only) in the sidebar, the principles hidden there, and the stars.
+  const shownHere = r => theoremShown(r.conclusion) && r.premises.every(theoremShown);
+  const rows = R.filter(r => asked(r) && passes(r) && shownHere(r) && passesStars(r, starFilter.results));
   const premisesName = r => r.premises.map(name).join(' ∧ ');
   const groups = new Map();
   for (const r of rows) (groups.get(r.conclusion) || groups.set(r.conclusion, []).get(r.conclusion)).push(r);
@@ -3783,15 +4000,30 @@ function renderTheorems() {
   // A group closed by the reader stays closed, even across a narrowing that hides it for a while.
   const closed = theoremsView.closed;
   for (const g of listEl.querySelectorAll('details.theorems-group')) g.open ? closed.delete(g.dataset.conclusion) : closed.add(g.dataset.conclusion);
-  const row = r => `<tr data-result="${r.id}"><td class="stmt">${resultStmt(r)}</td><td>${certBadges(r)}</td></tr>`;
+  const row = r => `<tr data-result="${r.id}">${starsCell(r)}<td class="stmt">${resultStmt(r)}</td><td>${certBadges(r)}</td></tr>`;
   const allOpen = order.every(c => !closed.has(c));
   let h = `<p class="hint theorems-hint">Proved results connecting the shown principles, grouped by conclusion.${order.length > 1 ? ` <button class="lnk dim" data-theorems-expand>${allOpen ? 'collapse all' : 'expand all'}</button>` : ''}</p>`;
   for (const c of order) {
     const list = groups.get(c).sort((a, b) => a.premises.length - b.premises.length || compareNames(premisesName(a), premisesName(b)));
     h += `<details class="theorems-group" data-conclusion="${esc(c)}"${closed.has(c) ? '' : ' open'}><summary>${esc(name(c))} <span class="n">${list.length}</span></summary><table class="results"><tbody>${list.map(row).join('')}</tbody></table></details>`;
   }
-  if (!order.length) h += '<p class="empty">No result fits.</p>';
+  // When the filters, not the search, empty the list, say so and offer to clear them (only those that hide a match).
+  const unfiltered = order.length ? [] : R.filter(asked);
+  if (!order.length) h += unfiltered.length
+    ? `<p class="empty">No results matching the current filters. ${unfiltered.length} result${unfiltered.length === 1 ? '' : 's'} ${q ? 'match' + (unfiltered.length === 1 ? 'es' : '') + ' the search' : (unfiltered.length === 1 ? 'is' : 'are') + ' hidden by them'}. <button class="lnk" data-clear-theorem-filters>Clear filters</button></p>`
+    : `<p class="empty">${q ? 'No results match the search.' : 'No result fits.'}</p>`;
   listEl.innerHTML = h; renderSubscripts(listEl);
+  listEl.querySelector('[data-clear-theorem-filters]')?.addEventListener('click', () => {
+    if (unfiltered.some(r => !passesStars(r, starFilter.results))) { starFilter.results = 'all'; const sel = controls.querySelector('[data-star-filter="results"]'); if (sel) sel.value = 'all'; }
+    if (unfiltered.some(r => !shownHere(r))) { state.theoremsExcluded = new Set(); refreshPrincipleControls(); }
+    if (unfiltered.some(r => !passes(r))) {
+      // Through the sidebar's own controls, so that its checkboxes and every view stay in step.
+      const lean = document.getElementById('lean-only');
+      if (state.leanOnly) { lean.checked = false; lean.dispatchEvent(new Event('change')); }
+      document.querySelectorAll('[data-source-master]').forEach(m => { if (!m.checked) { m.checked = true; m.dispatchEvent(new Event('change')); } });
+    }
+    renderTheorems();
+  });
   // One control opens every group listed, then closes them all.
   listEl.querySelector('[data-theorems-expand]')?.addEventListener('click', () => { listEl.querySelectorAll('details.theorems-group').forEach(g => { g.open = !allOpen; }); renderTheorems(); });
   listEl.querySelectorAll('tr[data-result]').forEach(tr => tr.addEventListener('click', () => select({ type: 'result', id: tr.dataset.result })));
@@ -3821,10 +4053,19 @@ function renderOpen() {
   wire(warning);
   let h = `<details id="lynchpins"${state.lynchpins ? ' open' : ''}><summary>High-Value Questions</summary><p class="hint">Open questions ranked by how much both answers would settle, the harmonic mean of if yes and if no. <span id="open-progress" hidden></span></p><div class="lynchpin-body"></div></details>`;
   h += `<details id="open-core"${state.core ? ' open' : ''}><summary>Core Questions</summary><p class="hint">Core Questions correspond to implications of the form (a) ⊢ C, with no premises; (b) A ⊢ C, with a single premise (C a principle or ⊥); (c) A ∧ B ⊢ ⊥; or (d) A ∧ B ⊢ C, where C ⊢ A and C ⊢ B are already established. Open Core Questions are ranked by how many Core Questions both answers would settle, the geometric mean of if yes and if no. <span id="open-core-progress" hidden></span></p><div class="lynchpin-body"></div></details>`;
-  h += `<details id="open-recorded"${state.recorded ? ' open' : ''}><summary>Conjectures</summary><div class="lynchpin-body"></div></details>`;
+  h += `<details id="open-recorded"${state.recorded ? ' open' : ''}><summary>Conjectures</summary><label class="conj-scope" title="All the conjectures the map has recorded, whatever the background and the shown principles: those still open, those since proved (from other results, or by a proof added to the record), and those refuted by a model, with a link to the proof or the refuting model."><input type="checkbox" id="show-resolved"${state.showResolved ? ' checked' : ''}> Show all recorded conjectures, including those since proved or refuted</label><div class="lynchpin-body"></div></details>`;
   h += `<details id="open-auto"${state.auto ? ' open' : ''}><summary>Automatically Generated Conjectures</summary><p class="hint">Questions ranked by how many questions would be settled by a negative result.</p><div class="lynchpin-body"></div></details>`;
   const el = document.getElementById('open'); el.innerHTML = h;
   wire(el);
+  document.getElementById('show-resolved').addEventListener('change', e => {
+    state.showResolved = e.target.checked;
+    try {
+      const url = new URL(window.location.href);
+      state.showResolved ? url.searchParams.set('resolved', '1') : url.searchParams.delete('resolved');
+      window.history.replaceState(window.history.state, '', url);
+    } catch { /* Local-file viewers may not allow history updates. */ }
+    renderLynchpins();
+  });
   for (const [id, key] of [['lynchpins', 'lynchpins'], ['open-core', 'core'], ['open-auto', 'auto'], ['open-recorded', 'recorded']]) {
     const det = document.getElementById(id);
     det.addEventListener('toggle', () => { state[key] = det.open; renderLynchpins(); });
@@ -3924,16 +4165,15 @@ function rankedTable(rep, rows, mode = 'questions', tail = '') {
     ? `<button class="lnk" data-model="${esc(r.model)}">${esc(byMid.get(r.model)?.name || r.model)}</button>: ${denies(r) ? '¬' : ''}${pb(r.principle)}`
     : `${premises(r)} ${denies(r) ? '⊬' : '⊢'} ${conclusions(r)}`;
   const key = r => r.kind === 'check' ? `check|${r.model}|${r.principle}` : `q|${r.premises.join('+')}|${r.conclusion}`;
-  // A recorded conjecture that asks the row's question travels with it: a star says
-  // someone has already worked on it, and a link opens the record. Python sets the
-  // tier: bronze for notes, silver or gold when a record ranks it by hand.
+  // A recorded conjecture that asks the row's question travels with it, with its interest
+  // stars (the best of them, when several ask it) and a link to the record.
   const links = r => (r.conjectures || []).map(c => `<button class="lnk" data-open-${c.kind === 'model' ? 'model' : 'result'}="${esc(c.id)}" title="${esc(c.id)}">details</button>`).join(' ');
-  const star = r => r.tier ? `<span class="star iridescent ${esc(r.tier)}" title="${esc(r.tier)}: a recorded conjecture asks this question${r.tier === 'bronze' ? '' : ', ranked by importance and difficulty'}">★</span>` : '';
+  const star = r => r.conjectures?.length ? bestStarsHtml(r.conjectures.map(c => (c.kind === 'model' ? byMid : byRid).get(c.id)).filter(Boolean), 'a recorded conjecture') : '';
   const status = r => r.status && r.status !== 'open' ? ` <span class="status">${r.status === 'outside' ? 'more than two premises' : esc(r.verdict || r.status)}</span>` : '';
   const num = x => x === null || x === undefined ? '—' : x;
   const scores = r => mode === 'core' ? [r.core_yes, r.core_no] : denies(r) ? [r.no, r.yes] : [r.yes, r.no];
   return `<table class="results lynchpin"><thead><tr><th class="num">${mode === 'auto' ? '“If no” rank' : 'Rank'}</th><th>${conjectures ? 'Conjecture' : 'Question'}</th><th class="num">if yes</th><th class="num">if no</th></tr></thead><tbody>${
-    rows.map(r => `<tr data-lynchpin="${esc(key(r))}"${r.tier ? ` data-starred="${esc(r.tier)}"` : ''}${r.status && r.status !== 'open' ? ` data-status="${esc(r.status)}"` : ''}${denies(r) ? ' data-claim="not"' : ''}><td class="num rank">${num(rankOf(r))}</td><td class="stmt">${star(r)}${stmt(r)}${status(r)}${links(r) ? ` <span class="links">${links(r)}</span>` : ''}</td><td class="num">${num(scores(r)[0])}</td><td class="num">${num(scores(r)[1])}</td></tr>`).join('')}${tail ? `<tr class="truncated"><td colspan="4" class="note">${tail}</td></tr>` : ''}</tbody></table>`;
+    rows.map(r => `<tr data-lynchpin="${esc(key(r))}"${r.status && r.status !== 'open' ? ` data-status="${esc(r.status)}"` : ''}${(r.verdict || r.status) === 'refuted' ? ' class="conj-refuted"' : ''}${denies(r) ? ' data-claim="not"' : ''}><td class="num rank">${num(rankOf(r))}</td><td class="stmt">${star(r)}${stmt(r)}${status(r)}${links(r) ? ` <span class="links">${links(r)}</span>` : ''}</td><td class="num">${num(scores(r)[0])}</td><td class="num">${num(scores(r)[1])}</td></tr>`).join('')}${tail ? `<tr class="truncated"><td colspan="4" class="note">${tail}</td></tr>` : ''}</tbody></table>`;
 }
 // The core questions are the ranked rows that carry a core rank (Lynchpins.rank), in that order.
 const coreRanked = new WeakMap();
@@ -3978,6 +4218,7 @@ function renderLynchpins() {
     const el = document.getElementById(id); if (!el) continue;
     const body = el.querySelector('.lynchpin-body');
     if (!el.open || state.tab !== 'open') { body.innerHTML = ''; continue; }
+    if (key === 'recorded' && state.showResolved) { body.innerHTML = conjectureCatalogue(); wire(body); continue; }
     if (inconsistent) { body.innerHTML = '<p class="note">Unavailable while the background is inconsistent.</p>'; continue; }
     if (T.draft) { body.innerHTML = '<p class="note">A draft topic: nothing is ranked or listed yet.</p>'; continue; }
     if (key !== 'recorded' && stored.skipped) { body.innerHTML = '<p class="note">Too few questions are settled to rank the open ones.</p>'; continue; }
@@ -4007,6 +4248,48 @@ function renderLynchpins() {
     body.innerHTML = rankedTable(rep, rows, key === 'rows' ? 'questions' : key, truncated);
     wire(body);
   }
+}
+// Every conjectured result the map records, whatever became of it: still open; since proved from
+// other results; proved by a proof added to its own record (was_conjectured); or refuted by a
+// model. A conjectured model (a conjecture that some principles hold and others fail together,
+// a non-implication) is listed too, confirmed when recorded models witness it. The fates come from the build's analysis on all the recorded evidence (CONJ_FATE), so
+// neither the background nor the shown principles filter this list.
+function conjectureCatalogue() {
+  const ORDER = { open: 0, 'since proved': 1, confirmed: 1, proved: 2, refuted: 3 };
+  const modelConjectures = MODELS.filter(m => m.status === 'conjectured' && !m.model_check).map(m => {
+    const a = CONJ_FATE[m.id] || {};
+    return { r: m, a, model: true, fate: a.status === 'proved' ? 'confirmed' : a.status === 'refuted' ? 'refuted' : 'open' };
+  });
+  const rows = R.filter(r => r.status === 'conjectured' || r.was_conjectured).map(r => {
+    const a = CONJ_FATE[r.id] || {};
+    const fate = r.status !== 'conjectured' ? 'proved' : a.status === 'proved' ? 'since proved' : a.status || 'open';
+    return { r, a, fate };
+  }).concat(modelConjectures).sort((x, y) => ORDER[x.fate] - ORDER[y.fate] || String(x.r.certificate?.date || '').localeCompare(String(y.r.certificate?.date || '')));
+  if (!rows.length) return '<p class="note">No conjectures have been recorded.</p>';
+  const resultLink = id => { const x = byRid.get(id); return x ? `<button class="lnk" data-open-result="${esc(id)}">${resultStmt(x)}</button>` : esc(id); };
+  const modelLink = id => `<button class="lnk" data-open-model="${esc(id)}">${esc(byMid.get(id)?.name || id)}</button>`;
+  // A refutation can have many witnesses, variants among them: name the simplest-looking one (a
+  // record of its own, the best rated), and fold the rest away.
+  const refuters = (ids, verb = 'Refuted') => {
+    const rank = id => { const m = byMid.get(id); return [m?.variant_of ? 1 : 0, -(m?.stars ?? (byMid.get(m?.variant_of)?.stars ?? -1)), String(m?.certificate?.date || '9')]; };
+    const sorted = [...ids].sort((x, y) => { const [a1, a2, a3] = rank(x), [b1, b2, b3] = rank(y); return a1 - b1 || a2 - b2 || a3.localeCompare(b3); });
+    const rest = sorted.slice(1);
+    return `${verb} by ${modelLink(sorted[0])}${rest.length ? `<details class="more-refuters"><summary>${rest.length} more</summary>${rest.map(modelLink).join('<br>')}</details>` : ''}`;
+  };
+  const settled = ({ r, a, fate }) =>
+    fate === 'proved' ? `Proved in <button class="lnk" data-open-result="${esc(r.id)}">its own record</button>`
+    : fate === 'since proved' ? `Follows from ${(a.via || []).map(resultLink).join('; ')}`
+    : fate === 'refuted' ? refuters(a.models || [])
+    : fate === 'confirmed' ? refuters(a.models || [], 'Witnessed')
+    : '—';
+  const label = { open: 'open', 'since proved': 'since proved', confirmed: 'confirmed', proved: 'proved', refuted: 'refuted' };
+  // A model conjecture reads as the non-implication it claims: what holds ⇏ what fails.
+  const stmtOf = x => x.model
+    ? `<button class="lnk stmt" data-open-model="${esc(x.r.id)}">${conjunctionStmt(x.r.satisfies || [], [], false)} ⇏ ${(x.r.violates || []).map(v => esc(name(v))).join(' ∨ ')}</button>`
+    : `<button class="lnk stmt" data-open-result="${esc(x.r.id)}">${resultStmt(x.r)}</button>`;
+  const counts = ['open', 'since proved', 'confirmed', 'proved', 'refuted'].map(f => [f, rows.filter(x => x.fate === f).length]).filter(([, n]) => n).map(([f, n]) => `${n} ${label[f]}`).join(', ');
+  return `<p class="hint">${rows.length} recorded conjectures: ${counts}. The list ignores the background and the shown principles.</p><table class="results conj-catalogue"><thead><tr>${RATED.results ? '<th></th>' : ''}<th>Conjecture</th><th>Fate</th><th>Proof or model</th></tr></thead><tbody>${
+    rows.map(x => `<tr class="${x.fate === 'refuted' ? 'conj-refuted' : ''}">${starsCell(x.r)}<td>${stmtOf(x)}</td><td class="fate fate-${x.fate.replace(' ', '-')}">${label[x.fate]}</td><td class="settled">${settled(x)}</td></tr>`).join('')}</tbody></table>`;
 }
 
 // ---------------------------------------------------------------- write-up page
@@ -4056,7 +4339,7 @@ function sourceList(items) {
 function renderBackgroundPages(el) {
   el.innerHTML = `<div class="bg-layout"><nav class="bg-toc" aria-label="Background pages"><ol>${BG_PAGES.map(p =>
     `<li><a href="#background/${esc(p.id)}" data-bg-nav="${esc(p.id)}">${esc(p.title)}</a></li>`).join('')}</ol></nav>`
-    + `<div class="bg-pages">${BG_PAGES.map(p => `<article class="bg-page" id="bg-page-${esc(p.id)}" data-bg-page="${esc(p.id)}" hidden><h1>${esc(p.title)}</h1>${p.html}</article>`).join('')}</div></div>`;
+    + `<div class="bg-pages"><button class="btn small" id="bg-back" hidden>← back</button>${BG_PAGES.map(p => `<article class="bg-page" id="bg-page-${esc(p.id)}" data-bg-page="${esc(p.id)}" hidden><h1>${esc(p.title)}</h1>${p.html}</article>`).join('')}</div></div>`;
   el.querySelectorAll('section[data-bg-item]').forEach(s => {
     const i = byBgItem.get(s.dataset.bgItem);
     if (!i) return;
@@ -4065,7 +4348,9 @@ function renderBackgroundPages(el) {
       note: verified ? 'Proved in Lean, passing the check of a shallow proof' + (i.lean_theory ? '; a theorem of ' + i.lean_theory : '') : 'Stated in Lean; not every declaration passes the check'})}</div>` : '';
     const refs = referencedBy(i.id);
     const used = refs.length ? `<details class="bg-refs"><summary>Referenced by (${refs.length})</summary><ul class="src">${refs.map(r => `<li>${crossRef(r)}</li>`).join('')}</ul></details>` : '';
-    if (lean || used) s.insertAdjacentHTML('beforeend', `<div class="bg-item-foot">${lean}${used}</div>`);
+    // An item whose proof is too long for the page links to it as a free-standing write-up.
+    const wu = i.writeup ? `<div class="bg-writeup">${writeupLink(i.writeup, 'Full proof (write-up)')}</div>` : '';
+    if (lean || used || wu) s.insertAdjacentHTML('beforeend', `<div class="bg-item-foot">${wu}${lean}${used}</div>`);
   });
   el.querySelectorAll('span.xref-slot').forEach(s => { s.outerHTML = crossRef(s.dataset.xref, s.innerHTML); });
   // {lean: A, B, C} in the prose: one badge, its menu listing the declarations.
@@ -4076,7 +4361,9 @@ function renderBackgroundPages(el) {
       note: verified ? 'Proved in Lean, passing the check of a shallow proof' : 'Stated in Lean; not every declaration passes the check'});
   });
   el.querySelectorAll('a[data-bg-nav]').forEach(a => a.addEventListener('click', ev => { ev.preventDefault(); showBackgroundPage(a.dataset.bgNav); }));
+  el.querySelector('#bg-back')?.addEventListener('click', pageBack);
   wire(el);
+  wireWriteupLinks(el);
 }
 // #background/<page>[/<item>] names what the Background shows.
 function bgRoute() {
@@ -4093,12 +4380,28 @@ function showBackgroundPage(pageId, itemId, record = true) {
   if (target) {
     target.scrollIntoView?.({ block: 'start' }); target.classList.add('flash'); setTimeout(() => target.classList.remove('flash'), 1600);
   } else if (pane) pane.scrollTop = 0;
+  syncBgBack();
 }
-// A link to a Background page or item opens it on its page.
+// The Background's ← back shows while there is somewhere to go back to.
+function syncBgBack() { const b = document.getElementById('bg-back'); if (b) b.hidden = !pageHistory.length; }
+// Where the reader is, if on a record page or a Background page, as a ← back entry.
+function backEntry() {
+  const page = document.getElementById('pane-page'), bg = document.getElementById('pane-background');
+  if (state.page && page?.dataset.active === 'true')
+    return { sel: { ...state.page, jump: undefined }, scroll: page.scrollTop, open: [...document.querySelectorAll('#page details')].map(d => d.open) };
+  if (bg?.dataset.active === 'true') {
+    const shown = document.querySelector('#background [data-bg-page]:not([hidden])');
+    if (shown) return { bg: shown.dataset.bgPage, scroll: bg.scrollTop };
+  }
+  return null;
+}
+// A link to a Background page or item opens it on its page; ← back returns to the page it was
+// followed from, record or Background, as it was left.
 function openBackground(id) {
   const item = byBgItem.get(id), pageId = item ? item.page : id;
+  const entry = backEntry(), keep = entry ? [...pageHistory, entry] : [];
   state.selected = null; document.getElementById('pop').hidden = true;
-  showTab('background'); showBackgroundPage(pageId, item ? id : undefined);
+  showTab('background'); pageHistory.push(...keep); showBackgroundPage(pageId, item ? id : undefined);
 }
 function mountPaperCatalogue() {
   if (!papers.length) return;
@@ -4180,6 +4483,7 @@ function writeupIds() {
   if (writeupSet) return writeupSet;
   writeupSet = new Set([...R, ...MODELS].filter(x => (x.files || {}).handwritten).map(x => x.id));
   for (const a of [...MODELS.flatMap(m => m.arguments || []), ...GROUPS.flatMap(g => g.arguments || []), ...GENERAL]) if (a && a.writeup) writeupSet.add(a.writeup);
+  for (const i of DATA.background_items || []) if (i.writeup) writeupSet.add(i.writeup);
   return writeupSet;
 }
 function writeupLink(id, text) { return `<a href="writeups/${esc(id)}.html" data-open-writeup-page="${esc(id)}">${text}</a>`; }
@@ -4203,14 +4507,24 @@ function fillWriteup(box, href, done) {
     const title = (doc.querySelector('header#title-block-header h1') || doc.querySelector('title'))?.textContent || '';
     doc.querySelectorAll('nav.writeup-nav, header#title-block-header, script, style').forEach(n => n.remove());
     doc.body.querySelectorAll('a[href]').forEach(a => {
-      const href = a.getAttribute('href'), m = /^([a-z0-9-]+)\.html$/.exec(href);
-      if (m && (byRid.has(m[1]) || byMid.has(m[1]))) { a.setAttribute('href', 'writeups/' + href); a.dataset.openWriteup = m[1]; }
+      // A link to a section of another write-up (#anchor) goes to that page itself, where the section is.
+      const href = a.getAttribute('href'), m = /^([a-z0-9-]+)\.html(#[\w.:-]+)?$/.exec(href);
+      // A link up to the viewer (../index.html#kind/id, ../#kind/id) is the viewer's own link; one up to
+      // another file of the topic (../lean/…) is that file, relative to the viewer.
+      const up = /^\.\.\/(?:index\.html)?(#.*)$/.exec(href);
+      if (up) { const r = pageRoute(up[1]); r && r[1] !== 'writeup' ? a.outerHTML = crossRef(r[2], a.innerHTML) : a.setAttribute('href', up[1]); return; }
+      if (/^\.\.\/[^/]/.test(href)) { a.setAttribute('href', href.slice(3)); return; }
+      if (m && m[2]) a.setAttribute('href', 'writeups/' + href);
+      else if (m && (byRid.has(m[1]) || byMid.has(m[1]))) { a.setAttribute('href', 'writeups/' + href); a.dataset.openWriteup = m[1]; }
       else if (m && writeupIds().has(m[1])) { a.setAttribute('href', 'writeups/' + href); a.dataset.openWriteupPage = m[1]; }
-      else if (/^[a-z0-9.-]+\.(html|md)$/.test(href)) a.setAttribute('href', 'writeups/' + href);
+      else if (/^[a-z0-9.-]+\.(html|md)(#[\w.:-]+)?$/.test(href)) a.setAttribute('href', 'writeups/' + href);
       else if (/^https?:/.test(href)) a.target = '_blank';
     });
+    // A cross-reference the build made a link becomes the viewer's own, opening in place.
+    doc.body.querySelectorAll('a.xref[data-xref]').forEach(a => { a.outerHTML = crossRef(a.dataset.xref, a.dataset.default ? '' : a.innerHTML); });
     box.classList.remove('record-summary'); box.classList.add('prose', 'writeup'); box.innerHTML = doc.body.innerHTML;
     renderSubscripts(box);
+    wire(box);
     box.querySelectorAll('a[data-open-writeup]').forEach(a => a.addEventListener('click', ev => { ev.preventDefault(); const id = a.dataset.openWriteup; openPage({ type: byRid.has(id) ? 'result' : 'model', id }); }));
     wireWriteupLinks(box);
     if (done) done(title);
@@ -4254,7 +4568,13 @@ function linkWriteups(el, fallback) {
 function pstmt(id) { if (id === FALSE) return "<li><b>⊥.</b> These premises cannot all hold together.</li>"; const p = byPid.get(id); return `<li><button class="lnk" data-principle="${id}"><b>${esc(p.name)}</b></button> ${esc(p.statement)}</li>`; }
 // A model written as arguments: each argument once, in the record's order, under its
 // verdicts; a recorded verdict links to its arguments. Derived verdicts have none.
-function argumentsFor(m, c) { return (m.arguments || []).filter(a => (a.holds || []).includes(c) || (a.fails || []).includes(c)); }
+function argumentsFor(m, c) { return (m.arguments || []).filter(a => ['holds', 'fails', 'can_hold', 'can_fail'].some(k => (a[k] || []).includes(c))); }
+// Why a principle holds, or fails, in some filling-in when no argument says so directly: it follows
+// in the filling-in that one of the model's can_hold / can_fail verdicts names.
+function possibleWhy(m) {
+  const from = [...(m.can_satisfy || []).map(c => '✓ ' + esc(name(c))), ...(m.can_violate || []).map(c => '✗ ' + esc(name(c)))];
+  return `<p>Derived: it follows, with the verdicts that hold in every filling-in, in a filling-in that one of these has: ${from.join(', ')}.</p>`;
+}
 function argumentSource(m, a) { return a.by ? null : sourceOf(m); }
 // "Claude Fable 5.1 (Anthropic), at Cian Dorr's direction" → "Claude Fable 5.1".
 function shortAuthor(by) { return String(by || '').split(/ \(|[,;]/)[0].trim(); }
@@ -4297,7 +4617,9 @@ function creditHtml(m, a) {
 // and its other reasons.
 function argumentHtml(m, a, i) {
   const paper = a.source ? byPaperId.get(a.source.paper) : null, side = PROVENANCE.get(a.provenance);
-  const marks = [(a.holds || []).length ? '✓ ' + a.holds.map(name).map(esc).join(', ') : '', (a.fails || []).length ? '✗ ' + a.fails.map(name).map(esc).join(', ') : ''].filter(Boolean).join(' ');
+  const marks = [(a.holds || []).length ? '✓ ' + a.holds.map(name).map(esc).join(', ') : '', (a.fails || []).length ? '✗ ' + a.fails.map(name).map(esc).join(', ') : '',
+    (a.can_hold || []).length ? '<span title="holds in some filling-in of the details the definition leaves open">✓?</span> ' + a.can_hold.map(name).map(esc).join(', ') : '',
+    (a.can_fail || []).length ? '<span title="fails in some filling-in of the details the definition leaves open">✗?</span> ' + a.can_fail.map(name).map(esc).join(', ') : ''].filter(Boolean).join(' ');
   const meta = [
     a.source ? `Source: ${paper ? `<button class="lnk" data-paper="${esc(paper.id)}">${esc(paper.title)}</button>` : esc(a.source.paper)}${a.source.locator ? ', ' + esc(a.source.locator) : ''}.${paperFileLink(paper)}` : '',
     a.writeup ? `<span class="writeup-label">Write-up:</span> ${writeupLink(a.writeup, esc(a.writeup))}.` : '',
@@ -4317,7 +4639,7 @@ function argumentHtml(m, a, i) {
     + conditions
     + creditHtml(m, a)
     + (meta ? `<p class="note">${meta}</p>` : '')
-    + (a.revisions || []).map(r => `<p class="note">Revised ${esc(r.date)}${r.by ? ' by ' + esc(r.by) : ''}: ${esc(r.note)}</p>`).join('')
+    + (a.revisions || []).map(r => `<p class="note">Revised ${esc(r.date)}${r.by ? ' by ' + esc(r.by) : ''}: ${fmt(r.note)}</p>`).join('')
     + (a.withdrawn ? `<p class="note">Withdrawn ${esc(a.withdrawn.date)}${a.withdrawn.by ? ' by ' + esc(a.withdrawn.by) : ''}: ${esc(a.withdrawn.reason)}</p>` : '')
     + '</details>';
 }
@@ -4361,9 +4683,16 @@ function cellOf(m, c) {
   if (m.violates.includes(c)) return ['f', true];
   if (m.status === 'proved' && baseE.holds.get(m.id)?.has(c)) return ['h', false];
   if (m.status === 'proved' && baseE.fails.get(m.id)?.has(c)) return ['f', false];
+  const ph = (m.possible_hold || []).includes(c), pf = (m.possible_fail || []).includes(c);
+  const direct = (m.can_satisfy || []).includes(c) || (m.can_violate || []).includes(c);
+  if (ph || pf) return [ph && pf ? 'pa' : ph ? 'ph' : 'pf', direct];
   return ['u', false];
 }
-const CELL_WORD = { h: 'holds', f: 'fails', u: 'unknown' }, CELL_SYM = { h: '✓', f: '✗', u: '?' };
+// Where the definition leaves details open, a principle may hold in some ways of filling them in
+// (can_hold), fail in some (can_fail), or both: then it depends on the filling-in.
+const CELL_WORD = { h: 'holds', f: 'fails', u: 'unknown', pa: 'depends on the filling-in', ph: 'holds in some filling-in (unknown whether it can fail)', pf: 'fails in some filling-in (unknown whether it can hold)' };
+const CELL_SYM = { h: '✓', f: '✗', u: '?', pa: '±', ph: '✓?', pf: '✗?' };
+const CELL_TITLE = { pa: 'Depends on the filling-in', ph: 'Can hold', pf: 'Can fail', u: 'Unknown' };
 function generatedParams(g) { return Object.entries(g.parameters || {}).filter(([, p]) => p.generate); }
 function valueLabel(p, v) { if (typeof v !== 'string') return 'its own'; const e = (p.values || {})[v]; return (e && typeof e === 'object' && e.label) || v; }
 function sameSetting(a, b) { return JSON.stringify(a) === JSON.stringify(b); }
@@ -4395,17 +4724,17 @@ function groupGrid(g, view) {
   const assumptionsActive = background.size > topicBackground.length || negativeBackground.size > 0;
   const assumed = [...background].filter(p => !topicBackground.includes(p)).map(p => esc(name(p))).concat([...negativeBackground].map(p => '¬' + esc(name(p))));
   let h = `<div class="group-bar"><label><input type="checkbox" id="group-derived"${view.derived ? ' checked' : ''}> Principles derived in every row <span class="dim">(${hiddenDerived})</span></label>${hiddenInSidebar ? ` <span class="dim">${hiddenInSidebar} more differ${hiddenInSidebar === 1 ? 's' : ''} among principles hidden in the sidebar</span>` : ''}`
-    + `<span class="group-legend"><span class="gcell h r">✓</span> recorded <span class="gcell h d">✓</span> derived <span class="gcell u">?</span> unknown</span></div>`
+    + `<span class="group-legend"><span class="gcell h r">✓</span> recorded <span class="gcell h d">✓</span> derived <span class="gcell u">?</span> unknown${rows.some(r => r.m.possible_hold || r.m.possible_fail) ? ' <span class="gcell pa">±</span> depends on the filling-in <span class="gcell ph">✓?</span> can hold <span class="gcell pf">✗?</span> can fail' : ''}</span></div>`
     + (assumptionsActive ? `<p class="note">Assumed in the theory explorer: ${assumed.join(', ')}. Rows that do not fit are dimmed; rows that might fit are marked ?.</p>` : '');
   // The header is as tall as the longest slanted label needs, up to the labels' cap.
   const head = Math.round(Math.min(260, 7.2 * Math.max(0, ...cols.map(c => name(c).length))) * 0.71) + 18;
   h += `<div class="group-grid-wrap"><table class="group-grid"><thead><tr style="height:${head}px"><th></th>${cols.map(c => `<th style="height:${head}px" class="gcol${extra.includes(c) && c === extra[0] ? ' xfirst' : ''}${rows.some(r => cellOf(r.m, c)[1]) ? '' : ' derived'}"><button class="lnk" data-principle="${c}" title="${esc(name(c))}">${esc(name(c))}</button></th>`).join('')}</tr></thead><tbody>`;
   rows.forEach((r, ri) => {
     const fit = assumptionsActive ? modelFit(r.m) : 'known';
-    h += `<tr class="${r.first ? 'first' : ''}${fit === 'out' ? ' nofit' : fit === 'potential' ? ' mayfit' : ''}${view.sel && view.sel.ri === ri ? ' gsel' : ''}"><th><button class="growlab" data-grow="${ri}">${r.first ? `<span class="gname">${esc(shortName(g, r.m))}</span>` : ''}${r.tags.length ? `<span class="gtags">${r.tags.map(esc).join(' · ')}</span>` : ''}</button></th>`;
+    h += `<tr class="${r.first ? 'first' : ''}${fit === 'out' ? ' nofit' : fit === 'potential' ? ' mayfit' : ''}${view.sel && view.sel.ri === ri ? ' gsel' : ''}"><th><button class="growlab" data-grow="${ri}">${r.first || Number.isInteger(r.m.stars) ? starsHtml(r.m) : ''}${r.first ? `<span class="gname">${esc(shortName(g, r.m))}</span>` : ''}${r.tags.length ? `<span class="gtags">${r.tags.map(esc).join(' · ')}</span>` : ''}</button></th>`;
     for (const c of cols) {
       const [st, rec] = cellOf(r.m, c), sel = view.sel && view.sel.ri === ri && view.sel.c === c;
-      h += `<td${extra.includes(c) && c === extra[0] ? ' class="xfirst"' : ''}><button class="gcell ${st} ${st === 'u' ? '' : rec ? 'r' : 'd'}" data-gcell="${ri}" data-gc="${c}" aria-pressed="${sel}" aria-label="${esc(shortName(g, r.member))}${r.tags.length ? ' (' + esc(r.tags.join(', ')) + ')' : ''}: ${esc(name(c))} ${CELL_WORD[st]}">${CELL_SYM[st]}</button></td>`;
+      h += `<td${extra.includes(c) && c === extra[0] ? ' class="xfirst"' : ''}><button class="gcell ${st} ${st === 'u' ? '' : rec ? 'r' : 'd'}" title="${esc(CELL_WORD[st])}" data-gcell="${ri}" data-gc="${c}" aria-pressed="${sel}" aria-label="${esc(shortName(g, r.member))}${r.tags.length ? ' (' + esc(r.tags.join(', ')) + ')' : ''}: ${esc(name(c))} ${CELL_WORD[st]}">${CELL_SYM[st]}</button></td>`;
     }
     h += '</tr>';
   });
@@ -4420,11 +4749,13 @@ function groupDetail(g, view, rows) {
     // A setting is the member's own prose, or the id of one of the parameter's values, shown as that value's text.
     const prose = Object.entries(g.parameters || {}).filter(([, p]) => !p.generate).map(([k, p]) => { const v = (r.m.settings || {})[k]; return typeof v === 'string' ? (p.values?.[v]?.text ?? v) : v && v.text; }).filter(Boolean);
     const gen = generatedParams(g).map(([k, p]) => `${esc(valueLabel(p, (r.m.settings || {})[k]))}${sameSetting((r.m.settings || {})[k], (r.member.settings || {})[k]) ? '' : ' <span class="dim">(variant)</span>'}`);
-    return `<h3>${label}</h3>${prose.map(t => `<div class="prose reading">${fmt(t)}</div>`).join('')}<p class="note">${gen.join(' · ')}</p>`;
+    const purpose = r.member.purpose ? `<div class="prose purpose">${fmt(r.member.purpose)}</div>` : '';
+    return `<h3>${label}</h3>${purpose}${prose.map(t => `<div class="prose reading">${fmt(t)}</div>`).join('')}<p class="note">${gen.join(' · ')}</p>`;
   }
   const c = s.c, [st, rec] = cellOf(r.m, c);
   let body;
   if (st === 'u') body = '<p>Nothing recorded or derived settles it.</p>';
+  else if (st.startsWith('p') && !rec) body = possibleWhy(r.m);
   else if (rec) body = `<div class="arguments">${argumentsFor(r.m, c).map(a => argumentHtml(r.m, a).replace('<details class="argument', '<details open class="argument')).join('')}</div>`;
   else { const e = modelEvidence(r.m, c); body = e ? modelWhy(r.m, c, e, true) : '<p>Derived.</p>'; }
   return `<h3>${esc(name(c))} ${CELL_WORD[st]} in ${label}</h3>${body}`;
@@ -4433,6 +4764,7 @@ function groupPage(g) {
   const view = groupView(g.id), members = groupMembers(g);
   const applies = c => members.filter(m => (m.arguments || []).some(a => a.group === g.id && a.id === c.id));
   let h = `<h1>${esc(g.name)}</h1><div class="badges"><span class="badge kind">group of models</span></div>`;
+  if (g.about) h += `<div class="prose reading group-about">${fmt(g.about)}</div>`;
   h += groupGrid(g, view);
   const gen = generatedParams(g);
   if (gen.length) {
@@ -4459,9 +4791,11 @@ function groupPage(g) {
     const ms = members.filter(m => (m.arguments || []).some(x => x.general === a.id));
     return `<li><button class="lnk" data-open-argument="${esc(a.id)}">${esc(a.id)}</button> <span class="dim">${[...(a.holds || []).map(c => '✓ ' + esc(name(c))), ...(a.fails || []).map(c => '✗ ' + esc(name(c)))].join(', ')}. ${ms.length === members.length ? 'Every member' : ms.length ? ms.map(m => esc(shortName(g, m))).join('; ') : 'Variants only'}.</span></li>`;
   }).join('')}</ul>`;
-  h += `<h2>Definition</h2><div class="prose reading">${fmt(String(g.definition || '').replace(/\{\{\s*([a-z0-9-]+)\s*\}\}/g, '⟨$1⟩'))}</div>`;
-  h += `<h2>Parameters</h2><dl class="group-params">${Object.entries(g.parameters || {}).map(([k, p]) => `<dt>⟨${esc(k)}⟩</dt><dd>${fmt(p.text)}`
-    + (p.values ? `<ul class="src">${Object.entries(p.values).map(([v, t]) => `<li><b>${esc(valueLabel(p, v))}:</b> ${fmt(typeof t === 'string' ? t : t.text)}${(t && t.requires || []).length ? ` <span class="dim">Requires ${t.requires.map(esc).join(', ')}.</span>` : ''}</li>`).join('')}</ul>` : '') + '</dd>').join('')}</dl>`;
+  const slots = Object.keys(g.parameters || {}).length;
+  h += `<h2>${slots ? 'Definition template' : 'Definition'}</h2>` + (slots ? `<p class="note">Each member's definition is this text with every ⟨slot⟩ filled in by that member's setting of the parameter of the same name; the parameters are listed below, and a member's settings show in its row above.</p>` : '')
+    + `<div class="prose reading">${fmt(String(g.definition || '').replace(/\{\{\s*([a-z0-9-]+)\s*\}\}/g, '⟨$1⟩')).replace(/⟨([a-z0-9-]+)⟩/g, (all, k) => (g.parameters || {})[k] ? `<span class="slot" title="${esc(String((g.parameters[k] || {}).text || '').replace(/\[\[([^\]|]+)\|([^\]]+)\]\]/g, '$2').replace(/\[\[([^\]]+)\]\]/g, '$1').replace(/\s+/g, ' '))}">⟨${esc(k)}⟩</span>` : all)}</div>`;
+  if (slots) h += `<h2>Parameters</h2><dl class="group-params">${Object.entries(g.parameters || {}).map(([k, p]) => `<dt>⟨${esc(k)}⟩</dt><dd>${fmt(p.text)}`
+    + (p.values ? `<ul class="src">${Object.entries(p.values).map(([v, t]) => `<li><b>${esc(valueLabel(p, v))}:</b> ${fmt(typeof t === 'string' ? t : t.text)}${(t && t.requires || []).length ? ` <span class="dim">Requires ${t.requires.map(esc).join(', ')}.</span>` : ''}${t && t.sigma_scope ? ` <span class="dim">Signature: ${fmt(t.sigma_scope)}.</span>` : ''}</li>`).join('')}</ul>` : '') + '</dd>').join('')}</dl>`;
   const gm = Object.entries(g.meets || {}), always = gm.filter(([, w]) => typeof w === 'string'), given = gm.filter(([, w]) => typeof w !== 'string');
   if (always.length) h += `<h2>Conditions every member meets</h2><ul class="src">${always.map(([c, why]) => `<li><b>${esc(c)}:</b> ${fmt(byCid.get(c)?.text || '')} <span class="dim">Here: ${fmt(why)}</span></li>`).join('')}</ul>`;
   if (given.length) h += `<h2>Conditions met through others</h2><ul class="src">${given.map(([c, why]) => `<li><b>${esc(c)}:</b> ${fmt(byCid.get(c)?.text || '')} <span class="dim">By the members that meet ${why.requires.map(esc).join(' and ')}: ${fmt(why.text)} (${members.filter(m => (m.met || {})[c] !== undefined).map(m => esc(shortName(g, m))).join('; ') || 'no member at its own settings'})</span></li>`).join('')}</ul>`;
@@ -4510,10 +4844,10 @@ function renderPage(sel) {
   let h = `<button class="btn small" id="page-back">← back</button>`;
   if (sel.type === 'falsity') {
     h += '<h1>⊥</h1><p>An implication to False says that its premises cannot all hold together. False is a logical constant, not another optional principle.</p>';
-    h += `<h2>Incompatibilities</h2><ul>${R.filter(r => r.conclusion === FALSE && passes(r) && (r.status === 'proved' || state.showConj)).map(r => `<li><button class="lnk" data-result="${r.id}">${resultStmt(r)}</button> ${certBadges(r)}</li>`).join('')}</ul>`;
+    h += `<h2>Incompatibilities</h2><ul>${R.filter(r => r.conclusion === FALSE && passes(r) && (r.status === 'proved' || state.showConj)).map(r => `<li class="${fateClass(r).trim()}">${RATED.results ? starsHtml(r) : ''}<button class="lnk stmt" data-result="${r.id}">${resultStmt(r)}</button> ${certBadges(r)}</li>`).join('')}</ul>`;
   } else if (sel.type === 'result') {
     const r = byRid.get(sel.id);
-    h += `<h1>${resultStmt(r)}</h1>${fullConjunctionDetails(r)}<div class="badges">${certBadges(r, true)}</div>${fileLinks(r)}${certDl(r.certificate)}`;
+    h += `<h1 class="${fateClass(r).trim()}"><span class="stmt">${resultStmt(r)}</span></h1>${fullConjunctionDetails(r)}<div class="badges">${Number.isInteger(r.stars) ? starsHtml(r) : ''}${certBadges(r, true)}</div>${fileLinks(r)}${certDl(r.certificate)}`;
     h += `<h2>Premises</h2><ul class="plist">${r.premises.map(pstmt).join('') || '<li>⊤</li>'}</ul><h2>Conclusion</h2><ul class="plist">${pstmt(r.conclusion)}</ul>`;
     h += `<div class="record-summary">${writeupNote(r)}${r.proof ? `<h2>Proof</h2><div class="prose">${fmt(r.proof)}</div>` : ''}</div>`;
     if (r.notes) h += `<h2>Notes</h2><div class="prose">${fmt(r.notes)}</div>`;
@@ -4525,12 +4859,13 @@ function renderPage(sel) {
     const base = m.companion_of ? byMid.get(m.companion_of) : null, construction = m.construction || {};
     // A companion's certificate is its model's; what it adds is who proposed the conjectured arguments.
     const proposed = [...new Set((m.arguments || []).map(a => withDate(a.by || m.certificate.produced_by || '', a.date || m.certificate.date || '')))];
-    h += `<h1>${esc(m.name)}</h1><div class="badges">${certBadges(m, true)}</div>${fileLinks(m)}`
+    h += `<h1>${esc(m.name)}</h1><div class="badges">${Number.isInteger(m.stars) ? starsHtml(m) : ''}${certBadges(m, true)}</div>${fileLinks(m)}`
       + (base ? `<dl><dt>conjectured by</dt><dd>${proposed.map(esc).join('; ')}</dd><dt>model</dt><dd><button class="lnk" data-open-model="${esc(base.id)}">${esc(base.name)}</button></dd></dl>` : certDl(m.certificate));
     const doubt = construction.withdrawn ? 'withdrawn' : construction.standing === 'conjectured' ? 'conjectured' : '';
-    h += `<div class="record-summary">${writeupNote(m)}${m.description ? `<h2>Construction</h2><div class="prose">${fmt(m.description)}</div>` : ''}`
+    h += `<div class="record-summary">${m.purpose && !m.variant_of ? `<div class="prose purpose">${fmt(m.purpose)}</div>` : ''}${writeupNote(m)}${m.description ? `<h2>Construction</h2><div class="prose">${fmt(m.description)}</div>` : ''}`
       + (base ? `<p class="note">The conjectured verdicts of <button class="lnk" data-open-model="${esc(base.id)}">${esc(base.name)}</button>: its established verdicts, and those its conjectured arguments propose.</p>` : '')
       + (m.definition ? `<h2>Definition</h2><div class="prose reading">${fmt(m.definition)}</div>` : '')
+      + (m.sigma_scope ? `<p class="note sigma-scope"><b>Signature Σ.</b> Its verdicts on the signature schemata are established for ${fmt(m.sigma_scope)}.</p>` : '')
       + (m.group && byGid.has(m.group) ? (m.variant_of ? `<p class="note">A variant of <button class="lnk" data-open-model="${esc(m.variant_of)}">${esc(byMid.get(m.variant_of)?.name || m.variant_of)}</button> in the group <button class="lnk" data-open-group="${esc(m.group)}">${esc(byGid.get(m.group).name)}</button>, generated from the member's record at other settings; its definition and arguments are those that apply there.</p>`
         : `<p class="note">A member of the group <button class="lnk" data-open-group="${esc(m.group)}">${esc(byGid.get(m.group).name)}</button>, which supplies this definition with the record's settings, and the arguments it applies to the record.</p>`) : '')
       + (doubt ? `<p class="note"><span class="badge conj">construction ${doubt}</span> Each verdict below holds only if this is a model.</p>${construction.text ? `<div class="prose">${fmt(construction.text)}</div>` : ''}` : '')
@@ -4546,10 +4881,18 @@ function renderPage(sel) {
         + (derived.length ? `<details class="derived-verdicts"><summary>+ ${derived.length} derived</summary><ul class="verdict-list derived">${derived.map(item).join('')}</ul></details>` : '')
         + '</section>';
     };
+    // Unknown in general: split, where the model records what some filling-in of its open details does.
+    const unknownColumn = (m, list) => {
+      const kind = v => cellOf(m, v.c)[0];
+      if (!list.some(v => kind(v) !== 'u')) return column('Unsettled', list);
+      const part = (st, title) => { const xs = list.filter(v => kind(v) === st); return xs.length ? `<h4 class="verdict-sub" title="${esc(CELL_WORD[st])}"><span class="gcell ${st}">${CELL_SYM[st]}</span> ${title} <span class="n">${xs.length}</span></h4><ul class="verdict-list">${xs.map(item).join('')}</ul>` : ''; };
+      return `<section class="verdict-col"><h3 class="verdict-group">Unsettled <span class="n">${list.length}</span></h3>`
+        + part('pa', 'Depends on the filling-in') + part('ph', 'Can hold; can it fail?') + part('pf', 'Can fail; can it hold?') + part('u', 'Unknown') + '</section>';
+    };
     h += '<h2>Principles</h2><div class="verdict-columns">'
       + column('Satisfied', verdicts.filter(v => v.e?.value === true))
       + column('Violated', verdicts.filter(v => v.e?.value === false))
-      + column('Unknown', verdicts.filter(v => !v.e)) + '</div>';
+      + unknownColumn(m, verdicts.filter(v => !v.e)) + '</div>';
     h += argumentsSection(m);
     // A model written as arguments credits each verdict inside its argument, so its record-level
     // provenance would only repeat them; what is left, its references to papers, sits with its notes.
@@ -4586,7 +4929,7 @@ function renderPage(sel) {
     const premisesName = r => r.premises.map(name).join(' ∧ ');
     const concluding = R.filter(r => r.conclusion === p.id).sort((a, b) => a.premises.length - b.premises.length || compareNames(premisesName(a), premisesName(b)));
     const using = R.filter(r => r.premises.includes(p.id)).sort((a, b) => (a.conclusion === FALSE) - (b.conclusion === FALSE) || compareNames(name(a.conclusion), name(b.conclusion)) || a.premises.length - b.premises.length || compareNames(premisesName(a), premisesName(b)));
-    const resultsTable = rows => `<table class="results"><tbody>${rows.map(r => `<tr data-result="${r.id}"><td class="stmt">${resultStmt(r)}</td><td>${certBadges(r)}</td></tr>`).join('') || '<tr><td>—</td></tr>'}</tbody></table>`;
+    const resultsTable = rows => `<table class="results"><tbody>${rows.map(r => `<tr data-result="${r.id}" class="${fateClass(r).trim()}">${starsCell(r)}<td class="stmt">${resultStmt(r)}</td><td>${certBadges(r)}</td></tr>`).join('') || '<tr><td>—</td></tr>'}</tbody></table>`;
     h += `<h2>Results</h2><h3 class="verdict-group">Concluding it <span class="n">${concluding.length}</span></h3>${resultsTable(concluding)}<h3 class="verdict-group">Using it as a premise <span class="n">${using.length}</span></h3>${resultsTable(using)}`;
     h += referencedBySection(p.id);
     h += sourceList([p]);
@@ -4632,9 +4975,7 @@ const pageHistory = [];
 function openPage(sel, back = null) {
   hover(null);
   const pane = document.getElementById('pane-page'), el = document.getElementById('page');
-  if (!back && state.page && pane.dataset.active === 'true')
-    pageHistory.push({ sel: { ...state.page, jump: undefined }, scroll: pane.scrollTop, open: [...el.querySelectorAll('details')].map(d => d.open) });
-  else if (!back) pageHistory.length = 0;
+  if (!back) { const entry = backEntry(); if (entry) pageHistory.push(entry); else pageHistory.length = 0; }
   state.page = sel; renderPage(sel); pageHash(sel);
   document.getElementById('pop').hidden = true; document.querySelectorAll('.tab').forEach(x => x.setAttribute('aria-selected', 'false')); document.querySelectorAll('.pane').forEach(p => p.dataset.active = (p.id === 'pane-page'));
   if (back) {
@@ -4643,11 +4984,11 @@ function openPage(sel, back = null) {
     pane.scrollTop = back.scroll;
   } else if (!sel.jump) pane.scrollTop = 0;
 }
-// #model/<id>, #result/<id>, #principle/<id>, #group/<id> and #writeup/<id> name the page shown, so its
+// #model/<id>, #result/<id>, #principle/<id>, #group/<id>, #argument/<id> and #writeup/<id> name the page shown, so its
 // address can be copied as a link to it.
 // (Functions, not constants, since a page may open before this point of the script runs.)
-function pageLookup(type) { return type === 'writeup' ? writeupIds() : { model: byMid, result: byRid, principle: byPid, group: byGid }[type]; }
-function pageRoute(hash = window.location.hash || '') { return /^#(model|result|principle|group|writeup)\/([A-Za-z0-9_.-]+)$/.exec(hash); }
+function pageLookup(type) { return type === 'writeup' ? writeupIds() : { model: byMid, result: byRid, principle: byPid, group: byGid, argument: byAid }[type]; }
+function pageRoute(hash = window.location.hash || '') { return /^#(model|result|principle|group|writeup|argument)\/([A-Za-z0-9_.-]+)$/.exec(hash); }
 function pageHash(sel) {
   const hash = sel && pageLookup(sel.type)?.has(sel.id) ? '#' + sel.type + '/' + sel.id : '';
   if (hash === (window.location.hash || '') || (!hash && !pageRoute())) return;
@@ -4655,11 +4996,16 @@ function pageHash(sel) {
 }
 function pageBack() {
   const prev = pageHistory.pop();
-  if (prev) openPage(prev.sel, prev); else { state.page = null; showTab(state.tab); }
+  if (prev?.bg) {
+    const keep = [...pageHistory];
+    showTab('background'); pageHistory.push(...keep); showBackgroundPage(prev.bg);
+    document.getElementById('pane-background').scrollTop = prev.scroll;
+  } else if (prev) openPage(prev.sel, prev);
+  else { state.page = null; showTab(state.tab); }
 }
 function showTab(tab) {
   hover(null);
-  state.tab = tab; state.page = null; pageHistory.length = 0; pageHash(null);
+  state.tab = tab; state.page = null; pageHistory.length = 0; syncBgBack(); pageHash(null);
   if (tab === 'graph' || tab === 'open' || tab === 'lattice' || tab === 'theorems') {
     // One sidebar for the three views, so background, source selections,
     // click slots, scrolling and pane sizes are shared rather than duplicated.
@@ -4887,7 +5233,7 @@ function renderDetail() {
   el.innerHTML = '<button class="lnk detail-close" aria-label="Close details">×</button>' + h; el.hidden = false; el.scrollTop = 0; wire(el);
   el.querySelector('.detail-close').addEventListener('click', () => { el.hidden = true; });
   // A verdict's details are on its model's page, where a derived one opens in place.
-  el.querySelector('button[data-goto]')?.addEventListener('click', () => { openPage(sel.type === 'model-verdict' ? { type: 'model', id: sel.id } : sel); el.hidden = true; });
+  el.querySelector('button[data-goto]')?.addEventListener('click', () => { openPage(sel.type === 'model-verdict' ? { type: 'model', id: sel.id, jump: sel.principle } : sel); el.hidden = true; });
   const anchor = popAt ? { ...popAt } : null;
   const position = () => {
     if (el.parentElement.id === 'graph-details') return;
@@ -5410,16 +5756,6 @@ for (const [id, key] of [['conjecture-only', 'conjectureOnly'], ['unpublished-on
     refreshGraphModeControls(); refreshPrincipleControls(); renderAll(true);
   });
 }
-document.getElementById('show-resolved').checked = state.showResolved;
-document.getElementById('show-resolved').addEventListener('change', e => {
-  state.showResolved = e.target.checked;
-  try {
-    const url = new URL(window.location.href);
-    state.showResolved ? url.searchParams.set('resolved', '1') : url.searchParams.delete('resolved');
-    window.history.replaceState(window.history.state, '', url);
-  } catch { /* Local-file viewers may not allow history updates. */ }
-  renderOpen();
-});
 document.getElementById('trivial-arrows').addEventListener('change', e => { state.trivial = e.target.checked; renderAll(true); });
 document.getElementById('show-iso').addEventListener('change', e => { state.showIso = e.target.checked; renderAll(true); });
 document.getElementById('reduce-arrows').addEventListener('change', e => { state.reduced = e.target.checked; renderAll(true); });
@@ -5480,6 +5816,18 @@ document.getElementById('fit').addEventListener('click', fit);
   refreshPrincipleControls();
 })();
 document.getElementById('search').addEventListener('input', e => { state.search = e.target.value; scheduleChanges(); });
+// A click into a search box that is not being edited selects its text, so that typing replaces it.
+// A click on the box's clear button, at its right end, still clears it, and a drag still selects part.
+let searchClickSelects = null;
+document.addEventListener('mousedown', e => {
+  const box = e.target;
+  searchClickSelects = box instanceof HTMLInputElement && box.type === 'search' && document.activeElement !== box && box.value
+    && e.clientX <= box.getBoundingClientRect().right - 24 ? { box, x: e.clientX } : null;
+}, true);
+document.addEventListener('mouseup', e => {
+  const click = searchClickSelects; searchClickSelects = null;
+  if (click && e.target === click.box && Math.abs(e.clientX - click.x) < 4) { e.preventDefault(); click.box.select(); }
+}, true);
 document.getElementById('show-minor').addEventListener('change', e => { state.showMinor = e.target.checked; changesView.limit = CHANGES_PAGE; renderResults(); });
 document.getElementById('show-shared').addEventListener('change', e => { state.showShared = e.target.checked; changesView.limit = CHANGES_PAGE; renderResults(); });
 // Typing schedules the search, which redraws the graph or lattice to reveal matches; it runs once

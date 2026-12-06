@@ -1,0 +1,52 @@
+id: periodic-integer-entrances
+name: Periodic integer entrances
+# Built 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr) from two models recorded by OpenAI
+# Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; the second is a section of the first's
+# write-up. Their arguments stay their own. The parameter is not generated: each value is a member.
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): about added; glossary links and clearer
+# parameter text in the definition. integer-stages-with-decreasing-subgroups, which bounds orbits stage by stage
+# in the same way, went to the group integer-stages, its stage structure being what its arguments use.
+about: >-
+  Two objects, a root $r$ and an object $s$ it enters by one [[roots-and-entrances|entrance]], each carry
+  the integers as a group of [[loops-and-returns|loops]], commuting with the entrance. At $s$ every
+  entity of the full classical hierarchy is admitted. At the root an entity is an actual extension together with
+  its whole value at $s$, and both must be *periodic*: fixed by translation by some nonzero integer, so
+  that each has a finite orbit under the integers. The members differ only in the individuals: one root
+  individual over the integers and a fixed point, or the same domain of finite cycles of every order at
+  both objects. [[integer-stages-with-decreasing-subgroups]] in [[integer-stages]] spreads the finite-orbit
+  restriction over integer stages. Both members were found by OpenAI Codex (GPT-6), prompted by Daniel
+  Kodsi, in November 2026; the second is a section of the first's write-up.
+definition: >-
+  There are two objects $r$ and $s$, with an [[roots-and-entrances|entrance]] $h:r\to s$ and no
+  [[loops-and-returns|returns]], and an additive copy of $\mathbb Z$ as [[loops-and-returns|loops]] at each; $hn=nh$, and all translates of the entrance are arrows.
+  {{individuals}} At $s$ take the full classical hierarchy on its individuals, the integers acting
+  on sets and relations by direct image. A relation of type $\bar\sigma t$ at $r$ is a pair
+  $(R,Y)$ of a [[tagged-tuples|actual extension]] $R\subseteq D_{\bar\sigma}(r)$ and an extension
+  $Y\subseteq D_{\bar\sigma}(s)$, its [[roots-and-entrances|whole value]] at $s$, each fixed by a finite-index subgroup of $\mathbb Z$; integers
+  translate both extensions and $h$ projects to $Y$. Names denote the fixed individual and top relations.
+  Evaluate at $r$.
+order:
+- periodic-integer-entrance
+- periodic-entrance-over-finite-cycles
+parameters:
+  individuals:
+    text: The individuals at the two objects, and how the integers and the entrance act on them.
+    values:
+      integers-and-point:
+        text: >-
+          At $s$ the individuals are $\mathbb Z\sqcup\{*\}$, the integers acting by translation on
+          $\mathbb Z$ and fixing $*$. At $r$ there is one individual, sent to $*$.
+        label: one root individual
+        brief: a single root individual over the integers and a fixed point
+      finite-cycles:
+        text: >-
+          Both objects have the countable individual domain
+          $\{*\}\sqcup\bigsqcup_{n\ge2}\mathbb Z/n\mathbb Z$, the integers rotating each cycle and
+          fixing $*$; the entrance is the identity on individuals.
+        label: shared finite cycles
+        brief: the same domain of finite cycles of every order at both objects
+arguments: []
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: Appendix D, intensional action models.

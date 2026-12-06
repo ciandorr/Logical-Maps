@@ -20,9 +20,14 @@ references:
   locator: §8, Definition 1, Lemmas 11–19, Theorem 20; §7.1
   note: Theorem 20 takes $\operatorname{Add}(\omega,\omega_2)$ or $\operatorname{Col}(\omega_1,\mathfrak c)$;
     here the collapse is multiplied by Cohen forcing, so that the forcing adds a real in either case.
+purpose: >-
+  Varies [[stitched-cohen-extension]] by a forcing chosen by cases on CH so as to reverse it while
+  adding a real: Non-contingency of CH fails, and every other verdict of that model is kept, separating
+  it from □Rigid Comprehension, □Relational Choice and □Atomicity at type $t$.
 group: stitched-forcing
 settings:
-  forcing: 'The forcing $P$ is chosen by cases on the continuum hypothesis in $V$. If $V\models\mathrm{CH}$,
+  stitch: canonical
+  forcing: 'The forcing of [[stitched-cohen-extension]] is replaced: the forcing $P$ is chosen by cases on the continuum hypothesis in $V$. If $V\models\mathrm{CH}$,
     $P:=\operatorname{Add}(\omega,\omega_2)$, which adds $\aleph_2$ Cohen reals, so that
     $V[G]\models\neg\mathrm{CH}$. Otherwise $P:=\operatorname{Col}(\omega_1,2^{\aleph_0})\times
     \operatorname{Add}(\omega,1)$: the collapse, with countable conditions, adds no reals and makes the
@@ -50,4 +55,26 @@ notes: >-
   consistency relative to ZFC. Analytic Necessitism fails here only because the forcing adds a real; with
   the bare collapse of Theorem 20 the reals would not change.
 
-arguments: []
+# Added 3 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): the record leaves open the ground
+# model, and Necessity of Analysis depends on it.
+arguments:
+- id: analysis-depends-on-the-ground
+  when: {universe: zfc}
+  can_hold: [necessity-of-analysis]
+  can_fail: [necessity-of-analysis]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-03'
+  text: >-
+    The ground $V$ is an arbitrary model of ZFC. As in the group's argument
+    continuum-hypothesis-changed, the root read at the root is the full hierarchy of $V$ over its
+    domains and $C_0$ the full hierarchy of $V[G]$, so a first-order analytical sentence holds in every
+    real number structure at the root, or in none, according as it holds in the second-order arithmetic
+    of $V$, and at $C_0$ according as it holds in that of $V[G]$; the root sees both objects and $C_0$
+    only itself, so an instance holds at the root iff $V$ and $V[G]$ agree on the sentence. Over $L$,
+    where $P=\operatorname{Add}(\omega,\omega_2)$ adds nonconstructible reals, the principle fails: that
+    is [[stitched-ch-reversing-universe-constructible]], by the group's argument
+    necessity-of-analysis-constructible. In a ground with a proper class of Woodin cardinals, if there
+    is such a model of ZFC, it holds: every first-order analytical sentence is projective, and by
+    Woodin's projective absoluteness has the same truth value in $V$ and in every set-generic
+    extension, whichever of the two forcings $P$ is.

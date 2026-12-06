@@ -1,12 +1,12 @@
 id: stone-terminal-cantor-paired
-name: 'Cantor root loops with Maximalism and a Barcan counterexample'
+name: 'Cantor root loops over the signature-definable point and a pure definable root'
 certificate:
   source_id: misc
   produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
   recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
   checked_by: []
   date: '2026-11-26'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, homogeneous Stone-terminal construction and verification of this variant, 26 November 2026.
 source_names:
@@ -17,7 +17,14 @@ references:
   locator: Appendix D, action models, and Appendix E, coalesced sums.
 group: stone-terminal-roots
 settings:
+  catalogue: representatives
   loops: cantor
-  core: paired
+  terminals: singleton
+  components: paired
   names: inherited
+definition: >-
+  [[stone-terminal-cantor]] with the paired old components of [[stone-terminal-involution]].
+purpose: >-
+  Varies [[stone-terminal-cantor]] with the paired components, so that Barcan at t fails while Maximalism, revised
+  Mathematical Possibilism and Vicinity hold without Actuality.
 arguments: []

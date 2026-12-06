@@ -222,12 +222,12 @@ Induction and the comparison of internal indices proved above give a graph
 of representatives $a_n$ in pairwise different classes missed by $T$, all
 of whose $D$-intersections are infinite. For each $n$ the first theorem
 therefore gives a represented injection from $\mathbb N_\sigma$ into
-$D\cap[a_n]$. To choose these row graphs simultaneously, use Relational
+$D\cap[a_n]$. To choose these extension graphs simultaneously, use Relational
 Choice again, now from $\nu_\sigma=(\sigma t)t$ to $\nu_\sigma\sigma t$.
 On non-number inputs allow any graph. Applying the selected graph at $n$
 to $m$ gives the claimed single ternary relation. This last step uses the
 additional choice instance of full Relational Choice; the original
-one-row criterion uses only the instance from $\sigma t$ to $\sigma$.
+one-extension criterion uses only the instance from $\sigma t$ to $\sigma$.
 
 The internal two-dimensional refinement was developed and independently
 checked by two OpenAI Codex agents, prompted by Daniel Kodsi, 26 November 2026.
@@ -236,13 +236,13 @@ checked by two OpenAI Codex agents, prompted by Daniel Kodsi, 26 November 2026.
 
 The stabilizer-orbit argument for symmetric S5 models above also excludes a class of models with noninvertible arrows, several objects, or external coefficient sets. It needs only the instance of Relational Choice from properties of the sort in question to that sort.
 
-Fix an object $o$ and a sort $\sigma$. At $o$ a group $G$ of coefficient permutations acts on the current entity domains. Suppose these permutations are allowed arrows, with the same auxiliary labels as the identity, and composition with them preserves the labels. A profile is pinned by a set $P$ of source coefficient labels if arrows into the same target, with the same labels and agreeing on $P$, have identical rows. Assume every admissible profile has an allowed pin, commutes with the action of target permutations, and that every profile satisfying these two conditions is admitted. The group acts on whole entities by precomposition with its arrows. The coefficient labels can be separate from the actual individuals.
+Fix an object $o$ and a sort $\sigma$. At $o$ a group $G$ of coefficient permutations acts on the current entity domains. Suppose these permutations are allowed arrows, with the same auxiliary labels as the identity, and composition with them preserves the labels. A profile is pinned by a set $P$ of source coefficient labels if arrows into the same target, with the same labels and agreeing on $P$, have identical extensions. Assume every admissible profile has an allowed pin, commutes with the action of target permutations, and that every profile satisfying these two conditions is admitted. The group acts on whole entities by precomposition with its arrows. The coefficient labels can be separate from the actual individuals.
 
-Apply the instance of Relational Choice to ordinary membership, permitting every output on the empty property. Let $S$ be the selector and $P$ one of its pins. The current graph of $S$ is invariant under $H$, the subgroup fixing $P$ pointwise. Indeed, an $h\in H$ agrees with the identity on $P$, and target equivariance sends the identity row of $S$ to its row at $h$.
+Apply the instance of Relational Choice to ordinary membership, permitting every output on the empty property. Let $S$ be the selector and $P$ one of its pins. The current graph of $S$ is invariant under $H$, the subgroup fixing $P$ pointwise. Indeed, an $h\in H$ agrees with the identity on $P$, and target equivariance sends the actual extension of $S$ to its extension at $h$.
 
-For any $H$-invariant set $E\subseteq D_\sigma(o)$, construct a property $Y$ as follows. On an arrow $f$ ending at $o$ with the identity labels, assign the row $g[E]$ when $f|_P=g|_P$ for some $g\in G$. Assign the empty row if there is no match, or if the arrow has a different target or labels. Two matching permutations differ on the right by a member of $H$, so give the same row. This profile is pinned by $P$, is equivariant under each target group, and has current row $E$. The whole property is fixed by $H$ because precomposing an arrow by $h\in H$ leaves its restriction to $P$ unchanged.
+For any $H$-invariant set $E\subseteq D_\sigma(o)$, construct a property $Y$ as follows. On an arrow $f$ ending at $o$ with the identity labels, assign the extension $g[E]$ when $f|_P=g|_P$ for some $g\in G$. Assign the empty extension if there is no match, or if the arrow has a different target or labels. Two matching permutations differ on the right by a member of $H$, so give the same extension. This profile is pinned by $P$, is equivariant under each target group, and has actual extension $E$. The whole property is fixed by $H$ because precomposing an arrow by $h\in H$ leaves its restriction to $P$ unchanged.
 
-Apply this construction to $E=H\cdot x$, for any $x\in D_\sigma(o)$. The unique output selected at $Y$ lies in $E$ and is fixed by all of $H$. A transitive orbit with a fixed point is a singleton. Hence $H$ fixes every member of $D_\sigma(o)$. The same profile construction now represents every external subset of that sort, and works without change for tuples all of whose sorts $H$ fixes. In particular a transversal selected in the external set theory is represented at $o$. If $\sigma=e$ and the action of $G$ on the actual individuals is faithful, then $H$ is trivial, so every external current tuple row at every type is represented already from the single choice instance $(et,e)$.
+Apply this construction to $E=H\cdot x$, for any $x\in D_\sigma(o)$. The unique output selected at $Y$ lies in $E$ and is fixed by all of $H$. A transitive orbit with a fixed point is a singleton. Hence $H$ fixes every member of $D_\sigma(o)$. The same profile construction now represents every external subset of that sort, and works without change for tuples all of whose sorts $H$ fixes. In particular a transversal selected in the external set theory is represented at $o$. If $\sigma=e$ and the action of $G$ on the actual individuals is faithful, then $H$ is trivial, so every external actual extension at every type is represented already from the single choice instance $(et,e)$.
 
 The full-profile admission hypothesis matters: a more restricted Henkin domain need not contain the property constructed on matching coefficient maps. The unrestricted implication remains open.
 
@@ -267,7 +267,7 @@ $$
   \bigl(\forall b\prec d\,\exists y<x\,R(y,b)\bigr).
 $$
 
-The variable $y$ ranges over $X$ and $b$ over $D$. This operation is monotone for inclusion of current extensions. Comprehension gives $L(x,d)$ asserting that $R(x,d)$ holds for every admitted $R$ with $\Phi(R)\subseteq R$, using current inclusion. For each such $R$, monotonicity gives $\Phi(L)\subseteq \Phi(R)\subseteq R$. Hence $\Phi(L)\subseteq L$. Applying monotonicity again shows that the admitted relation $\Phi(L)$ itself qualifies in the definition of $L$. Thus $L$ and $\Phi(L)$ have the same current extension.
+The variable $y$ ranges over $X$ and $b$ over $D$. This operation is monotone for inclusion of actual extensions. Comprehension gives $L(x,d)$ asserting that $R(x,d)$ holds for every admitted $R$ with $\Phi(R)\subseteq R$, using current inclusion. For each such $R$, monotonicity gives $\Phi(L)\subseteq \Phi(R)\subseteq R$. Hence $\Phi(L)\subseteq L$. Applying monotonicity again shows that the admitted relation $\Phi(L)$ itself qualifies in the definition of $L$. Thus $L$ and $\Phi(L)$ have the same actual extension.
 
 Induct externally on the ordinal position of the class of $x$. The two clauses of $\Phi(L)$ say that the positions of the proper predecessors of $[x]$ and of $d$ form the same set. By the induction hypothesis, every match used in those clauses identifies equal predecessor positions. Two ordinals with precisely the same smaller ordinals are equal. This proves that $L(x,d)$ holds exactly when $[x]$ and $d$ occupy the same position.
 
@@ -291,7 +291,7 @@ Suppose local Relational Choice holds and a represented equivalence relation on 
 
 To prove this, first observe that every represented genuine well-order on labels of any type has order type strictly below $\alpha$. At equality, the preceding comparison lemma matches each class of $Q$ to its own label. Relational Choice then chooses a representative per label. In a longer order use the represented initial segment bounded by the label in position $\alpha$.
 
-Fix any represented domain $D$ and any represented strict linear order $R$ on it. Use the preceding least pre-fixed-point definition of $L(x,i)$, with $x$ ranging over representatives of $Q$ and $i$ over $D$. In current extension it satisfies
+Fix any represented domain $D$ and any represented strict linear order $R$ on it. Use the preceding least pre-fixed-point definition of $L(x,i)$, with $x$ ranging over representatives of $Q$ and $i$ over $D$. In actual extension it satisfies
 
 $$
  L(x,i)\quad\longleftrightarrow\quad

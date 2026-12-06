@@ -12,18 +12,18 @@ Expand Σ by an individual marker if the language otherwise has no
 individual term. For each nonempty finite argument tuple of admitted
 types τ add an uncountable set of fresh relation constants b^τ_i of
 that arity. All of these are auxiliary. Let Θ be the expanded language.
-Take the pointed C theory
+Take the C theory
 
     T = C(Θ) + { □¬b_i(t) : b_i auxiliary, t any closed Θ-tuple of its input types }.
 
 Terms may involve the very predicate being tested, any other auxiliary,
 and arbitrary typed quantifiers or lambdas. The axioms are persistent
-by S4. Every pointed Σ-model expands to a model of T by giving every
+by S4. Every Σ-model expands to a model of T by giving every
 b_i its constantly bottom value and choosing any available individual
 as marker. In particular each C(Σ)-consistent closed Σ-sentence stays
 consistent with T. No maximality is required for Θ.
 
-For a theory U of this kind, choose a set of pointed models witnessing
+For a theory U of this kind, choose a set of models witnessing
 each U-consistent closed Θ-sentence. Retain their old cones: U consists
 of boxed conditions besides C, so their successor evaluations still
 satisfy U. Adjoin a new root with one independent entrance into each
@@ -31,7 +31,7 @@ chosen point and distinct arrows for its old postcomposites; its only
 internal arrow is its identity. As individuals take the individual
 names; in this application distinct names are separable by models of
 U, since all b_i can be bottom and Σ is free. Every relational entity
-at the root has an arbitrary current extension and the old trace of a
+at the root has an arbitrary actual extension and the old trace of a
 single closed Θ-term of its type, evaluated with the designated constants
 at each exit. Identify old descriptors iff U proves their identity.
 The choice of components makes this exactly equality of traces on all
@@ -39,7 +39,7 @@ old entrances and their continuations. Individual tuples are compared
 coordinate by coordinate.
 
 Assign each relational symbol its own descriptor and a chosen actual
-row. This construction is the signature-definable root with its
+extension. This construction is the signature-definable root with its
 component family restricted to U. Term transport follows by induction:
 a lambda has its actual extension on all current arguments, and on
 every old exit has its old lambda value with the finitely many
@@ -47,11 +47,11 @@ parameters replaced by their descriptors. A quantified formula
 therefore uses the entire old target domain, including newly
 available arguments. The designated old cones, their internal arrows,
 and their domains are unchanged. For clarity on the size of the auxiliary language, compactness here can
-be obtained by taking an ultraproduct of pointed models for its finite
+be obtained by taking an ultraproduct of models for its finite
 fragments. In a many-sorted presentation take objects, arrows and the
 fibre of each admitted type, with transport, application, current truth
 and the distinguished point and assignments. Existence of a separating
-future row for unequal relational entities is first-order at each type.
+future extension for unequal relational entities is first-order at each type.
 The action laws and each fixed term-closure instance pass to the
 ultraproduct; quantifiers translate to quantification over the target
 fibre and necessity to quantification over arrows from that target.
@@ -60,7 +60,7 @@ action point. Thus no countability assumption on the whole auxiliary
 signature or external powerset fullness is needed.
 
 Let R be this root for U=T and interpret every auxiliary b_i with
-empty current row. For every actual tuple a of the matching types,
+empty actual extension. For every actual tuple a of the matching types,
 choose its old descriptor t. Then b_i(a) is false at the identity and
 at every old arrow, since the old points satisfy □¬b_i(t). Thus
 □¬b_i(a) holds at R. R satisfies T, and it satisfies signature
@@ -100,9 +100,9 @@ under all typed binders. Since s_i,s_j do not use b, their distinction
 survives. Every T-theorem u(s_i) is still true in T₀.
 
 Form an independent root K over a T₀-complete family by the same
-recipe, with all auxiliary current rows empty. It satisfies T₀:
+recipe, with all auxiliary actual extensions empty. It satisfies T₀:
 the root part of each original ground nonmembership has empty current
-row, all proper exits satisfy it, and b vanishes throughout the cone.
+extension, all proper exits satisfy it, and b vanishes throughout the cone.
 In particular K satisfies u(s_i) for each i. We keep this underlying
 action model fixed during the following reinterpretation.
 
@@ -111,9 +111,9 @@ many tuple arguments occurring in the listed □¬b(t_j) axioms. No
 restriction is put on occurrences of b in these t_j or in other
 predicates' ground axioms. Choose i with s_i not T₀-equivalent to
 any t_j[b:=bottom]. Alter only the assigned value of b at K: its
-current row is now the singleton whose unique tuple is the current
+actual extension is now the singleton whose unique tuple is the current
 value of s_i, while its proper old trace is still constantly bottom.
-Every such row is an available relation. The carriers, arrows and all
+Every such extension is an available relation. The carriers, arrows and all
 other designated values remain unchanged. In particular u(s_i)
 remains true, as it is b-free. Also b(s_i) now holds.
 
@@ -123,7 +123,7 @@ family separates its trace from that of s_i, the entire current
 tuple t_j differs in some coordinate from s_i. This checks each of
 the finitely many challenged □¬b(t_j), at the identity and on all
 old futures. Every ground condition for every other c holds even if
-its argument mentions b: at the identity c's current row is empty
+its argument mentions b: at the identity c's actual extension is empty
 and at every proper exit all the original assignments remain. The
 new point therefore satisfies the chosen finite fragment and
 ∃x(u(x) ∧ b(x)).
@@ -176,13 +176,13 @@ as well. For an instance with free individual variables, a root tuple
 satisfying its side condition is a tuple of distinct names absent from
 the formula. Substituting those names preserves consistency over the
 marked public language, and assigning all the auxiliary predicates
-bottom supplies the required old pointed component. With an empty tuple
+bottom supplies the required old component. With an empty tuple
 this is signature Maximalism in its possibility form.
 
 Barcan at $t$ fails. In the fresh-predicate proof take $u$ to be the
 universal property of propositions and choose the $s_i$ to assert exactly
 $i$ individuals, $i\ge 1$. These pure propositions have pairwise
-inequivalent $T$-traces by finite classical models with all auxiliaries
+inequivalent $T$-traces by finite Henkin models with all auxiliaries
 bottom. Hence some component has a proposition instantiating the fresh
 auxiliary $b$. Every current proposition necessarily satisfies its
 complement at the root, so this complement refutes the unboxed Barcan

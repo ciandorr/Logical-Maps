@@ -21,11 +21,15 @@ references:
   role: formulation
   locator: Definitions 3–9, arithmetical sentences and their interpretation
 proof: >-
-  Fix a counting type and an arithmetical sentence. At each accessible point satisfying the
-  Peano guard, send each Frege number to its haecceity. The local coextension transversal
-  supplies exactly one code for each property of these numbers, giving a real number structure
-  at the same fixed higher type at every such point. The number map preserves zero, successor,
-  sum and product. The arithmetical sentence therefore agrees with its fixed number-only
-  analytical translation there. Necessity of Analysis gives one sign of this translation
-  throughout the cone, hence that sign of the arithmetical sentence wherever the guard holds.
-notes: The two schemata here concern the truth of sentences. Necessary Actuality also suffices for the Transversal premise.
+  Fix a counting type $\sigma$ and an arithmetical sentence at it. Given the guard $I_\sigma$,
+  send each Frege number to its haecceity, and use the transversal's representatives that hold
+  only of numbers as reals. This gives a real number structure at the fixed type $((\sigma t)t)t$,
+  and the map from numbers to haecceities preserves zero, successor, sum and product, so the
+  arithmetical sentence agrees with its translation into the numbers of the structure. Since
+  Transversal is necessary, this holds necessarily wherever the guard does. The Necessity of
+  Analysis makes the translation necessarily true in every real number structure or necessarily
+  false in every one, and so makes the arithmetical sentence necessarily true or necessarily false
+  given the guard.
+notes: >-
+  Both schemata concern the truth of sentences. Necessary Actuality also suffices for the
+  Transversal premise.

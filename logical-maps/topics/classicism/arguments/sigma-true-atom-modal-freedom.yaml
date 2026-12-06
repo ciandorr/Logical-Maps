@@ -1,0 +1,13 @@
+id: sigma-true-atom-modal-freedom
+requires: [sigma-true-atom, actuality-contingent]
+choice: free
+fails: [modal-freedom-signature-r]
+by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+date: '2026-12-02'
+text: >-
+  Let $P(X)$ be the pure formula $\forall\bar x\, .\,X\bar x$. Then $P(c)$ denotes $a$, which is true, so
+  possible, and $P(d)$ denotes $\neg a$, which is possible because the actual world is contingent. But
+  $P(c)\land P(d)$ denotes $a\land\neg a$, which is impossible. Since $c$ and $d$ are distinct constants,
+  this is a failing instance of Modal Freedom (signature Σ). The second constant changes no other
+  verdict: $d$ denotes what $\neg c$ does, so every sentence of the signature means what one without
+  $d$ means.

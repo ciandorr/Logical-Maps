@@ -23,16 +23,31 @@ references:
   role: background
   locator: Appendix D, p. 79, final construction (two copies of N)
   note: The construction of symmetric-qualitative-contrast, evaluated at the other object.
+purpose: >-
+  [[symmetric-qualitative-contrast]] evaluated at $W_1$, recorded for the separation of
+  Relational Choice from its necessitation under C5.
 group: symmetric-ideally-full
 settings:
+  frame: finite-pins
   construction: >-
-    The construction of symmetric-qualitative-contrast (Bacon and Dorr, Appendix D, p. 79): two objects
-    $W_0$ and $W_1$, both copies of $\mathbb N$, all permutations of $\mathbb N$ as the arrows between
-    any pair of objects, the ideal of finite sets at each, and the symmetry groups $G_{W_0}$ = all
-    permutations and $G_{W_1}$ trivial. Evaluation point: $W_1$, at its identity arrow.
+    The construction of [[symmetric-qualitative-contrast]] (Bacon and Dorr, Appendix D, p. 79):
+    two objects $W_0$ and $W_1$, both copies of $\mathbb N$, all permutations of $\mathbb N$ as
+    the arrows between any pair of objects, the ideal of finite sets at each, and the symmetry
+    groups $G_{W_0}$ = all permutations and $G_{W_1}$ trivial. Evaluation point: $W_1$, at its
+    identity arrow.
   individuals: base
   sigma: top
 meets:
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
+  # independent-pair.
+  independent-pair: >-
+    Among the arrows $W_1\to W_1$, permutations, at whose target the symmetry group is trivial:
+    $p:=\{h:h0=0\}$ and $q:=\{h:h1=0\}$, pinned down by $\{0\}$ and $\{1\}$, disjoint by
+    injectivity. $k:=(0\,1)$ and $k':=(0\,1\,2)$ (sending $0\mapsto1\mapsto2\mapsto0$) agree at $0$,
+    so $k\cdot p=k'\cdot p$ (arrows agreeing on a set that pins a proposition down transport it
+    alike, every $j\circ k$ agreeing with $j\circ k'$ there), and $k\in q\not\ni k'$; $l:=1$ and
+    $l':=(0\,2)$ agree at $1$, so $l\cdot q=l'\cdot q$, and $l\in p\not\ni l'$. An arrow into $W_0$,
+    or a composite with it, is in neither.
   infinitely-many-individuals-everywhere:
     when: {individuals: base}
     text: >-
@@ -52,7 +67,7 @@ meets:
     Each object carries the ideal of finite sets, and the domains hold the finitely pinned symmetric
     entities of every type.
 arguments:
-- id: trivial-target-rows
+- id: trivial-target-extensions
   holds: [well-ordering-r, necessary-intensional-choice-r]
   fails: [actuality, atomicity-t, boolean-completeness-t, countable-boolean-completeness-r]
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
@@ -60,7 +75,7 @@ arguments:
   choice: uses
   text: >-
     A well-order of any current type is represented by using its graph on all arrows
-    into the object with trivial symmetries and the empty row elsewhere. For any nonzero
+    into the object with trivial symmetries and the empty extension elsewhere. For any nonzero
     proposition confined to this object, take an arrow it contains and a fresh coefficient
     outside its finite pin. Testing the image of that coefficient splits the proposition
     by permuting two fresh inputs. The object-only truth therefore contains no atom, and no

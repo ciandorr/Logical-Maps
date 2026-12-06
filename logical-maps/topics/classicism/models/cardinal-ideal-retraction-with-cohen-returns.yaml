@@ -1,5 +1,5 @@
 id: cardinal-ideal-retraction-with-cohen-returns
-name: Cardinal-ideal retraction with Cohen returns
+name: Cardinal-ideal retraction with a Cohen forcing excursion
 certificate:
   source_id: misc
   produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
@@ -16,6 +16,14 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendix D, intensional action models.
-group: cohen-returns-over-cardinal-ideals
-settings: {columns: one}
+group: reduced-power-retractions
+settings: {ground: constructible, bound: continuum, entrances: generic, return: deterministic, excursion: cohen, columns: one, terminals: none, individuals: internal-naturals, names: zero-top}
+purpose: >-
+  Replaces the collapse excursion of [[cardinal-ideal-retraction-with-continuum-collapse]] by Cohen
+  forcing over a constructible ground: Functional Choice, Countable Boolean Completeness and
+  Arithmetic Necessitism hold at the designated point, while at an accessible point a countable
+  family lacks a join and a sentence of first-order analysis changes truth value. With one Cohen
+  real CH is fixed; with many it changes.
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): now in reduced-power-retractions;
+# name says "excursion" (a further forcing entrance with deterministic return), as the group does.
 arguments: []

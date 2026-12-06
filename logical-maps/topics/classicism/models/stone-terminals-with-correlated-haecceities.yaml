@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Two other OpenAI Codex (GPT-6) agents, prompted by Daniel Kodsi, audited the paired terminal calculations, signature transfer and Stone extension, 27 November 2026.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, correlated haecceity codes at a full and a supported terminal over a common Maximalist predecessor, 27 November 2026.
 - Cian Dorr's finitely pinned substitution root supplies the signature Possibility+ and Barcan component.
@@ -18,13 +18,19 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendices D and E, action models and coalesced sums.
+group: stone-terminal-roots
+settings:
+  catalogue: representatives
+  loops: identity
+  terminals: singleton
+  components: correlated-pairs
+  names: inherited
 definition: >-
-  A root with arbitrary current rows has three independent exits. Two are extensional
-  one-world models on countably many pairs of individuals, one with full types and
-  one with types supported by finitely many pairs. The third is the finitely pinned
-  substitution root for a signature with one propositional name. Each of these
-  entrances is bijective on individuals. Add the locally constant finite terminal
-  sections of the homogeneous Stone construction.
+  The Stone terminals are those of [[stone-terminal-maximalist]]; there are no returns to the root.
+purpose: >-
+  Built to show signature Possibility+, revised Mathematical Possibilism and Barcan at every type without either
+  Rigid Power or Weakly Rigid Power: a rigid family at the root correlates haecceities in the full and the
+  supported entrances, so a rigid subfamily at the full entrance has no weakly rigid lift.
 arguments:
 - id: possibilities-and-barcan
   holds: [possibility-plus-signature-r, barcan-r]
@@ -50,7 +56,7 @@ arguments:
   choice: uses
   writeup: stone-terminals-with-correlated-haecceities
   text: >-
-    Bound the ordinal predicate by the entities with an extensional row on root
+    Bound the ordinal predicate by the entities with an extensional extension on root
     orders and fields, arbitrary values in the three independent exits and a
     constant finite Stone section. This bound is fixed before choosing the size
     of the Boolean product; its factors represent every revised-small algebra.

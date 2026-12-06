@@ -1,5 +1,5 @@
 id: periodic-integer-entrance
-name: Periodic integer entrance with strong atoms and no higher-type atomicity
+name: Periodic integer entrance from one individual to the integers with a fixed point
 certificate:
   source_id: misc
   produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
@@ -16,12 +16,15 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendix D, intensional action models.
-definition: >-
-  An entrance from a singleton individual at r to the fixed point in the
-  full classical hierarchy on the integers plus one fixed point at s
-  commutes with integer translations at both objects. A root relation
-  consists of independent current and terminal rows, each fixed by a
-  finite-index subgroup of the integers.
+group: periodic-integer-entrances
+settings:
+  individuals: integers-and-point
+purpose: >-
+  Built to show that every atom at every type can be strong, with propositions necessarily strongly
+  atomic, while a root property of individuals (being an integer, at the terminal) has no self-atom
+  below it, so Atomicity and Self-Atomicity fail at higher types.
+# Joined the group periodic-integer-entrances on 1 December 2026 (Claude Opus 5.5, prompted by
+# Cian Dorr); its definition is the group's at this setting.
 arguments:
 - id: periodic-orbits
   holds: [necessary-atoms-are-strong-atoms-r, necessary-self-atoms-are-strong-atoms-r, necessary-strong-atomicity-t, necessary-strong-actuality, necessary-truths-are-nd-necessary]
@@ -53,7 +56,7 @@ arguments:
   writeup: periodic-integer-entrance
   text: >-
     The period of a Peano system fixes all successive standard numerals,
-    making their external set an admitted inductive row. In a real
+    making their external set an admitted inductive extension. In a real
     structure the same period fixes all numbers and all reals, admitting
     all relations on them. Root individual properties are countable,
     whereas the terminal supports a real structure there. A finite

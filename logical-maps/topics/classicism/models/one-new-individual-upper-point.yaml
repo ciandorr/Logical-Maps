@@ -21,15 +21,35 @@ references:
   role: background
   locator: Definitions 15–18 and Proposition 20, p. 8
   note: Symmetric ideally-full action semantics.
-definition: >-
-  At $E$ the individuals are the natural numbers and at $O$ they are the
-  natural numbers together with one new point. Arrows are all injections
-  into $E$, all injections into the old part of $O$, and the permutations
-  of $O$ fixing its new point. Use relations with finite source pins and
-  equivariance under target permutations preserving the new point. Evaluate
-  at the identity of $E$ with all relational signature constants denoting top.
+group: symmetric-ideally-full
+settings:
+  frame: finite-pins
+  construction: >-
+    A symmetric ideally-full intensional action model over two objects, $E$ and $O$, with
+    individuals $\mathbb N$ at $E$ and $\mathbb N\sqcup\{*\}$ at $O$, the new point $*$. The arrows
+    are all injections into $E$ (from either object), all injections into the old part
+    $\mathbb N$ of $O$, and the permutations of $O$ fixing $*$. The symmetry groups are all
+    permutations of $\mathbb N$ at $E$ and the permutations of $O$ fixing $*$ at $O$; both
+    objects carry the ideal of finite sets. The evaluation point is the identity arrow on $E$.
+    This is [[symmetric-old-new-individuals]] with a single new individual.
+  individuals: base
+  sigma: top
+purpose: >-
+  Varies [[symmetric-old-new-individuals]] by giving $O$ a single new individual: Boolean
+  Completeness then holds at every type at both points, with distinctness necessary and necessary
+  Strong Actuality, while Inextensible Comprehension and propositional Barcan still fail.
+meets:
+  infinite-base: The base at $E$ is $\mathbb N$.
+  finite-pinning: Both objects carry the ideal of finite sets.
+  finitely-pinned-domains: >-
+    Both objects carry the ideal of finite sets: the domains hold every symmetric intension pinned
+    down by a finite set, and every entity in them is one.
+# Joined the group symmetric-ideally-full on 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr).
+# Its arguments use the individuals and apply only at the base; the group generates its variant with
+# one individual.
 arguments:
 - id: all-type-completeness
+  when: {individuals: base}
   holds: [necessary-boolean-completeness-r]
   writeup: one-new-individual-upper-point
   choice: free
@@ -38,10 +58,11 @@ arguments:
     the permitted range for each arrow kind. Every target symmetry fixing
     the representative image of a family pin restricts along this bijection
     to a source symmetry fixing that pin. Hence the union of the representative
-    rows of all current family members has a common finite pin. Finite
+    extensions of all current family members has a common finite pin. Finite
     interpolation with target permutations gives its extension to all
-    arrows; the representative rows read off the entire entailment order.
+    arrows; the representative extensions read off the entire entailment order.
 - id: necessity-and-comprehension
+  when: {individuals: base}
   holds: [distinctness-necessary-r, necessary-strong-actuality]
   fails: [inextensible-comprehension-r, barcan-t]
   writeup: one-new-individual-upper-point
@@ -56,6 +77,7 @@ arguments:
     proposition into $O$; the tester excluding it only at those entrances
     refutes propositional Barcan.
 - id: upper-point-inheritance
+  when: {individuals: base}
   holds: [necessary-atomicity-r, necessary-intensional-choice-r, arithmetic-necessitism, necessity-of-arithmetic, necessity-of-second-order-analysis, necessary-axiom-of-infinity-e, necessary-truth-implies-five-necessity]
   fails: [relational-choice-r, potential-infinity-t]
   writeup: one-new-individual-upper-point

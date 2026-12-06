@@ -16,16 +16,23 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendix D, rooted action models; Appendix E, coalesced sums.
+purpose: >-
+  The substitution root of [[coalesced-pinned-substitutions-root]] over any complete family of
+  rooted components, where Possibility+ and BF hold but an infinite family of names refutes both
+  rigid powers.
 group: coalesced-sums
 settings:
   root-arrows: interpretations-and-substitutions
   sigma: construction
-  construction: 'Take any complete family of rooted components, every object of a component reachable from its base. As in coalesced-pinned-interpretations-root, with further arrows from $W_0$ to itself: one for
-    every type-preserving map $f$ of the constants of $\Sigma^+$ to themselves, the identity among them.
-    $f$ acts on the individuals at $W_0$ as on constants; maps compose with each other as functions, and
-    $\langle V,I\rangle\circ f=\langle V,I\circ f\rangle$. Evaluation point: $W_0$, at its identity arrow.
-    Interpretation of Σ, fixed for this record: each constant $c$ of Σ denotes $\hat c$, with transport
-    $I(c)$ along $\langle V,I\rangle$ and $\widehat{f(c)}$ along $f$, and empty extension at every map.'
+  construction: >-
+    Take any complete family of rooted components, every object of a component reachable from
+    its base. As in [[coalesced-pinned-interpretations-root]], with further arrows from $W_0$ to
+    itself: one for every type-preserving map $f$ of the constants of $\Sigma^+$ to themselves,
+    the identity among them. $f$ acts on the individuals at $W_0$ as on constants; maps compose
+    with each other as functions, and $\langle V,I\rangle\circ f=\langle V,I\circ f\rangle$.
+    Evaluation point: $W_0$, at its identity arrow. Interpretation of Σ, fixed for this record:
+    each constant $c$ of Σ denotes $\hat c$, with transport $I(c)$ along $\langle V,I\rangle$
+    and $\widehat{f(c)}$ along $f$, and empty extension at every map.
   domains:
     text: 'An entity at $W_0$ of a relational type is an intension over the arrows out of $W_0$ that is
       pinned down by a finite set $S$ of constants of $\Sigma^+$ (two arrows $\langle V,I\rangle$,
@@ -36,6 +43,7 @@ settings:
 meets:
   complete-components: The models in $A$ are complete for C($\Sigma$), so in particular for C.
   pinned-substitution-root: This is the model whose root the condition describes.
+sigma_scope: "any countable Σ"
 arguments:
 - id: original-arguments
   holds: [possibility-plus-signature-r, barcan-r]

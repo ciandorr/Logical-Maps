@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Two independent OpenAI Codex (GPT-6) reviews of the truncation guard, the entrance and the rigid power lifts.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - The truncation-word model extends Proposition D.5(6) of Bacon and Dorr.
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.
@@ -16,48 +16,29 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendix D, Proposition D.5(6)
-definition: >-
-  Prepend a root with only an identity loop to [[truncation-words]]. Each
-  root relation consists of any current tuple subset and one independent whole
-  relation at the old object. The entrance projects the second coordinate,
-  and its postcomposites are distinct copies of the old arrows. Each
-  object has one individual. The signature may be taken to have one top
-  proposition name.
-arguments:
-- id: true-guards-and-atoms
-  holds: [strong-actuality, necessary-atomicity-r, necessary-truths-are-nd-necessary]
-  fails: [necessary-actuality]
-  choice: free
-  writeup: isolated-entrances-and-modal-necessities
-  text: >-
-    The true root-only atom disappears at all proper futures and guards
-    each root truth. An old true proposition holds at all high truncations
-    with empty word. The possibility of this pinned guard forces membership
-    in it by coefficient minimum and word concatenation. The old algebras
-    are atomic and so are their products with the root current power sets.
-    Every old true proposition contains several distinct truncation atoms.
-- id: countability-and-choice
-  holds: [necessary-countable-boolean-completeness-r, forcing-possibilism, modal-well-ordering-r, inextensible-comprehension-r]
-  fails: [boolean-completeness-t]
-  choice: uses
-  writeup: isolated-entrances-and-modal-necessities
-  text: >-
-    Countably many old pins have a joint pin. Full current numeral cuts
-    turn represented countability into external countability. Projection
-    of a join of the lifted cofinal truncation family would give an old
-    join. Constant old well-order rows and any present root well-order
-    yield Modal Well-Ordering. Singleton individuals bound the ordinal
-    benchmark, so finite unions of old atoms suffice for the revised
-    Mathematical Possibilism test. A root row with empty exit is inextensible.
-- id: both-powers
-  holds: [necessary-tame-rigidity-r, necessary-weakly-rigid-power-r, necessary-rigid-power-r]
-  fails: [rigid-comprehension-r]
-  choice: free
-  writeup: isolated-entrances-and-modal-necessities
-  text: >-
-    A root weakly rigid relation projects to an old weakly rigid relation,
-    whose current members are all fixed by a common truncation. A tester
-    on the high empty-word tail forces the projected current root members
-    to exhaust this row. Its subcollections share that fixing truncation
-    and their exact-image profiles lift old power members. The whole old
-    proposition carrier has no common fixing truncation.
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): moved with the group
+# isolated-entrances-to-existing-components into coalesced-sums; the old group definition's prose is
+# split between the settings construction, root-arrows and domains.
+group: coalesced-sums
+settings:
+  construction: >-
+    A root is added in front of one old action model, with designated point $w$. The root's
+    individuals are the old individuals at $w$, the entrance acting on them as the identity. Σ is a single
+    proposition name, denoting $\top$. Evaluation
+    point: the root.
+  component: truncation-words
+  root-arrows: single-entrance
+  domains: extension-and-whole-value
+  sigma: top
+purpose: >-
+  An isolated root before [[truncation-words]]: Strong Actuality at the root without necessary
+  Actuality, while necessary Atomicity, ND-necessity of every truth and both rigid powers are kept
+  from the old truncations.
+meets:
+  operator-name-or-recorded-cell:
+    when: {component: truncation-words}
+    text: This is the component at which the model is recorded.
+# Joined the group isolated-entrances-to-existing-components on 1 December 2026 (Claude Opus 5.5,
+# prompted by Cian Dorr). Its definition is the group's at these settings; its arguments are the
+# group's shared arguments truncation-words-*, with their texts unchanged.
+arguments: []

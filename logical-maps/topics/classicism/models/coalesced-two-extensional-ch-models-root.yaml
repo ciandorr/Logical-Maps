@@ -24,17 +24,22 @@ references:
   role: background
   locator: Appendix E, Definition E.2, pp. 80–83
   note: The coalesced sum, here of two components.
+purpose: >-
+  Shows that a boxed package of Atomicity, BF, Strong Atomicity and the rigidity schemata, with
+  Modal Well-Ordering and □Intensional Choice, does not give Non-contingency of CH.
 group: coalesced-sums
 settings:
   root-arrows: distinguished
   sigma: top
-  construction: 'Assume $\operatorname{Con}(\mathrm{ZFC})$ in the metatheory, so that there are models
-    $N_+\models\mathrm{ZFC}+\mathrm{CH}$ and $N_-\models\mathrm{ZFC}+\neg\mathrm{CH}$. From each $N$ form the
-    one-world extensional Henkin model whose individuals are $N$''s reals and whose domain of each relational
-    type is the externalization of the corresponding set of $N$''s finite type hierarchy over its reals.
-    Coalesce the two at a new root as in Definition E.2. The root''s individuals are the pairs of an individual
-    of each component. Evaluation point: the root. Interpretation of Σ, fixed for this record: every constant
-    of Σ is relational, and each denotes the top element of its type.'
+  construction: >-
+    Assume $\operatorname{Con}(\mathrm{ZFC})$ in the metatheory, so that there are models
+    $N_+\models\mathrm{ZFC}+\mathrm{CH}$ and $N_-\models\mathrm{ZFC}+\neg\mathrm{CH}$. From each
+    $N$ form the one-world extensional Henkin model whose individuals are $N$'s reals and whose
+    domain of each relational type is the externalization of the corresponding set of $N$'s
+    finite type hierarchy over its reals. Coalesce the two at a new root as in Definition E.2.
+    The root's individuals are the pairs of an individual of each component. Evaluation point:
+    the root. The construction is that of
+    [[coalesced-two-extensional-arithmetics-root]], with components disagreeing about CH.
   domains: fullest
 meets:
   two-actual-components: >-
@@ -128,6 +133,73 @@ arguments:
     its reals infinite. This uses only $N$'s notion of finiteness, so it needs no assumption that $N$ is
     an $\omega$-model. At the root, whose individuals are the pairs, infinitely many, the root argument
     of that model applies.
+# Added 3 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): the record leaves open which models
+# N_+ and N_- of ZFC + CH and ZFC + ¬CH are taken, and the universe in which it is built; the next three
+# arguments say what some choices of them give.
+- id: arithmetic-depends-on-the-components
+  can_fail: [necessity-of-arithmetic, arithmetic-necessitism, necessity-of-analysis]
+  can_hold: [necessity-of-arithmetic, arithmetic-necessitism]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-03'
+  text: >-
+    In the component from $N$ the individuals are $N$'s reals and the entities of each relational type
+    are (the externalizations of) the sets of $N$'s finite type hierarchy, so a sentence of the
+    non-modal language holds there iff its reading in $N$'s type hierarchy holds in $N$; in particular,
+    at every type whose domain is infinite, the numbers are $N$'s $\omega$ and the arithmetical
+    sentences true there are those true in $N$'s $\omega$. At the root a root entity has an arbitrary
+    root part, so quantifiers at the root range over all relations on the root tuples and the root's
+    numbers, at each type with infinitely many entities, are the standard numerals, each the denotation
+    of a closed numeral term. (Failure.) Assuming only $\operatorname{Con}(\mathrm{ZFC})$, let $\rho$ be
+    a Rosser sentence for ZFC, so that $\mathrm{ZFC}+\rho$ and $\mathrm{ZFC}+\neg\rho$ are consistent;
+    $\rho$ being arithmetical, Gödel's and Cohen's relative consistency proofs give models
+    $N_+\models\mathrm{ZFC}+\mathrm{CH}+\rho$ and $N_-\models\mathrm{ZFC}+\neg\mathrm{CH}+\neg\rho$. Then
+    $\rho$, read at type $e$, is true at the component of $N_+$ and false at that of $N_-$, while $I_e$
+    holds at both, their reals being infinite; so the Necessity of Arithmetic fails at the root, and
+    the Necessity of Analysis with it, $\rho$ read in the components' real number structures at type
+    $e$ being a first-order analytical sentence with the same values. And $N_-$, refuting the
+    $\Pi^0_1$ sentence $\rho$, has a nonstandard number $c$; the argument
+    coalesced-two-extensional-arithmetics-root#arithmetic-necessitism, with $N_-$ for $M_2$, refutes
+    Arithmetic Necessitism at type $e$, $\Box I^*_e$ holding. (Holding.) Take instead $N_+$ and $N_-$
+    with standard $\omega$, for instance $N_+=L^M$ and $N_-$ its extension adding $\aleph_2$ Cohen reals,
+    for a countable transitive model $M$ of ZFC, if there is one. At each type $\sigma$ every world with
+    infinitely many entities of type $\sigma$ has the standard numbers, so all agree on each
+    arithmetical sentence at $\sigma$, and at a world with finitely many, $I_\sigma$ fails: the Necessity
+    of Arithmetic holds. Where $\Box I^*_\sigma$ holds, $\mathbb N_\sigma$ is rigid at the root: each root
+    number is the denotation of a closed numeral term, whose transport along an entrance is the same
+    numeral in the component, again a number, so $\mathbb N_\sigma$ is weakly persistent; and every number
+    of a component is such a numeral, so a property necessarily true of every root number is true of
+    every number at each world, and $\mathbb N_\sigma$ is weakly inextensible. At the one-world
+    components weak rigidity is trivial. So Arithmetic Necessitism holds.
+- id: analysis-depends-on-the-universe
+  can_hold: [necessity-of-analysis]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-03'
+  text: >-
+    In a universe $V$ with an inaccessible cardinal $\kappa$ that is a limit of Woodin cardinals, if there
+    is one, let $M$ be the transitive collapse of a countable elementary submodel of $V_\kappa$, so that
+    $M$ satisfies ZFC with a proper class of Woodin cardinals and the same sentences of second-order
+    arithmetic as $V_\kappa$, and so as $V$. Let $N_+$ be $M$'s extension by a generic collapse of the
+    continuum to $\aleph_1$ and $N_-$ its extension adding $\aleph_2$ Cohen reals, generics existing as $M$
+    is countable. By projective absoluteness in $M$, both satisfy the same sentences of second-order
+    arithmetic as $M$, and so as $V$. In the notation of the argument
+    arithmetic-depends-on-the-components, each component's real number structures, at any type, are
+    isomorphic to $N_\pm$'s own $(\omega,\mathcal P(\omega))$, and the root's to $V$'s, its root parts
+    being arbitrary; so every world with a real number structure agrees with $V$ on every first-order
+    analytical sentence, and the Necessity of Analysis holds.
+- id: rigid-power-countable-components
+  can_fail: [rigid-power-r]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-03'
+  text: >-
+    Take $N_+$ and $N_-$ countable, as the Löwenheim–Skolem theorem allows. The criterion (Crit) of
+    coalesced-two-extensional-arithmetics-root#rigid-power, whose failure direction uses only that the
+    components are one-world and extensional, refutes Rigid Power at type $e\to t$: the component from
+    $N_-$ has countably many individuals and countably many properties of them, so some set $B$ of its
+    individuals is not internal, and $|B|\le\aleph_0$, the number of individuals of the component from
+    $N_+$.
 notes: >-
   A boxed package of Atomicity, BF, Strong Atomicity and the rigidity schemata, with Modal Well-Ordering and
   □Intensional Choice, does not give Non-contingency of CH. Unlike the arithmetic version, nothing is

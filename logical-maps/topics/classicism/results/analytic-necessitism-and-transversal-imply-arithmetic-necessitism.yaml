@@ -23,18 +23,18 @@ references:
   role: formulation
   locator: §5.8, eqs. (29)–(32)
 proof: >-
-  Under the necessary Peano guard, code each Frege number by its haecceity and
-  represent every current set of such numbers by the unique transversal representative
-  of its pullback to the Frege numbers, empty on nonnumbers. This gives a possible
-  real number structure. Analytic Necessitism supplies a rigid necessarily real
-  structure. The least relation matching its zero and successors with the Frege
-  zero and successors is a bijection at every world. Induction and persistence of
-  the given successor graph make each matched pair persist. For a tester necessarily
-  covering all old Frege numbers, every old number of the rigid structure therefore
-  necessarily has all its matches in that tester. Weak inextensibility of the rigid
-  numbers and future surjectivity of the match give weak inextensibility of the
-  Frege numbers throughout the cone. Matched distinct numbers remain distinct.
+  Assume $\Box I^*_\sigma$. Code each Frege number by its haecceity, and represent each set of
+  these codes by the transversal's representative of its pullback to the Frege numbers (restricted
+  to the numbers). This gives a real number structure, so one is possible, and Analytic
+  Necessitism supplies a rigid structure that is necessarily a real number structure. The least
+  relation matching its zero and successors with Frege zero and successors is necessarily a
+  bijection. By induction, and since the rigid successor relation is persistent, each matched pair
+  is necessarily matched. So if every Frege number necessarily has a property $X$, then each
+  number of the rigid structure is necessarily matched only with instances of $X$; weak
+  inextensibility of its numbers, and the match being necessarily onto, make the Frege numbers
+  weakly inextensible. The premises are necessary, so the Frege numbers are inextensible; being
+  persistent, they are rigid.
 notes: >-
-  For each counting type it suffices that the requisite coextension transversal
-  exist at some accessible point. In particular, possible Actuality suffices in
-  combination with first-order Analytic Necessitism.
+  For each $\sigma$ it suffices that Transversal for properties of $(\sigma t)t$ be possible. So
+  possible Actuality suffices together with Analytic Necessitism
+  ([[actuality-implies-transversal]]).

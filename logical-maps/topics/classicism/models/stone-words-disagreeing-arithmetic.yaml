@@ -1,5 +1,5 @@
 id: stone-words-disagreeing-arithmetic
-name: 'Free words over Stone terminals with disagreement on arithmetic and CH'
+name: Free words over Stone terminals with three countable Zermelo components, one believing Zermelo set theory inconsistent and two split on CH
 certificate:
   source_id: misc
   produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
@@ -18,11 +18,19 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendices D and E, action models and coalesced sums.
-group: stone-terminals-infinite-individuals
+group: stone-terminal-roots
+definition: >-
+  The free-word version of [[stone-terminals-disagreeing-arithmetic]].
 settings:
-  frame: words
+  catalogue: representatives
+  terminals: naturals
   components: mixed
+  loops: words
+  names: glued
+purpose: >-
+  The free-word version of [[stone-terminals-disagreeing-arithmetic]]: the constants realize their
+  possible witnesses, so [[possibly-witnessed-possibility-r]] holds as well.
 notes: >-
-  The word-row ordinal bound, the lifting of rigid relations at words, and the interpretation of the
+  The word-extension ordinal bound, the lifting of rigid relations at words, and the interpretation of the
   free signature are proved together in the group's possible-witness argument.
 arguments: []

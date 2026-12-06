@@ -1,5 +1,5 @@
 id: four-proposition-entrance-to-paired-stages
-name: Four-proposition entrance to the paired integer stages
+name: Closed-term entrance to the paired integer stages
 certificate:
   source_id: misc
   produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Two other OpenAI Codex (GPT-6) agents, prompted by Daniel Kodsi, independently checked the descriptor domain, homogeneity and modal verdicts, 26 November 2026.
   date: '2026-11-26'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, descriptor-restricted entrance to the homogeneous paired stages, 26 November 2026.
 - Cian Dorr's coalesced definable root construction and paired-individuals separation form the basis for the two parts of this model.
@@ -18,12 +18,31 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendices D and E, action models and coalesced sums.
-definition: >-
-  Prepend a one-individual root with one entrance to stage zero of the paired integer-stage model
-  with singleton actual individuals and external coefficient maps. Root relations have independent
-  unrestricted current rows and old coordinates denoted by closed pure terms, with a marker for the
-  unique individual. The old component and its outgoing arrows keep their original interpretation.
-  All original relational names may be interpreted by top.
+group: coalesced-sums
+settings:
+  construction: >-
+    The sole component is the paired integer-stage model of
+    [[integer-stages-paired-individuals-glued-constants]] with one actual individual and the
+    paired sites as external coefficient labels (or its version with zero arrows,
+    [[paired-stages-with-zero-arrows]]), at stage zero; the old component and its outgoing
+    arrows keep their original interpretation. The new root has one individual, sent to the unique
+    old individual. Evaluation point: the root, at its identity. The descriptors are those of
+    [[coalesced-definable-root]].
+  root-arrows: distinguished
+  domains:
+    text: >-
+      A root entity consists of an arbitrary actual extension on its argument domains at the root and
+      the value at stage zero of one closed term of that type in the old pure language with a
+      marker for the unique individual.
+  sigma: top
+purpose: >-
+  Shows that Atomicity at type $t$, with a true strong atom and propositional Boolean
+  Completeness, can hold where a later point separates 5-necessity from two-hat necessity and
+  two-hat from ND-necessity: the root has just four propositions.
+meets:
+  free-root-component: The actual extension of a root entity is arbitrary.
+# Joined the group coalesced-sums on 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr); its
+# definition is the group's at these settings.
 arguments:
 - id: four-proposition-algebra
   holds: [atomicity-t, strong-actuality, boolean-completeness-t]

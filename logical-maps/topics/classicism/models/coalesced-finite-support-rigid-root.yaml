@@ -22,30 +22,34 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: §3.6 and Appendix E, pp. 62–64 and 80–83
+purpose: >-
+  Gives simultaneous local consistency of Maximalism (signature Σ), Weakly Rigid Power and Rigid
+  Power for every fixed public signature.
 group: coalesced-sums
 settings:
-  root-arrows: pointed-exits
+  root-arrows: component-entrances
   sigma: construction
   construction: >-
     Fix the public signature $\Sigma$. Add one individual name if needed, and uncountably many
     auxiliary predicates for each nonempty input tuple of types, forming a set-sized language
-    $\Theta$. Take components complete for the pointed theory $T$ consisting of C($\Theta$) and
-    $\Box\neg b(\bar t)$ for every auxiliary predicate $b$ and every closed $\Theta$-tuple
-    of matching types. There is one exit into each distinguished point, together with its old
+    $\Theta$. Take components complete for the theory $T$ consisting of C($\Theta$) and
+    $\Box\neg b(\bar t)$ for every auxiliary predicate $b$ and every closed $\Theta$-tuple of
+    matching types. There is one exit into each distinguished point, together with its old
     postcomposites. The root individuals are the individual names. Assign each public relational
-    constant its own old descriptor and any actual extension. Assign each auxiliary predicate its
-    own descriptor and the empty actual extension. Evaluate at this root and take its public
-    $\Sigma$-reduct.
+    constant its own old descriptor and any actual extension. Assign each auxiliary predicate
+    its own descriptor and the empty actual extension. Evaluate at this root and take its public
+    $\Sigma$-reduct. It builds on [[coalesced-definable-root-signature]].
   domains:
     text: >-
-      At the root a relational entity is a pair of an unrestricted current extension and the
+      At the root a relational entity is a pair of an unrestricted actual extension and the
       common old trace of one closed $\Theta$-term, with descriptors identified when $T$ proves
       their identity. Old domains and their internal arrows are unchanged.
 meets:
   complete-components: >-
-    Assigning every auxiliary predicate bottom expands every pointed C($\Sigma$)-model to one
+    Assigning every auxiliary predicate bottom expands every C($\Sigma$)-model to one
     satisfying $T$, so the old family realizes every consistent public sentence, including pure ones.
   free-root-component: The extension at the identity is unrestricted for every old descriptor.
+sigma_scope: "any Σ"
 arguments:
 - id: public-maximalism
   holds:
@@ -56,7 +60,7 @@ arguments:
   text: >-
     Every consistent public sentence occurs in the old family. For Possibility+ represent the
     given distinct root individuals by their names. The side condition makes these fresh for
-    the formula. Interpret them as a witnessing tuple in a consistent pointed source model,
+    the formula. Interpret them as a witnessing tuple in a consistent source model,
     then expand by bottom auxiliaries.
 - id: finite-support-powers
   holds:

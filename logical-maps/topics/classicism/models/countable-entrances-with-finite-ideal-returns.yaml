@@ -16,15 +16,15 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendix D, intensional action models.
-definition: >-
-  Alternate two kinds of typed generic ultrapower stage. At the first use
-  the countable ideal on the first uncountable ordinal. At the second
-  use the finite ideal on the natural numbers, with a germ of whole
-  first-stage entities as return coordinate. Individuals are the
-  structure's natural numbers at both stages. A first-stage entity
-  enters the second stage with its own elementary image as a constant
-  return germ. Evaluate at the initial first stage, with individual
-  names zero and relational names top.
+group: reduced-power-retractions
+settings: {ground: elementary, bound: countable, entrances: generic, return: finite-ideal, excursion: none, terminals: none, individuals: internal-naturals, names: zero-top}
+purpose: >-
+  Uses two different ideals in [[countable-ideal-retraction]], returning by a generic ultrapower over
+  the finite ideal, so that the universal individual property is weakly rigid at a Functional Choice
+  point but not rigid at the next point: Functional Choice without Tame Rigidity, with Rigid Power
+  holding at the root.
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): settings rewritten for the merged
+# group reduced-power-retractions; same construction.
 arguments:
 - id: alternating-ideals
   holds: [functional-choice-r, rigid-power-r]
@@ -57,7 +57,7 @@ arguments:
   writeup: countable-entrances-with-finite-ideal-returns
   text: >-
     The moving-tuple argument rules out every infinite inextensible root
-    bound. The canonical number row and the number row of any real
+    bound. The canonical number extension and the number extension of any real
     structure are infinite. Scalar labels admit a real structure locally.
     Both base modes compute the same internal classical arithmetic and
     analytical theories, and their fixed assertions transfer to all later

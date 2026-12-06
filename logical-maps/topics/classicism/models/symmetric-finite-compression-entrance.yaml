@@ -6,7 +6,7 @@ certificate:
   recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 25 October 2026
   checked_by: []
   date: '2026-10-25'
-  lean: stated
+  lean: none
 sources:
 - GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, Tame Rigidity and Rigid Power without Weakly Rigid Power,
   research note of 23 October 2026, §§2–9 (unpaginated), in Daniel Kodsi's submission of 24 October 2026
@@ -21,8 +21,11 @@ references:
   role: background
   locator: Definitions 15–18, p. 8; Proposition 20
   note: Symmetric ideally-full models, of which this is one.
+purpose: >-
+  Built to show that Tame Rigidity and Rigid Power do not imply Weakly Rigid Power.
 group: symmetric-ideally-full
 settings:
+  frame: finite-pins
   construction: 'A symmetric ideally-full model on two objects. Partition a countably infinite set $N$ into
     infinitely many infinite blocks $B_i$, and let $Q$ be a set of labels: $q_i$ for each block, $q_D$ for
     each finite $D\subseteq N$, and $q_\top$, with fibres $R(q_i)=B_i$, $R(q_D)=D$, $R(q_\top)=N$. The root
@@ -34,6 +37,23 @@ settings:
     accordingly. Both objects carry the ideal of finite sets. Evaluation point: $1_A$.'
   sigma: top
 meets:
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 3 December 2026, checking a survey's proposal:
+  # with it the group derives full-continuum-everywhere, and the general argument
+  # second-order-analysis-full-continuum applies.
+  infinitely-many-orbits-everywhere:
+    when: {individuals: base}
+    text: >-
+      The individuals are $N$ at $A$ and $N\sqcup Q$ at $B$, infinite at both. Identity is literal (finite-extension-properties-everywhere), so a finite union of haecceities has exactly its $n$ entities as its extension at the object's identity, for every $n$; a symmetry preserves the size of that extension, so these properties lie in infinitely many orbits.
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
+  # independent-pair.
+  independent-pair: >-
+    For four points $a,b,c,d$ of $N$: $p:=\{h:ha=hb=hc\ne hd\}$ and $q:=\{h:ha=hc=hd\ne hb\}$, among
+    the arrows out of the evaluation object, are symmetric (a symmetry is injective), pinned down by
+    $\{a,b,c,d\}$, and disjoint. With $k:=l:=1$, $k':=\sigma$ exchanging $a,b$ and $l':=\tau$
+    exchanging $c,d$: $j\circ\sigma\in p$ iff $j\in p$, so $\sigma\cdot p=p$, while
+    $h\circ\sigma\notin q$ for $h\in q$, so $\sigma\cdot q\ne q$; likewise $\tau\cdot q=q$ and
+    $\tau\cdot p\ne p$. $\sigma,\tau$ are permutations of $N$, arrows $A\to A$, and surjections of
+    $N$ with either pattern are arrows $A\to A$.
   infinitely-many-individuals-everywhere:
     when: {individuals: base}
     text: >-

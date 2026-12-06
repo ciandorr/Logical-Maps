@@ -1,5 +1,5 @@
 id: independent-numeral-predicates
-name: Pointed pure models with one independent relation
+name: Pure models with one independent relation
 certificate:
   source_id: misc
   produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
@@ -8,7 +8,7 @@ certificate:
   - A second OpenAI Codex (GPT-6) agent, prompted by Daniel Kodsi, independently checked the distinct numeral haecceities,
     finite avoidance and the modal substitution argument.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, construction preserving the complete pure theory with an independent
   relational constant, 26–27 November 2026.
@@ -20,7 +20,12 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: §2.5, pp. 37–39, signature schemata.
-group: independent-expansions-of-pure-models
+group: expansions-of-pure-reducts
 settings:
   source: ultralimit-fork
+  expansion: independent-relation
+purpose: >-
+  Shows [[independence-signature-r]] for one relational constant consistent with the complete pure
+  theory of each source model while [[witnessed-possibility-r]] fails, signature B and No
+  Contingency for the signature carrying over where the source has their pure forms.
 arguments: []

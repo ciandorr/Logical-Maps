@@ -1,0 +1,126 @@
+id: homogeneous-forcing-with-free-words
+name: Homogeneous forcing with free words
+
+# Made a group on 1 December 2026 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, from
+# closed-cohen-forcing-with-free-words and finite-cohen-forcing-with-free-words, whose definitions
+# differed only in the forcing (the write-up homogeneous-forcing-with-free-words treats both): their
+# common definition, with the forcing made a parameter, is the group's; their common argument
+# signature-and-rigid-relations, word for word the same in both, and the common part of their
+# arguments continuum-and-power are the group's shared arguments; the parts that differ are shared
+# arguments gated by the forcing. Members ordered: countable conditions first, as in the write-up.
+
+about: >-
+  Models in which forcing happens along the arrows. Each object is a countable set universe, and the
+  arrows are [[words-and-coefficients|words]] in a free monoid on three letters: two ordinary letters
+  keep the current universe, while a forcing letter moves to a further generic extension by a fixed
+  weakly homogeneous forcing $Q$. A relation is given by an independent forcing name for its extension at
+  each word, so the domains are as full as the forcing allows, and the ordinary letters leave disjoint
+  cylinders of words on which the constants of Σ are [[gluing|glued]]. Because $Q$ is homogeneous and
+  isomorphic to its own finite powers, every object has the same pure theory, while what the forcing
+  adds at a later object, a new real or a new subset of $\omega_1$, escapes the rigid relations of
+  earlier objects.
+
+
+  The members differ only in the forcing: countable conditions on $\omega_1$, which add no reals, or
+  finite conditions on $\omega$, which add a Cohen real. The construction is OpenAI Codex's (GPT-6),
+  prompted by Daniel Kodsi. Compare [[stitched-forcing]], where a single forcing step separates a root
+  built in the ground from one later world, and [[generic-labelled-classes]], where a generic partition
+  supplies the scalars of one source object.
+
+sigma_scope: "any countable Σ"
+definition: >-
+  {{forcing}} Each object is a countable set universe; start, at the base object, after one generic
+  extension for $Q$. The arrows are [[words-and-coefficients|words]] in three letters: from each object
+  two ordinary letters preserve the current universe and a forcing letter takes it to any further
+  generic extension. A relation has an independent name for its extension at each finite word, using one
+  forcing factor for each forcing letter. Individuals form a singleton.
+
+parameters:
+  forcing:
+    text: >-
+      The forcing $Q$, weakly homogeneous, the same poset after any finite iteration, and isomorphic to
+      each of its positive finite powers by reindexing coordinates.
+    values:
+      closed:
+        text: Let $Q$ consist of the countable partial functions from omega-one to two.
+        brief: countable partial functions from ω₁ to 2, adding a subset of ω₁ and no reals
+      finite:
+        text: Let $Q$ consist of the finite partial functions from omega to two.
+        brief: finite partial functions from ω to 2, adding a Cohen real
+
+references:
+- paper: barton-goodsell-continuum-contingency
+  role: formulation
+  locator: Sections 5.8 and 5.9, represented powers
+
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): added `about`; in the definition,
+# "site" (an object) is now "object", and the arrows are said to be words. Kept separate from
+# stitched-forcing: here forcing is iterated along free words at every object, not done once between a
+# ground root and one later world.
+order:
+- closed-cohen-forcing-with-free-words
+- finite-cohen-forcing-with-free-words
+
+arguments:
+- id: signature-and-rigid-relations
+  holds: [logical-necessity-r, necessary-rigid-comprehension-r, necessary-tame-rigidity-r, necessary-boolean-completeness-r, necessary-barcan-r, modal-well-ordering-r, necessary-strong-actuality]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  writeup: homogeneous-forcing-with-free-words
+  text: >-
+    Homogeneity and absorption of finite products preserve pure truth.
+    Disjoint word cylinders realize the named witnesses. Direct images of
+    actual extensions give rigid representatives, pointwise unions give
+    joins, and forcing names lift whole profiles through each entrance.
+    Each word admits a name for a well-order. The identity-only scalar
+    is a true strong atom.
+- id: rigid-power-and-singleton
+  fails: [rigid-power-r, weakly-rigid-power-r, infinity-e]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  writeup: homogeneous-forcing-with-free-words
+  text: >-
+    A new subset of separated labels also gives a rigid subrelation outside
+    the exact image of the old family of all rigid subrelations.
+    The individual carrier always has one member.
+  revisions:
+  - date: '2026-12-01'
+    by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+    note: >-
+      The common last two sentences of the members' arguments continuum-and-power, with the verdicts
+      they support; the rest of each is closed-continuum or finite-continuum.
+- id: closed-continuum
+  when: {forcing: closed}
+  holds: [analytic-necessitism]
+  fails: [second-order-analytic-necessitism]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  writeup: homogeneous-forcing-with-free-words
+  text: >-
+    No new subsets of the numbers appear, so rigid continuum labels continue to represent every real.
+    The forcing adds a subset of an omega-one sequence of real labels. No rigid represented power can
+    have a ground member with this new trace.
+  revisions:
+  - date: '2026-12-01'
+    by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+    note: The first part of closed-cohen-forcing-with-free-words's argument continuum-and-power.
+- id: finite-continuum
+  when: {forcing: finite}
+  holds: [arithmetic-necessitism]
+  fails: [analytic-necessitism]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  writeup: homogeneous-forcing-with-free-words
+  text: >-
+    The canonical arithmetic instance follows from
+    [[necessary-rigid-comprehension-implies-arithmetic-necessitism]]. At the next generic site the new
+    real defines a subset of the transported numbers absent from every old real. All rigid carrier and
+    membership extensions are exact images, so no proposed rigid continuum is necessarily real.
+  revisions:
+  - date: '2026-12-01'
+    by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+    note: The first part of finite-cohen-forcing-with-free-words's argument continuum-and-power.

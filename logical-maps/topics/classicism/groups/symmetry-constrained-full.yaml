@@ -22,6 +22,30 @@ references:
 # failure of Intensional Choice is the topic's general argument intensional-choice-collapse, shared
 # with the symmetric ideally-full models.
 
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): the `sigma` value independent-pair,
+# two propositional constants for propositions $p,q$ that the member names under the topic condition
+# independent-pair; the general argument independent-pair gives Independence (signature Σ) and the
+# failures of Modal Freedom and No Contingency (signature Σ). Members without such a pair have no such
+# variant; arguments whose Σ-verdicts assumed Σ top were gated to it.
+
+# About added 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr), the group being kept as the one
+# for restriction by symmetry alone.
+about: >-
+  Here the domains of a full action model are restricted by [[symmetry-constraint|symmetry]] alone, the
+  condition of Dorr's draft (Definitions 15–18) without its pinning: some arrows from an object to
+  itself are designated as its symmetries, forming a group, and an entity is admitted just when moving
+  any tuple it contains by a symmetry, together with the world the tuple is tagged at, gives another
+  tuple it contains. Nothing else is required. Compare [[finite-support-one-object]], which restricts by
+  pinning alone, and [[symmetric-ideally-full]], which does both.
+
+
+  The members are small: the arrows act on three individuals, all of whose permutations are symmetries,
+  and there is one object or a one-point object in front of it. The symmetry bites only at the arrows that
+  collapse individuals, where it leaves nothing to tell the collapsed individuals apart, so that
+  Intensional Choice fails while much else holds. The members vary which maps are arrows; each is
+  recorded with its three individuals, and its variants with one individual and with Σ denoting the true
+  atom are generated. Cian Dorr proposed the construction in October 2026, as a one-object collapse model.
+
 definition: >-
   {{construction}} The arrows act on a three-element set $X$, and $G$ is the group of all its
   permutations, which are arrows in every member. An intension $D$ of a relational type is
@@ -107,6 +131,7 @@ parameters:
     default: top
     values:
       top:
+        sigma_scope: "any Σ all of whose constants are relational"
         text: >-
           Interpretation of Σ, fixed for this record: every constant of Σ is relational, and each
           denotes the top element of its type.
@@ -115,20 +140,48 @@ parameters:
         requires: [sigma-apart]
         meets:
           sigma-top: This is the interpretation.
+      # Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): a second designated constant
+      # denotes the negated true atom, so that Modal Freedom (signature Σ) fails (general argument
+      # sigma-true-atom-modal-freedom); every Σ-sentence means what one without it would.
       true-atom:
+        sigma_scope: "any Σ of at least three relational constants, two of them of a common type"
         text: >-
           Interpretation of Σ, fixed for this record: one designated relational constant $c$ of type
           $\tau=\bar\sigma t$ denotes $\lambda\bar x\, .\,a$, where $a$ is the unique true atom of
           the model, the actual-world proposition, which is the orbit of the identity arrow under
-          the symmetry group; every other constant of Σ, of which there is at least one, is
+          the symmetry group; a second designated constant $d$ of the same type denotes
+          $\lambda\bar x\, .\,\neg a$; every other constant of Σ, of which there is at least one, is
           relational and denotes the top element of its type.
         label: Σ true atom
-        brief: one constant denotes the true atom (as a constant relation), the others top
+        brief: two constants denote the true atom and its negation (as constant relations), the others top
         requires: [sigma-apart, actuality-contingent]
         meets:
           sigma-true-atom: This is the interpretation.
 
+      # Added 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): two propositional constants for
+      # disjoint possible propositions, neither definable from the other by a closed pure term (general
+      # argument independent-pair); each member meeting the condition independent-pair names them.
+      independent-pair:
+        sigma_scope: "Σ consisting of exactly two propositional constants"
+        text: >-
+          Interpretation of Σ, fixed for this record: Σ is two propositional constants $c, d$ denoting
+          the propositions $p, q$ given for this record under the condition independent-pair.
+        label: Σ independent pair
+        brief: two propositional constants for disjoint possible propositions, neither a pure function of the other
+        requires: [independent-pair]
+        meets:
+          sigma-independent-pair: This is the interpretation.
+
 # Conditions of the topic that every member meets.
+# Revised 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): members ordered: the collapse
+# model first, then all maps, then the two-object members, each after the one it extends or
+# restricts; purposes and cross-references added.
+order:
+- symmetry-constrained-full-collapse
+- symmetry-constrained-full-all-maps
+- symmetry-constrained-full-point-and-three
+- symmetry-constrained-full-point-and-three-forward
+
 meets:
   boundedly-many-individuals: >-
     The individuals are the three elements of $X$ or one, and in the two-object member the single point

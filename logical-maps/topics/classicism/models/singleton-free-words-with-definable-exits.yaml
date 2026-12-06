@@ -1,5 +1,5 @@
 id: singleton-free-words-with-definable-exits
-name: Free words with definable exits
+name: Free words with definable entrances
 certificate:
   source_id: misc
   produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - A separate OpenAI Codex (GPT-6) agent checked the descriptor construction, witness gluing, signature separation countable join argument, weak rigidity obstruction revised smallness and both power obstructions, 27 November 2026.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - Cian Dorr, coalesced definable root, 20 October 2026, recorded by Claude Fable 5.1 (Anthropic).
 - The map's full-free-monoid-glued-constants construction.
@@ -20,17 +20,36 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendix E, Definition E.2, pp. 80–83
-definition: >-
-  Add a singleton-individual source with a free monoid of endomorphisms to
-  a set of old action models complete for C. At each word add an exit to
-  every old pointed individual. A source relation has an arbitrary current
-  row and a single pure term with one individual marker at each word; the
-  term supplies its values at the ordinary exits over that word. An extra
-  independent entrance per word supplies a freely selectable value at a
-  countable infinite extensional Henkin terminal. Glue the signature
-  interpretations on different final-letter sectors. Evaluate at the source;
-  for the negative signature verdicts take any signature containing a
-  relational name or two different individual names.
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): joined the group coalesced-sums;
+# the definition's prose is split between the settings, the source renamed the root and the exits
+# entrances, as in the Background's vocabulary (name likewise). The construction is unchanged.
+group: coalesced-sums
+settings:
+  construction: >-
+    The components are a set of old action models complete for C, those of Cian Dorr's
+    [[coalesced-definable-root]], together with a countably infinite extensional Henkin model as a
+    [[terminals|terminal]]. The root has a single individual. The signature's interpretations are
+    [[gluing|glued]] on different final-letter sectors of the root's words, as in
+    [[full-free-monoid-glued-constants]]. Evaluation point: the root; for the negative signature verdicts
+    take any signature containing a relational name or two different individual names.
+  root-arrows:
+    text: >-
+      The root's [[loops-and-returns|loops]] form a free monoid of [[words-and-coefficients|words]]. At
+      each word there is an entrance to every individual at the old point of every component, as in
+      [[coalesced-definable-root]], and one further independent entrance to the Henkin terminal.
+  domains:
+    text: >-
+      A root relation has an arbitrary actual extension and, at each word, a single pure term with one
+      individual [[markers-and-doublets|marker]], which supplies its whole values at the ordinary
+      entrances over that word; its whole value at the terminal entrance over each word is freely chosen.
+  sigma: construction
+# Revised 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): purpose and cross-references added.
+purpose: >-
+  Built to show that Possibility+ in the pure language and Witnessed Possibility do not imply Maximalism for
+  the signature or Possibly Witnessed Possibility, for every signature with a relational name or two
+  individual names: it puts a free-word source with one individual before the definable entrances of
+  [[coalesced-definable-root]].
+sigma_scope: "any countable Σ"
 arguments:
 - id: pure-possibility-and-named-witnesses
   holds: [possibility-plus-r, witnessed-possibility-r]
@@ -54,7 +73,7 @@ arguments:
   writeup: singleton-free-words-with-definable-exits
   text: >-
     Actual extensions and graphs are unrestricted. The identity-only copy
-    of a current extension is inextensible, and the identity-only truth is
+    of an actual extension is inextensible, and the identity-only truth is
     a strong atom witnessing ND-necessity of all truths. There is one individual.
 - id: lindenbaum-coordinate
   fails: [boolean-completeness-t, countable-boolean-completeness-r]
@@ -64,7 +83,7 @@ arguments:
     At one fixed word the old-exit scalar factor is the countable
     one-marker Lindenbaum algebra. Its countably many disjoint Fregean
     finite-size cells cannot supply joins for all their subfamilies.
-    The family and its injection into the type-t numerals have full present rows.
+    The family and its injection into the type-t numerals have full present extensions.
 - id: numeral-traces
   fails: [weak-rigid-comprehension-r]
   choice: free

@@ -13,5 +13,5 @@ text: >-
   source pin. Pairs required to stay fixed can now stay fixed through
   both factors. Fresh intermediate pairs implement the prescribed
   values on the remaining member support. Thus any tester necessarily
-  covering an intermediate row also covers every later row. Zeros,
+  covering an intermediate extension also covers every later extension. Zeros,
   when present, have exact current images by their isolated addresses.

@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - A second OpenAI Codex (GPT-6) agent, prompted by Daniel Kodsi, independently checked the finite-pin witness at every type, the individual countertester, and the scope of the relational Barcan instances on 27 November 2026.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - Cian Dorr's full two-object chain with one individual becoming two, 11 October 2026, and his finitely pinned interpretation root, 19 October 2026.
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, selecting this single component for the interpretation root, 27 November 2026.
@@ -18,6 +18,9 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendix D, Proposition D.4, and Appendix E, Definition E.2.
+purpose: >-
+  The root of [[coalesced-pinned-interpretations-root]] over a single component in which an
+  individual becomes two: BF and necessary relational BF hold at the root, while □BF fails.
 group: coalesced-sums
 settings:
   root-arrows: interpretations
@@ -27,15 +30,15 @@ settings:
     sole component. Adjoin the root of [[coalesced-pinned-interpretations-root]]
     with interpretation arrows for an expanded signature having infinitely
     many names at every type. Each individual name denotes itself at the
-    root. Each relational name has empty root row and projects to its
+    root. Each relational name has empty extension at the root and projects to its
     interpreted whole entity at every entrance. Evaluate at the new root.
   domains:
     text: >-
       The root individuals are the expanded signature's individual names.
-      A relational profile has arbitrary identity row, a finite pin of names,
+      A relational profile has arbitrary actual extension, a finite pin of names,
       and transports belonging to the original component domains.
 meets:
-  free-root-component: Every set of current tuples occurs at the identity with empty rows at every entrance.
+  free-root-component: Every set of current tuples occurs at the identity with empty extensions at every entrance.
 arguments:
 - id: barcan-scopes
   holds: [barcan-r, necessary-barcan-relational, necessary-strong-actuality]
@@ -46,7 +49,7 @@ arguments:
     At a possible witness beyond the new root, change a fresh name outside
     the tester's pin to denote that witness. The new root thus satisfies
     Barcan at every type. In the old full chain every terminal relation
-    lifts by prescribing its row at the nonidentity arrow, but the second
+    lifts by prescribing its extension at the nonidentity arrow, but the second
     terminal individual is absent from the image of the earlier singleton.
     The current-only scalar is a true strong atom at the new root and at
     the old initial point, and top is a true strong atom at the terminal.

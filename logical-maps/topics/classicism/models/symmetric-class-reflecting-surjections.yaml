@@ -22,17 +22,35 @@ references:
   role: background
   locator: §3, Definitions 15–18, p. 8; Proposition 20
   note: The framework of symmetric ideally-full models, which are models of C for every base.
+purpose: >-
+  Built to show consistent with C that each individual is contingently distinct from another
+  while no functional relation picks such another; its arrows never merge classes, so every
+  truth is ND-necessary while Transversal fails.
 group: symmetric-ideally-full
 settings:
-  construction: 'A symmetric ideally-full intensional action model over one object, the set of natural
-    numbers, equipped with an equivalence relation $E$ that has infinitely many classes, each infinite.
-    Its arrows are the surjections $h$ of that set that reflect $E$ ($hx\mathrel Ehy$ only if $x\mathrel
-    Ey$), so that an arrow identifies two points only if they are in the same class; these are closed
-    under composition. Its symmetry group is the automorphism group of $E$, the permutations that map
-    classes onto classes. The evaluation point is the identity arrow.'
+  frame: finite-pins
+  construction: >-
+    A symmetric ideally-full intensional action model over one object, the set of natural
+    numbers, equipped with an equivalence relation $E$ that has infinitely many classes, each
+    infinite. Its arrows are the surjections $h$ of that set that reflect $E$ ($hx\mathrel Ehy$
+    only if $x\mathrel Ey$), so that an arrow identifies two points only if they are in the same
+    class; these are closed under composition. Its symmetry group is the automorphism group of
+    $E$, the permutations that map classes onto classes. The evaluation point is the identity
+    arrow. It varies [[symmetric-infinite-classes]], whose arrows are all the surjections.
   individuals: base
   sigma: top
 meets:
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
+  # independent-pair.
+  independent-pair: >-
+    For four points $a,b,c,d$ of one class: $p:=\{h:ha=hb=hc\ne hd\}$ and $q:=\{h:ha=hc=hd\ne hb\}$,
+    among the arrows out of the evaluation object, are symmetric (a symmetry is injective), pinned
+    down by $\{a,b,c,d\}$, and disjoint. With $k:=l:=1$, $k':=\sigma$ exchanging $a,b$ and
+    $l':=\tau$ exchanging $c,d$: $j\circ\sigma\in p$ iff $j\in p$, so $\sigma\cdot p=p$, while
+    $h\circ\sigma\notin q$ for $h\in q$, so $\sigma\cdot q\ne q$; likewise $\tau\cdot q=q$ and
+    $\tau\cdot p\ne p$. $\sigma,\tau$ are permutations within that class, so arrows, and either
+    pattern is realized by a surjection that collapses inside that class and is the identity on the
+    others.
   no-actuality-anywhere: >-
     One object, so Actuality, a closed pure sentence, holds at every world iff at the identity,
     where it fails (recorded in this model’s verdicts).
@@ -149,7 +167,7 @@ arguments:
   choice: uses
   writeup: symmetric-class-reflecting-surjections
   text: >-
-    A weakly rigid relation has exact direct-image rows. Choose preimages
+    A weakly rigid relation has exact direct-image extensions. Choose preimages
     of the finitely many target points pinning a proposed new member,
     and move its other involved classes to target classes with distinct
     fresh source ancestors. A reflecting finite prescription then lifts

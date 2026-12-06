@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Three other OpenAI Codex (GPT-6) researchers independently checked the term closure, elementary transitions and internal Frege-number calculation, 27 November 2026.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, increasing hyperfinite stages with ultrafilter germs.
 - The four-proposition entrance into a hyperfinite group gives the earlier unboxed separation.
@@ -21,14 +21,41 @@ references:
 - paper: goodsell-arithmetic-necessary
   role: background
   locator: §4, Definitions 3–5 and 8
-definition: >-
-  At successive elementary extensions of a set structure with a nonprincipal ultrafilter on
-  the positive integers, each new stage parameter belongs to every earlier ultrafilter-large
-  set. At a stage with parameter k, the loops form the internal cyclic group of size k.
-  Each later stage has a unique absorbing entrance. A relation has arbitrary internal loop
-  rows and a germ of future rows modulo the internal ultrafilter. On a strict entrance its
-  current row is evaluated at the new stage parameter and its germ is retained.
-  Individuals are singletons and relational names are top.
+# Joined ultraproducts-and-hyperfinite-models on 2 December 2026 (Claude Opus 5.5, prompted by Cian
+# Dorr). Its definition, formerly its own, now fills the group's slots; the text before the move was:
+#   At successive elementary extensions of a set structure with a nonprincipal ultrafilter on
+#   the positive integers, each new stage parameter belongs to every earlier ultrafilter-large
+#   set. At a stage with parameter k, the loops form the internal cyclic group of size k.
+#   Each later stage has a unique absorbing entrance. A relation has arbitrary internal loop
+#   extensions and a germ of future extensions modulo the internal ultrafilter. On a strict entrance its
+#   actual extension is evaluated at the new stage parameter and its germ is retained.
+#   Individuals are singletons and relational names are top. The stages replace the terminal
+#   hyperfinite group of [[absorbing-entrance-hyperfinite-group]].
+group: ultraproducts-and-hyperfinite-models
+settings:
+  factors:
+    text: >-
+      For each positive integer $k$, the factor is the one-object full action model on the cyclic group
+      $G_k$ of order $k$, with one individual. $U$ is a nonprincipal ultrafilter on the positive integers.
+  assembly:
+    text: >-
+      The model replaces this ultraproduct by a chain of hyperfinite [[core-and-stages|stages]]. Take
+      successive elementary extensions of a set structure containing $U$, each new stage parameter belonging
+      to every $U$-large set of the earlier extensions. At a stage with parameter $k$ the
+      [[loops-and-returns|loops]] form the internal cyclic group of size $k$, and each later stage has a
+      unique [[loops-and-returns|absorbing]] entrance from it. A relation has arbitrary internal extensions at the loops and
+      a [[reduced-returns|germ]] of future extensions modulo the internal ultrafilter, an element of the internal
+      ultraproduct of the factors' full extensions. On a strict entrance its actual extension is evaluated at the new
+      stage parameter and its germ is retained. Individuals are singletons. The stages replace the terminal
+      hyperfinite group of [[absorbing-entrance-hyperfinite-group]]; the evaluation point is the first stage.
+  sigma:
+    text: >-
+      Interpretation of Σ: the relational constants denote top at every stage (an individual constant the sole
+      individual).
+purpose: >-
+  Settles the necessary form of the question left by [[absorbing-entrance-hyperfinite-group]]:
+  necessary Potential Infinity at type $t$ without Possible Infinity at type $t$.
+sigma_scope: "any Σ"
 arguments:
 - id: finite-everywhere-unbounded-at-each-stage
   holds: [necessary-potential-infinity-t]
@@ -37,7 +64,7 @@ arguments:
   writeup: increasing-hyperfinite-stages
   text: >-
     The internal scalar algebra has finite size 2^(k+1). The Frege number C_n has on each
-    loop the row of properties with n current instances and the germ of these rows as the
+    loop the extension of properties with n current instances and the germ of these extensions as the
     stage size varies. Deleting one member gives successor C_(n+1), and internal induction
     identifies the native numbers with precisely these C_n. Each stage has a number
     counting its entire scalar domain. Every number of a stage is exceeded by the next
@@ -50,15 +77,15 @@ arguments:
     Each closed formula has one uniform set-theoretic interpretation as a predicate of the
     stage parameter. The ultrafilter decides its truth at every chosen generic stage, and
     every loop preserves the designated interpretations of the names.
-- id: atomic-rows
+- id: atomic-extensions
   holds: [necessary-atomicity-r, necessary-boolean-completeness-t, necessary-strong-actuality]
   fails: [atoms-are-self-atoms-t]
   choice: uses
   writeup: increasing-hyperfinite-stages
   text: >-
     The scalar algebra is internally finite and every admitted current family is internal.
-    An occupied loop row contains a singleton tuple, while a nonzero germ contains a
-    singleton-row germ by internal Choice. The singleton identity with zero germ is a
+    An occupied extension at the loop contains a singleton tuple, while a nonzero germ contains a
+    singleton-extension germ by internal Choice. The singleton identity with zero germ is a
     true strong atom. The atom with empty loop table and germ one becomes top at each
     subsequent stage, where it is true and splits.
 - id: finite-families-of-germs
@@ -70,24 +97,24 @@ arguments:
   text: >-
     In the internal-ultrapower presentation a tester can exclude any
     first-target tuple outside the image of the current members of a weakly
-    rigid relation. The row at that target is therefore exactly their
+    rigid relation. The extension at that target is therefore exactly their
     image. Its internal set of germ tuples contains only diagonal elements,
     so comes from an internally finite family by diagonalization. The same
     finite family lifts every later member, and every subset of its image
-    comes from a source subfamily. Exact image rows give rigidity, and a
+    comes from a source subfamily. Exact image extensions give rigidity, and a
     selected source subfamily lifts each future rigid subrelation.
-- id: inextensible-loop-rows
+- id: inextensible-loop-extensions
   holds: [necessary-inextensible-comprehension-r]
   choice: free
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
   date: '2026-11-27'
   writeup: hyperfinite-stage-rigid-powers
   text: >-
-    For a given current extension use its transported images at the loops
-    and an empty germ. At each loop the subsequent loop rows are exact
-    images of the current members, and every row after a strict entrance
+    For a given actual extension use its transported images at the loops
+    and an empty germ. At each loop the subsequent extensions at the loops are exact
+    images of the current members, and every extension after a strict entrance
     is empty. This gives inextensibility at every stage.
-- id: well-ordered-rows
+- id: well-ordered-extensions
   holds: [modal-well-ordering-r]
   choice: uses
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
@@ -95,9 +122,9 @@ arguments:
   writeup: hyperfinite-stage-rigid-powers
   text: >-
     Internally choose a well-order of the given sort at every positive
-    integer. Use the selected order for the current loop rows and the
+    integer. Use the selected order for the actual extensions at the loops and the
     function of all these orders for the germ. At every subsequent stage
-    the row well-orders the internal domain, and every admitted nonempty
+    the extension well-orders the internal domain, and every admitted nonempty
     property has an internal extension.
 - id: loop-necessity
   holds: [necessary-five-implies-two-hat-necessity, necessary-two-hat-implies-nd-necessity]

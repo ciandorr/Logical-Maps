@@ -29,8 +29,8 @@ $(f,w):n\to m$ a subset $X_{f,w}$ of the product of the already constructed
 argument domains at $m$. For $d=0$ it assigns a truth value. Require both
 of the following.
 
-- A single countable set of source individuals pins the rows: at fixed
-  target and word, maps agreeing there have the same row.
+- A single countable set of source individuals pins the extensions: at fixed
+  target and word, maps agreeing there have the same extension.
 - For each $\pi\in G_m$, $X_{\pi f,w}=\pi[X_{f,w}]$, with $\pi$ acting
   on the tuples by their typed transports.
 
@@ -39,10 +39,10 @@ profile, and postcomposition preserves its symmetry. At the identity the
 symmetry law makes each $\pi\in G_m$ an automorphism of the local typed
 structure. For a lambda term, equal maps on the union of its parameter
 pins at the same target and word transport the parameters equally as whole
-entities. Its row is therefore pinned. The action of $G_m$ on the body
+entities. Its extension is therefore pinned. The action of $G_m$ on the body
 gives its equivariance, also for quantifiers and modal formulas. This
 establishes term closure for C. Equality of relational entities is
-agreement of their continuation rows on all target tuples.
+agreement of their continuation extensions on all target tuples.
 
 ## Why all admitted families have joins
 
@@ -57,7 +57,7 @@ For $(f,w):n\to m$ set
  J_{f,w}=\bigcup\{X_{k,w}:X\in E,\ k:n\to m,\ k|_N=f|_N\}.
 \]
 This profile has pin $N$. Postcomposing by an automorphism of $m$ permutes
-the eligible maps bijectively and transports their rows, giving equivariance.
+the eligible maps bijectively and transports their extensions, giving equivariance.
 The choice $k=f$ shows that $J$ is an upper bound of $E$.
 
 Let $Z$ be any upper bound, with pin $T$, and consider a contribution
@@ -87,13 +87,13 @@ the pin have been assigned. Select the inverse on each target doublet and
 one preimage per singleton. Fill the other source blocks arbitrarily.
 Thus every typed target entity lifts along $(f',\epsilon)$ by transport
 along $(s,\epsilon)$. It also lifts along an identity-map word $w$: on
-words with suffix $w$ put its rows after removing $w$, and use empty rows
+words with suffix $w$ put its extensions after removing $w$, and use empty extensions
 on the other words. This preserves the pin and symmetry. Factor $(f',w)$
-into these two arrows. The property has the same row at $(f',w)$ as at
+into these two arrows. The property has the same extension at $(f',w)$ as at
 $(f,w)$, so its witness comes from a current entity, giving ordinary Barcan
 at all types and stages.
 
-For any nonzero proposition fix a nonempty row and a pin. In a doublet
+For any nonzero proposition fix a nonempty extension and a pin. In a doublet
 outside the pin, the map can either separate the two members or identify
 them while its target, word and values on the pin stay fixed. The test
 that their images differ is pinned by the doublet and is equivariant under
@@ -109,11 +109,11 @@ of blocks when its restriction is injective and sends distinct blocks
 into distinct blocks. A singleton is allowed to map to one member of an
 ordinary doublet.
 
-Define a relation $Y$ with empty rows on nonempty words. At $(f,\epsilon):n\to m$
-put into its row every $t\cdot a$ such that $a\in E$, a countable union of
+Define a relation $Y$ with empty extensions on nonempty words. At $(f,\epsilon):n\to m$
+put into its extension every $t\cdot a$ such that $a\in E$, a countable union of
 blocks $C\supseteq N$ pins the tuple $a$, and $t:n\to m$ agrees with $f$ on
 $N$ and embeds $C$. Here and below maps without specified words have the
-empty word. This row rule is pinned by $N$ and equivariant on the left. At
+empty word. This extension rule is pinned by $N$ and equivariant on the left. At
 the source identity such a $t|_C$ extends to a source block automorphism
 fixing $N$: singletons have already been fixed, and each remaining doublet
 is carried bijectively onto a distinct doublet. It follows that $Y$ and
@@ -133,7 +133,7 @@ The prescriptions extend to a block-respecting map, with $g'u=t$ on all of
 $C$. Thus $g'\cdot c=b$. By the tester hypothesis $b$ lies in $Z_{g'}$,
 and $Z_{g'}=Z_g$ by pinning. This proves the required necessary inclusion.
 The argument covers every word: if the composite has nonempty word its
-$Y$-row was empty. Therefore $Y$ is an inextensible coextension at each
+extension at $Y$ was empty. Therefore $Y$ is an inextensible coextension at each
 stage, giving necessary Inextensible Comprehension.
 
 ## Weak rigidity, rigidity and powers
@@ -182,7 +182,7 @@ rigid by Tame Rigidity.
 **Testing the power property.** Let $F$ be rigid and let $Z$ necessarily
 hold of every current rigid subrelation of $F$. Choose $N$ as above to
 pin both $F$ and $Z$, and put $E=F_{\mathrm{id},\epsilon}$. At a given
-$h:n\to m$ consider any rigid $X\le hF$, with row $E'$ at $m$. Enlarge
+$h:n\to m$ consider any rigid $X\le hF$, with extension $E'$ at $m$. Enlarge
 a pin $T$ of $X$ to a countable union of blocks containing all singletons
 of $m$. We construct a rigid $Y\le F$ and an arrow $j$ whose map agrees
 with $h$ on $N$, with the same word, such that $jY=X$.
@@ -196,7 +196,7 @@ The complements in each coordinate still consist of $\aleph_1$ ordinary
 doublets. The map part of $j$ is split epic, via a section on the reserved
 doublets and the ordinary inverse outside $D$.
 
-For every such split epimorphism the current row of $B_P(A)$ at $j$ is
+For every such split epimorphism the actual extension of $B_P(A)$ at $j$ is
 $j[A]$, whenever $A$ is closed under the endomaps fixing $P$. Indeed for
 $t|_P=j|_P$ use an endomap $u$ equal to the identity on $P$ and to the
 chosen section of $j$ composed with $t$ off $P$. Since $P$ is a union of
@@ -213,7 +213,7 @@ isomorphism on the complements. Then $ju=vj$ and $v$ fixes $T$. By
 weak persistence and pinning $u[E]\subseteq E$ and $v[E']\subseteq E'$,
 proving closure. Hence $Y=B_C(A)$ is rigid. It is below $F$ since each
 map with its specified restriction on $C$ has the specified restriction
-on $N$, and $A\subseteq E$. At $j$ its current row is exactly $j[A]=E'$.
+on $N$, and $A\subseteq E$. At $j$ its actual extension is exactly $j[A]=E'$.
 Both $jY$ and $X$ are rigid, so their current coextension gives entity
 identity. Test each against the other: persistence gives boxed membership
 for each current common member and weak inextensibility gives both inclusions.
@@ -238,11 +238,11 @@ the doublet onto the singleton. The resulting loop $xv$ fixes the pin for
 $r$, giving $q$ at $vu$ and $r$ at $xv$. Thus $P$ is not two-hat
 necessary.
 
-At each target stage define a property $Y$ of propositions. Its row is
+At each target stage define a property $Y$ of propositions. Its extension is
 all propositions if $n<1$, and otherwise those admitting a countable pin
 omitting the singleton in coordinate $1$. This uses existence of an
 ordinary pin, independently of any optional enlargement used in the join
-proof. It is a target-only row with empty source pin; target automorphisms
+proof. It is a target-only extension with empty source pin; target automorphisms
 fix the distinguished singleton and carry pins to pins, so it is equivariant.
 At $n\ge1$, the local proposition on empty-word endomorphisms that send
 this singleton to itself is equivariant and has no pin omitting it.
@@ -291,12 +291,12 @@ variation on 26 November 2026, adapting the two models cited above.
 
 Consider the [symmetric integer-stage model](symmetric-integer-paired-stages.html). At every stage it satisfies Second-Order Analytic Necessitism, hence also Analytic Necessitism. The individual and relational instances have different explanations.
 
-Suppose first that at some stage the individuals supported a [real number structure](../index.html#background/arithmetic) $(N,0,S,X,E)$. Take a countable set $P$ that pins its parameters, contains zero, contains the partners of all its elements, and contains every singleton block at the stage. Let $H$ consist of the block automorphisms fixing $P$ pointwise. Pinning and target equivariance imply that $H$ preserves all four current relation rows. The only individuals fixed by every element of $H$ belong to $P$, since an exchange within any ordinary doublet outside $P$ moves each of its members.
+Suppose first that at some stage the individuals supported a [real number structure](../index.html#background/arithmetic) $(N,0,S,X,E)$. Take a countable set $P$ that pins its parameters, contains zero, contains the partners of all its elements, and contains every singleton block at the stage. Let $H$ consist of the block automorphisms fixing $P$ pointwise. Pinning and target equivariance imply that $H$ preserves all four current relation extensions. The only individuals fixed by every element of $H$ belong to $P$, since an exchange within any ordinary doublet outside $P$ moves each of its members.
 
-The standard iterates of $0$ under the current successor are individually fixed by $H$, by uniqueness of the successor. Their set $B$ is therefore contained in $P$. Every subset $U$ of $P$ is an admitted current individual property. At an arrow $(f,w)$ take the row $f[U]$. This profile is pinned by $P$ and is equivariant under all target automorphisms. In particular $B$ itself is an admitted current property containing zero and closed under successor, so the induction clause gives $N=B$ in current extension. These iterates are pairwise distinct by the Peano clauses. Every $h\in H$ fixes each number. For any current real $x$, preservation of $E$ then gives $x$ and $h x$ the same number members. Extensionality gives $x=h x$. Thus all reals also belong to $P$. Fullness would require a distinct real for each of the uncountably many subsets of $B$, although $P$ is countable. No stage supports a real number structure at type $e$, so the possibility antecedent there is false.
+The standard iterates of $0$ under the current successor are individually fixed by $H$, by uniqueness of the successor. Their set $B$ is therefore contained in $P$. Every subset $U$ of $P$ is an admitted current individual property. At an arrow $(f,w)$ take the extension $f[U]$. This profile is pinned by $P$ and is equivariant under all target automorphisms. In particular $B$ itself is an admitted current property containing zero and closed under successor, so the induction clause gives $N=B$ in actual extension. These iterates are pairwise distinct by the Peano clauses. Every $h\in H$ fixes each number. For any current real $x$, preservation of $E$ then gives $x$ and $h x$ the same number members. Extensionality gives $x=h x$. Thus all reals also belong to $P$. Fullness would require a distinct real for each of the uncountably many subsets of $B$, although $P$ is countable. No stage supports a real number structure at type $e$, so the possibility antecedent there is false.
 
-Now fix any relational type $\tau=\alpha_1\cdots\alpha_d t$, including $t$. For each $A\subseteq\mathbb Z$ and each stage $n$, take the entity $a_A^n$ whose row on a map into $m$ is the entire argument domain at $m$ for $m\in A$, and the empty row otherwise. These profiles are equivariant and have empty pin. Every arrow $n\to m$ carries $a_A^n$ to $a_A^m$. Distinct labels give distinct entities at every stage because every stage is reachable and every argument domain is nonempty. This gives a fixed family of continuum-many labels at type $\tau$.
+Now fix any relational type $\tau=\alpha_1\cdots\alpha_d t$, including $t$. For each $A\subseteq\mathbb Z$ and each stage $n$, take the entity $a_A^n$ whose extension on a map into $m$ is the entire argument domain at $m$ for $m\in A$, and the empty extension otherwise. These profiles are equivariant and have empty pin. Every arrow $n\to m$ carries $a_A^n$ to $a_A^m$. Distinct labels give distinct entities at every stage because every stage is reachable and every argument domain is nonempty. This gives a fixed family of continuum-many labels at type $\tau$.
 
-For any external set $T$ of $k$-tuples of labels, let $R_T^n$ have at each arrow into $m$ the row consisting of exactly those labelled tuples $(a_{A_1}^m,\ldots,a_{A_k}^m)$ indexed by $T$. This too is an equivariant, empty-pinned profile. Every arrow takes its current row onto its future row and carries the whole profile to its namesake at the target. The same holds after each further arrow. Onto transport of the rows gives persistence and weak inextensibility directly: any future member is the image along the very arrow in question of a current member, so every tester necessarily accepting the current members accepts that future member. This proves rigidity. This is the codomain construction of the map's [full-continuum argument](https://github.com/zwlgzwlg/Logical-Maps/blob/4bb9287187ed7cb09567eb3a6302cb896c986ec4/logical-maps/topics/classicism/arguments/analytic-necessitism-full-continuum.yaml), here available at every relational type.
+For any external set $T$ of $k$-tuples of labels, let $R_T^n$ have at each arrow into $m$ the extension consisting of exactly those labelled tuples $(a_{A_1}^m,\ldots,a_{A_k}^m)$ indexed by $T$. This too is an equivariant, empty-pinned profile. Every arrow takes its actual extension onto its future extension and carries the whole profile to its namesake at the target. The same holds after each further arrow. Onto transport of the extensions gives persistence and weak inextensibility directly: any future member is the image along the very arrow in question of a current member, so every tester necessarily accepting the current members accepts that future member. This proves rigidity. This is the codomain construction of the map's [full-continuum argument](https://github.com/zwlgzwlg/Logical-Maps/blob/4bb9287187ed7cb09567eb3a6302cb896c986ec4/logical-maps/topics/classicism/arguments/analytic-necessitism-full-continuum.yaml), here available at every relational type.
 
-Choose disjoint labels for the standard naturals and their powerset. Use these profiles for the natural numbers, the reals, successor and membership, with the zero label as zero. At every target the resulting structure is isomorphic to the full standard number-and-set structure. Its labels remain distinct under every continuation and its relations are rigid. For each $k\ge1$ let the row of the power at a map into $m$ consist of all $R_T^m$ as $T$ ranges over subsets of the $k$-tuples of numbers and reals. This property has empty pin, is equivariant, and again has bijective transport on its current members, hence is rigid. Every current relation at $m$ restricts to some subset $T$ on the labelled tuples, where $R_T^m$ represents it. Thus every arity has a represented power, simultaneously at every stage. This proves the claimed schema.
+Choose disjoint labels for the standard naturals and their powerset. Use these profiles for the natural numbers, the reals, successor and membership, with the zero label as zero. At every target the resulting structure is isomorphic to the full standard number-and-set structure. Its labels remain distinct under every continuation and its relations are rigid. For each $k\ge1$ let the extension of the power at a map into $m$ consist of all $R_T^m$ as $T$ ranges over subsets of the $k$-tuples of numbers and reals. This property has empty pin, is equivariant, and again has bijective transport on its current members, hence is rigid. Every current relation at $m$ restricts to some subset $T$ on the labelled tuples, where $R_T^m$ represents it. Thus every arity has a represented power, simultaneously at every stage. This proves the claimed schema.

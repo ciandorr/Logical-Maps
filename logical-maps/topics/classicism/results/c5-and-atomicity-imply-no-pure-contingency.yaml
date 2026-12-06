@@ -41,13 +41,18 @@ references:
   locator: Logical Foundations of Philosophy, as cited in Classicism p. 27
 notes: Reported by the source as a theorem of Goodsell and Yli-Vakkuri, without a proof; recorded as conjectured
   on 17 September 2026 pending verification, and promoted on 23 September 2026 with an independent proof,
-  sketched by Cian Dorr with permission from Zachary Goodsell. Only the type-t instance of Atomicity is
-  used; the record c5-and-atomicity-t-imply-no-pure-contingency states that sharper form and this record
-  is derivable from it. □ND is used through ND (rigidity of identity propositions at each type) and BF
+  sketched by Cian Dorr with permission from Zachary Goodsell. The proof uses only the type-t instance of
+  Atomicity, but under □ND the difference does not matter, since □ND entails BF, and Atomicity (type t) with
+  BF entails Atomicity. □ND is used through ND (rigidity of identity propositions at each type) and BF
   (commutation of the atom-exchanging automorphism with the quantifiers, and rigidity of the hypothesis
   that the two atoms are distinct).
 was_conjectured: true
 changes:
+- date: '2026-12-03'
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  summary: The separate record of the sharper form (Atomicity at type t only) was removed, since it follows
+    from this one through □ND ⇒ BF and Atomicity (type t) ∧ BF ⇒ Atomicity.
+  minor: true
 - date: '2026-10-25'
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
   summary: 'Lean proof connected: GPT-6 Astra''s formalization (prompted by Daniel Kodsi, 23 October 2026), ported from Daniel Kodsi''s submission.'

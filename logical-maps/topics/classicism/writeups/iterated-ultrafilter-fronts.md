@@ -1,6 +1,6 @@
 # Logical Necessity with new Frege numbers at a successor
 
-**Theorem.** For each admissible set-sized signature there is a pointed C action
+**Theorem.** For each admissible set-sized signature there is a C action
 model of Logical Necessity in which $\Box I^*_e$ holds and the property
 $\mathbb N_e$ is not weakly inextensible at the designated point.
 Consequently Logical Necessity does not imply Arithmetic Necessitism.
@@ -45,7 +45,7 @@ marks on its deterministic letters in path order; a branching edge acts
 as the identity. At a relational type $\tau=\alpha_1\ldots\alpha_k t$,
 suppose $E_{\alpha_i}$ already defined, and put
 $D=\prod_i E_{\alpha_i}$ (a singleton for $k=0$). A raw profile $X$
-assigns an arbitrary row $X_s\subseteq D$ to every finite string $s$.
+assigns an arbitrary extension $X_s\subseteq D$ to every finite string $s$.
 Its section $X^s$ is given by $(X^s)_v=X_{sv}$. Form $E_\tau$ by
 quotienting raw profiles by
 $$
@@ -53,17 +53,17 @@ $$
   \text{for every tree }T,\quad
       \{u\in L(T):X_u=Y_u\}\in U_T.
 $$
-In particular equivalent profiles have the same row at the empty string.
-The row there supplies present application; equality of entities is
+In particular equivalent profiles have the same extension at the empty string.
+The extension there supplies present application; equality of entities is
 equality of their entire equivalence classes.
 
 **Separation by refinement.** If $X\sim Y$, then for every $T$,
 $X^u\sim Y^u$ for $U_T$-almost all $u$. Otherwise on a large set of
-offending leaves choose $S_u$ separating $X^u,Y^u$ (unequal rows on a
+offending leaves choose $S_u$ separating $X^u,Y^u$ (unequal extensions on a
 large set of its leaves), and use $o$ at the other leaves. Substitution
 and the ultrafilter equation contradict $X\sim Y$. Conversely the
-statement about all sections implies the row criterion by testing their
-empty-string rows.
+statement about all sections implies the extension criterion by testing their
+empty-string extensions.
 
 At $T$ the sort $\tau$ is the ordinary ultrapower
 $E_\tau^{L(T)}/U_T$. For $T\to T[S_u]$, represent a relation by a
@@ -73,13 +73,13 @@ the path $v$ on $a(u)$. The separation lemma makes this independent
 of representatives, since at each good $u$ it applies to $S_u$.
 Successive sections and the path actions compose, giving functoriality.
 Interpret current application by ordinary ultrapower application, reading
-the empty-string row in each factor. Truth uses the ultrafilter truth
-value. At $o$ this gives exactly the local sorts and rows defined above.
+the empty-string extension in each factor. Truth uses the ultrafilter truth
+value. At $o$ this gives exactly the local sorts and extensions defined above.
 
 Two different relational entities at $T$ are distinguished as profiles
 by some future and tuple there. Indeed for a large set of $u$ their
-chosen representatives have unequal rows at a large set of leaves of
-some separating $S_u$. At each such leaf choose a tuple witnessing row
+chosen representatives have unequal extensions at a large set of leaves of
+some separating $S_u$. At each such leaf choose a tuple witnessing extension
 disagreement. On a large subset the orientation of the disagreement
 is constant, by the ultrafilter law. On the remaining leaves use
 arbitrary tuples. The resulting tuple of ultrapower entities at
@@ -92,12 +92,12 @@ agreement of truth throughout the cone.
 
 ## Comprehension and truth at each object
 
-Use the ordinary local classical operations and quantifiers on $E$.
+Use the ordinary local Boolean operations and quantifiers on $E$.
 Boolean operations, application and binders producing propositions can
 equivalently be treated as the nullary case of the following profile
 construction. To construct an abstract $\lambda\bar x.\phi(\bar x,\bar a)$
 at $o$, fix raw representatives of its relational parameters. At each
-finite string $s$ give it the row of all tuples $\bar b$ for which the
+finite string $s$ give it the extension of all tuples $\bar b$ for which the
 body holds locally on $E$ with arguments $\bar b$ and parameters
 $\bar a^s$. Here $\bar a^s$ uses the path action on individuals and the
 classes of the sections of the chosen representatives for relations.
@@ -111,7 +111,7 @@ or quantifier on the shifted free parameters, evaluating proper
 subterms locally. The output is the resulting nullary profile. Thus an
 equality formula tracks entity equality at each stage, although its
 current Boolean truth uses equality in $E$. Partial application, when used,
-retains the remaining argument tuple in its raw row: apply the
+retains the remaining argument tuple in its raw extension: apply the
 section of the function to the shifted supplied arguments followed by
 that tuple. The same section computation therefore applies.
 
@@ -119,7 +119,7 @@ The rule commutes with sections. With representatives held fixed,
 taking the section at $s$ and constructing the abstract on the
 $s$-shifted parameters give equivalent raw profiles: at a further $v$
 the parameters are the iterated sections, and replacing the temporary
-representatives of their classes changes further rows only on a small
+representatives of their classes changes further extensions only on a small
 set of leaves in each testing tree. This argument works separately for
 each fixed initial string $s$; pointwise shift of an equivalence class
 at a named branching index is not assumed to be intrinsic. At a
@@ -134,7 +134,7 @@ $$
  \{u:E\models\phi(\bar a(u))\}\in U_T .
 $$
 For quantifiers, witnesses at the good leaves assemble to an admitted
-ultrapower object of that sort. For lambda, the constructed row at the
+ultrapower object of that sort. For lambda, the constructed extension at the
 empty string has exactly the indicated application values. At every
 further front the computation agrees by transport, so the admitted
 profile is the required action-semantics denotation at all arrows.
@@ -146,25 +146,25 @@ has the same complete pure theory as $o$.
 ## The numerical counterexample
 
 The root admits any specified current subset of any baseline sort:
-assign it to the empty-string row of a raw profile. For $\nu=(et)t$, at type
-$\nu t$ take the current row consisting of the denotations of the
+assign it to the empty-string extension of a raw profile. For $\nu=(et)t$, at type
+$\nu t$ take the actual extension consisting of the denotations of the
 standard Frege numerals. In the native
 [definition of finite cardinality](../index.html#background/arithmetic), the
 premises for an inductive property are current membership of zero and
-closure under successor at the current point. The displayed row
+closure under successor at the current point. The displayed extension
 satisfies both premises, and every inductive property
 contains those denotations. Thus the actual $\mathbb N_e$ at $o$ is
 exactly this set. The $k$th numeral counts exactly the current
 individual properties with $k$ members by the ordinary finite
 successor/removal induction. All finite individual sets occur as
-current rows, and the individual domain is infinite, so the numerals
+actual extensions, and the individual domain is infinite, so the numerals
 are distinct as entities: on a current property with exactly $k$
 members the $k$th numeral applies and each different numeral fails.
 It follows that zero is never a successor on the numbers and that
 successor is injective there, so $I^*_e$ holds. Pure Łoś gives $\Box I^*_e$.
 
-Define an admitted root tester $X^{\nu t}$ by taking every row full
-except that its row at each one-edge branching address $i$ excludes
+Define an admitted root tester $X^{\nu t}$ by taking every extension full
+except that its extension at each one-edge branching address $i$ excludes
 the $i$th standard numeral. Fix a current number, the $m$th numeral.
 Its transport at any front is the constant family of $m$th numerals,
 since the numeral is a closed term and term transport was proved
@@ -188,7 +188,7 @@ assigned values to their required values. Distinct letters exist by the
 multiplicities in the construction. For each relational constant, on
 the entire subtree of strings beginning with $j$ put a raw
 representative of its required value, with $j$ removed from the
-address. Use empty rows for unused pieces. The assignment defines
+address. Use empty extensions for unused pieces. The assignment defines
 a single admitted root profile for each constant. At the one-edge
 deterministic front for $j$ these constants take the required values
 exactly, since its ultrafilter is principal. Thus any realizable named
@@ -211,11 +211,11 @@ local factor gives the lift across arbitrary refinements. Ordinary BF
 therefore holds necessarily at every relational type. At individual
 type it fails: choose distinct individuals $a_i$ and use a tester
 which excludes $a_i$ at the one-edge branching path $i$, with all other
-rows full. Every fixed individual necessarily satisfies it, while the
+extensions full. Every fixed individual necessarily satisfies it, while the
 ultrapower individual $[i\mapsto a_i]$ fails it at the one-step front.
 
 At each type choose an external well-order of $E_\sigma$. Give a
-binary relation that same row at every string. Every section is the
+binary relation that same extension at every string. Every section is the
 same baseline well-order, which orders every nonempty admitted current
 property at the baseline. Łoś then makes the one chosen relation a
 well-order at every front. This gives Modal Well-Ordering, including
@@ -243,8 +243,8 @@ conull for both, and the two traces agree in the latter case.
 
 For nonbottom $F$, choose a front $T$ whose $F_u$ are nonempty on
 a large leaf set $H$. Choose one tuple $b_u\in F_u$ for each $u\in H$.
-Build a raw profile $A$ having row $\{b_u\}$ exactly at those leaf
-addresses, with all other rows empty. It is nonbottom and $A\le F$.
+Build a raw profile $A$ having extension $\{b_u\}$ exactly at those leaf
+addresses, with all other extensions empty. It is nonbottom and $A\le F$.
 For any other relation $Y$, the ultrafilter $U_T$ decides whether
 $b_u\in Y_u$ almost everywhere on $H$ or its complement there.
 In the first case $A\le Y$: at any testing front $R$ the set of
@@ -276,7 +276,7 @@ nodes and no deterministic steps. Let $p_n$ be the raw proposition true
 exactly on its leaf addresses. These are distinct Boolean atoms by the
 common-leaf argument. At the base the set of these propositions and a
 graph pairing them with distinct standard Frege numerals are admitted
-current rows. Thus this is countable in the map's internal relational
+actual extensions. Thus this is countable in the map's internal relational
 formulation.
 
 Let $J$ be an upper bound and choose a raw representative. At each
@@ -303,14 +303,14 @@ the propositional instance of Countable Boolean Completeness fails.
 ## Tame Rigidity and the failure of Rigid Power
 
 Write $h[D]$ for the set of pointwise transports of tuples in a current
-row $D$ along a specified arrow $h$. A relation $X$ with current row
+extension $D$ along a specified arrow $h$. A relation $X$ with actual extension
 $D$ is weakly rigid at the base if and only if for **every** front $T$,
 the extension of its transport there is precisely $T[D]$.
 
 For the forward direction, weak persistence gives the inclusion of
 $T[D]$. For the reverse inclusion suppose a tuple
 $b=[u\mapsto b_u]$ in the extension at $T$ is outside $T[D]$.
-Form a root relation $A$ with row $\{b_u\}$ on each leaf $u$ of $T$ and
+Form a root relation $A$ with extension $\{b_u\}$ on each leaf $u$ of $T$ and
 empty elsewhere. For any $a\in D$, the leaves of $T$ where the transported
 value of $a$ equals $b_u$ form a $U_T$-null set. At any other testing
 front $R$, coincidence with $A$ can occur only on the common leaves
@@ -326,30 +326,30 @@ fully rigid. Pure Łoś gives necessary Tame Rigidity.
 Fix $\nu=(et)t$, the type of individual cardinalities. Two countably
 infinite subsets of $E_\nu$ have different behavior.
 
-1. The set $V$ of standard Frege numeral entities cannot be the current row
-   of a weakly rigid relation. If $Y$ with row $V$ is weakly persistent,
-   at the one-step branching front the current row of $Y$ contains every
+1. The set $V$ of standard Frege numeral entities cannot be the actual extension
+   of a weakly rigid relation. If $Y$ with extension $V$ is weakly persistent,
+   at the one-step branching front the actual extension of $Y$ contains every
    transported fixed numeral. For a chosen raw representative this says
    $D_n=\{i:\mathbf n\in Y_i\}\in U$ for each standard $n$, where
    $\mathbf n$ is the baseline numeral entity. Choose $n(i)$ tending
    to infinity modulo $U$ with $i\in D_{n(i)}$ almost everywhere by
    the finite-intersection diagonal of the preceding section. Then
-   $[i\mapsto\mathbf{n(i)}]$ belongs to the row there, and it is distinct
+   $[i\mapsto\mathbf{n(i)}]$ belongs to the extension there, and it is distinct
    from every transported standard numeral. This contradicts the exact
    image characterization.
 2. A different countably infinite set $C\subset E_\nu$ is the current
-   row of a rigid relation $B$. Choose distinct deterministic letters
+   extension of a rigid relation $B$. Choose distinct deterministic letters
    $l_n$ and let $p_n$ be the proposition true only on the one-edge
    address $l_n$. Embed propositions into $E_\nu$ by the constant-in-
    arguments relation $K(p)=\lambda Z^{et}.p$, and put
    $C=\{K(p_n):n\in\mathbb N\}$. The constant embedding preserves
-   distinctness and commutes with transport. Give $B$ row $C$ at the
-   empty string, row $\{\bot_\nu,K(q)\}$ at every one-edge $l_n$,
-   and row $\{\bot_\nu\}$ elsewhere, with $q$ true only at the
+   distinctness and commutes with transport. Give $B$ extension $C$ at the
+   empty string, extension $\{\bot_\nu,K(q)\}$ at every one-edge $l_n$,
+   and extension $\{\bot_\nu\}$ elsewhere, with $q$ true only at the
    empty string. A front beginning with a branching node sends every
    element of $C$ to bottom. A front consisting of the sole edge $l_n$
    sends that element to $K(q)$ and all others to bottom. Every other
-   proper front again sends them all to bottom. Thus these rows give
+   proper front again sends them all to bottom. Thus these extensions give
    exactly the transported images at every front, proving rigidity.
 
 Choose a bijection $\beta:E_\nu\to E_\nu$ taking $C$ onto $V$.
@@ -364,7 +364,7 @@ disjoint subtrees. Define
 $$
  D=\{x\in E_\nu:\pi_k x=\beta(\pi_j x)\}.
 $$
-Let $F$ have current row $D$ and full row at every nonempty address.
+Let $F$ have actual extension $D$ and full extension at every nonempty address.
 It is rigid. Indeed $D$ maps onto the entire cardinality sort at every
 proper front. At a front starting with $j$, lift a given target along
 the residual front in the $j$-subtree, then prescribe its $\beta$-mate
@@ -376,18 +376,18 @@ specified front is available for the relational type $\nu$ by the
 subtree prescription in the Barcan proof above. The root exact-image
 calculation now gives rigidity of $F$.
 
-At the deterministic $j$-front, the rigid relation $B$ with row $C$
+At the deterministic $j$-front, the rigid relation $B$ with extension $C$
 is a subrelation of $\pi_j F=\top$. It cannot be the $j$-transport
 of a weakly rigid $Y\le F$ at the root. For if $D_Y$ is its current
-row, exact images would give
+extension, exact images would give
 $$
  D_Y\subseteq D,\qquad \pi_j[D_Y]=C,\qquad
  \pi_k[D_Y]=\beta(\pi_j[D_Y])=V.
 $$
-The $k$-transport of $Y$ would then be rigid with current row $V$,
+The $k$-transport of $Y$ would then be rigid with actual extension $V$,
 contradicting part 1. The property of being a rigid subrelation of $F$
 is weakly persistent in C. Its $j$-transport nevertheless contains
-$B$ outside the image of its current row, so by the exact-image test
+$B$ outside the image of its actual extension, so by the exact-image test
 it is not weakly rigid. This refutes Rigid Power. Weakly Rigid Power
 fails as well, since weak and full rigidity agree throughout the
 model.
@@ -400,9 +400,9 @@ This refutes Analytic Necessitism and its second-order form; the instance
 $\sigma=t$ suffices. We use the map's
 [definition of a real number structure](https://github.com/zwlgzwlg/Logical-Maps/blob/4bb9287187ed7cb09567eb3a6302cb896c986ec4/logical-maps/topics/classicism/background/arithmetic.md).
 
-First consider a countably infinite actual row $D=\{a_0,a_1,\ldots\}$
+First consider a countably infinite actual extension $D=\{a_0,a_1,\ldots\}$
 of pairwise distinct entities of any type. Suppose each pair is
-necessarily distinct, and $D$ is the current row of a weakly rigid
+necessarily distinct, and $D$ is the actual extension of a weakly rigid
 property $N$. For each $m$ choose sections $a_{m,i}$ representing
 the transport of $a_m$ to the one-step branching front. For each
 fixed $k$, the set $G_k$ of indices $i$ where all of
@@ -416,12 +416,12 @@ $i\in G_{k(i)}$ almost everywhere. Thus $b=[i\mapsto a_{k(i),i}]$
 is a number for $N$ at this front. For each fixed $m$, almost every
 $i$ has $k(i)>m$ and $a_{k(i),i}\ne a_{m,i}$, so $b$ is different
 from the image of each member of $D$. This contradicts exact images.
-Consequently no such row of necessarily distinct entities can be the
-number row of a rigid structure.
+Consequently no such extension of necessarily distinct entities can be the
+number extension of a rigid structure.
 
 At the base, every real number structure has a countably infinite
-number row. The actual orbit of zero under its successor function is
-the current extension of an admitted property. Peano induction makes
+number extension. The actual orbit of zero under its successor function is
+the actual extension of an admitted property. Peano induction makes
 this orbit exhaust the numbers; successor injectivity and exclusion
 of zero from its range make all the ordinary iterates distinct.
 Hence the preceding argument rules out any proposed rigid witness.
@@ -433,7 +433,7 @@ type constant-in-arguments abstraction injects propositions into the
 type, since its argument types are nonempty. Choose disjoint copies
 of $\mathbb N$ and $\mathcal P(\mathbb N)$ in the baseline sort.
 Their number and real predicates, successor graph and membership
-graph are all admitted current rows. With ordinary zero this is a
+graph are all admitted actual extensions. With ordinary zero this is a
 real number structure: Peano induction holds, and every current subset
 of the numbers is represented by its corresponding real. This proves
 the antecedent already at the designated point. If the baseline

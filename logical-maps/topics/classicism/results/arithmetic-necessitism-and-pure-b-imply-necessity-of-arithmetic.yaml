@@ -11,7 +11,7 @@ certificate:
   checked_by:
   - Independently reviewed by two further OpenAI Codex (GPT-6) agents, 26 November 2026
   date: '2026-11-26'
-  lean: none
+  lean: stated
 sources:
 - Zachary Goodsell, Arithmetic is Necessary, draft of 5 June 2024, Lemmas 3–7 and Theorem 9.
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026, applying pure B to the Peano guard and Arithmetic Necessitism to the restricted quantifier.
@@ -23,15 +23,14 @@ references:
   role: background
   locator: Lemmas 3–7 and Theorem 9, pp. 19–21
 proof: >-
-  At each counting type, $I$ is equivalent in C to both $\Diamond I$ and $I^*$.
-  The B instance on the closed pure sentence $I$ therefore gives $I\to\Box I^*$.
-  If $I$ is impossible the arithmetic schema is immediate. Otherwise Arithmetic
-  Necessitism supplies rigid numbers and necessarily distinct current number
-  values. True sum and product instances persist, and a wrong proposed output
-  stays distinct from the necessarily correct one. In the arithmetic formula
-  induction, weak inextensibility of the numbers lifts every universally true
-  matrix on the old numbers to all future numbers, while a current counterexample
-  persists. This gives either sign of each closed arithmetic sentence necessarily.
+  At each counting type, $I$ is equivalent in C to both $\Diamond I$ and $I^*$, so the B instance
+  for the closed pure sentence $I$ gives $I\to\Box I^*$. If $I$ is impossible the schema is
+  immediate. Otherwise $\Box I^*$, so Arithmetic Necessitism makes the numbers rigid, and distinct
+  numbers are necessarily distinct by Goodsell's Lemma 4. True sum and product equations persist,
+  and a false one stays false, since the correct output persists and differs necessarily from the
+  wrong one. In the induction on arithmetical formulas, a true universal stays true by weak
+  inextensibility of the numbers, and a false one keeps its counterexample. So each arithmetical
+  sentence is necessarily true or necessarily false given $I$.
 notes: >-
-  Only the B instance for the closed pure Peano guard is used at each counting
-  type. The actual Arithmetic Necessitism schema suffices.
+  At each counting type only the B instance for the closed pure Peano guard is used, and only the
+  unboxed Arithmetic Necessitism schema.

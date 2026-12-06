@@ -50,6 +50,10 @@ settings:
     the two retractions of $h$ make Strong Actuality fail at $W_0$ while it holds at $W_1$, so a pure sentence
     is contingent; and every arrow into $W_1$ factors through $h$, whose transports never yield the true
     atom of $W_1$, so Possibly Witnessed Possibility fails.'
+purpose: >-
+  Built to separate Witnessed Possibility from Possibly Witnessed Possibility and from Strong Actuality, by
+  adjoining the free sites of [[full-free-monoid-glued-constants]] to Cian Dorr's two-object retract with two
+  retractions, [[full-two-object-double-retraction]].
 meets:
   infinitely-many-propositions-everywhere: >-
     The model is full, and infinitely many arrows leave each object: the words $f_k$ at $W_0$, and
@@ -87,6 +91,7 @@ meets:
     and neither $\mathcal C$ nor $F$ has a non-identity invertible element ($h\circ j_i=e_i\ne1$).
   irreversible-arrow: 'The world $f_1$: no arrow $x$ has $x\circ f_1=1_{W_0}$, so no world after $f_1$
     makes the actual-world proposition true.'
+sigma_scope: "any countable Σ with a propositional constant"
 arguments:
 - id: witnessed-possibility
   holds:

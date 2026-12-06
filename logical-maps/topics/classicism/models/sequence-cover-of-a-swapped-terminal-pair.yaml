@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Independent OpenAI Codex researchers checked the old atom, root density and modal scopes.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, sequence cover, 27 November 2026.
 source_names:
@@ -16,13 +16,17 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendix D, intensional action models.
-definition: >-
-  The old entrance has one individual and lands at the fixed point of the
-  classical hierarchy on three individuals, two of which are interchanged.
-  Old source relations have an arbitrary current row and an invariant terminal
-  row. Add a root with one entrance there and countably many independent
-  terminal entrances, whose whole values agree cofinitely with the old
-  terminal projection. Use top relations and the designated fixed individual.
+group: sequence-covers
+settings:
+  base: >-
+    The old model has an object $u$ with one individual and an entrance $h$ landing at the fixed
+    point of the classical full type hierarchy on three individuals $\{*,0,1\}$, whose loops are
+    the identity and the swap of $0$ and $1$. Old relations at $u$ have an arbitrary actual extension and
+    an invariant extension at the terminal. There is one target, the terminal, with $k=h$, and the designated
+    individual is $*$.
+purpose: >-
+  Built for Strong Atomicity at every type at the designated root with scalar atoms strong
+  everywhere, while an accessible atom of individual properties fails to be a self-atom.
 arguments:
 - id: atom-scopes
   holds: [strong-atomicity-r, necessary-atomicity-r, necessary-strong-atomicity-t, necessary-atoms-are-strong-atoms-t, necessary-strong-actuality, barcan-r, necessary-barcan-t]
@@ -43,6 +47,6 @@ arguments:
   writeup: countable-bases-and-mathematical-possibilism
   text: >-
     Changing one component in the sequence of terminal individuals gives
-    arbitrarily large finite root fields. Arbitrary current rows present the
+    arbitrarily large finite root fields. Arbitrary actual extensions present the
     small regular-open algebra of Cantor space, whereas each nonzero scalar
     interval has an atom.

@@ -16,23 +16,18 @@ references:
 - paper: bacon-modalized-domains-2026
   role: proof
   locator: Theorem A; Corollary 4.5, p. 21
+purpose: >-
+  Bacon's Theorem A model: an isolated root above a cloud built from the Cohen algebra, giving necessary
+  Rigid Comprehension, Intensional Choice and BF, while Atomicity and Necessary Distinctness fail at
+  type $t$.
 group: modalized-atomless-cloud
+meets:
+  cohen-factor: Its one factor is the Cohen algebra.
 settings:
+  assembly: cloud
   family: Use the one-element family consisting of the Cohen algebra RO(Fn(ω,2)).
+# necessity-of-analysis-constructible: merged on 1 December 2026 into the group's shared argument.
 arguments:
-- id: necessity-of-analysis-constructible
-  when: {universe: constructible}
-  fails: [necessity-of-analysis]
-  choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, independently checked by a second GPT-6 agent
-  date: '2026-11-26'
-  writeup: modalized-cloud-analysis
-  text: >-
-    Its one factor is the Cohen algebra. The parameter-free analytical
-    sentence that every real is constructible holds at the isolated root built in $L$.
-    The Cohen factor forces a nonconstructible real. At type $et$ there is a real number
-    structure at the root and a forced one in that factor, so neither necessity disjunct
-    holds. In an arbitrary ground universe the verdict depends on its analytical theory.
 - id: infinity-t
   holds: [axiom-of-infinity-t]
   choice: free
@@ -62,5 +57,34 @@ arguments:
     The propositions at the root form $\mathbf 2\times\mathrm{RO}(\mathrm{Fn}(\omega,2))$, with the
     single atom $\{r\}$. The four propositions $\bot$, $\{r\}$, its negation and $\top$ form a complete
     Boolean algebra, but below a proposition there are one, two or infinitely many.
+# Added 3 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): the record leaves open the ground
+# universe, and the analytical verdicts depend on it.
+- id: analysis-depends-on-the-universe
+  when: {universe: zfc}
+  can_hold: [necessity-of-second-order-analysis]
+  can_fail: [necessity-of-analysis]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-03'
+  text: >-
+    The ground universe $V$ is an arbitrary model of ZFC. At the root, every actual extension on the
+    identity classes of the existing entities is available, so the root read at the root is the full
+    hierarchy of $V$ over its domains; at a point $p$ of the Cohen cloud the model is the full
+    Boolean-valued model over $\omega$ for $A=\mathrm{RO}(\mathrm{Fn}(\omega,2))$, whose type hierarchy
+    is that of $V^A$, so a formula about real number structures holds at $p$ iff $p$ forces it (see the
+    argument ch-non-contingent). So a first- or second-order analytical sentence, whose relation
+    variables are applied only to a structure's numbers and reals, holds in every real number structure
+    at the root, or in none, according as a parameter-free sentence $\psi$ of set theory, saying that
+    it holds in the full third-order structure over $\omega$, holds in $V$; and at $p$ according as $p$
+    forces $\psi$. Cohen forcing is weakly homogeneous, so $\psi$ is forced by $1$ or by no condition.
+    Built in $L$, Necessity of Analysis fails: that is [[modalized-cohen-cloud-universe-constructible]], by the group's
+    argument necessity-of-analysis-constructible. Built in $V=W[c]$, for $c$ Cohen-generic over an
+    inner model $W$ (as $L[c]$; there is such a model if ZFC is consistent), Necessity of Second-Order
+    Analysis, and with it Necessity of Analysis, holds: $V^A$ is, over $W$, a generic extension by
+    $\operatorname{Add}(\omega,1)\times\operatorname{Add}(\omega,1)$, a countable atomless separative
+    forcing with the same regular open algebra as $\operatorname{Add}(\omega,1)$, and by weak
+    homogeneity every generic extension of $W$ by that algebra satisfies the same parameter-free
+    sentences, those forced by $1$; so $1$ forces $\psi$ over $V$ iff $V\models\psi$, and each
+    instance holds at the root and at every cloud point.
 notes: Theorem A. This is the full modalized-domain model of the paper, with world-indexed existence and
   identity. The construction and its proofs are source-reported mathematical evidence, not Lean verification.

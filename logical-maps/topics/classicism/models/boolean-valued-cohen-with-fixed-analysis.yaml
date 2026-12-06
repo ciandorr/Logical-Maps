@@ -1,5 +1,5 @@
 id: boolean-valued-cohen-with-fixed-analysis
-name: Boolean-valued Cohen extension with fixed analytical truth
+name: 'Full Boolean-valued model: one atom and a Cohen subset of ω₁'
 certificate:
   source_id: misc
   produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
@@ -23,13 +23,35 @@ references:
 - paper: barton-goodsell-continuum-contingency
   role: formulation
   locator: §§5.8–5.9
-definition: >-
-  First adjoin countably many columns of Cohen subsets of omega-one over L
-  using countable conditions.
-  In that ground use the full Boolean-valued model on the product of the
-  two-element algebra and the regular-open algebra of countable partial
-  binary functions on omega-one. The individual carrier is a singleton.
-  Evaluate at the two-element coordinate and interpret relational names by top.
+purpose: >-
+  Varies [[boolean-valued-collapse-without-new-reals]] with a CH ground in which the forcing absorbs a
+  further copy of itself: every second-order analytical sentence keeps its truth value, so Necessity of
+  Second-Order Analysis holds, while the Cohen subset of $\omega_1$ defeats every represented power and
+  Second-Order Analytic Necessitism fails, with Analytic Necessitism holding. Built in $L$, the same
+  algebra instead changes one second-order analytical sentence, keeping CH.
+group: full-boolean-valued
+settings:
+  construction: >-
+    The construction of [[boolean-valued-collapse-without-new-reals]], with the algebra adding a Cohen
+    subset of $\omega_1$: use the full Boolean-valued model on the product $B$ of the two-element algebra
+    and the regular-open algebra $A$ of the countable partial binary functions on $\omega_1$. The
+    individual carrier is a singleton. Evaluate at the two-element coordinate and interpret relational
+    names by top.
+  universe:
+    text: >-
+      Universe, fixed for this record: first adjoin countably many columns of Cohen subsets of
+      $\omega_1$ over $L$ using countable conditions, and carry out the construction in that extension.
+meets:
+  sigma-top: Relational names are interpreted by top.
+  one-individual: The individual carrier is a singleton.
+  new-in-l: >-
+    Built in $L$ this is the only record of the group with this algebra; inside $L$ the collapse of
+    [[boolean-valued-collapse-without-new-reals]] has the same regular-open algebra, so that member's
+    variant built in $L$ is not generated.
+# Not new-in-zfc: carried out in an arbitrary model of ZFC, the algebra is a countably closed forcing of
+# size continuum collapsing the continuum to ω₁, as is the collapse of
+# boolean-valued-collapse-without-new-reals; no variant is generated where the two may coincide.
+sigma_scope: "any Σ all of whose constants are relational"
 arguments:
 - id: the-continuum-and-its-powers
   holds: [analytic-necessitism]
@@ -43,6 +65,7 @@ arguments:
     ground members. The new subset of omega-one, placed on a ground family
     of real labels, agrees with no ground member on any positive condition.
 - id: absorption-of-another-column
+  when: {universe: own}
   holds: [necessity-of-second-order-analysis]
   choice: uses
   writeup: countably-closed-cohen-forcing-and-analysis
@@ -52,6 +75,24 @@ arguments:
     countably many original columns. Homogeneity makes the original
     forcing decide every parameter-free analytical sentence. Both coordinates
     consequently compute the same full second-order analytical truth.
+- id: constructibility-and-ch
+  when: {universe: constructible}
+  holds: [non-contingency-of-ch]
+  fails: [necessity-of-second-order-analysis]
+  choice: uses
+  writeup: countably-closed-cohen-forcing-and-analysis
+  text: >-
+    Both coordinates satisfy CH. Well-founded extensional binary relations
+    on sets of real labels code every hereditarily size-at-most-continuum
+    set. The second-order analytical translation of constructibility of
+    every such set is true in the constructible ground and fails in the
+    forcing extension at the new subset of omega-one.
+  revisions:
+  - date: '2026-12-01'
+    by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+    note: >-
+      Moved, unchanged, from boolean-valued-cohen-over-the-constructible-universe, now this record's
+      variant built in $L$; its other arguments were this record's own, word for word.
 - id: countable-bounds
   holds: [necessary-countable-boolean-completeness-r, boolean-completeness-r]
   fails: [necessary-boolean-completeness-t]
@@ -68,7 +109,7 @@ arguments:
   choice: uses
   writeup: countably-closed-cohen-forcing-and-analysis
   text: >-
-    Crisp ground predicates rigidify actual rows, and full ground functions
+    Crisp ground predicates rigidify actual extensions, and full ground functions
     admit choice at the designated atom. Disjoint refinement gives modal
     singleton choices and ground well-orders persist. Ground identity and
     constant domains give boxed ND and Barcan. There is one atom and an

@@ -20,7 +20,7 @@ source_names:
 - Classicism
 references:
 - paper: bacon-dorr-classicism
-  role: proof
+  role: origin
   locator: §3.2, Definition 3.6 and Proposition 3.7, pp. 47–48
 group: henkin
 settings:
@@ -28,6 +28,10 @@ settings:
     constants, at least twice as many as Σ has relational constants, plus one for each individual
     constant), $D_t=\{0,1\}$, and every relational type holds all functions between its domains.
   metatheory: zfc
+purpose: >-
+  A finite one-world model: both Infinity schemata fail. Its variant with independent constants
+  shows [[independence-signature-r]] consistent with Extensionality and with the failure of
+  Infinity, for every finite Σ whose constants all have types in which $e$ occurs.
 meets:
   finitely-many-individuals: The individual domain is finite.
   several-individuals: There are at least two individuals.

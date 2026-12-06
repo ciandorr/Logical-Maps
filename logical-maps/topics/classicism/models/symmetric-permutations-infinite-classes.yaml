@@ -22,16 +22,30 @@ references:
   role: background
   locator: §3
   note: The framework of symmetric ideally-full models.
+purpose: >-
+  The permutation version of [[symmetric-infinite-classes]]: C5 holds while Transversal (hence
+  Transversal Choice and Actuality) and Intensional Choice fail.
 group: symmetric-ideally-full
 settings:
+  frame: finite-pins
   construction: >-
-    A symmetric ideally-full intensional action model over one object, the set of natural numbers, equipped
-    with an equivalence relation that has infinitely many classes, each infinite. Its arrows are all the
-    permutations of that set, and its symmetry group is the automorphism group of the equivalence relation:
-    the permutations that map classes onto classes. The object carries the ideal of finite sets. The
-    evaluation point is the identity arrow.
+    A symmetric ideally-full intensional action model over one object, the set of natural
+    numbers, equipped with an equivalence relation that has infinitely many classes, each
+    infinite. Its arrows are all the permutations of that set, and its symmetry group is the
+    automorphism group of the equivalence relation: the permutations that map classes onto
+    classes. The object carries the ideal of finite sets. The evaluation point is the identity
+    arrow. With all surjections as arrows this is [[symmetric-infinite-classes]].
   sigma: top
 meets:
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
+  # independent-pair.
+  independent-pair: >-
+    For four points $a,b,c,d$, $p:=\{h:ha\mathrel Ehb\mathrel Ehc,\ \neg\,hc\mathrel Ehd\}$ and
+    $q:=\{h:ha\mathrel Ehc\mathrel Ehd,\ \neg\,ha\mathrel Ehb\}$ are symmetric (the symmetries
+    preserve $E$), pinned down by $\{a,b,c,d\}$, disjoint, and nonempty. With $k:=l:=1$,
+    $k':=\sigma$ exchanging $a,b$ and $l':=\tau$ exchanging $c,d$, both permutations: $\sigma\cdot
+    p=p$, while $h\circ\sigma\notin q$ for $h\in q$; likewise $\tau\cdot q=q$ and $\tau\cdot p\ne
+    p$.
   moved-instances: >-
     At type $t$, so with either individuals. Write $[u\sim v]$ for the proposition $\{k : ku\sim kv\}$,
     symmetric and pinned down by $\{u,v\}$; a symmetry $g$ carries it to $[gu\sim gv]$, and $[u\sim

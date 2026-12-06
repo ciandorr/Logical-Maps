@@ -1,5 +1,5 @@
 id: sequence-cover-reduced-retraction
-name: Complete strongly atomic cover of the reduced-power retraction
+name: Exact-sequence cover of the reduced-power retraction
 certificate:
   source_id: misc
   produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
@@ -19,24 +19,38 @@ references:
   role: background
   locator: §§3.4–3.5, typed intensional action models.
 definition: >-
-  From a fresh singleton-individual root take an entrance $b$ to the old base point $r$ of the
-  reduced-power retraction and countably many entrances $a_i$ to its ordinary base $s$, each
+  From a fresh singleton-individual [[roots-and-entrances|root]] take an entrance $b$ to the old base point $r$ of
+  [[reduced-power-retraction]] and countably many entrances $a_i$ to its ordinary base $s$, each
   followed by the deterministic return $j$ satisfying $ja_i=b$. A relational entity has an
-  arbitrary root row, an arbitrary old $r$ row and an exact sequence of old base-$s$ rows.
-  The $b$-image takes the entrance sequence modulo finite differences; the $a_i$-image takes
-  its actual $i$th row with the whole $b$-image as its return coordinate. Interpret the sole
+  arbitrary extension at the root, an arbitrary old $r$ extension and an exact sequence of old base-$s$ extensions.
+  The $b$-image takes the [[reduced-returns|germ]] of the entrance sequence modulo finite differences; the $a_i$-image takes
+  its actual $i$th extension with the whole $b$-image as its return coordinate. Interpret the sole
   propositional name outside the closed pure term denotations and transport it in the rooted unfolding.
+purpose: >-
+  Covers [[reduced-power-retraction]] by a root at which the relation algebras are complete and
+  strongly atomic and Rigid Power holds necessarily, while Functional Choice fails and the old
+  point's failures (of Inextensible Comprehension, Atomicity, Boolean Completeness and Barcan)
+  stay accessible. Compare the cofinite sequence covers of [[sequence-cover-of-periodic-integer-entrance]].
+# Revised 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): name now describes the
+# construction (was "Complete strongly atomic cover of the reduced-power retraction"); purpose and
+# link added. Left outside the group sequence-covers: its new entrances carry exact extensions whose
+# sequence represents the old entrance germ, rather than whole entities cofinitely equal to one
+# fixed projection.
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): glossary links in the
+# definition; still standalone, now cross-referenced from the about texts of sequence-covers and
+# reduced-power-retractions.
+sigma_scope: "Σ consisting of a single propositional constant"
 arguments:
 - id: complete-strong-atoms
   holds: [boolean-completeness-r, strong-atomicity-r, necessary-atoms-are-strong-atoms-r]
   choice: uses
   writeup: sequence-cover-reduced-retraction
   text: >-
-    The root order is the full powerset of the tuples in its current row, old current row and
-    indexed entrance rows. A singleton in an entrance row is current-only at that entrance
-    and disappears on return. A singleton in the old current row is the old hereditary strong
+    The root order is the full powerset of the tuples in its actual extension, old actual extension and
+    indexed extensions at the entrances. A singleton in an extension at the entrance is current-only at that entrance
+    and disappears on return. A singleton in the old actual extension is the old hereditary strong
     atom, and at each separate entrance its value is the strong return-coordinate atom.
-    A singleton in the new current row disappears on every exit. The old cone also satisfies
+    A singleton in the new actual extension disappears on every exit. The old cone also satisfies
     the boxed bridge from atoms to strong atoms.
 - id: old-failures
   fails: [necessary-inextensible-comprehension-r, necessary-atomicity-t, necessary-boolean-completeness-t, necessary-barcan-t, necessary-two-hat-implies-nd-necessity, necessary-five-implies-nd-necessity]
@@ -65,7 +79,7 @@ arguments:
   writeup: sequence-cover-reduced-retraction
   text: >-
     The old entrance and each indexed entrance are onto every relational domain. A
-    tester necessarily holding of all old arguments has full rows in each coordinate.
+    tester necessarily holding of all old arguments has full extensions in each coordinate.
     At the individual type the additional base-$s$ individual lies outside each indexed
     image, and the tester containing only the transported individual refutes Barcan.
 - id: root-guard
@@ -95,7 +109,7 @@ arguments:
     and each fixed sentence passes to their ultrapowers. There are infinitely many
     root propositions and the Peano guard at $t$ holds throughout. A rigid canonical
     number property or a necessarily real rigid structure would give an infinite
-    weakly rigid number row at the accessible original point, against its finite-bounds theorem.
+    weakly rigid number extension at the accessible original point, against its finite-bounds theorem.
 - id: no-rigid-comprehension
   fails: [rigid-comprehension-r]
   choice: uses
@@ -117,12 +131,12 @@ arguments:
   choice: uses
   writeup: sequence-cover-reduced-retraction
   text: >-
-    For a rigid relation with current extension $E$ the other rows equal $bE$ and
-    $a_iE$, by applying inextensibility to the tester with these exact rows.
+    For a rigid relation with actual extension $E$ the other extensions equal $bE$ and
+    $a_iE$, by applying inextensibility to the tester with these exact extensions.
     At the old base its finite union of haecceities forces all $a_iy=h_i(by)$
     simultaneously for $y$ in $E$, off one finite set of indices. Every subset
     of $E$ therefore gives a rigid restriction by taking its images as the other
-    rows. Inverse images lift all rigid subrelations at $b$ and $a_i$, proving
+    extensions. Inverse images lift all rigid subrelations at $b$ and $a_i$, proving
     weak inextensibility for the power property. The old stages already satisfy
     Rigid Power.
 - id: no-functional-choice

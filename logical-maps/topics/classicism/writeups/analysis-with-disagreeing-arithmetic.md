@@ -13,7 +13,7 @@ Use a recursive many-sorted first-order presentation of one-object
 group action models of C with singleton individuals. The sorts comprise
 the group and the finite simple types; the language records the group
 actions, application and evaluation of terms. For each term the action
-and abstraction clauses are first-order schemata. In particular the row
+and abstraction clauses are first-order schemata. In particular the extension
 of an abstract at a group element is computed from the transported
 parameters and all current target arguments. Equality of relations is
 agreement on all group translates and tuples. Equivalently one can
@@ -71,14 +71,14 @@ $$
  d:D_{\bar\sigma}\longrightarrow B,\qquad a_j\in (K_j)_\tau ,
 $$
 where $d$ is a ground finitely supported function. Its source application
-reads $d$ at the generic. Source loops $G$ act on current rows as in
+reads $d$ at the generic. Source loops $G$ act on actual extensions as in
 the one-exit construction and leave the two old coordinates fixed.
 There is an entrance to each $K_j$, with all its old postcomposites.
 The entrance projects to the corresponding coordinate and absorbs
 precomposition by every source loop. These prescriptions respect
 composition; the old models keep their own outgoing arrows.
 
-Compute a source abstract's current row by ground Boolean evaluation
+Compute a source abstract's actual extension by ground Boolean evaluation
 over the new sorts, and its two old coordinates by the old term
 operations on the two projections. Equality at the source compares
 whole triples. Necessity of a scalar is equality of the whole scalar
@@ -92,7 +92,7 @@ term-closure clauses.
 
 The no-real argument at the source is unchanged in its essential
 step. For a candidate structure supported by $F$, the admitted ground
-join of the rows of its standard successor iterates gives its entire
+join of the extensions of its standard successor iterates gives its entire
 number orbit by induction. A permutation of labels within one
 generic class preserves the generic. If it fixes $F$ then it fixes
 each number individually, and by extensionality each current real
@@ -112,7 +112,7 @@ germs.
 The source and both old points thus satisfy the universal absence of
 real structures, giving both Analytic Necessitisms at the source.
 The source has infinitely many scalar values, and the closed standard
-numerals form an invariant inductive current row. Its Frege numbers
+numerals form an invariant inductive actual extension. Its Frege numbers
 are exactly the standard numerals; usual finite counting gives $I^*_t$
 and the Axiom of Infinity there. Both conditions also hold at the old
 points. Every arrow from the source is surjective on every typed
@@ -122,7 +122,7 @@ This proves necessary Barcan.
 $K_0,K_1$ disagree on the guarded sentence
 $\operatorname{Con}(T_{\rm ar})$, so Necessity of Arithmetic fails.
 Arithmetic Necessitism fails too. Choose a nonstandard number $m$ in
-$K_1$. A source tester for numbers can have full current Boolean row,
+$K_1$. A source tester for numbers can have full current Boolean extension,
 top $K_0$-coordinate and $K_1$-coordinate $\lambda z.\,z\ne m$.
 All standard numerals necessarily pass, since distinct numbers remain
 distinct under the Peano guard. The $K_1$-number $m$ fails the tester.
@@ -135,7 +135,7 @@ The absence of possible real structures is forced by either arithmetic failure i
 Use the two arithmetical components above and a third component, a
 full standard S5 model on countably infinitely many worlds with
 singleton individuals, constant domains, identity transports and
-all world-indexed rows. Add a new root with identity as its only
+all world-indexed extensions. Add a new root with identity as its only
 loop. At a relational type take an arbitrary current subset of the
 argument tuples and one whole value from each of the three designated
 component points. Individuals are singletons. Use the three coordinate
@@ -146,12 +146,12 @@ represented, and every arrow in the cone is surjective.
 
 Every real structure at this root or in the full S5 component has
 the standard naturals, all their subsets and all relations on the
-resulting carriers, by fullness of current rows. All such structures
+resulting carriers, by fullness of actual extensions. All such structures
 agree on every second-order analytical sentence. The other two
 components contain no real structures at any type. Necessity of
 Second-Order Analysis therefore holds, and its instances at $t$ are
 nonvacuous: both the root and the S5 component have continuum many
-propositions and full current rows, sufficient to code a real
+propositions and full actual extensions, sufficient to code a real
 structure. Such a structure cannot be necessarily real, because of
 the other exits. Analytic Necessitism fails at this root. The same
 two arithmetical exits again refute Necessity of Arithmetic and the
@@ -159,13 +159,13 @@ same nonstandard-number tester refutes Arithmetic Necessitism.
 Surjectivity gives necessary Barcan. All points have infinitely many
 propositions in the quantified Frege sense.
 
-The root has a current well-order at every type by full current rows.
+The root has a current well-order at every type by full actual extensions.
 The scalar supported at the identity alone is a true strong atom.
 Revised Mathematical Possibilism holds there as well. With a singleton
 individual everywhere, the finite family of uniform extensional tables
 on the individual order and field bounds the inexact ordinals, by the
 [singleton table argument](two-colour-multisets-with-a-word-guard.html).
-Full current rows give every infinite carrier a countably infinite
+Full actual extensions give every infinite carrier a countably infinite
 power-closed subset exceeding that finite bound. For finite Boolean
 algebras use the scalar factor of the S5 component, $\mathcal P(\omega)$:
 the union of $j$ singleton-world atoms, with every other coordinate
@@ -174,6 +174,6 @@ isomorphism is a current graph. Bottom gives the one-element interval.
 
 ## Relational Choice at the arithmetic components
 
-The two-stage generic source and its first old component both fail even the instance of Relational Choice with scalar inputs and outputs. In the first old component this is the [generic-classmate obstruction](symmetric-cohen-classes-with-new-numbers.html). At the generic source take the same generic class-bit scalars and use bottom on both extra coordinates. They still distinguish all labels. Ask each such scalar to select a different label from its actual generic class, and use bottom as the only output for every other input. The current row with this demand is the same finitely supported ground Boolean-valued relation as at the auxiliary component, with bottom on the two old coordinates. It is actually serial. For any proposed selector choose an input from a class disjoint from its finite pin. A transposition in that class exchanges the selected output with a third classmate and fixes the input, pin and generic. It preserves the whole selector, including its two fixed old coordinates. This contradicts functionality. In the three-component coalesced model the outer full-current root does supply local Relational Choice by its actual well-order. Its entrance to the first generic-class component still refutes necessary Relational Choice, hence Modalized Relational Choice as well.
+The two-stage generic source and its first old component both fail even the instance of Relational Choice with scalar inputs and outputs. In the first old component this is the [generic-classmate obstruction](symmetric-cohen-classes-with-new-numbers.html). At the generic source take the same generic class-bit scalars and use bottom on both extra coordinates. They still distinguish all labels. Ask each such scalar to select a different label from its actual generic class, and use bottom as the only output for every other input. The actual extension with this demand is the same finitely supported ground Boolean-valued relation as at the auxiliary component, with bottom on the two old coordinates. It is actually serial. For any proposed selector choose an input from a class disjoint from its finite pin. A transposition in that class exchanges the selected output with a third classmate and fixes the input, pin and generic. It preserves the whole selector, including its two fixed old coordinates. This contradicts functionality. In the three-component coalesced model the outer full-current root does supply local Relational Choice by its actual well-order. Its entrance to the first generic-class component still refutes necessary Relational Choice, hence Modalized Relational Choice as well.
 
 Checked independently by two OpenAI Codex (GPT-6) researchers, prompted by Daniel Kodsi, 27 November 2026.

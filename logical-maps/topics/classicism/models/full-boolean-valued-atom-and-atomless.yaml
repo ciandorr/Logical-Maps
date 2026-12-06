@@ -51,10 +51,18 @@ checks:
 # purpose of Bacon's §B.2; every verdict recorded before then is unaffected (see the revisions below).
 # 25 October 2026, prompted by Cian Dorr: the record joins the group full-boolean-valued, its
 # definition, unchanged, becoming its setting for `construction`; its variant built in L is generated.
+purpose: >-
+  Bacon's model for the contingency of CH (online appendix §B.2), with one individual and the algebra
+  chosen by cases on CH so that ZFC suffices: CH is contingent alongside Functional Choice, necessary
+  Intensional and Transversal Choice and necessary BF, while Atomicity fails at type $t$.
 meets:
   sigma-top: This is the interpretation the definition fixes.
   one-individual: >-
     $D_e=\{*\}$.
+  adds-a-real: Either way forcing with $A$ adds a Cohen real.
+  new-in-zfc: No other record of the group chooses its algebra by cases on CH.
+  new-in-l: Built in $L$, $A$ is $\operatorname{RO}(\operatorname{Add}(\omega,\omega_2))$, which no other
+    record of the group uses.
 group: full-boolean-valued
 settings:
   construction: >-
@@ -78,6 +86,7 @@ settings:
     Interpretation of Σ, fixed for this record: every constant of Σ is relational, and each denotes
     the top element of its type.
 
+sigma_scope: "any Σ all of whose constants are relational"
 arguments:
 
 # Only the verdicts the engine needs to derive the rest are recorded, the source's first. Lead-ins
@@ -161,7 +170,7 @@ arguments:
     gives $\rho[\![\exists y\, .\,\operatorname{GLB}_t(y,X)]\!]=\bigvee_{U\subseteq\omega}[\![s=\check
     U]\!]$, the value of "$s$ is a ground set". Forcing with $A$ adds a Cohen real; taking the $c_n$ to
     be its coordinates, $[\![s=\check U]\!]=0_A$ for every $U$, so the closed
-    instance of Boolean Completeness (type $t$) has value exactly $a$: true, and not necessary. For a comparison with forcing that adds no reals, [[boolean-valued-cohen-over-the-constructible-universe]]
+    instance of Boolean Completeness (type $t$) has value exactly $a$: true, and not necessary. For a comparison with forcing that adds no reals, [[boolean-valued-cohen-with-fixed-analysis-universe-constructible]]
     uses countably closed forcing adding a subset of $\omega_1$. Necessary propositional Boolean Completeness
     fails there as well, although necessary Countable Boolean Completeness holds.
   revisions:
@@ -279,6 +288,26 @@ arguments:
     $\bigwedge_n[\![Xn=\top]\!]$ over the numerals $n$; and distinct numerals are necessarily
     distinct, identity being crisp. So $\mathbb N_\sigma$ is rigid with necessarily distinct
     instances, whether or not $\Box I^*_\sigma$ holds.
+# Added 3 December 2026 (Claude Opus 5.5, prompted by Cian Dorr), as the first use of can_hold and
+# can_fail: the record leaves open the model of ZFC in which it is built.
+- id: analysis-depends-on-the-universe
+  when: {universe: zfc}
+  can_hold: [necessity-of-analysis]
+  can_fail: [necessity-of-analysis]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-03'
+  text: >-
+    The record is built in an arbitrary model $V$ of ZFC, and whether Necessity of Analysis holds
+    depends on which. It fails when $V=L$: that is [[full-boolean-valued-atom-and-atomless-universe-constructible]], where the analytical sentence that every
+    real is constructible is true at the atom and false throughout $A$, which adds a Cohen real
+    (the group's argument necessity-of-analysis-constructible). It holds when $V$ has a proper class of
+    Woodin cardinals, if there is such a model of ZFC. As in the argument for the contingency of CH,
+    the value of a first-order analytical sentence about a real number structure has as its
+    $\pi$-coordinate its truth in $V$ and as its $\rho$-coordinate its value in $V^A$; by Woodin's
+    projective absoluteness every such sentence, being projective, has the same truth value in $V$ and
+    in every set-generic extension, whichever algebra the case on CH chooses, so that value is $\top$ or $\bot$ and each instance of the
+    principle has value $\top$.
 notes: >-
   Full verification is in the write-up.
 

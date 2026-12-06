@@ -1,5 +1,5 @@
 id: functional-choice-over-atomic-partial-multiset-sites
-name: Functional Choice over atomic partial-injection and multiset sites
+name: A split root over partial-injection and multiset sites
 certificate:
   source_id: misc
   produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
@@ -17,5 +17,9 @@ references:
   role: background
   locator: Appendix D, action models.
 group: atomic-partial-injection-and-multiset-returns
-settings: {point: root, returns: one}
+settings: {stages: atomic-multiset, point: root, returns: one}
+purpose: >-
+  Built to show Functional Choice and Mathematical Possibilism where every accessible relation algebra is atomic,
+  while the three choice principles and both rigid powers fail at one accessible site; self-atoms are necessarily
+  strong. Its sites combine [[bounded-partial-injections]] with [[finite-multisets-free-words]].
 arguments: []

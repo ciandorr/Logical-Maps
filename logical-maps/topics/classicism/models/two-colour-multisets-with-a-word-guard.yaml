@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Two other OpenAI Codex (GPT-6) agents, prompted by Daniel Kodsi, checked the coefficient comparisons, propositional Barcan witness and ordinal bound, 27 November 2026.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, two-colour variant of the finite-multiset word model, 27 November 2026.
 source_names:
@@ -16,21 +16,31 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendix D, action models.
+# Revised 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): made a member of
+# pinned-coefficients-with-free-words; its definition is the group's at these settings, and its arguments
+# that became the group's shared arguments are listed there, texts merged.
+group: pinned-coefficients-with-free-words
+settings:
+  kappa: >-
+    $\kappa=\max(\aleph_0,|\Sigma|)$, the size of the alphabet; the pins are countable, and the two colour
+    classes uncountable.
+  coefficients: two-colour-multisets
+  individuals: singleton
+meets:
+  identity-isolated: >-
+    The empty multiset is the only one of size zero, so the empty pin isolates the identity among the arrows
+    of size zero and empty word.
+  no-proper-units: >-
+    Multisets add and words concatenate, so $jh=1$ forces $h$ to have the empty multiset and the empty word.
 definition: >-
-  The single object has one individual. Arrows are finite multisets of labels in two
-  uncountable colour classes, paired with words. The rows of a relation depend on the
-  word, total multiset size, and multiplicities on a countable set of labels. When
-  the word omits a distinguished letter, the row may also depend on total multiplicity
-  in the first colour class. Use fresh letters to interpret the signature.
+  A variant of [[finite-multisets-free-words]], with the multiset labels in two colours.
+purpose: >-
+  Built to show that Logical Necessity, necessary Strong Atomicity at every relational type and revised
+  Mathematical Possibilism do not imply propositional Barcan. It modifies [[finite-multisets-free-words]] so
+  that a colour count is observable until a distinguished letter is read, after which one proposition is
+  lost.
+sigma_scope: "any countable Σ"
 arguments:
-- id: named-witnesses
-  holds: [logical-necessity-r]
-  choice: uses
-  writeup: two-colour-multisets-with-a-word-guard
-  text: >-
-    Gluing each true matrix's witness profiles along a fresh final letter preserves
-    the extra colour observation, since none of these letters is the distinguished
-    one. There is just one possible value for any individual name.
 - id: single-arrow-atoms
   holds: [necessary-strong-atomicity-r, necessary-strong-actuality, necessary-truths-are-nd-necessary]
   choice: free
@@ -53,7 +63,7 @@ arguments:
   choice: uses
   writeup: two-colour-multisets-with-a-word-guard
   text: >-
-    Admitted current rows include the standard numeral cut and the propositional domain
+    Admitted actual extensions include the standard numeral cut and the propositional domain
     is infinite. Countable unions preserve countable support. An uncountable subfamily
     of singleton atoms over the distinguished word has no join when its omitted labels
     are likewise uncountable.
@@ -67,32 +77,6 @@ arguments:
     preserve that set, using the finite haecceity union for a rigid family of its members.
     Only finite Boolean algebras are revised-small, and every finite Boolean algebra
     is represented by a finite collection of propositional atoms.
-- id: exact-rows-and-unit-comprehension
-  holds: [necessary-tame-rigidity-r, necessary-inextensible-comprehension-r]
-  choice: free
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
-  date: '2026-11-27'
-  writeup: rigid-relations-in-the-multiset-models
-  text: >-
-    The tester deleting one tuple at one isolated address forces every
-    weakly rigid bound to have exactly its current members' images there.
-    Composition makes these equalities hereditary. An arbitrary current
-    set has an inextensible representative with its exact images on
-    the group of units and empty rows at all nonunits.
-- id: two-word-rigid-bound
-  fails: [rigid-power-r, weakly-rigid-power-r]
-  choice: uses
-  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
-  date: '2026-11-27'
-  writeup: rigid-relations-in-the-multiset-models
-  text: >-
-    Index a rigid bound by the multiset labels: at degree zero a member
-    codes a word profile on one private suffix, and at degree one it
-    has its label's singleton mark on another suffix. At degree one
-    the full bound has the same residual marker for every label. The
-    first suffix has a rigid subbound selecting a set of labels that
-    cannot be pinned. Any source sublift would have to distinguish those
-    labels by that same residual marker, violating admission.
 - id: missing-rigid-haecceity
   fails: [rigid-rigidity-r, weakly-rigid-weak-rigidity-r]
   choice: free

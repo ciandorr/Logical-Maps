@@ -24,16 +24,22 @@ references:
     pp. 80–83
   note: The finitely pinned domains of Appendix D, with finite sets of constants in place of finite sets
     of individuals, over the components of a coalesced sum as in Appendix E.
+purpose: >-
+  A variant of [[coalesced-pinned-interpretations-root]]: the substitutions of constants make
+  Actuality fail while Maximalism and BF still hold.
+sigma_scope: "any countable Σ"
 group: coalesced-sums
 settings:
   root-arrows: interpretations-and-substitutions
   sigma: construction
-  construction: 'As in coalesced-pinned-interpretations-root, with further arrows from $W_0$ to itself: one for
-    every type-preserving map $f$ of the constants of $\Sigma^+$ to themselves, the identity among them.
-    $f$ acts on the individuals at $W_0$ as on constants; maps compose with each other as functions, and
-    $\langle V,I\rangle\circ f=\langle V,I\circ f\rangle$. Evaluation point: $W_0$, at its identity arrow.
-    Interpretation of Σ, fixed for this record: each constant $c$ of Σ denotes $\hat c$, with transport
-    $I(c)$ along $\langle V,I\rangle$ and $\widehat{f(c)}$ along $f$, and empty extension at every map.'
+  construction: >-
+    As in [[coalesced-pinned-interpretations-root]], with further arrows from $W_0$ to itself:
+    one for every type-preserving map $f$ of the constants of $\Sigma^+$ to themselves, the
+    identity among them. $f$ acts on the individuals at $W_0$ as on constants; maps compose with
+    each other as functions, and $\langle V,I\rangle\circ f=\langle V,I\circ f\rangle$.
+    Evaluation point: $W_0$, at its identity arrow. Interpretation of Σ, fixed for this record:
+    each constant $c$ of Σ denotes $\hat c$, with transport $I(c)$ along $\langle V,I\rangle$
+    and $\widehat{f(c)}$ along $f$, and empty extension at every map.
   domains:
     text: 'An entity at $W_0$ of a relational type is an intension over the arrows out of $W_0$ that is
       pinned down by a finite set $S$ of constants of $\Sigma^+$ (two arrows $\langle V,I\rangle$,
@@ -42,9 +48,26 @@ settings:
       V,I\rangle$ is in the domain of $V$ in its component. Transport along a map $f$ keeps an entity in
       the domain: it is pinned down by $f(S)$, and its transports are transports of the original.'
 meets:
+  pure-reduct-top-recorded: >-
+    Recorded as coalesced-pinned-substitutions-root-top by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.
   complete-components: The models in $A$ are complete for C($\Sigma$), so in particular for C.
   pinned-substitution-root: This is the model whose root the condition describes.
 arguments:
+# Kept on 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr) from the pure-reduct argument of
+# coalesced-pinned-substitutions-root-top, now this member's variant at `sigma: top`, restricted to the verdicts the variant would
+# otherwise lack: this member has them, but derives them from verdicts on the signature schemata, which
+# do not carry over. The record's other pure-reduct verdicts were dropped, being this member's.
+- id: pure-reduct
+  when: {sigma: top}
+  holds: [possibility-plus-r]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  text: >-
+    The interpretation and substitution arrows, supports and component interpretations all remain part of the
+    underlying action. Its pure Possibility statements still use the same pure benchmark theory. The pure
+    verdicts below are those of the source or consequences of its recorded verdicts over C. They transfer by
+    the pure term induction in the group definition.
 - fails:
   - self-atoms-are-atoms-t
   - self-atoms-are-strong-atoms-t
@@ -77,6 +100,7 @@ arguments:
     $f^{\prime}\circ g$ fixes $S_y$. Then $F$ holds at $f^{\prime}$ of $y=f^{\prime}\cdot(g\cdot y)$, so
     $\Diamond F(g\cdot y)$.
 - id: maximalism
+  when: {sigma: construction}
   holds:
   - distinctness-signature-r
   by: Cian Dorr, recorded by Claude Opus 5.5 (Anthropic)
@@ -90,6 +114,7 @@ arguments:
     interpretation, which extends to $\Sigma^+$, so it is possible at $W_0$: Maximalism for $\Sigma$ in its
     possibility form, and with it the pure form.
 - id: possibility-plus
+  when: {sigma: construction}
   holds:
   - possibility-plus-signature-r
   by: Claude Opus 5.5 (Anthropic), at Cian Dorr's direction
@@ -177,6 +202,7 @@ arguments:
     Possibility $\Box_5$ implies two-hat necessity. The truth $\mathrm{fix}_{\{c\}}$ is not two-hat necessary,
     every $\delta_S$ containing a bijection moving $c$, so not 5-necessary.
 - id: strong-possibility
+  when: {sigma: construction}
   fails:
   - strong-possibility-signature-r
   by: Cian Dorr, recorded by Claude Opus 5.5 (Anthropic)
@@ -211,6 +237,7 @@ notes: 'A variant of coalesced-pinned-interpretations-root, suggested by Cian Do
 # (Coalesced/Pinned.lean). Its verdicts proved there (Classicism/MapModels.lean); statuses are written by
 # lean-check --update.
 lean:
+  own_signature: true
   model: Classicism.Meta.Coalesced.pinnedSubstRoot
   is_model: Classicism.Meta.Coalesced.pinnedSubstRoot_isModel
   param: Classicism.Meta.Coalesced.pinnedSubstData

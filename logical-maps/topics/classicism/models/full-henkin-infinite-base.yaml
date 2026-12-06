@@ -14,7 +14,7 @@ source_names:
 - Classicism
 references:
 - paper: bacon-dorr-classicism
-  role: proof
+  role: origin
   locator: §3.2, Definition 3.6 and Proposition 3.7, pp. 47–48
 
 # migration: the definition is the old description up to its verdict sentences, then the notes'
@@ -27,6 +27,9 @@ settings:
   construction: The individual domain $D_e$ is countably infinite, $D_t=\{0,1\}$, and every relational type
     holds all functions between its domains.
   metatheory: zfc
+purpose: >-
+  Separates the infinity principles at type $e$ from those at type $t$: [[axiom-of-infinity-e]]
+  holds and [[axiom-of-infinity-t]] fails.
 meets:
   infinitely-many-individuals: The individual domain is countably infinite.
   several-individuals: There are infinitely many individuals.

@@ -8,7 +8,7 @@ certificate:
   recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 29 October 2026
   checked_by: []
   date: '2026-10-29'
-  lean: stated
+  lean: none
 sources:
 - >-
   GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, Observer separation with propositional completeness and
@@ -24,17 +24,22 @@ references:
   role: background
   locator: §3.5, pp. 58–61
   note: Action models.
-group: supported-s5-components
+group: externally-supported-action-models
 settings:
-  component: >-
+  frame: s5-component
+  details: >-
     Here $B$ is the regular open algebra of Cantor space, complete, atomless and homogeneous (every
     nonzero interval is isomorphic to $B$). The worlds $W$ are the ultrafilters of $B$, $D$ is a single
     individual, $G=\operatorname{Aut}(B)$ acting on the ultrafilters, and the support points are the
     elements of $B$. A relation is admitted only if, for each tuple $\bar x$, the set of worlds at which it
     holds of $\bar x$ is $\hat b:=\{U:b\in U\}$ for some $b\in B$; so the propositions are the sets
     $\hat b$, a copy of $B$.
-  root: none
+    No root is attached; the evaluation point is a world of the component.
+purpose: >-
+  Astra's component recorded on its own: □Boolean Completeness (type $t$), □BF, □Atomlessness and
+  □Intensional Choice without Actuality or Relational Choice, Transversal holding.
 meets:
+  component-evaluation: The evaluation point is a world of the component, and no root is attached.
   one-individual: There is a single individual.
   stone-worlds: The worlds are the ultrafilters of $B$, the fibres are its elements' clopen sets, and its
     elements are the support points.
@@ -110,6 +115,36 @@ arguments:
     containing $U$ and made $0$ elsewhere. The witness $\Phi$ holds of $Y$ at $U$ just when $Y$ is the
     canonical representative of its own germ there. $\Phi$ is invariant under $G$, and its fibre at $Y$ is a
     join of cells of the least support of $Y$, so it is admitted (write-up).
+- id: homogeneous-algebra
+  holds: [no-pure-contingency-r, no-contingency-signature-r, modal-freedom-signature-r, converse-witnessed-possibility-r]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, checking a proposal made in a survey of filling-in
+    verdicts the same day
+  date: '2026-12-03'
+  text: >-
+    $G$ acts on the model as automorphisms, so a closed pure term denotes a $G$-fixed entity, and so does
+    a closed term of $\mathcal L(\Sigma)$, each constant denoting a top element. A proposition is
+    $\hat b$; for $b,c\notin\{0,1\}$, $[0,b]\cong[0,c]$ and $[0,\neg b]\cong[0,\neg c]$, every nonzero
+    interval being isomorphic to $B$, and these combine into an automorphism of $B$ taking $b$ to $c$. So
+    the only $G$-fixed propositions are $\top$ and $\bot$: every closed sentence, pure or of
+    $\mathcal L(\Sigma)$, is necessary or impossible, which gives No Pure Contingency and No
+    Contingency (signature Σ). If $P[\bar c]$ and $Q[\bar d]$ are each possible, each is $\top$, so
+    their conjunction is possible (Modal Freedom); and if $P[\bar c]$ is possible it is true, so
+    $\exists\bar x\,.\,P$ (Converse Witnessed Possibility).
+- id: analysis-in-v
+  holds: [necessity-of-analysis]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, checking a proposal made in a survey of filling-in
+    verdicts the same day
+  date: '2026-12-03'
+  text: >-
+    At a world $U$ an admitted relation's extension is the set of tuples whose fibre contains $U$, a set
+    in $V$; and a relation whose fibres are all $\hat 0$ or $\hat 1$ is fixed by $G$ whenever the entities
+    it relates are, so on $G$-fixed entities every set in $V$ of tuples is an extension. The numerals
+    are $G$-fixed, so at every world (and at the root, where there is one) the numbers of any real number
+    structure are standard and its reals realise exactly the subsets of $\mathbb N$ in $V$: it is
+    isomorphic to $(\mathbb N,\mathcal P(\mathbb N)^V)$, and every first-order analytical sentence has its
+    truth value in $V$ everywhere.
 notes: >-
   The component of supported-boolean-complete-predecessor, recorded on its own: a model of C5 with
   □Boolean Completeness (type $t$), □BF, □Atomlessness and □Intensional Choice, in which Actuality and

@@ -11,7 +11,7 @@ certificate:
   checked_by:
   - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, independent review of the alternation-rank argument and its extension to internal Frege numbers, 26 November 2026
   date: '2026-11-26'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, proof using bounded initial segments of Frege numbers and a typed iteration of the alternating modal tests, 26 November 2026, in the accompanying write-up.
 source_names:
@@ -26,19 +26,20 @@ references:
   locator: §2.5, n. 57, p. 38
   note: Witnessed Possibility and the side conditions at constants of the fixed signature.
 proof: >-
-  Suppose there is a realized number $h$ of exact truth-value alternations of a current proposition for
-  which no current proposition has exact rank $\operatorname{Suc}h$. A bounded initial segment of the
-  realized Frege numbers is weakly
-  inextensible. This lets No Pure Contingency choose such an $h$ small enough to fit inside every later
-  terminal rank. Witnessed Possibility then gives a single signature proposition that possibly has a
-  terminal rank beginning with either truth value. Its set of points permitting $h+1$ alternations is
-  closed under predecessors. Giving that set a constant truth value, opposite to one accessible exact
-  rank-$h$ point outside it, produces a current proposition of exact rank $h+1$. The layers supply a
-  property with that many instances, contradicting the choice of $h$. The argument defines iteration by
-  one higher-order formula for every internal number. Hence the realized exact ranks are closed under
-  successor. They include zero, so they include every internal finite number, with either prescribed
-  initial bit. No Pure Contingency makes that pure claim necessary. A finite count $a$ of all
-  propositions would make $\operatorname{Suc}a$ unrealized, which proves the stated conclusion.
+  The proof internalizes [[witnessed-possibility-implies-infinity-schema-t]]. A single higher-order
+  formula, iterating the two modal tests along the Frege numbers, says for each internal number $n$
+  that a proposition has rank $n$: $n$ is the largest number of times in succession its truth value
+  could change. Suppose some realized number is the rank of a proposition while its successor is not.
+  Bounded initial segments of the realized numbers are weakly inextensible, so possibly some such $h$
+  necessarily fits every such number; this is a pure sentence, so No Pure Contingency makes it true.
+  Witnessed Possibility then gives one signature proposition $c$ that could have such a rank with
+  either truth value. It follows that the truth value of $c$ could change $h+1$ times, and that $c$
+  could have rank $h$ with a suitable truth value $d$. Making $c$ have truth value $1-d$ wherever it
+  could change $h+1$ times yields a proposition of rank $\operatorname{Suc}h$, whose layers show
+  that $\operatorname{Suc}h$ is realized, contradicting the choice of $h$. So every internal number
+  is a rank, with either truth value, and No Pure Contingency makes this pure claim necessary. A
+  finite count $a$ of all propositions would leave $\operatorname{Suc}a$ unrealized, which proves
+  the stated conclusion.
 notes: >-
   In particular Converse Witnessed Possibility and Possibly Witnessed Possibility imply necessary
   Potential Infinity at type $t$, by [[converse-witnessed-possibility-r-implies-no-pure-contingency-r]],

@@ -25,13 +25,22 @@ references:
   locator: pp. 22–23, note 55; online appendix §B.2, pp. 7–9 (PDF pp. 41–43)
   note: The full Boolean-valued construction, and the observation that a nonconstructible real makes an
     analytical truth contingent.
+purpose: >-
+  Varies [[full-boolean-valued-atom-and-atomless]] by fixing the algebra as the one adding a single
+  Cohen real, which leaves CH unchanged, with infinitely many individuals. Built in $L$, it shows that
+  C5, Functional Choice, Intensional and Transversal Choice, both Axioms of Infinity and
+  Non-contingency of CH do not give Necessity of Analysis.
 meets:
   sigma-top: This is the interpretation the definition fixes.
   infinitely-many-individuals: $D_e=\omega$.
+  adds-a-real: Forcing with $A$ adds a Cohen real.
+  new-in-zfc: No other record of the group has the algebra adding one Cohen real.
+  new-in-l: No other record of the group has the algebra adding one Cohen real.
 group: full-boolean-valued
 settings:
   construction: >-
-    Bacon's full Boolean-valued construction of §B.2 with $A:=\operatorname{RO}(\operatorname{Add}(\omega,1))$,
+    The construction of [[full-boolean-valued-atom-and-atomless]], with infinitely many individuals and
+    a fixed algebra: Bacon's full Boolean-valued construction of §B.2 with $A:=\operatorname{RO}(\operatorname{Add}(\omega,1))$,
     the algebra adding one Cohen real. Set $B=\mathbf 2\times A$, $D_e=\omega$, $D_t=B$, and
     $D_{\sigma\to\tau}=D_\tau^{D_\sigma}$ for every admitted function type. Use ordinary application and
     abstraction, Boolean connectives, quantifiers given by meets and joins, and crisp equality. Evaluation
@@ -40,6 +49,7 @@ settings:
 
     Interpretation of Σ, fixed for this record: every constant of Σ is relational, and each denotes the
     top element of its type.
+sigma_scope: "any Σ all of whose constants are relational"
 arguments:
 - holds: [barcan-r]
   choice: free
@@ -91,6 +101,52 @@ arguments:
     reals; so CH has the same truth value in $V$ and $V^A$. Hence whichever of $\forall\mathfrak R\,
     .\,\operatorname{Real}_\sigma(\mathfrak R)\to\operatorname{CH}(\mathfrak R)$ and its counterpart with
     $\neg\operatorname{CH}$ is true in $V$ has value $\top$, and its box is true.
+# Added 3 December 2026 (Claude Opus 5.5, prompted by Cian Dorr), as the first use of can_hold and
+# can_fail: the record leaves open the model of ZFC in which it is built.
+- id: analysis-depends-on-the-universe
+  when: {universe: zfc}
+  can_hold: [necessity-of-analysis]
+  can_fail: [necessity-of-analysis]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-03'
+  text: >-
+    The record is built in an arbitrary model $V$ of ZFC, and whether Necessity of Analysis holds
+    depends on which. It fails when $V=L$: that is [[full-boolean-valued-atom-and-cohen-real-universe-constructible]], where the analytical sentence that every
+    real is constructible is true at the atom and false throughout $A$, which adds a Cohen real
+    (the group's argument necessity-of-analysis-constructible). It holds when $V$ has a proper class of
+    Woodin cardinals, if there is such a model of ZFC. As in the argument for the contingency of CH,
+    the value of a first-order analytical sentence about a real number structure has as its
+    $\pi$-coordinate its truth in $V$ and as its $\rho$-coordinate its value in $V^A$; by Woodin's
+    projective absoluteness every such sentence, being projective, has the same truth value in $V$ and
+    in every set-generic extension, so that value is $\top$ or $\bot$ and each instance of the
+    principle has value $\top$.
+# Added 3 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): a universe, needing no large
+# cardinals, in which even the second-order schema holds.
+- id: second-order-analysis-in-a-cohen-extension
+  when: {universe: zfc}
+  can_hold: [necessity-of-second-order-analysis]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-03'
+  text: >-
+    Let $V=W[c]$ for a real $c$ Cohen-generic over an inner model $W$ of ZFC, as when $V=L[c]$ with
+    $c$ Cohen over $L$; there is such a model of ZFC if ZFC is consistent. As in the argument for the
+    contingency of CH, the value of a second-order analytical sentence about a real number structure,
+    whose relation variables are applied only to its numbers and reals, has as its $\pi$-coordinate its
+    truth in the full hierarchy of $V$ and as its $\rho$-coordinate its value in $V^A$, real number
+    structures being isomorphic within each coordinate: that is, the truth value in $V$, and the
+    Boolean value in $V^A$, of a parameter-free sentence $\psi$ of set theory saying that the
+    analytical sentence holds in the full third-order structure over $\omega$. Cohen forcing is weakly
+    homogeneous, so the value of $\psi$ in $V^A$ is $0_A$ or $1_A$, and it is $1_A$ iff $\psi$ holds in
+    $W[c][d]$ for $d$ Cohen over $W[c]$. Now $W[c][d]$ is a generic extension of $W$ by
+    $\operatorname{Add}(\omega,1)\times\operatorname{Add}(\omega,1)$, a countable atomless separative
+    forcing, with the same regular open algebra as $\operatorname{Add}(\omega,1)$; and by weak
+    homogeneity over $W$, every generic extension of $W$ by that algebra satisfies the same
+    parameter-free sentences, those forced by $1$. So $W[c][d]\models\psi$ iff $W[c]\models\psi$, the
+    two coordinates agree, the value of each such claim is $\top$ or $\bot$, and every instance of
+    Necessity of Second-Order Analysis has value $\top$. (Built in $L$ the schema fails, by the group's
+    argument necessity-of-analysis-constructible.)
 notes: >-
   Recorded for the variant built in $L$, generated by the group: there the group's argument
   necessity-of-analysis-constructible refutes Necessity of Analysis, since one Cohen real over $L$ is not

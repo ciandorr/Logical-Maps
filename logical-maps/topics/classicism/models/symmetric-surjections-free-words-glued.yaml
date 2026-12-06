@@ -15,10 +15,48 @@ sources:
   October 2026.
 source_names:
 - Astra via Kodsi 22 Oct
-group: symmetric-surjection-products
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): moved with its group
+# symmetric-surjection-products into symmetric-ideally-full, at the frame surjection-product. Its variant
+# with an idempotent in the monoid factor, generated until now, is the member
+# symmetric-surjections-free-words-glued-monoid-words-idempotent (same id); its variant with moving
+# individuals is now the one at `individuals: base` (renamed from …-individuals-moving).
+group: symmetric-ideally-full
 settings:
-  monoid: free-words
+  frame: surjection-product
+  construction: $K$ is the free monoid $W$ of finite words on an alphabet of size $\kappa$, with empty word $\varepsilon$, and $G=\operatorname{Sym}(U)$.
   individuals: singleton
+  sigma:
+    sigma_scope: "any set-sized Σ"
+    text: >-
+      Interpretation of Σ, fixed for this record, by gluing: individual constants denote distinct
+      individuals (or the only one), and each relational constant glues, along fresh final letters of
+      the word coordinate, chosen interpretations witnessing every satisfiable $\mathcal L(\Sigma)$-sentence
+      (see the write-up).
+meets:
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
+  # independent-pair.
+  independent-pair: >-
+    For distinct letters $x,y,z$, let $p$ and $q$ be the propositions that the word coordinate $k$
+    of an arrow $(k,s)$ ends in $x$, resp. $y$: disjoint, nonempty, symmetric (the symmetries move
+    only $s$), pinned down by $\varnothing$, and depending on that coordinate alone. A composite
+    $j\circ k$ ends in the last letter of $k$'s word when that is nonempty, so along an arrow whose
+    word is the one letter $u$ (other coordinates trivial) a proposition of this kind goes to
+    everything if it asks for $u$ and to $\varnothing$ otherwise. So $k,k'$ with words $y,z$ agree
+    on $p$ ($\varnothing$) and differ on $q$, and $l,l'$ with words $x,z$ agree on $q$ and differ on
+    $p$. Take the surjection coordinates to be the identity.
+  word-glued-sigma:
+    when: {sigma: own}
+    text: This is the interpretation of Σ.
+  full-symmetric-group: Every permutation of $U$ is a symmetry.
+  right-cancellative-factor: The free monoid is right cancellative.
+  infinite-base: The base $U$ has $\kappa^+$ members.
+  moving-individuals:
+    when: {individuals: base}
+    text: The individuals are the members of $U$, moved by the surjections.
+purpose: >-
+  Built to add Logical Necessity to the package of Dorr's symmetric all-surjections model
+  ([[symmetric-all-surjections]]): Logical Necessity holds with □Boolean Completeness, □BF and □Weakly Rigid
+  Power, while Actuality, Vicinity and Relational Choice fail.
 notes: >-
   The symmetric all-surjections model of Dorr's draft with pinning sets of size at most $\kappa$ in a base of
   size $\kappa^+$, a free-word factor on the arrows, and Σ glued along the words. It adds Logical Necessity
@@ -26,6 +64,6 @@ notes: >-
   while Actuality, Vicinity and Relational Choice fail. Finite pinning would not do, since the gluing
   absorbs the pinning sets of infinitely many witnesses, and nor would the surjections alone, since a later
   collapse merges any gluing sites among the points. The variant with an idempotent in the monoid factor
-  keeps all of this but BF; the variant with the members of $U$ as individuals adds the Axioms of
-  Infinity.
+  keeps all of this but BF ([[symmetric-surjections-free-words-glued-monoid-words-idempotent]]); the
+  variant with the members of $U$ as individuals adds the Axioms of Infinity.
 arguments: []

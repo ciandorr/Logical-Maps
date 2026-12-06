@@ -98,6 +98,15 @@ on p. 7.
 original at each $\sigma_i$; for the empty tuple it is $\top$.
 :::
 
+::: definition {#classicism-minus}
+title: C⁻, Classicism without Existence at e
+---
+*C⁻* is Classicism without the instance of [[existence-r|Existence]] at type $e$: its models may
+have no individuals. Every relational type is still inhabited, by $\lambda\bar x\,.\,\top$. The
+Lean audit reports, for each Background lemma, whether its proof is a theorem of C⁻
+([[lean]]).
+:::
+
 ::: lemma {#ordinary-comprehension-r}
 title: Ordinary Comprehension
 lean: [Classicism.ordinary_comprehension_nullary, Classicism.ordinary_comprehension, Classicism.ordinary_comprehension₂]

@@ -106,6 +106,16 @@
       "uniqueItems": true,
       "description": "Principle ids assumed throughout. Every implication and independence is read relative to these."
     },
+    "abbreviate_results": {
+      "type": "boolean",
+      "description": "Whether result statements abbreviate an equivalent conjunction of premises by a background preset's name; default true. Model summaries are abbreviated either way."
+    },
+    "model_order": {
+      "type": "array",
+      "items": {"type": "string"},
+      "uniqueItems": true,
+      "description": "The order of the top-level list of models: group ids and ids of models in no group. A group's members keep their group's own `order`. Entries not listed come after, alphabetically."
+    },
     "background_presets": {
       "type": "array",
       "description": "Named, removable viewer assumption packages and abbreviations for equivalent conjunctions. Defaults apply only when the URL has no explicit assume parameter. Abbreviations do not change stored premises or model assertions.",

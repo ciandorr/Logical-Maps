@@ -1,5 +1,5 @@
 id: coalesced-sums
-name: 'Coalesced sums at a new root'
+name: 'Coalesced sums'
 references:
 - paper: bacon-dorr-classicism
   role: proof
@@ -19,14 +19,103 @@ references:
 # shared arguments that carry a component's counterexample to the root through the distinguished
 # arrow now apply only at `root-arrows: distinguished`.
 #
-# Revised 22 November 2026 (Claude Fable 5.2, prompted by Cian Dorr): the value `pointed-exits` of
+# Revised 22 November 2026 (Claude Fable 5.2, prompted by Cian Dorr): the value `component-entrances` of
 # `root-arrows` added for coalesced-definable-root-signature. Its arrows factor through one arrow per
 # component, as at `distinguished`, but it does not declare `distinguished-arrows`: the shared
 # arguments that require that condition build root entities with freely chosen component parts,
 # which the definable root domains of that member do not contain.
+#
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): the group widened from Definition
+# E.2 to the general method of adding a root in front of old models, whose entities are an actual extension
+# with (possibly restricted) old values. It absorbed the groups isolated-entrances-to-existing-components
+# (three members, OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026) and
+# restricted-entrances (two members, GPT-6 Astra's entrance models, grouped 29 October 2026), whose
+# files were deleted, and the standalone models singleton-free-words-with-definable-exits,
+# separate-exits-for-pure-and-named-witnesses, split-returns-over-definable-exits and
+# replicated-entrances-to-graded-permutations. The absorbed groups' shared arguments are this group's,
+# texts unchanged, gated by `when` to their old members (the root-arrows values single-entrance and
+# countable-entrances, or a component value); the restricted-entrances ones renamed with the prefix
+# `restricted-`. The generated parameter `component` of the isolated entrances came with them, its
+# default `as-constructed` for every other member and never generated (condition
+# components-as-constructed), so the older members have no variants. No newcomer meets a condition
+# that a Lean-certified shared argument requires (complete-components, free-root-component,
+# actual-world-isolated): their root-arrows and domains values declare none, and none is a literal
+# instance of the Lean parameter as recorded. Added `about`; "exit" became "entrance" in the
+# parameter texts; order revised.
+
+about: >-
+  A coalesced sum puts a new world in front of models already built. Take one or more old action
+  models, the [[roots-and-entrances|components]], add a new base object, the
+  [[roots-and-entrances|root]], with [[roots-and-entrances|entrances]] from it into the components, and
+  evaluate at the root. A root entity is a [[tagged-tuples|actual extension]], its extension at the root
+  itself, together with its transports along the entrances, which are old entities. In Bacon and
+  Dorr's Definition E.2 ([[coalesced-sum]]) there is one entrance to the base object of each component
+  and the root domains are as full as possible: any actual extension with any old values. Over a family of
+  components complete for C, every pure sentence consistent with C is then possible at the root; these
+  are the three roots of Classicism, Appendix E ([[coalesced-maximalist-root]] and the two after it).
+
+
+  The members vary the method in three ways, the group's parameters. The components may be a complete
+  family, a few chosen models, or a single one. The root may reach them by one entrance each, by an
+  entrance for each interpretation of a signature, or by many entrances into one model, and it may
+  have loops of its own (substitutions of constants, an involution, free [[words-and-coefficients|words]])
+  or, in one member, further objects with [[loops-and-returns|returns]]. And the old values a root
+  entity may take may be anything, [[pinning|pinned down]] by finitely many constants, the
+  [[descriptors-and-traces|traces]] of closed terms, or eventually constant along a sequence of
+  entrances.
+
+# Order added 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): the three roots of Bacon and
+# Dorr's Appendix E, then the fullest roots over chosen components, the finitely pinned interpretation
+# and substitution roots, and the definable roots. descriptor-entrance-to-two-returns,
+# four-proposition-entrance-to-paired-stages and coalesced-analytic-agreement-disagreeing-arithmetic
+# (OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26–27 November 2026) joined on the same day.
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): the single-entrance roots follow
+# the fullest roots over chosen components, then the roots with restricted entrances into one model;
+# the free-word roots over definable entrances follow coalesced-definable-root, from which they are
+# built, and the split returns follow coalesced-finite-support-rigid-root, whose old points they use.
+order:
+- coalesced-maximalist-root
+- coalesced-single-individual-root
+- coalesced-constant-indexed-root
+- coalesced-all-finite-individual-domains
+- coalesced-all-maps-and-countable-s5-root
+- coalesced-swappable-pairs-root
+- coalesced-two-extensional-arithmetics-root
+- coalesced-two-extensional-ch-models-root
+- coalesced-analytic-agreement-disagreeing-arithmetic
+- isolated-entrance-to-truncated-pairs
+- isolated-root-before-symmetric-paired-stages
+- isolated-root-before-truncation-words
+- stationary-entrance-successor
+- cofinite-entrance-idempotent
+- replicated-entrances-to-graded-permutations
+- coalesced-pinned-interpretations-root
+- pinned-interpretations-over-the-growing-individual-chain
+- pinned-interpretations-over-the-periodic-integer-entrance
+- coalesced-pinned-substitutions-root
+- pinned-substitutions-over-rooted-components
+- coalesced-pinned-substitutions-one-world-root
+- coalesced-pinned-substitutions-truncations-root
+- coalesced-pinned-substitutions-nonstandard-root
+- coalesced-pinned-substitutions-ch-root
+- coalesced-substitutions-fullest-root
+- coalesced-definable-root
+- descriptor-entrance-to-two-returns
+- four-proposition-entrance-to-paired-stages
+- singleton-free-words-with-definable-exits
+- separate-exits-for-pure-and-named-witnesses
+- coalesced-definable-root-signature
+- coalesced-definable-root-unary-signature
+- coalesced-finite-support-rigid-root
+- coalesced-finite-support-involution
+- split-returns-over-definable-exits
+- supported-pairs-descriptor-powers
 
 definition: >-
   {{construction}}
+
+
+  {{component}}
 
 
   {{root-arrows}}
@@ -34,9 +123,92 @@ definition: >-
 
   {{domains}}
 
+
+  {{sigma}}
+
 parameters:
+  construction:
+    text: >-
+      The components, the root's individuals, the interpretation of Σ and the evaluation point, as the
+      member's source gives them.
+  component:
+    text: >-
+      For the roots with a single entrance into one old model: which old model it is, and whether a
+      [[terminals|Stone catalogue]] is added. Their variants put other old models after the same
+      entrance.
+    generate: true
+    default: as-constructed
+    values:
+      as-constructed:
+        text: The components are those of the construction above.
+        label: as constructed
+        requires: [components-as-constructed]
+      truncated-pairs:
+        text: >-
+          The component is the pure reduct of [[truncated-paired-stages]].
+        label: truncated pairs
+        requires: [operator-name-or-recorded-cell]
+      partial-injections:
+        text: >-
+          The component is the pure reduct of [[bounded-partial-injections]].
+        label: partial injections
+        requires: [operator-name-or-recorded-cell]
+      partial-class-isomorphisms:
+        text: >-
+          The component is the pure reduct of [[partial-class-isomorphisms-with-terminals]].
+        label: partial class isomorphisms
+        requires: [operator-name-or-recorded-cell]
+      finite-s5-ultraproduct:
+        text: >-
+          The component is the pure reduct of [[ultraproduct-finite-full-s5]].
+        label: finite s5 ultraproduct
+        requires: [operator-name-or-recorded-cell]
+      countable-s5-ultraproduct:
+        text: >-
+          The component is the pure reduct of [[ultraproduct-countable-full-s5-finite-individuals]].
+        label: countable s5 ultraproduct
+        requires: [operator-name-or-recorded-cell]
+      choiceless-s5:
+        text: >-
+          The component is the pure reduct of [[full-infinite-s5-metatheory-no-countable-choice-reals]].
+        label: choiceless s5
+        requires: [operator-name-or-recorded-cell]
+      integer-pairs-catalogue:
+        text: >-
+          The component is the pure reduct of [[symmetric-integer-paired-stages]]. Add besides an
+          independent [[terminals|Stone catalogue]] of classical singleton-individual terminals, one for
+          each point of the Stone space used in the proof, each with an entrance from the root.
+        label: integer pairs catalogue
+        requires: [operator-name-or-recorded-cell]
+      qualitative-links-catalogue:
+        text: >-
+          The component is the pure reduct of [[symmetric-qualitative-links]]. Add besides an
+          independent [[terminals|Stone catalogue]] of classical singleton-individual terminals, one for
+          each point of the Stone space used in the proof, each with an entrance from the root.
+        label: qualitative links catalogue
+        requires: [operator-name-or-recorded-cell]
+      three-point-catalogue:
+        text: >-
+          The component is the pure reduct of [[symmetry-constrained-full-point-and-three-forward]]. Add
+          besides an independent [[terminals|Stone catalogue]] of classical singleton-individual
+          terminals, one for each point of the Stone space used in the proof, each with an entrance from
+          the root.
+        label: three point catalogue
+        requires: [operator-name-or-recorded-cell]
+      integer-pairs:
+        text: >-
+          The component is the pure reduct of [[symmetric-integer-paired-stages]], at stage zero.
+        label: integer pairs
+        requires: [operator-name-or-recorded-cell]
+      truncation-words:
+        text: >-
+          The component is the pure reduct of [[truncation-words]].
+        label: truncation words
+        requires: [operator-name-or-recorded-cell]
   root-arrows:
-    text: How the root's arrows reach the components.
+    text: >-
+      How the root's arrows reach the components, and which loops (or, in one member, further objects)
+      the root has.
     values:
       distinguished:
         text: >-
@@ -65,12 +237,12 @@ parameters:
           type-preserving map of the signature's constants to themselves, acting on the root's
           individuals and composing with the interpretation arrows by precomposition.
         label: interpretation and substitution arrows
-      pointed-exits:
+      component-entrances:
         text: >-
-          Each component is pointed. The root has one exit arrow to the distinguished object of each
-          component, every arrow from the root into a component factors through it, and the root's
-          individuals are the signature's individual constants.
-        label: exits into pointed components
+          The root has one [[roots-and-entrances|entrance]] to the
+          designated object of each component, every arrow from the root into a component factors
+          through it, and the root's individuals are the signature's individual constants.
+        label: entrances into components
         meets:
           actual-world-isolated: >-
             The singleton root proposition, true at the root's identity arrow and nowhere in a
@@ -79,14 +251,26 @@ parameters:
       absorbed-involution:
         label: involution at the root
         text: >-
-          The root loops form a group of order two, acting trivially on individuals. Each
-          component has one distinguished entrance. Composing an entrance or any of its
-          postcomposites on the right with either root loop gives the same arrow.
-  construction:
-    text: The components, how their individuals and constants meet at the root, and the evaluation
-      point, as the member's source gives them.
+          The root [[loops-and-returns|loops]] form a group of order two, acting trivially on
+          individuals. Each component has one distinguished entrance. Composing an entrance or any of
+          its postcomposites on the right with either root loop gives the same arrow.
+      single-entrance:
+        label: one entrance
+        text: >-
+          The root has only its identity arrow and a single [[roots-and-entrances|entrance]] to the
+          designated point $w$ of the one component, together with the composites of the old arrows
+          with it; with a Stone catalogue, it has besides one entrance to each terminal of the
+          catalogue. No arrow returns to the root.
+      countable-entrances:
+        label: countably many entrances
+        text: >-
+          Besides its identity the root has countably many entrances $h_n$ into the one component $s$
+          (in one member, one entrance more), composing with the arrows of $s$ as the member's
+          construction says. No arrow returns to the root.
   domains:
-    text: What the root's domains contain.
+    text: >-
+      What a root entity may be: its actual extension, and which old values it may have at the targets of
+      the entrances.
     values:
       fullest:
         text: >-
@@ -97,23 +281,66 @@ parameters:
           arguments.
         meets:
           fullest-domains: This is the value.
+      extension-and-whole-value:
+        label: actual extension and one old value
+        text: >-
+          A root relation has an arbitrary actual extension and one freely chosen whole value at $w$, its
+          transport along the entrance. With a Stone catalogue, its whole values at the catalogue's
+          terminals form a locally constant section.
+      eventually-constant:
+        label: eventually constant old values
+        text: >-
+          A root entity is an arbitrary actual extension together with its transports along the
+          entrances, which are restricted to be eventually constant along the $h_n$, in the sense the
+          member's construction gives.
   sigma:
     text: >-
-      The interpretation of Σ, as each member's construction or definition fixes it. Nothing is
-      generated: the interpretation is part of the construction.
+      The interpretation of Σ, as each member's construction or definition fixes it. Only `top` is
+      generated, and only for the members meeting pure-reduct-top-recorded: their pure reducts with Σ
+      reinterpreted by top.
+    generate: true
     values:
       top:
+        sigma_scope: "any Σ all of whose constants are relational"
         text: >-
           Interpretation of Σ, fixed for this record: every constant of Σ is relational, and each
-          denotes the top element of its type.
+          denotes the top element of its type. Where the construction above interprets Σ otherwise, this
+          replaces that interpretation on the model's pure reduct, with the same category, arrow action,
+          domains and evaluation point; a pure formula denotes what it did, by induction on terms.
         label: Σ top
         brief: every constant of Σ denotes the top element of its type
+        requires: [pure-reduct-top-recorded]
         meets:
           sigma-top: This is the interpretation.
       construction:
-        text: The interpretation of Σ that the member's construction gives.
+        text: Σ is interpreted as in the construction above.
         label: Σ as constructed
         brief: Σ as the construction interprets it
+        requires: [interpretation-not-generated]
+      operator-name:
+        sigma_scope: "Σ consisting of a single constant of type $tt$"
+        text: >-
+          Σ is a single operator name, of type $tt$, whose transport along every arrow other than the
+          root's identity is $\bot$ and whose actual extension is not that of any closed pure term.
+        label: operator name
+        brief: one $tt$ name, bottom along the entrances, its actual extension not purely definable
+        requires: [interpretation-not-generated]
+        meets:
+          operator-name-or-recorded-cell: Σ is the operator name.
+
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): `sigma` now fills a slot at the end of
+# the definition (the value `construction` reads "Σ is interpreted as in the construction above.", as the
+# value as-constructed of `component` does, and the members whose prose repeated the value `top`'s
+# sentence word for word lost that copy), and is generated, but only at `top` and only for the members
+# meeting `pure-reduct-top-recorded`: coalesced-pinned-substitutions-root, whose pure reduct with one
+# propositional constant denoting top was recorded until this date as coalesced-pinned-substitutions-root-top
+# in expansions-of-pure-reducts, now the variant coalesced-pinned-substitutions-root-sigma-top. The other
+# values require `interpretation-not-generated`, which no member meets. The value `top`'s text now says that
+# it replaces any interpretation the construction gives, on the pure reduct; for the members recorded at
+# it nothing is replaced. The variant has its member's Lean model with Σ reinterpreted (topic
+# lean.verdict.relative_models). The shared argument substitution-root-independence, which uses the
+# construction's interpretation $\hat c$, is gated to `sigma: construction`, as are the member's own
+# Σ-arguments.
 
 # The construction in Lean (Coalesced/SumData.lean): the data of a coalesced sum that is a model,
 # for any root arrows (distinguished, interpretation or substitution arrows) and any root domains
@@ -129,6 +356,24 @@ lean:
 # Conditions of the topic that every member meets.
 
 conditions:
+- id: pure-reduct-top-recorded
+  text: >-
+    The map records this member's pure reduct with one propositional constant denoting top, as its variant at
+    `sigma: top` (until 2 December 2026 a model of its own in expansions-of-pure-reducts). Only such members
+    have that variant.
+- id: interpretation-not-generated
+  text: >-
+    Met by no member: an interpretation of Σ given by a construction is part of it, so no member has a
+    variant at another member's.
+- id: operator-name-or-recorded-cell
+  text: >-
+    Either Σ is the operator name, or the component is the one at which the member is recorded.
+    (Bookkeeping for generation: the single-entrance members with Σ top generate no variants.)
+- id: components-as-constructed
+  text: >-
+    The member's construction names its components itself. (Bookkeeping for generation: the value
+    as-constructed of `component` is the default of every member whose construction names its
+    components, and no member is generated at it.)
 - id: complete-components
   text: >-
     The components are a family of action models complete for C: every sentence consistent with C
@@ -605,6 +850,7 @@ arguments:
     $\top_\tau$ at the identity.
 
 - id: substitution-root-independence
+  when: {sigma: construction}
   requires: [pinned-substitution-root]
   holds: [independence-signature-r]
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts
@@ -619,3 +865,276 @@ arguments:
     to $\bot_\tau$. Then $A\,\bar{\hat d}$ has the same value at $\langle V,I^{\prime}\rangle$ and
     $\langle V,I^{\prime\prime}\rangle$, while $\hat c$ has there the extensions at $1_V$ of $\top_\tau$ and
     $\bot_\tau$, which differ, every domain being nonempty. So $\hat c\ne A\,\bar{\hat d}$.
+
+# Moved 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr) from the dissolved group
+# isolated-entrances-to-existing-components, texts unchanged; isolated-root gated to its old members
+# by `when: {root-arrows: single-entrance}`, the others by their component or sigma values as before.
+- id: powers-over-s5-entrances
+  when: {component: [finite-s5-ultraproduct, countable-s5-ultraproduct, choiceless-s5]}
+  holds: [necessary-weakly-rigid-power-r]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  writeup: isolated-entrances-to-existing-components
+  text: >-
+    The old S5 point has necessary distinctness, Tame Rigidity and both hereditary powers.
+    The old coordinate of a weakly rigid root bound is weakly rigid. Testing against each
+    old tuple's persistent inequality removes anything outside the image of its extension at the root.
+    Old subbounds therefore lift by retaining them as the entire old coordinate and taking
+    their preimages in the extension at the root. These lifts and the old power's inextensibility cover
+    every later test. This proves the weak power necessarily and yields both other boxed conclusions.
+- id: isolated-root
+  when: {root-arrows: single-entrance}
+  holds: [strong-actuality, well-ordering-r, truths-are-nd-necessary, inextensible-comprehension-r]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: isolated-entrances-to-existing-components
+  text: >-
+    The identity-only truth is a true strong atom and guards the ND-necessity of each present truth. Every current well-order is available.
+    A relation with all exit values bottom is inextensible.
+# Split 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr) from isolated-root, whose text it keeps.
+- id: isolated-root-operator-name
+  when: {sigma: operator-name}
+  holds: [independence-signature-r]
+  fails: [possibly-witnessed-possibility-r]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: isolated-entrances-to-existing-components
+  text: >-
+    The new name is independent and is never top, while the pure matrix asking for top has a witness.
+- id: truncated-pairs-component
+  when: {component: truncated-pairs}
+  holds: [forcing-possibilism, modalized-relational-choice-r, necessary-atomicity-t, necessary-axiom-of-infinity-t, necessary-truth-implies-five-necessity, necessary-well-ordering-r]
+  fails: [necessary-boolean-completeness-t, necessary-five-implies-two-hat-necessity]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: isolated-entrances-to-existing-components
+  text: >-
+    The old cone has necessary Atomicity and witnesses a failure of the comparison of 5-necessity with two-hat necessity. The singleton individuals and infinitely many old scalar atoms give the finite-interval proof of Mathematical Possibilism.
+- id: partial-injections-component
+  when: {component: partial-injections}
+  holds: [necessary-atomicity-r, necessary-axiom-of-infinity-e, necessary-axiom-of-infinity-t]
+  fails: [necessary-boolean-completeness-t, necessary-countable-boolean-completeness-r, necessary-relational-choice-r, necessary-transversal-r]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: isolated-entrances-to-existing-components
+  text: >-
+    The finite-rank atoms of the original component are dense at all types. Its two-pin obstruction to Transversal and its failures of Boolean completeness remain accessible.
+- id: partial-class-isomorphisms-component
+  when: {component: partial-class-isomorphisms}
+  holds: [forcing-possibilism, necessary-barcan-r, necessary-inextensible-comprehension-r, necessary-truths-are-nd-necessary]
+  fails: [necessary-relational-choice-r, necessary-transversal-r]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: isolated-entrances-to-existing-components
+  text: >-
+    The original component supplies all-type Barcan, inextensible coextensions and the failure of Transversal. Its classical exits supply infinitely many scalar atoms and its individual domains are singletons.
+- id: finite-s5-ultraproduct-component
+  when: {component: finite-s5-ultraproduct}
+  holds: [arithmetic-necessitism, axiom-of-infinity-e, axiom-of-infinity-t, modalized-relational-choice-r, necessary-barcan-r, necessary-self-atoms-are-strong-atoms-t, necessary-strong-atomicity-t, necessity-of-second-order-analysis]
+  fails: [analytic-necessitism, necessary-potential-infinity-e, necessary-potential-infinity-t, necessary-truth-implies-five-necessity]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: isolated-entrances-to-existing-components
+  text: >-
+    Each old standard sort is internally finite, while the source individual and scalar carriers are both externally infinite. The resulting arithmetic and real-structure guards are computed in the shared proof.
+- id: countable-s5-ultraproduct-component
+  when: {component: countable-s5-ultraproduct}
+  holds: [axiom-of-infinity-e, modalized-relational-choice-r, necessary-axiom-of-infinity-t, necessary-barcan-r, necessary-self-atoms-are-strong-atoms-t, necessary-strong-atomicity-t]
+  fails: [necessary-potential-infinity-e, necessary-truth-implies-five-necessity]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: isolated-entrances-to-existing-components
+  text: >-
+    The old individual carrier has arbitrarily many distinct individuals but is internally finite. Its countably infinite world sets give necessary scalar Infinity. The old singleton truths at distinct worlds refute 5-necessity of every truth.
+- id: choiceless-s5-component
+  when: {component: choiceless-s5}
+  holds: [necessary-axiom-of-infinity-t, necessary-barcan-r, necessary-self-atoms-are-strong-atoms-t, necessary-strong-atomicity-t]
+  fails: [necessary-intensional-choice-r, necessary-potential-infinity-e, necessary-relational-choice-r, necessary-truth-implies-five-necessity]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: isolated-entrances-to-existing-components
+  text: >-
+    At the old S5 component the countable-choice obstruction for reals refutes the two choice principles. Its world singletons are strong scalar atoms and distinguish truth from 5-necessity.
+- id: integer-pairs-catalogue-component
+  when: {component: integer-pairs-catalogue}
+  holds: [forcing-possibilism, necessary-barcan-r, necessary-inextensible-comprehension-r, necessary-transversal-r, necessary-truth-implies-five-necessity]
+  fails: [necessary-five-implies-two-hat-necessity, necessary-relational-choice-r, self-atoms-are-atoms-t]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: isolated-entrances-to-existing-components
+  text: >-
+    The old paired stages supply all-type Barcan and accessible failures of Relational Choice and of the modal comparison. The Stone factor represents each revised-small algebra.
+- id: qualitative-links-catalogue-component
+  when: {component: qualitative-links-catalogue}
+  holds: [forcing-possibilism, necessary-barcan-r, necessary-strong-actuality, necessary-truths-are-nd-necessary]
+  fails: [atomicity-r, necessary-intensional-choice-r, necessary-relational-choice-r, necessary-rigid-power-r, necessary-tame-rigidity-r]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: isolated-entrances-to-existing-components
+  text: >-
+    The qualitative-links component supplies necessary Barcan and Strong Actuality and fails choice, powers and tameness in its cone. The catalogue represents the revised-small algebras.
+- id: three-point-catalogue-component
+  when: {component: three-point-catalogue}
+  holds: [forcing-possibilism, necessary-barcan-t, necessary-strong-actuality, necessary-truths-are-nd-necessary, necessary-well-ordering-r]
+  fails: [atomicity-t, atoms-are-self-atoms-r, necessary-potential-infinity-e, necessary-potential-infinity-t]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: isolated-entrances-to-existing-components
+  text: >-
+    The three-point component supplies a higher-type atom which fails selfhood, despite propositional Barcan, and accessible failures of potential infinity. The independent Stone interval gives revised Mathematical Possibilism.
+# Moved 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr) from the member
+# isolated-root-before-symmetric-paired-stages, texts unchanged.
+- id: integer-pairs-barcan-and-modal-comparisons
+  when: {component: integer-pairs}
+  holds: [strong-actuality, truths-are-nd-necessary, necessary-barcan-r, necessary-truth-implies-five-necessity, necessary-axiom-of-infinity-e, well-ordering-r, inextensible-comprehension-r]
+  fails: [necessary-actuality, necessary-five-implies-two-hat-necessity, necessary-two-hat-implies-nd-necessity]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: isolated-entrances-and-modal-necessities
+  text: >-
+    The entrance is onto at each sort and the Barcan Formula holds on the
+    old cone, hence at the new root too. The root-only true strong atom
+    witnesses ND-necessity of each root truth. Every old truth is 5-necessary
+    by the stage-equality and pin tests. The two original coordinate tests
+    still refute the converse modal comparisons at stage zero, where
+    atomlessness also prevents Actuality. Full current subsets provide
+    well-orders and numeral cuts at the root, and an empty exit gives an
+    inextensible representative.
+- id: integer-pairs-finite-scalar-atom-obstruction
+  when: {component: integer-pairs}
+  fails: [forcing-possibilism]
+  choice: free
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  writeup: finite-scalar-atoms-exclude-mathematical-possibilism
+  text: >-
+    The free current truth bit gives one atom and the old paired-stage scalar
+    factor is atomless. Mathematical Possibilism would require arbitrarily
+    many propositional atoms by representing the finite power algebras.
+- id: integer-pairs-all-countable-joins-and-a-missing-scalar-join
+  when: {component: integer-pairs}
+  holds: [necessary-countable-boolean-completeness-r]
+  fails: [boolean-completeness-t]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: scalar-joins-before-symmetric-paired-stages
+  text: >-
+    A countable union of old countable pins is still a pin, so every externally countable family has its coordinatewise union. For an uncountable scalar family index source doublets by the countable ordinals. The event that a given doublet is the first one collapsed has a countable pin. A join of the even cells would have to distinguish an even first collapse from an odd first collapse beyond any prescribed countable pin, which two endomorphisms agreeing on the pin can realize. The free actual extensions admit this family at the new root.
+# Moved 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr) from the member
+# isolated-root-before-truncation-words, texts unchanged.
+- id: truncation-words-true-guards-and-atoms
+  when: {component: truncation-words}
+  holds: [strong-actuality, necessary-atomicity-r, necessary-truths-are-nd-necessary]
+  fails: [necessary-actuality]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: free
+  writeup: isolated-entrances-and-modal-necessities
+  text: >-
+    The true root-only atom disappears at all proper futures and guards
+    each root truth. An old true proposition holds at all high truncations
+    with empty word. The possibility of this pinned guard forces membership
+    in it by coefficient minimum and word concatenation. The old algebras
+    are atomic and so are their products with the root current power sets.
+    Every old true proposition contains several distinct truncation atoms.
+- id: truncation-words-countability-and-choice
+  when: {component: truncation-words}
+  holds: [necessary-countable-boolean-completeness-r, forcing-possibilism, modal-well-ordering-r, inextensible-comprehension-r]
+  fails: [boolean-completeness-t]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: isolated-entrances-and-modal-necessities
+  text: >-
+    Countably many old pins have a joint pin. Full current numeral cuts
+    turn represented countability into external countability. Projection
+    of a join of the lifted cofinal truncation family would give an old
+    join. Constant old well-order extensions and any present root well-order
+    yield Modal Well-Ordering. Singleton individuals bound the ordinal
+    benchmark, so finite unions of old atoms suffice for the revised
+    Mathematical Possibilism test. An extension at the root with empty exit is inextensible.
+- id: truncation-words-both-powers
+  when: {component: truncation-words}
+  holds: [necessary-tame-rigidity-r, necessary-weakly-rigid-power-r, necessary-rigid-power-r]
+  fails: [rigid-comprehension-r]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: free
+  writeup: isolated-entrances-and-modal-necessities
+  text: >-
+    A root weakly rigid relation projects to an old weakly rigid relation,
+    whose current members are all fixed by a common truncation. A tester
+    on the high empty-word tail forces the projected current root members
+    to exhaust this extension. Its subcollections share that fixing truncation
+    and their exact-image profiles lift old power members. The whole old
+    proposition carrier has no common fixing truncation.
+
+# Moved 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr) from the dissolved group
+# restricted-entrances, texts unchanged, ids prefixed `restricted-` (formerly boolean-completeness-t,
+# modal-well-ordering, truth-implies-nd-necessity, mathematical-possibilism), gated to its two old
+# members by `when: {root-arrows: countable-entrances}`. They use that the target is a full one-object
+# action model over one individual.
+
+- id: restricted-boolean-completeness-t
+  when: {root-arrows: countable-entrances}
+  fails: [boolean-completeness-t, countable-boolean-completeness-r]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by
+    Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-10-28'
+  text: >-
+    At type $t$. The values of a proposition at $r$ along the $h_n$ are eventually constant, by the
+    restriction. Let $p_n$ be true at $h_{2n}$ alone. An upper bound is true at every $h_{2n}$, so at all but
+    finitely many $h_n$; making it false at one more odd index gives a smaller upper bound. So the $p_n$ have
+    no least upper bound. They are countable relative to $t$: by extensional fullness and the infinitely many
+    propositions the numbers at $t$ are the distinct numerals, and the relation pairing $p_n$ with the $n$th
+    numeral is in the domain.
+
+- id: restricted-modal-well-ordering
+  when: {root-arrows: countable-entrances}
+  holds: [modal-well-ordering-r]
+  choice: uses
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by
+    Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-10-28'
+  text: >-
+    At $e$ there is one individual. At a relational type, choose well-orders $A$ of the domain at $r$ and
+    $W$ of the domain at $s$, and let $R$ have actual extension $A$ and, along every arrow out of $r$, the
+    transport with extension $W$ at every world of $s$, which every arrow of $s$ fixes. Every transport of $R$
+    is that one, so $\Box\operatorname{WO}(R)$, well-ordering being the external notion at both objects, as
+    $s$ is full and actual extensions at $r$ are arbitrary.
+
+- id: restricted-truth-implies-nd-necessity
+  when: {root-arrows: countable-entrances}
+  holds: [necessary-truths-are-nd-necessary]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by
+    Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-10-28'
+  text: >-
+    At $r$, $\{1_r\}$ is true and possible only at $1_r$, no arrow returning to $r$; at $s$, $\{1\}$ is true
+    and possible only at $1$, since in the target's monoid $jk=1$ only if $j=k=1$. So at each object some
+    truth $q$ has $\Box(\Diamond q\to p)$ for every truth $p$.
+
+- id: restricted-mathematical-possibilism
+  when: {root-arrows: countable-entrances}
+  holds: [forcing-possibilism]
+  by: OpenAI Codex (GPT-6), prompted by Andrew Bacon
+  date: '2026-11-16'
+  choice: uses
+  text: >-
+    There is one individual at every accessible object. The three closed length thresholds are well-ordered, length at least one, and impossible. They are closed under successor. If a rigid family currently consists of some of these thresholds, persistence preserves its members and inextensibility bounds every future member by the finite disjunction of identity to those same closed terms. Hence its limit is the greatest of its current thresholds, or zero for an empty family. The three terms give a definable induction predicate, so H is finite. Root extensions are arbitrary. Every infinite carrier therefore contains a countable power-closed Y larger than H. A small complete Boolean algebra is finite: with k atoms it is represented by the proposition true just at the first k entrances, since arbitrary subsets of these entrances and the root isomorphism relation are available.

@@ -32,12 +32,20 @@ group: finite-support-one-object
 # migration: the definition is the group's, completed by these settings: `monoid` is the
 # sentence before "In every part", verbatim; Σ is one of the group's two interpretations.
 settings:
-  monoid: >-
+  frame: monoid-on-naturals
+  category: >-
     Proposition D.5, part 6 (p. 78): the arrows are the identity and the truncations $g_n$,
     $g_nm=\min\{m,n\}$, which compose as $g_n\circ g_m=g_{\min\{n,m\}}$.
   sigma: top
 
 meets:
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
+  # independent-pair.
+  independent-pair: >-
+    $p:=\{g_0\}$ and $q:=\{g_2\}$, pinned atoms. As $g_n\circ g_m=g_{\min\{n,m\}}$: $g_2\cdot
+    p=g_3\cdot p=\{g_0\}$, while $g_2\cdot q=\{1\}\cup\{g_n:n\ge2\}$ and $g_3\cdot q=\{g_2\}$; and
+    $g_0\cdot q=g_1\cdot q=\varnothing$, while $g_0\cdot p$ is everything and $g_1\cdot p=\{g_0\}$.
+    So $k,k':=g_2,g_3$ and $l,l':=g_0,g_1$.
   no-actuality-anywhere: >-
     One object, so Actuality, a closed pure sentence, holds at every world iff at the identity,
     where it fails (recorded in this model’s verdicts).
@@ -219,6 +227,8 @@ history:
 # arguments' (MapDerived.lean), with the proofs under `meets` that it meets their conditions.
 lean:
   param: Classicism.Meta.Intensional.Monoids.truncs
+  meets:
+    one-object-action-model: Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.truncs)
   verdicts:
   - fails: actuality
     ref: Classicism.Map.Models.finite_support_truncations.actuality

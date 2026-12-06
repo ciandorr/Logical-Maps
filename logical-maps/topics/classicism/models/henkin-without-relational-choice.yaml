@@ -25,8 +25,12 @@ group: henkin
 settings:
   construction: The individual domain is the domain of a serial relation with no functional subrelation,
     $D_t=\{0,1\}$, and every relational type holds all functions between its domains (the source's
-    relative-consistency construction).
+    relative-consistency construction), that is, the construction of [[full-henkin-infinite-base]] over such
+    a set, read in ZF.
   metatheory: no-choice-function
+purpose: >-
+  Shows, following Classicism (§2.3, n. 46), that [[relational-choice-r]] is not a theorem of C: the
+  full Henkin model over a set carrying a serial relation with no functional subrelation.
 meets:
   infinitely-many-individuals: A serial relation on a finite set has a functional subrelation in ZF, so the
     individual domain is infinite.

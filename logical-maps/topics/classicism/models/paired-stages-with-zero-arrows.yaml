@@ -18,47 +18,84 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: §§2.5, 3.5 and Appendix D
-definition: >-
-  The individual domain is a singleton. External block coordinates and ordinary coefficients
-  are those of integer-stages-paired-individuals-glued-constants. Add a two-sided zero
-  coefficient between every pair of objects. Decorate all coefficients with free words.
-  Each relation gives arbitrary rows on zero arrows and uses one countable pin on
-  ordinary arrows. Transport precomposes. Interpret the signature by gluing witnesses
-  on private last-letter cylinders. Evaluate at the identity at stage 0.
+# Moved 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr) into the group integer-stages, formed from
+# paired-integer-stages and integer-stages-with-new-markers; its settings were renamed to the new parameters.
+group: integer-stages
+settings:
+  coordinates: doublets-and-singletons
+  individuals: one-individual
+  arrows: block-maps-and-zeros
+  words: free-words
+  pins: countable
+  equivariance: none
+  sigma:
+    sigma_scope: "any set-sized Σ"
+    text: >-
+      Σ may be any set-sized admissible signature, with an alphabet of size
+      $\max(\aleph_0,|\Sigma|)$ and the constants glued on private last-letter cylinders, on
+      ordinary and zero coefficients alike; an individual name denotes the unique individual.
+purpose: >-
+  Adds isolated zero arrows over a single individual to the stages of
+  [[integer-stages-paired-individuals-glued-constants]]: Mathematical Possibilism and
+  Second-Order Analytic Necessitism then hold and Barcan fails at $t$, while both separations of
+  the intermediate necessities stay strict.
+# Joined the group paired-integer-stages on 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr):
+# its definition is the group's at these settings; its Logical Necessity argument and its two
+# singleton tests are now the group's shared arguments logical-necessity and modal-separations.
 meets:
+  pure-reduct-top-recorded: >-
+    Recorded as paired-stages-with-zero-arrows-top by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.
   unrestricted-block-maps-at-paired-stages: >-
     Adjoining zero coefficients retains every ordinary block map between the external paired coordinates.
   integer-stages-with-countably-pinned-pair-profiles: >-
-    The paired coordinates and ordinary arrows are those of the unrestricted stages. Each zero address has an unrestricted row, and the individual domain is a singleton.
+    The paired coordinates and ordinary arrows are those of the unrestricted stages. Each zero address has an unrestricted extension, and the individual domain is a singleton.
 arguments:
-- id: homogeneous-stages
+# Kept on 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr) from the pure-reduct argument of
+# paired-stages-with-zero-arrows-top, now this member's variant at `sigma: top`, restricted to the verdicts the variant would
+# otherwise lack: this member has them, but derives them from verdicts on the signature schemata, which
+# do not carry over. The record's other pure-reduct verdicts were dropped, being this member's.
+- id: pure-reduct
+  when: {sigma: top}
+  holds: [necessary-axiom-of-infinity-t, no-pure-contingency-r]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  text: >-
+    The zero arrows and paired-stage return maps remain available in the same cones. The ordinal bound and the
+    comparison of the intermediate modalities concern the pure typed structure. The pure verdicts below are
+    those of the source or consequences of its recorded verdicts over C. They transfer by the pure term
+    induction in the group definition.
+# The group's shared argument logical-necessity, copied here on 2 December 2026 (Claude Opus 5.5, prompted
+# by Cian Dorr) when that argument was gated to the glued values of sigma: this member's Σ is its own prose,
+# which a shared argument's `when` cannot name.
+- id: logical-necessity
+  when: {sigma: own}
   holds: [logical-necessity-r]
   choice: uses
-  writeup: paired-stages-with-zero-arrows
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi; merged from the members' texts by Claude Opus 5.5,
+    prompted by Cian Dorr, 1 December 2026
+  date: '2026-11-26'
+  writeup: integer-stages-paired-individuals-glued-constants
   text: >-
-    Relabel stages and external coordinates simultaneously to preserve the pure model.
-    Each realizable pure matrix and type list contributes one chosen witness tuple.
-    On its matching named instances use a private last letter to glue those witnesses
-    on both ordinary and zero rows. Each constant uses only countably many witness pins.
+    Simultaneous translation of the stage and coordinate labels preserves the coefficient
+    restriction, the symmetry condition where imposed, and the cutoffs, and so gives all stages
+    the same pure theory. In the pure model choose one realizing tuple for each realizable pure
+    matrix and type list. Glue the corresponding extensions of the constants on a separate last letter
+    for each tuple of names, on the ordinary extensions and, where there are zero arrows, on the zero
+    extensions; with equivariance imposed, equivariance is preserved separately on each last-letter
+    sector. Each constant uses only countably many different witness pins, whose union pins it;
+    with truncations the countably many cutoff bounds have a bounded supremum. A loop labelled by
+    that letter realizes all of the named assignments simultaneously. This gives the
+    possible-witness direction; pure homogeneity gives the converse.
 - id: finite-intervals
   holds: [forcing-possibilism]
   choice: uses
   writeup: paired-stages-with-zero-arrows
   text: >-
     With one individual the three closed ordinal thresholds bound the benchmark.
-    Full current rows give an infinite carrier a countable power-closed subset above it.
+    Full actual extensions give an infinite carrier a countable power-closed subset above it.
     Every remaining small Boolean algebra is finite and is represented below a finite
     union of the isolated zero-arrow addresses.
-- id: strict-modal-implications
-  fails: [five-implies-two-hat-necessity, two-hat-implies-nd-necessity]
-  choice: free
-  writeup: paired-stages-with-zero-arrows
-  text: >-
-    Give both stage propositions and the pin-omission tester full rows on the zero
-    arrows. An ordinary empty-word guard can only be recovered by ordinary composition.
-    The doublet inclusion and returns of the integer-stage proof then refute the
-    respective converses. The 5-Barcan theorem applies to the universal pin-omission
-    tester as an equality of whole proposition entities.
 - id: barcan-failure
   fails: [barcan-t]
   choice: free
@@ -86,6 +123,6 @@ arguments:
   text: >-
     Every relational type has continuum many rigid labels testing the target stage,
     with all relations on these labels and all their powers represented by target-only
-    rows at every stage. One individual cannot support a real number structure.
-    Full current rows also make every actual real number structure standard and
+    extensions at every stage. One individual cannot support a real number structure.
+    Full actual extensions also make every actual real number structure standard and
     supply every unrestricted second-order relation on its numbers and reals.

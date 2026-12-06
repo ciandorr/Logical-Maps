@@ -21,18 +21,25 @@ references:
 - paper: bounds-of-possibility
   role: background
   locator: Appendix D, hats and Barcan for 5-necessity.
-definition: >-
-  At integer stage $n$ each integer-labelled coordinate has pairs indexed by the
-  countable ordinals, and precisely the coordinates at most $n$ have a singleton.
-  There is one actual individual. At resolution $\alpha$ the earlier paired sites
-  are separate cells and all remaining sites in a coordinate form one tail cell.
-  Coefficients preserve the partitions in the nonexpansive sense at every resolution
-  and either fix each ordinary pair pointwise or collapse it. Decorate each map with
-  a free-monoid word and a cutoff $\gamma\le\omega_1$; bounded cutoffs require the
-  coefficient to be constant on each source cell at that resolution. Compose by
-  minimum of cutoffs. A countable site pin and the cutoff up to one countable
-  bound determine the rows at arrows with common target and word. Evaluate at zero.
-  Give the sole propositional name its last-letter interpretation.
+# Moved 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr) into the group integer-stages, formed from
+# paired-integer-stages and integer-stages-with-new-markers; its settings were renamed to the new parameters.
+group: integer-stages
+settings:
+  coordinates: doublets-and-singletons
+  individuals: one-individual
+  arrows: truncations
+  words: free-words
+  pins: countable
+  equivariance: none
+  sigma: glued-name
+purpose: >-
+  Combines the fix-or-collapse arrows of [[fixed-or-collapsed-pairs]], over a single individual,
+  with nonexpansive truncations like those of [[truncation-words]]: necessary Atomicity, Tame
+  Rigidity, both rigid powers and Mathematical Possibilism hold, every truth is 5-necessary, both
+  intermediate separations stay strict, and Boolean completeness and Barcan at $t$ fail.
+# Joined the group paired-integer-stages on 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr):
+# its definition is the group's at these settings; its Logical Necessity argument and its two
+# singleton tests are now the group's shared arguments logical-necessity and modal-separations.
 arguments:
 - id: atomicity-and-completeness
   holds: [necessary-atomicity-r, necessary-countable-boolean-completeness-r]
@@ -42,13 +49,12 @@ arguments:
   text: >-
     A bounded cutoff is isolated by its exact value and one site per cell across
     the countably many coordinates. Truncating above a countable pin preserves that
-    pin and gives a bounded arrow witnessing the same nonempty row. Countable joins
+    pin and gives a bounded arrow witnessing the same nonempty extension. Countable joins
     use unions of pins and suprema of bounds. Alternating cofinally along the
     truncations cannot be the truth table of a join. The singleton atom of a
     constant-per-coordinate cutoff-zero arrow splits after that arrow.
 - id: all-truths-five
   holds: [necessary-truth-implies-five-necessity]
-  fails: [five-implies-two-hat-necessity, two-hat-implies-nd-necessity]
   choice: uses
   writeup: truncated-paired-stages
   text: >-
@@ -64,10 +70,10 @@ arguments:
   choice: uses
   writeup: truncated-paired-stages
   text: >-
-    For a weakly rigid relation the row at every isolated arrow is the image of
-    its current extension, since a tester may restrict just that row. An idempotent
+    For a weakly rigid relation the extension at every isolated arrow is the image of
+    its actual extension, since a tester may restrict just that extension. An idempotent
     truncation above the pin therefore fixes every member of the extension.
-    All rows are exact images by precomposing with this truncation, and the same
+    All extensions are exact images by precomposing with this truncation, and the same
     construction on any subset of the extension gives a rigid subrelation.
     Taking inverse images lifts each member of either power at every arrow.
 - id: mathematical-possibilism
@@ -89,11 +95,5 @@ arguments:
     At relational counting types numeral denotations form exactly the local natural
     numbers and transport bijectively. For analysis use the codes indexed by subsets
     of the integer target labels, whose relations and represented powers have exact-image
-    rows at every arrow. Full current subsets and graphs give the ordinary guarded
+    extensions at every arrow. Full current subsets and graphs give the ordinary guarded
     sentence theories; target-specific well-orders give Modal Well-Ordering.
-- id: signature
-  holds: [logical-necessity-r]
-  choice: uses
-  writeup: truncated-paired-stages
-  text: >-
-    Translate stages and coordinate labels simultaneously for pure homogeneity. The free word letters realize the chosen witnesses for all satisfiable pure matrices at the name; their countable family has a common countable support and bounded supremum of cutoff bounds.

@@ -16,15 +16,15 @@ sources:
 source_names:
 - Codex via Kodsi, 27 Nov
 proof: >-
-  Let $a$ be a true strong proposition and $X$ a self-atom of any relational
-  type. Both $a$ and the proposition that $X$ is instantiated differ from
-  bottom. Propositional ND preserves these differences at every successor.
-  Suppose a tester $Y$ splits $X$ somewhere. There are continuations
-  instantiating $X\land Y$ and $X\land\neg Y$, respectively. At each $X$ is
-  an atom by selfhood, so the first continuation satisfies $X\le Y$ and the
-  second satisfies $X\le\neg Y$. Each order judgment persists to a further
-  continuation where $a$ is true. Since $X$ remains nonzero, these two
-  continuations disagree on $X\le Y$. At the place where $Y$ was chosen,
-  the transported strong $a$ decides that very proposition. This contradiction
-  proves strong atomhood. In particular the result applies under Gallin
-  Extensional Comprehension by its recorded implications to ND and Strong Actuality.
+  Let $a$ be a true strong atom and $X$ a self-atom of a relational type. Since
+  $a\ne\bot$ and $\exists X\ne\bot$, ND at type $t$ makes both necessary: necessarily
+  $\Diamond a$ and $X\ne\bot$. Suppose that possibly some $Y$ has $X\land Y\ne\bot$
+  and $X\land\neg Y\ne\bot$, and take a world where this is so. There it is possible that $X\land Y$ is
+  instantiated; then $X$ is instantiated, hence an atom, so $X\le Y$, which, being an
+  identity, is necessary; and $\Diamond a$. So, by 4, it is possible there that $a$
+  and $X\le Y$. Likewise it is possible there that $a$ and $X\le\neg Y$, and so, as
+  $X\ne\bot$, that $a$ and $X\not\le Y$. But by 4, $a$ is still a strong atom there, so
+  it entails either the proposition that $X\le Y$ or its negation, a contradiction.
+  Hence necessarily $X$ decides every $Y$, and $X$ is a strong atom. In
+  particular the result applies under Gallin Extensional Comprehension, by its recorded
+  implications to ND and Strong Actuality.

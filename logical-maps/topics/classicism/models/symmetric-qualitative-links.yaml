@@ -21,11 +21,16 @@ references:
 # migration: the definition is the old description's first paragraph, then the notes' interpretation
 # of Σ, in which "described above" becomes ", the symmetry group", the Actuality witness of the
 # argument below.
+purpose: >-
+  Dorr's answer to the question [[symmetric-two-object-unpinned]] leaves open: Boolean
+  Completeness, □BF at $e$ and □Actuality hold, with Weak Rigid Comprehension, while Rigid
+  Comprehension fails inside a qualitative fibre.
 group: symmetric-ideally-full
 # migration (2 October): the old definition is the group's, completed by these settings: `construction`
 # is its first paragraph, verbatim; its interpretation of Σ is one of the group's values.
 # migration (3 October): recorded at the group's defaults, Σ top and the base as the individuals; Σ true atom, until then the record's, is now a variant.
 settings:
+  frame: finite-pins
   construction: >-
     A symmetric ideally-full intensional action model over one object whose individuals carry
     qualitative structure. The domain is the disjoint union of points, of two companions for each
@@ -39,6 +44,16 @@ settings:
   individuals: base
   sigma: top
 meets:
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
+  # independent-pair.
+  independent-pair: >-
+    With $0,1$ the distinguished pair and $m$ another point: $p$ the symmetry group, the arrows with
+    $h0\ne h1$, and $q:=\{h:h0=hm\}$, symmetric and pinned down by $\{0,m\}$, disjoint from $p$
+    since only collapsers are non-injective. By the draft's extension step (as for
+    separable-collapses) there are collapsers $k$ merging $0,1,m$, $k'$ merging $0,1$ but not $m$,
+    and $l'$ with $l'0=l'1=0$ and $l'm=m$. A composite with a collapser is one, so $k\cdot p=k'\cdot
+    p=l'\cdot p=\varnothing$, while $1\in k\cdot q\setminus k'\cdot q$; and with $l:=1$, $l'\cdot
+    q=\{j:j0=jm\}=q=l\cdot q$ while $l\cdot p=p\ne\varnothing$.
   finitely-pinned-domains: >-
     The domains hold every symmetric intension pinned down by a finite set (finite-pinning), and
     every entity in them is one.

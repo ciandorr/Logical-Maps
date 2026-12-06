@@ -56,10 +56,13 @@ papers:
   note: Work in progress. No PDF is copied into the topic or its downloads.
 - id: goodsell-arithmetic-necessary
   title: Arithmetic is Necessary
-  citation: Goodsell, Zachary William Lee. Arithmetic is Necessary. Draft dated 5 June 2024, 28 pages. Derives
+  citation: Goodsell, Zachary (2024). Arithmetic is Necessary. Journal of Philosophical Logic 53(4), pp. 1145–1159.
+    DOI 10.1007/s10992-024-09760-9. Imported from the draft dated 5 June 2024, 28 pages. Derives
     the necessity of arithmetic in the logic HKC (H plus K plus Countable Boolean Completeness) and shows
     that Boolean Completeness is inconsistent with the maximalization of any recursively enumerable extension
-    of HK consistent with I, answering the question of Classicism, §2.6. Locators refer to this draft.
+    of HK consistent with I, answering the question of Classicism, §2.6. Locators still refer to the draft's
+    pages and numbering, pending a check against the published version.
+  url: https://doi.org/10.1007/s10992-024-09760-9
 - id: bacon-2024-book
   title: A Philosophical Introduction to Higher-Order Logics
   citation: 'Bacon, Andrew (2024). A Philosophical Introduction to Higher-Order Logics. Routledge. DOI

@@ -1,0 +1,33 @@
+id: boolean-completeness-without-actuality
+name: A model of Boolean Completeness without Actuality
+certificate:
+  source_id: bacon-dorr-classicism
+  produced_by: Andrew Bacon and Cian Dorr (the conjecture)
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 4 December 2026
+  checked_by: []
+  date: '2026-12-04'
+  lean: stated
+sources:
+- Andrew Bacon and Cian Dorr, Classicism, draft of 16 May 2023, n. 33, p. 26.
+source_names:
+- Classicism
+references:
+- paper: bacon-dorr-classicism
+  role: origin
+  locator: n. 33, p. 26
+  note: '“We conjecture that the combination of Boolean Completeness and the negation of Actuality is
+    consistent in Classicism, although we do not have a proof.”'
+definition: >-
+  Any model of C in which Boolean Completeness holds at every relational type and Actuality fails. The
+  source gives no construction: the record states the conjecture that such a model exists.
+construction:
+  standing: conjectured
+  text: Conjectured by Bacon and Dorr, Classicism n. 33, without a construction.
+arguments:
+- holds: [boolean-completeness-r]
+  fails: [actuality]
+  text: The conjectured verdicts, by definition.
+notes: >-
+  Resolved by Cian Dorr's symmetric ideally-full models, [[symmetric-all-surjections]] first among them
+  (Boolean Completeness does not imply Rigid Comprehension, draft of 30 July 2026), in which Boolean
+  Completeness holds at every relational type while Actuality and Rigid Comprehension fail.

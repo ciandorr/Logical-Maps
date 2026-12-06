@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Two other OpenAI Codex (GPT-6) researchers independently reviewed the target monoid, the atom and hull arguments, and the failure of Tame Rigidity.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - Cian Dorr, Boolean Completeness does not imply Rigid Comprehension, Definition 39 and Propositions 40–41, for the two-object construction and the original separation.
 - GPT-6 Astra (OpenAI), prompted by Cian Dorr, 11 October 2026, propositional failure of Tame Rigidity in the singleton-individuals variant.
@@ -20,12 +20,33 @@ references:
 - paper: dorr-bc-not-rc
   role: background
   locator: Definition 39, p. 19, Propositions 40–41, p. 20, and Remark 42, p. 21
+purpose: >-
+  Varies [[symmetric-two-object-unpinned]] by allowing only finite-image nonunits at the target,
+  which restores the necessary self-atom bridge while keeping the positive necessary claims at
+  both sites.
 group: symmetric-ideally-full
 settings:
-  construction: Two copies of the natural numbers. The loops at the first object are all permutations. Every function is an entrance to the second object, which has no arrows back. The loops at the second object are all permutations and all functions with finite image. Both symmetry groups are the permutations. Use finite pins at the first object and the improper ideal at the second. Evaluate at the identity of the first object.
+  frame: finite-pins
+  construction: >-
+    Two copies of the natural numbers. The loops at the first object are all permutations. Every
+    function is an entrance to the second object, which has no arrows back. The loops at the
+    second object are all permutations and all functions with finite image. Both symmetry groups
+    are the permutations. Use finite pins at the first object and the improper ideal at the
+    second. Evaluate at the identity of the first object. It changes only the target loops of
+    [[symmetric-two-object-unpinned]], which allows every function there.
   individuals: base
   sigma: top
 meets:
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
+  # independent-pair.
+  independent-pair: >-
+    For four points $a,b,c,d$: $p:=\{h:ha=hb=hc\ne hd\}$ and $q:=\{h:ha=hc=hd\ne hb\}$, among the
+    arrows out of the evaluation object, are symmetric (a symmetry is injective), pinned down by
+    $\{a,b,c,d\}$, and disjoint. With $k:=l:=1$, $k':=\sigma$ exchanging $a,b$ and $l':=\tau$
+    exchanging $c,d$: $j\circ\sigma\in p$ iff $j\in p$, so $\sigma\cdot p=p$, while
+    $h\circ\sigma\notin q$ for $h\in q$, so $\sigma\cdot q\ne q$; likewise $\tau\cdot q=q$ and
+    $\tau\cdot p\ne p$. $\sigma,\tau$ are permutations, loops at the first object, and functions
+    with either pattern are entrances to the second object.
   actuality-contingent: The true scalar consisting of the permutation arrows is false at every entrance.
   hull-conditions: For an entrance arbitrary functions splice on compatible finite prescriptions. The permutation loops are separated by the empty pin. A permutation fixing any finite pin can move the remainder of any finite set away from another finite set.
 arguments:
@@ -39,7 +60,7 @@ arguments:
     arrow is fixed by a finite-image endomap of its target. At an entrance
     one can fix the image of the finite pin of the relation instead.
     Thus every relation with a tuple on one of those arrows has a transport
-    instantiated on the identity row and also on a nonunit row. The
+    instantiated on the actual extension and also on a nonunit extension. The
     permutation-only scalar splits that transport. A self-atom has support
     only over units, where transport is invertible, so it is strong.
 - id: comprehension
@@ -51,7 +72,7 @@ arguments:
     arbitrary unions of symmetric profiles are symmetric. Thus both
     objects satisfy Boolean Completeness and Actuality, giving Weak Rigid
     Comprehension. At the lower object keep the given extension on
-    permutations and put empty rows at entrances for an inextensible
+    permutations and put empty extensions at entrances for an inextensible
     coextension. At the upper object the exact direct image of the given
     extension gives even a rigid coextension.
 - id: untamed

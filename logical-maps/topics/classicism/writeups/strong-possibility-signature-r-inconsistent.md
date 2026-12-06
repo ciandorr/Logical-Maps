@@ -1,450 +1,149 @@
 # Strong Possibility (signature Σ) ⇒ ⊥
 
-## The same pair works in every signature
-
-Let $D=\Diamond_{\ne}$ and let $K$ say that any two distinct individuals can become permanently distinct. For every admitted free signature $\Sigma$, the two closed pure sentences $K$ and $H(K)$ satisfy
-
+For every signature $\Sigma$, [[strong-possibility-signature-r|Strong Possibility (signature Σ)]]
+is inconsistent with $\operatorname{Max}(\mathsf C(\Sigma))$ ([[maximalization]]); with $\Sigma$
+empty this is the inconsistency of [[strong-possibility-r|Strong Possibility (pure)]]. Write
 $$
-\begin{aligned}
-&\mathrm{Max}(C_\Sigma)+K \text{ is consistent},\\
-&\mathrm{Max}(C_\Sigma)+H(K) \text{ is consistent},\\
-&C_\Sigma\vdash DK\to K,\qquad C_\Sigma\vdash D H(K)\to\neg K.
-\end{aligned}
+\Box_{\ne}p:=\exists q\,.\,q\land\Box(\Diamond q\to p),\qquad
+\Diamond_{\ne}p:=\neg\Box_{\ne}\neg p\;\leftrightarrow\;\forall q\,.\,q\to\Diamond(p\land\Diamond q).
 $$
+So $p$ is $\Diamond_{\ne}$-possible when, whatever truth $q$ you pick, you can go to a $p$-world
+and come back to a $q$-world from there. Call $q$ the *guard*. Strong Possibility asks this of
+every closed sentence consistent with $\operatorname{Max}(\mathsf C(\Sigma))$; Maximalism alone
+gives only $\Diamond P$. An explicit model of $\operatorname{Max}(\mathsf C(\Sigma))$ would satisfy
+it ([[explicit-model-initial-and-strong-possibility]]), and there is none
+([[separation-rules-out-explicit-models]]); but the inconsistency of Strong Possibility is the
+stronger result.
 
-The first consistency claim uses a root where distinct names can stay apart. The second uses a different root where two representatives of each name merge on every proper exit. There a unary operator and its Russell tester satisfy $H(K)$. At a proposed SP world, the two consistency claims give $DK$ and $D H(K)$. The first return preserves a chosen pair's distinctness. For the second, a tester $F$ rejects its own assigned output $d_b$, and the guard $K\land\neg F(d_b)$ would have to return through a world satisfying $H(K)$. Its return would force both $F(d_b)$ and $\neg F(d_b)$. The two implications therefore give $K$ and $\neg K$ at the proposed SP world. [Full proof](strong-possibility-r-inconsistent.md#unary-proof) · [Passage to arbitrary signatures](strong-possibility-r-inconsistent.md#unary-signatures) · [Four-page PDF](../sources/strong-possibility-inconsistency.pdf) · [Lean certificates](strong-possibility-r-inconsistent.md#lean-verification)
+This needs more than [[separation-rules-out-explicit-models]] did, since Strong Possibility has no infinitary rule to call on. In place of the rule it uses models of Maximalism in which every entity is *described* by a closed term everywhere except at one world. We give the argument for Classicism, and say at the end what an extension of Classicism would have to supply.
 
-An earlier proof gives another uniform pair of pure sentences. One is propositional Atomlessness. The other uses a six-place relation on individuals to test the Russell–Myhill collision. Each has an ordinary Maximalist witness interpreting the given signature. [Earlier uniform pair](strong-possibility-r-inconsistent.md#uniform-pair) · [Interpretation of all signature constants](strong-possibility-r-inconsistent.md#extension-to-an-arbitrary-free-signature)
+## The shape of the argument
 
-The full proof is by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. Independent GPT-6 researchers checked the interpretation of all individual and higher-type names and the use of both same-signature Maximalist models. The following argument is the earlier proof for higher-order signatures.
+Let $Q$ be a closed pure term of type $(tt)t$ with the [[separation-property|separation property]] for Classicism in every signature, such as the term of [[parameter-free-separation]]. Its Russell–Myhill property $R_Q$ and the theorem (RM) are those of [[russell-myhill-theorem]].
 
-## The November 22 argument
+The plan is to find a closed sentence $J$ and two closed sentences $\Psi_J$ and $\Psi_{\neg J}$, all pure, with two properties:
 
-The question of the consistency of Strong Possibility is raised at the end of *Classicism*.  This conjecture was added on 22 November 2026, as a site for the proof below, which shows that it holds for a broad range of signatures Σ. Essentially: classicism forces a Russell–Myhill collision, and different
-maximalist models can place its witness differently. Claude Fable 5.2
-(Anthropic), prompted by Cian Dorr, found the sentences and the models and
-wrote the proofs below, 21–22 November 2026. Cian Dorr checked the argument on 25 November 2026. The November 22 argument was recorded with mathematical verification.
+1. **Each of $\Psi_J$, $\Psi_{\neg J}$ is consistent with $\operatorname{Max}(\mathsf C(\Sigma))$.** Then Strong Possibility gives both $\Diamond_{\ne}\Psi_J$ and $\Diamond_{\ne}\Psi_{\neg J}$.
+2. **$\vdash\Diamond_{\ne}\Psi_J\to\neg J$, and likewise $\vdash\Diamond_{\ne}\Psi_{\neg J}\to J$.** Together with the first property, these give $\neg J$ and $J$.
 
-**Scope of the earlier proof.** It applies when $\Sigma$ has a constant of type
-$\beta_1\cdots\beta_n t$, with some $\beta_i\ne e$.  The new proof also covers first-order signatures, whose constants are individual constants, propositional constants or predicates of individuals.
+Ordinary possibility could never do this, since $\Diamond\Psi_J\land\Diamond\Psi_{\neg J}$ is harmless. The contradiction uses the guard: we pick, as the truth to be restored, one that $\Psi_J$ makes it impossible to restore.
 
-The Appendix below proves an easier version of the theorem, which requires a constant of type $\beta_1\cdots\beta_n t$ where some $\beta_i$ itself has an argument of a type other than $e$: for instance $\beta_i=t\to t$, but not $\beta_i=et$.
-
-## The theorem
-
-**Theorem.** Suppose $\Sigma$ has a constant $c$ of type
-$\beta_1\cdots\beta_n t$ with some $\beta_i\ne e$. Then there are closed
-sentences $E_1$, $E_2$ of $\mathcal L(\Sigma)$, each an existential closure
-of a conjunction of identity and distinctness claims, such that
-
-1. C($\Sigma$) proves $E_1\lor E_2$;
-2. Maximalism (signature Σ) is consistent with $\neg E_1$, and with
-   $\neg E_2$;
-3. C proves $E_i\to\Box_{\ne}E_i$ for $i=1,2$.
-
-Hence Strong Possibility (signature Σ) is inconsistent for such $\Sigma$:
-by 2 it gives $\Diamond_{\ne}\neg E_1$ and $\Diamond_{\ne}\neg E_2$, by 3 it
-gives $\neg E_1$ and $\neg E_2$, contradicting 1.
-
-The models are members of coalesced-definable-root-signature, and the
-notation is that of its write-up: a root entity is $(E,u)$, with root
-extension $E$ and descriptor $u$, a closed term determined up to provable
-identity. Write $u\equiv u'$ for provable identity in C($\Sigma^{+}$), and
-$[u]$ for the class of $u$. A root proposition is a pair $(b,[v])$ of a
-truth value at the identity and a class of closed sentences. A *root
-operator* is a root entity $F=(E',u)$ of type $t\to t$; $E'$ is a set of
-root propositions, and $Fp$ is the root proposition
-$([p\in E'],[uv])$ for $p=(b,[v])$. A root proposition is *true* or *false*
-according to its truth value, and a closed sentence is true or false in a
-model according to the root proposition it denotes.
-
-## A free operator on propositions
-
-Write $\beta_i=\bar\zeta\thinspace t$ and define the closed term
-
+For a closed sentence $J$, put
 $$
-r:=\lambda x^t\thinspace .\thinspace \exists\bar w\thinspace \bar w'\thinspace .\thinspace c[\bar w,\ \lambda\bar
-z^{\bar\zeta}\thinspace .\thinspace x,\ \bar w'],
+\Psi_J\coloneqq\forall F^{tt}\,.\,QF=QR_Q\to\Box\bigl(J\to F(QR_Q)\bigr).
 $$
 
-of type $t\to t$, where $\bar w$, $\bar w'$ have the types of the arguments
-of $c$ before and after position $i$. The map $x\mapsto\lambda\bar z\thinspace .\thinspace x$ is
-injective on root propositions. It sends $(b,[v])$ to the root entity with
-descriptor $\lambda\bar z\thinspace .\thinspace v$ whose root extension is everything if $b$
-is true and empty if not. Different truth values give different root
-extensions, the root domains being nonempty. Different classes give
-different descriptors: if $\lambda\bar z\thinspace .\thinspace v\equiv\lambda\bar z\thinspace .\thinspace v'$,
-applying both sides to closed terms of the types $\bar\zeta$ gives $v\equiv v'$. So for **any**
-set $R$ of root propositions there is a choice of the root extension of
-$c$, namely the tuples whose member at position $i$ is the image of a member of $R$,
-for which
-
-$$
-r\thinspace p\ \text{ is the root proposition }\ ([p\in R],\thinspace [rv])\qquad
-\text{for every root proposition }p=(b,[v]).\tag{1}
-$$
-
-Call this member of the family the model with $R$. Each is a model of
-Maximalism (signature Σ). A closed sentence $v$ denotes a root proposition
-with descriptor $v$ in all of them; only its truth value depends on $R$.
-
-To show that two closed sentences are not provably identical it suffices to
-find an $R$ for which they differ in truth value. Below,
-"descriptors $D$" as a choice of $R$ means: all root propositions, of
-either truth value, whose descriptor is in $D$.
-
-## Pairing, and the term $Q$
-
-Define
-
-$$
-\langle x,y\rangle:=r(rx)\land r(\neg ry),\qquad
-Q:=\lambda f^{t\to t}\thinspace .\thinspace \forall p\thinspace .\thinspace r(rp)\to r\langle p,fp\rangle,\qquad
-\rho:=\lambda x^t\thinspace .\thinspace \exists F^{t\to t}\thinspace .\thinspace x=QF\land\neg Fx.
-$$
-
-Let $\mathcal P$, $\mathcal N$, $\Pi$ be the sets of classes of closed
-sentences of the forms $rv$, $\neg rw$ and $\langle x,y\rangle$.
-
-**Lemma 1.** (i) $rv\equiv rv'$ only if $v\equiv v'$. (ii) $\mathcal P$,
-$\mathcal N$, $\Pi$ are pairwise disjoint. (iii) $\langle x,y\rangle\equiv\langle x',y'\rangle$ only if $x\equiv x'$ and $y\equiv y'$.
-
-*Proof.* (i) $R$ := descriptors $\lbrace [v]\rbrace$: $rv$ is true, and $rv'$ is true
-only if $v'\equiv v$. (ii) $R$ := everything: $rv$ and $\langle x,y\rangle$ are true and $\neg rw$ is false. $R$ := descriptors $\lbrace [v]\rbrace$:
-$rv$ is true, while $\langle x,y\rangle$ would need both $rx\equiv v$ and
-$\neg ry\equiv v$. That is impossible: $rx\equiv\neg ry$ would put a class
-in both $\mathcal P$ and $\mathcal N$, which the first choice of $R$ ruled
-out. (iii) $R$ := descriptors
-$\lbrace [rx]\rbrace \cup\mathcal N$: $\langle x,y\rangle$ is true, and $\langle x',y'\rangle$ is true only if $rx'\equiv rx$, so $x'\equiv x$ by (i). $R$ :=
-descriptors $\mathcal P\cup\lbrace [\neg ry]\rbrace$: likewise $\neg ry'\equiv\neg ry$,
-so $y'\equiv y$. $\square$
-
-**Lemma 2.** For closed $u$ of type $t\to t$: $[Qu]$ is not in
-$\mathcal P\cup\mathcal N\cup\Pi$ and is not $[\top]$. $[\top]$ is not in
-$\mathcal P\cup\mathcal N\cup\Pi$.
-
-*Proof.* Three choices of $R$.
-
-- $R$ := nothing. $Qu$ and $\top$ are true, $rv$ and $\langle x,y\rangle$
-  false. So $[Qu]$ and $[\top]$ are outside $\mathcal P\cup\Pi$.
-- $R$ := everything. $Qu$ and $\top$ are true, $\neg rw$ false. So they are
-  outside $\mathcal N$.
-- $R$ := descriptors $\mathcal P$. Every $r(rp)$ is true and every
-  $r\langle p,up\rangle$ false, its argument having a descriptor in $\Pi$;
-  so $Qu$ is false, while $\top$ is true. So $[Qu]\ne[\top]$. $\square$
-
-**Lemma 3.** $\rho\top$ is false in every model with $R$.
-$[\rho\top]$ is not in $\mathcal P\cup\mathcal N\cup\Pi$, is not $[\top]$,
-and is not $[Qu]$ for any closed $u$. And $\rho(Q\rho)\equiv\top$.
-
-*Proof.* $\rho\top$ says that some $F$ has $\top=QF$ and $\neg F\top$. No
-root operator $(E',u)$ has $QF=\top$, the descriptors $[Qu]$ and $[\top]$
-being different by Lemma 2. So $\rho\top$ is false in
-every model with $R$.
-
-For the separations: suppose a closed sentence $s$ is true
-in some model with $R$. If $s\equiv\rho\top$, then C($\Sigma$) proves
-$s=\rho\top$, so $s$ and $\rho\top$ denote the same root proposition in
-that model and have the same truth value there; but $\rho\top$ is false
-there. So $s\not\equiv\rho\top$. It is therefore enough to show that every
-member of each class to be excluded is true in some model with $R$:
-
-- $R$ := everything. Every $rv$ and every $\langle x,y\rangle$ is true. So
-  $[\rho\top]$ is outside $\mathcal P\cup\Pi$.
-- $R$ := nothing. Every $\neg rw$ and every $Qu$ is true (Lemma 2). So
-  $[\rho\top]$ is outside $\mathcal N$ and is no $[Qu]$.
-- $\top$ is true in every model. So $[\rho\top]\ne[\top]$.
-
-The last claim is the Russell–Myhill argument: if $\neg\rho(Q\rho)$,
-instantiating $F:=\rho$ gives $\rho(Q\rho)$; so C proves $\rho(Q\rho)$.
-$\square$
-
-**Lemma 4 (agreement).** If $Qu\equiv Qu'$ then $uv\equiv u'v$ for every
-closed sentence $v$.
-
-*Proof.* $R$ := descriptors $\mathcal P\cup\lbrace [\langle w,uw\rangle]:w\text{ closed}\rbrace$. Every $r(rp)$ is true, and for $p=(b,[w])$ the argument of
-$r\langle p,up\rangle$ has descriptor $\langle w,uw\rangle$; so $Qu$ is
-true. Then $Qu'$ is true, so for the $p$ denoted by $v$ the descriptor
-$\langle v,u'v\rangle$ is in $R$. It is not in $\mathcal P$, so it is
-$[\langle w,uw\rangle]$ for some $w$, and Lemma 1 gives $w\equiv v$ and
-$u'v\equiv uw\equiv uv$. $\square$
-
-## The sentences
-
-$$
-E_1:=\exists F\thinspace .\thinspace QF=Q\rho\land F(Q\rho)\ne\rho(Q\rho)\land F\top=\rho\top,
-$$
-
-$$
-E_2:=\exists F\thinspace .\thinspace QF=Q\rho\land F(Q\rho)\ne\rho(Q\rho)\land F\top\ne\rho\top.
-$$
-
-**C($\Sigma$) proves $E_1\lor E_2$.** By Lemma 3, $\rho(Q\rho)$: there is
-$F$ with $Q\rho=QF$ and $\neg F(Q\rho)$. So $F(Q\rho)$ and $\rho(Q\rho)$
-differ in truth value and are distinct. And $F\top=\rho\top$ or not.
-
-**C proves $E_i\to\Box_{\ne}E_i$.** Each $E_i$ is an existential closure
-of a conjunction of identity and distinctness claims, and C proves that
-identity and distinctness are $\Box_{\ne}$-necessary (Background,
-*Varieties of necessity*).
-
-So it remains to show $\neg E_1$ and $\neg E_2$ are both consistent with Maximalism (signature Σ).  We will do this by finding models.  Both will be models with $R$ for appropriate choices of $R$.
-
-## The two models
-
-By Lemmas 2 and 3, $[\top]$, $[Q\rho]$ and $[\rho\top]$ are three
-different classes outside $\mathcal P\cup\mathcal N\cup\Pi$.
-
-For a set $\mathcal V$ of classes and a set $R_0$ of root propositions
-whose descriptors are not in $\mathcal P\cup\mathcal N\cup\Pi$, let
-$R(\mathcal V,R_0)$ consist of
-
-- $(\text{true},d)$ for every $d\in\mathcal P\cup\mathcal N\cup\Pi$;
-- $(\text{false},[\langle x,y\rangle])$ whenever $[x]\notin\mathcal V$;
-- the members of $R_0$.
-
-This is well defined by Lemma 1.
-
-**Observation.** A root proposition with descriptor in $\mathcal P\cup\mathcal N$ is in $R(\mathcal V,R_0)$ iff its value is true. One with
-descriptor $[\langle x,y\rangle]\in\Pi$ is in it iff its value is true or
-$[x]\notin\mathcal V$. A root
-proposition whose descriptor is not in $\mathcal P\cup\mathcal N\cup\Pi$
-is in $R(\mathcal V,R_0)$ iff it is in $R_0$. The first two clauses only
-add root propositions with descriptors in $\mathcal P\cup\mathcal N\cup\Pi$, and $R_0$ only adds ones with descriptors outside it. So, for instance,
-$(\text{false},[\top])$, $(\text{false},[\rho\top])$ and
-$(\text{true},[Q\rho])$ are in $R$ only if they are in $R_0$.
-
-**Lemma 5.** In the model with $R=R(\mathcal V,R_0)$, for every root
-operator $F$:
-
-$$
-QF\text{ is true}\iff Fp\notin R\text{ for every }p\in
-R\text{ whose descriptor is in }\mathcal V.
-$$
-
-*Proof.* Let $p=(b,[v])$ and $F=(E',u)$. By (1), $rp=([p\in R],[rv])$,
-which is in $R$ iff $p\in R$, a class in $\mathcal P$ being in $R$ only
-with the value true. So $r(rp)$ is true iff $p\in R$. Suppose $p\in R$ and
-let $z:=Fp$. Then $\neg rz=([z\notin R],[\neg r(uv)])$, in $R$ iff
-$z\notin R$. So $\langle p,z\rangle$ is the root proposition with
-descriptor $\langle v,uv\rangle$ that is true iff $z\notin R$, and it is in
-$R$ iff $z\notin R$ or $[v]\notin\mathcal V$. $\square$
-
-Let $c_\top:=(\text{true},[\top])$ and $e:=(\text{true},[\rho\top])$.
-
-- **Model A:** $\mathcal V:=\lbrace [\top]\rbrace$, $R_0:=\lbrace c_\top,\ e\rbrace$.
-- **Model B:** $\mathcal V:=\lbrace [\top],[Q\rho]\rbrace$,
-  $R_0:=\lbrace c_\top,\ e,\ a\rbrace$ with $a:=(\text{false},[Q\rho])$.
-
-Let $P$ be the root extension of $\rho$. A root proposition is in $P$ iff
-it is $QF$ for some root operator $F=(E',u)$ whose $E'$ omits it; its
-descriptor is then $[Qu]$. So $c_\top\notin P$, and $\rho\top$ denotes
-$(\text{false},[\rho\top])$.
-
-Call a root operator $F = (E',u)$ $\rho$-like if $Qu\equiv Q\rho$. A $\rho$-like $F$ has
-$F c_\top=([c_\top\in E'],[\rho\top])$, by Lemma 4 with $v:=\top$. It has
-$Fp=([p\in E'],[\top])$ for any $p$ with descriptor $Q\rho$, by Lemma 4 with
-$v:=Q\rho$, which gives $u(Q\rho)\equiv\rho(Q\rho)$, together with
-$\rho(Q\rho)\equiv\top$ from Lemma 3. And $QF=Q\rho$
-iff $F$ is $\rho$-like and $QF$, $Q\rho$ have the same truth value.
-
-**Model A.** The only member of $R$ with descriptor in $\mathcal V$ is
-$c_\top$. For $\rho$-like $F$, $Fc_\top\in R$ iff $c_\top\in E'$, since $e$
-is in $R$ and, by the Observation, $(\text{false},[\rho\top])$ is not. So by Lemma 5
-
-$$
-QF\text{ is true}\iff c_\top\notin E'\qquad(F\ \rho\text{-like}).
-$$
-
-- $Q\rho$ is true, since $c_\top\notin P$; it denotes
-  $a':=(\text{true},[Q\rho])$.
-- $a'\in P$: take $F:=(\emptyset,\rho)$.
-- If $QF=Q\rho$, then $F$ is $\rho$-like and $c_\top\notin E'$, so
-  $F\top=(\text{false},[\rho\top])=\rho\top$.
-
-So no $F$ witnesses $E_2$: **$E_2$ fails and $E_1$ holds.**
-
-**Model B.** The members of $R$ with descriptor in $\mathcal V$ are
-$c_\top$ and $a$. For $\rho$-like $F$, $Fc_\top\in R$ iff $c_\top\in E'$ as
-before, and $Fa=([a\in E'],[\top])$ is in $R$ iff $a\in E'$, since $c_\top$
-is in $R$ and, by the Observation, $(\text{false},[\top])$ is not. So
-
-$$
-QF\text{ is true}\iff c_\top\notin E'\text{ and }a\notin E'\qquad(F\ \rho\text{-like}).
-$$
-
-- $a\in P$: take $F:=(\lbrace c_\top\rbrace,\rho)$. Then $QF$ is false, so it is the
-  proposition $a$, and $a\notin\lbrace c_\top\rbrace$.
-- Hence $Q\rho$ is false and denotes $a$. Nothing is circular: $a$ was
-  defined as a pair before $R$ was chosen.
-- $\rho a=(\text{true},[\top])$, since $a\in P$.
-- Let $QF=Q\rho$ and $F(Q\rho)\ne\rho(Q\rho)$. Then $F$ is $\rho$-like and
-  $QF$ is false, so $c_\top\in E'$ or $a\in E'$. And
-  $Fa=([a\in E'],[\top])$ differs from $\rho a$, so $a\notin E'$. Hence
-  $c_\top\in E'$, and $F\top=(\text{true},[\rho\top])\ne\rho\top$.
-
-So no $F$ witnesses $E_1$: **$E_1$ fails and $E_2$ holds.**
-
-This proves the Theorem.
-
-## Remarks
-
-- In a model of Maximalism (signature Σ) where $E_i$ holds with witness
-  $F$, the conjunction $q$ of the distinctness conjuncts of $E_i$ is a true
-  proposition that no closed sentence denotes. Suppose a closed sentence $s$
-  denoted it. Then $\Box(\Diamond s\to E_i)$ holds in the model. If
-  $\Diamond s\land\neg E_i$ were consistent with C($\Sigma$), Maximalism
-  would make it possible there, and at a world where it holds, $\Diamond s$
-  would give $E_i$. So C($\Sigma$) proves $\Diamond s\to E_i$. But $s$ is
-  consistent, being true in this model, so Maximalism proves $\Diamond s$,
-  and hence $E_i$. That contradicts the model of Maximalism in which $E_i$
-  fails. If a closed term $u$ denoted $F$, the distinctness conjuncts of $E_i$ at
-  $u$ would name $q$. So for these signatures every model of Maximalism has
-  a proposition, and an entity of type $t\to t$, that no closed term
-  denotes.
-- No model of C($\Sigma$) embeds, by an injective homomorphism for all term
-  operations, into elementary extensions of both Model A and Model B: such
-  an embedding preserves $E_1$ and $E_2$, and one of them holds in the
-  source.
-- When the constant has an argument whose type itself takes a relational
-  argument, the root extension of the constant controls $Q$ on whole
-  operators and not only one argument at a time, and a shorter argument
-  with a unique twin is available. It is in the Appendix.
-
-## First-order signatures
-
-For individual constants, propositional constants and predicates of individuals, the preceding argument lacks a freely choosable root extension on relational arguments. The [six-place construction](strong-possibility-r-inconsistent.md#the-closed-terms) uses only pure terms and supplies the missing case.
-
-## Appendix: constants with a higher-order argument
-
-This was the first case proved. It uses a different term $Q$, with $\rho$,
-$E_1$ and $E_2$ defined from it as in the main text.
-
-### A closed term of type $(t\to t)\to t$
-
-Suppose the constant $c$ has type $\beta_1\cdots\beta_n t$ and one argument
-type $\beta_i$ is $\alpha_1\cdots\alpha_m t$ with some $\alpha_j\ne e$. Write
-$\alpha_j=\gamma_1\cdots\gamma_l t$ and define closed terms of
-$\mathcal L(\Sigma)$:
-
-$$
-h:=\lambda y^{\alpha_j}\thinspace .\thinspace \exists\bar z^{\bar\gamma}\thinspace .\thinspace y[\bar z],\qquad
-G:=\lambda F^{t\to t}\thinspace .\thinspace \lambda\bar x^{\bar\alpha}\thinspace .\thinspace F(h\thinspace x_j),\qquad
-Q:=\lambda F^{t\to t}\thinspace .\thinspace \exists\bar w\thinspace \bar w'\thinspace .\thinspace c[\bar w,\thinspace GF,\thinspace \bar w'],
-$$
-
-where $\bar w$ and $\bar w'$ have the types of the arguments of $c$ before
-and after position $i$. (If $l=0$, $h$ is $\lambda y\thinspace .\thinspace y$.) So $G$ has type
-$(t\to t)\to\beta_i$ and $Q$ has type $(t\to t)\to t$. When $c$ itself has
-type $(t\to t)\to t$, $Q$ is provably $c$.
-
-Work in coalesced-definable-root-signature, with the notation of its
-write-up: a root entity is $(E,u)$, with root extension $E$ and descriptor
-$u$. Let the root extension of $c$ be
-
-$$
-E_c:=\lbrace (\bar w,x,\bar w'):x\in\mathfrak E\rbrace
-$$
-
-for a set $\mathfrak E$ of root entities of type $\beta_i$ still to be
-chosen, the other constants being arbitrary. A *root operator* is a root
-entity $F=(E',u)$ of type $t\to t$; $E'$ is a set of root propositions.
-
-**(a) $h$ is onto the root propositions.** For a root proposition $(b,v)$
-take the root entity $x:=(E,\lambda\bar z\thinspace .\thinspace v)$ with $E$ everything if
-$b$ is true and empty if not. Then $h\thinspace x$ has descriptor
-$\exists\bar z\thinspace .\thinspace v$, provably identical to $v$, and is true iff $E$ is nonempty.
-
-**(b) $G$ is injective on root operators.** $GF$ is the root entity with
-descriptor $Gu$ and root extension $\lbrace \bar x:h\thinspace x_j\in E'\rbrace$. If
-$E'\ne E''$, some root proposition lies in one and not the other, it is
-$h\thinspace x_j$ for some $x_j$ by (a), and the root extensions differ. If the
-descriptors $u,u'$ are not provably identical, neither are $Gu,Gu'$: from
-$Gu=Gu'$, applying both to a tuple with $x_j:=\lambda\bar z\thinspace .\thinspace p$ gives
-$up=u'p$ for a variable $p$, and then $u=u'$.
-
-**(c)** For a root operator $F=(E',u)$, the root proposition $QF$ has
-descriptor $Qu$ and is true iff $GF\in\mathfrak E$, the
-root domains being nonempty. By (b), for **any** set $\mathcal S$ of root
-operators there is a choice of $\mathfrak E$, namely
-$\lbrace GF:F\in\mathcal S\rbrace$, for which $QF$ is true exactly for
-$F\in\mathcal S$.
-
-**(d) $Q$ is injective on closed terms.** If C($\Sigma$) does not prove
-$u=u'$ for closed $u,u'$ of type $t\to t$, it does not prove $Qu=Qu'$:
-choose $\mathcal S$ to be the root operators with descriptor $u$. Nor does
-it prove $Qu=\top$: choose $\mathcal S$ empty.
-
-### Two models
-
-Fix, before any root extension is chosen:
-
-- $P$, the set of root propositions whose descriptor is provably identical
-  to $Qu$ for some closed $u$;
-- $a:=(\text{false},Q\rho)$ and $c_\top:=(\text{true},\top)$. So $a\in P$,
-  and $c_\top\notin P$ by (d).
-
-For a set $S$ of root propositions let $\mathcal S_S$ be the set of root
-operators
-
-$$
-\lbrace (E',u):u\text{ is not provably identical to }\rho,\ c_\top\in E'\rbrace \ \cup
-\lbrace (E',\rho):E'\ne P,\ E'\ne S\rbrace,
-$$
-
-and choose $\mathfrak E$ by (c) so that $QF$ is true
-exactly for $F\in\mathcal S_S$.
-
-- **Model A:** $S_A:=P\setminus\lbrace a\rbrace$.
-- **Model B:** $S_B:=(P\setminus\lbrace a\rbrace )\cup\lbrace c_\top\rbrace$.
-
-Both satisfy Maximalism (signature Σ), as every member of the family does.
-
-**The root extension of $\rho$ is $P$, in both.** A root proposition $x$ is
-in it iff some root operator $F=(E',u)$ has $x=QF$ and $x\notin E'$. $QF$
-is the proposition with descriptor $Qu$ that is true iff
-$F\in\mathcal S_S$. So $x$ has a descriptor $Qu$, and by (d) $u$ is
-determined up to provable identity. Conversely let
-$x=(b,Qu)$.
-
-- $u$ not provably $\rho$: membership of $(E',u)$ in $\mathcal S_S$ depends
-  only on whether $c_\top\in E'$, and $x\ne c_\top$. So some $E'$ omits $x$
-  and gives $QF$ the truth value $b$.
-- $u$ provably $\rho$ and $b$ true: take $E':=\emptyset$, which is neither
-  $P$ nor $S$.
-- $u$ provably $\rho$ and $b$ false, so $x=a$: take $E':=S$, which omits
-  $a$.
-
-Nothing here is circular: $P$, $a$, $c_\top$ and $S$ were fixed before
-$\mathfrak E$.
-
-**The twins.** So $\rho$ denotes $(P,\rho)$, which is not in
-$\mathcal S_S$; hence $Q\rho$ is false and denotes $a$. A
-root operator $F=(E',u)$ has $QF=Q\rho$ iff $Qu$ is provably $Q\rho$ and
-$F\notin\mathcal S_S$, that is, by (d), iff $u$ is provably $\rho$ and
-$E'\in\lbrace P,S\rbrace$. The only such $F$ other than $\rho$ is $F^{\ast}:=(S,\rho)$.
-
-**The verdicts.** $F^{\ast}$ differs from $\rho$ at $Q\rho$: $a\in P$ and
-$a\notin S$. $\rho\top$ is the proposition with descriptor $\rho\top$ that
-is false, since $c_\top\notin P$. $F^{\ast}\top$ has the same
-descriptor and is true iff $c_\top\in S$.
-
-- Model A: $c_\top\notin S_A$, so $F^{\ast}\top=\rho\top$. $E_1$ holds and $E_2$
-  fails.
-- Model B: $c_\top\in S_B$, so $F^{\ast}\top\ne\rho\top$. $E_2$ holds and $E_1$
-  fails.
-
-This proves the Theorem for these signatures, with a unique twin in each
-model.
-
-<a id="signature-fragments" name="signature-fragments"></a>
-
-## First-order signature fragments
-
-The number of names in a signature affects which *closed Barcan tests* ordinary Maximalism can refute. Let $\Phi(p)$ have only the displayed free variable, with any closed $\Sigma$-terms as parameters. Its test is $(\forall p\thinspace \Box\Phi(p))\to\Box\forall p\thinspace \Phi(p)$. OpenAI GPT-6, prompted by Daniel Kodsi, obtained the following results on 27 November 2026. Two independent GPT-6 researchers checked the Barcan arguments. [Original signature manuscript](https://github.com/dkodsi/Logical-Maps/blob/efaa69ad16060ad8a73a52f8a8d4107da32f1327/logical-maps/topics/classicism/writeups/strong-possibility-signature-r-inconsistent.md#L412-L489)
-
-**Infinite supply of relational names.** Every such closed test holds at every ordinary $\Sigma$-Maximalist point if the signature has infinitely many nonindividual names. If $\neg\Phi(b)$ has a possible witness, take a witnessing model and reinterpret a name absent from $\Phi$ by the constant lift of $b$ to that name's type. Existentially projecting the reinterpretation over its arguments gives a closed term denoting $b$ there. Ordinary $\Sigma$-Maximalism therefore makes a failure of $\Phi$ possible for this closed term. In particular, failure of the internal propositional Barcan principle at a $\Sigma$-Maximalist point in such a signature requires a property of propositions without a closed descriptor at that point. [Proof](https://github.com/dkodsi/Logical-Maps/blob/efaa69ad16060ad8a73a52f8a8d4107da32f1327/logical-maps/topics/classicism/writeups/strong-possibility-signature-r-inconsistent.md#L418-L427)
-
-**Finite supply of relational names.** Conjoin the one-individual, four-proposition cell with necessary propositional distinctness and identities setting all the nonindividual names to bottom. This cell $\Delta$ is a nonzero atom at the signature descriptor root, with any number of individual names. Its finite hierarchy admits the automorphism exchanging the two scalar atoms while fixing all named values. The resulting reflected atom condition gives a specific test $\Delta\to(p=\top\lor p=\bot)$ that holds necessarily for every current $p$ while its boxed universal closure fails. The proof also gives the corresponding reduct obstruction on adjoining one relational name. With finitely many public individual names, a separate reflected numerical upper bound gives the exact root cardinality and a counterexample at individual input type. [Tests, signature extensions and individual bounds](https://github.com/dkodsi/Logical-Maps/blob/efaa69ad16060ad8a73a52f8a8d4107da32f1327/logical-maps/topics/classicism/writeups/strong-possibility-signature-r-inconsistent.md#L412-L434)
-
-**The local Barcan calculation.** In every signature an ordinary Maximalist root realizes $\exists d\thinspace \Psi(d)$, where $d$ is nonzero beneath the four-proposition cell and each currently available proposition is necessarily either top or bottom wherever $d$ holds. Its construction places an auxiliary scalar at the special two-world component. If a source satisfies $D\exists d\thinspace \Psi(d)$ and local propositional Barcan, then for each of its true guards there is a return on which a nonzero part of this prescribed cell becomes bottom. Apply dual Barcan first to obtain a current $d_0$ on a path for the guard, then to find a current $p_0$ which is neither endpoint at a further cell realization. The nonzero part cut out by this test is bottom on the return by the universal clause of $\Psi(d_0)$. The indexed construction in the original argument gives one return for all the finite-size cells under the displayed additional numerical hypotheses. [Ordinary Maximalist model](https://github.com/dkodsi/Logical-Maps/blob/efaa69ad16060ad8a73a52f8a8d4107da32f1327/logical-maps/topics/classicism/writeups/strong-possibility-signature-r-inconsistent.md#L435-L452) · [Return calculation](https://github.com/dkodsi/Logical-Maps/blob/efaa69ad16060ad8a73a52f8a8d4107da32f1327/logical-maps/topics/classicism/writeups/strong-possibility-signature-r-inconsistent.md#L453-L489)
+There is a great deal of freedom in the choice of $J$. The guard lemma below works for every $J$, and the consistency step asks only that $J$ be false at one model of a certain kind and true at another. Two examples are given below, one of which works for every $\Sigma$. Nothing about $J$ interacts with $Q$.
+
+## The guard lemma
+
+**Guard Lemma.** *$\vdash\Diamond_{\ne}\Psi_J\to\neg J$, for every closed sentence $J$.*
+
+*Proof.* Suppose for contradiction that $J$ and $\Diamond_{\ne}\Psi_J$. Take $F$ as in (RM), and use $q:=J\land\neg F(QR_Q)$ as the guard; it is true. Then $\Diamond_{\ne}\Psi_J$ implies that $\Diamond(\Psi_J \wedge \Diamond(J\land\neg F(QR_Q)))$. But by the necessity of identity, $\Box(QF=QR_Q)$ and thus $\Box(\Psi_J \to \Box(J\to F(QR_Q)))$: contradiction. $\square$
+
+## Consistency: descriptive coalesced sums and the choice of $J$
+
+It remains to choose $J$ and show that $\Psi_J$ and $\Psi_{\neg J}$ are each consistent with $\operatorname{Max}(\mathsf C(\Sigma))$. Given the Russell–Myhill argument and the guard lemma, this is initially surprising. The first says that some $F$ with $QF=QR_Q$ is false of the diagonal. $\Psi_J$ says that every such $F$ is necessarily true of it wherever $J$ holds. The tension is resolved by the difference between what is true of *arbitrary* properties and what is *provable* about *definable* ones. A [[descriptive-coalesced-sum|descriptive coalesced sum]] is an action model of $\operatorname{Max}(\mathsf C(\Sigma))$ in which every entity $\mathbf h$ in the domain of the root object $W_0$ corresponds to a closed term $\overline{\mathbf h}$ such that $\mathbf h$ becomes identical to the denotation of $\overline{\mathbf h}$ when transported to any object other than the root. In it, if $Q\mathbf h=QR_Q$ at the root, then  $\vdash Q\overline{\mathbf h}=QR_Q$. By (S), $\mathbf h$ is then true of the diagonal everywhere except perhaps at the root itself. So if $J$ is false at the root, then $\Box(J\to\mathbf h(QR_Q))$ holds there  and $\Psi_J$ is true there. A suitable $J$ is one that is false at the root of some descriptive coalesced sum and true at the root of another.
+
+A descriptive coalesced sum is built over $\Sigma^+$, which is $\Sigma$ with any fresh individual constants we like added (at least one if $\Sigma$ has none). Sentences are evaluated at its root $W_0$, which has the following features. The construction is given on the Background page ([[descriptive-coalesced-sum]]); with one copy of each constant it is the model [[coalesced-definable-root-signature]].
+
+- **Maximalism holds at $W_0$.** Every closed sentence of $\Sigma$ consistent with $\mathsf C(\Sigma)$ is true at some world possible from $W_0$.
+- **The worlds possible from $W_0$ are as varied as theories allow.** If a sentence of $\Sigma^+$ is consistent with Classicism, it holds at some world $w\ne W_0$ possible from $W_0$. Conversely, every theorem holds at every such $w$. This gives Maximalism.
+- **Every individual at $W_0$ is a copy of an individual constant.** Each individual constant $c$ of $\Sigma^+$ has one or more *copies* at $W_0$, and $c$ denotes one of them. Distinct constants have distinct copies. At every world beyond $W_0$, every copy of $c$ behaves exactly as $c$ does.
+- **Away from $W_0$, everything is described by a term.** For every entity $\mathbf x$ at $W_0$ of relational type there is a closed term $\overline{\mathbf x}$ of $\Sigma^+$, its *description*, such that at every world $w\ne W_0$ possible from $W_0$, $\mathbf x$ behaves exactly as $\overline{\mathbf x}$ does. The description of a copy of $c$ is $c$. So a formula with parameters $\mathbf x_1,\ldots,\mathbf x_k$ holds at $w$ iff the formula with $\overline{\mathbf x}_1,\ldots,\overline{\mathbf x}_k$ substituted holds there. At $W_0$ itself an entity may be arbitrary: this is the one world where its behaviour is not fixed by its description. And $W_0$ is possible from no other world.
+- **Identity of relational entities at $W_0$ is provable identity of descriptions.** If $\mathbf x=\mathbf y$ holds at $W_0$, for $\mathbf x,\mathbf y$ of relational type, then $\vdash\overline{\mathbf x}=\overline{\mathbf y}$. (This fails for individuals when a constant has two copies.)
+
+We cannot require the  descriptions to be closed terms of $\Sigma$, because the individual domain cannot be empty, and there might not be any individual constants in $\Sigma$; that is why we add individual constants to get $\Sigma^+$.  We place no constraints on what these extra constants denote at worlds other than $W_0$. So Maximalism holds at $W_0$ for $\mathsf C(\Sigma^+)$ and not only for $\mathsf C(\Sigma)$, which is what the fifth feature uses.
+
+Earlier versions of this proof gave a special role to individuals, but this version mentions them only here, in the make-up of the root, and in the two guards below. The proof of the separation property ([[parameter-free-separation]]) does not give any special role to type $e$.
+
+**Descriptive Sum Lemma.** *If $J$ is false at the root $W_0$ of a descriptive coalesced sum, then $\Psi_J$ is true there, so $\Psi_J$ is consistent with $\operatorname{Max}(\mathsf C(\Sigma))$.*
+
+*Proof.* Let $\mathbf h$ be an entity of type $tt$ at $W_0$ with $Q\mathbf h=QR_Q$ there. Then:
+- $Q\mathbf h$ and $QR_Q$ are relational entities with descriptions $Q\overline{\mathbf h}$ and $QR_Q$, so $\vdash Q\overline{\mathbf h}=QR_Q$;
+- by (S), applied in the signature $\Sigma^+$, $\vdash\overline{\mathbf h}(QR_Q)$;
+- so $\mathbf h(QR_Q)$ holds at every world $w\ne W_0$ possible from $W_0$, since there it behaves as $\overline{\mathbf h}(QR_Q)$ does, and such worlds satisfy every theorem;
+- at $W_0$ itself $J$ is false.
+
+So $\Box(J\to\mathbf h(QR_Q))$ holds at $W_0$. This holds for every such $\mathbf h$, so $\Psi_J$ is true at $W_0$. $\square$
+
+So the requirement on $J$ is exactly this: **$J$ is false at the root of some descriptive coalesced sum, and true at the root of another.** The second gives $\Psi_{\neg J}$ by the same lemma. Consistency of $J$ and $\neg J$ with Maximalism is necessary but not sufficient for this. Actuality, for example, holds at the root of every descriptive coalesced sum (the proposition with description $\bot$ and true at $W_0$ is a true atom), although its negation is consistent with Maximalist Classicism. But the definition of a descriptive coalesced sum leaves a good deal open: how many individual constants $\Sigma^+$ adds, how many copies each constant has, and which further components the worlds beyond $W_0$ include. Any $J$ whose truth value at $W_0$ turns on these choices will do. Two examples:
+
+- **$J:=\exists x\,y\,.\,x\ne y$ ("at least two individuals"), when $\Sigma$ has at most one individual constant.** Add a constant if $\Sigma$ has none, and give it one copy: then $W_0$ has exactly one individual and $J$ is false. Add constants until there are two, or give the one constant two copies: then $J$ is true. If $\Sigma$ has two individual constants, the root of every descriptive coalesced sum has at least two individuals, and this $J$ fails the requirement.
+- **$K:=\forall x^e\,y^e\,.\,x\ne y\to\Diamond\Box(x\ne y)$ ("every distinction between individuals can become necessary"), for every $\Sigma$.** With one copy of each constant, $K$ is true at $W_0$: distinct individuals there are distinct constants $c,c'$, and since $\Box(c\ne c')$ is consistent with $\mathsf C$, it holds at some world beyond $W_0$. With two copies of some constant, $K$ is false at $W_0$: the copies are distinct at $W_0$ but identical everywhere beyond it.
+
+It's nice that $K$ works irrespective of the signature, but nothing in the rest of the proof depends on which $J$ we choose.
+
+**What an extension has to supply.** For a theory $T$ in place of Classicism, the argument of this section needs three things.
+
+- **The necessitated separation property ($\Box$S) for $T$**, and also for the theories like $T$ in signatures extended with further nonlogical constants (the same axioms and schemas, in the larger language). The Descriptive Sum Lemma applies it in the signature $\Sigma^+$ of the descriptive coalesced sum. If $T$ is not closed under necessitation, plain (S) is not enough. Since $\operatorname{Max}(T)$ is $T+\operatorname{Max}(T^\Box)$, the worlds beyond $W_0$ have to realize every sentence consistent with $T^\Box$, so they cannot all satisfy $T$. The Descriptive Sum Lemma uses $\overline{\mathbf h}(QR_Q)$ at *every* world beyond $W_0$, so it needs $\vdash_T\Box\,\overline{\mathbf h}(QR_Q)$.
+- **Descriptive coalesced sums for $T$**: descriptive coalesced sums for $T^\Box$ (models with the features listed above, read with $\vdash_{T^\Box}$) at whose root $W_0$ every sentence of $T$ is true as well. When $T$ is not closed under necessitation, whether its other axioms can be made true at $W_0$ has to be checked case by case.
+- **A guard** that is false at the root of one descriptive coalesced sum and true at the root of another.
+
+The Background page [[maximalization]] summarizes which extensions are known to supply them.
+
+## Reducing to finite signatures
+
+A descriptive coalesced sum needs a family of models complete for $\mathsf C(\Sigma^+)$. Completeness for [[modal-model|modal models]] in countable signatures, supplies one when $\Sigma$ is countable, and $\Sigma$ may even be taken finite. $\Psi_J$ is consistent with $\operatorname{Max}(\mathsf C(\Sigma))$ iff it is consistent with each finite subset. A finite subset mentions only the constants of a finite $\Sigma_0\subseteq\Sigma$, and each axiom $\Diamond P$ of $\operatorname{Max}(\mathsf C(\Sigma))$ in it has $P$ consistent with $\mathsf C(\Sigma)$, hence with $\mathsf C(\Sigma_0)$ by conservativity, so it is an axiom of $\operatorname{Max}(\mathsf C(\Sigma_0))$. So it suffices to show $\Psi_J$ consistent with $\operatorname{Max}(\mathsf C(\Sigma_0))$ for every finite $\Sigma_0$. A finite $\Sigma_0\subseteq\Sigma$ has no more individual constants than $\Sigma$, so the guard "at least two individuals" survives the reduction when it applies to $\Sigma$.
+
+## The two guards, in the construction
+
+The freedom used by the two guards is in $\Sigma^+$ and in the sets $I_c$ of [[descriptive-coalesced-sum]].
+
+- **"At least two individuals."** If $\Sigma$ has at most one individual constant, let $\Sigma^+$ have exactly one, with $I_c=\{0\}$: $W_0$ has one individual, and $J$ is false. Let $\Sigma^+$ have two, each with one copy, or one with $I_c=\{0,1\}$: $W_0$ has two, and $J$ is true.
+- **$K$.** Let $\Sigma^+$ be $\Sigma$, with one individual constant added if $\Sigma$ has none.
+  - With every $I_c=\{0\}$, $K$ is true at $W_0$. Distinct individuals at $W_0$ are $c$ and $c'$ for distinct constants. The sentence $\Box(c\ne c')$ is consistent with $\mathsf C$ (it holds in a one-world model interpreting $c$ and $c'$ differently), so it holds at some $W_i$, and the exit into $\mathfrak A_i$ witnesses $\Diamond\Box(c\ne c')$.
+  - With some $I_c=\{0,1\}$, $K$ is false at $W_0$. The copies $(c,0)$ and $(c,1)$ are distinct at $W_0$, and identical at every world beyond $W_0$. So $\Box((c,0)\ne(c,1))$ holds at no world possible from $W_0$: not at $W_0$, since it fails beyond, and not beyond $W_0$.
+
+By the Descriptive Sum Lemma, $\Psi_J$ and $\Psi_{\neg J}$ are consistent with $\operatorname{Max}(\mathsf C(\Sigma))$ for $J$ either guard where it applies. With the guard lemma and (S), Strong Possibility (signature Σ) is inconsistent for every $\Sigma$, and in particular, with $\Sigma$ empty, [[strong-possibility-r|Strong Possibility (pure)]] is.
+
+## A guard that does not mention individuals (sketch)
+
+Both guards above are about individuals, and they are now the only part of the proof that is. In a type system without $e$ a different guard would be needed. Here is a candidate. It is a sketch: the model it uses is not on the map and has not been checked in the detail of the rest.
+
+Take $J:=\mathrm{NoReturn}$ (defined below).
+
+- *True at the root of a descriptive coalesced sum.* The proposition with description $\bot$ that is true at $W_0$ is an actual-world proposition there, and no world beyond $W_0$ sees $W_0$.
+- *False at a doubled root.* Give the root two worlds $W_0$ and $W_0'$, each possible from the other, with the same exits. An entity is a description together with an arbitrary extension at each of $W_0$ and $W_0'$. The proposition with description $\bot$ that is true at $W_0$ and false at $W_0'$ is a truth at $W_0$, so an actual-world proposition at $W_0$ must be that very proposition. But $W_0'$ sees $W_0$ and is not in it. So $\mathrm{NoReturn}$ fails at $W_0$, and likewise at $W_0'$.
+
+The Descriptive Sum Lemma goes through at a doubled root provided $J$ is false at both $W_0$ and $W_0'$, since both are possible from $W_0$.
+
+## Lean verification
+
+The map's Lean proof follows the same plan with an earlier term in place of $Q$: the unary
+diagonal of type $e\to((e\to t)\to t)\to e\to t$, found by OpenAI Codex (GPT-6), prompted by Daniel
+Kodsi, whose separation property is read off a layer of upper worlds in which two individuals
+are distinct and below which they merge. The guards are the same, realized at the root with one
+copy of each name and at the doubled-names root. [Permanence and reflection](../lean/Classicism/StrongPossibility/Permanent.lean) · [First licence](../lean/Classicism/StrongPossibility/UnaryUniformPositive.lean) · [Second licence](../lean/Classicism/StrongPossibility/UnaryUniformNegative.lean) · [Diagonal reading](../lean/Classicism/StrongPossibility/UnarySeparation.lean) · [Uniform signature theorem](../lean/Classicism/StrongPossibility/UnaryArbitrarySignature.lean)
+
+The exports `Classicism.Map.strong_possibility_signature_r_inconsistent` and
+`Classicism.Map.strong_possibility_r_inconsistent` are verified, each using exactly `propext`,
+`Classical.choice` and `Quot.sound`. From `topics/classicism/lean/`, `lake env lean
+scripts/StrongPossibility.lean` traces both proof bodies to the unary reading theorem. A Lean
+proof through the parameter-free term of [[parameter-free-separation]] is planned.
+
+## History
+
+Strong Possibility was introduced in *Classicism* (§2.6), whose authors did not know whether it
+was consistent (p. 42). Cian Dorr conjectured on 22 November 2026 that it is inconsistent in every
+signature. Cian Dorr and Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, proved it on
+21–22 November for signatures with a constant one of whose argument types itself takes an
+argument of a type other than $e$, using a closed term injective on closed terms. Zachary Goodsell
+recorded the pure case as a conjecture on 26 November. OpenAI Codex (GPT-6), prompted by Daniel
+Kodsi, proved both on 27 November: first with a six-place diagonal, and then with the unary
+diagonal, the guard lemma, and descriptive coalesced sums with doubled names, all formalized in
+Lean. On 28 November Claude Fable 5.2, prompted by Cian Dorr, isolated the separation property,
+replaced the unary term by the parameter-free one, and wrote the exposition this write-up is
+adapted from.
+
+The three proofs share their shape: a term with the separation property, a guard lemma, and
+descriptive coalesced sums. They differ in the term and in the model that proves its separation
+property.
+
+| | Six-place proof | Unary proof | Parameter-free proof |
+| --- | --- | --- | --- |
+| Output of $Q$ | a six-place relation | a property of individuals, given an individual | a proposition |
+| Flag | six arguments, for four kinds of world | the pair $a,b$, supplied as arguments | a proposition, found by a quantifier |
+| Record at an old world | classes of sizes one to eight at a test world | one copy of an individual, or two | one recorder above it, or two |
+| How a record is compared | a definable root reaching the old worlds by many routes | eagerness | the actual-world proposition of a no-return world |
+| Relies on | coherence between the routes | individuals distinct at one world and identical at a later one | one-way accessibility only |

@@ -1,5 +1,5 @@
 id: stone-terminals-fixed-ch
-name: Stone terminals with fixed CH and disagreement on arithmetic
+name: Stone terminals with infinite individuals and three copies of a hierarchy over a model of ¬Con(T), T fixing the ambient CH
 certificate:
   source_id: misc
   produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
@@ -18,8 +18,15 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendices D and E, action models and coalesced sums.
-group: stone-terminals-infinite-individuals
+group: stone-terminal-roots
 settings:
-  frame: identity
+  catalogue: representatives
+  terminals: naturals
   components: fixed
+  loops: identity
+  names: relational-top
+purpose: >-
+  A model of [[forcing-possibilism]] in which individuals are necessarily infinite and propositional
+  Boolean Completeness and the Barcan Formula are necessary, with [[non-contingency-of-ch]] holding
+  while [[necessity-of-arithmetic]] and [[necessity-of-analysis]] fail.
 arguments: []

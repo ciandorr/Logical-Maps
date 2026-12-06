@@ -18,14 +18,24 @@ references:
   locator: Appendix D, Proposition D.5(3), pp. 74–75; construction p. 77; p. 79 (No Pure Contingency)
 group: finite-support-one-object
 settings:
-  monoid: 'Proposition D.5, part 3 (p. 77): the one-object category whose arrows are all the monotone
+  frame: monoid-on-naturals
+  category: 'Proposition D.5, part 3 (p. 77): the one-object category whose arrows are all the monotone
     maps of $\mathbb N$.'
   sigma:
+    sigma_scope: "any Σ all of whose constants are relational"
     text: 'Interpretation of Σ, fixed for this record: one designated relational constant $c$ of type
       $\tau=\bar\sigma t$ denotes $\lambda\bar x\, .\,p_0$, where $p_0$ is the proposition that the arrow
       fixes $0$, pinned down by $\{0\}$; every other constant of Σ is relational and denotes the top element
       of its type.'
 meets:
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
+  # independent-pair.
+  independent-pair: >-
+    $p:=\{h:h1=0\}$ and $q:=\{h:h0\ge1\}$, pinned down by $\{1\}$ and $\{0\}$, disjoint by
+    monotonicity. The constant map $k:=1$ and the identity $k'$ agree at $1$, so $k\cdot p=k'\cdot
+    p$ (arrows agreeing on a set that pins a proposition down transport it alike, every $j\circ k$
+    agreeing with $j\circ k'$ there), and $k\in q\not\ni k'$; the constant map $l:=0$ and the
+    identity $l'$ agree at $0$, so $l\cdot q=l'\cdot q$, and $l\in p\not\ni l'$.
   no-atoms-anywhere: >-
     One object. A proposition pinned down by a finite $N$ and containing a monotone map $k$ contains
     every monotone map agreeing with $k$ on $N$; two of these, one constant beyond $\max N$ and one
@@ -231,6 +241,7 @@ history:
 lean:
   param: Classicism.Meta.Intensional.Monoids.mono
   meets:
+    one-object-action-model: Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.mono)
     positive-preserving: Classicism.Map.Meets.finite_support_monotone_maps.positive_preserving
   verdicts:
   - holds: atomlessness

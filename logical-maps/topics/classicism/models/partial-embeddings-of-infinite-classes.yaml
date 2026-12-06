@@ -1,5 +1,5 @@
 id: partial-embeddings-of-infinite-classes
-name: Finite-rank partial embeddings with Logical Necessity
+name: Finite-rank partial class embeddings with a glued name
 certificate:
   source_id: misc
   produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
@@ -17,5 +17,14 @@ references:
   role: background
   locator: Section 3, symmetric models and finite pinning.
 group: partial-embeddings-of-infinite-classes
-settings: {observations: cutoff, names: glued}
+settings: {coefficients: classes, observations: cutoff, names: glued}
+definition: >-
+  Restricts the coefficients of [[bounded-partial-injections-logical-necessity]] to class embeddings,
+  adapting Dorr's guard for [[symmetric-class-reflecting-surjections]].
+purpose: >-
+  Shows that every truth can be distinctness-preserving necessary although coextension classes have no
+  transversal: restricting the coefficients of [[bounded-partial-injections-logical-necessity]] to class
+  embeddings makes every truth ND-necessary, with Necessary Atomicity and Logical Necessity kept. Its variants
+  trade atomicity for Countable Boolean Completeness, Mathematical Possibilism or a complete atomless scalar algebra.
+sigma_scope: "Σ consisting of a single propositional constant"
 arguments: []

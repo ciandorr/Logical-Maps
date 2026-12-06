@@ -22,16 +22,40 @@ references:
   role: background
   locator: Appendix A.3
   note: Gluing the interpretations of Σ at fresh arrows, as in the glued free-monoid models.
-group: supported-products
+group: finite-support-one-object
 settings:
-  individuals: one
+  frame: supported-product
+  category: Here $\kappa\ge|\Sigma|$, and the arrows are just the elements $m$ of $L^I$.
+  individuals: singleton
+  sigma:
+    sigma_scope: "any set-sized Σ"
+    text: >-
+      Interpretation of Σ, fixed for this record: each relational constant of Σ denotes the gluing, at a
+      coordinate outside every support involved, of chosen interpretations $J_\alpha(c)$, one for each
+      $\mathcal L(\Sigma)$-sentence satisfiable over the pure model (the members' write-ups); an individual
+      constant, if any, denotes the only individual, or with many individuals a distinct individual $a_c$.
+purpose: >-
+  Separates [[logical-necessity-r]], with □BF and □Relational Choice, from Actuality, Vicinity and
+  the comprehension principles, and [[countable-boolean-completeness-r]] from Boolean Completeness.
 
 # 29 October 2026: its arguments for Atomlessness, □Countable Boolean Completeness, the failures of
 # Vicinity, Weakly Inextensible Comprehension, Rigid Power and Boolean Completeness at t, □Tame Rigidity,
 # the choice principles and □Rigid Rigidity are the supported-products group's; Arithmetic Necessitism is
 # the group's, and Second-Order Analytic Necessitism stays here.
+meets:
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
+  # independent-pair.
+  independent-pair: >-
+    For distinct letters $x,y,z$, let $p$ and $q$ be the propositions that the word coordinate at a
+    fixed index point $i$ ends in $x$, resp. $y$: disjoint, nonempty, supported by $\{i\}$ and
+    depending on that coordinate alone. A composite $j\circ k$ ends in the last letter of $k$'s word
+    when that is nonempty, so along an arrow whose word is the one letter $u$ (other coordinates
+    trivial) a proposition of this kind goes to everything if it asks for $u$ and to $\varnothing$
+    otherwise. So $k,k'$ with words $y,z$ agree on $p$ ($\varnothing$) and differ on $q$, and $l,l'$
+    with words $x,z$ agree on $q$ and differ on $p$.
 arguments:
-- holds: [logical-necessity-r]
+- when: {sigma: own}
+  holds: [logical-necessity-r]
   choice: uses
   writeup: supported-product-free-monoids-glued-constants
   text: >-

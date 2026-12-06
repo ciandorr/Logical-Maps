@@ -4,7 +4,8 @@ import Classicism.Background.Box5
 # Fixed operators and relational Barcan
 
 Shallow C derivations for the fixed-operator test in
-`writeups/signature-strong-possibility-and-relational-barcan-incompatible.md`.
+`writeups/signature-strong-possibility-and-relational-barcan-incompatible.md`
+(removed 30 November 2026; see https://github.com/zwlgzwlg/Logical-Maps/blob/2d9210ce1c1ec7124102d07b59c7dab7689b6f24/logical-maps/topics/classicism/writeups/signature-strong-possibility-and-relational-barcan-incompatible.md).
 The signature Strong Possibility argument, the finite witness and the unique
 selection obstruction are due to the parallel research group of OpenAI Codex
 (GPT-6), prompted by Daniel Kodsi, 27 November 2026. Its original

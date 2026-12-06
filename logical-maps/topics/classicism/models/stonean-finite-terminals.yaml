@@ -18,21 +18,36 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: §3.5, pp. 58–61, action semantics
+group: stone-terminal-roots
+settings:
+  catalogue:
+    text: >-
+      The algebra is the complete Boolean algebra $\mathcal P(\omega)\times\operatorname{RO}(2^\omega)$,
+      with Stone space $X$.
+  terminals: singleton
+  components: none
+  loops: identity
+  names:
+    text: Use a single propositional name chosen outside all pure closed denotations.
+# Revised 3 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): definition recast as a specialization
+# of the new basic member stone-terminal-root, from "Work in ZFC. Each terminal carrier is finite. The
+# terminals are those of the homogeneous Stone construction of [[stone-terminal-maximalist]], here over one
+# fixed complete algebra and with no old component."
 definition: >-
-  In ZFC, let $X$ be the Stone space of the complete Boolean algebra
-  $\mathcal P(\omega)\times\operatorname{RO}(2^\omega)$. The root has one
-  arrow to each of the full one-world classical terminals indexed by $X$
-  and no other nonidentity arrows. All objects share a singleton individual
-  domain. At each relational type a root value is an arbitrary current
-  extension paired with a locally constant map to the corresponding common
-  terminal carrier. Each such carrier is finite. The entrance at $x$
-  evaluates the map at $x$. Evaluate at the root. Use a single
-  propositional name chosen outside all pure closed denotations.
+  Work in ZFC. The basic construction [[stone-terminal-root]], over the algebra
+  $\mathcal P(\omega)\times\operatorname{RO}(2^\omega)$, which has an atomic factor as well as an atomless
+  one, and with a name in place of top. Each terminal carrier is finite. The terminals are those of the
+  homogeneous Stone construction of [[stone-terminal-maximalist]], here over one fixed complete algebra
+  and with no old component.
+purpose: >-
+  Built to show necessary Rigid Comprehension, both necessary rigid powers and both necessary rigidity principles
+  at a root whose propositions contain a nonzero interval without atoms.
 meets:
   one-individual: Each object has the same singleton individual domain.
   extensionally-full: Each possible current tuple subset occurs, both at the root and at the leaves.
   boundedly-many-individuals: Every individual domain has size one.
   infinitely-many-propositions: The powerset-of-naturals and regular-open factors are both infinite.
+sigma_scope: "Σ consisting of a single propositional constant"
 arguments:
 - id: rigid-coextensions
   holds: [necessary-rigid-comprehension-r, necessary-tame-rigidity-r, necessary-rigid-rigidity-r, necessary-weakly-rigid-weak-rigidity-r]
@@ -42,7 +57,7 @@ arguments:
     For a current tuple set $E$, let $O_b$ be the open set of terminals
     where some member projects to $b$. Its closure is clopen because the
     Boolean algebra is complete. These finitely many closures give
-    the leaf membership fibres of a relation with current extension $E$.
+    the leaf membership fibres of a relation with actual extension $E$.
     It is persistent, and every tester necessary on $E$ covers each closure
     since its own $b$-fibre is closed. Conversely any weakly rigid
     coextension is this relation by persistence and weak inextensibility.
@@ -54,7 +69,7 @@ arguments:
   choice: free
   writeup: stonean-finite-terminals
   text: >-
-    For a rigid bound with current row $E$ and a terminal subrelation $D$
+    For a rigid bound with actual extension $E$ and a terminal subrelation $D$
     at $x$, the finitely many opens $O_b$ for $b\in D$ simultaneously
     contain a dense subset of the clopen neighborhood
     $\bigcap_{b\in D}\overline{O_b}$ of $x$. There a finite union of
@@ -87,7 +102,7 @@ arguments:
     terminal table. The entrances are onto by constant sections. Every root
     truth is ND-necessary using the current-only true proposition; terminal
     truths are necessary. The possible loss of some true proposition is
-    actual but impossible at a terminal, refuting pure B. A current row
+    actual but impossible at a terminal, refuting pure B. An actual extension
     distinguishing top from the proposition false only at the root cannot
     persist together with its complement, since the two become identical at
     the terminals. This refutes Gallin comprehension.
@@ -98,7 +113,7 @@ arguments:
   text: >-
     Ordinal-type entities with one extensional order/field table at the
     root and another shared table at the singleton terminals form a finite
-    closure test. A rigid subfamily has finite current extension and equals
+    closure test. A rigid subfamily has finite actual extension and equals
     its finite haecceity union, so its limit again uses the same terminal
     table everywhere. Thus the inexact ordinal benchmark is finite. Inside
     any infinite carrier a countably infinite current subset is power-closed
@@ -112,7 +127,7 @@ arguments:
   writeup: stonean-finite-terminals
   text: >-
     Only the root can support Peano arithmetic or a real structure at any
-    fixed type. Its current rows are full at every arity. At $t$ there
+    fixed type. Its actual extensions are full at every arity. At $t$ there
     are continuum many propositions for a real structure and no finite
     cardinality counts the whole type, while the two terminal propositions
     cannot carry a real structure. Individuals are singletons everywhere.

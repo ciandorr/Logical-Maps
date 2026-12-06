@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Two independent OpenAI Codex researchers checked the type closure and all three strong atom cases. A separate pass included Barcan and the missing scalar join.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.
 source_names:
@@ -16,14 +16,16 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendix D, intensional action models.
-definition: >-
-  Before [[periodic-integer-entrance]] adjoin a new root with a free entrance
-  to its first object and countably many independent entrances to its terminal.
-  Each root relation consists of an arbitrary current row, a whole entity
-  at the old first object, and a sequence of terminal entities eventually
-  equal to its terminal transport. Use the same eventual equality for
-  individuals. Evaluate at the new root, with relational names top and
-  individual names projecting to the fixed individual throughout.
+group: sequence-covers
+settings:
+  base: >-
+    The old model is [[periodic-integer-entrance]], with $u$ its first object, entered by a free
+    entrance, and one target, its terminal, with $k$ the old entrance. The designated individual
+    is the fixed individual $*$ of the terminal.
+purpose: >-
+  Covers [[periodic-integer-entrance]] so that every nonzero relation at the new root contains a
+  strong atom and Barcan holds there at every type, while at an accessible point a property of
+  individuals contains neither an atom nor a self-atom.
 arguments:
 - id: three-sorts-of-atoms
   holds: [strong-atomicity-r, necessary-strong-atomicity-t, necessary-atoms-are-strong-atoms-r]
@@ -32,8 +34,8 @@ arguments:
   writeup: sequence-cover-of-periodic-integer-entrance
   text: >-
     Singleton current tuples, singleton tuples at the old first object with
-    empty terminal row, and singletons at isolated terminal coordinates are
-    strong atoms. Every nonzero limit row occurs at some isolated coordinate.
+    empty extension at the terminal, and singletons at isolated terminal coordinates are
+    strong atoms. Every nonzero limit extension occurs at some isolated coordinate.
     The old periodic property of integers has no atom or self-atom below it.
     The scalar supported on just two isolated terminal coordinates is a
     self-atom that splits at the new root.
@@ -55,6 +57,6 @@ arguments:
   writeup: countable-bases-and-mathematical-possibilism
   text: >-
     Individual arrays with distinct finite exceptions give an infinite root
-    individual carrier. Full current rows make Cantor regular open sets a
+    individual carrier. Full actual extensions make Cantor regular open sets a
     small complete Boolean algebra, while every nontrivial scalar interval
     contains an atom.

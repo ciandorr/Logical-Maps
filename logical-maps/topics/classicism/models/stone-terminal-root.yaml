@@ -1,0 +1,152 @@
+id: stone-terminal-root
+name: Root over the Stone terminals of a complete atomless algebra
+certificate:
+  source_id: misc
+  produced_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 3 December 2026, as the basic case of the
+    Stone-terminal constructions of OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26–27 November 2026
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 3 December 2026
+  date: '2026-12-03'
+  lean: none
+sources:
+- The Stone-terminal constructions of OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26–27 November 2026,
+  in particular [[stonean-finite-terminals]], whose arguments are adapted here.
+- Andrew Bacon, Could the truths of mathematics have been different?, online appendix §B.2, for the
+  algebra $\mathbf 2\times A$ evaluated at its atom $(1,0_A)$.
+source_names:
+- Stone-terminal constructions
+- Bacon, full Boolean-valued models
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §3.5, pp. 58–61, action semantics
+- paper: bacon-mathematical-contingency
+  role: background
+  locator: Online appendix §B.2, pp. 7–9 (PDF pp. 41–43)
+# Added 3 December 2026 (Claude Opus 5.5, prompted by Cian Dorr), at Cian Dorr's request, as the first
+# member of stone-terminal-roots: the construction the others extend, with nothing bolted on, so that
+# the group shows where its members come from. Its arguments adapt those of stonean-finite-terminals,
+# which is this construction over a particular algebra with an atomic factor and with a name.
+group: stone-terminal-roots
+settings:
+  catalogue:
+    text: >-
+      The algebra is one fixed nontrivial complete atomless Boolean algebra $A$, with Stone space $X$.
+  terminals: singleton
+  components: none
+  loops: identity
+  names:
+    text: >-
+      Σ is a single proposition name, interpreted as logical top everywhere.
+definition: >-
+  The basic construction of the group, with nothing added: the root sees only the terminals. Since each
+  terminal is the full classical hierarchy over one individual, every terminal domain is finite, and a
+  locally constant section of terminal values is a partition of $X$ into finitely many clopen sets, that
+  is, of $A$ into finitely many elements. The root's propositions are pairs of a truth value at the root
+  and a clopen set of terminals, so they form the algebra $\mathbf 2\times A$; the actual truths are those
+  whose first coordinate is $1$.
+purpose: >-
+  The starting point of the group: one root looking into a Stone catalogue of extensional worlds, the
+  action-model counterpart of Bacon's full Boolean-valued model over $\mathbf 2\times A$
+  ([[full-boolean-valued-atom-and-atomless]]). The other members add old components, root loops, larger
+  terminals or a catalogue of many algebras.
+notes: >-
+  The propositions are those of [[full-boolean-valued-atom-and-atomless]], evaluated at the same atom
+  $(1,0_A)$, but the higher types differ. There every function is admitted; here a root entity of type
+  $tt$ is a table at the root together with a locally constant family of truth functions at the
+  terminals, so as a function on $\mathbf 2\times A$ the $A$-coordinate of its value depends only on,
+  and locally on, the $A$-coordinate of its argument. The action model is thus a local sub-hierarchy of
+  Bacon's, with transports to the terminals, and its verdicts need not be his. Over the algebra
+  $\mathcal P(\omega)\times\operatorname{RO}(2^\omega)$, and with a name chosen outside the pure
+  denotations, the construction is [[stonean-finite-terminals]].
+meets:
+  sigma-top: The sole constant is propositional and denotes top.
+  one-individual: Each object has the same singleton individual domain.
+  extensionally-full: Each possible current tuple subset occurs, both at the root and at the terminals.
+  boundedly-many-individuals: Every individual domain has size one.
+  infinitely-many-propositions: An infinite complete Boolean algebra has at least continuum many elements.
+sigma_scope: "Σ consisting of a single propositional constant"
+arguments:
+- id: rigid-coextensions
+  holds: [necessary-rigid-comprehension-r, necessary-tame-rigidity-r, necessary-rigid-rigidity-r, necessary-weakly-rigid-weak-rigidity-r]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, adapting the argument of OpenAI Codex (GPT-6),
+    prompted by Daniel Kodsi, for stonean-finite-terminals
+  date: '2026-12-03'
+  writeup: stonean-finite-terminals
+  text: >-
+    As for [[stonean-finite-terminals]], which uses only the completeness of the algebra. For a current
+    tuple set $E$ let $O_b$ be the open set of terminals where some member projects to $b$; its closure is
+    clopen because $A$ is complete. These finitely many closures give the terminal fibres of a persistent
+    relation with actual extension $E$, every tester necessary on $E$ covers each closure, and any weakly
+    rigid coextension is this relation. Every terminal relation has a rigid lift with constant terminal
+    labels, and all terminal relations are rigid.
+- id: finite-terminal-powers
+  holds: [necessary-rigid-power-r, necessary-weakly-rigid-power-r]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, adapting the argument of OpenAI Codex (GPT-6),
+    prompted by Daniel Kodsi, for stonean-finite-terminals
+  date: '2026-12-03'
+  writeup: stonean-finite-terminals
+  text: >-
+    As for [[stonean-finite-terminals]]. For a rigid bound with actual extension $E$ and a terminal
+    subrelation $D$ at $x$, the opens $O_b$ ($b\in D$) contain a dense subset of the clopen neighbourhood
+    $\bigcap_{b\in D}\overline{O_b}$ of $x$, on which a finite union of haecceities of members of $E$
+    projects to exactly $D$; a tester necessary on the current subrelations accepts $D$ throughout it. The
+    empty subrelation lifts by bottom.
+- id: atoms
+  holds: [necessary-atoms-are-strong-atoms-r, necessary-self-atomicity-r, necessary-strong-actuality]
+  fails: [atomicity-t, self-atoms-are-atoms-t]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, adapting the argument of OpenAI Codex (GPT-6),
+    prompted by Daniel Kodsi, for stonean-finite-terminals
+  date: '2026-12-03'
+  writeup: stonean-finite-terminals
+  text: >-
+    $A$ is atomless, so the only atoms of $\mathbf 2\times A$ are the single current tuples, among them the
+    root-only truth $(1,0_A)$, an actual strong atom; and $(0,1_A)$ has no atom below it. Every occupied
+    relation contains a current-only singleton or a terminal-only singleton tuple on a nonempty clopen
+    fibre, the latter an atom wherever it is instantiated, since every terminal is classical with one
+    individual. The terminal-only truth $(0,1_A)$ is an atom wherever true but splits at the root, so it is
+    a self-atom that is not an atom.
+- id: complete-order-and-choice
+  holds: [necessary-boolean-completeness-r, modal-well-ordering-r, necessary-barcan-r, necessary-truths-are-nd-necessary]
+  fails: [pure-b-r, gallin-extensional-comprehension-r]
+  choice: uses
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, adapting the argument of OpenAI Codex (GPT-6),
+    prompted by Daniel Kodsi, for stonean-finite-terminals
+  date: '2026-12-03'
+  writeup: stonean-finite-terminals
+  text: >-
+    As for [[stonean-finite-terminals]]. The root relation algebra at each type is the product of the power
+    set of the current tuples and one copy of $A$ for each terminal tuple, so complete; the terminals are
+    complete. Well-order the root and the finite terminal domains separately, with a constant terminal
+    table. The entrances are onto by constant sections. Every root truth is ND-necessary by way of the
+    root-only truth, and terminal truths are necessary. The proposition false only at the root is possibly
+    lost while true, which is impossible at a terminal, refuting pure B; and an actual extension
+    distinguishing top from it cannot persist with its complement, the two being identified at the
+    terminals, which refutes Gallin comprehension.
+- id: finite-terminal-sorts
+  holds: [necessity-of-arithmetic, necessity-of-second-order-analysis, axiom-of-infinity-t]
+  fails: [analytic-necessitism, necessary-potential-infinity-t, potential-infinity-e, infinity-e]
+  choice: uses
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, adapting the argument of OpenAI Codex (GPT-6),
+    prompted by Daniel Kodsi, for stonean-finite-terminals
+  date: '2026-12-03'
+  writeup: stonean-finite-terminals
+  text: >-
+    As for [[stonean-finite-terminals]]. Only the root can support Peano arithmetic or a real structure at
+    any fixed type, its actual extensions being full at every arity; at $t$ it has at least continuum many
+    propositions, $A$ being infinite and complete, and no finite cardinality counts them, while the two
+    propositions of a terminal carry no real structure. Individuals are singletons everywhere.
+- id: one-atom
+  fails: [forcing-possibilism]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-03'
+  writeup: finite-scalar-atoms-exclude-mathematical-possibilism
+  text: >-
+    In C, Mathematical Possibilism requires that the propositional atoms have no Frege-finite
+    cardinality (the write-up). Entailment at the root is componentwise on $\mathbf 2\times A$, and $A$
+    is atomless, so the only atom is the root-only truth $(1,0_A)$. Unlike
+    [[stonean-finite-terminals]], which gets its finite algebras from the isolated points of its
+    $\mathcal P(\omega)$ factor, this model cannot represent even the four-element algebra.

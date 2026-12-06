@@ -31,6 +31,7 @@
        {"type": "object", "additionalProperties": false, "required": ["text"], "properties": {
         "text": {"type": "string", "minLength": 1, "description": "The prose this value puts in the definition."},
         "label": {"type": "string", "minLength": 1, "description": "A few words naming the value in a variant's name."},
+        "sigma_scope": {"type": "string", "minLength": 1, "description": "For a value fixing how Σ is interpreted: the signatures Σ it covers (see sigma_scope in model.schema.json). Every member and variant at this value inherits it unless the record gives its own."},
         "brief": {"type": "string", "minLength": 1, "description": "One line saying what the value means, listed with its label on the group's page."},
         "requires": {"type": "array", "items": {"type": "string"}, "uniqueItems": true, "description": "Conditions a member must meet to take this value."},
         "choiceless": {"type": "boolean", "description": "The value reads the construction in a metatheory without the axiom of choice: a model or variant at it gets only the arguments marked choice: free, and no Lean certificates."},
@@ -75,6 +76,9 @@
     "text": {"type": "string", "minLength": 1},
     "requires": {"type": "array", "items": {"type": "string"}, "minItems": 1, "uniqueItems": true}}}
   ]}, "description": "Conditions of the topic (conditions.yaml) every member meets, with the reason; or, given as {text, requires}, those that the members meeting `requires` meet."},
+  "about": {"type": "string", "minLength": 1, "description": "What holds the group together, for a reader meeting it first: the general method of building or restricting models that its members share, in plain prose, citing the Background's model vocabulary and the records it builds on as [[id]]. Shown at the top of the group page, above the members; the definition, a template each member fills in, comes later."},
+  "sigma_scope": {"type": "string", "minLength": 1, "description": "When the group's definition itself fixes how Σ is interpreted: the signatures Σ it covers (see sigma_scope in model.schema.json). A parameter value's or a record's own scope takes precedence."},
+  "order": {"type": "array", "items": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"}, "uniqueItems": true, "description": "The members in the order the group lists them, each followed by its generated variants: models from the literature first, in the order of their sources, then the rest in an expository order, a model after those it is built from. Members not listed come after, alphabetically."},
   "arguments": {"type": "array", "items": {"$ref": "#/$defs/shared_argument"}},
   "notes": {"type": "string", "description": "Text that supports no verdict."},
   "references": {}

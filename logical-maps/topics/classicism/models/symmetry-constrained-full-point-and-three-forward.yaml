@@ -29,10 +29,15 @@ settings:
   construction: >-
     The arrows are the identity of $W_0=\{x\}$, the three maps $h_n:x\mapsto n$ into $X$, and the six
     permutations of $X$: no arrow leads from $X$ back to $W_0$, and no other map of $X$ to itself is an
-    arrow.
+    arrow. This is [[symmetry-constrained-full-point-and-three]] without the non-injective maps of $X$
+    and the map back to $W_0$.
   objects: two
   individuals: three
   sigma: top
+purpose: >-
+  Cian Dorr's two-world model with one arrow, whose first world cannot tell two individuals apart,
+  unfolded into this group's form (see the notes) and recorded for its verdicts on Strong Atomicity and on atoms that are not self-atoms:
+  [[necessary-strong-atomicity-t]] holds and [[atoms-are-self-atoms-r]] fails.
 meets:
   finitely-many-propositions-everywhere: >-
     Four propositions at $W_0$, two at $X$.

@@ -41,7 +41,7 @@
   },
   "settings": {
    "type": "object",
-   "additionalProperties": {"oneOf": [{"type": "string", "minLength": 1}, {"type": "object", "additionalProperties": false, "required": ["text"], "properties": {"text": {"type": "string", "minLength": 1}}}]},
+   "additionalProperties": {"oneOf": [{"type": "string", "minLength": 1}, {"type": "object", "additionalProperties": false, "required": ["text"], "properties": {"text": {"type": "string", "minLength": 1}, "sigma_scope": {"type": "string", "minLength": 1, "description": "For prose of the record's own interpreting Σ: the signatures it covers (see sigma_scope), at the member's own settings only."}}}]},
    "description": "A group's member: a setting for each of the group's parameters. A parameter with named values takes one of them, or {text: ...} for prose of the record's own; a prose slot takes the prose."
   },
   "meets": {
@@ -133,6 +133,8 @@
    },
    "description": "Short display names corresponding to sources, in the same order."
   },
+  "sigma_scope": {"type": "string", "minLength": 1, "description": "For which signatures Σ the record's verdicts on signature schemata are established (where the record leaves Σ, or its interpretation, open within this scope, that is a detail left open: its holds and fails are true for every such choice, its can_hold and can_fail for some): the map records a Σ-verdict when one interpretation of some Σ with a relational constant makes all of the record's Σ-verdicts true together, and this says which Σ that is (for example \"any Σ\", \"any Σ whose constants' types all contain e\", \"Σ = two propositional constants\"). Overrides a scope given by the group parameter value the record is set to. Shown with the model."},
+  "purpose": {"type": "string", "minLength": 1, "description": "What the model was built to show, in a sentence or two: the verdicts it was designed to secure, or the model it varies and the principle on which it differs. Shown at the top of its page and beside it in its group. May cite records as [[id]]. The name describes the model, not its verdicts."},
   "notes": {
    "type": "string",
    "description": "In the argument format, miscellaneous text that supports no verdict."
@@ -239,6 +241,7 @@
      "description": "A Lean term for the model, filling {model} in the topic's lean.verdict templates. A member with a `param` may leave it to its group's lean.model."
     },
     "param": {"type": "string", "pattern": "\\S", "description": "For a member of a group with lean: the value of the group's variable."},
+    "own_signature": {"type": "boolean", "description": "The Lean model already interprets a signature of its own, so the topic's relative models (e.g. withTop for the Σ-top interpretation, which need a model of the pure signature) cannot be built from it: a generated variant differing from the record only in how Σ is interpreted then gets no Lean model."},
     "is_model": {"type": "string", "pattern": "\\S", "description": "A proof that the Lean model is a model; a member with a `param` may leave it to its group's."},
     "meets": {"type": "object", "additionalProperties": {"type": "string"}, "description": "For each condition the record meets: a proof of the condition's Lean predicate, for the model (a condition of the topic) or for `param` (a group's)."},
     "variants": {
@@ -301,11 +304,13 @@
   "argument": {
    "type": "object",
    "additionalProperties": false,
-   "description": "One route to some direct verdicts. It needs at least one of holds and fails, and at least one of text, source, writeup and like; the validator checks both.",
+   "description": "One route to some direct verdicts. It needs at least one of holds, fails, can_hold and can_fail, and at least one of text, source, writeup and like; the validator checks both.",
    "properties": {
     "id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "Optional. Addresses the argument as <record>#<id>."},
     "holds": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
     "fails": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "can_hold": {"type": "array", "items": {"type": "string"}, "uniqueItems": true, "description": "Principles that hold in some way of filling in the details the definition leaves open (not claimed for every way). With can_fail for the same principle, from this or another argument, the verdict depends on the filling-in."},
+    "can_fail": {"type": "array", "items": {"type": "string"}, "uniqueItems": true, "description": "Principles that fail in some way of filling in the details the definition leaves open (not claimed for every way)."},
     "text": {"type": "string", "description": "The argument in prose."},
     "source": {
      "type": "object",

@@ -1,0 +1,331 @@
+id: pinned-coefficients-with-free-words
+name: Pinned coefficients with free words
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §§3.4–3.5, pp. 55–61; Appendix D, Proposition D.5(6), pp. 74–75, 78–79
+  note: One-object action models, and the truncation example that the truncation member enlarges.
+- paper: bacon-2020
+  role: background
+  locator: Appendix A.3
+  note: Gluing the interpretations of Σ at fresh arrows.
+
+# Formed 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr) from eight one-object models recorded by
+# OpenAI Codex (GPT-6), prompted by Daniel Kodsi, on 26–27 November 2026: graded maps, finite multisets and
+# truncations, each paired with a free monoid of words on whose last letters Σ is glued, an entity's extensions
+# depending only on its coefficient's values on one small pin. partitioned-graded-maps-with-a-single-individual
+# was folded into partitioned-graded-maps-with-free-words as its single-individual variant (its arguments
+# kept there, marked `when: {individuals: singleton}`). The members' arguments for Logical Necessity, for
+# necessary Countable Boolean Completeness, for the isolated identity, for constant-extension well-orders and the
+# three arguments of the write-up rigid-relations-in-the-multiset-models became shared arguments; their
+# texts are the members', merged, with each member's own details kept where they differ. Arguments that
+# also prove other verdicts stay with their members.
+#
+# Compare supported-products (words at κ⁺ coordinates) and symmetric-surjection-products (surjections with a
+# word factor), whose pinning works in the same way.
+
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): about added; "observable" now "observation",
+# with glossary links in the definition; the parameter kappa explained. Considered and declined: merging with
+# integer-stages, whose homogeneity comes from translating the stages rather than from there being one object
+# (see that group's about).
+about: >-
+  Each member is a one-object action model, an [[action-model|M-set model]], whose arrows are pairs
+  $(c,w)$: a [[words-and-coefficients|coefficient]] $c$, a map or other function on an index set of
+  [[words-and-coefficients|index points]] taken from a fixed monoid, together with a word $w$ of a free
+  monoid. Some members also let an arrow carry a further [[words-and-coefficients|observation]], such as
+  the size of a multiset or the grade of a map. An entity is admitted when one small
+  [[pins-and-supports|pin]] of index points controls all its extensions: two arrows with the same word and
+  observations whose coefficients agree on the pin give it the same extension. The free words make an entity's
+  behaviour after different suffixes independent, so Σ can be [[gluing|glued]], each realizable assignment
+  to its constants placed on its own [[words-and-coefficients|final-letter sector]]; this gives Logical
+  Necessity, and the coefficients then decide the rest.
+
+
+  The members vary the coefficient monoid (finite multisets, graded maps, truncations of a regular
+  cardinal) and whether the individuals are the index points moved by the coefficients or a single
+  individual. The truncation member enlarges the truncation model of Bacon and Dorr,
+  [[finite-support-truncations]]. The [[integer-stages|translation-homogeneous integer stages]] decorate
+  arrows in the same way across many objects.
+definition: >-
+  Fix a signature Σ and an infinite cardinal $\kappa$: {{kappa}} Let $W$ be the [[words-and-coefficients|free monoid]] of finite words
+  on an alphabet of $\kappa$ letters, with empty word $\varepsilon$, and let $C$ be a monoid of [[words-and-coefficients|coefficients]],
+  each a function on an index set $I$: {{coefficients}} There is one object. Its arrows are the pairs
+  $(c,w)$ with $c\in C$ and $w\in W$, composed componentwise, $(c',w')(c,w):=(c'c,w'w)$, the later word
+  prepended; the identity is $(1,\varepsilon)$. {{individuals}} At a relational type an entity is a profile
+  $X$ assigning to each arrow an extension of argument tuples, admitted when one [[pins-and-supports|pin]] $N\subseteq I$ of [[words-and-coefficients|index points]], of size at most
+  $\kappa$ unless the coefficients say otherwise, makes the extensions equal at any two arrows with the same word
+  and the same [[words-and-coefficients|observations]] whose coefficients agree on $N$; at the propositional type the extensions are truth
+  values. Transport is precomposition, $(h\cdot X)_j:=X_{jh}$. {{sigma}} Evaluation point: the identity.
+
+parameters:
+  kappa:
+    text: The infinite cardinal $\kappa$, at least the size of Σ, that sizes the alphabet, the index set and the pins.
+  coefficients:
+    text: The coefficient monoid, its index set, and what an arrow's observations are besides its word.
+    values:
+      finite-multisets:
+        text: >-
+          $C$ is the additive monoid of finite multisets on $I$, finitely supported functions $s:I\to\mathbb N$,
+          with $|I|=\kappa^+$. The observation is the size $|s|$.
+        label: finite multisets
+        brief: finite multisets on κ⁺ labels, observed through their size
+      finite-multisets-involution:
+        text: >-
+          $C$ is the product of the additive monoid of finite multisets on $I$, $|I|=\kappa^+$, with the
+          two-element group $\{0,1\}$ of bits. The observation is the multiset's size and the bit.
+        label: finite multisets × involution
+        brief: finite multisets times a two-element group
+      two-colour-multisets:
+        text: >-
+          $C$ is the additive monoid of finite multisets on $I$, which is split into two uncountable colour
+          classes $J$ and $I\setminus J$, and the pins are countable. The observation is the size, together
+          with the total multiplicity in $J$ when the word omits a distinguished letter $h$.
+        label: two-colour multisets
+        brief: finite multisets in two colours, the colour count observable while the word omits a letter
+      graded-maps:
+        text: >-
+          $C$ consists of the pairs $(f,n)$ of a natural-number grade $n$ and a map $f:I\to I$, $|I|=\kappa^+$,
+          composed by composing maps and adding grades: at grade zero only the identity map, at positive
+          grades every map. The observation is the grade.
+        label: graded maps
+        brief: graded maps, the identity at grade zero and every map at positive grades
+      graded-maps-preserving-a-pair:
+        text: >-
+          $C$ consists of the pairs $(f,n)$ of a grade and a map $f:I\to I$, $|I|=\kappa^+$, with a
+          distinguished two-element $B\subseteq I$: at grade zero the maps with $f[B]\subseteq B$, at positive
+          grades the maps with $f[I]\subseteq B$. The observation is the grade.
+        label: graded maps preserving a pair
+        brief: graded maps keeping a pair at grade zero and collapsing everything into it later
+      partitioned-graded-maps:
+        text: >-
+          $C$ consists of the pairs $(f,n)$ of a grade and a map $f:I\to I$, where $I=L\sqcup C_0$ with
+          $|L|=|C_0|=\kappa^+$ and $B\subseteq L$ a pair: at grade zero only the identity, at positive grades
+          the maps sending $L$ into $B$ and arbitrary on $C_0$. The observation is the grade.
+        label: partitioned graded maps
+        brief: graded maps collapsing one part of the index set into a pair, free on the other
+      truncations:
+        text: >-
+          $I$ is a regular cardinal $\lambda>\kappa$, and $C$ consists of the identity and the truncations
+          $g_\alpha(\beta):=\min(\alpha,\beta)$ for $\alpha<\lambda$. Pins have size less than $\lambda$, and
+          there is no observation beyond the word.
+        label: truncations
+        brief: the truncations of a regular cardinal λ > κ, with pins of size below λ
+  individuals:
+    text: What the individuals are.
+    generate: true
+    values:
+      moving:
+        text: >-
+          The coefficients here are maps of $I$, and the individuals are the members of $I$, moved by them;
+          the individual constants start at distinct individuals.
+        label: individuals moved by the coefficients
+        brief: the individuals are the index set, moved by the coefficient maps
+        requires: [individual-variants]
+        meets:
+          infinitely-many-individuals: The individuals are the $\kappa^+$ members of $I$.
+      singleton:
+        text: >-
+          There is a single individual, fixed by every arrow; the index set only carries the pins.
+        label: one individual
+        brief: a single individual; the index set only carries the pins
+        requires: [individual-variants]
+        meets:
+          one-individual: There is a single individual at every world.
+
+  sigma:
+    text: The interpretation of Σ.
+    generate: true
+    default: glued
+    values:
+      glued:
+        sigma_scope: "any set-sized Σ"
+        text: >-
+          Σ is interpreted by [[gluing|gluing]]: each relational constant takes, on the words ending in a letter
+          ([[words-and-coefficients|final-letter sector]]) reserved for one realizable assignment, that
+          assignment's chosen value (lifted along the coefficient that places the individual names, when the
+          individuals move), and the empty extension elsewhere.
+        label: Σ glued
+        brief: the constants glued on final-letter sectors
+      top:
+        sigma_scope: "Σ consisting of a single propositional constant"
+        text: >-
+          In place of gluing, keep the pure reduct of the model so described, with the same arrow action,
+          domains and evaluation point, and let Σ be a single propositional constant denoting $\top$
+          throughout. A pure formula has the same denotation on every assignment as in the glued model, by
+          induction on terms.
+        label: Σ top
+        brief: the pure reduct, with one propositional constant denoting top
+        requires: [pure-reduct-top-recorded]
+        meets:
+          sigma-top: The sole constant is propositional and denotes top.
+
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): the definition's sentence on gluing became
+# the slot of the new parameter `sigma`, whose default `glued` repeats it, so the members' definitions are
+# unchanged. Its value `top` keeps a member's pure reduct and lets one propositional constant denote top; it is
+# generated only for the members meeting `pure-reduct-top-recorded`, which were recorded so until this date in
+# expansions-of-pure-reducts: truncation-words-top and graded-maps-with-a-preserved-pair-top became
+# truncation-words-sigma-top and graded-maps-with-a-preserved-pair-sigma-top. The shared argument
+# logical-necessity, and truncation-words's argument signature, are gated to `sigma: glued`.
+# Revised 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): members ordered with the multiset models
+# first (the graded-maps write-up borrows their countability argument), then the graded maps, each after
+# the model it varies, then the truncations, which enlarge the Bacon–Dorr truncation example.
+order:
+- finite-multisets-free-words
+- finite-multisets-free-words-involution
+- two-colour-multisets-with-a-word-guard
+- graded-maps-free-words-glued-constants
+- graded-maps-with-a-preserved-pair
+- partitioned-graded-maps-with-free-words
+- truncation-words
+
+conditions:
+- id: pure-reduct-top-recorded
+  text: >-
+    The map records this member's pure reduct with one propositional constant denoting top, as its variant at
+    `sigma: top` (until 2 December 2026 a model of its own in expansions-of-pure-reducts). Only such members
+    have that variant.
+- id: individual-variants
+  text: >-
+    Both settings of the individuals have been worked out for this member: the index set as the individuals,
+    moved by the coefficient maps, and a single individual. Only such members have a variant at the other
+    setting.
+- id: identity-isolated
+  text: >-
+    The identity is the only arrow with its word, its observation and its coefficient's values on some pin, so
+    the proposition true at the identity alone is admitted.
+- id: no-proper-units
+  text: >-
+    No arrow other than the identity has a left inverse: $jh=1$ only if $h=1$.
+
+meets:
+  one-object-action-model: >-
+    There is one object, and the semantics is that of Dorr's intensional action models: a formula holds at an
+    arrow iff it holds at the identity with its parameters transported.
+
+notes: >-
+  Related models outside the group: [[replicated-entrances-to-graded-permutations]] takes the graded action,
+  with permutations, countable pins and no words, as the upper point of a two-object model;
+  [[truncation-words-sigma-top]] and [[graded-maps-with-a-preserved-pair-sigma-top]] interpret Σ by top over
+  the pure reducts of two members; [[finite-support-truncations]] is the Bacon–Dorr truncation model that
+  truncation-words enlarges.
+
+arguments:
+
+- id: logical-necessity
+  when: {sigma: glued}
+  holds: [logical-necessity-r]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  text: >-
+    Give each realizable sentence over Σ (with each realizable assignment to its constants) its own last
+    letter and choose a realizing assignment at the sole object. With one individual there is nothing to
+    choose for the individual names. With moving individuals choose a coefficient whose map is surjective (on
+    the relevant pin) and sends the initially distinct names to the assignment's values: a positive-grade
+    surjection for graded maps; a grade-zero surjection fixing $B$ when the pair is preserved, with the
+    relational witnesses lifted by a right inverse fixing $B$; for partitioned maps a positive-grade map,
+    surjective on the unrestricted part $C_0$ in which the names start. Lift the relational witnesses along it
+    by choosing preimages of their pins. On the words ending in the letter put the lifted profiles, after
+    stripping off the letter, and the empty extension elsewhere; the letters are not the distinguished letter of
+    the two-colour model, so its colour observation is preserved, and the bit of the involution model is
+    kept. Each constant unites at most $\kappa$ pins, of size at most $\kappa$ (for truncations, of size
+    below $\lambda$, by the regularity of $\lambda$; in the two-colour model, whose pins are countable, a
+    witness tuple is chosen once for each pure matrix, type tuple and pattern of repeated names, of which
+    there are countably many, so each constant's pins have countable union). Transport along the letter, with the chosen coefficient,
+    realizes the whole assignment at once; with one object, a Σ-sentence is possible iff it is true under some
+    interpretation, which gives Logical Necessity.
+
+- id: countable-joins
+  holds: [necessary-countable-boolean-completeness-r]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  text: >-
+    The external set of standard numeral values at any base type is an admitted current inductive extension, with
+    constant extensions and the empty pin. All current internal numbers therefore belong to this at most countable
+    set. A countable family's nonempty, pairwise disjoint numerical fibers then show that it is externally at
+    most countable. Its rowwise union is admitted by taking the union of a countable choice of pins (still of
+    size at most $\kappa$, countable in the two-colour model, or below $\lambda$ for truncations), and it is the least upper bound, entailment
+    being inclusion at each arrow. The argument holds at the sole object, so necessarily.
+
+- id: identity-only-atom
+  requires: [identity-isolated]
+  holds: [necessary-strong-actuality]
+  choice: free
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  text: >-
+    The proposition true at the identity alone is admitted and true. Its transport along an arrow $h$ is true
+    exactly at the arrows $j$ with $jh=1$: at most one arrow, since $jh=1$ needs the empty word and the
+    identity's observation on both sides (with grade-zero coefficients only the identity, with multisets only
+    the empty one) and leaves at most the inverse of a unit, such as the involution's bit. So the transport is
+    a singleton or bottom, and at every arrow it entails each proposition or its complement. So it is a true strong atom, at the sole object, and Strong Actuality holds necessarily.
+
+- id: identity-only-guard
+  requires: [identity-isolated, no-proper-units]
+  holds: [necessary-truths-are-nd-necessary]
+  choice: free
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  text: >-
+    Let $q$ be true only at the identity. At every proper arrow its transport is bottom, since no proper arrow
+    has a left inverse, so for every currently true $p$ the identity witnesses $q$ and every arrow satisfies
+    $\Diamond q\to p$. Thus $p$ is ND-necessary. The universally quantified pure sentence holds throughout the
+    model.
+
+- id: constant-extension-well-orders
+  when: {coefficients: [graded-maps, graded-maps-preserving-a-pair, partitioned-graded-maps]}
+  holds: [modal-well-ordering-r]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  text: >-
+    Constant extensions of an external well-order of a type, with the empty pin, form a single relation that
+    well-orders the type at every arrow.
+
+- id: exact-extensions-and-unit-comprehension
+  when: {coefficients: [finite-multisets, finite-multisets-involution, two-colour-multisets]}
+  holds: [necessary-tame-rigidity-r, necessary-inextensible-comprehension-r]
+  choice: free
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  writeup: rigid-relations-in-the-multiset-models
+  text: >-
+    The tester deleting one tuple at one isolated address forces every
+    weakly rigid bound to have exactly its current members' images there.
+    Composition makes these equalities hereditary. An arbitrary current
+    set has an inextensible representative with its exact images on
+    the group of units and empty extensions at all nonunits.
+
+- id: two-word-rigid-bound
+  when: {coefficients: [finite-multisets, finite-multisets-involution, two-colour-multisets]}
+  fails: [rigid-power-r, weakly-rigid-power-r]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  writeup: rigid-relations-in-the-multiset-models
+  text: >-
+    Index a rigid bound by the multiset labels: at degree zero a member
+    codes a word profile on one private suffix, and at degree one it
+    has its label's singleton mark on another suffix. At degree one
+    the full bound has the same residual marker for every label. The
+    first suffix has a rigid subbound selecting a set of labels that
+    cannot be pinned. Any source sublift would have to distinguish those
+    labels by that same residual marker, violating admission.
+
+- id: rigidity-of-the-rigidity-predicates
+  when: {coefficients: [finite-multisets, finite-multisets-involution]}
+  holds: [necessary-rigid-rigidity-r, necessary-weakly-rigid-weak-rigidity-r]
+  choice: free
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  writeup: rigid-relations-in-the-multiset-models
+  text: >-
+    Extend typed inputs by empty extensions outside the suffix of the
+    prescribed arrow. To calculate a translate of this section,
+    cancel the common shorter word suffix and the coordinatewise
+    minimum of multiset coefficients. For a rigid target relation this
+    gives an admitted exact-image relation on the lifted tuples, pinned
+    by the target pin and the finite support of the prescribed arrow.
+    Thus every future rigid relation has a rigid preimage. The weak
+    and full rigidity predicates agree everywhere.

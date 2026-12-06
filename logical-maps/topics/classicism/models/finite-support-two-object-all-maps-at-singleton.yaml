@@ -20,27 +20,41 @@ references:
   role: background
   locator: Appendix D, p. 79, paragraph beginning “One particularly interesting result”
   note: The construction, there evaluated at $W_0$.
-group: finite-support-two-object
-settings: {}
-definition: 'The model of finite-support-two-object-all-maps: two objects, $W_0=\mathbb N$ and $W_1=\{0\}$,
-  with all functions between them as arrows, $W_i^\ddagger$ the finite subsets of $W_i$, ideally full.
-  Evaluation point: $W_1$, at its identity arrow. The worlds it sees are its identity and the maps
-  $c_n:0\mapsto n$ into $W_0$.
-
-
-  Interpretation of Σ, fixed for this record: every constant of Σ is relational, and each denotes the
-  top element of its type.'
+group: finite-support-one-object
+settings:
+  frame: finite-pins
+  individuals:
+    text: The individuals at each object are its points, moved by the arrows as described.
+  sigma: top
+  category: >-
+    The model of [[finite-support-two-object-all-maps]], re-rooted: two objects, $W_0=\mathbb N$ and
+    $W_1=\{0\}$, with all functions between them as arrows, $W_i^\ddagger$ the finite subsets of
+    $W_i$, ideally full. Evaluation point: $W_1$, at its identity arrow. The worlds it sees are its
+    identity and the maps $c_n:0\mapsto n$ into $W_0$.
+purpose: >-
+  Suggested by Cian Dorr to separate Atomicity from □Atomicity, which no recorded model did:
+  Atomicity holds at every type at the singleton object, and fails at type $t$ at the worlds into
+  $W_0$.
 meets:
-  infinitely-many-propositions-everywhere: >-
-    At $W_1$ every set of the arrows $1_{W_1}$ and $c_n:0\mapsto n$ is pinned down by $\{0\}$; at $W_0$
-    the sets of arrows pinned down by a finite set are infinitely many.
-  sigma-top: This is the interpretation the definition fixes.
-  codomain-intensions: The model is ideally full at both objects, and an intension whose value at an
-    arrow depends only on the arrow's codomain is pinned down by $\emptyset$.
-  extensionally-full: Every intension at $W_1$ is in the domain (see the argument for Atomicity), so any
-    set of tuples is the extension at the identity of one of them.
+  infinitely-many-propositions-everywhere:
+    when: {individuals: own}
+    text: >-
+      At $W_1$ every set of the arrows $1_{W_1}$ and $c_n:0\mapsto n$ is pinned down by $\{0\}$; at $W_0$
+      the sets of arrows pinned down by a finite set are infinitely many.
+  codomain-intensions:
+    when: {individuals: own}
+    text: The model is ideally full at both objects, and an intension whose value at an
+      arrow depends only on the arrow's codomain is pinned down by $\emptyset$.
+  extensionally-full:
+    when: {individuals: own}
+    text: Every intension at $W_1$ is in the domain (see the argument for Atomicity), so any
+      set of tuples is the extension at the identity of one of them.
+  actual-world-pinned: >-
+    The identity is the only arrow from $W_1$ to itself, so its singleton is pinned down by
+    $\varnothing$: pinning compares only arrows with the same codomain.
 arguments:
-- holds:
+- when: {individuals: own}
+  holds:
   - strong-actuality
   - necessary-self-atoms-are-strong-atoms-r
   fails:
@@ -53,7 +67,8 @@ arguments:
     Actuality fails there; so □Strong Actuality fails. The self-atoms are $\{1_{W_1}\}$ at $W_1$ and $\{!\}$
     at $W_0$, both strong atoms, and at relational types they carry one tuple (the argument of finite-support-two-object-all-maps);
     so Self-atoms are strong atoms holds at both objects, at every type.
-- id: full-at-singleton
+- when: {individuals: own}
+  id: full-at-singleton
   holds:
   - atomicity-r
   - boolean-completeness-r
@@ -67,7 +82,8 @@ arguments:
     ideally full, every domain at $W_1$ holds all intensions of its type, ordered by inclusion at each
     arrow: a complete atomic Boolean algebra. So Atomicity and Boolean Completeness hold at every type,
     and the singleton of the identity arrow is a true proposition entailing every truth.
-- id: necessary-atomicity-t
+- when: {individuals: own}
+  id: necessary-atomicity-t
   fails:
   - necessary-atomicity-t
   - necessary-boolean-completeness-t
@@ -80,7 +96,8 @@ arguments:
     argument; and Atomicity (type t) fails there, since BF holds and Inextensible Comprehension fails,
     while Atomicity (type t) with BF gives $\Box$Actuality, hence Actuality, which with BF gives
     Inextensible Comprehension. So neither is necessary at $W_1$.
-- id: one-individual
+- when: {individuals: own}
+  id: one-individual
   fails:
   - no-pure-contingency-r
   - barcan-r
@@ -96,7 +113,8 @@ arguments:
     does the Infinity Schema (type e) at $W_1$. BF fails for the haecceity of $0$: it holds necessarily of
     every individual, but not of every individual at $c_n$. The Axiom of Infinity (type e) holds at $c_n$,
     by the argument of finite-support-two-object-all-maps, so it is possible.
-- id: plenitude
+- when: {individuals: own}
+  id: plenitude
   holds:
   - plenitude-r
   by: Claude Opus 5.5 (Anthropic), at Cian Dorr's direction
@@ -108,7 +126,8 @@ arguments:
     determines $Y$ at every world. Given $U$ functional at the identity with values $Z_y$, put
     $X_k:=\{(k\cdot y,\bar a):\bar a\in(Z_y)_k\}$, well defined by ND, and in the domain, which at $W_1$
     holds every intension (see full-at-singleton); and $Xy=Z_y$.
-- fails: [analytic-necessitism]
+- when: {individuals: own}
+  fails: [analytic-necessitism]
   withdrawn:
     date: '2026-10-29'
     by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, after a trawl subagent's report
@@ -133,7 +152,8 @@ arguments:
     $x\in X_{c_1}$ persistence gives $k\cdot y\in X_{k\circ c_1}$, inextensibility $y\in X_{c_1}$,
     and necessary distinctness $k\cdot y\ne k\cdot x$. So $X_{c_1}$ is empty, a contradiction, and
     Analytic Necessitism fails.
-- id: transfer-boxed
+- when: {individuals: own}
+  id: transfer-boxed
   holds: [necessary-five-implies-two-hat-necessity, necessary-rigid-power-r]
   fails: [necessary-countable-boolean-completeness-r, necessary-truth-implies-two-hat-necessity, necessary-vicinity, necessary-weakly-inextensible-comprehension-r, necessary-weakly-rigid-power-r]
   choice: free
@@ -144,7 +164,8 @@ arguments:
     reachable, and a closed sentence holds at an arrow iff at its codomain's identity. So a boxed
     sentence holds at $W_1$ iff at $W_0$, the evaluation point of finite-support-two-object-all-maps,
     whose verdicts these are.
-- id: tame-rigidity
+- when: {individuals: own}
+  id: tame-rigidity
   holds: [tame-rigidity-r]
   choice: free
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
@@ -154,7 +175,8 @@ arguments:
     $\{0\}$ and in the domain. A weakly rigid $Y$ with extension $E$ is therefore the exact image
     $h\mapsto h\cdot E$: weak persistence gives one inclusion, weak inextensibility tested against that
     exact image the other; and exact images are rigid.
-- id: truth-implies-two-hat
+- when: {individuals: own}
+  id: truth-implies-two-hat
   holds: [truth-implies-two-hat-necessity]
   choice: free
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
@@ -165,13 +187,14 @@ arguments:
     only $!$ and constant maps; so $\neg\{!\}$ is ND-necessary there and $\Diamond_{\ne}q$ fails at
     every $c_n$. So every truth $p$ at $W_1$ has $\Box(\Diamond_{\ne}q\to p)$ with $q$ true: it is two-
     hat necessary.
-- id: mathematical-possibilism
+- when: {individuals: own}
+  id: mathematical-possibilism
   fails: [forcing-possibilism]
   by: OpenAI Codex (GPT-6), prompted by Andrew Bacon
   date: '2026-11-16'
   choice: uses
   text: >-
-    The arrows from the singleton object reach the object with infinitely many individuals, where each successive closed finite ordinal threshold is distinguished. Their root intensions are therefore distinct. Each root interval is a powerset, hence atomic or trivial. Current extensions at the root are full, so countably many of the thresholds inject into H. Code the atomless Cantor regular-open algebra at a higher type by subsets of these thresholds. Its carrier is small by the countable-subset power argument in the revised full-action verdict. It cannot be an entailment interval.
+    The arrows from the singleton object reach the object with infinitely many individuals, where each successive closed finite ordinal threshold is distinguished. Their root intensions are therefore distinct. Each root interval is a powerset, hence atomic or trivial. Actual extensions at the root are full, so countably many of the thresholds inject into H. Code the atomless Cantor regular-open algebra at a higher type by subsets of these thresholds. Its carrier is small by the countable-subset power argument in the revised full-action verdict. It cannot be an entailment interval.
 
 notes: 'Suggested by Cian Dorr on 16 October 2026 as a separation of Atomicity from □Atomicity, which no
   recorded model gave: Atomicity holds at every type at the singleton object, and fails at type t at the

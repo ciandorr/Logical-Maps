@@ -9,6 +9,24 @@ references:
   locator: §3, pp. 44–61
   note: Action models, of which the stitched models are; see §7.2 of the draft.
 
+about: >-
+  Barton and Goodsell's stitching construction (Continuum Contingency, §8). A forcing extension $V[G]$
+  of a ground universe $V$ supplies a later world whose type hierarchy is that of $V[G]$, and a
+  [[roots-and-entrances|root]] built in $V$ is stitched onto it: a root entity pairs an arbitrary set in
+  $V$ of root tuples, its extension at the root, with an entity of the later world that the ground can
+  name, one definable in $V[G]$ from parameters in $V$ or, more generally, one with a name that a group
+  of the forcing's automorphisms fixes. The forcing is weakly homogeneous, so these entities are ground-like: whatever the
+  forcing adds, a new real or a collapse of the continuum, is present at the later world without being
+  the transport of any root entity.
+
+
+  The members vary the forcing (Cohen forcing; forcings chosen by cases on CH so as to reverse it; the
+  countably closed collapse of the continuum), the ground model (an arbitrary model of ZFC, or Gödel's
+  $L$, given as a generated variant), and what the root is stitched onto: in the source, the canonical
+  extensional model $C_0$ of $V[G]$, a single object; in [[stitched-cohen-coalesced-middle]], a
+  [[coalesced-sum|coalesced sum]] of the full hierarchies of $V$ and of $V[G]$.
+
+
 # Barton and Goodsell's stitching construction (Continuum Contingency, §8) with the trivial group,
 # for a weakly homogeneous forcing given by each member. Built on 25 October 2026 by Claude Opus 5.5
 # (Anthropic), prompted by Cian Dorr, from stitched-cohen-extension, whose definition with the forcing
@@ -17,6 +35,7 @@ references:
 # shared arguments requiring adds-a-real, their texts generalized from the Cohen real (see their
 # revisions).
 
+sigma_scope: "any Σ all of whose constants are relational"
 definition: >-
   The stitching construction of Barton and Goodsell (Continuum Contingency, §8). Work in a generic
   extension $V[G]$ of a ground model $V$ of ZFC by a weakly homogeneous, hence $V$-decisive, forcing $P$
@@ -29,24 +48,7 @@ definition: >-
   {{universe}}
 
 
-  Let $C_0$ be the canonical extensional model of $V[G]$ (§7.2.5): one object with its identity arrow,
-  the natural numbers as individuals, two propositions, and at each relational type every function of
-  $V[G]$ between the lower domains, so that its relations of a type are, up to extension, all the
-  subsets in $V[G]$ of the tuples of that type. Call an element of $C_0$ definable when it is definable
-  in $V[G]$ from parameters in $V$. The root $\hat M$ is built in $V$ (§8.3, Definition 1, with the
-  group $W$ trivial): its individuals are the natural numbers; its propositions are the pairs $\langle
-  a,b\rangle$ of a truth value $a$ at the root and a truth value $b$ at $C_0$; and an element of a
-  relational type at the root is a pair of a function in $V$ on the root domains, which gives its
-  extension at the root, and a definable element of $C_0$ of the same type, which gives its extension at
-  $C_0$, the two compatible in that the $C_0$-coordinate of the function's value at an argument is the
-  definable element applied to the argument's $C_0$-component. Every such pair is in the domain, so a
-  root relation may be any set in $V$ of root tuples together with any definable relation of $C_0$. The
-  action model $M$ (§8.4) has the two objects $\hat M$ and $C_0$, their identities, and one arrow
-  $h\colon\hat M\to C_0$, the identity on the individuals, which sends every other element to its
-  $C_0$-component. Truth at the root is the first coordinate, so at the root $\Box p$ holds iff $p$ is
-  true at both objects, and $C_0$ sees only itself. The source works in the full simple type hierarchy;
-  the restriction of its model to the map's relational types is an action model of the same kind.
-  Evaluation point: $\hat M$, at its identity arrow.
+  {{stitch}}
 
 
   Interpretation of Σ, fixed for these records: every constant of Σ is relational, and each denotes the
@@ -55,11 +57,54 @@ definition: >-
 parameters:
   forcing:
     text: The forcing $P$, as the member gives it.
+  # Added 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr), when stitched-cohen-coalesced-middle
+  # joined: the paragraph describing the two objects is now the value `canonical` of this parameter,
+  # text unchanged apart from glossary links; the other member stitches onto a coalesced sum.
+  stitch:
+    text: >-
+      What the root is stitched onto, and what a root entity consists of: by default the canonical
+      extensional model $C_0$ of $V[G]$, with ground-definable components.
+    values:
+      canonical:
+        text: >-
+          Let $C_0$ be the canonical extensional model of $V[G]$ (§7.2.5): one object with its identity arrow,
+          the natural numbers as individuals, two propositions, and at each relational type every function of
+          $V[G]$ between the lower domains, so that its relations of a type are, up to extension, all the
+          subsets in $V[G]$ of the tuples of that type. Call an element of $C_0$ definable when it is definable
+          in $V[G]$ from parameters in $V$. The [[roots-and-entrances|root]] $\hat M$ is built in $V$ (§8.3, Definition 1, with the
+          group $W$ trivial): its individuals are the natural numbers; its propositions are the pairs $\langle
+          a,b\rangle$ of a truth value $a$ at the root and a truth value $b$ at $C_0$; and an element of a
+          relational type at the root is a pair of a function in $V$ on the root domains, which gives its
+          extension at the root, and a definable element of $C_0$ of the same type, which gives its extension at
+          $C_0$, the two compatible in that the $C_0$-coordinate of the function's value at an argument is the
+          definable element applied to the argument's $C_0$-component. Every such pair is in the domain, so a
+          root relation may be any set in $V$ of root tuples together with any definable relation of $C_0$. The
+          [[action-model|action model]] $M$ (§8.4) has the two objects $\hat M$ and $C_0$, their identities, and one arrow
+          $h\colon\hat M\to C_0$, the identity on the individuals, which sends every other element to its
+          $C_0$-component. Truth at the root is the first coordinate, so at the root $\Box p$ holds iff $p$ is
+          true at both objects, and $C_0$ sees only itself. The source works in the full simple type hierarchy;
+          the restriction of its model to the map's relational types is an action model of the same kind.
+          Evaluation point: $\hat M$, at its identity arrow.
+        label: stitched onto C₀
+        brief: the root is stitched onto the canonical extensional model $C_0$ of $V[G]$, as in the source
+        meets:
+          finitely-many-propositions-everywhere: The root has four propositions and $C_0$ two.
+          infinitely-many-individuals-everywhere: The individuals are the natural numbers at both objects.
+          finite-extension-properties-everywhere: >-
+            At $C_0$, whose domains hold every function of $V[G]$ between the lower domains, the function true of
+            exactly the entities with finite extension is in the domain, and definable without parameters; so are
+            the singletons, making identity literal. At the root, the function in $V$ sending a root entity of type
+            $\sigma t$ to the proposition whose root coordinate says that its root extension is finite and whose
+            $C_0$-coordinate is that definable function applied to its $C_0$-component is compatible with it, so
+            the pair is in the domain, finiteness being absolute between $V$ and $V[G]$; the singleton of a root
+            tuple, with the definable singleton of its $C_0$-component, is in the domain too.
+          fewer-propositions-after: The root has four propositions; $C_0$, after which there is only itself, has two.
   # Added 25 October 2026 (Claude Opus 5.5, prompted by Cian Dorr): each member is recorded over an
   # arbitrary ground model; its variant over L is generated.
   universe:
-    text: The ground model. Each member is recorded over an arbitrary ground model of ZFC; its variant
-      over $L$ is generated.
+    text: The ground model. Each member is recorded over an arbitrary ground model of ZFC, or over a
+      ground of its own stated in its setting; its variants over an arbitrary ground and over $L$ are
+      generated.
     generate: true
     default: zfc
     values:
@@ -76,6 +121,24 @@ parameters:
           $V\models\mathrm{CH}$.
         label: over L
         brief: forcing over L, where CH holds
+
+# Revised 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): the group takes
+# stitched-countably-closed-collapse, the bare collapse of Theorem 20 over a ground where CH fails (its
+# own setting for `universe`), whose argument indistinguishable-generics is merged into the shared
+# generic-orbit-atom. Members ordered: the simplest instance of the source, then the two CH-changing
+# instances of its Theorem 20, the one adding a real first.
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): the group takes
+# stitched-cohen-coalesced-middle (GPT-6 Astra via Daniel Kodsi, 22 October 2026), which stitches a root
+# built in V onto a coalesced sum of the full hierarchies of V and V[G], admitting invariantly named
+# rather than ground-definable components. The paragraph on C₀ became the value `canonical` of the new
+# parameter `stitch`, carrying the conditions the group met for every member; every shared argument,
+# written for the two-object model, now applies only at `stitch: canonical`. The newcomer's variant over
+# L is generated. Added `about`; ordered with the newcomer last, as it is built on the Cohen instance.
+order:
+- stitched-cohen-extension
+- stitched-ch-reversing
+- stitched-countably-closed-collapse
+- stitched-cohen-coalesced-middle
 
 conditions:
 - id: adds-a-real
@@ -97,20 +160,10 @@ conditions:
 
 meets:
   sigma-top: This is the interpretation the definition fixes.
-  finitely-many-propositions-everywhere: The root has four propositions and $C_0$ two.
-  infinitely-many-individuals-everywhere: The individuals are the natural numbers at both objects.
-  finite-extension-properties-everywhere: >-
-    At $C_0$, whose domains hold every function of $V[G]$ between the lower domains, the function true of
-    exactly the entities with finite extension is in the domain, and definable without parameters; so are
-    the singletons, making identity literal. At the root, the function in $V$ sending a root entity of type
-    $\sigma t$ to the proposition whose root coordinate says that its root extension is finite and whose
-    $C_0$-coordinate is that definable function applied to its $C_0$-component is compatible with it, so
-    the pair is in the domain, finiteness being absolute between $V$ and $V[G]$; the singleton of a root
-    tuple, with the definable singleton of its $C_0$-component, is in the domain too.
-  fewer-propositions-after: The root has four propositions; $C_0$, after which there is only itself, has two.
 
 arguments:
 - id: self-atoms-and-strong-atoms
+  when: {stitch: canonical}
   holds:
   - necessary-self-atoms-are-atoms-r
   - necessary-self-atoms-are-strong-atoms-r
@@ -136,6 +189,7 @@ arguments:
       argument gives the opposite verdict in the recorded forcing instances.
       The two self-atom implications and the propositional cases still hold.
 - id: generic-orbit-atom
+  when: {stitch: canonical}
   requires: [generic-orbit-multiplicity]
   fails: [atoms-are-self-atoms-r, atoms-are-strong-atoms-r]
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
@@ -143,13 +197,28 @@ arguments:
   choice: uses
   writeup: stitched-forcing-generic-orbits
   text: >-
-    Take the root predicate with empty current row whose terminal members
+    Take the root predicate with empty actual extension whose terminal members
     are the small-change orbits of ground generics producing this same
     extension. Weak homogeneity decides every ground-parameter formula about
     the orbit name, so this definable set has no proper nonempty definable
     subfamily. It has at least two terminal members. The root predicate is
     therefore an atom, whereas its instantiated terminal transport splits.
+
+
+    For the bare collapse of stitched-countably-closed-collapse: countably supported coordinate
+    permutations of the collapse act weakly homogeneously. A common range derangement at every
+    coordinate sends the generic to a different orbit. The root predicate for the orbits generating
+    this extension has no definable proper nonempty terminal subpredicate, yet its terminal extension
+    splits.
+  revisions:
+  - date: '2026-12-01'
+    by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+    note: >-
+      The second paragraph is the text of the argument indistinguishable-generics of
+      stitched-countably-closed-collapse (OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November
+      2026), with the same verdicts, merged here when that model joined the group.
 - id: rigid-comprehension
+  when: {stitch: canonical}
   holds: [necessary-rigid-comprehension-r]
   by: Neil Barton and Zachary Goodsell; in the map's terms by Claude Fable 5.1 (Anthropic), prompted by
     Zachary Goodsell
@@ -169,6 +238,7 @@ arguments:
     $C_0$ it holds trivially.
 
 - id: relational-choice
+  when: {stitch: canonical}
   holds: [necessary-relational-choice-r]
   by: Neil Barton and Zachary Goodsell; in the map's terms by Claude Fable 5.1 (Anthropic), prompted by
     Zachary Goodsell
@@ -182,6 +252,7 @@ arguments:
     full domain contains it.
 
 - id: axiom-of-infinity-e
+  when: {stitch: canonical}
   holds: [axiom-of-infinity-e]
   by: Neil Barton and Zachary Goodsell; in the map's terms by Claude Fable 5.1 (Anthropic), prompted by
     Zachary Goodsell
@@ -196,6 +267,7 @@ arguments:
     root extension has exactly $k$ members, which the universal property has not.
 
 - id: atomicity-t
+  when: {stitch: canonical}
   holds: [necessary-atomicity-t]
   by: Neil Barton and Zachary Goodsell; in the map's terms by Claude Fable 5.1 (Anthropic), prompted by
     Zachary Goodsell
@@ -207,6 +279,7 @@ arguments:
     are finite, hence atomic.
 
 - id: barcan-t
+  when: {stitch: canonical}
   holds: [necessary-barcan-t]
   by: Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell
   date: '2026-10-19'
@@ -216,6 +289,7 @@ arguments:
     $C_0$, which sees only itself, BF is trivial.
 
 - id: truths-are-nd-necessary
+  when: {stitch: canonical}
   holds: [necessary-truths-are-nd-necessary]
   by: Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell
   date: '2026-10-19'
@@ -225,6 +299,7 @@ arguments:
     At $C_0$, where necessity is truth, $\top$ witnesses $\Box_{\ne}p$ for every truth $p$.
 
 - id: infinity-t
+  when: {stitch: canonical}
   fails: [infinity-t]
   by: Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell
   date: '2026-10-19'
@@ -233,6 +308,7 @@ arguments:
     fails.
 
 - id: rigid-power-new-real
+  when: {stitch: canonical}
   requires: [adds-a-real]
   fails: [rigid-power-r, rigid-rigidity-r]
   by: Neil Barton and Zachary Goodsell; in the map's terms by Claude Fable 5.1 (Anthropic), prompted by
@@ -261,6 +337,7 @@ arguments:
       weak homogeneity of Cohen forcing is to the $V$-decisiveness of $P$.
 
 - id: barcan-new-real
+  when: {stitch: canonical}
   requires: [adds-a-real]
   fails: [barcan-relational]
   by: Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell
@@ -281,6 +358,7 @@ arguments:
       weak homogeneity of Cohen forcing is to the $V$-decisiveness of $P$.
 
 - id: intensional-choice-new-real
+  when: {stitch: canonical}
   requires: [adds-a-real]
   fails: [intensional-choice-r]
   by: Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell
@@ -300,6 +378,7 @@ arguments:
       weak homogeneity of Cohen forcing is to the $V$-decisiveness of $P$.
 
 - id: analytic-necessitism-new-real
+  when: {stitch: canonical}
   requires: [adds-a-real]
   fails: [analytic-necessitism]
   by: Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell
@@ -335,6 +414,7 @@ arguments:
       the structure's numbers with no real for it, where it was a cut with no least upper bound.
 
 - id: continuum-hypothesis-preserved
+  when: {stitch: canonical}
   requires: [preserves-ch]
   holds: [non-contingency-of-ch]
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
@@ -361,6 +441,7 @@ arguments:
       Analysis), in place of complete ordered fields. The verdict is unchanged.
 
 - id: continuum-hypothesis-changed
+  when: {stitch: canonical}
   requires: [changes-ch]
   fails: [non-contingency-of-ch]
   by: Neil Barton and Zachary Goodsell; in the map's terms by Claude Opus 5.5 (Anthropic), prompted by
@@ -388,7 +469,7 @@ arguments:
       Analysis), in place of complete ordered fields. The verdict is unchanged.
 
 - id: necessity-of-analysis-constructible
-  when: {universe: constructible}
+  when: {universe: constructible, stitch: canonical}
   requires: [adds-a-real]
   fails: [necessity-of-analysis]
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr

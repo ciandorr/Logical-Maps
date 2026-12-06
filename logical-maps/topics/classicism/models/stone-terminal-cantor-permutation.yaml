@@ -6,7 +6,7 @@ certificate:
   recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
   checked_by: []
   date: '2026-11-26'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, homogeneous Stone-terminal construction and verification of this variant, 26 November 2026.
 source_names:
@@ -17,7 +17,14 @@ references:
   locator: Appendix D, action models, and Appendix E, coalesced sums.
 group: stone-terminal-roots
 settings:
+  catalogue: representatives
   loops: cantor
-  core: permutation
+  terminals: singleton
+  components: permutation
   names: inherited
+definition: >-
+  [[stone-terminal-permutation]] with the Cantor root loops of [[stone-terminal-cantor]].
+purpose: >-
+  Combines the Cantor root loops of [[stone-terminal-cantor]] with the permutation component of
+  [[stone-terminal-permutation]], keeping its necessary rigidity and power principles without Actuality.
 arguments: []

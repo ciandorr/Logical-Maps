@@ -1,5 +1,5 @@
 id: split-returns-over-definable-exits
-name: Split returns through finite cardinalities over definable exits
+name: Split returns through finite cardinalities over definable entrances
 certificate:
   source_id: misc
   produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - A separate OpenAI Codex (GPT-6) agent checked the action profiles, signature instance, rigid powers, atom splitting and hat computation. Another agent checked the Boolean interval argument, 27 November 2026.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - Cian Dorr's coalesced definable root, 20 October 2026.
 - The finite auxiliary-descriptor bound of coalesced-finite-support-rigid-root, 26 November 2026.
@@ -20,14 +20,30 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendix E, Definition E.2, pp. 80–83
-definition: >-
-  A singleton-individual root r has one arrow to a site of each positive finite
-  individual cardinality, and each such arrow has two distinct left inverses.
-  These are the generators and relations of the core category. Attach the
-  complete family of old points of coalesced-finite-support-rigid-root to r.
-  Each new relation has independent rows on outgoing core arrows and one old
-  descriptor for each reduced core path back to r. Evaluate at r in a public
-  signature with a relational constant and at most one individual constant.
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): joined the group coalesced-sums;
+# the definition's prose is split between the settings; "site" (an object) became "object", and
+# "exits" became "entrances" in the name. The construction is unchanged.
+group: coalesced-sums
+settings:
+  construction: >-
+    The components are the complete family of old points of [[coalesced-finite-support-rigid-root]].
+    The root $r$ has a single individual. The signature is public, with a relational constant and at
+    most one individual constant. Evaluation point: $r$.
+  root-arrows:
+    text: >-
+      The root has a [[core-and-stages|core]] of its own: one arrow from $r$ to an object of each
+      positive finite individual cardinality, each such arrow with two distinct left inverses, split
+      [[loops-and-returns|returns]] to $r$; these are the generators and relations of the core category.
+      The old points are attached to $r$ by entrances.
+  domains:
+    text: >-
+      Each root relation has independent extensions on the outgoing core arrows and one old
+      [[descriptors-and-traces|descriptor]] for each reduced core path back to $r$.
+  sigma: construction
+purpose: >-
+  Built to show signature Possibility+ and Weakly Rigid Power with Actuality and two-hat necessity of every truth,
+  while Strong Actuality, Self-Atomicity and the implication from two-hat necessity to ND-necessity fail.
+sigma_scope: "any Σ with at most one individual constant"
 arguments:
 - id: returns-and-hats
   holds: [possibility-plus-signature-r, actuality, truth-implies-two-hat-necessity]
@@ -49,7 +65,7 @@ arguments:
   writeup: split-returns-over-definable-exits
   text: >-
     The auxiliary predicates bound the number of old descriptors represented in
-    any weakly rigid relation. Its current extension has exact direct images at
+    any weakly rigid relation. Its actual extension has exact direct images at
     every arrow. Every subcollection has the same finite descriptor bound, and
     its direct-image profile is rigid. Every weak subrelation at every target
     lifts from such a subcollection. The universal current property of scalars
@@ -61,7 +77,7 @@ arguments:
   choice: uses
   writeup: split-returns-over-definable-exits
   text: >-
-    Current rows and graphs are unrestricted. The old-descriptor bits on finite
+    Actual extensions and graphs are unrestricted. The old-descriptor bits on finite
     all-bottom Fregean models omit one countable join of pure size cells. In
     the old algebra every infinite principal interval fails completeness by
     renaming putative joins into one countable sublanguage. Every nonzero

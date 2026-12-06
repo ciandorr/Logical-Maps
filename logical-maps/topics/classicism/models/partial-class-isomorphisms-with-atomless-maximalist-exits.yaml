@@ -1,5 +1,5 @@
 id: partial-class-isomorphisms-with-atomless-maximalist-exits
-name: Partial class isomorphisms with a Cantor family of Maximalist exits
+name: Partial class isomorphisms with a Cantor family of pinned-substitution entrances
 certificate:
   source_id: misc
   produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Independent OpenAI Codex (GPT-6) mathematical reviews of the entrance lifts, choice obstruction and Cantor splitting, 27 November 2026
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - Cian Dorr's coalesced pinned-substitutions model supplies the old signature Possibility+ and Barcan point.
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, Cantor family over the partial class isomorphism construction, 27 November 2026.
@@ -20,5 +20,12 @@ references:
   locator: Definitions 15–18 and Proposition 20
   note: Left-equivariant pinned action profiles.
 group: partial-class-isomorphisms-with-maximalist-exits
-settings: {terminals: none}
+settings: {core: class-isomorphisms, exits: cantor-old}
+definition: >-
+  The core is that of [[partial-class-isomorphisms-with-terminals]]; the entrances are a Cantor family of copies of
+  [[coalesced-pinned-substitutions-root]].
+purpose: >-
+  The companion of [[partial-class-isomorphisms-with-maximalist-and-stone-exits]] without Stone terminals: signature
+  Possibility+, Barcan and the Axiom of Infinity at individuals hold together with Atomlessness, while Transversal
+  and Relational Choice fail.
 arguments: []

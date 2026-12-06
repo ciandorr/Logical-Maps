@@ -39,7 +39,7 @@ proof: >-
   is realised, by $\lambda x\, .\,\bigvee_i(x=a_i\land q_i)$. Quantifiers are finite meets and joins. So the
   domains at $V$ are the full finite function spaces over one individual and the four-element Boolean
   algebra, with crisp identity, and the truth at $V$ of a formula depends only on this structure and the
-  ultrafilter of truths at $V$. Any two such pointed structures are isomorphic, the swap of the algebra's
+  ultrafilter of truths at $V$. Any two such structures, each with its ultrafilter of truths, are isomorphic, the swap of the algebra's
   two atoms exchanging its two ultrafilters. So a root proposition $p$, with witness $t$, has the same
   value at every arrow $\langle V,a\rangle$ with $B$ true at $V$. At the identity $B$ is false, as there are
   infinitely many root propositions. So $B\land p$ is $B$ or $\bot$, and $B\ne\bot$ since the components

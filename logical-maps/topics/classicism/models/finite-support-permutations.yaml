@@ -24,7 +24,8 @@ group: finite-support-one-object
 # sentence before "In every part", verbatim; Σ is one of the group's two interpretations.
 # Its text named the fixed individual "$d$", used nowhere else in the record.
 settings:
-  monoid: >-
+  frame: monoid-on-naturals
+  category: >-
     Proposition D.5, part 1 (pp. 75–76): the one-object category whose arrows are all the
     permutations of $\mathbb N$, so that each arrow $h$ represents the possibility in which each
     individual $n$ plays the role actually played by $hn$, and the roles can be redistributed in any
@@ -32,6 +33,14 @@ settings:
   sigma: top
 
 meets:
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
+  # independent-pair.
+  independent-pair: >-
+    $p:=\{h:h0=0\}$ and $q:=\{h:h1=0\}$, pinned down by $\{0\}$ and $\{1\}$, disjoint by
+    injectivity. $k:=(0\,1)$ and $k':=(0\,1\,2)$ (sending $0\mapsto1\mapsto2\mapsto0$) agree at $0$,
+    so $k\cdot p=k'\cdot p$ (arrows agreeing on a set that pins a proposition down transport it
+    alike, every $j\circ k$ agreeing with $j\circ k'$ there), and $k\in q\not\ni k'$; $l:=1$ and
+    $l':=(0\,2)$ agree at $1$, so $l\cdot q=l'\cdot q$, and $l\in p\not\ni l'$.
   homogeneous-individuals: >-
     The arrows are all the permutations of $\mathbb N$, and conjugation by any of them is an
     automorphism of the model, carrying each individual to its image.
@@ -233,6 +242,8 @@ history:
 lean:
   model: Classicism.Meta.Intensional.Perms.model
   param: Equiv.Perm ℕ
+  meets:
+    one-object-action-model: Classicism.Meta.Intensional.MonoidModel.oneObject (Equiv.Perm ℕ)
   is_model: Classicism.Meta.Intensional.Perms.model_isModel
   verdicts:
   - holds: distinctness-necessary-r

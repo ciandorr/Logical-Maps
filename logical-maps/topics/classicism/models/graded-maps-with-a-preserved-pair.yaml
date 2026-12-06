@@ -21,14 +21,25 @@ references:
 - paper: bacon-2020
   role: background
   locator: Appendix A.3
+# Revised 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): made a member of
+# pinned-coefficients-with-free-words; its definition is the group's at these settings, and its arguments
+# that became the group's shared arguments are listed there, texts merged.
+group: pinned-coefficients-with-free-words
+settings:
+  kappa: $\kappa\ge\max(2^{\aleph_0},|\Sigma|)$.
+  coefficients: graded-maps-preserving-a-pair
+  individuals: moving
 definition: >-
-  Take an infinite cardinal $\kappa\ge\max(2^{\aleph_0},|\Sigma|)$ and one object with
-  $\kappa^+$ individuals, including a distinguished two-element set $B$. Arrows carry a
-  natural-number grade, a free word, and a map on the individuals. At grade zero the map
-  sends $B$ into itself; at positive grades its entire image lies in $B$. At each fixed
-  grade and word, a relation profile's rows depend on the map on a pin of size at most
-  $\kappa$, uniform over grades and words. Evaluate at the identity, with the constants
-  glued at last letters for the given signature.
+  A variant of [[graded-maps-free-words-glued-constants]]: grade-zero maps preserve the pair $B$, and
+  positive-grade maps send everything into it.
+purpose: >-
+  Built to show that Logical Necessity and necessary Countable Boolean Completeness are compatible with the
+  failure of Tame Rigidity: a weakly rigid individual property ceases to be weakly inextensible after one
+  arrow. It varies [[graded-maps-free-words-glued-constants]], keeping a pair at grade zero and collapsing every
+  individual into it at positive grades, which also refutes Barcan.
+meets:
+  pure-reduct-top-recorded: >-
+    Recorded as graded-maps-with-a-preserved-pair-top by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.
 arguments:
 - id: inextensibility-with-moving-word-labels
   fails: [weakly-inextensible-comprehension-r, forcing-possibilism]
@@ -39,29 +50,20 @@ arguments:
   text: >-
     Give κ⁺ propositions distinct nonempty-word labels. On grade-zero empty-word arrows let
     each test whether its own private site stays fixed. For any alleged weakly inextensible
-    coextension of their current family, move a private site outside its pin. Its row still
+    coextension of their current family, move a private site outside its pin. Its extension still
     contains that whole proposition, while an admitted tester omits it there and necessarily
     accepts every old family member. Countable scalar intersections and full current coding
     with infinite individuals also exclude the revised-small Cantor regular-open algebra.
-- id: logical-necessity
-  holds: [logical-necessity-r]
-  choice: uses
-  writeup: graded-maps-with-a-preserved-pair
-  text: >-
-    For each realizable assignment on a sentence choose a fresh letter and a surjective
-    grade-zero map fixing $B$ and prescribing its named individual values. Lift the
-    relational witnesses using a right inverse fixing $B$, and glue their profiles at
-    these last letters. There are at most $\kappa$ pins to unite for each constant.
 - id: tame-rigidity
   fails: [tame-rigidity-r]
   choice: free
   writeup: graded-maps-with-a-preserved-pair
   text: >-
-    Take the individual property with full grade-zero rows and row $B$ at every positive
+    Take the individual property with full grade-zero extensions and extension $B$ at every positive
     arrow. It is weakly persistent. A tester covering all its old members necessarily must
     contain every required target: change the image of one fresh input outside its pin and
-    $B$. After a positive arrow its transport is the constant $B$-row property. The tester
-    with rows $g[B]$ covers both current members necessarily, but misses one at a collapse
+    $B$. After a positive arrow its transport is the constant extension at $B$ property. The tester
+    with extensions $g[B]$ covers both current members necessarily, but misses one at a collapse
     of $B$. Thus the transport fails weak inextensibility.
 - id: countable-completeness
   holds: [necessary-countable-boolean-completeness-r]
@@ -69,7 +71,7 @@ arguments:
   choice: uses
   writeup: graded-maps-with-a-preserved-pair
   text: >-
-    An admitted current row of standard numeral values bounds the numbers. Any countable
+    An admitted actual extension of standard numeral values bounds the numbers. Any countable
     family is externally countable, so the union of its pins supports its rowwise join.
     A family of grade-zero cylinders indexed by $\kappa^+$ distinct values on one fixed
     input can test a different fresh input in each fiber. A supremum would require a
@@ -89,13 +91,6 @@ arguments:
   text: >-
     A fresh input outside the pin and $B$ can be sent to either member of the pair
     at any grade. This splits a nonempty proposition at its witnessing grade and word.
-- id: modal-well-ordering
-  holds: [modal-well-ordering-r]
-  choice: uses
-  writeup: graded-maps-with-a-preserved-pair
-  text: >-
-    Constant rows of an external well-order of a type form a single relation
-    that well-orders the type at every arrow.
 - id: infinite-domains
   holds: [necessary-axiom-of-infinity-e, necessary-axiom-of-infinity-t]
   fails: [analytic-necessitism, second-order-analytic-necessitism]

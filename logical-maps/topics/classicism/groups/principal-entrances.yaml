@@ -1,0 +1,361 @@
+id: principal-entrances
+name: Principal entrances with ultrapower returns
+
+# Formed 1 December 2026 by Claude Opus 5.5, prompted by Cian Dorr, by merging the one-member groups
+# principal-entrances-with-generic-returns, principal-entrances-with-an-ultrafilter-return and
+# principal-entrances-over-cardinal-ideals (each by OpenAI Codex (GPT-6), prompted by Daniel Kodsi,
+# 27 November 2026), whose definitions were nearly verbatim the same and differed in the return.
+# The new parameter `return` records that difference; it is not generated, each member having its
+# own. `setting` keeps its name and values so that every generated variant keeps its id; the
+# values of the former cardinal-ideal group require cardinal-ideal returns, the others countably
+# indexed returns, so each member generates exactly the variants it generated before. The shared
+# arguments are the three groups' own, unchanged except for a `when` on the return.
+#
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): `about` added; the template's
+# jargon explained and linked to the Background page "Models" ("ordinary sites", "return germ",
+# "whole root entity" → entire root entity, "entrance address" defined); no mathematical change.
+# Kept apart from reduced-power-retractions, which it is cross-referenced with: its generated
+# `setting` bundles the number of entrances, individuals, signature, λ and forcing, which that
+# group's template states in separate slots.
+about: >-
+  Like the [[reduced-power-retractions]], these models alternate two kinds of
+  [[core-and-stages|stage]], roots and sites, but they move the [[reduced-returns|reduced power]]
+  from the entrances to the returns. A root entity has its actual extension and one independent extension for
+  each of one or countably many *principal* [[roots-and-entrances|entrances]]: each entrance reads
+  off its own extension exactly, with no ideal involved. A site reached in this way (an *ordinary site*)
+  remembers the entire root entity it came from (all its coordinates, not just an extension), as the germ
+  of a constant sequence of root entities modulo an ideal or ultrafilter, and its [[loops-and-returns|returns]]
+  are ultrapowers taken at that germ: every generic ultrapower for the finite ideal on the
+  naturals, the single ultrapower by one fixed ultrafilter, or every generic ultrapower for the
+  ideal of sets of size at most $\lambda$ on $\lambda^+$. Everything is computed in a countable ground
+  with standard natural numbers, and the stages iterate along finite histories.
+
+
+  The construction comes from [[countable-entrances-with-finite-ideal-returns]] by replacing its
+  first generic ultrapower with principal entrances. Besides the return, the members vary, as the
+  generated parameter `setting`, the number of principal entrances, the individuals and signature,
+  the cardinal $\lambda$, and an optional forcing entrance adding Cohen reals or collapsing the
+  continuum. All are by OpenAI Codex (GPT-6), prompted by Daniel Kodsi.
+definition: >-
+  Two kinds of [[core-and-stages|stage]] alternate: [[roots-and-entrances|roots]], and *ordinary
+  sites*, the targets of the principal [[roots-and-entrances|entrances]] from a root. A root
+  relation has its actual extension and one independent extension at the site for each principal entrance, which
+  that entrance evaluates; an *entrance address* is the proposition whose only true coordinate is
+  its bit at one principal entrance. {{return}} An entrance also keeps the entire root entity, as
+  the constant [[reduced-returns|germ]] of the site's return coordinate. {{setting}} Iterate along
+  finite histories, starting from a countable ground structure with standard natural numbers (unless said otherwise, a countable
+  elementary substructure of a sufficiently large regular $H_\theta$), and evaluate at the initial
+  root.
+parameters:
+  return:
+    text: How a site returns to a root.
+    values:
+      finite-ideal:
+        text: >-
+          A site relation has its actual extension and a return coordinate, the germ of a sequence of
+          entire root entities modulo finite differences. The [[loops-and-returns|returns]] are the
+          generic ultrapowers for the finite ideal on the naturals.
+        brief: generic ultrapowers over the finite ideal on the naturals
+        meets:
+          countably-indexed-returns: Return germs are indexed by the natural numbers.
+      ultrafilter:
+        text: >-
+          A site relation consists of its actual extension and a return coordinate, an internal sequence
+          of entire root entities modulo one fixed nonprincipal ultrafilter on the naturals. The
+          site returns to its unique internal ultrapower, carrying the distinguished ultrafilter by the elementary
+          embedding.
+        brief: the one ultrapower by a fixed ultrafilter on the naturals
+        meets:
+          countably-indexed-returns: Return germs are indexed by the natural numbers.
+      cardinal-ideal:
+        text: >-
+          A site relation has its actual extension and a return coordinate, a sequence of entire root
+          entities indexed by $K=\lambda^+$, for the $\lambda$ given below, sequences agreeing outside at most $\lambda$
+          indices being identified. The returns are all the generic ultrapowers by the corresponding
+          quotient of $\mathcal P(K)$.
+        brief: generic ultrapowers over the ideal of sets of size at most λ on λ⁺
+        meets:
+          cardinal-ideal-returns: Return germs are indexed by $\lambda^+$ modulo sets of size at most $\lambda$.
+  setting:
+    text: The principal entrances, individual domain, signature, the cardinal $\lambda$ where there is one, and the optional forcing excursion.
+    generate: true
+    default: single
+    values:
+      single:
+        sigma_scope: "Σ consisting of a single propositional constant"
+        text: Use one principal entrance, natural-number individuals, and one propositional name interpreted by top.
+        label: one entrance
+        requires: [countably-indexed-returns]
+      sequence:
+        sigma_scope: "Σ consisting of a single propositional constant"
+        text: Use countably many principal entrances and singleton individuals. The one propositional name denotes an entrance address.
+        label: a sequence of entrances
+        requires: [countably-indexed-returns]
+      cohen:
+        sigma_scope: "Σ consisting of a single propositional constant"
+        text: >-
+          Use the sequence with singleton individuals over a constructible ground. Also give each root
+          relation a name for its extension in the extension adding the ground's second uncountable ordinal
+          many Cohen reals. The forcing entrance evaluates that name and retains the ground entity as
+          its literal return. The one propositional name denotes an entrance address.
+        label: a sequence and Cohen forcing
+        requires: [countably-indexed-returns]
+      countable:
+        sigma_scope: "Σ consisting of a single propositional constant"
+        text: >-
+          Use countably many principal entrances and singleton individuals, the one propositional name
+          denoting an entrance address. Take $\lambda=\aleph_0$, so that the null sets are
+          the countable ones.
+        label: countable ideal
+        requires: [cardinal-ideal-returns]
+      continuum:
+        sigma_scope: "Σ consisting of a single propositional constant"
+        text: >-
+          Use countably many principal entrances and singleton individuals, the one propositional name
+          denoting an entrance address. Take $\lambda$ equal to the continuum.
+        label: continuum ideal
+        requires: [cardinal-ideal-returns]
+      power-of-continuum:
+        sigma_scope: "Σ consisting of a single propositional constant"
+        text: >-
+          Use countably many principal entrances and singleton individuals, the one propositional name
+          denoting an entrance address. Take $\lambda$ equal to the size of the powerset of
+          the reals.
+        label: power of the continuum
+        requires: [cardinal-ideal-returns]
+      collapse:
+        sigma_scope: "Σ consisting of a single propositional constant"
+        text: >-
+          Use countably many principal entrances and singleton individuals, the one propositional name
+          denoting an entrance address. Start with a ground satisfying $\neg\mathrm{CH}$, use
+          its continuum for $\lambda$ and add a countably closed forcing entrance collapsing that
+          cardinal to $\aleph_1$. Read a name for the forcing extension and return the original ground
+          entity.
+        label: continuum ideal and collapse
+        requires: [cardinal-ideal-returns]
+conditions:
+- id: countably-indexed-returns
+  text: Return germs are indexed by the natural numbers.
+- id: cardinal-ideal-returns
+  text: Return germs are indexed by $\lambda^+$ modulo the ideal of sets of size at most $\lambda$.
+
+# Ordered 1 December 2026: none is from the literature. The generic finite-ideal returns first, the
+# construction the other two write-ups start from; then its specialization to one ultrafilter; then
+# its widening to a cardinal ideal.
+order:
+- principal-entrances-with-generic-returns
+- principal-entrances-with-an-ultrafilter-return
+- principal-entrances-over-cardinal-ideals
+arguments:
+# From the former group principal-entrances-with-generic-returns.
+- id: complete-choice-root
+  when: {return: finite-ideal}
+  holds: [functional-choice-r, modal-well-ordering-r, boolean-completeness-r, weak-rigid-comprehension-r, necessary-weakly-inextensible-comprehension-r, rigid-power-r]
+  fails: [tame-rigidity-r, inextensible-comprehension-r, barcan-t]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  writeup: principal-entrances-with-generic-returns
+  text: >-
+    Coordinatewise unions give all local joins. Entrance tags distinguish the inputs of a ground selector.
+    For an actual extension E, the relation with extensions at the entrances the images of E is weakly rigid.
+    Every full excursion beginning at a root is elementary on old root parameters or returns them identically.
+    At an ordinary site a tester can omit a moving tuple at the low return while necessarily accepting each present tuple with a constant return tag.
+    Hence every inextensible root relation has internally finite extension. The finite-bound lemma supplies Rigid Power, but an infinite weakly rigid relation fails to be rigid.
+    An ordinary site has scalars with nonconstant returns outside the entrance image.
+- id: atoms-and-scope
+  when: {return: finite-ideal}
+  holds: [self-atoms-are-atoms-r, necessary-truth-implies-two-hat-necessity, necessity-of-arithmetic]
+  fails: [strong-actuality, self-atomicity-t, self-atoms-are-strong-atoms-t, necessary-self-atoms-are-atoms-t, necessary-atomicity-t, necessary-countable-boolean-completeness-r, two-hat-implies-nd-necessity, arithmetic-necessitism, analytic-necessitism]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  writeup: principal-entrances-with-generic-returns
+  text: >-
+    Every root self-atom is a current-only singleton. Its nonzero constant germ splits at an ordinary site.
+    A scalar confined to one entrance is an atom yet splits where instantiated. Low germs split on infinite subsets,
+    and the scalar family indexed by the blocks of a partition of the naturals has no join modulo finite differences.
+    The current root bit guards two-hat necessity because a current-only site guard cannot recur after departure.
+    The infinite numerical carrier and the number part of any real structure cannot be rigid. Elementary paths and forcing preserve arithmetic.
+- id: ordinary-stages
+  when: {return: finite-ideal, setting: [single, sequence]}
+  holds: [atomicity-r, necessity-of-second-order-analysis]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  writeup: principal-entrances-with-generic-returns
+  text: >-
+    All root algebras are products of full internal powersets, with singleton observations below every nonempty element.
+    At both modes the full actual extensions interpret analysis in the underlying set model, and completed excursions preserve its sentences.
+- id: single-entrance
+  when: {return: finite-ideal, setting: single}
+  holds: [necessary-axiom-of-infinity-e, possible-infinity-t]
+  fails: [axiom-of-infinity-t, forcing-possibilism]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  writeup: principal-entrances-with-generic-returns
+  text: >-
+    The two scalar bits make a four-element root algebra. It cannot have an interval isomorphic to the eight-element algebra, which is small.
+    An ordinary site's scalar algebra is infinite and the individuals are the respective set model's naturals throughout.
+- id: sequence-of-entrances
+  when: {return: finite-ideal, setting: [sequence, cohen]}
+  holds: [forcing-possibilism, necessary-axiom-of-infinity-t, independence-signature-r]
+  fails: [potential-infinity-e, possibly-witnessed-possibility-r]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  writeup: principal-entrances-with-generic-returns
+  text: >-
+    Singleton individuals bound the ordinal benchmark by finitely many tables. Current graphs supply a countably infinite power-closed subset of every infinite carrier.
+    All small algebras are therefore finite, and each occurs below a finite union of ordinary entrance atoms.
+    The named address moves under a pure symmetry and is never bottom.
+- id: forcing-excursion
+  when: {return: finite-ideal, setting: cohen}
+  fails: [non-contingency-of-ch, necessity-of-analysis, atomicity-t]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  writeup: principal-entrances-with-generic-returns
+  text: >-
+    The Cohen coordinate gives an atomless scalar interval. Both the ground and the generic extension have real structures at t.
+    The ground satisfies CH and every real is constructible. The extension has at least the second uncountable cardinal many distinct Cohen reals.
+# From the former group principal-entrances-with-an-ultrafilter-return.
+- id: root-comprehension-and-choice
+  when: {return: ultrafilter}
+  holds: [functional-choice-r, modal-well-ordering-r, boolean-completeness-r, gallin-extensional-comprehension-r, weak-rigid-comprehension-r, necessary-weakly-inextensible-comprehension-r]
+  fails: [tame-rigidity-r, inextensible-comprehension-r, necessary-weak-rigid-comprehension-r, barcan-t]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  writeup: principal-entrances-with-an-ultrafilter-return
+  text: >-
+    Root selections extend along the injective entrances. Coordinatewise unions give joins. Prescribing the exact high images of a given extension yields weak rigidity. For Gallin use instead the pullback of its elementary image along the unique low return, and the literal return at a forcing site. An internally infinite extension at the root produces a moving low tuple that defeats hereditary inextensibility. A diagonal extension at an ordinary site has no weakly rigid coextension because its forced low extension would consist of exactly the constant members of an infinite ground list.
+- id: unique-return-powers
+  when: {return: ultrafilter}
+  holds: [necessary-rigid-power-r]
+  fails: [rigid-rigidity-r, weakly-rigid-weak-rigidity-r]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  writeup: principal-entrances-with-an-ultrafilter-return
+  text: >-
+    A rigid site bound sends its actual extension onto its low extension, by the tester excluding a single surplus tuple at the unique returned root. Each rigid subbound there lifts by pulling its actual extension back inside the site bound and taking that subbound as its return. Root Rigid Power then covers the site power at all later arrows. At the initial root the missing entrance image of a scalar yields a rigid site haecceity outside the image of every weakly rigid root relation, because their entrance tuples are all ground images.
+- id: hereditary-self-atoms
+  when: {return: ultrafilter}
+  holds: [necessary-strong-actuality, necessary-self-atoms-are-strong-atoms-r, necessary-truth-implies-two-hat-necessity, necessity-of-arithmetic]
+  fails: [atoms-are-self-atoms-t, self-atomicity-t, necessary-countable-boolean-completeness-r, two-hat-implies-nd-necessity, arithmetic-necessitism, analytic-necessitism]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  writeup: principal-entrances-with-an-ultrafilter-return
+  text: >-
+    Every root self-atom is a current-only singleton. Its image at a site has only the atomic return, and repeated complete excursions preserve the singleton. A site self-atom is either a current-only singleton or the return of a strong root atom. The actual current bit is strong at each stage. A scalar confined to one entrance is atomic and splits where instantiated. At an ordinary site the countably indexed sequence of diagonal low atoms has no join, since every upper bound contains a further nonconstant-index atom. Root numerical extensions and the number part of every real structure at a suitable infinite sort cannot be rigid.
+- id: ordinary-atomicity
+  when: {return: ultrafilter, setting: [single, sequence]}
+  holds: [necessary-atomicity-r, necessity-of-second-order-analysis]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  writeup: principal-entrances-with-an-ultrafilter-return
+  text: >-
+    Root powerset coordinates are atomic. A site's return algebra is the entire corresponding atomic root algebra at the unique elementary successor. Full actual extensions read each real structure in the underlying set model, whose theory is unchanged by the elementary excursions.
+- id: four-and-eight-scalars
+  when: {return: ultrafilter, setting: single}
+  holds: [necessary-axiom-of-infinity-e, necessary-boolean-completeness-t]
+  fails: [potential-infinity-t, forcing-possibilism]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  writeup: principal-entrances-with-an-ultrafilter-return
+  text: >-
+    The two root bits give four scalars and the site bit paired with its four-valued low return gives eight. Thus every scalar family has a join at every stage, although a countably indexed family of unary relations on individuals fails to have a join at the site. The eight-element Boolean algebra is small and has no representation in a principal root interval.
+- id: sequence-possibilism
+  when: {return: ultrafilter, setting: [sequence, cohen]}
+  holds: [forcing-possibilism, necessary-axiom-of-infinity-t, independence-signature-r]
+  fails: [potential-infinity-e, possibly-witnessed-possibility-r, necessary-boolean-completeness-t]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  writeup: principal-entrances-with-an-ultrafilter-return
+  text: >-
+    Singleton individuals bound the inexact ordinals by finitely many uniform extensional tables. Every infinite carrier has a countably infinite power-closed subset, and every finite Boolean algebra is represented on ordinary entrance atoms. Their constant copies at a site give every finite interval there as well. The countably indexed family with no join can be taken at the scalar sort. The named entrance atom moves under a permutation of ordinary sites and remains nonbottom through every excursion.
+- id: cohen-analysis
+  when: {return: ultrafilter, setting: cohen}
+  fails: [non-contingency-of-ch, necessity-of-analysis, atomicity-t]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  writeup: principal-entrances-with-an-ultrafilter-return
+  text: >-
+    The forcing coordinate contains an atomless scalar interval. The ground and forcing site disagree on CH and on the analytical assertion that every real is constructible. Both have real structures at the scalar sort.
+# From the former group principal-entrances-over-cardinal-ideals.
+- id: cutoff
+  when: {return: cardinal-ideal}
+  holds: [functional-choice-r, modal-well-ordering-r, boolean-completeness-r, necessary-countable-boolean-completeness-r, weak-rigid-comprehension-r, necessary-weakly-inextensible-comprehension-r]
+  fails: [rigid-power-r, weakly-rigid-power-r, tame-rigidity-r, inextensible-comprehension-r, barcan-t]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: principal-entrances-over-cardinal-ideals
+  text: >-
+    A set has a rigid exact-image representative up to size $\lambda$. Above the cutoff a tester omitting a varying member at the low return
+    eliminates every inextensible coextension. At the cutoff a new subset in the ultrapower gives a rigid subrelation missed by a second tester.
+    Constant entrance tags give completely independent selector tables. Countable unions of null sets remain null at every ordinary site.
+- id: principal-addresses
+  when: {return: cardinal-ideal}
+  holds: [necessary-truth-implies-two-hat-necessity, self-atoms-are-atoms-r, forcing-possibilism, necessary-axiom-of-infinity-t, independence-signature-r, arithmetic-necessitism]
+  fails: [potential-infinity-e, possibly-witnessed-possibility-r, strong-actuality, self-atomicity-t, self-atoms-are-strong-atoms-t, necessary-atomicity-t, two-hat-implies-nd-necessity]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: principal-entrances-over-cardinal-ideals
+  text: >-
+    Countably many isolated addresses represent all finite Boolean algebras, exhausting the small algebras under the finite ordinal bound.
+    A permutation moves the named address, and it stays nonbottom. At an ordinary site each nonzero scalar germ splits.
+    The current root bit guards two-hat necessity but fails ND-necessity. Every return is onto the internal naturals.
+- id: elementary-stages
+  when: {return: cardinal-ideal, setting: [countable, continuum, power-of-continuum]}
+  holds: [atomicity-r, necessity-of-second-order-analysis]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: principal-entrances-over-cardinal-ideals
+  text: >-
+    The root factors are full powersets. All actual extensions realize their set model's second-order analytical quantifiers,
+    and every completed excursion is elementary.
+- id: countable-rigidity
+  when: {return: cardinal-ideal, setting: countable}
+  fails: [analytic-necessitism]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: principal-entrances-over-cardinal-ideals
+  text: With a countable cutoff, the real carrier at scalar type exceeds every possible rigid bound.
+- id: continuum-rigidity
+  when: {return: cardinal-ideal, setting: [continuum, collapse]}
+  holds: [analytic-necessitism]
+  fails: [second-order-analytic-necessitism]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: principal-entrances-over-cardinal-ideals
+  text: >-
+    Every relational sort admits enough labels for a rigid structure for the reals. All their subsets cannot fit into a rigid represented power.
+    The collapse introduces no new reals.
+- id: higher-analysis
+  when: {return: cardinal-ideal, setting: power-of-continuum}
+  holds: [second-order-analytic-necessitism]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: principal-entrances-over-cardinal-ideals
+  text: Each family of canonical representatives of subsets of a finite product of real labels now lies within the rigidity bound.
+- id: collapse-of-the-continuum
+  when: {return: cardinal-ideal, setting: collapse}
+  fails: [atomicity-t, non-contingency-of-ch]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: principal-entrances-over-cardinal-ideals
+  text: The atomless forcing changes the cardinality of the reals. Ground and extension both have real structures at scalar type.

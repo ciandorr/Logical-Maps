@@ -8,7 +8,7 @@ written out for the map by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr,
 type $\sigma$, including $e$:
 
 $$
-\operatorname{Rigid}(\mathbb N_\sigma)\land\forall m\,n\in\mathbb N_\sigma\, .\,m\ne n\to\Box\,m\ne n .
+\operatorname{Rigid}(\mathbb N_\sigma).
 $$
 
 The antecedent $\Box I^*_\sigma$ of the principle is not needed. Write $\mathbb N$ for
@@ -50,12 +50,11 @@ $$
 from $\Box Xn$ if $\mathbb Nn$, and from $\Box\neg\mathbb Nn$ otherwise. BF gives
 $\Box\forall n\, .\,\mathbb Nn\to Xn$, that is, $\mathbb N\le X$. So $\mathbb N$ is weakly
 inextensible. The argument uses only B, BF and Step 1, which hold necessarily, so it
-can be carried out at every world: $\mathbb N$ is inextensible, and with Step 1, rigid.
+can be carried out at every world: $\mathbb N$ is inextensible, and with Step 1, rigid. $\square$
 
-## Step 3: necessary distinctness
-
-ND at the type $(\sigma t)t$ of cardinalities gives $m\ne n\to\Box\,m\ne n$ for all
-$m,n$, in particular for numbers. $\square$
+Barton and Goodsell's form of the principle adds that distinct numbers are necessarily
+distinct. In C5 this needs no antecedent either: ND at the type $(\sigma t)t$ of
+cardinalities gives $m\ne n\to\Box\,m\ne n$ for all $m,n$.
 
 Rigid Comprehension is not used. The recorded proof from □Rigid Comprehension
 ([□Rigid Comprehension implies Arithmetic Necessitism](necessary-rigid-comprehension-implies-arithmetic-necessitism.html),

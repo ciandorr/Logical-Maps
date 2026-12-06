@@ -17,6 +17,9 @@ background_pages:
 - relations
 - arithmetic
 - signatures
+- models
+- maximalization
+- russell-myhill
 - lean
 source_catalog:
 - id: bacon-modalized-domains-2026
@@ -47,8 +50,8 @@ source_catalog:
   name: Philosophical Introduction to HOL (2024)
   kind: published-paper
 - id: bacon-mathematical-contingency
-  name: Could the truths of mathematics have been different? (draft)
-  kind: misc
+  name: Could the truths of mathematics have been different? (2026)
+  kind: published-paper
 - id: barton-goodsell-continuum-contingency
   name: Continuum Contingency (draft)
   kind: misc
@@ -65,8 +68,8 @@ source_catalog:
   name: Goodsell (personal communication)
   kind: misc
 - id: goodsell-arithmetic-necessary
-  name: Arithmetic is Necessary (2024 draft)
-  kind: misc
+  name: Arithmetic is Necessary (2024)
+  kind: published-paper
 - id: sun-possible-worlds-without-atomicity
   name: Possible Worlds Without Atomicity (draft)
   kind: misc
@@ -102,10 +105,62 @@ principle_categories:
   name: Varieties of necessity
 - id: signature
   name: Signature schemata (Σ)
-  hidden_by_default: true
 - id: base
   name: Background consequences
 default_tab: lattice
+abbreviate_results: false
+# The top-level list of models (groups and models in no group). Set 1 December 2026 (Claude Opus 5.5,
+# prompted by Cian Dorr): first what was on the map before Daniel Kodsi's pull request #31, then what
+# it added; within each, roughly simple before complex and earlier before later, a model in no group
+# next to its nearest relatives.
+model_order:
+# Before pull request #31, roughly in historical order (Cian Dorr, 3 December 2026): Henkin and full
+# models, then models with restricted domains and roots, forcing, the ultralimit fork, modalized
+# domains and ultraproducts.
+- henkin
+- full-action-models
+- glued-free-monoid
+- finite-support-one-object
+- coalesced-sums
+- symmetry-constrained-full
+- symmetric-ideally-full
+- externally-supported-action-models
+- full-boolean-valued
+- stitched-forcing
+- ultralimit-fork
+- modalized-atomless-cloud
+- ultraproducts-and-hyperfinite-models
+# Added by pull request #31 (26-27 November 2026).
+# Free words and pinned coefficients.
+- pair-shift-with-an-ultrafilter-character
+- pinned-coefficients-with-free-words
+- homogeneous-forcing-with-free-words
+- roots-over-internal-hierarchies
+# Partial injections and split returns.
+- partial-embeddings-of-infinite-classes
+- partial-class-isomorphisms-with-maximalist-exits
+- atomic-partial-injection-and-multiset-returns
+# Integer stages.
+- integer-stages
+- periodic-integer-entrances
+- sequence-covers
+# Isolated roots, paired sites and separate exits.
+- paired-sites-with-absorbing-exits
+# Retractions and entrances over ideals and ultrafilters.
+- reduced-power-retractions
+- sequence-cover-reduced-retraction
+- principal-entrances
+- iterated-ultrafilter-fronts
+- witnessed-diagonal-ultrapowers
+- diagonal-tails-with-maximalist-exits
+- cantor-loops-with-reduced-returns-and-maximalist-exits
+# Stone terminals.
+- stone-terminal-roots
+# Generic classes and contingent arithmetic.
+- generic-labelled-classes
+- recurrent-worlds-with-disagreeing-arithmetic
+# Expansions and reinterpretations of other models.
+- expansions-of-pure-reducts
 background_presets:
 - id: c5
   name: C5

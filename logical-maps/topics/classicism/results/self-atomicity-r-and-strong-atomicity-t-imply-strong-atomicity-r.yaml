@@ -20,6 +20,14 @@ source_names:
 - Codex via Kodsi, 27 Nov
 - Dorr and Opus, 30 Oct
 proof: >-
-  Below any nonbottom relation choose a self-atom X. Its instance proposition p is nonzero, so choose a strong scalar atom w below p. Restrict X by w pointwise. Its instance proposition is w. Wherever the restriction is inhabited it is a nonzero subrelation of the then-atom X and equals X there. Thus the restriction is a self-atom with strong instance proposition, hence strong. It lies below the original relation.
+  Let $R\ne\bot$ be a relation. By Self-Atomicity choose a self-atom $X\le R$; then
+  $\exists X\ne\bot$, so by Strong Atomicity at type $t$ choose a strong atom
+  $w\le\exists X$. Put $X_w:=\lambda\bar x.\,w\land X\bar x$. Then $X_w\le R$ and
+  $\exists X_w=w\land\exists X=w$, so $X_w\ne\bot$. Necessarily, if $X_w$ is
+  instantiated, it is a non-bottom subrelation of $X$, which is then an atom, so
+  $X_w=X$ and $X_w$ is an atom. So $X_w$ is a self-atom whose instance proposition is
+  a strong atom, and hence a strong atom.
 notes: >-
-  The interval argument is given in [[atoms-are-self-atoms-r-and-atoms-are-strong-atoms-t-imply-atoms-are-strong-atoms-r]], using the local observation in [[self-atoms-are-strong-atoms-t-implies-self-atoms-are-strong-atoms-r]].
+  The last step, that a self-atom with a strong instance proposition is a strong atom, is
+  shown in [[atoms-are-self-atoms-r-and-atoms-are-strong-atoms-t-imply-atoms-are-strong-atoms-r]];
+  it generalizes [[self-atoms-are-strong-atoms-t-implies-self-atoms-are-strong-atoms-r]].

@@ -25,8 +25,13 @@ references:
   locator: §3, pp. 44–61
   note: Action models, of which the stitched model is one; see §7.2 of the draft.
 
+purpose: >-
+  The simplest instance of Barton and Goodsell's stitching construction (Theorems 20–21): □Rigid
+  Comprehension, □Relational Choice and □Atomicity at type $t$ hold while Rigid Power fails at the
+  reals, the new Cohen real appearing at the other world.
 group: stitched-forcing
 settings:
+  stitch: canonical
   forcing: 'Here $P$ is Cohen forcing, which adds one real.'
 
 meets:
@@ -37,7 +42,35 @@ meets:
 
 # The arguments, the source's (Lemmas 15–19, Theorems 20–21) and Claude Fable 5.1's of 19 and 23
 # October 2026, are now the group's shared arguments; see groups/stitched-forcing.yaml.
-arguments: []
+# Added 3 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): the record leaves open the ground
+# model, and the analytical verdicts depend on it.
+arguments:
+- id: analysis-depends-on-the-ground
+  when: {universe: zfc}
+  can_hold: [necessity-of-second-order-analysis]
+  can_fail: [necessity-of-analysis]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-03'
+  text: >-
+    The ground $V$ is an arbitrary model of ZFC. As in the group's argument
+    continuum-hypothesis-preserved, every set in $V$ of root tuples is the root extension of a root
+    relation, so the root read at the root is the full hierarchy of $V$ over its domains, while $C_0$
+    is the full hierarchy of $V[G]$; so a first- or second-order analytical sentence, whose relation
+    variables are applied only to a structure's numbers and reals, holds in every real number structure
+    at the root, or in none, according as a parameter-free sentence $\psi$ of set theory, saying that
+    it holds in the full third-order structure over $\omega$, holds in $V$, and likewise at $C_0$ with
+    $V[G]$. The root sees both objects and $C_0$ only itself, so an instance of either schema holds at
+    the root iff $V$ and $V[G]$ agree on $\psi$. Over $L$ Necessity of Analysis fails: that is
+    [[stitched-cohen-extension-universe-constructible]], by the group's argument
+    necessity-of-analysis-constructible. Over $V=W[c]$, for $c$ Cohen-generic over an inner model $W$
+    (as $L[c]$; there is such a model if ZFC is consistent), every parameter-free sentence has the same
+    truth value in $V$ and $V[G]$, so Necessity of Second-Order Analysis, and with it Necessity of
+    Analysis, holds: $V[G]=W[c][G]$ is a generic extension of $W$ by
+    $\operatorname{Add}(\omega,1)\times\operatorname{Add}(\omega,1)$, a countable atomless separative
+    forcing with the same regular open algebra as $\operatorname{Add}(\omega,1)$, and by weak
+    homogeneity every generic extension of $W$ by that algebra satisfies the same parameter-free
+    sentences, those forced by $1$.
 
 notes: >-
   Verdicts the engine derives, checked directly. □Well-Ordering: a well-ordering in $V$ of a root

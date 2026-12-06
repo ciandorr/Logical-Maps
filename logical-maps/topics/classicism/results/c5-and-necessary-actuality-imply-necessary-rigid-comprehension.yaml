@@ -1,0 +1,30 @@
+id: c5-and-necessary-actuality-imply-necessary-rigid-comprehension
+premises:
+- necessary-distinctness-necessary-r
+- necessary-actuality
+conclusion: necessary-rigid-comprehension-r
+status: proved
+certificate:
+  source_id: bacon-dorr-classicism
+  produced_by: Andrew Bacon and Cian Dorr (Proposition 2.10, necessitated as in the proof of Proposition
+    2.6)
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 4 December 2026
+  checked_by: []
+  date: '2026-12-04'
+  lean: verified
+  lean_ref: Classicism.Map.c5_and_necessary_actuality_imply_necessary_rigid_comprehension
+sources:
+- Andrew Bacon and Cian Dorr, Classicism, draft of 16 May 2023, Proposition 2.10, pp. 29–30 and n. 41;
+  the necessitation step as in Proposition 2.6, pp. 25–26.
+source_names:
+- Classicism
+proof: By 4, □ND gives □□ND. The proof of Proposition 2.10 ([[c5-and-actuality-imply-rigid-comprehension]])
+  derives each instance of Rigid Comprehension from □ND and an instance of Actuality; by necessitation
+  and K it derives the boxed instance of Rigid Comprehension from □□ND and the boxed instance of Actuality.
+references:
+- paper: bacon-dorr-classicism
+  role: proof
+  locator: Proposition 2.10, pp. 29–30 and n. 41; Proposition 2.6, pp. 25–26
+notes: The boxed counterpart of Proposition 2.10, recorded on 4 December 2026 so that the source's boxed
+  consequences of □ND (with Atomicity, □Boolean Completeness, or □Actuality) follow from the source's own
+  propositions on the map; four records that applied the necessitation step directly were removed.

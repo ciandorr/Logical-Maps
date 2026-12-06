@@ -20,6 +20,5 @@ source_names:
 - Codex via Kodsi, 27 Nov
 - Dorr and Opus, 30 Oct
 proof: >-
-  Apply the local density argument at each accessible point using Self-Atomicity there and Strong Atomicity at propositional type there.
-notes: >-
-  The local result is [[self-atomicity-r-and-strong-atomicity-t-imply-strong-atomicity-r]].
+  As for [[self-atomicity-r-and-strong-atomicity-t-imply-strong-atomicity-r]], under □: its proof derives the conclusion from the premises in C,
+  so by necessitation and K the boxed premises give the boxed conclusion.

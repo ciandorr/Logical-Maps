@@ -10,7 +10,7 @@ certificate:
   checked_by:
   - Two other OpenAI Codex (GPT-6) agents, prompted by Daniel Kodsi, independently checked the external rank induction and the counting inference, 26 November 2026.
   date: '2026-11-26'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, proof by ordinary finite iteration of opposite-color possibility tests in the accompanying write-up, 26 November 2026.
 source_names:
@@ -21,17 +21,17 @@ references:
   locator: §2.5, n. 57, p. 38
   note: Signature side conditions for Witnessed Possibility.
 proof: >-
-  Write $E_j^b(p)$ for the finite modal formula saying that $p$ has exactly $j$ truth-value
-  alternations from present color $b$. Induct externally on $j$. Constants give rank zero.
-  From local witnesses for both colors, Witnessed Possibility makes both exact colors possible
-  for one proposition obtained by universally closing a relational signature constant. Its
-  actual color and the opposite accessible witness give $j+1$ possible alternations. On the
-  predecessor-closed region permitting this many alternations, set the color constant and
-  opposite to a possible exact rank-$j$ point outside. All later points outside retain their
-  prior ranks. This new coloring has exact rank $j+1$ here, and complementation gives the
-  opposite color. From any point of exact rank $j$, each lower exact layer is possible.
-  These $j+1$ layers are pairwise disjoint nonzero propositions, establishing every fixed
-  instance of the Infinity Schema.
+  Write $E_j^b(p)$ for the modal formula saying that $p$ has truth value $b$ and that $j$ is the
+  largest number of times in succession its truth value could change; say $p$ has rank $j$. Induct
+  on $j$ in the metalanguage, for both values of $b$. $\top$ and $\bot$ have rank zero. Given
+  propositions of rank $j$ with both truth values, Witnessed Possibility makes $E_j^0(c)$ and
+  $E_j^1(c)$ both possible for one proposition $c$, the universal closure of a relational signature
+  constant. Then the truth value of $c$ could change $j+1$ times; call this proposition $q$. As $q$ is
+  necessary if possible, making $c$ have truth value $1-d$ wherever $q$ holds, and leaving it unchanged
+  elsewhere, gives a proposition of rank $j+1$ with truth value $1-d$, for each $d$. If $p$ has rank
+  $j$, then $E_0(p),\ldots,E_j(p)$ are $j+1$ pairwise incompatible possible propositions, hence
+  distinct. This gives every instance of the Infinity Schema.
 notes: >-
   Uses the map's standing assumption of a relational signature constant. Even Possibly Witnessed
-  Possibility permits internal finiteness at every future in [[ultraproduct-finite-binary-trees]].
+  Possibility is consistent with its being necessary that there are only finitely many propositions:
+  see [[ultraproduct-finite-binary-trees]].

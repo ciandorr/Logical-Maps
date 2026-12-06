@@ -33,15 +33,26 @@ meets:
     identity is literal. The intension holding at each arrow, into $U$, of exactly the entities of type
     $\sigma t$ at $U$ whose extension at $1_U$ is finite is fixed by every swap, swaps preserving
     finiteness, so it is supported by $\varnothing$ and admitted.
-definition: >-
-  Two objects $r$ and $s$, with one arrow $a:r\to s$, the integers as the arrows $s\to s$ (composed by
-  addition), none from $s$ to $r$, and $k\circ a=a$ for every integer $k$; so only $1_r$ and $a$ leave $r$.
-  The individuals at both objects are $A_n^0,A_n^1$ ($n\in\mathbb N$), fixed by every arrow. The group
-  $\Gamma=\{0,1\}^{\mathbb N}$ acts on them by swapping the $n$th pair when $\gamma(n)=1$, and on
-  everything else through them; it is not part of the category. A relational domain at an object holds the
-  intensions of the full action model (sets of tuples tagged by the arrows out of the object) that have
-  finite support, being fixed by every $\gamma$ vanishing on some finite set. Evaluation point: $1_r$.
-  Interpretation of Σ: every constant of Σ is relational, and each denotes the top element of its type.
+group: externally-supported-action-models
+settings:
+  frame:
+    text: >-
+      Two objects $r$ and $s$, with one arrow $a:r\to s$, the integers as the arrows $s\to s$ (composed
+      by addition), none from $s$ to $r$, and $k\circ a=a$ for every integer $k$; so only $1_r$ and $a$
+      leave $r$. The individuals at both objects are $A_n^0,A_n^1$ ($n\in\mathbb N$), fixed by every
+      arrow.
+  details: >-
+    The group $\Gamma=\{0,1\}^{\mathbb N}$ acts on the individuals by swapping the $n$th pair when
+    $\gamma(n)=1$, fixes the objects and arrows, and acts on everything else through the individuals. A
+    relational domain at an object holds the intensions of the full action model (sets of tuples tagged
+    by the arrows out of the object) that have finite support, being fixed by every $\gamma$ vanishing
+    on some finite set. Evaluation point: $1_r$. Interpretation of Σ: every constant of Σ is
+    relational, and each denotes the top element of its type.
+purpose: >-
+  Separates [[intensional-choice-r]], with □Boolean Completeness, □Atomicity and □Actuality, from
+  [[necessary-intensional-choice-r]]: the entrance has only two outgoing arrows, while the integer
+  action has a necessarily instantiated property of individuals with no finitely supported selector.
+sigma_scope: "any Σ all of whose constants are relational"
 arguments:
 - id: intensional-choice
   holds: [intensional-choice-r]
@@ -49,8 +60,8 @@ arguments:
   choice: free
   writeup: absorbing-entrance-swappable-pairs
   text: >-
-    Intensional Choice holds at $r$ at every type: if $F$ is necessarily instantiated, pick $x$ in its row
-    at $1_r$ and $y$ in its row at $a$; the intension holding of $x$ at $1_r$ and of $y$ at $a$ is finitely
+    Intensional Choice holds at $r$ at every type: if $F$ is necessarily instantiated, pick $x$ in its extension
+    at $1_r$ and $y$ in its extension at $a$; the intension holding of $x$ at $1_r$ and of $y$ at $a$ is finitely
     supported, entails $F$, and has exactly one instance at both arrows out of $r$. It fails at $s$ at type
     $e$, for the intension $F$ holding at the arrow $\nu(n)$, for a bijection $\nu:\mathbb N\to\mathbb Z$,
     of the $n$th pair: $F$ is fixed by every swap and necessarily instantiated, but if $G\le F$ is
@@ -91,9 +102,9 @@ arguments:
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
   date: '2026-10-28'
   text: >-
-    At either object, for an entity with support $N$ and current extension $E$, the haecceity
+    At either object, for an entity with support $N$ and actual extension $E$, the haecceity
     disjunction $k\mapsto k\cdot E$ has support $N$, transport commuting with the swaps, so it is
-    admitted, rigid and coextensive with it: Rigid Comprehension holds. A weakly rigid $Y$ has rows
+    admitted, rigid and coextensive with it: Rigid Comprehension holds. A weakly rigid $Y$ has extensions
     containing $k\cdot Y_1$, by weak persistence, and contained in it, by weak inextensibility tested
     against that haecceity disjunction; so it is rigid.
 - id: truth-implies-nd-necessity

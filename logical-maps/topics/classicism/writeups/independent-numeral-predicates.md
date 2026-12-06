@@ -1,8 +1,8 @@
-# An independent relation preserving a pointed model's pure theory
+# An independent relation preserving a model's pure theory
 
 OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.
 
-Let $M$ be a pointed C-model. Suppose that for one of $\sigma=e,t$ the standard Frege numerals $0_\sigma,S_\sigma0_\sigma,\ldots$ are pairwise distinct entities at the evaluation point. There is a pointed model with exactly the same complete pure theory and one nonlogical relational constant $c$ in which Independence holds and Witnessed Possibility fails. If $M$ satisfies pure B, the new model satisfies signature B. If $M$ satisfies No Pure Contingency, it satisfies No Contingency for the signature and Modal Freedom.
+Let $M$ be a C-model. Suppose that for one of $\sigma=e,t$ the standard Frege numerals $0_\sigma,S_\sigma0_\sigma,\ldots$ are pairwise distinct entities at the evaluation point. There is a model with exactly the same complete pure theory and one nonlogical relational constant $c$ in which Independence holds and Witnessed Possibility fails. If $M$ satisfies pure B, the new model satisfies signature B. If $M$ satisfies No Pure Contingency, it satisfies No Contingency for the signature and Modal Freedom.
 
 **The infinite family.** Write $\nu_\sigma=(\sigma t)t$, and introduce $c$ at type $\nu_\sigma t$. For each external natural $j$ let $H_j=\lambda y^{\nu_\sigma}.(y=\bar j_\sigma)$. These are closed pure terms. The $H_j$ are pairwise distinct at the designated point, by application to one of the two numerals. Each $H_j$ is nonempty at every future point because $\bar j_\sigma$ belongs to its own singleton.
 
@@ -10,7 +10,7 @@ The numerical hypothesis follows if for each standard $k$ there can be at least 
 
 **Compactness.** Take the full pure theory of the designated point, together with $c\ne A$ for every closed pure $A$ of the type of $c$, and $\Box\exists y\,cy$. Add the signature B schema when $M$ satisfies pure B, and the signature No Contingency schema when it satisfies No Pure Contingency. In a finite part of this theory only finitely many $A$ are forbidden. Each equals at most one $H_j$ at the source. Interpret $c$ by some $H_j$ outside this finite list. Substituting this single closed pure term throughout each signature sentence turns every requested B or No Contingency instance into an instance of the corresponding pure schema. The entire finite part holds.
 
-Finitary Henkin compactness gives a model of the joint theory. Its only nonlogical symbol is $c$, so every instance of Independence is one of the inequalities included above. The pure formula $\neg\exists y\,Xy$ has a current witness, the bottom predicate, and its instance at $c$ is impossible. This refutes Witnessed Possibility. Equality of the complete pure theories preserves both positive and negative pure schematic verdicts, as failure of a schema has a particular false instance. Where the source construction uses a relative consistency hypothesis, the finite-substitution argument uses the same hypothesis. Compactness concerns the pointed Henkin theory in the external metatheory.
+Finitary Henkin compactness gives a model of the joint theory. Its only nonlogical symbol is $c$, so every instance of Independence is one of the inequalities included above. The pure formula $\neg\exists y\,Xy$ has a current witness, the bottom predicate, and its instance at $c$ is impossible. This refutes Witnessed Possibility. Equality of the complete pure theories preserves both positive and negative pure schematic verdicts, as failure of a schema has a particular false instance. Where the source construction uses a relative consistency hypothesis, the finite-substitution argument uses the same hypothesis. Compactness concerns the Henkin theory in the external metatheory.
 
 For Modal Freedom there is a further observation applying to any one-constant signature. In an instance with disjoint tuples of constants, at least one of the two formulas is closed and pure. If No Pure Contingency holds, its possibility implies its necessity. Conjoining it to the other formula therefore preserves that formula's possibility.
 
@@ -20,7 +20,9 @@ In this rooted model interpret the sole predicate $c^{et}$ at every $f$ by the h
 
 ## Two independent disjoint proposition names
 
-Let a pointed pure action model have infinitely many propositions at its evaluation point. There is a model with the same complete pure theory and exactly two nonlogical constants $c,d$ of type $t$, satisfying Independence but refuting Modal Freedom, No Contingency for the signature, and Witnessed Possibility.
+*The model this section supported, independent-disjoint-propositions, was retired on 2 December 2026: the independent-pair interpretations of the [[pinning|ideally full]], symmetric and full action model groups refute everything it refuted. The argument is kept for the record.*
+
+Let a pure action model have infinitely many propositions at its evaluation point. There is a model with the same complete pure theory and exactly two nonlogical constants $c,d$ of type $t$, satisfying Independence but refuting Modal Freedom, No Contingency for the signature, and Witnessed Possibility.
 
 An infinite Boolean algebra has arbitrarily large finite families of pairwise disjoint nonzero elements. Otherwise take one of maximum size. Its join is top, and each member is an atom, since a nonzero remainder or a further split would enlarge the family. Every element would be the join of some subfamily and the algebra would be finite.
 

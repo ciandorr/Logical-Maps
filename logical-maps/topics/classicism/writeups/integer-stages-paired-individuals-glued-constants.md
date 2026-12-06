@@ -28,14 +28,14 @@ at $n$ is a profile assigning to each arrow $(g,w):n\to m$ an arbitrary
 subset $F_{g,w}$ of $D_{\sigma_1}(m)\times\cdots\times D_{\sigma_k}(m)$,
 subject to one condition. Some countable set $S\subseteq D_e(n)$ pins the
 profile: among arrows with common target and common word, individual maps
-agreeing on $S$ give identical rows. At $k=0$ the row is a truth value.
+agreeing on $S$ give identical extensions. At $k=0$ the extension is a truth value.
 Transport is precomposition, $((g,w)\cdot F)_{h,v}=F_{hg,vw}$. The set
 $g(S)$ pins the transport. Arrows with equal target, word and restriction
 to $S$ transport the *whole* entity $F$ equally: compare the two composites
 with any common continuation. An individual is pinned by its singleton.
 
 These domains contain the denotations of all terms. For a lambda with
-parameters, its row at $(g,w)$ is given by evaluating its body at $m$ on
+parameters, its extension at $(g,w)$ is given by evaluating its body at $m$ on
 the argument tuple there and the transported parameters. The union of their
 pins pins this entire profile, since comparison of arrows on it transports
 all parameters equally. This is also the ordinary term-and-transport
@@ -56,7 +56,7 @@ Enumerate the realizable pure formulas $\varphi_j(x^t)$ (including formulas
 where $x$ does not occur), choosing a witness $p_j\in D_t(0)$ for each.
 Use distinct alphabet letters $j$. Interpret $c$ at the root by
 $c_{g,wj}=(p_j)_{g,w}$ whenever the final letter is $j$. Give the remaining
-rows the value false. The union of a countable pin for each $p_j$ is
+extensions the value false. The union of a countable pin for each $p_j$ is
 countable and pins $c$. At the loop $(1_0,j)$, its whole transported
 intension is $p_j$. Hence for every such formula, if it is satisfiable at
 any accessible object then $\Diamond\varphi(c)$. Conversely any truth of
@@ -70,9 +70,9 @@ For a set-sized purely relational signature $\Sigma$, take the alphabet of
 size $\max(\aleph_0,|\Sigma|)$. In this fixed pure model choose one realizing
 tuple for each realizable pure matrix and ordered variable-type list. There
 are only countably many matrices and type lists. Give each matching tuple
-of distinct named constants for each such matrix its own letter. On a row
-whose word ends in that letter, the row for each participating constant is
-the row of its chosen witness with that letter removed. Other rows can be
+of distinct named constants for each such matrix its own letter. On an extension
+whose word ends in that letter, the extension for each participating constant is
+the extension of its chosen witness with that letter removed. Other extensions can be
 empty. Even if there are uncountably many letters, each fixed constant uses
 only countably many distinct witness entities, so it has a countable pin.
 The corresponding loop realizes the whole tuple simultaneously. This proves
@@ -114,9 +114,9 @@ $\neg\hat{\hat\Box}P$.
 ## The same proposition is 5-necessary
 
 Define a root property $Y$ of propositions. On an arrow ending at $n<1$
-its row contains every proposition. On an arrow ending at $n\ge1$ its
-row contains exactly the propositions at $n$ admitting a countable pin
-that omits the singleton of coordinate 1. These rows depend only on the
+its extension contains every proposition. On an arrow ending at $n\ge1$ its
+extension contains exactly the propositions at $n$ admitting a countable pin
+that omits the singleton of coordinate 1. These extensions depend only on the
 target, so the empty set pins $Y$. Moreover
 $\big(\forall z\,Yz\big)=P$ as proposition entities. For $n\ge1$,
 the local proposition consisting of endomorphisms at $n$ that fix that
@@ -167,17 +167,17 @@ at every stage by translation.
 
 ## Further properties
 
-Every subset of the local tuple domain is the current row of a relation.
-One can take that same row on all arrows ending at its stage and the empty
-row elsewhere. In particular, choose external well-orders on the argument
+Every subset of the local tuple domain is the actual extension of a relation.
+One can take that same extension on all arrows ending at its stage and the empty
+extension elsewhere. In particular, choose external well-orders on the argument
 domains of each type at each stage. The relation assigning the chosen
 well-order to every arrow's target has empty pin and is necessarily a
 well-order. This gives Modal Well-Ordering and its usual choice consequences.
 
 Countable Boolean Completeness holds at every stage and counting type.
 The current numbers consist of standard numeral denotations: their set
-is an available current inductive row, and each standard numeral is in
-every inductive row. Thus an internally countable family of relations has
+is an available current inductive extension, and each standard numeral is in
+every inductive extension. Thus an internally countable family of relations has
 at most countably many current members. Their pointwise union over all
 arrows and tuples is a relation pinned by the countable union of their
 pins, and is their least upper bound in the native order. Individuals are
@@ -214,11 +214,11 @@ whose image contains $T$. For each member of $T$ one may collapse a fresh
 source pair in its coordinate onto that point. Choose a countable
 $T'\subseteq D_e(A)$ mapping onto $T$. Define a source argument $y$ with
 pin $T'$ as follows. On an arrow $(l,u):A\to C$, if some $(k,v):B\to C$
-has $u=vw$ and $l|_{T'}=(kj)|_{T'}$, give $y$ the row $b_{k,v}$; otherwise
-give it an empty row. Two such presentations have equal $v$ by right
-cancellation of words, and their $k$ agree on $T$, so the row is well
+has $u=vw$ and $l|_{T'}=(kj)|_{T'}$, give $y$ the extension $b_{k,v}$; otherwise
+give it an empty extension. Two such presentations have equal $v$ by right
+cancellation of words, and their $k$ agree on $T$, so the extension is well
 defined. Then $(j,w)\cdot y=b$. For an individual argument send a fresh
 source member directly to $b$. Since $j$ and $h$ agree on $S$ and have
-the same word and target, they give the same row of $F$. If $F$ necessarily
-holds of every current argument, use $y$ to show its row at $(h,w)$
+the same word and target, they give the same extension of $F$. If $F$ necessarily
+holds of every current argument, use $y$ to show its extension at $(h,w)$
 contains $b$. This is the ordinary Barcan implication at every stage.

@@ -18,7 +18,19 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendix D, action models.
-group: profinite-s5-boolean-algebras
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): moved with its group
+# profinite-s5-boolean-algebras into externally-supported-action-models, at the frame `profinite`; its
+# settings worlds: stone and point: free became its details and the conditions it meets.
+group: externally-supported-action-models
 settings:
-  point: free
+  frame: profinite
+  details: >-
+    Worlds consist of countably many fixed points, one regular group orbit, and the induced Stone spaces of the countable algebras specified in the write-up. Evaluate at the identity of the regular group orbit.
+meets:
+  profinite-stone-worlds: The worlds are the fixed points, the regular orbit and the Stone spaces.
+  profinite-regular-point: The evaluation world is the identity of the regular orbit.
+purpose: >-
+  The same cluster as [[profinite-s5-fixed-world]] at a world of the regular orbit: Mathematical
+  Possibilism and C5 with Well-Ordering at every type, while countable propositional joins and
+  Actuality fail.
 arguments: []

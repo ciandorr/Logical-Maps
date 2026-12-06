@@ -16,17 +16,33 @@ references:
 - paper: dorr-bc-not-rc
   role: proof
   locator: §7.2, p. 22; Proposition 45, p. 22; Remark 38, p. 19
+purpose: >-
+  The second of Dorr's variants in which BF fails, a variant of [[symmetric-range-gap]] in which
+  the range deficiency no longer brings Actuality with it.
 group: symmetric-ideally-full
 settings:
-  construction: 'A symmetric ideally-full intensional action model over one object, the set of natural
-    numbers. Its arrows are of two disjoint kinds: the surjections for which the distinguished individual
-    is its own only preimage, and the functions that omit the distinguished individual from their range.
-    Its symmetry group is the permutations fixing that individual, which is now a proper subset of the
-    first kind. An arrow''s value at the distinguished individual still tells the two kinds apart, but
-    no finite set separates any arrow. The evaluation point is the identity arrow.'
+  frame: finite-pins
+  construction: >-
+    A symmetric ideally-full intensional action model over one object, the set of natural
+    numbers. Its arrows are of two disjoint kinds: the surjections for which the distinguished
+    individual is its own only preimage, and the functions that omit the distinguished
+    individual from their range. Its symmetry group is the permutations fixing that individual,
+    which is now a proper subset of the first kind. An arrow's value at the distinguished
+    individual still tells the two kinds apart, but no finite set separates any arrow. The
+    evaluation point is the identity arrow. It varies [[symmetric-range-gap]].
   individuals: base
   sigma: top
 meets:
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
+  # independent-pair.
+  independent-pair: >-
+    For four points $a,b,c,d$ other than the distinguished individual: $p:=\{h:ha=hb=hc\ne hd\}$ and
+    $q:=\{h:ha=hc=hd\ne hb\}$, among the arrows out of the evaluation object, are symmetric (a
+    symmetry is injective), pinned down by $\{a,b,c,d\}$, and disjoint. With $k:=l:=1$, $k':=\sigma$
+    exchanging $a,b$ and $l':=\tau$ exchanging $c,d$: $j\circ\sigma\in p$ iff $j\in p$, so
+    $\sigma\cdot p=p$, while $h\circ\sigma\notin q$ for $h\in q$, so $\sigma\cdot q\ne q$; likewise
+    $\tau\cdot q=q$ and $\tau\cdot p\ne p$. $\sigma,\tau$ fix it, so are arrows, and functions
+    omitting it with either pattern exist.
   finite-extension-properties-everywhere: >-
     The evaluation object is the only object, and its domains hold every symmetric intension pinned
     down by a finite set. The intension holding at each arrow, into $U$, of exactly the entities of

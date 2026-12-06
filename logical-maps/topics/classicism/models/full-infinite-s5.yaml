@@ -27,6 +27,9 @@ settings:
     individuals.
   individuals: singleton
   sigma: top
+purpose: >-
+  A basic reference model, at Cian Dorr's suggestion: the full S5 model with infinitely many worlds
+  and a constant domain.
 meets:
   arbitrary-infinite-set: $W$ is any infinite set.
   numbered-returning-arrows:
@@ -57,6 +60,7 @@ meets:
     Every object is reachable and like the evaluation object: its propositions are the sets of arrows
     out of it, one for each subset of $W$.
   sigma-apart: The construction does not mention Σ.
+  individuals-apart: The construction does not specify the individuals.
 
 arguments:
 

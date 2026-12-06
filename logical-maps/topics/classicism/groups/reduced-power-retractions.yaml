@@ -1,0 +1,470 @@
+id: reduced-power-retractions
+name: Reduced-power retractions
+
+# Formed 1 December 2026 by Claude Opus 5.5, prompted by Cian Dorr, from reduced-power-retraction,
+# mixed-reduced-power-retraction and universal-boolean-retraction (OpenAI Codex (GPT-6), prompted by
+# Daniel Kodsi, 26 November 2026), each of which was defined by modifying the one before.
+#
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): merged with the former groups
+# boolean-retractions-with-arithmetic-terminals (new parameter `terminals`; its shared arguments are
+# kept below, gated to the two terminal values) and cardinal-ideal-retractions (revised 1 December
+# 2026 from cohen-returns-over-cardinal-ideals; its shared arguments, by OpenAI Codex (GPT-6)
+# prompted by Daniel Kodsi, are kept below, still gated to `excursion: cohen`). All nine
+# constructions give a root entity a germ of extensions at the entrances modulo an ideal and enter by
+# ultrafilters off that ideal; they differ in the ideal, in whether the ultrafilters are actual
+# (in the universe of sets) or generic over a countable ground (new parameters `entrances`, and
+# `ground` with the new value `universe`), in the return, and in optional forcing entrances and
+# terminals. The former parameter `ideal` was absorbed by the generated parameter `bound` of the
+# cardinal-ideal group: its named values (the cardinal ideals on λ⁺ over a countable ground) now
+# also require `countable-ground`, and the members in the universe of sets state their ideal as
+# prose, so none of them generates a variant. `bound` and `columns` keep their names and values,
+# so every generated variant keeps its id. The principal-entrance models stay in their own group,
+# principal-entrances, cross-referenced in `about`: its generated `setting` bundles entrances,
+# individuals, signature and forcing, which this template states in separate slots. Template
+# jargon aligned with the Background page "Models" ("base structures" and "modes" → stages).
+about: >-
+  These models alternate two kinds of [[core-and-stages|stage]], roots and sites. Besides its
+  actual extension, a root entity has a sequence of extensions, one for each *entrance index*, taken modulo an
+  ideal $J$ on the indices: its coordinate is the [[reduced-returns|germ]] of the sequence in a
+  reduced power. Each ultrafilter disjoint from $J$ gives an [[roots-and-entrances|entrance]] into
+  a site, which reads the sequence at that ultrafilter, as an ultrapower does, and remembers the
+  entire root entity it came from (all its coordinates, not just an extension). The site's
+  [[loops-and-returns|return]] leads to a fresh root by recovering that remembered entity, hence
+  "retraction". So a round trip loses nothing of a root entity, while what the entity does at any
+  one entrance is fixed only up to $J$; the members exploit this tension.
+
+
+  The members vary the ideal: the finite sets of naturals in [[reduced-power-retraction]], an ideal
+  that also allows principal entrances, a Boolean quotient containing every small complete
+  algebra, or, over a countable ground, the sets of size at most $\lambda$ on $\lambda^+$, with
+  generic ultrapowers in place of actual ones ($\lambda$ generated). They vary the return (a
+  projection, or a germ modulo the finite ideal, so that the return is itself a generic
+  ultrapower), and some add forcing entrances or classical [[terminals|terminals]]. All are by
+  OpenAI Codex (GPT-6), prompted by Daniel Kodsi; [[reduced-power-retraction]] drew on the
+  ultrapowers of [[iterated-ultrafilter-fronts]]. Related: [[principal-entrances]] enters through
+  principal entrances and puts the reduced power on the return side;
+  [[sequence-cover-reduced-retraction]] and [[cantor-loops-with-reduced-returns-and-maximalist-exits]]
+  build on [[reduced-power-retraction]]; [[witnessed-diagonal-ultrapowers]] end in a single
+  ultrapower with no return.
+definition: >-
+  {{ground}} Two kinds of [[core-and-stages|stage]] alternate, roots $r$ and sites $s$: a step from
+  a root to a site is an [[roots-and-entrances|entrance]], and a step from a site to a root is a
+  [[loops-and-returns|return]]. {{bound}} At a root an entity of relational type consists of an
+  arbitrary actual extension and the [[reduced-returns|germ]] of a sequence, indexed by the entrance
+  indices, of extensions at the entrances on site arguments, two sequences being identified when their whole extensions
+  agree off a set in $J$. {{entrances}} {{return}} {{excursion}} {{columns}} {{terminals}}
+  {{individuals}} The designated point is the initial root. {{names}}
+parameters:
+  ground:
+    text: Where the construction is carried out.
+    values:
+      universe:
+        text: Work in the universe of sets.
+        brief: the universe of sets
+      elementary:
+        text: Start with a countable elementary substructure of $H_{(\beth_\omega)^+}$.
+        brief: a countable elementary substructure of a large $H_\theta$
+        meets:
+          countable-ground: The construction starts from a countable elementary substructure of $H_{(\beth_\omega)^+}$.
+      constructible:
+        text: >-
+          Start with the transitive collapse of a countable elementary substructure of a
+          sufficiently large regular $H_\theta$ of the constructible universe, so that the ground
+          satisfies GCH.
+        brief: a countable piece of the constructible universe
+        meets:
+          countable-ground: The construction starts from a countable piece of the constructible universe.
+      not-ch:
+        text: >-
+          Start with a countable transitive ground structure with standard natural numbers that
+          satisfies the negation of CH (collapse a countable elementary substructure of a large
+          regular $H_\theta$, after adding Cohen reals if necessary).
+        brief: a countable ground satisfying ¬CH
+        meets:
+          countable-ground: The construction starts from a countable transitive ground satisfying ¬CH.
+  bound:
+    text: >-
+      The entrance indices and the ideal $J$ on them. Over a countable ground the indices are
+      $\lambda^+$ and $J$ is the ideal of sets of size at most $\lambda$, for the cardinal $\lambda$
+      named; the members in the universe of sets state their ideal.
+    generate: true
+    default: countable
+    values:
+      countable:
+        text: >-
+          The entrance indices are $\lambda^+$ for $\lambda=\aleph_0$, and $J$ is the ideal of sets
+          of size at most $\lambda$, both computed in the ground.
+        label: countable sets
+        brief: λ = ℵ₀, so the null sets are the countable ones
+        requires: [countable-ground, no-forcing-excursion, deterministic-returns]
+      continuum:
+        text: >-
+          The entrance indices are $\lambda^+$ for $\lambda=2^{\aleph_0}$, and $J$ is the ideal of
+          sets of size at most $\lambda$, both computed in the ground.
+        label: sets of size at most the continuum
+        brief: λ = the continuum
+        requires: [countable-ground, no-forcing-excursion, deterministic-returns]
+      power-of-continuum:
+        text: >-
+          The entrance indices are $\lambda^+$ for $\lambda=2^{2^{\aleph_0}}$, and $J$ is the ideal
+          of sets of size at most $\lambda$, both computed in the ground.
+        label: sets of size at most the cardinality of the power set of the continuum
+        brief: λ = the size of the power set of the continuum
+        requires: [countable-ground, no-forcing-excursion, deterministic-returns]
+  entrances:
+    text: Which ultrafilters give entrances, and how the stages iterate.
+    values:
+      all-ultrafilters:
+        text: >-
+          A step from a root evaluates the sequence after an ultrafilter extension, for each
+          ultrafilter on the entrance indices disjoint from $J$, chosen per current index; the later
+          stages are the iterated ultrapowers.
+        brief: an entrance for every ultrafilter off J; later stages are iterated ultrapowers
+      generic:
+        text: >-
+          For every generic ultrapower of the ground by the quotient of $\mathcal P(\lambda^+)$ by
+          $J$ there is an entrance, which takes the extension at the generic index. Iterate along finite
+          histories.
+        brief: an entrance for every generic ultrapower over the ground
+  return:
+    text: What a site remembers of the root it came from, and how it returns.
+    values:
+      deterministic:
+        text: >-
+          At a site an entity of relational type consists of an arbitrary actual extension and a return
+          coordinate, an entity of the corresponding root sort: an entrance gives it the image in
+          the ultrapower of the entire root entity, and the return projects to that coordinate, a
+          fresh root.
+        brief: the return projects to the remembered root entity
+        meets:
+          deterministic-returns: A return is the projection to the retained root entity.
+      finite-ideal:
+        text: >-
+          At a site an entity of relational type consists of an arbitrary actual extension and a return
+          coordinate that is a germ, modulo the finite ideal on the natural numbers, of entire root
+          entities; an entrance gives the constant germ of the elementary image of the root entity.
+          From a site, take a fresh root for every generic ultrapower by
+          $\mathcal P(\omega)/\mathrm{Fin}$, sending an entity to the generic coordinate of the
+          image of its return germ.
+        brief: the return is a second generic ultrapower, over the finite ideal
+  excursion:
+    text: Whether a root has a second kind of entrance, by forcing.
+    values:
+      none:
+        text: There is no forcing entrance.
+        brief: no forcing excursion
+        meets:
+          no-forcing-excursion: There is no forcing entrance.
+          no-cohen-excursion: There is no forcing entrance.
+      cohen:
+        text: >-
+          Add to each root relation a name for its actual extension at a Cohen forcing site, given by
+          the forcing below. A forcing-site relation consists of an arbitrary actual extension in the
+          extension and one entire ground root entity. The forcing entrance reads the name and
+          retains the entire ground entity, to which the deterministic return goes back, as in
+          [[cardinal-ideal-retraction-with-continuum-collapse]].
+        brief: a further Cohen forcing entrance with deterministic return
+        meets:
+          cohen-excursion: The forcing excursion adds Cohen reals.
+      collapse:
+        text: >-
+          Add to each root relation a forcing name for its actual extension in a countably closed
+          collapse of the continuum (countable partial functions from $\omega_1$ to $\lambda$). At
+          a forcing site use actual extensions in the extension with entire ground root entities as
+          return coordinates. The added entrance evaluates its name and keeps its source entity for
+          the deterministic return.
+        brief: a further entrance collapsing the continuum, with deterministic return
+        meets:
+          no-cohen-excursion: The forcing excursion is a countably closed collapse, adding no reals.
+  columns:
+    text: The number of Cohen reals in the forcing excursion.
+    generate: true
+    default: none
+    values:
+      none:
+        text: No Cohen reals are added.
+        label: no Cohen reals
+        requires: [no-cohen-excursion]
+      one:
+        text: Use finite partial functions adding one Cohen real.
+        label: one Cohen real
+        requires: [cohen-excursion]
+      many:
+        text: Use finite partial functions adding one Cohen real for each member of the second uncountable ordinal of the ground.
+        label: many Cohen reals
+        requires: [cohen-excursion]
+  terminals:
+    text: Whether a root also enters classical terminals.
+    values:
+      none:
+        text: There are no [[terminals|terminals]].
+        brief: no terminals
+      mixed:
+        text: >-
+          At a root a relational entity also has four independent coordinates in one-world
+          classical hierarchies, the [[terminals|terminals]]: the full hierarchy on the naturals
+          and the internal full hierarchies on the naturals of three countable Zermelo-with-Choice
+          models, one satisfying the negation of its consistency statement and two disagreeing on
+          CH. A root indexed by an ultrafilter $D$ may enter the corresponding $D$-ultrapower of
+          each terminal by coordinate projection; a site keeps its single return. The propositional
+          name is top at all four terminals.
+        brief: four terminals, disagreeing on arithmetic and on CH
+      fixed:
+        text: >-
+          At a root a relational entity also has four independent coordinates in one-world
+          classical hierarchies, the [[terminals|terminals]]: with T Zermelo set theory with Choice
+          plus the actual sign of CH, two copies of the full hierarchy on the naturals and two
+          copies of the internal full hierarchy on the naturals of a countable model of
+          T + ¬Con(T). A root indexed by an ultrafilter $D$ may enter the corresponding
+          $D$-ultrapower of each terminal by coordinate projection; a site keeps its single return.
+          The propositional name is top at all four terminals.
+        brief: four terminals agreeing on CH, disagreeing on a consistency statement
+  individuals:
+    text: The individual domains.
+    values:
+      one-two:
+        text: The individual domain at a root is a singleton; a site has one more individual.
+        brief: one individual at a root, two at a site
+      naturals:
+        text: >-
+          Individuals are $\mathbb N$ at a root and $\mathbb N\sqcup\{\star\}$ at a site, with
+          inclusion at each entrance and a return sending $\star$ to zero.
+        brief: ℕ at a root, ℕ with one more at a site
+      internal-naturals:
+        text: Both kinds of stage have the ground's internal natural numbers as individuals.
+        brief: the ground's natural numbers throughout
+  names:
+    text: The interpretation of the signature.
+    values:
+      independent:
+        sigma_scope: "Σ consisting of a single propositional constant"
+        text: The signature has one propositional name whose root denotation differs from that of every closed pure term.
+        brief: one propositional name, outside the closed pure terms
+      propositional-germ:
+        sigma_scope: "Σ consisting of a single propositional constant"
+        text: >-
+          The sole propositional name has an entrance germ with both its support and its
+          complement positive.
+        brief: one propositional name, split by the entrance germ
+      zero-top:
+        sigma_scope: "any Σ"
+        text: Individual names denote zero and relational names top.
+        brief: individual names zero, relational names top
+conditions:
+- id: countable-ground
+  text: The construction starts from a countable ground structure, and its entrances are generic ultrapowers.
+- id: no-forcing-excursion
+  text: There is no forcing entrance.
+- id: deterministic-returns
+  text: A return is the projection to the retained root entity.
+- id: cohen-excursion
+  text: There is a forcing entrance adding Cohen reals.
+- id: no-cohen-excursion
+  text: There is no forcing entrance adding Cohen reals.
+
+# Ordered 2 December 2026: none is from the literature. The three constructions in the universe of
+# sets, each modifying the one before, then the two that add terminals to the last of them; then the
+# constructions over a countable ground: the plain countable one (which replaces the finite ideal of
+# the first), its variation in the return, and the two forcing excursions, the collapse before the
+# Cohen excursion that cites it.
+order:
+- reduced-power-retraction
+- mixed-reduced-power-retraction
+- universal-boolean-retraction
+- boolean-retraction-disagreeing-arithmetic
+- boolean-retraction-fixed-ch
+- countable-ideal-retraction
+- countable-entrances-with-finite-ideal-returns
+- cardinal-ideal-retraction-with-continuum-collapse
+- cardinal-ideal-retraction-with-cohen-returns
+arguments:
+# From the former group boolean-retractions-with-arithmetic-terminals.
+- id: necessary-powers
+  when: {terminals: [mixed, fixed]}
+  holds: [necessary-rigid-power-r, necessary-weakly-rigid-power-r, necessary-tame-rigidity-r]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: boolean-retraction-disagreeing-arithmetic
+  text: >-
+    The mod-finite part still forces each weakly rigid bound at the base $r$ to have
+    finitely many current tuples. The separating tester is full on the four terminal
+    coordinates. At $s$ a weakly rigid bound has rigid return with actual extension
+    the projected current tuples. A finite subcollection at a later stage lifts by
+    taking the inverse image of its chosen finite list at the return. Both powers
+    follow at the base kinds and throughout the iterated stages by Łoś.
+- id: arithmetic-and-analysis
+  when: {terminals: [mixed, fixed]}
+  holds: [necessary-axiom-of-infinity-e]
+  fails: [necessity-of-arithmetic, necessity-of-analysis, analytic-necessitism]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: boolean-retraction-disagreeing-arithmetic
+  text: >-
+    All base and terminal individual domains are infinite in their local hierarchy.
+    The classical terminals disagree on a fixed arithmetic consistency sentence
+    in their Frege numbers and their real number structures. There is a current real
+    structure on propositions, while each terminal has only two propositions.
+- id: representing-algebras
+  when: {terminals: [mixed, fixed]}
+  holds: [forcing-possibilism]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: boolean-retraction-disagreeing-arithmetic
+  text: >-
+    The two extension-invariant order/field tables and the four fixed terminal
+    coordinates bound all current ordinal codes independently of the universal
+    Boolean factor. Rigid limit families are finite. Each revised-small
+    complete algebra occurs in its own factor of the proposition order.
+- id: local-tests
+  when: {terminals: [mixed, fixed]}
+  holds: [modal-well-ordering-r, necessary-strong-actuality, independence-signature-r]
+  fails: [countable-boolean-completeness-r, atomicity-t, rigid-comprehension-r]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: boolean-retraction-disagreeing-arithmetic
+  text: >-
+    Choose the component well-orders in their respective hierarchies and use
+    the current-only true atoms at the two retraction modes. The mod-finite
+    proposition factor is atomless and has a countable family without a join.
+    No finite weakly rigid actual extension is coextensive with the infinite
+    individual domain. The propositional name avoids all pure closed terms.
+- id: return-guards
+  when: {terminals: [mixed, fixed]}
+  holds: [necessary-truth-implies-two-hat-necessity]
+  fails: [truths-are-nd-necessary, pure-b-r, necessary-potential-infinity-t]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: free
+  writeup: boolean-retraction-disagreeing-arithmetic
+  text: >-
+    The current-only root truth is two-hat necessary by the odd-stage current guard;
+    it becomes bottom at the new terminals. Its ND-necessity fails on the old
+    entrance-return pair. A classical terminal lacks contingent truths and
+    cannot possibly realize the third propositional numeral.
+- id: old-and-new-tests
+  when: {terminals: [mixed, fixed]}
+  fails: [barcan-t, inextensible-comprehension-r, gallin-extensional-comprehension-r, rigid-rigidity-r, weakly-rigid-weak-rigidity-r, boolean-completeness-t]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: boolean-retraction-disagreeing-arithmetic
+  text: >-
+    Take the old diagonal testers full at the new terminals. The constant individual
+    projection also identifies two distinct current individuals. Every current rigid
+    or weakly rigid property has finite image in the standard terminal and misses
+    the infinite rigid universal property there.
+- id: three-kinds-of-propositional-part
+  when: {terminals: [mixed, fixed]}
+  fails: [self-atomicity-t, atoms-are-self-atoms-t, self-atoms-are-atoms-t]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: boolean-retraction-disagreeing-arithmetic
+  text: >-
+    Every nonzero element of the mod-finite factor splits as soon as its entrance
+    extension is true, since its nonzero return is also visible. The same splitting applies
+    to a scalar atom in the universal Boolean factor. Two isolated terminal
+    units together are a self-atom with a proper nonzero part.
+- id: one-independent-name
+  when: {terminals: [mixed, fixed]}
+  fails: [witnessed-possibility-r, separated-structure-r]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: boolean-retraction-disagreeing-arithmetic
+  text: >-
+    The named proposition has top terminal coordinates and cannot possibly equal
+    bottom. Its meet with the Fregean Axiom agrees with that axiom everywhere,
+    although the corresponding pure operations differ at bottom.
+- id: disagreement-on-ch
+  when: {terminals: mixed}
+  fails: [non-contingency-of-ch]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  writeup: boolean-retraction-disagreeing-arithmetic
+  text: >-
+    Two classical terminals disagree on CH in their internal real number
+    structures at individual-property type.
+- id: agreement-on-ch
+  when: {terminals: fixed}
+  holds: [non-contingency-of-ch]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  writeup: fixed-ch-and-disagreeing-arithmetic
+  text: >-
+    The base modes have full actual extensions, so each real structure there has
+    the ambient continuum and CH sign. All four classical terminals have the
+    same sign by construction. Each fixed guarded CH sentence passes to all
+    iterated stages by Łoś. The standard and nonstandard terminals still
+    disagree about the arithmetical sentence Con(T).
+# From the former group cardinal-ideal-retractions (earlier cohen-returns-over-cardinal-ideals).
+- id: selection-and-rigid-bounds
+  when: {excursion: cohen}
+  holds: [functional-choice-r, gallin-extensional-comprehension-r, modal-well-ordering-r, necessary-tame-rigidity-r, necessary-weakly-inextensible-comprehension-r]
+  fails: [rigid-power-r, weakly-rigid-power-r]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: cohen-returns-and-countable-joins
+  text: >-
+    Ground selectors extend to both entrances by their return tags.
+    Weakly rigid bounds at a root have size at most the ground continuum
+    and have exact images. At a forcing site the return of a weakly rigid
+    bound is itself weakly rigid. The high entrance produces a rigid
+    subproperty that no ground power test can lift.
+- id: new-real-and-missing-join
+  when: {excursion: cohen}
+  holds: [countable-boolean-completeness-r, arithmetic-necessitism, necessity-of-arithmetic, necessary-axiom-of-infinity-e, necessary-axiom-of-infinity-t]
+  fails: [necessary-countable-boolean-completeness-r, boolean-completeness-t, analytic-necessitism, necessity-of-analysis]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: cohen-returns-and-countable-joins
+  text: >-
+    Root joins of internally countable families are coordinatewise.
+    At the forcing site a Cohen real picks from an old disjoint sequence.
+    Its join in the return coordinate would recover that real in the ground.
+    All numbers remain standard. Every real is constructible in the ground,
+    and the same analytical sentence is false at the forcing site.
+    A rigid real structure from the ground also misses the new subset
+    of its number labels.
+- id: atoms
+  when: {excursion: cohen}
+  holds: [necessary-atoms-are-strong-atoms-r, necessary-self-atoms-are-strong-atoms-r, necessary-strong-actuality]
+  fails: [atomicity-t, self-atomicity-t]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: cohen-returns-and-countable-joins
+  text: >-
+    The forcing algebra and high quotient are atomless. Root atoms are
+    current singletons. A site atom is a current singleton or supported
+    on an atom of the return coordinate. The same computation gives
+    necessary strength of self-atoms.
+- id: continuum-fixed
+  when: {excursion: cohen, columns: one}
+  holds: [non-contingency-of-ch]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: cohen-returns-and-countable-joins
+  text: >-
+    Every ground satisfies CH, as does its extension by one Cohen real.
+    Actual real structures compute that sign from the full internal extensions.
+- id: continuum-changes
+  when: {excursion: cohen, columns: many}
+  fails: [non-contingency-of-ch]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: cohen-returns-and-countable-joins
+  text: >-
+    Adding the second uncountable cardinal's worth of Cohen reals
+    preserves cardinals and makes CH false. The source and the forcing
+    site both admit a real structure at propositional type.

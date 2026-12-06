@@ -9,7 +9,7 @@ certificate:
   checked_by:
   - Two further GPT-6 researchers independently reviewed the finite-support partition model, the upper-bound argument at newly available numbers, and the arithmetic contradiction.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026, the partition model and its recurrent family of propositions.
 - Zachary Goodsell, Arithmetic is Necessary, Theorems 9 and 11, the arithmetic induction and incompleteness arguments.
@@ -19,25 +19,27 @@ references:
   role: background
   locator: Theorem 9, pp. 19–21, and Theorem 11, pp. 24–26.
 proof: >-
-  In an S5 model of finitely supported relations on a countably infinite
-  set of individuals, a world is an ordered partition into finitely many
-  infinite blocks. Its block count is the greatest size of a finite family
-  of disjoint infinite unary rows. This gives a closed pure guard G and
-  disjoint labels J(n) for which every number's label is possible throughout
-  each G-cone. If the family of G-and-J(n) propositions indexed by the
-  source Frege numbers had a supremum, its leastness and induction at a
-  G-point would force that supremum to cover the cells of every number
-  newly available there. Testing the same supremum with an arbitrary
-  numerically indexed predicate yields the Barcan inference for numerical
-  quantifiers restricted to G-points. Goodsell's induction then fixes
-  every arithmetic sentence throughout the accessible G-points. The
-  consistent effective theory of C under G interprets PA, so Rosser's
-  theorem gives opposite G-consistent arithmetic signs. Ordinary pure
-  Maximalism makes both possible. The accompanying write-up gives the
-  pure label, both upper bounds, and the calculation for nonstandard numbers.
+  Let J(n) say that n+1 is the greatest size of a family of disjoint
+  infinite properties of individuals, and let G say that necessarily C5
+  and the Peano axioms hold and every number's label J(n) is possible. An
+  S5 model of finitely supported relations on countably many individuals,
+  whose worlds are the ordered partitions into finitely many infinite
+  blocks, shows G consistent. Suppose the propositions G-and-J(n), for n
+  among the Frege numbers of individuals, had a least upper bound s at a
+  pure Maximalist point. Leastness, with induction at any possible
+  G-point, makes s cover the label of every number there, including
+  numbers not available at the start. Testing s against an arbitrary
+  numerically indexed formula yields the Barcan inference for numerical
+  quantifiers restricted by G, so Goodsell's induction gives each
+  arithmetic sentence the same truth value at all possible G-points. But
+  Rosser's theorem gives an arithmetic sentence such that it and its
+  negation are each consistent with G, and pure Maximalism makes both
+  possible. The write-up gives the details.
 notes: >-
-  Already the supremum of one closed, internally countably indexed family
-  of propositions is impossible. The incompatibility with signature
-  Maximalism follows because it includes the pure possibility instances.
-  The stated Boolean Completeness is local. An external strengthening gives a single sequence of closed pure
-  propositions for which every infinite subsequence lacks a supremum.
+  Already the least upper bound of one closed family of propositions,
+  countable relative to e, is impossible. The incompatibility with
+  signature Maximalism follows because it includes the pure possibility
+  instances. The Boolean Completeness premise is the local (unboxed) one.
+  A strengthening in the write-up shows that every infinite subfamily,
+  chosen in the metatheory, of one sequence of closed pure propositions
+  lacks a least upper bound.

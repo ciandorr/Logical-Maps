@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Two other OpenAI Codex (GPT-6) researchers independently checked the two recovery maps, target symmetry, and the 5-necessity argument on 27 November 2026.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - Cian Dorr's two-object block-map model and the modal tests on paired sites, 29 October 2026.
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, single-coordinate target symmetry and modal comparison, 27 November 2026.
@@ -21,16 +21,33 @@ references:
 - paper: dorr-bc-not-rc
   role: background
   locator: Definitions 15–18 and Lemma 21
+purpose: >-
+  With [[symmetric-paired-sites-at-v]], separates the truth-necessity principles: at $W$ ND- and
+  two-hat necessity coincide, every truth is 5-necessary, and some truth is not two-hat
+  necessary.
 group: symmetric-ideally-full
 settings:
+  frame: finite-pins
   construction: >-
-    W has countably many two-element blocks; V adds one singleton.
-    Between either pair of objects the arrows are all block-respecting
-    functions. A relational entity is a finitely source-pinned tuple-row
-    profile equivariant under the target group of all block permutations.
-    Evaluate at the identity of W.
+    W has countably many two-element blocks; V adds one singleton. Between either pair of
+    objects the arrows are all block-respecting functions. A relational entity is a finitely
+    source-pinned tuple-extension profile equivariant under the target group of all block
+    permutations. Evaluate at the identity of W. The model is that of
+    [[symmetric-paired-sites-at-v]], evaluated at the other object.
   individuals: base
   sigma: top
+meets:
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
+  # independent-pair.
+  independent-pair: >-
+    For the points $a,b$ of one block and $c,d$ of another: $p:=\{h:ha=hb=hc\ne hd\}$ and
+    $q:=\{h:ha=hc=hd\ne hb\}$, among the arrows out of the evaluation object, are symmetric (a
+    symmetry is injective), pinned down by $\{a,b,c,d\}$, and disjoint. With $k:=l:=1$, $k':=\sigma$
+    exchanging $a,b$ and $l':=\tau$ exchanging $c,d$: $j\circ\sigma\in p$ iff $j\in p$, so
+    $\sigma\cdot p=p$, while $h\circ\sigma\notin q$ for $h\in q$, so $\sigma\cdot q\ne q$; likewise
+    $\tau\cdot q=q$ and $\tau\cdot p\ne p$. $\sigma,\tau$ are block-respecting, so arrows, and
+    either pattern is block-respecting (one block collapsed onto a point of the image block of the
+    other).
 arguments:
 - id: all-truths-five
   holds: [necessary-truth-implies-five-necessity]

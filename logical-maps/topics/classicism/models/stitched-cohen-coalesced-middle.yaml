@@ -25,20 +25,33 @@ references:
   locator: §7.1; §8, Definition 1
   note: The stitching construction, here applied over a coalesced sum and with invariantly named rather
     than ground-definable elements.
-definition: >-
-  An action model in a Cohen extension $V[G]$ of a model $V$ of ZFC, with Cohen real $c$. Four objects:
-  $A$, the full extensional one-world hierarchy over $\mathbb N$ built in $V$; $B$, the same built in
-  $V[G]$; $s$, their coalesced sum with the fullest domains, with individuals $\mathbb N\times\mathbb N$,
-  arrows $a\colon s\to A$ and $b\colon s\to B$ acting as the two projections, and
-  $D_{s,\bar\sigma t}=\mathcal P^{V[G]}(D_{s,\bar\sigma})\times D_{A,\bar\sigma t}\times D_{B,\bar\sigma
-  t}$; and the root $r$, with the individuals of $s$ and an arrow $h\colon r\to s$ that is the identity on
-  them. The only other arrows are the identities and the composites $ah$ and $bh$, and every set of arrows
-  out of an object is a proposition. A root entity of type $\bar\sigma t$ is a pair of a set in $V$ of root
-  tuples, its extension at $r$, and a $\mathbb P$-name for an element of $D_{s,\bar\sigma t}$, its transport
-  along $h$, that $1$ forces to be fixed by every finite bit-flip of the Cohen real, taken up to equality
-  forced by $1$; every such pair is admitted. Every constant of Σ is relational and denotes the top element
-  of its type. Evaluation point: $r$.
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): joined the group stitched-forcing.
+# Its definition, up to the sentence on Σ (now the group's), is its setting for `stitch`; its first
+# sentence is the group's first paragraph with the forcing set to Cohen forcing. Its arguments stay its
+# own; the group's shared arguments, written for the two-object model, do not apply to it.
+group: stitched-forcing
+settings:
+  forcing: 'Here $P$ is Cohen forcing, which adds one real, the Cohen real $c$.'
+  stitch:
+    text: >-
+      Four objects: $A$, the full extensional one-world hierarchy over $\mathbb N$ built in $V$; $B$, the
+      same built in $V[G]$; $s$, their [[coalesced-sum|coalesced sum]] with the fullest domains, with
+      individuals $\mathbb N\times\mathbb N$, arrows $a\colon s\to A$ and $b\colon s\to B$ acting as the
+      two projections, and $D_{s,\bar\sigma t}=\mathcal P^{V[G]}(D_{s,\bar\sigma})\times D_{A,\bar\sigma
+      t}\times D_{B,\bar\sigma t}$; and the root $r$, with the individuals of $s$ and an arrow $h\colon r\to
+      s$ that is the identity on them. The only other arrows are the identities and the composites $ah$ and
+      $bh$, and every set of arrows out of an object is a proposition. A root entity of type $\bar\sigma t$
+      is a pair of a set in $V$ of root tuples, its extension at $r$, and a $\mathbb P$-name for an element
+      of $D_{s,\bar\sigma t}$, its transport along $h$, that $1$ forces to be fixed by every finite bit-flip
+      of the Cohen real, taken up to equality forced by $1$; every such pair is admitted. Evaluation point:
+      $r$.
+purpose: >-
+  Shows, with
+  [[strong-atomicity-t-rigid-comprehension-and-barcan-relational-imply-necessary-rigid-comprehension]],
+  that the premise BF at relational types cannot be weakened to □BF (type $t$), even with □Strong
+  Atomicity (type $t$), □Relational Choice, □Actuality and BF at type $e$.
 meets:
+  adds-a-real: Cohen forcing adds the Cohen real.
   boundedly-many-propositions-somewhere: >-
     $A$, reached by $ah$, is a one-world extensional hierarchy, with two propositions, and only its
     identity leaves it.
@@ -115,6 +128,61 @@ arguments:
   writeup: stitched-cohen-coalesced-middle
   text: >-
     $\{1_r\}$ and $\bot$ are distinct propositions at $r$, and both have transport $\bot$ along $h$.
+# Added 3 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): the record leaves open the ground
+# model, and the analytical verdicts depend on it.
+- id: analysis-depends-on-the-ground
+  when: {universe: zfc}
+  can_hold: [necessity-of-second-order-analysis]
+  can_fail: [necessity-of-analysis]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-03'
+  text: >-
+    The ground $V$ is an arbitrary model of ZFC. Read at each object, the model's relations of each
+    type have as extensions all the sets of tuples of a universe: at $r$ every set in $V$ of root
+    tuples is the root extension of a root entity (with the name of $\bot$, say); at $s$ the first
+    coordinates of $D_{s,\bar\sigma t}$ are all of $\mathcal P^{V[G]}(D_{s,\bar\sigma})$; and $A$ and
+    $B$ are the full hierarchies of $V$ and $V[G]$. So a first- or second-order analytical sentence,
+    whose relation variables are applied only to a structure's numbers and reals, holds in every real
+    number structure at an object, or in none, according as a parameter-free sentence $\psi$ of set
+    theory, saying that it holds in the full third-order structure over $\omega$, holds in $V$ (at $r$
+    and $A$) or in $V[G]$ (at $s$ and $B$). The root sees all four objects, $s$ sees $s$, $A$ and $B$,
+    and $A$ and $B$ only themselves; so every instance of either schema holds at $r$ iff $V$ and $V[G]$
+    agree on the corresponding $\psi$. Over $L$, Necessity of Analysis fails: the analytical sentence
+    that every real is constructible ($\Pi^1_3$, constructibility of a real being $\Sigma^1_2$ and
+    absolute by Shoenfield) holds at $r$, as in $L$, and fails at $B$, as in $L[G]$, which has the
+    Cohen real $c$. Over $V=W[c']$, for $c'$ Cohen-generic over an inner model $W$ (as $L[c']$; there is
+    such a model if ZFC is consistent), every parameter-free sentence has the same truth value in $V$
+    and $V[G]$, so Necessity of Second-Order Analysis, and with it Necessity of Analysis, holds:
+    $V[G]=W[c'][G]$ is a generic extension of $W$ by
+    $\operatorname{Add}(\omega,1)\times\operatorname{Add}(\omega,1)$, a countable atomless separative
+    forcing with the same regular open algebra as $\operatorname{Add}(\omega,1)$, and by weak
+    homogeneity every generic extension of $W$ by that algebra satisfies the same parameter-free
+    sentences, those forced by $1$.
+- id: sixteen-root-propositions
+  fails: [infinity-t]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, checking a proposal made in a survey of filling-in
+    verdicts the same day
+  date: '2026-12-03'
+  text: >-
+    A root proposition is a truth value at $r$ with a $\mathbb P$-name for an element of $D_{s,t}$, the
+    eight triples of truth values, that $1$ forces to be fixed by every finite bit-flip of the Cohen real.
+    Such a name has a value decided by the trivial condition: the Boolean value of each of the eight
+    alternatives is invariant under the finite bit-flips, which act ergodically on the Cohen algebra, so is
+    $0$ or $1$. So there are exactly sixteen propositions at $r$, and seventeen pairwise distinct ones do
+    not exist there.
+- id: isolated-truths
+  holds: [necessary-truths-are-nd-necessary]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, checking a proposal made in a survey of filling-in
+    verdicts the same day
+  date: '2026-12-03'
+  text: >-
+    At $r$ take $q$ true at $1_r$ only (truth value $1$ with the name of $\bot$). No arrow returns to
+    $r$, so $\Diamond q$ holds at $1_r$ and at no other arrow out of $r$; hence $\Box(\Diamond q\to p)$
+    holds at $r$ for every truth $p$, which is ND-necessary. At $s$ take the proposition true at $1_s$
+    only, likewise; $A$ and $B$ are one-world, so their truths are necessary.
 notes: >-
   With strong-atomicity-t-rigid-comprehension-and-barcan-relational-imply-necessary-rigid-comprehension,
   this shows that BF at relational types cannot be weakened to □BF (type $t$), even with □Strong

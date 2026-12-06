@@ -18,54 +18,90 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendix D, symmetric intensional models
-definition: >-
-  Start with the symmetric old-and-new model on a countably infinite $E$ and
-  $O=E\sqcup\{*\}$. Between the two objects the only arrows targeting $O$
-  whose ranges contain $*$ are the permutations fixing it. From a third
-  countably infinite root admit every injection into either object, including
-  injections whose ranges contain $*$. There are no returns to the root.
-  Relations are finitely pinned on source individuals and equivariant under
-  permutations of the target preserving the designated point. The root has
-  only the identity loop and an unrestricted current row. For the signature
-  verdicts assign the one propositional constant the event that a designated
-  root individual maps to the new point.
+group: symmetric-ideally-full
+settings:
+  frame: finite-pins
+  construction: >-
+    A symmetric ideally-full intensional action model over three objects. $E$ and $O$ are those of
+    [[one-new-individual-upper-point]]: individuals $E=\mathbb N$ and $O=\mathbb N\sqcup\{*\}$;
+    from $E$ and $O$ to $E$ all injections, to $O$ the injections with range in $\mathbb N$ and,
+    from $O$, the permutations fixing $*$. A root $R$ with countably infinitely many individuals
+    has only its identity loop and admits every injection into $E$ and into $O$, including
+    injections whose ranges contain $*$; there are no arrows back to $R$. The symmetry groups are
+    $\operatorname{Sym}(E)$, the permutations of $O$ fixing $*$, and the trivial group at $R$;
+    every object carries the ideal of finite sets, so the root's actual extension is unrestricted.
+    The evaluation point is the identity arrow on $R$.
+  individuals: base
+  sigma:
+    sigma_scope: "Σ consisting of a single propositional constant"
+    text: >-
+      Interpretation of Σ, fixed for this record: one propositional constant, denoting the event
+      that a designated root individual maps to the new point $*$.
+purpose: >-
+  Adds to [[one-new-individual-upper-point]] an isolated root with unrestricted injective
+  entrances to both objects: at the root every nonzero relation lies above a strong atom and BF
+  holds at every type, yet a successor fails Inextensible Comprehension, so Strong Atomicity and
+  local BF do not give necessary Inextensible Comprehension.
+meets:
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
+  # independent-pair.
+  independent-pair: >-
+    For points $x_0,x_1,x_2$ of the root's base (its individuals at the base setting), $p:=\{h:R\to
+    O:hx_0=*\}$ and $q:=\{h:R\to O:hx_1=*\}$: symmetric (the symmetries of $O$ fix $*$), pinned down
+    by $\{x_0\}$ and $\{x_1\}$, disjoint by injectivity. Out of $O$, an arrow into $E$ or into the
+    old part never yields a member, and a permutation $j$ fixing $*$ has $j\circ h\in p$ iff $h\in
+    p$; so the transport along $h:R\to O$ of either is the permutations fixing $*$ if $h$ is in it
+    and $\varnothing$ otherwise. Take $k,k',l,l':R\to O$ sending $x_2,x_1,x_0,x_2$, respectively, to
+    $*$: $k,k'$ agree on $p$ and differ on $q$, and $l,l'$ agree on $q$ and differ on $p$.
+  infinite-base: The base at the root $R$ is countably infinite.
+  finite-pinning: Every object carries the ideal of finite sets.
+  finitely-pinned-domains: >-
+    Every object carries the ideal of finite sets: the domains hold every symmetric intension
+    pinned down by a finite set, and every entity in them is one.
+# Joined the group symmetric-ideally-full on 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr).
+# Its arguments use the individuals and apply only at the base; the group generates its variant with
+# one individual and its variant with Σ top; the signature verdicts are gated to its own Σ.
 arguments:
 - id: strong-atoms
+  when: {individuals: base}
   holds: [strong-atomicity-r, necessary-atomicity-r]
   choice: free
   writeup: injective-entrances-to-old-and-new-individuals
   text: >-
-    At any occupied upper row, modify the entrance off its finite pin to cover
+    At any occupied upper extension, modify the entrance off its finite pin to cover
     the tuple's finite support and the unique new individual if the target has
     one. The orbit of that tuple with those preimages marked is an atom. At an
     unmarked target, finite partial bijections extend to permutations there;
     at the marked target, the marked preimage forces every further occupied
-    row to occur along a permutation. Its transports are atoms or bottom.
+    extension to occur along a permutation. Its transports are atoms or bottom.
     At the upper objects the same finite marking within each arrow class gives
     ordinary atoms below all nonzero relations.
 - id: inextensibility
+  when: {individuals: base}
   fails: [necessary-inextensible-comprehension-r]
   choice: free
   writeup: injective-entrances-to-old-and-new-individuals
   text: >-
-    At $E$, a coextension of the universal property has full rows at every
+    At $E$, a coextension of the universal property has full extensions at every
     injection into $E$, by finite approximation with permutations. Weak
-    inextensibility forces its row at the old inclusion into $O$ to omit $*$.
+    inextensibility forces its extension at the old inclusion into $O$ to omit $*$.
     All these members remain different from $*$ by injectivity, but after
-    returning to $E$ the row contains the image of $*$. This contradicts
+    returning to $E$ the extension contains the image of $*$. This contradicts
     inextensibility at the inclusion.
 - id: barcan
+  when: {individuals: base}
   holds: [barcan-r]
   fails: [necessary-barcan-t]
   choice: free
   writeup: injective-entrances-to-old-and-new-individuals
   text: >-
     A bijective entrance agreeing on the tester's pin lifts any target value
-    by extending its rows along the matching finite restrictions. At $E$ all
+    by extending its extensions along the matching finite restrictions. At $E$ all
     old propositions identify the two kinds of endomorphism after entering
     $O$, while a target proposition distinguishes them. A root of this upper
     model therefore fails propositional BF.
 - id: countable-completeness
+  when: {individuals: base}
   fails: [countable-boolean-completeness-r, boolean-completeness-t]
   choice: free
   writeup: injective-entrances-to-old-and-new-individuals
@@ -74,12 +110,13 @@ arguments:
     point is admitted. The even-indexed family is countable. A join would
     separate fresh even and odd marked preimages, which no finite pin can do.
 - id: choice
+  when: {individuals: base}
   holds: [well-ordering-r, necessary-intensional-choice-r]
   fails: [modalized-relational-choice-r, necessary-relational-choice-r]
   choice: uses
   writeup: injective-entrances-to-old-and-new-individuals
   text: >-
-    Free current rows admit well-orders and hence choices at the root. For
+    Free actual extensions admit well-orders and hence choices at the root. For
     Intensional Choice take one witness per orbit of the finite pin's images.
     A common finite list of additional source points supplies enough unmarked
     images to fix the support of the chosen witnesses. This gives an equivariant
@@ -88,6 +125,7 @@ arguments:
     element from each two-element individual property, even for a necessarily
     serial relation.
 - id: arithmetic-and-analysis
+  when: {individuals: base}
   holds: [arithmetic-necessitism, necessity-of-arithmetic, necessity-of-second-order-analysis, necessary-axiom-of-infinity-e, axiom-of-infinity-t]
   fails: [analytic-necessitism, necessary-potential-infinity-t]
   choice: uses
@@ -102,7 +140,8 @@ arguments:
     individual properties and has no such structure. Upper proposition sorts
     are finite, the root proposition sort and all individual sorts infinite.
 - id: modal-obstruction
-  fails: [pure-b-r, witnessed-possibility-r]
+  when: {individuals: base}
+  fails: [pure-b-r]
   choice: free
   writeup: injective-entrances-to-old-and-new-individuals
   text: >-
@@ -111,17 +150,30 @@ arguments:
     This pure truth cannot return from an upper object. Coupling it with
     the two requirements that the same name is respectively top and bottom
     prevents Witnessed Possibility.
+- id: modal-obstruction-signature
+  when: {individuals: base, sigma: own}
+  fails: [witnessed-possibility-r]
+  choice: free
+  writeup: injective-entrances-to-old-and-new-individuals
+  # Split 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr) from modal-obstruction, to apply only
+  # with the marked-preimage name.
+  text: >-
+    Only the root has a current well-order of individuals, and this pure truth cannot return
+    from an upper object. Coupling it with the two requirements that the same name is
+    respectively top and bottom prevents Witnessed Possibility.
 - id: mathematical-possibilism
+  when: {individuals: base}
   fails: [forcing-possibilism]
   choice: uses
   writeup: injective-entrances-to-old-and-new-individuals
   text: >-
-    Finite ordinal thresholds and full current rows make the continuum-sized
+    Finite ordinal thresholds and full actual extensions make the continuum-sized
     regular-open algebra of Cantor space revised-small. The root has enough
     individual properties to carry this algebra but all its propositional
     intervals are atomic.
 - id: marked-propositions
-  holds: [independence-signature-r, truths-are-nd-necessary, necessary-truth-implies-five-necessity]
+  when: {individuals: base}
+  holds: [truths-are-nd-necessary, necessary-truth-implies-five-necessity]
   fails: [self-atoms-are-atoms-t]
   choice: free
   writeup: injective-entrances-to-old-and-new-individuals
@@ -131,3 +183,13 @@ arguments:
     but splits at the root. The isolated root identity gives the ND guard for
     all root truths, and the upper model's two-hat and 5-necessity calculations
     for all upper truths hold with one distinguished new point.
+- id: marked-propositions-signature
+  when: {individuals: base, sigma: own}
+  holds: [independence-signature-r]
+  choice: free
+  writeup: injective-entrances-to-old-and-new-individuals
+  # Split 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr) from marked-propositions, to apply
+  # only with the marked-preimage name.
+  text: >-
+    A marked-preimage name moves under a permutation of root individuals fixing all pure
+    denotations.

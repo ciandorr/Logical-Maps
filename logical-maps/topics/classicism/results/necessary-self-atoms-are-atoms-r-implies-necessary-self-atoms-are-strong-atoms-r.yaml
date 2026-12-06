@@ -19,4 +19,8 @@ source_names:
 - Codex via Kodsi, 27 Nov
 - Dorr and Opus, 30 Oct
 proof: >-
-  At each accessible point take any self-atom X. The boxed clause saying it is an atom wherever instantiated persists by 4. At every further point X is therefore either bottom or still a self-atom, and in the latter case the boxed premise makes it an atom there. It follows that X is nonbottom and necessarily decides every relation, precisely strongness. The argument applies at each type and to the new entities of each accessible point.
+  By 4 the premise gives its own necessitation, so by necessitation and K it suffices to
+  derive, from the premise, that self-atoms are strong atoms. Let $X$ be a self-atom. By
+  4 its clause $\Box(\exists X\to\operatorname{Atom}(X))$ holds necessarily, so
+  necessarily $X$ is $\bot$ or a self-atom, and hence, by the premise, $\bot$ or an atom.
+  Since $X\ne\bot$, $X$ is a strong atom ([[atom-instance-proposition]]).

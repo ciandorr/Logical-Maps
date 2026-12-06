@@ -1,5 +1,5 @@
 id: coalesced-definable-root-signature
-name: 'Coalesced sum: exits into pointed components for Σ, definable root'
+name: 'Coalesced sum: exits into components for Σ, definable root'
 certificate:
   source_id: misc
   produced_by: Cian Dorr (the definable root, 20 October 2026) and GPT-6 Astra (OpenAI), prompted by Cian
@@ -25,23 +25,30 @@ references:
   locator: Appendix E, Definition E.2, pp. 80–83; Theorem 3.26, §3.6, pp. 62–64
   note: The coalesced sum, here with the root domains cut down to the intensions definable by closed
     terms of the signature, and completeness of the action models for C(Σ).
+purpose: >-
+  The version of [[coalesced-definable-root]] for a signature interpreted in the components,
+  each constant with a freely chosen root extension: Maximalism (signature Σ) holds for every Σ
+  and every choice.
 group: coalesced-sums
 settings:
-  root-arrows: pointed-exits
+  root-arrows: component-entrances
   sigma: construction
-  construction: 'Let $\Sigma^{+}$ be $\Sigma$, with an individual constant $d$ added if $\Sigma$ has
-    none. Fix a set $A$ of pointed action models for $\mathcal L(\Sigma^{+})$, with disjoint objects
-    and arrows, complete for C($\Sigma^{+}$): every closed sentence consistent with C($\Sigma^{+}$) is
-    true at the distinguished object $V_{\mathfrak A}$ of some $\mathfrak A\in A$. Add an object $W_0$.
-    Its arrows out are its identity and, for each $\mathfrak A$ and each arrow $k$ of $\mathfrak A$ out
-    of $V_{\mathfrak A}$, an arrow $k\circ\varepsilon_{\mathfrak A}$, where $\varepsilon_{\mathfrak A}$
-    is the exit from $W_0$ to $V_{\mathfrak A}$; composition is $k^{\prime}\circ(k\circ\varepsilon_{
-    \mathfrak A}):=(k^{\prime}k)\circ\varepsilon_{\mathfrak A}$. The individuals at $W_0$ are the
-    individual constants of $\Sigma^{+}$, and $\varepsilon_{\mathfrak A}$ sends each to its denotation
-    at $V_{\mathfrak A}$. Evaluation point: $W_0$, at its identity arrow. Interpretation of Σ: an
-    individual constant denotes itself, and a relational constant $c$ denotes the root entity with the
-    closed term $c$ and a root extension $E_c$ that may be chosen freely. The recorded verdicts hold
-    for every choice of the $E_c$.'
+  construction: >-
+    Let $\Sigma^{+}$ be $\Sigma$, with an individual constant $d$ added if $\Sigma$ has none.
+    Fix a set $A$ of action models for $\mathcal L(\Sigma^{+})$, with disjoint objects
+    and arrows, complete for C($\Sigma^{+}$): every closed sentence consistent with
+    C($\Sigma^{+}$) is true at the distinguished object $V_{\mathfrak A}$ of some $\mathfrak
+    A\in A$. Add an object $W_0$. Its arrows out are its identity and, for each $\mathfrak A$
+    and each arrow $k$ of $\mathfrak A$ out of $V_{\mathfrak A}$, an arrow
+    $k\circ\varepsilon_{\mathfrak A}$, where $\varepsilon_{\mathfrak A}$ is the exit from $W_0$
+    to $V_{\mathfrak A}$; composition is $k^{\prime}\circ(k\circ\varepsilon_{ \mathfrak
+    A}):=(k^{\prime}k)\circ\varepsilon_{\mathfrak A}$. The individuals at $W_0$ are the
+    individual constants of $\Sigma^{+}$, and $\varepsilon_{\mathfrak A}$ sends each to its
+    denotation at $V_{\mathfrak A}$. Evaluation point: $W_0$, at its identity arrow.
+    Interpretation of Σ: an individual constant denotes itself, and a relational constant $c$
+    denotes the root entity with the closed term $c$ and a root extension $E_c$ that may be
+    chosen freely. The recorded verdicts hold for every choice of the $E_c$. It adapts
+    [[coalesced-definable-root]] to a signature interpreted in the components.
   domains:
     text: 'An entity at $W_0$ of a relational type $\bar\tau t$ is an intension over the arrows out of
       $W_0$ for which there is a closed term $u$ of $\mathcal L(\Sigma^{+})$ such that its value at
@@ -57,6 +64,7 @@ meets:
     distinguished object.
   free-root-component: The value of a root entity at the identity arrow is unconstrained, the identity
     being the only arrow into $W_0$.
+sigma_scope: "any Σ; the verdicts that vary with Σ are recorded as can_hold and can_fail"
 arguments:
 - id: maximalism-signature
   holds:
@@ -121,6 +129,83 @@ arguments:
     exits realizing finite well-orders. As in [[coalesced-definable-root]], the external
     Cantor regular-open algebra can therefore be represented by a small actual carrier
     of continuum size. It cannot be order-isomorphic to a complete entailment interval.
+# Added 3 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): the record leaves open the signature
+# Σ (and the root extensions E_c, which none of these verdicts turns on); the next four arguments
+# record what the write-up's section "Left open" shows some signatures give.
+- id: propositional-type-depends-on-the-signature
+  can_hold: [barcan-t, atoms-are-self-atoms-t, atoms-are-self-atoms-r, atoms-are-strong-atoms-t,
+    atoms-are-strong-atoms-r]
+  can_fail: [barcan-t, atoms-are-self-atoms-t, atoms-are-strong-atoms-t]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-03'
+  writeup: coalesced-definable-root-signature
+  text: >-
+    For any choice of the $E_c$. If $\Sigma^{+}$ has infinitely many relational constants, BF at type
+    $t$ holds at $W_0$: if $(E,v)$ is necessarily true of every proposition, $E$ is full and C proves
+    $v(s)$ for every closed $s$, in particular for $s=\forall\bar y\,.\,c[\bar y]$ with $c$ a
+    relational constant not in $v$, and substituting $\lambda\bar y\,.\,p$ for $c$ gives C $\vdash
+    \forall p\,.\,v(p)$. With infinitely many relational constants the Lindenbaum algebra $L$ of
+    C($\Sigma^{+}$) is atomless, by splitting a consistent $v$ with $c(\bar a)$ for a constant $c$ not
+    in it, so the atoms at $W_0$ at each relational type are the entities with a single tuple as root
+    extension and descriptor $\lambda\bar x\,.\,\bot$, which are strong atoms and self-atoms, being
+    $\bot$ along every exit. If instead $\Sigma^{+}$ has finitely many relational constants, let
+    $\beta$ say that $\Box\mathrm{ND}_t$ holds, there are exactly one individual and four
+    propositions, and every relational constant is $\bot$; $[\beta]$ is an atom of $L$, so
+    $(0,[\beta])$ is an atom at $W_0$, but at an exit where $\beta$ holds it is $\top$ in a
+    four-element algebra, not an atom; so Atoms are self-atoms (type $t$) fails, and with it Atoms are
+    strong atoms (type $t$), a strong atom being a self-atom. And BF at type $t$ fails, as the root
+    property with empty actual extension and descriptor $\lambda Y\,.\,\beta\land Y\ne\top\land
+    Y\ne\bot$ shows: no root proposition possibly has it, since a closed proposition is constant on
+    the $\beta$-points, while at a $\beta$-exit a proposition strictly between $\bot$ and $\top$ has
+    it.
+- id: barcan-depends-on-the-signature
+  can_hold: [barcan-r, barcan-relational, functionality-r, tractarianism-r]
+  can_fail: [barcan-r, barcan-relational, functionality-r, tractarianism-r]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-03'
+  writeup: coalesced-definable-root-signature
+  text: >-
+    For any choice of the $E_c$. These principles are equivalent on the map. If $\Sigma^{+}$ has
+    infinitely many constants of every type, BF holds at $W_0$ at every type: for a root $X=(E,u)$ of
+    type $\sigma t$, $\forall x\,.\,\Box Xx$ at $W_0$ says that $E$ contains every root entity and C
+    proves $u(w)$ for every closed $w$ of type $\sigma$, in particular for a constant of type $\sigma$
+    not in $u$, whence by generalization on that constant C proves $\forall x\,.\,ux$, which with the
+    full $E$ is $\Box\forall x\,.\,Xx$. If $\Sigma^{+}$ has finitely many relational constants, BF at
+    type $t$ fails, by the argument propositional-type-depends-on-the-signature; and if it has finitely
+    many individual constants $c_1,\ldots,c_n$, BF at type $e$ fails, $\Diamond\exists x\,.\,x\ne
+    c_1\land\cdots\land x\ne c_n$ holding at $W_0$ while no root individual, a constant, is possibly
+    such.
+- id: infinity-depends-on-the-signature
+  can_hold: [infinity-e]
+  can_fail: [infinity-e, axiom-of-infinity-e]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-03'
+  text: >-
+    The individuals at $W_0$ are the individual constants of $\Sigma^{+}$, distinct as root entities.
+    If $\Sigma$ has infinitely many individual constants, there are arbitrarily many distinct
+    individuals at $W_0$ and the Infinity Schema (type $e$) holds. If $\Sigma$ has none, the only
+    individual at $W_0$ is $d$, so $\exists x_1x_2\,.\,x_1\ne x_2$ is false there and the Schema fails;
+    the Axiom of Infinity (type $e$) fails too, since the finite cardinality $\mathbf 1_e$ holds at
+    $W_0$ of the universal property, which has exactly one instance there.
+- id: rigidity-depends-on-the-signature
+  can_hold: [rigid-power-r]
+  can_fail: [tame-rigidity-r, weakly-rigid-power-r]
+  choice: uses
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-03'
+  writeup: coalesced-definable-root-signature
+  text: >-
+    With one individual constant and countably infinitely many unary predicate constants, the model is
+    [[coalesced-definable-root-unary-signature]], whose argument rigid-power-from-finite-descriptors
+    shows that Rigid Power holds. With any infinite $\Sigma$, Tame Rigidity fails (write-up, "Every
+    infinite signature refutes Tame Rigidity and Weakly Rigid Power"): with infinitely many relational
+    constants BF at type $t$ holds at $W_0$, so the universal property of propositions is weakly rigid,
+    while some component refutes BF at type $t$, so it is not rigid; with finitely many relational
+    constants the individual constants are infinite and the same argument runs at type $e$. Weakly
+    Rigid Power, which implies Tame Rigidity, fails with it.
 notes: >-
   The version of coalesced-definable-root in which the signature is interpreted in the components and
   each constant keeps a freely chosen root extension. It is a model of Maximalism (signature Σ) for

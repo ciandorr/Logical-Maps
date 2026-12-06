@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Two other OpenAI Codex (GPT-6) agents, prompted by Daniel Kodsi, independently checked the fresh-symbol self-atom argument and the loss of Strong Actuality at the old point, 26 November 2026.
   date: '2026-11-26'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, local self-atoms over two distinct return arrows, 26 November 2026.
 - The map's coalesced definable roots and its implication from Actuality with two-hat-to-ND necessity to Strong Actuality.
@@ -21,13 +21,31 @@ references:
 - paper: bounds-of-possibility
   role: background
   locator: Appendix D, Propositions D1, D14 and D19.
-definition: >-
-  Use the full two-object category with singleton individuals, one arrow from $w$ to $v$ with
-  two distinct left inverses, and the composites they generate. Prepend a root with one marked
-  entrance for each old object under every assignment of an auxiliary language with infinitely
-  many constants of every relational type. A root relation has any present row and one uniform
-  closed auxiliary descriptor giving its values on all the branches. Relational names in the
-  original signature may be interpreted by top.
+group: coalesced-sums
+settings:
+  construction: >-
+    The sole component is the full two-object action model with singleton individuals on the
+    category with objects $w,v$, an arrow $f:w\to v$ and two distinct left inverses
+    $l_0,l_1:v\to w$, with the composites they generate. Fix a countable auxiliary language
+    $\Theta$ with infinitely many constants of every relational type and one marker for the unique
+    individual. Evaluation point: the new root $r$, at its identity, whose individual is the sole
+    individual. The descriptors are those of [[coalesced-definable-root]], with $\Theta$ in place
+    of its one constant.
+  root-arrows: interpretations
+  domains:
+    text: >-
+      A root relation consists of an arbitrary actual extension and the old traces given by one
+      closed $\Theta$-term, uniformly across all the interpretation arrows; transport along an
+      arrow evaluates that term under its interpretation.
+  sigma: top
+purpose: >-
+  Built to show that Self-Atomicity at every relational type and necessary Actuality can hold at a
+  point with a successor where a two-hat necessity is not ND-necessary: at $w$ the two returns make
+  the true atom non-strong, so Strong Actuality fails there.
+meets:
+  free-root-component: The actual extension of a root relation is arbitrary.
+# Joined the group coalesced-sums on 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr); its
+# definition is the group's at these settings.
 arguments:
 - id: fresh-atom
   holds: [self-atomicity-r]
@@ -36,7 +54,7 @@ arguments:
   text: >-
     A root tuple gives a current-only atom. An occupied old tuple gives a copy rooted at that
     same object, retaining the finitely many descriptor parameters and assigning a fresh symbol
-    the actually instantiated identity-row atom. Intersect the descriptor with the fresh relation
+    the actually instantiated actual-extension atom. Intersect the descriptor with the fresh relation
     and the assertion that this relation is an atom. The result is nonzero. Wherever it is
     instantiated, it is a nonzero part of that atom and hence is itself an atom.
 - id: actuality-and-two-returns

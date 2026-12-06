@@ -1,0 +1,300 @@
+id: roots-over-internal-hierarchies
+name: Roots over hierarchies built inside countable set models
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: Appendices D and E, Definition E.2, pp. 80–83
+  note: Action models and coalesced sums.
+- paper: bacon-2020
+  role: background
+  locator: Appendix A.3
+  note: Gluing the interpretations of Σ at fresh arrows.
+
+about: >-
+  A [[roots-and-entrances|root]] built in the ambient universe, in front of
+  [[roots-and-entrances|components]] whose type hierarchies are formed inside countable models of
+  Zermelo set theory with Choice. Such a model can believe its own theory inconsistent, so its natural
+  numbers, and hence the Frege numbers of a component built inside it, are nonstandard; or two models
+  can disagree about CH. A root entity has an arbitrary actual extension together with, for each entrance,
+  one whole entity of the component entered, as in a [[coalesced-sum|coalesced sum]]: the root looks
+  out on worlds whose arithmetic, or whose continuum, differs from its own. The method generalizes
+  Cian Dorr's coalesced sum of two disagreeing extensional arithmetics,
+  [[coalesced-two-extensional-arithmetics-root]].
+
+
+  The members vary the components (one nonstandard component, as an extensional
+  [[terminals|terminal]], a full action of the model's integers, or of its Cantor group; or four
+  components, the standard hierarchy, a nonstandard one and two disagreeing about CH, as terminals or
+  as actions of their own additive monoids), the root's [[loops-and-returns|loops]] (none; the Cantor
+  group, absorbed by the entrance; or a free monoid of [[words-and-coefficients|words]], with an
+  independent entrance to each component at every word and the constants of Σ [[gluing|glued]] on
+  them), whether a single component's CH agrees with the ambient one (a generated variant), and the
+  individuals. Related constructions with disagreeing arithmetic elsewhere:
+  [[stone-words-disagreeing-arithmetic]], [[symmetric-cohen-classes-disagreeing-arithmetic]] and
+  [[recurrent-worlds-with-disagreeing-arithmetic]], whose two worlds see each other.
+
+# Formed 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr) by merging the groups
+# entrances-to-one-nonstandard-arithmetic and free-word-roots-over-arithmetic-components (both formed
+# 1 December 2026 from models of OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26-27 November 2026),
+# whose definitions are this one's at the settings of their members, texts unchanged: the old groups'
+# parameter `component` and `components` are the values of `components`, `root-loops` and the free-word
+# root the values of `root`; the sentence on the four Zermelo models now opens each four-component
+# value; `continuum` and `individuals`, generated, now require single-component and free-word-root
+# respectively, so that no member gains a variant it did not have. The shared arguments are those of
+# entrances-to-one-nonstandard-arithmetic, with their `when` renamed; free-word-roots had none. Its
+# history: widened on 1 December 2026 to take cantor-entrance-to-nonstandard-cantor-arithmetic (the
+# Cantor value of `root` and `components`), the shared arguments exact-images, choice-and-atoms,
+# arithmetic and isolated-root-signature applying only without root loops; and
+# free-words-over-infinite-arithmetic-shifts-one-individual folded into
+# free-words-over-infinite-arithmetic-shifts as its single-individual variant. Members ordered: one
+# component before four, a model after the one it varies.
+order:
+- entrance-to-one-nonstandard-classical
+- entrance-to-one-nonstandard-group
+- cantor-entrance-to-nonstandard-cantor-arithmetic
+- free-words-over-disagreeing-arithmetics
+- free-words-over-infinite-arithmetic-shifts
+
+definition: >-
+  Work in ZFC. {{components}} {{continuum}} {{root}} {{individuals}} Evaluation point: the root.
+
+parameters:
+  components:
+    text: The set models inside which the components are built, the components themselves, and, for a
+      single component, the nonlogical name.
+    values:
+      classical:
+        sigma_scope: "Σ consisting of a single constant of type $et$"
+        text: >-
+          Take a countable model M of T + ¬Con(T), where T is Zermelo set theory with Choice and the
+          specified sign of CH. Use the internal classical hierarchy on M's naturals, with one old
+          identity arrow. The sole name is a unary individual predicate with empty actual extension and
+          terminal extension a singleton.
+        brief: one nonstandard component, the internal classical hierarchy, a terminal
+        meets:
+          single-component: There is one component, built inside M.
+      group:
+        sigma_scope: "Σ consisting of a single propositional constant"
+        text: >-
+          Take a countable model M of T + ¬Con(T), where T is Zermelo set theory with Choice and the
+          specified sign of CH. Use one individual and M's full action model of its additive group of
+          integers. All composites of the entrance with group elements are distinct. The sole name is a
+          proposition false at the root with old support the group identity.
+        brief: one nonstandard component, M's full action of its integers
+        meets:
+          single-component: There is one component, built inside M.
+      cantor:
+        sigma_scope: "Σ consisting of a single propositional constant"
+        text: >-
+          Take a countable model M of T + ¬Con(T), where T is Zermelo set theory with Choice and the
+          specified sign of CH. Use one individual and the one-object model constructed inside M whose
+          arrows are M's Cantor group $K=2^\omega$ under coordinatewise addition: an entity of relational
+          type is a table on $K$ with values in the internal powerset of the tuple carrier, whose whole
+          extension depends on an internally finite initial segment of the group argument, translation shifting
+          the table. All composites of the entrance with group elements are distinct. The sole name is a
+          proposition whose root table reports that bit zero is zero and whose old value is bottom.
+        brief: one nonstandard component, the internal Cantor-loop model
+        meets:
+          single-component: There is one component, built inside M.
+      terminals:
+        text: >-
+          There are four components, each built on its own set-theoretic interpretation: the ordinary
+          type hierarchy on $\mathbb N$; the hierarchy formed inside a countable model of Zermelo set
+          theory with Choice and $\neg\operatorname{Con}(\mathrm{ZC})$; and the hierarchies formed inside
+          two countable models of ZC that disagree on CH. Each component is an extensional
+          [[terminals|terminal]], an object with only its identity arrow, at which the domains are those
+          of the hierarchy.
+        label: terminals
+        brief: four components, each an extensional terminal
+      additive-shifts:
+        text: >-
+          There are four components, each built on its own set-theoretic interpretation: the ordinary
+          type hierarchy on $\mathbb N$; the hierarchy formed inside a countable model of Zermelo set
+          theory with Choice and $\neg\operatorname{Con}(\mathrm{ZC})$; and the hierarchies formed inside
+          two countable models of ZC that disagree on CH. Each component is a one-object action, inside
+          its interpretation, of that interpretation's additive monoid of natural numbers, acting
+          trivially on its individuals, with the internal powerset of the product of the monoid and the
+          argument domains at every relational sort; the extension at zero is current, and an arrow $k$ reads
+          the old extensions at $l+k$. An entrance may be followed by any of the component's internal shifts.
+        label: additive shifts
+        brief: four components, each its interpretation's full action on its own additive monoid of naturals
+        meets:
+          scalar-arithmetic: >-
+            Each component's naturals index its arrows, so its propositions carry its arithmetic.
+  continuum:
+    text: For a single component, the sign of CH in it relative to the ambient universe.
+    generate: true
+    default: changed
+    values:
+      changed:
+        text: Choose the sign of CH opposite to the ambient sign.
+        label: opposite CH
+        requires: [single-component]
+      fixed:
+        text: Choose the ambient sign of CH.
+        label: fixed CH
+        requires: [single-component]
+  root:
+    text: The root, its loops, its entrances and the form of a root relation.
+    values:
+      none:
+        text: >-
+          Adjoin a fresh root with one generating [[roots-and-entrances|entrance]] into the M-component.
+          The root has no proper loops. Recursively, a root relation consists of an arbitrary actual
+          extension and one whole M-component entity.
+        brief: one entrance and no proper root loops; a root relation is an arbitrary extension and one whole
+          old entity
+      cantor:
+        text: >-
+          Adjoin a fresh root with one generating [[roots-and-entrances|entrance]] $h$ into the
+          M-component. The [[loops-and-returns|loops]] at the root form the Cantor group $C=2^\omega$,
+          and the entrance absorbs them: $hg=h$ for $g\in C$. Recursively, a root relation consists of a
+          table on $C$ of actual extensions, the powerset of the tuple carrier taken as discrete, whose
+          whole extension is determined by one finite initial segment of the group argument, together with one
+          independent whole M-component entity. Root loops translate the table and fix the old entity;
+          the entrance projects to the old entity.
+        brief: Cantor-group root loops absorbed by the entrance; a root relation is a locally constant
+          table of extensions and one whole old entity
+      free-words:
+        sigma_scope: "any countable Σ"
+        text: >-
+          The root object's endomorphisms form a free monoid of [[words-and-coefficients|words]], acting
+          by suffix shifts, and at every word the root has an independent entrance to each component. A
+          root relation has an unrestricted actual extension at each word and one whole component entity
+          at each word and component. The signature is interpreted by [[gluing|gluing]] chosen witnesses
+          on disjoint final-letter sectors of the words.
+        brief: free-word root loops, with an independent entrance to each component at every word and Σ
+          glued on the words
+        meets:
+          free-word-root: The root's loops are free words.
+  individuals:
+    text: What the individuals are.
+    generate: true
+    values:
+      arrays:
+        text: >-
+          A component's individuals are its natural numbers. Root individuals are arrays with one
+          individual entry at each word-and-component coordinate, moved by the word shifts.
+        label: array individuals
+        brief: root individuals are arrays of the components' naturals
+        requires: [free-word-root]
+      singleton:
+        text: >-
+          There is a single individual at every object, which every arrow fixes.
+        label: one individual
+        brief: a single individual at every object
+        requires: [free-word-root, scalar-arithmetic]
+        meets:
+          one-individual: There is a single individual at every world.
+
+conditions:
+- id: single-component
+  text: There is a single component, built inside one countable model M of Zermelo set theory with Choice.
+- id: free-word-root
+  text: The root's loops form a free monoid of words, with an entrance to every component at each word.
+- id: scalar-arithmetic
+  text: >-
+    Each component's arithmetic is carried by its arrows and hence by its propositions, not only by its
+    individuals, so the components still disagree when the individuals are reduced to one.
+
+notes: >-
+  The near sibling [[stone-words-disagreeing-arithmetic]] (in the group stone-terminals-infinite-individuals)
+  puts the same three Zermelo components, as Stone terminals, under free words with infinitely many
+  individuals. The gluing of Σ on words is that of [[full-free-monoid-glued-constants]].
+
+arguments:
+- id: exact-images
+  when: {root: none}
+  holds: [necessary-barcan-r, necessary-tame-rigidity-r, necessary-rigid-power-r, necessary-weakly-rigid-power-r, necessary-inextensible-comprehension-r]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: one-nonstandard-arithmetic-terminal
+  text: >-
+    Projection and every group translation are onto. For a weakly rigid root bound, a tester may omit a single tuple
+    at a single old address, so each later extension is exactly the image of the extension at the root. If a represented rigid
+    subrelation is requested there, translate it back to the generating entrance and restrict the extension at the root to its
+    inverse image. This lifts the whole subrelation. Giving an actual extension empty old coordinates gives an inextensible coextension.
+- id: choice-and-atoms
+  when: {root: none}
+  holds: [modal-well-ordering-r, necessary-strong-atomicity-r, necessary-atoms-are-strong-atoms-r, necessary-self-atoms-are-strong-atoms-r, necessary-strong-actuality, truths-are-nd-necessary, independence-signature-r]
+  fails: [weak-rigid-comprehension-r, countable-boolean-completeness-r, possibly-witnessed-possibility-r, pure-b-r]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: one-nonstandard-arithmetic-terminal
+  text: >-
+    Single occupied tuples at single addresses give exactly the atoms and remain atoms or become bottom.
+    Every nonzero self-atom is already a singleton at one address. The orders use arbitrary extensions at the root
+    and internally chosen old orders. The true root-only proposition guards every root truth.
+    A standard-cut family of old singletons has no join. The name is nonpure at the old component and never bottom.
+    The true guarded arithmetic assertion at the root is impossible at the old component.
+- id: arithmetic
+  when: {root: none}
+  fails: [necessity-of-arithmetic, arithmetic-necessitism, necessity-of-analysis]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: one-nonstandard-arithmetic-terminal
+  text: >-
+    An unrestricted actual extension picks out just the standard numeral orbit at the root, whereas the infinite
+    counting sort in the old component has its internal Frege numbers, including a nonstandard proof of a
+    contradiction in T. Arithmetic therefore differs at two Peano points. Both points admit a real
+    structure at a common higher sort, whose interpreted arithmetic has the corresponding sign.
+- id: changed-continuum
+  when: {continuum: changed}
+  fails: [non-contingency-of-ch]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: one-nonstandard-arithmetic-terminal
+  text: >-
+    At a common higher type the root has a copy of all ambient reals and the old component a copy of all its
+    internal reals. These disagree on CH.
+- id: fixed-continuum
+  when: {continuum: fixed}
+  holds: [non-contingency-of-ch]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: one-nonstandard-arithmetic-terminal
+  text: >-
+    All actual subsets and graphs are available at the root. At the old component the same assertion holds
+    internally. Each actual real structure therefore computes the CH sign of its own universe, which agrees in this setting.
+- id: classical-component
+  when: {components: classical}
+  holds: [necessary-axiom-of-infinity-e, necessary-boolean-completeness-t, necessary-truths-are-nd-necessary]
+  fails: [possible-infinity-t, forcing-possibilism]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: one-nonstandard-arithmetic-terminal
+  text: >-
+    Individuals are infinite at both worlds. The proposition algebras have four and two elements, respectively.
+    The eight-element Boolean algebra is revised-small and exceeds every root interval. At the terminal all truths are necessary.
+- id: group-component
+  when: {components: group}
+  holds: [necessary-axiom-of-infinity-t, forcing-possibilism]
+  fails: [potential-infinity-e, boolean-completeness-t, necessary-truth-implies-five-necessity]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: one-nonstandard-arithmetic-terminal
+  text: >-
+    The group supplies infinitely many scalar addresses, but individuals remain a singleton.
+    Uniform extensional tables on a singleton bound the ordinal benchmark by a finite family.
+    Every revised-small algebra is thus finite at the root and is represented by finitely many scalar atoms.
+    The standard-cut singleton family in the old group lacks a least upper bound at the root.
+    Ordinary group necessity is an admitted S5 operator at the old component, where the identity-only proposition is a contingent truth.
+- id: isolated-root-signature
+  when: {root: none}
+  fails: [witnessed-possibility-r]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: free
+  writeup: witnessed-possibility-before-diagonal-ultrapowers
+  text: >-
+    In the classical setting the existence of four propositions holds only at the root. In the group setting a truth can
+    become permanently false only at the root. Conjoin this root-isolating pure sentence separately with equality of the
+    argument to top and to bottom. Both actual witnesses exist, while the one root address cannot make a relational
+    name equal to both. This excludes every re-interpretation meeting the standing signature condition.

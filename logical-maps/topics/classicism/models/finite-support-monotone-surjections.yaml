@@ -32,7 +32,8 @@ group: finite-support-one-object
 # migration: the definition is the group's, completed by these settings: `monoid` is the
 # sentence before "In every part", verbatim; Σ is one of the group's two interpretations.
 settings:
-  monoid: >-
+  frame: monoid-on-naturals
+  category: >-
     Proposition D.5, part 2 (pp. 76–77): the one-object category whose arrows are the monotone
     surjections of $\mathbb N$ (the source first considers all surjections, which gives the same
     package, and restricts to the monotone ones to make the failure of Boolean Completeness easier
@@ -40,6 +41,15 @@ settings:
   sigma: top
 
 meets:
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
+  # independent-pair.
+  independent-pair: >-
+    $p:=\{h:h1=0\}$ and $q:=\{h:h2=2\}$, pinned down by $\{1\}$ and $\{2\}$, disjoint since a
+    monotone surjection rises by at most one at each step. $k:=1$ and $k':=0,1,1,2,3,\ldots$ agree
+    at $1$, so $k\cdot p=k'\cdot p$ (arrows agreeing on a set that pins a proposition down transport
+    it alike, every $j\circ k$ agreeing with $j\circ k'$ there), and $k\in q\not\ni k'$;
+    $l:=0,0,1,2,\ldots$ and $l':=0,1,1,2,\ldots$ agree at $2$, so $l\cdot q=l'\cdot q$, and $l\in
+    p\not\ni l'$.
   no-actuality-anywhere: >-
     One object, so Actuality, a closed pure sentence, holds at every world iff at the identity,
     where it fails (recorded in this model’s verdicts).
@@ -210,6 +220,7 @@ history:
 lean:
   param: Classicism.Meta.Intensional.Monoids.monoSurj
   meets:
+    one-object-action-model: Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.monoSurj)
     d6-surjective: Classicism.Meta.Intensional.MonoidModel.d6Surjective_of_surjective _ fun k => k.2.2
   verdicts:
   - holds: atomlessness

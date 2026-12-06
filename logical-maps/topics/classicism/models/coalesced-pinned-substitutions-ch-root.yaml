@@ -21,22 +21,27 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendix D, pp. 73–77; Appendix E, pp. 80–83
+purpose: >-
+  Shows that □Atomlessness with Arithmetic Necessitism gives neither Non-contingency of CH nor
+  the Necessity of Analysis.
 group: coalesced-sums
 settings:
   root-arrows: interpretations-and-substitutions
   sigma: construction
   construction: >-
-    Assume in the metatheory that there is a transitive set model of ZFC, and let $L_\alpha$ be the least
-    one: $\alpha$ is the least ordinal with $L_\alpha\models\mathrm{ZFC}$, which is countable. Let
-    $N_+:=L_\alpha$, which satisfies CH, and $N_-:=L_\alpha[G]$ for a filter $G$ generic over $L_\alpha$ for
-    the forcing adding $\aleph_2^{L_\alpha}$ Cohen reals, which exists because $L_\alpha$ is countable, so that
-    $N_-\models\mathrm{ZFC}+\neg\mathrm{CH}$. Both are transitive with the same ordinals, so their natural
-    numbers are the true ones. In each $N\in\{N_+,N_-\}$, carry out the construction of
-    coalesced-pinned-substitutions-root with a single component, finite-support-monotone-maps as built in
-    $N$, giving an action model $M_N$ with root object $R_N$. $N$ being transitive, $M_N$ is an action model
-    of C in the metatheory, and a formula has the same truth value at a world of $M_N$ whether that is
-    computed in $N$ or in the metatheory. The components are $M_{N_+}$ and $M_{N_-}$, and the root $W_0$ is
-    built over them as in coalesced-pinned-substitutions-root. Evaluation point: $W_0$, at its identity
+    Assume in the metatheory that there is a transitive set model of ZFC, and let $L_\alpha$ be
+    the least one: $\alpha$ is the least ordinal with $L_\alpha\models\mathrm{ZFC}$, which is
+    countable. Let $N_+:=L_\alpha$, which satisfies CH, and $N_-:=L_\alpha[G]$ for a filter $G$
+    generic over $L_\alpha$ for the forcing adding $\aleph_2^{L_\alpha}$ Cohen reals, which
+    exists because $L_\alpha$ is countable, so that $N_-\models\mathrm{ZFC}+\neg\mathrm{CH}$.
+    Both are transitive with the same ordinals, so their natural numbers are the true ones. In
+    each $N\in\{N_+,N_-\}$, carry out the construction of
+    [[coalesced-pinned-substitutions-root]] with a single component,
+    [[finite-support-monotone-maps]] as built in $N$, giving an action model $M_N$ with root
+    object $R_N$. $N$ being transitive, $M_N$ is an action model of C in the metatheory, and a
+    formula has the same truth value at a world of $M_N$ whether that is computed in $N$ or in
+    the metatheory. The components are $M_{N_+}$ and $M_{N_-}$, and the root $W_0$ is built over
+    them as in coalesced-pinned-substitutions-root. Evaluation point: $W_0$, at its identity
     arrow. Interpretation of Σ as there.
   domains:
     text: >-
@@ -69,6 +74,7 @@ meets:
     finite-support models), so every real number structure at $et$ at either is isomorphic inside $N_+$
     to $N_+$'s reals and satisfies CH. So the second conjunct of $B$ fails at $R_{N_+}$ and at $V_{N_+}$,
     and likewise the first at $R_{N_-}$ and at $V_{N_-}$.
+sigma_scope: "any countable Σ"
 arguments:
 - id: atomlessness-and-ch
   holds:

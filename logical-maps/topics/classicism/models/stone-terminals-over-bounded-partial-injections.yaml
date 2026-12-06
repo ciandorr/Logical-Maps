@@ -1,5 +1,5 @@
 id: stone-terminals-over-bounded-partial-injections
-name: Signature Possibility+ and Mathematical Possibilism without Transversal
+name: An old entrance and Stone terminals over bounded partial injections
 certificate:
   source_id: misc
   produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - A second OpenAI Codex (GPT-6) researcher checked the uniform ordinal bound, the large-pin representation of graphs, and the persistence of the selection obstruction through both kinds of exits.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, Stone terminals on bounded partial-injection stages, 27 November 2026.
 source_names:
@@ -16,13 +16,15 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendices D and E, action models and coalesced sums.
+group: partial-class-isomorphisms-with-maximalist-exits
+settings: {core: bounded-tagged, exits: old-and-stone}
 definition: >-
-  Add an absorbing entrance to a signature Possibility+ point and homogeneous
-  ordinary Stone terminals to the bounded partial-injection word model. Core
-  arrows fix the old individual's domain pointwise. Auxiliary sites have
-  kappa-plus classes of size kappa-plus and profiles have pins of size at
-  most kappa. Choose a strong limit mu above the ordinal table bound before
-  choosing kappa at least mu or the catalogue of Boolean algebra factors.
+  The core is the word model of [[bounded-partial-injections]], enlarged to κ⁺ classes of size κ⁺ with pins of
+  size at most κ; core arrows fix the old individuals pointwise. The Stone terminals are those of
+  [[stone-terminal-maximalist]].
+purpose: >-
+  Built to show signature Possibility+ and revised Mathematical Possibilism with failures of Transversal for
+  properties of propositions, Transversal Choice, Relational Choice, Actuality and both forms of Boolean Completeness.
 arguments:
 - id: ordinal-bound-and-exits
   holds: [forcing-possibilism, possibility-plus-signature-r]
@@ -42,7 +44,7 @@ arguments:
   text: >-
     A selected representative of a fresh class of site codes has two pins
     disjoint off the classifier's pin. A partial identity and a class
-    exchange give incompatible rows. The same classes preclude relational
+    exchange give incompatible extensions. The same classes preclude relational
     and transversal choice. Finite cutoffs preclude the join of the even
     tag tests. A partial identity erases a fresh live site while preserving
     any proposed actualizing truth.

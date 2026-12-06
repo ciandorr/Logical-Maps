@@ -16,14 +16,19 @@ references:
 - paper: bacon-dorr-classicism
   role: proof
   locator: §2.6, pp. 41–42 and n. 61; Appendix E, p. 83
+purpose: >-
+  Bacon and Dorr's alternative root with a single individual, at which Possibility+ holds for
+  the pure language.
 group: coalesced-sums
 settings:
   root-arrows: distinguished
   sigma: construction
-  construction: 'Take the alternative coalesced-sum root of Appendix E, p. 83: a set of source action
-    models complete for C, coalesced at a new root whose individual domain is a singleton, the unique
-    root individual being carried by each distinguished arrow to a chosen individual of that component.
-    Evaluation point: the root.'
+  construction: >-
+    Take the alternative coalesced-sum root of Appendix E, p. 83: a set of source action models
+    complete for C, coalesced at a new root whose individual domain is a singleton, the unique
+    root individual being carried by each distinguished arrow to a chosen individual of that
+    component. Evaluation point: the root. It is the alternative to the root of
+    [[coalesced-maximalist-root]] given in Appendix E, p. 83.
   domains: fullest
 meets:
   two-actual-components: >-
@@ -58,6 +63,43 @@ arguments:
     collapse principles holds at the root, although every truth at the root is ND-necessary.
   by: Claude Fable 5.1 (Anthropic), at Cian Dorr's direction
   date: '2026-10-14'
+# Added 3 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): the record leaves open how Σ is
+# interpreted, as its notes say; the next two arguments take Σ with relational constants only.
+- id: signature-glued
+  can_hold: [possibility-plus-signature-r, distinctness-signature-r]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-03'
+  text: >-
+    Let every constant of $\Sigma$ be relational, take the source action models complete for
+    C($\Sigma$), each interpreting $\Sigma$, chosen so that every formula of $\mathcal L(\Sigma)$ with
+    one free individual variable consistent with C($\Sigma$) is true of the chosen individual in some
+    component, and let each constant $c$ denote at the root the root entity whose component parts are
+    the components' interpretations of $c$, with any root extension, as the fullest root domains allow.
+    The transport of $c$ along a distinguished arrow is then its interpretation in that component, so a
+    formula of $\mathcal L(\Sigma)$ holds of the root individual at that arrow iff it holds of the
+    chosen individual at the component's evaluation point. Hence a closed $P$ consistent with
+    C($\Sigma$), and a $P(x)$ consistent with it, are possible at the root, of the root individual;
+    instances with two or more variables have false antecedents, there being one individual. So
+    Possibility+ (signature Σ) holds. And a closed identity $A=B$ of $\mathcal L(\Sigma)$ that
+    C($\Sigma$) does not prove is false in some component, so $A$ and $B$ denote root entities with
+    different component parts, which are distinct: Maximalism (signature Σ) holds.
+- id: signature-top
+  can_fail: [witnessed-possibility-r, separated-structure-r, independence-signature-r,
+    distinctness-signature-r]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-03'
+  text: >-
+    Let every constant of $\Sigma$ be relational and denote, at the root and in every component, the top
+    element of its type, which is in the root domain. The general argument sigma-top then applies: for
+    $c\in\Sigma$ of type $\tau$, $c=\top_\tau$ necessarily, so Witnessed Possibility fails for the pure
+    formula $x\ne\top_\tau$, Separated Structure fails, $\lambda x\,.\,x$ and $\lambda x\,.\,\top_\tau$
+    agreeing on $c$, Independence (signature Σ) fails, and Maximalism (signature Σ) fails, $c=\top_\tau$
+    being a true identity that C($\Sigma$) does not prove.
+# Added 3 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): the record fixes no interpretation of Σ,
+# so its Σ-verdicts are only those of some interpretations (can_hold, can_fail), within this scope.
+sigma_scope: "any Σ all of whose constants are relational, its interpretation left open (arguments signature-glued and signature-top)"
 notes: 'Promoted on 22 September 2026 for the pure package, which the source establishes; the earlier
   conjectured status concerned an expansion to the map’s signature Σ. That expansion exists exactly when
   Σ has at most one individual constant: with two, the unique root individual would have to be carried

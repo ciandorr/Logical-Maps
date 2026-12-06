@@ -18,12 +18,25 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: §2.5, n. 57, and §3.5
-definition: >-
-  The full action model on a free category has two objects with infinite individual
-  carriers. The designated object has many generators to each object extending every
-  finite prescription on individual names, an extra loop fixing individuals and a
-  constant exit. The sole generator departing from the other object collapses all
-  individuals. Glue the relational names on distinct first-generator sectors.
+# Revised 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): made a member of glued-free-monoid,
+# its old definition kept, with the write-up's details, as the construction.
+group: glued-free-monoid
+settings:
+  construction: >-
+    The full action model on a free category has two objects with infinite individual carriers. In detail
+    (write-up): the free category on two objects $r,s$, each with the individual carrier $I$ of size
+    $\kappa=\max(\aleph_0,|\Sigma|)$, the individual names at $r$ denoting distinct labels. The designated
+    object $r$ has many generators to each object extending every finite prescription on individual names
+    ($\kappa$ generators $r\to v$ for each $v\in\{r,s\}$ and each such prescription), an extra loop fixing
+    individuals and a constant exit $r\to s$. The sole generator departing from the other object, $s\to r$,
+    collapses all individuals. Different formal paths are different arrows. Glue the relational names on
+    distinct first-generator sectors, as in [[full-free-monoid-glued-constants]]. Evaluation point: the
+    identity of $r$.
+purpose: >-
+  Built to show that Possibly Witnessed Possibility and every pure B instance do not imply Logical
+  Necessity: from the designated object one can reach, and return from, an object at which a different
+  closed pure sentence is true.
+sigma_scope: "any set-sized Σ"
 arguments:
 - id: named-witnesses-and-pure-return
   holds: [possibly-witnessed-possibility-r, pure-b-r]
@@ -35,7 +48,7 @@ arguments:
     Each object can return to either object, giving pure B. The pure sentence saying
     that the disequality of some distinct individuals is a propositional atom is false
     here and true at the other object. Its negation refutes empty-tuple Logical Necessity.
-- id: full-path-rows
+- id: full-path-extensions
   holds: [necessary-boolean-completeness-r, necessary-strong-atomicity-r, necessary-strong-actuality, necessary-truths-are-nd-necessary, necessary-barcan-relational]
   fails: [barcan-r]
   choice: free
@@ -49,6 +62,6 @@ arguments:
   choice: uses
   writeup: two-returning-sites-with-named-witnesses
   text: >-
-    Arbitrary current rows have rigid direct-image extensions. A subrow of a
+    Arbitrary actual extensions have rigid direct-image extensions. A subrow of a
     transported rigid bound lifts by taking its inverse image inside the bound.
     Choosing a well-order or a member on each path supplies the modal choices.

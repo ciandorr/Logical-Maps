@@ -1,20 +1,43 @@
 id: diagonal-tails-with-maximalist-exits
-name: Diagonal tails with Maximalist exits
+name: Diagonal-tail cores with absorbing entrances
+about: >-
+  This group combines two earlier constructions. Its [[core-and-stages|core]] is the model of
+  [[supported-diagonal-tail-permutations]], an S5 cluster whose worlds are the points of Cantor space, here
+  with one further, isolated, fixed point; relations are restricted to tables [[external-support|supported]] under the
+  group of diagonal tail permutations (the same permutation of the tails after every prefix of a given
+  length). From the whole core there is one common [[loops-and-returns|absorbing]]
+  [[roots-and-entrances|entrance]] to the signature-definable point of [[coalesced-definable-root-signature]],
+  which supplies the individuals and the interpretation of Σ, and a second entrance to a one-world hierarchy
+  over one individual whose propositions take values in a Boolean algebra, which supplies principal
+  intervals for complete algebras. A relation's core table and its two whole values are independent. The two
+  members are the same model evaluated at two worlds: the isolated fixed point and the all-zero point of
+  Cantor space.
+sigma_scope: "any Σ"
 definition: >-
-  The core consists of Cantor space with the diagonal tail action and one isolated fixed
-  point. For a fixed admitted signature add a common absorbing exit to its signature-definable
-  Maximalist point. The core and old point share the same individuals. Add a second projection
-  to a smooth Boolean-valued type hierarchy over a single individual. The Boolean algebra
-  is the smooth product of the coinduced factors described in the write-up. Each core relation
-  has a smooth clopen-fibre table on core sites, an independent old value and an independent
-  Boolean-valued terminal value. Core transports are identities. Names project to their
+  The [[core-and-stages|core]] consists of Cantor space with the diagonal tail action of
+  [[supported-diagonal-tail-permutations]] and one isolated fixed point. For a fixed admitted
+  signature add a common [[loops-and-returns|absorbing]] [[roots-and-entrances|entrance]] to its
+  signature-definable Maximalist point, as in [[coalesced-definable-root-signature]]. The core and old
+  point share the same individuals. Add a second projection to a smooth Boolean-valued type hierarchy over
+  a single individual. The Boolean algebra is the smooth product of the coinduced factors described in the
+  write-up. Each core relation has a smooth clopen-fibre table on the core worlds, an independent old value
+  and an independent Boolean-valued terminal value. Core transports are identities. Names project to their
   specified old interpretations. {{point}}
+# Revised 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): links to the two models the
+# construction combines; members ordered, with purposes.
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): kept as its own group (its shared
+# arguments concern the diagonal-tail core); about added; display name and member names now describe the
+# construction ("absorbing entrances", not "Maximalist exits"); "site" became "world" in the template.
 parameters:
   point:
-    text: Evaluation site within the common core.
+    text: The core world at which the model is evaluated.
     values:
-      fixed: Evaluate at the isolated fixed site.
+      fixed: Evaluate at the isolated fixed point.
       cantor: Evaluate at the all-zero Cantor point.
+# Ordered 1 December 2026: none is from the literature; the fixed point first, as in the write-up.
+order:
+- maximalist-diagonal-tails-fixed
+- maximalist-diagonal-tails-cantor
 arguments:
 - id: signature-witnesses
   holds: [possibility-plus-signature-r]
@@ -63,6 +86,6 @@ arguments:
     A selector supported at a finite level cannot choose a proper true clopen subpart
     of the cylinder of that level through the evaluation. Its stabilizer has dense
     orbits off the evaluation point in that cylinder. For Transversal, the shifted
-    membership row at a second Cantor point has no consistently selected representative:
+    membership extension at a second Cantor point has no consistently selected representative:
     conjugating a deeper tail permutation fixes any selected representative and the
     evaluation but moves the second point.

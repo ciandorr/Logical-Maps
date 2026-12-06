@@ -24,15 +24,15 @@ references:
   role: background
   locator: Appendix D, pp. 400–409, for the two operators.
 proof: >-
-  Given $\Box_{\ne}p$, choose a true $q$ with $\Box(\Diamond q\to p)$.
-  Modal B yields $\Box\Diamond q$, so K gives $\Box p$. For a relation $F$
-  of any input type, suppose every current $x$ satisfies $\Box Fx$.
-  Then each satisfies $\Box_5Fx$ by the ordering of the operators in C.
-  The [[box5-barcan|Barcan formula for 5-necessity]] gives $\Box_5\forall x\,Fx$.
-  The second premise gives $\Box_{\ne}\forall x\,Fx$ and the first step
-  yields $\Box\forall x\,Fx$.
+  First, $\Box_{\ne}p\to\Box p$: given $\Box_{\ne}p$, choose a true $q$ with
+  $\Box(\Diamond q\to p)$; B gives $\Box\Diamond q$, so K gives $\Box p$. Now let
+  $F^{\sigma t}$ be a property, for any type $\sigma$, and suppose $\Box Fx$ for every $x$. Since
+  $\Box\le\Box_5$ in C, $\Box_5Fx$ for every $x$, and the
+  [[box5-barcan|Barcan formula for 5-necessity]] gives $\Box_5\forall x.\,Fx$.
+  The second premise gives $\Box_{\ne}\forall x.\,Fx$, and the first step
+  gives $\Box\forall x.\,Fx$.
 notes: >-
-  Both premises are local. Modal B is equivalent in C to ND at type $t$:
+  Neither premise needs to hold necessarily. Modal B is equivalent in C to ND at type $t$:
   follow [[modal-b-implies-distinctness-necessary-r]],
   [[distinctness-necessary-r-implies-distinctness-necessary-t]],
   [[distinctness-necessary-t-implies-modal-five]] and [[modal-five-implies-modal-b]].

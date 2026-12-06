@@ -271,10 +271,6 @@ theorem boolean_completeness_r_implies_countable_boolean_completeness_r : Statem
 theorem boolean_completeness_r_implies_weakly_inextensible_comprehension_r : Statements.boolean_completeness_r_implies_weakly_inextensible_comprehension_r := by
   map_cert Meta.boolean_completeness_r_implies_weakly_inextensible_comprehension_r
 
-/-- `c5-and-actuality-imply-completeness` -/
-theorem c5_and_actuality_imply_completeness : Statements.c5_and_actuality_imply_completeness := by
-  map_cert Meta.c5_and_actuality_imply_completeness
-
 /-- `c5-and-actuality-imply-rigid-comprehension` -/
 theorem c5_and_actuality_imply_rigid_comprehension : Statements.c5_and_actuality_imply_rigid_comprehension := by
   map_cert Meta.c5_and_actuality_imply_rigid_comprehension
@@ -283,33 +279,21 @@ theorem c5_and_actuality_imply_rigid_comprehension : Statements.c5_and_actuality
 theorem c5_and_atomicity_imply_necessary_atomicity : Statements.c5_and_atomicity_imply_necessary_atomicity := by
   map_cert Meta.c5_and_atomicity_imply_necessary_atomicity
 
-/-- `c5-and-atomicity-imply-necessary-completeness` -/
-theorem c5_and_atomicity_imply_necessary_completeness : Statements.c5_and_atomicity_imply_necessary_completeness := by
-  map_cert Meta.c5_and_atomicity_imply_necessary_completeness
-
-/-- `c5-and-atomicity-imply-necessary-plenitude` -/
-theorem c5_and_atomicity_imply_necessary_plenitude : Statements.c5_and_atomicity_imply_necessary_plenitude := by
-  map_cert Meta.c5_and_atomicity_imply_necessary_plenitude
-
-/-- `c5-and-atomicity-imply-necessary-rigid-comprehension` -/
-theorem c5_and_atomicity_imply_necessary_rigid_comprehension : Statements.c5_and_atomicity_imply_necessary_rigid_comprehension := by
-  map_cert Meta.c5_and_atomicity_imply_necessary_rigid_comprehension
-
-/-- `c5-and-completeness-imply-actuality` -/
-theorem c5_and_completeness_imply_actuality : Statements.c5_and_completeness_imply_actuality := by
-  map_cert Proofs.c5_and_completeness_imply_actuality.entails
-
 /-- `c5-and-completeness-imply-plenitude` -/
 theorem c5_and_completeness_imply_plenitude : Statements.c5_and_completeness_imply_plenitude := by
   map_cert Meta.c5_and_completeness_imply_plenitude
 
+/-- `c5-and-necessary-actuality-imply-necessary-rigid-comprehension` -/
+theorem c5_and_necessary_actuality_imply_necessary_rigid_comprehension : Statements.c5_and_necessary_actuality_imply_necessary_rigid_comprehension := by
+  map_cert Meta.c5_and_necessary_actuality_imply_necessary_rigid_comprehension
+
+/-- `c5-and-necessary-completeness-imply-necessary-plenitude` -/
+theorem c5_and_necessary_completeness_imply_necessary_plenitude : Statements.c5_and_necessary_completeness_imply_necessary_plenitude := by
+  map_cert Meta.c5_and_necessary_completeness_imply_necessary_plenitude
+
 /-- `c5-and-necessary-actuality-imply-atomicity` -/
 theorem c5_and_necessary_actuality_imply_atomicity : Statements.c5_and_necessary_actuality_imply_atomicity := by
   map_cert Meta.c5_and_necessary_actuality_imply_atomicity
-
-/-- `c5-and-necessary-completeness-imply-atomicity` -/
-theorem c5_and_necessary_completeness_imply_atomicity : Statements.c5_and_necessary_completeness_imply_atomicity := by
-  map_cert Meta.c5_and_necessary_completeness_imply_atomicity
 
 /-- `c5-and-necessary-rigid-comprehension-imply-necessary-gallin-comprehension` -/
 theorem c5_and_necessary_rigid_comprehension_imply_necessary_gallin_comprehension : Statements.c5_and_necessary_rigid_comprehension_imply_necessary_gallin_comprehension := by
@@ -1970,14 +1954,10 @@ theorem strong_atomicity_and_rigid_comprehension_imply_necessary_rigid_comprehen
     AxiomSet.Entails.mono_right (schema_subset_args _) (AxiomSet.Entails.trans hr
       _root_.Classicism.Research.ModalPropagationConsequences.strong_atomicity_rc_necessary_comprehension.listEntails))
 
-/-- `c5-and-atomicity-t-imply-no-pure-contingency` (ported 25 October 2026) -/
-theorem c5_and_atomicity_t_imply_no_pure_contingency : Statements.c5_and_atomicity_t_imply_no_pure_contingency :=
-  _root_.Classicism.Meta.Research.NPC.c5_and_atomicity_t_imply_no_pure_contingency
-
 /-- `c5-and-atomicity-imply-no-pure-contingency`, through Atomicity ⇒ Atomicity (type t) -/
 theorem c5_and_atomicity_imply_no_pure_contingency : Statements.c5_and_atomicity_imply_no_pure_contingency := by
   intro Sig hS Ax hnd hat
-  exact c5_and_atomicity_t_imply_no_pure_contingency hS Ax hnd (atomicity_r_implies_atomicity_t hS Ax hat)
+  exact _root_.Classicism.Meta.Research.NPC.c5_and_atomicity_t_imply_no_pure_contingency hS Ax hnd (atomicity_r_implies_atomicity_t hS Ax hat)
 
 /-- `atomicity-and-rigid-comprehension-imply-weakly-rigid-power` -/
 theorem atomicity_and_rigid_comprehension_imply_weakly_rigid_power : Statements.atomicity_and_rigid_comprehension_imply_weakly_rigid_power := by
@@ -2399,6 +2379,11 @@ theorem potential_infinity_e.possible_peano : Statements.potential_infinity_e.po
 theorem potential_infinity_e.at_least : Statements.potential_infinity_e.at_least := by
   map_form P.PotentialInfinityE.to_at_least.entails
     P.PotentialInfinityE.of_at_least.entails
+
+/-- `arithmetic-necessitism`, variant `distinctness`: Barton and Goodsell's form. -/
+theorem arithmetic_necessitism.distinctness : Statements.arithmetic_necessitism.distinctness := by
+  map_form P.ArithmeticNecessitism.to_distinctness.entails
+    P.ArithmeticNecessitism.of_distinctness.entails
 
 /-- `potential-infinity-t`, variant `peano`. -/
 theorem potential_infinity_t.peano : Statements.potential_infinity_t.peano := by

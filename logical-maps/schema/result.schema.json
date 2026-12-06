@@ -90,6 +90,11 @@
     "lean_ref": {
      "type": "string"
     },
+    "lean_scope": {
+     "type": "string",
+     "enum": ["own"],
+     "description": "For a model whose lean_ref proves its witness statement as a whole: own means the statement covers only the verdicts of the record's own arguments, not those a group's shared or a general argument adds to it."
+    },
     "produced_by": {
      "type": "string"
     },

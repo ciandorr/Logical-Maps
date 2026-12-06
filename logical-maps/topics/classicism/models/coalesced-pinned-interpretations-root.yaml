@@ -23,6 +23,8 @@ references:
     pp. 80–83
   note: The finitely pinned domains of Appendix D, with finite sets of constants in place of finite sets
     of individuals, over the components of a coalesced sum as in Appendix E.
+purpose: >-
+  Built to show that Maximalism (pure, and for Σ) is consistent with BF.
 group: coalesced-sums
 settings:
   root-arrows: interpretations
@@ -46,6 +48,7 @@ meets:
   complete-components: The models in $A$ are complete for C($\Sigma$), so in particular for C.
   free-root-component: The value of a root entity at the identity arrow is unconstrained, the identity
     being the only arrow into $W_0$, so no pinning condition bears on it.
+sigma_scope: "any countable Σ"
 arguments:
 - fails:
   - self-atoms-are-atoms-t

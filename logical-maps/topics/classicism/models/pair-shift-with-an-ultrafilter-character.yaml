@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Two other OpenAI Codex (GPT-6) agents, prompted by Daniel Kodsi, independently reviewed the twisted action, the split unary atom and gluing of all signatures, 26 November 2026.
   date: '2026-11-26'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, twisted pair action and hereditarily supported word profiles, 26 November 2026.
 - The existing supported pair-flip word model provides the earlier gluing construction and the calculation for propositional singleton-word atoms.
@@ -19,12 +19,19 @@ references:
   role: background
   locator: §2.5, n. 57, p. 38, and §3.5, pp. 58–61
 definition: >-
-  On the free monoid on a shift and sufficiently many additional letters, countably supported
-  profiles are required to remain supported under every suffix restriction. Independent flips
+  On the [[words-and-coefficients|free monoid]] on a shift and sufficiently many additional letters, countably
+  [[external-support|supported]] profiles are required to remain supported under every suffix restriction. Independent flips
   act on pairs at levels indexed by the naturals, with uncountably many pairs per level. At the
   shift the old levels move up by one and all new pairs are flipped by the same bit, calculated
   by an ultrafilter containing the cocountable sets. Individuals are likewise supported word
-  arrays of pair labels. Named witnesses are glued on disjoint final-letter parts.
+  arrays of pair labels. [[gluing|Named witnesses]] are glued on disjoint final-letter parts, as in the
+  supported pair-flip word models ([[free-words-supported-pair-flips]]).
+# Glossary links added to the definition 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr).
+purpose: >-
+  Built to show that a propositional atom can stay strong while a unary atom splits: Logical
+  Necessity with necessary Strong Atomicity at type $t$ and necessary Atomicity at every relational
+  type, while a unary atom fails to be a self-atom.
+sigma_scope: "any Σ"
 arguments:
 - id: signature-witnesses
   holds: [logical-necessity-r]
@@ -59,7 +66,7 @@ arguments:
     For an occupied tuple at a fixed word consider its finitely many suffix factorizations.
     For each, pin the shifted-back high-level support of the tuple and the corresponding
     transported relation. Only one collective flip per remaining low level is left, so the
-    generated group has a finite orbit inside the given row. The orbit at just that word is
+    generated group has a finite orbit inside the given extension. The orbit at just that word is
     hereditarily admitted and contains a minimal nonzero subprofile.
 - id: countable-unions
   holds: [necessary-countable-boolean-completeness-r]

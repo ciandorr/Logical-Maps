@@ -26,6 +26,9 @@ references:
   note: The summands are the source's full Henkin models. The root construction is in the manner of the
     source's coalesced sums, but is spelled out and verified in the write-up rather than taken from Definition
     E.2.
+purpose: >-
+  Built to witness the consistency with C of the sentence through which Possibility Maximalism
+  (pure) reaches the Axiom of Infinity at type $t$, and of that Axiom itself.
 group: coalesced-sums
 settings:
   root-arrows: distinguished
@@ -37,8 +40,6 @@ settings:
   domains:
     text: Propositions are sets of worlds; an entity of a function type is a family of $M_n$-entities
       together with an arbitrary root component defined on whole threads.
-definition: 'Interpretation of Σ, fixed for this record: every constant of Σ is relational, and each denotes
-  the top element of its type.'
 meets:
   boundedly-many-individuals-somewhere: >-
     The world of $M_1$, seen from the root, has one individual and sees only itself.

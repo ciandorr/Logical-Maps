@@ -30,14 +30,29 @@ references:
 
 group: finite-support-one-object
 settings:
-  monoid: >-
+  frame: monoid-on-naturals
+  category: >-
     The arrows are the functions $f$ on $\mathbb N$ that either identify $0$ with $1$ ($f0=f1$, the
     collapses) or are injective and map $\{0,1\}$ onto itself (the pair-preserving injections). These
     compose: two pair-preserving injections compose to one, and a composite with a collapse applied
     after a pair-preserving injection, or with a collapse applied first, identifies $0$ with $1$.
+    Compare the collapses of [[finite-support-identity-or-collapse]], which are monotone and come with
+    the identity alone.
   sigma: top
+purpose: >-
+  Proposed by Cian Dorr for a model with [[vicinity]] but not [[actuality]] outside C5. It also
+  refutes [[rigid-power-r]] while [[tame-rigidity-r]] holds, separating the two.
 
 meets:
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
+  # independent-pair.
+  independent-pair: >-
+    $p:=\{h:h0=h1,\ h2=2\}$ (collapses) and $q:=\{h:h0\ne h1,\ h3=3\}$ (pair-preserving injections),
+    pinned down by $\{0,1,2\}$ and $\{0,1,3\}$, disjoint. $k:=1$ and the transposition $k':=(3\,4)$
+    agree on $\{0,1,2\}$, so $k\cdot p=k'\cdot p$ (arrows agreeing on a set that pins a proposition
+    down transport it alike, every $j\circ k$ agreeing with $j\circ k'$ there), and $k\in q\not\ni
+    k'$; the collapses $l,l'$ with $l0=l1=l'0=l'1=0$, $l'2=5$ and otherwise the identity agree on
+    $\{0,1,3\}$, so $l\cdot q=l'\cdot q$, and $l\in p\not\ni l'$.
   no-actuality-anywhere: >-
     One object, so Actuality, a closed pure sentence, holds at every world iff at the identity,
     where it fails (recorded in this model’s verdicts).
@@ -208,6 +223,8 @@ notes: >-
 # monoid, the group's parameter.
 lean:
   param: Classicism.Meta.Intensional.Monoids.pairInjCol
+  meets:
+    one-object-action-model: Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.pairInjCol)
   verdicts:
   - holds: vicinity
     ref: Classicism.Map.Models.finite_support_pair_injections_or_collapses.vicinity

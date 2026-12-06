@@ -18,12 +18,17 @@ references:
   role: background
   locator: §3.5, pp. 58–61
   note: Full action models; the factors are the full S5 models on finitely many worlds.
-group: s5-ultraproducts
+group: ultraproducts-and-hyperfinite-models
 settings:
   factors: finite-worlds
+  assembly: ultraproduct
+  sigma: top
+purpose: >-
+  Built to separate the Infinity Schemata at $e$ and $t$ from the Axioms of Infinity and their
+  possibility, even with □Functional Choice, C5, BF and □Atomicity.
 
 # 29 October 2026: the definition, the transfer argument and the type-e Infinity arguments are the
-# s5-ultraproducts group's; the type-t ones stay here.
+# s5-ultraproducts group's (renamed ultraproducts-and-hyperfinite-models on 2 December 2026); the type-t ones stay here.
 arguments:
 - holds: [infinity-t]
   choice: free

@@ -218,6 +218,8 @@ The statement, then *Proof.* …
 
 The kind is one of definition, lemma, proposition, theorem, corollary, fact or
 remark. The header before `---` is optional; `lean` and `sources` may be lists.
+`writeup: <id>` links the item to a free-standing `writeups/<id>.md`, for a proof too
+long for the page; the build publishes it with the records' write-ups.
 Item and page ids share the namespace of the records, so `[[weakly-rigid-persistent]]`
 in any record's prose or on any page links to it, and the item lists what refers
 to it. Anywhere in a page's prose, `{lean: A, B, C}` cites Lean declarations without

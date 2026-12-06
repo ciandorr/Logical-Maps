@@ -24,16 +24,32 @@ references:
   locator: §3; Lemma 21, p. 10; Proposition 22, p. 11; Theorem 36, p. 18
   note: The framework of symmetric ideally-full models, which are models of C for every base, and the
     lemmas and Boolean Completeness theorem used in the verification.
+purpose: >-
+  The first recorded model refuting Transversal: no class of the equivalence relation has a
+  canonical finite set of parameters.
 group: symmetric-ideally-full
 settings:
-  construction: 'A symmetric ideally-full intensional action model over one object, the set of natural
-    numbers, equipped with an equivalence relation that has infinitely many classes, each infinite. Its
-    arrows are all the surjections of that set, as in Base 1 of the draft, and its symmetry group is the
-    automorphism group of the equivalence relation: the permutations that map classes onto classes. The
-    evaluation point is the identity arrow.'
+  frame: finite-pins
+  construction: >-
+    A symmetric ideally-full intensional action model over one object, the set of natural
+    numbers, equipped with an equivalence relation that has infinitely many classes, each
+    infinite. Its arrows are all the surjections of that set, as in Base 1 of the draft
+    ([[symmetric-all-surjections]]), and its symmetry group is the automorphism group of the
+    equivalence relation: the permutations that map classes onto classes. The evaluation point
+    is the identity arrow.
   individuals: base
   sigma: top
 meets:
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
+  # independent-pair.
+  independent-pair: >-
+    For four points $a,b,c,d$: $p:=\{h:ha=hb=hc\ne hd\}$ and $q:=\{h:ha=hc=hd\ne hb\}$, among the
+    arrows out of the evaluation object, are symmetric (a symmetry is injective), pinned down by
+    $\{a,b,c,d\}$, and disjoint. With $k:=l:=1$, $k':=\sigma$ exchanging $a,b$ and $l':=\tau$
+    exchanging $c,d$: $j\circ\sigma\in p$ iff $j\in p$, so $\sigma\cdot p=p$, while
+    $h\circ\sigma\notin q$ for $h\in q$, so $\sigma\cdot q\ne q$; likewise $\tau\cdot q=q$ and
+    $\tau\cdot p\ne p$. Surjections with either pattern exist, and $\sigma,\tau$ are permutations,
+    so arrows.
   no-actuality-anywhere: >-
     One object, so Actuality, a closed pure sentence, holds at every world iff at the identity,
     where it fails (recorded in this model’s verdicts).

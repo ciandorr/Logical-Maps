@@ -28,8 +28,12 @@ references:
   role: background
   locator: Definitions 15–18, p. 8; Proposition 20
   note: The symmetric ideally-full models, of which this is one, on a new two-object category.
+purpose: >-
+  A countermodel to Frex*: □Actuality and Atomicity at every type, with ND and □Strong
+  Actuality, while Inextensible Comprehension fails.
 group: symmetric-ideally-full
 settings:
+  frame: finite-pins
   construction: 'A symmetric ideally-full intensional action model over two objects, $E$ and $O$, with
     individuals $\mathbb N$ at $E$ and $\mathbb N\sqcup\mathbb N''$ at $O$, $\mathbb N''$ a disjoint copy
     of $\mathbb N$; members of $\mathbb N$ at $O$ are old, members of $\mathbb N''$ new. The arrows are

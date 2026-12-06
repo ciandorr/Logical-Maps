@@ -1,12 +1,12 @@
 id: supported-stone-pairs
-name: Supported Stone terminals with Possibility+, both rigid powers and failure of choice
+name: Supported Stone terminals over the supported-pairs descriptor point
 certificate:
   source_id: misc
   produced_by: OpenAI GPT-6, prompted by Daniel Kodsi, 27 November 2026
   recorded_by: OpenAI GPT-6, prompted by Daniel Kodsi, 27 November 2026
   checked_by: []
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - OpenAI GPT-6, prompted by Daniel Kodsi, supported Stone-terminal construction, 27 November 2026.
 - The Stone-terminal and finite descriptor support constructions of 26 November 2026.
@@ -19,17 +19,30 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: §3.6 and Appendix E, pp. 62–64 and 80–83
+group: stone-terminal-roots
+settings:
+  catalogue:
+    text: >-
+      The terminals are indexed by the external Stone ultrafilters of $L$, the finitely supported product of
+      all small presentations of algebras complete for supported families, using the finite-index coinduced
+      algebra for each stabilizer action.
+  terminals: singleton
+  components:
+    text: >-
+      Use the supported-pairs descriptor model [[supported-pairs-descriptor-powers]] as the one old component,
+      with its independent pair-swap group $G$, and take its individuals as the root individuals, with
+      identity entrance.
+  loops:
+    text: Only the identity loop is present. A root relation's actual extension may be any extension finitely supported under $G$.
+  names: inherited
 definition: >-
-  Use the supported-pairs descriptor model as the old point, with independent pair-swap
-  group $G$. Add a root with an identity entrance on individuals to this point, and
-  singleton-individual full one-world terminals indexed by the external Stone ultrafilters
-  of $L$. Here $L$ is the finitely supported product of all small presentations of
-  algebras complete for supported families, using the finite-index coinduced algebra
-  for each stabilizer action. A root relation has any finitely supported current row,
-  any old value, and any continuous section to its finite terminal type. Evaluate at the
-  new root with its sole identity loop.
+  The terminals adapt those of [[stone-terminal-maximalist]] to algebras complete for supported families.
+purpose: >-
+  Built to add revised Mathematical Possibilism to [[supported-pairs-descriptor-powers]] while preserving its
+  signature Possibility+, both rigid powers and failure of Relational Choice.
 meets:
   actual-world-isolated: The root-only proposition is admitted and no proper arrow returns.
+sigma_scope: "any Σ"
 arguments:
 - id: supported-algebra-intervals
   holds: [forcing-possibilism]
@@ -50,7 +63,7 @@ arguments:
   writeup: supported-stone-pairs
   text: >-
     The old coordinate of a weakly rigid bound is weakly rigid and has exactly the projected
-    current extension. Old rigid subrelations lift by taking clopen closures of supported
+    actual extension. Old rigid subrelations lift by taking clopen closures of supported
     unions of leaf membership sets; terminal subrelations have finitely many tuple values.
     The old fully rigid power and these lifts verify both powers.
 - id: surviving-possibility-and-choices

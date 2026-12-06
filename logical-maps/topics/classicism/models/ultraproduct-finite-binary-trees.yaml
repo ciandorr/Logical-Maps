@@ -19,18 +19,39 @@ references:
   role: background
   locator: §2.5, n. 57, p. 38, and §3.5, pp. 58–61
   note: Signature schemata for possibility and full action models.
-definition: >-
-  For each finite list of Possibly Witnessed Possibility instances for a fixed set-sized signature,
-  use a finite perfect binary tree with full relations, one individual everywhere, and enough
-  disjoint descendant subtrees to realize every listed matrix which occurs anywhere in the family.
-  Copy its witness tuple into its named constants on the corresponding subtree. At all other rows
-  complete the assignments arbitrarily. Take the pointed Henkin ultraproduct over an ultrafilter on
-  the finite lists containing each cone of lists that include a given instance. Evaluate at the root.
+# Joined ultraproducts-and-hyperfinite-models on 2 December 2026 (Claude Opus 5.5, prompted by Cian
+# Dorr). Its definition, formerly its own, now fills the group's slots; the text before the move was:
+#   For each finite list of Possibly Witnessed Possibility instances for a fixed set-sized signature,
+#   use a finite perfect binary tree with full relations, one individual everywhere, and enough
+#   disjoint descendant subtrees to realize every listed matrix which occurs anywhere in the family.
+#   Copy its witness tuple into its named constants on the corresponding subtree. At all other extensions
+#   complete the assignments arbitrarily. Take the Henkin ultraproduct over an ultrafilter on
+#   the finite lists containing each cone of lists that include a given instance. Evaluate at the root.
+group: ultraproducts-and-hyperfinite-models
+settings:
+  factors:
+    text: >-
+      Fix a set-sized signature. The index set is the set of finite lists of instances of Possibly Witnessed
+      Possibility for it. The factor for a list is the full action model on a finite perfect binary tree,
+      with an arrow from each vertex to each of its descendants (itself included), one individual
+      everywhere and full relations, tall enough to contain disjoint descendant subtrees realizing every
+      listed matrix that occurs anywhere in the family; it is evaluated at the root. $U$ is an ultrafilter
+      on the finite lists containing, for each instance, the cone of lists that include it.
+  assembly: ultraproduct
+  sigma:
+    text: >-
+      Interpretation of Σ: the constants are [[gluing|glued]]. In each factor the named constants of each
+      listed instance copy its witness tuple on the corresponding subtree; at all other extensions their
+      assignments are completed arbitrarily.
+purpose: >-
+  Built to show that Possibly Witnessed Possibility, for any set-sized signature, is consistent with
+  an internal finite count of all propositions at every accessible point.
+sigma_scope: "any set-sized Σ"
 arguments:
 - id: disjoint-witnesses
   holds: [possibly-witnessed-possibility-r]
   choice: uses
-  writeup: witnessed-possibility-implies-infinity-schema-t
+  writeup: ultraproduct-finite-binary-trees
   text: >-
     Every successor in a finite perfect tree roots another finite perfect tree. For the finitely
     many realizable matrices fix one witnessing height apiece. In a large enough tree take distinct
@@ -40,7 +61,7 @@ arguments:
 - id: finite-carriers
   fails: [potential-infinity-t, possible-infinity-t, infinity-e]
   choice: free
-  writeup: witnessed-possibility-implies-infinity-schema-t
+  writeup: ultraproduct-finite-binary-trees
   text: >-
     In each factor every propositional carrier has its actual size counted by a finite numeral.
     A numeral larger than every propositional carrier in the tree cannot count any property at
@@ -49,15 +70,15 @@ arguments:
 - id: subtree-restriction
   holds: [necessary-barcan-r, necessary-boolean-completeness-r]
   choice: free
-  writeup: witnessed-possibility-implies-infinity-schema-t
+  writeup: ultraproduct-finite-binary-trees
   text: >-
-    In the finite factors, extend any entire relation at a descendant by arbitrary rows on the
+    In the finite factors, extend any entire relation at a descendant by arbitrary extensions on the
     rest of the original subtree. Thus all typed transports are onto. Entailment is inclusion at
-    every row, with joins computed there by union. Both claims transfer instance by instance.
+    every extension, with joins computed there by union. Both claims transfer instance by instance.
 - id: singleton-atoms
   holds: [necessary-strong-atomicity-r, necessary-strong-actuality]
   choice: free
-  writeup: witnessed-possibility-implies-infinity-schema-t
+  writeup: ultraproduct-finite-binary-trees
   text: >-
     Each occupied tuple at one vertex defines an admitted singleton below its relation. Subtree
     restriction gives another such singleton or bottom, so the singleton is strong. The
@@ -65,25 +86,25 @@ arguments:
 - id: rigid-direct-images
   holds: [necessary-rigid-comprehension-r, necessary-rigid-power-r, necessary-weakly-rigid-power-r]
   choice: free
-  writeup: witnessed-possibility-implies-infinity-schema-t
+  writeup: ultraproduct-finite-binary-trees
   text: >-
     Weakly rigid relations consist exactly of their members' direct images, using the tester
     that excludes a single missing tuple at a single target. All such profiles are admitted in
-    the factors. Below a rigid bound the inverse image of a future subrelation's current row,
+    the factors. Below a rigid bound the inverse image of a future subrelation's actual extension,
     restricted to the current bound, generates a rigid lift. The full power is therefore itself
     a direct-image profile, and weak and full rigidity agree.
-- id: choice-on-each-row
+- id: choice-at-each-arrow
   holds: [necessary-intensional-choice-r, modal-well-ordering-r]
   choice: free
-  writeup: witnessed-possibility-implies-infinity-schema-t
+  writeup: ultraproduct-finite-binary-trees
   text: >-
     In a finite tree choose one member at every vertex of a necessarily inhabited property.
-    These singleton rows form one relation. Likewise the rows of a single binary relation can
+    These singleton extensions form one relation. Likewise the extensions of a single binary relation can
     independently well-order the finite carrier at each vertex. Transfer the typed sentences.
 - id: no-interval-large-enough
   fails: [forcing-possibilism]
   choice: free
-  writeup: witnessed-possibility-implies-infinity-schema-t
+  writeup: ultraproduct-finite-binary-trees
   text: >-
     At each finite vertex take the complete Boolean algebra of all subsets of its current
     proposition domain, represented by current-only properties of propositions. No finite
@@ -95,7 +116,7 @@ arguments:
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by two other GPT-6 agents
   date: '2026-11-27'
   choice: free
-  writeup: witnessed-possibility-implies-infinity-schema-t
+  writeup: ultraproduct-finite-binary-trees
   text: >-
     At every vertex of a finite factor every simple type is finite. No inhabited number carrier
     can have an injective successor omitting its zero, so no real structure exists. At each fixed
@@ -107,7 +128,7 @@ arguments:
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by two other GPT-6 agents
   date: '2026-11-27'
   choice: free
-  writeup: witnessed-possibility-implies-infinity-schema-t
+  writeup: ultraproduct-finite-binary-trees
   text: >-
     The proposition true only at a given vertex becomes impossible after every proper arrow,
     so it witnesses distinctness necessity of each current truth. At any nonleaf root, the
@@ -116,6 +137,7 @@ arguments:
     leaf this pure assertion is impossible. The negative sentences hold in a fine cone of
     factors of positive height.
 notes: >-
+  Compare the Henkin ultraproducts of full S5 models, [[ultraproduct-finite-full-s5]].
   The positive implication [[witnessed-possibility-implies-infinity-schema-t]] gives arbitrarily many
   distinct propositions at the root. The uniform failures of the quantified principles do not
   bound this external size by a standard integer.

@@ -7,7 +7,7 @@ certificate:
   recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 29 October 2026
   checked_by: []
   date: '2026-10-29'
-  lean: stated
+  lean: none
 sources:
 - >-
   GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, Observer separation with propositional completeness and
@@ -24,16 +24,25 @@ references:
   role: background
   locator: §3.5, pp. 58–61; Appendix E, Definition E.2, pp. 80–83
   note: Action models, and the unrestricted root of the coalesced sums.
-group: supported-s5-components
+group: externally-supported-action-models
 settings:
-  component: >-
+  frame: s5-component
+  details: >-
     Here $B$ is the regular open algebra of Cantor space, complete, atomless and homogeneous (every
     nonzero interval is isomorphic to $B$). The worlds $W$ are the ultrafilters of $B$, $D$ is a single
     individual, $G=\operatorname{Aut}(B)$ acting on the ultrafilters, and the support points are the
     elements of $B$. A relation is admitted only if, for each tuple $\bar x$, the set of worlds at which it
     holds of $\bar x$ is $\hat b:=\{U:b\in U\}$ for some $b\in B$; so the component's propositions are the
     sets $\hat b$, a copy of $B$.
-  root: free
+    A root object $r$ is added, with one arrow to each world of the component and none back. A root
+    entity of relational type is a pair $(R,a)$ of an arbitrary set $R$ of tuples of root entities,
+    its extension at $r$, and a component entity $a$, its transport along every arrow out of $r$;
+    the root's individuals are those of $D$, each arrow acting on them as the identity. So the
+    propositions at $r$ are the pairs of a truth value at $r$ and a component proposition. The
+    evaluation point is $r$.
+purpose: >-
+  Puts a free root in front of [[supported-boolean-complete-component]], separating □Boolean
+  Completeness (type $t$), □BF, Relational Choice and Actuality from □Actuality.
 meets:
   one-individual: There is a single individual.
   stone-worlds: The worlds are the ultrafilters of $B$, the fibres are its elements' clopen sets, and its elements are the support points.
@@ -64,7 +73,7 @@ arguments:
     prompted by Cian Dorr
   date: '2026-10-29'
   text: >-
-    For a serial $U$ at $r$, choose in the metatheory a functional subrelation of its current extension,
+    For a serial $U$ at $r$, choose in the metatheory a functional subrelation of its actual extension,
     and pair it with the empty component entity: the result is admitted, functional, and below $U$ at $r$.
 - id: actuality
   holds: [actuality]
@@ -95,14 +104,14 @@ arguments:
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
   date: '2026-10-29'
   text: >-
-    At $r$ every set of tuples of root entities is the current extension of a root entity, its pair with
+    At $r$ every set of tuples of root entities is the actual extension of a root entity, its pair with
     any component entity, and the propositions at $r$, the pairs $(\varepsilon,\hat b)$, are infinitely
     many and genuinely distinct. So the argument infinitely-many-propositions applies at $r$, where all
-    the quantifiers involved are evaluated: the root property of cardinalities whose current extension
-    is the cardinalities holding at $r$ only of properties with finite current extension holds of
-    $\mathbf 0_t$ and is closed under $\operatorname{Suc}_t$, the current extension of
+    the quantifiers involved are evaluated: the root property of cardinalities whose actual extension
+    is the cardinalities holding at $r$ only of properties with finite actual extension holds of
+    $\mathbf 0_t$ and is closed under $\operatorname{Suc}_t$, the actual extension of
     $\lambda u\,.\,Xu\land u\ne y$ being that of $X$ less $y$. So every finite cardinality holds at $r$
-    only of properties with finite current extension, and none holds of $\lambda u^t\,.\,\top$.
+    only of properties with finite actual extension, and none holds of $\lambda u^t\,.\,\top$.
 - id: countable-boolean-completeness-root
   fails: [countable-boolean-completeness-r]
   choice: free
@@ -118,7 +127,7 @@ arguments:
     everywhere of $\hat b$ and of nothing else, supported by $\{b\}$. At $r$ let $X$ have as current
     extension the root properties $(\varnothing,F_b)$, $b\in S$; it is countable relative to $t$, a root
     relation pairing them injectively with the numerals $\operatorname{Suc}^n_t\mathbf 0_t$, which differ
-    at $r$ in their current extensions. Suppose $(R,L)$ were a least upper bound of $X$, with $L$
+    at $r$ in their actual extensions. Suppose $(R,L)$ were a least upper bound of $X$, with $L$
     supported by $P$. Entailment between root entities is inclusion at $r$ together with entailment
     between component parts, so $L$ is true everywhere of $\hat b$ for $b\in S$, and so, by invariance,
     of $\hat x$ for every $x$ in the set $S_P$ of $H_P$-images of members of $S$; and some
@@ -138,7 +147,7 @@ arguments:
     nowhere. At $r$ a self-atom $(R,a)$ has $a=\bot$, since wherever it is instantiated it is an atom and the
     component has none; being possible it has $R\ne\varnothing$, and $(R,\bot)$ is an atom at $r$, that is, $R$ is a singleton. Such a
     $(R,\bot)$ is a strong atom: at $r$ it entails each root entity or its negation, according as the
-    tuple in $R$ is in the current extension, and at a world of the component its transport is bottom.
+    tuple in $R$ is in the actual extension, and at a world of the component its transport is bottom.
     So self-atoms are atoms, and strong atoms, at $r$ and at every world it sees.
 - id: vicinity
   holds: [necessary-vicinity]
@@ -180,7 +189,7 @@ arguments:
     $(R,\chi_{(\operatorname{tr}R)_Q})$ empties it elsewhere; conversely, if every $\bar x\in R$ is
     necessarily in $(S,s)$, then $R\subseteq S$ and $s$ has fibre $W$ on $\operatorname{tr}R$, so
     $(R,a)\le(S,s)$. By (a) such an $(R,a)$ is rigid. Now let $F=(R,\chi_T)$, $T=\operatorname{tr}R$, and
-    $\Phi:=\lambda X\,.\,\operatorname{WeaklyRigid}(X)\land X\le F$. By (b) the current extension of
+    $\Phi:=\lambda X\,.\,\operatorname{WeaklyRigid}(X)\land X\le F$. By (b) the actual extension of
     $\Phi$ is the $(R',\chi_{\operatorname{tr}R'})$ with $R'\subseteq R$ and $\operatorname{tr}R'$
     invariant under some $H_Q$; by (a), $\le$ being boxed, its component part is $\chi$ of the set of $\chi_{T'}$ with
     $T'\subseteq T$ invariant under some $H_Q$. These are exactly the transports of the former, taking for $R'$ the
@@ -196,7 +205,7 @@ arguments:
     component, entities fixed by every automorphism, so the relation $\chi_N$ true everywhere of them and
     of nothing else is admitted; taken as $W$ in the definition of $\operatorname{FiniteCardinality}_\sigma$
     it shows that at each world of the component the numbers at $\sigma$ are exactly the numerals. At $r$
-    the root entity whose current extension is the root numerals, paired with $\chi_N$, does the same.
+    the root entity whose actual extension is the root numerals, paired with $\chi_N$, does the same.
     So $\mathbb N_\sigma$ denotes at $r$ the pair of the set of root numerals and $\chi_N$, the
     transports of the root numerals being the component numerals, and it is rigid by (b) of the argument
     weakly-rigid-power. Given $\Box I^*_\sigma$, distinct numbers at $r$ are numerals
@@ -216,7 +225,7 @@ arguments:
     property in the domain, so the numerals are distinct and $I^*_\sigma$ holds everywhere. As in the
     argument arithmetic-necessitism, at $r$ and at each world the numbers at $\sigma$ are exactly the
     numerals; and $\operatorname{Sum}_\sigma$ and $\operatorname{Prod}_\sigma$ hold exactly of the true
-    sums and products, taking for $R$ the relation, true everywhere or with that current extension, of
+    sums and products, taking for $R$ the relation, true everywhere or with that actual extension, of
     the pairs of numerals $(\mathbf i,\mathbf{i+m})$, resp. $(\mathbf i,\mathbf{i\cdot m})$, which
     automorphisms fix. So wherever $I_\sigma$ holds an arithmetical sentence at $\sigma$ has its standard
     truth value.
@@ -231,8 +240,22 @@ arguments:
     $B$, the same entities being available at every world and identity genuine; $B$ is atomless, so
     Atomlessness holds there, and with it the Axiom of Infinity at type $t$, which it implies in C
     (atomlessness-implies-axiom-of-infinity-t). So the Axiom holds at every world the root sees.
+- id: analysis-in-v
+  holds: [necessity-of-analysis]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, checking a proposal made in a survey of filling-in
+    verdicts the same day
+  date: '2026-12-03'
+  text: >-
+    At a world $U$ an admitted relation's extension is the set of tuples whose fibre contains $U$, a set
+    in $V$; and a relation whose fibres are all $\hat 0$ or $\hat 1$ is fixed by $G$ whenever the entities
+    it relates are, so on $G$-fixed entities every set in $V$ of tuples is an extension. The numerals
+    are $G$-fixed, so at every world (and at the root, where there is one) the numbers of any real number
+    structure are standard and its reals realise exactly the subsets of $\mathbb N$ in $V$: it is
+    isomorphic to $(\mathbb N,\mathcal P(\mathbb N)^V)$, and every first-order analytical sentence has its
+    truth value in $V$ everywhere.
 notes: >-
   Separates □Boolean Completeness (type $t$), □BF, Relational Choice and Actuality from □Actuality: the
   component is a model of C5 in which Actuality is necessarily false. The completeness of $B$ is used only at
-  the root, whose arbitrary current extensions make every family of component propositions the component part
+  the root, whose arbitrary actual extensions make every family of component propositions the component part
   of a root family; with the countable atomless algebra the root would fail Boolean Completeness (type $t$).

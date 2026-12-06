@@ -22,17 +22,19 @@ references:
   role: background
   locator: Appendix E, Definition E.2, pp. 80–83
   note: The coalesced sum, here of two components.
+purpose: >-
+  Built for the separation of Mathematical Possibilism, choice and infinity principles: with the
+  revised smallness condition, the Cantor regular-open algebra is admitted.
 group: coalesced-sums
 settings:
   root-arrows: distinguished
   sigma: top
   construction: >-
-    The components are $A$, the model of symmetry-constrained-full-all-maps (three individuals, all $27$
-    maps as arrows), and $B$, the model of full-infinite-s5 with $W=\mathbb N$ and a single individual,
-    each evaluated at its root. Coalesce them at a new root as in Definition E.2. The root's individuals
-    are the natural numbers, sent by the distinguished arrows into $A$ and $B$ by arbitrary fixed maps.
-    Evaluation point: the root. Interpretation of Σ, fixed for this record: every constant of Σ is
-    relational, and each denotes the top element of its type.
+    The components are $A$, the model of [[symmetry-constrained-full-all-maps]] (three
+    individuals, all $27$ maps as arrows), and $B$, the model of [[full-infinite-s5]] with
+    $W=\mathbb N$ and a single individual, each evaluated at its root. Coalesce them at a new
+    root as in Definition E.2. The root's individuals are the natural numbers, sent by the
+    distinguished arrows into $A$ and $B$ by arbitrary fixed maps. Evaluation point: the root.
   domains: fullest
 meets:
   boundedly-many-individuals-somewhere: >-
@@ -56,7 +58,7 @@ arguments:
   date: '2026-11-16'
   choice: uses
   text: >-
-    The root has infinitely many individuals. Its proposition algebra is the product of a two-element algebra, the finite proposition algebra of the all-maps component and the powerset of the countable S5 worlds. All three factors are atomic, as is every nontrivial principal interval. Current extensions at the root are full, so countably many of the thresholds inject into H. Code the atomless Cantor regular-open algebra at a higher type by subsets of these thresholds. Its carrier is small by the countable-subset power argument in the revised full-action verdict. It cannot be an entailment interval.
+    The root has infinitely many individuals. Its proposition algebra is the product of a two-element algebra, the finite proposition algebra of the all-maps component and the powerset of the countable S5 worlds. All three factors are atomic, as is every nontrivial principal interval. Actual extensions at the root are full, so countably many of the thresholds inject into H. Code the atomless Cantor regular-open algebra at a higher type by subsets of these thresholds. Its carrier is small by the countable-subset power argument in the revised full-action verdict. It cannot be an entailment interval.
 
 - id: intensional-choice
   fails: [intensional-choice-r]
@@ -72,16 +74,23 @@ arguments:
     instantiated would have as its component in $A$ a property entailing $F_A$ and necessarily uniquely
     instantiated there.
 - id: infinity
-  holds: [axiom-of-infinity-e]
+  holds: [axiom-of-infinity-e, axiom-of-infinity-t]
   by: GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 23 October 2026; checked and recorded by Claude Opus
     5.5 (Anthropic), prompted by Cian Dorr
   date: '2026-10-28'
   choice: free
+  revisions:
+  - date: '2026-12-03'
+    by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+    note: The Axiom of Infinity (type t) restored, lost on 16 November 2026 when its route through
+      Mathematical Possibilism went, which left a garbled sentence here.
   text: >-
     There are infinitely many individuals at the root, and identity there is literal. Every set of root
     entities is the root component of a root property, so the finite cardinalities at the root are the
-    standard ones, and none of them holds of the universal property of individuals. (The Axiom of
-    There are infinitely many distinct finite cardinalities at type $t$ by full root extensions.)
+    standard ones, and none of them holds of the universal property of individuals. Likewise at type
+    $t$: a root proposition is a truth value with a proposition of $A$ and a set of worlds of $B$, so
+    there are continuum many, and none of the standard finite cardinalities holds of the universal
+    property of propositions.
 - id: component-transfer
   holds: [necessary-atomicity-r, necessary-rigid-comprehension-r, necessary-five-implies-nd-necessity]
   fails: [necessary-truth-implies-five-necessity]

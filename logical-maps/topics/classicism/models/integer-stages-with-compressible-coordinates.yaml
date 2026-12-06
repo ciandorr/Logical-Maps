@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Two other OpenAI Codex (GPT-6) researchers independently checked the affected coordinates in the Boolean join, the necessary self-atom bridge, the cardinality argument and both counterexamples.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - Cian Dorr, Boolean Completeness does not imply Rigid Comprehension, Definition 39 and Proposition 41.
 - GPT-6 Astra (OpenAI), prompted by Cian Dorr, equality tests on pairs of coefficient sites, 11 October 2026.
@@ -20,16 +20,36 @@ references:
 - paper: dorr-bc-not-rc
   role: background
   locator: Definition 39, p. 19, and Propositions 40–41, p. 20
-definition: >-
-  Integers are stages and each integer is also the index of an auxiliary
-  coordinate with $\aleph_1$ sites. At stage $n$, coordinates $i<n$ admit
-  permutations and countable-image endomaps; coordinates $i\ge n$ admit
-  permutations. Arrows $n\to m$ exist for $m\ge n$. On the coordinates
-  changing kind they use arbitrary functions. Target symmetry acts by
-  coordinatewise permutations. An arrow table may depend on all past
-  coordinates and at most countably many other source sites. The
-  individual carrier is a singleton. Take one propositional name with
-  constant value top and evaluate at stage zero.
+purpose: >-
+  Shows that No Pure Contingency and Mathematical Possibilism hold together with necessary Weak
+  Rigid Comprehension and necessary Inextensible Comprehension while Tame Rigidity, Rigid
+  Comprehension and Intensional Choice fail at every stage.
+# Purpose and cross-references added 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr).
+# Joined the group integer-stages on 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): its definition
+# (unchanged in content, "sites" now "points", the details from its write-up) is the group's at these settings.
+group: integer-stages
+settings:
+  coordinates:
+    text: >-
+      Each coordinate $i\in\mathbb Z$ has the same set $A$ of $\aleph_1$ points. At stage $n$, coordinates
+      $i<n$ (the past coordinates) admit permutations and countable-image endomaps; coordinates $i\ge n$ admit
+      permutations. So each coordinate, as it becomes compressible, repeats the finite-image change of
+      [[symmetric-finite-image-target]], and the stages are translated as in [[symmetric-integer-paired-stages]].
+  individuals: one-individual
+  arrows:
+    text: >-
+      Arrows $n\to m$ exist for $m\ge n$, and act coordinatewise: by a permutation or countable-image map on
+      a coordinate $i<n$, by any function on the coordinates $n\le i<m$ changing kind, and by a permutation on
+      a coordinate $i\ge m$.
+  words: none
+  pins:
+    text: >-
+      An arrow's extension may depend on all past coordinates and at most countably many other source points:
+      arrows to the same target agreeing on this [[pins-and-supports|pin]] have the same extension.
+  equivariance:
+    text: >-
+      Profiles are equivariant under the target symmetries, which act by coordinatewise permutations.
+  sigma: top
 arguments:
 - id: homogeneity-and-joins
   holds: [no-pure-contingency-r, necessary-boolean-completeness-r, necessary-weak-rigid-comprehension-r, necessary-inextensible-comprehension-r]
@@ -37,11 +57,11 @@ arguments:
   writeup: integer-stages-with-compressible-coordinates
   text: >-
     Simultaneously translating stage and coordinate indices preserves the
-    typed model. To form a join, aggregate member rows at entrances
+    typed model. To form a join, aggregate member extensions at entrances
     varying the coordinates that change kind off the common pin.
     Unchanged permutation coordinates are absorbed by source symmetries.
     Moving a member's extra pin off an upper bound's pin gives leastness.
-    Actuality then supplies Weak Rigid Comprehension. Rows supported on
+    Actuality then supplies Weak Rigid Comprehension. Extensions supported on
     the permutation loops give inextensible coextensions.
 - id: self-atoms
   holds: [necessary-self-atoms-are-strong-atoms-r, necessary-strong-actuality, necessary-truths-are-nd-necessary]

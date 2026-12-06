@@ -1,5 +1,5 @@
 id: functional-choice-with-two-site-returns
-name: Functional Choice with two returns from one supported site
+name: A split root over bounded partial-injection and permutation stages, two returns from one stage
 certificate:
   source_id: misc
   produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
@@ -18,10 +18,17 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendix D, action models.
+group: atomic-partial-injection-and-multiset-returns
+settings:
+  stages: supported
+  coefficients: {text: The partial-injection stages allow every partial injection.}
+  returns: two
+  point: root
 definition: >-
-  In the supported-stage Functional Choice model, equip one site with two
-  distinct returns to the root, each splitting the entrance. Its relations
-  have independent whole source coordinates on the two returns.
+  [[functional-choice-over-supported-stages]] with two distinct returns from one stage, each splitting its entrance.
+purpose: >-
+  Varies [[functional-choice-over-supported-stages]] so that the source-only true self-atom splits over the two
+  returns: Strong Actuality and the strength of self-atoms fail while Functional Choice and the rest are kept.
 arguments:
 - id: two-returns
   holds: [functional-choice-r, forcing-possibilism, second-order-analytic-necessitism, arithmetic-necessitism, necessary-axiom-of-infinity-t, boolean-completeness-r, atomicity-r, well-ordering-r, rigid-comprehension-r, tame-rigidity-r, rigid-power-r, weakly-rigid-power-r]

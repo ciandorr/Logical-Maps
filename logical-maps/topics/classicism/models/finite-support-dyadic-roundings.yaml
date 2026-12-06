@@ -41,12 +41,20 @@ group: finite-support-one-object
 # migration (3 October): recorded at Σ top, as every member whose interpretation is one of the
 # group's values now is; Σ true atom, until then the record's, is now a variant.
 settings:
-  monoid: >-
+  frame: monoid-on-naturals
+  category: >-
     Proposition D.5, part 7 (p. 78): the arrows are the maps $f_n$, for $n$ a power of $2$, sending
     $m$ to the greatest multiple of $n$ not exceeding $m$; $f_1$ is the identity.
   sigma: top
 
 meets:
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
+  # independent-pair.
+  independent-pair: >-
+    $p:=\{f_1\}$ and $q:=\{f_4\}$, pinned atoms. As $f_a\circ f_b=f_{\max\{a,b\}}$: $f_2\cdot
+    p=f_4\cdot p=\varnothing$, while $f_2\cdot q=\{f_4\}$ and $f_4\cdot q=\{f_1,f_2,f_4\}$; and
+    $f_1\cdot q=f_2\cdot q=\{f_4\}$, while $f_1\cdot p=\{f_1\}$ and $f_2\cdot p=\varnothing$. So
+    $k,k':=f_2,f_4$ and $l,l':=f_1,f_2$.
   non-injective-arrow: >-
     The rounding $f_2$ sends $0$ and $1$ to $0$.
   arrows-finitely-determined: >-
@@ -261,6 +269,7 @@ history:
 lean:
   param: Classicism.Meta.Intensional.Monoids.pow2
   meets:
+    one-object-action-model: Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.pow2)
     actual-world-pinned: Classicism.Meta.Intensional.MonoidModel.actualWorldPinned_of_onePinned _ Classicism.Meta.Intensional.Monoids.Pow2.onePinned
   verdicts:
   - fails: barcan-r

@@ -7,7 +7,7 @@ certificate:
   recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 29 October 2026
   checked_by: []
   date: '2026-10-29'
-  lean: stated
+  lean: none
 sources:
 - Cian Dorr, construction of 29 October 2026, in conversation with Claude Opus 5.5 (Anthropic).
 - Cian Dorr, Boolean Completeness does not imply Rigid Comprehension, draft of 30 July 2026, §3.1, p. 9 (Base
@@ -20,18 +20,42 @@ references:
   role: background
   locator: §3.1, p. 9; Definitions 15–18, p. 8; Theorem 36, p. 18
   note: Base 2, which is the object $W_0$ here, and the hull theorem.
+purpose: >-
+  Adds a point to [[symmetric-collapse-pair]]: BF and Boolean Completeness hold at $W_0$, and
+  necessarily Strong Actuality, while BF at type $t$ fails at the point.
 group: symmetric-ideally-full
 settings:
-  construction: 'A symmetric ideally-full model on two objects. $W_0$ has base $\mathbb N$ with a fixed pair
-    $\{0,1\}$, and $W_1$ has base $\{0\}$. The arrows $W_0\to W_0$ are the permutations preserving $\{0,1\}$
-    setwise, the surjections $h$ with $h0=h1$ (the collapsers), and the constant
-    maps $k_n$; there is one arrow $!:W_0\to W_1$, an arrow $c_n:W_1\to W_0$ with value $n$ for each $n$, and
-    the identity of $W_1$. These are closed under composition: $c_n\circ!=k_n$, $!\circ c_n=1_{W_1}$, $h\circ
-    c_n=c_{hn}$, and a composite with a collapser or a constant collapses $\{0,1\}$ and is a surjection or a
-    constant. The symmetry group is the permutations preserving $\{0,1\}$ at $W_0$ and trivial at $W_1$. Both
-    objects carry the ideal of finite sets. Evaluation point: $1_{W_0}$.'
+  frame: finite-pins
+  construction: >-
+    A symmetric ideally-full model on two objects. $W_0$ has base $\mathbb N$ with a fixed pair
+    $\{0,1\}$, and $W_1$ has base $\{0\}$. The arrows $W_0\to W_0$ are the permutations
+    preserving $\{0,1\}$ setwise, the surjections $h$ with $h0=h1$ (the collapsers), and the
+    constant maps $k_n$; there is one arrow $!:W_0\to W_1$, an arrow $c_n:W_1\to W_0$ with value
+    $n$ for each $n$, and the identity of $W_1$. These are closed under composition:
+    $c_n\circ!=k_n$, $!\circ c_n=1_{W_1}$, $h\circ c_n=c_{hn}$, and a composite with a collapser
+    or a constant collapses $\{0,1\}$ and is a surjection or a constant. The symmetry group is
+    the permutations preserving $\{0,1\}$ at $W_0$ and trivial at $W_1$. Both objects carry the
+    ideal of finite sets. Evaluation point: $1_{W_0}$. $W_0$ is the one-object model
+    [[symmetric-collapse-pair]], with a point added as in [[symmetric-two-object-all-maps]].
   sigma: top
 meets:
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 3 December 2026, checking a survey's proposal:
+  # with it the group derives full-continuum-everywhere, and the general argument
+  # second-order-analysis-full-continuum applies.
+  infinitely-many-orbits-everywhere:
+    when: {individuals: base}
+    text: >-
+      At $W_0$ the individuals are $\mathbb N$. At $W_1$, whose symmetry group is trivial, type $(et)t$ is infinite: an entity's value at $c_n$ may be any union of the orbits, under the symmetries fixing $n$, of the finitely pinned entities of type $et$ at $W_0$, which are infinitely many (by the size of a finite extension). Identity is literal (finite-extension-properties-everywhere), so a finite union of haecceities has exactly its $n$ entities as its extension at the object's identity, for every $n$; a symmetry preserves the size of that extension, so these properties lie in infinitely many orbits.
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
+  # independent-pair.
+  independent-pair: >-
+    For four points $a,b,c,d$ of $\mathbb N$ other than $0,1$: $p:=\{h:ha=hb=hc\ne hd\}$ and
+    $q:=\{h:ha=hc=hd\ne hb\}$, among the arrows out of the evaluation object, are symmetric (a
+    symmetry is injective), pinned down by $\{a,b,c,d\}$, and disjoint. With $k:=l:=1$, $k':=\sigma$
+    exchanging $a,b$ and $l':=\tau$ exchanging $c,d$: $j\circ\sigma\in p$ iff $j\in p$, so
+    $\sigma\cdot p=p$, while $h\circ\sigma\notin q$ for $h\in q$, so $\sigma\cdot q\ne q$; likewise
+    $\tau\cdot q=q$ and $\tau\cdot p\ne p$. $\sigma,\tau$ preserve $\{0,1\}$, so are arrows $W_0\to
+    W_0$, and collapsers with either pattern exist.
   infinitely-many-individuals-eventually-everywhere:
     when: {individuals: base}
     text: >-

@@ -1,5 +1,5 @@
 id: paired-sites-with-barcan
-name: Barcan paired sites with an atomless proposition algebra
+name: Paired sites with a Cantor family of pinned-substitution entrances
 certificate:
   source_id: misc
   produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Two independent OpenAI Codex (GPT-6) researchers checked the Barcan lifts, atom calculation, ordinal bound and modal guards.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, Cantor duplication of the pinned substitution entrance in the paired-site model, 27 November 2026.
 - Cian Dorr, pinned substitution root of 19 October 2026 and paired-site construction with Claude Fable of 14 October 2026.
@@ -18,15 +18,17 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendices D and E, action models and coalesced sums.
+group: paired-sites-with-absorbing-exits
+settings: {core: two-coordinate, old: cantor-pinned, stone: none, extra: none}
 definition: >-
-  Take the two-coordinate paired-site core with all block-preserving maps.
-  Give it Cantor-many absorbing copies of the pinned substitution root.
-  Relational values on the old copies are locally constant as whole
-  entities. Evaluate with a singleton in just the second coordinate, using
-  one public proposition name.
+  The core of [[stone-terminals-paired-sites]], with the entrance to the signature-definable point replaced by a
+  Cantor family of copies of [[coalesced-pinned-substitutions-root]].
+purpose: >-
+  Varies [[stone-terminals-paired-sites]] to get Barcan at every type and Atomlessness, with signature
+  Possibility+ and both strict modal separations.
 arguments:
 - id: barcan-and-witnesses
-  holds: [barcan-r, possibility-plus-signature-r, well-ordering-r]
+  holds: [barcan-r]
   choice: uses
   writeup: paired-sites-with-barcan
   text: >-
@@ -36,7 +38,7 @@ arguments:
     constant section. The old entrance preserves eligible individual
     tuples and current fullness supplies representing well-orders.
 - id: modal-tests
-  fails: [five-implies-two-hat-necessity, two-hat-implies-nd-necessity, boolean-completeness-t]
+  fails: [boolean-completeness-t]
   choice: free
   writeup: paired-sites-with-barcan
   text: >-
@@ -48,5 +50,5 @@ arguments:
   choice: free
   writeup: paired-sites-with-barcan
   text: >-
-    Any nonzero core row splits on a fresh block and any nonzero old
+    Any nonzero extension at core arrows splits on a fresh block and any nonzero old
     section splits on two clopen patches carrying the same old entity.

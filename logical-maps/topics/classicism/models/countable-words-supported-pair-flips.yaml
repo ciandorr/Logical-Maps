@@ -24,7 +24,14 @@ references:
   role: background
   locator: Appendix A.3
   note: Gluing interpretations of constants.
-group: free-words-supported-pair-flips
+group: externally-supported-action-models
 settings:
-  alphabet: countable
+  frame: free-words
+  details: 'Alphabet: countably infinitely many letters, and a countable signature.'
+purpose: >-
+  Specializes [[free-words-supported-pair-flips]] to a countable alphabet and signature, where Intensional
+  Choice holds necessarily although Relational Choice fails.
+meets:
+  countable-alphabet: The alphabet is countably infinite and the signature countable.
+sigma_scope: "any countable Σ whose constants are all relational, save at most one individual constant"
 arguments: []

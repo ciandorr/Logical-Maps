@@ -20,4 +20,9 @@ source_names:
 - Codex via Kodsi, 27 Nov
 - Dorr and Opus, 30 Oct
 proof: >-
-  For any relational atom X its instance proposition is an atom, hence strong by the scalar premise. The other premise makes X a self-atom. The interval below a self-atom is isomorphic to the scalar interval below its instance proposition, and this persists wherever X is nonzero. Consequently X is itself strong.
+  Let $X$ be a relational atom. Its instance proposition $\exists X$ is an atom
+  ([[atom-instance-proposition]]), hence a strong atom by the type-$t$ premise, and
+  $X$ is a self-atom by the other premise. The entities below a self-atom $X$
+  correspond, preserving entailment, to the propositions below $\exists X$, and
+  necessarily so wherever $X\ne\bot$. Since necessarily $\exists X$ is $\bot$ or an
+  atom, necessarily $X$ is $\bot$ or an atom; so $X$ is a strong atom.

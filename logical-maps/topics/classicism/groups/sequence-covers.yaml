@@ -1,0 +1,53 @@
+id: sequence-covers
+name: Sequence covers of old action models
+
+# Formed 1 December 2026 by Claude Opus 5.5, prompted by Cian Dorr, from the three sequence covers by
+# OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026, whose shared construction is
+# stated in the write-ups sequence-cover-of-periodic-integer-entrance (the template) and
+# sequence-covers-of-a-pair-and-a-fork. The definition allows several targets of the countable
+# sequences, for the fork cover, whose sequences go to both later objects of the fork. The members'
+# arguments stay their own. sequence-cover-reduced-retraction stays standalone: its sequence is
+# not cofinitely equal to one fixed projection, but represents the old entrance germ, its entities
+# at the new entrances being determined by their extensions and the whole old image.
+#
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): `about` added; template terms
+# linked to the Background page "Models" ("arrow" from the root → entrance, "old whole entity" →
+# whole value); no mathematical change. sequence-cover-reduced-retraction still stays standalone,
+# for the reason above, and is cross-referenced in `about`.
+about: >-
+  A sequence cover adds a fresh [[roots-and-entrances|root]] in front of an old action model, with
+  one [[roots-and-entrances|entrance]] to an old object $u$ and, for each chosen target $v$,
+  countably many independent entrances to $v$. A root entity's whole values at the copies of $v$
+  form a sequence that must agree with the transport $k_vX$ of its whole value $X$ at $u$ at all
+  but finitely many indices: its [[reduced-returns|germ]] modulo the finite ideal is fixed by $X$,
+  while any finitely many terms may differ from it. So the root sees the old model through $u$,
+  and at the same time can vary an old entity independently at finitely many fresh copies of each
+  target.
+
+
+  The members differ in the old model and its targets: [[periodic-integer-entrance]] with its
+  terminal, a one-individual object entering a classical hierarchy whose loop swaps two
+  individuals, and both later objects of the merged fork [[full-three-object-fork]]. All are by OpenAI Codex (GPT-6), prompted by Daniel Kodsi,
+  27 November 2026. Related: [[sequence-cover-reduced-retraction]] also covers an old model,
+  [[reduced-power-retraction]], by a root with countably many entrances, but its sequence of extensions
+  is exact and represents the old entrance germ rather than eventually agreeing with one value.
+definition: >-
+  {{base}} Freely adjoin a [[roots-and-entrances|root]] $r$ with one entrance $a:r\to u$ and, for
+  each target $v$, countably many independent entrances $b^v_n:r\to v$, together with all their
+  postcomposites with old arrows. A root relation consists of an arbitrary actual extension $R$, an old
+  entity $X$ at $u$ (its whole value along $a$), and for each target $v$ old entities $Y^v_n$ at
+  $v$ (its whole values along the $b^v_n$) with $Y^v_n=k_vX$ for all but finitely many $n$.
+  Individuals have the same old-coordinate and sequence specification. Each new arrow projects to
+  the corresponding entity, and entailment is inclusion in every coordinate. Evaluate at $r$, with
+  relational names top and individual names the individual whose every projection is the old
+  model's designated fixed individual.
+parameters:
+  base:
+    text: >-
+      The old action model, the old object $u$ entered once, and the targets $v$ of the sequences
+      of entrances, each with its specified old arrow $k_v:u\to v$.
+order:
+- sequence-cover-of-periodic-integer-entrance
+- sequence-cover-of-a-swapped-terminal-pair
+- sequence-cover-of-both-levels-of-the-merged-fork
+arguments: []

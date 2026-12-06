@@ -16,15 +16,28 @@ references:
   role: background
   locator: §3.5, pp. 58–61; Appendix D, pp. 73–74
   note: Full action models; the category is that of full-two-object-chain.
-definition: 'A full action model over two objects $W_0$ and $W_1$, with one nonidentity arrow $f:W_0\to
-  W_1$ besides the identities, evaluated at the identity of $W_0$. The individuals are $\{{a\}}$ at $W_0$
-  and $\{{b,c\}}$ at $W_1$, and $f$ sends $a$ to $b$. Every intension of every relational type is present
-  at each object.
-
-
-  Interpretation of Σ, fixed for this record: every constant of Σ is relational, and each denotes the
-  top element of its type.'
+group: full-action-models
+settings:
+  construction: >-
+    Two objects $W_0$ and $W_1$, with one nonidentity arrow $f:W_0\to W_1$ besides the identities:
+    the category of [[full-two-object-chain]]. Evaluated at the identity of $W_0$.
+  individuals:
+    text: >-
+      Individuals, fixed for this record: $\{a\}$ at $W_0$ and $\{b,c\}$ at $W_1$; $f$ sends $a$ to
+      $b$, so that $c$ is new at $W_1$.
+  sigma: top
+purpose: >-
+  Shows that BF at the relational types, which holds necessarily here, does not imply BF: BF at type
+  $e$ fails, the individual $c$ being new at $W_1$.
+# Joined the group full-models-with-new-individuals on 1 December 2026 (Claude Opus 5.5, prompted by
+# Cian Dorr); its definition is the group's at this setting.
+# Moved to the group full-action-models on 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr),
+# when full-models-with-new-individuals was dissolved: the individuals became a setting of their own;
+# the full-model conditions are the group's; sigma-apart and irreversible-arrow added, opening the
+# Σ-true-atom variant.
 meets:
+  sigma-apart: The construction does not mention Σ.
+  irreversible-arrow: The world $f$ sees only itself, at which the actual-world proposition is false.
   boundedly-many-individuals: >-
     One individual at $W_0$ and two at $W_1$.
   comparable-free-arrows-everywhere: >-
@@ -35,18 +48,9 @@ meets:
     Two arrows out of $W_0$ and one out of $W_1$.
   finitely-many-individuals-everywhere: >-
     One individual at $W_0$ and two at $W_1$.
-  full-model: Every intension of every relational type is present at every object.
-  full-action-model: An action model, full at every object.
-  codomain-intensions: The domains are full at every object.
-  extensionally-full: A full model contains every intension, so in particular one with any given extension
-    at the identity.
-  identity-singletons: The singleton of the identity arrow at any object is in the domain, the model being
-    full.
   actuality-contingent: 'The singleton $a$ of the identity arrow at $W_0$ is in the domain. It is necessary
     at no world: the identity sees $f$, outside it, and $f$ does not fix it, since $1\in f\cdot a$ would
     need $1\circ f=1$.'
-  rigid-haecceity-disjunctions: Every intension is present, so for any set $E$ the intension $k\mapsto
-    k\cdot E$ is in the domain, and with persistence a rigid relation equals it (as for the group full-action-models).
   relationally-epic-arrows: Out of $W_1$ there is only the identity, so $f$ is an epimorphism.
   nonidentity-arrow: The arrow $f$.
   unretracted-arrow: There is no arrow from $W_1$ back to $W_0$.

@@ -36,7 +36,21 @@ settings:
     Use the monoid of surjections of an infinite set, at its sole object.
   individuals: singleton
   sigma: top
+# Purpose added 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr).
+purpose: >-
+  One of the examples of full action models in Classicism (§3.5, p. 59, third paragraph): one
+  object whose arrows are the surjections of an infinite set, so that there are infinitely many
+  worlds and every arrow is epic.
 meets:
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
+  # independent-pair.
+  independent-pair: >-
+    With four points of the infinite set written $0,1,2,3$, let $\sigma:=(0\,1)$, $\tau:=(2\,3)$,
+    $\beta:=(0\,2)(1\,3)$, $p:=\{h:\{h0,h1\}=\{0,1\},\ h2=2\}$ and $q:=\{h:\{h2,h3\}=\{0,1\},\
+    h0=2\}$, both pinned down by $\{0,1,2,3\}$ and disjoint (the value at $0$), with $1\in p$ and
+    $\beta\in q$. With $k:=l:=1$, $k':=\sigma$, $l':=\tau$: $j\circ\sigma\in p$ iff $j\in p$, so
+    $\sigma\cdot p=p$, while $\beta\in q\not\ni\beta\circ\sigma$; likewise $\tau\cdot q=q$, while
+    $1\in p\not\ni\tau$. Every set of arrows is a proposition, and no choice is used.
   incomparable-free-arrows: >-
     Two surjections of $\mathbb N$ with incomparable kernels, say one identifying only $0,1$ and one
     identifying only $2,3$: a surjection is fixed only by the identity, and $k^{\prime}=m\circ k$
@@ -66,6 +80,7 @@ meets:
   infinitely-many-propositions-everywhere: >-
     There is one object, whose propositions are all the sets of arrows, infinitely many.
   sigma-apart: The construction does not mention Σ.
+  individuals-apart: The construction does not specify the individuals.
   one-object-action-model: >-
     It has one object.
   irreversible-arrow: >-

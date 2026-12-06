@@ -29,35 +29,50 @@ sources:
   write-up.
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026, the six-place Russell–Myhill construction and the two incompatible pure instances.
   The unary proof uses singleton and twin fibres to recover each tester's argument.
+- Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, exposition of 28 November 2026 (separation property,
+  parameter-free term), edited by Cian Dorr; the proof and write-up follow it.
 source_names:
 - Dorr 22 Nov
 - Fable 22 Nov
 - Codex via Kodsi
+- Exposition 28 Nov
 proof: >-
-  Use exactly the two pure sentences of [[strong-possibility-r-inconsistent]].
-  In a finite language with an individual name, an ordinary Maximalist root
-  licenses the assertion K that any current distinction between individuals
-  can become permanent. A second root gives each individual name two
-  representatives. They merge at every proper exit, where both still have
-  the same closed descriptor. The unary Russell argument licenses H(K) at
-  that root. A purported refutation of either licence in any larger signature
-  uses only finitely many names and Maximalist axioms. Keep those names and
-  add one fresh individual name. A proof of a public equality using the extra
-  name would give a proof without it by substituting a variable and using the
-  existence of individuals. Thus both licences hold in the full signature.
-  Strong Possibility entails K by the first and its negation by the second.
+  Let $Q$ be a closed pure term of type $(t\to t)\to t$ with the [[separation-property|separation
+  property]], such as the term of [[parameter-free-separation]], and $R_Q$ its Russell–Myhill
+  property ([[russell-myhill-theorem]]). For a closed sentence $J$ put
+  $\Psi_J:=\forall F\,.\,QF=QR_Q\to\Box(J\to F(QR_Q))$. The guard lemma: $\Diamond_{\ne}\Psi_J$
+  implies $\neg J$, using the true guard $J\land\neg F(QR_Q)$ for an $F$ given by the Russell–Myhill
+  theorem. Each $\Psi_J$ is consistent with Maximalism whenever $J$ is false at the root of a
+  [[descriptive-coalesced-sum|descriptive coalesced sum]], since there every entity is described by a
+  closed term beyond the root, and the separation property makes each description true of the
+  diagonal. The sentence $K$, that every distinction between individuals can become necessary, is
+  true at the root with one copy of each individual constant and false with two copies of one. So
+  Strong Possibility gives both $\Diamond_{\ne}\Psi_K$ and $\Diamond_{\ne}\Psi_{\neg K}$, hence $\neg K$
+  and $K$. The write-up gives the details.
 references:
 - paper: bacon-dorr-classicism
-  role: background
+  role: origin
   locator: §2.5, pp. 37–39; §2.6, pp. 41–42
-  note: Strong Possibility and the distinctness-preserving modality; its consistency is left open there.
+  note: Strong Possibility and the distinctness-preserving modality; its consistency is left open there,
+    among the main questions the paper raises. Credited to Classicism as the source of the question, per
+    Cian Dorr, 4 December 2026.
 notes: >-
-  Cian Dorr conjectured the result for arbitrary signatures. The 21–22 November
-  proof by Cian Dorr and Claude Fable 5.2 (Anthropic), prompted by Cian Dorr,
-  established it for signatures containing a constant with an argument of type
-  other than e. The unary proof includes all admitted first-order signatures. Its shared
-  pure argument appears in [[strong-possibility-r-inconsistent]].
+  The proof applies to every signature, including the empty one, so
+  [[strong-possibility-r-inconsistent]] is its special case. It is presented with the
+  parameter-free term of [[parameter-free-separation]], whose separation property has a paper proof;
+  the Lean certificate goes through the earlier unary term, with an individual parameter. The
+  history of the proofs is in the write-up.
 changes:
+- date: '2026-12-04'
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  summary: Proof and write-up rewritten around the separation property and the parameter-free term, with the
+    general facts moved to the Background pages Maximalization and the Completeness Rule and Russell–Myhill
+    and the separation property; the pure result is now presented as the special case Σ = ∅.
+- date: '2026-12-04'
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  summary: Credited to Classicism, which raised the question (its reference's role changed from background
+    to origin).
+  minor: true
 - date: '2026-11-27'
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
   summary: Recorded the full inconsistency proof using a closed pure six-place test and

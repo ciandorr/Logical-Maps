@@ -12,7 +12,7 @@ Take the [finite-multiset model](finite-multisets-free-words.html), with its
 one individual and one object, and replace its arrow monoid $M$ by
 $M\times C_2$. Write $1$ for the identity and $s$ for the unit with zero
 multiset, empty word, and bit one. Thus $s^2=1$. Retain the same type
-recursion, comparing two profile rows on a pin when their multiset sizes,
+recursion, comparing two profile extensions on a pin when their multiset sizes,
 words, and *bits* are the same. Postcomposition preserves these comparisons,
 so the original parameter-pin argument gives closure under all terms.
 
@@ -25,13 +25,13 @@ the proposition supported at $1$ is a true strong atom.
 
 For the Barcan Formula, use the original lift by subtracting the incoming
 multiset and stripping the incoming word suffix. For the input bit of
-the lifted row subtract the incoming bit in $C_2$. This adds no pins and
+the lifted extension subtract the incoming bit in $C_2$. This adds no pins and
 gives surjectivity at all types. To obtain Logical Necessity, glue the
 realizing assignments on their designated final letters exactly as in the
 original model, retaining the bit coordinate of each assigned profile.
 The resolving one-letter arrows have zero multiset and bit zero. Necessary
 Countable Boolean Completeness follows by the same proof as before: all
-current sets of standard numeral values are admitted inductive rows, so each
+current sets of standard numeral values are admitted inductive extensions, so each
 internally countable family is externally at most countable and the union
 of its profiles is pinned. Propositional Boolean Completeness still fails.
 Use the original family of size-one, empty-word atoms with the additional
@@ -40,7 +40,7 @@ outside its pin.
 
 ## A true proposition with a failing S5 test
 
-Let $X^{tt}$ have at every arrow the constant row
+Let $X^{tt}$ have at every arrow the constant extension
 \[
    \{p\in D_t:p(1)\ \text{and}\ p(s)\}.
 \]

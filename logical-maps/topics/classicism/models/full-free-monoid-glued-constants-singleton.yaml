@@ -48,10 +48,13 @@ group: glued-free-monoid
 # construction interprets Σ by gluing, so the record meets no sigma-apart and has no variants.
 settings:
   construction: >-
-    The model of full-free-monoid-glued-constants with the type-e modalized set replaced by a
+    The model of [[full-free-monoid-glued-constants]] with the type-e modalized set replaced by a
     singleton at every world, with identity counterparts; equivalently the full action model over
     the free monoid on countably many generators with the trivial M-set at type e, with the
     constants glued as there. Evaluation point: the root.
+purpose: >-
+  Varies [[full-free-monoid-glued-constants]] by a single individual, to show that Logical Necessity is
+  consistent with there being exactly one individual, necessarily.
 meets:
   countably-many-arrows: >-
     The arrows are the finite sequences of natural numbers.

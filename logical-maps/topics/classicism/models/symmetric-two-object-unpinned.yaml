@@ -20,8 +20,12 @@ references:
   role: background
   locator: Appendix D, pp. 73–79
   note: The per-object ideals that this construction uses, and the two-object models built on them.
+purpose: >-
+  Shows that boxed Boolean Completeness and boxed Actuality, and so Weak Rigid Comprehension, do
+  not yield Rigid Comprehension.
 group: symmetric-ideally-full
 settings:
+  frame: finite-pins
   construction: A symmetric ideally-full intensional action model over two objects, each a copy of the
     natural numbers. The arrows from the first object to itself are the permutations; the arrows from
     the first to the second and from the second to itself are all the functions; there are none back.
@@ -31,6 +35,16 @@ settings:
   individuals: base
   sigma: top
 meets:
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
+  # independent-pair.
+  independent-pair: >-
+    For four points $a,b,c,d$: $p:=\{h:ha=hb=hc\ne hd\}$ and $q:=\{h:ha=hc=hd\ne hb\}$, among the
+    arrows out of the evaluation object, are symmetric (a symmetry is injective), pinned down by
+    $\{a,b,c,d\}$, and disjoint. With $k:=l:=1$, $k':=\sigma$ exchanging $a,b$ and $l':=\tau$
+    exchanging $c,d$: $j\circ\sigma\in p$ iff $j\in p$, so $\sigma\cdot p=p$, while
+    $h\circ\sigma\notin q$ for $h\in q$, so $\sigma\cdot q\ne q$; likewise $\tau\cdot q=q$ and
+    $\tau\cdot p\ne p$. $\sigma,\tau$ are permutations, arrows from the first object to itself, and
+    functions with either pattern are arrows into the second object.
   infinitely-many-individuals-everywhere:
     when: {individuals: base}
     text: >-
@@ -92,13 +106,13 @@ arguments:
   text: >-
     At $W_0$ the actual orbit $G$ consists of the permutations. A relational intension
     with a tuple at an exit $f$ has a finite pin $N$. Two inputs outside $N$ may be
-    made equal or unequal without changing the exit row on its pin. The corresponding
+    made equal or unequal without changing the extension at the exit on its pin. The corresponding
     equality proposition splits the intension, so an atom can live only over $G$.
     Along permutations an atom stays an atom, and at exits it becomes empty, so it is
     strong. A self-atom cannot contain a tuple at an exit either. For any such tuple
-    at $f$, choose a nonpermutation $m$ fixing $f[N]$ pointwise. The rows at $f$
+    at $f$, choose a nonpermutation $m$ fixing $f[N]$ pointwise. The extensions at $f$
     and $mf$ agree. The transport along $f$ is therefore instantiated and has
-    nonempty rows both on and off the permutation orbit, so it splits. A nonzero
+    nonempty extensions both on and off the permutation orbit, so it splits. A nonzero
     self-atom supported only over $G$ is instantiated after a permutation. Transport
     back along the inverse shows it is an atom and hence strong. The nonzero
     proposition of all exits has no self-atom below it, refuting Self-Atomicity at $t$.

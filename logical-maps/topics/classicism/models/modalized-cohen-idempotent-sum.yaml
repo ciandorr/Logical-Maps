@@ -16,15 +16,26 @@ references:
 - paper: bacon-modalized-domains-2026
   role: proof
   locator: Theorem B; Theorem 5.8, p. 27
-definition: Work in ZFC. Form M_C ⊕ M_k by Definition 5.2. M_C is the full modalized-domain model on the
-  forcing frame of the Cohen algebra RO(Fn(ω,2)), with constant individuals ω. M_k is the rooted Kripke
-  modalized-domain model obtained by unravelling the full one-object action model on the monoid {1,k},
-  k²=k, with a single individual, as in §5.3. The new refinement-isolated root sees both components and
-  itself. Actual individuals are a disjoint copy of ω, mapping identically into M_C and constantly to
-  the sole individual of M_k. Underlying domains, component projections and root partial identities are
-  those of Definition 5.2, not the full function-space construction. Evaluate at the new root. Interpret
-  any relational signature constants as top; no signature verdict is asserted.
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): joined the group
+# modalized-atomless-cloud. Its definition is the group's at these settings: "Work in ZFC" is the value
+# zfc of `universe`, the Cohen algebra its `family`, the rest up to the sentence on Σ its own setting for
+# `assembly`, text unchanged (the group's sentence on Σ says "recorded" where it said "asserted"). Its
+# variant built in L is generated.
+group: modalized-atomless-cloud
+settings:
+  family: Use the one-element family consisting of the Cohen algebra RO(Fn(ω,2)).
+  assembly:
+    text: >-
+      Form M_C ⊕ M_k by Definition 5.2. M_C is the full modalized-domain model on the forcing frame of
+      the Cohen algebra, with constant individuals ω. M_k is the rooted Kripke modalized-domain model
+      obtained by unravelling the full one-object action model on the monoid {1,k}, k²=k, with a single
+      individual ([[full-idempotent-monoid]]), as in §5.3. The new refinement-isolated root sees both
+      components and itself. Actual individuals are a disjoint copy of ω, mapping identically into M_C
+      and constantly to the sole individual of M_k. Underlying domains, component projections and root
+      partial identities are those of Definition 5.2, not the full function-space construction.
+      Evaluate at the new root.
 meets:
+  cohen-factor: The family's one algebra is the Cohen algebra, the component M_C.
   boundedly-many-individuals-somewhere: >-
     The points of $M_k$, which the root sees, see only points of $M_k$, each with the single individual
     of $M_k$.
@@ -37,6 +48,10 @@ meets:
   finitely-many-propositions-somewhere: >-
     $M_k$, which the root sees, unravels the full one-object action model on $\{1,k\}$, so its points
     have finitely many propositions.
+purpose: >-
+  Theorem B of Bacon's draft with Claude Opus 5.5, Modalized Domains on Possibility Frames:
+  [[necessary-rigid-comprehension-r]] and [[necessary-intensional-choice-r]] hold while [[barcan-t]]
+  fails, the failure coming from the idempotent component [[full-idempotent-monoid]].
 arguments:
 - holds:
   - strong-actuality
@@ -167,6 +182,47 @@ arguments:
   text: >-
     As for the clouds: the negation of Extensionality at $t$ is true at the root and impossible at every
     Cohen point.
+# Added 3 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): the record leaves open the ground
+# universe, and the analytical verdicts depend on it.
+- id: analysis-depends-on-the-universe
+  when: {universe: zfc}
+  can_hold: [necessity-of-second-order-analysis]
+  can_fail: [necessity-of-analysis]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-03'
+  text: >-
+    The ground universe $V$ is an arbitrary model of ZFC. At the root, every actual extension on the
+    identity classes of the existing entities is available, so the root read at the root is the full
+    hierarchy of $V$ over its domains; at a point $p$ of the Cohen cloud the model is the full
+    Boolean-valued model over $\omega$ for $A=\mathrm{RO}(\mathrm{Fn}(\omega,2))$, whose type hierarchy
+    is that of $V^A$, so a formula about real number structures holds at $p$ iff $p$ forces it (see the
+    argument ch-non-contingent). The points of $M_k$ have finitely many entities of every type, so no real number structure, and every instance of either schema is trivially true there. So a first- or second-order analytical sentence, whose relation
+    variables are applied only to a structure's numbers and reals, holds in every real number structure
+    at the root, or in none, according as a parameter-free sentence $\psi$ of set theory, saying that
+    it holds in the full third-order structure over $\omega$, holds in $V$; and at $p$ according as $p$
+    forces $\psi$. Cohen forcing is weakly homogeneous, so $\psi$ is forced by $1$ or by no condition.
+    Built in $L$, Necessity of Analysis fails: that is [[modalized-cohen-idempotent-sum-universe-constructible]], by the group's
+    argument necessity-of-analysis-constructible. Built in $V=W[c]$, for $c$ Cohen-generic over an
+    inner model $W$ (as $L[c]$; there is such a model if ZFC is consistent), Necessity of Second-Order
+    Analysis, and with it Necessity of Analysis, holds: $V^A$ is, over $W$, a generic extension by
+    $\operatorname{Add}(\omega,1)\times\operatorname{Add}(\omega,1)$, a countable atomless separative
+    forcing with the same regular open algebra as $\operatorname{Add}(\omega,1)$, and by weak
+    homogeneity every generic extension of $W$ by that algebra satisfies the same parameter-free
+    sentences, those forced by $1$; so $1$ forces $\psi$ over $V$ iff $V\models\psi$, and each
+    instance holds at the root and at every cloud point.
+- id: finite-idempotent-points
+  fails: [analytic-necessitism]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, checking a proposal made in a survey of filling-in
+    verdicts the same day
+  date: '2026-12-03'
+  text: >-
+    At type $e$: at the points of $M_C$, which the root sees, the individuals are $\omega$ with full
+    Boolean-valued domains, so a real number structure is possible. The root also sees the points of
+    $M_k$, each with one individual and finitely many entities of every type, where nothing is a real
+    number structure, whose numbers are infinitely many. So no structure is necessarily a real number
+    structure.
 notes: 'Theorem B. The chain description in §5.3 is intuition for the unravelling, not a replacement for
   the source’s action-model construction. No propositionally full world–cloud model is claimed here: Proposition
   5.1 explains why that simpler construction cannot refute BF_t. Mathematical evidence is supplied by

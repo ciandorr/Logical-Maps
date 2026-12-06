@@ -21,16 +21,21 @@ references:
   locator: §2.6, pp. 41–42 and n. 61; Appendix E, pp. 80–83
   note: Page 83 describes the alternative root whose individuals are indexed by the individual constants;
     the construction is the coalesced sum of Definition E.2.
+purpose: >-
+  The root indexed by individual constants, at which Possibility+ holds for a signature with
+  infinitely many individual constants, unlike at [[coalesced-maximalist-root]].
 group: coalesced-sums
 settings:
   root-arrows: distinguished
   sigma: construction
-  construction: 'For a signature Σ with countably infinitely many individual constants and at least one
-    relational constant, take a set of action models for L(Σ) complete for C(Σ), and coalesce them at
-    a new root whose individual domain is the set of individual constants, each constant denoting itself
-    there and being carried by the distinguished arrow to each component onto its interpretation in that
-    component; relational constants are glued as in Definition E.2, with free root extensions. Evaluation
-    point: the root.'
+  construction: >-
+    For a signature Σ with countably infinitely many individual constants and at least one
+    relational constant, take a set of action models for L(Σ) complete for C(Σ), and coalesce
+    them at a new root whose individual domain is the set of individual constants, each constant
+    denoting itself there and being carried by the distinguished arrow to each component onto
+    its interpretation in that component; relational constants are glued as in Definition E.2,
+    with free root extensions. Evaluation point: the root. It varies the root of
+    [[coalesced-maximalist-root]], as Appendix E, p. 83 suggests.
   domains: fullest
 meets:
   two-actual-components: >-
@@ -38,6 +43,7 @@ meets:
     domains are the fullest.
   complete-components: The action models for L(Σ) are a set complete for C(Σ), so in particular for C.
   free-root-component: The root domains are as full as compatibility allows.
+sigma_scope: "any Σ with countably infinitely many individual constants"
 arguments:
 - holds:
   - possibility-plus-signature-r

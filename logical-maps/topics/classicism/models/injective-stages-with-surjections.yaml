@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Independent OpenAI Codex (GPT-6) review of the two-coordinate Boolean join, splitting and marked-coordinate tests, 27 November 2026
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026, injective integer stages and the present mixed product.
 - Cian Dorr's symmetric surjections and the join argument for symmetric-surjection-products.
@@ -18,13 +18,23 @@ references:
 - paper: dorr-bc-not-rc
   role: background
   locator: Theorem 36 and the use of source pins and target symmetry.
-definition: >-
-  Use the integer stages with the marked or ordinary injection coordinates
-  and the free-word labels of injective-integer-stages. Independently label
-  every arrow by an arbitrary surjection of an auxiliary set of size
-  $\kappa^+$, with full auxiliary target permutation symmetry and combined
-  source pins of size at most $\kappa$. Auxiliary maps act trivially on
-  actual individuals. Interpret one proposition name by disjoint final words.
+# Moved 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr) into the group integer-stages, formed from
+# paired-integer-stages and integer-stages-with-new-markers; its settings were renamed to the new parameters.
+group: integer-stages
+settings:
+  coordinates: marker-per-coordinate
+  individuals: points
+  arrows: injections-and-surjections
+  words: free-words
+  pins: kappa
+  equivariance: target-symmetries
+  sigma: glued-name
+purpose: >-
+  Adds to [[injective-integer-stages]] an auxiliary surjection coordinate, after Dorr's symmetric
+  surjections: every relational type becomes atomless, while Boolean completeness, Logical
+  Necessity, Rigid Power and the failures of Tame Rigidity and Inextensible Comprehension remain.
+# Joined the group integer-stages-with-new-markers on 1 December 2026 (Claude Opus 5.5, prompted by
+# Cian Dorr); its definition is the group's at these settings.
 arguments:
 - id: boolean-joins
   holds: [necessary-boolean-completeness-r, logical-necessity-r]
@@ -35,7 +45,7 @@ arguments:
     members at auxiliary surjections agreeing with the given one on the
     family pin. Move an additional member pin off a bound pin to combine
     the two auxiliary prescriptions. At the representative this gives the
-    least row, and interpolation of the injection component on the pins
+    least extension, and interpolation of the injection component on the pins
     gives all remaining comparisons. Integer translation and suffix gluing
     yield Logical Necessity.
 - id: splitting
@@ -43,8 +53,8 @@ arguments:
   choice: free
   writeup: injective-stages-with-surjections
   text: >-
-    On a positive row two fresh auxiliary source points may have the same
-    or distinct images, leaving the entire row unchanged. The equality
+    On a positive extension two fresh auxiliary source points may have the same
+    or distinct images, leaving the entire extension unchanged. The equality
     test on those images splits every nonzero relation. No atom or
     self-atom of any relational type is ever instantiated.
 - id: weakly-rigid-coordinate
@@ -66,7 +76,7 @@ arguments:
     Standard closed Frege numerals have an invariant targetwise cut and
     the individual and proposition domains are infinite everywhere.
     Guarded arithmetic is standard and the necessary Peano guard gives
-    exact transport on the number row.
+    exact transport on the number extension.
 - id: rigid-power
   holds: [necessary-rigid-power-r]
   choice: uses
@@ -74,10 +84,10 @@ arguments:
   text: >-
     Use representatives which are bijections onto the permitted injection
     ranges and have auxiliary surjections with every fibre of size
-    $\kappa^+$. Their rows in a weakly rigid relation are the direct images
-    of its current extension. Composites retain the auxiliary fibre size,
+    $\kappa^+$. Their extensions in a weakly rigid relation are the direct images
+    of its actual extension. Composites retain the auxiliary fibre size,
     so the virtual injection argument for the integer stages makes every
-    supported subset of a rigid bound rigid under these rows. To lift a
+    supported subset of a rigid bound rigid under these extensions. To lift a
     future rigid subrelation, normalize the auxiliary pins of preimages
     by selecting one point in each fibre outside the bound's fixed pin.
     Closing these preimages under source symmetries fixing the pulled-back

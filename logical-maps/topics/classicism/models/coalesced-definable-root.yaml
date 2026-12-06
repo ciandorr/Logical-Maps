@@ -138,7 +138,7 @@ arguments:
   date: '2026-11-16'
   choice: uses
   text: >-
-    The definable root sees individual well-orders of every finite length in its component models. The pure closed finite thresholds are thus pairwise distinct at the root by necessary identity. There are only countably many root propositions, so no interval has continuum many members. Current extensions at the root are full, so countably many of the thresholds inject into H. Code the atomless Cantor regular-open algebra at a higher type by subsets of these thresholds. Its carrier is small by the countable-subset power argument in the revised full-action verdict. It cannot be an entailment interval.
+    The definable root sees individual well-orders of every finite length in its component models. The pure closed finite thresholds are thus pairwise distinct at the root by necessary identity. There are only countably many root propositions, so no interval has continuum many members. Actual extensions at the root are full, so countably many of the thresholds inject into H. Code the atomless Cantor regular-open algebra at a higher type by subsets of these thresholds. Its carrier is small by the countable-subset power argument in the revised full-action verdict. It cannot be an entailment interval.
 
 - id: one-individual-at-root
   fails:
@@ -212,6 +212,10 @@ arguments:
     $W_0$ iff $P$ does. The closed pure sentence $\neg$Actuality is consistent with Maximalist Classicism,
     both holding at the root of coalesced-pinned-substitutions-root, and it is false at $W_0$, so it is not
     $\Diamond_{\ne}$-possible.
+purpose: >-
+  Built so that every root entity is definable by a closed term, uniformly across the components.
+  It then satisfies the pure sentence $\Psi$, which shows that $\Psi$ is consistent with Maximalist
+  Classicism although Maximalism for a signature refutes it.
 notes: 'Built on 20 October 2026, at Cian Dorr''s suggestion, as a coalesced root whose entities are exactly
   the ones definable by closed terms, uniformly across the components, so that every root entity is
   pure-definable at every component world where there is one individual. Its purpose is the closed pure

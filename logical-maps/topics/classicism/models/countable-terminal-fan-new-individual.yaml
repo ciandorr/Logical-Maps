@@ -18,21 +18,31 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: §3.5, pp. 58–61 and Appendix D, full action models
-definition: >-
-  There is one root with one arrow to each member of a countably infinite
-  family of distinct terminal objects, and the identities. The root individual
-  domain is a singleton. Every terminal domain has two individuals, and
-  every entrance sends the root individual to the first. At each relational
-  type every row profile is admitted. Evaluate at the root and take the
-  relational signature names to denote top.
+group: full-action-models
+settings:
+  construction: >-
+    A root with one arrow to each member of a countably infinite family of distinct
+    [[terminals|terminal]] objects, and the identities. Evaluated at the root. It is the category of
+    [[full-two-object-chain-new-individual]] with countably many copies of its second object.
+  individuals:
+    text: >-
+      Individuals, fixed for this record: one individual at the root and two at every terminal;
+      every entrance sends the root individual to the first, so that the second is new there.
+  sigma: top
+purpose: >-
+  Varies [[full-two-object-chain-new-individual]] so that the root has infinitely many
+  propositions: Mathematical Possibilism then holds, with necessary relational BF and the failure of
+  BF at $e$.
+# Joined the group full-models-with-new-individuals on 1 December 2026 (Claude Opus 5.5, prompted by
+# Cian Dorr); its definition is the group's at this setting.
+# Moved to the group full-action-models on 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr),
+# when full-models-with-new-individuals was dissolved: the individuals became a setting of their own;
+# the full-model conditions are the group's; sigma-apart and irreversible-arrow added, opening the
+# Σ-true-atom variant.
 meets:
-  full-model: The full domains include every row profile.
-  full-action-model: This is a full action model at every object.
-  extensionally-full: Every subset of each current tuple domain is an available row.
-  finite-extension-properties-everywhere: Full row domains contain haecceities and realize every finite extension.
-  identity-singletons: The proposition supported on the identity is present at either kind of object.
-  rigid-haecceity-disjunctions: Each relation sending an extension to all its transported images is admitted.
-  codomain-intensions: The terminal domains and the root's row profiles are full.
+  sigma-apart: The construction does not mention Σ.
+  irreversible-arrow: A world reached by an entrance sees only itself, a terminal, at which the
+    actual-world proposition is false.
   relationally-epic-arrows: The category is thin and each terminal has only its identity as an outgoing arrow.
   trivial-isomorphisms-everywhere: Every nonidentity arrow goes from the root to a terminal.
   boundedly-many-individuals: The two sizes of individual domain are one and two.
@@ -54,7 +64,7 @@ arguments:
     every terminal. The ordinal benchmark is finite. Every infinite carrier
     therefore contains a countably infinite power-closed subset above the
     benchmark: all smaller subsets and their powers are finite and all
-    required graphs are current rows. Every revised-small algebra is finite.
+    required graphs are actual extensions. Every revised-small algebra is finite.
     For an algebra with $k$ atoms choose $k$ arrows. Their powerset is the
     interval below the proposition selecting these arrows.
 - id: different-barcan-sorts
@@ -63,7 +73,7 @@ arguments:
   choice: free
   text: >-
     Each terminal relation is the image of a root relation, by prescribing
-    its row at that particular terminal. At terminal identities Barcan is
-    automatic. At $e$, a root tester with full current row and just the image
+    its extension at that particular terminal. At terminal identities Barcan is
+    automatic. At $e$, a root tester with full actual extension and just the image
     individual at every terminal necessarily holds of each current individual;
     the second individual fails it at each entrance.

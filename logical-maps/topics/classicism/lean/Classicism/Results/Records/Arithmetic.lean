@@ -5,10 +5,10 @@ import Classicism.Results.Records.C5
 /-!
 # Proofs of map records: Arithmetic Necessitism
 
-Records concluding Arithmetic Necessitism, `□I*_σ → Rigid(ℕ_σ) ∧ ∀m n ∈ ℕ_σ. m ≠ n → □ m ≠ n`,
-with the numbers `ℕ_σ` the finite cardinalities at `σ`. Persistence of the numbers is a theorem
-of `C`; inextensibility and necessary distinctness come from `C5`, or from `□`Rigid
-Comprehension and the antecedent `□I*_σ`. The conventions are in `Results/Records.lean`;
+Records concluding Arithmetic Necessitism, `□I*_σ → Rigid(ℕ_σ)`, with the numbers `ℕ_σ` the
+finite cardinalities at `σ`. Persistence of the numbers is a theorem of `C`; inextensibility
+comes from `C5`, or from `□`Rigid Comprehension. (Barton and Goodsell's form adds that distinct
+numbers are necessarily distinct, which `□I*_σ` gives in `C`: `finiteCardinality_nd`.) The conventions are in `Results/Records.lean`;
 helper lemmas are stated unfolded, so that the audits do not read them as records.
 
 Since 25 November 2026 also the two records by which weakly inextensible numbers carry
@@ -36,44 +36,9 @@ theorem finiteCardinality_persistent :
     □ (∀ n : (σ → Prop) → Prop, FiniteCardinality n → □ (FiniteCardinality n)) :=
   nec% (finiteCardinality_box (σ := σ))
 
-/-! ### Necessary distinctness of numbers, from `□I*` -/
-
-/-- `□(𝟎 ≠ Suc k)` for a number `k`, from `□I*`. -/
-theorem zero_ne_suc_box (hI : □ (IStar σ)) (k : (σ → Prop) → Prop) (hk : FiniteCardinality k) :
-    □ (ZeroCard σ ≠ SucCard k) :=
-  modal_K _ _ (modal_K _ _
-    (nec% (fun (h : IStar σ) (hk : FiniteCardinality k) => (h k k hk hk).1)) hI)
-    (finiteCardinality_box k hk)
-
-/-- `□(Suc m = Suc k → m = k)` for numbers `m`, `k`, from `□I*`. -/
-theorem suc_inj_box (hI : □ (IStar σ)) (m k : (σ → Prop) → Prop)
-    (hm : FiniteCardinality m) (hk : FiniteCardinality k) :
-    □ (SucCard m = SucCard k → m = k) :=
-  modal_K _ _ (modal_K _ _ (modal_K _ _
-    (nec% (fun (h : IStar σ) (hm : FiniteCardinality m) (hk : FiniteCardinality k) =>
-      (h m k hm hk).2)) hI) (finiteCardinality_box m hm)) (finiteCardinality_box k hk)
-
-/-- **Distinct numbers are necessarily distinct**, given `□I*`: by induction on `m`, and on
-whether `n` is zero or a successor. Zero differs necessarily from every successor; and if
-`Suc m ≠ Suc k` then `m ≠ k`, so `□ m ≠ k`, and necessarily successor is injective. -/
-theorem finiteCardinality_nd (hI : □ (IStar σ)) (m : (σ → Prop) → Prop)
-    (hm : FiniteCardinality m) :
-    ∀ n : (σ → Prop) → Prop, FiniteCardinality n → m ≠ n → □ (m ≠ n) :=
-  (hm (fun Z => FiniteCardinality Z ∧
-      ∀ n : (σ → Prop) → Prop, FiniteCardinality n → Z ≠ n → □ (Z ≠ n))
-    ⟨⟨finiteCardinality_zero, fun n hn hne =>
-        (finiteCardinality_zero_or_suc n hn).elim (fun e => absurd e.symm hne)
-          fun hk => hk.elim fun k hk => hk.2 ▸ zero_ne_suc_box hI k hk.1⟩,
-     fun Y hY => ⟨finiteCardinality_suc Y hY.1, fun n hn hne =>
-        (finiteCardinality_zero_or_suc n hn).elim
-          (fun e => e ▸ modal_K _ _
-            (nec% (fun (h : ZeroCard σ ≠ SucCard Y) (e : SucCard Y = ZeroCard σ) => h e.symm))
-            (zero_ne_suc_box hI Y hY.1))
-          fun hk => hk.elim fun k hk => hk.2 ▸ modal_K _ _ (modal_K _ _
-            (nec% (fun (h : Y ≠ k) (hs : SucCard Y = SucCard k → Y = k)
-              (e : SucCard Y = SucCard k) => h (hs e)))
-            (hY.2 k hk.1 fun e => hne (hk.2 ▸ congrArg SucCard e)))
-            (suc_inj_box hI Y k hY.1 hk.1)⟩⟩).2
+-- `zero_ne_suc_box`, `suc_inj_box` and `finiteCardinality_nd` (distinct numbers are
+-- necessarily distinct, given `□I*`; Goodsell's Lemma 4) are in `Background/Arithmetic.lean`
+-- since 30 November 2026, where the form `distinctness` of Arithmetic Necessitism uses them.
 
 /-! ### Inextensibility, from Rigid Comprehension -/
 
@@ -106,24 +71,20 @@ end
 /-! ### The records -/
 
 /-- `c5-implies-arithmetic-necessitism`: numbers are persistent in `C`; in `C5` a persistent
-property is inextensible (n. 41), and `ND` holds at the type of numbers. The antecedent
-`□I*_σ` is not used. -/
+property is inextensible (n. 41). The antecedent `□I*_σ` is not used. -/
 theorem c5_implies_arithmetic_necessitism {σ : Type} [Ty σ] :
     NecNecessityOfDistinctness Prop → ArithmeticNecessitism σ := fun hnd _ =>
-  ⟨⟨finiteCardinality_persistent,
-    inextensible_of_persistent_c5 hnd FiniteCardinality finiteCardinality_persistent⟩,
-   fun m n _ _ => nd_of_nd_t (box_elim hnd) m n⟩
+  ⟨finiteCardinality_persistent,
+    inextensible_of_persistent_c5 hnd FiniteCardinality finiteCardinality_persistent⟩
 
 /-- `necessary-rigid-comprehension-implies-arithmetic-necessitism` (Barton and Goodsell,
 Theorem 3, at every type): persistence is a theorem of `C`; inextensibility is the weak
-inextensibility that Rigid Comprehension gives, at every world; and `□I*` gives necessary
-distinctness. -/
+inextensibility that Rigid Comprehension gives, at every world. -/
 theorem necessary_rigid_comprehension_implies_arithmetic_necessitism {σ : Type} [Ty σ] :
     NecRigidComprehension (((σ → Prop) → Prop) → Prop) → ArithmeticNecessitism σ :=
-  fun hrc hI =>
-    ⟨⟨finiteCardinality_persistent,
-      modal_K _ _ (nec% (finiteCardinality_weaklyInextensible_of_rc (σ := σ))) hrc⟩,
-     fun m n hm hn => finiteCardinality_nd hI m hm n hn⟩
+  fun hrc _ =>
+    ⟨finiteCardinality_persistent,
+      modal_K _ _ (nec% (finiteCardinality_weaklyInextensible_of_rc (σ := σ))) hrc⟩
 
 /-! ### Weakly inextensible numbers, and Possible Infinity at `t` (25 November 2026) -/
 
@@ -181,7 +142,7 @@ theorem arithmetic_necessitism_and_necessary_potential_infinity_t_imply_possible
     ArithmeticNecessitism Prop → NecPotentialInfinityT → PossibleInfinityT :=
   fun an hP => possibleInfinity_of_weaklyInextensible
     (weaklyInextensible_of_inextensible
-      (an (modal_K _ _ (nec% (iStar_of_potentialInfinity (σ := Prop))) hP)).1.2)
+      (an (modal_K _ _ (nec% (iStar_of_potentialInfinity (σ := Prop))) hP)).2)
     (box_elim hP)
 
 end Classicism.Proofs

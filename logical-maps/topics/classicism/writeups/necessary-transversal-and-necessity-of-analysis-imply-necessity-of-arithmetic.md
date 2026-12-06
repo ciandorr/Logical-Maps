@@ -1,13 +1,44 @@
 # Necessary Transversal and Necessity of Analysis imply Necessity of Arithmetic
 
-Fix a counting type $\sigma$, let $\nu=(\sigma t)t$ be its Frege-cardinality type and let $\tau=\nu t$. Fix an arithmetical sentence $A$ counted at $\sigma$. Denote by $A^\dagger$ its number-only analytical translation, using the number sort, zero, successor, addition and multiplication of a real number structure. The type $\tau$ and the sentence $A^\dagger$ are independent of the evaluation point.
+Fix a counting type $\sigma$, let $\nu=(\sigma t)t$ and $\tau=\nu t$, and fix
+an arithmetical sentence $A$ at $\sigma$. Let $A^\dagger$ be its translation
+into a first-order analytical sentence that mentions only the numbers, zero,
+successor, sum and product of a real number structure. We show in C that
+Transversal for properties of $\nu$, together with $I_\sigma$, gives a real
+number structure $\mathfrak R$ at $\tau$ with $A\leftrightarrow A^\dagger(\mathfrak R)$.
 
-At any accessible point satisfying the guard $I_\sigma$, its Peano form $I^*_\sigma$ holds by the equivalence in C. Write $N$ for the canonical finite cardinalities counted at $\sigma$. For $n\in N$ use $h_n=\lambda m^\nu.(m=n)$ as a number of type $\tau$. Application at $n$ gives injectivity. Use $h_0$ for zero and pair $h_n$ with $h_{Sn}$ for successor. Pullback by $h$ takes inductive predicates to inductive predicates, so this is a Peano system, including for nonstandard current numbers.
+**Numbers.** Assume $I_\sigma$; then $I^*_\sigma$, by the equivalence in C.
+Write $N$ for the Frege numbers at $\sigma$, and for $n\in N$ let
+$h_n=\lambda m^\nu.\,m=n$ be a number of type $\tau$; applying $h_n$ to $n$
+shows that distinct numbers have distinct haecceities. The zero is $h_0$, and
+$h_n$ has successor $h_{Sn}$. Pulling back along $n\mapsto h_n$ takes inductive
+properties to inductive properties, so this is a Peano system.
 
-At this point necessary Transversal provides a representative for each class of coextensive properties on $\nu$. Use as reals the selected properties whose current extensions are contained in $N$. Put $h_n$ in the membership relation to a selected real $x$ just when $xn$. Two such reals with the same members agree everywhere and their selection gives identity. For any admitted property $Y$ of elements of type $\tau$, the representative of $\lambda n.(Nn\land Y(h_n))$ shows fullness. This is a real number structure at $\tau$. [Local construction](analytic-necessitism-and-transversal-imply-arithmetic-necessitism.html) · [Peano and real structures](../index.html#background/arithmetic)
+**Reals.** Transversal provides a representative of each class of coextensive
+properties of $\nu$. Take as reals the representatives that hold only of
+members of $N$, and let $h_n$ be a member of such a real $x$ just when $xn$.
+Two reals with the same members are coextensive, and as both are
+representatives they are identical. For fullness, given a property $Y$ of type
+$\tau t$, the representative of $\lambda n.\,Nn\land Y(h_n)$ is a real with
+exactly the members $h_n$ with $Y(h_n)$. So this is a real number structure at
+$\tau$.
+[Local construction](analytic-necessitism-and-transversal-imply-arithmetic-necessitism.html) ·
+[Peano and real structures](../index.html#background/arithmetic)
 
-Under the bijection $n\mapsto h_n$, comparison with zero and successor is immediate. Addition corresponds because both graphs satisfy the same recursion, with uniqueness by Peano induction on the second argument. Multiplication corresponds by its recursion using addition. Equivalently the inductive relations defining the graphs pull back and push forward along the bijection by lambda abstraction. All number-sorted terms denote numbers. Induction on the remaining syntax, including bounded number quantification by surjectivity of the bijection, now identifies the truth of $A$ with that of $A^\dagger$ in this structure.
+**Translation.** The bijection $n\mapsto h_n$ preserves zero and successor.
+It preserves sum because both sum relations satisfy the same recursion, which
+by Peano induction on the second argument has a unique solution; and it
+preserves product likewise, by the recursion through sum. Equivalently, the
+inductive definitions of these relations pull back and push forward along the
+bijection. The terms of $A$ are built from number variables, zero and successor, and the bijection is
+onto, so the quantifiers over numbers correspond too. By induction on formulas,
+$A\leftrightarrow A^\dagger(\mathfrak R)$.
 
-At the designated point apply Necessity of Analysis to $A^\dagger$ at $\tau$. Either it holds in every real number structure at all accessible points, or its negation does. At each accessible point satisfying $I_\sigma$ the structure just constructed transfers that same sign to $A$. Thus $\Box(I_\sigma\to A)\lor\Box(I_\sigma\to\neg A)$. Vary $A$ and $\sigma$ to obtain the full schema.
+**Conclusion.** By the Necessity of Analysis at $\tau$, either necessarily every
+real number structure at $\tau$ satisfies $A^\dagger$, or necessarily every one
+satisfies $\neg A^\dagger$. Since Transversal is necessary, the construction
+shows that necessarily, if $I_\sigma$ then $A$ agrees with $A^\dagger$ in some
+real number structure at $\tau$. So $\Box(I_\sigma\to A)\lor\Box(I_\sigma\to\neg A)$.
+Varying $A$ and $\sigma$ gives the full schema.
 
 OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026. Two additional GPT-6 agents independently checked the ordinary argument.

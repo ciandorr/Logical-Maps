@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Two independent OpenAI Codex (GPT-6) reviews of the joins, strong atoms, gluing and comprehension counterexamples, 27 November 2026
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - Claude Fable 5.1 at Cian Dorr's direction, the old-and-new individuals model, 6 October 2026, with the corrected inextensibility argument by Claude Opus 5.5.
 - Integer-stage translation and free-word gluing in the integer-stages-paired-individuals-glued-constants construction; single-new-individual joins in the upper-point model.
@@ -21,19 +21,49 @@ references:
   role: background
   locator: Definitions 15–18 and Proposition 20
   note: Source pinning and target equivariance in symmetric action models.
-definition: >-
-  Stage $n\in\mathbb Z$ has a coordinate for each integer, each with an
-  ordinary pool of size $\kappa^+$, where $\kappa\ge2^{\aleph_0}$, and one extra marked point exactly at
-  coordinates $i\le n$. Individuals form the disjoint union. Local arrows
-  are injections into unmarked targets, injections into the ordinary part
-  of marked targets, and marker-preserving permutations between marked
-  ends. Compose coordinatewise and append free words. Relations have source
-  pins of size at most $\kappa$ and are equivariant under independent target
-  coordinate permutations fixing the markers. Interpret one proposition
-  name by final-word gluing at stage zero.
+# Moved 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr) into the group integer-stages, formed from
+# paired-integer-stages and integer-stages-with-new-markers; its settings were renamed to the new parameters.
+group: integer-stages
+settings:
+  coordinates: marker-per-coordinate
+  individuals: points
+  arrows: injections
+  words: free-words
+  pins: kappa
+  equivariance: target-symmetries
+  sigma: glued-name
+purpose: >-
+  Combines the stage translations of [[symmetric-integer-paired-stages]] with the single new
+  individual of [[one-new-individual-upper-point]] and [[symmetric-old-new-individuals]]: Logical
+  Necessity, necessary Strong Actuality, Boolean completeness, Atomicity and Rigid Power hold, while
+  a weakly rigid property loses weak inextensibility after one entrance, refuting Tame Rigidity and
+  Inextensible Comprehension.
+# Joined the group integer-stages-with-new-markers on 1 December 2026 (Claude Opus 5.5, prompted by
+# Cian Dorr); its definition is the group's at these settings.
+meets:
+  pure-reduct-top-recorded: >-
+    Recorded as injective-integer-stages-top by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.
 arguments:
+# Kept on 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr) from the pure-reduct argument of
+# injective-integer-stages-top, now this member's variant at `sigma: top`, restricted to the verdicts the variant would
+# otherwise lack: this member has them, but derives them from verdicts on the signature schemata, which
+# do not carry over. The record's other pure-reduct verdicts were dropped, being this member's.
+- id: pure-reduct
+  when: {sigma: top}
+  holds: [no-pure-contingency-r]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  text: >-
+    Simultaneous translation of stages and coordinate labels identifies the pure structures at every point.
+    All the listed verdicts concern pure formulas on their unchanged domains and arrow actions. In particular
+    the onto-range representatives still lift rigid subrelations, while admitting one new marker refutes
+    inextensibility and Tame Rigidity.
+# Split on 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): the last sentence of modal-and-boolean,
+# its argument for Logical Necessity, which uses the glued name, became the argument logical-necessity, gated to
+# the member's interpretation, so that the variant at `sigma: top` keeps the two pure verdicts. Texts unchanged.
 - id: modal-and-boolean
-  holds: [logical-necessity-r, necessary-strong-actuality, necessary-boolean-completeness-r]
+  holds: [necessary-strong-actuality, necessary-boolean-completeness-r]
   choice: uses
   writeup: injective-integer-stages
   text: >-
@@ -41,8 +71,14 @@ arguments:
     word and target is a scalar atom; the kind preserving every current marker
     becomes one return kind or bottom. For each kind choose a representative
     bijective onto each local permitted range. Conjugating symmetries along
-    it preserves the source markers, so unions of representative rows of any
+    it preserves the source markers, so unions of representative extensions of any
     current family have one common pin and give its least upper bound.
+- id: logical-necessity
+  when: {sigma: glued-name}
+  holds: [logical-necessity-r]
+  choice: uses
+  writeup: injective-integer-stages
+  text: >-
     Translation identifies the pure theories and disjoint final words
     realize the witnesses for the proposition name.
 - id: comprehension-and-tameness
@@ -63,7 +99,7 @@ arguments:
   choice: free
   writeup: injective-integer-stages
   text: >-
-    The standard numeral denotations give an admitted inductive row at
+    The standard numeral denotations give an admitted inductive extension at
     each target and type. Each stage has infinite individual and proposition
     carriers. At Peano types the arithmetic is standard, with exactly the
     images of the same necessarily distinct numerals under the necessary
@@ -73,7 +109,7 @@ arguments:
   choice: uses
   writeup: injective-integer-stages
   text: >-
-    Each positive row can be restricted to one orbit of a tuple and its
+    Each positive extension can be restricted to one orbit of a tuple and its
     marked source preimages, an atom by interpolation on joint pins.
     Supports of a current tuple set are closed under intersection, giving
     an equivariant representative for every coextension class. For a
@@ -87,14 +123,14 @@ arguments:
   writeup: injective-integer-stage-rigid-power
   text: >-
     At an arrow bijective onto the ranges permitted by its kind, every weakly
-    rigid relation has as its row the direct image of its current extension.
-    A symmetry-supported subset of the current extension of a fully rigid
-    relation again gives a fully rigid relation when defined by these rows.
+    rigid relation has as its extension the direct image of its actual extension.
+    A symmetry-supported subset of the actual extension of a fully rigid
+    relation again gives a fully rigid relation when defined by these extensions.
     For two successive representatives, their composite differs from an
     onto-range representative on the left by an injection of the ordinary
     pools fixing the combined parameter pin and all target markers. This
     injection acts by local interpolation with symmetries. Full rigidity
-    makes it surjective on the larger representative row, whence it is
+    makes it surjective on the larger representative extension, whence it is
     also surjective on the supported subset. A future rigid subrelation
     therefore lifts by taking its inverse image within the current bound
     at a representative. The proof applies at every stage.
@@ -109,3 +145,18 @@ arguments:
     symmetries. Word events provide real codes; arbitrary current graphs on
     these and the pure ordinal thresholds are admitted. The resulting small
     complete atomless algebra cannot occur in an atomic scalar interval.
+# Moved on 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr) from injective-integer-stages-top, now this
+# member's variant at `sigma: top`, where it had the id ordinal-benchmark-and-scalar-intervals. That record's
+# other argument listed only verdicts of this member and was dropped.
+- id: ordinal-benchmark-and-scalar-intervals-top
+  when: {sigma: top}
+  fails: [forcing-possibilism]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  writeup: countable-bases-and-mathematical-possibilism
+  text: >-
+    The word events and pure ordinal thresholds are invariant under every
+    stage symmetry, admitting all the current comparisons for the small
+    Cantor algebra. Every scalar is a union of injection kinds, so its
+    nonzero interval contains an atom.

@@ -26,7 +26,7 @@ $(U,V)$, at $1$ and at $k$, and $k\cdot(U,V)=(V,V)$.
 **The entrance $r$.** It has only its identity, and arrows $h_n:r\to s$ ($n\in\mathbb N$) and
 $b:r\to s$, with $k\circ h_n=b$ and $k\circ b=b$. An entity of relational type at $r$ is:
 
-- an arbitrary current extension, together with
+- an arbitrary actual extension, together with
 - target entities $d_n$ (its transports along the $h_n$) and $d_\infty$ (along $b$),
 
 subject to
@@ -41,7 +41,7 @@ Evaluation point: $1_r$. The constants of Σ denote top elements.
 
 ## A model of C
 
-Current extensions are unrestricted, and logical constants have constant target parts. So,
+Actual extensions are unrestricted, and logical constants have constant target parts. So,
 as in the stationary entrance, it is enough to check the target parts of a term with
 parameters.
 
@@ -63,7 +63,7 @@ At $r$, at every relational type, two kinds of singleton are admitted:
 
 **Every nonzero entity at $r$ contains one of them.** Consider where it is nonempty:
 
-- in its current extension, or at an exceptional $h_n$: immediate;
+- in its actual extension, or at an exceptional $h_n$: immediate;
 - in $V$, its extension at $b$: then pick $\bar a\in V$ and an $n$ outside its exceptions, so
   that $\bar a\in U_n$.
 

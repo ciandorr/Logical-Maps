@@ -1,5 +1,5 @@
 id: functional-choice-over-atomic-partial-multiset-sites-two-returns
-name: Functional Choice over atomic sites with two returns
+name: A split root over partial-injection and multiset sites, two returns from one site
 certificate:
   source_id: misc
   produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
@@ -17,5 +17,8 @@ references:
   role: background
   locator: Appendix D, action models.
 group: atomic-partial-injection-and-multiset-returns
-settings: {point: root, returns: two}
+settings: {stages: atomic-multiset, point: root, returns: two}
+purpose: >-
+  Varies [[functional-choice-over-atomic-partial-multiset-sites]] with two returns from the first site, so that the
+  unique true atom at the root fails to be strong (Strong Actuality fails).
 arguments: []

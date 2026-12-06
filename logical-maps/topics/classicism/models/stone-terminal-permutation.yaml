@@ -6,7 +6,7 @@ certificate:
   recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
   checked_by: []
   date: '2026-11-26'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, homogeneous Stone-terminal construction and verification of this variant, 26 November 2026.
 source_names:
@@ -17,7 +17,14 @@ references:
   locator: Appendix D, action models, and Appendix E, coalesced sums.
 group: stone-terminal-roots
 settings:
+  catalogue: representatives
   loops: identity
-  core: permutation
+  terminals: singleton
+  components: permutation
   names: inherited
+definition: >-
+  The old component is the finite-support permutation model on the naturals, as in [[stone-terminal-maximalist]] with this component in place of the signature-definable point.
+purpose: >-
+  Varies [[stone-terminal-maximalist]] to get necessary Tame Rigidity, Rigid Power and Weakly Rigid Power, with
+  necessary Barcan and every atom strong, beside revised Mathematical Possibilism.
 arguments: []

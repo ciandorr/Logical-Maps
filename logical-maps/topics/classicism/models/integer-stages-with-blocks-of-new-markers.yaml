@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Two independent OpenAI Codex (GPT-6) reviews of the support-omission tests, common pins, both sides of the Rigid Power separation and Logical Necessity, 27 November 2026
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - The paired integer-stage word assignment and the single-new-individual test at the injective integer stages.
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, the full fresh block, the common-pin theorem and its rigidity consequence, 27 November 2026.
@@ -19,14 +19,23 @@ references:
   role: background
   locator: Definitions 15–18 and Proposition 20
   note: Source pins and target equivariance in action models.
-definition: >-
-  Stage $n$ has one ordinary pool of size $\kappa^+$ and $\kappa$ fixed
-  markers for each integer $i\le n$. A map is injective, sends ordinary
-  individuals to ordinary ones, and sends each marker to itself or an
-  ordinary individual. Append free words. Relational entities are
-  equivariant under ordinary target permutations and pinned on at most
-  $\kappa$ source points. Interpret one proposition name by suffix gluing,
-  and evaluate at zero.
+# Moved 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr) into the group integer-stages, formed from
+# paired-integer-stages and integer-stages-with-new-markers; its settings were renamed to the new parameters.
+group: integer-stages
+settings:
+  coordinates: marker-blocks
+  individuals: points
+  arrows: injections
+  words: free-words
+  pins: kappa
+  equivariance: target-symmetries
+  sigma: glued-name
+purpose: >-
+  Varies [[injective-integer-stages]] by adding a whole block of markers at each stage to a single
+  ordinary pool. A rigid relation then has one pin for all its current members, so Rigid Power
+  holds while Tame Rigidity and Weakly Rigid Power fail, with Logical Necessity.
+# Joined the group integer-stages-with-new-markers on 1 December 2026 (Claude Opus 5.5, prompted by
+# Cian Dorr); its definition is the group's at these settings.
 arguments:
 - id: common-pin-and-powers
   holds: [necessary-rigid-power-r]
@@ -52,7 +61,7 @@ arguments:
     form a weakly rigid property: any candidate ordinary point outside
     the marked images may be reached while preserving a tester pin.
     At the next stage a fresh marker is missing. Its image reappears on
-    return in that property's row, defeating weak inextensibility.
+    return in that property's extension, defeating weak inextensibility.
     Weakly Rigid Power implies Tame Rigidity.
 - id: stage-and-kind-properties
   holds: [logical-necessity-r, necessary-strong-actuality, necessary-boolean-completeness-r]

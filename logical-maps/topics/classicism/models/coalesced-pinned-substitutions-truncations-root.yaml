@@ -20,17 +20,21 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendix D, pp. 73–78; Appendix E, pp. 80–83
+purpose: >-
+  Shows that Atomlessness with the bridge principles for self-atoms, boxed or not, does not give
+  □Atomlessness.
 group: coalesced-sums
 settings:
   root-arrows: interpretations-and-substitutions
   sigma: construction
   construction: >-
-    As in coalesced-pinned-substitutions-root, with a single component in place of a family complete for
-    C($\Sigma$): the one-object model finite-support-truncations, with object $V$. The root $W_0$ has an
-    arrow $\langle V,I\rangle$ for each interpretation $I$ of $\Sigma^+$ at $V$ and an arrow to itself for
-    each type-preserving map of the constants of $\Sigma^+$. Evaluation point: $W_0$, at its identity
-    arrow. Interpretation of Σ as there. The write-up's argument that the root is a model of C uses only
-    that each component is an action model of C.
+    As in [[coalesced-pinned-substitutions-root]], with a single component in place of a family
+    complete for C($\Sigma$): the one-object model [[finite-support-truncations]], with object
+    $V$. The root $W_0$ has an arrow $\langle V,I\rangle$ for each interpretation $I$ of
+    $\Sigma^+$ at $V$ and an arrow to itself for each type-preserving map of the constants of
+    $\Sigma^+$. Evaluation point: $W_0$, at its identity arrow. Interpretation of Σ as there.
+    The write-up's argument that the root is a model of C uses only that each component is an
+    action model of C.
   domains:
     text: >-
       As in coalesced-pinned-substitutions-root, intensions over the arrows out of $W_0$ pinned down by a
@@ -67,6 +71,7 @@ meets:
     The objects reachable from $W_0$ are $W_0$ and $V$. Actuality fails at $V$, as recorded for
     finite-support-truncations, and at $W_0$, where Atomlessness holds (argument atomlessness), there being
     no atom at all.
+sigma_scope: "any countable Σ"
 arguments:
 - id: atomlessness
   holds:

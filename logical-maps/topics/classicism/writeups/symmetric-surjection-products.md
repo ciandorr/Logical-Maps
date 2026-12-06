@@ -394,7 +394,7 @@ permutations.
    $J_\alpha$, and so do the lifts in BF and Rigid Power.
 2. **Transversal.** Transversal holds necessarily in all four variants. Taking the
    union over all supporting sets gives a canonical representative even when there is
-   no least infinite support. Its rows can be empty off the identity monoid coordinate.
+   no least infinite support. Its extensions can be empty off the identity monoid coordinate.
    [Proof using intersections of two supports](transversals-from-intersecting-supports.html)
 3. **Source.** Astra's note also gives the general criterion: with any monoid factor $K$, BF holds
    iff $K$ is right cancellative. The map records the two instances above.

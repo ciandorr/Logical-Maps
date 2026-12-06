@@ -23,16 +23,59 @@ references:
 - paper: bacon-2020
   role: background
   locator: Appendix A.3
+# Revised 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): made a member of
+# symmetric-surjection-products at `symmetry: classes`; its definition is the group's at these settings. Its
+# arguments logical-necessity and boolean-completeness are renamed logical-necessity-by-lifting and
+# boolean-completeness-within-classes, texts unchanged, as the group has shared arguments with those ids.
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): moved with its group into
+# symmetric-ideally-full, at the frame surjection-product; its own arguments are gated to `individuals:
+# base`, so that its generated one-individual variant inherits only the shared arguments.
+group: symmetric-ideally-full
+settings:
+  frame: surjection-product
+  construction: >-
+    $K$ is the free monoid $W$ of finite words on an alphabet of size $\kappa$, with empty word $\varepsilon$; $U$ is partitioned into $\kappa^+$ classes, each of size $\kappa^+$, and $G$ is the group of
+    automorphisms of the partition, the permutations that map classes onto classes.
+  individuals: base
+  sigma:
+    sigma_scope: "any set-sized Σ"
+    text: >-
+      Interpretation of Σ, fixed for this record, by gluing: individual constants denote distinct
+      individuals (or the only one), and each relational constant glues, along fresh final letters of
+      the word coordinate, chosen interpretations witnessing every satisfiable $\mathcal L(\Sigma)$-sentence
+      (see the write-up).
+meets:
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
+  # independent-pair.
+  independent-pair: >-
+    For distinct letters $x,y,z$, let $p$ and $q$ be the propositions that the word coordinate $k$
+    of an arrow $(k,s)$ ends in $x$, resp. $y$: disjoint, nonempty, symmetric (the symmetries move
+    only $s$), pinned down by $\varnothing$, and depending on that coordinate alone. A composite
+    $j\circ k$ ends in the last letter of $k$'s word when that is nonempty, so along an arrow whose
+    word is the one letter $u$ (other coordinates trivial) a proposition of this kind goes to
+    everything if it asks for $u$ and to $\varnothing$ otherwise. So $k,k'$ with words $y,z$ agree
+    on $p$ ($\varnothing$) and differ on $q$, and $l,l'$ with words $x,z$ agree on $q$ and differ on
+    $p$. Take the surjection coordinates to be the identity.
+  word-glued-sigma:
+    when: {sigma: own}
+    text: This is the interpretation of Σ.
+  right-cancellative-factor: The free monoid is right cancellative.
+  infinite-base: The base $U$ has $\kappa^+$ members.
+  moving-individuals:
+    when: {individuals: base}
+    text: The individuals are the members of $U$, moved by the surjections.
 definition: >-
-  For an infinite cardinal $\kappa\ge |\Sigma|$ take $\kappa^+$ classes of individuals, each
-  of size $\kappa^+$. The arrows at one object are pairs consisting of a free word on
-  $\kappa$ letters and an arbitrary surjection on individuals. Relational profiles are
-  equivariant under left composition with class automorphisms. For fixed word their rows
-  depend on the surjection on a pin of size at most $\kappa$, uniform over words.
-  Assign relational constants by gluing profiles at distinct last letters and individual
-  constants to distinct individuals. Evaluate at the identity.
+  [[symmetric-surjections-free-words-glued]] with individuals $U$, its symmetries cut down to the
+  automorphisms of the class partition of Dorr's rich individual structure, as in
+  [[symmetric-infinite-classes]].
+purpose: >-
+  Built to show that Logical Necessity is compatible with the failure of Transversal at type $e$, together
+  with necessary Boolean Completeness, BF, Tame Rigidity and both rigid powers. It combines the class
+  symmetries of [[symmetric-infinite-classes]], which refute Transversal, with the free-word gluing of
+  [[symmetric-surjections-free-words-glued]].
 arguments:
-- id: modal-comparison-on-permutation-units
+- when: {individuals: base}
+  id: modal-comparison-on-permutation-units
   holds: [necessary-five-implies-nd-necessity]
   fails: [truth-implies-five-necessity]
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
@@ -43,7 +86,8 @@ arguments:
     Quantifying over the entire subgroup of permutation units gives an admitted S5 operator. The guard requiring a live injective
     restriction to the pin, the empty word and, when present, a sufficiently high tag ensures agreement on the pin with a permutation.
     This makes every 5-necessity ND-necessary. An invertible change of the class pattern of two outputs refutes 5-necessity of their original pattern.
-- id: logical-necessity
+- when: {individuals: base, sigma: own}
+  id: logical-necessity-by-lifting
   holds: [logical-necessity-r]
   choice: uses
   writeup: symmetric-infinite-classes-glued-constants
@@ -52,24 +96,27 @@ arguments:
     permutation arrow. Prescribe the individual values of each realizable sentence on its
     own surjection and glue its relational lifts along its own last letter. Each glued
     profile is symmetric and has a pin of size at most $\kappa$.
-- id: transversal
+- when: {individuals: base}
+  id: transversal
   fails: [transversal-r]
   choice: uses
   writeup: symmetric-infinite-classes-glued-constants
   text: >-
-    A classifier with pin $P$ would uniquely select a property $Y$ with current row a
+    A classifier with pin $P$ would uniquely select a property $Y$ with actual extension a
     class $C$ disjoint from $P$. Every automorphism fixing $P$ and preserving $C$ fixes
     $Y$. Use within-class transpositions to move a pin $T$ of $Y$ off itself outside $P$.
     The two pins intersect in another pin, since compatible small partial maps combine
     and extend to surjections. Thus $P$ pins $Y$, while a class swap fixing $P$ moves $C$.
-- id: ordinary-barcan
+- when: {individuals: base}
+  id: ordinary-barcan
   holds: [necessary-barcan-r]
   choice: uses
   writeup: symmetric-infinite-classes-glued-constants
   text: >-
     Each surjection lifts every target pin by distinct preimages. Word transport is onto
-    by extending any profile on its suffix and using empty rows elsewhere.
-- id: boolean-completeness
+    by extending any profile on its suffix and using empty extensions elsewhere.
+- when: {individuals: base}
+  id: boolean-completeness-within-classes
   holds: [necessary-boolean-completeness-r]
   choice: uses
   writeup: symmetric-infinite-classes-glued-constants
@@ -77,7 +124,8 @@ arguments:
     The union of family members over arrows of the same word agreeing on the family pin
     is its join. To compare with any upper bound, within-class permutations fixing the
     family pin move a member's remaining pin off the upper bound's pin.
-- id: rigid-powers
+- when: {individuals: base}
+  id: rigid-powers
   holds: [necessary-tame-rigidity-r, necessary-rigid-power-r, necessary-weakly-rigid-power-r]
   choice: uses
   writeup: symmetric-infinite-classes-glued-constants
@@ -86,7 +134,8 @@ arguments:
     use arbitrary surjections as arrows. Their union-of-images hulls are symmetric for the
     class-automorphism group. Every weakly rigid relation is its direct-image profile and
     every future rigid subrelation can be lifted at an arrow agreeing on the tester's pin.
-- id: atomless-infinite
+- when: {individuals: base}
+  id: atomless-infinite
   holds: [necessary-atomlessness, necessary-axiom-of-infinity-e, necessary-axiom-of-infinity-t]
   choice: free
   writeup: symmetric-infinite-classes-glued-constants
@@ -94,7 +143,8 @@ arguments:
     Split any nonempty support cylinder by whether two fresh individuals are identified.
     The invariant empty-pinned predicate of standard numerals bounds all internal numbers.
     Both individual and proposition domains are infinite.
-- id: choices
+- when: {individuals: base}
+  id: choices
   fails: [relational-choice-r, intensional-choice-r]
   choice: free
   writeup: symmetric-infinite-classes-glued-constants

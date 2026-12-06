@@ -21,46 +21,89 @@ references:
   role: proof
   locator: Appendix D, Definitions D.1–D.3 and Proposition D.4, pp. 73–74
   note: Ideally full action models with the ideal of finite sets are models of C.
-group: finite-support-two-object
-settings: {}
-definition: 'The category has two objects $W_0$ and $V$; its non-identity arrows are $k_u:W_0\to V$, one for
-  each $u\in2^{\mathbb N}$, so $V$ is terminal and every composite is an identity or some $k_u$. The individuals
-  are $\mathbb N$ at $W_0$ and $\{0,1\}$ at $V$, and $k_u$ acts on them as $u$. The domain of propositions
-  at $W_0$ therefore consists of the sets of arrows pinned down by a finite $N\subseteq\mathbb N$: the
-  sets $p$ such that $k_u\in p$ and $u^{\prime}|_N=u|_N$ imply $k_{u^{\prime}}\in p$, that is, $\{1\}$
-  or not together with a clopen subset of Cantor space; at $V$ the domain is $\{\varnothing,\{1_V\}\}$.
-  Evaluation point: $1_{W_0}$. Interpretation of Σ, fixed for this record: every constant of Σ is relational,
-  and each denotes the top element of its type.'
+group: finite-support-one-object
+settings:
+  frame: finite-pins
+  individuals:
+    text: The individuals at each object are its points, moved by the arrows as described.
+  sigma: top
+  category: >-
+    The category has two objects $W_0$ and $V$; its non-identity arrows are $k_u:W_0\to V$, one for
+    each $u\in2^{\mathbb N}$, so $V$ is terminal and every composite is an identity or some $k_u$.
+    The individuals are $\mathbb N$ at $W_0$ and $\{0,1\}$ at $V$, and $k_u$ acts on them as $u$.
+    The domain of propositions at $W_0$ therefore consists of the sets of arrows pinned down by a
+    finite $N\subseteq\mathbb N$: the sets $p$ such that $k_u\in p$ and $u^{\prime}|_N=u|_N$ imply
+    $k_{u^{\prime}}\in p$, that is, $\{1\}$ or not together with a clopen subset of Cantor space; at
+    $V$ the domain is $\{\varnothing,\{1_V\}\}$. Evaluation point: $1_{W_0}$.
+purpose: >-
+  Built to show that Self-Atomicity does not imply Atomicity, even with Actuality, Strong Actuality
+  and BF (type $t$): every nonempty clopen set of Cantor space is a self-atom, but none is an atom.
 meets:
-  boundedly-many-individuals-somewhere: >-
-    The terminal object $V$, reached by every $k_u$, has the two individuals $0$ and $1$, and only its
-    identity leaves it.
-  boundedly-many-propositions-somewhere: >-
-    The terminal object $V$, reached by every $k_u$, has the two propositions $\varnothing$ and
-    $\{1_V\}$, and only its identity leaves it.
-  finitely-many-individuals-somewhere: >-
-    The terminal object $V$, reached by every $k_u$, has the two individuals $0$ and $1$.
-  finitely-many-propositions-somewhere: >-
-    The terminal object $V$, reached by every $k_u$, has the two propositions $\varnothing$ and
-    $\{1_V\}$.
-  extensionally-full: >-
-    At $W_0$ the identity is the only arrow into $W_0$, so an intension with any value at the identity
-    and $\varnothing$ at the $k_u$ is pinned down by $\varnothing$; at $V$ the domain is full.
-  infinitely-many-individuals: >-
-    The individuals at $W_0$ are the natural numbers.
-  codomain-intensions: >-
-    An intension depending only on the codomain is pinned down by $\varnothing$, and the model is
-    ideally full.
-  sigma-top: This is the interpretation the definition fixes.
-  infinitely-many-propositions: The clopen subsets of Cantor space.
-  actual-world-isolated: $\{1_{W_0}\}$ is pinned down by $\varnothing$, since its transport along every
-    $k_u$ is empty, and it entails every truth; no arrow leads back to $W_0$.
-  identity-singletons: $\{1_{W_0}\}$ is pinned down by $\varnothing$, and at $V$ the domain is full.
-  unique-retractions-everywhere: No arrow leads into $W_0$, and $V$ has only its identity.
-  irreversible-arrow: 'Any $k_u$: no arrow leads back to $W_0$.'
-  retracted-arrows-invertible-everywhere: Only identities are retracted.
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
+  # independent-pair.
+  independent-pair: >-
+    $p:=\{k_u:u0=u1=0\}$ and $q:=\{k_u:u0=0,\ u1=1\}$, pinned down by $\{0,1\}$, disjoint. Along
+    $k_u$ a proposition goes to $\{1_V\}$ or $\varnothing$ as it contains $k_u$ or not. With
+    $u:=0,1,0,0,\ldots$, $u':=1,0,0,\ldots$ and $u'':=0,0,0,\ldots$: $k,k':=k_u,k_{u'}$ (neither in
+    $p$, only $k_u$ in $q$) and $l,l':=k_{u''},k_{u'}$ (neither in $q$, only $k_{u''}$ in $p$).
+  boundedly-many-individuals-somewhere:
+    when: {individuals: own}
+    text: >-
+      The terminal object $V$, reached by every $k_u$, has the two individuals $0$ and $1$, and only its
+      identity leaves it.
+  boundedly-many-propositions-somewhere:
+    when: {individuals: own}
+    text: >-
+      The terminal object $V$, reached by every $k_u$, has the two propositions $\varnothing$ and
+      $\{1_V\}$, and only its identity leaves it.
+  finitely-many-individuals-somewhere:
+    when: {individuals: own}
+    text: >-
+      The terminal object $V$, reached by every $k_u$, has the two individuals $0$ and $1$.
+  finitely-many-propositions-somewhere:
+    when: {individuals: own}
+    text: >-
+      The terminal object $V$, reached by every $k_u$, has the two propositions $\varnothing$ and
+      $\{1_V\}$.
+  extensionally-full:
+    when: {individuals: own}
+    text: >-
+      At $W_0$ the identity is the only arrow into $W_0$, so an intension with any value at the identity
+      and $\varnothing$ at the $k_u$ is pinned down by $\varnothing$; at $V$ the domain is full.
+  infinitely-many-individuals:
+    when: {individuals: own}
+    text: >-
+      The individuals at $W_0$ are the natural numbers.
+  codomain-intensions:
+    when: {individuals: own}
+    text: >-
+      An intension depending only on the codomain is pinned down by $\varnothing$, and the model is
+      ideally full.
+  infinitely-many-propositions:
+    when: {individuals: own}
+    text: The clopen subsets of Cantor space.
+  actual-world-isolated:
+    when: {individuals: own}
+    text: $\{1_{W_0}\}$ is pinned down by $\varnothing$, since its transport along every
+      $k_u$ is empty, and it entails every truth; no arrow leads back to $W_0$.
+  identity-singletons:
+    when: {individuals: own}
+    text: $\{1_{W_0}\}$ is pinned down by $\varnothing$, and at $V$ the domain is full.
+  unique-retractions-everywhere:
+    when: {individuals: own}
+    text: No arrow leads into $W_0$, and $V$ has only its identity.
+  irreversible-arrow:
+    when: {individuals: own}
+    text: 'Any $k_u$: no arrow leads back to $W_0$.'
+  retracted-arrows-invertible-everywhere:
+    when: {individuals: own}
+    text: Only identities are retracted.
+  actual-world-pinned: >-
+    The identity is the only arrow from $W_0$ to itself, so its singleton is pinned down by
+    $\varnothing$: pinning compares only arrows with the same codomain.
 arguments:
-- holds:
+- when: {individuals: own}
+  holds:
   - necessary-self-atomicity-r
   - necessary-atoms-are-self-atoms-r
   - necessary-atoms-are-strong-atoms-r
@@ -77,7 +120,8 @@ arguments:
     a nonempty pinned set over a cylinder splits by a further coordinate. So at $W_0$ the atoms are the
     singletons at $1_{W_0}$, which are self-atoms and strong atoms. At $V$ the domain is full with one
     arrow, so all three principles hold there; hence all three are necessary.'
-- fails:
+- when: {individuals: own}
+  fails:
   - atomicity-t
   - self-atoms-are-atoms-t
   by: Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 25 October 2026
@@ -87,7 +131,8 @@ arguments:
     and no atom lies below it: a nonempty pinned subset contains a cylinder, which splits into two nonempty
     cylinders. So Atomicity (type t) fails. The same set is a self-atom that is not an atom, so Self-atoms
     are atoms (type t) fails.'
-- holds:
+- when: {individuals: own}
+  holds:
   - barcan-t
   by: Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 25 October 2026
   date: '2026-10-25'
@@ -95,7 +140,8 @@ arguments:
   text: Each $k_u$ acts surjectively at type $t$, the two propositions at $V$ being the transports of
     $\varnothing$ and of the set of all arrows; so BF (type t) holds at $W_0$ (Classicism, Proposition
     3.24(ii)).
-- fails:
+- when: {individuals: own}
+  fails:
   - distinctness-necessary-t
   - modal-five
   by: Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 25 October 2026
@@ -104,7 +150,8 @@ arguments:
   text: $k_u$ sends both $\varnothing$ and $\{1_{W_0}\}$ to $\varnothing$, so it is not injective at type
     $t$ and ND (type t) fails (Proposition 3.24(i)). And $\Diamond\{1_{W_0}\}$ is true while $\Box\Diamond\{1_{W_0}\}$
     is false, every $k_u$ transporting $\{1_{W_0}\}$ to $\varnothing$; so 5 fails.
-- id: necessity-of-arithmetic
+- when: {individuals: own}
+  id: necessity-of-arithmetic
   holds: [necessity-of-arithmetic]
   choice: free
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
@@ -113,7 +160,8 @@ arguments:
     $V$ is a one-world full model with finitely many entities of every type, so $I_\sigma$ fails at the
     worlds into $V$; $W_0$ is extensionally full with infinitely many individuals and propositions, so
     arithmetic is standard there.
-- id: well-ordering
+- when: {individuals: own}
+  id: well-ordering
   holds: [necessary-well-ordering-r]
   choice: uses
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
@@ -121,7 +169,8 @@ arguments:
   text: >-
     At $W_0$ extensional fullness makes a well-order of the domain at the identity an extension there;
     $V$ is finite and full.
-- id: boolean-completeness-t
+- when: {individuals: own}
+  id: boolean-completeness-t
   fails: [boolean-completeness-t, countable-boolean-completeness-r, forcing-possibilism, pure-b-r]
   choice: free
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr

@@ -1,5 +1,5 @@
 id: hyperfinite-retracts-of-infinite-sites
-name: Hyperfinite retracts of infinite sites
+name: Hyperfinite roots with split returns from infinite objects
 certificate:
   source_id: misc
   produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
@@ -9,7 +9,7 @@ certificate:
   date: '2026-11-27'
   lean: none
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, full split actions at finite roots and their pointed ultraproduct, 27 November 2026.
+- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, full split actions at finite roots and their ultraproduct, 27 November 2026.
 source_names:
 - Codex via Kodsi, 27 Nov
 references:
@@ -19,12 +19,33 @@ references:
 - paper: goodsell-arithmetic-necessary
   role: background
   locator: §4, Definitions 3–5 and 8
-definition: >-
-  In factor k take the product of the cyclic group of order k and a two-object
-  split retraction. The larger object has infinite cyclic endomorphisms together
-  with the zero projecting through the smaller object. The root has k individuals,
-  its larger site has k copies of the natural numbers, and all relational path
-  rows are unrestricted. Take a nonprincipal pointed ultraproduct over k.
+# Joined ultraproducts-and-hyperfinite-models on 2 December 2026 (Claude Opus 5.5, prompted by Cian
+# Dorr). Its definition, formerly its own, now fills the group's slots; the text before the move was:
+#   In factor k take the product of the cyclic group of order k and a two-object
+#   split retraction. The larger object has infinite cyclic endomorphisms together
+#   with the zero projecting through the smaller object. The root has k individuals,
+#   its larger site has k copies of the natural numbers, and all relational path
+#   extensions are unrestricted. Take a nonprincipal ultraproduct over k.
+group: ultraproducts-and-hyperfinite-models
+settings:
+  factors:
+    text: >-
+      For each positive integer $k$, the factor $M_k$ is the full action model on the product of the
+      one-object cyclic group of order $k$ with a two-object split [[loops-and-returns|retraction]]: a root
+      $r$, an object $s$, an entrance $h:r\to s$ and a return $j:s\to r$ with $jh=1_r$, the endomorphisms of
+      $s$ being an infinite cyclic group together with the zero $hj$, which projects through $r$. The root has
+      $k$ individuals, $s$ has $k$ copies of the natural numbers ($h$ adds a zero second coordinate, $j$
+      projects to the first, the zero resets the second, and the cyclic groups act trivially), and all
+      relational extensions are unrestricted; $M_k$ is evaluated at $r$. $U$ is a nonprincipal ultrafilter on the positive integers.
+  assembly: ultraproduct
+  sigma:
+    text: >-
+      Interpretation of Σ: the individual constants denote a common individual preserved by the arrows in
+      both directions, and the relational constants denote top.
+purpose: >-
+  Built so that at individual and at propositional type the Infinity Schema and even the necessary
+  possibility of the Axiom of Infinity hold while the Axiom of Infinity fails, all at one Functional
+  Choice point.
 arguments:
 - id: hyperfinite-here-infinite-there
   holds: [infinity-e, infinity-t, possible-infinity-e, possible-infinity-t, necessary-potential-infinity-e, necessary-potential-infinity-t]
@@ -42,7 +63,7 @@ arguments:
   choice: uses
   writeup: hyperfinite-retracts-of-infinite-sites
   text: >-
-    Pick a whole output for each input. At each path prescribe its output row on
+    Pick a whole output for each input. At each path prescribe its output extension on
     transported inputs and extend arbitrarily. A left inverse gives injectivity
     on the inputs, so all prescriptions agree and yield a selecting operation.
 - id: full-relations
@@ -51,10 +72,10 @@ arguments:
   choice: uses
   writeup: hyperfinite-retracts-of-infinite-sites
   text: >-
-    Unions compute joins. Rigid rows are exactly the direct images of their
+    Unions compute joins. Rigid extensions are exactly the direct images of their
     current members, and taking inverse images within a bound lifts each
     target subrelation. Identity atoms have at most one point after transport.
-    A single entrance atom splits at the larger site. Full rows admit a
+    A single entrance atom splits at the larger site. Full extensions admit a
     target well-order at every path.
 - id: guarded-mathematics
   holds: [arithmetic-necessitism, necessity-of-second-order-analysis]

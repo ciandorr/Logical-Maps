@@ -16,6 +16,10 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendices D and E, action models and intensional extensionality.
-group: principal-entrances-with-generic-returns
-settings: {setting: single}
+group: principal-entrances
+settings: {return: finite-ideal, setting: single}
+purpose: >-
+  Isolated principal entrances with generic returns over the finite ideal, built to combine
+  Boolean Completeness and Weak Rigid Comprehension at the designated point with the failure of
+  Tame Rigidity; Rigid Power still holds there, by the finite-bound lemma.
 arguments: []

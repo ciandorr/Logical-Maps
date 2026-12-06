@@ -24,7 +24,13 @@ references:
   role: background
   locator: Appendix A.3
   note: Gluing interpretations of constants.
-group: free-words-supported-pair-flips
+group: externally-supported-action-models
 settings:
-  alphabet: uncountable
+  frame: free-words
+  details: 'Alphabet: an uncountable alphabet with enough letters for the named instances.'
+purpose: >-
+  Specializes [[free-words-supported-pair-flips]] to an uncountable alphabet, where Intensional Choice fails
+  as well.
+meets:
+  uncountable-alphabet: The alphabet is uncountable.
 arguments: []

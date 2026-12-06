@@ -1,5 +1,5 @@
 id: stitched-countably-closed-collapse
-name: Stitched collapse preserving the reals and changing CH
+name: 'Stitched forcing model: ground-model root with a countably closed collapse at its one other world'
 certificate:
   source_id: barton-goodsell-continuum-contingency
   produced_by: Neil Barton and Zachary Goodsell (the stitching construction and the bare CH-reversing collapse); OpenAI Codex (GPT-6), prompted by Daniel Kodsi (all-type Analytic Necessitism and the verdicts at the type of sets of reals).
@@ -18,27 +18,40 @@ references:
 - paper: barton-goodsell-continuum-contingency
   role: proof
   locator: §7.1, §7.2.5 and §8, Definition 1, Lemmas 15–19 and Theorem 20
-definition: >-
-  Use the two-object stitched forcing construction over a ground model $V$ of ZFC with
-  $2^{\aleph_0}>\aleph_1$. Force with the bare countably closed collapse
-  $\operatorname{Col}(\omega_1,2^{\aleph_0})$. The terminal is the full one-world extensional
-  hierarchy on the naturals in $V[G]$. The individuals at the root are the same naturals.
-  Each root relation has an arbitrary current extension in $V$ and an independent terminal
-  relation definable in $V[G]$ from ground parameters, using the ground codes of the stitching
-  construction. The sole proper arrow reads this terminal coordinate. Evaluate at the root.
-  Use a relational signature with a propositional name, and interpret every name as top.
+purpose: >-
+  Varies [[stitched-ch-reversing]] by dropping the Cohen factor from its collapse: the bare countably
+  closed collapse adds no reals, so Analytic Necessitism holds at every type while CH still changes;
+  necessary Boolean Completeness holds, and the rigid powers fail at the type of sets of reals.
+group: stitched-forcing
+settings:
+  stitch: canonical
+  forcing: >-
+    Here $P$ is the bare countably closed collapse $\operatorname{Col}(\omega_1,2^{\aleph_0})$ of
+    Barton and Goodsell's Theorem 20, whose conditions are the countable partial functions from
+    $\omega_1$ to $(2^{\aleph_0})^V$: the forcing of the second case of [[stitched-ch-reversing]]
+    without its Cohen factor. It adds no countable sequences of ground objects, so no reals, and maps
+    $\omega_1$ onto the old continuum. The signature has a propositional name.
+  universe:
+    text: >-
+      Ground model, fixed for this record: $V$ is a model of ZFC with $2^{\aleph_0}>\aleph_1$, so that
+      $V[G]\models\mathrm{CH}$ while $V\models\neg\mathrm{CH}$.
 meets:
-  sigma-top: Every name denotes top.
-  finitely-many-propositions-everywhere: There are four root propositions and two at the terminal.
-  fewer-propositions-after: The terminal has two propositions and sees only itself.
-  infinitely-many-individuals-everywhere: The individual domain is the naturals at both objects.
-  finite-extension-properties-everywhere: >-
-    Finiteness of an extension and the singletons have ground-definable terminal predicates.
-    Choosing the corresponding ground current rows gives the required root tests.
+  generic-orbit-multiplicity: >-
+    Countably supported range permutations of the collapse act weakly homogeneously, and a common
+    fixed-point-free range permutation at every coordinate sends the generic outside its orbit. A
+    countable collapse condition is coded by a sequence of reals, so the set of conditions injects into
+    the powerset of the ground reals.
+  changes-ch:
+    when: {universe: own}
+    text: CH fails in $V$ and holds in $V[G]$, the collapse mapping $\omega_1$ onto the old continuum.
+  preserves-ch:
+    when: {universe: constructible}
+    text: >-
+      CH holds in $L$, and in $L[G]$, the collapse adding no reals and preserving $\omega_1$.
+sigma_scope: "any Σ all of whose constants are relational, one of them propositional"
 arguments:
 - id: retained-reals
   holds: [analytic-necessitism]
-  fails: [non-contingency-of-ch]
   choice: uses
   writeup: stitched-countably-closed-collapse
   text: >-
@@ -46,14 +59,30 @@ arguments:
     ground-coded continuum of root labels with distinct terminal images. Exact images
     of the natural numbers and reals on these labels give a rigid real number
     structure at both objects, because the forcing adds no reals. The purely
-    propositional types are finite and individuals remain countable. At individual-property
-    type CH is false at the root and true in the extension.
+    propositional types are finite and individuals remain countable.
+  revisions:
+  - date: '2026-12-01'
+    by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+    note: >-
+      Its last sentence, on CH, is now the argument changed-ch, which applies only over a ground where
+      CH fails; this argument applies over every ground.
+- id: changed-ch
+  when: {universe: own}
+  fails: [non-contingency-of-ch]
+  choice: uses
+  writeup: stitched-countably-closed-collapse
+  text: >-
+    At individual-property type CH is false at the root and true in the extension.
+  revisions:
+  - date: '2026-12-01'
+    by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+    note: Split from retained-reals, the text unchanged.
 - id: exact-images-and-unions
   holds: [necessary-rigid-comprehension-r, necessary-boolean-completeness-r, necessary-well-ordering-r]
   choice: uses
   writeup: stitched-countably-closed-collapse
   text: >-
-    For every ground current extension its exact terminal image is ground-definable.
+    For every ground actual extension its exact terminal image is ground-definable.
     Pairing the two gives its rigid coextension. Current unions and unions of the
     corresponding terminal values give both coordinates of each requested join.
     Each universe has well-orders of its own carriers.
@@ -75,15 +104,7 @@ arguments:
   text: >-
     Propositions are arbitrary truth bits at the two objects; the root-only bit
     guards every root truth. A self-atom has one root tuple and empty
-    terminal value or empty root row and one definable terminal tuple, and its transport
+    terminal value or empty extension at the root and one definable terminal tuple, and its transport
     is an atom or bottom.
-- id: indistinguishable-generics
-  fails: [atoms-are-self-atoms-r, atoms-are-strong-atoms-r]
-  choice: uses
-  writeup: stitched-forcing-generic-orbits
-  text: >-
-    Countably supported coordinate permutations of the collapse act weakly
-    homogeneously. A common range derangement at every coordinate sends the
-    generic to a different orbit. The root predicate for the orbits generating
-    this extension has no definable proper nonempty terminal subpredicate,
-    yet its terminal extension splits.
+# indistinguishable-generics (fails atoms-are-self-atoms-r, atoms-are-strong-atoms-r): merged on
+# 1 December 2026 into the group's shared argument generic-orbit-atom, which this record meets.

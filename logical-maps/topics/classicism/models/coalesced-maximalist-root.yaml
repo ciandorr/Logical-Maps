@@ -16,6 +16,9 @@ references:
 - paper: bacon-dorr-classicism
   role: proof
   locator: Theorem 3.26, §§3.6, pp. 62–64; Appendix E, pp. 80–83; §2.6, p. 41
+purpose: >-
+  Bacon and Dorr's coalesced sum of a family complete for C (Theorem 3.26): every pure sentence
+  consistent with C is possible at the root, giving Maximalism.
 group: coalesced-sums
 settings:
   root-arrows: distinguished
@@ -29,6 +32,7 @@ meets:
     fullest.
   complete-components: The source action models are a set complete for C.
   free-root-component: The root domains are as full as compatibility allows.
+sigma_scope: "any Σ"
 arguments:
 - holds:
   - distinctness-signature-r

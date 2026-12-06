@@ -26,8 +26,12 @@ references:
   locator: Appendix D, pp. 73–79
   note: The ideally-full action models of which this is the symmetric variant, and the failures of Boolean
     Completeness that symmetry blocks.
+purpose: >-
+  The headline separation of Dorr's draft: Boolean Completeness at every relational type while
+  Rigid Comprehension and Actuality fail.
 group: symmetric-ideally-full
 settings:
+  frame: finite-pins
   construction: A symmetric ideally-full intensional action model over one object, the set of natural
     numbers. Its arrows are all the surjections of that set, and its symmetry group is all the permutations.
     A relational domain holds exactly the intensions that are symmetric, meaning indifferent to relabelling
@@ -36,6 +40,16 @@ settings:
   individuals: base
   sigma: top
 meets:
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
+  # independent-pair.
+  independent-pair: >-
+    For four points $a,b,c,d$: $p:=\{h:ha=hb=hc\ne hd\}$ and $q:=\{h:ha=hc=hd\ne hb\}$, among the
+    arrows out of the evaluation object, are symmetric (a symmetry is injective), pinned down by
+    $\{a,b,c,d\}$, and disjoint. With $k:=l:=1$, $k':=\sigma$ exchanging $a,b$ and $l':=\tau$
+    exchanging $c,d$: $j\circ\sigma\in p$ iff $j\in p$, so $\sigma\cdot p=p$, while
+    $h\circ\sigma\notin q$ for $h\in q$, so $\sigma\cdot q\ne q$; likewise $\tau\cdot q=q$ and
+    $\tau\cdot p\ne p$. Surjections with either pattern exist, and $\sigma,\tau$ are permutations,
+    so arrows.
   moved-instances: >-
     At type $t$, so with either individuals. Write $C_{u,v}:=\{k : ku=kv\}$, symmetric and pinned down by
     $\{u,v\}$; a symmetry $g$ carries it to $C_{gu,gv}$, and $C_{u,v}=C_{u',v'}$ only if

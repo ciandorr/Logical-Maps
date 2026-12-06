@@ -157,7 +157,7 @@ title: both canonical powers are rigid for a Frege-finite weakly rigid bound
 credit: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
 ---
 Write $\operatorname{Fin}(A)$ for the assertion that some Frege finite
-cardinality counts the current extension of $A$. For a weakly rigid
+cardinality counts the actual extension of $A$. For a weakly rigid
 $F^{\sigma t}$ with $\operatorname{Fin}(F)$, C proves
 $\Box\operatorname{Fin}(F)$ and the identity and rigidity of its two canonical
 power predicates
@@ -169,7 +169,7 @@ This includes nonstandard finite counts. For a finite argument tuple,
 use Frege finiteness of its tuple codes as explained below.
 
 *Finite rigid representatives.* Every internally finite predicate $A$ has a
-rigid predicate with the same current extension. Induct on a number $n$
+rigid predicate with the same actual extension. Induct on a number $n$
 counting $A$, universally over $A$. At zero use bottom. At a successor
 remove the witnessing member $a$, apply induction, then adjoin the rigid
 haecceity of $a$. A binary union of rigid predicates is rigid: persistence
@@ -177,7 +177,7 @@ distributes over the union, and at any point a test necessary on the members
 of the union is necessary on the members of each constituent. By
 [[coextensive-weakly-rigid-identical]] the representative is unique and a
 weakly rigid $A$ already equals it. A subproperty of an internally finite
-current extension is internally finite, by the same induction: delete the
+actual extension is internally finite, by the same induction: delete the
 chosen $a$ from the subset if it occurs, and use cardinal addition to
 restore it. These assertions concern actual coextension and Frege
 counting. They use neither BF nor a choice operation selecting the
@@ -192,7 +192,7 @@ rigid representative $G$ of $F$ with $a$ removed from its *current*
 extension. Coextensive predicates have the same finite counts, so the
 induction hypothesis gives $\Box\operatorname{Fin}(G)$ and rigidity of
 $P(G)$. The two weakly rigid predicates $F$ and $G\lor H_a$ have the same
-current extension, hence $F=G\lor H_a$ as intensions. At each future
+actual extension, hence $F=G\lor H_a$ as intensions. At each future
 point adjoining its transported $a$ to the finite extension of $G$
 either leaves that extension intact or adds one member. Thus
 $\Box\operatorname{Fin}(F)$.
@@ -202,7 +202,7 @@ subrelation of $F$. If $Xa$ is false there, then $X$ is currently
 contained in $G$. Since $G$ is persistent, weak inextensibility of $X$
 gives $X\le G$. If $Xa$ is true, $X\land G$ at this point is a subproperty
 of the internally finite $G$. Let $Y$ be a rigid representative of its
-current extension. Then $Y\le X,G$ by weak inextensibility of $Y$ and
+actual extension. Then $Y\le X,G$ by weak inextensibility of $Y$ and
 persistence of $X,G$. The rigid predicates $X$ and $Y\lor H_a$ are
 currently coextensive, hence identical. Conversely every rigid
 $Y\le G$ and every $Y\lor H_a$ of this form are rigid and below $F$.
@@ -271,7 +271,7 @@ internally on $n$ with (1) generalized over **all** current testers
 $W$ satisfying its hypothesis; $F$ is a fixed parameter. The Frege
 induction predicate is an admitted lambda term, including the tester
 quantifier and its conditional hypothesis. Numberhood persists.
-At zero, a weakly rigid relation with empty current extension is
+At zero, a weakly rigid relation with empty actual extension is
 bottom by weak inextensibility. Bottom is a current member of $L_F$.
 
 For the successor, fix such a tester $W$. For every current $a$ in

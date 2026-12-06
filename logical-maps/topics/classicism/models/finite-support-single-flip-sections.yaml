@@ -22,49 +22,92 @@ references:
   role: background
   locator: Appendix D, pp. 73–74
   note: The ideally full finitely pinned action models over a category of sets.
-group: finite-support-two-object
-settings: {}
-definition: An ideally full finitely pinned action model over a two-object category,. $W_0$ has individuals
-  $\mathbb N$ and $W_1$ has individuals $\mathbb N\times\{0,1\}$. Let $f_*(n):=(n,0)$, and let $f_k$ agree
-  with $f_*$ except that $f_k(k)=(k,1)$. The arrows are the identity of $W_0$ (the only arrow $W_0\to W_0$);
-  the sections $f_j$, $j\in\{*\}\cup\mathbb N$, from $W_0$ to $W_1$; the projection $\pi(n,i)=n$ from $W_1$
-  to $W_0$; and the identity of $W_1$ with the retractions $e_j:=f_j\circ\pi$ from $W_1$ to itself. They
-  compose by $\pi\circ f_j=1$, $e_i\circ f_j=f_i$, $e_i\circ e_j=e_i$ and $\pi\circ e_j=\pi$. The evaluation
-  point is the identity of $W_0$.
+group: finite-support-one-object
+settings:
+  frame: finite-pins
+  individuals:
+    text: The individuals at each object are its points, moved by the arrows as described.
+  sigma: top
+  category: >-
+    An ideally full finitely pinned action model over a two-object category. $W_0$ has individuals
+    $\mathbb N$ and $W_1$ has individuals $\mathbb N\times\{0,1\}$. Let $f_*(n):=(n,0)$, and let
+    $f_k$ agree with $f_*$ except that $f_k(k)=(k,1)$. The arrows are the identity of $W_0$ (the
+    only arrow $W_0\to W_0$); the sections $f_j$, $j\in\{*\}\cup\mathbb N$, from $W_0$ to $W_1$; the
+    projection $\pi(n,i)=n$ from $W_1$ to $W_0$; and the identity of $W_1$ with the retractions
+    $e_j:=f_j\circ\pi$ from $W_1$ to itself. They compose by $\pi\circ f_j=1$, $e_i\circ f_j=f_i$,
+    $e_i\circ e_j=e_i$ and $\pi\circ e_j=\pi$. The evaluation point is the identity of $W_0$. These
+    are the sections of [[finite-support-sections-and-projection]] that flip at most one point.
+purpose: >-
+  Restricting the sections of [[finite-support-sections-and-projection]] makes the propositional
+  algebra at $W_0$ atomic while [[boolean-completeness-t]] still fails: with current ND and □Strong
+  Actuality, it separates [[atomicity-t]] from Boolean Completeness at type $t$.
 meets:
-  infinitely-many-individuals-everywhere: >-
-    The individuals are $\mathbb N$ at $W_0$ and $\mathbb N\times\{0,1\}$ at $W_1$.
-  extensionally-full: >-
-    At $W_0$ the identity is the only arrow into $W_0$, so an intension with any value at the identity and
-    $\varnothing$ at the sections is pinned down by $\varnothing$; at $W_1$ no $e_j$ agrees with the identity
-    on a fibre $\{(n,0),(n,1)\}$ of $\pi$, as $e_j$ collapses it, so the same holds with that fibre as pin.
-  infinitely-many-individuals: The individuals at $W_0$ are the natural numbers.
-  infinitely-many-propositions: The propositions $\{f_k\}$, each pinned down by $\{k\}$, are pairwise distinct.
-  infinitely-many-propositions-everywhere: >-
-    At $W_0$ the $\{f_k\}$; at $W_1$ the $\{e_k\}$, pinned down by $\{(k,0)\}$, since $e_j(k,0)=f_j(k)$ is
-    $(k,1)$ just when $j=k$, and the identity fixes $(k,0)$.
-  full-continuum-everywhere: >-
-    The domains contain every intension whose value depends only on the arrow's codomain, and there are
-    infinitely many propositions at $W_0$ and at $W_1$. So the intensions of type $tt$ with value an
-    arbitrary set of propositions at each codomain are continuum many, and every set of tuples of them is
-    the extension at the object of the intension, again depending only on the codomain, whose value at an
-    arrow is the set of the tuples' transports along it.
-  finitely-pinned-domains: >-
-    Ideally full with the ideal of finite sets at both objects: every intension pinned down by a finite set
-    is in the domain, and every entity in a domain is one.
-  codomain-intensions: The model is ideally full at both objects, and an intension whose value at an arrow
-    depends only on the arrow's codomain is pinned down by $\emptyset$ (Appendix D, the remark after
-    Definition D.3).
-  identity-singletons: $\{1_{W_0}\}$ is pinned down by $\emptyset$, the identity being the only arrow from
-    $W_0$ to $W_0$, and $\{1_{W_1}\}$ by $\{(0,0),(0,1)\}$, on which no $e_j$ agrees with the identity.
-  unique-retractions-everywhere: Out of $W_0$, the identity has only itself as retraction and each section
-    $f_j$ only $\pi$, the one arrow back. Out of $W_1$, the identity has only itself; $\pi$ has none, since
-    $f_j\circ\pi=e_j\ne1$; and no $e_j$ has one, since $e_j$ is not injective.
-  finitely-determined-left-inverses: >-
-    The arrows out of $W_0$ are its identity, its own left inverse, and the sections $f_j$, each with the left
-    inverse $\pi$, the same for all of them, so $N=\varnothing$ will do.
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
+  # independent-pair.
+  independent-pair: >-
+    $p:=\{f_0\}$ and $q:=\{f_1\}$, pinned down by $\{0\}$ and $\{1\}$. As $\pi\circ f_j=1$ and
+    $e_i\circ f_j=f_i$, the transport along $f_j$ of a proposition $x\not\ni1$ is $\{e_i:f_i\in
+    x\}$, with $1_{W_1}$ added if $f_j\in x$. So $k,k':=f_1,f_2$ agree on $p$ and differ on $q$, and
+    $l,l':=f_0,f_2$ agree on $q$ and differ on $p$.
+  infinitely-many-individuals-everywhere:
+    when: {individuals: own}
+    text: >-
+      The individuals are $\mathbb N$ at $W_0$ and $\mathbb N\times\{0,1\}$ at $W_1$.
+  extensionally-full:
+    when: {individuals: own}
+    text: >-
+      At $W_0$ the identity is the only arrow into $W_0$, so an intension with any value at the identity and
+      $\varnothing$ at the sections is pinned down by $\varnothing$; at $W_1$ no $e_j$ agrees with the identity
+      on a fibre $\{(n,0),(n,1)\}$ of $\pi$, as $e_j$ collapses it, so the same holds with that fibre as pin.
+  infinitely-many-individuals:
+    when: {individuals: own}
+    text: The individuals at $W_0$ are the natural numbers.
+  infinitely-many-propositions:
+    when: {individuals: own}
+    text: The propositions $\{f_k\}$, each pinned down by $\{k\}$, are pairwise distinct.
+  infinitely-many-propositions-everywhere:
+    when: {individuals: own}
+    text: >-
+      At $W_0$ the $\{f_k\}$; at $W_1$ the $\{e_k\}$, pinned down by $\{(k,0)\}$, since $e_j(k,0)=f_j(k)$ is
+      $(k,1)$ just when $j=k$, and the identity fixes $(k,0)$.
+  full-continuum-everywhere:
+    when: {individuals: own}
+    text: >-
+      The domains contain every intension whose value depends only on the arrow's codomain, and there are
+      infinitely many propositions at $W_0$ and at $W_1$. So the intensions of type $tt$ with value an
+      arbitrary set of propositions at each codomain are continuum many, and every set of tuples of them is
+      the extension at the object of the intension, again depending only on the codomain, whose value at an
+      arrow is the set of the tuples' transports along it.
+  finitely-pinned-domains:
+    when: {individuals: own}
+    text: >-
+      Ideally full with the ideal of finite sets at both objects: every intension pinned down by a finite set
+      is in the domain, and every entity in a domain is one.
+  codomain-intensions:
+    when: {individuals: own}
+    text: The model is ideally full at both objects, and an intension whose value at an arrow
+      depends only on the arrow's codomain is pinned down by $\emptyset$ (Appendix D, the remark after
+      Definition D.3).
+  identity-singletons:
+    when: {individuals: own}
+    text: $\{1_{W_0}\}$ is pinned down by $\emptyset$, the identity being the only arrow from
+      $W_0$ to $W_0$, and $\{1_{W_1}\}$ by $\{(0,0),(0,1)\}$, on which no $e_j$ agrees with the identity.
+  unique-retractions-everywhere:
+    when: {individuals: own}
+    text: Out of $W_0$, the identity has only itself as retraction and each section
+      $f_j$ only $\pi$, the one arrow back. Out of $W_1$, the identity has only itself; $\pi$ has none, since
+      $f_j\circ\pi=e_j\ne1$; and no $e_j$ has one, since $e_j$ is not injective.
+  finitely-determined-left-inverses:
+    when: {individuals: own}
+    text: >-
+      The arrows out of $W_0$ are its identity, its own left inverse, and the sections $f_j$, each with the left
+      inverse $\pi$, the same for all of them, so $N=\varnothing$ will do.
+  actual-world-pinned: >-
+    The identity is the only arrow from $W_0$ to itself, so its singleton is pinned down by
+    $\varnothing$: pinning compares only arrows with the same codomain.
 arguments:
-- id: current-distinctness
+- when: {individuals: own}
+  id: current-distinctness
   holds: [distinctness-necessary-r]
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
   date: '2026-10-29'
@@ -72,7 +115,8 @@ arguments:
     At every type. Every arrow out of $W_0$ has the left inverse $\pi$, as $\pi\circ f_j=1$, so transport
     along it is injective at every type: $f_j\cdot X=f_j\cdot Y$ gives $X=\pi\cdot f_j\cdot X=\pi\cdot
     f_j\cdot Y=Y$.
-- id: propositional-atomicity
+- when: {individuals: own}
+  id: propositional-atomicity
   holds: [atomicity-t, necessary-atomicity-t]
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
   date: '2026-10-29'
@@ -85,7 +129,8 @@ arguments:
     likewise, $e_*$ agrees with $e_k$ on a finite $S$ for all $k$ outside the finite set $\pi[S]$, so a
     proposition containing $e_*$ contains some $e_k$; and $\{1_{W_1}\}$, $\{\pi\}$ (the one arrow to
     $W_0$) and the $\{e_k\}$ are atoms. So Atomicity at type $t$ holds at both objects.
-- id: even-flips-no-join
+- when: {individuals: own}
+  id: even-flips-no-join
   fails: [boolean-completeness-t]
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
   date: '2026-10-29'
@@ -96,7 +141,8 @@ arguments:
     contains infinitely many sections, so it contains $f_*$ and cofinitely many flips, among them some
     $f_{2m+1}$; removing $\{f_{2m+1}\}$ gives a smaller upper bound. So $X$ has no least upper bound, and
     $\lambda p\, .\,X\neg p$ has no greatest lower bound.
-- id: tail-identity-collapses
+- when: {individuals: own}
+  id: tail-identity-collapses
   fails: [necessary-distinctness-necessary-t]
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
   date: '2026-10-29'
@@ -104,7 +150,8 @@ arguments:
     At $W_1$, $\{1_{W_1}\}$ is a proposition (identity-singletons) distinct from $\bot$, and its transport
     along $\pi$ is $\bot$, since $1_{W_1}$ is not of the form $k\circ\pi$. So ND at type $t$ fails at $W_1$,
     and it is not necessary at $W_0$.
-- id: ordinal-benchmark-and-scalar-intervals
+- when: {individuals: own}
+  id: ordinal-benchmark-and-scalar-intervals
   fails: [forcing-possibilism]
   choice: free
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi

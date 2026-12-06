@@ -1,0 +1,21 @@
+id: independent-pair
+requires: [independent-pair, sigma-independent-pair]
+choice: free
+holds: [independence-signature-r]
+fails: [modal-freedom-signature-r, no-contingency-signature-r]
+by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+date: '2026-12-02'
+text: >-
+  Let $c,d$ denote $p,q$. A closed pure term denotes, relative to an arrow $h$, an entity depending
+  only on $h$'s target (Classicism, §3.5, p. 58), and its denotation relative to $h$ is the transport
+  along $h$ of its denotation at the evaluation point. So for a closed pure term $A$ and arrows $k,k'$
+  out of the evaluation object with a common target, $k\cdot A=k'\cdot A$; and transport commutes
+  with application, $k\cdot(A\,x)=(k\cdot A)(k\cdot x)$. Hence two such arrows that agree on $x$
+  agree on $A$ and on $A\,x$. By (2), $k\cdot q\ne k'\cdot q$ while $k$ and $k'$ agree on $p$, so
+  $q\ne A$ and $q\ne A\,p$ for every closed pure $A$; by (3), likewise $p\ne A$ and $p\ne A\,q$.
+  With $\Sigma=\{c,d\}$ these are all the instances of Independence (signature Σ) ($n\le1$, the
+  constants being distinct), so it holds. Modal Freedom (signature Σ) fails at $P(x):=x$, $Q(y):=y$:
+  $\Diamond c$ and $\Diamond d$ hold since $p$ and $q$ are nonempty, and $\Diamond(c\land d)$ fails
+  since $p\cap q=\varnothing$. No Contingency (signature Σ) fails: if $p$ is true, $c$ is true and
+  not necessary, since $q$ is nonempty and disjoint from $p$; if $p$ is false, $\neg c$ is true and
+  not necessary, since $p$ is nonempty.

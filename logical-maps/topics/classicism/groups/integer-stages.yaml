@@ -1,0 +1,316 @@
+id: integer-stages
+name: Translation-homogeneous integer stages
+# Formed 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr) by merging the groups paired-integer-stages
+# and integer-stages-with-new-markers (both built 1 December 2026 by Claude Opus 5.5, prompted by Cian Dorr,
+# from models recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26–27 November 2026) and adding the
+# standalone models integer-stages-with-compressible-coordinates and integer-stages-with-decreasing-subgroups.
+# What the members share is the method: integer-indexed stages that differ from one to the next at a single
+# coordinate, with the simultaneous translation of stage and coordinate labels as an automorphism, so that a
+# property defined by the change at one stage gives the same verdict at every stage. The old groups' parameters
+# were rearranged into coordinates, individuals, words, arrows, pins, equivariance and sigma, the old value
+# texts kept (with "sites" now "points"); the two standalone models' definitions became prose settings, their
+# cross-references kept. The two shared arguments of paired-integer-stages are gated to the doublet
+# coordinates, where they were proved. No parameter is generated: the top interpretations of the paired and
+# marker members are recorded as models of their own in top-interpretations-of-pure-reducts, and the other
+# settings have not been checked to give models with the shared verdicts.
+about: >-
+  Each member is built on [[core-and-stages|stages]] indexed by the integers, all arrows of which carry a
+  [[words-and-coefficients|coefficient]] acting on points (individuals or an external index) arranged in
+  coordinates, also indexed by the integers. Consecutive stages differ at a single coordinate: a singleton
+  block joins the [[markers-and-doublets|doublets]] of a coordinate, a new [[markers-and-doublets|marker]]
+  or block of markers appears, a coordinate becomes compressible, or a generator drops out of the group
+  whose orbits bound the entities. Shifting stage and coordinate labels together by one is an automorphism
+  of the whole construction, so every stage satisfies the same pure sentences, and a property defined by
+  the change from one stage to the next refutes a principle at every stage at once. Domains are cut down by
+  [[pins-and-supports|pins]] on the coefficients, sometimes with equivariance under the target's symmetries
+  as in [[symmetric-ideally-full|symmetric models]], and most members add [[words-and-coefficients|free
+  words]] to the arrows so that Σ can be [[gluing|glued]] on final-letter sectors.
+
+
+  The members vary the points and what changes at each stage, the coefficients allowed, the size of pins,
+  and whether extensions must be equivariant. The method spreads the two-object separation of two-hat necessity
+  from 5-necessity in [[paired-individuals-two-object]] over integer stages; compare the one-object
+  [[pinned-coefficients-with-free-words|pinned coefficients with free words]], whose arrows are decorated
+  in the same way.
+definition: >-
+  The objects are [[core-and-stages|stages]] indexed by the integers. {{coordinates}} {{individuals}} Every
+  arrow carries a [[words-and-coefficients|coefficient]], relating the points of its source stage to those
+  of its target as follows. {{arrows}} {{words}} At a relational type an entity is a
+  [[tagged-tuples|profile]] assigning to each arrow out of its stage an extension of argument tuples at the
+  arrow's target. {{pins}} {{equivariance}} Transport is precomposition. Evaluate at the identity at stage
+  0.
+
+
+  {{sigma}}
+order:
+- integer-stages-paired-individuals-glued-constants
+- symmetric-integer-paired-stages
+- paired-stages-with-zero-arrows
+- fixed-or-collapsed-pairs
+- truncated-paired-stages
+- injective-integer-stages
+- injective-stages-with-surjections
+- integer-stages-with-blocks-of-new-markers
+- integer-stages-with-compressible-coordinates
+- integer-stages-with-decreasing-subgroups
+parameters:
+  coordinates:
+    text: The points at each stage, arranged in integer-labelled coordinates, and what changes from one stage to the next.
+    values:
+      doublets-and-singletons:
+        text: >-
+          At stage $n$ there is a labelled coordinate for every $i\in\mathbb Z$; each coordinate has
+          $\aleph_1$ ordinary pairs ([[markers-and-doublets|doublets]]) of points and, just when $i\le n$, also
+          a singleton block.
+        label: doublets, gaining singletons
+        brief: ℵ₁ doublets per coordinate, a singleton block added at each stage
+      marker-per-coordinate:
+        text: >-
+          Here $\kappa\ge2^{\aleph_0}$. At stage $n$ the points have a coordinate for each integer $i$: an
+          ordinary pool of size $\kappa^+$, together with one [[markers-and-doublets|marker]] $*_i$ just when
+          $i\le n$. Arrows act coordinatewise: at an unmarked target coordinate by any injection; at a marked
+          one by an injection into the ordinary pool, or, when the source coordinate is also marked, by a
+          permutation fixing the marker. Target symmetries permute each ordinary pool separately.
+        label: one marker per coordinate
+        brief: a pool per integer coordinate, gaining one marker at each stage
+      marker-blocks:
+        text: >-
+          Here $\kappa$ is any infinite cardinal. At stage $n$ the points are one ordinary pool $O$ of size
+          $\kappa^+$ together with the [[markers-and-doublets|markers]] $\{i\in\mathbb Z:i\le n\}\times\kappa$.
+          A source marker maps to itself if present at the target, or to an ordinary individual. Target
+          symmetries are arbitrary permutations of $O$.
+        label: blocks of markers
+        brief: one ordinary pool, gaining a block of κ markers at each stage
+  individuals:
+    text: Whether the points are the individuals, or an external index with a single individual.
+    values:
+      points:
+        text: The points are the individuals, and the coefficient is the arrow's action on them.
+        label: points as individuals
+        brief: the individuals are the points of the coordinates
+      one-individual:
+        text: >-
+          The coordinates are external: the individual domain is a singleton at every stage, and the
+          coefficients act only on the points.
+        label: one individual
+        brief: a single individual; the points are an external index
+  arrows:
+    text: Which coefficients the arrows carry, and any further decoration of the arrows.
+    values:
+      block-maps:
+        text: >-
+          The coefficients are all coordinate-preserving maps sending each block into a block.
+        label: all block maps
+        brief: every coordinate-preserving block-respecting map
+      block-maps-and-zeros:
+        text: >-
+          The ordinary coefficients are all coordinate-preserving block-respecting maps, as in
+          [[integer-stages-paired-individuals-glued-constants]]. In addition there is a two-sided zero
+          coefficient between every pair of stages, also decorated by words, and a relation's extensions on zero
+          arrows are unrestricted.
+        label: block maps and zeros
+        brief: block maps, with isolated two-sided zero arrows whose extensions are unrestricted
+      fix-or-collapse:
+        text: >-
+          A coefficient fixes each ordinary pair pointwise or collapses it to one point, and sends a singleton
+          to any point in its target coordinate.
+        label: fix or collapse
+        brief: each ordinary pair fixed or collapsed; singletons go anywhere
+      truncations:
+        text: >-
+          The pairs of each coordinate are indexed by the countable ordinals. At resolution $\alpha$ the earlier
+          paired points are separate cells and all remaining points in a coordinate form one tail cell.
+          Coefficients preserve the partitions in the nonexpansive sense at every resolution and either fix
+          each ordinary pair pointwise or collapse it. Each arrow also carries a cutoff $\gamma\le\omega_1$; a
+          bounded cutoff requires the coefficient to be constant on each source cell at that resolution, and
+          composition takes the minimum of cutoffs. Extensions at arrows with common target and word depend on the
+          cutoff as well, up to one countable bound.
+        label: nonexpansive truncations
+        brief: fix-or-collapse maps, nonexpansive on ordinal-indexed cells, with cutoffs
+      injections:
+        text: >-
+          An arrow $n\to m$ is an injection of individuals sending ordinary individuals to ordinary ones, such
+          that a marker of the target is the image of nothing but the same marker. There is no further
+          coefficient.
+        label: marker-respecting injections
+        brief: injections of individuals that keep markers or send them into the ordinary pool
+      injections-and-surjections:
+        text: >-
+          An arrow $n\to m$ is an injection of individuals sending ordinary individuals to ordinary ones, such
+          that a marker of the target is the image of nothing but the same marker. Independently, every arrow
+          also carries an arbitrary surjection of an auxiliary set of size $\kappa^+$ onto itself, composed by
+          composition, with full auxiliary target permutation symmetry; pins combine source individuals and
+          auxiliary points, at most $\kappa$ of them. The auxiliary maps act trivially on the individuals.
+        label: injections and auxiliary surjections
+        brief: marker-respecting injections, each arrow also carrying a surjection of an auxiliary set of size κ⁺
+  words:
+    text: Whether the arrows also bear free words.
+    values:
+      free-words:
+        text: >-
+          Each arrow is also decorated by a word of a free monoid ([[words-and-coefficients|free words]]) on an
+          alphabet of $\max(\aleph_0,|\Sigma|)$ letters; composition composes coefficients and concatenates
+          words.
+        label: free words
+        brief: arrows also bear free words
+      none:
+        text: Arrows bear no words; composition composes coefficients.
+        label: no words
+        brief: no words on the arrows
+  pins:
+    text: How the coefficients restrict an entity's extensions, by a pin or (in one member) by a finite orbit.
+    values:
+      countable:
+        text: >-
+          Among ordinary arrows with common target and word, the extension depends only on the images of a countable
+          [[pins-and-supports|pin]] of source points, except as the coefficients above allow.
+        label: countable pins
+        brief: extensions pinned by countably many source points
+      kappa:
+        text: >-
+          The profile is [[pins-and-supports|pinned]] by at most $\kappa$ source points: two arrows with common
+          word and target agreeing on the pin have the same extension.
+        label: pins of size at most κ
+        brief: extensions pinned by at most κ source points
+  equivariance:
+    text: Whether profiles must be equivariant under symmetries of the target.
+    values:
+      none:
+        text: No further condition is imposed on profiles.
+        label: not equivariant
+        brief: no symmetry condition
+      block-automorphisms:
+        text: >-
+          In addition, postcomposing a map with a coordinate-preserving block automorphism must transport its
+          extension by that automorphism.
+        label: equivariant under block automorphisms
+        brief: extensions transported by target block automorphisms
+      target-symmetries:
+        text: >-
+          The profile is equivariant under the target symmetries, which bear the empty word, permute ordinary
+          individuals and fix every marker.
+        label: equivariant under target symmetries
+        brief: extensions transported by the target's permutations of ordinary individuals
+  sigma:
+    text: The signature and its interpretation.
+    generate: true
+    values:
+      glued-name:
+        sigma_scope: "Σ consisting of a single propositional constant"
+        text: >-
+          Σ is a single propositional name, [[gluing|glued]] on private last letters: for each realizable pure
+          matrix a chosen realizing witness is placed on its own final letter.
+        label: glued proposition name
+        brief: one propositional name, glued on last letters
+        requires: [interpretation-not-generated]
+      glued-signature:
+        sigma_scope: "any purely relational Σ"
+        text: >-
+          One propositional name suffices; more generally Σ may be any admitted purely relational signature,
+          with the constants [[gluing|glued]] on private last letters as in the write-up.
+        label: glued relational signature
+        brief: a propositional name or any purely relational signature, glued on last letters
+        requires: [interpretation-not-generated]
+      top:
+        sigma_scope: "Σ consisting of a single propositional constant"
+        text: Σ is one propositional name, denoting top.
+        label: Σ top
+        brief: one propositional name, denoting top
+        requires: [pure-reduct-top-recorded]
+        meets:
+          sigma-top: The sole constant is propositional and denotes top.
+
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): `sigma` is now generated, but only at
+# `top` and only for the members meeting `pure-reduct-top-recorded`, whose pure reducts with the name
+# denoting top were recorded until this date as models of their own in expansions-of-pure-reducts
+# (integer-stages-paired-individuals-glued-constants-top, symmetric-integer-paired-stages-top,
+# paired-stages-with-zero-arrows-top, fixed-or-collapsed-pairs-top and injective-integer-stages-top, now
+# the variants <member>-sigma-top). The glued values require `interpretation-not-generated`, which no
+# member meets, so no member gets a glued variant. The pure part of the construction does not depend on
+# how the name is interpreted, so a top variant is the pure reduct of its member. The value `top` now
+# meets sigma-top, which also gives integer-stages-with-compressible-coordinates the topic's sigma-top
+# arguments. The shared argument logical-necessity is gated to the glued values (paired-stages-with-zero-arrows,
+# whose Σ is its own prose, has a copy of it gated to `sigma: own`), and injective-integer-stages's
+# Logical Necessity sentence is split off as an argument gated to `sigma: glued-name`.
+conditions:
+- id: pure-reduct-top-recorded
+  text: >-
+    The map records this member's pure reduct with its name denoting top, as its variant at `sigma: top`
+    (until 2 December 2026 a model of its own in expansions-of-pure-reducts). Only such members have that
+    variant.
+- id: interpretation-not-generated
+  text: >-
+    Met by no member: a glued interpretation is part of its member's construction, so no member has a
+    variant at another member's glued interpretation.
+arguments:
+- id: logical-necessity
+  when: {coordinates: doublets-and-singletons, sigma: [glued-name, glued-signature]}
+  holds: [logical-necessity-r]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi; merged from the members' texts by Claude Opus 5.5,
+    prompted by Cian Dorr, 1 December 2026
+  date: '2026-11-26'
+  writeup: integer-stages-paired-individuals-glued-constants
+  text: >-
+    Simultaneous translation of the stage and coordinate labels preserves the coefficient
+    restriction, the symmetry condition where imposed, and the cutoffs, and so gives all stages
+    the same pure theory. In the pure model choose one realizing tuple for each realizable pure
+    matrix and type list. Glue the corresponding extensions of the constants on a separate last letter
+    for each tuple of names, on the ordinary extensions and, where there are zero arrows, on the zero
+    extensions; with equivariance imposed, equivariance is preserved separately on each last-letter
+    sector. Each constant uses only countably many different witness pins, whose union pins it;
+    with truncations the countably many cutoff bounds have a bounded supremum. A loop labelled by
+    that letter realizes all of the named assignments simultaneously. This gives the
+    possible-witness direction; pure homogeneity gives the converse.
+- id: modal-separations
+  when: {coordinates: doublets-and-singletons}
+  fails: [five-implies-two-hat-necessity, two-hat-implies-nd-necessity]
+  choice: free
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi; merged from the members' texts by Claude Opus 5.5,
+    prompted by Cian Dorr, 1 December 2026
+  date: '2026-11-26'
+  writeup: integer-stages-paired-individuals-glued-constants
+  text: >-
+    The proposition that coordinate 1 still lacks a singleton fails after the inclusion from
+    stage 0 to 1. Every current truth is distinctness-preservingly possible there: return by
+    sending the new singleton to a fresh pair outside the next test's pin, then collapse that
+    pair back. For 5-necessity use the property of admitting a pin that omits that singleton at
+    targets where it exists. Its universal quantification is exactly the stage proposition. Each
+    current proposition satisfies the property two-hat necessarily, for an arrow undoable on its
+    pin together with the partners at coordinate 1 cannot send that part of the pin onto a
+    singleton. The Barcan formula for 5-necessity gives the claim.
+
+    The proposition that coordinate 0 has a singleton is two-hat necessary. A loop test can demand
+    that the singleton be fixed; at a target lacking it, test both members of the pair containing
+    its image, which a return to the singleton must collapse. Distinctness-preserving necessity
+    fails: send the singleton to a fresh pair outside any given pin and collapse that pair on
+    return. The composite fixes the given pin. Translation repeats both separations at every stage.
+
+    The same returns are available in each setting. Fix-or-collapse coefficients may send a
+    singleton anywhere in its coordinate and collapse a pair. With truncations, tail maps moving
+    the new singleton to a sufficiently late pair and collapsing the tail back are nonexpansive
+    and fix the two countable pins on return. With zero arrows, give both stage propositions and
+    the pin-omission tester full extensions on the zero arrows; an ordinary empty-word guard can only be
+    recovered by ordinary composition, and the 5-Barcan theorem applies to the universal
+    pin-omission tester as an equality of whole proposition entities. With equivariance the
+    pin-omission property is equivariant, a possible return is required to be injective on the
+    original pin and its partners, and the reverse test asks for distinct images of the
+    singleton's replacement doublet.
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §3.5, pp. 58–61; Appendix D, pp. 73–76
+- paper: bounds-of-possibility
+  role: background
+  locator: Appendix D, pp. 400–409
+  note: The hat operation, 5-necessity, and its Barcan formula.
+- paper: dorr-bc-not-rc
+  role: background
+  locator: Definitions 15–18 and Proposition 20
+  note: Source pinning and target equivariance in symmetric action models.
+notes: >-
+  Related models outside the group: [[split-root-before-integer-stages]] puts a split-return root in front
+  of the stages of [[symmetric-integer-paired-stages]]; the [[periodic-integer-entrances|periodic integer
+  entrances]] restrict extensions by finite orbits under integer translations, as
+  [[integer-stages-with-decreasing-subgroups]] does stage by stage; the top interpretations of several
+  members' pure reducts are in [[expansions-of-pure-reducts]].

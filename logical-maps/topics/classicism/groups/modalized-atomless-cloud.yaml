@@ -1,13 +1,28 @@
 id: modalized-atomless-cloud
-name: 'Modalized domains: atomless cloud'
-definition: "{{universe}} {{family}} Take the disjoint union of the nonzero parts of these complete Boolean
-  algebras, with refinement given by their Boolean orders, and adjoin a refinement-isolated root r. The
-  root sees every point and each cloud point sees its refinements. Use the full modalized-domain model
-  of Definitions 2.1–2.10 and 4.1, with constant individual domain ω and literal individual identity.
-  At t use all regular-open propositions; at function types use the full underlying function sets with
-  the partial equivalence relations of Definition 2.2. Quantification uses existing entities at all refinements,
-  as in §2.3. Evaluate at r. Interpret any relational signature constants as top; no signature verdict
-  is recorded."
+name: 'Modalized domains on possibility frames'
+about: >-
+  Bacon's modalized-domain models on possibility frames (Bacon and Claude Opus 5.5, Modalized Domains on
+  Possibility Frames). The points of the frame are those of one or more components, each given by a
+  complete Boolean algebra (its nonzero elements, ordered by refinement) or by another model unravelled
+  into such a frame, together with a new refinement-isolated root that sees every component point.
+  Domains are modalized: each type has one underlying domain, with a partial equivalence relation at
+  each point saying which entities exist there and which are identical there, and quantifiers at a
+  point range over the entities existing there. The points of an algebra's component, its *cloud*,
+  together carry the full Boolean-valued model over that algebra (as in [[full-boolean-valued]]), so
+  the cloud's set theory is that of the forcing extension by the algebra, while the root is built in
+  the ground universe; at a single cloud point every proposition is top or bottom.
+
+
+  The members vary the family of algebras (the Cohen algebra alone, or a representative of every
+  complete Boolean algebra below a singular strong limit), whether a component unravels an
+  [[action-model|action model]] (in [[modalized-cohen-idempotent-sum]], the full model on the
+  idempotent monoid [[full-idempotent-monoid]], summed with the Cohen cloud by the paper's rooted sum, Definition 5.2),
+  and the ground universe (an arbitrary model of ZFC, or Gödel's $L$, given as a generated variant).
+
+definition: >-
+  {{universe}} {{family}} {{assembly}} Interpret any relational signature constants as top; no signature
+  verdict is recorded.
+
 parameters:
   universe:
     text: Ground universe in which the algebras and all typed domains are formed.
@@ -26,12 +41,50 @@ parameters:
         brief: built inside the constructible universe
   family:
     text: A nonempty family of nontrivial complete Boolean algebras, containing an atomless factor.
+  # Added 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr), when modalized-cohen-idempotent-sum
+  # joined: the group's old definition after the family, up to the sentence on Σ, is the value `cloud`,
+  # its text unchanged.
+  assembly:
+    text: How the frame and the domains are assembled from the family, and the evaluation point.
+    values:
+      cloud:
+        text: >-
+          Take the disjoint union of the nonzero parts of these complete Boolean algebras, with
+          refinement given by their Boolean orders, and adjoin a refinement-isolated root r. The root sees
+          every point and each cloud point sees its refinements. Use the full modalized-domain model of
+          Definitions 2.1–2.10 and 4.1, with constant individual domain ω and literal individual identity.
+          At t use all regular-open propositions; at function types use the full underlying function sets
+          with the partial equivalence relations of Definition 2.2. Quantification uses existing entities
+          at all refinements, as in §2.3. Evaluate at r.
+        label: cloud over the family
+        brief: an isolated root over the clouds of the family's algebras, with full domains
+# Revised 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): members ordered as their
+# theorems in the source (Theorem A, then Theorem C); the members' two arguments for the failure of
+# Necessity of Analysis in L, which differed in one sentence, merged into the shared argument
+# necessity-of-analysis-constructible, requiring the new condition cohen-factor, which the shared
+# rigid-rigidity, built on the Cohen component, now requires too.
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): renamed from 'Modalized domains:
+# atomless cloud' and widened to take modalized-cohen-idempotent-sum (Theorem B of the same paper), whose
+# frame sums the Cohen cloud with an unravelled action model: new parameter `assembly`, whose value
+# `cloud` is the old definition's construction. The shared arguments, written for the clouds, apply only
+# at `assembly: cloud`, except necessity-of-analysis-constructible, whose argument (the root built in L,
+# a nonconstructible real forced in the Cohen component) applies as written to the newcomer's variant
+# built in L, which is now generated. Added `about`; members ordered as their theorems in the source.
+order:
+- modalized-cohen-cloud
+- modalized-cohen-idempotent-sum
+- modalized-lottery-cloud
+conditions:
+- id: cohen-factor
+  text: >-
+    The family contains the Cohen algebra $\mathrm{RO}(\mathrm{Fn}(\omega,2))$.
 references:
 - paper: bacon-modalized-domains-2026
   role: proof
   locator: Definitions 2.1–2.10 and 4.1; Theorem 4.4
 arguments:
 - id: relational-choice
+  when: {assembly: cloud}
   holds: [relational-choice-r]
   by: GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 25 October 2026; checked and recorded by Claude Opus
     5.5 (Anthropic), prompted by Cian Dorr
@@ -50,6 +103,7 @@ arguments:
     is closed under $\sim_r$, so it is the extension at $r$ of some $S$ existing at $r$; $S$ is functional
     at $r$ and its pairs bear $U$. This holds whatever the output type, $e$ included.
 - id: self-atoms
+  when: {assembly: cloud}
   holds:
   - necessary-self-atomicity-r
   fails:
@@ -71,7 +125,8 @@ arguments:
     has such a $Y$ below it, so Self-Atomicity holds at every point and every type. Self-atoms are atoms
     (type t) fails at the root: the set of points of an atomless component is a self-atom, and by Theorem
     4.4(d) no atom lies below it.'
-- text: The frame is a world–cloud frame. At transparent cloud points every relation is rigid. At the
+- when: {assembly: cloud}
+  text: The frame is a world–cloud frame. At transparent cloud points every relation is rigid. At the
     isolated root, the check-closure of an actual extension is a coextensive rigid relation (Definition
     3.11 and Theorem 3.12). Thus RC holds at every point, and each boxed instance is valid.
   source:
@@ -82,7 +137,8 @@ arguments:
   holds:
   - necessary-rigid-comprehension-r
   id: rigid-comprehension
-- text: Theorem 3.14 selects witnesses on a maximal antichain of decided cloud pieces and mixes their
+- when: {assembly: cloud}
+  text: Theorem 3.14 selects witnesses on a maximal antichain of decided cloud pieces and mixes their
     identity profiles. At a world, choose one actual witness; the world part and the cloud mixture together
     form a necessarily uniquely instantiated subrelation of the given necessarily instantiated relation.
     Hence IC and its necessitation are valid. The proof uses ZFC.
@@ -94,7 +150,8 @@ arguments:
   holds:
   - necessary-intensional-choice-r
   id: intensional-choice
-- text: 'Lemma 4.3 proves no new entities at any type: at a cloud point x a relation can be cut down to
+- when: {assembly: cloud}
+  text: 'Lemma 4.3 proves no new entities at any type: at a cloud point x a relation can be cut down to
     the regular-open closure of the principal downset of x, yielding an entity existing at the root and
     identical to the original at x. Proposition 3.16 therefore gives BF and □BF at every type. This uses
     the paper’s variable-domain quantifiers, not a fixed-domain meet calculation.'
@@ -106,7 +163,8 @@ arguments:
   holds:
   - necessary-barcan-r
   id: barcan
-- text: The component proposition for an atomless factor is nonzero. At the root, propositional identity
+- when: {assembly: cloud}
+  text: The component proposition for an atomless factor is nonzero. At the root, propositional identity
     is literal and entailment is inclusion, so its lower interval is the atomless factor algebra. It therefore
     has no propositional atom below it.
   source:
@@ -117,7 +175,8 @@ arguments:
   fails:
   - atomicity-t
   id: non-atomicity
-- text: The top proposition S and the cloud S minus {r} are distinct at the root, but identical at every
+- when: {assembly: cloud}
+  text: The top proposition S and the cloud S minus {r} are distinct at the root, but identical at every
     cloud point. They witness failure of ND at type t.
   source:
     paper: bacon-modalized-domains-2026
@@ -128,6 +187,7 @@ arguments:
   - distinctness-necessary-t
   id: distinctness
 - id: axiom-of-infinity-e
+  when: {assembly: cloud}
   holds: [axiom-of-infinity-e]
   choice: free
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
@@ -139,6 +199,7 @@ arguments:
     and is closed under successor, so contains every finite cardinality, none of which holds of $\lambda
     u\,.\,\top$, whose root extension is $\omega$.
 - id: truth-implies-nd-necessity
+  when: {assembly: cloud}
   holds: [necessary-truths-are-nd-necessary]
   choice: free
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
@@ -148,6 +209,8 @@ arguments:
     point sees, so every truth $p$ has $\Box(\Diamond\{r\}\to p)$. At a cloud point the box is idle
     (Lemma 3.9(c)), so with $q:=\top$ the condition is $p$ itself.
 - id: rigid-rigidity
+  when: {assembly: cloud}
+  requires: [cohen-factor]
   fails: [rigid-rigidity-r, rigid-power-r]
   choice: free
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
@@ -163,6 +226,7 @@ arguments:
     every Cohen point, a join of such identities, none containing a Cohen point; but it holds of $c$ on
     the whole Cohen component. The same refutes Rigid Power at $\lambda x\,.\,\top$.
 - id: necessary-axiom-of-infinity-t
+  when: {assembly: cloud}
   fails: [necessary-axiom-of-infinity-t]
   choice: free
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
@@ -174,6 +238,7 @@ arguments:
     (axiom-of-infinity-t-implies-infinity-t), the model being a model of C (Theorem 4.4). The root sees
     every cloud point, so the boxed Axiom fails at the root.
 - id: necessary-potential-infinity-t
+  when: {assembly: cloud}
   fails: [necessary-potential-infinity-t]
   choice: free
   by: Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell
@@ -187,6 +252,7 @@ arguments:
     model being a model of C (Theorem 4.4). The root sees every cloud point, so its necessitation fails
     at the root.
 - id: pure-b
+  when: {assembly: cloud}
   fails: [pure-b-r]
   choice: free
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
@@ -196,6 +262,7 @@ arguments:
     4.6(iv)), which sees only cloud points; so its negation is true at the root and not possible at any
     cloud point.
 - id: analytic-necessitism-finite-cloud-propositions
+  when: {assembly: cloud}
   fails: [analytic-necessitism, second-order-analytic-necessitism]
   choice: uses
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, independently checked by a second GPT-6 agent
@@ -203,9 +270,37 @@ arguments:
   writeup: modalized-cloud-analysis
   text: >-
     The atomless factor has a countable disjoint family of nonzero elements, whose joins
-    give at least continuum many root propositions. All current extensions on their
+    give at least continuum many root propositions. All actual extensions on their
     identity classes are available at the root. At type $t$ these present the usual
     numbers, reals, successor and membership, giving an actual real number structure.
     At every cloud point propositions are internally limited to top and bottom
     (Remark 4.6(iv)), so no real number structure of this type exists there.
     Hence none is necessarily a real number structure. This refutes both principles.
+- id: necessity-of-analysis-constructible
+  when: {universe: constructible}
+  requires: [cohen-factor]
+  fails: [necessity-of-analysis]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, independently checked by a second GPT-6 agent
+  date: '2026-11-26'
+  writeup: modalized-cloud-analysis
+  text: >-
+    The Cohen algebra occurs as a factor (in the lottery it has size below the strong limit $\mu$). The
+    parameter-free analytical sentence that every real is constructible holds at the isolated root
+    built in $L$. The Cohen factor forces a nonconstructible real. At type $et$ there is a real number
+    structure at the root and a forced one in that factor, so neither necessity disjunct holds. In an
+    arbitrary ground universe the verdict depends on its analytical theory.
+  revisions:
+  - date: '2026-12-01'
+    by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+    note: >-
+      Merged from the members' own arguments of the same id, whose texts differed only in their first
+      sentence ("Its one factor is the Cohen algebra." for modalized-cohen-cloud; "The Cohen algebra has
+      size below the strong limit $\mu$ and occurs as a factor." for modalized-lottery-cloud).
+  - date: '2026-12-02'
+    by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+    note: >-
+      Now also applies to the variant of modalized-cohen-idempotent-sum built in $L$: its Cohen component
+      is the full modalized-domain model on the Cohen algebra, and its refinement-isolated root has every
+      $\sim_r$-closed set of root tuples as a root extension (its argument infinity), so the same two real
+      number structures exist and the same sentence separates them. Text unchanged.

@@ -1,0 +1,489 @@
+id: externally-supported-action-models
+name: 'Action models supported under an external group'
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §3.5, pp. 58–61; Appendix D, pp. 73–74; Appendix E, Definition E.2, pp. 80–83
+  note: Action models; the unrestricted root of the S5-component members is attached as in the coalesced
+    sums.
+
+# Formed 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr) by merging the groups
+# supported-s5-components (formed 29 October 2026 by Claude Opus 5.5, prompted by Cian Dorr, from Cian
+# Dorr's reformulation as an action model of GPT-6 Astra's finite-support Boolean-valued construction,
+# prompted by Daniel Kodsi, item 20 of Kodsi's pull request #18) and free-words-supported-pair-flips
+# (OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026), and adding the standalone models
+# absorbing-entrance-swappable-pairs and supported-source-with-two-projections. What the members share is
+# the device: a group acting on the model from outside its category, so that its symmetries change no
+# accessibility, with domains cut down by support under it. The two former groups' parameters became
+# the `frame` values and member prose; their `when: {root: none}` and `when: {alphabet: …}` gates became
+# the conditions component-evaluation, countable-alphabet and uncountable-alphabet; their two shared
+# arguments named `barcan` became component-barcan and suffix-lift-barcan. Texts are unchanged otherwise.
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): profinite-s5-boolean-algebras (OpenAI
+# Codex (GPT-6), prompted by Daniel Kodsi, 26–27 November 2026) merged in as the frame `profinite`: its
+# relations, invariant under an open subgroup of the Cantor group acting on the worlds, are those
+# supported by finitely many bits, so its members are S5 components cut down by finite support under an
+# external group. Its parameters `worlds` and `point` became the members' details and the conditions
+# profinite-stone-worlds, profinite-fixed-point and profinite-regular-point, which gate its shared
+# arguments as the `when`s did; every one of them is also gated to the frame. Its group file was deleted.
+# An about was written, and the definition's links to the Background added.
+about: >-
+  The members restrict the domains of a full action model by [[external-support|support under a group
+  acting from outside the category]]. The group acts on the individuals, and perhaps on the objects and
+  arrows, compatibly with composition and with the arrows' action, so that it changes no accessibility,
+  and so acts on the entities of every type; an entity is admitted when every group element fixing some
+  small set of support points pointwise also fixes it. This is the method of permutation models in set
+  theory, and differs from [[symmetric-ideally-full|symmetry]] in Dorr's sense, where the symmetries are
+  arrows and move the world a tuple is tagged at along with the tuple.
+
+
+  The members fall into three families. In the first, GPT-6 Astra's finite-support Boolean-valued
+  construction as Cian Dorr recast it, the model is one S5 cluster whose worlds the group moves, sometimes
+  with a [[roots-and-entrances|root]] in front; the second, Codex's profinite clusters with one
+  individual, is the special case in which the group is the Cantor group and support means invariance
+  under an open subgroup; in the third, the arrows are free words and the group flips pairs of
+  individuals. Two further two-object members, and the coset cluster with classical
+  [[terminals]], have frames of their own.
+
+definition: >-
+  Each member is a full action model cut down by support under a group $G$ that acts on it from outside
+  its category. $G$ acts on the individuals at each object, and on the objects and arrows (in most
+  members trivially), commuting with composition and with the arrows' action on the individuals; so a
+  symmetry changes no accessibility. $G$ then acts on the entities of the full action model, type by type,
+  commuting with transport. An entity is supported by a set $P$ of support points if every member of $G$
+  that fixes $P$ pointwise fixes it. The domains hold the entities with a small support (finite unless
+  the member says otherwise), the support being required in some members only of an entity's extensions at
+  certain arrows, subject to any further restriction the member gives. Unlike the
+  [[symmetric-ideally-full|symmetric ideally-full models]], where a symmetry $g$ is itself an arrow and
+  sends a tagged tuple $\langle\bar x,h\rangle$ to $\langle g\bar x,g\circ h\rangle$, here a symmetry that
+  fixes the objects moves a tuple without moving the arrow it is tagged at.
+
+
+  {{frame}}
+
+
+  {{details}}
+
+parameters:
+  frame:
+    text: The category and individuals, and the group, support points and domains, as far as they are
+      common to a family of members; or the member's own.
+    values:
+      s5-component:
+        sigma_scope: "any Σ all of whose constants are relational"
+        text: >-
+          Fix a set $W$ of worlds, a set $D$ of individuals, a group $G$ acting on $W$ and on $D$, and a set
+          $X$ of support points on which $G$ acts; the member says what these are. The component is the
+          action model on the category with object set $W$ and exactly one arrow between any two objects,
+          every arrow acting on $D$ as the identity. Transport between its objects is then trivial, so an
+          entity of relational type $\bar\sigma t$ there is a relation $F\subseteq D_{\bar\sigma}\times W$,
+          giving its extension at each world, and the same entities are available at every world. $G$ acts
+          on these relations by $g\cdot F:=\{(g\bar x,gw):(\bar x,w)\in F\}$, its action on the argument
+          entities being defined in the same way by recursion on their types. $F$ is supported by a finite
+          $P\subseteq X$ if $g\cdot F=F$ for every $g$ fixing $P$ pointwise. The component's domains hold
+          the supported relations satisfying the member's further restriction, if any. Identity is genuine
+          identity, transports being bijective. The member says whether an unrestricted [[roots-and-entrances|root]] is attached
+          in front of the component. Every constant of Σ is relational and denotes the top element of its
+          type.
+        label: S5 component
+        brief: one S5 cluster with identity transports, the group moving its worlds
+        meets:
+          sigma-top: This is the interpretation the frame fixes.
+      free-words:
+        sigma_scope: "any Σ whose constants are all relational, save at most one individual constant"
+        text: >-
+          Individuals form $\omega_1$ disjoint pairs. The one-object arrow monoid is a free monoid of
+          words and acts trivially on individuals. Separately let the group of all independent pair
+          flips act on the individuals and fix every word. A relational entity assigns each word an
+          arbitrary extension on admitted tuples, subject to the whole profile having a countable atom support
+          under the flips. Arrow transport is suffix precomposition, commuting with the group. At the
+          empty word interpret the relational constants by gluing chosen tuples of pure witnesses at
+          distinct final letters. Every purely relational signature is allowed, and one individual name
+          can be added. One propositional constant already witnesses the separation; that version works
+          with ordinary finite supports and countably many individual pairs. The member fixes the
+          cardinality of the word alphabet.
+        label: free words, pair flips
+        brief: a free word monoid acting trivially on ω₁ pairs of individuals, flipped by the group
+      profinite:
+        sigma_scope: "any Σ all of whose constants are relational"
+        text: >-
+          One S5 cluster, as in the frame s5-component, with one individual: there is exactly one arrow
+          between any two worlds, transport is the identity at every type, and an entity of relational
+          type is a set of pairs of a world and an argument tuple. The group is the Cantor group
+          $\{0,1\}^{\mathbb N}$, the countable product of two-element groups, with its decreasing open
+          subgroups $H_n$ fixing the first $n$ bits; it acts on the worlds as the member says, and on
+          relations diagonally. A relation is admitted when it is invariant under some open subgroup, that
+          is, under some $H_n$: when it is supported by the first $n$ bits, the support points being the
+          bits, which the group flips. Every constant of Σ is relational and denotes the top element of
+          its type.
+        label: profinite S5 cluster
+        brief: one S5 cluster with one individual; relations invariant under an open subgroup of the Cantor group
+        meets:
+          sigma-top: This is the interpretation the frame fixes.
+  details:
+    text: The member's particulars.
+
+# Revised 3 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): the standalone
+# profinite-cosets-with-finite-stabilizers-and-terminals (OpenAI Codex (GPT-6), prompted by Daniel Kodsi,
+# 27 November 2026) joined with a frame of its own, ordered after the model it extends; the note's
+# pointer to it was dropped.
+# Ordered 2 December 2026: none is from the literature that predates the map. The S5-component models
+# in their former order (Astra's two of 25 October, component before predecessor; the diagonal-tail
+# model of 30 October and the universal model built on it); then the two-object models, Astra's
+# absorbing entrance of 26 October and the two projections of 27 November; then the free-word models
+# of 26 November, the model for any alphabet before its specializations.
+order:
+- supported-boolean-complete-component
+- supported-boolean-complete-predecessor
+- supported-diagonal-tail-permutations
+- universal-actual-diagonal-tails
+- absorbing-entrance-swappable-pairs
+- supported-source-with-two-projections
+- profinite-s5-fixed-world
+- profinite-s5-regular-world
+- profinite-cosets-with-finite-stabilizers
+- profinite-cosets-with-finite-stabilizers-and-terminals
+- free-words-supported-pair-flips
+- countable-words-supported-pair-flips
+- uncountable-words-supported-pair-flips
+
+notes: >-
+  Compare [[pair-shift-with-an-ultrafilter-character]], whose free words carry
+  countably supported profiles under pair flips but whose shift letter moves the pairs and twists the
+  flips, so that the group commutes with the arrows only up to an endomorphism; and
+  [[coalesced-swappable-pairs-root]], whose one-world
+  component is cut down by finite support under swaps of pairs of individuals, as in
+  [[absorbing-entrance-swappable-pairs]].
+
+conditions:
+- id: stone-worlds
+  text: The worlds are the ultrafilters of a Boolean algebra $B$, each fibre of an admitted relation is
+    $\hat b:=\{U:b\in U\}$ for some $b\in B$, and the elements of $B$ are among the support points.
+- id: component-evaluation
+  text: No root is attached, and the evaluation point is a world of the S5 component.
+- id: countable-alphabet
+  text: The word alphabet is countably infinite and the signature countable.
+- id: uncountable-alphabet
+  text: The word alphabet is uncountable, with enough letters for the named instances.
+# From profinite-s5-boolean-algebras' parameters (2 December 2026).
+- id: profinite-stone-worlds
+  text: The worlds are countably many fixed points, one regular orbit of the Cantor group, and the induced
+    Stone spaces of the countable algebras specified in the write-up profinite-s5-boolean-algebras.
+- id: profinite-fixed-point
+  text: The evaluation world is one of the countably many fixed points.
+- id: profinite-regular-point
+  text: The evaluation world is the identity of the regular orbit.
+
+arguments:
+
+- id: component-barcan
+  when: {frame: s5-component}
+  holds: [necessary-barcan-r]
+  choice: free
+  by: GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, for supported-boolean-complete-predecessor; checked and
+    recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, and stated for the group
+  date: '2026-10-29'
+  text: >-
+    At every type. In the component the same entities are available at every world, transport being
+    trivial. With a free root $r$, every component entity is the transport of a root entity, the one with
+    empty actual extension; so what holds necessarily of every root entity holds at every world of every
+    entity there.
+
+- id: component-distinctness
+  when: {frame: s5-component}
+  requires: [component-evaluation]
+  holds: [necessary-distinctness-necessary-r]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-10-29'
+  text: >-
+    At every type. Every arrow acts as the identity and an entity is the same relation at every world, so
+    distinct entities are distinct at every world.
+
+- id: intensional-choice-compactness
+  when: {frame: s5-component}
+  requires: [stone-worlds]
+  holds: [necessary-intensional-choice-r]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-10-29'
+  text: >-
+    At every type. In the component, let $F$ be instantiated at every world, with fibre $\hat c_x$ at $x$.
+    The clopen sets $\hat c_x$ cover the Stone space of $B$, so by compactness finitely many do, those of
+    $x_1,\dots,x_k$, distinct. Let $G$ hold of $x_i$ exactly on $\hat e_i$, where
+    $e_i:=c_{x_i}\wedge\neg\bigvee_{j<i}c_{x_j}$, and of nothing else. Its fibres are in $B$, and it is
+    supported by the supports of the $x_i$ together with the $e_i$, which are support points; so $G$ is
+    admitted, $G\le F$, and at each world exactly one $x_i$ has $G$. With a free root $r$, a root
+    $F=(R,a)$ with $\Box\exists x\,Fx$ has a nonempty actual extension and a component part $a$ as above;
+    pair a singleton $\{x_0\}\subseteq R$ with the $G$ built for $a$. Only finitely many choices are made.
+    So Intensional Choice holds at every world the evaluation point sees, and at $r$.
+
+# From the former group free-words-supported-pair-flips.
+- id: logical-necessity
+  when: {frame: free-words}
+  holds: [logical-necessity-r]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  writeup: free-words-supported-pair-flips
+  text: >-
+    Pure truth is constant across arrows because there is one object. Choose a witness tuple per
+    realizable pure matrix and type list. Assign each instance with distinct matching names a
+    final letter. Stripping that letter realizes their witness tuple simultaneously; the union
+    of countably many atom supports supports each interpreted relational constant.
+- id: rigid-comprehension
+  when: {frame: free-words}
+  holds: [necessary-rigid-comprehension-r]
+  choice: free
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  writeup: free-words-supported-pair-flips
+  text: >-
+    For the actual extension $E$ of a relation, take the profile whose extension at $h$ is the direct
+    image $h[E]$ under componentwise transport. It has the same atom support. At a later word
+    $vh$ its instances are exactly the $v$-images of its instances at $h$. This gives both
+    persistence and inextensibility at every word.
+- id: rigid-power
+  when: {frame: free-words}
+  holds: [necessary-rigid-power-r]
+  choice: free
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  writeup: free-words-supported-pair-flips
+  text: >-
+    Every rigid relation equals the direct-image profile of its actual extension by uniqueness of
+    rigid coextensions. A rigid subrelation with extension $U\subseteq h[E]$ at $h$ lifts to the
+    rigid profile on the supported extension $E\cap h^{-1}[U]$. Its entire transport at $h$ is the
+    original rigid subrelation. Thus the power property itself is generated by direct images.
+- id: suffix-lift-barcan
+  when: {frame: free-words}
+  holds: [necessary-barcan-r]
+  choice: free
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  writeup: free-words-supported-pair-flips
+  text: >-
+    Each transport is onto. The suffix lift of a profile $F$ along $h$ prescribes $F_v$ on
+    words $vh$ and an empty extension elsewhere. Right cancellation makes it well defined and atom
+    support is preserved. Individual transport is identity.
+- id: strong-atoms
+  when: {frame: free-words}
+  holds: [necessary-strong-atomicity-r, necessary-strong-actuality]
+  choice: free
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  writeup: free-words-supported-pair-flips
+  text: >-
+    A singleton tuple at a single word has a countable atom support. Every transport is a
+    singleton of the same form or bottom, hence decides every subrelation or its complement.
+    These strong atoms cover each nonzero relation. The singleton of the identity word is a
+    true strong proposition atom.
+- id: infinity
+  when: {frame: free-words}
+  holds: [necessary-axiom-of-infinity-e, necessary-axiom-of-infinity-t]
+  choice: free
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  writeup: free-words-supported-pair-flips
+  text: >-
+    The standard numerals form an equivariant inductive current property. No standard numeral
+    counts all individuals or all propositions; both carriers are infinite.
+- id: unsupported-pair
+  when: {frame: free-words}
+  fails: [relational-choice-r, transversal-choice-r, well-ordering-r]
+  choice: free
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  writeup: free-words-supported-pair-flips
+  text: >-
+    Flip the two individuals of a pair outside a proposed choice relation's support.
+    The constant profile of their pair is unchanged, but neither possible output of the
+    membership selector is fixed. For a transversal of the pair equivalence the same
+    flip rules out single occupancy. It also rules out an antisymmetric total ordering.
+- id: countable-word-choice
+  when: {frame: free-words}
+  requires: [countable-alphabet]
+  holds: [necessary-intensional-choice-r]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  writeup: free-words-supported-pair-flips
+  text: >-
+    Choose one member of each nonempty extension at the word of a necessarily instantiated property.
+    A countable union of the chosen members' countable supports supports the whole profile
+    of singleton extensions. The same argument applies at every word and every input type.
+- id: uncountable-word-choice
+  when: {frame: free-words}
+  requires: [uncountable-alphabet]
+  fails: [intensional-choice-r]
+  choice: free
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  writeup: free-words-supported-pair-flips
+  text: >-
+    At distinct one-letter words prescribe distinct two-element individual pairs, using
+    every one of the $\omega_1$ pairs. Use the full individual domain at all remaining
+    words. Every extension is invariant under every flip. The support of a proposed selector
+    misses some pair, so flipping that pair fixes the selector and exchanges its
+    two possible values at the designated word.
+- id: unions-at-each-arrow
+  when: {frame: free-words}
+  holds: [necessary-boolean-completeness-r]
+  choice: free
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  writeup: free-words-supported-pair-flips
+  text: >-
+    If a common atom support fixes the current family of relations, it also fixes the
+    union of their extensions at every word. These extensions therefore form an admitted relation.
+    Since entailment is inclusion at each word, this relation is the least upper bound.
+- id: small-atomless-regular-open-algebra
+  when: {frame: free-words}
+  fails: [forcing-possibilism]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  writeup: mathematics-in-the-pair-flip-word-models
+  text: >-
+    All current subsets and graphs among scalar codes have empty atom
+    support. Represent the full atomless regular-open algebra of Cantor
+    space on such codes. Every countable subcarrier injects into the
+    inexact ordinal benchmark through its distinct fixed finite-order
+    thresholds. An uncountable subcarrier has size at most continuum and
+    contains a countably infinite set whose powers need continuum many
+    representatives, ruling out power closure in the revised test.
+    Thus the algebra is small. Every actual propositional interval is a
+    power set and has atoms whenever nontrivial.
+- id: necessary-rigid-powers-of-real-structures
+  when: {frame: free-words}
+  holds: [second-order-analytic-necessitism]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  writeup: mathematics-in-the-pair-flip-word-models
+  text: >-
+    At each relational type encode numbers and reals by group-fixed labels
+    testing the first letter of a nonempty word. They remain distinct after
+    every suffix. Relations on these tuples and their full powers have
+    group-fixed exact-image profiles, hence are rigid. At the individual
+    type, a support for a real structure would fix each standard iterate
+    of zero, their admitted inductive set, and every real by membership
+    extensionality. The stabilizer fixes only countably many individuals,
+    whereas all subsets of the number extension are admitted.
+
+# From profinite-s5-boolean-algebras (OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26–27 November
+# 2026), 2 December 2026: texts unchanged, gated to the frame `profinite`.
+- id: accessible-even-cylinders
+  when: {frame: profinite}
+  fails: [necessary-boolean-completeness-t, necessary-countable-boolean-completeness-r]
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-27'
+  choice: uses
+  writeup: profinite-s5-boolean-algebras
+  text: >-
+    Every world sees the free-orbit world. There the countable first-one cylinder family
+    in regular-point has no least upper bound among the supported clopens.
+- id: extensional-identity
+  when: {frame: profinite}
+  holds: [necessary-distinctness-necessary-r]
+  choice: free
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  writeup: profinite-s5-boolean-algebras
+  text: >-
+    Domains are common to all worlds. An entity is its whole profile, and every arrow
+    transports it identically. Consequently both identity and distinctness persist.
+- id: small-algebras
+  when: {frame: profinite}
+  requires: [profinite-stone-worlds]
+  holds: [forcing-possibilism]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  writeup: profinite-s5-boolean-algebras
+  text: >-
+    At a fixed world a small algebra has finite fixed subalgebras for each sufficiently
+    small open subgroup. Otherwise a countably infinite pointwise fixed subset is power-closed
+    above the finite ordinal benchmark. Such a Boolean algebra is countable externally.
+    Its Stone space in the model gives exactly its clopens as supported propositions below
+    the designated fiber. The equivariant Stone graph is represented. At the regular world
+    full current graphs already make every small algebra finite.
+- id: no-atoms-on-regular-orbit
+  when: {frame: profinite}
+  fails: [atomicity-t, necessary-actuality]
+  choice: free
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  writeup: profinite-s5-boolean-algebras
+  text: >-
+    Propositions below the regular orbit form the clopen algebra of the Cantor group.
+    Any nonempty clopen there splits on a fresh bit. At its identity every true proposition
+    contains a clopen neighbourhood of the identity and misses the condition for a true atom.
+- id: fixed-code-continuum
+  when: {frame: profinite}
+  requires: [profinite-stone-worlds]
+  holds: [second-order-analytic-necessitism]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  writeup: profinite-s5-boolean-algebras
+  text: >-
+    At every relational type the profiles supported on arbitrary subsets of the fixed
+    worlds give a continuum of individually fixed codes. The ordinary natural numbers
+    and the sets of natural numbers on those codes give a rigid real number structure
+    everywhere. All constant relations on code tuples and their family are globally
+    fixed and rigid, giving represented powers of every finite arity. At individual
+    type no real number structure is possible.
+- id: necessary-choice-failures
+  when: {frame: profinite}
+  requires: [profinite-stone-worlds]
+  fails: [intensional-choice-r, necessary-relational-choice-r, necessary-transversal-choice-r]
+  choice: free
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  writeup: profinite-s5-boolean-algebras
+  text: >-
+    At the nth fixed world ask for one of the two propositions testing bit n on the
+    regular orbit. A single finite-prefix support cannot make all these choices.
+    At a fixed world the same pairs obstruct both a choice relation with distinct
+    fixed inputs and a transversal of the equivalence relation with these paired classes.
+- id: fixed-point
+  when: {frame: profinite}
+  requires: [profinite-fixed-point]
+  holds: [strong-actuality, boolean-completeness-r, rigid-comprehension-r]
+  fails: [relational-choice-r, transversal-choice-r]
+  choice: free
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  writeup: profinite-s5-boolean-algebras
+  text: >-
+    The fixed-world singleton is a true strong atom. Any supported current set gives a
+    rigid constant-world coextension. Intersecting a supported current family of global
+    relations gives a supported greatest lower bound. The paired bit propositions have
+    no supported selector at this world.
+- id: regular-point
+  when: {frame: profinite}
+  requires: [profinite-regular-point]
+  holds: [well-ordering-r]
+  fails: [actuality, boolean-completeness-t, countable-boolean-completeness-r]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  writeup: profinite-s5-boolean-algebras
+  text: >-
+    Transport an arbitrary chosen actual extension along the free group orbit, taking the extension
+    empty elsewhere. This admits every current well-order and every counting graph.
+    The cylinders with first 1 at an even position have no least clopen upper bound.
+- id: equivariant-coextension-representatives
+  when: {frame: profinite}
+  requires: [profinite-stone-worlds]
+  holds: [necessary-transversal-r]
+  choice: free
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  writeup: profinite-s5-boolean-algebras
+  text: >-
+    For each actual extension at a world take its least sufficient finite-prefix support
+    relative to the world stabilizer. Extend its extension equivariantly over the corresponding
+    orbit and take empty extensions elsewhere. The construction commutes with the entire
+    world stabilizer. Its range is therefore an admitted actual extension selecting exactly
+    one representative per coextension class.

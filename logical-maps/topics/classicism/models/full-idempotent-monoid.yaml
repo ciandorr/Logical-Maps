@@ -39,6 +39,10 @@ settings:
     The full model on {1,k} with k²=k, evaluated at its sole object.
   individuals: singleton
   sigma: top
+# Purpose added 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr).
+purpose: >-
+  One of the examples of full action models in Classicism (§3.5, p. 59, first paragraph): one
+  object with a single non-identity arrow $k$, idempotent, so that the world $k$ sees only itself.
 meets:
   boundedly-many-propositions: >-
     There is one object, with four propositions, the sets of the two arrows.
@@ -59,6 +63,7 @@ meets:
   finitely-many-propositions-everywhere: >-
     There is one object, with four propositions, the sets of the two arrows.
   sigma-apart: The construction does not mention Σ.
+  individuals-apart: The construction does not specify the individuals.
   one-object-action-model: >-
     It has one object.
   finitely-many-propositions: >-

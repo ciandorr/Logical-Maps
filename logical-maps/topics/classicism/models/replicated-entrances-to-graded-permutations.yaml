@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Independently reviewed by two further OpenAI Codex (GPT-6) agents, 26 November 2026
   date: '2026-11-26'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.
 - The map's graded-maps-free-words-glued-constants construction for pinned action models.
@@ -18,14 +18,30 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: §§3.4–3.5, pp. 55–61
-definition: >-
-  Give the upper point singleton individuals, countably pinned relation profiles,
-  and endomorphisms $1$ and $(g,n)$ for permutations of an uncountable coefficient
-  set and positive grades. From a new root take entrances $(m,i)$ for each upper
-  arrow $m$ and $i$ a natural number or $\infty$. A positive continuation sends the
-  entrance to the infinite-indexed copy of the composite. Root relations have
-  unrestricted current rows and one central upper relation. For each $m$ the finite
-  copies may differ from its central row at only finitely many indices.
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): joined the group coalesced-sums;
+# the definition's prose is split between the settings. The construction is unchanged.
+group: coalesced-sums
+settings:
+  construction: >-
+    The sole component, the upper point, is the pinned graded action of
+    [[graded-maps-free-words-glued-constants]] (group pinned-coefficients-with-free-words), with
+    permutations for maps, countable pins, one individual and no words: it has singleton individuals,
+    countably [[pinning|pinned]] relation profiles, and endomorphisms $1$ and $(g,n)$ for permutations
+    $g$ of an uncountable coefficient set and positive grades $n$. Evaluation point: the root.
+  root-arrows:
+    text: >-
+      From the root there are entrances $(m,i)$ for each upper arrow $m$ and $i$ a natural number or
+      $\infty$. A positive continuation sends the entrance to the $\infty$-indexed copy of the composite.
+  domains:
+    text: >-
+      A root relation has an unrestricted actual extension and one central upper relation. For each $m$ the
+      finite copies may differ from its central extension at only finitely many indices.
+  sigma: construction
+# Revised 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): purpose and cross-references added.
+purpose: >-
+  Built to separate Atomicity from necessary Atomicity in the presence of necessary BF and necessary Strong
+  Actuality: at the root every nonzero relation lies above a strong atom, while at the upper point a nonzero
+  proposition has no atom below it.
 arguments:
 - id: necessary-barcan
   holds: [necessary-barcan-r]
@@ -34,7 +50,7 @@ arguments:
   text: >-
     Each positive arrow admits a preimage of any pinned profile by shifting its
     grades and composing the coefficient permutations with the inverse. Every
-    entrance is onto because a central preimage with no exceptional rows works.
+    entrance is onto because a central preimage with no exceptional extensions works.
 - id: atomicity
   holds: [strong-atomicity-r, necessary-self-atomicity-r, necessary-strong-actuality]
   fails: [necessary-atomicity-t]

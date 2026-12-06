@@ -21,18 +21,18 @@ $\pi\in G$. There is one object, with individual domain $A\cup\{*\}$.
 
 At a relational type a profile assigns a subset of the target argument
 tuples to each arrow. It must satisfy two conditions. Some finite
-$P\subset A$ and $b\in\mathbb N$ determine its row from $f|_P$,
-$\min(k,b)$ and $w$. For $\pi\in G$, the row at $\pi h$ is the image
-of the row at $h$ under the typed transport by $\pi$. Transport is
+$P\subset A$ and $b\in\mathbb N$ determine its extension from $f|_P$,
+$\min(k,b)$ and $w$. For $\pi\in G$, the extension at $\pi h$ is the image
+of the extension at $h$ under the typed transport by $\pi$. Transport is
 precomposition. Agreement of two arrows on $P$, the truncated tag
 and the word persists when both are followed by the same arrow.
 Consequently they transport an entity with that pin and bound to the
 same whole entity. The image of the live part of $P$ pins a transported
 profile. Permutations are automorphisms at every type by equivariance.
 Abstraction uses the common pin and bound of its finitely many
-parameters; its row is evaluated on all arguments at the target.
+parameters; its extension is evaluated on all arguments at the target.
 This proves term closure, including quantification. Two different
-profiles differ at some row and target tuple, as required for identity
+profiles differ at some extension and target tuple, as required for identity
 in an action model. Top interpretations of the names are preserved.
 
 ## Atoms
@@ -60,14 +60,14 @@ model it holds necessarily.
 Suppose $\Phi$ selects one property of individuals from each current
 coextension class. Take a finite pin $P$ of $\Phi$. Choose an
 $E$-class $C$ disjoint from $P$ and some $c\in C$. The profile with
-row $[f(c)]_E$ when $f(c)$ is live, and empty row otherwise, is
-admitted with pin $\{c\}$. Its current extension is $C$. Let $Y$
+extension $[f(c)]_E$ when $f(c)$ is live, and empty extension otherwise, is
+admitted with pin $\{c\}$. Its actual extension is $C$. Let $Y$
 be the unique selected representative of that extension.
 
 Any $h\in G$ fixing $P$ pointwise preserves the whole $\Phi$: the
 arrows $g$ and $gh$ agree on $P$ and on both other coordinates. If
 $h$ also preserves $C$ setwise, $hY$ is selected with the same
-current row, whence $hY=Y$. Enlarge a pin $S$ of $Y$ to contain $P$.
+actual extension, whence $hY=Y$. Enlarge a pin $S$ of $Y$ to contain $P$.
 Within each infinite class choose such an $h$ moving $S\setminus P$
 off $S$. The set $hS$ is another pin of $Y$, with the same tag bound.
 
@@ -85,14 +85,14 @@ cannot choose for $x$ from a fresh class: an automorphism fixing the
 pin and $x$ moves the selected classmate. Transversal Choice also fails:
 in each class disjoint from its pin a purported transversal of $E$
 would have to be invariant under all permutations of that class.
-An invariant set of current tuples gives an admitted constant row on
+An invariant set of current tuples gives an admitted constant extension on
 all arrows. Extend $E$ by the singleton class of $*$.
 
 Both individual and propositional domains are infinite. The live-input
 tests $p_a(f,k,w)\leftrightarrow a\in\operatorname{dom} f$ already give
 infinitely many different propositions. At either counting type the
 set of denotations of standard closed Frege numerals is invariant
-under $G$ and gives an admitted inductive current row. All current
+under $G$ and gives an admitted inductive actual extension. All current
 Frege numbers are therefore standard numerals, and none counts the
 entire infinite domain. This proves both necessary Infinity Axioms.
 
@@ -101,7 +101,7 @@ entire infinite domain. This proves both necessary Infinity Axioms.
 Make $A$ a set of auxiliary sites and use a singleton individual domain.
 At propositional type the distinct live-input tests $p_a$ still represent
 every $a\in A$. Transport by $\pi\in G$ gives $\pi p_a=p_{\pi(a)}$.
-For the class of $c$ use the property with row
+For the class of $c$ use the property with extension
 $\{p_z:z\mathrel E f(c)\}$ when $f(c)$ is live, and empty otherwise.
 It has pin $\{c\}$. The two-pin proof above applies verbatim to its
 selected representative, now a property of propositions. The relation
@@ -113,12 +113,12 @@ The orbit proof of necessary Atomicity and the propositional infinity
 calculation are independent of the individual domain.
 
 The free-word coordinate lets us add Logical Necessity for any fixed
-set-sized signature. Consider the complete pure pointed theory of this
+set-sized signature. Consider the complete pure theory of this
 one-object model together with all instances of Logical Necessity.
 For a finite list of these instances, use the dual existential form.
 For each pure matrix and tuple of names in the list whose existential
 closure holds, choose a witnessing tuple and a fresh final letter.
-For a relational name on that tuple, prescribe its row on words ending
+For a relational name on that tuple, prescribe its extension on words ending
 in that letter by the whole witness profile on the word with that final
 letter removed, at the same coefficient and tag. Thus transport along
 the identity coefficient with the new one-letter word sends the name to
@@ -129,22 +129,22 @@ the maximum of their tag bounds suffice. Individual names are forced
 to the sole individual. Conversely, any possible named instance has
 a current witness, since at every arrow the transported assignment is
 an assignment in the same object. All pure sentences keep their original
-truth values. Henkin compactness now gives one pointed model satisfying
+truth values. Henkin compactness now gives one model satisfying
 the full theory. The necessity of Atomicity and the failures of all
 three forms of selection recorded here are pure statements in that theory.
 
 ## Analysis and a missing countable join
 
 Take the alphabet countably infinite. At each relational type and for
-each set $S$ of letters let $L_S$ have full tuple row when the word is
-nonempty and its leftmost letter belongs to $S$, and empty row otherwise.
+each set $S$ of letters let $L_S$ have full extension when the word is
+nonempty and its leftmost letter belongs to $S$, and empty extension otherwise.
 These entities are invariant under the site automorphisms. After any
 word $w$ their images are still pairwise distinct: a further one-letter
 prefix $\ell$ tests exactly whether $\ell\in S$.
 
 Choose distinct labels for the ordinary numbers and their powerset.
 At each arrow give the number predicate, successors, real predicate and
-membership their exact transported rows on these labels. The rows may
+membership their exact transported extensions on these labels. The extensions may
 depend on the word and require no site pin. The labels are still
 distinct and the current structures have the ordinary membership
 relation. Every subset of the labelled numbers at that arrow is the
@@ -152,8 +152,8 @@ restriction of an admitted property, by the same construction. Thus
 the structure is necessarily real; the exact image description, which
 continues to hold after every transport, makes its relations rigid.
 For each arity and each external subset of the corresponding tuples
-of labels use the relation with precisely its successive image rows.
-The family of all these relations has a predicate whose row at a word
+of labels use the relation with precisely its successive image extensions.
+The family of all these relations has a predicate whose extension at a word
 consists of precisely their transported entities. The predicate has
 empty pin, exact images and necessarily distinct instances. At each
 arrow every current relation on the labels is represented by the
@@ -175,7 +175,7 @@ of them. This is hereditary and gives rigidity of the number predicate.
 For each external $n$ take the proposition true exactly at tag $2n$.
 It has empty pin and cutoff $2n+1$. The current set of these propositions
 and the graph sending each to its $n$th Frege numeral counted at $t$
-are both invariant and hence admitted as current rows. The complements
+are both invariant and hence admitted as actual extensions. The complements
 of the individual odd-tag propositions are all upper bounds. A least
 upper bound would have to hold at every even tag and fail at every odd
 tag. Taking the empty coefficient and empty word at all sufficiently
@@ -197,14 +197,14 @@ choice counterexamples, the word-coded continuum, and the missing
 even-tag join.
 
 Suppose $Z$ is a set of current tuples invariant under all class
-automorphisms fixing some countable $P$ pointwise. Use row $\pi[Z]$
-when $f|_P=\pi|_P$ for an automorphism $\pi$, and the empty row
+automorphisms fixing some countable $P$ pointwise. Use extension $\pi[Z]$
+when $f|_P=\pi|_P$ for an automorphism $\pi$, and the empty extension
 otherwise. Any two matching permutations differ on the right by one
 fixing $P$. This gives an equivariant profile pinned by $P$, with
-current row $Z$. In particular, for any countably many whole entities
+actual extension $Z$. In particular, for any countably many whole entities
 there is one stabilizer fixing them all: take the union of their pins.
 Every external set of tuples of these entities is available as a
-current row.
+actual extension.
 
 For the ordinal bound use the
 [singleton-individual table argument](two-colour-multisets-with-a-word-guard.html).
@@ -218,7 +218,7 @@ The inexact ordinals are contained in this finite set.
 
 For an externally infinite Boolean algebra carrier choose a countably
 infinite subset $Y$. All subsets of $Y$, their graphs, and comparisons
-with the finite ordinal bound are current rows by the common-pin result.
+with the finite ordinal bound are actual extensions by the common-pin result.
 Thus $Y$ is strictly larger than the ordinal benchmark. Any internally
 strictly smaller subset of $Y$ is finite, since an external bijection
 from an infinite subset onto $Y$ would be admitted. For a finite

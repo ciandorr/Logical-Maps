@@ -1,5 +1,5 @@
 id: entrance-to-one-nonstandard-group
-name: Entrance to one nonstandard arithmetic group
+name: Entrance to one nonstandard integer-group arithmetic
 certificate:
   source_id: misc
   produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
@@ -17,6 +17,19 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendices D and E, action models and coalesced sums.
-group: entrances-to-one-nonstandard-arithmetic
-settings: {component: group, continuum: changed}
+purpose: >-
+  Varies [[entrance-to-one-nonstandard-classical]] with one individual and an integer-group component,
+  moving the disagreement about arithmetic to propositional type, where revised Mathematical
+  Possibilism also holds.
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): its group was merged into
+# roots-over-internal-hierarchies; its definition there is the same text.
+group: roots-over-internal-hierarchies
+settings:
+  components: group
+  root: none
+  continuum: changed
+  individuals:
+    text: Individuals project identically.
+definition: >-
+  The one-individual, group-action version of [[entrance-to-one-nonstandard-classical]].
 arguments: []

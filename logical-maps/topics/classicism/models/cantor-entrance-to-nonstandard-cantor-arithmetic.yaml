@@ -17,16 +17,22 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendices D and E, action models and coalesced sums.
+purpose: >-
+  Varies [[entrance-to-one-nonstandard-group]] with Cantor-group loops at both objects, which make every
+  type atomless: necessary Atomlessness, Barcan, both rigid powers and both rigidity predicates hold
+  with necessary Infinity at type $t$ and disagreement about arithmetic there.
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): its group was merged into
+# roots-over-internal-hierarchies; its definition there is the same text.
+group: roots-over-internal-hierarchies
+settings:
+  components: cantor
+  root: cantor
+  continuum: fixed
+  individuals:
+    text: Individuals project identically.
 definition: >-
-  At the source the loops form the Cantor group. A proper entrance absorbing
-  these loops leads to a one-object Cantor-loop model constructed internally
-  in a countable model of Zermelo set theory with Choice, the ambient sign of
-  CH, and the negation of the consistency of that combined theory. Types at
-  both objects use whole tuple rows depending on a finite prefix in their own
-  universe. A source relation additionally has one independent whole old
-  value. Individuals are singleton throughout. Evaluate at the source, with
-  its single propositional name testing the zeroth bit on the core and having
-  old value bottom.
+  The Cantor-loop version of [[entrance-to-one-nonstandard-group]], with the loop tables of
+  [[stone-terminal-cantor]].
 meets:
   one-individual: Both individual carriers are singletons.
 arguments:
@@ -38,25 +44,39 @@ arguments:
     All maps are onto. A weakly rigid bound has hereditary persistence, hence
     exact images along invertible loops. If an extra old tuple occurs at the
     entrance, delete all its translates at their respective old loops using
-    its internally finite prefix, with the source rows full. This contradicts
-    weak inextensibility. For an old rigid subbound with current extension D,
-    intersect the source row and all its loop rows with the inverse image of D.
+    its internally finite prefix, with the source extensions full. This contradicts
+    weak inextensibility. For an old rigid subbound with actual extension D,
+    intersect the source extension and all its extensions at the loops with the inverse image of D.
     That intersection preserves the prefix bound and gives a rigid lift of the
     entire old relation. Taking the whole source inverse image also lifts
     arbitrary old rigid relations.
 - id: disjoint-arithmetics
-  holds: [necessary-axiom-of-infinity-t, non-contingency-of-ch]
+  holds: [necessary-axiom-of-infinity-t]
   fails: [necessity-of-arithmetic, arithmetic-necessitism, necessity-of-analysis, pure-b-r]
   choice: uses
   writeup: cantor-entrance-to-nonstandard-cantor-arithmetic
   text: >-
-    Source current rows select the standard numeral orbit; the old group has
-    full current rows internally and its scalar Frege numbers are precisely
+    Source actual extensions select the standard numeral orbit; the old group has
+    full actual extensions internally and its scalar Frege numbers are precisely
     the naturals of its ambient nonstandard model. Both satisfy the Peano
     guard and Infinity at scalar type. Their arithmetic disagrees about the
     consistency of the old base theory. At tt both modes have a current real
-    structure and the same disagreement in its number part. Structural CH
-    agrees since both hierarchies have their respective full current rows
+    structure and the same disagreement in its number part.
+  revisions:
+  - date: '2026-12-01'
+    by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+    note: >-
+      Its last sentence, on CH, is now the argument structural-ch-agrees, which applies only when the
+      component takes the ambient sign of CH (the group's shared argument of the same name gives the
+      same verdict there).
+- id: structural-ch-agrees
+  when: {continuum: fixed}
+  holds: [non-contingency-of-ch]
+  choice: uses
+  writeup: cantor-entrance-to-nonstandard-cantor-arithmetic
+  text: >-
+    Structural CH
+    agrees since both hierarchies have their respective full actual extensions
     and the same ground sign of CH.
 - id: atomlessness-and-choice
   holds: [necessary-atomlessness, modal-well-ordering-r, necessary-modalized-relational-choice-r, necessary-vicinity, necessary-five-implies-nd-necessity, independence-signature-r]
@@ -64,7 +84,7 @@ arguments:
   choice: uses
   writeup: cantor-entrance-to-nonstandard-cantor-arithmetic
   text: >-
-    Split any occupied row by a fresh bit beyond its prefix, in the
+    Split any occupied extension by a fresh bit beyond its prefix, in the
     appropriate universe. Current well-orders and choices of functional
     subrows on finitely many cells give the modal choice conclusions.
     Inverse loops preserve the possibility of each actual truth; the

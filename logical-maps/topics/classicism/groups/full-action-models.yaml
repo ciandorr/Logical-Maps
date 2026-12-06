@@ -20,9 +20,50 @@ references:
 # Where the source gave a member an individual action of its own (the natural actions of the
 # permutation and surjection models), its record says so in its notes: on the map's principles that
 # action gives what the infinitely many fixed individuals give.
+#
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): the members of
+# full-models-with-new-individuals (full-two-object-chain-new-individual,
+# full-omega-chain-new-individuals, countable-terminal-fan-new-individual, countably-many-sections)
+# and the standalone full-retraction-independent-constants joined; that group was dissolved. Their
+# individuals differ between objects, so they set `individuals` as prose of their own; the values
+# `singleton` and `fixed-infinite` now require the new condition individuals-apart, met by the
+# earlier members only (a one-individual variant would erase the new individuals these models were
+# built for, and that of the two-object chain is full-two-object-chain itself). The four former
+# members of full-models-with-new-individuals meet sigma-apart, so their Σ-true-atom variants (and,
+# for countably-many-sections, the Σ-top variant) are generated; full-retraction-independent-constants
+# builds its category from its signature, so it keeps its own Σ and has no variants. `metatheory`
+# stays gated to the earlier members (none of the newcomers claims numbered-returning-arrows or
+# arbitrary-infinite-set). `about` added; the definition now says that the model is full; parameter
+# texts rewritten.
+
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): the `sigma` value independent-pair,
+# two propositional constants for propositions $p,q$ that the member names under the topic condition
+# independent-pair; the general argument independent-pair gives Independence (signature Σ) and the
+# failures of Modal Freedom and No Contingency (signature Σ). Members without such a pair have no such
+# variant; arguments whose Σ-verdicts assumed Σ top were gated to it.
+about: >-
+  The simplest way to build an action model is to restrict nothing: choose a rooted category and an
+  action of it on the individuals, and take the [[action-model|full action model]], in which every
+  intension of every relational type is present at every object. Such a model always satisfies C,
+  and every full model satisfies a fixed list of strong principles (Classicism, §3.5, pp. 58–61),
+  among them □Atomicity and □Rigid Comprehension. Which other principles hold is
+  decided by the shape of the category (its [[loops-and-returns|loops, returns and retractions]],
+  whether its arrows are epic, how many arrows leave each object) and by the individuals.
+
+
+  The members differ first in their category: the small examples of Classicism, p. 59, the
+  permutation group of an infinite set, an infinite set of objects with one arrow for each ordered pair, 
+  and categories built to separate
+  particular principles. Most leave the individuals unspecified; they are recorded with one
+  individual in each object, and a variant with infinitely many individuals, fixed by every arrow, is generated.
+  Others have individuals of their own, with new individuals appearing along some arrows, so that
+  the Barcan Formula fails at type $e$. The special signature Σ is interpreted as top or through the true atom (the
+  proposition true at the evaluation arrow alone) when the construction leaves it free, and
+  otherwise as the construction says. A few members are also read in choiceless metatheories.
 
 definition: >-
-  {{construction}}
+  {{construction}} The model is the full [[action-model|action model]] on this category: every
+  intension of every relational type is present at every object.
 
 
   {{individuals}}
@@ -35,17 +76,18 @@ definition: >-
 
 parameters:
   construction:
-    text: The category, its action on the individuals, and the evaluation point, as the member's
-      source gives them.
+    text: The rooted category and the evaluation point, as the member's source gives them.
   individuals:
-    text: What the individuals are. Each member is recorded with one individual; its variant with
-      infinitely many individuals, which every arrow fixes, is generated. The infinite set of
-      individuals is any infinite set, except under the metatheory `socks`, which takes every
-      unspecified infinite set to be a union of pairs with no choice function.
+    text: What the individuals are at each object, and how the arrows act on them. A member whose
+      construction does not specify them is recorded with one individual, and its variant with
+      infinitely many individuals, fixed by every arrow, is generated (any infinite set, except
+      under the metatheory `socks`, which takes it to be a union of pairs with no choice function).
+      A member with individuals of its own keeps them and has no variants here.
     generate: true
     default: singleton
     values:
       singleton:
+        requires: [individuals-apart]
         text: >-
           Individuals, fixed for this record: there is a single individual at every object, and
           every arrow sends it to the single individual at its target.
@@ -61,6 +103,7 @@ parameters:
           infinite set $D$, the same at every object, and every arrow acts on them as the identity.
         label: infinitely many fixed individuals
         brief: the same infinite set of individuals at every object, fixed by every arrow
+        requires: [individuals-apart]
         meets:
           fixed-infinite-individuals: This is the choice of individuals.
           arbitrary-infinite-set: $D$ is any infinite set.
@@ -71,8 +114,9 @@ parameters:
             so it is an automorphism at type $e$ and extends, by conjugation, to the full domains
             of the other types, carrying each individual to its image.
   sigma:
-    text: The interpretation of Σ. Each member is recorded with Σ top; its variants with the
-      others are generated.
+    text: The interpretation of Σ. A member whose construction leaves Σ free is recorded with Σ top
+      (or an interpretation of its own), and its variants at the other values whose conditions it
+      meets are generated; a member whose construction is built from its signature keeps its own.
     generate: true
     default: top
     values:
@@ -81,6 +125,7 @@ parameters:
       # the individual constants that `top` and `true-atom` had left verdicts unknown where the
       # individuals are not homogeneous, and settled none differently.
       top:
+        sigma_scope: "any Σ all of whose constants are relational"
         text: >-
           Interpretation of Σ, fixed for this record: every constant of Σ is relational, and each
           denotes the top element of its type.
@@ -89,22 +134,44 @@ parameters:
         requires: [sigma-apart]
         meets:
           sigma-top: This is the interpretation.
+      # Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): a second designated constant
+      # denotes the negated true atom, so that Modal Freedom (signature Σ) fails (general argument
+      # sigma-true-atom-modal-freedom); every Σ-sentence means what one without it would.
       true-atom:
+        sigma_scope: "any Σ of at least three relational constants, two of them of a common type"
         text: >-
           Interpretation of Σ, fixed for this record: one designated relational constant $c$ of type
           $\tau=\bar\sigma t$ denotes $\lambda\bar x\, .\,a$, where $a$ is the unique true atom of
-          the model, the actual-world proposition $\{1\}$; every other constant of Σ, of which there
+          the model, the actual-world proposition $\{1\}$; a second designated constant $d$ of the same type denotes
+          $\lambda\bar x\, .\,\neg a$; every other constant of Σ, of which there
           is at least one, is relational and denotes the top element of its type.
         label: Σ true atom
-        brief: one constant denotes the true atom (as a constant relation), the others top
+        brief: two constants denote the true atom and its negation (as constant relations), the others top
         requires: [sigma-apart, actuality-contingent]
         meets:
           sigma-true-atom: This is the interpretation.
       opposite-singletons:
-        text: The free signature has two propositional constants. They denote respectively the singleton of the identity arrow and the singleton of the other group arrow.
+        sigma_scope: "Σ consisting of two propositional constants"
+        text: >-
+          Interpretation of Σ, fixed for this record: Σ has two propositional constants, denoting
+          respectively the singleton of the identity arrow and the singleton of the other arrow of
+          the two-element group.
         label: two opposite proposition names
         brief: the two names denote the two complementary singleton propositions
         requires: [two-element-arrow-group]
+      # Added 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): two propositional constants for
+      # disjoint possible propositions, neither definable from the other by a closed pure term (general
+      # argument independent-pair); each member meeting the condition independent-pair names them.
+      independent-pair:
+        sigma_scope: "Σ consisting of exactly two propositional constants"
+        text: >-
+          Interpretation of Σ, fixed for this record: Σ is two propositional constants $c, d$ denoting
+          the propositions $p, q$ given for this record under the condition independent-pair.
+        label: Σ independent pair
+        brief: two propositional constants for disjoint possible propositions, neither a pure function of the other
+        requires: [independent-pair]
+        meets:
+          sigma-independent-pair: This is the interpretation.
   metatheory:
     text: The metatheory in which the construction is carried out. Each member is recorded with
       the axiom of choice; its variants under the other values are generated where their
@@ -172,6 +239,30 @@ parameters:
           socks-sets: This is the hypothesis.
 
 # Conditions of the topic that every member meets.
+# Revised 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): members ordered: the five
+# examples of Classicism p. 59 in its order, with the permutation group of Bacon 2020 beside the
+# surjection monoid, then the map's own models, each after the one it varies; purposes and
+# cross-references added.
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): the models with new individuals
+# follow, the chain-based ones after full-two-object-chain's relatives, the retraction-based ones last.
+order:
+- full-idempotent-monoid
+- full-involution-group
+- full-permutation-group-infinite-set
+- full-surjection-monoid
+- full-two-object-chain
+- full-two-object-retract
+- full-infinite-s5
+- full-two-object-chain-free-loop
+- full-two-object-double-retraction
+- full-three-object-fork
+- full-monoid-ac-equals-bc
+- full-two-object-chain-new-individual
+- full-omega-chain-new-individuals
+- countable-terminal-fan-new-individual
+- countably-many-sections
+- full-retraction-independent-constants
+
 meets:
   rigid-haecceity-disjunctions: >-
     Every intension is present, so for any set $E$ the intension $k\mapsto k\cdot E$ is in the
@@ -201,11 +292,15 @@ meets:
 
 conditions:
 - id: two-element-arrow-group
-  text: The pointed category has one object and its arrows form a group of order two.
+  text: The category has one object and its arrows form a group of order two.
 - id: sigma-apart
   text: >-
     The construction does not itself interpret Σ, so any of the group's interpretations can be
     added to it.
+- id: individuals-apart
+  text: >-
+    The construction does not itself specify the individuals, so either of the group's choices of
+    individuals can be added to it.
 
 arguments:
 - id: cohen-basic-small-cylinder-algebra
@@ -232,5 +327,5 @@ arguments:
     The singleton individual bounds the inexact ordinal benchmark by at most three
     thresholds. Sageev's cardinal-doubling principle supplies a countably infinite
     subset of each infinite carrier. This subset is power-closed with full current
-    rows and exceeds the benchmark. Thus every revised-small algebra is finite.
+    extensions and exceeds the benchmark. Thus every revised-small algebra is finite.
     Infinitely many singleton-arrow atoms supply all finite Boolean intervals.

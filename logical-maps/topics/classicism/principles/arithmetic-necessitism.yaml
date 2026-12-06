@@ -3,10 +3,9 @@ name: Arithmetic Necessitism
 category: mathematical-contingency
 statement: >-
   Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at
-  $\sigma$ form a rigid property with necessarily distinct instances. One sentence for each type $\sigma$.
+  $\sigma$ form a rigid property. One sentence for each type $\sigma$.
 formal: >-
-  $\Box I^*_\sigma\to\operatorname{Rigid}(\mathbb N_\sigma)\land
-  \forall m\,n\in\mathbb N_\sigma\, .\,m\ne n\to\Box\,m\ne n$
+  $\Box I^*_\sigma\to\operatorname{Rigid}(\mathbb N_\sigma)$
 definitions: >-
   See Background for $I^*_\sigma$, $\mathbb N_\sigma$ and $\operatorname{Rigid}$. The numbers are the
   finite cardinalities of properties of type $\sigma$, so, unlike Analytic Necessitism, no existential
@@ -47,6 +46,27 @@ notes: >-
   ([[tame-rigidity-and-countable-boolean-completeness-imply-arithmetic-necessitism]]).
   Logical Necessity allows a successor with a new Frege number even when every world agrees
   on every pure sentence and satisfies the Axiom of Infinity at $e$. See [[iterated-ultrafilter-fronts]].
+variants:
+- id: distinctness
+  lean:
+    ref: Classicism.P.ArithmeticNecessitismDistinctness.schemaIn
+    equivalence_ref: Classicism.Map.arithmetic_necessitism.distinctness
+    status: verified
+  name: Barton and Goodsell's form
+  statement: Given that necessarily zero is not a successor and successor is injective on numbers, the
+    numbers at $\sigma$ form a rigid property with necessarily distinct instances.
+  formal: $\Box I^*_\sigma\to\operatorname{Rigid}(\mathbb N_\sigma)\land\forall m\,n\in\mathbb N_\sigma\, .\,m\ne
+    n\to\Box\,m\ne n$
+  references:
+  - paper: barton-goodsell-continuum-contingency
+    role: origin
+    locator: §5.8, eq. (29)
+  equivalence: 'Form to official: drop the second conjunct. Official to form: the second conjunct follows
+    from the antecedent alone, in C. By Goodsell''s Lemma 4 (see the write-up of
+    [[countable-boolean-completeness-implies-necessity-of-arithmetic]]), distinct numbers $m,n$ satisfy
+    $\Box(I^*_\sigma\to m\ne n)$; this is a double induction on $m$ and $n$, using that numbers are
+    necessarily numbers and the two conjuncts of $I^*_\sigma$ inside the box. With $\Box I^*_\sigma$, K
+    gives $\Box\,m\ne n$.'
 changes:
 - date: '2026-10-24'
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
@@ -60,4 +80,10 @@ changes:
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
   summary: Added the countable completeness criteria, the Rigid Comprehension consequence and the countermodel under Logical Necessity.
   minor: true
+- date: '2026-11-30'
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  summary: >-
+    At Cian Dorr’s request, the official statement dropped its second conjunct, that distinct numbers
+    are necessarily distinct, which follows in C from the antecedent (Goodsell's Lemma 4). Barton and
+    Goodsell's statement is kept as the equivalent form 'distinctness'.
 lean_def: Classicism.P.ArithmeticNecessitism.schemaIn

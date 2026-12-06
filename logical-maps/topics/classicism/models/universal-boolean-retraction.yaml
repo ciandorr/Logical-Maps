@@ -18,16 +18,25 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: §§3.4–3.5, pp. 55–61, typed action semantics
-definition: >-
-  Use the mixed reduced-power retraction with individuals $\mathbb N$ at $r$
-  and $\mathbb N\sqcup\{\star\}$ at $s$, inclusion at each entrance and a
-  return sending $\star$ to zero. Fix a strong-limit $\mu>2^{2^{\aleph_0}}$
-  and form the product $L$ of all nontrivial complete Boolean algebras of
-  size below $\mu$ up to isomorphism. Represent $L=\mathcal P(A)/K$ by
-  Sikorski's theorem. Over $A\sqcup B$ with $B$ disjoint and countably infinite
-  quotient whole-row sequences by $J=K\oplus\mathrm{Fin}(B)$ and use all
-  entrance ultrafilters disjoint from $J$. The initial $r$-stage is designated.
-  One propositional name denotes a value outside all closed pure term denotations.
+group: reduced-power-retractions
+settings:
+  ground: universe
+  bound:
+    text: >-
+      Fix a strong-limit $\mu>2^{2^{\aleph_0}}$ and form the product $L$ of all nontrivial complete Boolean algebras of size below $\mu$ up to isomorphism. Represent $L=\mathcal P(A)/K$ by Sikorski's theorem. The entrance indices are $A\sqcup B$ with $B$ disjoint and countably infinite, and $J=K\oplus\mathrm{Fin}(B)$.
+  entrances: all-ultrafilters
+  return: deterministic
+  excursion: none
+  terminals: none
+  individuals: naturals
+  names: independent
+purpose: >-
+  Widens [[mixed-reduced-power-retraction]] to infinitely many individuals and a factor realizing
+  every complete Boolean algebra below a strong limit as a principal interval: Mathematical
+  Possibilism and Functional Choice with necessarily infinitely many individuals, while the
+  proposition algebra still has a countable family without a join.
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): settings rewritten for the merged
+# group reduced-power-retractions; same construction.
 arguments:
 - id: small-algebras
   holds: [forcing-possibilism]
@@ -37,7 +46,7 @@ arguments:
   text: >-
     The root Boolean algebra is $\mathbf 2\times L\times\mathcal P(B)/\mathrm{Fin}$.
     The independent $B$-diagonal forces every rigid family to have finite
-    current row. Thus the two extensional tables on countable individual
+    actual extension. Thus the two extensional tables on countable individual
     domains are closed under all rigid ordinal limits, giving
     $|H|\le 2^{2^{\aleph_0}}<\mu$. Every carrier of size at least $\mu$
     has a $\mu$-sized power-closed subset above $H$ by the strong-limit
@@ -50,8 +59,8 @@ arguments:
   choice: uses
   writeup: universal-boolean-retraction
   text: >-
-    The common left inverse allows splicing selected rows for Functional
-    Choice, and exact pullback of a current row gives Gallin comprehension.
+    The common left inverse allows splicing selected extensions for Functional
+    Choice, and exact pullback of an actual extension gives Gallin comprehension.
     The image tester omits a new input at each sort. All the diagonals against
     infinite root inextensible bounds can use only $B$. At the return the
     finite image condition and lifting of sub-bounds are unchanged from the
@@ -63,11 +72,11 @@ arguments:
   writeup: universal-boolean-retraction
   text: >-
     The individual and proposition carriers at both base kinds are infinite,
-    with all current extensions. Standard numeral cuts exhaust the numbers
+    with all actual extensions. Standard numeral cuts exhaust the numbers
     there, and all standard finite cardinalities occur. Hence both infinity
     axioms are necessary by Łoś; the entity-level arithmetic principle fails
     at both sorts by the finite weakly rigid bound. Every actual real number
-    structure has an infinite number row, and one exists at $t$. The guarded
+    structure has an infinite number extension, and one exists at $t$. The guarded
     sentence-level theories are standard wherever instantiated at either base.
 - id: atoms-and-hats
   holds: [necessary-strong-actuality, necessary-self-atoms-are-strong-atoms-r, necessary-truth-implies-two-hat-necessity]

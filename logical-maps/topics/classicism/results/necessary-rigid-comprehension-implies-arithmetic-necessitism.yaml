@@ -35,12 +35,7 @@ proof: >-
   Assume $\Box$Rigid Comprehension and $\Box I^*_\sigma$. Persistence of $\mathbb N_\sigma$ is a theorem of
   C: numbers are necessarily numbers, by induction with the property $\lambda n\, .\,\Box\mathbb N_\sigma n$,
   which holds of $\mathbf 0_\sigma$ and passes to successors by K (the step arith_N_box of the Lean proof
-  of c5-implies-necessity-of-arithmetic), necessitated. Necessary distinctness: distinct numbers $m\ne n$
-  are comparable, say $\operatorname{Sum}_\sigma(m,k,n)$ with $k\ne\mathbf 0_\sigma$, by the trichotomy of
-  the order on numbers, which induction gives; sums of numbers are necessary when true (arith_Sum_box),
-  $k$ is necessarily a nonzero number, and at every world $I^*_\sigma$ makes $\operatorname{Sum}_\sigma(m,k,n)$
-  with $k\ne\mathbf 0_\sigma$ imply $m\ne n$, by induction on $k$ from the injectivity of successor; so
-  $\Box\,m\ne n$. Inextensibility, at any world: Rigid Comprehension there gives a rigid $Z$ coextensive
+  of c5-implies-necessity-of-arithmetic), necessitated. Inextensibility, at any world: Rigid Comprehension there gives a rigid $Z$ coextensive
   with $\mathbb N_\sigma$; $Z$ holds of $\mathbf 0_\sigma$ and is closed under $\operatorname{Suc}_\sigma$,
   and, $Z$ being rigid and $\mathbf 0_\sigma$ and the successors of its instances the same entities at
   every world, it is necessarily so; hence necessarily $\mathbb N_\sigma\le Z$, the numbers being the

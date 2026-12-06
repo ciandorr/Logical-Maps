@@ -20,18 +20,22 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendix D, pp. 73–74; Appendix E, pp. 80–83
+purpose: >-
+  Shows that Atomlessness with the necessitated bridge principles for atoms does not give
+  □Atomlessness.
 group: coalesced-sums
 settings:
   root-arrows: interpretations-and-substitutions
   sigma: construction
   construction: >-
-    As in coalesced-pinned-substitutions-root, with a single component in place of a family complete for
-    C($\Sigma$): the one-object action model $V$ with only its identity arrow, one individual, and the full
-    extensional type hierarchy over it, so that $V$ has exactly two propositions. The root $W_0$ has an
-    arrow $\langle V,I\rangle$ for each interpretation $I$ of $\Sigma^+$ at $V$ and an arrow to itself for
-    each type-preserving map of the constants of $\Sigma^+$. Evaluation point: $W_0$, at its identity
-    arrow. Interpretation of Σ as there. The write-up's argument that the root is a model of C uses only
-    that each component is an action model of C.
+    As in [[coalesced-pinned-substitutions-root]], with a single component in place of a family
+    complete for C($\Sigma$): the one-object action model $V$ with only its identity arrow, one
+    individual, and the full extensional type hierarchy over it, so that $V$ has exactly two
+    propositions. The root $W_0$ has an arrow $\langle V,I\rangle$ for each interpretation $I$
+    of $\Sigma^+$ at $V$ and an arrow to itself for each type-preserving map of the constants of
+    $\Sigma^+$. Evaluation point: $W_0$, at its identity arrow. Interpretation of Σ as there.
+    The write-up's argument that the root is a model of C uses only that each component is an
+    action model of C.
   domains:
     text: >-
       As in coalesced-pinned-substitutions-root, intensions over the arrows out of $W_0$ pinned down by a
@@ -66,6 +70,7 @@ meets:
     distinct extensions, every subset of the individual constants being one, and any relations among them
     with any extensions there; carrying the natural numbers and the sets of natural numbers onto continuum
     many of them gives a real number structure at $W_0$.
+sigma_scope: "any countable Σ"
 arguments:
 - id: bridges
   holds:

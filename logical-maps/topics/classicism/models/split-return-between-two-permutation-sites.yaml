@@ -18,12 +18,19 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: §2.3 and Appendix E
+group: atomic-partial-injection-and-multiset-returns
+settings:
+  stages: permutation-pair
+  coefficients: {text: The partial-injection stages are replaced by trivial stages.}
+  returns: one
+  point: root
 definition: >-
-  Retain the split root, the finite-support permutation site and the unrestricted
-  permutation site of the Functional Choice model over supported stages. Replace
-  each partial-injection stage by a separate single-identity ordinary category
-  with trivial symmetry. Keep the independent root return coordinate at every
-  nonroot point, with singleton individuals everywhere. Evaluate at the root.
+  Built from [[functional-choice-over-supported-stages]] by replacing each bounded partial-injection stage with a
+  separate single-identity stage with trivial symmetry.
+purpose: >-
+  Varies [[functional-choice-over-supported-stages]] to keep both rigid powers and necessary Rigid Comprehension at
+  the Functional Choice root while both powers fail at an accessible point: necessary Tame Rigidity with either
+  local power does not imply necessary Weakly Rigid Power.
 arguments:
 - id: exact-images-at-all-sites
   holds: [necessary-rigid-comprehension-r, rigid-power-r, weakly-rigid-power-r, functional-choice-r]
@@ -31,9 +38,9 @@ arguments:
   choice: uses
   writeup: split-return-between-two-permutation-sites
   text: >-
-    On the finite-support permutations an actual row has a finite symmetry support,
+    On the finite-support permutations an actual extension has a finite symmetry support,
     which pins its direct images at both permutation endpoints. An exact root
-    return supplies all reset rows. At the root every future rigid subrelation
+    return supplies all reset extensions. At the root every future rigid subrelation
     lifts by taking its inverse image within the bound, and the entrances admit
     arbitrary selectors on old inputs. At the supported site a coinfinite
     selection of scalar codes at the unrestricted site has no finite support.

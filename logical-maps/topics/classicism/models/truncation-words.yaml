@@ -18,24 +18,47 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendix D, Proposition D.5(6), pp. 74–75, 78–79
-definition: >-
-  For any set-sized signature set $\kappa=\max(\aleph_0,|\Sigma|)$ and choose
-  a regular $\lambda>\kappa$. The one-object arrow monoid is $T\times W$,
-  where $T$ consists of the identity and the maps $g_\alpha(\beta)=\min(\alpha,\beta)$
-  on $\lambda$, and $W$ is free on $\kappa$ letters. Individuals form a
-  singleton. A relational profile has arbitrary rows subject to one pin
-  of size less than $\lambda$ on the truncation component, uniform over all
-  words. Interpret the signature by disjoint last-letter cylinders of chosen
-  witnesses. Evaluate at the identity.
 meets:
+  pure-reduct-top-recorded: >-
+    Recorded as truncation-words-top by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.
   one-object-action-model: There is one object, with the indicated arrow monoid.
   one-individual: The unique individual is fixed by every arrow.
-  extensionally-full: Each constant-row profile has empty truncation pin.
-  finite-extension-properties-everywhere: All current rows and tuple singletons can be represented.
+  extensionally-full: Each constant-extension profile has empty truncation pin.
+  finite-extension-properties-everywhere: All actual extensions and tuple singletons can be represented.
   infinitely-many-propositions: Distinct isolated truncation addresses yield distinct singleton propositions.
   no-actuality-anywhere: No true proposition at the one object is an atom.
+# Revised 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): made a member of
+# pinned-coefficients-with-free-words; its definition is the group's at these settings, and its arguments
+# that became the group's shared arguments are listed there, texts merged.
+group: pinned-coefficients-with-free-words
+settings:
+  kappa: $\kappa=\max(\aleph_0,|\Sigma|)$, and a regular cardinal $\lambda>\kappa$.
+  coefficients: truncations
+  individuals: singleton
+definition: >-
+  The truncation model [[finite-support-truncations]] of Classicism, Proposition D.5(6), with pins below a
+  regular $\lambda$ and a free-word factor.
+purpose: >-
+  Built to show that Logical Necessity is compatible with necessary Atomicity at every relational type and
+  the failure of Actuality. It enlarges the pin bound of the Bacon–Dorr truncation model,
+  [[finite-support-truncations]], so that the profiles witnessing a whole signature can be assigned at once.
 arguments:
+# Kept on 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr) from the pure-reduct argument of
+# truncation-words-top, now this member's variant at `sigma: top`, restricted to the verdicts the variant would
+# otherwise lack: this member has them, but derives them from verdicts on the signature schemata, which
+# do not carry over. The record's other pure-reduct verdicts were dropped, being this member's.
+- id: pure-reduct
+  when: {sigma: top}
+  holds: [necessary-axiom-of-infinity-t]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  text: >-
+    The truncations, word action and support bounds on the pure sort domains are those of the source. The pure
+    verdicts below are those of the source or consequences of its recorded verdicts over C. They transfer by
+    the pure term induction in the group definition.
 - id: signature
+  when: {sigma: glued}
   holds: [logical-necessity-r, possibly-witnessed-possibility-r]
   choice: uses
   writeup: truncation-words
@@ -59,14 +82,14 @@ arguments:
     sufficiently high truncation at that word. Hence every nonzero relation
     contains an atom, but every true proposition contains many disjoint
     atoms. A truncation singleton splits when transported by its idempotent.
-- id: countable-joins
+- id: countable-and-missing-joins
   holds: [necessary-countable-boolean-completeness-r, forcing-possibilism]
   fails: [boolean-completeness-t]
   choice: uses
   writeup: truncation-words
   text: >-
     Countable families have a rowwise-union profile on the union of their pins.
-    Current full rows bound the Frege numbers by the standard numeral orbit,
+    Current full extensions bound the Frege numbers by the standard numeral orbit,
     so internal countability implies external countability. A cofinal and
     co-cofinal family of singleton truncations at the empty word has no
     join. The singleton individual bounds the inexact ordinal benchmark by
@@ -78,7 +101,7 @@ arguments:
   choice: uses
   writeup: truncation-words
   text: >-
-    The actual universal row is repeated at all sufficiently high
+    The actual universal extension is repeated at all sufficiently high
     truncations. A tester full except for the image at one such isolated
     truncation necessarily accepts every old proposition but misses a new
     one, excluding any weakly inextensible coextension. For a weakly rigid

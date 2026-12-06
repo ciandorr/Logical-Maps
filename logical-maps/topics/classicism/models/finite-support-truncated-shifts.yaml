@@ -36,7 +36,8 @@ group: finite-support-one-object
 # migration (3 October): recorded at Σ top, as every member whose interpretation is one of the
 # group's values now is; Σ true atom, until then the record's, is now a variant.
 settings:
-  monoid: >-
+  frame: monoid-on-naturals
+  category: >-
     Proposition D.5, part 8 (pp. 78–79): the arrows are the maps $k_n$ with $k_nm=0$ for $m\le n$
     and $k_nm=m-n$ otherwise, which compose as $k_n\circ k_m=k_{n+m}$; $k_0$ is the identity.
   sigma: top
@@ -211,6 +212,7 @@ history:
 lean:
   param: Classicism.Meta.Intensional.Monoids.shifts
   meets:
+    one-object-action-model: Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.shifts)
     actual-world-pinned: Classicism.Meta.Intensional.MonoidModel.actualWorldPinned_of_onePinned _ Classicism.Meta.Intensional.Monoids.Shifts.onePinned
     d6-surjective: Classicism.Meta.Intensional.MonoidModel.d6Surjective_of_surjective _ Classicism.Meta.Intensional.Monoids.Shifts.surj
   verdicts:

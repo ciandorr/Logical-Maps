@@ -22,9 +22,15 @@ references:
   role: background
   locator: Appendix A.3
   note: Gluing interpretations of constants.
-group: free-words-supported-pair-flips
+group: externally-supported-action-models
 settings:
-  alphabet: unrestricted
+  frame: free-words
+  details: 'Alphabet: any infinite alphabet with enough letters for the named instances.'
+purpose: >-
+  Built to separate Logical Necessity, with necessary Rigid Comprehension, necessary Rigid Power, Barcan and
+  necessary Strong Actuality, from Relational Choice, Transversal Choice and Well-Ordering. The
+  symmetric-surjection free-word models ([[symmetric-surjections-free-words-glued]]) already separate bare
+  Logical Necessity from choice; here these further principles hold too.
 arguments: []
 notes: >-
   The symmetric-surjection free-word models already separate bare Logical Necessity from

@@ -1,5 +1,5 @@
 id: stone-terminals-disagreeing-arithmetic
-name: 'Stone terminals with infinite individuals and disagreement on arithmetic and CH'
+name: Stone terminals with infinite individuals and three countable Zermelo components, one believing Zermelo set theory inconsistent and two split on CH
 certificate:
   source_id: misc
   produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
@@ -18,8 +18,18 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendices D and E, action models and coalesced sums.
-group: stone-terminals-infinite-individuals
+group: stone-terminal-roots
 settings:
-  frame: identity
+  catalogue: representatives
+  terminals: naturals
   components: mixed
+  loops: identity
+  names: relational-top
+purpose: >-
+  A model of [[forcing-possibilism]] in which individuals are necessarily infinite and propositional
+  Boolean Completeness and the Barcan Formula are necessary, while accessible worlds disagree about
+  arithmetic, analysis and CH: [[necessity-of-arithmetic]] and [[non-contingency-of-ch]] fail.
+meets:
+  pure-reduct-top-recorded: >-
+    Recorded as stone-terminals-disagreeing-arithmetic-top by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.
 arguments: []

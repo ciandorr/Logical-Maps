@@ -1,39 +1,41 @@
 # Analytic Necessitism and Countable Boolean Completeness imply Arithmetic Necessitism
 
-Fix a type $\sigma$ and assume $\Box I^*_\sigma$. Write $N$ for the Frege
-numbers of type $\nu=(\sigma t)t$. We construct a real number structure at
-the current point on the carrier $\tau=\nu t$. Only the current instance of
-Countable Boolean Completeness with counting type $\sigma$ and output type
-$\tau$ is needed.
+Fix a type $\sigma$, assume $\Box I^*_\sigma$, and write $N$ for the Frege
+numbers, of type $\nu=(\sigma t)t$. We build a real number structure at
+$\tau=\nu t$, using only the unboxed instance of Countable Boolean
+Completeness that counts at $\sigma$ and takes least upper bounds at $\tau$.
+Analytic Necessitism at $\tau$ then gives Arithmetic Necessitism at $\sigma$
+as in the Transversal case.
 
-For each $n$ in $N$ put $h_n=\lambda x^\nu.\,x=n$. By Lemma 4 of Zachary Goodsell's *Arithmetic is Necessary*, distinct current numbers remain distinct at every point satisfying $I^*_\sigma$. Here the guard is necessary, so $m\ne n$ gives $\Box(m\ne n)$. [Goodsell's guarded numerical distinctness lemma](necessary-countable-boolean-completeness-implies-arithmetic-necessitism.html)
+**Haecceities.** For $n\in N$ put $h_n=\lambda x^\nu.\,x=n$. Since
+$\Box I^*_\sigma$, distinct numbers are necessarily distinct, by Goodsell's
+Lemma 4 ([Goodsell's guarded numerical distinctness lemma](countable-boolean-completeness-implies-necessity-of-arithmetic.html)).
+So $h_m\le\neg h_n$ for distinct $m,n\in N$. Applying $h_n$ to $n$ shows that
+distinct numbers have distinct haecceities.
 
-Consequently $h_m\leq\neg h_n$ for distinct current numbers. Application
-at $n$ also shows that $n\mapsto h_n$ is injective at the current point.
-
-Given an admitted property $A$ of $\nu$, form the property of $\tau$-entities
+**Codes for properties of numbers.** Given a property $A$ of type $\nu t$, let
 $$
- H_A(w)\ \longleftrightarrow\ \exists n\,(Nn\land An\land w=h_n).
+ H_A\ :=\ \lambda w^\tau.\,\exists n.\,Nn\land An\land w=h_n.
 $$
-The graph $Nn\land An\land w=h_n$ injects its current instances into the
-Frege numbers counted at $\sigma$. Countable Boolean Completeness therefore
-gives $H_A$ a least upper bound $J_A$ in the Boolean order on $\tau$.
-For every current $m\in N$ we have $J_A(m)\leftrightarrow A(m)$.
-If $A(m)$, then $h_m\leq J_A$. If $\neg A(m)$, every member of $H_A$
-lies below $\neg h_m$, so $J_A\leq\neg h_m$. Moreover, if $A$ and $B$
-agree on current $N$, then $H_A$ and $H_B$ have exactly the same current
-members, hence exactly the same upper bounds. Antisymmetry gives
-$J_A=J_B$ as whole entities.
+The relation $\lambda w\,n.\,Nn\land An\land w=h_n$ injects the instances
+of $H_A$ into the numbers, so $H_A$ is countable relative to $\sigma$, and
+Countable Boolean Completeness gives it a least upper bound $J_A$. For each
+$m\in N$, $J_A m\leftrightarrow Am$: if $Am$ then $h_m\le J_A$, so $J_A m$;
+if $\neg Am$, every instance of $H_A$ lies below $\neg h_m$, so $J_A\le\neg h_m$
+and $\neg J_A m$. If $A$ and $B$ agree on $N$, then $H_A$ and $H_B$ are
+coextensive, so they have the same upper bounds, and $J_A=J_B$ by
+antisymmetry.
 
-Use the $h_n$ as numbers with zero $h_0$ and successor $h_n\mapsto h_{Sn}$.
-Each property of these labels pulls back by $\lambda n.\,Y(h_n)$, so Peano
-induction transfers. The reals are the $x$ satisfying
-$\exists A\,\operatorname{LUB}_\tau(x,H_A)$. A number $h_n$ belongs to
-such an $x$ just when $x(n)$. Equal membership gives identical reals by
-the preceding paragraph. For any property $Y$ of the labels, take
-$A=\lambda n.\,Y(h_n)$; the resulting real has exactly the requested
-members. All predicates and relations of the structure are thus given by
-formulas, including the real predicate itself. The map's definition of
-a real number structure permits the two sorts to overlap.
+**The structure.** The numbers are the $h_n$ for $n\in N$, with zero $h_0$ and
+successor $h_n\mapsto h_{Sn}$. If $Y$ holds of $h_0$ and is closed under this
+successor, then $\lambda n.\,Y(h_n)$ is inductive for $N$, so the Peano
+axioms carry over. The reals are the $x$ with
+$\exists A.\,\operatorname{LUB}_\tau(x,H_A)$, and $h_n$ is a member of $x$
+just when $xn$. Reals with the same members are codes $J_A$, $J_B$ with $A$
+and $B$ agreeing on $N$, so they are identical. For fullness, given a property
+$Y$ of type $\tau t$, $J_A$ for $A=\lambda n.\,Y(h_n)$ has exactly the
+members $h_n$ with $Y(h_n)$. (The definition allows a number to be a real.)
 
-The current real structure on $\tau=\nu t$ gives a possible one by reflexivity. Apply the [cross-type Peano matching lemma](analytic-necessitism-and-transversal-imply-arithmetic-necessitism.html#matching-numbers) at the designated point. In particular Arithmetic Necessitism holds at $\sigma$. Thus for this instance the construction used Countable Boolean Completeness only at counting type $\sigma$ and output type $\nu t$.
+So there is a real number structure at $\tau$, and hence possibly one, and the
+[matching lemma](analytic-necessitism-and-transversal-imply-arithmetic-necessitism.html#matching-numbers)
+gives Arithmetic Necessitism at $\sigma$.

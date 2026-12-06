@@ -18,15 +18,25 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: §§3.4–3.5, pp. 55–61, typed action semantics
-definition: >-
-  Use the reduced-power retraction with its one and two individual base carriers.
-  Partition the countable entrance index set into infinite $A,B$. Quotient the
-  target-row sequences by equality outside a finite subset of $B$. At each
-  entrance use ultrafilters disjoint from that ideal, indexed by the current
-  outer ultrafilter as in the original construction. In particular all principal
-  ultrafilters on $A$ and free ultrafilters on $B$ are available. The evaluation
-  point is the initial $r$-stage. One propositional name denotes a proposition
-  distinct from every closed pure denotation.
+group: reduced-power-retractions
+settings:
+  ground: universe
+  bound:
+    text: >-
+      Partition the countable set of entrance indices into infinite $A,B$ and let $J$ be the ideal of finite subsets of $B$. In particular all principal ultrafilters on $A$ and free ultrafilters on $B$ are available.
+  entrances: all-ultrafilters
+  return: deterministic
+  excursion: none
+  terminals: none
+  individuals: one-two
+  names: independent
+purpose: >-
+  Adds principal entrances to [[reduced-power-retraction]], so that every finite Boolean algebra
+  occurs as an interval: Mathematical Possibilism with Functional Choice and Gallin Extensional
+  Comprehension, while Countable Boolean Completeness, Inextensible Comprehension, the Barcan
+  Formula and Arithmetic Necessitism fail and both rigid powers hold necessarily.
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): settings rewritten for the merged
+# group reduced-power-retractions; same construction.
 arguments:
 - id: possibilism-and-incompleteness
   holds: [forcing-possibilism]
@@ -36,7 +46,7 @@ arguments:
   text: >-
     The proposition algebra is $\mathbf 2\times\mathcal P(A)\times(\mathcal P(B)/\mathrm{Fin})$.
     The finite ordinal-table bound for the retraction with countably many sections
-    applies modulo the row ideal: a finite rigid family equals its actual members'
+    applies modulo the extension ideal: a finite rigid family equals its actual members'
     finite haecceity union, with all its common target tables valid off one
     negligible set. Small carriers are therefore finite. Every finite Boolean
     algebra occurs below a finite subset of $A$. A countable partition of $B$
@@ -49,8 +59,8 @@ arguments:
   writeup: mixed-reduced-power-retraction
   text: >-
     Each $h_i$ is injective, so the chosen outputs can be spliced on all
-    transported input slices. A constant entrance row pulled back from the
-    current row along $j$ has membership preserved in both directions at every
+    transported input slices. A constant extension at the entrance pulled back from the
+    actual extension along $j$ has membership preserved in both directions at every
     step, giving Gallin comprehension. The tester for the images of the $h_i$
     witnesses the failure of every type instance of Barcan.
 - id: inextensibility-and-powers
@@ -60,9 +70,9 @@ arguments:
   writeup: mixed-reduced-power-retraction
   text: >-
     The diagonals against infinite inextensible or weakly rigid root extensions
-    use just $B$, leaving all tester rows at $A$ full. A weakly rigid relation at
-    $s$ has a rigid return coordinate with finite current row equal to the
-    projection of its $s$-row. Every later weakly rigid subrelation lifts by
+    use just $B$, leaving all tester extensions at $A$ full. A weakly rigid relation at
+    $s$ has a rigid return coordinate with finite actual extension equal to the
+    projection of its extension at $s$. Every later weakly rigid subrelation lifts by
     selecting a subset of these finitely many projected tuples. The proofs of
     both powers and weakly inextensible comprehension of the reduced retraction
     thus transfer.
@@ -72,11 +82,11 @@ arguments:
   choice: uses
   writeup: mixed-reduced-power-retraction
   text: >-
-    Current full rows yield standard canonical arithmetic wherever the guard
+    Current full extensions yield standard canonical arithmetic wherever the guard
     holds at either base, as well as standard structures whenever a real
     structure exists. These sentence-level facts transfer by Łoś. The root
     Frege number relation at $t$ and the numbers of any actual real structure
-    have infinite rows, hence fail weak rigidity. A real structure exists at
+    have infinite extensions, hence fail weak rigidity. A real structure exists at
     $t$. Every individual domain has one or two members.
 - id: atoms-and-two-hat
   holds: [necessary-strong-actuality, necessary-self-atoms-are-strong-atoms-r, necessary-truth-implies-two-hat-necessity]

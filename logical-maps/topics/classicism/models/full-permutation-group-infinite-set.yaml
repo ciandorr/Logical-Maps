@@ -20,11 +20,12 @@ source_names:
 - Logical Combinatorialism
 references:
 - paper: bacon-dorr-classicism
-  role: proof
+  role: origin
   locator: §3.5, pp. 58–59; p. 61 and n. 84
   note: 'The source describes full M-set models and proves the facts used: Proposition 3.24 on ND and
     BF, the one-object No Pure Contingency observation, and the principles common to full models. The
-    specific group and the verification are in the write-up.'
+    specific group and the verification are in the write-up. Credited to the source as origin (Cian
+    Dorr, 3 December 2026): it is not mentioned there, but is an obvious application of its ideas.'
 - paper: bacon-2020
   role: background
   locator: Appendix A.2, Definitions A.1–A.4 and Proposition A.5, pp. 581–583
@@ -53,7 +54,20 @@ settings:
     the identity arrow.
   individuals: singleton
   sigma: top
+purpose: >-
+  Suggested by Cian Dorr to fill a gap: it witnesses the joint consistency of
+  [[necessary-distinctness-necessary-r]], [[axiom-of-infinity-t]] and
+  [[necessary-relational-choice-r]], which no earlier record settled together.
 meets:
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
+  # independent-pair.
+  independent-pair: >-
+    With $x_0,x_1,x_2\in X$ written $0,1,2$ (every set of arrows is a proposition): $p:=\{h:h0=0\}$
+    and $q:=\{h:h1=0\}$, pinned down by $\{0\}$ and $\{1\}$, disjoint by injectivity. $k:=(0\,1)$
+    and $k':=(0\,1\,2)$ (sending $0\mapsto1\mapsto2\mapsto0$) agree at $0$, so $k\cdot p=k'\cdot p$
+    (arrows agreeing on a set that pins a proposition down transport it alike, every $j\circ k$
+    agreeing with $j\circ k'$ there), and $k\in q\not\ni k'$; $l:=1$ and $l':=(0\,2)$ agree at $1$,
+    so $l\cdot q=l'\cdot q$, and $l\in p\not\ni l'$.
   continuum-many-arrows: >-
     With $X$ enumerated, a set $C$ of natural numbers is sent to the permutation that swaps $x_{2n}$
     and $x_{2n+1}$ for each $n\in C$ and fixes the rest; distinct sets give distinct permutations.
@@ -74,10 +88,11 @@ meets:
   infinitely-many-propositions-everywhere: >-
     There is one object, whose propositions are all the sets of arrows, infinitely many.
   sigma-apart: The construction does not mention Σ.
+  individuals-apart: The construction does not specify the individuals.
   one-object-action-model: >-
     It has one object.
 
-arguments:
+arguments: []
 
 # 6 October 2026 (Claude Opus 5.5, at Cian Dorr's direction): verdicts now given by the topic's
 # general arguments (full-atomicity, full-rigid-comprehension, full-epic-barcan, invertible-arrows,
@@ -96,16 +111,20 @@ arguments:
 # recorded at its interpretation of Σ, the true atom. The argument uses only that every constant
 # but the designated one denotes a fixed point, which holds with either choice of individuals,
 # each fixed by every arrow.
-- holds: [modal-freedom-signature-r]
-  when: {sigma: true-atom}
-  choice: free
-  writeup: full-permutation-group-one-individual
-  by: Claude Fable 5.1 (Anthropic), prompted by Cian Dorr
-  date: '2026-09-23'
-  text: >-
-    The two tuples of constants are disjoint, so one of the two sentences contains no designated
-    constant and denotes a fixed point, hence the empty set or the set of all arrows; if it is
-    possible it is the latter, and the conjunction is as possible as the other conjunct.
+# Withdrawn 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): the true-atom interpretation now
+# has a second designated constant, denoting the negated true atom, and Modal Freedom (signature Σ)
+# fails under it (general argument sigma-true-atom-modal-freedom). The argument below was right for the
+# earlier interpretation, with one designated constant, and is kept for the record.
+# - holds: [modal-freedom-signature-r]
+#   when: {sigma: true-atom}
+#   choice: free
+#   writeup: full-permutation-group-one-individual
+#   by: Claude Fable 5.1 (Anthropic), prompted by Cian Dorr
+#   date: '2026-09-23'
+#   text: >-
+#     The two tuples of constants are disjoint, so one of the two sentences contains no designated
+#     constant and denotes a fixed point, hence the empty set or the set of all arrows; if it is
+#     possible it is the latter, and the conjunction is as possible as the other conjunct.
 
 # migration: the old notes' first and last sentences and the old description's last, verbatim. The
 # notes' arguments for Converse Witnessed Possibility and for the failures of the Fregean Axiom,

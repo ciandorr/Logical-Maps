@@ -18,8 +18,15 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: §§3.4–3.5, pp. 55–61, typed intensional action models
-group: cardinal-ideal-retractions
-settings: {bound: countable}
+group: reduced-power-retractions
+settings: {ground: elementary, bound: countable, entrances: generic, return: deterministic, excursion: none, terminals: none, individuals: internal-naturals, names: propositional-germ}
+purpose: >-
+  Replaces the finite ideal of [[reduced-power-retraction]] by the countable ideal on the first
+  uncountable ordinal, with generic entrances, so that Functional Choice holds at the designated
+  point while Rigid Power and Weakly Rigid Power both fail. Its variants at larger bounds settle
+  Analytic Necessitism and its second-order form.
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): settings rewritten for the merged
+# group reduced-power-retractions; same construction.
 arguments:
 - id: selection
   holds: [functional-choice-r]
@@ -29,7 +36,7 @@ arguments:
     Choose an allowed whole output for each current input. At every index the
     virtual entrance records the whole input in its return coordinate, so the
     selection operation can give these distinct virtual images the current
-    rows of the corresponding virtual outputs. Application recovers the
+    extensions of the corresponding virtual outputs. Application recovers the
     prescribed whole output modulo the null ideal.
 - id: new-rigid-subset
   fails: [rigid-power-r, weakly-rigid-power-r]
@@ -41,7 +48,7 @@ arguments:
     its power set makes the subset at the generic index different from every
     old subset of labels. A tester accepting all properties except those
     with this new extension at each entrance necessarily holds of every
-    current weakly rigid subproperty. At the first entrance the omitted row
+    current weakly rigid subproperty. At the first entrance the omitted extension
     is represented by a rigid subproperty with its exact-image return.
 - id: bounded-current-extensions
   holds: [necessary-tame-rigidity-r, necessary-weakly-inextensible-comprehension-r]
@@ -49,16 +56,16 @@ arguments:
   choice: uses
   writeup: countable-ideal-retraction
   text: >-
-    A weakly rigid row larger than the null bound would have positively many distinct
+    A weakly rigid extension larger than the null bound would have positively many distinct
     members that persist at distinct virtual indices. Omitting exactly one
     chosen member there preserves each fixed member modulo the ideal and
-    violates weak inextensibility at a generic entrance. Rows of at most the null bound have
+    violates weak inextensibility at a generic entrance. Extensions of at most the null bound have
     exact-image representatives because generic embeddings map those sets
     onto their pointwise images. A weakly rigid relation at a return has a
     weakly rigid return coordinate, hence is rigid as well. For a fully
     inextensible relation the same size bound follows by choosing omitted
-    tuples with distinct return projections. Empty entrance or return rows
-    give weakly inextensible coextensions of all current rows.
+    tuples with distinct return projections. Empty entrance or extensions at the returns
+    give weakly inextensible coextensions of all actual extensions.
 - id: strong-atoms
   holds: [necessary-atoms-are-strong-atoms-r, necessary-strong-actuality]
   fails: [atomicity-t]
@@ -70,7 +77,7 @@ arguments:
     to an atom of the return factor at entrances. The other atoms at an
     entrance are current singletons with bottom return. These computations
     are preserved along elementary embeddings. At either kind the singleton
-    of the empty tuple in the current row is a true strong atom.
+    of the empty tuple in the actual extension is a true strong atom.
 - id: countable-unions
   holds: [necessary-countable-boolean-completeness-r]
   fails: [boolean-completeness-t]
@@ -88,8 +95,8 @@ arguments:
   choice: uses
   writeup: countable-ideal-retraction
   text: >-
-    Use the inverse image of a current extension under the return projection
-    for every virtual entrance row. Both membership signs then persist,
+    Use the inverse image of an actual extension under the return projection
+    for every virtual extension at the entrance. Both membership signs then persist,
     including on newly available tuples. Internal well-orders on the two
     entire current carriers give a necessary well-order. The tester for the
     virtual images of the source scalars misses at an entrance a scalar with
@@ -99,7 +106,7 @@ arguments:
   choice: uses
   writeup: countable-ideal-retraction
   text: >-
-    All stages have the standard naturals and full internal current rows.
+    All stages have the standard naturals and full internal actual extensions.
     Thus the Frege number properties have exactly the standard numerals as
     members, and these transport bijectively. Every real-number structure
     computes the full internal analytic hierarchy of its ground, with the
@@ -128,7 +135,7 @@ arguments:
   text: >-
     Give the sole propositional name an entrance support with both it and its
     complement positive. Closed pure scalar terms have constant entrance
-    row because their virtual entrance evaluation has no parameters. The
+    extension because their virtual entrance evaluation has no parameters. The
     four-element Boolean algebra is revised-small; any interval isomorphic
     to it would have two distinct global atoms, while the root scalar
     algebra has just one.
@@ -141,7 +148,7 @@ arguments:
   text: >-
     The scalar sort contains an internal continuum of labels and admits a
     real structure. Every such structure has an internally uncountable real
-    carrier, whereas every weakly rigid current row is internally countable.
+    carrier, whereas every weakly rigid actual extension is internally countable.
 - id: real-carriers-at-the-continuum
   when: {bound: continuum}
   holds: [analytic-necessitism]
@@ -154,7 +161,7 @@ arguments:
     carriers and relations witness the analytic guard at each relational
     type. The individual sort is countable throughout. At propositional
     type a rigid representing power would require at least two to the
-    continuum many members, exceeding the rigid-row bound.
+    continuum many members, exceeding the rigid-extension bound.
 - id: powers-of-the-real-carriers
   when: {bound: power-of-continuum}
   holds: [second-order-analytic-necessitism]

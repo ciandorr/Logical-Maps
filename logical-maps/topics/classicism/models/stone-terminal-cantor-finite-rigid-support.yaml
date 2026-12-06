@@ -1,12 +1,12 @@
 id: stone-terminal-cantor-finite-rigid-support
-name: 'Cantor root loops with a signature-Maximalist rigid-power component'
+name: 'Cantor root loops over the finite descriptor support point'
 certificate:
   source_id: misc
   produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
   recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
   checked_by: []
   date: '2026-11-26'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, homogeneous Stone-terminal construction and verification of this variant, 26 November 2026.
 source_names:
@@ -15,12 +15,38 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: Appendix D, action models, and Appendix E, coalesced sums.
+sigma_scope: "any Σ"
 group: stone-terminal-roots
 settings:
+  catalogue: representatives
   loops: cantor
-  core: finite-support-rigid
+  terminals: singleton
+  components: finite-support-rigid
   names: inherited
+definition: >-
+  [[stone-terminal-cantor]] with [[coalesced-finite-support-rigid-root]] as its old component.
+purpose: >-
+  Varies [[stone-terminal-cantor]] to realize signature Possibility+, revised Mathematical Possibilism, local
+  Weakly Rigid Power, local Rigid Power and Vicinity while Actuality fails.
+meets:
+  pure-reduct-top-recorded: >-
+    Recorded as stone-terminal-cantor-finite-rigid-support-top by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.
 arguments:
+# Kept on 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr) from the pure-reduct argument of
+# stone-terminal-cantor-finite-rigid-support-top, now this member's variant at `names: top`, restricted to the verdicts the variant would
+# otherwise lack: this member has them, but derives them from verdicts on the signature schemata, which
+# do not carry over. The record's other pure-reduct verdicts were dropped, being this member's.
+- id: pure-reduct
+  when: {names: top}
+  holds: [possibility-plus-r]
+  choice: uses
+  by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
+  date: '2026-11-26'
+  text: >-
+    The original signature interpretations still determine the chosen components and their available entities.
+    Forgetting their names retains the pure maximality witnesses and the component’s rigid powers. The pure
+    verdicts below are those of the source or consequences of its recorded verdicts over C. They transfer by
+    the pure term induction in the group definition.
 - id: both-local-powers
   holds: [weakly-rigid-power-r]
   choice: uses

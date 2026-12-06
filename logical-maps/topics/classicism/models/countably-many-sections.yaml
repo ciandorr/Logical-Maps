@@ -18,22 +18,39 @@ references:
 - paper: bacon-dorr-classicism
   role: background
   locator: §3.5, pp. 58–61 and Appendix D
-definition: >-
-  The category has two objects $r,s$, countably many arrows $f_i:r\to s$, and one
-  arrow $j:s\to r$, with $jf_i=1_r$. The other nonidentity arrows are the
-  endomorphisms $e_i=f_i j$ of $s$. Individuals form a singleton at $r$ and
-  a doubleton at $s$. All sections take the single individual to the same
-  member of that doubleton. Every relation profile is present at both objects.
-  Evaluate at $r$. The signature has a single propositional name with a
-  denotation different from those of all closed pure terms.
+group: full-action-models
+settings:
+  construction: >-
+    The category has two objects $r,s$, countably many arrows $f_i:r\to s$, and one arrow
+    $j:s\to r$, with $jf_i=1_r$: a [[loops-and-returns|retraction]] with countably many sections,
+    where [[full-two-object-retract]] has one. The other nonidentity arrows are the endomorphisms
+    $e_i=f_i j$ of $s$. Evaluated at $r$.
+  individuals:
+    text: >-
+      Individuals, fixed for this record: one individual at $r$ and two at $s$; all sections take
+      the single individual to the same member of the pair, so that the other is new at $s$.
+  sigma:
+    sigma_scope: "Σ consisting of a single propositional constant"
+    text: >-
+      The signature has a single propositional name with a denotation different from those of
+      all closed pure terms.
+purpose: >-
+  Built for revised Mathematical Possibilism, Functional Choice and Gallin Extensional
+  Comprehension at a point where the Barcan Formula fails at every input type.
+# Moved from full-models-with-new-individuals to the group full-action-models on 2 December 2026
+# (Claude Opus 5.5, prompted by Cian Dorr): the individuals became a setting of their own; the
+# full-model conditions are the group's; sigma-apart added, opening the Σ-top and Σ-true-atom
+# variants, and the argument for Independence (Σ) gated to its own interpretation of Σ.
 meets:
-  full-model: Every intension is present at both objects.
-  full-action-model: All sorts have their full action-model domains.
-  extensionally-full: Independent rows can prescribe any current extension at either object.
-  finite-extension-properties-everywhere: All singletons and all current predicate extensions occur.
-  identity-singletons: The singleton of each identity arrow is a proposition there.
-  codomain-intensions: All target row profiles are available.
-  rigid-haecceity-disjunctions: The transported images of any chosen extension form an admitted profile.
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
+  # independent-pair.
+  independent-pair: >-
+    $p:=\{f_0\}$, $q:=\{f_1\}$. As $1_s\circ f_i=f_i$, $j\circ f_i=1_r$ and $e_m\circ f_i=f_m$, the
+    transport along $f_i$ of a proposition $x\not\ni1_r$ is $\{e_m:f_m\in x\}$, with $1_s$ added if
+    $f_i\in x$. So $k,k':=f_2,f_1$ agree on $p$ ($\{e_0\}$) and differ on $q$ (only $f_1\cdot q$ has
+    $1_s$); $l,l':=f_2,f_0$ agree on $q$ and differ on $p$.
+  sigma-apart: The construction does not mention Σ; the record's own interpretation is chosen
+    afterwards.
   retractions: $j$ retracts every nonidentity arrow out of $r$.
   coherent-retractions: >-
     Choose the identity for $1_r$ and $j$ for every $f_i$. Coherence under
@@ -54,7 +71,7 @@ arguments:
   choice: uses
   writeup: countably-many-sections
   text: >-
-    At the ordinal type take root entities using one extensional row table
+    At the ordinal type take root entities using one extensional extension table
     at $r$ and another common table for all the sections at $s$. There are
     finitely many since the individual sets have sizes one and two. Zero and
     successor preserve these tables. A rigid family of them is the finite
@@ -71,17 +88,18 @@ arguments:
   writeup: countably-many-sections
   text: >-
     The common left inverse makes each section injective on all types.
-    Choose outputs and splice their whole transported rows on the distinct
+    Choose outputs and splice their whole transported extensions on the distinct
     transported inputs at each section. This represents the selector.
     A tester containing exactly the images at each section necessarily holds
     of every old input. The new individual, or at a relational sort a
-    target with unequal identity and $e_i$ rows, falsifies the future universal.
+    target with unequal identity and $e_i$ extensions, falsifies the future universal.
     Thus Barcan fails at every input type.
 - id: independent-name
+  when: {sigma: own}
   holds: [independence-signature-r]
   choice: free
   writeup: countably-many-sections
   text: >-
     There are only countably many closed pure propositional terms, whereas
-    rows on the sections give continuum many propositions. Interpret the
+    extensions on the sections give continuum many propositions. Interpret the
     single propositional name outside the denotations of the pure terms.

@@ -1,5 +1,5 @@
 id: glued-free-monoid
-name: 'Full action models with constants glued at free-monoid sites'
+name: 'Full action models with constants glued on free generators'
 references:
 - paper: bacon-2020
   role: origin
@@ -19,16 +19,87 @@ references:
 # and glue Σ at the sites in the same way, joined as members; the group's name now says sites, and its
 # conditions that are particular to the free monoid (countably-many-arrows, unretracted-arrow,
 # infinitely-many-propositions) moved, their texts unchanged, to its two original members.
+#
+# Revised 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): two-returning-sites-with-named-witnesses
+# (Codex via Kodsi, 27 November 2026), the full action model on a free two-object category with Σ glued on
+# first-generator sectors, joined as a member; the name now says free sites, which may be the generators of
+# a free category. Members ordered: Bacon's model and its singleton variant, then the models that adjoin
+# sites to other arrows (14 October 2026), then the two-object free category.
+#
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): `about` added; the name says
+# "free generators" for "free sites" (the glossary keeps "site" for neither); the definition links
+# the glossary's account of gluing; the parameter text clarified. full-retraction-independent-constants
+# was considered and placed in full-action-models instead: its constants are not glued on free
+# generators but made independent by a group of symmetries, one per constant, and it is no instance
+# of the group's Lean parameter (GluedData).
+
+about: >-
+  Bacon's way of making a full action model satisfy Logical Necessity (Bacon 2020, Appendix A):
+  build into the category generators that are free, so that nothing relates the arrows through one
+  generator to those through another, and [[gluing|glue]] the constants of Σ on them. Enumerate the
+  consistent descriptions to be made possible, choose a witness for each (a *named witness*), give
+  each a generator $f_k$, and let each constant behave on the arrows $u\circ f_k$ as the $k$-th
+  witness does. Because the domains are full, these pieces combine into a single entity, and each
+  description is realized at the world $f_k$. The domains are those of a
+  [[full-action-models|full action model]]; these members are kept apart because the construction
+  itself interprets Σ, which cannot be exchanged for another.
+
+
+  The members differ in where the free generators live and in the individuals: Bacon's free monoid
+  on countably many generators, with his individuals or with one; a free monoid adjoined at the
+  base object to the double retraction of [[full-two-object-double-retraction]], or in a free
+  product with an idempotent, the bicyclic monoid and an involution, so that the other factors make
+  further principles fail; and a free category on two objects whose relational constants are glued
+  on [[words-and-coefficients|final-letter sectors]], the paths that set out along a given generator.
 
 definition: >-
-  {{construction}}
+  {{construction}} The model is the full [[action-model|action model]] on its category.
 
 
-  The constants of Σ are glued as in the construction above.
+  {{sigma}}
 
+# Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): the closing sentence of the
+# definition became the slot of the new parameter `sigma`, whose default `glued` repeats it, so the
+# members' definitions are unchanged. Its value `top` keeps a member's pure reduct and lets one
+# propositional constant denote top; it is generated only for the members that meet
+# `pure-reduct-top-recorded`, which were recorded so until this date in expansions-of-pure-reducts
+# (full-free-product-glued-constants-top became full-free-product-glued-constants-sigma-top). Such a
+# variant has its member's Lean model with Σ reinterpreted (topic lean.verdict.relative_models), so
+# its pure verdicts keep their Lean certificates. Members' arguments that use the gluing are gated
+# to `sigma: glued`.
 parameters:
   construction:
-    text: The individuals and the gluing, as the member's write-up gives them.
+    text: The category with its free generators, the individuals, the evaluation point, and how the
+      constants are glued, as the member's write-up gives them.
+  sigma:
+    text: The interpretation of Σ.
+    generate: true
+    default: glued
+    values:
+      glued:
+        sigma_scope: "any countable Σ"
+        text: The constants of Σ are [[gluing|glued]] as in the construction above.
+        label: Σ glued
+        brief: the constants glued on the free generators, as constructed
+      top:
+        sigma_scope: "Σ consisting of a single propositional constant"
+        text: >-
+          In place of the gluing above, keep the pure reduct of the model so described, with the same
+          arrow action, domains and evaluation point, and let Σ be a single propositional constant
+          denoting $\top$ throughout. A pure formula has the same denotation on every assignment as in the
+          glued model, by induction on terms.
+        label: Σ top
+        brief: the pure reduct, with one propositional constant denoting top
+        requires: [pure-reduct-top-recorded]
+        meets:
+          sigma-top: The sole constant is propositional and denotes top.
+
+conditions:
+- id: pure-reduct-top-recorded
+  text: >-
+    The map records this member's pure reduct with one propositional constant denoting top, as its
+    variant at `sigma: top` (until 2 December 2026 a model of its own in expansions-of-pure-reducts).
+    Only such members have that variant.
 
 # The construction in Lean (Models/GluedFreeMonoid.lean): the glued premodel of a GluedData, a
 # category with a base object, the individuals, sites at the base, a signature and the constants'
@@ -44,6 +115,13 @@ lean:
     full-action-model: Classicism.Meta.Intensional.GluedData.full {param}
     extensionally-full: Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.GluedData.full
       {param})
+
+order:
+- full-free-monoid-glued-constants
+- full-free-monoid-glued-constants-singleton
+- full-double-retraction-glued-constants
+- full-free-product-glued-constants
+- two-returning-sites-with-named-witnesses
 
 meets:
   codomain-intensions: >-

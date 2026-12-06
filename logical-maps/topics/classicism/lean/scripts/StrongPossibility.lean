@@ -1,9 +1,11 @@
 import Classicism.Map
 import Lean.Util.FoldConsts
 
-/-! Check that both public certificates go through the parameter-free term: its
-separation property (`ParamFree.canonical_separation`, from the Reading Lemma for
-`O⟨q⟩`), the Descriptive Sum Lemma and the two pure licences `K` and `Ψ_K`; and that
+/-! Check that both public certificates go through the term `Q := λF. ∃pq. C(p,q) ∧ ◇(q ∧ ¬Fp)`
+built from the coding term `C`: its separation property (`Coding.canonical_separation`,
+derived from the coding property of `C` through the model `O⟨A⟩`), the Descriptive Sum Lemma
+and the two pure licences `K` and `Ψ_K`; that they use nothing from the earlier
+parameter-free term (`ParamFree.op`, its flags, recorder pairs and world beneath); and that
 they use nothing from the earlier unary proof. Run `lake env lean scripts/StrongPossibility.lean`. -/
 
 open Lean
@@ -33,26 +35,32 @@ private def unaryModule (m : Name) : Bool :=
     "Classicism.StrongPossibility.DoubleCover"].any (s.startsWith ·)
 
 run_cmd
-  let shared := [``Classicism.Meta.ParamFreeSP.inconsistent_in_closed_signature,
-    ``Classicism.Meta.ParamFreeSP.inconsistent_of_permanent_licences,
-    ``Classicism.Meta.ParamFreeSP.pure_licence_of_finite,
-    ``Classicism.Meta.ParamFreeSP.permanent_licence,
-    ``Classicism.Meta.ParamFreeSP.guarded_permanent_licence,
-    ``Classicism.Meta.ParamFreeSP.guard_of_descriptors,
-    ``Classicism.Meta.ParamFreeSP.separation,
+  let shared := [``Classicism.Meta.CodingSP.inconsistent_in_closed_signature,
+    ``Classicism.Meta.CodingSP.inconsistent_of_permanent_licences,
+    ``Classicism.Meta.CodingSP.pure_licence_of_finite,
+    ``Classicism.Meta.CodingSP.permanent_licence,
+    ``Classicism.Meta.CodingSP.guarded_permanent_licence,
+    ``Classicism.Meta.CodingSP.guard_of_descriptors,
+    ``Classicism.Meta.CodingSP.separation,
     ``Classicism.Proofs.ParamFreeSP.permanent_returns.derivable,
-    ``Classicism.Meta.StrongPossibility.ParamFree.canonical_separation,
-    ``Classicism.Meta.StrongPossibility.ParamFree.predecessors,
-    ``Classicism.Meta.StrongPossibility.ParamFree.beneath_snr,
-    ``Classicism.Meta.StrongPossibility.ParamFree.reading,
-    ``Classicism.Meta.StrongPossibility.ParamFree.fake_flag_old,
-    ``Classicism.Meta.StrongPossibility.ParamFree.fake_flag_code,
-    ``Classicism.Meta.StrongPossibility.ParamFree.code_genuine,
-    ``Classicism.Meta.StrongPossibility.ParamFree.flag_genuine,
-    ``Classicism.Meta.StrongPossibility.ParamFree.kinds_single,
-    ``Classicism.Meta.StrongPossibility.ParamFree.kinds_paired,
-    ``Classicism.Meta.StrongPossibility.ParamFree.atSource_iff,
-    ``Classicism.Meta.StrongPossibility.ParamFree.oSrc_iff]
+    ``Classicism.Meta.StrongPossibility.Coding.canonical_separation,
+    ``Classicism.Meta.StrongPossibility.Coding.predecessors,
+    ``Classicism.Meta.StrongPossibility.Coding.separation_of_coding,
+    ``Classicism.Meta.StrongPossibility.Coding.coding_model,
+    ``Classicism.Meta.StrongPossibility.Coding.psi_root,
+    ``Classicism.Meta.StrongPossibility.Coding.phi_root,
+    ``Classicism.Meta.StrongPossibility.Coding.code_iff,
+    ``Classicism.Meta.StrongPossibility.Coding.fits_iff,
+    ``Classicism.Meta.StrongPossibility.Coding.old_genuine,
+    ``Classicism.Meta.StrongPossibility.Coding.old_eq_genuine,
+    ``Classicism.Meta.StrongPossibility.Coding.seen_no_new,
+    ``Classicism.Meta.StrongPossibility.Coding.whenNext_iff,
+    ``Classicism.Meta.StrongPossibility.Coding.kinds_recorder,
+    ``Classicism.Meta.StrongPossibility.Coding.kinds_anchor,
+    ``Classicism.Meta.StrongPossibility.Coding.root_not_anchor,
+    ``Classicism.Meta.StrongPossibility.Coding.root_not_recorder,
+    ``Classicism.Meta.StrongPossibility.ParamFree.aw_decides,
+    ``Classicism.Meta.StrongPossibility.Layers.isModel]
   let env ← getEnv
   for root in [``Classicism.Map.strong_possibility_r_inconsistent,
       ``Classicism.Map.strong_possibility_signature_r_inconsistent] do
@@ -63,7 +71,23 @@ run_cmd
     for n in seen.toList do
       if let some m := moduleOf env n then
         if unaryModule m then throwError m!"{root} reached {n} from the unary module {m}"
-    for retired in [`Classicism.Meta.ProxyDiagonal.Q,
+    for n in seen.toList do
+      if let some m := moduleOf env n then
+        if [`Classicism.StrongPossibility.ParameterFreeRecorders,
+            `Classicism.StrongPossibility.ParameterFreeSeparation,
+            `Classicism.StrongPossibility.ParameterFreeLicences].contains m then
+          throwError m!"{root} reached {n} from the earlier parameter-free module {m}"
+    for retired in [`Classicism.Meta.StrongPossibility.ParamFree.op,
+        `Classicism.Meta.StrongPossibility.ParamFree.body,
+        `Classicism.Meta.StrongPossibility.ParamFree.flag,
+        `Classicism.Meta.StrongPossibility.ParamFree.code,
+        `Classicism.Meta.StrongPossibility.ParamFree.source,
+        `Classicism.Meta.StrongPossibility.ParamFree.recorder,
+        `Classicism.Meta.StrongPossibility.ParamFree.SBody,
+        `Classicism.Meta.StrongPossibility.ParamFree.holds_app_op,
+        `Classicism.Meta.StrongPossibility.ParamFree.canonical_separation,
+        `Classicism.Meta.ParamFreeSP.inconsistent_in_closed_signature,
+        `Classicism.Meta.ProxyDiagonal.Q,
         `Classicism.Meta.ProxyDiagonal.canonical_proxy_separation,
         `Classicism.Meta.ProxyDiagonal.predecessors,
         `Classicism.Meta.ProxyDiagonal.pure_from_predecessors,
@@ -72,7 +96,7 @@ run_cmd
         `Classicism.Meta.UnarySP.inconsistent_in_closed_signature,
         `Classicism.Meta.StrongPossibility.UnaryCanonical.canonical_separation] do
       if seen.contains retired then throwError m!"{root} reached {retired}"
-    logInfo m!"{root} uses the parameter-free separation property and both pure permanence licences, and nothing from the unary proof"
+    logInfo m!"{root} uses the separation property of Q derived from the coding property of C and both pure permanence licences, and nothing from the earlier parameter-free term or the unary proof"
 
 #print axioms Classicism.Map.strong_possibility_r_inconsistent
 #print axioms Classicism.Map.strong_possibility_signature_r_inconsistent

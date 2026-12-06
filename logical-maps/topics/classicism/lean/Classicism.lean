@@ -94,6 +94,7 @@ import Classicism.Statements
 import Classicism.Map
 -- The earlier unary proof of the Strong Possibility exports, kept compiling
 import Classicism.StrongPossibility.UnaryInconsistent
+import Classicism.StrongPossibility.ParameterFreeLicences
 import Classicism.MapAtoms
 import Classicism.Results.Research.SelfAtomsUnderNecessity
 import Classicism.Results.Research.MixedAtomicity

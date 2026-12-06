@@ -10,7 +10,7 @@
 - **Boolean Completeness.** Every property of entities of a relational type has a greatest lower bound in that type.
 - **Analytic Necessitism.** If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type $\sigma$.
 - **Second-Order Analytic Necessitism.** If there could be a real number structure, there is a rigid one, necessarily a real number structure, together with represented powers of every arity up to $n$: rigid properties of rigid relations among the structure's numbers and reals that necessarily represent every relation on them. One sentence for each type $\sigma$ and each $n\ge1$.
-- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property with necessarily distinct instances. One sentence for each type $\sigma$.
+- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
 - **Truths are ND-necessary.** Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.
 - **□Self-atoms are atoms.** Necessarily, at each relational type, every self-atom is an atom.
 - **□Self-atoms are strong atoms.** Necessarily, at each relational type, every self-atom is a strong atom: it necessarily entails every entity of the type or its negation.
@@ -34,7 +34,9 @@
 
 ## Definition
 
-A symmetric ideally-full intensional action model over one object, the set of natural numbers. Its arrows are of two disjoint kinds: the surjections for which the distinguished individual is its own only preimage, and the functions that omit the distinguished individual from their range. Its symmetry group is the permutations fixing that individual, which is now a proper subset of the first kind. An arrow's value at the distinguished individual still tells the two kinds apart, but no finite set separates any arrow. The evaluation point is the identity arrow.
+A symmetric ideally-full model in the sense of Dorr's draft (Definitions 15–18): each object $V$ carries a group $G_V$ of arrows $V\to V$, its [[symmetry-constraint|symmetries]], the arrows act on a base of points (usually the individuals), and the pinning sets at each object are its finite sets of base points. The relational domains hold exactly the symmetric intensions [[pinning|pinned down]] by a finite set.
+
+A symmetric ideally-full intensional action model over one object, the set of natural numbers. Its arrows are of two disjoint kinds: the surjections for which the distinguished individual is its own only preimage, and the functions that omit the distinguished individual from their range. Its symmetry group is the permutations fixing that individual, which is now a proper subset of the first kind. An arrow's value at the distinguished individual still tells the two kinds apart, but no finite set separates any arrow. The evaluation point is the identity arrow. It varies [[symmetric-range-gap]].
 
 Individuals, fixed for this record: there is a single individual at every object. The arrows still act on the base as the construction says, and the base still supplies the pinning sets and the symmetry groups.
 

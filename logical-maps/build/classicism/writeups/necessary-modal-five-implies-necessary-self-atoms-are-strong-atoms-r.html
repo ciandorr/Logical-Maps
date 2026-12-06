@@ -20,6 +20,8 @@
   --open: #e2e5d9;
   --open-ink: #65705f;
   --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
   --node-fill: #f8f7f0;
   --node-stroke: #98a68b;
   --junction: #52634b;
@@ -59,6 +61,8 @@
   --open: #243327;
   --open-ink: #a2b398;
   --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
   --node-fill: #19261c;
   --node-stroke: #627957;
   --junction: #b3c1a7;
@@ -336,7 +340,7 @@ Result — Source: Misc., Lean <code>Classicism.Map.necessary_modal_five_implies
 <h2 id="proof">Proof</h2>
 <p>Let <span class="math inline">X</span> be a self-atom at a world <span class="math inline">u</span>; we show <span class="math inline">\Box\forall Y\, .\,X\le Y\lor X\le\neg Y</span> at <span class="math inline">u</span>. At any world <span class="math inline">v</span> after <span class="math inline">u</span>, suppose some <span class="math inline">Y</span> has <span class="math inline">X\land Y\ne\bot</span> and <span class="math inline">X\land\neg Y\ne\bot</span>, and put <span class="math inline">Z:=X\land Y</span>. Then <span class="math inline">Z\le X</span>, <span class="math inline">Z\ne\bot</span>, and <span class="math inline">X\land\neg Z=X\land\neg Y\ne\bot</span> gives <span class="math inline">\Diamond\exists\bar x\, .\,X\bar x\land\neg Z\bar x</span> at <span class="math inline">v</span>. By 5 at <span class="math inline">v</span>, <span class="math inline">\Box\Diamond\exists\bar x\, .\,Z\bar x</span> holds at <span class="math inline">v</span>, so at a world after <span class="math inline">v</span> where <span class="math inline">X\bar x\land\neg Z\bar x</span>, the entity <span class="math inline">X</span> is instantiated, hence an atom, with the non-bottom strict part <span class="math inline">Z</span>: impossible. So every self-atom at <span class="math inline">u</span> is a strong atom. The argument uses 5 at the worlds after <span class="math inline">u</span>, which □5 supplies at every <span class="math inline">u</span>.</p>
 <h2 id="notes">Notes</h2>
-<p>So under C5 Self-Atomicity and Strong Atomicity coincide, by [[self-atomicity-r-and-self-atoms-are-strong-atoms-r-imply-strong-atomicity-r]]. 5 at the evaluation point alone gives only [[modal-five-implies-self-atoms-are-atoms-r]].</p>
+<p>So under C5 Self-Atomicity and Strong Atomicity coincide, by <a class="xref" data-xref="self-atomicity-r-and-self-atoms-are-strong-atoms-r-imply-strong-atomicity-r" data-default="1" href="../index.html#result/self-atomicity-r-and-self-atoms-are-strong-atoms-r-imply-strong-atomicity-r">Self-Atomicity ∧ Self-atoms are strong atoms ⇒ Strong Atomicity</a>. 5 at the evaluation point alone gives only <a class="xref" data-xref="modal-five-implies-self-atoms-are-atoms-r" data-default="1" href="../index.html#result/modal-five-implies-self-atoms-are-atoms-r">5 ⇒ Self-atoms are atoms</a>.</p>
 <h2 id="sources">Sources</h2>
 <ul>
 <li><strong>Dorr 25 Oct</strong> — Cian Dorr, the notion of a self-atom and the bridge principles, 25 October 2026; the proof by Claude Fable 5.1 (Anthropic) the same day, from the survey of Strong Atomicity results that Cian Dorr requested (session transcript of 25 October 2026).</li>

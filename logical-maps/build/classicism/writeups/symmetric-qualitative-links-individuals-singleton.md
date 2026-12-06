@@ -10,7 +10,7 @@
 - **Axiom of Infinity (type t).** There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
 - **BF.** The Barcan Formula at every type. The predicate formulation closes the formula schema using lambda abstraction.
 - **Actuality.** There is a true proposition that entails every true proposition.
-- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property with necessarily distinct instances. One sentence for each type $\sigma$.
+- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
 - **Truths are ND-necessary.** Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.
 - **□Axiom of Infinity (type t).** Necessarily, there are not finitely many propositions.
 - **No Pure Contingency.** Each closed sentence of the pure language, if true, is necessary. This is a sentence schema, not a quantifier over propositions.
@@ -21,6 +21,7 @@
 - **¬ Atomicity (type t).** Every non-bottom proposition has an atom below it.
 - **¬ Rigid Power.** If a relation is rigid, so is the property of being a rigid relation that entails it.
 - **¬ Tame Rigidity.** Every weakly rigid relation, including a proposition, is rigid.
+- **¬ Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
 - **¬ Axiom of Infinity (type e).** There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
 - **¬ Infinity Schema (type e).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
 - **¬ Possible Infinity (type e).** Possibly there are not finitely many individuals: the Axiom of Infinity at this type, under a diamond.
@@ -31,6 +32,8 @@
 - **¬ Maximalism (signature Σ).** The Maximalism schema for the fixed nonlogical signature Σ: every closed identity of its language not provable in C(Σ) is false.
 
 ## Definition
+
+A symmetric ideally-full model in the sense of Dorr's draft (Definitions 15–18): each object $V$ carries a group $G_V$ of arrows $V\to V$, its [[symmetry-constraint|symmetries]], the arrows act on a base of points (usually the individuals), and the pinning sets at each object are its finite sets of base points. The relational domains hold exactly the symmetric intensions [[pinning|pinned down]] by a finite set.
 
 A symmetric ideally-full intensional action model over one object whose individuals carry qualitative structure. The domain is the disjoint union of points, of two companions for each point, and of infinitely many links for each ordered pair of distinct points. A ternary relation holds of two points and a third individual when that individual is a link over the two if they differ, and a companion of them if they coincide, so the relation's fibres are infinite over distinct points and of size two over a repeated point. The arrows are required to preserve that relation. The symmetry group is the relation-preserving permutations that fix a distinguished pair of points setwise, and the remaining arrows are the surjective relation-preserving maps that collapse that pair. The evaluation point is the identity arrow.
 
@@ -80,6 +83,12 @@ So the test $B_{\{a,b\}}$ of the extension of $F$'s power property (constant, si
 At type $(t\to t)\to t$, with propositions indexed by nonpoints, so with one individual. Let $V$ be the companions and links, which every arrow maps onto $V$, and $q_{uv}:=\{h:hu=hv\}$. Codes of distinct unordered pairs of nonpoints differ: by the draft's extension step (proof of its Proposition 50), any binary assignment on finitely many nonpoints is realized by a collapse sending them to the two companions of one point. Let $C_z:=T(\{q_{zw}:w\in V\})$; it is symmetric, pinned down by $\{z\}$, rigid, and $h\cdot C_z=C_{hz}$, and $z\mapsto C_z$ is injective. Let $U_h:=\{C_z:z\in R(ha,hb)\}$, where $a,b$ is the distinguished pair and $R(p,q)$ is the link fibre over $p\ne q$ or the two companions of $p=q$. $U$ is symmetric, pinned down by $\{a,b\}$, and weakly rigid by part (1) of tame-rigidity-factorizable: at a symmetry each $B_N$ is $U_h$, and at a collapse a fresh link can be sent to either companion. At a collapse $h$ with $p:=ha=hb$, $U_h=\{C_{d_0},C_{d_1}\}$ for $p$'s companions; the rigid $T(\{C_{d_0},C_{d_1}\})$ necessarily holds of both, but after a collapse $k$ merging $d_0$ and $d_1$ it holds of $C_{kd_0}$ alone, while $U_{kh}$ has both companions' codes. So $h\cdot U$ is not weakly inextensible: $U$ is weakly rigid and not rigid.
 
 *Address: `symmetric-qualitative-links-individuals-singleton#tame-rigidity`. By GPT-6 Astra (OpenAI), at Cian Dorr's request; checked and recorded by Claude Opus 5.5 (Anthropic), 2026-10-11.*
+
+### Fails Mathematical Possibilism.
+
+The symmetry group is the sole propositional atom. The model's supported merge test splits each nonempty part of the collapser sector. Mathematical Possibilism would require arbitrarily many propositional atoms by representing the finite power algebras.
+
+*Write-up: [finite-scalar-atoms-exclude-mathematical-possibilism](finite-scalar-atoms-exclude-mathematical-possibilism.html). Address: `symmetric-qualitative-links-individuals-singleton#finite-scalar-atom-obstruction`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Axiom of Infinity (type t).
 

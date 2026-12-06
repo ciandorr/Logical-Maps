@@ -84,6 +84,8 @@ Ty-parameter, also its list form: `P.listQuoted`, the instance at a list of type
   Classicism.P.NecBarcanTDual Classicism.P.AtomicityTDual
   Classicism.P.BooleanCompletenessTLUB Classicism.P.StrongAtomicityTDual
   Classicism.P.NecStrongAtomicityTDual Classicism.P.TruthsAreNDNecessaryDual
+  -- the form of Arithmetic Necessitism (`Principles/Arithmetic.lean`)
+  Classicism.P.ArithmeticNecessitismDistinctness
   -- the forms of Potential Infinity (`Principles/Infinity.lean`)
   Classicism.P.PotentialInfinityEPeano Classicism.P.PotentialInfinityEPossiblePeano
   Classicism.P.PotentialInfinityEAtLeast Classicism.P.PotentialInfinityTPeano

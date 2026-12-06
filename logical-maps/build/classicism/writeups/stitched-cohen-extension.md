@@ -4,10 +4,10 @@
 
 ## Package
 
-- **□Atoms are self-atoms.** Necessarily, at each relational type, every atom is a self-atom: necessarily, if it is instantiated, it is an atom.
-- **□Atoms are strong atoms.** Necessarily, at each relational type, every atom is a strong atom: it necessarily entails every entity of the type or its negation.
 - **□Self-atoms are atoms.** Necessarily, at each relational type, every self-atom is an atom.
 - **□Self-atoms are strong atoms.** Necessarily, at each relational type, every self-atom is a strong atom: it necessarily entails every entity of the type or its negation.
+- **□Atoms are self-atoms (type t).** Necessarily, every atom is a self-atom: necessarily, if it is true, it is an atom.
+- **□Atoms are strong atoms (type t).** Necessarily, every atom is a strong atom.
 - **□Rigid Comprehension.** Necessarily, every relation, including a proposition, is coextensive with a rigid one.
 - **□Relational Choice.** Necessarily, every serial binary relation has a functional subrelation.
 - **Axiom of Infinity (type e).** There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
@@ -16,6 +16,8 @@
 - **□Truths are ND-necessary.** Necessarily, every truth is ND-necessary. In C this is the identity $\Box_{\ne}=\lambda p\, .\,p$.
 - **Non-contingency of the Continuum Hypothesis.** Either necessarily every real number structure satisfies the continuum hypothesis, or necessarily every real number structure falsifies it: that every subproperty of the continuum either injects into the natural numbers or is in bijection with the continuum. One sentence for each type $\sigma$.
 - **□Axiom of Infinity (type e).** Necessarily, there are not finitely many individuals.
+- **¬ Atoms are self-atoms.** At each relational type, every atom is a self-atom: necessarily, if it is instantiated, it is an atom.
+- **¬ Atoms are strong atoms.** At each relational type, every atom is a strong atom: it necessarily entails every entity of the type or its negation.
 - **¬ Infinity Schema (type t).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
 - **¬ Rigid Power.** If a relation is rigid, so is the property of being a rigid relation that entails it.
 - **¬ Rigid Rigidity.** Being rigid is a rigid property of relations, including propositions.
@@ -37,7 +39,7 @@ Here $P$ is Cohen forcing, which adds one real.
 
 Ground model, fixed for this record: $V$ is an arbitrary model of ZFC.
 
-Let $C_0$ be the canonical extensional model of $V[G]$ (§7.2.5): one object with its identity arrow, the natural numbers as individuals, two propositions, and at each relational type every function of $V[G]$ between the lower domains, so that its relations of a type are, up to extension, all the subsets in $V[G]$ of the tuples of that type. Call an element of $C_0$ definable when it is definable in $V[G]$ from parameters in $V$. The root $\hat M$ is built in $V$ (§8.3, Definition 1, with the group $W$ trivial): its individuals are the natural numbers; its propositions are the pairs $\langle a,b\rangle$ of a truth value $a$ at the root and a truth value $b$ at $C_0$; and an element of a relational type at the root is a pair of a function in $V$ on the root domains, which gives its extension at the root, and a definable element of $C_0$ of the same type, which gives its extension at $C_0$, the two compatible in that the $C_0$-coordinate of the function's value at an argument is the definable element applied to the argument's $C_0$-component. Every such pair is in the domain, so a root relation may be any set in $V$ of root tuples together with any definable relation of $C_0$. The action model $M$ (§8.4) has the two objects $\hat M$ and $C_0$, their identities, and one arrow $h\colon\hat M\to C_0$, the identity on the individuals, which sends every other element to its $C_0$-component. Truth at the root is the first coordinate, so at the root $\Box p$ holds iff $p$ is true at both objects, and $C_0$ sees only itself. The source works in the full simple type hierarchy; the restriction of its model to the map's relational types is an action model of the same kind. Evaluation point: $\hat M$, at its identity arrow.
+Let $C_0$ be the canonical extensional model of $V[G]$ (§7.2.5): one object with its identity arrow, the natural numbers as individuals, two propositions, and at each relational type every function of $V[G]$ between the lower domains, so that its relations of a type are, up to extension, all the subsets in $V[G]$ of the tuples of that type. Call an element of $C_0$ definable when it is definable in $V[G]$ from parameters in $V$. The [[roots-and-entrances|root]] $\hat M$ is built in $V$ (§8.3, Definition 1, with the group $W$ trivial): its individuals are the natural numbers; its propositions are the pairs $\langle a,b\rangle$ of a truth value $a$ at the root and a truth value $b$ at $C_0$; and an element of a relational type at the root is a pair of a function in $V$ on the root domains, which gives its extension at the root, and a definable element of $C_0$ of the same type, which gives its extension at $C_0$, the two compatible in that the $C_0$-coordinate of the function's value at an argument is the definable element applied to the argument's $C_0$-component. Every such pair is in the domain, so a root relation may be any set in $V$ of root tuples together with any definable relation of $C_0$. The [[action-model|action model]] $M$ (§8.4) has the two objects $\hat M$ and $C_0$, their identities, and one arrow $h\colon\hat M\to C_0$, the identity on the individuals, which sends every other element to its $C_0$-component. Truth at the root is the first coordinate, so at the root $\Box p$ holds iff $p$ is true at both objects, and $C_0$ sees only itself. The source works in the full simple type hierarchy; the restriction of its model to the map's relational types is an action model of the same kind. Evaluation point: $\hat M$, at its identity arrow.
 
 Interpretation of Σ, fixed for these records: every constant of Σ is relational, and each denotes the top element of its type.
 
@@ -45,11 +47,29 @@ Interpretation of Σ, fixed for these records: every constant of Σ is relationa
 
 ## Arguments
 
-### Holds □Atoms are self-atoms, □Atoms are strong atoms, □Self-atoms are atoms, □Self-atoms are strong atoms.
+### 
 
-The root sees itself and $C_0$ through one arrow each, and $C_0$ sees only itself. An entity at the root of a relational type is a pair $(E,D)$ of a root extension $E$ and a definable element $D$ of $C_0$, with transport $D$ along the arrow to $C_0$. It is an atom iff $E$ is a singleton and $D=\bot$, or $E=\varnothing$ and $D$ is a definable singleton of $C_0$; a self-atom likewise, since its transport along the identity is itself and along the arrow to $C_0$ is $D$, each of which must be an atom where the entity is instantiated. Each such entity is a strong atom, its two transports being an atom or bottom. At $C_0$, a one-world model with full extensional domains, the atoms are the singletons, which are self-atoms and strong atoms. So all four bridge principles hold at both worlds, at every type.
+The ground $V$ is an arbitrary model of ZFC. As in the group's argument continuum-hypothesis-preserved, every set in $V$ of root tuples is the root extension of a root relation, so the root read at the root is the full hierarchy of $V$ over its domains, while $C_0$ is the full hierarchy of $V[G]$; so a first- or second-order analytical sentence, whose relation variables are applied only to a structure's numbers and reals, holds in every real number structure at the root, or in none, according as a parameter-free sentence $\psi$ of set theory, saying that it holds in the full third-order structure over $\omega$, holds in $V$, and likewise at $C_0$ with $V[G]$. The root sees both objects and $C_0$ only itself, so an instance of either schema holds at the root iff $V$ and $V[G]$ agree on $\psi$. Over $L$ Necessity of Analysis fails: that is [[stitched-cohen-extension-universe-constructible]], by the group's argument necessity-of-analysis-constructible. Over $V=W[c]$, for $c$ Cohen-generic over an inner model $W$ (as $L[c]$; there is such a model if ZFC is consistent), every parameter-free sentence has the same truth value in $V$ and $V[G]$, so Necessity of Second-Order Analysis, and with it Necessity of Analysis, holds: $V[G]=W[c][G]$ is a generic extension of $W$ by $\operatorname{Add}(\omega,1)\times\operatorname{Add}(\omega,1)$, a countable atomless separative forcing with the same regular open algebra as $\operatorname{Add}(\omega,1)$, and by weak homogeneity every generic extension of $W$ by that algebra satisfies the same parameter-free sentences, those forced by $1$.
 
-*From the group *Stitched forcing models*, shared argument `stitched-forcing#self-atoms-and-strong-atoms`. By Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 25 October 2026.*
+*Address: `stitched-cohen-extension#analysis-depends-on-the-ground`. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-03.*
+
+### Holds □Self-atoms are atoms, □Self-atoms are strong atoms, □Atoms are self-atoms (type t), □Atoms are strong atoms (type t).
+
+A root self-atom with a current instance is already an atom and must have exactly that tuple and empty terminal extension. A root self-atom instantiated only at the terminal has a singleton extension there. These entities transport to atoms or bottom. The two terminal truth values and four root truth profiles also give strongness of all propositional atoms.
+
+*Write-up: [stitched-forcing-generic-orbits](stitched-forcing-generic-orbits.html). From the group *Stitched forcing models*, shared argument `stitched-forcing#self-atoms-and-strong-atoms`. By Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 25 October 2026; corrected by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.*
+
+*Revised 2026-11-26 by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, independent mathematical reviews by two further GPT-6 agents:* The 25 October argument also asserted that all higher-type root atoms transport to atoms or bottom. It assumed that an atom of the algebra of ground-parameter-definable subsets is a singleton. The generic-orbit argument gives the opposite verdict in the recorded forcing instances. The two self-atom implications and the propositional cases still hold.
+
+### Fails Atoms are self-atoms, Atoms are strong atoms.
+
+Take the root predicate with empty actual extension whose terminal members are the small-change orbits of ground generics producing this same extension. Weak homogeneity decides every ground-parameter formula about the orbit name, so this definable set has no proper nonempty definable subfamily. It has at least two terminal members. The root predicate is therefore an atom, whereas its instantiated terminal transport splits.
+
+For the bare collapse of stitched-countably-closed-collapse: countably supported coordinate permutations of the collapse act weakly homogeneously. A common range derangement at every coordinate sends the generic to a different orbit. The root predicate for the orbits generating this extension has no definable proper nonempty terminal subpredicate, yet its terminal extension splits.
+
+*Write-up: [stitched-forcing-generic-orbits](stitched-forcing-generic-orbits.html). From the group *Stitched forcing models*, shared argument `stitched-forcing#generic-orbit-atom`. It requires that The forcing admits a ground subgroup $N$ of automorphisms acting weakly homogeneously, and another ground automorphism sending the generic filter outside its $N$-orbit in every generic extension. The forcing set injects in the ground universe into the powerset of the ground reals. Here: Finite bit flips act weakly homogeneously on Cohen conditions. Flipping all bits yields another generic outside the finite-flip orbit. The forcing is countable. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
+
+*Revised 2026-12-01 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr:* The second paragraph is the text of the argument indistinguishable-generics of stitched-countably-closed-collapse (OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026), with the same verdicts, merged here when that model joined the group.
 
 ### Holds □Rigid Comprehension.
 

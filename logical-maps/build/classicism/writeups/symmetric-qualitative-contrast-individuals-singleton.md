@@ -4,18 +4,20 @@
 
 ## Package
 
+- **□Transversal.** Necessarily, there is a property of properties that picks out exactly one property from each coextension class, that is, exactly one property coextensive with any given property.
 - **□ND.** Necessarily, distinct things of any type are necessarily distinct.
 - **Actuality.** There is a true proposition that entails every true proposition.
 - **Axiom of Infinity (type t).** There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
 - **□Intensional Choice.** Necessarily, if a property is necessarily instantiated, then some property entailing it is necessarily uniquely instantiated.
 - **Analytic Necessitism.** If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type $\sigma$.
-- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property with necessarily distinct instances. One sentence for each type $\sigma$.
+- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
 - **□Axiom of Infinity (type t).** Necessarily, there are not finitely many propositions.
 - **Necessity of Second-Order Analysis.** Every second-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type $\sigma$ and each second-order analytical sentence.
 - **Second-Order Analytic Necessitism.** If there could be a real number structure, there is a rigid one, necessarily a real number structure, together with represented powers of every arity up to $n$: rigid properties of rigid relations among the structure's numbers and reals that necessarily represent every relation on them. One sentence for each type $\sigma$ and each $n\ge1$.
 - **¬ Atomicity.** Every non-bottom entity of each relational type has an atom below it.
 - **¬ □Countable Boolean Completeness.** Necessarily, every countable property of entities of a relational type has a least upper bound in that type, with countability relative to a type $\sigma$ as in Countable Boolean Completeness; one instance for each $\sigma$.
 - **¬ □Boolean Completeness (type t).** Necessarily, every property of propositions has a greatest lower bound.
+- **¬ Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
 - **¬ Axiom of Infinity (type e).** There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
 - **¬ Infinity Schema (type e).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
 - **¬ Possible Infinity (type e).** Possibly there are not finitely many individuals: the Axiom of Infinity at this type, under a diamond.
@@ -27,6 +29,8 @@
 
 ## Definition
 
+A symmetric ideally-full model in the sense of Dorr's draft (Definitions 15–18): each object $V$ carries a group $G_V$ of arrows $V\to V$, its [[symmetry-constraint|symmetries]], the arrows act on a base of points (usually the individuals), and the pinning sets at each object are its finite sets of base points. The relational domains hold exactly the symmetric intensions [[pinning|pinned down]] by a finite set.
+
 Appendix D, p. 79, the final construction, the paper’s precursor of the symmetric ideally-full models of Dorr’s draft (Definitions 15–18, p. 8): the base has two objects $W_0$ and $W_1$, both copies of $\mathbb N$, all permutations of $\mathbb N$ as the arrows between any pair of objects, the ideal of finite sets at each, and the symmetry groups $G_{W_0}$ = all permutations and $G_{W_1}$ trivial. The paper states the symmetry condition on propositions only, as the constraint that a set of arrows in $W_i^t$ containing an arrow $h$ into $W_0$ contains $g\circ h$ for every permutation $g$ of $W_0$, and takes the finitely pinned entities at higher types; since every arrow is invertible, that is the draft’s symmetry condition at every type, applied to the entities’ values. Intuitively $W_0$ is a state in which all individuals are qualitatively indiscernible and $W_1$ one in which each plays a unique role. Evaluation point: $W_0$, at its identity arrow.
 
 Individuals, fixed for this record: there is a single individual at every object. The arrows still act on the base as the construction says, and the base still supplies the pinning sets and the symmetry groups.
@@ -36,6 +40,12 @@ Interpretation of Σ, fixed for this record: every constant of Σ is relational,
 *A member of the group Symmetric ideally-full models, which supplies this definition with the record's settings, and the arguments marked as shared.*
 
 ## Arguments
+
+### Holds □Transversal.
+
+Actuality gives Transversal at the fully symmetric object. At the other object the symmetry group is trivial. An externally selected transversal of current coextension is the extension of the empty-pin profile using this extension at every arrow into that object and the empty extension at the symmetric one. Thus both objects satisfy every instance, as in the transfer-boxed argument of symmetric-qualitative-contrast-at-w1. Both choices of individual domain have the same two symmetry groups, and the assertion is pure.
+
+*Address: `symmetric-qualitative-contrast-individuals-singleton#transversal-at-both-objects`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds □ND, Actuality. Fails Atomicity.
 
@@ -62,6 +72,12 @@ At every type. (i) An element $a$ of an ideally full domain at $W_0$ is fixed by
 At $W_1$, reached from $W_0$, whose symmetry group is trivial, at $\sigma=\tau=t$. Let $A_m$ ($m\ge1$) be the set of permutations $h:W_1\to W_1$ with $h0=m$ and $hm=0$, pinned down by $\{0,m\}$ and symmetric, holding at no arrow into $W_0$. An upper bound pinned down by a finite $S$ may omit every arrow into $W_0$, and among arrows into $W_1$ the computation is that of the one-object permutation model: a permutation $\pi$ lies in the least $S$-pinned superset of $\bigcup_m A_m$ iff $\pi0\in S\setminus\{0\}$ and $\pi\pi0=0$, or $\pi0\notin S$ and $0\notin\pi(S)$, and the 3-cycle $(0\ N{+}1\ N{+}2)$ shows these strictly shrink for $S=\{0,\ldots,N\}$. So the family has no least upper bound. It is in the domain, and so is the relation pairing $A_m$ with the $m$-th numeral at type $t$: both are codomain intensions, holding at arrows into $W_1$ as at the identity and of nothing at arrows into $W_0$, so pinned down by $\emptyset$ and symmetric. The numerals at $t$ are standard at $W_1$ by the same fullness, so the family is countable relative to $t$. This uses no individuals, so it holds in every variant.
 
 *By Claude Opus 5.5 (Anthropic), at Cian Dorr's direction, 2026-10-16.*
+
+### Fails Mathematical Possibilism.
+
+All arrows into the symmetric object form one atom. At the trivially symmetric target, a finite permutation cylinder splits by prescribing a fresh input's image. Mathematical Possibilism would require arbitrarily many propositional atoms by representing the finite power algebras.
+
+*Write-up: [finite-scalar-atoms-exclude-mathematical-possibilism](finite-scalar-atoms-exclude-mathematical-possibilism.html). Address: `symmetric-qualitative-contrast-individuals-singleton#finite-scalar-atom-obstruction`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Analytic Necessitism.
 
@@ -124,7 +140,7 @@ Let $c\in\Sigma$ have relational type $\tau$, so $c=\top_\tau$ necessarily. Witn
 
 ## Notes
 
-The cited construction is a model of the map’s relational-type framework. The description identifies its evaluation point; construction and verification are given at the PDF locations in References. Everything that implies these fails with them. Plenitude still holds by C5 plus Actuality and Propositions 2.5 and 2.14, so this model separates it from Functional Choice even under C5, Rigid Comprehension and Boolean Completeness. This does not settle whether C5 plus Functional Choice implies Atomicity: the model fails the proposed premise.
+The cited construction is a model of the map’s relational-type framework. The description identifies its evaluation point; construction and verification are given at the PDF locations in References. Everything that implies these fails with them. Plenitude still holds by C5 plus Actuality and Propositions 2.5 and 2.14, so this model separates it from Functional Choice even under C5, Rigid Comprehension and Boolean Completeness. For C5 together with Functional Choice and failed Atomicity, see [[boolean-valued-collapse-without-new-reals]].
 
 ## History
 

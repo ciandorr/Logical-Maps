@@ -14,7 +14,7 @@
 - **Boolean Completeness.** Every property of entities of a relational type has a greatest lower bound in that type.
 - **Analytic Necessitism.** If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type $\sigma$.
 - **Second-Order Analytic Necessitism.** If there could be a real number structure, there is a rigid one, necessarily a real number structure, together with represented powers of every arity up to $n$: rigid properties of rigid relations among the structure's numbers and reals that necessarily represent every relation on them. One sentence for each type $\sigma$ and each $n\ge1$.
-- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property with necessarily distinct instances. One sentence for each type $\sigma$.
+- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
 - **Truths are ND-necessary.** Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.
 - **□Axiom of Infinity (type e).** Necessarily, there are not finitely many individuals.
 - **□Axiom of Infinity (type t).** Necessarily, there are not finitely many propositions.
@@ -26,6 +26,7 @@
 - **¬ Self-Atomicity (type t).** Every possible proposition is entailed by a self-atom: a possible proposition that necessarily, if true, is an atom, that is, one that entails that it is the actual world.
 - **¬ Atomicity (type t).** Every non-bottom proposition has an atom below it.
 - **¬ Rigid Power.** If a relation is rigid, so is the property of being a rigid relation that entails it.
+- **¬ Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
 - **¬ Relational Choice.** Every serial binary relation has a functional subrelation.
 - **¬ BF.** The Barcan Formula at every type. The predicate formulation closes the formula schema using lambda abstraction.
 - **¬ BF (type t).** If every proposition necessarily has a property, then necessarily every proposition has it.
@@ -36,6 +37,8 @@
 - **¬ Maximalism (signature Σ).** The Maximalism schema for the fixed nonlogical signature Σ: every closed identity of its language not provable in C(Σ) is false.
 
 ## Definition
+
+A symmetric ideally-full model in the sense of Dorr's draft (Definitions 15–18): each object $V$ carries a group $G_V$ of arrows $V\to V$, its [[symmetry-constraint|symmetries]], the arrows act on a base of points (usually the individuals), and the pinning sets at each object are its finite sets of base points. The relational domains hold exactly the symmetric intensions [[pinning|pinned down]] by a finite set.
 
 A symmetric ideally-full intensional action model over one object, the set of natural numbers. Its symmetry group is the permutations fixing a distinguished individual, and its arrows are those permutations together with all the functions that omit the distinguished individual from their range. The evaluation point is the identity arrow.
 
@@ -73,6 +76,12 @@ No rigid $Z\le F$ has $Z_h=Y_1=Q(B\setminus\{c\})$ at an arrow $h$ omitting $d$.
 The power property $R$ of $F$ has the set of rigid $Z\le F$ as its extension at every arrow. The test $B_{\{d\}}$ of that extension necessarily holds of each of its instances, but at an arrow omitting $d$ it would contain $Y$ only as $h^{\prime}\cdot Z$ with $Z_{h^{\prime}}=Y_1$ and $h^{\prime}$ omitting $d$, which was just excluded. So $R$ is not weakly inextensible, though $F$ is rigid: Rigid Power fails.
 
 *Address: `symmetric-range-gap#rigid-power`. By GPT-6 Astra (OpenAI), at Cian Dorr's request; checked and recorded by Claude Opus 5.5 (Anthropic), 2026-10-11.*
+
+### Fails Mathematical Possibilism.
+
+The permutations fixing the distinguished point form one atom. Maps omitting that point split on equality of the images of fresh inputs. Mathematical Possibilism would require arbitrarily many propositional atoms by representing the finite power algebras.
+
+*Write-up: [finite-scalar-atoms-exclude-mathematical-possibilism](finite-scalar-atoms-exclude-mathematical-possibilism.html). Address: `symmetric-range-gap#finite-scalar-atom-obstruction`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Fails Relational Choice.
 
@@ -241,7 +250,7 @@ Each constant of Σ denotes what the closed pure term $\top_\tau$ of its type de
 
 ## Notes
 
-The first of the draft's two variants in which BF is made to fail. Actuality and the range deficiency come from the same finite test here, which is what the next variant prises apart. Atomicity and Rigid Comprehension are not settled in the draft and are left unknown. The source is a work in progress. Everything that implies these fails with them.
+The first of the draft's two variants in which BF is made to fail. Actuality and the range deficiency come from the same finite test here, which is what the next variant prises apart. The recorded argument for failure of propositional Atomicity refutes all-type Atomicity as well. Rigid Comprehension follows from the recorded Tame Rigidity, Boolean Completeness and Actuality by [[completeness-and-actuality-imply-weak-rigid-comprehension]] and [[tame-rigidity-and-weak-rigid-comprehension-imply-rigid-comprehension]].
 
 ## History
 

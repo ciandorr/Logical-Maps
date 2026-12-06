@@ -20,6 +20,8 @@
   --open: #e2e5d9;
   --open-ink: #65705f;
   --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
   --node-fill: #f8f7f0;
   --node-stroke: #98a68b;
   --junction: #52634b;
@@ -59,6 +61,8 @@
   --open: #243327;
   --open-ink: #a2b398;
   --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
   --node-fill: #19261c;
   --node-stroke: #627957;
   --junction: #b3c1a7;
@@ -333,7 +337,7 @@ Model — Source: Misc.; produced by GPT-6 Astra (OpenAI), prompted by Daniel Ko
 <li><strong>Axiom of Infinity (type t).</strong> There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.</li>
 <li><strong>BF.</strong> The Barcan Formula at every type. The predicate formulation closes the formula schema using lambda abstraction.</li>
 <li><strong>Actuality.</strong> There is a true proposition that entails every true proposition.</li>
-<li><strong>Arithmetic Necessitism.</strong> Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at <span class="math inline">\sigma</span> form a rigid property with necessarily distinct instances. One sentence for each type <span class="math inline">\sigma</span>.</li>
+<li><strong>Arithmetic Necessitism.</strong> Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at <span class="math inline">\sigma</span> form a rigid property. One sentence for each type <span class="math inline">\sigma</span>.</li>
 <li><strong>Truths are ND-necessary.</strong> Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.</li>
 <li><strong>□Axiom of Infinity (type t).</strong> Necessarily, there are not finitely many propositions.</li>
 <li><strong>¬ B for pure sentences.</strong> The B instance for every closed sentence in the pure language.</li>
@@ -350,6 +354,7 @@ Model — Source: Misc.; produced by GPT-6 Astra (OpenAI), prompted by Daniel Ko
 <li><strong>¬ Maximalism (signature Σ).</strong> The Maximalism schema for the fixed nonlogical signature Σ: every closed identity of its language not provable in C(Σ) is false.</li>
 </ul>
 <h2 id="definition">Definition</h2>
+<p>A symmetric ideally-full model in the sense of Dorr’s draft (Definitions 15–18): each object <span class="math inline">V</span> carries a group <span class="math inline">G_V</span> of arrows <span class="math inline">V\to V</span>, its <a class="xref" data-xref="symmetry-constraint" href="../index.html#background/models/symmetry-constraint">symmetries</a>, the arrows act on a base of points (usually the individuals), and the pinning sets at each object are its finite sets of base points. The relational domains hold exactly the symmetric intensions <a class="xref" data-xref="pinning" href="../index.html#background/models/pinning">pinned down</a> by a finite set.</p>
 <p>A symmetric ideally-full model with a prefix object <span class="math inline">A</span>, whose base is the countable atomless Boolean algebra <span class="math inline">B</span>, and tail objects <span class="math inline">V_m</span> (<span class="math inline">m\ge0</span>) and <span class="math inline">V_\infty</span>, whose bases are countable atomless Boolean algebras with colour subalgebras: at <span class="math inline">V_m</span>, free on <span class="math inline">c_0,\dots,c_{m-1},d_0,d_1,\dots</span>, the colours are <span class="math inline">C_m:=\langle c_0,\dots,c_{m-1}\rangle</span>; at <span class="math inline">V_\infty</span>, free on <span class="math inline">c_0,c_1,\dots,d_0,d_1,\dots</span>, they are <span class="math inline">C_\infty:=\langle c_0,c_1,\dots\rangle</span>. The arrows <span class="math inline">A\to A</span> are the automorphisms of <span class="math inline">B</span>; the arrows from <span class="math inline">A</span> to a tail object are the surjective homomorphisms with dense kernel (every nonzero element has a nonzero element of the kernel below it); the arrows between tail objects are the surjective homomorphisms <span class="math inline">f</span> with <span class="math inline">f[C_V]\subseteq C_W</span>; no arrows go from the tail to <span class="math inline">A</span>. The symmetry group is <span class="math inline">\operatorname{Aut}(B)</span> at <span class="math inline">A</span> and the automorphisms with <span class="math inline">f[C_V]=C_V</span> at a tail object. Every object carries the ideal of finite sets. Evaluation point: <span class="math inline">1_A</span>.</p>
 <p>Individuals, fixed for this record: there is a single individual at every object. The arrows still act on the base as the construction says, and the base still supplies the pinning sets and the symmetry groups.</p>
 <p>Interpretation of Σ, fixed for this record: every constant of Σ is relational, and each denotes the top element of its type.</p>

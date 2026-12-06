@@ -6,7 +6,6 @@
 
 - **Atoms are self-atoms.** At each relational type, every atom is a self-atom: necessarily, if it is instantiated, it is an atom.
 - **Atoms are strong atoms.** At each relational type, every atom is a strong atom: it necessarily entails every entity of the type or its negation.
-- **□Self-atoms are atoms.** Necessarily, at each relational type, every self-atom is an atom.
 - **Self-atoms are strong atoms.** At each relational type, every self-atom is a strong atom: it necessarily entails every entity of the type or its negation.
 - **□Actuality.** Necessarily, there is a true proposition that entails every true proposition.
 - **□Boolean Completeness.** Necessarily, every property of entities of a relational type has a greatest lower bound in that type.
@@ -16,7 +15,7 @@
 - **Axiom of Infinity (type t).** There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
 - **Boolean Completeness.** Every property of entities of a relational type has a greatest lower bound in that type.
 - **Analytic Necessitism.** If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type $\sigma$.
-- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property with necessarily distinct instances. One sentence for each type $\sigma$.
+- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
 - **Truths are ND-necessary.** Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.
 - **□Axiom of Infinity (type e).** Necessarily, there are not finitely many individuals.
 - **□Axiom of Infinity (type t).** Necessarily, there are not finitely many propositions.
@@ -24,6 +23,7 @@
 - **Second-Order Analytic Necessitism.** If there could be a real number structure, there is a rigid one, necessarily a real number structure, together with represented powers of every arity up to $n$: rigid properties of rigid relations among the structure's numbers and reals that necessarily represent every relation on them. One sentence for each type $\sigma$ and each $n\ge1$.
 - **¬ □Atoms are self-atoms (type t).** Necessarily, every atom is a self-atom: necessarily, if it is true, it is an atom.
 - **¬ □Atoms are strong atoms (type t).** Necessarily, every atom is a strong atom.
+- **¬ □Self-atoms are atoms (type t).** Necessarily, every self-atom is an atom.
 - **¬ □Self-atoms are strong atoms (type t).** Necessarily, every self-atom is a strong atom.
 - **¬ Self-Atomicity (type t).** Every possible proposition is entailed by a self-atom: a possible proposition that necessarily, if true, is an atom, that is, one that entails that it is the actual world.
 - **¬ Rigid Comprehension.** Every relation, including a proposition, is coextensive with a rigid one.
@@ -35,6 +35,7 @@
 - **¬ □Strong Actuality.** Necessarily, there is a true strong atom: a true proposition that necessarily entails every proposition or its negation.
 - **¬ BF (type t).** If every proposition necessarily has a property, then necessarily every proposition has it.
 - **¬ □Two-hat necessities are ND-necessary.** Necessarily, whatever is two-hat necessary is ND-necessary: the distinctness-preserving modality agrees with its hat. In C this is the identity $\hat{\hat\Box}=\Box_{\ne}$.
+- **¬ Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
 - **¬ Relational Choice.** Every serial binary relation has a functional subrelation.
 - **¬ Intensional Choice.** If a property is necessarily instantiated, then some property entailing it is necessarily uniquely instantiated.
 - **¬ Witnessed Possibility.** For pure-formulas P with free variables among a finite tuple x, and distinct matching nonlogical constants c, a witness to P entails that P at those constants is possible.
@@ -43,6 +44,8 @@
 - **¬ Maximalism (signature Σ).** The Maximalism schema for the fixed nonlogical signature Σ: every closed identity of its language not provable in C(Σ) is false.
 
 ## Definition
+
+A symmetric ideally-full model in the sense of Dorr's draft (Definitions 15–18): each object $V$ carries a group $G_V$ of arrows $V\to V$, its [[symmetry-constraint|symmetries]], the arrows act on a base of points (usually the individuals), and the pinning sets at each object are its finite sets of base points. The relational domains hold exactly the symmetric intensions [[pinning|pinned down]] by a finite set.
 
 A symmetric ideally-full intensional action model over two objects, each a copy of the natural numbers. The arrows from the first object to itself are the permutations; the arrows from the first to the second and from the second to itself are all the functions; there are none back. Both symmetry groups are all the permutations. The first object carries the ideal of finite sets, the second the improper ideal, so at the second object every symmetric intension belongs to the domain. The evaluation point is the identity arrow on the first object.
 
@@ -54,11 +57,13 @@ Interpretation of Σ, fixed for this record: every constant of Σ is relational,
 
 ## Arguments
 
-### Holds Atoms are self-atoms, Atoms are strong atoms, □Self-atoms are atoms, Self-atoms are strong atoms. Fails □Atoms are self-atoms (type t), □Atoms are strong atoms (type t), □Self-atoms are strong atoms (type t), Self-Atomicity (type t).
+### Holds Atoms are self-atoms, Atoms are strong atoms, Self-atoms are strong atoms. Fails □Atoms are self-atoms (type t), □Atoms are strong atoms (type t), □Self-atoms are atoms (type t), □Self-atoms are strong atoms (type t), Self-Atomicity (type t).
 
-At $W_0$ the orbit $G$ of the identity, all permutations, is pinned down by $\varnothing$ and is the only atom, the symmetric propositions over the arrows into $W_1$ refining by kernels; it is a self-atom and a strong atom, its transport along an arrow into $W_1$ being empty. So Atoms are self-atoms and Atoms are strong atoms hold at $W_0$, at every type, atoms of relational types sitting over $G$ as orbits of one pair. At $W_1$, where every symmetric intension is in the domain, the atoms are the orbits of single arrows, and the orbit of a non-injective or non-surjective $k$ is not a self-atom: some non-permutation $m$ has $m\circ k=k$ or $m\circ k$ in the orbit, as $m$ may act freely off the range of $k$. So the boxed forms of both fail at $W_0$. No self-atom at $W_0$ contains an arrow $f$ into $W_1$: the transport along $f$ would be the orbit of $1_{W_1}$, but a non-permutation fixing $f(N)$ pointwise, for $N$ pinning the self-atom, carries $f$ to an arrow agreeing with it on $N$. So the self-atoms at $W_0$ are $G$ and its relational counterparts, atoms and strong atoms; at $W_1$ the only self-atoms are the orbits of permutations, by the same reasoning, which are atoms; so Self-atoms are atoms holds at both objects. But the orbit of $1_{W_1}$ is not a strong atom there (the recorded failure of Strong Actuality at $W_1$), so Self-atoms are strong atoms (type t) fails at $W_1$ and its boxed form fails at $W_0$. Self-Atomicity (type t) fails at $W_0$: the proposition of the arrows into $W_1$ is pinned down by $\varnothing$, possible, and has no self-atom below it.
+At $W_0$ the actual orbit $G$ consists of the permutations. A relational intension with a tuple at an exit $f$ has a finite pin $N$. Two inputs outside $N$ may be made equal or unequal without changing the extension at the exit on its pin. The corresponding equality proposition splits the intension, so an atom can live only over $G$. Along permutations an atom stays an atom, and at exits it becomes empty, so it is strong. A self-atom cannot contain a tuple at an exit either. For any such tuple at $f$, choose a nonpermutation $m$ fixing $f[N]$ pointwise. The extensions at $f$ and $mf$ agree. The transport along $f$ is therefore instantiated and has nonempty extensions both on and off the permutation orbit, so it splits. A nonzero self-atom supported only over $G$ is instantiated after a permutation. Transport back along the inverse shows it is an atom and hence strong. The nonzero proposition of all exits has no self-atom below it, refuting Self-Atomicity at $t$. At $W_1$ all postpermutation-invariant sets of maps are admitted. Write $O(k)$ for the orbit of $k$ and $f(n)=n+1$. The atom $O(f)$ fails to be a self-atom. Its transport along $f$ is true both at the identity and at a nonpermutation fixing the image of $f$ pointwise, so $G$ splits this instantiated transport. Conversely, let $P$ be the transport of $G$ along $f$. Whenever $P$ is true at $h$, $hf$ is a permutation, so the transport of $P$ along $h$ equals the atom $G$. Thus $P$ is a self-atom. But $P$ contains the maps $m_0,m_1$ given by $m_i(n+1)=n$ and $m_i(0)=i$. Their postpermutation orbits differ since $m_0(0)=m_0(1)$ and $m_1(0)\ne m_1(1)$. One of these orbits splits $P$. This refutes Self-atoms are atoms at $t$ at $W_1$, and hence its boxed form at $W_0$. It also exhibits the nonzero nonatomic transport of $G$, so $G$ itself is an atom and self-atom that fails to be strong at $W_1$.
 
 *By Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 25 October 2026.*
+
+*Revised 2026-11-27 by OpenAI Codex, prompted by Daniel Kodsi:* Corrects the boxed Self-atoms are atoms verdict and the classification used for the second object in the 25 October argument. The transport of its permutation orbit along the successor injection is a self-atom with two distinct orbits below it. The local verdicts at the first object are preserved.
 
 ### Holds □Actuality.
 
@@ -127,6 +132,12 @@ At the base world. Every transport of a proposition $p$ of the first object alon
 At the second object the domains are the symmetric intensions, so a proposition is a set of functions determined by their kernels, and the least true proposition is the set $B$ of bijections. $\Diamond B$ is the set of injections (an injection is completed to a bijection by a further map), so $\Box_{\ne}p$ holds there iff $p$ contains every injection; but $\hat\Diamond B=B$, since $v\circ u$ bijective with $v$ injective forces $u$ to be bijective, so $\hat{\hat\Box}$ is the identity operator at the second object. Hence $B$ is two-hat necessary but not ND-necessary there, and the identity $\Box_{\ne}=\hat{\hat\Box}$ fails; while every truth at either object is 5-necessary: at the second because $\hat{\hat\Box}$ is the identity, at the first because every truth there is ND-necessary (recorded).
 
 *Address: `symmetric-two-object-unpinned#collapse-split`. By Claude Fable 5.1 (Anthropic), at Cian Dorr's direction, 2026-10-14.*
+
+### Fails Mathematical Possibilism.
+
+The permutation loops make one atom. Every supported part of the entrance sector splits by choosing equal or unequal fresh images. Mathematical Possibilism would require arbitrarily many propositional atoms by representing the finite power algebras.
+
+*Write-up: [finite-scalar-atoms-exclude-mathematical-possibilism](finite-scalar-atoms-exclude-mathematical-possibilism.html). Address: `symmetric-two-object-unpinned#finite-scalar-atom-obstruction`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Fails Relational Choice.
 

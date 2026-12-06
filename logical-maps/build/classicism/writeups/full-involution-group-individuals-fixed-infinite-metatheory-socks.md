@@ -6,7 +6,7 @@
 
 - **Analytic Necessitism.** If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type $\sigma$.
 - **Second-Order Analytic Necessitism.** If there could be a real number structure, there is a rigid one, necessarily a real number structure, together with represented powers of every arity up to $n$: rigid properties of rigid relations among the structure's numbers and reals that necessarily represent every relation on them. One sentence for each type $\sigma$ and each $n\ge1$.
-- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property with necessarily distinct instances. One sentence for each type $\sigma$.
+- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
 - **Gallin Extensional Comprehension.** Every relation is coextensive with one that is persistent and has a persistent pointwise negation. This is the source’s comparison with Gallin’s different rigidity convention.
 - **□Atomicity.** Necessarily, every non-bottom entity of each relational type has an atom below it.
 - **□BF.** Necessarily, the Barcan Formula holds at every type. The predicate formulation closes the formula schema using lambda abstraction.
@@ -26,6 +26,7 @@
 - **¬ Possible Infinity (type t).** Possibly there are not finitely many propositions: the Axiom of Infinity at this type, under a diamond.
 - **¬ Infinity Schema (type t).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
 - **¬ Axiom of Infinity (type t).** There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
+- **¬ Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
 - **¬ Truths are ND-necessary.** Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.
 - **¬ Fregean Axiom.** Materially equivalent propositions are identical.
 - **¬ Witnessed Possibility.** For pure-formulas P with free variables among a finite tuple x, and distinct matching nonlogical constants c, a witness to P entails that P at those constants is possible.
@@ -36,7 +37,7 @@
 
 ## Definition
 
-The full action model on the two-element group $\{1,k\}$ with $k^2=1$: the construction of Classicism p. 59 (record full-idempotent-monoid) with the two-arrow multiplication changed to $k^2=1$. Evaluate at the sole object. The propositions at the evaluation object are the subsets of the two arrows out of it, four in all, and every intension of a full model is present.
+The full action model on the two-element group $\{1,k\}$ with $k^2=1$: the construction of Classicism p. 59 ([[full-idempotent-monoid]]) with the two-arrow multiplication changed to $k^2=1$. Evaluate at the sole object. The propositions at the evaluation object are the subsets of the two arrows out of it, four in all, and every intension of a full model is present. The model is the full [[action-model|action model]] on this category: every intension of every relational type is present at every object.
 
 Individuals, fixed for this record: at every object the individuals are the members of an infinite set $D$, the same at every object, and every arrow acts on them as the identity.
 
@@ -91,6 +92,12 @@ The propositions at the evaluation world are finitely many, and every intension 
 *Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* The copies in three full action models (each with four propositions) stated once for the topic; each record's count is its reason for meeting finitely-many-propositions.
 
 *Revised 2026-10-06 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* The Axiom of Infinity's failure, which the text states, recorded as a verdict of its own, so that it is certified without the result that the Axiom implies the schema.
+
+### Fails Mathematical Possibilism.
+
+The closed finite order thresholds give a definable injection from the naturals into the inexact ordinal benchmark H. For each n an order on n individuals distinguishes consecutive thresholds, without choosing such orders simultaneously. Full actual extensions on these thresholds code all subsets of the naturals. Present the complete atomless regular-open algebra B of Cantor space using its canonical injection into those codes. If H were strictly smaller than a power-closed subset Y of B, its witnessing injection H to Y would give a specific countably infinite image A in Y, strictly smaller than Y since A embeds in H. A represented power of A in C strictly smaller than Y has one unique code for each subset of A. But Y embeds in B, hence in the powerset of the naturals and thus in the powerset of A. Composition gives an injection Y to C, a contradiction in ZF. This makes B revised-small. Each propositional interval in a full action model is a power set, atomic or trivial, and cannot represent B.
+
+*Write-up: [choiceless-ordinal-obstruction-to-mathematical-possibilism](choiceless-ordinal-obstruction-to-mathematical-possibilism.html). General argument `arguments/forcing-possibilism-continuum-arrows`. It requires that The model is a full action model: an action model (Classicism, Appendix D) that is full at every object. Here: An action model, full at every object (Classicism, §3.5, p. 59; Appendix D). It requires that There are infinitely many individuals at every object reachable from the evaluation point. Here: $D$ is infinite and the individuals at every object. By OpenAI Codex (GPT-6), prompted by Andrew Bacon. Choice-free strengthening by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026., 2026-11-16.*
 
 ### Holds □Atomicity.
 

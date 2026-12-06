@@ -1,0 +1,395 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Witnessed Possibility and No Pure Contingency imply the necessary Axiom of Infinity at type $t$</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Witnessed Possibility and No Pure Contingency imply the necessary Axiom of Infinity at type $t$</h1></header><p>Necessarily, for every internal finite number <span class="math inline">n</span> and either truth value, some proposition with that truth value can change its truth value exactly <span class="math inline">n</span> times in succession. This implies the necessary Axiom of Infinity at type <span class="math inline">t</span>: necessarily, no finite cardinality counts all propositions. It also answers the question whether Converse Witnessed Possibility and Possibly Witnessed Possibility entail necessary Potential Infinity at type <span class="math inline">t</span>. Work in C, with the map’s standing assumption of at least one relational signature constant. The proof is by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.</p>
+<p>The proof internalizes <a href="witnessed-possibility-implies-infinity-schema-t.html">the proof of the Infinity Schema from Witnessed Possibility</a>, which inducts in the metalanguage on the number <span class="math inline">j</span> of changes, using a separate formula <span class="math inline">E_j</span> for each <span class="math inline">j</span>. Here a single higher-order formula iterates the two modal tests for every internal number <span class="math inline">n</span>, possibly nonstandard (§2), and the induction is internal. Its step needs a counterexample <span class="math inline">h</span> that necessarily fits every counterexample; No Pure Contingency supplies one, using the weak inextensibility of bounded initial segments of the realized numbers (§1). All inductions below are along the impredicative definition of finite cardinality.</p>
+<h2 id="bounded-initial-segments">1. Bounded initial segments</h2>
+<p>Write <span class="math inline">N(n)</span> for <span class="math inline">n\in\mathbb N_t</span>, <span class="math inline">S</span> for the Frege successor, and <span class="math inline">R(n)</span>, <em><span class="math inline">n</span> is realized</em>, for <span class="math inline">\exists X.\,nX</span>. Say <span class="math inline">a</span> <em>fits</em> <span class="math inline">b</span>, written <span class="math inline">a\preceq b</span>, when <span class="math inline">\exists X,Y.\,bX\land aY\land Y\subseteq X</span>, where <span class="math inline">Y\subseteq X</span> is <span class="math inline">\forall u.\,Yu\to Xu</span>. We use the arithmetic facts in Background <a href="https://github.com/zwlgzwlg/Logical-Maps/blob/4bb9287187ed7cb09567eb3a6302cb896c986ec4/logical-maps/topics/classicism/background/arithmetic.md#L229">Cardinality, arithmetic and analysis</a>: finite cardinalities respect coextension; numbers are necessarily numbers; a member can be added to or removed from a finite property according to the successor equations; no proper subproperty of a finite property has its count; and two finite numbers that could count the same property are identical.</p>
+<p>For <span class="math inline">N(n)</span> put <span class="math inline">C_n(k):=N(k)\land R(k)\land\neg(n\preceq k)</span>, the realized numbers that <span class="math inline">n</span> does not fit. Then</p>
+<p><span class="math display">C_0(k)\leftrightarrow\bot,\qquad C_{Sn}(k)\leftrightarrow C_n(k)\lor(k=n\land R(n)).</span></p>
+<ul>
+<li><span class="math inline">0</span> fits every realized <span class="math inline">k</span>: take <span class="math inline">Y</span> empty.</li>
+<li>If <span class="math inline">Sn</span> fits <span class="math inline">k</span>, so does <span class="math inline">n</span>: remove a member from the smaller property.</li>
+<li>If <span class="math inline">n</span> fits <span class="math inline">k</span> but <span class="math inline">Sn</span> does not, then <span class="math inline">k=n</span>. For let <span class="math inline">nY</span>, <span class="math inline">kX</span> and <span class="math inline">Y\subseteq X</span>. A member of <span class="math inline">X</span> outside <span class="math inline">Y</span> would make <span class="math inline">Sn</span> fit <span class="math inline">k</span>, by addition. So <span class="math inline">X</span> and <span class="math inline">Y</span> are coextensive, and <span class="math inline">n</span> and <span class="math inline">k</span> count the same property.</li>
+<li><span class="math inline">Sn</span> does not fit <span class="math inline">n</span>: removing a member from the smaller property would give a proper subproperty of an <span class="math inline">n</span>-counted property, itself counted by <span class="math inline">n</span>.</li>
+</ul>
+<p>Since numbers are necessarily numbers, these recursions hold necessarily.</p>
+<p><strong>Lemma 1.</strong> If <span class="math inline">N(n)</span> and <span class="math inline">R(n)</span>, then <span class="math inline">C_n</span> is weakly inextensible: if every member of <span class="math inline">C_n</span> necessarily has a property <span class="math inline">Y</span>, then necessarily every member of <span class="math inline">C_n</span> has <span class="math inline">Y</span>.</p>
+<p><em>Proof.</em> Induct on <span class="math inline">n</span>, with <span class="math inline">R(n)</span> as an antecedent in the induction predicate. <span class="math inline">C_0</span> is necessarily empty. For the step, <span class="math inline">R(Sn)</span> gives <span class="math inline">R(n)</span>, so the induction hypothesis applies to <span class="math inline">C_n</span>, and <span class="math inline">C_{Sn}</span> is necessarily the union of <span class="math inline">C_n</span> and the predicate <span class="math inline">k=n\land R(n)</span>. The latter is weakly inextensible: its present member is <span class="math inline">n</span>, and it can have no other member, even if <span class="math inline">n</span> ceases to be realized. A union of two weakly inextensible predicates is weakly inextensible: apply both to the same <span class="math inline">Y</span>. <span class="math inline">\square</span></p>
+<p>Now let <span class="math inline">H</span> be a predicate of realized finite numbers, defined by a formula, and put</p>
+<p><span class="math display">M_H:=\exists h.\,H(h)\land\Box\forall m.\,\bigl(H(m)\to h\preceq m\bigr).</span></p>
+<p>If some number satisfies <span class="math inline">H</span>, then <span class="math inline">\Diamond M_H</span>. When <span class="math inline">H</span> is pure and has no parameters, <span class="math inline">M_H</span> is a pure sentence.</p>
+<p>First, a least-element principle: if <span class="math inline">R(n)</span> and a predicate holds of <span class="math inline">n</span> or of some member of <span class="math inline">C_n</span>, then it holds of some such <span class="math inline">m</span> with <span class="math inline">R(m)</span> and no member of <span class="math inline">C_m</span> satisfying it. Induct on <span class="math inline">n</span>. At zero take <span class="math inline">m=0</span>. At a realized <span class="math inline">Sn</span>, use the induction hypothesis if the predicate meets <span class="math inline">C_{Sn}=C_n\cup\{n\}</span>, and otherwise take <span class="math inline">m=Sn</span>.</p>
+<p>Now suppose <span class="math inline">H(n)</span>, and apply this to <span class="math inline">P(k):=\Diamond H(k)</span>. It gives a realized <span class="math inline">m</span> with <span class="math inline">\Diamond H(m)</span> such that every member of <span class="math inline">C_m</span> necessarily fails <span class="math inline">H</span>. Lemma 1 gives <span class="math inline">\Box\forall k.\,\bigl(C_m(k)\to\neg H(k)\bigr)</span>, which by 4 is still necessary given <span class="math inline">H(m)</span>. Necessarily, every number satisfying <span class="math inline">H</span> is finite and realized, so it is fitted by <span class="math inline">m</span> unless it is in <span class="math inline">C_m</span>. Hence possibly <span class="math inline">H(m)</span> and necessarily <span class="math inline">m</span> fits every number satisfying <span class="math inline">H</span>; that is, <span class="math inline">\Diamond M_H</span>.</p>
+<h2 id="iterating-the-modal-tests">2. Iterating the modal tests</h2>
+<p>Write <span class="math inline">p_1:=p</span> and <span class="math inline">p_0:=\neg p</span>, so that <span class="math inline">p</span> has truth value <span class="math inline">b</span> when <span class="math inline">p_b</span>. Code a pair of propositions <span class="math inline">(z_0,z_1)</span> as the entity <span class="math inline">\lambda x^t.\,(x=\bot\land z_0)\lor(x=\top\land z_1)</span> of type <span class="math inline">tt</span>, which takes the value <span class="math inline">z_0</span> at <span class="math inline">\bot</span> and <span class="math inline">z_1</span> at <span class="math inline">\top</span>, as these are necessarily distinct. Set</p>
+<p><span class="math display">z^0(p)=(p_0,p_1),\qquad f_p(z)_b=p_b\land\Diamond z_{1-b},</span></p>
+<p>so that <span class="math inline">j</span> applications of <span class="math inline">f_p</span> to <span class="math inline">z^0(p)</span> give <span class="math inline">(A_j^0(p),A_j^1(p))</span> in the notation of the schema write-up.</p>
+<p>Let <span class="math inline">O_p(n,z)</span> say that every relation between cardinalities and entities of type <span class="math inline">tt</span> which holds of <span class="math inline">(0,z^0(p))</span> and is closed under <span class="math inline">(k,y)\mapsto(Sk,f_p(y))</span> holds of <span class="math inline">(n,z)</span>. This is one impredicative formula at a fixed type. It satisfies the base and step laws, and <span class="math inline">O_p(n,z)</span> implies <span class="math inline">N(n)</span>. It also satisfies inversion: every pair in <span class="math inline">O_p</span> is the base or the image of a pair in <span class="math inline">O_p</span>, since the relation holding of just these pairs contains the base and is closed under the step, so it contains <span class="math inline">O_p</span>.</p>
+<p><strong>Lemma 2.</strong> For each finite <span class="math inline">n</span> there is <span class="math inline">z</span> with <span class="math inline">\Box O_p(n,z)</span>. If <span class="math inline">R(n)</span>, then only one <span class="math inline">z</span> satisfies <span class="math inline">O_p(n,z)</span>.</p>
+<p><em>Proof.</em> Existence, by induction on <span class="math inline">n</span>: take the base pair, and the image of the pair for <span class="math inline">n</span>, using the necessitated base and step laws, which are necessitations of theorems of C with <span class="math inline">p</span> universally closed. Uniqueness, by induction on <span class="math inline">n</span> with <span class="math inline">R(n)</span> as an antecedent. By inversion a pair at <span class="math inline">0</span> is the base, since <span class="math inline">0</span> is not a successor. A pair at a realized <span class="math inline">Sn</span> is the image of a pair in <span class="math inline">O_p</span> at some <span class="math inline">k</span> with <span class="math inline">Sk=Sn</span>. Removing a member from a property counted by <span class="math inline">Sn</span> gives a property counted by both <span class="math inline">k</span> and <span class="math inline">n</span>, so <span class="math inline">k=n</span>; and <span class="math inline">n</span> is realized. By the induction hypothesis the pair at <span class="math inline">n</span> is unique, so its image is too. <span class="math inline">\square</span></p>
+<p>For realized <span class="math inline">n</span>, write <span class="math inline">(A_n^0(p),A_n^1(p))</span> for this pair and put <span class="math inline">L_n:=A_n^0\lor A_n^1</span>. Define <span class="math inline">A_{n+1}</span> and <span class="math inline">A_{n+2}</span> by one and two applications of <span class="math inline">f_p</span> to it, without assuming that the successors are realized; when they are, these agree with their pairs by Lemma 2. Set <span class="math inline">E_n^b:=A_n^b\land\neg A_{n+1}^b</span> and <span class="math inline">E_n:=E_n^0\lor E_n^1</span>, and say that <span class="math inline">p</span> has <em>rank</em> <span class="math inline">n</span> when <span class="math inline">E_n(p)</span>. (By part 1 of §3, <span class="math inline">E_n^b=A_n^b\land\neg L_{n+1}</span>, as in the schema write-up.)</p>
+<p>In a formula, <span class="math inline">E_n(p)</span> abbreviates the claim that some <span class="math inline">z</span> with <span class="math inline">O_p(n,z)</span> satisfies the corresponding Boolean expression in its entries, and similarly for <span class="math inline">A_n^b(p)</span> and <span class="math inline">L_n(p)</span>. Choose <span class="math inline">z</span> as in Lemma 2, with <span class="math inline">\Box O_p(n,z)</span>. Then wherever <span class="math inline">n</span> is still realized, <span class="math inline">z</span> is still the unique pair at <span class="math inline">n</span>; so these are the same propositions there as here.</p>
+<h2 id="the-alternation-layers">3. The alternation layers</h2>
+<p>Fix <span class="math inline">p</span> and omit it. For realized <span class="math inline">n</span> the following hold. Parts 1–3 are internal versions of facts 1–3 of the schema write-up.</p>
+<ol type="1">
+<li><span class="math inline">A_n^b\le p_b</span> and <span class="math inline">A_{n+1}^b\le A_n^b</span>: at zero by the conjunct <span class="math inline">p_b</span> of <span class="math inline">f_p(z^0)_b</span>, and at the step since <span class="math inline">f_p</span> is monotone. Hence <span class="math inline">E_n=L_n\land\neg L_{n+1}</span>.</li>
+<li><span class="math inline">\Diamond L_n=L_n</span>, and likewise <span class="math inline">\Diamond L_{n+1}=L_{n+1}</span>. Trivially <span class="math inline">L_0=\top</span>. If <span class="math inline">\Diamond A_{n+1}^b</span>, then <span class="math inline">\Diamond A_n^{1-b}</span> by 4 and <span class="math inline">\Diamond A_n^b</span> by part 1; so whichever truth value <span class="math inline">p</span> has, the corresponding disjunct of <span class="math inline">L_{n+1}</span> holds. The reverse inclusion is T.</li>
+<li><span class="math inline">E_{n+1}^b\le\Diamond E_n^{1-b}</span>. The conjunct <span class="math inline">A_{n+1}^b</span> gives <span class="math inline">\Diamond A_n^{1-b}</span>. The conjunct <span class="math inline">\neg A_{n+2}^b</span> and the truth value <span class="math inline">b</span> give <span class="math inline">\neg\Diamond A_{n+1}^{1-b}</span>. So <span class="math inline">A_n^{1-b}</span> necessarily implies <span class="math inline">E_n^{1-b}</span>, and <span class="math inline">\Diamond E_n^{1-b}</span> follows. (This is where <span class="math inline">A_{n+2}</span> is needed.)</li>
+<li>If <span class="math inline">h\preceq m</span>, then <span class="math inline">L_m\le L_h</span> and <span class="math inline">E_m\le\Diamond E_h</span>. Induct on <span class="math inline">m</span>, for all <span class="math inline">h</span>. A finite number fitting <span class="math inline">0</span> counts the empty property, so is <span class="math inline">0</span>. If <span class="math inline">m=h</span>, use T. If <span class="math inline">m=Sk\ne h</span>, let <span class="math inline">hY</span>, <span class="math inline">SkX</span> and <span class="math inline">Y\subseteq X</span>; then <span class="math inline">Y</span> is a proper subproperty of <span class="math inline">X</span>, and removing a member of <span class="math inline">X</span> outside <span class="math inline">Y</span> gives <span class="math inline">h\preceq k</span>. The induction hypothesis with parts 1 and 3 and axiom 4 gives <span class="math inline">L_{Sk}\le L_k\le L_h</span> and <span class="math inline">E_{Sk}\le\Diamond E_k\le\Diamond E_h</span>. Moreover, if <span class="math inline">h\preceq m</span> and <span class="math inline">h\ne m</span>, let <span class="math inline">hY</span>, <span class="math inline">mX</span> and <span class="math inline">Y\subseteq X</span>; adding to <span class="math inline">Y</span> a member of <span class="math inline">X</span> outside it (there is one, as <span class="math inline">h\ne m</span>) gives <span class="math inline">Sh\preceq m</span>, so <span class="math inline">L_m\le L_{h+1}</span>.</li>
+<li>If <span class="math inline">E_n\ne\bot</span>, then <span class="math inline">R(Sn)</span>: indeed some property counted by <span class="math inline">Sn</span> holds only of propositions above <span class="math inline">L_n</span>. At zero take <span class="math inline">\{L_0\}</span>. For the step, <span class="math inline">E_{n+1}\ne\bot</span> gives <span class="math inline">E_n\ne\bot</span> by part 3, and so <span class="math inline">L_{n+1}&lt;L_n</span> by part 1. So the property given by the induction hypothesis omits <span class="math inline">L_{n+1}</span>; adding it gives a property counted by <span class="math inline">SSn</span> all of whose members are above <span class="math inline">L_{n+1}</span>.</li>
+</ol>
+<h2 id="a-recoloring-that-adds-one-alternation">4. A recoloring that adds one alternation</h2>
+<p>Fix a proposition <span class="math inline">c</span> and a realized <span class="math inline">h</span>, and put <span class="math inline">q:=L_{h+1}(c)</span>. Suppose that <span class="math inline">q</span> is true and that <span class="math inline">\Diamond E_h^d(c)</span> for a truth value <span class="math inline">d</span>. Let <span class="math inline">p&#39;</span> be <span class="math inline">c</span> altered to have truth value <span class="math inline">1-d</span> wherever <span class="math inline">q</span> holds: <span class="math inline">p&#39;:=\neg q\land c</span> if <span class="math inline">d=1</span> and <span class="math inline">p&#39;:=q\lor c</span> if <span class="math inline">d=0</span>. Then <span class="math inline">p&#39;</span> has rank <span class="math inline">Sh</span>, and <span class="math inline">Sh</span> is realized.</p>
+<p>This is the induction step of the schema write-up, with <span class="math inline">p&#39;</span> for <span class="math inline">r</span>, but <span class="math inline">p&#39;</span> and <span class="math inline">c</span> are now compared in the Boolean algebra. By part 2, <span class="math inline">\neg q\le\Box\neg q</span>. So if <span class="math inline">x\land\neg q=y\land\neg q</span>, then <span class="math inline">\Diamond x\land\neg q=\Diamond y\land\neg q</span>. The base pairs of <span class="math inline">p&#39;</span> and <span class="math inline">c</span> agree on <span class="math inline">\neg q</span>, and so, by induction on realized <span class="math inline">n</span> with <span class="math inline">q</span> fixed, do their pairs at every realized <span class="math inline">n</span>, in particular at <span class="math inline">h</span>, and then at <span class="math inline">h+1</span> and <span class="math inline">h+2</span> by one and two more applications of <span class="math inline">f</span>.</p>
+<ul>
+<li><span class="math inline">A_{h+1}^d(p&#39;)=\bot</span>. On <span class="math inline">q</span>, <span class="math inline">p&#39;</span> has truth value <span class="math inline">1-d</span>, and <span class="math inline">A_{h+1}^d(p&#39;)\le p&#39;_d</span>. On <span class="math inline">\neg q</span>, <span class="math inline">A_{h+1}^d(p&#39;)</span> agrees with <span class="math inline">A_{h+1}^d(c)</span>, which implies <span class="math inline">L_{h+1}(c)=q</span>. Hence also <span class="math inline">A_{h+2}^{1-d}(p&#39;)=\bot</span>.</li>
+<li><span class="math inline">A_{h+1}^{1-d}(p&#39;)</span> is true. By part 1, <span class="math inline">E_h^d(c)\le\neg q</span>, so <span class="math inline">E_h^d(c)\le A_h^d(p&#39;)</span>, and <span class="math inline">\Diamond E_h^d(c)</span> gives <span class="math inline">\Diamond A_h^d(p&#39;)</span>. Since <span class="math inline">q</span> is true, <span class="math inline">p&#39;</span> has truth value <span class="math inline">1-d</span>.</li>
+</ul>
+<p>So <span class="math inline">E_{h+1}^{1-d}(p&#39;)</span> is true. In particular <span class="math inline">E_{h+1}(p&#39;)\ne\bot</span>, so <span class="math inline">E_h(p&#39;)\ne\bot</span> by part 3, and part 5 gives <span class="math inline">R(Sh)</span>. By Lemma 2 the pair computed for <span class="math inline">h+1</span> is then the unique pair at <span class="math inline">Sh</span>, so <span class="math inline">p&#39;</span> has rank <span class="math inline">Sh</span>.</p>
+<h2 id="every-number-is-a-rank">5. Every number is a rank</h2>
+<p>Let <span class="math inline">P(n)</span> be <span class="math inline">N(n)\land R(n)\land\exists p.\,E_n(p)</span>: some proposition has rank <span class="math inline">n</span>. Put <span class="math inline">H(n):=P(n)\land\neg P(Sn)</span>, and suppose for a contradiction that some number satisfies <span class="math inline">H</span>.</p>
+<p><em>Choosing <span class="math inline">h</span>.</em> By §1, <span class="math inline">\Diamond M_H</span>. This is a fixed pure sentence, so No Pure Contingency, applied to its negation, gives <span class="math inline">M_H</span>. Fix a witness <span class="math inline">h</span>: then <span class="math inline">H(h)</span>, and necessarily <span class="math inline">h</span> fits every number satisfying <span class="math inline">H</span>.</p>
+<p><em>One constant with both truth values.</em> For each <span class="math inline">b</span> let <span class="math inline">F_b(p)</span> say <span class="math inline">\exists m.\,H(m)\land E_m^b(p)</span>. Since <span class="math inline">P(h)</span>, some proposition has rank <span class="math inline">h</span>. Its negation also has rank <span class="math inline">h</span>, with the opposite truth value, as is seen by interchanging the entries of the base pair throughout the iteration. So both <span class="math inline">F_b</span> have witnesses. As in the schema write-up, take a relational signature constant <span class="math inline">C</span> and put <span class="math inline">c=\forall\bar u.\,C(\bar u)</span>, or <span class="math inline">c=C</span> if <span class="math inline">C</span> has type <span class="math inline">t</span>; each proposition <span class="math inline">p</span> is the universal closure of <span class="math inline">\lambda\bar u.\,p</span>, the argument types being nonempty. Witnessed Possibility, applied to the two pure formulas <span class="math inline">F_b(\forall\bar u.\,x(\bar u))</span> with just <span class="math inline">x</span> free, gives <span class="math inline">\Diamond F_0(c)</span> and <span class="math inline">\Diamond F_1(c)</span> for the <strong>same</strong> <span class="math inline">c</span>.</p>
+<p><em>Finding <span class="math inline">d</span>.</em> Put <span class="math inline">q:=L_{h+1}(c)</span>. Take a point where <span class="math inline">F_b(c)</span>, with <span class="math inline">m</span> such that <span class="math inline">H(m)</span> and <span class="math inline">E_m^b(c)</span>. There <span class="math inline">h\preceq m</span>, so <span class="math inline">h</span> is realized, and by §2 <span class="math inline">L_{h+1}(c)</span> and <span class="math inline">E_h^d(c)</span> are the same propositions there as here.</p>
+<ul>
+<li>If <span class="math inline">m\ne h</span> at either of the two points, part 4 there gives <span class="math inline">L_m\le L_{h+1}</span> and <span class="math inline">E_m\le\Diamond E_h</span>, so <span class="math inline">q</span> and <span class="math inline">\Diamond E_h(c)</span> hold there. So here <span class="math inline">\Diamond q</span>, hence <span class="math inline">q</span> by part 2, and <span class="math inline">\Diamond E_h(c)</span> by 4, hence <span class="math inline">\Diamond E_h^d(c)</span> for some <span class="math inline">d</span>.</li>
+<li>If <span class="math inline">m=h</span> at both points, then here <span class="math inline">\Diamond E_h^0(c)</span> and <span class="math inline">\Diamond E_h^1(c)</span>. Let <span class="math inline">d</span> be the truth value <span class="math inline">c</span> lacks. Then <span class="math inline">\Diamond A_h^d(c)</span> and <span class="math inline">c</span>’s truth value <span class="math inline">1-d</span> give <span class="math inline">A_{h+1}^{1-d}(c)</span>, so <span class="math inline">q</span>, and <span class="math inline">\Diamond E_h^d(c)</span>.</li>
+</ul>
+<p>Either way §4 gives a proposition of rank <span class="math inline">Sh</span>, so <span class="math inline">P(Sh)</span>, contrary to <span class="math inline">H(h)</span>.</p>
+<p>So no number satisfies <span class="math inline">H</span>, and <span class="math inline">P</span> is closed under successor. <span class="math inline">\top</span> has rank <span class="math inline">0</span>, so <span class="math inline">P(0)</span>, and induction gives <span class="math inline">P(n)</span> for every finite <span class="math inline">n</span>; by complementation, with either truth value. This universal claim is a pure sentence, so No Pure Contingency makes it necessary.</p>
+<p>The ranks also give one injection <span class="math inline">n\mapsto\lambda p.\,E_n(p)</span>, expressed by a single relation, from the internal numbers into type <span class="math inline">tt</span>. Since all numbers are realized, the Peano conditions and induction give the usual comparison by addition. If <span class="math inline">m=n+Sk</span>, induction on <span class="math inline">k</span> gives <span class="math inline">L_m(p)\le L_{n+1}(p)</span>, so no proposition has both ranks <span class="math inline">m</span> and <span class="math inline">n</span>, while each rank has an instance.</p>
+<p>Finally, wherever every number is the rank of a proposition, no finite cardinality <span class="math inline">a</span> counts the universal property of propositions. By <span class="math inline">P(Sa)</span> some property is counted by <span class="math inline">Sa</span>; removing one member would leave a proper subproperty of the universal property, also counted by <span class="math inline">a</span>. Since the rank claim is necessary, this proves the necessary Axiom of Infinity at type <span class="math inline">t</span>. The argument uses two fixed instances of Witnessed Possibility and two instances of No Pure Contingency, at pure sentences.</p>
+<h2 id="relational-types-and-the-individual-type">Relational types and the individual type</h2>
+<p>The infinity conclusion also holds necessarily at every relational type <span class="math inline">\tau=\bar\sigma t</span>. Fix a tuple <span class="math inline">\bar a</span> of arguments. Evaluation <span class="math inline">Y\mapsto Y(\bar a)</span> maps the entities of type <span class="math inline">\tau</span> onto the propositions, since <span class="math inline">\lambda\bar x.\,p</span> maps to <span class="math inline">p</span>. A property of <span class="math inline">\tau</span>-entities with a finite count has an image under evaluation with a finite count at <span class="math inline">t</span>. To prove this, induct on the count. At a successor, remove one member; the image of the remainder has a finite count by induction. If the removed member’s value is already in that image the count is unchanged, and otherwise the addition lemma gives its successor. The image of the universal property at <span class="math inline">\tau</span> is the universal property of propositions, so a finite count at <span class="math inline">\tau</span> would give a finite count of all propositions, which the theorem necessarily excludes. At type <span class="math inline">e</span> there is a recorded counterexample: the <a href="full-free-monoid-glued-constants-singleton.html">full free-monoid model with one individual</a> satisfies Logical Necessity, hence both premises, and has a single individual.</p>
+<h2 id="paper-references">Paper references</h2>
+<ul>
+<li><strong>Background: <a href="https://doi.org/10.1007/s10992-024-09760-9">Arithmetic is Necessary</a>.</strong> Goodsell, Zachary (2024). Arithmetic is Necessary. Journal of Philosophical Logic 53(4), pp. 1145–1159. DOI 10.1007/s10992-024-09760-9. Imported from the draft dated 5 June 2024, 28 pages. Derives the necessity of arithmetic in the logic HKC (H plus K plus Countable Boolean Completeness) and shows that Boolean Completeness is inconsistent with the maximalization of any recursively enumerable extension of HK consistent with I, answering the question of Classicism, §2.6. Locators still refer to the draft’s pages and numbering, pending a check against the published version. — §4, Definitions 3–5 and 8, pp. 11–13, 19. Frege cardinalities and the numbers defined by induction.</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — §2.5, n. 57, p. 38. Witnessed Possibility and the side conditions at constants of the fixed signature.</li>
+</ul>
+</body></html>

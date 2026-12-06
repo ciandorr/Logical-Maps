@@ -1,0 +1,177 @@
+# Symmetric surjections of infinite classes with glued constants [one individual; Σ top]
+
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026; checked by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, two independent reviews of the coextension counterexample, 26 November 2026.</p>
+
+## Package
+
+- **Atomlessness.** Atomlessness in the displayed closed propositional formulation.
+- **□Boolean Completeness.** Necessarily, every property of entities of a relational type has a greatest lower bound in that type.
+- **□Tame Rigidity.** Necessarily, every weakly rigid relation, including a proposition, is rigid.
+- **□Weakly Rigid Power.** Necessarily, if a relation is weakly rigid, so is the property of being a weakly rigid relation that entails it.
+- **Axiom of Infinity (type t).** There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
+- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
+- **Analytic Necessitism.** If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type $\sigma$.
+- **Second-Order Analytic Necessitism.** If there could be a real number structure, there is a rigid one, necessarily a real number structure, together with represented powers of every arity up to $n$: rigid properties of rigid relations among the structure's numbers and reals that necessarily represent every relation on them. One sentence for each type $\sigma$ and each $n\ge1$.
+- **□Self-atoms are atoms.** Necessarily, at each relational type, every self-atom is an atom.
+- **□Self-atoms are strong atoms.** Necessarily, at each relational type, every self-atom is a strong atom: it necessarily entails every entity of the type or its negation.
+- **No Pure Contingency.** Each closed sentence of the pure language, if true, is necessary. This is a sentence schema, not a quantifier over propositions.
+- **No Contingency (signature Σ).** Each closed sentence of the language of the fixed signature Sigma, if true, is necessary. A sentence schema, standing to No Pure Contingency as Possibility Maximalism (signature Σ) stands to Possibility Maximalism (pure).
+- **B for sentences of Σ.** The B instance for every closed sentence of the language of the fixed signature Sigma.
+- **¬ Vicinity.** There is a true proposition that entails the possibility of each true proposition.
+- **¬ Relational Choice.** Every serial binary relation has a functional subrelation.
+- **¬ Intensional Choice.** If a property is necessarily instantiated, then some property entailing it is necessarily uniquely instantiated.
+- **¬ Self-Atomicity (type t).** Every possible proposition is entailed by a self-atom: a possible proposition that necessarily, if true, is an atom, that is, one that entails that it is the actual world.
+- **¬ Axiom of Infinity (type e).** There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
+- **¬ Infinity Schema (type e).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
+- **¬ Possible Infinity (type e).** Possibly there are not finitely many individuals: the Axiom of Infinity at this type, under a diamond.
+- **¬ Potential Infinity (type e).** For every natural number, there could be at least that many individuals: each number counted at type $e$ possibly holds of some property of individuals.
+- **¬ Witnessed Possibility.** For pure-formulas P with free variables among a finite tuple x, and distinct matching nonlogical constants c, a witness to P entails that P at those constants is possible.
+- **¬ Separated Structure.** For each typed nonlogical constant c and closed same-typed terms F,G not containing c, equality after application to c implies equality of F and G.
+- **¬ Independence (signature Σ).** No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.
+- **¬ Maximalism (signature Σ).** The Maximalism schema for the fixed nonlogical signature Σ: every closed identity of its language not provable in C(Σ) is false.
+
+## Definition
+
+There is one object. Fix an infinite cardinal $\kappa\ge|\Sigma|$, a set $U$ of size $\kappa^+$, the monoid $S$ of surjections $U\to U$, a monoid $K$ and a group $G$ of permutations of $U$, the last two given below. The arrows are the pairs $(k,s)$ with $k\in K$ and $s\in S$, composed by $(k,s)(k',s'):=(kk',s\circ s')$; the evaluation point is $1:=(1_K,\mathrm{id})$, and the symmetry group is $\{1_K\}\times G$. A relational domain consists of the profiles $F$, assigning to each arrow a set of argument tuples, that are pinned down by a set $N\subseteq U$ of size at most $\kappa$ ($F_{(k,s)}$ depends only on $k$ and $s|_N$) and symmetric ($F_{(k,\pi s)}=\pi\cdot F_{(k,s)}$ for every $\pi\in G$). Transport is $(h\cdot F)_j:=F_{jh}$. This is a symmetric ideally-full model whose points are the members of $U$, moved by the surjections, and the elements of $K$, moved by left multiplication (so that every arrow is pinned down by $1_K$ as far as its $K$-coordinate goes), the pinning sets being those with at most $\kappa$ members of $U$.
+
+$K$ is the free monoid $W$ of finite words on an alphabet of size $\kappa$, with empty word $\varepsilon$; $U$ is partitioned into $\kappa^+$ classes, each of size $\kappa^+$, and $G$ is the group of automorphisms of the partition, the permutations that map classes onto classes.
+
+Individuals, fixed for this record: there is a single individual at every object. The arrows still act on the base as the construction says, and the base still supplies the pinning sets and the symmetry groups.
+
+Interpretation of Σ, fixed for this record: every constant of Σ is relational, and each denotes the top element of its type.
+
+[[symmetric-surjections-free-words-glued]] with individuals $U$, its symmetries cut down to the automorphisms of the class partition of Dorr's rich individual structure, as in [[symmetric-infinite-classes]].
+
+*A member of the group Symmetric ideally-full models, which supplies this definition with the record's settings, and the arguments marked as shared.*
+
+## Arguments
+
+### Holds Atomlessness.
+
+For distinct $a,b\in U$ let $q_{a,b}$ be the proposition that the arrow's surjection keeps $a$ and $b$ apart: symmetric, pinned down by $\{a,b\}$. Given $p\ne\bot$ pinned down by $N$, a member $(k,s)$ of $p$ and $a,b\notin N$, the restriction $s|_N$ extends to surjections that separate and that identify $a$ and $b$; so $p\land q_{a,b}$ and $p\land\neg q_{a,b}$ are both nonzero.
+
+*Write-up: [symmetric-surjection-products](symmetric-surjection-products.html). From the group *Symmetric ideally-full models*, shared argument `symmetric-ideally-full#kappa-atomlessness`. By GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 22 October 2026; checked and recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-28.*
+
+### Fails Vicinity.
+
+Let $p$ be true, pinned down by $N$, and $a,b\notin N$. A surjection $s$ fixing $N$ and identifying $a$ and $b$ gives an arrow $(1_K,s)$ at which $p$ holds, while the true $q_{a,b}$ is impossible there, as composition on the left keeps the collapse. So no truth entails the possibility of every truth.
+
+*Write-up: [symmetric-surjection-products](symmetric-surjection-products.html). From the group *Symmetric ideally-full models*, shared argument `symmetric-ideally-full#kappa-vicinity`. By GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 22 October 2026; checked and recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-28.*
+
+### Fails Relational Choice.
+
+At input type $tt$ and output type $t$. Let $U$ relate a property of propositions with exactly two actual instances to each of them, and any other to every proposition: a closed term, serial. A functional subrelation $R$, pinned down by $N$, has an actual extension invariant under every symmetry fixing $N$. For distinct $a,b,c\notin N$, with $a$ and $b$ in one class when the symmetries preserve classes, the property $A$ whose instances are the transports of $q_{c,a}$ and $q_{c,b}$ is in the domain, and the transposition of $a$ and $b$ fixes $N$ and $A$ and exchanges $q_{c,a}$ and $q_{c,b}$; so $R$ relates $A$ to both.
+
+*Write-up: [symmetric-surjection-products](symmetric-surjection-products.html). From the group *Symmetric ideally-full models*, shared argument `symmetric-ideally-full#kappa-relational-choice`. By GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 22 October 2026; checked and recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-28.*
+
+### Holds □Boolean Completeness.
+
+At every relational type, by the hull argument of Dorr's Theorem 36 with pinning sets of size at most $\kappa$. For $A$ pinned down by $N$ with actual instances $E$, let $J$ hold at $(k,s)$ of everything some $a\in E$ holds of at some $(k,t)$ with $t|_N=s|_N$: pinned down by $N$, symmetric, an upper bound. If $Z$, pinned down by $T$, bounds $E$ and $\bar b\in a_{(k,t)}$, take a symmetry $\pi$ fixing $N$ (within the classes, which are larger than $T$, when the symmetries preserve classes) and moving $a$'s pinning set off $T$ outside $N$, so that $\pi\cdot a\in E$, and a surjection $r$ agreeing with $s$ on $T$ with $r\pi=t$ on $a$'s pinning set; then $\bar b\in(\pi\cdot a)_{(k,r)}\subseteq Z_{(k,r)}=Z_{(k,s)}$. So $J$ is the least upper bound. The schema is closed and pure.
+
+*Write-up: [symmetric-surjection-products](symmetric-surjection-products.html). From the group *Symmetric ideally-full models*, shared argument `symmetric-ideally-full#kappa-boolean-completeness`. By GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 22 October 2026; checked and recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-28.*
+
+### Holds □Tame Rigidity.
+
+A weakly rigid $Y$ pinned down by $N$, with actual extension $E$, is the profile $h\mapsto h\cdot E$, by the argument of tame-rigidity-factorizable with pinning sets of size at most $\kappa$: given $\bar b=(k,t)\cdot\bar a$ with $\bar a\in E$ and $t|_N=s|_N$, a surjection $u$ fixing $N$ with $su=t$ on the pinning set of $\bar a$ gives $u\cdot\bar a\in E$ and $\bar b=(k,s)\cdot(u\cdot\bar a)$. Such profiles, and their transports, are rigid.
+
+*Write-up: [symmetric-surjection-products](symmetric-surjection-products.html). From the group *Symmetric ideally-full models*, shared argument `symmetric-ideally-full#kappa-tame-rigidity`. By GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 22 October 2026; checked and recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-28.*
+
+### Holds □Weakly Rigid Power.
+
+As rigid-power-surjections, with pinning sets of size at most $\kappa$ and the monoid coordinate held fixed. If $X\le h\cdot F$ is rigid at $h=(k,s)$, let $j_0$ agree with $s$ on a set $N$ pinning down $F$ and the test $Z$, and map the rest of $U$ bijectively onto the rest; then $j:=(k,j_0)$ has $j\cdot F=h\cdot F$, and the instances of $F$ that $j$ sends into $X$ form a set closed under the surjections fixing a set of size at most $\kappa$, whose exact image $Y$ is rigid, below $F$, with $j\cdot Y=X$. So the power property of $F$ is weakly inextensible, and rigid by Tame Rigidity.
+
+*Write-up: [symmetric-surjection-products](symmetric-surjection-products.html). From the group *Symmetric ideally-full models*, shared argument `symmetric-ideally-full#kappa-rigid-power`. By GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 22 October 2026; checked and recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-28.*
+
+### Holds Axiom of Infinity (type t).
+
+As kappa-axiom-of-infinity-e, the propositions $q_{a,b}$ being infinitely many.
+
+*Write-up: [symmetric-surjection-products](symmetric-surjection-products.html). From the group *Symmetric ideally-full models*, shared argument `symmetric-ideally-full#kappa-axiom-of-infinity-t`. By GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 22 October 2026; checked and recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-28.*
+
+### Fails Intensional Choice.
+
+At type $t$, as intensional-choice-collapse. Fix $c\in U$, write $q_{x,y}$ for the set of arrows whose surjection keeps $x$ and $y$ apart, and let $F$ hold at $(k,s)$ of the $q_{s(c),y}$ with $y\ne s(c)$: pinned down by $\{c\}$, symmetric, and necessarily instantiated. Let $G\le F$ be necessarily uniquely instantiated, pinned down by $N\ni c$, and $h=(1_K,s)$ with $s$ sending $N$ to a single point $p$. Then $G_h=\{q_{p,y}\}$ with $y\ne p$. A symmetry $\pi$ fixing $p$ (one within the class of $y$, when the symmetries preserve classes) has $\pi h$ agreeing with $h$ on $N$, so $G_{\pi h}=G_h$ by pinning, while symmetry gives $G_{\pi h}=\{q_{p,\pi y}\}$; but some such $\pi$ moves $y$.
+
+*Write-up: [symmetric-surjection-products](symmetric-surjection-products.html). From the group *Symmetric ideally-full models*, shared argument `symmetric-ideally-full#kappa-intensional-choice`. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-28.*
+
+### Holds Arithmetic Necessitism.
+
+As arithmetic-necessitism-finitely-pinned: the profile whose value at every arrow is the set of numerals at $\sigma$ is pinned down by $\varnothing$ and symmetric, numerals being closed terms fixed by every arrow; so the numbers are the numerals, rigid and, given the Infinity axiom, necessarily distinct.
+
+*Write-up: [symmetric-surjection-products](symmetric-surjection-products.html). From the group *Symmetric ideally-full models*, shared argument `symmetric-ideally-full#kappa-arithmetic-necessitism`. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-28.*
+
+### Fails Analytic Necessitism.
+
+*Withdrawn 2026-10-29 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, after a trawl subagent's report: The step from the equality of transports to membership in the carrier by inextensibility does not follow: inextensibility bounds a rigid carrier from above, by the transports of its actual instances, and puts nothing new into its actual extension.*
+
+As analytic-necessitism-exact-collapses-symmetric, at type $tt$, with the arrows $(1_K,s)$. For finite $N\subseteq U$ the arrows whose surjection is constant on $N$ form a symmetric proposition pinned down by $N$, and the orbits of these under the permutations, one for each size of $N$, give continuum many invariant sets of propositions, the values of constant intensions fixed by every arrow, which carry a real number structure. None is rigid: for $(1_K,s)$ with $s(a)=s(b)$, toggling $\top$ in an entity $x$ of type $tt$ at the arrows that keep $a$ and $b$ apart gives a distinct entity $y$ with the same transport along $(1_K,s)$, so persistence, inextensibility and necessary distinctness of a carrier conflict.
+
+*Write-up: [symmetric-surjection-products](symmetric-surjection-products.html). From the group *Symmetric ideally-full models*, shared argument `symmetric-ideally-full#kappa-analytic-necessitism`. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-28.*
+
+### Holds Analytic Necessitism, Second-Order Analytic Necessitism.
+
+At type $tt$. For finite $N\subseteq U$ the arrows whose surjection is constant on $N$ form a symmetric proposition, and its orbit under the permutations depends only on $|N|$; for $A\subseteq\mathbb N$ the union $S_A$ of the orbits for sizes in $A$ is invariant under the permutations, so the constant intension $Y_A$ with value $S_A$ is symmetric, pinned down by $\varnothing$, in the domain, and fixed by every arrow, and distinct sets $A$ give distinct $Y_A$. Every set of tuples of the $Y_A$, and every set of such constant relations, is likewise invariant, so the value of a constant intension in the domain. With one object and all parameters fixed, a real number structure on the $Y_A$ by constant relations is one at every world, rigid with necessarily distinct instances, and the constant intensions of the sets of its constant relations are represented powers. So Analytic Necessitism and its second-order form hold.
+
+*Write-up: [symmetric-surjection-products](symmetric-surjection-products.html). From the group *Symmetric ideally-full models*, shared argument `symmetric-ideally-full#kappa-analytic-necessitism-fixed-orbits`. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-29.*
+
+### Holds □Self-atoms are atoms, □Self-atoms are strong atoms. Fails Self-Atomicity (type t).
+
+A self-atom of any relational type at an object $W$ is instantiated at some arrow $k$ out of $W$, and its transport along $k$ is an atom at $k$’s target instantiated at the identity there. The existential projection of an atom $I$ of a relational type, the proposition $\exists\bar x\, .\,I\bar x$, is an atom of type $t$: it is in the domain, it is not bottom, and for any proposition $p$ the entity $I\land\lambda\bar x\, .\,p$ lies below the atom $I$, so is $I$ or bottom, which puts $p$ above the projection or disjoint from it. So the projection is a true atom at $k$’s target, which the condition excludes. Hence no reachable object has a self-atom, and Self-atoms are atoms and Self-atoms are strong atoms hold vacuously at every type and every reachable object, while Self-Atomicity (type t) fails at the evaluation point, the top proposition having no self-atom below it.
+
+*General argument `arguments/no-actuality-no-self-atoms`. It requires that Actuality fails at the identity of every object reachable from the evaluation point: no atom of the domain of propositions there contains that identity. In a one-object model this is the failure of Actuality at the evaluation point, Actuality being a closed sentence. Here: One object, so Actuality, a closed pure sentence, holds at every world iff at the identity, where it fails (recorded in this frame's verdicts). By Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 25 October 2026.*
+
+### Holds No Pure Contingency.
+
+Closed pure terms denote entities fixed by every arrow (§3.5, p. 58). With a single object, a proposition fixed by every arrow contains every arrow if it contains the identity and no arrow otherwise, so a true closed pure sentence is necessary: the source's one-object No Pure Contingency observation (p. 79), applied to each closed instance.
+
+*Source: Classicism, §3.5, p. 58; p. 79. General argument `arguments/no-pure-contingency-one-object`. It requires that The model is an action model (Classicism, Appendix D), or an intensional action model in the sense of Dorr's draft (Boolean Completeness does not imply Rigid Comprehension), with a single object. Here: One object, with the semantics of Dorr's intensional action models: a formula holds at an arrow iff it holds at $1$ with its parameters transported. By Andrew Bacon and Cian Dorr, 2026-09-17.*
+
+*Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* Moved from the group finite-support-one-object to the topic, for every one-object action model; the reason the source's observation holds is spelled out in place of "Boxed positive flags use the source’s explicit one-object No Pure Contingency observation, applied separately to each closed instance."
+
+### Fails Axiom of Infinity (type e), Infinity Schema (type e), Possible Infinity (type e).
+
+No two individuals are distinct, and the numeral $\operatorname{Suc}_e\mathbf{0}_e$ holds of the universal property at type $e$ at every world.
+
+*General argument `arguments/one-individual`. It requires that There is exactly one individual, at every world. Here: There is a single individual at every object. By Claude Opus 5.5 (Anthropic), at Cian Dorr's direction, 2026-10-02.*
+
+*Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* Moved from the group finite-support-one-object to the topic.
+
+### Fails Potential Infinity (type e).
+
+The numeral $\operatorname{Suc}_e\operatorname{Suc}_e\mathbf{0}_e$, a finite cardinality, holds of no property at any world: a property it holds of has two distinct instances, and no two individuals are distinct. So Potential Infinity (type $e$) fails, at that number. This is the strongest of the failures of infinity at type $e$ in such a model, the Axiom of Infinity and Possible Infinity each implying Potential Infinity.
+
+*General argument `arguments/potential-infinity-one-individual`. It requires that There is exactly one individual, at every world. Here: There is a single individual at every object. By Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell, 2026-11-24.*
+
+### Fails Witnessed Possibility, Separated Structure, Independence (signature Σ), Maximalism (signature Σ).
+
+Let $c\in\Sigma$ have relational type $\tau$, so $c=\top_\tau$ necessarily. Witnessed Possibility fails for the pure formula $x\ne\top_\tau$, witnessed by $\bot_\tau$ but impossible of $c$; Separated Structure fails since $\lambda x\, .\,x$ and $\lambda x\, .\,\top_\tau$ agree on $c$ and differ; Independence (signature Σ) fails since $c$ denotes what the closed pure term $\top_\tau$ denotes; Distinctness Maximalism (signature Σ) fails since $c=\top_\tau$ is a true identity that C(Σ) does not prove.
+
+*General argument `arguments/sigma-top`. It requires that Every constant of Σ is relational, and each denotes the top element of its type. Here: This is the interpretation. By Claude Fable 5.1 (Anthropic), at Cian Dorr’s request, 2026-09-22.*
+
+*Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* Moved from the group finite-support-one-object to the topic; it uses nothing about the model.
+
+### Holds No Contingency (signature Σ), B for sentences of Σ.
+
+Each constant of Σ denotes what the closed pure term $\top_\tau$ of its type denotes, so a closed sentence of the language of Σ denotes what the pure sentence with $\top_\tau$ in place of each constant denotes; if true it is necessary by No Pure Contingency, which holds here. So No Contingency (signature Σ) holds, and B for sentences of Σ with it: a true Σ-sentence is necessary, hence necessarily possible.
+
+*General argument `arguments/sigma-top-npc`. It requires that Every constant of Σ is relational, and each denotes the top element of its type. Here: This is the interpretation. By Cian Dorr (observation); recorded by Claude Opus 5.5 (Anthropic), 2026-10-02.*
+
+*Revised 2026-10-03 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* The argument sigma-single-top, for Σ a single constant of type $t$ denoting $\top$, stated for every interpretation of Σ by top elements, now that such interpretations have no individual constants. It replaces that argument and nc-sigma-homogeneous, which reached the same verdicts through an individual constant when the model's automorphisms carry every individual to every other. With an individual constant and no such automorphisms the verdicts were unknown in 19 models, and nowhere did the individual constants settle a verdict differently.
+
+
+## Notes
+
+The type-e failure concerns representatives for coextension classes of properties. The model accommodates an arbitrary set-sized signature, including individual names.
+
+## Sources
+
+- **Dorr 27 Sep** — Cian Dorr's rich individual structure construction, 27 September 2026; the equivalence classes selected by Claude Opus 5.5 (Anthropic) in the symmetric-infinite-classes model.
+- **Symmetric surjection products** — GPT-6 Astra (OpenAI), symmetric surjection products with free-word gluing, 22 October 2026; independently checked and written up for the map by Claude Opus 5.5 (Anthropic).
+- **Codex via Kodsi, 26 Nov** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, combined the constructions and supplied the two-pin argument for infinite supports on 26 November 2026.
+
+<p class='cert'>Record: <code>topics/classicism/models/symmetric-infinite-classes-glued-constants.yaml</code></p>
+
+## Paper references
+
+- **Background: Boolean Completeness does not imply Rigid Comprehension.** Dorr, Cian. Boolean Completeness does not imply Rigid Comprehension. Unpublished draft in progress, 30 July 2026, 27 pages. All page, proposition and lemma locators for this source refer to that draft. Parts of the draft were drafted with AI assistance; its mathematical claims are attributed to the author. — §3, Lemma 21 and Theorem 36
+- **Background: Logical Combinatorialism.** Bacon, Andrew (2020). Logical Combinatorialism. Philosophical Review 129(4), 537–589. As cited in Classicism, §§2.5 and 3.5. Read directly for the import of 22 September 2026; section, footnote and page locators refer to the published pagination. — Appendix A.3

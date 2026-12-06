@@ -17,7 +17,7 @@ Potential Infinity (type $t$) is a closed pure sentence, and its negation is con
 
 ## Notes
 
-An instance of the pattern of [[possibility-and-necessary-barcan-t-incompatible]]: Possibility Maximalism (pure) refutes $\Box Y$ whenever a model of C refutes the closed pure $Y$. Since the boxed Axiom of Infinity at type $t$ implies □Potential Infinity there, Maximalism refutes that too. The unboxed Potential Infinity (type $t$) follows from Maximalism, through Possible Infinity.
+An instance of the pattern of [[possibility-and-necessary-barcan-t-incompatible]]: Possibility Maximalism (pure) refutes $\Box Y$ whenever a model of C refutes the closed pure $Y$. Since the boxed Axiom of Infinity at type $t$ implies □Potential Infinity there, Maximalism refutes that too. The unboxed Potential Infinity (type $t$) follows from Maximalism, through Possible Infinity. More generally, at any point with Arithmetic Necessitism where Necessity of Arithmetic fails, Potential Infinity at type $t$ cannot hold necessarily, by [[arithmetic-necessitism-and-necessary-potential-infinity-t-imply-necessity-of-arithmetic]]. Pure Maximalism supplies both conditions by [[maximalism-implies-arithmetic-necessitism]] and [[possibility-and-necessity-of-arithmetic-incompatible]].
 
 ## Sources
 

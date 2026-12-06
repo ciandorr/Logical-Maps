@@ -20,6 +20,8 @@
   --open: #e2e5d9;
   --open-ink: #65705f;
   --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
   --node-fill: #f8f7f0;
   --node-stroke: #98a68b;
   --junction: #52634b;
@@ -59,6 +61,8 @@
   --open: #243327;
   --open-ink: #a2b398;
   --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
   --node-fill: #19261c;
   --node-stroke: #627957;
   --junction: #b3c1a7;
@@ -337,7 +341,7 @@ Result — Source: Philosophical Introduction to HOL (2024), Lean <code>Classici
 <h2 id="proof">Proof</h2>
 <p>Let <span class="math inline">w</span> be an atom below the possible <span class="math inline">p</span>. For each <span class="math inline">q</span>, <span class="math inline">w\le q\lor w\le\neg q</span> is true and, being a disjunction of two necessities, necessary by 4; so <span class="math inline">\forall q\, .\,\Box(w\le q\lor w\le\neg q)</span>. BF (type t), for the property <span class="math inline">\lambda q\, .\,w\le q\lor w\le\neg q</span>, gives <span class="math inline">\Box\forall q\, .\,w\le q\lor w\le\neg q</span>. With <span class="math inline">\Diamond w</span>, which is <span class="math inline">w\ne\bot</span>, <span class="math inline">w</span> is a strong atom.</p>
 <h2 id="notes">Notes</h2>
-<p>Now derived: BF (type t) gives Atoms are strong atoms (type t) ([[barcan-t-implies-atoms-are-strong-atoms-t]]), which with Atomicity (type t) gives Strong Atomicity (type t) ([[atomicity-t-and-atoms-are-strong-atoms-t-imply-strong-atomicity-t]]).</p>
+<p>Now derived: BF (type t) gives Atoms are strong atoms (type t) (<a class="xref" data-xref="barcan-t-implies-atoms-are-strong-atoms-t" data-default="1" href="../index.html#result/barcan-t-implies-atoms-are-strong-atoms-t">BF (type t) ⇒ Atoms are strong atoms (type t)</a>), which with Atomicity (type t) gives Strong Atomicity (type t) (<a class="xref" data-xref="atomicity-t-and-atoms-are-strong-atoms-t-imply-strong-atomicity-t" data-default="1" href="../index.html#result/atomicity-t-and-atoms-are-strong-atoms-t-imply-strong-atomicity-t">Atomicity (type t) ∧ Atoms are strong atoms (type t) ⇒ Strong Atomicity (type t)</a>).</p>
 <h2 id="revisions">Revisions</h2>
 <ul>
 <li><strong>2026-10-25</strong> (Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 25 October 2026) — (minor) Cross-reference to the Self-Atomicity and bridge-principle records added; the record is unchanged.</li>

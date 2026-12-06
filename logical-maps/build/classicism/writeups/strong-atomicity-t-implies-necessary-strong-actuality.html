@@ -20,6 +20,8 @@
   --open: #e2e5d9;
   --open-ink: #65705f;
   --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
   --node-fill: #f8f7f0;
   --node-stroke: #98a68b;
   --junction: #52634b;
@@ -59,6 +61,8 @@
   --open: #243327;
   --open-ink: #a2b398;
   --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
   --node-fill: #19261c;
   --node-stroke: #627957;
   --junction: #b3c1a7;
@@ -334,9 +338,9 @@ Result — Source: Misc., Lean <code>Classicism.Map.strong_atomicity_t_implies_n
 <li><strong>□Strong Actuality.</strong> Necessarily, there is a true strong atom: a true proposition that necessarily entails every proposition or its negation.</li>
 </ul>
 <h2 id="proof">Proof</h2>
-<p>The argument of [[strong-atomicity-t-implies-necessary-actuality]], with Strong Actuality in place of Actuality. Write <span class="math inline">D(w)</span> for <span class="math inline">\Box\forall q\, .\,w\le q\lor w\le\neg q</span> and <span class="math inline">A</span> for Strong Actuality, <span class="math inline">\exists w\, .\,w\land D(w)</span>. Every strong atom <span class="math inline">w</span> entails <span class="math inline">A</span>: by 4, <span class="math inline">D(w)\to\Box D(w)</span>, and <span class="math inline">\Box D(w)</span> gives <span class="math inline">\Box(w\to w\land D(w))</span>, hence <span class="math inline">\Box(w\to A)</span>, which is <span class="math inline">w\le A</span>. Now suppose <span class="math inline">\Diamond\neg A</span>. Strong Atomicity (type <span class="math inline">t</span>) supplies a strong atom <span class="math inline">w\le\neg A</span>. With <span class="math inline">w\le A</span> this gives <span class="math inline">w=\bot</span>, contradicting <span class="math inline">\Diamond w</span>. Hence <span class="math inline">\Box A</span>.</p>
+<p>The argument of <a class="xref" data-xref="strong-atomicity-t-implies-necessary-actuality" data-default="1" href="../index.html#result/strong-atomicity-t-implies-necessary-actuality">Strong Atomicity (type t) ⇒ □Actuality</a>, with Strong Actuality in place of Actuality. Write <span class="math inline">D(w)</span> for <span class="math inline">\Box\forall q\, .\,w\le q\lor w\le\neg q</span> and <span class="math inline">A</span> for Strong Actuality, <span class="math inline">\exists w\, .\,w\land D(w)</span>. Every strong atom <span class="math inline">w</span> entails <span class="math inline">A</span>: by 4, <span class="math inline">D(w)\to\Box D(w)</span>, and <span class="math inline">\Box D(w)</span> gives <span class="math inline">\Box(w\to w\land D(w))</span>, hence <span class="math inline">\Box(w\to A)</span>, which is <span class="math inline">w\le A</span>. Now suppose <span class="math inline">\Diamond\neg A</span>. Strong Atomicity (type <span class="math inline">t</span>) supplies a strong atom <span class="math inline">w\le\neg A</span>. With <span class="math inline">w\le A</span> this gives <span class="math inline">w=\bot</span>, contradicting <span class="math inline">\Diamond w</span>. Hence <span class="math inline">\Box A</span>.</p>
 <h2 id="notes">Notes</h2>
-<p>Stronger than [[strong-atomicity-t-implies-necessary-actuality]] and [[strong-atomicity-t-implies-strong-actuality]], which now follow, Strong Actuality implying Actuality. Astra’s note states it as the type-<span class="math inline">t</span> case of a schema: Strong Atomicity at a relational type gives that necessarily every tuple falls under a strong atom of that type.</p>
+<p>Stronger than <a class="xref" data-xref="strong-atomicity-t-implies-necessary-actuality" data-default="1" href="../index.html#result/strong-atomicity-t-implies-necessary-actuality">Strong Atomicity (type t) ⇒ □Actuality</a> and <a class="xref" data-xref="strong-atomicity-t-implies-strong-actuality" data-default="1" href="../index.html#result/strong-atomicity-t-implies-strong-actuality">Strong Atomicity (type t) ⇒ Strong Actuality</a>, which now follow, Strong Actuality implying Actuality. Astra’s note states it as the type-<span class="math inline">t</span> case of a schema: Strong Atomicity at a relational type gives that necessarily every tuple falls under a strong atom of that type.</p>
 <h2 id="sources">Sources</h2>
 <ul>
 <li><strong>Astra via Kodsi 26 Oct</strong> — GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, Strong worlds and domain control, research note of 26 October 2026, §6 (unpaginated), in Daniel Kodsi’s pull request #18 of 26 October 2026 (branch classicism-integration-2026-10-26 of github.com/dkodsi/Logical-Maps).</li>

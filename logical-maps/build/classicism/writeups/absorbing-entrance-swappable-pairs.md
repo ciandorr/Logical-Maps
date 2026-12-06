@@ -50,7 +50,7 @@ fixes.
 
 ## Intensional Choice holds at $r$
 
-Let $F$, of type $\sigma t$, be necessarily instantiated at $r$. Then its rows at $1_r$ and at
+Let $F$, of type $\sigma t$, be necessarily instantiated at $r$. Then its extensions at $1_r$ and at
 $a$ are nonempty. Pick $x$ in the first and $y$ in the second, and let $G$ hold of $x$ at $1_r$
 and of $y$ at $a$.
 
@@ -65,12 +65,12 @@ including $e$. This uses two picks, not choice.
 
 Fix a bijection $\nu:\mathbb N\to\mathbb Z$, and let $F$, of type $et$ at $s$, hold at the arrow
 $\nu(n)$ of $A_n^0$ and $A_n^1$. Each pair is invariant under the swaps, so $F$ has empty
-support and is admitted. Every row is nonempty, so $\Box\exists x\,.\,Fx$ holds at $s$.
+support and is admitted. Every extension is nonempty, so $\Box\exists x\,.\,Fx$ holds at $s$.
 
 Suppose $G\le F$ is admitted and necessarily uniquely instantiated, with support $N$. Take
-$n\notin N$. The row of $G$ at $\nu(n)$ is a singleton inside the $n$th pair. The swap of
+$n\notin N$. The extension of $G$ at $\nu(n)$ is a singleton inside the $n$th pair. The swap of
 exactly the $n$th pair lies in $\Gamma_N$, so it fixes $G$. It also fixes the arrow $\nu(n)$.
-So it fixes that singleton row, but it exchanges the pair's two members, which is impossible.
+So it fixes that singleton extension, but it exchanges the pair's two members, which is impossible.
 
 Hence Intensional Choice at $e$ fails at $s$. Since $a$ leads from $r$ to $s$, □Intensional
 Choice fails at $r$.

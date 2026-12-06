@@ -1,6 +1,6 @@
-# Modalized domains: lottery cloud
+# Modalized lottery cloud satisfies revised Mathematical Possibilism
 
-<p class='cert'>Model (conjectured) — Source: Modalized Domains (2026); conjectured by OpenAI Codex (GPT-6), prompted by Andrew Bacon, 2026-11-16.</p>
+<p class='cert'>Model (conjectured) — Source: Modalized Domains (2026); produced by Andrew Bacon and Claude Opus 5.5 (Anthropic); recorded by OpenAI Codex, prompted by Andrew Bacon, 21 October 2026.</p>
 
 ## Package
 
@@ -22,27 +22,20 @@
 - **¬ □Potential Infinity (type t).** Necessarily, for every natural number there could be at least that many propositions.
 - **¬ B for pure sentences.** The B instance for every closed sentence in the pure language.
 
-The conjectured verdicts of [Modalized domains: lottery cloud](modalized-lottery-cloud.html): its established verdicts together with those its conjectured arguments propose.
+## Construction
 
-## Definition
+The specified strong-limit lottery at its designated root, as in [[modalized-lottery-cloud]].
 
-Work in ZFC. Fix a strong limit cardinal μ>ω with cf(μ)=ω. Use one representative of every nontrivial complete Boolean algebra of cardinality <μ (Definition 6.4). Take the disjoint union of the nonzero parts of these complete Boolean algebras, with refinement given by their Boolean orders, and adjoin a refinement-isolated root r. The root sees every point and each cloud point sees its refinements. Use the full modalized-domain model of Definitions 2.1–2.10 and 4.1, with constant individual domain ω and literal individual identity. At t use all regular-open propositions; at function types use the full underlying function sets with the partial equivalence relations of Definition 2.2. Quantification uses existing entities at all refinements, as in §2.3. Evaluate at r. Interpret any relational signature constants as top; no signature verdict is recorded.
+## Notes
 
-## Arguments
-
-### Holds Mathematical Possibilism. Conjectured.
-
-The lottery represents all complete Boolean algebras of size below μ. To obtain the revised verdict it suffices to prove that the root inexact ordinal carrier has size below μ. Then any carrier of size at least μ contains a subset of size μ, strictly larger than H and power-closed by strong limit and full current extensions. The strict-propositional-smallness calculation alone does not give the ordinal bound.
-
-*Address: `modalized-lottery-cloud#mathematical-possibilism`. By OpenAI Codex (GPT-6), prompted by Andrew Bacon, 2026-11-16.*
-
+The lottery represents all complete Boolean algebras of size below μ. To obtain the revised verdict it suffices to prove that the root inexact ordinal carrier has size below μ. Then any carrier of size at least μ contains a subset of size μ, strictly larger than H and power-closed by strong limit and full current extensions. The strict-propositional-smallness calculation alone does not give the ordinal bound. The proposed bound and the model check are refuted by the ordinal thresholds in the base model’s write-up.
 
 ## Sources
 
 - **Modalized Domains (2026)** — Andrew Bacon and Claude Opus 5.5 (Anthropic), Modalized Domains on Possibility Frames, draft of 20 October 2026, Theorem C; Theorem 6.8 and Corollary 6.9, p. 29.
 - **Large models handout** — Andrew Bacon, Arbitrarily Large Models of Classicism with □Rigid Comprehension, Intensional Choice and Mathematical Possibilism, handout supplied 19 October 2026, §§2–8, the same frame and proposition algebra with constant domains, recorded until 23 October 2026 as lottery-algebra-actual-point.
 
-<p class='cert'>Record: <code>topics/classicism/models/modalized-lottery-cloud.yaml</code></p>
+<p class='cert'>Record: <code>topics/classicism/models/modalized-lottery-cloud-conjectured.yaml</code></p>
 
 ## Paper references
 

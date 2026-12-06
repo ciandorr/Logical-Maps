@@ -9,7 +9,7 @@
 - **□Boolean Completeness (type t).** Necessarily, every property of propositions has a greatest lower bound.
 - **□Self-atoms are strong atoms.** Necessarily, at each relational type, every self-atom is a strong atom: it necessarily entails every entity of the type or its negation.
 - **Axiom of Infinity (type e).** There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
-- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property with necessarily distinct instances. One sentence for each type $\sigma$.
+- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
 - **Necessity of Arithmetic.** Every arithmetical sentence is either necessarily true or necessarily false, given that possibly zero is not a successor and successor is injective on numbers, where the numbers are the finite cardinalities of properties of a type $\sigma$. One sentence for each type $\sigma$ and each arithmetical sentence at $\sigma$.
 - **□Tame Rigidity.** Necessarily, every weakly rigid relation, including a proposition, is rigid.
 - **□Rigid Power.** Necessarily, if a relation is rigid, so is the property of being a rigid relation that entails it.
@@ -33,11 +33,15 @@
 
 The component is a one-world Henkin model $H$, as an action model with one object and only its identity arrow. Its individuals are labels $L_i$ and options $A_i^0,A_i^1$ ($i\in\mathbb N$). The group $\{0,1\}^{\mathbb N}$ acts on them, $g$ fixing each $L_i$ and sending $A_i^\epsilon$ to $A_i^{\epsilon+g(i)}$ (mod 2), and on functions by conjugation; its domain of each relational type $\sigma\tau$ holds the functions from $D_\sigma$ to $D_\tau$ fixed by every group element that is $0$ on some finite set, and $D_t=\{0,1\}$. These domains are closed under the logical constants and lambda abstraction, terms denoting equivariantly, so $H$ is an extensional Henkin model of C. Coalesce $H$ at a new root as in Definition E.2. The root's individuals are those of $H$, carried to themselves by the arrow into $H$. Evaluation point: the root. Interpretation of Σ, fixed for this record: every constant of Σ is relational, and each denotes the top element of its type.
 
+The components are those of the construction above.
+
 The root has one distinguished arrow to the root of each component, and every arrow from the root into a component factors through it.
 
 Root domains are as full as compatibility allows: a root proposition is a choice, for each component, of a proposition of that component’s root domain, together with a truth value at the root’s identity arrow, and a root entity of a relational type is likewise a family of component entities with a root component that is an arbitrary function of the root arguments.
 
-*A member of the group Coalesced sums at a new root, which supplies this definition with the record's settings, and the arguments marked as shared.*
+Interpretation of Σ, fixed for this record: every constant of Σ is relational, and each denotes the top element of its type. Where the construction above interprets Σ otherwise, this replaces that interpretation on the model's pure reduct, with the same category, arrow action, domains and evaluation point; a pure formula denotes what it did, by induction on terms.
+
+*A member of the group Coalesced sums, which supplies this definition with the record's settings, and the arguments marked as shared.*
 
 ## Arguments
 
@@ -113,7 +117,7 @@ At the root real number structures are standard, root extensions being arbitrary
 
 The functionality of a subrelation is evaluated at the root’s identity arrow only, while the subrelation condition is boxed; so for a serial root relation take the subrelation whose root component is a functional choice from the root component, by choice in the metatheory, and whose component parts are empty. Where some component refutes Relational Choice at its root, as when the components are complete for C, its necessitation fails.
 
-*From the group *Coalesced sums at a new root*, shared argument `coalesced-sums#relational-choice-free-root`. It requires that A root entity of a relational type has a root component that is an arbitrary function of the root arguments. Here: The root domains are as full as compatibility allows. By Cian Dorr, recorded by Claude Fable 5.1 (Anthropic), 2026-09-22.*
+*From the group *Coalesced sums*, shared argument `coalesced-sums#relational-choice-free-root`. It requires that A root entity of a relational type has a root component that is an arbitrary function of the root arguments. Here: The root domains are as full as compatibility allows. By Cian Dorr, recorded by Claude Fable 5.1 (Anthropic), 2026-09-22.*
 
 *Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* The three complete members' copies stated once; "Its necessitation fails, since some component refutes Relational Choice at its root" became conditional on that, since in the all-finite-domains member every component satisfies Relational Choice.
 
@@ -121,7 +125,7 @@ The functionality of a subrelation is evaluated at the root’s identity arrow o
 
 The singleton root proposition witnesses Actuality.
 
-*Source: Classicism, Appendix E, p. 83. From the group *Coalesced sums at a new root*, shared argument `coalesced-sums#actuality-singleton-root`. It requires that The actual-world proposition $a$ is in the domain and entails every truth, and no world outside $a$ sees a world in $a$. Here: The singleton root proposition, true at the root's identity arrow and nowhere in a component, is in the domain and entails every truth; the components have no arrows back to the root (Classicism, Appendix E, p. 83, on the distinctness-preserving collapse). By Andrew Bacon and Cian Dorr, 2026-09-17.*
+*Source: Classicism, Appendix E, p. 83. From the group *Coalesced sums*, shared argument `coalesced-sums#actuality-singleton-root`. It requires that The actual-world proposition $a$ is in the domain and entails every truth, and no world outside $a$ sees a world in $a$. Here: The singleton root proposition, true at the root's identity arrow and nowhere in a component, is in the domain and entails every truth; the components have no arrows back to the root (Classicism, Appendix E, p. 83, on the distinctness-preserving collapse). By Andrew Bacon and Cian Dorr, 2026-09-17.*
 
 *Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* The three members' versions stated once.
 

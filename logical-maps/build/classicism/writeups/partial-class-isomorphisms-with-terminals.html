@@ -1,0 +1,355 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Partial class isomorphisms with sink exits</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Partial class isomorphisms with sink exits</h1></header><p>A point satisfies Mathematical Possibilism and the necessary forms of BF, Tame Rigidity, Inextensible Comprehension and the collapse of ND-necessity to truth. Every atom at every type is strong. Nevertheless, at this point no property selects one representative of each coextension class of propositional properties.</p>
+<h2 id="the-action">The action</h2>
+<p>Fix an infinite <span class="math inline">\kappa\ge\aleph_0</span>. Partition an auxiliary set <span class="math inline">A</span> into <span class="math inline">\kappa^+</span> equivalence classes of size <span class="math inline">\kappa^+</span>. Write <span class="math inline">G</span> for its class-preserving automorphism group, permitting permutations of the set of classes. A coefficient <span class="math inline">h</span> is a partial injection on <span class="math inline">A</span>. There must be a permutation of classes under which the live elements of every source class are mapped bijectively onto its entire assigned target class. In particular every target point has a unique live preimage. Compose partial maps, with lost inputs staying lost. The composite still maps a live subset bijectively onto each assigned class. Every partial prescription on at most <span class="math inline">\kappa</span> inputs, including any specified deaths, extends to a coefficient provided its live part is injective and preserves and reflects equivalence. First extend the matching of classes to a permutation, then fill out the live partial bijections using the <span class="math inline">\kappa^+</span> unrestricted points per class. When there are no prescribed deaths the extension can be taken in <span class="math inline">G</span>.</p>
+<p>Use these maps as loops on <span class="math inline">r</span>. In addition, for each natural number include one exit from <span class="math inline">r</span> to its own extensionalist sink. Each exit absorbs all loops, and each sink has only its identity. The actual individual sort is a singleton everywhere. Sink types form the ordinary full extensional hierarchy over one individual; all are finite. At a relational type, a source entity consists of an ordinary loop profile together with an arbitrary whole value at each sink. The ordinary extensions are left-equivariant under <span class="math inline">G</span>. They have one pin <span class="math inline">N\subseteq A</span> with <span class="math inline">|N|\le\kappa</span>: coefficients having the same partial values on <span class="math inline">N</span> have equal entire extensions. Transport along a loop precomposes ordinary coordinates and preserves every sink coordinate. Agreement on a pin persists under postcomposition, and the image of its live part pins a transported profile. Therefore ordinary abstraction on the recursive tuple domains has the union of the parameter pins as a pin and is equivariant. Its sink coordinates are the ordinary sink interpretations on their parameters. These facts give the action law for typed terms, including quantification and abstraction, and a differing extension is observable by application at the corresponding arrow.</p>
+<h2 id="bf-and-the-local-modal-test">BF and the local modal test</h2>
+<p>All actual maps are onto at every type. For a target relation <span class="math inline">Y</span> at a loop <span class="math inline">h</span> choose an ordinary pin <span class="math inline">T</span>. Give a source relation the same sink components as <span class="math inline">Y</span>. At a coefficient <span class="math inline">f</span>, use the extension of <span class="math inline">Y</span> at any permitted <span class="math inline">k</span> such that <span class="math display">k(y)=f(h^{-1}(y)) \quad(y\in T),</span> allowing both sides to be undefined. The prescribed live values form a partial class isomorphism on <span class="math inline">T</span>, because the unique live inverse of <span class="math inline">h</span> preserves and reflects classes. Thus a <span class="math inline">k</span> exists, and all choices give the same extension. This rule is equivariant and pinned by <span class="math inline">h^{-1}[T]</span>. At <span class="math inline">f=lh</span> it gives the extension for <span class="math inline">lY</span>, so the source relation transports along <span class="math inline">h</span> to <span class="math inline">Y</span>. The individual sort is immediate and the independent sink projections are onto. This proves necessary BF.</p>
+<p>For a truth <span class="math inline">p</span> at <span class="math inline">r</span> with pin <span class="math inline">N</span> let <span class="math inline">q</span> say that every point of <span class="math inline">N</span> is live, and give it bottom at the sinks. This is true. If <span class="math inline">q</span> remains possible after a loop, every member of <span class="math inline">N</span> is still live. That loop agrees on <span class="math inline">N</span> with a group automorphism, so <span class="math inline">p</span> holds there by equivariance. At the sink exits <span class="math inline">q</span> is impossible. Thus <span class="math inline">q</span> witnesses the ND-necessity of <span class="math inline">p</span>. Each sink is extensionalist, so the schema holds necessarily.</p>
+<h2 id="exact-images-of-weakly-rigid-relations">Exact images of weakly rigid relations</h2>
+<p>Let <span class="math inline">F</span> be weakly rigid at <span class="math inline">r</span> with current tuple set <span class="math inline">E</span> and pin <span class="math inline">N</span>. For any enlarged pin <span class="math inline">N&#39;\supseteq N</span>, form a profile whose ordinary extension at <span class="math inline">h</span> is <span class="math display">B_h=\bigcup_{t|_{N&#39;}=h|_{N&#39;}}t[E].</span> Its extensions at the sinks are the images of <span class="math inline">E</span> at each sink. This is an admissible equivariant <span class="math inline">N&#39;</span>-pinned profile, and the sink types admit all of the displayed images. It necessarily accepts every current member of <span class="math inline">F</span>, so weak inextensibility gives <span class="math inline">F\le B</span>. Conversely weak persistence gives <span class="math inline">t[E]\subseteq F_t=F_h</span> for every displayed <span class="math inline">t</span>, including the direct sink images in their own extensions. Hence <span class="math inline">F=B</span>.</p>
+<p>For one fixed <span class="math inline">h</span>, add to <span class="math inline">N&#39;</span> one live <span class="math inline">h</span>-input in every class meeting <span class="math inline">N</span>. Take a tuple <span class="math inline">tz\in B_h</span> with <span class="math inline">z\in E</span> and let <span class="math inline">L</span> be a support of <span class="math inline">z</span>. On <span class="math inline">N</span> prescribe <span class="math inline">u</span> to be the identity. For <span class="math inline">l\in L\setminus N</span> put <span class="math inline">u(l)=h^{-1}(t(l))</span> if <span class="math inline">t(l)</span> is live, otherwise leave it undefined. The class permutation of <span class="math inline">h^{-1}t</span> fixes each class meeting <span class="math inline">N</span> because of the extra live representatives. No prescribed live value from outside <span class="math inline">N</span> can equal <span class="math inline">n\in N</span>: if <span class="math inline">h(n)</span> is dead it has no live inverse there, and if it is live then <span class="math inline">t(n)=h(n)</span> and injectivity of <span class="math inline">t</span> rules out this collision. The prescriptions therefore extend to a permitted <span class="math inline">u</span>. The arrow <span class="math inline">hu</span> agrees with <span class="math inline">t</span> on <span class="math inline">L</span>. Since <span class="math inline">u</span> fixes <span class="math inline">N</span>, weak persistence puts <span class="math inline">uz</span> in <span class="math inline">F_u=E</span>. Thus <span class="math inline">tz=h(uz)\in h[E]</span>.</p>
+<p>It follows that <span class="math inline">F_h=h[E]</span> at every loop, with exact images also at the sinks by the saturation equality. Composition makes these equalities hereditary; exact images give weak inextensibility and persistence at all successors. All weakly rigid relations at <span class="math inline">r</span> are rigid. The sink claim is immediate, giving necessary Tame Rigidity.</p>
+<h2 id="an-inextensible-coextension">An inextensible coextension</h2>
+<p>Let <span class="math inline">E</span> be the actual extension of any source relation and <span class="math inline">N</span> one of its pins. Every group element fixing <span class="math inline">N</span> preserves <span class="math inline">E</span>. Give <span class="math inline">Y</span> empty extensions at the sinks. At <span class="math inline">h</span> use the extension <span class="math inline">gE</span> if all of <span class="math inline">N</span> survives and <span class="math inline">g\in G</span> agrees with <span class="math inline">h</span> there; otherwise use the empty extension. The result is independent of <span class="math inline">g</span>, equivariant, <span class="math inline">N</span>-pinned and coextensive with <span class="math inline">E</span>.</p>
+<p>For a loop live on <span class="math inline">N</span>, let <span class="math inline">j=h^{-1}</span> on all of <span class="math inline">A</span>, mapping into the live domain of <span class="math inline">h</span>. The injection <span class="math inline">j</span> permutes classes and need not be a permitted surjection. For a target tuple <span class="math inline">y\in gE</span>, choose a group automorphism <span class="math inline">v</span> agreeing with <span class="math inline">j</span> on a support of <span class="math inline">y</span> together with <span class="math inline">hN</span>. Then <span class="math inline">vg</span> fixes <span class="math inline">N</span>, so <span class="math inline">vy\in E</span>; moreover <span class="math inline">hv</span> agrees with the identity on the chosen support of <span class="math inline">y</span>, so <span class="math inline">h(vy)=y</span>. Thus every loop member of <span class="math inline">Y</span> is the image along that same loop of a current member of <span class="math inline">E</span>. Its extensions at the sinks are empty. This proves weak inextensibility. When <span class="math inline">h</span> stays live on <span class="math inline">N</span>, the whole <span class="math inline">hY</span> equals <span class="math inline">gY</span> by pinning and so is weakly inextensible by group transport. When <span class="math inline">h</span> kills a point of <span class="math inline">N</span>, every continuation has empty extension. This gives inextensibility, at <span class="math inline">r</span> and necessarily. It uses only actual automorphisms <span class="math inline">v</span> on the specified supports.</p>
+<h2 id="failure-of-transversal-and-source-atoms">Failure of Transversal and source atoms</h2>
+<p>For each site <span class="math inline">a</span> let <span class="math inline">p_a</span> be the scalar reporting that <span class="math inline">a</span> is live, with all sink coordinates bottom. These are distinct and <span class="math inline">g p_a=p_{ga}</span>. For any class <span class="math inline">C</span> and <span class="math inline">c\in C</span>, the property of propositions having at <span class="math inline">h</span> the codes <span class="math inline">p_z</span> with <span class="math inline">z</span> in the class of <span class="math inline">h(c)</span>, and empty when <span class="math inline">c</span> dies or at the sinks, is pinned by <span class="math inline">c</span>. Its actual extension is <span class="math inline">\{p_z:z\in C\}</span>.</p>
+<p>A proposed Transversal has a pin <span class="math inline">P</span>. Pick a class <span class="math inline">C</span> disjoint from <span class="math inline">P</span>. Its unique selected representative <span class="math inline">Y</span> must be fixed by group elements fixing <span class="math inline">P</span> and preserving <span class="math inline">C</span> setwise. Enlarge a pin <span class="math inline">S</span> of <span class="math inline">Y</span> to contain <span class="math inline">P</span>. Within each class move <span class="math inline">S\setminus P</span> off <span class="math inline">S</span> using such a group element. The moved set <span class="math inline">S&#39;</span> is another pin of <span class="math inline">Y</span>. Take a permitted partial surjection fixing <span class="math inline">S</span> and undefined on <span class="math inline">S&#39;\setminus P</span>. Such a prescription extends even when <span class="math inline">S</span> is infinite, since each ordinary pool has cardinal <span class="math inline">\kappa^+</span>. Its extension for <span class="math inline">Y</span> is therefore the class of codes of <span class="math inline">C</span>. Postcompose by a permutation fixing <span class="math inline">P</span> and swapping <span class="math inline">C</span> with a fresh class. The two coefficients agree on <span class="math inline">S&#39;</span>, while target equivariance requires different extensions. This refutes Transversal. The proof adapts the <a href="bounded-partial-injections.html">bounded partial-injection argument</a>. Relational Choice fails as well: the serial invariant relation on codes asks each to select another member of its class, acting as equality on noncodes. A fresh transposition fixing the input and the selector pin moves any chosen classmate.</p>
+<p>Every occupied ordinary extension splits by testing whether one fresh site is live. Both possibilities extend its prescribed values on a pin and retain the whole tuple at issue. Thus every source atom is supported on a single sink and a single sink tuple. It transports to an atom or bottom along all arrows, so every atom is strong. There is no actual propositional atom at <span class="math inline">r</span>, since an actual truth has a nonempty ordinary extension.</p>
+<h2 id="revised-mathematical-possibilism">Revised Mathematical Possibilism</h2>
+<p>All individual domains are singletons. The uniform individual order/field threshold tables thus give a finite inexact-ordinal bound. A rigid family whose current members belong to that finite list has at every arrow exactly their images by the preceding rigidity result. Its limit again has a uniform finite threshold table. This is the singleton case of the map’s <a class="xref" data-xref="forcing-possibilism-countably-many-arrows" href="../index.html#argument/forcing-possibilism-countably-many-arrows">bounded individual threshold argument</a>.</p>
+<p>Any countable collection of current entities has a common pin fixing all of them pointwise. All external relations on those points then occur as actual extensions: extend a set invariant under the stabilizer of <span class="math inline">N</span> by the <span class="math inline">gE</span> table used for inextensible coextensions. An infinite current carrier therefore has a countably infinite subset larger than the finite ordinal benchmark. Each strictly smaller subset is finite, since all comparison graphs on this countable subset are admitted. Its powerset can be coded on a finite, strictly smaller set inside the countable subset. Thus an infinite carrier fails revised smallness. Every finite Boolean algebra is isomorphic to the interval below a union of finitely many sink bits, and the finite isomorphism graph is admitted by the same common-pin argument. Mathematical Possibilism holds at <span class="math inline">r</span>.</p>
+<p>The model combines the truth-collapse method of <a href="symmetric-class-reflecting-surjections.html">class-reflecting surjections</a> and the coextension obstruction of bounded partial injections. The surjective partial maps, the exact-image and inextensibility proofs, and their combination with sink Possibilism have ordinary proof certificates.</p>
+<h2 id="paper-references">Paper references</h2>
+<ul>
+<li><strong>Background: Boolean Completeness does not imply Rigid Comprehension.</strong> Dorr, Cian. Boolean Completeness does not imply Rigid Comprehension. Unpublished draft in progress, 30 July 2026, 27 pages. All page, proposition and lemma locators for this source refer to that draft. Parts of the draft were drafted with AI assistance; its mathematical claims are attributed to the author. — Definitions 15–18 and Proposition 20. Symmetric pinned profiles and their semantics.</li>
+</ul>
+</body></html>

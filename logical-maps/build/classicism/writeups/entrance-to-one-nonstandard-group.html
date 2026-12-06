@@ -1,0 +1,397 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Entrance to one nonstandard integer-group arithmetic</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Entrance to one nonstandard integer-group arithmetic</h1></header><p class="cert">
+Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Two additional OpenAI Codex (GPT-6) researchers independently checked the one-component power lift and the two readings of Frege arithmetic..
+</p>
+<h2 id="package">Package</h2>
+<ul>
+<li><strong>□BF.</strong> Necessarily, the Barcan Formula holds at every type. The predicate formulation closes the formula schema using lambda abstraction.</li>
+<li><strong>□Tame Rigidity.</strong> Necessarily, every weakly rigid relation, including a proposition, is rigid.</li>
+<li><strong>□Rigid Power.</strong> Necessarily, if a relation is rigid, so is the property of being a rigid relation that entails it.</li>
+<li><strong>□Weakly Rigid Power.</strong> Necessarily, if a relation is weakly rigid, so is the property of being a weakly rigid relation that entails it.</li>
+<li><strong>□Inextensible Comprehension.</strong> Necessarily, every relation, including a proposition, is coextensive with an inextensible one.</li>
+<li><strong>Modal Well-Ordering.</strong> Every type, including e, has a relation that is necessarily a well-order of it.</li>
+<li><strong>□Strong Atomicity.</strong> Necessarily, at each relational type, every possible entity (one distinct from bottom) is entailed by a strong atom: a possible entity that necessarily entails every entity of the type or its negation.</li>
+<li><strong>□Atoms are strong atoms.</strong> Necessarily, at each relational type, every atom is a strong atom: it necessarily entails every entity of the type or its negation.</li>
+<li><strong>□Self-atoms are strong atoms.</strong> Necessarily, at each relational type, every self-atom is a strong atom: it necessarily entails every entity of the type or its negation.</li>
+<li><strong>□Strong Actuality.</strong> Necessarily, there is a true strong atom: a true proposition that necessarily entails every proposition or its negation.</li>
+<li><strong>Truths are ND-necessary.</strong> Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.</li>
+<li><strong>Independence (signature Σ).</strong> No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.</li>
+<li><strong>□Axiom of Infinity (type t).</strong> Necessarily, there are not finitely many propositions.</li>
+<li><strong>Mathematical Possibilism.</strong> At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.</li>
+<li><strong>¬ Weak Rigid Comprehension.</strong> Every relation, including a proposition, is coextensive with a weakly rigid one, that is, with one that is weakly persistent and weakly inextensible.</li>
+<li><strong>¬ Countable Boolean Completeness.</strong> Every countable property of entities of a relational type has a least upper bound in that type, where a property is countable relative to a type <span class="math inline">\sigma</span> when it injects into the finite cardinalities of properties of type <span class="math inline">\sigma</span>; one instance for each <span class="math inline">\sigma</span>.</li>
+<li><strong>¬ Possibly Witnessed Possibility.</strong> For pure formulas P with free variables among a finite tuple x and distinct matching constants c, a possible witness to P entails that P at those constants is possible. Equivalently, P necessary at the constants is necessary universally.</li>
+<li><strong>¬ B for pure sentences.</strong> The B instance for every closed sentence in the pure language.</li>
+<li><strong>¬ Necessity of Arithmetic.</strong> Every arithmetical sentence is either necessarily true or necessarily false, given that possibly zero is not a successor and successor is injective on numbers, where the numbers are the finite cardinalities of properties of a type <span class="math inline">\sigma</span>. One sentence for each type <span class="math inline">\sigma</span> and each arithmetical sentence at <span class="math inline">\sigma</span>.</li>
+<li><strong>¬ Arithmetic Necessitism.</strong> Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at <span class="math inline">\sigma</span> form a rigid property. One sentence for each type <span class="math inline">\sigma</span>.</li>
+<li><strong>¬ Necessity of Analysis.</strong> Every first-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type <span class="math inline">\sigma</span> and each first-order analytical sentence.</li>
+<li><strong>¬ Non-contingency of the Continuum Hypothesis.</strong> Either necessarily every real number structure satisfies the continuum hypothesis, or necessarily every real number structure falsifies it: that every subproperty of the continuum either injects into the natural numbers or is in bijection with the continuum. One sentence for each type <span class="math inline">\sigma</span>.</li>
+<li><strong>¬ Potential Infinity (type e).</strong> For every natural number, there could be at least that many individuals: each number counted at type <span class="math inline">e</span> possibly holds of some property of individuals.</li>
+<li><strong>¬ Boolean Completeness (type t).</strong> Every property of propositions has a greatest lower bound.</li>
+<li><strong>¬ □Truths are 5-necessary.</strong> Necessarily, every truth is 5-necessary: necessary under every S5 operator. In C this is the identity <span class="math inline">\Box_5=\lambda p\, .\,p</span>.</li>
+<li><strong>¬ Witnessed Possibility.</strong> For pure-formulas P with free variables among a finite tuple x, and distinct matching nonlogical constants c, a witness to P entails that P at those constants is possible.</li>
+</ul>
+<h2 id="definition">Definition</h2>
+<p>Work in ZFC. Take a countable model M of T + ¬Con(T), where T is Zermelo set theory with Choice and the specified sign of CH. Use one individual and M’s full action model of its additive group of integers. All composites of the entrance with group elements are distinct. The sole name is a proposition false at the root with old support the group identity. Choose the sign of CH opposite to the ambient sign. Adjoin a fresh root with one generating <a class="xref" data-xref="roots-and-entrances" href="../index.html#background/models/roots-and-entrances">entrance</a> into the M-component. The root has no proper loops. Recursively, a root relation consists of an arbitrary actual extension and one whole M-component entity. Individuals project identically. Evaluation point: the root.</p>
+<p>The one-individual, group-action version of <a class="xref" data-xref="entrance-to-one-nonstandard-classical" data-default="1" href="entrance-to-one-nonstandard-classical.html">Entrance to one nonstandard classical arithmetic</a>.</p>
+<p><em>A member of the group Roots over hierarchies built inside countable set models, which supplies this definition with the record’s settings, and the arguments marked as shared.</em></p>
+<h2 id="arguments">Arguments</h2>
+<h3 id="holds-bf-tame-rigidity-rigid-power-weakly-rigid-power-inextensible-comprehension.">Holds □BF, □Tame Rigidity, □Rigid Power, □Weakly Rigid Power, □Inextensible Comprehension.</h3>
+<p>Projection and every group translation are onto. For a weakly rigid root bound, a tester may omit a single tuple at a single old address, so each later extension is exactly the image of the extension at the root. If a represented rigid subrelation is requested there, translate it back to the generating entrance and restrict the extension at the root to its inverse image. This lifts the whole subrelation. Giving an actual extension empty old coordinates gives an inextensible coextension.</p>
+<p><em>Write-up: <a href="one-nonstandard-arithmetic-terminal.html">one-nonstandard-arithmetic-terminal</a>. From the group </em>Roots over hierarchies built inside countable set models<em>, shared argument <code>roots-over-internal-hierarchies#exact-images</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3 id="holds-modal-well-ordering-strong-atomicity-atoms-are-strong-atoms-self-atoms-are-strong-atoms-strong-actuality-truths-are-nd-necessary-independence-signature-σ.-fails-weak-rigid-comprehension-countable-boolean-completeness-possibly-witnessed-possibility-b-for-pure-sentences.">Holds Modal Well-Ordering, □Strong Atomicity, □Atoms are strong atoms, □Self-atoms are strong atoms, □Strong Actuality, Truths are ND-necessary, Independence (signature Σ). Fails Weak Rigid Comprehension, Countable Boolean Completeness, Possibly Witnessed Possibility, B for pure sentences.</h3>
+<p>Single occupied tuples at single addresses give exactly the atoms and remain atoms or become bottom. Every nonzero self-atom is already a singleton at one address. The orders use arbitrary extensions at the root and internally chosen old orders. The true root-only proposition guards every root truth. A standard-cut family of old singletons has no join. The name is nonpure at the old component and never bottom. The true guarded arithmetic assertion at the root is impossible at the old component.</p>
+<p><em>Write-up: <a href="one-nonstandard-arithmetic-terminal.html">one-nonstandard-arithmetic-terminal</a>. From the group </em>Roots over hierarchies built inside countable set models<em>, shared argument <code>roots-over-internal-hierarchies#choice-and-atoms</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3 id="fails-necessity-of-arithmetic-arithmetic-necessitism-necessity-of-analysis.">Fails Necessity of Arithmetic, Arithmetic Necessitism, Necessity of Analysis.</h3>
+<p>An unrestricted actual extension picks out just the standard numeral orbit at the root, whereas the infinite counting sort in the old component has its internal Frege numbers, including a nonstandard proof of a contradiction in T. Arithmetic therefore differs at two Peano points. Both points admit a real structure at a common higher sort, whose interpreted arithmetic has the corresponding sign.</p>
+<p><em>Write-up: <a href="one-nonstandard-arithmetic-terminal.html">one-nonstandard-arithmetic-terminal</a>. From the group </em>Roots over hierarchies built inside countable set models<em>, shared argument <code>roots-over-internal-hierarchies#arithmetic</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3 id="fails-non-contingency-of-the-continuum-hypothesis.">Fails Non-contingency of the Continuum Hypothesis.</h3>
+<p>At a common higher type the root has a copy of all ambient reals and the old component a copy of all its internal reals. These disagree on CH.</p>
+<p><em>Write-up: <a href="one-nonstandard-arithmetic-terminal.html">one-nonstandard-arithmetic-terminal</a>. From the group </em>Roots over hierarchies built inside countable set models<em>, shared argument <code>roots-over-internal-hierarchies#changed-continuum</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3 id="holds-axiom-of-infinity-type-t-mathematical-possibilism.-fails-potential-infinity-type-e-boolean-completeness-type-t-truths-are-5-necessary.">Holds □Axiom of Infinity (type t), Mathematical Possibilism. Fails Potential Infinity (type e), Boolean Completeness (type t), □Truths are 5-necessary.</h3>
+<p>The group supplies infinitely many scalar addresses, but individuals remain a singleton. Uniform extensional tables on a singleton bound the ordinal benchmark by a finite family. Every revised-small algebra is thus finite at the root and is represented by finitely many scalar atoms. The standard-cut singleton family in the old group lacks a least upper bound at the root. Ordinary group necessity is an admitted S5 operator at the old component, where the identity-only proposition is a contingent truth.</p>
+<p><em>Write-up: <a href="one-nonstandard-arithmetic-terminal.html">one-nonstandard-arithmetic-terminal</a>. From the group </em>Roots over hierarchies built inside countable set models<em>, shared argument <code>roots-over-internal-hierarchies#group-component</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3 id="fails-witnessed-possibility.">Fails Witnessed Possibility.</h3>
+<p>In the classical setting the existence of four propositions holds only at the root. In the group setting a truth can become permanently false only at the root. Conjoin this root-isolating pure sentence separately with equality of the argument to top and to bottom. Both actual witnesses exist, while the one root address cannot make a relational name equal to both. This excludes every re-interpretation meeting the standing signature condition.</p>
+<p><em>Write-up: <a href="witnessed-possibility-before-diagonal-ultrapowers.html">witnessed-possibility-before-diagonal-ultrapowers</a>. From the group </em>Roots over hierarchies built inside countable set models<em>, shared argument <code>roots-over-internal-hierarchies#isolated-root-signature</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><strong>Dorr 19 Oct</strong> — Cian Dorr’s coalesced sum of two disagreeing extensional arithmetics, 19 October 2026.</li>
+<li><strong>Full group actions</strong> — The map’s full group actions and singleton-individual ordinal bound.</li>
+<li><strong>Codex via Kodsi 27 Nov</strong> — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, single-component construction, 27 November 2026.</li>
+</ul>
+<p class="cert">
+Record: <code>topics/classicism/models/entrance-to-one-nonstandard-group.yaml</code>
+</p>
+<h2 id="paper-references">Paper references</h2>
+<ul>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — Appendices D and E, action models and coalesced sums.</li>
+</ul>
+</body></html>

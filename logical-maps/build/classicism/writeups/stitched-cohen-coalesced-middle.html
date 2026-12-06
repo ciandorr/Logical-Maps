@@ -20,6 +20,8 @@
   --open: #e2e5d9;
   --open-ink: #65705f;
   --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
   --node-fill: #f8f7f0;
   --node-stroke: #98a68b;
   --junction: #52634b;
@@ -59,6 +61,8 @@
   --open: #243327;
   --open-ink: #a2b398;
   --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
   --node-fill: #19261c;
   --node-stroke: #627957;
   --junction: #b3c1a7;
@@ -338,13 +342,13 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <li>Atomicity at type <span class="math inline">(et)t</span>;</li>
 <li>ND at type <span class="math inline">t</span>.</li>
 </ul>
-<p>The model’s purpose is to bound [[strong-atomicity-t-rigid-comprehension-and-barcan-relational-imply-necessary-rigid-comprehension]]. That result’s premise, BF at relational types, cannot be weakened to □BF (type <span class="math inline">t</span>), even with the additions listed above.</p>
+<p>The model’s purpose is to bound <a class="xref" data-xref="strong-atomicity-t-rigid-comprehension-and-barcan-relational-imply-necessary-rigid-comprehension" data-default="1" href="../index.html#result/strong-atomicity-t-rigid-comprehension-and-barcan-relational-imply-necessary-rigid-comprehension">Strong Atomicity (type t) ∧ Rigid Comprehension ∧ BF (relational types) ⇒ □Rigid Comprehension</a>. That result’s premise, BF at relational types, cannot be weakened to □BF (type <span class="math inline">t</span>), even with the additions listed above.</p>
 <h2 id="the-construction">The construction</h2>
 <p><strong>Metatheory.</strong> Let <span class="math inline">V</span> be a model of ZFC, let <span class="math inline">\mathbb P</span> be Cohen forcing, and let <span class="math inline">G</span> be <span class="math inline">\mathbb P</span>-generic over <span class="math inline">V</span>, with Cohen real <span class="math inline">c\subseteq\mathbb N</span>. The model is a structure in <span class="math inline">V[G]</span>, as in the stitched forcing models.</p>
 <p><strong>The category.</strong> There are four objects: <span class="math inline">r</span>, <span class="math inline">s</span>, <span class="math inline">A</span> and <span class="math inline">B</span>. Besides the identities, the arrows are <span class="math inline">h\colon r\to s</span>, <span class="math inline">a\colon s\to A</span>, <span class="math inline">b\colon s\to B</span>, and the composites <span class="math inline">ah</span> and <span class="math inline">bh</span>. Every set of arrows out of an object is a proposition, so there are sixteen propositions at <span class="math inline">r</span>, eight at <span class="math inline">s</span>, and two at each of <span class="math inline">A</span> and <span class="math inline">B</span>.</p>
-<p><strong>The terminals.</strong></p>
+<p><strong>The extensionalist sinks.</strong></p>
 <ul>
-<li><span class="math inline">A</span> is the full extensional one-world hierarchy over <span class="math inline">\mathbb N</span> built in <span class="math inline">V</span>.</li>
+<li><span class="math inline">A</span> is the type hierarchy over <span class="math inline">\mathbb N</span> built in <span class="math inline">V</span>, functionally full in the sense of <span class="math inline">V</span>.</li>
 <li><span class="math inline">B</span> is the same hierarchy built in <span class="math inline">V[G]</span>.</li>
 </ul>
 <p><strong>The middle world <span class="math inline">s</span>.</strong> It is the coalesced sum of <span class="math inline">A</span> and <span class="math inline">B</span>, with the fullest domains.</p>
@@ -375,7 +379,7 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <h2 id="it-is-a-model-of-c">It is a model of C</h2>
 <ul>
 <li><strong>At <span class="math inline">A</span>.</strong> The model sits in <span class="math inline">V[G]</span>, but <span class="math inline">A</span> is a one-world structure built in <span class="math inline">V</span>. The interpretation of a term in <span class="math inline">A</span> is computed by recursion within <span class="math inline">A</span>, so it is absolute and stays in <span class="math inline">A</span>’s domains.</li>
-<li><strong>At <span class="math inline">s</span>.</strong> The domains are the fullest ones, so an abstraction’s <span class="math inline">s</span>-extension is just some subset in <span class="math inline">V[G]</span>. Its terminal components are the interpretations in <span class="math inline">A</span> and <span class="math inline">B</span>, and application commutes with <span class="math inline">a</span> and <span class="math inline">b</span>.</li>
+<li><strong>At <span class="math inline">s</span>.</strong> The domains are the fullest ones, so an abstraction’s <span class="math inline">s</span>-extension is just some subset in <span class="math inline">V[G]</span>. Its sink components are the interpretations in <span class="math inline">A</span> and <span class="math inline">B</span>, and application commutes with <span class="math inline">a</span> and <span class="math inline">b</span>.</li>
 <li><strong>At <span class="math inline">r</span>.</strong> An abstraction with root parameters has a ground root extension and an invariant transport, by the forcing lemma. Equality of root entities is equality of profiles, by (3).</li>
 </ul>
 <h2 id="verdicts-at-r">Verdicts at <span class="math inline">r</span></h2>
@@ -411,7 +415,7 @@ So <span class="math inline">Y_E</span> is rigid. This holds with any argument t
 <li><strong>No BF at type <span class="math inline">et</span>.</strong> The root entity <span class="math inline">Y_{D_{r,et}}</span> holds necessarily of every root entity of type <span class="math inline">et</span>. But at <span class="math inline">s</span> it misses <span class="math inline">X</span>.</li>
 <li><strong>No Atomicity at type <span class="math inline">(et)t</span>.</strong>
 <ul>
-<li>The property <span class="math inline">F</span> of being one of the <span class="math inline">s</span>-entities that are not images of root entities, with empty terminal components, is a nonzero root entity.</li>
+<li>The property <span class="math inline">F</span> of being one of the <span class="math inline">s</span>-entities that are not images of root entities, with empty sink components, is a nonzero root entity.</li>
 <li>A nonzero <span class="math inline">W\le F</span> with a single instance at <span class="math inline">s</span> would have that instance invariantly named, and so it would be an image. That is a contradiction.</li>
 <li>So <span class="math inline">W</span> has two instances, and a ground coordinate test at <span class="math inline">s</span> splits it.</li>
 </ul></li>

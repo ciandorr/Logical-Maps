@@ -1,0 +1,375 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Integer stages with successively compressible coordinates</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Integer stages with successively compressible coordinates</h1></header><p>No Pure Contingency and revised Mathematical Possibilism hold together with necessary Weak Rigid Comprehension and necessary Inextensible Comprehension. Tame Rigidity and Intensional Choice fail at every stage. The construction uses the <a href="symmetric-finite-image-target.html">two-object finite-image model</a> in successive coordinates.</p>
+<h2 id="the-stages">The stages</h2>
+<p>Fix a site set <span class="math inline">A</span> of cardinality <span class="math inline">\aleph_1</span>. Stages and coordinate indices are integers. At stage <span class="math inline">n</span> call <span class="math inline">i&lt;n</span> a past coordinate. An arrow <span class="math inline">h:n\to m</span> requires <span class="math inline">n\le m</span> and is a tuple of site maps <span class="math inline">h_i:A\to A</span> with the following restrictions.</p>
+<table>
+<thead>
+<tr>
+<th>Coordinate</th>
+<th>Allowed map</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="math inline">i&lt;n</span></td>
+<td>A permutation or a countable-image function</td>
+</tr>
+<tr>
+<td><span class="math inline">n\le i&lt;m</span></td>
+<td>Any function</td>
+</tr>
+<tr>
+<td><span class="math inline">m\le i</span></td>
+<td>A permutation</td>
+</tr>
+</tbody>
+</table>
+<p>Composition is coordinatewise. Within the past coordinates, maps of countable image form a two-sided ideal. A coordinate that changes kind at an intermediate step still admits its composite as an arbitrary function. Units are the stage-preserving arrows with a permutation in every coordinate. No nonunit can return to a unit.</p>
+<p>Take one object-language individual, fixed by every arrow. At each relational type use extensions on arrows, equivariant under left composition by coordinatewise target permutations. The whole table has a source pin consisting of all past sites and at most countably many sites in the other coordinates. Arrows to the same target agreeing on this pin give identical extensions. An entity transported by <span class="math inline">h</span> has pin <span class="math inline">h[N]</span> enlarged to include all past sites at the target. If arrows agree on the pin of an entity, they transport it to the same whole entity, by postcomposition. These conditions give typed closure: for an abstract, agreement on the union of the parameter pins gives identical transported parameters and hence the same extension on <strong>all</strong> target arguments. Equivariance follows by transport under a target unit. They give Dorr’s usual symmetric action-model domains. Simultaneous translation of the two integer indices is a pure isomorphism, so every closed pure sentence has constant truth across the stages.</p>
+<h2 id="units-and-joins">Units and joins</h2>
+<p>The scalar <span class="math inline">G</span> supported on the unit loops is admitted: at a loop only its fully pinned past coordinates can be singular. It is a true atom by left symmetry. After a nonunit it is bottom; after a unit it is again <span class="math inline">G</span>. Thus Strong Actuality holds everywhere. Every current truth contains <span class="math inline">G</span>, and <span class="math inline">\Diamond G</span> fails after any nonunit. This proves Truths are ND-necessary at every stage.</p>
+<p>Suppose a relation <span class="math inline">X</span> has a tuple on a nonunit loop <span class="math inline">h</span>. On one singular coordinate choose a countable-image endomap fixing the whole image of <span class="math inline">h_i</span>; on the other coordinates take identities. The resulting nonunit <span class="math inline">k</span> satisfies <span class="math inline">kh=h</span>. For a proper stage change <span class="math inline">h:n\to m</span>, choose <span class="math inline">n\le i&lt;m</span> and use a countable-image map fixing <span class="math inline">h_i[N_i]</span>, where <span class="math inline">N</span> pins <span class="math inline">X</span>. Then <span class="math inline">X_{kh}=X_h</span>. In both cases <span class="math inline">hX</span> is instantiated on the unit actual extension and has a nonempty nonunit extension. The scalar <span class="math inline">G</span> splits it. A self-atom must therefore be supported only on units. It is an atom at any unit where it is instantiated and hence at the source by invertibility, and all nonunits kill it. This proves the necessary bridge at every relational type.</p>
+<p>For Boolean Completeness let <span class="math inline">E</span> be the actual members of an admitted family at <span class="math inline">n</span> with pin <span class="math inline">N</span>. In particular every source unit fixing <span class="math inline">N</span> stabilizes <span class="math inline">E</span>. For <span class="math inline">h:n\to m</span> define <span class="math inline">J_h</span> as the union of <span class="math inline">F_f</span> for <span class="math inline">F\in E</span> and arrows <span class="math inline">f:n\to m</span> such that <span class="math display">f_i=h_i \quad(i&lt;n\text{ or }i\ge m),\qquad
+ f_i|_{N_i}=h_i|_{N_i}\quad(n\le i&lt;m).</span> Left equivariance is immediate. If <span class="math inline">h&#39;</span> agrees with <span class="math inline">h</span> on <span class="math inline">N</span>, the past maps already agree. On <span class="math inline">i\ge m</span> their differences are absorbed by a source unit with components <span class="math inline">h_i^{-1}h&#39;_i</span> there and identities elsewhere. This unit fixes <span class="math inline">N</span> and permutes <span class="math inline">E</span>, so <span class="math inline">J_{h&#39;}=J_h</span>. This proves admission and taking <span class="math inline">f=h</span> proves the upper bound.</p>
+<p>For leastness let <span class="math inline">Z</span> bound every <span class="math inline">F\in E</span>, and take <span class="math inline">y\in F_f</span> in the displayed union. On every changed coordinate, a source permutation fixing <span class="math inline">N_i</span> moves the additional pin of <span class="math inline">F</span> off the pin of <span class="math inline">Z</span>. There are <span class="math inline">\aleph_1</span> sites and the sets to avoid are countable. Let <span class="math inline">u</span> be the resulting source unit, identity elsewhere. Then <span class="math inline">uF\in E</span>. On changed coordinates splice <span class="math inline">f u^{-1}</span> on the moved pin of <span class="math inline">F</span> with <span class="math inline">h</span> on the pin of <span class="math inline">Z</span>; they agree on the intersection, which is contained in <span class="math inline">N</span>. Use <span class="math inline">f=h</span> on every other coordinate. The resulting arrow <span class="math inline">j</span> has <span class="math inline">(uF)_j=F_f</span> and <span class="math inline">Z_j=Z_h</span>. Hence <span class="math inline">y\in Z_h</span>. This proves all-type Boolean Completeness at every stage. Together with Actuality it gives <a href="../index.html#result/completeness-and-actuality-imply-weak-rigid-comprehension">Weak Rigid Comprehension</a>.</p>
+<p>For any actual extension <span class="math inline">D</span> choose the profile with extensions <span class="math inline">g[D]</span> at units and empty extensions elsewhere. Its pin is that of the original profile of <span class="math inline">D</span>, since <span class="math inline">D</span> is invariant under units fixing that pin and the unit test uses only the past coordinates. Any tester necessarily accepting the present members contains each unit extension. Transport to a nonunit is bottom, and transport along a unit gives the same argument with the moved extension. This proves necessary Inextensible Comprehension.</p>
+<h2 id="mathematical-possibilism">Mathematical Possibilism</h2>
+<p>With singleton individuals the inexact ordinal benchmark <span class="math inline">H</span> is finite. To see the bound directly, use the finite class of ordinal entities given at <strong>every</strong> arrow by a single Boolean truth table on the two current bits of a binary order and its field. The order and field have just one possible tuple each. Zero and successor give such tables: well-ordering on the current field and restricting to the predecessor field depend only on those bits. A rigid family whose current members lie in this finite class equals the finite union of their haecceities, by weak inextensibility and persistence. At every arrow its current members are therefore exactly the images of that same finite list. Its limit again gives a common finite truth table. The finite class is inductive and is admitted as a tester since these uniform tables are fixed by every symmetry. Thus it bounds <span class="math inline">H</span>. <a class="xref" data-xref="forcing-possibilism-countably-many-arrows" href="../index.html#argument/forcing-possibilism-countably-many-arrows">Finite-individual ordinal argument</a></p>
+<p>Any countable set of entities has a common pin, by taking the union of their countable nonpast parts. Every relation on such a set has an admitted present extension: use unit extensions carrying the chosen graph equivariantly and empty extensions elsewhere. The same applies to any finite list of ordinal entities in <span class="math inline">H</span>. Consequently an infinite Boolean carrier has a countably infinite subclass <span class="math inline">Y</span> with <span class="math inline">H&lt;Y</span>. All subsets and comparison graphs on <span class="math inline">Y</span> are available. A strictly smaller subset of <span class="math inline">Y</span> is finite, and all its subsets can be coded on a proper finite subset of <span class="math inline">Y</span>. Thus <span class="math inline">Y</span> is power-closed in the precise revised sense, and the original infinite carrier is not small.</p>
+<p>At a fixed stage look at loops with every coordinate a permutation except possibly <span class="math inline">n-1</span>. Choose a fixed finite-image map on <span class="math inline">n-1</span>. Its left orbit under target permutations determines an admitted scalar: the entire past is pinned, and all later coordinates of a loop are permutations. This scalar is an atom by transitivity on that orbit. Distinct ranks yield arbitrarily many disjoint atoms. Below a union of <span class="math inline">k</span> such atoms lies exactly the Boolean algebra with <span class="math inline">k</span> atoms. Every graph needed for a finite isomorphism can be realized on its present tuples as above, and bottom covers the trivial algebra when included. This proves revised Mathematical Possibilism at every stage.</p>
+<h2 id="tame-rigidity-and-intensional-choice">Tame Rigidity and Intensional Choice</h2>
+<p>Fix a source <span class="math inline">n</span> and use coordinate <span class="math inline">i=n</span>. At any target let <span class="math inline">q_{ab}</span> be the scalar that tests whether the two sites <span class="math inline">a,b</span> in coordinate <span class="math inline">i</span> have equal images at the arrow. It has a two-site pin and <span class="math inline">h q_{ab}=q_{h_i(a),h_i(b)}</span>. Fix <span class="math inline">a</span> and let the extension <span class="math inline">X_h</span> consist of the <span class="math inline">q_{y,h_i(a)}</span> for all sites <span class="math inline">y</span>. This is a left-equivariant profile pinned at <span class="math inline">a</span>. It is weakly persistent. If a test necessarily accepts the current <span class="math inline">q_{x,a}</span>, then it contains <span class="math inline">X_h</span> whenever <span class="math inline">h_i</span> is a permutation. At every changed coordinate arrow <span class="math inline">h_i</span> is arbitrary. Change its value at a site outside the countable test pin and <span class="math inline">\{a\}</span> to any desired <span class="math inline">y</span>, keeping all other coordinates unchanged. This proves weak inextensibility of <span class="math inline">X</span> at <span class="math inline">n</span>.</p>
+<p>Now enter <span class="math inline">n+1</span> along <span class="math inline">h</span> and take an endomap <span class="math inline">k</span> constant with value <span class="math inline">c</span> on <span class="math inline">i</span>, identity elsewhere. The set <span class="math inline">k[X_h]</span> is <span class="math inline">\{\top\}</span>, whereas <span class="math inline">X_{kh}</span> includes <span class="math inline">q_{y,c}\ne\top</span> for <span class="math inline">y\ne c</span>. A legitimate tester at <span class="math inline">n+1</span> has extension <span class="math inline">\ell[X_h]</span> at each loop <span class="math inline">\ell</span> there and full extensions at all proper stage changes. These extensions at the loops depend only on <span class="math inline">\ell_i</span>, now a fully pinned past coordinate, and are left-equivariant. Every current member necessarily passes. The tester at <span class="math inline">k</span> detects failure of weak inextensibility. Thus <span class="math inline">X</span> is weakly rigid and not rigid. Uniqueness of weakly rigid coextensions also excludes Rigid Comprehension.</p>
+<p>Finally, use a property of propositions whose extension accepts everything at loops out of <span class="math inline">n</span>. At every later stage let it accept precisely the propositions <span class="math inline">q_{bc}</span> for distinct sites <span class="math inline">b,c</span> in coordinate <span class="math inline">i=n</span>. The property is admissible and necessarily inhabited. At an entrance constant on <span class="math inline">i</span>, all target permutations on <span class="math inline">i</span> fixing that one image point fix the entrance. They would have to fix the uniquely selected proposition there. Distinct unordered pairs give distinct <span class="math inline">q_{bc}</span>, as a finite-image map can identify one pair while separating the other. The stabilizer of a single point of an uncountable set fixes no two-element subset. Hence Intensional Choice fails, at every stage.</p>
+<h2 id="paper-references">Paper references</h2>
+<ul>
+<li><strong>Background: Boolean Completeness does not imply Rigid Comprehension.</strong> Dorr, Cian. Boolean Completeness does not imply Rigid Comprehension. Unpublished draft in progress, 30 July 2026, 27 pages. All page, proposition and lemma locators for this source refer to that draft. Parts of the draft were drafted with AI assistance; its mathematical claims are attributed to the author. — Definition 39, p. 19, and Propositions 40–41, p. 20</li>
+</ul>
+</body></html>

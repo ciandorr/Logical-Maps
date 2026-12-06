@@ -20,6 +20,8 @@
   --open: #e2e5d9;
   --open-ink: #65705f;
   --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
   --node-fill: #f8f7f0;
   --node-stroke: #98a68b;
   --junction: #52634b;
@@ -59,6 +61,8 @@
   --open: #243327;
   --open-ink: #a2b398;
   --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
   --node-fill: #19261c;
   --node-stroke: #627957;
   --junction: #b3c1a7;
@@ -355,7 +359,7 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 </ul></li>
 <li>So the propositions of the component are the sets <span class="math inline">\hat b</span>, a copy of <span class="math inline">B</span>.</li>
 </ul>
-<p><strong>The root.</strong> A root <span class="math inline">r</span> is added, with one arrow to each world and none back. A root entity is a pair <span class="math inline">(R,a)</span> of an arbitrary current extension <span class="math inline">R</span> and a component entity <span class="math inline">a</span>. So the propositions at <span class="math inline">r</span> are the pairs <span class="math inline">(\varepsilon,\hat b)</span>, a copy of <span class="math inline">2\times B</span>, and <span class="math inline">r</span> sees itself and every world.</p>
+<p><strong>The root.</strong> A root <span class="math inline">r</span> is added, with one arrow to each world and none back. A root entity is a pair <span class="math inline">(R,a)</span> of an arbitrary actual extension <span class="math inline">R</span> and a component entity <span class="math inline">a</span>. So the propositions at <span class="math inline">r</span> are the pairs <span class="math inline">(\varepsilon,\hat b)</span>, a copy of <span class="math inline">2\times B</span>, and <span class="math inline">r</span> sees itself and every world.</p>
 <p><strong>Closure.</strong> The domains contain the denotations of all terms, so the structure is a model of C.</p>
 <ul>
 <li>The logical constants are invariant under <span class="math inline">G</span>.</li>
@@ -363,7 +367,7 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <li>Quantifiers in an action model are evaluated world by world. So the fibre of <span class="math inline">\forall x\,Fx</span> is the intersection of the fibres <span class="math inline">\hat b_x</span> of the instances, and that of <span class="math inline">\exists x\,Fx</span> is their union.</li>
 <li>If <span class="math inline">F</span> is supported by <span class="math inline">P</span>, the set of the <span class="math inline">b_x</span> is <span class="math inline">H_P</span>-invariant. By Lemma 2 the intersection is a finite intersection, so it is again <span class="math inline">\hat b</span> for <span class="math inline">b=\bigwedge_xb_x</span>, and likewise for the union.</li>
 </ul>
-<p>Without finite support, the intersection of infinitely many clopen sets needn’t be clopen, and the domains wouldn’t be closed. At the root, current extensions are arbitrary and the component parts are component entities, so the same holds there, as for the coalesced roots.</p>
+<p>Without finite support, the intersection of infinitely many clopen sets needn’t be clopen, and the domains wouldn’t be closed. At the root, actual extensions are arbitrary and the component parts are component entities, so the same holds there, as for the coalesced roots.</p>
 <h2 id="verdicts">Verdicts</h2>
 <ul>
 <li><strong>Boolean Completeness (type <span class="math inline">t</span>), necessarily.</strong>
@@ -374,9 +378,9 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <li><strong>BF, necessarily.</strong>
 <ul>
 <li>In the component, the same entities are available at every world, so BF holds trivially.</li>
-<li>At <span class="math inline">r</span>, every component entity is the transport of a root entity, the one with empty current extension.</li>
+<li>At <span class="math inline">r</span>, every component entity is the transport of a root entity, the one with empty actual extension.</li>
 </ul></li>
-<li><strong>Relational Choice.</strong> For a serial <span class="math inline">U</span> at <span class="math inline">r</span>, choose, in the metatheory, a functional subrelation of its current extension, and pair it with the empty component entity.</li>
+<li><strong>Relational Choice.</strong> For a serial <span class="math inline">U</span> at <span class="math inline">r</span>, choose, in the metatheory, a functional subrelation of its actual extension, and pair it with the empty component entity.</li>
 <li><strong>Actuality.</strong> At <span class="math inline">r</span>, the proposition true at <span class="math inline">r</span> alone is true and below every truth.</li>
 <li><strong>No Actuality in the component.</strong> At a world <span class="math inline">U</span>, an actual-world proposition would be some <span class="math inline">\hat b</span> with <span class="math inline">b\in U</span> and <span class="math inline">\hat b\subseteq\hat c</span> for every <span class="math inline">c\in U</span>. Then <span class="math inline">b</span> would be an atom of <span class="math inline">B</span>, and <span class="math inline">B</span> is atomless. So Actuality is false at every world of the component, and □Actuality fails at <span class="math inline">r</span>.</li>
 <li><strong>No Atomicity (type <span class="math inline">t</span>) at <span class="math inline">r</span>.</strong> Below a nonzero <span class="math inline">(0,\hat b)</span>, every <span class="math inline">(0,\hat c)</span> with <span class="math inline">c&lt;b</span> is again nonzero.</li>

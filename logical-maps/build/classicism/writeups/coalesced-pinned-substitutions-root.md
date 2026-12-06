@@ -86,6 +86,10 @@ The arguments of coalesced-pinned-interpretations-root use only the arrows
 $\langle V,I\rangle$, so they carry over unchanged. Maximalism (for $\Sigma$
 and pure) and Possibility+ (for $\Sigma$ and pure) hold.
 
+## Rigid Power for rooted component families
+
+When every object of each component is reachable from its designated root, both Rigid Power and Weakly Rigid Power fail. The proof uses a Fregean component with infinitely many individuals and the ability to change the interpretation of a fresh predicate name while fixing a finite pin. [Rooted-family proof and scope](pinned-substitutions-over-rooted-components.html)
+
 ## Paper references
 
 - **Background: Classicism.** Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft's numbering. — Appendix D, Definitions D.1–D.3, Proposition D.4, pp. 73–74; Appendix E, Definition E.2, pp. 80–83. The finitely pinned domains of Appendix D, with finite sets of constants in place of finite sets of individuals, over the components of a coalesced sum as in Appendix E.

@@ -1,6 +1,6 @@
 # Strong Possibility (signature Σ) ⇒ Maximalism (signature Σ)
 
-<p class='cert'>Result — Source: Classicism (2024); produced by Andrew Bacon and Cian Dorr; recorded by OpenAI Codex (GPT-6), prompted by Zachary Goodsell, 17 September 2026.</p>
+<p class='cert'>Result — Source: Classicism (2024), Lean `Classicism.Map.strong_possibility_signature_r_implies_distinctness_signature_r`; produced by Andrew Bacon and Cian Dorr; recorded by OpenAI Codex (GPT-6), prompted by Zachary Goodsell, 17 September 2026.</p>
 
 ## Premises
 
@@ -12,7 +12,7 @@
 
 ## Proof
 
-If the closed Sigma-sentence P is consistent with C(Sigma), Max(C(Sigma)) proves $\Diamond P$. The source consistency theorem for that maximalization therefore makes $\Diamond P$ consistent with it. Strong Possibility yields $\Diamond_{\ne}\Diamond P$, hence $\Diamond\Diamond P$ and $\Diamond P$ by 4. The signature and reference theory remain fixed throughout.
+By [[strong-possibility-signature-r-inconsistent]], any theory satisfying the premises proves $\bot$ and hence every instance of Maximalism (signature Σ). If the closed Sigma-sentence P is consistent with C(Sigma), Max(C(Sigma)) proves $\Diamond P$. The source consistency theorem for that maximalization therefore makes $\Diamond P$ consistent with it. Strong Possibility yields $\Diamond_{\ne}\Diamond P$, hence $\Diamond\Diamond P$ and $\Diamond P$ by 4. The signature and reference theory remain fixed throughout.
 
 ## Revisions
 

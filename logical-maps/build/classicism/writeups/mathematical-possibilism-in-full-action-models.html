@@ -1,0 +1,359 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Mathematical Possibilism in full action models</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Mathematical Possibilism in full action models</h1></header><p>In ZFC, a full intensional action model satisfies revised Mathematical Possibilism at <span class="math inline">r</span> exactly when both of the following conditions hold.</p>
+<ol type="1">
+<li>There are infinitely many outgoing arrows from <span class="math inline">r</span>, counting its identity and all composites.</li>
+<li>One external finite <span class="math inline">K</span> bounds the cardinalities of the individual domains at every object reachable from <span class="math inline">r</span>.</li>
+</ol>
+<p>The negative direction works in ZF. In particular, the individual domains may each be finite and still obstruct Mathematical Possibilism if their sizes along the cone are unbounded.</p>
+<p>If there are only <span class="math inline">j</span> outgoing arrows, there are exactly <span class="math inline">j</span> scalar atoms at <span class="math inline">r</span>, the singleton addresses. Mathematical Possibilism requires arbitrarily many. Small finite Boolean algebras with every standard finite atom count can be presented by iterating finite unions of current haecceities, increasing type when necessary. <a href="finite-scalar-atoms-exclude-mathematical-possibilism.html">The finite-atom obstruction</a></p>
+<p>If the reachable individual domains have unbounded sizes, then for each standard <span class="math inline">n</span> there is a target whose individuals contain an <span class="math inline">n</span>-element field. Fullness supplies a current well-order on that field. It distinguishes at that target the consecutive closed inexact ordinal thresholds <span class="math inline">z_n</span> and <span class="math inline">z_{n+1}</span>. This distinguishes those entities at <span class="math inline">r</span> as well. No simultaneous selection of fields and no world with an infinite individual domain is required. The standard threshold map gives <span class="math inline">\omega\hookrightarrow H</span>. The full actual extensions at <span class="math inline">r</span> now give a small complete atomless algebra of regular open sets of Cantor space. Every nonzero principal interval in the powerset of the outgoing arrows is atomic, so the required representation fails. <a href="choiceless-ordinal-obstruction-to-mathematical-possibilism.html">The choice-free coding and smallness proof</a></p>
+<p>Suppose instead that the uniform bound <span class="math inline">K</span> exists. The threshold <span class="math inline">z_n</span> holds of precisely the well-ordered fields with at least <span class="math inline">n</span> members, by induction on standard <span class="math inline">n</span> using the earlier proper cut in the successor operator. This is true at every reachable point. Thus <span class="math inline">z_{K+1}</span> is the bottom entity. The finite property <span class="math display">Z(\alpha)\equiv\bigvee_{0\le n\le K+1}\alpha=z_n</span> contains the ordinal zero and is closed under ordinal successor. For its limit clause, let <span class="math inline">Y</span> be rigid and suppose all its present members lie in that finite list. Then <span class="math inline">Y</span> is necessarily equal in membership to the union of the haecceities of its current members. Persistence gives one inclusion and weak inextensibility tested with that finite union gives the other. For a nonempty list, taking the intersection of its thresholds on well-orders gives its most restrictive threshold at every subsequent point, even if thresholds coalesce after transport. An empty list gives <span class="math inline">z_0</span> under the well-order guard. Thus the ordinal limit belongs to <span class="math inline">Z</span> as a whole entity. This finite inductive property bounds the benchmark <span class="math inline">H</span>.</p>
+<p>With choice, every infinite carrier of a presented complete Boolean algebra has a countably infinite subset <span class="math inline">Y</span>. The full current types realize the comparison <span class="math inline">H&lt;Y</span> and all current graphs on <span class="math inline">Y</span>. Since every strictly smaller subset of <span class="math inline">Y</span> is finite, its power can be coded in a finite subset of <span class="math inline">Y</span>. Hence <span class="math inline">Y</span> is power-closed and the algebra fails the revised smallness test. Every small algebra is therefore finite. With infinitely many outgoing arrows, the power set of any chosen finite set of <span class="math inline">k</span> addresses is a principal interval and represents the finite Boolean algebra with <span class="math inline">k</span> atoms. The empty set of addresses also gives the trivial interval. This proves the converse.</p>
+<p>In the full <span class="math inline">\omega</span>-chain that adds one individual at each step, all stages have finite individual domains, while the sizes <span class="math inline">1,2,3,\ldots</span> in the initial cone are unbounded. Its failure of Mathematical Possibilism follows from the second paragraph of the negative argument. <a href="../index.html#model/full-omega-chain-new-individuals">The full chain with new individuals</a></p>
+<p>For finite-pin models whose actual extensions are full, the same threshold and smallness arguments can apply even when scalar intervals are not full powersets. <a href="countable-bases-and-mathematical-possibilism.html">Countable bases and scalar intervals</a></p>
+<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. Two other OpenAI Codex researchers independently verified the equivalence, including the case of unbounded finite individual domains.</p>
+<h2 id="two-models-without-countable-choice-for-reals">Two models without countable choice for reals</h2>
+<p>Consider the full S5 action model with one individual and worlds indexed by the natural numbers. Work inside a universe of ZF and form all of its typed domains there. In Sageev’s 1975 universe this action model satisfies revised Mathematical Possibilism. In Cohen’s first symmetric universe it refutes the principle. Both universes have a countable family of nonempty sets of reals with no choice function. The same ground distinction applies to the full permutation and surjection examples on the natural numbers with a single individual.</p>
+<h3 id="which-algebras-are-small">Which algebras are small</h3>
+<p>Write <span class="math inline">H</span> for the inexact ordinal benchmark. At a full action root with a uniform finite bound on all reachable individual domains, <span class="math inline">H</span> is finite. With a single individual throughout it contains at most the three ordered-field thresholds for cardinalities zero, one and two. The finite bound and its rigid-limit step hold in ZF.</p>
+<p>In any such model, a presented carrier <span class="math inline">B</span> is revised-small exactly when it is Dedekind-finite. If <span class="math inline">B</span> has a countably infinite subset <span class="math inline">Y</span>, then <span class="math inline">H&lt;Y</span>. Each strictly smaller subset of <span class="math inline">Y</span> is finite, and its power set can be represented in a finite subset of <span class="math inline">Y</span>. Full actual extensions realize all the graphs, so <span class="math inline">Y</span> is power-closed.</p>
+<p>For the converse, every subset <span class="math inline">Y</span> of a Dedekind-finite carrier is Dedekind-finite. If <span class="math inline">Y</span> is nonempty, choose <span class="math inline">a\in Y</span> and set <span class="math inline">A=Y\setminus\{a\}</span>. Then <span class="math inline">A&lt;Y</span>. For any <span class="math inline">C\subseteq Y</span> with <span class="math inline">C&lt;Y</span> there is a missing point <span class="math inline">y\in Y\setminus C</span>. Transposing <span class="math inline">a,y</span> sends <span class="math inline">C</span> into <span class="math inline">A</span>. A represented power of <span class="math inline">A</span> in <span class="math inline">C</span> would give an injection <span class="math inline">\mathcal P(A)\to C</span>, contradicting Cantor’s theorem after this transposition. The empty <span class="math inline">Y</span> cannot exceed <span class="math inline">H</span>. This proves the smallness of a Dedekind-finite carrier for any benchmark.</p>
+<p>Consequently, under the uniform finite individual bound, revised Mathematical Possibilism at a full root with outgoing arrow set <span class="math inline">W</span> is equivalent in ZF to the following condition. Every complete Boolean algebra on a Dedekind-finite carrier presented at a finite type is isomorphic to <span class="math inline">\mathcal P(S)</span> for some <span class="math inline">S\subseteq W</span>. Full current graphs present each such isomorphism, and <span class="math inline">\mathcal P(S)</span> is precisely the interval below the scalar <span class="math inline">S</span>.</p>
+<h3 id="an-atomless-obstruction-in-cohens-first-model">An atomless obstruction in Cohen’s first model</h3>
+<p>Suppose <span class="math inline">X</span> is an infinite set such that its set of finite subsets <span class="math inline">[X]^{&lt;\omega}</span> is Dedekind-finite. The Boolean algebra of finite unions of finite-coordinate cylinders of <span class="math inline">2^X</span> is complete, atomless and Dedekind-finite. Karagila and Schlicht establish the finite-decision and topological characterizations for this Cohen poset. Here is a direct verification of the consequence for Boolean algebras. <a href="https://doi.org/10.1098/rspa.2019.0782">Karagila and Schlicht, Theorem 6.1 and Lemma 6.11</a></p>
+<p>Give a cylinder specifying <span class="math inline">k</span> coordinates mass <span class="math inline">2^{-k}</span> and use finite additivity on unions of cylinders. For an open set <span class="math inline">O</span> let <span class="math inline">\lambda(O)</span> be the supremum of the masses of finite-coordinate clopens contained in <span class="math inline">O</span>. For a regular open <span class="math inline">U</span> and a coordinate flip <span class="math inline">\tau_i</span>, put <span class="math inline">\delta_i=\lambda(U\setminus\overline{\tau_i U})</span>. If <span class="math inline">\tau_iU\ne U</span>, the flip being involutive, <span class="math inline">U</span> is not contained in <span class="math inline">\tau_iU</span>. Regular openness then makes <span class="math inline">U\setminus\overline{\tau_iU}</span> nonempty, so <span class="math inline">\delta_i&gt;0</span>.</p>
+<p>For each positive integer <span class="math inline">n</span>, choose a finite-coordinate clopen <span class="math inline">V\subseteq U</span> with <span class="math inline">\lambda(V)&gt;\lambda(U)-1/n</span>. For <span class="math inline">i</span> outside its coordinate set, <span class="math inline">V=\tau_iV\subseteq\tau_iU</span>. Adding <span class="math inline">V</span> to a finite-coordinate clopen in <span class="math inline">U\setminus\overline{\tau_iU}</span> gives <span class="math inline">\delta_i&lt;1/n</span>. Thus each canonically defined set <span class="math inline">F_n=\{i:\delta_i\ge1/n\}</span> is finite. This argument chooses one approximant for a fixed <span class="math inline">n</span>. It never selects a sequence of approximants. The increasing sequence <span class="math inline">(F_n)</span> has finite union, since infinitely many distinct terms would give an injection of <span class="math inline">\omega</span> into <span class="math inline">[X]^{&lt;\omega}</span>.</p>
+<p>Outside that finite union every coordinate flip fixes <span class="math inline">U</span>. Within each cell determined by the union, finite compositions of the other flips give a dense orbit of any point. A cell meeting <span class="math inline">U</span> therefore lies in <span class="math inline">\operatorname{int}\overline U=U</span>. This proves that every regular open is a finite-coordinate clopen. Regular opens form a complete Boolean algebra in ZF, with supremum given by interior of closure of union. A fresh coordinate splits any nonempty cylinder, giving atomlessness. Finally, the essential coordinates of a finite-coordinate clopen form its canonical least finite support. A sequence of distinct elements would have infinitely many such supports, since only finitely many clopens use a fixed finite support. Dedekind finiteness of <span class="math inline">[X]^{&lt;\omega}</span> excludes this.</p>
+<p>Cohen’s first model contains an infinite Dedekind-finite set <span class="math inline">X</span> of reals. Its finite subsets are Dedekind-finite as a family. Otherwise a countable sequence of distinct finite subsets would have infinite union. Sorting each finite subset by the real order enumerates that union, contradicting Dedekind finiteness of <span class="math inline">X</span>. This <span class="math inline">X</span> also witnesses failure of countable choice for sets of reals. The nonempty sets of codes of increasing <span class="math inline">n</span>-tuples of distinct elements of <span class="math inline">X</span> form a countable family. A choice sequence would enumerate infinitely many members of <span class="math inline">X</span>. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7426041/">Karagila and Schlicht on Cohen’s first model and linearly orderable Dedekind-finite sets</a></p>
+<p>The obstruction applies to <strong>every</strong> full action model in this universe. Finitely many arrows already give too few scalar atoms. If the root has an infinite set <span class="math inline">W</span> of outgoing arrows, identify <span class="math inline">D_t</span> with <span class="math inline">\mathcal P(W)</span>. Code each real <span class="math inline">S\subseteq\omega</span> by a current-only unary predicate whose extension consists of the finite <span class="math inline">q\subseteq W</span> with <span class="math inline">|q|\in S</span>. Every standard finite size occurs in <span class="math inline">W</span> separately, so distinct reals receive distinct codes even when <span class="math inline">W</span> itself is Dedekind-finite. The finite-coordinate clopens over <span class="math inline">X</span> also have codes at a fixed type. For example, use the unique algebraic normal form of a Boolean function as a finite collection of squarefree monomials in its essential coordinates. This is a finite set of finite subsets of <span class="math inline">X</span>, and two successive current-only predicate lifts encode these sets. Fullness supplies the carrier, order and all current graphs. The coded algebra is revised-small and atomless. Every nonzero principal interval of <span class="math inline">\mathcal P(W)</span> contains a singleton atom, so none represents this algebra. <a href="finite-scalar-atoms-exclude-mathematical-possibilism.html">The finite-arrow obstruction</a></p>
+<h3 id="the-positive-case-in-sageevs-model">The positive case in Sageev’s model</h3>
+<p>Sageev constructed a model of ZF where every infinite cardinal <span class="math inline">m</span> satisfies <span class="math inline">m+m=m</span> and some countable family of nonempty sets of reals has no choice function. Each infinite set <span class="math inline">B</span> there has an injection into a proper subset, by restricting a cardinal-doubling bijection to one copy of <span class="math inline">B</span>. Iterating the injection from a missed element gives a countably infinite subset. Hence the only Dedekind-finite carriers are finite. Under a uniform finite individual bound, every revised-small complete Boolean algebra is finite. If there are infinitely many outgoing arrows, an interval consisting of all subsets of <span class="math inline">k</span> chosen arrows represents the algebra with <span class="math inline">k</span> atoms. This proves the positive verdict in Sageev’s model without appealing to any choice principle which fails there. <a href="https://doi.org/10.1016/0003-4843(75)90002-9">Gershon Sageev, <em>An independence result concerning the axiom of choice</em> (1975)</a></p>
+<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.</p>
+</body></html>

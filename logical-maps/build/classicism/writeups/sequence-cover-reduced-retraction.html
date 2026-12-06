@@ -1,0 +1,369 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>A complete strongly atomic cover of the reduced-power retraction</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>A complete strongly atomic cover of the reduced-power retraction</h1></header><p>Strong Atomicity and Boolean Completeness can hold together at every relational type while Inextensible Comprehension, propositional Atomicity, Barcan at type <span class="math inline">t</span>, and the collapse of 5-necessity to ND-necessity all fail at an accessible world. The same root satisfies revised Mathematical Possibilism. The model keeps the exact sequence of extensions at the entrances that the <a href="reduced-power-retraction.html">reduced-power retraction</a> reads modulo finite differences. We work in ZFC.</p>
+<h2 id="the-old-action-model-and-the-new-arrows">The old action model and the new arrows</h2>
+<p>Use the two base carriers <span class="math inline">E^r,E^s</span> of the reduced-power retraction. At a relational type <span class="math inline">\tau=\sigma_1\ldots\sigma_k t</span> write <span class="math inline">A^d=\prod_l E^d_{\sigma_l}</span> for the local tuple domain. The old carriers are <span class="math display">E^r_\tau=\mathcal P(A^r)\times(\mathcal P(A^s)^\mathbb N/{=^*}),\qquad
+E^s_\tau=\mathcal P(A^s)\times E^r_\tau.</span> The return <span class="math inline">j</span> projects an <span class="math inline">s</span>-entity to its <span class="math inline">r</span>-coordinate. A selected representative for the entrance class of <span class="math inline">x\in E^r_\tau</span> gives indexwise maps <span class="math inline">h_i x=(U^x_i,x)</span>. They implement the genuine old entrances only after passing to a free ultrafilter. The old action model includes its initial point <span class="math inline">r</span>, the iterated ultrapower entrances and deterministic returns. Include the ordinary base point <span class="math inline">s</span> with its single return to the ordinary point <span class="math inline">r</span> and its composites, interpreted by the same base-<span class="math inline">s</span> calculation in that model. This can be done by adjoining a copy of base <span class="math inline">s</span> with entrance <span class="math inline">j</span> into the existing history tree; its futures are exactly the ordinary base-<span class="math inline">s</span> futures.</p>
+<p>From a new root <span class="math inline">o</span> adjoin an arrow <span class="math inline">b:o\to r</span> and distinct arrows <span class="math inline">a_i:o\to s</span> for <span class="math inline">i\in\mathbb N</span>, with <span class="math inline">j a_i=b</span>. Every proper old continuation from the base <span class="math inline">s</span> factors through <span class="math inline">j</span>, so this specifies all composites of new arrows. The only arrow into <span class="math inline">o</span> is its identity. At type <span class="math inline">e</span> give <span class="math inline">o</span> the same singleton as <span class="math inline">r</span>, let <span class="math inline">b</span> be the identity on it and each <span class="math inline">a_i</span> send it to <span class="math inline">0</span> among the individuals <span class="math inline">0,1</span> at <span class="math inline">s</span>.</p>
+<p>Inductively take the root relational entities to be <span class="math display">E^o_\tau=\mathcal P(A^o)\times\mathcal P(A^r)\times\mathcal P(A^s)^\mathbb N.</span> For <span class="math inline">F=(Q,A,(U_i))</span> its present extension is <span class="math inline">Q</span>. Set <span class="math display">bF=(A,[U_i])=:x,\qquad a_i F=(U_i,x).</span> This gives <span class="math inline">j a_i F=bF</span>. Old arrows transport these values in the old model. Give the one propositional name a root value outside the denotations of the countably many closed pure terms. This is possible since its sequence coordinate ranges over the powerset of the naturals, and it gives Independence in this single-name signature. Interpret the name by transport in the rooted unfolding, so that parallel entrances into a common old target can give it their different values without changing any pure calculation.</p>
+<p><strong>Term closure.</strong> For a term in finitely many parameters choose its actual extension by evaluation at <span class="math inline">o</span>, its extension at <span class="math inline">r</span> by evaluation at <span class="math inline">r</span> on the <span class="math inline">b</span>-images, and its extension at <span class="math inline">i</span> by evaluation at <span class="math inline">s</span> on the <span class="math inline">a_i</span>-images. For each parameter <span class="math inline">P</span> the equalities <span class="math inline">a_iP=h_i(bP)</span> hold for cofinitely many <span class="math inline">i</span>, since the exact entrance sequence of <span class="math inline">P</span> represents the class of <span class="math inline">bP</span>. This statement also holds for individuals. For finitely many parameters the equalities hold on a common cofinite set. There the entire extensions of the term on those parameters agree, including every newly bound argument of an abstraction. The old term-closure calculation for the reduced-power retraction now gives exactly the required old <span class="math inline">r</span>-entity as the <span class="math inline">b</span>-image of this term. At every <span class="math inline">a_i</span> its actual extension was prescribed, and its return coordinate is correct because the old <span class="math inline">j</span> commutes with terms. Thus its entire <span class="math inline">a_i</span>-image is correct even at exceptional <span class="math inline">i</span>. This works for partial application, Boolean operations, equality, abstraction and quantification over the admitted target domains. Different root profiles differ at <span class="math inline">1_o</span>, at <span class="math inline">b</span> or at some <span class="math inline">a_i</span> and tuple. Old values retain their original intensional equality criterion. This proves the action-model clauses for C.</p>
+<h2 id="complete-atomic-boolean-algebras">Complete atomic Boolean algebras</h2>
+<p>At the root, the order at any relational type is componentwise inclusion on the three displayed coordinates. Necessary inclusion implies it by testing <span class="math inline">1_o,b,a_i</span> at their actual extensions. Conversely, inclusion of the extensions at <span class="math inline">r</span> and pointwise inclusion of the sequence extensions entail native order of the old <span class="math inline">b</span>-values and the <span class="math inline">a_i</span>-values, by the old coordinate and quotient comparisons (over equality modulo finite differences). Every continuation is thereby covered. Hence the root lattice is the entire powerset of the disjoint union <span class="math inline">A^o\sqcup A^r\sqcup(\mathbb N\times A^s)</span>. All external unions are present. In particular the Boolean Completeness schema holds at every type.</p>
+<p>Every atom of this powerset is strong.</p>
+<ul>
+<li>A singleton observation at <span class="math inline">1_o</span> becomes bottom at all proper continuations.</li>
+<li>A singleton observation at index <span class="math inline">i</span> has old <span class="math inline">b</span>-value bottom, because its sequence is zero off <span class="math inline">i</span>. At <span class="math inline">a_i</span> it becomes the old <span class="math inline">s</span>-atom with its one current tuple and bottom return coordinate. At every other <span class="math inline">a_k</span> it is bottom. The unique return kills the current-only atom.</li>
+<li>A singleton observation in <span class="math inline">A^r</span> has old value <span class="math inline">x=(\{\bar v\},[\varnothing])</span>. It is an old strong atom at <span class="math inline">r</span>. Its value at each <span class="math inline">a_i</span> is <span class="math inline">(\varnothing,x)</span>, the old <span class="math inline">s</span>-atom supported only in the return coordinate. That atom also is strong. The hereditary calculation is proved in the <a href="reduced-power-retraction.html">old model</a>: after an old entrance an <span class="math inline">r</span>-current singleton becomes a return-only singleton, and projection recovers the diagonal of the original atom. The same calculation applies in each ultrapower.</li>
+</ul>
+<p>Thus at every accessible stage an image of the indicated atom is bottom or is an atom. Every nonzero root relation contains one of the three kinds of singleton, proving Strong Atomicity at all relational types.</p>
+<h2 id="the-accessible-failures">The accessible failures</h2>
+<p>The distinguished <span class="math inline">b</span>-successor is the original reduced-power point. It fails Inextensible Comprehension, since a relation with infinite actual extension admits no inextensible coextension there. It fails Atomicity and Boolean Completeness at <span class="math inline">t</span> because its old proposition order has an atomless <span class="math inline">\mathcal P(\mathbb N)/\mathrm{Fin}</span> factor with a countable family missing its join. Its Barcan counterexample at type <span class="math inline">t</span> is also unchanged. These failures refute the respective boxed principles at <span class="math inline">o</span>.</p>
+<p>For the modal separation consider at <span class="math inline">r</span> the true current-only proposition <span class="math inline">p=(1,[\varnothing])</span>. Every truth there is two-hat necessary by the <a href="reduced-power-retraction.html">old return argument</a>, hence is 5-necessary. For every true <span class="math inline">q</span> at <span class="math inline">r</span> its current component is true. At any first entrance <span class="math inline">p</span> is false and <span class="math inline">\Diamond q</span> holds, because the deterministic return restores the diagonal of the original true <span class="math inline">q</span>. Thus no true guard <span class="math inline">q</span> satisfies <span class="math inline">\Box(\Diamond q\to p)</span>, proving <span class="math inline">\neg\Box_{\ne}p</span>. The same witness therefore separates two-hat and 5-necessity from ND-necessity at an accessible point.</p>
+<h2 id="revised-mathematical-possibilism">Revised Mathematical Possibilism</h2>
+<p>Let <span class="math inline">\rho=(e\to e\to t)\to(e\to t)\to t</span>. Consider the root <span class="math inline">\rho</span>-entities in <span class="math inline">Z</span> whose extensions depend only on the actual extensions of their order and field arguments in each of the three coordinates, with the same extensional table at every <span class="math inline">a_i</span>. There are only finitely many such entire root entities. Their coordinates are exactly one table over the singleton root individual domain, one over the singleton at <span class="math inline">r</span>, and one over the two individuals at <span class="math inline">s</span>. Every current subset is an admitted predicate extension at all three base points.</p>
+<p>The ordinal zero belongs to <span class="math inline">Z</span>. Successor preserves <span class="math inline">Z</span> since current well-orderhood and restriction to a strict initial segment are extensional in the order and field, and the same formula is applied in the same base <span class="math inline">s</span> structure at every <span class="math inline">a_i</span>. If <span class="math inline">Y</span> is rigid and all its current members lie in <span class="math inline">Z</span>, its actual extension is a finite set. Thus <span class="math inline">Y</span> is the finite disjunction of the haecceities of those members. Indeed persistence puts their transported images in <span class="math inline">Y</span>, and weak inextensibility bounds <span class="math inline">Y</span> by this finite disjunction, which necessarily accepts each current member. This includes the empty disjunction. At every coordinate the limit of <span class="math inline">Y</span> consequently evaluates well-orderhood and the finitely many applications of those same members. Their tables are extensional and identical across <span class="math inline">i</span>. Hence the limit again belongs to <span class="math inline">Z</span>. The root can test membership in <span class="math inline">Z</span>, so impredicative ordinal induction bounds the number of inexact ordinals by <span class="math inline">|Z|</span>.</p>
+<p>Every infinite carrier contains a countably infinite subcollection strictly exceeding this bound. Its strictly smaller subsets are finite and its countably many points suffice to code every subset of any one such finite subset with distinct codes. All required current comparison and membership graphs are admitted. Thus every revised-small CBA is finite. A finite Boolean algebra with <span class="math inline">k</span> atoms is isomorphic to the interval below the join of any <span class="math inline">k</span> different propositional atoms among the <span class="math inline">a_i</span> observations. Bottom handles <span class="math inline">k=0</span>, and the isomorphism has an admitted current graph. This is Mathematical Possibilism at every carrier type.</p>
+<h2 id="other-local-verifications">Other local verifications</h2>
+<p>At each relational input type both <span class="math inline">b</span> and each <span class="math inline">a_i</span> are onto. Given an old <span class="math inline">r</span>-entity, take any representative sequence and its given extension at <span class="math inline">r</span>. To lift <span class="math inline">(V,x)</span> at <span class="math inline">a_i</span> do the same for <span class="math inline">x</span>, changing the extension at <span class="math inline">i</span> to <span class="math inline">V</span>, which preserves its class. Consequently if a tester necessarily holds of every current argument, its actual extensions at <span class="math inline">1_o,b,a_i</span> are all full. Its root entity is top by coordinate equality. This proves Barcan for relational inputs. At <span class="math inline">e</span> instead, the tester with full <span class="math inline">o</span> and <span class="math inline">r</span> extensions and <span class="math inline">s</span> extensions <span class="math inline">\{0\}</span> accepts the sole current individual necessarily and rejects <span class="math inline">1</span> at each <span class="math inline">a_i</span>. All its later extensions on transported old inputs follow by the same representative/return calculation as in the old individual Barcan counterexample.</p>
+<p>For Modal Well-Ordering choose a well-order at each fixed type on the domains at <span class="math inline">o,r,s</span>. Use their three graphs, constant across the <span class="math inline">s</span> sequence. The old model’s modal well-order proof verifies all later ultrapower stages by Łoś. At the old deterministic return the prescribed order is precisely the <span class="math inline">r</span>-order. Hence the new relation necessarily well-orders its type.</p>
+<p>The proposition supported just at the new identity is a true guard for ND-necessity of every root truth, because it is impossible at every proper continuation. The new root and all old points satisfy Atoms are strong atoms at every relational type. The boxed bridge therefore holds. In contrast, the proposition supported just on <span class="math inline">a_0</span> and <span class="math inline">a_1</span> is a self-atom: at each of the only two arrows where it holds, it is the old current-only propositional atom. Its two root atoms make it fail to be an atom at the root.</p>
+<p>All current subsets of the root domains are admitted. Since its proposition domain is infinite, its Frege numbers at <span class="math inline">t</span> are the distinct standard numerals: their set is an available inductive extension, and each numeral belongs to every inductive extension. All finite sizes occur and zero is not a successor and successor is injective there. The old proof establishes the same Peano guard and Axiom of Infinity at <span class="math inline">t</span> throughout the old cone. Consequently necessary Axiom of Infinity at <span class="math inline">t</span> holds, and the arithmetic guard holds necessarily at the new root. Arithmetic Necessitism would make the canonical number property at <span class="math inline">t</span> rigid and hence rigid at the old <span class="math inline">r</span>; there it has an infinite number extension and fails even weak rigidity, as in the old proof. Analytic Necessitism fails as well. A real structure is possible at <span class="math inline">r</span>, but any necessarily real rigid structure at the new root would give a real structure with rigid number extension at <span class="math inline">r</span>, where all weakly rigid number extensions are finite.</p>
+<p>The sentence-level Necessity of Arithmetic and Necessity of Second-Order Analysis extend to the new point. At each type with the Peano guard, current full extensions give exactly the standard natural numbers with their recursive operations. For any real structure, full actual extensions make its numbers standard with all their subsets present as reals and all finite-arity relations among its numbers and reals available. Thus each guarded sentence agrees with its ordinary truth value, as it does in the old base structures and, for each fixed sentence, at their iterated ultrapowers by Łoś.</p>
+<p>Finally Rigid Comprehension fails at the new root. If a rigid relation is coextensive there with the universal property of propositions, persistence and surjectivity of <span class="math inline">b</span> place every old <span class="math inline">r</span>-proposition in its <span class="math inline">b</span>-extension. The transported relation is rigid at <span class="math inline">r</span>, whereas the reduced-power finite-bounds theorem gives finite actual extension for every weakly rigid relation there. The old proposition domain is infinite.</p>
+<h2 id="rigid-power">Rigid Power</h2>
+<p>Let <span class="math inline">F</span> be rigid at <span class="math inline">o</span> with current tuple set <span class="math inline">E</span>. Its extensions at <span class="math inline">b</span> and <span class="math inline">a_i</span> are exactly <span class="math inline">bE</span> and <span class="math inline">a_iE</span>. Persistence gives the inclusions from left to right in <span class="math inline">bE\subseteq F_b</span> and <span class="math inline">a_iE\subseteq F_{a_i}</span>. For the reverse inclusions take the root tester with extensions <span class="math inline">E,bE,(a_iE)_i</span>. It contains the haecceity of each tuple in <span class="math inline">E</span> by the coordinate order, so inextensibility bounds <span class="math inline">F</span> by the tester.</p>
+<p>The old entity <span class="math inline">bF</span> is rigid at <span class="math inline">r</span>. Hence <span class="math inline">bE</span> is finite and <span class="math inline">bF</span> is the finite union of the haecceities of its members, by the old finite-bounds theorem. On a cofinite set of indices the entire extension at <span class="math inline">i</span> of this finite union equals <span class="math inline">h_i[bE]</span>, where <span class="math inline">h_i</span> acts pointwise on tuples. Thus <span class="math inline">a_iE=h_i[bE]</span> on that one cofinite set. For each <span class="math inline">y\in E</span> and every such <span class="math inline">i</span> we actually have <span class="math inline">a_i y=h_i(b y)</span>, since <span class="math inline">j a_i y=by</span> and <span class="math inline">jh_i=1</span>.</p>
+<p>For any <span class="math inline">E&#39;\subseteq E</span> let <span class="math inline">F&#39;</span> have extensions <span class="math inline">E&#39;,bE&#39;,(a_iE&#39;)_i</span>. It lies below <span class="math inline">F</span>. At <span class="math inline">b</span> it is the finite union of the haecceities of <span class="math inline">bE&#39;</span>, because <span class="math inline">a_i E&#39;=h_i[bE&#39;]</span> on the same cofinite set. This is rigid. At each <span class="math inline">a_i</span> the old <span class="math inline">s</span>-classification of the reduced-power model applies: its return coordinate <span class="math inline">bF&#39;</span> is rigid, with actual extension <span class="math inline">bE&#39;=j[a_iE&#39;]</span>. Thus its <span class="math inline">a_i</span>-value is likewise rigid. At <span class="math inline">o</span>, <span class="math inline">F&#39;</span> is weakly persistent because every member of <span class="math inline">E&#39;</span> is in its indicated image extensions and those exit values are persistent, and weakly inextensible because any tester necessarily holding of every member contains each of the three extensions. At every proper continuation it is already rigid by the two exit calculations. Hence <span class="math inline">F&#39;</span> is rigid.</p>
+<p>Every rigid <span class="math inline">G\le bF</span> at <span class="math inline">r</span> lifts to a rigid <span class="math inline">F&#39;\le F</span> by taking <span class="math inline">E&#39;=\{y\in E:by\in G_1\}</span>. Its image at <span class="math inline">b</span> and <span class="math inline">G</span> are rigid and have the same actual extension. Every rigid <span class="math inline">G\le a_i F</span> at <span class="math inline">s</span> similarly lifts at <span class="math inline">a_i</span> by taking the inverse image under <span class="math inline">a_i</span> of its actual extension. Rigid coextensive relations are identical. At the root the power property of <span class="math inline">F</span> is persistent by C, and weakly inextensible because these lifts at <span class="math inline">b</span> and every <span class="math inline">a_i</span> include all its respective members and the coordinate order tests every inclusion. At every proper continuation the power property is rigid by the old necessary Rigid Power and the rigidity of the transported <span class="math inline">F</span>. This proves Rigid Power at the new root and hence throughout.</p>
+<p>Functional Choice fails. Take distinct root propositions <span class="math inline">p,q</span> with <span class="math inline">bp=bq</span> (vary their new current truth only), and choose two root propositions with distinct <span class="math inline">b</span>-images, for instance top and bottom. A serial relation may prescribe top as the sole output for <span class="math inline">p</span> and bottom for <span class="math inline">q</span> using its arbitrary actual extension, with any single output elsewhere. No operation can make these choices because its transport along <span class="math inline">b</span> must have the same value at <span class="math inline">bp=bq</span>.</p>
+<h2 id="paper-references">Paper references</h2>
+<ul>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — §§3.4–3.5, typed intensional action models.</li>
+</ul>
+</body></html>

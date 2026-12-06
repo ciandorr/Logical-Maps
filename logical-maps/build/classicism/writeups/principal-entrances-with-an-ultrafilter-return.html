@@ -1,0 +1,360 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>A Functional Choice point with strong actual atoms and a nonrigid weakly rigid relation</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>A Functional Choice point with strong actual atoms and a nonrigid weakly rigid relation</h1></header><p>Fix one nonprincipal ultrafilter <span class="math inline">U</span> on <span class="math inline">\omega</span> in the initial ground structure of the <a href="principal-entrances-with-generic-returns.html">principal-entrance model</a>. Carry it along the elementary embeddings. Use the same three settings as in that construction. One has natural-number individuals and one ordinary entrance. The other two have singleton individuals and countably many ordinary entrances. The third also has the independent Cohen excursion adding <span class="math inline">\omega_2</span> reals over a constructible ground. All sets, finite types and ultrapowers below are internal to the indicated set structures.</p>
+<p>At a root, a relational entity consists of its current tuple set <span class="math inline">Q</span>, an independent tuple set <span class="math inline">V_i</span> at each ordinary site, and in the Cohen setting the name for its extension at the forcing site. At an ordinary site the domain is</p>
+<p><span class="math display">S_\tau(M)=\mathcal P^M(A_S)\times (R_\tau(M)^\omega/U)^M.</span></p>
+<p>There is exactly one low return, to <span class="math inline">R(N)</span> for <span class="math inline">j:M\to N=\operatorname{Ult}(M,U)</span>. On relational entities it projects to the second factor, on individuals it is <span class="math inline">j</span>. Denote this return by <span class="math inline">\ell</span>. The high entrance <span class="math inline">h_i</span> keeps <span class="math inline">V_i</span> and the constant return class of the whole root entity. The composite <span class="math inline">\ell h_i</span> is <span class="math inline">j</span> at every type. A forcing entrance retains the whole root input as its checked ground return. As in the principal-entrance construction, use the tree of finite histories.</p>
+<p>Abstraction and application use the root evaluator and the site evaluator from the linked construction, with equality of low representatives on a set in <span class="math inline">U</span>. Łoś gives their compatibility with the unique low arrow. The ordered algebra of whole relations at an ordinary site is exactly the product of the current powerset and the whole ordered root algebra at <span class="math inline">R(N)</span>. A disparity of low tags is already visible as a difference of whole values at this one successor, and the root separation argument then detects it. At the forcing site the second factor is the whole returned ground algebra. A root has the same coordinatewise order as before. Full comprehension of actual extensions here and below means in the set structure used at that point.</p>
+<h2 id="rigid-bounds-and-gallin-comprehension">Rigid bounds and Gallin comprehension</h2>
+<p>All root entrances are injective on existing entities. Programming the selected outputs on their images gives Functional Choice. Coordinatewise unions, including the forced union of the checked family in the optional Cohen coordinate, give local Boolean Completeness at every relational type. The stagewise prescription of current well-orders gives Modal Well-Ordering. For a current tuple set <span class="math inline">E</span> use the root relation <span class="math inline">K_E</span> with extensions at the entrances the exact images of <span class="math inline">E</span>. The proof of local Weak Rigid Comprehension in the principal-entrance model applies: coordinate inclusions for a necessary tester hold after every elementary or literal return and at the final entrance. Any weakly inextensible relation with extension <span class="math inline">E</span> lies below <span class="math inline">K_E</span>. If <span class="math inline">E</span> is internally infinite, take a sequence of distinct <span class="math inline">a_n\in E</span>. At the ordinary site, the tester with full actual extension and low tag requiring inequality to <span class="math inline">[a_n]_U</span> necessarily covers every tuple in its actual extension, since each has the constant return of an old tuple. But the returned extension at the root contains <span class="math inline">[a_n]_U\in jE</span>. The site image fails weak inextensibility. Thus all inextensible root bounds are internally finite, the finite-bound theorem gives local Rigid Power, and Tame Rigidity and Inextensible Comprehension fail. Each site separately has an inextensible representative for every actual extension by taking the bottom return, so Weakly Inextensible Comprehension holds throughout.</p>
+<p>For Gallin Extensional Comprehension, retain <span class="math inline">E</span> as the actual extension at the root. At an ordinary entrance prescribe the extension on a site tuple <span class="math inline">b</span> by</p>
+<p><span class="math display">b\in V_i\quad\Longleftrightarrow\quad \ell b\in jE.</span></p>
+<p>This is an internal set in <span class="math inline">M</span>. On representatives it is the condition that the indices at which their entries are in <span class="math inline">E</span> belong to <span class="math inline">U</span>, using constant representatives of individual arguments. At a forcing site pull <span class="math inline">E</span> back along the literal return map. Along a high step on an old tuple <span class="math inline">a</span>, the displayed test has truth <span class="math inline">j a\in jE</span>, equivalent to <span class="math inline">a\in E</span>. On an arbitrary site tuple it agrees with membership at the next root by its definition. These two statements and their negations hold at all subsequent ground embeddings. Both signs of the resulting relation are therefore persistent in the hereditary sense required by Gallin.</p>
+<p>An ordinary entrance omits the scalar with true current bit and bottom return. The root tester omitting just that value at the designated entrance, and otherwise full, witnesses failure of propositional Barcan. Its future omissions continue to miss all transported old scalars by the constant-return tag. Arithmetic Necessitism fails at the throughout-Peano sort <span class="math inline">e</span> in the one-entrance setting and at <span class="math inline">t</span> in the sequence settings. Its numerical extension is infinite and cannot be rigid. In the first setting the type <span class="math inline">et</span> already has enough labels for a current real structure, and <span class="math inline">t</span> does in the sequence settings. An infinite number part prevents any necessarily real rigid presentation there. These are local failures of Analytic Necessitism. Ordinary Necessity of Arithmetic holds because completed excursions preserve arithmetic. Without forcing the full actual extensions in each set structure and elementarity also give Necessity of Second-Order Analysis. In the Cohen case the ground and forcing site disagree on CH and on the analytical assertion that every real is constructible, using the real-structure labels verified in the <a href="principal-entrances-with-generic-returns.html">original construction</a>.</p>
+<h2 id="rigid-power-at-the-sites">Rigid Power at the sites</h2>
+<p>Let <span class="math inline">G</span> be rigid at an ordinary or forcing site, with actual extension <span class="math inline">E</span> and returned relation <span class="math inline">B</span> at its unique next root. Write <span class="math inline">\ell</span> for this return in either case. Then <span class="math inline">B_{\mathrm{current}}=\ell[E]</span>. Persistence gives one inclusion. For <span class="math inline">b\notin\ell[E]</span>, take the site tester with full actual extension and root tag the predicate of differing from <span class="math inline">b</span>. Each old member of <span class="math inline">E</span> necessarily satisfies it, since all later arrows starting at the returned root are injective on its old tuples. Weak inextensibility excludes <span class="math inline">b</span> from the returned extension.</p>
+<p>Each rigid <span class="math inline">X\le B</span> at that root admits a rigid site lift below <span class="math inline">G</span>. Give the lift <span class="math inline">Y</span> the return tag <span class="math inline">X</span> and the actual extension <span class="math inline">E\cap\ell^{-1}[X_{\mathrm{current}}]</span>. This extension is internal by the ultrafilter test on representatives, or by the literal return at a forcing site. Its direct image is the entire actual extension of <span class="math inline">X</span>. Persistence of <span class="math inline">Y</span> follows from persistence of <span class="math inline">X</span>. A site tester necessarily accepting every current member of <span class="math inline">Y</span> therefore necessarily accepts every current member of <span class="math inline">X</span> past the return, by taking a preimage of each such member. Weak inextensibility of <span class="math inline">X</span> gives coverage throughout the later cone. Thus <span class="math inline">Y</span> is weakly rigid at the site, its proper images are rigid, and <span class="math inline">Y\le G</span> in both coordinates.</p>
+<p>Consider a tester necessarily accepting every rigid site subrelation of <span class="math inline">G</span>. The lifts just constructed show that after return it necessarily accepts every rigid subrelation of <span class="math inline">B</span>. The root finite-bound theorem already established Rigid Power at the returned root, so the tester there covers the whole power throughout its cone. This proves weak inextensibility of the power at the site. Persistence is automatic, and its proper image is the rigid root power of <span class="math inline">B</span>. It follows that <strong>Rigid Power holds at every stage</strong> even though Tame Rigidity fails at the initial root.</p>
+<p>At that root the predicates of rigidity and weak rigidity themselves both fail weak inextensibility. Any weakly rigid bound with actual extension <span class="math inline">E</span> equals <span class="math inline">K_E</span> by uniqueness of weakly rigid coextensions. Its extension at a chosen ordinary entrance on a scalar argument therefore contains only entrance images of ground scalars. The scalar <span class="math inline">y</span> with current bit true and constant bottom return is outside this image. Its haecceity <span class="math inline">H_y</span> at the site is rigid and cannot be the entrance image of any weakly rigid root relation. A root tester full everywhere except for omitting this one haecceity at the chosen ordinary extension consequently necessarily accepts every existing weakly rigid, and thus every rigid, root relation. The computation repeats at completed excursions by elementarity. At that entrance the tester omits <span class="math inline">H_y</span> itself. This refutes Rigid Rigidity and Weakly Rigid Weak Rigidity locally.</p>
+<h2 id="atoms-at-each-point">Atoms at each point</h2>
+<p>Every root self-atom is a current-only singleton. Indeed, any nonempty extension at the entrance would be instantiated there with both its current part and its nonzero return part, so the transported relation would split at that point. A nonzero forcing coordinate has a generic observing a nonempty extension and gives the same split. Once confined to the current coordinate, a self-atom must be a singleton in that coordinate. Such a singleton is strong. On high entrances its image is return-only and remains an atom because the return factor is the entire algebra at the elementary successor. At the forcing entrance the return factor is the literal old algebra. Each completed excursion preserves the corresponding current-only singleton.</p>
+<p>At a site an inhabited self-atom must be an atom there and hence a current-only singleton, which dies on departure. A self-atom with empty actual extension is a return-only entity whose unique return is self-atomic. This return is a strong root atom by the preceding argument. The site product order then makes the return-only entity itself an atom, and all its future images are atomic or bottom. Hence <strong>every self-atom is strong at every type and every point</strong>. The current-only true scalar is a strong atom at each stage, giving necessary Strong Actuality. A scalar confined to one ordinary entrance is an atom at the root but splits where it is instantiated, refuting even propositional Self-Atomicity and the converse atom-to-self-atom bridge. Without forcing all root algebras are products of powersets, and the ordinary site is the product of a powerset and an atomic root algebra in its ultrapower. This proves necessary Atomicity at all types. The Cohen coordinate instead gives an atomless principal interval at the root. The calculation with the current-only guards in the <a href="principal-entrances-with-generic-returns.html">principal-entrance model</a> still gives necessary truth-implies-two-hat-necessity and failure of two-hat-implies-ND at the root.</p>
+<h2 id="which-countable-joins-survive">Which countable joins survive</h2>
+<p>With one ordinary entrance and no forcing the scalar algebras have exactly four elements at roots and eight at sites. An ultrapower of a finite algebra is that same algebra. Thus Boolean Completeness at <span class="math inline">t</span> holds necessarily, Potential Infinity at <span class="math inline">t</span> fails, and the eight-element Boolean algebra has no principal representation at the four-element root.</p>
+<p>Nevertheless Countable Boolean Completeness at all relational types fails at the ordinary site in every setting. In the first setting let <span class="math inline">p_n</span> be the ground unary relation on individuals supported only on the current root tuple <span class="math inline">n</span>. In the sequence settings take instead the scalar atom supported on ordinary entrance <span class="math inline">n</span>. These are a ground sequence of disjoint atoms. At the ordinary site take the countably indexed family of current-empty relations with the respective constant <span class="math inline">p_n</span> as return. The full actual extensions supply the numerical indexing graph, using counting sort <span class="math inline">e</span> in the first case and <span class="math inline">t</span> in the others.</p>
+<p>An upper bound has low tag <span class="math inline">z=[z_i]_U</span> above each <span class="math inline">j(p_n)</span>, so <span class="math inline">\{i:p_n\le z_i\}\in U</span> for each <span class="math inline">n</span> of the ground. Inside that ground choose <span class="math inline">k(i)\le i</span> maximal with <span class="math inline">p_0,\ldots,p_{k(i)}\le z_i</span>, defaulting to zero when the list is empty. Then <span class="math inline">k(i)</span> tends to infinity modulo <span class="math inline">U</span> and <span class="math inline">p_{k(i)}\le z_i</span> on a member of <span class="math inline">U</span>. The nonzero low atom <span class="math inline">[p_{k(i)}]_U</span> lies below <span class="math inline">z</span> and is disjoint from every <span class="math inline">j(p_n)</span>. Removing it gives a strictly smaller site upper bound. This proves the countable-join failure already for a scalar-valued family of scalars in the sequence settings.</p>
+<p>Necessary Weak Rigid Comprehension also fails. Choose distinct root inputs <span class="math inline">x_n</span>, using individuals in the first setting and scalars in the other two. At the ordinary site the set of <span class="math inline">h_i x_n</span> is an actual extension. Any weakly rigid coextension has at its low successor exactly the set of diagonal images <span class="math inline">j(x_n)</span> of the ground list. Persistence gives one inclusion. For each surplus tuple <span class="math inline">b</span> the site tester with full actual extension and low predicate <span class="math inline">x\ne b</span> proves the reverse inclusion by weak inextensibility: all later arrows on old root inputs are injective, so the tester necessarily covers each <span class="math inline">h_i x_n</span>. The diagonal range cannot be an actual extension of the ultrapower. Applying the preceding unbounded-index construction to a representative sequence of putative extensions yields a member <span class="math inline">[x_{k(i)}]_U</span> distinct from all ground diagonals.</p>
+<h2 id="possibilism-and-the-signatures">Possibilism and the signatures</h2>
+<p>Throughout the sequence settings individuals form a singleton. The uniform finite family of extensional order/field tables bounds the inexact ordinals at every stage, by the same finite rigid-family limit argument as in the <a href="principal-entrances-with-generic-returns.html">principal-entrance construction</a>. Any infinite carrier has internally a countable power-closed subset above this finite benchmark, by full actual extensions, so revised-small Boolean algebras are finite. At roots, ordinary entrance atoms supply every finite Boolean principal interval. At ordinary sites use the constant-germ copies of any ground finite collection of these atoms. The interval they generate has exactly the ground finite powerset: every internal <span class="math inline">U</span>-class taking values among the subsets of a ground finite list has a constant representative modulo <span class="math inline">U</span>. At a forcing site the checked ground return factor likewise preserves finite powersets. The required finite isomorphism graphs belong to the actual extensions. Revised Mathematical Possibilism consequently holds at every stage in both sequence settings. The root sequence cases satisfy necessary propositional infinity, have singleton individuals throughout, and admit the independently movable named ordinary address used in the <a href="principal-entrances-with-generic-returns.html">principal-entrance model</a>.</p>
+<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.</p>
+<h2 id="paper-references">Paper references</h2>
+<ul>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — Appendices D and E, action models and intensional extensionality.</li>
+</ul>
+</body></html>

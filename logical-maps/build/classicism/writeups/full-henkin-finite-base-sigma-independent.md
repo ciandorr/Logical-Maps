@@ -7,7 +7,7 @@
 - **Extensionality.** At each relational type, coextensive relations are identical; include the nullary propositional case.
 - **Functional Choice.** Every serial binary relation admits a selecting operation. Its output type is relational, as required by the type system.
 - **Independence (signature Σ).** No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.
-- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property with necessarily distinct instances. One sentence for each type $\sigma$.
+- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
 - **Necessity of Arithmetic.** Every arithmetical sentence is either necessarily true or necessarily false, given that possibly zero is not a successor and successor is injective on numbers, where the numbers are the finite cardinalities of properties of a type $\sigma$. One sentence for each type $\sigma$ and each arithmetical sentence at $\sigma$.
 - **Necessity of Second-Order Analysis.** Every second-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type $\sigma$ and each second-order analytical sentence.
 - **Transversal Choice.** Every equivalence relation, at any type including e, has a transversal, that is, a property with exactly one instance in each of its cells.
@@ -15,7 +15,7 @@
 
 ## Definition
 
-The individual domain $D_e$ is finite with at least two members (with independent constants, at least twice as many as Σ has relational constants, plus one for each individual constant), $D_t=\{0,1\}$, and every relational type holds all functions between its domains. There is one world, so $\Box p$ is $p=\top$, and identity is genuine identity: a full Henkin interpretation (Classicism, Definition 3.6), a model of C by Proposition 3.7.
+The individual domain $D_e$ is finite with at least two members (with independent constants, at least twice as many as Σ has relational constants, plus one for each individual constant), $D_t=\{0,1\}$, and every relational type holds all functions between its domains. There is one world, so $\Box p$ is $p=\top$, and identity is genuine identity: a full Henkin interpretation (Classicism, Definition 3.6), a model of C by Proposition 3.7. As an [[action-model|action model]], it is the full one on the category with one object and one arrow.
 
 Metatheory, fixed for this record: ZFC.
 
@@ -95,4 +95,4 @@ With independent constants (the generated variant), it witnesses the consistency
 
 ## Paper references
 
-- **Proof: Classicism.** Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft's numbering. — §3.2, Definition 3.6 and Proposition 3.7, pp. 47–48
+- **Origin: Classicism.** Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft's numbering. — §3.2, Definition 3.6 and Proposition 3.7, pp. 47–48

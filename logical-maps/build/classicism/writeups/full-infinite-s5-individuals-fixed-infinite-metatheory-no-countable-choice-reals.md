@@ -7,7 +7,7 @@
 - **No Pure Contingency.** Each closed sentence of the pure language, if true, is necessary. This is a sentence schema, not a quantifier over propositions.
 - **Analytic Necessitism.** If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type $\sigma$.
 - **Second-Order Analytic Necessitism.** If there could be a real number structure, there is a rigid one, necessarily a real number structure, together with represented powers of every arity up to $n$: rigid properties of rigid relations among the structure's numbers and reals that necessarily represent every relation on them. One sentence for each type $\sigma$ and each $n\ge1$.
-- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property with necessarily distinct instances. One sentence for each type $\sigma$.
+- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
 - **Gallin Extensional Comprehension.** Every relation is coextensive with one that is persistent and has a persistent pointwise negation. This is the source’s comparison with Gallin’s different rigidity convention.
 - **□Atomicity.** Necessarily, every non-bottom entity of each relational type has an atom below it.
 - **□BF.** Necessarily, the Barcan Formula holds at every type. The predicate formulation closes the formula schema using lambda abstraction.
@@ -30,6 +30,7 @@
 - **□Strong Actuality.** Necessarily, there is a true strong atom: a true proposition that necessarily entails every proposition or its negation.
 - **¬ Intensional Choice.** If a property is necessarily instantiated, then some property entailing it is necessarily uniquely instantiated.
 - **¬ Relational Choice.** Every serial binary relation has a functional subrelation.
+- **¬ Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
 - **¬ Truths are ND-necessary.** Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.
 - **¬ Fregean Axiom.** Materially equivalent propositions are identical.
 - **¬ Witnessed Possibility.** For pure-formulas P with free variables among a finite tuple x, and distinct matching nonlogical constants c, a witness to P entails that P at those constants is possible.
@@ -39,7 +40,7 @@
 
 ## Definition
 
-The category whose objects are the members of an infinite set $W$, with exactly one arrow from each object to each object, evaluated at any object. The arrows out of an object correspond to the members of $W$, so this is the full S5 model with world set $W$ and a constant domain of individuals.
+The category whose objects are the members of an infinite set $W$, with exactly one arrow from each object to each object, evaluated at any object. The arrows out of an object correspond to the members of $W$, so this is the full S5 model with world set $W$ and a constant domain of individuals. The model is the full [[action-model|action model]] on this category: every intension of every relational type is present at every object.
 
 Individuals, fixed for this record: at every object the individuals are the members of an infinite set $D$, the same at every object, and every arrow acts on them as the identity.
 
@@ -90,6 +91,12 @@ Given $X$ with extension $E$ at the evaluation object, let $Y$ hold at an arrow 
 Let $(A_n)$ be the family with no choice function. For a set $C$ of natural numbers let $p_C:=\{h_m : m\in C\}$, a proposition at the evaluation object since the model is full; along $h_n$ it becomes $h_n\cdot p_C$, from which $C$ is recovered as $\{m : h_m\circ r_n\in h_n\cdot p_C\}$, since $h_m\circ r_n\circ h_n=h_m$. Intensional Choice at type $t$: let $F$ hold at $h_n$ of the propositions $h_n\cdot p_C$ with $C\in A_n$, and at every other arrow of every proposition. It is in the domain, the model being full, and necessarily instantiated. A $G\le F$ necessarily uniquely instantiated holds at $h_n$ of a single $h_n\cdot p_{C_n}$ with $C_n\in A_n$, and $n\mapsto C_n$ would be a choice function. Relational Choice at types $t$ and $t$: let $U$ relate $p_{\{n\}}$ to each $p_C$ with $C\in A_n$, and every other proposition to every proposition. It is serial, and a functional subrelation would relate each $p_{\{n\}}$ to a single $p_{C_n}$ with $C_n\in A_n$, again a choice function. Both principles therefore fail. (The analysis of 3 October 2026: Intensional Choice is choice over worlds, Relational Choice over the elements of a domain.)
 
 *General argument `arguments/countable-choice-reals-full`. It requires that The model is full: at each object, the domain of each relational type contains every intension of that type. Here: Every intension of every relational type is present at every object (Classicism, §3.5, p. 59). It requires that There are pairwise distinct arrows $h_n$ out of the evaluation object, one for each natural number $n$, each with a retraction $r_n$, all given by the construction without choice. Here: $h_n$ is the arrow to world $n$, and $r_n$ the arrow back, once $W$ contains the natural numbers: by choice, or because $W$ is $\mathbb N$ in the variant without countable choice. With socks $W$ is their union, and no such arrows need be given. It requires that The construction is carried out in ZF together with a countable family $(A_n)_{n\in\omega}$ of nonempty sets of sets of natural numbers that has no choice function ($\neg\mathrm{AC}_\omega(\mathbb R)$). Here: This is the hypothesis. By Claude Opus 5.5 (Anthropic), at Cian Dorr's direction, 2026-10-08.*
+
+### Fails Mathematical Possibilism.
+
+The closed finite order thresholds give a definable injection from the naturals into the inexact ordinal benchmark H. For each n an order on n individuals distinguishes consecutive thresholds, without choosing such orders simultaneously. Full actual extensions on these thresholds code all subsets of the naturals. Present the complete atomless regular-open algebra B of Cantor space using its canonical injection into those codes. If H were strictly smaller than a power-closed subset Y of B, its witnessing injection H to Y would give a specific countably infinite image A in Y, strictly smaller than Y since A embeds in H. A represented power of A in C strictly smaller than Y has one unique code for each subset of A. But Y embeds in B, hence in the powerset of the naturals and thus in the powerset of A. Composition gives an injection Y to C, a contradiction in ZF. This makes B revised-small. Each propositional interval in a full action model is a power set, atomic or trivial, and cannot represent B.
+
+*Write-up: [choiceless-ordinal-obstruction-to-mathematical-possibilism](choiceless-ordinal-obstruction-to-mathematical-possibilism.html). General argument `arguments/forcing-possibilism-continuum-arrows`. It requires that The model is a full action model: an action model (Classicism, Appendix D) that is full at every object. Here: An action model, full at every object (Classicism, §3.5, p. 59; Appendix D). It requires that There are infinitely many individuals at every object reachable from the evaluation point. Here: $D$ is infinite and the individuals at every object. By OpenAI Codex (GPT-6), prompted by Andrew Bacon. Choice-free strengthening by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026., 2026-11-16.*
 
 ### Holds □Atomicity.
 
@@ -206,7 +213,8 @@ Let $V$ be the evaluation object or the target of an arrow out of it, and $w:=\{
 
 ## Notes
 
-In the choice metatheory the revised Mathematical Possibilism holds on the singleton variant, for any infinite set of worlds, and fails on the fixed-infinite-individual variant, including countably many worlds and individuals. See the general full-action arguments. The former socks argument used the cardinality of the propositions. Its conclusion about the revised principle in the choiceless variant is open here.
+In the choice metatheory the revised Mathematical Possibilism holds on the singleton variant, for any infinite set of worlds, and fails on the fixed-infinite-individual variant, including countably many worlds and individuals. See the general full-action arguments. With infinitely many fixed individuals the ordinal-threshold argument refutes the revised principle in ZF as well, including the choiceless variants. The singleton-individual socks setting remains open on that argument.
+With one individual and countably many worlds, the Sageev setting satisfies Mathematical Possibilism and the Cohen basic setting refutes it. Both satisfy the hypothesis of the separate ZF + ¬AC_ω(ℝ) setting.
 
 ## Sources
 

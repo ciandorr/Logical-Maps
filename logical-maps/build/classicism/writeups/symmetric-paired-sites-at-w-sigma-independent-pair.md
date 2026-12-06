@@ -1,0 +1,68 @@
+# Symmetric paired sites evaluated at W [Σ independent pair]
+
+<p class='cert'>Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; checked by Two other OpenAI Codex (GPT-6) researchers independently checked the two recovery maps, target symmetry, and the 5-necessity argument on 27 November 2026..</p>
+
+## Package
+
+- **□Truths are 5-necessary.** Necessarily, every truth is 5-necessary: necessary under every S5 operator. In C this is the identity $\Box_5=\lambda p\, .\,p$.
+- **Two-hat necessities are ND-necessary.** Whatever is two-hat necessary is ND-necessary: the distinctness-preserving modality agrees with its hat.
+- **Axiom of Infinity (type e).** There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
+- **Independence (signature Σ).** No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.
+- **¬ Truths are two-hat necessary.** Every truth is two-hat necessary.
+- **¬ Truths are ND-necessary.** Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.
+- **¬ 5-necessities are two-hat necessary.** Whatever is 5-necessary is two-hat necessary.
+- **¬ Modal Freedom (signature Σ).** For pure formulas P and Q with free variables among the disjoint tuples x and y, and distinct constants c and d of matching types, if P is possible at c and Q is possible at d then P and Q are jointly possible there.
+- **¬ No Contingency (signature Σ).** Each closed sentence of the language of the fixed signature Sigma, if true, is necessary. A sentence schema, standing to No Pure Contingency as Possibility Maximalism (signature Σ) stands to Possibility Maximalism (pure).
+
+## Definition
+
+A symmetric ideally-full model in the sense of Dorr's draft (Definitions 15–18): each object $V$ carries a group $G_V$ of arrows $V\to V$, its [[symmetry-constraint|symmetries]], the arrows act on a base of points (usually the individuals), and the pinning sets at each object are its finite sets of base points. The relational domains hold exactly the symmetric intensions [[pinning|pinned down]] by a finite set.
+
+W has countably many two-element blocks; V adds one singleton. Between either pair of objects the arrows are all block-respecting functions. A relational entity is a finitely source-pinned tuple-extension profile equivariant under the target group of all block permutations. Evaluate at the identity of W. The model is that of [[symmetric-paired-sites-at-v]], evaluated at the other object.
+
+Individuals, fixed for this record: the individuals at each object are the base the construction describes, and the arrows act on them as on the base.
+
+Interpretation of Σ, fixed for this record: Σ is two propositional constants $c, d$ denoting the propositions $p, q$ given for this record under the condition independent-pair.
+
+*A member of the group Symmetric ideally-full models, which supplies this definition with the record's settings, and the arguments marked as shared.*
+
+## Arguments
+
+### Holds □Truths are 5-necessary.
+
+At W the proposition P of ending at W is 5-necessary by the Barcan theorem for 5-necessity and the predicate of having a pin omitting V's singleton. For every W truth p, an injectivity guard on its saturated pin gives ND-necessity of P implying p. Normality gives 5-necessity of p. At V every truth is already two-hat necessary.
+
+*Write-up: [symmetric-paired-sites-and-truth-necessity](symmetric-paired-sites-and-truth-necessity.html). Address: `symmetric-paired-sites-at-w-sigma-independent-pair#all-truths-five`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
+
+### Holds Two-hat necessities are ND-necessary. Fails Truths are two-hat necessary, Truths are ND-necessary, 5-necessities are two-hat necessary.
+
+For each true guard on a saturated pin N, the true endomorphism test of injectivity on N ensures that any arrow seeing the new guard can return so as to recover N and keep any specified target truth possible. Hence two-hat necessity implies ND-necessity. The proposition saying that the target is W is true and 5-necessary. It fails two-hat necessity at the inclusion into V, where every original true guard is ND-possible.
+
+*Write-up: [symmetric-paired-sites-and-truth-necessity](symmetric-paired-sites-and-truth-necessity.html). Address: `symmetric-paired-sites-at-w-sigma-independent-pair#equality-at-w`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
+
+### Holds Axiom of Infinity (type e).
+
+There are infinitely many individuals, and identity at the identity arrow is literal, so no numeral counts them. The set of numerals at type $e$ is fixed by every arrow, hence symmetric and pinned down by the empty set, so finite cardinality is standard and no finite cardinality holds of the universal property.
+
+*From the group *Symmetric ideally-full models*, shared argument `symmetric-ideally-full#axiom-of-infinity-e`. It requires that There are infinitely many individuals at the evaluation world. Here: The base is infinite. By Claude Fable 5.1 (Anthropic), at Cian Dorr's direction, 2026-09-20.*
+
+*Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* The type-$e$ half of the members' argument, stated once; "the individuals are the natural numbers" became "there are infinitely many individuals", which also covers the qualitative links model. The type-$t$ half is axiom-of-infinity-t.
+
+### Holds Independence (signature Σ). Fails Modal Freedom (signature Σ), No Contingency (signature Σ).
+
+Let $c,d$ denote $p,q$. A closed pure term denotes, relative to an arrow $h$, an entity depending only on $h$'s target (Classicism, §3.5, p. 58), and its denotation relative to $h$ is the transport along $h$ of its denotation at the evaluation point. So for a closed pure term $A$ and arrows $k,k'$ out of the evaluation object with a common target, $k\cdot A=k'\cdot A$; and transport commutes with application, $k\cdot(A\,x)=(k\cdot A)(k\cdot x)$. Hence two such arrows that agree on $x$ agree on $A$ and on $A\,x$. By (2), $k\cdot q\ne k'\cdot q$ while $k$ and $k'$ agree on $p$, so $q\ne A$ and $q\ne A\,p$ for every closed pure $A$; by (3), likewise $p\ne A$ and $p\ne A\,q$. With $\Sigma=\{c,d\}$ these are all the instances of Independence (signature Σ) ($n\le1$, the constants being distinct), so it holds. Modal Freedom (signature Σ) fails at $P(x):=x$, $Q(y):=y$: $\Diamond c$ and $\Diamond d$ hold since $p$ and $q$ are nonempty, and $\Diamond(c\land d)$ fails since $p\cap q=\varnothing$. No Contingency (signature Σ) fails: if $p$ is true, $c$ is true and not necessary, since $q$ is nonempty and disjoint from $p$; if $p$ is false, $\neg c$ is true and not necessary, since $p$ is nonempty.
+
+*General argument `arguments/independent-pair`. It requires that There are propositions $p,q$ in the domain at the evaluation object such that (1) each is possible (nonempty) and they are jointly impossible ($p\cap q=\varnothing$ as sets of arrows); (2) some arrows $k,k'$ out of the evaluation object with a common target have $k\cdot p=k'\cdot p$ but $k\cdot q\ne k'\cdot q$; and (3) some arrows $l,l'$ out of the evaluation object with a common target have $l\cdot q=l'\cdot q$ but $l\cdot p\ne l'\cdot p$. Here $k\cdot p$ is transport, the proposition $\{j:j\circ k\in p\}$ at the target. Here: For the points $a,b$ of one block and $c,d$ of another: $p:=\{h:ha=hb=hc\ne hd\}$ and $q:=\{h:ha=hc=hd\ne hb\}$, among the arrows out of the evaluation object, are symmetric (a symmetry is injective), pinned down by $\{a,b,c,d\}$, and disjoint. With $k:=l:=1$, $k':=\sigma$ exchanging $a,b$ and $l':=\tau$ exchanging $c,d$: $j\circ\sigma\in p$ iff $j\in p$, so $\sigma\cdot p=p$, while $h\circ\sigma\notin q$ for $h\in q$, so $\sigma\cdot q\ne q$; likewise $\tau\cdot q=q$ and $\tau\cdot p\ne p$. $\sigma,\tau$ are block-respecting, so arrows, and either pattern is block-respecting (one block collapsed onto a point of the image block of the other). It requires that Σ consists of exactly two propositional constants $c,d$ (type $t$), denoting propositions $p,q$ that meet the conditions of independent-pair. Here: This is the interpretation. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-02.*
+
+
+## Sources
+
+- **Dorr, 29 Oct 2026** — Cian Dorr's two-object block-map model and the modal tests on paired sites, 29 October 2026.
+- **Codex via Kodsi, 27 Nov 2026** — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, single-coordinate target symmetry and modal comparison, 27 November 2026.
+
+<p class='cert'>Record: <code>topics/classicism/models/symmetric-paired-sites-at-w.yaml</code></p>
+
+## Paper references
+
+- **Background: The Bounds of Possibility.** Dorr, Cian, John Hawthorne, and Juhani Yli-Vakkuri (2021). The Bounds of Possibility. Oxford University Press. Appendix D, Narrower Modalities in Higher-Order S4, pp. 400–409; locators follow the OUP corrected proof dated 9 May 2024. Its background logic HS4 (a primitive S4 operator over higher-order logic) is read into C by interpreting the primitive box as $\lambda p\, .\,p=\top$, under which every theorem of HS4 is a theorem of C. — Appendix D, Propositions D17 and D21 and the Barcan theorem for 5-necessity
+- **Background: Boolean Completeness does not imply Rigid Comprehension.** Dorr, Cian. Boolean Completeness does not imply Rigid Comprehension. Unpublished draft in progress, 30 July 2026, 27 pages. All page, proposition and lemma locators for this source refer to that draft. Parts of the draft were drafted with AI assistance; its mathematical claims are attributed to the author. — Definitions 15–18 and Lemma 21

@@ -1,0 +1,355 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Necessary Potential Infinity without Possible Infinity at propositional type</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Necessary Potential Infinity without Possible Infinity at propositional type</h1></header><p>At every stage the propositions have a Frege-finite cardinality. Nevertheless every number at every stage counts a property of propositions at the next stage. This settles the necessary form of the question left by the <a href="absorbing-entrance-hyperfinite-group.html">four-proposition entrance</a>. It uses a different construction because a sink hyperfinite group fails Potential Infinity at its own point.</p>
+<h2 id="stages-and-types">Stages and types</h2>
+<p>Work in ZFC. Let <span class="math inline">K</span> be the positive integers and <span class="math inline">U</span> a nonprincipal ultrafilter on <span class="math inline">K</span>. Start with the set structure <span class="math inline">M_{-1}=(V_{\omega+\omega},\in,U)</span>. All sets used in each fixed type and formula construction below have rank bounded by <span class="math inline">\omega+d</span> for some standard finite <span class="math inline">d</span>. The required powersets, indexed products, quotient sets and separation instances therefore exist in this structure.</p>
+<p>Choose successive elementary extensions <span class="math inline">M_{-1}\preccurlyeq M_0\preccurlyeq M_1\preccurlyeq\cdots</span>. In <span class="math inline">M_i</span> choose <span class="math inline">k_i</span> realizing <span class="math inline">k_i\in A</span> for every <span class="math inline">A\in U</span> in <span class="math inline">M_{i-1}</span>. The elementary diagram gives such an extension by compactness, since every finite intersection in <span class="math inline">U</span> is nonempty. The extensions may be externally ill-founded. Statements about their sets, elements, finiteness and ultrafilters always use their own membership relation. Each <span class="math inline">k_j</span> for <span class="math inline">j&gt;i</span> belongs to every <span class="math inline">U</span>-large set from <span class="math inline">M_i</span>. In particular it exceeds every integer of <span class="math inline">M_i</span>. The objects of the action category are the stages <span class="math inline">i\ge0</span>. Its loops at <span class="math inline">i</span> are the cyclic group <span class="math inline">G_{k_i}</span> on <span class="math inline">k_i</span> elements as computed in <span class="math inline">M_i</span>. There is one arrow <span class="math inline">i\to j</span> for each <span class="math inline">i&lt;j</span>, with the unique possible composites involving these arrows.</p>
+<p>The following set definitions are uniform in <span class="math inline">k\in K</span> and are made inside each <span class="math inline">M_i</span>. Put <span class="math inline">D_e(k)=\{*\}</span>. For a relational type <span class="math inline">\tau=\sigma_1\cdots\sigma_m t</span> let <span class="math display">R_\tau(k)=\mathcal P\!\left(\prod_{a=1}^m D_{\sigma_a}(k)\right),
+ \qquad
+ D_\tau(k)=R_\tau(k)^{G_k}\times
+              \left(\prod_{y\in K}R_\tau(y)\big/U\right).</span> The empty product has one member, so a nullary extension is a bit. This is a recursion on type. The actual domain at <span class="math inline">i</span> consists of the internal members of <span class="math inline">D_\tau(k_i)</span>. Write a relation as <span class="math inline">(A,[f])</span>, with extensions at the loops <span class="math inline">A(g)</span> and a germ represented by <span class="math inline">f</span>. At the current point application reads <span class="math inline">A(1)</span>. A loop <span class="math inline">g</span> sends the first table to <span class="math inline">v\mapsto A(vg)</span> and keeps the germ. The arrow to <span class="math inline">j&gt;i</span> sends it to the constant loop table with extension <span class="math inline">f(k_j)</span> and the germ of the same function interpreted in <span class="math inline">M_j</span>. Both are independent of the representative, since <span class="math inline">k_j</span> belongs to every earlier <span class="math inline">U</span>-large set. Later transport discards the current table and keeps the germ again. Thus absorption and all composition laws hold. Individuals have their unique transports.</p>
+<p>Unequal extensions at the loops differ on a tuple at their stage. Unequal germs differ on a <span class="math inline">U</span>-large set of indices. At <span class="math inline">k_{i+1}</span> their extensions therefore differ on an actual target tuple, including at nullary types. Induction on type now identifies each record faithfully with its extensions on all outgoing arrows.</p>
+<h2 id="term-closure">Term closure</h2>
+<p>We give the uniform evaluation argument since merely attaching unrestricted new higher types at later stages would not justify quantification. For a chosen representative of a parameter <span class="math inline">a=(A,[f])</span> put <span class="math display">a[y]=(\text{constant loop table with extension }f(y),[f])\in D_\tau(y).</span> Write <span class="math inline">*[y]=*</span> for individuals. Two choices for any finite list of parameters agree for <span class="math inline">U</span>-almost every <span class="math inline">y</span>. The specialization at a fresh future stage is independent of all choices. The germ of <span class="math inline">a[y]</span> is the original one, so its subsequent specialization uses that same germ.</p>
+<p>Use fully applied atomic formulas and expand relational terms at their remaining arguments. Induct on syntax to define evaluation by set-theoretic formulas uniform in <span class="math inline">k</span> and the parameters. For a relation abstracted from a matrix, its extension at the loop at <span class="math inline">g</span> consists of the target tuples satisfying the matrix at <span class="math inline">k</span> with the parameters transported by <span class="math inline">g</span>. Its second coordinate is the germ of the function sending <span class="math inline">y</span> to the extension of that matrix evaluated at <span class="math inline">y</span> with parameters <span class="math inline">a[y]</span> and every tuple in the corresponding domains at <span class="math inline">y</span>. A finite change of representatives in this definition leaves the extensions equal on a <span class="math inline">U</span>-large set. Equivalently one can quantify over representatives and take the unique resulting germ. Fully applied predicates read their actual extensions, identity compares the records of the arguments, and the current quantifier ranges over the entire internal <span class="math inline">D_\sigma(k)</span>. The Boolean clauses are the usual ones. Ordinary necessity can be read as identity to top. Equivalently it tests every current loop and requires the future truth set to belong to <span class="math inline">U</span>.</p>
+<p>These clauses commute with transport. On a loop this is composition of the loop shifts, with the germ unchanged. At a strict arrow to <span class="math inline">j</span>, elementarity interprets the same set-defined extension function on all the target tuples at <span class="math inline">k_j</span>, including new tuples. When the transported abstract is recomputed there, its actual extensions at the loops are constant because every loop fixes each transported parameter. The recomputed future extension function uses the same parameter germs as the old one, so its germ is exactly the transported one. This proves the induction step for abstraction. The same computation gives residual extensions in a partially applied relational expression. Together with the faithful extension representation this gives the action-model closure and extensionality required by C. Give individual names the unique individual and relational names top at all stages.</p>
+<h2 id="exact-number-codes">Exact number codes</h2>
+<p>The germ of a function to the two bits is a single bit. Thus the scalar algebra at stage <span class="math inline">i</span> is internally <span class="math inline">\mathcal P(G_{k_i})\times\mathbf 2</span>, of finite size <span class="math inline">L(k_i)=2^{k_i+1}</span>. To determine the native natural numbers without an assumption about external standardness, define for every internal natural <span class="math inline">n</span> <span class="math display">r_n(y)=\{X\in D_{tt}(y): |X(1)|=n\}.</span> Here <span class="math inline">X(1)</span> denotes the actual extension of the first table. At type <span class="math inline">(tt)t</span> let <span class="math inline">C_n(k)</span> have <span class="math inline">r_n(k)</span> on every loop and the germ of <span class="math inline">y\mapsto r_n(y)</span>. This particular representative specializes at every <span class="math inline">y</span> to <span class="math inline">C_n(y)</span> itself. The actual extension of native zero tests for zero instances, and its future extensions make the same test, so <span class="math inline">\mathbf0=C_0</span>. If the input is <span class="math inline">C_n</span>, the successor matrix removes one member of an internal set and asks whether the remainder has size <span class="math inline">n</span>. At each loop its current result is exactly <span class="math inline">r_{n+1}(k)</span>, and the same calculation for the displayed representative gives <span class="math inline">r_{n+1}(y)</span> in the future extension function. Hence <span class="math inline">S C_n=C_{n+1}</span> as whole entities, for every internal <span class="math inline">n</span>. This calculation uses the internal finite-set theorem and applies without restriction to nonstandard <span class="math inline">n</span>.</p>
+<p>The internal set of the <span class="math inline">C_n(k)</span> is an available current predicate, using its set as the actual extension and empty germ. It contains zero and is closed under successor. Conversely every admitted inductive predicate has an internal actual extension, which contains all <span class="math inline">C_n(k)</span> by ordinary induction <em>inside the stage structure</em>. Thus the native <span class="math inline">\mathbb N_t</span> consists exactly of these numbers. They are distinct because, for given internal <span class="math inline">n\ne m</span>, the extensions <span class="math inline">r_n(y)</span> and <span class="math inline">r_m(y)</span> differ on the cofinite tail where <span class="math inline">L(y)\ge\max(n,m)</span>. Transport to stage <span class="math inline">j</span> takes <span class="math inline">C_n(k_i)</span> to <span class="math inline">C_n(k_j)</span> with <span class="math inline">n</span> interpreted by the elementary inclusion, as follows directly from the same uniform definition.</p>
+<p>In <span class="math inline">M_i</span> the number <span class="math inline">C_{L(k_i)}(k_i)</span> counts the universal property of propositions. The Axiom of Infinity at <span class="math inline">t</span> therefore fails at every stage and its possibility fails. Given any <span class="math inline">C_n(k_i)</span>, the next <span class="math inline">k_{i+1}</span> exceeds <span class="math inline">n</span>. There an internal subset of <span class="math inline">D_t(k_{i+1})</span> of size <span class="math inline">n</span> exists and can be used as the actual extension of a property. It is counted by the transported <span class="math inline">C_n</span>. This proves Potential Infinity at every stage, hence its ordinary necessity at the designated one.</p>
+<h2 id="further-verdicts">Further verdicts</h2>
+<p>No signature sentence is contingent. The uniform evaluation of a fixed closed sentence with the designated names defines a subset of the positive integers in <span class="math inline">M_{-1}</span>. Every <span class="math inline">k_i</span> belongs to that subset if it lies in <span class="math inline">U</span>, and to its complement otherwise. All loops preserve the interpretations of the names.</p>
+<p>At each stage Boolean Completeness holds at <span class="math inline">t</span>. Every admitted family has an internal actual extension, whose join exists in the internally finite scalar algebra. At every relational type the full loop-table factor is atomic. A nonzero germ has nonempty extensions on a <span class="math inline">U</span>-large set. Choose one tuple in each of these extensions there, using internal Choice, and use the resulting singleton-extension germ with empty loop table. Any subgerm is either zero or this whole germ by the ultrafilter law. A singleton tuple at one loop, with empty germ, serves when an extension at the loop is occupied. These arguments prove necessary Atomicity at all relational types.</p>
+<p>The singleton identity-loop proposition with zero germ is true and entails every current truth. Its transports are loop singletons or bottom, so Strong Actuality holds necessarily. In contrast the atom having empty loop table and germ one becomes top at every later stage, where it is true and has a proper nonzero part. Thus even at <span class="math inline">t</span> an atom can fail to be a self-atom.</p>
+<h2 id="paper-references">Paper references</h2>
+<ul>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — Appendix D, Definitions D.1–D.3 and Proposition D.4, pp. 73–74</li>
+<li><strong>Background: <a href="https://doi.org/10.1007/s10992-024-09760-9">Arithmetic is Necessary</a>.</strong> Goodsell, Zachary (2024). Arithmetic is Necessary. Journal of Philosophical Logic 53(4), pp. 1145–1159. DOI 10.1007/s10992-024-09760-9. Imported from the draft dated 5 June 2024, 28 pages. Derives the necessity of arithmetic in the logic HKC (H plus K plus Countable Boolean Completeness) and shows that Boolean Completeness is inconsistent with the maximalization of any recursively enumerable extension of HK consistent with I, answering the question of Classicism, §2.6. Locators still refer to the draft’s pages and numbering, pending a check against the published version. — §4, Definitions 3–5 and 8</li>
+</ul>
+</body></html>

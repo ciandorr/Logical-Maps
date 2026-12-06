@@ -46,6 +46,8 @@ The rest of the module is the Background's four lemmas on them:
   gives the Axiom back (`axiomOfInfinity_of_potentialInfinity_bf`, by `finite_count_bound`);
 * `at-least-numbers`: `I*_σ ↔ LowerPeano σ` (`lowerPeano_of_iStar`, `iStar_of_lowerPeano`),
   through `n ↦ n^≥` (`AtLeast`), which commutes with successor and is injective on numbers.
+* Goodsell's Lemma 4 (30 November 2026): given `□I*_σ`, distinct numbers are necessarily
+  distinct (`finiteCardinality_nd`, with `zero_ne_suc_box` and `suc_inj_box`).
 
 * `potential-infinity-and-possible-infinity` (25 November 2026): where the numbers counted at
   `t` are weakly inextensible, Potential Infinity at `t` gives Possible Infinity at `t`
@@ -577,6 +579,49 @@ theorem count_eq (n s : (σ → Prop) → Prop) (hn : FiniteCardinality n)
       (Eq.mp (congrArg (fun q : Prop => ◇ (n (λ _ ↦ True) ∧ q)) e)
         (dia_mono _ _ (nec% (fun (h : n (λ _ ↦ True)) =>
           (⟨h, h⟩ : n (λ _ ↦ True) ∧ n (λ _ ↦ True)))) hd)))
+
+/-! ### Necessary distinctness of numbers, from `□I*`
+
+Goodsell's Lemma 4 (30 November 2026, moved from `Results/Records/Arithmetic.lean`): given
+`□I*_σ`, distinct numbers are necessarily distinct. It makes the distinctness conjunct of
+Barton and Goodsell's form of Arithmetic Necessitism redundant (`Principles/Arithmetic.lean`). -/
+
+/-- `□(𝟎 ≠ Suc k)` for a number `k`, from `□I*`. -/
+theorem zero_ne_suc_box (hI : □ (IStar σ)) (k : (σ → Prop) → Prop) (hk : FiniteCardinality k) :
+    □ (ZeroCard σ ≠ SucCard k) :=
+  modal_K _ _ (modal_K _ _
+    (nec% (fun (h : IStar σ) (hk : FiniteCardinality k) => (h k k hk hk).1)) hI)
+    (finiteCardinality_box k hk)
+
+/-- `□(Suc m = Suc k → m = k)` for numbers `m`, `k`, from `□I*`. -/
+theorem suc_inj_box (hI : □ (IStar σ)) (m k : (σ → Prop) → Prop)
+    (hm : FiniteCardinality m) (hk : FiniteCardinality k) :
+    □ (SucCard m = SucCard k → m = k) :=
+  modal_K _ _ (modal_K _ _ (modal_K _ _
+    (nec% (fun (h : IStar σ) (hm : FiniteCardinality m) (hk : FiniteCardinality k) =>
+      (h m k hm hk).2)) hI) (finiteCardinality_box m hm)) (finiteCardinality_box k hk)
+
+/-- **Distinct numbers are necessarily distinct**, given `□I*`: by induction on `m`, and on
+whether `n` is zero or a successor. Zero differs necessarily from every successor; and if
+`Suc m ≠ Suc k` then `m ≠ k`, so `□ m ≠ k`, and necessarily successor is injective. -/
+theorem finiteCardinality_nd (hI : □ (IStar σ)) (m : (σ → Prop) → Prop)
+    (hm : FiniteCardinality m) :
+    ∀ n : (σ → Prop) → Prop, FiniteCardinality n → m ≠ n → □ (m ≠ n) :=
+  (hm (fun Z => FiniteCardinality Z ∧
+      ∀ n : (σ → Prop) → Prop, FiniteCardinality n → Z ≠ n → □ (Z ≠ n))
+    ⟨⟨finiteCardinality_zero, fun n hn hne =>
+        (finiteCardinality_zero_or_suc n hn).elim (fun e => absurd e.symm hne)
+          fun hk => hk.elim fun k hk => hk.2 ▸ zero_ne_suc_box hI k hk.1⟩,
+     fun Y hY => ⟨finiteCardinality_suc Y hY.1, fun n hn hne =>
+        (finiteCardinality_zero_or_suc n hn).elim
+          (fun e => e ▸ modal_K _ _
+            (nec% (fun (h : ZeroCard σ ≠ SucCard Y) (e : SucCard Y = ZeroCard σ) => h e.symm))
+            (zero_ne_suc_box hI Y hY.1))
+          fun hk => hk.elim fun k hk => hk.2 ▸ modal_K _ _ (modal_K _ _
+            (nec% (fun (h : Y ≠ k) (hs : SucCard Y = SucCard k → Y = k)
+              (e : SucCard Y = SucCard k) => h (hs e)))
+            (hY.2 k hk.1 fun e => hne (hk.2 ▸ congrArg SucCard e)))
+            (suc_inj_box hI Y k hY.1 hk.1)⟩⟩).2
 
 end lemmas
 

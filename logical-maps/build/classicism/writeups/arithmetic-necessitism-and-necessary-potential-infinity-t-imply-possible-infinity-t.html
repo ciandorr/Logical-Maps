@@ -20,6 +20,8 @@
   --open: #e2e5d9;
   --open-ink: #65705f;
   --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
   --node-fill: #f8f7f0;
   --node-stroke: #98a68b;
   --junction: #52634b;
@@ -59,6 +61,8 @@
   --open: #243327;
   --open-ink: #a2b398;
   --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
   --node-fill: #19261c;
   --node-stroke: #627957;
   --junction: #b3c1a7;
@@ -327,7 +331,7 @@ Result — Source: Misc., Lean <code>Classicism.Map.arithmetic_necessitism_and_n
 </p>
 <h2 id="premises">Premises</h2>
 <ul>
-<li><strong>Arithmetic Necessitism.</strong> Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at <span class="math inline">\sigma</span> form a rigid property with necessarily distinct instances. One sentence for each type <span class="math inline">\sigma</span>.</li>
+<li><strong>Arithmetic Necessitism.</strong> Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at <span class="math inline">\sigma</span> form a rigid property. One sentence for each type <span class="math inline">\sigma</span>.</li>
 <li><strong>□Potential Infinity (type t).</strong> Necessarily, for every natural number there could be at least that many propositions.</li>
 </ul>
 <h2 id="conclusion">Conclusion</h2>
@@ -335,9 +339,9 @@ Result — Source: Misc., Lean <code>Classicism.Map.arithmetic_necessitism_and_n
 <li><strong>Possible Infinity (type t).</strong> Possibly there are not finitely many propositions: the Axiom of Infinity at this type, under a diamond.</li>
 </ul>
 <h2 id="proof">Proof</h2>
-<p>□Potential Infinity (type <span class="math inline">t</span>) is <span class="math inline">\Box I^*_t</span> in its Peano form (Background, [[potential-infinity-forms]]), the antecedent of Arithmetic Necessitism at <span class="math inline">t</span>; so the numbers counted at type <span class="math inline">t</span> are rigid, and in particular weakly inextensible. Potential Infinity (type <span class="math inline">t</span>) holds by T. With weakly inextensible numbers it gives Possible Infinity (type <span class="math inline">t</span>) (Background, [[potential-infinity-and-possible-infinity]]): otherwise every possible count of the propositions would be one of our numbers, the possible counts would be bounded, we having finitely many propositions and the propositions that there are exactly <span class="math inline">n</span> propositions being pairwise distinct, and Potential Infinity at the bound would give a possible count below it at a world with at least that many propositions.</p>
+<p>□Potential Infinity (type <span class="math inline">t</span>) is <span class="math inline">\Box I^*_t</span> in its Peano form (Background, <a class="xref" data-xref="potential-infinity-forms" data-default="1" href="../index.html#background/arithmetic/potential-infinity-forms">Lemma (the forms of Potential Infinity)</a>), the antecedent of Arithmetic Necessitism at <span class="math inline">t</span>; so the numbers counted at type <span class="math inline">t</span> are rigid, and in particular weakly inextensible. Potential Infinity (type <span class="math inline">t</span>) holds by T. With weakly inextensible numbers it gives Possible Infinity (type <span class="math inline">t</span>) (Background, <a class="xref" data-xref="potential-infinity-and-possible-infinity" data-default="1" href="../index.html#background/arithmetic/potential-infinity-and-possible-infinity">Lemma (weakly inextensible numbers carry Potential Infinity to Possible Infinity at type t)</a>): otherwise every possible count of the propositions would be one of our numbers, the possible counts would be bounded, we having finitely many propositions and the propositions that there are exactly <span class="math inline">n</span> propositions being pairwise distinct, and Potential Infinity at the bound would give a possible count below it at a world with at least that many propositions.</p>
 <h2 id="notes">Notes</h2>
-<p>Rigid numbers carry Potential Infinity to Possible Infinity at type <span class="math inline">t</span>; this is the form of that with the map’s principle about rigid numbers, which is conditional on □Potential Infinity. The companion record [[countable-boolean-completeness-and-potential-infinity-t-imply-possible-infinity-t]] gets weak inextensibility from Countable Boolean Completeness, and needs Potential Infinity only unboxed. Only the weak inextensibility of <span class="math inline">\mathbb N_t</span> at the evaluation point is used, not the necessary distinctness of the numbers.</p>
+<p>Rigid numbers carry Potential Infinity to Possible Infinity at type <span class="math inline">t</span>; this is the form of that with the map’s principle about rigid numbers, which is conditional on □Potential Infinity. The companion record <a class="xref" data-xref="countable-boolean-completeness-and-potential-infinity-t-imply-possible-infinity-t" data-default="1" href="../index.html#result/countable-boolean-completeness-and-potential-infinity-t-imply-possible-infinity-t">Countable Boolean Completeness ∧ Potential Infinity (type t) ⇒ Possible Infinity (type t)</a> gets weak inextensibility from Countable Boolean Completeness, and needs Potential Infinity only unboxed. Only the weak inextensibility of <span class="math inline">\mathbb N_t</span> at the evaluation point is used, not the necessary distinctness of the numbers.</p>
 <h2 id="sources">Sources</h2>
 <ul>
 <li><strong>Goodsell 24–25 Nov</strong> — Zachary Goodsell, argument of 24–25 November 2026, in conversation with Claude Fable 5.2 (Anthropic), that Potential Infinity (type t) without Possible Infinity (type t) would make the propositions actually infinite; the proof as recorded, by Claude Fable 5.2 (Anthropic).</li>

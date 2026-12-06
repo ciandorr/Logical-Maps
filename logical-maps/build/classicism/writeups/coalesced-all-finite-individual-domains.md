@@ -26,7 +26,7 @@ componentwise: $G(x):=(G_0(x),(G_n(x_n))_n)$. So the $n$-th component of a
 function sees only the $n$-th component of its argument, while the root
 component sees the whole argument.
 
-*Logical constants.* The connectives act componentwise, classically at each
+*Logical constants.* The connectives act componentwise, as the two-valued truth functions at each
 world. $\forall x^\sigma\, .\,\varphi$ is true at a world when $\varphi$ is
 true there for every element of $D_\sigma$. Identity at type $\sigma$ is the
 element whose $n$-th component is the identity of $M_n$ and whose root
@@ -41,8 +41,8 @@ clause uses that every projection $D_\sigma\to D^n_\sigma$ is onto. The root
 component of $\lambda x\, .\,T$ is the function
 $a\mapsto(\text{root component of }T\text{ at }a)$, which lies in $D^0$, so
 the structure is closed under abstraction. The axioms of H hold at every
-world: at $n$ because $M_n$ is a model, at the root because it is a
-classical two-valued evaluation over the domains with identity of elements,
+world: at $n$ because $M_n$ is a model, at the root because the root components form a
+two-valued evaluation over the domains with identity of elements,
 functional extensionality included, since an element is determined by its
 application behaviour. Modus ponens and generalisation preserve truth at
 each world, so every theorem of H holds at every world. For Logical

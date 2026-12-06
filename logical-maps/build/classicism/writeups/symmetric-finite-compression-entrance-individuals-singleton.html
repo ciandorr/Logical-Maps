@@ -20,6 +20,8 @@
   --open: #e2e5d9;
   --open-ink: #65705f;
   --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
   --node-fill: #f8f7f0;
   --node-stroke: #98a68b;
   --junction: #52634b;
@@ -59,6 +61,8 @@
   --open: #243327;
   --open-ink: #a2b398;
   --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
   --node-fill: #19261c;
   --node-stroke: #627957;
   --junction: #b3c1a7;
@@ -331,7 +335,7 @@ Model — Source: Misc.; produced by GPT-6 Astra (OpenAI), prompted by Daniel Ko
 <li><strong>Truths are ND-necessary.</strong> Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.</li>
 <li><strong>Axiom of Infinity (type t).</strong> There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.</li>
 <li><strong>Boolean Completeness.</strong> Every property of entities of a relational type has a greatest lower bound in that type.</li>
-<li><strong>Arithmetic Necessitism.</strong> Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at <span class="math inline">\sigma</span> form a rigid property with necessarily distinct instances. One sentence for each type <span class="math inline">\sigma</span>.</li>
+<li><strong>Arithmetic Necessitism.</strong> Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at <span class="math inline">\sigma</span> form a rigid property. One sentence for each type <span class="math inline">\sigma</span>.</li>
 <li><strong>□Atomlessness.</strong> Necessarily, every possible proposition has a possible proposition strictly below it.</li>
 <li><strong>□Atoms are self-atoms.</strong> Necessarily, at each relational type, every atom is a self-atom: necessarily, if it is instantiated, it is an atom.</li>
 <li><strong>□Atoms are strong atoms.</strong> Necessarily, at each relational type, every atom is a strong atom: it necessarily entails every entity of the type or its negation.</li>
@@ -351,6 +355,7 @@ Model — Source: Misc.; produced by GPT-6 Astra (OpenAI), prompted by Daniel Ko
 <li><strong>¬ Maximalism (signature Σ).</strong> The Maximalism schema for the fixed nonlogical signature Σ: every closed identity of its language not provable in C(Σ) is false.</li>
 </ul>
 <h2 id="definition">Definition</h2>
+<p>A symmetric ideally-full model in the sense of Dorr’s draft (Definitions 15–18): each object <span class="math inline">V</span> carries a group <span class="math inline">G_V</span> of arrows <span class="math inline">V\to V</span>, its <a class="xref" data-xref="symmetry-constraint" href="../index.html#background/models/symmetry-constraint">symmetries</a>, the arrows act on a base of points (usually the individuals), and the pinning sets at each object are its finite sets of base points. The relational domains hold exactly the symmetric intensions <a class="xref" data-xref="pinning" href="../index.html#background/models/pinning">pinned down</a> by a finite set.</p>
 <p>A symmetric ideally-full model on two objects. Partition a countably infinite set <span class="math inline">N</span> into infinitely many infinite blocks <span class="math inline">B_i</span>, and let <span class="math inline">Q</span> be a set of labels: <span class="math inline">q_i</span> for each block, <span class="math inline">q_D</span> for each finite <span class="math inline">D\subseteq N</span>, and <span class="math inline">q_\top</span>, with fibres <span class="math inline">R(q_i)=B_i</span>, <span class="math inline">R(q_D)=D</span>, <span class="math inline">R(q_\top)=N</span>. The root <span class="math inline">A</span> has base <span class="math inline">N</span>, the tail <span class="math inline">B</span> has base <span class="math inline">N\sqcup Q</span>. The arrows <span class="math inline">A\to A</span> are the surjections of <span class="math inline">N</span>; the arrows <span class="math inline">A\to B</span> are the surjections of <span class="math inline">N</span> onto the <span class="math inline">N</span> summand; there are none from <span class="math inline">B</span> to <span class="math inline">A</span>; and an arrow <span class="math inline">B\to B</span> is a pair <span class="math inline">(f,g)</span> of a surjection <span class="math inline">f</span> of <span class="math inline">N</span> and a map <span class="math inline">g:Q\to Q</span> fixing <span class="math inline">q_\top</span> with <span class="math inline">f[R(q)]\subseteq R(g(q))</span> for every label <span class="math inline">q</span>. The symmetry group at <span class="math inline">A</span> is all permutations of <span class="math inline">N</span>; at <span class="math inline">B</span> it is the permutations of <span class="math inline">N</span> permuting the blocks, acting on the labels accordingly. Both objects carry the ideal of finite sets. Evaluation point: <span class="math inline">1_A</span>.</p>
 <p>Individuals, fixed for this record: there is a single individual at every object. The arrows still act on the base as the construction says, and the base still supplies the pinning sets and the symmetry groups.</p>
 <p>Interpretation of Σ, fixed for this record: every constant of Σ is relational, and each denotes the top element of its type.</p>
@@ -399,7 +404,7 @@ Model — Source: Misc.; produced by GPT-6 Astra (OpenAI), prompted by Daniel Ko
 <p><em>General argument <code>arguments/sigma-top</code>. It requires that Every constant of Σ is relational, and each denotes the top element of its type. Here: This is the interpretation. By Claude Fable 5.1 (Anthropic), at Cian Dorr’s request, 2026-09-22.</em></p>
 <p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> Moved from the group finite-support-one-object to the topic; it uses nothing about the model.</p>
 <h2 id="notes">Notes</h2>
-<p>Tame Rigidity and Rigid Power do not imply Weakly Rigid Power, answering the question of 10 October 2026 ([[tame-rigidity-and-rigid-power-imply-weakly-rigid-power]]) negatively. The source also characterizes Weakly Rigid Power as Tame Rigidity plus Rigid Power plus a bounded future-tameness condition, every future weakly rigid subrelation of an actual rigid bound being rigid; that characterization is not recorded. The Lean certificates of Tame Rigidity, Rigid Power and the failure of Weakly Rigid Power are Astra’s (Classicism.Meta.Intensional.FiniteCompression), ported from the submission. The group’s variant with one individual is generated; no argument above applies to it.</p>
+<p>Tame Rigidity and Rigid Power do not imply Weakly Rigid Power, answering the question of 10 October 2026 (<a class="xref" data-xref="tame-rigidity-and-rigid-power-imply-weakly-rigid-power" data-default="1" href="../index.html#result/tame-rigidity-and-rigid-power-imply-weakly-rigid-power">Tame Rigidity ∧ Rigid Power ⇒ Weakly Rigid Power</a>) negatively. The source also characterizes Weakly Rigid Power as Tame Rigidity plus Rigid Power plus a bounded future-tameness condition, every future weakly rigid subrelation of an actual rigid bound being rigid; that characterization is not recorded. The Lean certificates of Tame Rigidity, Rigid Power and the failure of Weakly Rigid Power are Astra’s (Classicism.Meta.Intensional.FiniteCompression), ported from the submission. The group’s variant with one individual is generated; no argument above applies to it.</p>
 <h2 id="sources">Sources</h2>
 <ul>
 <li><strong>Astra (Kodsi) 23 Oct</strong> — GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, Tame Rigidity and Rigid Power without Weakly Rigid Power, research note of 23 October 2026, §§2–9 (unpaginated), in Daniel Kodsi’s submission of 24 October 2026 (branch classicism-results-2026-10-24 of github.com/dkodsi/Logical-Maps, proofs/finite-compression.md).</li>

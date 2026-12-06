@@ -20,6 +20,8 @@
   --open: #e2e5d9;
   --open-ink: #65705f;
   --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
   --node-fill: #f8f7f0;
   --node-stroke: #98a68b;
   --junction: #52634b;
@@ -59,6 +61,8 @@
   --open: #243327;
   --open-ink: #a2b398;
   --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
   --node-fill: #19261c;
   --node-stroke: #627957;
   --junction: #b3c1a7;
@@ -335,9 +339,9 @@ Result — Source: Misc., Lean <code>Classicism.Map.self_atomicity_t_and_bf_impl
 <li><strong>Self-Atomicity.</strong> At each relational type, every possible entity (one distinct from bottom) is entailed by a self-atom: a possible entity that necessarily, if instantiated, is an atom.</li>
 </ul>
 <h2 id="proof">Proof</h2>
-<p>Let <span class="math inline">X^{\bar\sigma t}\ne\bot</span>. As in the recorded [[atomicity-t-and-bf-imply-atomicity]], <span class="math inline">\Diamond\exists\bar y\, .\,X\bar y</span> and BF at the argument types give <span class="math inline">\bar x</span> with <span class="math inline">\Diamond X\bar x</span>; for a proposition <span class="math inline">w\le X\bar x</span> write <span class="math inline">A_w:=\lambda\bar y\, .\,w\land\bar y=\bar x</span>, which lies below <span class="math inline">X</span>. Two facts about <span class="math inline">A_w</span> are theorems of C and so hold necessarily: <span class="math inline">A_w</span> is instantiated iff <span class="math inline">w</span> is true, and <span class="math inline">A_w</span> is an atom iff <span class="math inline">w</span> is one (the atom step of that record, which uses only Leibniz’s law and Intensionality). Self-Atomicity (type t) gives a self-atom <span class="math inline">w\le X\bar x</span>. Then <span class="math inline">A_w\ne\bot</span>, and necessarily, if <span class="math inline">A_w</span> is instantiated then <span class="math inline">w</span> is true, so <span class="math inline">w</span> is an atom, so <span class="math inline">A_w</span> is an atom: <span class="math inline">A_w</span> is a self-atom below <span class="math inline">X</span>.</p>
+<p>Let <span class="math inline">X^{\bar\sigma t}\ne\bot</span>. As in the recorded <a class="xref" data-xref="atomicity-t-and-bf-imply-atomicity" data-default="1" href="atomicity-t-and-bf-imply-atomicity.html">Atomicity (type t) ∧ BF ⇒ Atomicity</a>, <span class="math inline">\Diamond\exists\bar y\, .\,X\bar y</span> and BF at the argument types give <span class="math inline">\bar x</span> with <span class="math inline">\Diamond X\bar x</span>; for a proposition <span class="math inline">w\le X\bar x</span> write <span class="math inline">A_w:=\lambda\bar y\, .\,w\land\bar y=\bar x</span>, which lies below <span class="math inline">X</span>. Two facts about <span class="math inline">A_w</span> are theorems of C and so hold necessarily: <span class="math inline">A_w</span> is instantiated iff <span class="math inline">w</span> is true, and <span class="math inline">A_w</span> is an atom iff <span class="math inline">w</span> is one (the atom step of that record, which uses only Leibniz’s law and Intensionality). Self-Atomicity (type t) gives a self-atom <span class="math inline">w\le X\bar x</span>. Then <span class="math inline">A_w\ne\bot</span>, and necessarily, if <span class="math inline">A_w</span> is instantiated then <span class="math inline">w</span> is true, so <span class="math inline">w</span> is an atom, so <span class="math inline">A_w</span> is an atom: <span class="math inline">A_w</span> is a self-atom below <span class="math inline">X</span>.</p>
 <h2 id="notes">Notes</h2>
-<p>The lift of Self-Atomicity from type <span class="math inline">t</span> to every relational type under BF, on the pattern of [[atomicity-t-and-bf-imply-atomicity]]; BF is used at the argument types, to pass from a possible relation to a possible instance. Atoms are strong atoms needs no such lift, since BF at relational types gives it outright ([[barcan-relational-implies-atoms-are-strong-atoms-r]]).</p>
+<p>The lift of Self-Atomicity from type <span class="math inline">t</span> to every relational type under BF, on the pattern of <a class="xref" data-xref="atomicity-t-and-bf-imply-atomicity" data-default="1" href="atomicity-t-and-bf-imply-atomicity.html">Atomicity (type t) ∧ BF ⇒ Atomicity</a>; BF is used at the argument types, to pass from a possible relation to a possible instance. Atoms are strong atoms needs no such lift, since BF at relational types gives it outright (<a class="xref" data-xref="barcan-relational-implies-atoms-are-strong-atoms-r" data-default="1" href="../index.html#result/barcan-relational-implies-atoms-are-strong-atoms-r">BF (relational types) ⇒ Atoms are strong atoms</a>).</p>
 <h2 id="sources">Sources</h2>
 <ul>
 <li><strong>Dorr 25 Oct</strong> — Cian Dorr, suggestion of 25 October 2026 that under BF the type-t forms of the new principles lift to their full forms, as Atomicity does; proofs by Claude Fable 5.1 (Anthropic) the same day (session transcript).</li>

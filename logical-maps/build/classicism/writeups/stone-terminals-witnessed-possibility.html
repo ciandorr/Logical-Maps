@@ -1,0 +1,347 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Possibly Witnessed Possibility with Mathematical Possibilism and necessary individual infinity</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Possibly Witnessed Possibility with Mathematical Possibilism and necessary individual infinity</h1></header><p>For every set-sized free signature the <a href="stone-terminals-infinite-individuals.html">infinite-individual Stone construction</a> has a free-word version satisfying Possibly Witnessed Possibility. One version satisfies Necessity of Second-Order Analysis. In another, worlds disagree on both arithmetic and CH. The proof combines the Stone representation of small algebras with the <a href="free-words-over-disagreeing-arithmetics.html">free-word construction for the two arithmetics</a>.</p>
+<h2 id="word-and-sink-coordinates">Word and sink coordinates</h2>
+<p>Before choosing the Stone space, take an alphabet with at least <span class="math inline">\max(\aleph_0,|\Sigma|)</span> letters and let <span class="math inline">W</span> be its free monoid. Words are the endomorphisms of one root object. Every extensionalist sink has a distinct entrance for each word <span class="math inline">w</span>. Precomposing the entrance marked <span class="math inline">w</span> with the word <span class="math inline">u</span> gives the entrance marked <span class="math inline">wu</span>.</p>
+<p>Let <span class="math inline">J=\omega\times\prod_jK^j_e</span> as in the identity case and take <span class="math inline">I=J^W</span> for the individuals at the root. A root relation has an unrestricted extension for each word <span class="math inline">w</span>. At each <span class="math inline">w</span> independently it has a continuous section <span class="math inline">X\to F_\tau</span> and one whole value at each additional sink. Word transport by <span class="math inline">u</span> reads the coordinates ending in <span class="math inline">u</span>, with its <span class="math inline">w</span>-coordinate taken from <span class="math inline">wu</span>. This shift also acts on individual arrays. An individual exits by evaluating its marked coordinate and projecting to the appropriate component. These actions preserve every term. At a root word the calculation is the evaluation of the term on the shifted parameters at the same object. At fixed <span class="math inline">w</span> all ordinary sink parameters are constant on a common clopen neighbourhood, so the whole sink denotation is locally constant, including for lambda abstraction. The additional sinks are Henkin models. All root words and all exits are onto at each type. For a word one can copy a prescribed whole entity into its suffix coordinates and fill the others arbitrarily.</p>
+<p>To interpret the constants, enumerate the pairs consisting of a pure matrix and a matching tuple of distinct free constants. For every pair with an existential witness at some accessible point reserve a separate last letter <span class="math inline">d</span>. These decisions use only the pure reduct, already constructed. If the witness is at the root, copy the entire tuple of witnessed entities into the suffix <span class="math inline">wd</span> of the corresponding constants, at every <span class="math inline">w</span>. This includes individual-array entries and all component values. Then applying <span class="math inline">d</span> to the tuple of constants gives just the witness. If a witness is at an ordinary sink, prescribe its tuple at the <span class="math inline">d</span>-marked ordinary exit using a homogeneous sink section there. If it is at an additional sink, prescribe its tuple at that <span class="math inline">d</span>-marked component. Prescribe the corresponding individual coordinates as well. Distinct last letters give disjoint prescriptions, even when the same constant occurs in many matrices. This establishes the possible-witness antecedent of Possibly Witnessed Possibility for all instances.</p>
+<h2 id="smallness-and-completeness">Smallness and completeness</h2>
+<p>In the ordinal test require extension invariance on the root individual set at every word and constancy across ordinary sinks separately for each word. If <span class="math inline">Y</span> is rigid with current members <span class="math inline">U</span>, its extension at the word at <span class="math inline">w</span> is exactly <span class="math inline">w[U]</span>. To see the reverse inclusion to persistence, give a tester the extension <span class="math inline">w[U]</span> there and make it full everywhere else. It necessarily accepts every member of <span class="math inline">U</span>. At the ordinary exits marked <span class="math inline">w</span>, the sink values of the members of <span class="math inline">U</span> are individually constant. Give a tester their set as its constant section for that word and make it full elsewhere. Persistence and inextensibility again give exactly that set of members at each of those exits. The limit of the rigid family therefore passes the test. The zero and successor calculations work at each word as in the identity version. With <span class="math inline">B=2^{|\mathcal P(I^2)\times\mathcal P(I)|}</span> the ordinal bound becomes <span class="math inline">(B\,|F_\rho|\prod_j|K^j_\rho|)^{|W|}</span>. Neither <span class="math inline">I</span> nor <span class="math inline">W</span> depends on the Stone space. Choose the strong limit <span class="math inline">\mu</span> above this bound. The same power-coding argument puts each revised-small complete algebra in a principal interval of the factor <span class="math inline">L</span> at the empty word.</p>
+<p>The proposition algebra is now the product over <span class="math inline">w\in W</span> of the former factors <span class="math inline">2\times L\times\prod_j2</span>. It is complete. The single-word countable family of individual properties with distinct singleton values on isolated ordinary sinks still lacks a join, by finite range at that word. The word action is onto, so Barcan holds at the root and all its translates. Root fullness and sink arithmetic give necessary individual infinity as before. Put the chosen root well-order in each extension at the word and give every sink its own well-order to obtain Modal Well-Ordering.</p>
+<p>The atom supported at the identity word is a true strong atom. An atom supported at any word factor shifts to an atom or to bottom because <span class="math inline">vu=w</span> has at most one solution <span class="math inline">v</span> at fixed <span class="math inline">u,w</span>. At each ordinary or additional sink the same is true by the singleton computation for the identity construction. This gives necessary strongness of atoms. The Cantor regular-open factor at the empty word again gives a propositional self-atom with no atom below it. Any truth is ND-necessary using the identity-only proposition as guard. After a nonempty word or an exit this guard cannot return to truth. A relation with a prescribed actual extension and all nonidentity and exit values empty is an inextensible coextension. The argument persists at every word, and the sinks are extensionalist.</p>
+<h2 id="rigid-relations-at-word-successors">Rigid relations at word successors</h2>
+<p>Let <span class="math inline">F</span> be weakly rigid at the root, and <span class="math inline">E</span> its actual extension. At every word <span class="math inline">u</span> we again have <span class="math inline">F_u=u[E]</span> using the tester with this single restricted extension. Given a tester <span class="math inline">Z</span> for weak inextensibility of <span class="math inline">uF</span>, extend it back to the root by copying its entire profile into the suffix ending in <span class="math inline">u</span> and assigning top everywhere outside, including all sink sections. Every member of <span class="math inline">E</span> necessarily satisfies that extension if every member of <span class="math inline">u[E]</span> necessarily satisfies <span class="math inline">Z</span>. Weak inextensibility of <span class="math inline">F</span> now gives the conclusion for <span class="math inline">uF</span>. Weak persistence of <span class="math inline">uF</span> follows from <span class="math inline">F_u=u[E]</span> and persistence of the members of <span class="math inline">E</span> at every subsequent arrow. Proper sink points have only their identity. This proves necessary Tame Rigidity.</p>
+<p>Fix a rigid relation <span class="math inline">R</span> at a word <span class="math inline">u</span> with actual extension <span class="math inline">D</span>. At each input type choose a section <span class="math inline">s</span> of the <span class="math inline">u</span>-shift by copying the desired entity into the suffix ending in <span class="math inline">u</span> and using fixed data elsewhere. Use the tuplewise section on <span class="math inline">D</span> for the actual extension <span class="math inline">E&#39;</span> of a new relation <span class="math inline">Y</span>. At each word <span class="math inline">v</span> prescribe its extension to be <span class="math inline">v[E&#39;]</span>. On sink coordinates inside the chosen suffix copy the sink values of <span class="math inline">R</span> literally. On every other sink coordinate use the exact image of <span class="math inline">E&#39;</span> there, which is a fixed singleton tuple or empty, constant across the ordinary sinks at any one word. Inside the suffix its extensions at the words agree with the extensions at the words of <span class="math inline">R</span> by the word-extension equality, so <span class="math inline">uY=R</span> as whole entities.</p>
+<p>Every current tuple of <span class="math inline">Y</span> persists. Outside the suffix its sink image is exact by prescription. Inside it the transported tuple comes from a member of <span class="math inline">D</span> and <span class="math inline">R</span> is persistent. To see weak inextensibility, suppose a tester <span class="math inline">Z</span> necessarily accepts every current member of <span class="math inline">Y</span>. Exact images give inclusion at all words and at the outside exits. Since <span class="math inline">u[E&#39;]=D</span>, the tester <span class="math inline">uZ</span> necessarily accepts every member of <span class="math inline">D</span>. Weak inextensibility of <span class="math inline">R</span> gives inclusion at all inside exits. Thus <span class="math inline">Y</span> is weakly rigid, hence rigid by Tame Rigidity already proved.</p>
+<p>For a prescribed sink relation at a word, lift its tuples by varying just the selected entrance coordinate in the argument entities. When it is an ordinary sink, use the same value over its entire homogeneous word section. Take as the relation all the exact current-image extensions, including the exact word images. Each sink section is constant at each word, and the other sink values are empty or singletons. This gives a rigid lift. It follows that the property of being rigid has exact images at every arrow, using the preceding word lift and these sink lifts. Hence it is rigid, as is the property of being weakly rigid by Tame Rigidity. Both hold necessarily.</p>
+<h2 id="arithmetic-and-powers">Arithmetic and powers</h2>
+<p>At every root word full current tests give exactly the standard numerals. The full-standard version has the same arithmetic and second-order analytical theory at every point where the relevant structures exist. In the mixed version, the ordinary sink and the nonstandard one disagree on the same arithmetical consistency sentence, and the two further components disagree on CH. The tester that misses a selected nonstandard number can be restricted to its additional entrance at the empty word. Both versions have a real number structure on propositions at the root and none at an ordinary sink.</p>
+<p>For the failure of both powers in the mixed version, use the constant individual arrays on <span class="math inline">W</span> with values <span class="math inline">(n,b(n),c_+,c_-)</span> from the <a href="stone-terminals-infinite-individuals.html">correlated-subrelations argument</a>. Give the bound at each word and exit its exact image. At the isolated ordinary and nonstandard exits marked by the empty word, the identical two co-singleton tests force incompatible images of a purported weakly rigid subrelation. The tester omitting that subrelation’s desired sink value at the isolated ordinary exit is admitted, as in the identity construction.</p>
+<p>Construction by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, independently reviewed by further GPT-6 agents, 26 November 2026.</p>
+</body></html>

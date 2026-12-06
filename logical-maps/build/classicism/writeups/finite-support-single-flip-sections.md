@@ -10,7 +10,7 @@
 - **Weakly Rigid Power.** If a relation is weakly rigid, so is the property of being a weakly rigid relation that entails it.
 - **Analytic Necessitism.** If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type $\sigma$.
 - **Second-Order Analytic Necessitism.** If there could be a real number structure, there is a rigid one, necessarily a real number structure, together with represented powers of every arity up to $n$: rigid properties of rigid relations among the structure's numbers and reals that necessarily represent every relation on them. One sentence for each type $\sigma$ and each $n\ge1$.
-- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property with necessarily distinct instances. One sentence for each type $\sigma$.
+- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
 - **Axiom of Infinity (type e).** There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
 - **Infinity Schema (type e).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
 - **Axiom of Infinity (type t).** There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
@@ -27,14 +27,21 @@
 - **Transversal Choice.** Every equivalence relation, at any type including e, has a transversal, that is, a property with exactly one instance in each of its cells.
 - **¬ Boolean Completeness (type t).** Every property of propositions has a greatest lower bound.
 - **¬ □ND (type t).** Necessarily, distinct propositions are necessarily distinct.
+- **¬ Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
+- **¬ Witnessed Possibility.** For pure-formulas P with free variables among a finite tuple x, and distinct matching nonlogical constants c, a witness to P entails that P at those constants is possible.
+- **¬ Separated Structure.** For each typed nonlogical constant c and closed same-typed terms F,G not containing c, equality after application to c implies equality of F and G.
+- **¬ Independence (signature Σ).** No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.
+- **¬ Maximalism (signature Σ).** The Maximalism schema for the fixed nonlogical signature Σ: every closed identity of its language not provable in C(Σ) is false.
 
 ## Definition
 
-An ideally full action model in the sense of Classicism, Appendix D, over a category with two objects, each carrying the ideal of finite sets: a model of C by Proposition D.4. The member's construction and evaluation point follow.
+An ideally full action model in the sense of Classicism, Appendix D (Definitions D.1–D.3): the arrows out of each object act on a set of points, each object carries an ideal of pinning sets of points, and an entity at an object is in the domain just when it is [[pinning|pinned down]] by a set in the ideal. A proposition is thus a set of arrows whose membership depends only on the arrows’ values on some pinning set, and an entity of a higher type is an applicative behaviour profile pinned down by one in the same sense. By Proposition D.4 it is a model of C. The category, its objects and its evaluation point are the member's. Its arrows are functions between the objects' sets of points, which are the individuals there unless the member says otherwise, and the pinning sets at each object are its finite sets of points.
 
-An ideally full finitely pinned action model over a two-object category,. $W_0$ has individuals $\mathbb N$ and $W_1$ has individuals $\mathbb N\times\{0,1\}$. Let $f_*(n):=(n,0)$, and let $f_k$ agree with $f_*$ except that $f_k(k)=(k,1)$. The arrows are the identity of $W_0$ (the only arrow $W_0\to W_0$); the sections $f_j$, $j\in\{*\}\cup\mathbb N$, from $W_0$ to $W_1$; the projection $\pi(n,i)=n$ from $W_1$ to $W_0$; and the identity of $W_1$ with the retractions $e_j:=f_j\circ\pi$ from $W_1$ to itself. They compose by $\pi\circ f_j=1$, $e_i\circ f_j=f_i$, $e_i\circ e_j=e_i$ and $\pi\circ e_j=\pi$. The evaluation point is the identity of $W_0$.
+An ideally full finitely pinned action model over a two-object category. $W_0$ has individuals $\mathbb N$ and $W_1$ has individuals $\mathbb N\times\{0,1\}$. Let $f_*(n):=(n,0)$, and let $f_k$ agree with $f_*$ except that $f_k(k)=(k,1)$. The arrows are the identity of $W_0$ (the only arrow $W_0\to W_0$); the sections $f_j$, $j\in\{*\}\cup\mathbb N$, from $W_0$ to $W_1$; the projection $\pi(n,i)=n$ from $W_1$ to $W_0$; and the identity of $W_1$ with the retractions $e_j:=f_j\circ\pi$ from $W_1$ to itself. They compose by $\pi\circ f_j=1$, $e_i\circ f_j=f_i$, $e_i\circ e_j=e_i$ and $\pi\circ e_j=\pi$. The evaluation point is the identity of $W_0$. These are the sections of [[finite-support-sections-and-projection]] that flip at most one point. The individuals at each object are its points, moved by the arrows as described.
 
-*A member of the group Finitely pinned action models on two objects, which supplies this definition with the record's settings, and the arguments marked as shared.*
+Interpretation of Σ, fixed for this record: every constant of Σ is relational, and each denotes the top element of its type.
+
+*A member of the group Ideally full (pinned) action models, which supplies this definition with the record's settings, and the arguments marked as shared.*
 
 ## Arguments
 
@@ -62,11 +69,17 @@ At $W_1$, $\{1_{W_1}\}$ is a proposition (identity-singletons) distinct from $\b
 
 *Address: `finite-support-single-flip-sections#tail-identity-collapses`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-29.*
 
+### Fails Mathematical Possibilism.
+
+The countable pinning base gives each realized arrow a countable scalar neighborhood base. An infinite individual carrier and full current coding present the small complete atomless Cantor algebra, which has no countably based ultrafilter.
+
+*Write-up: [countable-bases-and-mathematical-possibilism](countable-bases-and-mathematical-possibilism.html). Address: `finite-support-single-flip-sections#ordinal-benchmark-and-scalar-intervals`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+
 ### Holds Weakly Rigid Power.
 
 At $W_0$, at every type. Write a relation $Y$ as its intension $k\mapsto Y_k$, put $X_0(E)_k:=k\cdot E$, and let $B_N(E)_k$ be the union of the $k^{\prime}\cdot E$ for $k^{\prime}$ agreeing with $k$ on $N$ and having its codomain; $B_N(E)$ is pinned down by $N$, so in the domain at either object. (1) An $X_0(E)$ in the domain is rigid: its transports are $X_0$ of the transported extensions, persistent and below whatever holds necessarily of their members. (2) A weakly rigid $Y$ with extension $E$ has $X_0(E)\le Y\le B_N(E)$ for every finite $N$, by weak persistence and weak inextensibility. (3) If $x$ is in $B_N(E)_u$ for every $N$, then $x=u\cdot a$ for some $a\in E$: for $N$ large, $x=u^{\prime}\cdot a_N$ with $u^{\prime}$ agreeing with $u$ on $N$ and $r_{u^{\prime}}$ agreeing with $r_u$ on a pin of $x$, so $a_N=r_{u^{\prime}}\cdot x=r_u\cdot x=:a$, and taking $N$ to contain a pin of $a$ also, $x=u^{\prime}\cdot a=u\cdot a$. So a weakly rigid relation at $W_0$ is $X_0$ of its extension, and rigid: Tame Rigidity. (4) Let $F=X_0(E)$, $h$ an arrow out of $W_0$, and $X$ weakly rigid at its target with $X\le h\cdot F$ and extension $D$. Applying (2) at the target and (3) to the arrows $k\circ h$, $X=X_0(D)$, and $D=h\cdot A$ for $A:=\{a\in E:h\cdot a\in D\}$; $X_0(A)$, the transport of $X$ along $r_h$, is in the domain, weakly rigid and below $F$, with $h\cdot X_0(A)=X$. So the property of being weakly rigid and below $F$ has at each world the transports of its extension at the identity: it is $X_0$ of that extension, which is rigid by (1). Weakly Rigid Power holds at $W_0$.
 
-*From the group *Finitely pinned action models on two objects*, shared argument `finite-support-two-object#weakly-rigid-power-left-inverses`. It requires that Every arrow $u$ out of the evaluation object $W_0$ has a left inverse $r_u$ ($r_u\circ u=1_{W_0}$) such that, for every finite set $P$ of points at the codomain of $u$, there is a finite set $N$ of points at $W_0$ with $r_{u'}$ agreeing with $r_u$ on $P$ whenever $u'$ has the same codomain as $u$ and agrees with $u$ on $N$. Here: The arrows out of $W_0$ are its identity, its own left inverse, and the sections $f_j$, each with the left inverse $\pi$, the same for all of them, so $N=\varnothing$ will do. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-29.*
+*From the group *Ideally full (pinned) action models*, shared argument `finite-support-one-object#weakly-rigid-power-left-inverses`. It requires that Every arrow $u$ out of the evaluation object $W_0$ has a left inverse $r_u$ ($r_u\circ u=1_{W_0}$) such that, for every finite set $P$ of points at the codomain of $u$, there is a finite set $N$ of points at $W_0$ with $r_{u'}$ agreeing with $r_u$ on $P$ whenever $u'$ has the same codomain as $u$ and agrees with $u$ on $N$. Here: The arrows out of $W_0$ are its identity, its own left inverse, and the sections $f_j$, each with the left inverse $\pi$, the same for all of them, so $N=\varnothing$ will do. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-29.*
 
 ### Holds Analytic Necessitism, Second-Order Analytic Necessitism.
 
@@ -161,6 +174,14 @@ Let $v$ be reachable from the evaluation point. If every type is finite at $v$ t
 As second-order-analytic-necessitism-full-continuum, the represented powers, which depend only on the codomain, being in the domain by the condition codomain-intensions.
 
 *General argument `arguments/second-order-analytic-necessitism-full-continuum-codomain`. It requires that At every object $v$ reachable from the evaluation point, either every type has finitely many entities at $v$, or there is a set $D$ of continuum many entities of one type at $v$ such that, for each $k\ge1$, every set of $k$-tuples from $D$ is the extension at $v$ of an entity in the domain there. Here: The domains contain every intension whose value depends only on the arrow's codomain, and there are infinitely many propositions at $W_0$ and at $W_1$. So the intensions of type $tt$ with value an arbitrary set of propositions at each codomain are continuum many, and every set of tuples of them is the extension at the object of the intension, again depending only on the codomain, whose value at an arrow is the set of the tuples' transports along it. It requires that At every object reachable from the evaluation point, the domain contains every intension whose value at an arrow depends only on the arrow's codomain. Here: The model is ideally full at both objects, and an intension whose value at an arrow depends only on the arrow's codomain is pinned down by $\emptyset$ (Appendix D, the remark after Definition D.3). By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, auditing the withdrawn arguments for the failure of Analytic Necessitism, 2026-10-29.*
+
+### Fails Witnessed Possibility, Separated Structure, Independence (signature Σ), Maximalism (signature Σ).
+
+Let $c\in\Sigma$ have relational type $\tau$, so $c=\top_\tau$ necessarily. Witnessed Possibility fails for the pure formula $x\ne\top_\tau$, witnessed by $\bot_\tau$ but impossible of $c$; Separated Structure fails since $\lambda x\, .\,x$ and $\lambda x\, .\,\top_\tau$ agree on $c$ and differ; Independence (signature Σ) fails since $c$ denotes what the closed pure term $\top_\tau$ denotes; Distinctness Maximalism (signature Σ) fails since $c=\top_\tau$ is a true identity that C(Σ) does not prove.
+
+*General argument `arguments/sigma-top`. It requires that Every constant of Σ is relational, and each denotes the top element of its type. Here: This is the interpretation. By Claude Fable 5.1 (Anthropic), at Cian Dorr’s request, 2026-09-22.*
+
+*Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* Moved from the group finite-support-one-object to the topic; it uses nothing about the model.
 
 ### Holds Strong Actuality, □Strong Actuality.
 

@@ -13,6 +13,7 @@
 
 ## Proof
 
+Pure Strong Possibility alone gives the contradiction by [[strong-possibility-r-inconsistent]].
 Let $E_1:=\forall x^e y^e\, .\,x=y$, that there is exactly one individual. Lemma (a theorem of C): $\Diamond_{\ne}E_1\to E_1$. If $a\ne b$, the true proposition $r:=(a\ne b)$ has $\Box(\Diamond r\to \neg E_1)$, since by NI $\Diamond(a\ne b)$ implies $a\ne b$; so $\Box_{\ne}\neg E_1$, which is $\neg\Diamond_{\ne}E_1$. Now $E_1$ is a closed pure sentence consistent with Maximalist Classicism: at the root of coalesced-single-individual-root, Maximalism (pure) holds and there is one individual. So Strong Possibility (pure) gives $\Diamond_{\ne}E_1$, hence $E_1$, which contradicts the instance $\exists x_1x_2\, .\,x_1\ne x_2$ of the Infinity Schema (type e).
 
 ## Notes

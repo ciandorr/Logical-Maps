@@ -20,6 +20,8 @@
   --open: #e2e5d9;
   --open-ink: #65705f;
   --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
   --node-fill: #f8f7f0;
   --node-stroke: #98a68b;
   --junction: #52634b;
@@ -59,6 +61,8 @@
   --open: #243327;
   --open-ink: #a2b398;
   --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
   --node-fill: #19261c;
   --node-stroke: #627957;
   --junction: #b3c1a7;
@@ -322,854 +326,127 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Strong Possibility (signature Σ) ⇒ ⊥</h1></header><h2 id="the-same-pair-works-in-every-signature">The same pair works in
-every signature</h2>
-<p>Let <span class="math inline">D=\Diamond_{\ne}</span> and let <span
-class="math inline">K</span> say that any two distinct individuals can
-become permanently distinct. For every admitted free signature <span
-class="math inline">\Sigma</span>, the two closed pure sentences <span
-class="math inline">K</span> and <span class="math inline">H(K)</span>
-satisfy</p>
-<p><span class="math display">\begin{aligned}
-&amp;\mathrm{Max}(C_\Sigma)+K \text{ is consistent},\\
-&amp;\mathrm{Max}(C_\Sigma)+H(K) \text{ is consistent},\\
-&amp;C_\Sigma\vdash DK\to K,\qquad C_\Sigma\vdash D H(K)\to\neg K.
-\end{aligned}</span></p>
-<p>The first consistency claim uses a root where distinct names can stay
-apart. The second uses a different root where two representatives of
-each name merge on every proper exit. There a unary operator and its
-Russell tester satisfy <span class="math inline">H(K)</span>. At a
-proposed SP world, the two consistency claims give <span
-class="math inline">DK</span> and <span class="math inline">D
-H(K)</span>. The first return preserves a chosen pair’s distinctness.
-For the second, a tester <span class="math inline">F</span> rejects its
-own assigned output <span class="math inline">d_b</span>, and the guard
-<span class="math inline">K\land\neg F(d_b)</span> would have to return
-through a world satisfying <span class="math inline">H(K)</span>. Its
-return would force both <span class="math inline">F(d_b)</span> and
-<span class="math inline">\neg F(d_b)</span>. The two implications
-therefore give <span class="math inline">K</span> and <span
-class="math inline">\neg K</span> at the proposed SP world. <a
-href="strong-possibility-r-inconsistent.md#unary-proof">Full proof</a> ·
-<a href="strong-possibility-r-inconsistent.md#unary-signatures">Passage
-to arbitrary signatures</a> · <a
-href="../sources/strong-possibility-inconsistency.pdf">Four-page PDF</a>
-· <a href="strong-possibility-r-inconsistent.md#lean-verification">Lean
-certificates</a></p>
-<p>An earlier proof gives another uniform pair of pure sentences. One is
-propositional Atomlessness. The other uses a six-place relation on
-individuals to test the Russell–Myhill collision. Each has an ordinary
-Maximalist witness interpreting the given signature. <a
-href="strong-possibility-r-inconsistent.md#uniform-pair">Earlier uniform
-pair</a> · <a
-href="strong-possibility-r-inconsistent.md#extension-to-an-arbitrary-free-signature">Interpretation
-of all signature constants</a></p>
-<p>The full proof is by OpenAI Codex (GPT-6), prompted by Daniel Kodsi,
-27 November 2026. Independent GPT-6 researchers checked the
-interpretation of all individual and higher-type names and the use of
-both same-signature Maximalist models. The following argument is the
-earlier proof for higher-order signatures.</p>
-<h2 id="the-november-22-argument">The November 22 argument</h2>
-<p>The question of the consistency of Strong Possibility is raised at
-the end of <em>Classicism</em>. This conjecture was added on 22 November
-2026, as a site for the proof below, which shows that it holds for a
-broad range of signatures Σ. Essentially: classicism forces a
-Russell–Myhill collision, and different maximalist models can place its
-witness differently. Claude Fable 5.2 (Anthropic), prompted by Cian
-Dorr, found the sentences and the models and wrote the proofs below,
-21–22 November 2026. Cian Dorr checked the argument on 25 November 2026.
-The November 22 argument was recorded with mathematical
-verification.</p>
-<p><strong>Scope of the earlier proof.</strong> It applies when <span
-class="math inline">\Sigma</span> has a constant of type <span
-class="math inline">\beta_1\cdots\beta_n t</span>, with some <span
-class="math inline">\beta_i\ne e</span>. The new proof also covers
-first-order signatures, whose constants are individual constants,
-propositional constants or predicates of individuals.</p>
-<p>The Appendix below proves an easier version of the theorem, which
-requires a constant of type <span
-class="math inline">\beta_1\cdots\beta_n t</span> where some <span
-class="math inline">\beta_i</span> itself has an argument of a type
-other than <span class="math inline">e</span>: for instance <span
-class="math inline">\beta_i=t\to t</span>, but not <span
-class="math inline">\beta_i=et</span>.</p>
-<h2 id="the-theorem">The theorem</h2>
-<p><strong>Theorem.</strong> Suppose <span
-class="math inline">\Sigma</span> has a constant <span
-class="math inline">c</span> of type <span
-class="math inline">\beta_1\cdots\beta_n t</span> with some <span
-class="math inline">\beta_i\ne e</span>. Then there are closed sentences
-<span class="math inline">E_1</span>, <span
-class="math inline">E_2</span> of <span class="math inline">\mathcal
-L(\Sigma)</span>, each an existential closure of a conjunction of
-identity and distinctness claims, such that</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Strong Possibility (signature Σ) ⇒ ⊥</h1></header><p>For every signature <span class="math inline">\Sigma</span>, <a class="xref" data-xref="strong-possibility-signature-r" href="../index.html#principle/strong-possibility-signature-r">Strong Possibility (signature Σ)</a> is inconsistent with <span class="math inline">\operatorname{Max}(\mathsf C(\Sigma))</span> (<a class="xref" data-xref="maximalization" data-default="1" href="../index.html#background/maximalization">Maximalization and the Completeness Rule</a>); with <span class="math inline">\Sigma</span> empty this is the inconsistency of <a class="xref" data-xref="strong-possibility-r" href="../index.html#principle/strong-possibility-r">Strong Possibility (pure)</a>. Write <span class="math display">\Box_{\ne}p:=\exists q\,.\,q\land\Box(\Diamond q\to p),\qquad
+\Diamond_{\ne}p:=\neg\Box_{\ne}\neg p\;\leftrightarrow\;\forall q\,.\,q\to\Diamond(p\land\Diamond q).</span> So <span class="math inline">p</span> is <span class="math inline">\Diamond_{\ne}</span>-possible when, whatever truth <span class="math inline">q</span> you pick, you can go to a <span class="math inline">p</span>-world and come back to a <span class="math inline">q</span>-world from there. Call <span class="math inline">q</span> the <em>guard</em>. Strong Possibility asks this of every closed sentence consistent with <span class="math inline">\operatorname{Max}(\mathsf C(\Sigma))</span>; Maximalism alone gives only <span class="math inline">\Diamond P</span>. An explicit model of <span class="math inline">\operatorname{Max}(\mathsf C(\Sigma))</span> would satisfy it (<a class="xref" data-xref="explicit-model-initial-and-strong-possibility" data-default="1" href="../index.html#background/maximalization/explicit-model-initial-and-strong-possibility">Proposition (what an explicit model of a maximalized theory would give)</a>), and there is none (<a class="xref" data-xref="separation-rules-out-explicit-models" data-default="1" href="../index.html#background/russell-myhill/separation-rules-out-explicit-models">Theorem (the separation property rules out explicit models)</a>); but the inconsistency of Strong Possibility is the stronger result.</p>
+<p>This needs more than <a class="xref" data-xref="separation-rules-out-explicit-models" data-default="1" href="../index.html#background/russell-myhill/separation-rules-out-explicit-models">Theorem (the separation property rules out explicit models)</a> did, since Strong Possibility has no infinitary rule to call on. In place of the rule it uses models of Maximalism in which every entity is <em>described</em> by a closed term everywhere except at one world. We give the argument for Classicism, and say at the end what an extension of Classicism would have to supply.</p>
+<h2 id="the-shape-of-the-argument">The shape of the argument</h2>
+<p>Let <span class="math inline">Q</span> be a closed pure term of type <span class="math inline">(tt)t</span> with the <a class="xref" data-xref="separation-property" href="../index.html#background/russell-myhill/separation-property">separation property</a> for Classicism in every signature, such as the term of <a class="xref" data-xref="parameter-free-separation" data-default="1" href="../index.html#background/russell-myhill/parameter-free-separation">Theorem (a pure term with the separation property for Classicism)</a>. Its Russell–Myhill property <span class="math inline">R_Q</span> and the theorem (RM) are those of <a class="xref" data-xref="russell-myhill-theorem" data-default="1" href="../index.html#background/russell-myhill/russell-myhill-theorem">Theorem (the Russell–Myhill theorem)</a>.</p>
+<p>The plan is to find a closed sentence <span class="math inline">J</span> and two closed sentences <span class="math inline">\Psi_J</span> and <span class="math inline">\Psi_{\neg J}</span>, all pure, with two properties:</p>
 <ol type="1">
-<li>C(<span class="math inline">\Sigma</span>) proves <span
-class="math inline">E_1\lor E_2</span>;</li>
-<li>Maximalism (signature Σ) is consistent with <span
-class="math inline">\neg E_1</span>, and with <span
-class="math inline">\neg E_2</span>;</li>
-<li>C proves <span class="math inline">E_i\to\Box_{\ne}E_i</span> for
-<span class="math inline">i=1,2</span>.</li>
+<li><strong>Each of <span class="math inline">\Psi_J</span>, <span class="math inline">\Psi_{\neg J}</span> is consistent with <span class="math inline">\operatorname{Max}(\mathsf C(\Sigma))</span>.</strong> Then Strong Possibility gives both <span class="math inline">\Diamond_{\ne}\Psi_J</span> and <span class="math inline">\Diamond_{\ne}\Psi_{\neg J}</span>.</li>
+<li><strong><span class="math inline">\vdash\Diamond_{\ne}\Psi_J\to\neg J</span>, and likewise <span class="math inline">\vdash\Diamond_{\ne}\Psi_{\neg J}\to J</span>.</strong> Together with the first property, these give <span class="math inline">\neg J</span> and <span class="math inline">J</span>.</li>
 </ol>
-<p>Hence Strong Possibility (signature Σ) is inconsistent for such <span
-class="math inline">\Sigma</span>: by 2 it gives <span
-class="math inline">\Diamond_{\ne}\neg E_1</span> and <span
-class="math inline">\Diamond_{\ne}\neg E_2</span>, by 3 it gives <span
-class="math inline">\neg E_1</span> and <span class="math inline">\neg
-E_2</span>, contradicting 1.</p>
-<p>The models are members of coalesced-definable-root-signature, and the
-notation is that of its write-up: a root entity is <span
-class="math inline">(E,u)</span>, with root extension <span
-class="math inline">E</span> and descriptor <span
-class="math inline">u</span>, a closed term determined up to provable
-identity. Write <span class="math inline">u\equiv u&#39;</span> for
-provable identity in C(<span class="math inline">\Sigma^{+}</span>), and
-<span class="math inline">[u]</span> for the class of <span
-class="math inline">u</span>. A root proposition is a pair <span
-class="math inline">(b,[v])</span> of a truth value at the identity and
-a class of closed sentences. A <em>root operator</em> is a root entity
-<span class="math inline">F=(E&#39;,u)</span> of type <span
-class="math inline">t\to t</span>; <span
-class="math inline">E&#39;</span> is a set of root propositions, and
-<span class="math inline">Fp</span> is the root proposition <span
-class="math inline">([p\in E&#39;],[uv])</span> for <span
-class="math inline">p=(b,[v])</span>. A root proposition is
-<em>true</em> or <em>false</em> according to its truth value, and a
-closed sentence is true or false in a model according to the root
-proposition it denotes.</p>
-<h2 id="a-free-operator-on-propositions">A free operator on
-propositions</h2>
-<p>Write <span class="math inline">\beta_i=\bar\zeta\thinspace t</span>
-and define the closed term</p>
-<p><span class="math display">r:=\lambda x^t\thinspace .\thinspace
-\exists\bar w\thinspace \bar w&#39;\thinspace .\thinspace c[\bar w,\
-\lambda\bar
-z^{\bar\zeta}\thinspace .\thinspace x,\ \bar w&#39;],</span></p>
-<p>of type <span class="math inline">t\to t</span>, where <span
-class="math inline">\bar w</span>, <span class="math inline">\bar
-w&#39;</span> have the types of the arguments of <span
-class="math inline">c</span> before and after position <span
-class="math inline">i</span>. The map <span
-class="math inline">x\mapsto\lambda\bar z\thinspace .\thinspace x</span>
-is injective on root propositions. It sends <span
-class="math inline">(b,[v])</span> to the root entity with descriptor
-<span class="math inline">\lambda\bar z\thinspace .\thinspace v</span>
-whose root extension is everything if <span class="math inline">b</span>
-is true and empty if not. Different truth values give different root
-extensions, the root domains being nonempty. Different classes give
-different descriptors: if <span class="math inline">\lambda\bar
-z\thinspace .\thinspace v\equiv\lambda\bar z\thinspace .\thinspace
-v&#39;</span>, applying both sides to closed terms of the types <span
-class="math inline">\bar\zeta</span> gives <span
-class="math inline">v\equiv v&#39;</span>. So for <strong>any</strong>
-set <span class="math inline">R</span> of root propositions there is a
-choice of the root extension of <span class="math inline">c</span>,
-namely the tuples whose member at position <span
-class="math inline">i</span> is the image of a member of <span
-class="math inline">R</span>, for which</p>
-<p><span class="math display">r\thinspace p\ \text{ is the root
-proposition }\ ([p\in R],\thinspace [rv])\qquad
-\text{for every root proposition }p=(b,[v]).\tag{1}</span></p>
-<p>Call this member of the family the model with <span
-class="math inline">R</span>. Each is a model of Maximalism (signature
-Σ). A closed sentence <span class="math inline">v</span> denotes a root
-proposition with descriptor <span class="math inline">v</span> in all of
-them; only its truth value depends on <span
-class="math inline">R</span>.</p>
-<p>To show that two closed sentences are not provably identical it
-suffices to find an <span class="math inline">R</span> for which they
-differ in truth value. Below, “descriptors <span
-class="math inline">D</span>” as a choice of <span
-class="math inline">R</span> means: all root propositions, of either
-truth value, whose descriptor is in <span
-class="math inline">D</span>.</p>
-<h2 id="pairing-and-the-term-q">Pairing, and the term <span
-class="math inline">Q</span></h2>
-<p>Define</p>
-<p><span class="math display">\langle x,y\rangle:=r(rx)\land r(\neg
-ry),\qquad
-Q:=\lambda f^{t\to t}\thinspace .\thinspace \forall p\thinspace
-.\thinspace r(rp)\to r\langle p,fp\rangle,\qquad
-\rho:=\lambda x^t\thinspace .\thinspace \exists F^{t\to t}\thinspace
-.\thinspace x=QF\land\neg Fx.</span></p>
-<p>Let <span class="math inline">\mathcal P</span>, <span
-class="math inline">\mathcal N</span>, <span
-class="math inline">\Pi</span> be the sets of classes of closed
-sentences of the forms <span class="math inline">rv</span>, <span
-class="math inline">\neg rw</span> and <span class="math inline">\langle
-x,y\rangle</span>.</p>
-<p><strong>Lemma 1.</strong> (i) <span class="math inline">rv\equiv
-rv&#39;</span> only if <span class="math inline">v\equiv v&#39;</span>.
-(ii) <span class="math inline">\mathcal P</span>, <span
-class="math inline">\mathcal N</span>, <span
-class="math inline">\Pi</span> are pairwise disjoint. (iii) <span
-class="math inline">\langle x,y\rangle\equiv\langle
-x&#39;,y&#39;\rangle</span> only if <span class="math inline">x\equiv
-x&#39;</span> and <span class="math inline">y\equiv y&#39;</span>.</p>
-<p><em>Proof.</em> (i) <span class="math inline">R</span> := descriptors
-<span class="math inline">\lbrace [v]\rbrace</span>: <span
-class="math inline">rv</span> is true, and <span
-class="math inline">rv&#39;</span> is true only if <span
-class="math inline">v&#39;\equiv v</span>. (ii) <span
-class="math inline">R</span> := everything: <span
-class="math inline">rv</span> and <span class="math inline">\langle
-x,y\rangle</span> are true and <span class="math inline">\neg rw</span>
-is false. <span class="math inline">R</span> := descriptors <span
-class="math inline">\lbrace [v]\rbrace</span>: <span
-class="math inline">rv</span> is true, while <span
-class="math inline">\langle x,y\rangle</span> would need both <span
-class="math inline">rx\equiv v</span> and <span class="math inline">\neg
-ry\equiv v</span>. That is impossible: <span
-class="math inline">rx\equiv\neg ry</span> would put a class in both
-<span class="math inline">\mathcal P</span> and <span
-class="math inline">\mathcal N</span>, which the first choice of <span
-class="math inline">R</span> ruled out. (iii) <span
-class="math inline">R</span> := descriptors <span
-class="math inline">\lbrace [rx]\rbrace \cup\mathcal N</span>: <span
-class="math inline">\langle x,y\rangle</span> is true, and <span
-class="math inline">\langle x&#39;,y&#39;\rangle</span> is true only if
-<span class="math inline">rx&#39;\equiv rx</span>, so <span
-class="math inline">x&#39;\equiv x</span> by (i). <span
-class="math inline">R</span> := descriptors <span
-class="math inline">\mathcal P\cup\lbrace [\neg ry]\rbrace</span>:
-likewise <span class="math inline">\neg ry&#39;\equiv\neg ry</span>, so
-<span class="math inline">y&#39;\equiv y</span>. <span
-class="math inline">\square</span></p>
-<p><strong>Lemma 2.</strong> For closed <span
-class="math inline">u</span> of type <span class="math inline">t\to
-t</span>: <span class="math inline">[Qu]</span> is not in <span
-class="math inline">\mathcal P\cup\mathcal N\cup\Pi</span> and is not
-<span class="math inline">[\top]</span>. <span
-class="math inline">[\top]</span> is not in <span
-class="math inline">\mathcal P\cup\mathcal N\cup\Pi</span>.</p>
-<p><em>Proof.</em> Three choices of <span
-class="math inline">R</span>.</p>
+<p>Ordinary possibility could never do this, since <span class="math inline">\Diamond\Psi_J\land\Diamond\Psi_{\neg J}</span> is harmless. The contradiction uses the guard: we pick, as the truth to be restored, one that <span class="math inline">\Psi_J</span> makes it impossible to restore.</p>
+<p>For a closed sentence <span class="math inline">J</span>, put <span class="math display">\Psi_J\coloneqq\forall F^{tt}\,.\,QF=QR_Q\to\Box\bigl(J\to F(QR_Q)\bigr).</span></p>
+<p>There is a great deal of freedom in the choice of <span class="math inline">J</span>. The guard lemma below works for every <span class="math inline">J</span>, and the consistency step asks only that <span class="math inline">J</span> be false at one model of a certain kind and true at another. Two examples are given below, one of which works for every <span class="math inline">\Sigma</span>. Nothing about <span class="math inline">J</span> interacts with <span class="math inline">Q</span>.</p>
+<h2 id="the-guard-lemma">The guard lemma</h2>
+<p><strong>Guard Lemma.</strong> <em><span class="math inline">\vdash\Diamond_{\ne}\Psi_J\to\neg J</span>, for every closed sentence <span class="math inline">J</span>.</em></p>
+<p><em>Proof.</em> Suppose for contradiction that <span class="math inline">J</span> and <span class="math inline">\Diamond_{\ne}\Psi_J</span>. Take <span class="math inline">F</span> as in (RM), and use <span class="math inline">q:=J\land\neg F(QR_Q)</span> as the guard; it is true. Then <span class="math inline">\Diamond_{\ne}\Psi_J</span> implies that <span class="math inline">\Diamond(\Psi_J \wedge \Diamond(J\land\neg F(QR_Q)))</span>. But by the necessity of identity, <span class="math inline">\Box(QF=QR_Q)</span> and thus <span class="math inline">\Box(\Psi_J \to \Box(J\to F(QR_Q)))</span>: contradiction. <span class="math inline">\square</span></p>
+<h2 id="consistency-descriptive-coalesced-sums-and-the-choice-of-j">Consistency: descriptive coalesced sums and the choice of <span class="math inline">J</span></h2>
+<p>It remains to choose <span class="math inline">J</span> and show that <span class="math inline">\Psi_J</span> and <span class="math inline">\Psi_{\neg J}</span> are each consistent with <span class="math inline">\operatorname{Max}(\mathsf C(\Sigma))</span>. Given the Russell–Myhill argument and the guard lemma, this is initially surprising. The first says that some <span class="math inline">F</span> with <span class="math inline">QF=QR_Q</span> is false of the diagonal. <span class="math inline">\Psi_J</span> says that every such <span class="math inline">F</span> is necessarily true of it wherever <span class="math inline">J</span> holds. The tension is resolved by the difference between what is true of <em>arbitrary</em> properties and what is <em>provable</em> about <em>definable</em> ones. A <a class="xref" data-xref="descriptive-coalesced-sum" href="../index.html#background/models/descriptive-coalesced-sum">descriptive coalesced sum</a> is an action model of <span class="math inline">\operatorname{Max}(\mathsf C(\Sigma))</span> in which every entity <span class="math inline">\mathbf h</span> in the domain of the root object <span class="math inline">W_0</span> corresponds to a closed term <span class="math inline">\overline{\mathbf h}</span> such that <span class="math inline">\mathbf h</span> becomes identical to the denotation of <span class="math inline">\overline{\mathbf h}</span> when transported to any object other than the root. In it, if <span class="math inline">Q\mathbf h=QR_Q</span> at the root, then <span class="math inline">\vdash Q\overline{\mathbf h}=QR_Q</span>. By (S), <span class="math inline">\mathbf h</span> is then true of the diagonal everywhere except perhaps at the root itself. So if <span class="math inline">J</span> is false at the root, then <span class="math inline">\Box(J\to\mathbf h(QR_Q))</span> holds there and <span class="math inline">\Psi_J</span> is true there. A suitable <span class="math inline">J</span> is one that is false at the root of some descriptive coalesced sum and true at the root of another.</p>
+<p>A descriptive coalesced sum is built over <span class="math inline">\Sigma^+</span>, which is <span class="math inline">\Sigma</span> with any fresh individual constants we like added (at least one if <span class="math inline">\Sigma</span> has none). Sentences are evaluated at its root <span class="math inline">W_0</span>, which has the following features. The construction is given on the Background page (<a class="xref" data-xref="descriptive-coalesced-sum" data-default="1" href="../index.html#background/models/descriptive-coalesced-sum">Definition (descriptive coalesced sums)</a>); with one copy of each constant it is the model <a class="xref" data-xref="coalesced-definable-root-signature" data-default="1" href="coalesced-definable-root-signature.html">Coalesced sum: exits into components for Σ, definable root</a>.</p>
 <ul>
-<li><span class="math inline">R</span> := nothing. <span
-class="math inline">Qu</span> and <span class="math inline">\top</span>
-are true, <span class="math inline">rv</span> and <span
-class="math inline">\langle x,y\rangle</span> false. So <span
-class="math inline">[Qu]</span> and <span
-class="math inline">[\top]</span> are outside <span
-class="math inline">\mathcal P\cup\Pi</span>.</li>
-<li><span class="math inline">R</span> := everything. <span
-class="math inline">Qu</span> and <span class="math inline">\top</span>
-are true, <span class="math inline">\neg rw</span> false. So they are
-outside <span class="math inline">\mathcal N</span>.</li>
-<li><span class="math inline">R</span> := descriptors <span
-class="math inline">\mathcal P</span>. Every <span
-class="math inline">r(rp)</span> is true and every <span
-class="math inline">r\langle p,up\rangle</span> false, its argument
-having a descriptor in <span class="math inline">\Pi</span>; so <span
-class="math inline">Qu</span> is false, while <span
-class="math inline">\top</span> is true. So <span
-class="math inline">[Qu]\ne[\top]</span>. <span
-class="math inline">\square</span></li>
+<li><strong>Maximalism holds at <span class="math inline">W_0</span>.</strong> Every closed sentence of <span class="math inline">\Sigma</span> consistent with <span class="math inline">\mathsf C(\Sigma)</span> is true at some world possible from <span class="math inline">W_0</span>.</li>
+<li><strong>The worlds possible from <span class="math inline">W_0</span> are as varied as theories allow.</strong> If a sentence of <span class="math inline">\Sigma^+</span> is consistent with Classicism, it holds at some world <span class="math inline">w\ne W_0</span> possible from <span class="math inline">W_0</span>. Conversely, every theorem holds at every such <span class="math inline">w</span>. This gives Maximalism.</li>
+<li><strong>Every individual at <span class="math inline">W_0</span> is a copy of an individual constant.</strong> Each individual constant <span class="math inline">c</span> of <span class="math inline">\Sigma^+</span> has one or more <em>copies</em> at <span class="math inline">W_0</span>, and <span class="math inline">c</span> denotes one of them. Distinct constants have distinct copies. At every world beyond <span class="math inline">W_0</span>, every copy of <span class="math inline">c</span> behaves exactly as <span class="math inline">c</span> does.</li>
+<li><strong>Away from <span class="math inline">W_0</span>, everything is described by a term.</strong> For every entity <span class="math inline">\mathbf x</span> at <span class="math inline">W_0</span> of relational type there is a closed term <span class="math inline">\overline{\mathbf x}</span> of <span class="math inline">\Sigma^+</span>, its <em>description</em>, such that at every world <span class="math inline">w\ne W_0</span> possible from <span class="math inline">W_0</span>, <span class="math inline">\mathbf x</span> behaves exactly as <span class="math inline">\overline{\mathbf x}</span> does. The description of a copy of <span class="math inline">c</span> is <span class="math inline">c</span>. So a formula with parameters <span class="math inline">\mathbf x_1,\ldots,\mathbf x_k</span> holds at <span class="math inline">w</span> iff the formula with <span class="math inline">\overline{\mathbf x}_1,\ldots,\overline{\mathbf x}_k</span> substituted holds there. At <span class="math inline">W_0</span> itself an entity may be arbitrary: this is the one world where its behaviour is not fixed by its description. And <span class="math inline">W_0</span> is possible from no other world.</li>
+<li><strong>Identity of relational entities at <span class="math inline">W_0</span> is provable identity of descriptions.</strong> If <span class="math inline">\mathbf x=\mathbf y</span> holds at <span class="math inline">W_0</span>, for <span class="math inline">\mathbf x,\mathbf y</span> of relational type, then <span class="math inline">\vdash\overline{\mathbf x}=\overline{\mathbf y}</span>. (This fails for individuals when a constant has two copies.)</li>
 </ul>
-<p><strong>Lemma 3.</strong> <span class="math inline">\rho\top</span>
-is false in every model with <span class="math inline">R</span>. <span
-class="math inline">[\rho\top]</span> is not in <span
-class="math inline">\mathcal P\cup\mathcal N\cup\Pi</span>, is not <span
-class="math inline">[\top]</span>, and is not <span
-class="math inline">[Qu]</span> for any closed <span
-class="math inline">u</span>. And <span
-class="math inline">\rho(Q\rho)\equiv\top</span>.</p>
-<p><em>Proof.</em> <span class="math inline">\rho\top</span> says that
-some <span class="math inline">F</span> has <span
-class="math inline">\top=QF</span> and <span class="math inline">\neg
-F\top</span>. No root operator <span
-class="math inline">(E&#39;,u)</span> has <span
-class="math inline">QF=\top</span>, the descriptors <span
-class="math inline">[Qu]</span> and <span
-class="math inline">[\top]</span> being different by Lemma 2. So <span
-class="math inline">\rho\top</span> is false in every model with <span
-class="math inline">R</span>.</p>
-<p>For the separations: suppose a closed sentence <span
-class="math inline">s</span> is true in some model with <span
-class="math inline">R</span>. If <span
-class="math inline">s\equiv\rho\top</span>, then C(<span
-class="math inline">\Sigma</span>) proves <span
-class="math inline">s=\rho\top</span>, so <span
-class="math inline">s</span> and <span
-class="math inline">\rho\top</span> denote the same root proposition in
-that model and have the same truth value there; but <span
-class="math inline">\rho\top</span> is false there. So <span
-class="math inline">s\not\equiv\rho\top</span>. It is therefore enough
-to show that every member of each class to be excluded is true in some
-model with <span class="math inline">R</span>:</p>
+<p>We cannot require the descriptions to be closed terms of <span class="math inline">\Sigma</span>, because the individual domain cannot be empty, and there might not be any individual constants in <span class="math inline">\Sigma</span>; that is why we add individual constants to get <span class="math inline">\Sigma^+</span>. We place no constraints on what these extra constants denote at worlds other than <span class="math inline">W_0</span>. So Maximalism holds at <span class="math inline">W_0</span> for <span class="math inline">\mathsf C(\Sigma^+)</span> and not only for <span class="math inline">\mathsf C(\Sigma)</span>, which is what the fifth feature uses.</p>
+<p>Earlier versions of this proof gave a special role to individuals, but this version mentions them only here, in the make-up of the root, and in the two guards below. The proof of the separation property (<a class="xref" data-xref="parameter-free-separation" data-default="1" href="../index.html#background/russell-myhill/parameter-free-separation">Theorem (a pure term with the separation property for Classicism)</a>) does not give any special role to type <span class="math inline">e</span>.</p>
+<p><strong>Descriptive Sum Lemma.</strong> <em>If <span class="math inline">J</span> is false at the root <span class="math inline">W_0</span> of a descriptive coalesced sum, then <span class="math inline">\Psi_J</span> is true there, so <span class="math inline">\Psi_J</span> is consistent with <span class="math inline">\operatorname{Max}(\mathsf C(\Sigma))</span>.</em></p>
+<p><em>Proof.</em> Let <span class="math inline">\mathbf h</span> be an entity of type <span class="math inline">tt</span> at <span class="math inline">W_0</span> with <span class="math inline">Q\mathbf h=QR_Q</span> there. Then: - <span class="math inline">Q\mathbf h</span> and <span class="math inline">QR_Q</span> are relational entities with descriptions <span class="math inline">Q\overline{\mathbf h}</span> and <span class="math inline">QR_Q</span>, so <span class="math inline">\vdash Q\overline{\mathbf h}=QR_Q</span>; - by (S), applied in the signature <span class="math inline">\Sigma^+</span>, <span class="math inline">\vdash\overline{\mathbf h}(QR_Q)</span>; - so <span class="math inline">\mathbf h(QR_Q)</span> holds at every world <span class="math inline">w\ne W_0</span> possible from <span class="math inline">W_0</span>, since there it behaves as <span class="math inline">\overline{\mathbf h}(QR_Q)</span> does, and such worlds satisfy every theorem; - at <span class="math inline">W_0</span> itself <span class="math inline">J</span> is false.</p>
+<p>So <span class="math inline">\Box(J\to\mathbf h(QR_Q))</span> holds at <span class="math inline">W_0</span>. This holds for every such <span class="math inline">\mathbf h</span>, so <span class="math inline">\Psi_J</span> is true at <span class="math inline">W_0</span>. <span class="math inline">\square</span></p>
+<p>So the requirement on <span class="math inline">J</span> is exactly this: <strong><span class="math inline">J</span> is false at the root of some descriptive coalesced sum, and true at the root of another.</strong> The second gives <span class="math inline">\Psi_{\neg J}</span> by the same lemma. Consistency of <span class="math inline">J</span> and <span class="math inline">\neg J</span> with Maximalism is necessary but not sufficient for this. Actuality, for example, holds at the root of every descriptive coalesced sum (the proposition with description <span class="math inline">\bot</span> and true at <span class="math inline">W_0</span> is a true atom), although its negation is consistent with Maximalist Classicism. But the definition of a descriptive coalesced sum leaves a good deal open: how many individual constants <span class="math inline">\Sigma^+</span> adds, how many copies each constant has, and which further components the worlds beyond <span class="math inline">W_0</span> include. Any <span class="math inline">J</span> whose truth value at <span class="math inline">W_0</span> turns on these choices will do. Two examples:</p>
 <ul>
-<li><span class="math inline">R</span> := everything. Every <span
-class="math inline">rv</span> and every <span
-class="math inline">\langle x,y\rangle</span> is true. So <span
-class="math inline">[\rho\top]</span> is outside <span
-class="math inline">\mathcal P\cup\Pi</span>.</li>
-<li><span class="math inline">R</span> := nothing. Every <span
-class="math inline">\neg rw</span> and every <span
-class="math inline">Qu</span> is true (Lemma 2). So <span
-class="math inline">[\rho\top]</span> is outside <span
-class="math inline">\mathcal N</span> and is no <span
-class="math inline">[Qu]</span>.</li>
-<li><span class="math inline">\top</span> is true in every model. So
-<span class="math inline">[\rho\top]\ne[\top]</span>.</li>
+<li><strong><span class="math inline">J:=\exists x\,y\,.\,x\ne y</span> (“at least two individuals”), when <span class="math inline">\Sigma</span> has at most one individual constant.</strong> Add a constant if <span class="math inline">\Sigma</span> has none, and give it one copy: then <span class="math inline">W_0</span> has exactly one individual and <span class="math inline">J</span> is false. Add constants until there are two, or give the one constant two copies: then <span class="math inline">J</span> is true. If <span class="math inline">\Sigma</span> has two individual constants, the root of every descriptive coalesced sum has at least two individuals, and this <span class="math inline">J</span> fails the requirement.</li>
+<li><strong><span class="math inline">K:=\forall x^e\,y^e\,.\,x\ne y\to\Diamond\Box(x\ne y)</span> (“every distinction between individuals can become necessary”), for every <span class="math inline">\Sigma</span>.</strong> With one copy of each constant, <span class="math inline">K</span> is true at <span class="math inline">W_0</span>: distinct individuals there are distinct constants <span class="math inline">c,c&#39;</span>, and since <span class="math inline">\Box(c\ne c&#39;)</span> is consistent with <span class="math inline">\mathsf C</span>, it holds at some world beyond <span class="math inline">W_0</span>. With two copies of some constant, <span class="math inline">K</span> is false at <span class="math inline">W_0</span>: the copies are distinct at <span class="math inline">W_0</span> but identical everywhere beyond it.</li>
 </ul>
-<p>The last claim is the Russell–Myhill argument: if <span
-class="math inline">\neg\rho(Q\rho)</span>, instantiating <span
-class="math inline">F:=\rho</span> gives <span
-class="math inline">\rho(Q\rho)</span>; so C proves <span
-class="math inline">\rho(Q\rho)</span>. <span
-class="math inline">\square</span></p>
-<p><strong>Lemma 4 (agreement).</strong> If <span
-class="math inline">Qu\equiv Qu&#39;</span> then <span
-class="math inline">uv\equiv u&#39;v</span> for every closed sentence
-<span class="math inline">v</span>.</p>
-<p><em>Proof.</em> <span class="math inline">R</span> := descriptors
-<span class="math inline">\mathcal P\cup\lbrace [\langle
-w,uw\rangle]:w\text{ closed}\rbrace</span>. Every <span
-class="math inline">r(rp)</span> is true, and for <span
-class="math inline">p=(b,[w])</span> the argument of <span
-class="math inline">r\langle p,up\rangle</span> has descriptor <span
-class="math inline">\langle w,uw\rangle</span>; so <span
-class="math inline">Qu</span> is true. Then <span
-class="math inline">Qu&#39;</span> is true, so for the <span
-class="math inline">p</span> denoted by <span
-class="math inline">v</span> the descriptor <span
-class="math inline">\langle v,u&#39;v\rangle</span> is in <span
-class="math inline">R</span>. It is not in <span
-class="math inline">\mathcal P</span>, so it is <span
-class="math inline">[\langle w,uw\rangle]</span> for some <span
-class="math inline">w</span>, and Lemma 1 gives <span
-class="math inline">w\equiv v</span> and <span
-class="math inline">u&#39;v\equiv uw\equiv uv</span>. <span
-class="math inline">\square</span></p>
-<h2 id="the-sentences">The sentences</h2>
-<p><span class="math display">E_1:=\exists F\thinspace .\thinspace
-QF=Q\rho\land F(Q\rho)\ne\rho(Q\rho)\land F\top=\rho\top,</span></p>
-<p><span class="math display">E_2:=\exists F\thinspace .\thinspace
-QF=Q\rho\land F(Q\rho)\ne\rho(Q\rho)\land F\top\ne\rho\top.</span></p>
-<p><strong>C(<span class="math inline">\Sigma</span>) proves <span
-class="math inline">E_1\lor E_2</span>.</strong> By Lemma 3, <span
-class="math inline">\rho(Q\rho)</span>: there is <span
-class="math inline">F</span> with <span
-class="math inline">Q\rho=QF</span> and <span class="math inline">\neg
-F(Q\rho)</span>. So <span class="math inline">F(Q\rho)</span> and <span
-class="math inline">\rho(Q\rho)</span> differ in truth value and are
-distinct. And <span class="math inline">F\top=\rho\top</span> or
-not.</p>
-<p><strong>C proves <span
-class="math inline">E_i\to\Box_{\ne}E_i</span>.</strong> Each <span
-class="math inline">E_i</span> is an existential closure of a
-conjunction of identity and distinctness claims, and C proves that
-identity and distinctness are <span
-class="math inline">\Box_{\ne}</span>-necessary (Background,
-<em>Varieties of necessity</em>).</p>
-<p>So it remains to show <span class="math inline">\neg E_1</span> and
-<span class="math inline">\neg E_2</span> are both consistent with
-Maximalism (signature Σ). We will do this by finding models. Both will
-be models with <span class="math inline">R</span> for appropriate
-choices of <span class="math inline">R</span>.</p>
-<h2 id="the-two-models">The two models</h2>
-<p>By Lemmas 2 and 3, <span class="math inline">[\top]</span>, <span
-class="math inline">[Q\rho]</span> and <span
-class="math inline">[\rho\top]</span> are three different classes
-outside <span class="math inline">\mathcal P\cup\mathcal
-N\cup\Pi</span>.</p>
-<p>For a set <span class="math inline">\mathcal V</span> of classes and
-a set <span class="math inline">R_0</span> of root propositions whose
-descriptors are not in <span class="math inline">\mathcal P\cup\mathcal
-N\cup\Pi</span>, let <span class="math inline">R(\mathcal V,R_0)</span>
-consist of</p>
+<p>It’s nice that <span class="math inline">K</span> works irrespective of the signature, but nothing in the rest of the proof depends on which <span class="math inline">J</span> we choose.</p>
+<p><strong>What an extension has to supply.</strong> For a theory <span class="math inline">T</span> in place of Classicism, the argument of this section needs three things.</p>
 <ul>
-<li><span class="math inline">(\text{true},d)</span> for every <span
-class="math inline">d\in\mathcal P\cup\mathcal N\cup\Pi</span>;</li>
-<li><span class="math inline">(\text{false},[\langle x,y\rangle])</span>
-whenever <span class="math inline">[x]\notin\mathcal V</span>;</li>
-<li>the members of <span class="math inline">R_0</span>.</li>
+<li><strong>The necessitated separation property (<span class="math inline">\Box</span>S) for <span class="math inline">T</span></strong>, and also for the theories like <span class="math inline">T</span> in signatures extended with further nonlogical constants (the same axioms and schemas, in the larger language). The Descriptive Sum Lemma applies it in the signature <span class="math inline">\Sigma^+</span> of the descriptive coalesced sum. If <span class="math inline">T</span> is not closed under necessitation, plain (S) is not enough. Since <span class="math inline">\operatorname{Max}(T)</span> is <span class="math inline">T+\operatorname{Max}(T^\Box)</span>, the worlds beyond <span class="math inline">W_0</span> have to realize every sentence consistent with <span class="math inline">T^\Box</span>, so they cannot all satisfy <span class="math inline">T</span>. The Descriptive Sum Lemma uses <span class="math inline">\overline{\mathbf h}(QR_Q)</span> at <em>every</em> world beyond <span class="math inline">W_0</span>, so it needs <span class="math inline">\vdash_T\Box\,\overline{\mathbf h}(QR_Q)</span>.</li>
+<li><strong>Descriptive coalesced sums for <span class="math inline">T</span></strong>: descriptive coalesced sums for <span class="math inline">T^\Box</span> (models with the features listed above, read with <span class="math inline">\vdash_{T^\Box}</span>) at whose root <span class="math inline">W_0</span> every sentence of <span class="math inline">T</span> is true as well. When <span class="math inline">T</span> is not closed under necessitation, whether its other axioms can be made true at <span class="math inline">W_0</span> has to be checked case by case.</li>
+<li><strong>A guard</strong> that is false at the root of one descriptive coalesced sum and true at the root of another.</li>
 </ul>
-<p>This is well defined by Lemma 1.</p>
-<p><strong>Observation.</strong> A root proposition with descriptor in
-<span class="math inline">\mathcal P\cup\mathcal N</span> is in <span
-class="math inline">R(\mathcal V,R_0)</span> iff its value is true. One
-with descriptor <span class="math inline">[\langle
-x,y\rangle]\in\Pi</span> is in it iff its value is true or <span
-class="math inline">[x]\notin\mathcal V</span>. A root proposition whose
-descriptor is not in <span class="math inline">\mathcal P\cup\mathcal
-N\cup\Pi</span> is in <span class="math inline">R(\mathcal V,R_0)</span>
-iff it is in <span class="math inline">R_0</span>. The first two clauses
-only add root propositions with descriptors in <span
-class="math inline">\mathcal P\cup\mathcal N\cup\Pi</span>, and <span
-class="math inline">R_0</span> only adds ones with descriptors outside
-it. So, for instance, <span
-class="math inline">(\text{false},[\top])</span>, <span
-class="math inline">(\text{false},[\rho\top])</span> and <span
-class="math inline">(\text{true},[Q\rho])</span> are in <span
-class="math inline">R</span> only if they are in <span
-class="math inline">R_0</span>.</p>
-<p><strong>Lemma 5.</strong> In the model with <span
-class="math inline">R=R(\mathcal V,R_0)</span>, for every root operator
-<span class="math inline">F</span>:</p>
-<p><span class="math display">QF\text{ is true}\iff Fp\notin R\text{ for
-every }p\in
-R\text{ whose descriptor is in }\mathcal V.</span></p>
-<p><em>Proof.</em> Let <span class="math inline">p=(b,[v])</span> and
-<span class="math inline">F=(E&#39;,u)</span>. By (1), <span
-class="math inline">rp=([p\in R],[rv])</span>, which is in <span
-class="math inline">R</span> iff <span class="math inline">p\in
-R</span>, a class in <span class="math inline">\mathcal P</span> being
-in <span class="math inline">R</span> only with the value true. So <span
-class="math inline">r(rp)</span> is true iff <span
-class="math inline">p\in R</span>. Suppose <span
-class="math inline">p\in R</span> and let <span
-class="math inline">z:=Fp</span>. Then <span class="math inline">\neg
-rz=([z\notin R],[\neg r(uv)])</span>, in <span
-class="math inline">R</span> iff <span class="math inline">z\notin
-R</span>. So <span class="math inline">\langle p,z\rangle</span> is the
-root proposition with descriptor <span class="math inline">\langle
-v,uv\rangle</span> that is true iff <span class="math inline">z\notin
-R</span>, and it is in <span class="math inline">R</span> iff <span
-class="math inline">z\notin R</span> or <span
-class="math inline">[v]\notin\mathcal V</span>. <span
-class="math inline">\square</span></p>
-<p>Let <span class="math inline">c_\top:=(\text{true},[\top])</span> and
-<span class="math inline">e:=(\text{true},[\rho\top])</span>.</p>
+<p>The Background page <a class="xref" data-xref="maximalization" data-default="1" href="../index.html#background/maximalization">Maximalization and the Completeness Rule</a> summarizes which extensions are known to supply them.</p>
+<h2 id="reducing-to-finite-signatures">Reducing to finite signatures</h2>
+<p>A descriptive coalesced sum needs a family of models complete for <span class="math inline">\mathsf C(\Sigma^+)</span>. Completeness for <a class="xref" data-xref="modal-model" href="../index.html#background/models/modal-model">modal models</a> in countable signatures, supplies one when <span class="math inline">\Sigma</span> is countable, and <span class="math inline">\Sigma</span> may even be taken finite. <span class="math inline">\Psi_J</span> is consistent with <span class="math inline">\operatorname{Max}(\mathsf C(\Sigma))</span> iff it is consistent with each finite subset. A finite subset mentions only the constants of a finite <span class="math inline">\Sigma_0\subseteq\Sigma</span>, and each axiom <span class="math inline">\Diamond P</span> of <span class="math inline">\operatorname{Max}(\mathsf C(\Sigma))</span> in it has <span class="math inline">P</span> consistent with <span class="math inline">\mathsf C(\Sigma)</span>, hence with <span class="math inline">\mathsf C(\Sigma_0)</span> by conservativity, so it is an axiom of <span class="math inline">\operatorname{Max}(\mathsf C(\Sigma_0))</span>. So it suffices to show <span class="math inline">\Psi_J</span> consistent with <span class="math inline">\operatorname{Max}(\mathsf C(\Sigma_0))</span> for every finite <span class="math inline">\Sigma_0</span>. A finite <span class="math inline">\Sigma_0\subseteq\Sigma</span> has no more individual constants than <span class="math inline">\Sigma</span>, so the guard “at least two individuals” survives the reduction when it applies to <span class="math inline">\Sigma</span>.</p>
+<h2 id="the-two-guards-in-the-construction">The two guards, in the construction</h2>
+<p>The freedom used by the two guards is in <span class="math inline">\Sigma^+</span> and in the sets <span class="math inline">I_c</span> of <a class="xref" data-xref="descriptive-coalesced-sum" data-default="1" href="../index.html#background/models/descriptive-coalesced-sum">Definition (descriptive coalesced sums)</a>.</p>
 <ul>
-<li><strong>Model A:</strong> <span class="math inline">\mathcal
-V:=\lbrace [\top]\rbrace</span>, <span class="math inline">R_0:=\lbrace
-c_\top,\ e\rbrace</span>.</li>
-<li><strong>Model B:</strong> <span class="math inline">\mathcal
-V:=\lbrace [\top],[Q\rho]\rbrace</span>, <span
-class="math inline">R_0:=\lbrace c_\top,\ e,\ a\rbrace</span> with <span
-class="math inline">a:=(\text{false},[Q\rho])</span>.</li>
-</ul>
-<p>Let <span class="math inline">P</span> be the root extension of <span
-class="math inline">\rho</span>. A root proposition is in <span
-class="math inline">P</span> iff it is <span
-class="math inline">QF</span> for some root operator <span
-class="math inline">F=(E&#39;,u)</span> whose <span
-class="math inline">E&#39;</span> omits it; its descriptor is then <span
-class="math inline">[Qu]</span>. So <span
-class="math inline">c_\top\notin P</span>, and <span
-class="math inline">\rho\top</span> denotes <span
-class="math inline">(\text{false},[\rho\top])</span>.</p>
-<p>Call a root operator <span class="math inline">F = (E&#39;,u)</span>
-<span class="math inline">\rho</span>-like if <span
-class="math inline">Qu\equiv Q\rho</span>. A <span
-class="math inline">\rho</span>-like <span class="math inline">F</span>
-has <span class="math inline">F c_\top=([c_\top\in
-E&#39;],[\rho\top])</span>, by Lemma 4 with <span
-class="math inline">v:=\top</span>. It has <span
-class="math inline">Fp=([p\in E&#39;],[\top])</span> for any <span
-class="math inline">p</span> with descriptor <span
-class="math inline">Q\rho</span>, by Lemma 4 with <span
-class="math inline">v:=Q\rho</span>, which gives <span
-class="math inline">u(Q\rho)\equiv\rho(Q\rho)</span>, together with
-<span class="math inline">\rho(Q\rho)\equiv\top</span> from Lemma 3. And
-<span class="math inline">QF=Q\rho</span> iff <span
-class="math inline">F</span> is <span
-class="math inline">\rho</span>-like and <span
-class="math inline">QF</span>, <span class="math inline">Q\rho</span>
-have the same truth value.</p>
-<p><strong>Model A.</strong> The only member of <span
-class="math inline">R</span> with descriptor in <span
-class="math inline">\mathcal V</span> is <span
-class="math inline">c_\top</span>. For <span
-class="math inline">\rho</span>-like <span class="math inline">F</span>,
-<span class="math inline">Fc_\top\in R</span> iff <span
-class="math inline">c_\top\in E&#39;</span>, since <span
-class="math inline">e</span> is in <span class="math inline">R</span>
-and, by the Observation, <span
-class="math inline">(\text{false},[\rho\top])</span> is not. So by Lemma
-5</p>
-<p><span class="math display">QF\text{ is true}\iff c_\top\notin
-E&#39;\qquad(F\ \rho\text{-like}).</span></p>
+<li><strong>“At least two individuals.”</strong> If <span class="math inline">\Sigma</span> has at most one individual constant, let <span class="math inline">\Sigma^+</span> have exactly one, with <span class="math inline">I_c=\{0\}</span>: <span class="math inline">W_0</span> has one individual, and <span class="math inline">J</span> is false. Let <span class="math inline">\Sigma^+</span> have two, each with one copy, or one with <span class="math inline">I_c=\{0,1\}</span>: <span class="math inline">W_0</span> has two, and <span class="math inline">J</span> is true.</li>
+<li><strong><span class="math inline">K</span>.</strong> Let <span class="math inline">\Sigma^+</span> be <span class="math inline">\Sigma</span>, with one individual constant added if <span class="math inline">\Sigma</span> has none.
 <ul>
-<li><span class="math inline">Q\rho</span> is true, since <span
-class="math inline">c_\top\notin P</span>; it denotes <span
-class="math inline">a&#39;:=(\text{true},[Q\rho])</span>.</li>
-<li><span class="math inline">a&#39;\in P</span>: take <span
-class="math inline">F:=(\emptyset,\rho)</span>.</li>
-<li>If <span class="math inline">QF=Q\rho</span>, then <span
-class="math inline">F</span> is <span
-class="math inline">\rho</span>-like and <span
-class="math inline">c_\top\notin E&#39;</span>, so <span
-class="math inline">F\top=(\text{false},[\rho\top])=\rho\top</span>.</li>
+<li>With every <span class="math inline">I_c=\{0\}</span>, <span class="math inline">K</span> is true at <span class="math inline">W_0</span>. Distinct individuals at <span class="math inline">W_0</span> are <span class="math inline">c</span> and <span class="math inline">c&#39;</span> for distinct constants. The sentence <span class="math inline">\Box(c\ne c&#39;)</span> is consistent with <span class="math inline">\mathsf C</span> (it holds in a one-world model interpreting <span class="math inline">c</span> and <span class="math inline">c&#39;</span> differently), so it holds at some <span class="math inline">W_i</span>, and the exit into <span class="math inline">\mathfrak A_i</span> witnesses <span class="math inline">\Diamond\Box(c\ne c&#39;)</span>.</li>
+<li>With some <span class="math inline">I_c=\{0,1\}</span>, <span class="math inline">K</span> is false at <span class="math inline">W_0</span>. The copies <span class="math inline">(c,0)</span> and <span class="math inline">(c,1)</span> are distinct at <span class="math inline">W_0</span>, and identical at every world beyond <span class="math inline">W_0</span>. So <span class="math inline">\Box((c,0)\ne(c,1))</span> holds at no world possible from <span class="math inline">W_0</span>: not at <span class="math inline">W_0</span>, since it fails beyond, and not beyond <span class="math inline">W_0</span>.</li>
+</ul></li>
 </ul>
-<p>So no <span class="math inline">F</span> witnesses <span
-class="math inline">E_2</span>: <strong><span
-class="math inline">E_2</span> fails and <span
-class="math inline">E_1</span> holds.</strong></p>
-<p><strong>Model B.</strong> The members of <span
-class="math inline">R</span> with descriptor in <span
-class="math inline">\mathcal V</span> are <span
-class="math inline">c_\top</span> and <span
-class="math inline">a</span>. For <span
-class="math inline">\rho</span>-like <span class="math inline">F</span>,
-<span class="math inline">Fc_\top\in R</span> iff <span
-class="math inline">c_\top\in E&#39;</span> as before, and <span
-class="math inline">Fa=([a\in E&#39;],[\top])</span> is in <span
-class="math inline">R</span> iff <span class="math inline">a\in
-E&#39;</span>, since <span class="math inline">c_\top</span> is in <span
-class="math inline">R</span> and, by the Observation, <span
-class="math inline">(\text{false},[\top])</span> is not. So</p>
-<p><span class="math display">QF\text{ is true}\iff c_\top\notin
-E&#39;\text{ and }a\notin E&#39;\qquad(F\ \rho\text{-like}).</span></p>
+<p>By the Descriptive Sum Lemma, <span class="math inline">\Psi_J</span> and <span class="math inline">\Psi_{\neg J}</span> are consistent with <span class="math inline">\operatorname{Max}(\mathsf C(\Sigma))</span> for <span class="math inline">J</span> either guard where it applies. With the guard lemma and (S), Strong Possibility (signature Σ) is inconsistent for every <span class="math inline">\Sigma</span>, and in particular, with <span class="math inline">\Sigma</span> empty, <a class="xref" data-xref="strong-possibility-r" href="../index.html#principle/strong-possibility-r">Strong Possibility (pure)</a> is.</p>
+<h2 id="a-guard-that-does-not-mention-individuals-sketch">A guard that does not mention individuals (sketch)</h2>
+<p>Both guards above are about individuals, and they are now the only part of the proof that is. In a type system without <span class="math inline">e</span> a different guard would be needed. Here is a candidate. It is a sketch: the model it uses is not on the map and has not been checked in the detail of the rest.</p>
+<p>Take <span class="math inline">J:=\mathrm{NoReturn}</span> (defined below).</p>
 <ul>
-<li><span class="math inline">a\in P</span>: take <span
-class="math inline">F:=(\lbrace c_\top\rbrace,\rho)</span>. Then <span
-class="math inline">QF</span> is false, so it is the proposition <span
-class="math inline">a</span>, and <span
-class="math inline">a\notin\lbrace c_\top\rbrace</span>.</li>
-<li>Hence <span class="math inline">Q\rho</span> is false and denotes
-<span class="math inline">a</span>. Nothing is circular: <span
-class="math inline">a</span> was defined as a pair before <span
-class="math inline">R</span> was chosen.</li>
-<li><span class="math inline">\rho a=(\text{true},[\top])</span>, since
-<span class="math inline">a\in P</span>.</li>
-<li>Let <span class="math inline">QF=Q\rho</span> and <span
-class="math inline">F(Q\rho)\ne\rho(Q\rho)</span>. Then <span
-class="math inline">F</span> is <span
-class="math inline">\rho</span>-like and <span
-class="math inline">QF</span> is false, so <span
-class="math inline">c_\top\in E&#39;</span> or <span
-class="math inline">a\in E&#39;</span>. And <span
-class="math inline">Fa=([a\in E&#39;],[\top])</span> differs from <span
-class="math inline">\rho a</span>, so <span class="math inline">a\notin
-E&#39;</span>. Hence <span class="math inline">c_\top\in E&#39;</span>,
-and <span
-class="math inline">F\top=(\text{true},[\rho\top])\ne\rho\top</span>.</li>
+<li><em>True at the root of a descriptive coalesced sum.</em> The proposition with description <span class="math inline">\bot</span> that is true at <span class="math inline">W_0</span> is an actual-world proposition there, and no world beyond <span class="math inline">W_0</span> sees <span class="math inline">W_0</span>.</li>
+<li><em>False at a doubled root.</em> Give the root two worlds <span class="math inline">W_0</span> and <span class="math inline">W_0&#39;</span>, each possible from the other, with the same exits. An entity is a description together with an arbitrary extension at each of <span class="math inline">W_0</span> and <span class="math inline">W_0&#39;</span>. The proposition with description <span class="math inline">\bot</span> that is true at <span class="math inline">W_0</span> and false at <span class="math inline">W_0&#39;</span> is a truth at <span class="math inline">W_0</span>, so an actual-world proposition at <span class="math inline">W_0</span> must be that very proposition. But <span class="math inline">W_0&#39;</span> sees <span class="math inline">W_0</span> and is not in it. So <span class="math inline">\mathrm{NoReturn}</span> fails at <span class="math inline">W_0</span>, and likewise at <span class="math inline">W_0&#39;</span>.</li>
 </ul>
-<p>So no <span class="math inline">F</span> witnesses <span
-class="math inline">E_1</span>: <strong><span
-class="math inline">E_1</span> fails and <span
-class="math inline">E_2</span> holds.</strong></p>
-<p>This proves the Theorem.</p>
-<h2 id="remarks">Remarks</h2>
-<ul>
-<li>In a model of Maximalism (signature Σ) where <span
-class="math inline">E_i</span> holds with witness <span
-class="math inline">F</span>, the conjunction <span
-class="math inline">q</span> of the distinctness conjuncts of <span
-class="math inline">E_i</span> is a true proposition that no closed
-sentence denotes. Suppose a closed sentence <span
-class="math inline">s</span> denoted it. Then <span
-class="math inline">\Box(\Diamond s\to E_i)</span> holds in the model.
-If <span class="math inline">\Diamond s\land\neg E_i</span> were
-consistent with C(<span class="math inline">\Sigma</span>), Maximalism
-would make it possible there, and at a world where it holds, <span
-class="math inline">\Diamond s</span> would give <span
-class="math inline">E_i</span>. So C(<span
-class="math inline">\Sigma</span>) proves <span
-class="math inline">\Diamond s\to E_i</span>. But <span
-class="math inline">s</span> is consistent, being true in this model, so
-Maximalism proves <span class="math inline">\Diamond s</span>, and hence
-<span class="math inline">E_i</span>. That contradicts the model of
-Maximalism in which <span class="math inline">E_i</span> fails. If a
-closed term <span class="math inline">u</span> denoted <span
-class="math inline">F</span>, the distinctness conjuncts of <span
-class="math inline">E_i</span> at <span class="math inline">u</span>
-would name <span class="math inline">q</span>. So for these signatures
-every model of Maximalism has a proposition, and an entity of type <span
-class="math inline">t\to t</span>, that no closed term denotes.</li>
-<li>No model of C(<span class="math inline">\Sigma</span>) embeds, by an
-injective homomorphism for all term operations, into elementary
-extensions of both Model A and Model B: such an embedding preserves
-<span class="math inline">E_1</span> and <span
-class="math inline">E_2</span>, and one of them holds in the
-source.</li>
-<li>When the constant has an argument whose type itself takes a
-relational argument, the root extension of the constant controls <span
-class="math inline">Q</span> on whole operators and not only one
-argument at a time, and a shorter argument with a unique twin is
-available. It is in the Appendix.</li>
-</ul>
-<h2 id="first-order-signatures">First-order signatures</h2>
-<p>For individual constants, propositional constants and predicates of
-individuals, the preceding argument lacks a freely choosable root
-extension on relational arguments. The <a
-href="strong-possibility-r-inconsistent.md#the-closed-terms">six-place
-construction</a> uses only pure terms and supplies the missing case.</p>
-<h2 id="appendix-constants-with-a-higher-order-argument">Appendix:
-constants with a higher-order argument</h2>
-<p>This was the first case proved. It uses a different term <span
-class="math inline">Q</span>, with <span
-class="math inline">\rho</span>, <span class="math inline">E_1</span>
-and <span class="math inline">E_2</span> defined from it as in the main
-text.</p>
-<h3 id="a-closed-term-of-type-tto-tto-t">A closed term of type <span
-class="math inline">(t\to t)\to t</span></h3>
-<p>Suppose the constant <span class="math inline">c</span> has type
-<span class="math inline">\beta_1\cdots\beta_n t</span> and one argument
-type <span class="math inline">\beta_i</span> is <span
-class="math inline">\alpha_1\cdots\alpha_m t</span> with some <span
-class="math inline">\alpha_j\ne e</span>. Write <span
-class="math inline">\alpha_j=\gamma_1\cdots\gamma_l t</span> and define
-closed terms of <span class="math inline">\mathcal L(\Sigma)</span>:</p>
-<p><span class="math display">h:=\lambda y^{\alpha_j}\thinspace
-.\thinspace \exists\bar z^{\bar\gamma}\thinspace .\thinspace y[\bar
-z],\qquad
-G:=\lambda F^{t\to t}\thinspace .\thinspace \lambda\bar
-x^{\bar\alpha}\thinspace .\thinspace F(h\thinspace x_j),\qquad
-Q:=\lambda F^{t\to t}\thinspace .\thinspace \exists\bar w\thinspace \bar
-w&#39;\thinspace .\thinspace c[\bar w,\thinspace GF,\thinspace \bar
-w&#39;],</span></p>
-<p>where <span class="math inline">\bar w</span> and <span
-class="math inline">\bar w&#39;</span> have the types of the arguments
-of <span class="math inline">c</span> before and after position <span
-class="math inline">i</span>. (If <span class="math inline">l=0</span>,
-<span class="math inline">h</span> is <span class="math inline">\lambda
-y\thinspace .\thinspace y</span>.) So <span class="math inline">G</span>
-has type <span class="math inline">(t\to t)\to\beta_i</span> and <span
-class="math inline">Q</span> has type <span class="math inline">(t\to
-t)\to t</span>. When <span class="math inline">c</span> itself has type
-<span class="math inline">(t\to t)\to t</span>, <span
-class="math inline">Q</span> is provably <span
-class="math inline">c</span>.</p>
-<p>Work in coalesced-definable-root-signature, with the notation of its
-write-up: a root entity is <span class="math inline">(E,u)</span>, with
-root extension <span class="math inline">E</span> and descriptor <span
-class="math inline">u</span>. Let the root extension of <span
-class="math inline">c</span> be</p>
-<p><span class="math display">E_c:=\lbrace (\bar w,x,\bar
-w&#39;):x\in\mathfrak E\rbrace</span></p>
-<p>for a set <span class="math inline">\mathfrak E</span> of root
-entities of type <span class="math inline">\beta_i</span> still to be
-chosen, the other constants being arbitrary. A <em>root operator</em> is
-a root entity <span class="math inline">F=(E&#39;,u)</span> of type
-<span class="math inline">t\to t</span>; <span
-class="math inline">E&#39;</span> is a set of root propositions.</p>
-<p><strong>(a) <span class="math inline">h</span> is onto the root
-propositions.</strong> For a root proposition <span
-class="math inline">(b,v)</span> take the root entity <span
-class="math inline">x:=(E,\lambda\bar z\thinspace .\thinspace v)</span>
-with <span class="math inline">E</span> everything if <span
-class="math inline">b</span> is true and empty if not. Then <span
-class="math inline">h\thinspace x</span> has descriptor <span
-class="math inline">\exists\bar z\thinspace .\thinspace v</span>,
-provably identical to <span class="math inline">v</span>, and is true
-iff <span class="math inline">E</span> is nonempty.</p>
-<p><strong>(b) <span class="math inline">G</span> is injective on root
-operators.</strong> <span class="math inline">GF</span> is the root
-entity with descriptor <span class="math inline">Gu</span> and root
-extension <span class="math inline">\lbrace \bar x:h\thinspace x_j\in
-E&#39;\rbrace</span>. If <span class="math inline">E&#39;\ne
-E&#39;&#39;</span>, some root proposition lies in one and not the other,
-it is <span class="math inline">h\thinspace x_j</span> for some <span
-class="math inline">x_j</span> by (a), and the root extensions differ.
-If the descriptors <span class="math inline">u,u&#39;</span> are not
-provably identical, neither are <span
-class="math inline">Gu,Gu&#39;</span>: from <span
-class="math inline">Gu=Gu&#39;</span>, applying both to a tuple with
-<span class="math inline">x_j:=\lambda\bar z\thinspace .\thinspace
-p</span> gives <span class="math inline">up=u&#39;p</span> for a
-variable <span class="math inline">p</span>, and then <span
-class="math inline">u=u&#39;</span>.</p>
-<p><strong>(c)</strong> For a root operator <span
-class="math inline">F=(E&#39;,u)</span>, the root proposition <span
-class="math inline">QF</span> has descriptor <span
-class="math inline">Qu</span> and is true iff <span
-class="math inline">GF\in\mathfrak E</span>, the root domains being
-nonempty. By (b), for <strong>any</strong> set <span
-class="math inline">\mathcal S</span> of root operators there is a
-choice of <span class="math inline">\mathfrak E</span>, namely <span
-class="math inline">\lbrace GF:F\in\mathcal S\rbrace</span>, for which
-<span class="math inline">QF</span> is true exactly for <span
-class="math inline">F\in\mathcal S</span>.</p>
-<p><strong>(d) <span class="math inline">Q</span> is injective on closed
-terms.</strong> If C(<span class="math inline">\Sigma</span>) does not
-prove <span class="math inline">u=u&#39;</span> for closed <span
-class="math inline">u,u&#39;</span> of type <span
-class="math inline">t\to t</span>, it does not prove <span
-class="math inline">Qu=Qu&#39;</span>: choose <span
-class="math inline">\mathcal S</span> to be the root operators with
-descriptor <span class="math inline">u</span>. Nor does it prove <span
-class="math inline">Qu=\top</span>: choose <span
-class="math inline">\mathcal S</span> empty.</p>
-<h3 id="two-models">Two models</h3>
-<p>Fix, before any root extension is chosen:</p>
-<ul>
-<li><span class="math inline">P</span>, the set of root propositions
-whose descriptor is provably identical to <span
-class="math inline">Qu</span> for some closed <span
-class="math inline">u</span>;</li>
-<li><span class="math inline">a:=(\text{false},Q\rho)</span> and <span
-class="math inline">c_\top:=(\text{true},\top)</span>. So <span
-class="math inline">a\in P</span>, and <span
-class="math inline">c_\top\notin P</span> by (d).</li>
-</ul>
-<p>For a set <span class="math inline">S</span> of root propositions let
-<span class="math inline">\mathcal S_S</span> be the set of root
-operators</p>
-<p><span class="math display">\lbrace (E&#39;,u):u\text{ is not provably
-identical to }\rho,\ c_\top\in E&#39;\rbrace \ \cup
-\lbrace (E&#39;,\rho):E&#39;\ne P,\ E&#39;\ne S\rbrace,</span></p>
-<p>and choose <span class="math inline">\mathfrak E</span> by (c) so
-that <span class="math inline">QF</span> is true exactly for <span
-class="math inline">F\in\mathcal S_S</span>.</p>
-<ul>
-<li><strong>Model A:</strong> <span
-class="math inline">S_A:=P\setminus\lbrace a\rbrace</span>.</li>
-<li><strong>Model B:</strong> <span
-class="math inline">S_B:=(P\setminus\lbrace a\rbrace )\cup\lbrace
-c_\top\rbrace</span>.</li>
-</ul>
-<p>Both satisfy Maximalism (signature Σ), as every member of the family
-does.</p>
-<p><strong>The root extension of <span class="math inline">\rho</span>
-is <span class="math inline">P</span>, in both.</strong> A root
-proposition <span class="math inline">x</span> is in it iff some root
-operator <span class="math inline">F=(E&#39;,u)</span> has <span
-class="math inline">x=QF</span> and <span class="math inline">x\notin
-E&#39;</span>. <span class="math inline">QF</span> is the proposition
-with descriptor <span class="math inline">Qu</span> that is true iff
-<span class="math inline">F\in\mathcal S_S</span>. So <span
-class="math inline">x</span> has a descriptor <span
-class="math inline">Qu</span>, and by (d) <span
-class="math inline">u</span> is determined up to provable identity.
-Conversely let <span class="math inline">x=(b,Qu)</span>.</p>
-<ul>
-<li><span class="math inline">u</span> not provably <span
-class="math inline">\rho</span>: membership of <span
-class="math inline">(E&#39;,u)</span> in <span
-class="math inline">\mathcal S_S</span> depends only on whether <span
-class="math inline">c_\top\in E&#39;</span>, and <span
-class="math inline">x\ne c_\top</span>. So some <span
-class="math inline">E&#39;</span> omits <span
-class="math inline">x</span> and gives <span
-class="math inline">QF</span> the truth value <span
-class="math inline">b</span>.</li>
-<li><span class="math inline">u</span> provably <span
-class="math inline">\rho</span> and <span class="math inline">b</span>
-true: take <span class="math inline">E&#39;:=\emptyset</span>, which is
-neither <span class="math inline">P</span> nor <span
-class="math inline">S</span>.</li>
-<li><span class="math inline">u</span> provably <span
-class="math inline">\rho</span> and <span class="math inline">b</span>
-false, so <span class="math inline">x=a</span>: take <span
-class="math inline">E&#39;:=S</span>, which omits <span
-class="math inline">a</span>.</li>
-</ul>
-<p>Nothing here is circular: <span class="math inline">P</span>, <span
-class="math inline">a</span>, <span class="math inline">c_\top</span>
-and <span class="math inline">S</span> were fixed before <span
-class="math inline">\mathfrak E</span>.</p>
-<p><strong>The twins.</strong> So <span class="math inline">\rho</span>
-denotes <span class="math inline">(P,\rho)</span>, which is not in <span
-class="math inline">\mathcal S_S</span>; hence <span
-class="math inline">Q\rho</span> is false and denotes <span
-class="math inline">a</span>. A root operator <span
-class="math inline">F=(E&#39;,u)</span> has <span
-class="math inline">QF=Q\rho</span> iff <span
-class="math inline">Qu</span> is provably <span
-class="math inline">Q\rho</span> and <span
-class="math inline">F\notin\mathcal S_S</span>, that is, by (d), iff
-<span class="math inline">u</span> is provably <span
-class="math inline">\rho</span> and <span
-class="math inline">E&#39;\in\lbrace P,S\rbrace</span>. The only such
-<span class="math inline">F</span> other than <span
-class="math inline">\rho</span> is <span
-class="math inline">F^{\ast}:=(S,\rho)</span>.</p>
-<p><strong>The verdicts.</strong> <span
-class="math inline">F^{\ast}</span> differs from <span
-class="math inline">\rho</span> at <span
-class="math inline">Q\rho</span>: <span class="math inline">a\in
-P</span> and <span class="math inline">a\notin S</span>. <span
-class="math inline">\rho\top</span> is the proposition with descriptor
-<span class="math inline">\rho\top</span> that is false, since <span
-class="math inline">c_\top\notin P</span>. <span
-class="math inline">F^{\ast}\top</span> has the same descriptor and is
-true iff <span class="math inline">c_\top\in S</span>.</p>
-<ul>
-<li>Model A: <span class="math inline">c_\top\notin S_A</span>, so <span
-class="math inline">F^{\ast}\top=\rho\top</span>. <span
-class="math inline">E_1</span> holds and <span
-class="math inline">E_2</span> fails.</li>
-<li>Model B: <span class="math inline">c_\top\in S_B</span>, so <span
-class="math inline">F^{\ast}\top\ne\rho\top</span>. <span
-class="math inline">E_2</span> holds and <span
-class="math inline">E_1</span> fails.</li>
-</ul>
-<p>This proves the Theorem for these signatures, with a unique twin in
-each model.</p>
-<p><a id="signature-fragments" name="signature-fragments"></a></p>
-<h2 id="first-order-signature-fragments">First-order signature
-fragments</h2>
-<p>The number of names in a signature affects which <em>closed Barcan
-tests</em> ordinary Maximalism can refute. Let <span
-class="math inline">\Phi(p)</span> have only the displayed free
-variable, with any closed <span class="math inline">\Sigma</span>-terms
-as parameters. Its test is <span class="math inline">(\forall
-p\thinspace \Box\Phi(p))\to\Box\forall p\thinspace \Phi(p)</span>.
-OpenAI GPT-6, prompted by Daniel Kodsi, obtained the following results
-on 27 November 2026. Two independent GPT-6 researchers checked the
-Barcan arguments. <a
-href="https://github.com/dkodsi/Logical-Maps/blob/efaa69ad16060ad8a73a52f8a8d4107da32f1327/logical-maps/topics/classicism/writeups/strong-possibility-signature-r-inconsistent.md#L412-L489">Original
-signature manuscript</a></p>
-<p><strong>Infinite supply of relational names.</strong> Every such
-closed test holds at every ordinary <span
-class="math inline">\Sigma</span>-Maximalist point if the signature has
-infinitely many nonindividual names. If <span
-class="math inline">\neg\Phi(b)</span> has a possible witness, take a
-witnessing model and reinterpret a name absent from <span
-class="math inline">\Phi</span> by the constant lift of <span
-class="math inline">b</span> to that name’s type. Existentially
-projecting the reinterpretation over its arguments gives a closed term
-denoting <span class="math inline">b</span> there. Ordinary <span
-class="math inline">\Sigma</span>-Maximalism therefore makes a failure
-of <span class="math inline">\Phi</span> possible for this closed term.
-In particular, failure of the internal propositional Barcan principle at
-a <span class="math inline">\Sigma</span>-Maximalist point in such a
-signature requires a property of propositions without a closed
-descriptor at that point. <a
-href="https://github.com/dkodsi/Logical-Maps/blob/efaa69ad16060ad8a73a52f8a8d4107da32f1327/logical-maps/topics/classicism/writeups/strong-possibility-signature-r-inconsistent.md#L418-L427">Proof</a></p>
-<p><strong>Finite supply of relational names.</strong> Conjoin the
-one-individual, four-proposition cell with necessary propositional
-distinctness and identities setting all the nonindividual names to
-bottom. This cell <span class="math inline">\Delta</span> is a nonzero
-atom at the signature descriptor root, with any number of individual
-names. Its finite hierarchy admits the automorphism exchanging the two
-scalar atoms while fixing all named values. The resulting reflected atom
-condition gives a specific test <span
-class="math inline">\Delta\to(p=\top\lor p=\bot)</span> that holds
-necessarily for every current <span class="math inline">p</span> while
-its boxed universal closure fails. The proof also gives the
-corresponding reduct obstruction on adjoining one relational name. With
-finitely many public individual names, a separate reflected numerical
-upper bound gives the exact root cardinality and a counterexample at
-individual input type. <a
-href="https://github.com/dkodsi/Logical-Maps/blob/efaa69ad16060ad8a73a52f8a8d4107da32f1327/logical-maps/topics/classicism/writeups/strong-possibility-signature-r-inconsistent.md#L412-L434">Tests,
-signature extensions and individual bounds</a></p>
-<p><strong>The local Barcan calculation.</strong> In every signature an
-ordinary Maximalist root realizes <span class="math inline">\exists
-d\thinspace \Psi(d)</span>, where <span class="math inline">d</span> is
-nonzero beneath the four-proposition cell and each currently available
-proposition is necessarily either top or bottom wherever <span
-class="math inline">d</span> holds. Its construction places an auxiliary
-scalar at the special two-world component. If a source satisfies <span
-class="math inline">D\exists d\thinspace \Psi(d)</span> and local
-propositional Barcan, then for each of its true guards there is a return
-on which a nonzero part of this prescribed cell becomes bottom. Apply
-dual Barcan first to obtain a current <span
-class="math inline">d_0</span> on a path for the guard, then to find a
-current <span class="math inline">p_0</span> which is neither endpoint
-at a further cell realization. The nonzero part cut out by this test is
-bottom on the return by the universal clause of <span
-class="math inline">\Psi(d_0)</span>. The indexed construction in the
-original argument gives one return for all the finite-size cells under
-the displayed additional numerical hypotheses. <a
-href="https://github.com/dkodsi/Logical-Maps/blob/efaa69ad16060ad8a73a52f8a8d4107da32f1327/logical-maps/topics/classicism/writeups/strong-possibility-signature-r-inconsistent.md#L435-L452">Ordinary
-Maximalist model</a> · <a
-href="https://github.com/dkodsi/Logical-Maps/blob/efaa69ad16060ad8a73a52f8a8d4107da32f1327/logical-maps/topics/classicism/writeups/strong-possibility-signature-r-inconsistent.md#L453-L489">Return
-calculation</a></p>
+<p>The Descriptive Sum Lemma goes through at a doubled root provided <span class="math inline">J</span> is false at both <span class="math inline">W_0</span> and <span class="math inline">W_0&#39;</span>, since both are possible from <span class="math inline">W_0</span>.</p>
+<h2 id="lean-verification">Lean verification</h2>
+<p>The map’s Lean proof follows the same plan with an earlier term in place of <span class="math inline">Q</span>: the unary diagonal of type <span class="math inline">e\to((e\to t)\to t)\to e\to t</span>, found by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, whose separation property is read off a layer of upper worlds in which two individuals are distinct and below which they merge. The guards are the same, realized at the root with one copy of each name and at the doubled-names root. <a href="../lean/Classicism/StrongPossibility/Permanent.lean">Permanence and reflection</a> · <a href="../lean/Classicism/StrongPossibility/UnaryUniformPositive.lean">First licence</a> · <a href="../lean/Classicism/StrongPossibility/UnaryUniformNegative.lean">Second licence</a> · <a href="../lean/Classicism/StrongPossibility/UnarySeparation.lean">Diagonal reading</a> · <a href="../lean/Classicism/StrongPossibility/UnaryArbitrarySignature.lean">Uniform signature theorem</a></p>
+<p>The exports <code>Classicism.Map.strong_possibility_signature_r_inconsistent</code> and <code>Classicism.Map.strong_possibility_r_inconsistent</code> are verified, each using exactly <code>propext</code>, <code>Classical.choice</code> and <code>Quot.sound</code>. From <code>topics/classicism/lean/</code>, <code>lake env lean scripts/StrongPossibility.lean</code> traces both proof bodies to the unary reading theorem. A Lean proof through the parameter-free term of <a class="xref" data-xref="parameter-free-separation" data-default="1" href="../index.html#background/russell-myhill/parameter-free-separation">Theorem (a pure term with the separation property for Classicism)</a> is planned.</p>
+<h2 id="history">History</h2>
+<p>Strong Possibility was introduced in <em>Classicism</em> (§2.6), whose authors did not know whether it was consistent (p. 42). Cian Dorr conjectured on 22 November 2026 that it is inconsistent in every signature. Cian Dorr and Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, proved it on 21–22 November for signatures with a constant one of whose argument types itself takes an argument of a type other than <span class="math inline">e</span>, using a closed term injective on closed terms. Zachary Goodsell recorded the pure case as a conjecture on 26 November. OpenAI Codex (GPT-6), prompted by Daniel Kodsi, proved both on 27 November: first with a six-place diagonal, and then with the unary diagonal, the guard lemma, and descriptive coalesced sums with doubled names, all formalized in Lean. On 28 November Claude Fable 5.2, prompted by Cian Dorr, isolated the separation property, replaced the unary term by the parameter-free one, and wrote the exposition this write-up is adapted from.</p>
+<p>The three proofs share their shape: a term with the separation property, a guard lemma, and descriptive coalesced sums. They differ in the term and in the model that proves its separation property.</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th></th>
+<th>Six-place proof</th>
+<th>Unary proof</th>
+<th>Parameter-free proof</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Output of <span class="math inline">Q</span></td>
+<td>a six-place relation</td>
+<td>a property of individuals, given an individual</td>
+<td>a proposition</td>
+</tr>
+<tr>
+<td>Flag</td>
+<td>six arguments, for four kinds of world</td>
+<td>the pair <span class="math inline">a,b</span>, supplied as arguments</td>
+<td>a proposition, found by a quantifier</td>
+</tr>
+<tr>
+<td>Record at an old world</td>
+<td>classes of sizes one to eight at a test world</td>
+<td>one copy of an individual, or two</td>
+<td>one recorder above it, or two</td>
+</tr>
+<tr>
+<td>How a record is compared</td>
+<td>a definable root reaching the old worlds by many routes</td>
+<td>eagerness</td>
+<td>the actual-world proposition of a no-return world</td>
+</tr>
+<tr>
+<td>Relies on</td>
+<td>coherence between the routes</td>
+<td>individuals distinct at one world and identical at a later one</td>
+<td>one-way accessibility only</td>
+</tr>
+</tbody>
+</table>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
-Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
-Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
-was built from the draft dated 16 May 2023, 87 pages, which does not
-differ materially from the published version; all page, proposition and
-footnote locators in this map refer to that draft’s numbering. — §2.5,
-pp. 37–39; §2.6, pp. 41–42. Strong Possibility and the
-distinctness-preserving modality; its consistency is left open
-there.</li>
+<li><strong>Origin: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — §2.5, pp. 37–39; §2.6, pp. 41–42. Strong Possibility and the distinctness-preserving modality; its consistency is left open there, among the main questions the paper raises. Credited to Classicism as the source of the question, per Cian Dorr, 4 December 2026.</li>
 </ul>
 </body></html>

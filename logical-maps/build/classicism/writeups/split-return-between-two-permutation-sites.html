@@ -1,0 +1,349 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Both rigid powers can fail after a return-compatible entrance</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Both rigid powers can fail after a return-compatible entrance</h1></header><p>A Functional Choice point can have both rigid powers and necessary Rigid Comprehension, while at one accessible point both powers fail. In particular, even necessary Tame Rigidity together with either local power does not imply necessary Weakly Rigid Power.</p>
+<p>Use the <a href="functional-choice-over-supported-stages.html">Functional Choice construction with supported stages</a>. Retain its root <span class="math inline">r</span>, its finite-support permutation stage <span class="math inline">u</span>, and its unrestricted permutation stage <span class="math inline">v</span>. Replace the bounded partial-injection stages by countably many separate sites <span class="math inline">d_n</span> whose only ordinary arrow is their identity and whose symmetry groups are trivial. The following description specifies the replacement and its consequences.</p>
+<h2 id="profiles-and-their-direct-images">Profiles and their direct images</h2>
+<p>Let <span class="math inline">G</span> be the full permutation group of a countably infinite set <span class="math inline">A</span> of auxiliary labels. The ordinary loops at <span class="math inline">u,v</span> are copies of <span class="math inline">G</span>; the ordinary arrows <span class="math inline">u\to v</span> are <span class="math inline">ig</span> with <span class="math inline">gi=ig</span>. The designated group at <span class="math inline">u</span> is <span class="math inline">G</span>, and at <span class="math inline">v</span> it is trivial. There are no further ordinary arrows. At every nonroot object <span class="math inline">b</span> give the root an entrance <span class="math inline">h_b:r\to b</span> and a return <span class="math inline">j_b:b\to r</span> satisfying <span class="math inline">j_bh_b=1_r</span>. An ordinary <span class="math inline">m:b\to c</span> satisfies <span class="math inline">mh_b=h_c</span> and <span class="math inline">j_cm=j_b</span>. There is also the reset <span class="math inline">h_cj_b</span>, distinct from every ordinary arrow. The individual sort is a singleton everywhere; give the relational names their top values.</p>
+<p>At every relational type a root entity has an arbitrary actual extension and one extension at each nonroot object, invariant under that object’s designated group. At each nonroot point the entity is an ordinary profile together with a whole root entity as an independent return coordinate. At <span class="math inline">u</span> the ordinary extension at a fixed endpoint depends on a permutation only through its restriction to one uniform finite pin. The extensions with target <span class="math inline">u</span> respect left <span class="math inline">G</span>-equivariance. All ordinary extensions at <span class="math inline">v</span> are unrestricted. At <span class="math inline">d_n</span> one arbitrary ordinary extension suffices. Ordinary transport is precomposition on the ordinary profiles and leaves the return coordinate fixed. The map <span class="math inline">j_b</span> projects to the return coordinate, and <span class="math inline">h_bY</span> has return <span class="math inline">Y</span> and its specified root extension at the entrance at every ordinary arrow to the given endpoint. Composition follows directly. The term-closure calculation in the cited model applies: at <span class="math inline">u</span> agreement on the pins transports all finitely many parameters equally through every continuation, and the designated permutations transport the satisfaction extension equivariantly. The unrestricted and single-identity stages accept all required extensions.</p>
+<p>At <span class="math inline">r</span>, for every tuple set <span class="math inline">E</span> let <span class="math inline">H_E</span> have actual extension <span class="math inline">E</span> and extensions at the entrances <span class="math inline">h_b[E]</span>. The latter are pointwise fixed by the designated groups. These are exactly the images of <span class="math inline">E</span> at every root arrow. Such a profile is rigid because exact image extensions persist through composition, and every tester necessarily containing the current members contains their entire image at each arrow.</p>
+<p>We now obtain the same conclusion for every admitted actual extension at <strong>each nonroot object</strong>. At <span class="math inline">u</span> an actual extension <span class="math inline">E</span> is invariant under the stabilizer of a finite pin <span class="math inline">P</span>: pinning equates the extensions at the identity and at a permutation fixing <span class="math inline">P</span>, and equivariance identifies the second extension with its image of <span class="math inline">E</span>. Set the ordinary extensions to <span class="math inline">g[E]</span> at <span class="math inline">u</span> and <span class="math inline">(ig)[E]</span> at <span class="math inline">v</span>. Two permutations agreeing on <span class="math inline">P</span> give the same image, so the new profile has pin <span class="math inline">P</span>. Left equivariance at <span class="math inline">u</span> holds by composition. For the return coordinate use the whole root relation <span class="math inline">H_{j_u[E]}</span>. On every reset it therefore has exactly the image <span class="math inline">h_c j_u[E]</span>. These formulas include continuations of ordinary arrows since <span class="math inline">j_c m=j_u</span>. At <span class="math inline">v</span> and at each <span class="math inline">d_n</span> set every ordinary extension to the corresponding image and use <span class="math inline">H_{j_b[E]}</span> for the return; all these profiles are admitted. Thus every actual extension has a rigid direct-image coextension, necessarily. Furthermore a weakly rigid relation with extension <span class="math inline">E</span> must equal <span class="math inline">H_E</span>. It lies below <span class="math inline">H_E</span> by testing weak inextensibility with this rigid coextension, and contains <span class="math inline">H_E</span> by the same test in the reverse direction. This proves necessary Tame Rigidity as well.</p>
+<h2 id="the-root-powers-and-the-missing-power-at-the-next-site">The root powers and the missing power at the next site</h2>
+<p>At the root every input transport <span class="math inline">h_b</span> is injective. For a serial relation choose one output per source input. Prescribe the selector on that input in the actual extension, and on its <span class="math inline">h_b</span>-image in the extension at the entrance use the <span class="math inline">h_b</span>-image of the chosen whole output. Set the selector empty elsewhere. All the specified entrance inputs and output entities are fixed by the designated symmetries. Their output extensions transform equivariantly even on new target arguments, so this defines a selecting operation. This gives Functional Choice.</p>
+<p>For a rigid root bound <span class="math inline">H_E</span>, consider an eligible rigid or weakly rigid subrelation at <span class="math inline">b</span> with actual extension <span class="math inline">T\subseteq h_b[E]</span>. Put <span class="math inline">D=E\cap h_b^{-1}(T)</span>. The root rigid subrelation <span class="math inline">H_D</span> has transport with exactly that extension, and two weakly rigid coextensions are identical. All eligible subrelations at an entrance therefore lift from the root, and all root eligible subrelations persist. Both power predicates have exact image extensions on every root arrow, hence are rigid at <span class="math inline">r</span>.</p>
+<p>Fix an auxiliary label <span class="math inline">d\in A</span>. At <span class="math inline">u</span> take the scalar <span class="math inline">p_a</span> which has bottom return, is false on <span class="math inline">u</span> loops, and has bit <span class="math inline">g(a)=d</span> at <span class="math inline">ig</span>. These are distinct and singly pinned. The <span class="math inline">ip_a</span> are likewise distinct, and the loops permute the codes by their action on <span class="math inline">a</span>. Let <span class="math inline">F</span> be the rigid exact-image relation of the set of all <span class="math inline">p_a</span> at <span class="math inline">u</span>. At <span class="math inline">v</span> take the exact-image relation of <span class="math inline">\{ip_a:a\in C\}</span> for an infinite coinfinite subset <span class="math inline">C\subset A</span>. This rigid subrelation of <span class="math inline">iF</span> is available there, but no stabilizer of a finite set fixes it: a suitable transposition exchanges a member of <span class="math inline">C</span> with a nonmember. The set is nonempty, so its return image is the same singleton bottom scalar as for the full bound.</p>
+<p>Every whole property transported from <span class="math inline">u</span> along <span class="math inline">ig</span> has a finite support as a <span class="math inline">v</span>-entity, by the finite pin on all its ordinary extensions at the exits and the unchanged return coordinate. At <span class="math inline">u</span> use the tester with full ordinary extensions at the loops and full return coordinate, assigning at every ordinary exit the set of <span class="math inline">v</span> properties fixed by some finite-set stabilizer. It necessarily accepts every current property. It misses the displayed rigid subrelation at <span class="math inline">i</span>. Hence the power of <span class="math inline">F</span> is not weakly inextensible at <span class="math inline">u</span>, for either the rigid or the weakly rigid membership test.</p>
+<h2 id="mathematical-possibilism-and-analytical-structures">Mathematical Possibilism and analytical structures</h2>
+<p>Countably many <span class="math inline">d_n</span> preserve the <a href="functional-choice-over-supported-stages.html">finite ordinal calculation and the continuum of rigid labels</a>. On one individual there are finitely many current tables for an order and its field. The uniform profiles for these tables are closed under ordinal zero and successor and under the limits of rigid subfamilies: the finite disjunction of their haecceities gives exact images at every arrow and the resulting extensional limit table is again uniform. The root ordinal benchmark is therefore finite. Every infinite root carrier has a countably infinite subset, power-closed since each smaller subset is finite, with its power comparisons all admitted by the unrestricted actual extensions. Every revised-small Boolean algebra at the root is consequently finite. Finitely many distinct scalar atoms at the <span class="math inline">d_n</span> generate an interval representing each such algebra, giving revised Mathematical Possibilism.</p>
+<p>At every relational type the independent <span class="math inline">d_n</span> extensions give continuum many root labels. The returns keep them distinct, and all ordinary arrows between targets preserve their corresponding labels. Every set of tuples of these labels has the rigid relation containing precisely the corresponding tuples at each object. The same construction applies a type higher to any family of such relations. Place the ordinary naturals, their powerset, successor and membership on disjoint labels. Every target property induces an ordinary subset of the labelled numbers, and the labelled family includes its real representative. For each arity take the rigid family of all displayed relations on tuples of numbers and reals. Each target predicate’s restriction is represented. The singleton individual type cannot carry a real structure. This gives Second-Order Analytic Necessitism.</p>
+<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. The split-return construction and its original accessible power witness are due to the coordinating research team. Independent GPT-6 researchers checked the necessary rigid coextensions and the two local-to-necessary separations in this specialization.</p>
+<h2 id="paper-references">Paper references</h2>
+<ul>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — §2.3 and Appendix E</li>
+</ul>
+</body></html>

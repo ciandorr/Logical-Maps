@@ -1,0 +1,676 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Signature Strong Possibility excludes relational Barcan</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Signature Strong Possibility excludes relational Barcan</h1></header><p>For every first-order signature, finite or infinite, signature Strong
+Possibility refutes one explicit Barcan instance at input type <span
+class="math inline">tt</span>. Hence signature Strong Possibility and BF
+at relational types are incompatible in every signature: a signature
+with a higher-order constant already falls under <a
+href="strong-possibility-signature-r-inconsistent.html">Dorr and Fable’s
+Russell–Myhill argument</a>. For propositional Barcan, the <a
+href="strong-possibility-signature-r-inconsistent.html">general
+inconsistency theorem</a> settles the full-schema incompatibility. The
+following construction identifies a particular failed Barcan test at the
+higher input type.</p>
+<h2 id="a-pure-test-on-operators">A pure test on operators</h2>
+<p>Let <span class="math inline">L(f)</span> say that <span
+class="math inline">f^{tt}</span> is necessarily a Boolean involution.
+Explicitly, box the universal closure of preservation of complement and
+binary meet and of <span class="math inline">f(fp)=p</span>. Write <span
+class="math display">B(f)=L(f)\land \forall
+p^t(fp=p)\land\Box\mathrm{BF}_e.</span> The middle condition asserts the
+indicated identities of all currently available propositions. It leaves
+open whether the same holds for a new proposition at a future point.</p>
+<p>Define conjugation at each fixed type by <span
+class="math inline">S_e x=x</span>, <span class="math inline">S_t
+p=fp</span> and <span class="math display">S_{\sigma\tau}X=\lambda
+y^\sigma.\,S_\tau\bigl(X(S_\sigma y)\bigr).</span> These abbreviate
+native terms; at <span class="math inline">e</span> this notation simply
+leaves the argument unchanged. Necessarily under <span
+class="math inline">L(f)</span> every <span
+class="math inline">S_\tau</span> is an involution. This follows
+inductively by beta reduction and equality from necessary
+coextension.</p>
+<p>For clarity, this lift preserves the logical constants even when
+ordinary Barcan fails at higher types. A Boolean involution preserves
+top and material implication and is its own modal dual. It therefore
+satisfies N and K, and B is <span class="math inline">p\to f(fp)</span>.
+Under <span class="math inline">L(f)</span> these hold necessarily.
+Prior’s Barcan argument for an NKB operator gives <span
+class="math inline">\forall x\, f(Rx)\to f(\forall x\,Rx)</span> at
+every input type. The reverse implication follows from the necessary
+individual instances of universal elimination and preservation of order.
+Applied at each future point this is equality of the corresponding
+scalar terms. <a
+href="../index.html#background/varieties/box5-barcan">Prior’s argument
+and Corollary D6</a></p>
+<p>The operator fixes the identity proposition <span
+class="math inline">x=y</span> at every type. If the entities are equal,
+the identity is necessary and N applies. For the other sign, B and the
+necessary implication <span class="math inline">fp\to\Diamond p</span>
+give <span class="math inline">p\to f(\Diamond p)</span>; the latter
+implication follows by contraposing <span class="math inline">\Box\neg
+p\to f(\neg p)</span>. With <span class="math inline">p=(x\ne y)</span>,
+necessity of identity gives <span class="math inline">\Box(\Diamond p\to
+p)</span>, so N and K yield <span class="math inline">p\to fp</span>.
+The complement law now gives both signs at every point. The necessarily
+bijective lift also preserves and reflects identity of its input
+entities. Thus <span class="math inline">f(x=y)</span> and <span
+class="math inline">S_\sigma x=S_\sigma y</span> are identical
+propositions.</p>
+<p>Consequently conjugation commutes with all terms when any free
+arguments and names are conjugated along with them. At application use
+involutivity on the input; at abstraction compare rows at all future
+points and all their arguments. Boolean connectives commute by the
+definition of <span class="math inline">L</span>. At <span
+class="math inline">\forall</span> use the preceding quantifier equality
+and rename via the bijection on its input type. This term induction uses
+the persistent hypothesis <span class="math inline">L(f)</span> and the
+necessary fixing of any particular named entities; it does not assume
+that the unboxed middle conjunct of <span
+class="math inline">B(f)</span> persists.</p>
+<p>At a <span class="math inline">B(f)</span>-point each currently
+interpreted first-order symbol is fixed by its lift. Individuals are
+unchanged and current scalar entities are fixed by hypothesis. For a
+predicate <span class="math inline">c</span> of <span
+class="math inline">k</span> individuals, each current tuple <span
+class="math inline">\bar x</span> satisfies the identity <span
+class="math inline">f(c[\bar x])=c[\bar x]</span>. Each such identity is
+necessary. Iterating the necessarily available ordinary Barcan formula
+at <span class="math inline">e</span> gives <span
+class="math display">\Box\forall\bar x\,\bigl(f(c[\bar x])=c[\bar
+x]\bigr).</span> This proves <span class="math inline">S(c)=c</span> as
+an entity, and that identity persists. The argument works for any number
+of first-order symbols and extra individual markers. In particular every
+closed first-order-signature term <span class="math inline">u:tt</span>
+is fixed at <strong>every</strong> <span
+class="math inline">B(f)</span>-point. Define the closed pure tester
+<span class="math display">C(Y)=\forall f^{tt}\,\bigl(B(f)\to
+S_{tt}Y=Y\bigr).</span></p>
+<h2 id="a-finite-point-where-the-test-fails">A finite point where the
+test fails</h2>
+<p>Take an old full S5 clique on four worlds <span
+class="math inline">W=\{1,2,3,4\}</span> with singleton individuals.
+Whole entities transport identically between the old worlds. Old
+propositions are subsets of <span class="math inline">W</span>. At every
+relational type all operations on old inputs with proposition values are
+available. The permutation <span class="math inline">(12)(34)</span> of
+<span class="math inline">W</span> acts by conjugation on the higher
+types and is an external automorphism of the full old structure. Let
+<span class="math inline">H</span> be the group it generates.</p>
+<p>Adjoin a point <span class="math inline">v</span> with one entrance
+into the old clique and all its old postcomposites. Its individual is
+the old singleton. Its relational entities have an arbitrary current row
+and an old trace equal to an <span class="math inline">H</span>-fixed
+old entity. Invariance under the external group is preserved by old
+abstraction on invariant parameters, including quantification over all
+old arguments; take its current row by ordinary evaluation. An
+inequality between old traces is detected in the full old clique. These
+profiles therefore form an action model of C. The singleton individual
+domain throughout gives <span
+class="math inline">\Box\mathrm{BF}_e</span>.</p>
+<p>An old scalar trace at <span class="math inline">v</span> is a union
+of the two <span class="math inline">H</span>-orbits <span
+class="math inline">\{1,2\}</span> and <span
+class="math inline">\{3,4\}</span>. The permutation <span
+class="math inline">a=(12)</span> fixes each such union. Its action on
+old subsets is a Boolean involution commuting with <span
+class="math inline">H</span>, so is an allowed old trace for <span
+class="math inline">f^{tt}</span>. Give <span
+class="math inline">f</span> the current row which reads the input’s
+current truth. For every current scalar the old trace is unchanged as
+well as the current bit. Hence <span class="math inline">fp=p</span> as
+an entity for each current <span class="math inline">p</span>, and <span
+class="math inline">f</span> is a Boolean involution at the identity and
+throughout the old clique. This gives <span
+class="math inline">B(f)</span> at <span
+class="math inline">v</span>.</p>
+<p>For <span class="math inline">Y^{tt}</span> use the old operation
+induced by <span class="math inline">b=(13)(24)</span>. It too commutes
+with <span class="math inline">H</span>. The old trace of <span
+class="math inline">S_{tt}Y</span> acts by <span
+class="math inline">aba</span>. This sends <span
+class="math inline">\{1\}</span> to <span
+class="math inline">\{4\}</span>, whereas <span
+class="math inline">b</span> sends it to <span
+class="math inline">\{3\}</span>. Hence <span
+class="math inline">S_{tt}Y\ne Y</span> at <span
+class="math inline">v</span>, so <span class="math inline">\exists
+Y\,\neg C(Y)</span> is C-consistent. Public first-order names can be
+given any available values in this example. The permutation calculation
+can also be checked on the sixteen old scalars directly. The two
+compositions disagree on twelve of them.</p>
+<h2 id="the-maximalist-witness-and-reflection">The Maximalist witness
+and reflection</h2>
+<p>Use the <a
+href="coalesced-definable-root-signature.html">signature-definable
+coalesced root</a> for the specified first-order signature, including
+its auxiliary individual marker if needed. Adjoin the above old pointed
+model to the complete component family. At the root <span
+class="math inline">\Box\mathrm{BF}_e</span> fails by ordinary
+Maximalism: a two-site action with an additional individual at the
+second point refutes the local formula. Thus all current operators pass
+<span class="math inline">C</span> at the identity. At every proper
+arrow each current operator is given by a single closed descriptor <span
+class="math inline">u</span> in the first-order signature with the extra
+individual names. The term induction proves <span
+class="math inline">C(u)</span> there, including at every further old
+evaluation. The exit to <span class="math inline">v</span> supplies a
+new operator that fails <span class="math inline">C</span>. Therefore
+this one signature-Maximalist point satisfies the closed pure sentence
+<span class="math display">D=\bigl(\forall Y^{tt}\, C(Y)=\top\bigr)\land
+       \bigl((\lambda Y^{tt}.C(Y))\ne\top_{(tt)t}\bigr).</span></p>
+<p>Signature Strong Possibility supplies <span
+class="math inline">\Diamond_{\ne}D</span> for this same signature. The
+two conjuncts are universal Boolean combinations of typed identities, so
+their <a
+href="strong-possibility-signature-and-finite-rigid-bounds.html">ND
+reflection</a> yields <span class="math inline">D</span> at the starting
+point. Concretely, a current counterexample to <span
+class="math inline">C(Y)=\top</span> would be a true disequality;
+testing with that disequality forces it to remain possible at the
+intermediate point, contradicting necessity of the displayed identity
+there. If the tester itself were top, that identity would persist and
+immediately rule out the second conjunct at the intermediate point.</p>
+<p>Thus <span class="math inline">C</span> holds necessarily of each
+current <span class="math inline">Y</span>, but the tester is not the
+top property. This is the failure of the unboxed Barcan formula at input
+type <span class="math inline">tt</span>. For a signature with any
+non-first-order constant use the already established inconsistency cited
+above. This completes the uniform claim.</p>
+<p>The failure extends to each individual input type <span
+class="math inline">\tau=\beta_1\ldots\beta_n t</span> with at least one
+relational argument <span class="math inline">\beta_i=\bar\gamma
+t</span>. Indeed <span class="math inline">tt</span> is a definable
+retract of <span class="math inline">\tau</span>. Encode <span
+class="math inline">Y^{tt}</span> by the relation with value <span
+class="math inline">Y(\forall\bar z\,X_i[\bar z])</span> on its
+arguments. To decode <span class="math inline">Z^\tau</span> at <span
+class="math inline">p^t</span>, take its <span
+class="math inline">i</span>th argument to be <span
+class="math inline">\lambda\bar z.p</span> and universally bind the
+other arguments. The decoder composed with the encoder is the identity
+on operators because all domains are nonempty. This also covers empty
+<span class="math inline">\bar\gamma</span>. Pull <span
+class="math inline">C</span> back along the decoder. Every current input
+then passes necessarily, and encoding the failing operator at the future
+point still fails the new tester. No such retract is asserted at scalar
+input.</p>
+<h2
+id="distinctness-preserving-possibility-of-scalar-barcan-failure">Distinctness-preserving
+possibility of scalar Barcan failure</h2>
+<p>In the definition of <span class="math inline">B(f)</span> above,
+replace <span class="math inline">\Box\mathrm{BF}_e</span> by local
+<span class="math inline">\mathrm{BF}_e</span>. With this weaker guard
+put <span class="math inline">M(Y)=\exists f\,(B(f)\land S_{tt}Y\ne
+Y)</span> and <span class="math inline">m=\exists Y^{tt}M(Y)</span>. At
+any pure Strong Possibility point, or any signature Strong Possibility
+point for an arbitrary first-order signature, each old <span
+class="math inline">Y</span> has <span
+class="math inline">M(Y)=\bot</span> while <span
+class="math inline">\Diamond_{\ne}m</span> holds. In particular <span
+class="math inline">\Diamond_{\ne}\neg\mathrm{BF}_t</span> holds. The
+movement in this assertion concerns a later operator. It does not refute
+scalar Barcan at the source.</p>
+<h3 id="the-unboxed-individual-guard">The unboxed individual guard</h3>
+<p>For a public predicate <span class="math inline">c</span> of
+individuals the scalar fixing clause gives <span
+class="math inline">\forall x_1\cdots x_k\,\Box(f(c[\bar x])=c[\bar
+x])</span>. Holding <span class="math inline">x_1,\ldots,x_{k-1}</span>
+fixed, apply local individual Barcan to the last variable. Repeat at the
+same point, using successively the matrices with the later variables
+universally bound. The result is <span
+class="math inline">\Box\forall\bar x(f(c[\bar x])=c[\bar x])</span>. It
+identifies <span class="math inline">S_fc</span> with <span
+class="math inline">c</span> as an entity. The identity persists under
+every transport. This is the only step of the term induction that uses
+individual Barcan.</p>
+<p>At the signature descriptor root a guarding <span
+class="math inline">f</span> fixes every interpreted closed descriptor
+as a whole. To see why it also fixes a root entity whose current row
+differs from its descriptor’s, induct on type. Individuals are
+unchanged, and propositions are fixed by the guard. For a relation <span
+class="math inline">Y</span> pick its closed descriptor <span
+class="math inline">u</span>. Along every proper arrow <span
+class="math inline">Y</span> and <span class="math inline">u</span> have
+identical transports, so the necessary identity <span
+class="math inline">S_fu=u</span> gives agreement there. At the identity
+arrow, apply the induction hypothesis to every current argument and to
+the resulting lower-type value of <span class="math inline">Y</span>.
+This gives agreement of the current rows, hence <span
+class="math inline">S_fY=Y</span>. The argument on proper exits in the
+earlier proof uses the same term induction with the transported
+descriptors. Thus the descriptor root satisfies <span
+class="math inline">\forall Y(M(Y)=\bot)</span>. Its universal identity
+form transfers to the corresponding Strong Possibility point.</p>
+<h3 id="a-maximalist-point-with-a-moved-operator">A Maximalist point
+with a moved operator</h3>
+<p>Let <span class="math inline">K</span> be a pointed signature
+Maximalist model with local individual Barcan, for example the
+pinned-interpretations root. Use its entire cone as one component and a
+full four-world S5 clique with singleton individuals as a second. At a
+new root use the individual carrier of <span
+class="math inline">K</span>, mapping identically into <span
+class="math inline">K</span> and constantly to the private clique. At
+each relational type allow an arbitrary current row, a whole entity from
+<span class="math inline">K</span>, and a whole entity in the clique
+invariant under <span
+class="math inline">H=\langle(12)(34)\rangle</span>. Give each public
+symbol its interpretation in the <span class="math inline">K</span>
+coordinate. An arbitrary invariant choice is available in the clique.
+Lambda closure in each coordinate follows from ordinary evaluation in
+<span class="math inline">K</span> and equivariance of clique evaluation
+under the external action of <span class="math inline">H</span>.</p>
+<p>The new root reaches <span class="math inline">K</span> and so has
+signature Maximalism. If every current individual satisfies a tester
+necessarily, its transport to <span class="math inline">K</span>
+necessarily holds of each individual of <span
+class="math inline">K</span>. Local individual Barcan at <span
+class="math inline">K</span> gives the result over that cone. Every
+individual in the private component is already an image. This
+establishes local individual Barcan at the new root.</p>
+<p>Let <span class="math inline">f</span> read the current bit at the
+root, be the identity at <span class="math inline">K</span> and act by
+<span class="math inline">(12)</span> on the clique. It necessarily is a
+Boolean involution and fixes every current scalar as a whole, since
+every current clique coordinate is a union of <span
+class="math inline">H</span>-orbits. Take for <span
+class="math inline">Y</span> any operation with private coordinate <span
+class="math inline">(13)(24)</span>. Its conjugate by <span
+class="math inline">f</span> differs on the private clique, so <span
+class="math inline">m</span> holds at this Maximalist root. Thus Strong
+Possibility gives <span class="math inline">\Diamond_{\ne}m</span> at
+the original point. At every <span class="math inline">m</span>-point
+local scalar Barcan fails. Otherwise <span class="math inline">\forall
+p(fp=p)</span> would give <span class="math inline">\Box\forall
+p(fp=p)</span> by scalar Barcan and necessary identity, making <span
+class="math inline">f</span> the identity and <span
+class="math inline">S_fY=Y</span>.</p>
+<h2 id="intensional-choice">Intensional Choice</h2>
+<p>Dorr’s October result already excludes local Intensional Choice under
+ordinary pure Maximalism, using an individual parameter. The same
+construction here supplies a single closed pure property of operators
+under either pure or signature Strong Possibility. <a
+href="../index.html#result/maximalism-incompatible-with-intensional-choice">Dorr’s
+individual-type argument</a> For each fixed relational type <span
+class="math inline">\tau</span>, abbreviate the tester <span
+class="math inline">\forall f(B(f)\to S_\tau Z=Z)</span> by <span
+class="math inline">C_\tau(Z)</span>. At the corresponding descriptor
+Maximalist root every current <span class="math inline">Z</span>
+satisfies <span class="math inline">C_\tau(Z)=\top</span>. This
+universally quantified identity reflects as above, so every actual <span
+class="math inline">Z</span> at the Strong Possibility source passes its
+typed test necessarily. Only the first conjunct of the preceding
+reflection is needed here. For pure Strong Possibility use the pure
+signature and its single auxiliary individual marker. For a higher-order
+public signature the established inconsistency applies.</p>
+<p>For <span class="math inline">Y:tt</span>, let <span
+class="math inline">M(Y)=\exists f(B(f)\land S_{tt}Y\ne Y)</span> and
+put <span class="math display">T(Y)=M(Y)\lor\neg\exists
+Z^{tt}\,M(Z).</span> This pure property is necessarily instantiated by
+classical logic and nonemptiness of the type. Suppose some current <span
+class="math inline">G\le T</span> selects exactly one member
+necessarily. Pure Maximalism gives a point with <span
+class="math inline">\exists Z\,M(Z)</span> since the finite four-world
+construction realizes this sentence at <span
+class="math inline">v</span>. Let <span class="math inline">y</span> be
+the transported <span class="math inline">G</span>’s unique member
+there. Since <span class="math inline">G\le T</span>, some guarded <span
+class="math inline">f</span> moves <span class="math inline">y</span>.
+On the other hand the transferred property <span
+class="math inline">G</span> passes <span
+class="math inline">C_{(tt)t}</span> at this point. Hence <span
+class="math inline">S_{(tt)t}G=G</span>, which gives <span
+class="math inline">G(S_{tt}y)=f(Gy)</span> by application and
+involutivity. The guard fixes every current scalar as an entity,
+including <span class="math inline">Gy</span>. Thus <span
+class="math inline">S_{tt}y</span> is a second selected member, a
+contradiction. This excludes just one fixed instance with the
+parameter-free property <span class="math inline">T</span>.</p>
+<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.
+Independent GPT-6 researchers reviewed the finite action, the
+conjugation argument and the uniqueness obstruction. Lean also checks
+the Boolean involution, typed quantifier and identity facts, unique
+selection, and the derivation from the reflected tester to the failure
+of Barcan at input type <span class="math inline">tt</span>. The
+construction of the witness to the consistency side condition and the
+structural induction on descriptors are ordinary mathematical arguments.
+<a
+href="../lean/Classicism/Results/Research/FixedOperatorBarcan.lean">Lean
+proofs</a> · <a
+href="../lean/Classicism/Results/Research/FixedOperatorBarcanCertificates.lean">Object-language
+derivations</a></p>
+<h2 id="paper-references">Paper references</h2>
+<ul>
+<li><strong>Background: The Bounds of Possibility.</strong> Dorr, Cian,
+John Hawthorne, and Juhani Yli-Vakkuri (2021). The Bounds of
+Possibility. Oxford University Press. Appendix D, Narrower Modalities in
+Higher-Order S4, pp. 400–409; locators follow the OUP corrected proof
+dated 9 May 2024. Its background logic HS4 (a primitive S4 operator over
+higher-order logic) is read into C by interpreting the primitive box as
+<span class="math inline">\lambda p\, .\,p=\top</span>, under which
+every theorem of HS4 is a theorem of C. — Appendix D, Proposition D3 and
+Corollary D6, pp. 402–406</li>
+</ul>
+</body></html>

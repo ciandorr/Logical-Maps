@@ -17,7 +17,7 @@ Necessitate the recorded [[atoms-are-strong-atoms-r-and-self-atoms-are-atoms-r-i
 
 ## Notes
 
-The boxed form of [[atoms-are-strong-atoms-r-and-self-atoms-are-atoms-r-imply-self-atoms-are-strong-atoms-r]].
+The boxed form of [[atoms-are-strong-atoms-r-and-self-atoms-are-atoms-r-imply-self-atoms-are-strong-atoms-r]]. The second premise alone suffices by [[necessary-self-atoms-are-atoms-r-implies-necessary-self-atoms-are-strong-atoms-r]].
 
 ## Sources
 

@@ -20,6 +20,8 @@
   --open: #e2e5d9;
   --open-ink: #65705f;
   --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
   --node-fill: #f8f7f0;
   --node-stroke: #98a68b;
   --junction: #52634b;
@@ -59,6 +61,8 @@
   --open: #243327;
   --open-ink: #a2b398;
   --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
   --node-fill: #19261c;
   --node-stroke: #627957;
   --junction: #b3c1a7;
@@ -337,7 +341,11 @@ Result — Source: Misc., Lean <code>Classicism.Map.necessary_relational_choice_
 <h2 id="proof">Proof</h2>
 <p>Let <span class="math inline">R^{\sigma\tau t}</span> be necessarily serial and <span class="math inline">F:=\lambda Z\,.\,\operatorname{Functional}(Z)\land\forall xy\,.\,(Zx)y\to(Rx)y</span>. By □Relational Choice, necessarily some <span class="math inline">Z</span> has <span class="math inline">FZ</span>. Intensional Choice at <span class="math inline">\sigma\tau t</span> gives <span class="math inline">G\le F</span> that is necessarily uniquely instantiated. Then <span class="math inline">S:=\lambda xy\,.\,\exists Z\,.\,GZ\land(Zx)y</span> is necessarily functional, since at each world it is coextensive with the unique instance of <span class="math inline">G</span>, a functional relation; and <span class="math inline">S\le R</span>, since <span class="math inline">G\le F</span>.</p>
 <h2 id="notes">Notes</h2>
-<p>With unboxed Relational Choice the argument fails: <span class="math inline">F</span> is then instantiated only at the evaluation point, while Intensional Choice needs it necessarily instantiated. Whether Relational Choice with Intensional Choice implies Modalized Relational Choice is open.</p>
+<p>With unboxed Relational Choice the argument fails: <span class="math inline">F</span> is then instantiated only at the evaluation point, while Intensional Choice needs it necessarily instantiated. The model <a class="xref" data-xref="coalesced-swappable-pairs-root" data-default="1" href="coalesced-swappable-pairs-root.html">Coalesced sum: free root over a Henkin model with independently swappable pairs</a> already refutes the unboxed strengthening. In <a class="xref" data-xref="injective-entrances-to-old-and-new-individuals" data-default="1" href="injective-entrances-to-old-and-new-individuals.html">Injective entrances to old and new individuals</a>, the root also satisfies Relational Choice and necessary Intensional Choice; at an upper object no selector can choose a member of every individual pair.</p>
+<h2 id="revisions">Revisions</h2>
+<ul>
+<li><strong>2026-11-26</strong> (OpenAI Codex (GPT-6), prompted by Daniel Kodsi) — (minor) Replaced the obsolete open question by recorded countermodels.</li>
+</ul>
 <h2 id="sources">Sources</h2>
 <ul>
 <li><strong>Dorr 11 Oct</strong> — Cian Dorr, suggestion of 11 October 2026.</li>

@@ -1,0 +1,453 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>A pure term with the coding property</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>A pure term with the coding property</h1></header><p>This write-up proves that the closed pure term <span class="math inline">C</span> of type <span class="math inline">t\to t\to t</span> defined below has the <a class="xref" data-xref="coding-property" href="../index.html#background/russell-myhill/coding-property">coding property</a> for Classicism, in every signature: whenever <span class="math inline">A</span> and <span class="math inline">B</span> are closed sentences such that <span class="math inline">\vdash\Box(A\to\exists pq.\,C(p,q))</span> and <span class="math inline">B</span> is consistent, the conjunction of <span class="math display">\exists q\,.\,C(A,q)\land\Diamond(q\land B) \tag{$\Phi$}</span> and <span class="math display">\forall pq.\,C(p,q)\to\Box(q\to p=A) \tag{$\Psi$}</span> is consistent. Read <span class="math inline">C(p,q)</span> as “<span class="math inline">p</span> is a <em>code</em> under the <em>flag</em> <span class="math inline">q</span>”. <span class="math inline">(\Phi)</span> says that <span class="math inline">A</span> itself is a code, under a flag compatible with <span class="math inline">B</span>. <span class="math inline">(\Psi)</span> says that every code is <span class="math inline">A</span> at every world of its flag.</p>
+<p>The coding property is Cian Dorr’s reformulation (5 December 2026) of an argument by Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, 28 November 2026. This construction (single recorders, an anchor pair, old worlds and code singled out by maximality and minimality, WhenNext) was worked out by Cian Dorr with Claude Opus 5.5 (Anthropic), 5 December 2026.</p>
+<p><em>Status.</em> A paper proof. Unlike the earlier design, this one has not been checked by brute force. Nothing here has been formalized in Lean or independently read.</p>
+<p><strong>Plan.</strong> Given a model in which <span class="math inline">B</span> is true somewhere, we build a larger model whose shape records the proposition that <span class="math inline">A</span> expresses in the old model, in a way that <span class="math inline">C</span> can read. Below each world where <span class="math inline">A</span> is true we put a <em>recorder</em>. Below every old world we put an <em>anchor pair</em>, which see one another and the old worlds, and a new root which sees everything. The first section defines the model, <span class="math inline">\mathfrak O\langle A\rangle</span>. The second defines <span class="math inline">C</span> and says what each part does in <span class="math inline">\mathfrak O\langle A\rangle</span>; the third proves those claims; the fourth proves the coding property.</p>
+<h2 id="the-model-mathfrak-olangle-arangle">The model <span class="math inline">\mathfrak O\langle A\rangle</span></h2>
+<h3 id="modal-models">Modal models</h3>
+<p>All the models in this proof are <a class="xref" data-xref="modal-model" href="../index.html#background/models/modal-model">modal models</a>: action models with at most one arrow between any two objects, whose arrows we identify with their targets, the <em>worlds</em>. We write <span class="math inline">x\le y</span>, “<span class="math inline">y</span> is possible from <span class="math inline">x</span>” or “<span class="math inline">y</span> is above <span class="math inline">x</span>”, when there is an arrow from <span class="math inline">x</span> to <span class="math inline">y</span>. So a proposition at <span class="math inline">x</span> is a set of worlds above <span class="math inline">x</span>, an entity of type <span class="math inline">\bar\sigma t</span> at <span class="math inline">x</span> is a set of tuples <span class="math inline">\langle\bar y,y\rangle</span> with <span class="math inline">y\ge x</span> and <span class="math inline">\bar y</span> entities at <span class="math inline">y</span> (<a class="xref" data-xref="tagged-tuples" data-default="1" href="../index.html#background/models/tagged-tuples">Definition (tagged tuples, extensions and transport)</a>), and transport to <span class="math inline">x&#39;\ge x</span> is restriction to the tuples with <span class="math inline">y\ge x&#39;</span>.</p>
+<h3 id="lower-extensions">Lower extensions</h3>
+<p>The construction adds new worlds below the worlds of a given model. We first describe the general form of such an extension.</p>
+<blockquote>
+<p><strong>Definition (lower extension).</strong> Let <span class="math inline">\mathfrak O</span> be a modal model in a signature <span class="math inline">\Sigma</span> with distinguished world <span class="math inline">w</span>, every world of which is above <span class="math inline">w</span>; call its worlds the <em>old</em> worlds. A <em>lower extension</em> of <span class="math inline">\mathfrak O</span> consists of a set of <em>new</em> worlds, a preorder <span class="math inline">\le</span> on the old and new worlds together, and a <em>source</em> map <span class="math inline">\operatorname{src}</span> from new worlds to old ones (extended to old worlds by <span class="math inline">\operatorname{src}(x)=x</span>), such that:</p>
+<ul>
+<li>(L1) on old worlds <span class="math inline">\le</span> is the order of <span class="math inline">\mathfrak O</span>, and no new world is above an old one;</li>
+<li>(L2) if <span class="math inline">v</span> is new and <span class="math inline">x</span> old, then <span class="math inline">v\le x</span> iff <span class="math inline">\operatorname{src}(v)\le x</span>;</li>
+<li>(L3) if <span class="math inline">v\le x</span> then <span class="math inline">\operatorname{src}(v)\le\operatorname{src}(x)</span>;</li>
+<li>(L4) there is a new world <span class="math inline">\widehat w</span> below every world, with <span class="math inline">\operatorname{src}(\widehat w)=w</span>. It is the distinguished world of the extension.</li>
+</ul>
+<p>The entities are as follows.</p>
+<ul>
+<li><em>Individuals.</em> The individuals at a world <span class="math inline">v</span> are those at <span class="math inline">\operatorname{src}(v)</span>. Transport along <span class="math inline">v\le x</span> is the transport of <span class="math inline">\mathfrak O</span> along <span class="math inline">\operatorname{src}(v)\le\operatorname{src}(x)</span> (well defined by (L3), and functorial).</li>
+<li><em>Relational types.</em> At an old world the domains are those of <span class="math inline">\mathfrak O</span>. At a new world <span class="math inline">v</span>, an intension <span class="math inline">X</span> of type <span class="math inline">\bar\sigma t</span> is in the domain iff its <em>old part</em> <span class="math inline">X^\circ\coloneqq\{\langle\bar y,y\rangle\in X: y\text{ old}\}</span> is in the domain of <span class="math inline">\operatorname{src}(v)</span> in <span class="math inline">\mathfrak O</span>. (By (L2) the old worlds above <span class="math inline">v</span> are exactly the worlds above <span class="math inline">\operatorname{src}(v)</span>, so <span class="math inline">X^\circ</span> is an intension at <span class="math inline">\operatorname{src}(v)</span>.)</li>
+<li><em>Constants</em>, at <span class="math inline">\widehat w</span>. An individual constant keeps its old denotation. A relational constant denotes the entity whose old part is its old denotation and which holds of nothing at new worlds.</li>
+</ul>
+</blockquote>
+<p>So what an entity does at new worlds is unconstrained, and its old part fixes everything that happens on stepping up to old worlds.</p>
+<blockquote>
+<p><strong>Lower Extension Lemma.</strong> A lower extension <span class="math inline">\mathfrak O&#39;</span> of a model <span class="math inline">\mathfrak O</span> of Classicism is a model of Classicism, and:</p>
+<ul>
+<li><ol type="a">
+<li>at an old world, every term, under an assignment of entities at that world, denotes what it denotes in <span class="math inline">\mathfrak O</span>. In particular every closed sentence has the same truth value at an old world in <span class="math inline">\mathfrak O&#39;</span> as in <span class="math inline">\mathfrak O</span>;</li>
+</ol></li>
+<li>(b) at a new world <span class="math inline">v</span>, the old part of what a term denotes under an assignment <span class="math inline">g</span> is what it denotes in <span class="math inline">\mathfrak O</span> at <span class="math inline">\operatorname{src}(v)</span> under <span class="math inline">g^\circ</span>, the assignment of old parts (individuals unchanged).</li>
+</ul>
+</blockquote>
+<p><em>Proof.</em> The domains are closed under transport. Transport to an old <span class="math inline">x\ge v</span> restricts <span class="math inline">X</span> to the worlds above <span class="math inline">x</span>, which is the transport of <span class="math inline">X^\circ</span> along <span class="math inline">\operatorname{src}(v)\le x</span>. Transport to a new <span class="math inline">x\ge v</span> has as old part the transport of <span class="math inline">X^\circ</span> along <span class="math inline">\operatorname{src}(v)\le\operatorname{src}(x)</span>, by (L2) and (L3). (a) holds because the worlds above an old world are old (L1), with the structure and domains of <span class="math inline">\mathfrak O</span>. For (b), in any action model a term’s denotation transported to <span class="math inline">y</span> is its denotation at <span class="math inline">y</span> under the transported assignment. So the tuples of the denotation tagged with an old <span class="math inline">y\ge v</span> are those of the term’s denotation at <span class="math inline">y</span>. By (a) that is its denotation in <span class="math inline">\mathfrak O</span> at <span class="math inline">y</span> under <span class="math inline">g^\circ</span> transported to <span class="math inline">y</span>, and these tuples together make up the denotation in <span class="math inline">\mathfrak O</span> at <span class="math inline">\operatorname{src}(v)</span>. By (b), what a term denotes at a new world has an admitted old part, so it is admitted. So every term denotes, and action models are models of Classicism. <span class="math inline">\square</span></p>
+<p>The Lean formalization of the earlier unary proof proves this in general, for any category of new worlds projecting onto the old ones (<code>Classicism.Meta.StrongPossibility.Layers.isModel</code>). The construction resembles a coalesced sum (<em>Classicism</em>, Definition E.2) at each new world.</p>
+<p>The following consequences for propositions will be used repeatedly. Let <span class="math inline">v</span> be a new world.</p>
+<ul>
+<li>(P1) A set of worlds above <span class="math inline">v</span> is a proposition at <span class="math inline">v</span> iff its old worlds form a proposition at <span class="math inline">\operatorname{src}(v)</span>. So every set of new worlds above <span class="math inline">v</span> is a proposition at <span class="math inline">v</span>, and so is the singleton of each new world above <span class="math inline">v</span>.</li>
+<li>(P2) The old parts of the propositions at <span class="math inline">v</span> are exactly the propositions at <span class="math inline">\operatorname{src}(v)</span>.</li>
+<li>(P3) The set <span class="math inline">\mathbf o</span> of old worlds is a proposition at <span class="math inline">\widehat w</span>: its old part is <span class="math inline">\top</span>.</li>
+</ul>
+<h3 id="no-return-worlds">No-return worlds</h3>
+<p>Write <span class="math display">\operatorname{AW}n\coloneqq n\land\forall r\,.\,r\to\Box(n\to r)</span> for “<span class="math inline">n</span> is an <em>actual-world proposition</em>”: <span class="math inline">n</span> is true, and it entails every truth. Then <span class="math display">\mathrm{NoReturn}\coloneqq\exists n\,.\,\operatorname{AW}n\land\Box(\Diamond n\to n).</span> The second conjunct says that a world from which an <span class="math inline">n</span>-world is possible is already an <span class="math inline">n</span>-world: once one has left the actual world, there is no way back to it. A world where <span class="math inline">\mathrm{NoReturn}</span> holds is a <em>no-return world</em>. The witness <span class="math inline">n</span> is unique, since two actual-world propositions entail each other.</p>
+<p><strong>Notation.</strong> For a no-return world <span class="math inline">z</span>, write <span class="math inline">\mathbf n_z</span> for the witness, the actual-world proposition of <span class="math inline">z</span>: the smallest proposition at <span class="math inline">z</span> that is true at <span class="math inline">z</span>. If the singleton <span class="math inline">\{z\}</span> is a proposition at <span class="math inline">z</span>, then <span class="math inline">\mathbf n_z=\{z\}</span>, and <span class="math inline">z</span> is a no-return world iff no other world that it sees sees it back. But in general <span class="math inline">\{z\}</span> need not be a proposition at <span class="math inline">z</span>. Then <span class="math inline">\mathbf n_z</span> also contains the worlds that <span class="math inline">z</span> sees that no proposition at <span class="math inline">z</span> tells apart from it. The old worlds of the construction come from an arbitrary model, so the proof works with <span class="math inline">\mathbf n_z</span> and never assumes that it is a singleton. Three facts about it are used:</p>
+<ul>
+<li>(N1) <span class="math inline">\mathbf n_z</span> is true at <span class="math inline">z</span>;</li>
+<li>(N2) a proposition at <span class="math inline">z</span> is true throughout <span class="math inline">\mathbf n_z</span> if it is true at <span class="math inline">z</span>, and false throughout <span class="math inline">\mathbf n_z</span> if it is false at <span class="math inline">z</span>;</li>
+<li>(N3) a world above <span class="math inline">z</span> from which an <span class="math inline">\mathbf n_z</span>-world is possible is itself an <span class="math inline">\mathbf n_z</span>-world.</li>
+</ul>
+<p>(N1) and (N3) are the two conjuncts of <span class="math inline">\mathrm{NoReturn}</span>. For (N2), <span class="math inline">\mathbf n_z</span> entails every truth at <span class="math inline">z</span>; apply this to the proposition or to its negation.</p>
+<h3 id="the-construction">The construction</h3>
+<blockquote>
+<p><strong>Definition.</strong> Let <span class="math inline">\mathfrak O</span> be a modal model with distinguished world <span class="math inline">w</span>, every world of which is above <span class="math inline">w</span>. Let <span class="math inline">A</span> be a closed sentence such that <span class="math inline">\Box(A\to\mathrm{NoReturn})</span> is true at <span class="math inline">w</span>. Write <span class="math inline">[\![A]\!]</span> for the set of old worlds at which <span class="math inline">A</span> holds; they are all no-return worlds. <span class="math inline">\mathfrak O\langle A\rangle</span> is the lower extension of <span class="math inline">\mathfrak O</span> with these new worlds:</p>
+<ul>
+<li>a <strong>recorder</strong> <span class="math inline">r_z</span> for each <span class="math inline">z\in[\![A]\!]</span>, with source <span class="math inline">z</span>;</li>
+<li>two <strong>anchors</strong> <span class="math inline">a_1</span> and <span class="math inline">a_2</span>, with source <span class="math inline">w</span>;</li>
+<li>the <strong>root</strong> <span class="math inline">\widehat w</span>, also with source <span class="math inline">w</span>.</li>
+</ul>
+<p>The order adds to that of <span class="math inline">\mathfrak O</span>:</p>
+<ul>
+<li><span class="math inline">r_z\le x</span> for every old <span class="math inline">x\ge z</span>;</li>
+<li><span class="math inline">a_i\le x</span> for every old <span class="math inline">x</span>, and <span class="math inline">a_1\le a_2</span>, <span class="math inline">a_2\le a_1</span>;</li>
+<li><span class="math inline">\widehat w\le x</span> for every world <span class="math inline">x</span>;</li>
+</ul>
+<p>together with the reflexive pairs.</p>
+</blockquote>
+<p>(L1)–(L4) are immediate. So one can step up from the root to the anchors and the recorders, from the anchors to each other and to every old world, and from a recorder to its source and the old worlds above it. One can never step down to a new world from an old one, or from a recorder or anchor to the root. The record is the set of worlds with a recorder below them, which is <span class="math inline">[\![A]\!]</span>. The anchors are put in to mark the old layer: they are the only pair of distinct worlds that see each other and from which every old world is visible. Note that <span class="math inline">\widehat w</span> is a no-return world, since its domain includes its singleton and no other world sees it.</p>
+<h2 id="the-term-c">The term <span class="math inline">C</span></h2>
+<p>We define <span class="math inline">C</span> so that, at <span class="math inline">\widehat w</span>, <span class="math inline">C(\mathbf p,\mathbf q)</span> holds iff <span class="math inline">\mathbf q</span> is the set <span class="math inline">\mathbf o</span> of old worlds and <span class="math inline">\mathbf p</span> agrees with <span class="math inline">A</span> on the old worlds. Since the old part of <span class="math inline">\mathfrak O\langle A\rangle</span> is <span class="math inline">\mathfrak O</span>, this gives <span class="math inline">(\Psi)</span> at <span class="math inline">\widehat w</span>. It also gives <span class="math inline">(\Phi)</span> there, as long as <span class="math inline">B</span> holds at some old world.</p>
+<p><span class="math inline">C</span> is the conjunction of three parts: <span class="math display">C\coloneqq\lambda p\,q\,.\,\mathrm{NoReturn}\land\operatorname{Old}(q)\land\operatorname{Fits}(p,q).</span> <span class="math inline">\mathrm{NoReturn}</span> is there for the sake of the hypothesis <span class="math inline">\vdash\Box(A\to\exists pq.\,C(p,q))</span>. Given this conjunct, the hypothesis implies that <span class="math inline">A</span> is true only at no-return worlds, which is where recorders can read their sources. In the formulas below, <span class="math inline">q</span> is a parameter, intuitively to be read as “an old world is actualized”.</p>
+<p><strong>The anchors.</strong> <span class="math display">\operatorname{Anchor}(q)\coloneqq\neg q\;\land\;\neg\operatorname{AW}(\neg q)\;\land\;\forall r\,.\,r\to\Box(\neg q\to\Diamond r).</span> <span class="math inline">\operatorname{Anchor}(q)</span> is true at a world <span class="math inline">x</span> under three conditions: <span class="math inline">x</span> is not a <span class="math inline">q</span>-world; it sees some other non-<span class="math inline">q</span>-world, at which some proposition true at <span class="math inline">x</span> is false; and every non-<span class="math inline">q</span>-world that <span class="math inline">x</span> sees can see <span class="math inline">x</span> back. In <span class="math inline">\mathfrak O\langle A\rangle</span>, <span class="math inline">\operatorname{Anchor}(\mathbf o)</span> is true exactly at the two anchors (Kinds Lemma).</p>
+<p><strong>The old worlds.</strong> <span class="math display">\operatorname{Seen}(q)\coloneqq\forall y\,.\,\Box\bigl(\operatorname{Anchor}(q)\to\Box(q\to y)\bigr)\to\Box(q\to y),</span> <span class="math display">\operatorname{Old}(q)\coloneqq\operatorname{Seen}(q)\land\forall q&#39;\,.\,\operatorname{Seen}(q&#39;)\to\Box(q&#39;\to q).</span> <span class="math inline">\operatorname{Seen}(q)</span> says that every visible <span class="math inline">q</span>-world lies above some visible world that is an anchor relative to <span class="math inline">q</span>. (Literally: a proposition that holds at every <span class="math inline">q</span>-world seen by some visible <span class="math inline">q</span>-anchor holds at every visible <span class="math inline">q</span>-world.) <span class="math inline">\operatorname{Old}(q)</span> says that <span class="math inline">q</span> is the weakest such proposition. At <span class="math inline">\widehat w</span>, <span class="math inline">\mathbf o</span> satisfies <span class="math inline">\operatorname{Seen}</span>, since the anchors see every old world. And no proposition satisfying <span class="math inline">\operatorname{Seen}</span> is true at a new world, because no new world is seen by an anchor relative to a proposition true at it. So <span class="math inline">\mathbf o</span> is the only proposition satisfying <span class="math inline">\operatorname{Old}</span> at <span class="math inline">\widehat w</span> (Old Worlds Lemma).</p>
+<p><strong>Reading a source.</strong> <span class="math display">\operatorname{WhenNext}(q,p)\coloneqq\forall y\,.\,\Diamond(q\land y)\to\Diamond(q\land p\land\Diamond y).</span> <span class="math inline">\operatorname{WhenNext}(q,p)</span> says that every <span class="math inline">q</span>-possibility can be reached from a visible <span class="math inline">q\land p</span>-world. (The label is suggested by tense logic. Read <span class="math inline">\Diamond</span> as “at some later time”, and take time to be discrete and linear. Then it says that the next <span class="math inline">q</span>-time is a <span class="math inline">p</span>-time.) At a recorder, the visible old worlds are its source <span class="math inline">z</span> and the worlds above it. If <span class="math inline">p</span> is true at <span class="math inline">z</span>, then <span class="math inline">z</span> is the required world. If not, no <span class="math inline">q\land p</span>-world reaches back to <span class="math inline">z</span>, since <span class="math inline">z</span> is a no-return world. So <span class="math inline">\operatorname{WhenNext}(\mathbf o,\mathbf p)</span> holds at a recorder iff <span class="math inline">\mathbf p</span> is true at its source (WhenNext Lemma). This is why records are kept only at no-return worlds: elsewhere, a recorder would have no way to tell its source from the other worlds its source sees.</p>
+<p><strong>The code.</strong> <span class="math display">\operatorname{Recorder}(q)\coloneqq\operatorname{AW}(\neg q),</span> <span class="math display">\operatorname{Fits}(p,q)\coloneqq
+\Box\bigl(\operatorname{Recorder}(q)\to\operatorname{WhenNext}(q,p)\bigr)\;\land\;
+\forall p&#39;\,.\,\Box\bigl(\operatorname{Recorder}(q)\to\operatorname{WhenNext}(q,p&#39;)\bigr)\to\Box(q\land p\to p&#39;).</span> <span class="math inline">\operatorname{Recorder}(q)</span> is true at a non-<span class="math inline">q</span>-world that sees no other non-<span class="math inline">q</span>-world, except worlds that no proposition there tells apart from it. When <span class="math inline">q</span> is <span class="math inline">\mathbf o</span>, that is true exactly at the recorders (Kinds Lemma). <span class="math inline">\operatorname{Fits}(p,q)</span> says that <span class="math inline">p</span> is true at the source of every recorder, and that it is the strongest proposition, within <span class="math inline">q</span>, with that property. So <span class="math inline">\operatorname{Fits}(\mathbf p,\mathbf o)</span> says that <span class="math inline">\mathbf p</span> agrees with <span class="math inline">A</span> on the old worlds (Code Lemma).</p>
+<h2 id="lemmas">Lemmas</h2>
+<p>In this section <span class="math inline">\mathfrak O\langle A\rangle</span> is as defined above. Recall that singletons of new worlds are propositions (P1).</p>
+<blockquote>
+<p><strong>Kinds Lemma.</strong> <span class="math inline">\operatorname{Recorder}(\mathbf o)</span> holds exactly at the recorders, and <span class="math inline">\operatorname{Anchor}(\mathbf o)</span> exactly at the anchors.</p>
+</blockquote>
+<p><em>Proof.</em> Both require <span class="math inline">\neg\mathbf o</span>, so neither holds at an old world. A recorder <span class="math inline">r_z</span> sees no non-<span class="math inline">\mathbf o</span>-world but itself, so <span class="math inline">\operatorname{AW}(\neg\mathbf o)</span> holds there, and <span class="math inline">\operatorname{Anchor}(\mathbf o)</span> fails. At <span class="math inline">a_1</span>, <span class="math inline">\{a_1\}</span> is true and is false at <span class="math inline">a_2</span>, a non-<span class="math inline">\mathbf o</span>-world that <span class="math inline">a_1</span> sees, so <span class="math inline">\operatorname{AW}(\neg\mathbf o)</span> fails. The non-<span class="math inline">\mathbf o</span>-worlds that <span class="math inline">a_1</span> sees are <span class="math inline">a_1</span> and <span class="math inline">a_2</span>, which both see <span class="math inline">a_1</span>, so <span class="math inline">\operatorname{Anchor}(\mathbf o)</span> holds. Likewise for <span class="math inline">a_2</span>. At <span class="math inline">\widehat w</span>, <span class="math inline">\{\widehat w\}</span> is true and is false at <span class="math inline">a_1</span>, which does not see <span class="math inline">\widehat w</span>. That falsifies both <span class="math inline">\operatorname{AW}(\neg\mathbf o)</span> and the third conjunct of <span class="math inline">\operatorname{Anchor}(\mathbf o)</span>. <span class="math inline">\square</span></p>
+<blockquote>
+<p><strong>WhenNext Lemma.</strong> Let <span class="math inline">z\in[\![A]\!]</span>. A proposition <span class="math inline">\mathbf p</span> at <span class="math inline">r_z</span> satisfies <span class="math inline">\operatorname{WhenNext}(\mathbf o,\mathbf p)</span> there iff <span class="math inline">\mathbf p</span> is true at <span class="math inline">z</span>.</p>
+</blockquote>
+<p><em>Proof.</em> The <span class="math inline">\mathbf o</span>-worlds that <span class="math inline">r_z</span> sees are <span class="math inline">z</span> and the old worlds above it, and <span class="math inline">z</span> is a no-return world.</p>
+<p><em>If.</em> Let <span class="math inline">\Diamond(\mathbf o\land\mathbf y)</span> be true at <span class="math inline">r_z</span>: <span class="math inline">\mathbf y</span> is true at some old <span class="math inline">x\ge z</span>. Then <span class="math inline">z</span> is a visible <span class="math inline">\mathbf o\land\mathbf p</span>-world at which <span class="math inline">\Diamond\mathbf y</span> is true.</p>
+<p><em>Only if.</em> Suppose <span class="math inline">\mathbf p</span> is false at <span class="math inline">z</span>. Let <span class="math inline">\mathbf y</span> be a proposition at <span class="math inline">r_z</span> whose old part is <span class="math inline">\mathbf n_z</span> (P2). Then <span class="math inline">\Diamond(\mathbf o\land\mathbf y)</span> is true at <span class="math inline">r_z</span>, by (N1). Suppose <span class="math inline">x</span> is a visible <span class="math inline">\mathbf o\land\mathbf p</span>-world at which <span class="math inline">\Diamond\mathbf y</span> is true. Then <span class="math inline">x</span> is above <span class="math inline">z</span> and sees an <span class="math inline">\mathbf n_z</span>-world, so <span class="math inline">x</span> is an <span class="math inline">\mathbf n_z</span>-world (N3). The transport of <span class="math inline">\mathbf p</span> to <span class="math inline">z</span> is false at <span class="math inline">z</span>, so it is false throughout <span class="math inline">\mathbf n_z</span> (N2), and so at <span class="math inline">x</span>. So there is no such <span class="math inline">x</span>, and <span class="math inline">\operatorname{WhenNext}(\mathbf o,\mathbf p)</span> fails. <span class="math inline">\square</span></p>
+<blockquote>
+<p><strong>Old Worlds Lemma.</strong> At <span class="math inline">\widehat w</span>, <span class="math inline">\operatorname{Old}(\mathbf q)</span> holds iff <span class="math inline">\mathbf q=\mathbf o</span>.</p>
+</blockquote>
+<p><em>Proof.</em> <span class="math inline">\operatorname{Seen}(\mathbf o)</span> holds at <span class="math inline">\widehat w</span>, since <span class="math inline">a_1</span> is an anchor relative to <span class="math inline">\mathbf o</span> (Kinds Lemma) and sees every old world. It remains to show that if <span class="math inline">\operatorname{Seen}(\mathbf q)</span> holds at <span class="math inline">\widehat w</span>, no new world <span class="math inline">x</span> is a <span class="math inline">\mathbf q</span>-world. Let <span class="math inline">\mathbf y</span> be the proposition true everywhere except at <span class="math inline">x</span> (P1). If no anchor relative to <span class="math inline">\mathbf q</span> sees <span class="math inline">x</span>, then <span class="math inline">\Box(\operatorname{Anchor}(\mathbf q)\to\Box(\mathbf q\to\mathbf y))</span> holds at <span class="math inline">\widehat w</span>, so <span class="math inline">\operatorname{Seen}(\mathbf q)</span> gives <span class="math inline">\Box(\mathbf q\to\mathbf y)</span>, and <span class="math inline">x</span> is not a <span class="math inline">\mathbf q</span>-world. So suppose <span class="math inline">x</span> is a <span class="math inline">\mathbf q</span>-world. We show that no world that sees <span class="math inline">x</span> is an anchor relative to <span class="math inline">\mathbf q</span>. <span class="math inline">x</span> itself is not, since an anchor is a non-<span class="math inline">\mathbf q</span>-world.</p>
+<ul>
+<li><span class="math inline">\widehat w</span> is never an anchor. No other world sees it, so the third conjunct of <span class="math inline">\operatorname{Anchor}</span>, applied to <span class="math inline">\{\widehat w\}</span>, makes <span class="math inline">\widehat w</span> the only non-<span class="math inline">\mathbf q</span>-world in sight. Then <span class="math inline">\operatorname{AW}(\neg\mathbf q)</span> holds there. This settles <span class="math inline">x=\widehat w</span>, and <span class="math inline">x=r_z</span>, which only <span class="math inline">\widehat w</span> and <span class="math inline">r_z</span> see.</li>
+<li><span class="math inline">x=a_1</span> (likewise <span class="math inline">a_2</span>). The worlds that see it are <span class="math inline">\widehat w</span>, <span class="math inline">a_1</span> and <span class="math inline">a_2</span>, so only <span class="math inline">a_2</span> remains. For <span class="math inline">\operatorname{Anchor}(\mathbf q)</span> at <span class="math inline">a_2</span>, every non-<span class="math inline">\mathbf q</span>-world in sight must see <span class="math inline">a_2</span>. No old world does, so all old worlds are <span class="math inline">\mathbf q</span>-worlds. Then <span class="math inline">a_2</span> sees no non-<span class="math inline">\mathbf q</span>-world but itself, so <span class="math inline">\operatorname{AW}(\neg\mathbf q)</span> holds there and <span class="math inline">\operatorname{Anchor}(\mathbf q)</span> fails.</li>
+</ul>
+<p>So <span class="math inline">\mathbf o</span> is the weakest proposition satisfying <span class="math inline">\operatorname{Seen}</span> at <span class="math inline">\widehat w</span>, and the only one satisfying <span class="math inline">\operatorname{Old}</span>. <span class="math inline">\square</span></p>
+<blockquote>
+<p><strong>Code Lemma.</strong> At <span class="math inline">\widehat w</span>, <span class="math inline">\operatorname{Fits}(\mathbf p,\mathbf o)</span> holds iff <span class="math inline">\mathbf p</span> agrees with <span class="math inline">A</span> on the old worlds: the old worlds at which <span class="math inline">\mathbf p</span> is true are exactly those in <span class="math inline">[\![A]\!]</span>.</p>
+</blockquote>
+<p><em>Proof.</em> By the Kinds Lemma, the worlds where <span class="math inline">\operatorname{Recorder}(\mathbf o)</span> holds are the recorders, whose sources are the worlds in <span class="math inline">[\![A]\!]</span>. So, by the WhenNext Lemma, <span class="math inline">\Box(\operatorname{Recorder}(\mathbf o)\to\operatorname{WhenNext}(\mathbf o,\mathbf p&#39;))</span> says at <span class="math inline">\widehat w</span> that <span class="math inline">\mathbf p&#39;</span> is true throughout <span class="math inline">[\![A]\!]</span>. So <span class="math inline">\operatorname{Fits}(\mathbf p,\mathbf o)</span> says two things:</p>
+<ol type="1">
+<li><span class="math inline">\mathbf p</span> is true throughout <span class="math inline">[\![A]\!]</span>;</li>
+<li>every old <span class="math inline">\mathbf p</span>-world is a <span class="math inline">\mathbf p&#39;</span>-world, for every <span class="math inline">\mathbf p&#39;</span> true throughout <span class="math inline">[\![A]\!]</span>.</li>
+</ol>
+<p>If <span class="math inline">\mathbf p</span> agrees with <span class="math inline">A</span> on the old worlds, both hold. Conversely, let <span class="math inline">\mathbf A</span> be what <span class="math inline">A</span> denotes at <span class="math inline">\widehat w</span>. By the Lower Extension Lemma its old worlds are exactly <span class="math inline">[\![A]\!]</span>. Applied to <span class="math inline">\mathbf p&#39;\coloneqq\mathbf A</span>, the second clause puts every old <span class="math inline">\mathbf p</span>-world in <span class="math inline">[\![A]\!]</span>. <span class="math inline">\square</span></p>
+<h2 id="the-coding-property">The coding property</h2>
+<blockquote>
+<p><strong>Theorem.</strong> <span class="math inline">C</span> has the coding property for Classicism, in every signature <span class="math inline">\Sigma</span>: if <span class="math inline">A</span> and <span class="math inline">B</span> are closed sentences of <span class="math inline">\Sigma</span> such that <span class="math inline">\vdash\Box(A\to\exists pq.\,C(p,q))</span> and <span class="math inline">B</span> is consistent, then <span class="math inline">(\Phi)\land(\Psi)</span> is true at the distinguished world of some model of Classicism in <span class="math inline">\Sigma</span>.</p>
+</blockquote>
+<p><em>Proof.</em> We may assume that <span class="math inline">\Sigma</span> is countable, since <span class="math inline">A</span> and <span class="math inline">B</span> contain only finitely many constants. Classicism is complete for <a class="xref" data-xref="modal-model" href="../index.html#background/models/modal-model">modal models</a> (Bacon’s Theorem 18.4; its canonical model, Definition 18.8, is formalized in the map’s Lean library as <code>Classicism.Completeness</code>). So <span class="math inline">B</span> is true at the distinguished world <span class="math inline">w</span> of some modal model <span class="math inline">\mathfrak O</span> in <span class="math inline">\Sigma</span>, which we restrict to the worlds above <span class="math inline">w</span>. Since <span class="math inline">C</span> entails <span class="math inline">\mathrm{NoReturn}</span>, the hypothesis on <span class="math inline">A</span> makes <span class="math inline">\Box(A\to\mathrm{NoReturn})</span> true at <span class="math inline">w</span>. So <span class="math inline">\mathfrak O\langle A\rangle</span> is defined, and it is a model of Classicism (Lower Extension Lemma). At its root <span class="math inline">\widehat w</span>:</p>
+<ul>
+<li><em><span class="math inline">(\Phi)</span>.</em> <span class="math inline">\mathrm{NoReturn}</span> holds at <span class="math inline">\widehat w</span>, <span class="math inline">\operatorname{Old}(\mathbf o)</span> holds by the Old Worlds Lemma, and <span class="math inline">\operatorname{Fits}(\mathbf A,\mathbf o)</span> holds by the Code Lemma, where <span class="math inline">\mathbf A</span> is what <span class="math inline">A</span> denotes there. So <span class="math inline">C(A,\mathbf o)</span> holds. And <span class="math inline">B</span> is true at the old world <span class="math inline">w</span>, so <span class="math inline">\Diamond(\mathbf o\land B)</span> holds.</li>
+<li><em><span class="math inline">(\Psi)</span>.</em> If <span class="math inline">C(\mathbf p,\mathbf q)</span> holds, then <span class="math inline">\mathbf q=\mathbf o</span> and <span class="math inline">\mathbf p</span> agrees with <span class="math inline">A</span> on the old worlds. The worlds above an old world are old. So at every <span class="math inline">\mathbf o</span>-world, the transport of <span class="math inline">\mathbf p</span> is the proposition that <span class="math inline">A</span> denotes there, i.e. <span class="math inline">\mathbf p=A</span>. <span class="math inline">\square</span></li>
+</ul>
+<h2 id="extensions-of-classicism">Extensions of Classicism</h2>
+<p>The proof used two facts about Classicism: it is complete for modal models, and <span class="math inline">\mathfrak O\langle A\rangle</span> is a model whenever <span class="math inline">\mathfrak O</span> is. The lemmas do not mention the logic. So:</p>
+<blockquote>
+<p><strong>Theorem.</strong> Let <span class="math inline">T</span> extend Classicism, and suppose <span class="math inline">T</span> is the theory of a class of modal models with a distinguished world that is closed under <span class="math inline">\mathfrak O\mapsto\mathfrak O\langle A\rangle</span>. Then <span class="math inline">C</span> has the coding property for <span class="math inline">T</span>.</p>
+</blockquote>
+<p>Here the theory of a class of models with distinguished worlds is the set of sentences true at the distinguished world of each of them. Every theory extending Classicism is the theory of the class of modal models with a distinguished world at whose distinguished world it is true (Bacon, Theorem 18.4, for countable signatures). So the hypothesis usually comes down to this: <em>the construction preserves the truth of <span class="math inline">T</span> at the distinguished world.</em></p>
+<p>Each new world takes its entities from an old world, its source, with arbitrary values added at the new worlds. This is also how the root of a coalesced sum is made. So a principle whose preservation under coalesced sums is proved by looking at the root will usually be preserved here, by the same proof. The differences are that a new world here has one source, not many, and that new worlds can see other new worlds: the root sees the anchors and the recorders, and the two anchors see each other.</p>
+<p><strong>Theories not closed under necessitation.</strong> The proof looks at <span class="math inline">T</span> only at the distinguished worlds, except for the hypothesis on <span class="math inline">A</span>, which is why the coding property states it with a <span class="math inline">\Box</span>. Alternatively, apply the theorem to <span class="math inline">T^\Box</span>. This is often the easier route when <span class="math inline">T^\Box</span> is a theory already dealt with. Suppose <span class="math inline">T=N+A_0</span>, where <span class="math inline">N</span> is closed under necessitation, and suppose that below any model of <span class="math inline">N</span> one can put a new world at which <span class="math inline">A_0</span> holds, so that the result is again a model of <span class="math inline">N</span>. Then <span class="math inline">T^\Box=N</span>. For if <span class="math inline">\nvdash_N P</span>, take a model of <span class="math inline">N</span> at whose distinguished world <span class="math inline">P</span> fails and put such a world below it: <span class="math inline">A_0</span> holds there and <span class="math inline">\Box P</span> does not, so <span class="math inline">\nvdash_T\Box P</span>.</p>
+</body></html>

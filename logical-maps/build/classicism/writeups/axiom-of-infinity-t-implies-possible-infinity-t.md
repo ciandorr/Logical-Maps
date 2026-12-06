@@ -16,7 +16,7 @@ By T for the defined necessity, $p\to\Diamond p$, applied to the Axiom of Infini
 
 ## Notes
 
-Whether the converse holds is recorded as an open question, possible-infinity-t-implies-axiom-of-infinity-t.
+The converse fails in [[hyperfinite-retracts-of-infinite-sites]]. Its root has internally finitely many propositions and sees an infinite propositional domain.
 
 ## Sources
 

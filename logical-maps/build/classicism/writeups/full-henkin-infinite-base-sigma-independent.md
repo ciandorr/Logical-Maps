@@ -7,7 +7,7 @@
 - **Extensionality.** At each relational type, coextensive relations are identical; include the nullary propositional case.
 - **Functional Choice.** Every serial binary relation admits a selecting operation. Its output type is relational, as required by the type system.
 - **Independence (signature Σ).** No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.
-- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property with necessarily distinct instances. One sentence for each type $\sigma$.
+- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
 - **Axiom of Infinity (type e).** There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
 - **Infinity Schema (type e).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
 - **□Axiom of Infinity (type e).** Necessarily, there are not finitely many individuals.
@@ -17,7 +17,7 @@
 
 ## Definition
 
-The individual domain $D_e$ is countably infinite, $D_t=\{0,1\}$, and every relational type holds all functions between its domains. There is one world, so $\Box p$ is $p=\top$, and identity is genuine identity: a full Henkin interpretation (Classicism, Definition 3.6), a model of C by Proposition 3.7.
+The individual domain $D_e$ is countably infinite, $D_t=\{0,1\}$, and every relational type holds all functions between its domains. There is one world, so $\Box p$ is $p=\top$, and identity is genuine identity: a full Henkin interpretation (Classicism, Definition 3.6), a model of C by Proposition 3.7. As an [[action-model|action model]], it is the full one on the category with one object and one arrow.
 
 Metatheory, fixed for this record: ZFC.
 
@@ -111,4 +111,4 @@ The record's revision log before it was written as arguments.
 
 ## Paper references
 
-- **Proof: Classicism.** Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft's numbering. — §3.2, Definition 3.6 and Proposition 3.7, pp. 47–48
+- **Origin: Classicism.** Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft's numbering. — §3.2, Definition 3.6 and Proposition 3.7, pp. 47–48

@@ -20,6 +20,8 @@
   --open: #e2e5d9;
   --open-ink: #65705f;
   --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
   --node-fill: #f8f7f0;
   --node-stroke: #98a68b;
   --junction: #52634b;
@@ -59,6 +61,8 @@
   --open: #243327;
   --open-ink: #a2b398;
   --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
   --node-fill: #19261c;
   --node-stroke: #627957;
   --junction: #b3c1a7;
@@ -322,525 +326,63 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Arithmetic can change between recurrent worlds</h1></header><p>At one point of this model, B holds for pure sentences and for
-sentences of the fixed signature. Necessary Distinctness, Gallin
-Extensional Comprehension and local Well-Ordering all hold there, yet
-Necessity of Arithmetic fails. In particular, neither local Relational
-Choice nor local Transversal Choice prevents the disagreement.</p>
-<p><em>OpenAI Codex (GPT-6), prompted by Daniel Kodsi. Independently
-reviewed ordinary mathematical proof in ZFC.</em></p>
-<p>The model has two worlds. Each can reach the other, so any closed
-pure sentence true at one world can be made true again after any move.
-The individuals carry Peano arithmetic at both worlds. One fixed
-arithmetic sentence is true at the first and false at the second. The
-work is to interpret relations of <em>all</em> the simple types while
-keeping induction for every numerical property they define.</p>
-<p>An abstraction made now must say how its relation acts on an argument
-that first exists later. A fixed formula asks finitely many different
-questions about that future argument, each on arbitrarily many numerical
-inputs. Record all the answers as a set of numbers. In the construction,
-one future argument realizes the proposed answers exactly when every
-finite part can be realized. This is where countable saturation enters.
-At higher types we define application so that this same calculation
-still suffices when the argument is itself a relation.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Arithmetic can change between recurrent worlds</h1></header><p>At one point of this model, B holds for pure sentences and for sentences of the fixed signature. Necessary Distinctness, Gallin Extensional Comprehension and local Well-Ordering all hold there, yet Necessity of Arithmetic fails. In particular, neither local Relational Choice nor local Transversal Choice prevents the disagreement.</p>
+<p><em>OpenAI Codex (GPT-6), prompted by Daniel Kodsi. Independently reviewed ordinary mathematical proof in ZFC.</em></p>
+<p>The model has two worlds. Each can reach the other, so any closed pure sentence true at one world can be made true again after any move. The individuals carry Peano arithmetic at both worlds. One fixed arithmetic sentence is true at the first and false at the second. The work is to interpret relations of <em>all</em> the simple types while keeping induction for every numerical property they define.</p>
+<p>An abstraction made now must say how its relation acts on an argument that first exists later. A fixed formula asks finitely many different questions about that future argument, each on arbitrarily many numerical inputs. Record all the answers as a set of numbers. In the construction, one future argument realizes the proposed answers exactly when every finite part can be realized. This is where countable saturation enters. At higher types we define application so that this same calculation still suffices when the argument is itself a relation.</p>
 <h2 id="the-arithmetic-excursion">The arithmetic excursion</h2>
-<p>Use a recursively axiomatized set theory <span
-class="math inline">S</span> true in all sufficiently large regular
-<span class="math inline">H_\lambda</span>. Concretely one can take ZFC
-without Power Set, with Collection and Separation, the existence of
-<span class="math inline">V_{\omega+\omega+n}</span> for each ordinary
-<span class="math inline">n</span>, and the assertion that every
-consistent countable membership-language theory has a countably
-saturated set model. The latter holds in these <span
-class="math inline">H_\lambda</span> by the usual construction of a
-saturated elementary extension over countable parameter sets, of size at
-most the continuum for a countable starting model. Fix the arithmetical
-sentence</p>
-<p><span
-class="math display">\theta=\mathrm{Con}(S+\mathrm{True}_{\Pi^0_1}).</span></p>
-<p>Here the additional axioms are the true closed universal arithmetic
-sentences with recursive tests; fix the usual arithmetic coding of
-axioms and finite derivations. Refutation would consist of a finite
-proof with all its additional universal premises true, so consistency
-has a <span class="math inline">\Pi^0_2</span> formulation. The sentence
-is true. If <span class="math inline">S</span> with those premises
-proved it, a finite conjunction <span class="math inline">\gamma</span>
-of the premises would suffice. In <span
-class="math inline">S+\gamma</span> one verifies that these fixed
-premises meet the truth test. The asserted consistency would then imply
-consistency of <span class="math inline">S+\gamma</span>, contrary to
-the second incompleteness theorem. Thus there is a negative set universe
-satisfying <span class="math inline">S</span>, all the true universal
-arithmetic sentences, and <span
-class="math inline">\neg\theta</span>.</p>
-<p>Before identifying the positive return with the positive origin, the
-universes are <span class="math inline">A,B,T</span>. The negative
-universe <span class="math inline">B</span> is set-presented in <span
-class="math inline">A</span>, and <span class="math inline">T</span> is
-set-presented in <span class="math inline">B</span>. Write <span
-class="math inline">i:N_A\to N_B</span> and <span
-class="math inline">j:N_B\to N_T</span> for the canonical numeral maps.
-Their images are initial segments, by induction in each presenting
-universe. An elementary map <span class="math inline">e:A\to T</span>
-agrees with <span class="math inline">ji</span> on numbers. The positive
-universe has a set giving the graph of <span
-class="math inline">e</span> on every member of its <span
-class="math inline">V_{\omega+\omega}</span>. Moreover <strong><span
-class="math inline">B</span> regards its presented <span
-class="math inline">T</span> as countably saturated</strong>. This
-assertion concerns types and sequences belonging to <span
-class="math inline">B</span>.</p>
-<p>For existence, start in ordinary mathematics with <span
-class="math inline">H=H_\lambda</span> large and well founded. Require
-the negative universe to present a countably saturated <span
-class="math inline">T</span> satisfying each ordinary sentence of <span
-class="math inline">\mathrm{Th}(H)</span>. Any finite list from that
-theory is genuinely consistent. Its consistency is a true universal
-arithmetic assertion, so the negative universe can build the desired
-saturated model of that list. Compactness gives the pair. Take an
-externally <span class="math inline">\mu^+</span>-saturated elementary
-extension of the pair for <span
-class="math inline">\mu=|V_{\omega+\omega}|</span>. The extension can be
-taken of size at most <span class="math inline">2^\mu</span>; choose
-<span class="math inline">\lambda</span> above this bound and the
-required finite rank segments before fixing <span
-class="math inline">\mathrm{Th}(H)</span>. Use set presentation codes in
-<span class="math inline">H</span>.</p>
-<p>Choose <span class="math inline">R_0\prec H</span> of size <span
-class="math inline">\mu</span> containing the codes and
-<strong>all</strong> elements of <span
-class="math inline">V_{\omega+\omega}</span>. Embed it elementarily into
-the positive member of the pair. Its graph on this low segment, using
-the representatives in the presentation, is a set in <span
-class="math inline">H</span>. Include the graph in the next elementary
-substructure and extend the same embedding by saturation. Repeatedly
-include representatives of the images. The union gives a
-standard-arithmetic positive origin with the claimed set graph, and with
-the embedding landing in the structure it actually presents. No new
-member of the low segment was acquired. Standard numerals give the
-numerical composite equation on all origin numbers. All these properties
-survive elementary enlargement of the entire diagram.</p>
-<p>Fold the positive return onto the origin by an isomorphism <span
-class="math inline">l:T\cong A</span> in a further elementary
-enlargement. Keep the graph and the countably many fixed finite future
-presentation codes among the paired marks. The codes are formed two
-steps at a time by attaching the <span
-class="math inline">e</span>-image of the shorter tower. The fold exists
-by back-and-forth on the two elementarily equivalent marked positive
-reducts, taking elementary enlargements of the full diagram to realize
-each requested type. Thus <span class="math inline">g=le</span> is
-elementary and preserves the marked codes. Its restriction to the
-negative presentation gives an auxiliary elementary map <span
-class="math inline">\delta</span> of <span class="math inline">B</span>.
-A positive tuple recurs at positive visits through <span
-class="math inline">g</span> and at negative visits through <span
-class="math inline">\delta</span>, provided its transport out of
-positive is given by the marked sets. The true negative return first
-passes through positive. In particular truth of a fixed finite-horizon
-set test on a transported tuple repeats by parity at every
-<strong>proper</strong> visit. The initial negative test can differ. The
-two arithmetic signs survive every enlargement and the fold.</p>
-<h2 id="comparing-claims-at-two-worlds">Comparing claims at two
-worlds</h2>
-<p>Inside <span class="math inline">B</span> write <span
-class="math inline">D=V_{\omega+\omega}^B</span>. All the finitely many
-ordinary type domains over its numbers that occur in a fixed formula, as
-well as their finite products and powersets, are sets in <span
-class="math inline">D</span>. Use two sorts of set-language tests. The
-first runs in <span class="math inline">D</span>; the second runs in the
-presented <span class="math inline">T</span>, with any designated finite
-tower marks there. <strong>The only expressions crossing from the first
-language to the second are numerals <span
-class="math inline">j(b)</span></strong> for <span
-class="math inline">b</span> a negative number. Variables and
-quantifiers in the second language may range over arbitrary specified
-sets of <span class="math inline">T</span>.</p>
-<p>In any fixed mixed formula, eliminate a quantifier <span
-class="math inline">\exists z</span> over the second language as
-follows. After the inner quantifiers have been treated, list its
-finitely many second-language atoms <span
-class="math inline">\psi_s(z,\bar t,j\bar b)</span> involving <span
-class="math inline">z</span>, including any fixed second-language
-formulas used as atomic tests. Choose a real of <span
-class="math inline">B</span> for the proposed answers to all those tests
-on all numerical tuples <span class="math inline">\bar b</span>, marking
-the finite list by numerical tags. Substitute these answers in the
-first-language part, leaving every quantifier there in its original
-position. It remains to test whether one <span
-class="math inline">z</span> gives the proposed answers.</p>
-<p>For each <span class="math inline">d\in N_B</span> code the
-prescribed bits for all tuples below <span class="math inline">d</span>
-by a number <span class="math inline">u</span> of <span
-class="math inline">B</span>. A <em>single fixed formula</em> of <span
-class="math inline">T</span>, with parameters <span
-class="math inline">\bar t,j(d),j(u)</span>, says that some eligible
-<span class="math inline">z</span> realizes this block. Its bounded
-quantifiers see exactly the tuples below <span
-class="math inline">d</span> transported by <span
-class="math inline">j</span>. Thus checking all blocks uses only
-numerical crossings, and the test in <span class="math inline">T</span>
-has lost the free variable <span class="math inline">z</span>. If all
-blocks pass, the resulting type over the numerical images, with the
-fixed tuple <span class="math inline">\bar t</span>, is a
-<strong>countable type in <span class="math inline">B</span></strong>.
-The code for that type is formed there from the chosen real, the
-standard test formulas and the presented maps. Countable saturation
-<em>in <span class="math inline">B</span></em> supplies a single
-realizing <span class="math inline">z</span>. Conversely a given <span
-class="math inline">z</span> produces its trace real by separation in
-<span class="math inline">B</span>. Applying this argument by structural
-induction leaves only finitely many second-language tests on the
-<strong>free</strong> positive arguments and on negative numerical
-indices. All other tests and quantifiers are in the first language. This
-is the step that allows an unrestricted predicate quantifier to choose a
-predicate here and use it later.</p>
+<p>Use a recursively axiomatized set theory <span class="math inline">S</span> true in all sufficiently large regular <span class="math inline">H_\lambda</span>. Concretely one can take ZFC without Power Set, with Collection and Separation, the existence of <span class="math inline">V_{\omega+\omega+n}</span> for each ordinary <span class="math inline">n</span>, and the assertion that every consistent countable membership-language theory has a countably saturated set model. The latter holds in these <span class="math inline">H_\lambda</span> by the usual construction of a saturated elementary extension over countable parameter sets, of size at most the continuum for a countable starting model. Fix the arithmetical sentence</p>
+<p><span class="math display">\theta=\mathrm{Con}(S+\mathrm{True}_{\Pi^0_1}).</span></p>
+<p>Here the additional axioms are the true closed universal arithmetic sentences with recursive tests; fix the usual arithmetic coding of axioms and finite derivations. Refutation would consist of a finite proof with all its additional universal premises true, so consistency has a <span class="math inline">\Pi^0_2</span> formulation. The sentence is true. If <span class="math inline">S</span> with those premises proved it, a finite conjunction <span class="math inline">\gamma</span> of the premises would suffice. In <span class="math inline">S+\gamma</span> one verifies that these fixed premises meet the truth test. The asserted consistency would then imply consistency of <span class="math inline">S+\gamma</span>, contrary to the second incompleteness theorem. Thus there is a negative set universe satisfying <span class="math inline">S</span>, all the true universal arithmetic sentences, and <span class="math inline">\neg\theta</span>.</p>
+<p>Before identifying the positive return with the positive origin, the universes are <span class="math inline">A,B,T</span>. The negative universe <span class="math inline">B</span> is set-presented in <span class="math inline">A</span>, and <span class="math inline">T</span> is set-presented in <span class="math inline">B</span>. Write <span class="math inline">i:N_A\to N_B</span> and <span class="math inline">j:N_B\to N_T</span> for the canonical numeral maps. Their images are initial segments, by induction in each presenting universe. An elementary map <span class="math inline">e:A\to T</span> agrees with <span class="math inline">ji</span> on numbers. The positive universe has a set giving the graph of <span class="math inline">e</span> on every member of its <span class="math inline">V_{\omega+\omega}</span>. Moreover <strong><span class="math inline">B</span> regards its presented <span class="math inline">T</span> as countably saturated</strong>. This assertion concerns types and sequences belonging to <span class="math inline">B</span>.</p>
+<p>For existence, start in ordinary mathematics with <span class="math inline">H=H_\lambda</span> large and well founded. Require the negative universe to present a countably saturated <span class="math inline">T</span> satisfying each ordinary sentence of <span class="math inline">\mathrm{Th}(H)</span>. Any finite list from that theory is genuinely consistent. Its consistency is a true universal arithmetic assertion, so the negative universe can build the desired saturated model of that list. Compactness gives the pair. Take an externally <span class="math inline">\mu^+</span>-saturated elementary extension of the pair for <span class="math inline">\mu=|V_{\omega+\omega}|</span>. The extension can be taken of size at most <span class="math inline">2^\mu</span>; choose <span class="math inline">\lambda</span> above this bound and the required finite rank segments before fixing <span class="math inline">\mathrm{Th}(H)</span>. Use set presentation codes in <span class="math inline">H</span>.</p>
+<p>Choose <span class="math inline">R_0\prec H</span> of size <span class="math inline">\mu</span> containing the codes and <strong>all</strong> elements of <span class="math inline">V_{\omega+\omega}</span>. Embed it elementarily into the positive member of the pair. Its graph on this low segment, using the representatives in the presentation, is a set in <span class="math inline">H</span>. Include the graph in the next elementary substructure and extend the same embedding by saturation. Repeatedly include representatives of the images. The union gives a standard-arithmetic positive origin with the claimed set graph, and with the embedding landing in the structure it actually presents. No new member of the low segment was acquired. Standard numerals give the numerical composite equation on all origin numbers. All these properties survive elementary enlargement of the entire diagram.</p>
+<p>Fold the positive return onto the origin by an isomorphism <span class="math inline">l:T\cong A</span> in a further elementary enlargement. Keep the graph and the countably many fixed finite future presentation codes among the paired marks. The codes are formed two steps at a time by attaching the <span class="math inline">e</span>-image of the shorter tower. The fold exists by back-and-forth on the two elementarily equivalent marked positive reducts, taking elementary enlargements of the full diagram to realize each requested type. Thus <span class="math inline">g=le</span> is elementary and preserves the marked codes. Its restriction to the negative presentation gives an auxiliary elementary map <span class="math inline">\delta</span> of <span class="math inline">B</span>. A positive tuple recurs at positive visits through <span class="math inline">g</span> and at negative visits through <span class="math inline">\delta</span>, provided its transport out of positive is given by the marked sets. The true negative return first passes through positive. In particular truth of a fixed finite-horizon set test on a transported tuple repeats by parity at every <strong>proper</strong> visit. The initial negative test can differ. The two arithmetic signs survive every enlargement and the fold.</p>
+<h2 id="comparing-claims-at-two-worlds">Comparing claims at two worlds</h2>
+<p>Inside <span class="math inline">B</span> write <span class="math inline">D=V_{\omega+\omega}^B</span>. All the finitely many ordinary type domains over its numbers that occur in a fixed formula, as well as their finite products and powersets, are sets in <span class="math inline">D</span>. Use two sorts of set-language tests. The first runs in <span class="math inline">D</span>; the second runs in the presented <span class="math inline">T</span>, with any designated finite tower marks there. <strong>The only expressions crossing from the first language to the second are numerals <span class="math inline">j(b)</span></strong> for <span class="math inline">b</span> a negative number. Variables and quantifiers in the second language may range over arbitrary specified sets of <span class="math inline">T</span>.</p>
+<p>In any fixed mixed formula, eliminate a quantifier <span class="math inline">\exists z</span> over the second language as follows. After the inner quantifiers have been treated, list its finitely many second-language atoms <span class="math inline">\psi_s(z,\bar t,j\bar b)</span> involving <span class="math inline">z</span>, including any fixed second-language formulas used as atomic tests. Choose a real of <span class="math inline">B</span> for the proposed answers to all those tests on all numerical tuples <span class="math inline">\bar b</span>, marking the finite list by numerical tags. Substitute these answers in the first-language part, leaving every quantifier there in its original position. It remains to test whether one <span class="math inline">z</span> gives the proposed answers.</p>
+<p>For each <span class="math inline">d\in N_B</span> code the prescribed bits for all tuples below <span class="math inline">d</span> by a number <span class="math inline">u</span> of <span class="math inline">B</span>. A <em>single fixed formula</em> of <span class="math inline">T</span>, with parameters <span class="math inline">\bar t,j(d),j(u)</span>, says that some eligible <span class="math inline">z</span> realizes this block. Its bounded quantifiers see exactly the tuples below <span class="math inline">d</span> transported by <span class="math inline">j</span>. Thus checking all blocks uses only numerical crossings, and the test in <span class="math inline">T</span> has lost the free variable <span class="math inline">z</span>. If all blocks pass, the resulting type over the numerical images, with the fixed tuple <span class="math inline">\bar t</span>, is a <strong>countable type in <span class="math inline">B</span></strong>. The code for that type is formed there from the chosen real, the standard test formulas and the presented maps. Countable saturation <em>in <span class="math inline">B</span></em> supplies a single realizing <span class="math inline">z</span>. Conversely a given <span class="math inline">z</span> produces its trace real by separation in <span class="math inline">B</span>. Applying this argument by structural induction leaves only finitely many second-language tests on the <strong>free</strong> positive arguments and on negative numerical indices. All other tests and quantifiers are in the first language. This is the step that allows an unrestricted predicate quantifier to choose a predicate here and use it later.</p>
 <h2 id="what-a-relation-can-read">What a relation can read</h2>
-<p>Describe a relation of type <span
-class="math inline">\rho=\sigma_1\cdots\sigma_k t</span> by its
-evaluations on a full tuple. The empty tuple gives propositions. For an
-individual at negative use a local number <span
-class="math inline">b</span> and return number <span
-class="math inline">j(b)</span>. At a relation type use the following
-recursive rule, working with raw representatives before identifying
-equal relations. Write <span class="math inline">\bar a</span> for the
-tuple of first-language components of the arguments and <span
-class="math inline">\bar t</span> for their tuple of second-language
-components.</p>
+<p>Describe a relation of type <span class="math inline">\rho=\sigma_1\cdots\sigma_k t</span> by its evaluations on a full tuple. The empty tuple gives propositions. For an individual at negative use a local number <span class="math inline">b</span> and return number <span class="math inline">j(b)</span>. At a relation type use the following recursive rule, working with raw representatives before identifying equal relations. Write <span class="math inline">\bar a</span> for the tuple of first-language components of the arguments and <span class="math inline">\bar t</span> for their tuple of second-language components.</p>
 <ul>
-<li><p>At negative store three objects <span
-class="math inline">(Y,V,z)</span>. The object <span
-class="math inline">Y</span> is an arbitrary local set of pairs <span
-class="math inline">(\bar a,R)</span>, with <span
-class="math inline">R</span> a local real. The set <span
-class="math inline">V</span> in <span class="math inline">T</span> takes
-<span class="math inline">\bar t</span> and one number as arguments. The
-object <span class="math inline">z</span> is a positive representative
-of this same relation type in <span class="math inline">T</span>. Local
-evaluation uses the one real</p>
+<li><p>At negative store three objects <span class="math inline">(Y,V,z)</span>. The object <span class="math inline">Y</span> is an arbitrary local set of pairs <span class="math inline">(\bar a,R)</span>, with <span class="math inline">R</span> a local real. The set <span class="math inline">V</span> in <span class="math inline">T</span> takes <span class="math inline">\bar t</span> and one number as arguments. The object <span class="math inline">z</span> is a positive representative of this same relation type in <span class="math inline">T</span>. Local evaluation uses the one real</p>
 <p><span class="math display">R=\{b\in N_B: (\bar t,j(b))\in V\},\qquad
-    (Y,V,z)[\mathrm{args}]\ \longleftrightarrow\ (\bar a,R)\in
-Y.</span></p>
-<p>The local component for any subsequent test is <span
-class="math inline">Y</span>; the second-language component is <span
-class="math inline">(V,z)</span>. Moving to positive keeps <span
-class="math inline">z</span>.</p></li>
-<li><p>At positive store <span class="math inline">(X,q,r,V_0)</span>.
-The set <span class="math inline">X</span> is the current row on lower
-positive representatives. The formula code <span
-class="math inline">q</span> describes a first-language test for <span
-class="math inline">(\bar a,R)</span> with one real parameter, and <span
-class="math inline">r</span> is a positive real. The last component
-<span class="math inline">V_0</span> is a positive set on the
-second-language argument shapes and a numerical index. On moving to
-negative take <span class="math inline">V=e(V_0)</span>, <span
-class="math inline">z=e(X,q,r,V_0)</span>, and use for <span
-class="math inline">Y</span> the set defined by <span
-class="math inline">q</span> in <span class="math inline">D</span> with
-real parameter <span class="math inline">\{b:j(b)\in e(r)\}</span>.
-Ill-formed codes can give the empty set. Satisfaction in the
-<em>set</em> structure <span class="math inline">D</span> is available
-in <span class="math inline">B</span>, including on its internal
-codes.</p></li>
+    (Y,V,z)[\mathrm{args}]\ \longleftrightarrow\ (\bar a,R)\in Y.</span></p>
+<p>The local component for any subsequent test is <span class="math inline">Y</span>; the second-language component is <span class="math inline">(V,z)</span>. Moving to positive keeps <span class="math inline">z</span>.</p></li>
+<li><p>At positive store <span class="math inline">(X,q,r,V_0)</span>. The set <span class="math inline">X</span> is the actual extension on lower positive representatives. The formula code <span class="math inline">q</span> describes a first-language test for <span class="math inline">(\bar a,R)</span> with one real parameter, and <span class="math inline">r</span> is a positive real. The last component <span class="math inline">V_0</span> is a positive set on the second-language argument shapes and a numerical index. On moving to negative take <span class="math inline">V=e(V_0)</span>, <span class="math inline">z=e(X,q,r,V_0)</span>, and use for <span class="math inline">Y</span> the set defined by <span class="math inline">q</span> in <span class="math inline">D</span> with real parameter <span class="math inline">\{b:j(b)\in e(r)\}</span>. Ill-formed codes can give the empty set. Satisfaction in the <em>set</em> structure <span class="math inline">D</span> is available in <span class="math inline">B</span>, including on its internal codes.</p></li>
 </ul>
-<p>All raw coordinate shapes are finite-rank sets over the natural
-numbers. In defining them one can use unrestricted lower raw sets and
-impose admissibility separately. In particular the rank of <span
-class="math inline">V_0</span> depends only on the types of the
-<strong>arguments</strong>. A parameter of much higher type will be
-removed by taking a section at that parameter. The positive graph on the
-low segment therefore computes the entire positive-to-negative map
-inside <span class="math inline">A</span>. It uses no graph on the
-universe containing its own presentation.</p>
-<p>Require a current row to respect equivalent tuples of admissible
-lower-type arguments. At positive require this both here and at the
-immediate negative image. The marked return then gives it on all
-subsequent visits. At negative require it here and require admissibility
-of the positive tail. Two admissible positive representatives are
-equivalent when their current and immediate negative rows agree on all
-admissible arguments; at negative require current agreement and
-equivalence of the positive tails. These tests are well founded in the
-types: first use the two <strong>lower</strong> lists to compute current
-congruence and agreement at both sites, next the positive test at the
-present type, and finally the negative test with its positive tail. The
-negative current test is in the mixed language by the trace evaluation
-just displayed; the condition on the tail is one test in <span
-class="math inline">T</span>. The positive tests are set definitions on
-finite marked presentations. Equivalence is precisely agreement of whole
-profiles on every tuple at every future, including tuples born there.
-The maps descend to the quotient.</p>
+<p>All raw coordinate shapes are finite-rank sets over the natural numbers. In defining them one can use unrestricted lower raw sets and impose admissibility separately. In particular the rank of <span class="math inline">V_0</span> depends only on the types of the <strong>arguments</strong>. A parameter of much higher type will be removed by taking a section at that parameter. The positive graph on the low segment therefore computes the entire positive-to-negative map inside <span class="math inline">A</span>. It uses no graph on the universe containing its own presentation.</p>
+<p>Require an actual extension to respect equivalent tuples of admissible lower-type arguments. At positive require this both here and at the immediate negative image. The marked return then gives it on all subsequent visits. At negative require it here and require admissibility of the positive tail. Two admissible positive representatives are equivalent when their current and immediate negative extensions agree on all admissible arguments; at negative require current agreement and equivalence of the positive tails. These tests are well founded in the types: first use the two <strong>lower</strong> lists to compute current congruence and agreement at both sites, next the positive test at the present type, and finally the negative test with its positive tail. The negative current test is in the mixed language by the trace evaluation just displayed; the condition on the tail is one test in <span class="math inline">T</span>. The positive tests are set definitions on finite marked presentations. Equivalence is precisely agreement of whole profiles on every tuple at every future, including tuples born there. The maps descend to the quotient.</p>
 <h2 id="why-comprehension-holds">Why comprehension holds</h2>
-<p>Use first the relational language with atomic application on full
-tuples, identity, quantifiers, Booleans and modality. With the data
-above, its truth on any finite horizon is an ordinary local set
-definition. A possibility can be tested at the current, first and second
-sites, by parity on the transported tuple. Eliminating possibilities
-from the inside outward gives a finite-horizon test for any fixed
-ordinary formula. In particular its positive definition in a returned
-copy uses exactly the images of the corresponding finite positive
-marks.</p>
-<p>At a negative site there is also a <strong>mixed</strong> definition.
-Application uses the trace rule, and equality and the guards on the
-quantifiers use the preceding type recursion. A move to positive carries
-a number to <span class="math inline">j(b)</span> and a relation to its
-positive tail. For a diamond, combine the current test for its matrix
-with the positive possibility test after that first move. The latter is
-a single set formula in <span class="math inline">T</span>. No local set
-of <span class="math inline">B</span> is passed into a test in <span
-class="math inline">T</span>. Now apply the quantifier elimination
-above.</p>
-<p>Consider a positive abstraction with fixed parameters and arbitrary
-tuple of arguments. Its current numerical or higher row <span
-class="math inline">X</span> is given by the positive set definition. At
-its immediate negative image, the negative components of its
-<em>parameters</em> are already specified by their old programs. Each
-remaining test in <span class="math inline">T</span> has only three
-sorts of inputs: images of the fixed positive parameters and marks, the
-second-language components of the <em>arguments</em>, and numerical
-indices. By separation at positive these finitely many positive test
-formulas, with their parameters fixed, define <strong>one</strong> set
-<span class="math inline">V_0</span> on the argument shapes and the
-tagged numerical indices. Its image under <span
-class="math inline">e</span> gives exactly the required tests, including
-on new arguments of <span class="math inline">T</span>. The real read
-from <span class="math inline">e(V_0)</span> at negative supplies every
-answer needed by the remaining first-language formula, including on
-indices chosen by its later quantifiers.</p>
-<p>The first-language formula therefore gives <span
-class="math inline">q</span>. To remove its fixed local parameter
-relations, bind each as the extension of its old positive program on its
-raw input shape, substituting the program codes and tagging their real
-banks together. These are operations on finite syntax <em>inside the
-positive universe</em>. At negative the two-sorted coding of numerals
-commutes with transport, and satisfaction in <span
-class="math inline">D</span> obeys substitution for those transported
-codes, even when they are nonstandard. Fixed numerical parameters can be
-included as singleton columns of the bank. The result has exactly the
-required form <span class="math inline">(X,q,r,V_0)</span>. Its two
-verified rows persist through every positive return on all new arguments
-by marked elementarity.</p>
-<p>For an abstraction originating at negative use the same eliminated
-formula. Put its finitely many second-language tests, now with the
-actual second-language parameters fixed, into one <span
-class="math inline">T</span>-set <span class="math inline">V</span>. The
-remaining local formula with the actual first-language parameters
-defines an allowed set <span class="math inline">Y</span>. In the
-presented positive universe the positive construction just proved gives
-the tail <span class="math inline">z</span> for the abstraction on the
-transported parameters. These witnesses respect argument equivalence
-because their defining formula does, so they pass the admissibility
-tests. This proves comprehension at every type.</p>
-<p>Full-tuple comprehension supplies the usual sections for curried
-application. Nested abstraction terms can be eliminated from relational
-formulas by binding their unique whole profiles, tested by necessary
-agreement on all remaining arguments. Equivalently, interpret terms
-successively by application and the comprehension already proved.
-Equality of profiles makes transport agree with these operations also on
-fresh arguments, and supplies the separating arrow and tuple for unequal
-relations. These are the action-model clauses for C. The definition of
-necessity as identity with the everywhere-true proposition gives exactly
-the reachability used here.</p>
-<h2 id="reading-off-the-counterexample">Reading off the
-counterexample</h2>
-<p>At each site every admitted numerical row belongs to its local set
-universe. Induction holds there for every such row, even if it was
-obtained by quantifying over higher types. The ordinary arithmetic
-graphs on the individual numbers have admissible profiles: use their
-local arithmetic definitions at each phase and the corresponding
-positive tail. Each site thus has a Peano presentation on <span
-class="math inline">e</span>. The <a
-href="#comparing-the-peano-presentation-with-frege-arithmetic">local
-Frege comparison</a> identifies its arithmetic with that of the finite
-cardinalities of properties of <span class="math inline">e</span>, and
-gives the guard <span class="math inline">I_e</span>. Hence <span
-class="math inline">I_e\land\theta</span> at positive and <span
-class="math inline">I_e\land\neg\theta</span> at negative. From either
-site both signs are reachable after every move. Both sites satisfy B for
-closed pure sentences by returning to the original site. Thus the single
-instance at counting type <span class="math inline">e</span> and
-sentence <span class="math inline">\theta</span> fails.</p>
-<p>At the positive site one obtains even <span
-class="math inline">\forall p\,(p\to\Box\Diamond p)</span>. For any
-currently true proposition, the elementary positive return preserves the
-truth bit of its representative. From every accessible site one can
-reach such a positive return. This argument also covers propositions
-supplied as parameters.</p>
-<h2
-id="comparing-the-peano-presentation-with-frege-arithmetic">Comparing
-the Peano presentation with Frege arithmetic</h2>
-<p>Fix a pure type <span class="math inline">\tau</span>. At one world,
-a <em>Peano presentation on <span class="math inline">\tau</span></em>
-consists of a domain <span class="math inline">D\subseteq\tau</span>, a
-zero, a successor graph, and the ordinary arithmetic relations on <span
-class="math inline">D</span>. Require the Peano axioms, including
-induction for every admitted predicate on <span
-class="math inline">D</span>. The relations are entities of the given
-typed C model. The presentation is chosen at this world. Its values
-elsewhere play no role in the following argument.</p>
-<p><strong>Local comparison.</strong> Every such presentation is
-isomorphic, by an admitted graph at this world, to the Frege arithmetic
-counting at <span class="math inline">\tau</span>. In particular that
-arithmetic satisfies its Peano guard.</p>
-<p>Write <span class="math inline">0_F,S_F,N_F</span> for Frege zero,
-successor and numberhood. Let <span class="math inline">J(a,X)</span> be
-the least relation containing <span class="math inline">(0_D,0_F)</span>
-and closed under simultaneously taking the two successors. Form it by
-quantifying over the admitted relations of this mixed type. It is itself
-admitted by abstraction. Its projections lie in <span
-class="math inline">D</span> and <span class="math inline">N_F</span>,
-and cover both by the respective induction principles. The relation
-unfolds: every pair in it is the initial pair or the successor of a pair
-in it. Indeed the pairs constructed in one of these two ways themselves
-form an inductive relation contained in <span
-class="math inline">J</span>. Induction on <span
-class="math inline">a</span>, using the disjointness of zero and the
-injectivity of successor in <span class="math inline">D</span>, now
-gives exactly one <span class="math inline">X</span> for each <span
-class="math inline">a</span>.</p>
-<p>It remains to see that different <span class="math inline">a</span>’s
-have different outputs. Write <span class="math inline">D_{&lt;a}</span>
-for the initial segment strictly below <span
-class="math inline">a</span>. Consider the local relation between <span
-class="math inline">a</span> and <span class="math inline">X</span>
-asserting that, for every admitted property <span
-class="math inline">P</span> of <span
-class="math inline">\tau</span>,</p>
+<p>Use first the relational language with atomic application on full tuples, identity, quantifiers, Booleans and modality. With the data above, its truth on any finite horizon is an ordinary local set definition. A possibility can be tested at the current, first and second sites, by parity on the transported tuple. Eliminating possibilities from the inside outward gives a finite-horizon test for any fixed ordinary formula. In particular its positive definition in a returned copy uses exactly the images of the corresponding finite positive marks.</p>
+<p>At a negative site there is also a <strong>mixed</strong> definition. Application uses the trace rule, and equality and the guards on the quantifiers use the preceding type recursion. A move to positive carries a number to <span class="math inline">j(b)</span> and a relation to its positive tail. For a diamond, combine the current test for its matrix with the positive possibility test after that first move. The latter is a single set formula in <span class="math inline">T</span>. No local set of <span class="math inline">B</span> is passed into a test in <span class="math inline">T</span>. Now apply the quantifier elimination above.</p>
+<p>Consider a positive abstraction with fixed parameters and arbitrary tuple of arguments. Its current numerical or higher extension <span class="math inline">X</span> is given by the positive set definition. At its immediate negative image, the negative components of its <em>parameters</em> are already specified by their old programs. Each remaining test in <span class="math inline">T</span> has only three sorts of inputs: images of the fixed positive parameters and marks, the second-language components of the <em>arguments</em>, and numerical indices. By separation at positive these finitely many positive test formulas, with their parameters fixed, define <strong>one</strong> set <span class="math inline">V_0</span> on the argument shapes and the tagged numerical indices. Its image under <span class="math inline">e</span> gives exactly the required tests, including on new arguments of <span class="math inline">T</span>. The real read from <span class="math inline">e(V_0)</span> at negative supplies every answer needed by the remaining first-language formula, including on indices chosen by its later quantifiers.</p>
+<p>The first-language formula therefore gives <span class="math inline">q</span>. To remove its fixed local parameter relations, bind each as the extension of its old positive program on its raw input shape, substituting the program codes and tagging their real banks together. These are operations on finite syntax <em>inside the positive universe</em>. At negative the two-sorted coding of numerals commutes with transport, and satisfaction in <span class="math inline">D</span> obeys substitution for those transported codes, even when they are nonstandard. Fixed numerical parameters can be included as singleton columns of the bank. The result has exactly the required form <span class="math inline">(X,q,r,V_0)</span>. Its two verified extensions persist through every positive return on all new arguments by marked elementarity.</p>
+<p>For an abstraction originating at negative use the same eliminated formula. Put its finitely many second-language tests, now with the actual second-language parameters fixed, into one <span class="math inline">T</span>-set <span class="math inline">V</span>. The remaining local formula with the actual first-language parameters defines an allowed set <span class="math inline">Y</span>. In the presented positive universe the positive construction just proved gives the tail <span class="math inline">z</span> for the abstraction on the transported parameters. These witnesses respect argument equivalence because their defining formula does, so they pass the admissibility tests. This proves comprehension at every type.</p>
+<p>Full-tuple comprehension supplies the usual sections for curried application. Nested abstraction terms can be eliminated from relational formulas by binding their unique whole profiles, tested by necessary agreement on all remaining arguments. Equivalently, interpret terms successively by application and the comprehension already proved. Equality of profiles makes transport agree with these operations also on fresh arguments, and supplies the separating arrow and tuple for unequal relations. These are the action-model clauses for C. The definition of necessity as identity with the everywhere-true proposition gives exactly the reachability used here.</p>
+<h2 id="reading-off-the-counterexample">Reading off the counterexample</h2>
+<p>At each site every admitted numerical extension belongs to its local set universe. Induction holds there for every such extension, even if it was obtained by quantifying over higher types. The ordinary arithmetic graphs on the individual numbers have admissible profiles: use their local arithmetic definitions at each phase and the corresponding positive tail. Each site thus has a Peano presentation on <span class="math inline">e</span>. The <a href="#comparing-the-peano-presentation-with-frege-arithmetic">local Frege comparison</a> identifies its arithmetic with that of the finite cardinalities of properties of <span class="math inline">e</span>, and gives the guard <span class="math inline">I_e</span>. Hence <span class="math inline">I_e\land\theta</span> at positive and <span class="math inline">I_e\land\neg\theta</span> at negative. From either site both signs are reachable after every move. Both sites satisfy B for closed pure sentences by returning to the original site. Thus the single instance at counting type <span class="math inline">e</span> and sentence <span class="math inline">\theta</span> fails.</p>
+<p>At the positive site one obtains even <span class="math inline">\forall p\,(p\to\Box\Diamond p)</span>. For any currently true proposition, the elementary positive return preserves the truth bit of its representative. From every accessible site one can reach such a positive return. This argument also covers propositions supplied as parameters.</p>
+<h2 id="comparing-the-peano-presentation-with-frege-arithmetic">Comparing the Peano presentation with Frege arithmetic</h2>
+<p>Fix a pure type <span class="math inline">\tau</span>. At one world, a <em>Peano presentation on <span class="math inline">\tau</span></em> consists of a domain <span class="math inline">D\subseteq\tau</span>, a zero, a successor graph, and the ordinary arithmetic relations on <span class="math inline">D</span>. Require the Peano axioms, including induction for every admitted predicate on <span class="math inline">D</span>. The relations are entities of the given typed C model. The presentation is chosen at this world. Its values elsewhere play no role in the following argument.</p>
+<p><strong>Local comparison.</strong> Every such presentation is isomorphic, by an admitted graph at this world, to the Frege arithmetic counting at <span class="math inline">\tau</span>. In particular that arithmetic satisfies its Peano guard.</p>
+<p>Write <span class="math inline">0_F,S_F,N_F</span> for Frege zero, successor and numberhood. Let <span class="math inline">J(a,X)</span> be the least relation containing <span class="math inline">(0_D,0_F)</span> and closed under simultaneously taking the two successors. Form it by quantifying over the admitted relations of this mixed type. It is itself admitted by abstraction. Its projections lie in <span class="math inline">D</span> and <span class="math inline">N_F</span>, and cover both by the respective induction principles. The relation unfolds: every pair in it is the initial pair or the successor of a pair in it. Indeed the pairs constructed in one of these two ways themselves form an inductive relation contained in <span class="math inline">J</span>. Induction on <span class="math inline">a</span>, using the disjointness of zero and the injectivity of successor in <span class="math inline">D</span>, now gives exactly one <span class="math inline">X</span> for each <span class="math inline">a</span>.</p>
+<p>It remains to see that different <span class="math inline">a</span>’s have different outputs. Write <span class="math inline">D_{&lt;a}</span> for the initial segment strictly below <span class="math inline">a</span>. Consider the local relation between <span class="math inline">a</span> and <span class="math inline">X</span> asserting that, for every admitted property <span class="math inline">P</span> of <span class="math inline">\tau</span>,</p>
 <p><span class="math display">X(P)\quad\longleftrightarrow\quad
-  \text{there is an admitted bijection from }D_{&lt;a}\text{ onto the
-current extension of }P.</span></p>
-<p>This relation contains the initial pair. It is also closed under
-paired successors. From a bijection on <span
-class="math inline">D_{&lt;S a}</span> remove the last domain point
-<span class="math inline">a</span> and its image <span
-class="math inline">y</span>. Conversely, append that pair to a
-bijection onto <span class="math inline">P\setminus\{y\}</span> when
-<span class="math inline">P(y)</span>. Both new graphs are given by
-ordinary abstraction. This is exactly the defining test for <span
-class="math inline">S_F X</span> on <span class="math inline">P</span>.
-So every pair in <span class="math inline">J</span> satisfies the
-displayed equivalence.</p>
-<p>If <span class="math inline">a&lt;b</span> had the same output, test
-it on <span class="math inline">P=D_{&lt;a}</span>. The identity
-bijection would give a bijection from <span
-class="math inline">D_{&lt;b}</span> onto <span
-class="math inline">D_{&lt;a}</span>, contrary to the finite pigeonhole
-principle inside the presentation. For this use of pigeonhole, induct on
-the smaller bound: an injection into the successor of an interval either
-misses its last point or hits it once; in the latter case swap its
-preimage to the last point of the longer domain and delete the pair.
-These graphs are admitted, so this induction applies even to nonstandard
-bounds. Thus <span class="math inline">J</span> is a bijection. It
-preserves zero and successor by construction. The recursions for
-addition and multiplication agree across it by induction in the second
-argument. This establishes first-order arithmetic agreement. The
-argument uses whole-entity equality when unfolding <span
-class="math inline">J</span>. It never infers identity of cardinality
-entities from agreement of their current rows.</p>
-<h2 id="gallin-extensional-comprehension-at-the-positive-world">Gallin
-Extensional Comprehension at the positive world</h2>
-<p>Write <span class="math inline">X</span> for the current row of a
-positive relation. Keep that row and let the negative reading on
-<em>any</em> tuple be the value of the return row <span
-class="math inline">e(X)</span> on the tuple’s projection into the
-positive successor. This is an allowed relation in the construction
-above. Put that test at bit zero of the return-side table and let the
-local program read bit zero. Equivalent admissible arguments have
-equivalent projections, so the test respects the quotient. On a
-positive-to-negative move the projected tuple is the elementary image of
-the original tuple; on a negative-to-positive move the test is precisely
-evaluation on the projected tuple. Both truth values therefore persist
-at every subsequent move, also for arguments first born at negative.
-This gives a coextensive Gallin witness at every relational type. At
-positive, distinct entities also stay distinct: equality at an
-intermediate visit would persist to a positive return, which reflects
-whole identity by elementarity. Quantified local B applies to every
-closed sentence in a coherent interpretation of the fixed signature.</p>
-<h2 id="local-choice-at-the-positive-world">Local choice at the positive
-world</h2>
-<p>Fix a simple type. In the positive set universe, its admissible
-representatives form a set and agreement as whole entities is a
-definable equivalence on that set. Choice in that universe gives a
-well-order of the quotient. Pull the comparison back to the
-representatives and take it as the positive row of a binary relation.
-Use the always-false program for the outgoing negative row. The positive
-row respects equivalence by construction and the negative row respects
-it on every argument. The relation is therefore admitted. Every
-instantiated property has a nonempty internal subset of the quotient as
-its current extension, so it has a least member for this order. This
-verifies local Well-Ordering at each simple type. The order may be
-externally ill-founded.</p>
-<p>Choosing the least available output in each current fibre gives local
-Relational Choice, and choosing the least member of each equivalence
-class gives local Transversal Choice. Both constructions give predicates
-with the required current rows. Plenitude would additionally require an
-operation whose value is the selected whole relation.</p>
-<h2 id="why-plenitude-and-functional-choice-remain-open-premises">Why
-Plenitude and Functional Choice remain open premises</h2>
-<p>Plenitude asks for an operation representing each locally total
-single-valued relation with relational outputs. At positive one can
-specify a local graph assigning to each numerical program code <span
-class="math inline">n</span> a predicate <span
-class="math inline">d_n</span> of type <span
-class="math inline">(et)t</span>. Choose its positive row empty. At the
-next negative visit, <span class="math inline">d_n(y)</span> tests
-formula <span class="math inline">n</span> of the set structure <span
-class="math inline">D=V_{\omega+\omega}^B</span> on the current
-numerical extension of the predicate <span class="math inline">y</span>.
-To recover that extension, the return-side table packs the bits <span
-class="math inline">V_y(jb,jk)</span> for pairs <span
-class="math inline">(b,k)</span>; the local component <span
-class="math inline">Y_y</span> reads the section at <span
-class="math inline">b</span>. Splice formula <span
-class="math inline">n</span> into that local test, giving malformed
-codes the false program. Thus each <span class="math inline">d_n</span>
-is admitted, including on fresh arguments. The assignment of positive
-descriptors is an internal set function. Its whole-equality graph on
-admissible representatives is an allowed positive current row with empty
-outgoing negative row.</p>
-<p>Suppose one positive operation represented this graph. At negative
-give it the transported input <span class="math inline">i(n)</span> and
-a fresh predicate with arbitrary current real <span
-class="math inline">r</span>, empty test table, and fixed empty positive
-tail. Its output would give the truth of formula <span
-class="math inline">i(n)</span> on <span class="math inline">r</span> in
-<span class="math inline">D</span>. For the proposed operation these
-same answers are given by a single local program <span
-class="math inline">H(i(n),r;u)</span>. Indeed the test table on these
-arguments depends only on the numerical argument and numerical bit
-index: the fresh predicate’s two return-side components are fixed. All
-those bits and the operation’s local real bank pack into one negative
-real <span class="math inline">u</span>. Its local component on the
-fresh argument is specified simply by membership in <span
-class="math inline">r</span>. The syntax of <span
-class="math inline">H</span>, with the bank as a <em>variable</em>, is
-obtained by a fixed code transformation from the operation’s positive
-program.</p>
-<p>Inside the positive universe diagonalize that code to obtain a
-one-real formula <span class="math inline">L(c)</span> of code <span
-class="math inline">\ell</span> saying <span class="math inline">\neg
-H(\ell,c;c)</span>. The numeral map respects the syntax operations;
-satisfaction for the <em>set</em> <span class="math inline">D</span> in
-the negative universe verifies substitution also for nonstandard
-transported codes. Correctness of the representing operation at <span
-class="math inline">n=\ell</span>, <span class="math inline">r=u</span>
-would make <span class="math inline">H(i(\ell),u;u)</span> both agree
-and disagree with <span class="math inline">L(u)</span>. Thus Plenitude
-fails at positive. At negative, a proposition true only at its initial
-visit and the constantly false proposition merge after leaving,
-violating ND. The map proves that Plenitude implies ND and that
-Functional Choice implies Plenitude. Neither world supplies either
-outstanding premise. <a
-href="https://github.com/dkodsi/Logical-Maps/blob/308cd0abb0684dcc6de1d52d521801fd6bb6fc94/logical-maps/topics/classicism/results/plenitude-r-implies-distinctness-necessary-r.yaml">Plenitude
-implies ND</a> · <a
-href="https://github.com/dkodsi/Logical-Maps/blob/308cd0abb0684dcc6de1d52d521801fd6bb6fc94/logical-maps/topics/classicism/results/functional-choice-r-implies-plenitude-r.yaml">Functional
-Choice implies Plenitude</a></p>
+  \text{there is an admitted bijection from }D_{&lt;a}\text{ onto the actual extension of }P.</span></p>
+<p>This relation contains the initial pair. It is also closed under paired successors. From a bijection on <span class="math inline">D_{&lt;S a}</span> remove the last domain point <span class="math inline">a</span> and its image <span class="math inline">y</span>. Conversely, append that pair to a bijection onto <span class="math inline">P\setminus\{y\}</span> when <span class="math inline">P(y)</span>. Both new graphs are given by ordinary abstraction. This is exactly the defining test for <span class="math inline">S_F X</span> on <span class="math inline">P</span>. So every pair in <span class="math inline">J</span> satisfies the displayed equivalence.</p>
+<p>If <span class="math inline">a&lt;b</span> had the same output, test it on <span class="math inline">P=D_{&lt;a}</span>. The identity bijection would give a bijection from <span class="math inline">D_{&lt;b}</span> onto <span class="math inline">D_{&lt;a}</span>, contrary to the finite pigeonhole principle inside the presentation. For this use of pigeonhole, induct on the smaller bound: an injection into the successor of an interval either misses its last point or hits it once; in the latter case swap its preimage to the last point of the longer domain and delete the pair. These graphs are admitted, so this induction applies even to nonstandard bounds. Thus <span class="math inline">J</span> is a bijection. It preserves zero and successor by construction. The recursions for addition and multiplication agree across it by induction in the second argument. This establishes first-order arithmetic agreement. The argument uses whole-entity equality when unfolding <span class="math inline">J</span>. It never infers identity of cardinality entities from agreement of their actual extensions.</p>
+<h2 id="gallin-extensional-comprehension-at-the-positive-world">Gallin Extensional Comprehension at the positive world</h2>
+<p>Write <span class="math inline">X</span> for the actual extension of a positive relation. Keep that extension and let the negative reading on <em>any</em> tuple be the value of the extension at the return <span class="math inline">e(X)</span> on the tuple’s projection into the positive successor. This is an allowed relation in the construction above. Put that test at bit zero of the return-side table and let the local program read bit zero. Equivalent admissible arguments have equivalent projections, so the test respects the quotient. On a positive-to-negative move the projected tuple is the elementary image of the original tuple; on a negative-to-positive move the test is precisely evaluation on the projected tuple. Both truth values therefore persist at every subsequent move, also for arguments first born at negative. This gives a coextensive Gallin witness at every relational type. At positive, distinct entities also stay distinct: equality at an intermediate visit would persist to a positive return, which reflects whole identity by elementarity. Quantified local B applies to every closed sentence in a coherent interpretation of the fixed signature.</p>
+<h2 id="local-choice-at-the-positive-world">Local choice at the positive world</h2>
+<p>Fix a simple type. In the positive set universe, its admissible representatives form a set and agreement as whole entities is a definable equivalence on that set. Choice in that universe gives a well-order of the quotient. Pull the comparison back to the representatives and take it as the positive extension of a binary relation. Use the always-false program for the outgoing negative extension. The positive extension respects equivalence by construction and the negative extension respects it on every argument. The relation is therefore admitted. Every instantiated property has a nonempty internal subset of the quotient as its actual extension, so it has a least member for this order. This verifies local Well-Ordering at each simple type. The order may be externally ill-founded.</p>
+<p>Choosing the least available output in each current fibre gives local Relational Choice, and choosing the least member of each equivalence class gives local Transversal Choice. Both constructions give predicates with the required actual extensions. Plenitude would additionally require an operation whose value is the selected whole relation.</p>
+<h2 id="why-plenitude-and-functional-choice-remain-open-premises">Why Plenitude and Functional Choice remain open premises</h2>
+<p>Plenitude asks for an operation representing each locally total single-valued relation with relational outputs. At positive one can specify a local graph assigning to each numerical program code <span class="math inline">n</span> a predicate <span class="math inline">d_n</span> of type <span class="math inline">(et)t</span>. Choose its positive extension empty. At the next negative visit, <span class="math inline">d_n(y)</span> tests formula <span class="math inline">n</span> of the set structure <span class="math inline">D=V_{\omega+\omega}^B</span> on the current numerical extension of the predicate <span class="math inline">y</span>. To recover that extension, the return-side table packs the bits <span class="math inline">V_y(jb,jk)</span> for pairs <span class="math inline">(b,k)</span>; the local component <span class="math inline">Y_y</span> reads the section at <span class="math inline">b</span>. Splice formula <span class="math inline">n</span> into that local test, giving malformed codes the false program. Thus each <span class="math inline">d_n</span> is admitted, including on fresh arguments. The assignment of positive descriptors is an internal set function. Its whole-equality graph on admissible representatives is an allowed positive actual extension with empty outgoing negative extension.</p>
+<p>Suppose one positive operation represented this graph. At negative give it the transported input <span class="math inline">i(n)</span> and a fresh predicate with arbitrary current real <span class="math inline">r</span>, empty test table, and fixed empty positive tail. Its output would give the truth of formula <span class="math inline">i(n)</span> on <span class="math inline">r</span> in <span class="math inline">D</span>. For the proposed operation these same answers are given by a single local program <span class="math inline">H(i(n),r;u)</span>. Indeed the test table on these arguments depends only on the numerical argument and numerical bit index: the fresh predicate’s two return-side components are fixed. All those bits and the operation’s local real bank pack into one negative real <span class="math inline">u</span>. Its local component on the fresh argument is specified simply by membership in <span class="math inline">r</span>. The syntax of <span class="math inline">H</span>, with the bank as a <em>variable</em>, is obtained by a fixed code transformation from the operation’s positive program.</p>
+<p>Inside the positive universe diagonalize that code to obtain a one-real formula <span class="math inline">L(c)</span> of code <span class="math inline">\ell</span> saying <span class="math inline">\neg H(\ell,c;c)</span>. The numeral map respects the syntax operations; satisfaction for the <em>set</em> <span class="math inline">D</span> in the negative universe verifies substitution also for nonstandard transported codes. Correctness of the representing operation at <span class="math inline">n=\ell</span>, <span class="math inline">r=u</span> would make <span class="math inline">H(i(\ell),u;u)</span> both agree and disagree with <span class="math inline">L(u)</span>. Thus Plenitude fails at positive. At negative, a proposition true only at its initial visit and the constantly false proposition merge after leaving, violating ND. The map proves that Plenitude implies ND and that Functional Choice implies Plenitude. Neither world supplies either outstanding premise. <a href="https://github.com/dkodsi/Logical-Maps/blob/308cd0abb0684dcc6de1d52d521801fd6bb6fc94/logical-maps/topics/classicism/results/plenitude-r-implies-distinctness-necessary-r.yaml">Plenitude implies ND</a> · <a href="https://github.com/dkodsi/Logical-Maps/blob/308cd0abb0684dcc6de1d52d521801fd6bb6fc94/logical-maps/topics/classicism/results/functional-choice-r-implies-plenitude-r.yaml">Functional Choice implies Plenitude</a></p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
-Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
-Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
-was built from the draft dated 16 May 2023, 87 pages, which does not
-differ materially from the published version; all page, proposition and
-footnote locators in this map refer to that draft’s numbering. —
-Appendix E, action-model semantics.</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — Appendix E, action-model semantics.</li>
 </ul>
 </body></html>

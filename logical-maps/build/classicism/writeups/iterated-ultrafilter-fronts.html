@@ -1,0 +1,390 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Logical Necessity with new Frege numbers at a successor</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Logical Necessity with new Frege numbers at a successor</h1></header><p><strong>Theorem.</strong> For each admissible set-sized signature there is a C action model of Logical Necessity in which <span class="math inline">\Box I^*_e</span> holds and the property <span class="math inline">\mathbb N_e</span> is not weakly inextensible at the designated point. Consequently Logical Necessity does not imply Arithmetic Necessitism.</p>
+<h2 id="worlds-and-ultrafilters">Worlds and ultrafilters</h2>
+<p>Fix a nonprincipal ultrafilter <span class="math inline">U</span> on <span class="math inline">\mathbb N</span> and an infinite set <span class="math inline">A</span> of individuals with <span class="math inline">|A|\ge|\Sigma|</span>. Use two disjoint sets of edge labels. The first consists of labels <span class="math inline">i\in\mathbb N</span> for the branches of an ultrafilter node. The second consists of deterministic letters <span class="math inline">j</span>. Provide, for each map <span class="math inline">f:A\to A</span>, at least <span class="math inline">\max(\aleph_0,|\Sigma|)</span> letters marked by <span class="math inline">f</span>. These marks will act on individuals. The one-proposition signature already suffices for the implication, and all deterministic letters can then act by the identity.</p>
+<p>An object <span class="math inline">T</span> is a rooted, well-founded tree of finite strings of labels. Every node is either a leaf, has exactly one child at a deterministic letter, or has precisely the children <span class="math inline">i\in\mathbb N</span>. No branch is infinite. The tree consisting of the root alone is denoted by <span class="math inline">o</span>. Write <span class="math inline">L(T)</span> for its leaves and <span class="math inline">U_T</span> for the ultrafilter on its leaves defined by well-founded recursion. At a leaf it is principal, at a deterministic node it is its child’s ultrafilter, and at a branching node a leaf set is large when its intersection with the <span class="math inline">i</span>th subtree is large for <span class="math inline">U</span>-almost all <span class="math inline">i</span>.</p>
+<p>An arrow from <span class="math inline">T</span> to <span class="math inline">R</span> is a refinement: substitute a tree <span class="math inline">S_u</span> at each leaf <span class="math inline">u\in L(T)</span>, retaining all existing edges. Write <span class="math inline">R=T[S_u]</span>. It is well-founded because an infinite path would first cross a leaf of <span class="math inline">T</span> and then give an infinite path in a single <span class="math inline">S_u</span>. Composition is repeated substitution, with addresses concatenated, and the identity substitutes <span class="math inline">o</span> everywhere. These objects and arrows form sets. The defining recursion gives <span class="math display">B\in U_{T[S_u]}\quad\Longleftrightarrow\quad
+ \{u:\{v:uv\in B\}\in U_{S_u}\}\in U_T.</span></p>
+<h2 id="the-local-types-and-their-action">The local types and their action</h2>
+<p>Set <span class="math inline">E_e=A</span>. Along a path <span class="math inline">s</span>, transport an individual by composing the marks on its deterministic letters in path order; a branching edge acts as the identity. At a relational type <span class="math inline">\tau=\alpha_1\ldots\alpha_k t</span>, suppose <span class="math inline">E_{\alpha_i}</span> already defined, and put <span class="math inline">D=\prod_i E_{\alpha_i}</span> (a singleton for <span class="math inline">k=0</span>). A raw profile <span class="math inline">X</span> assigns an arbitrary extension <span class="math inline">X_s\subseteq D</span> to every finite string <span class="math inline">s</span>. Its section <span class="math inline">X^s</span> is given by <span class="math inline">(X^s)_v=X_{sv}</span>. Form <span class="math inline">E_\tau</span> by quotienting raw profiles by <span class="math display">X\sim Y \quad\Longleftrightarrow\quad
+  \text{for every tree }T,\quad
+      \{u\in L(T):X_u=Y_u\}\in U_T.</span> In particular equivalent profiles have the same extension at the empty string. The extension there supplies present application; equality of entities is equality of their entire equivalence classes.</p>
+<p><strong>Separation by refinement.</strong> If <span class="math inline">X\sim Y</span>, then for every <span class="math inline">T</span>, <span class="math inline">X^u\sim Y^u</span> for <span class="math inline">U_T</span>-almost all <span class="math inline">u</span>. Otherwise on a large set of offending leaves choose <span class="math inline">S_u</span> separating <span class="math inline">X^u,Y^u</span> (unequal extensions on a large set of its leaves), and use <span class="math inline">o</span> at the other leaves. Substitution and the ultrafilter equation contradict <span class="math inline">X\sim Y</span>. Conversely the statement about all sections implies the extension criterion by testing their empty-string extensions.</p>
+<p>At <span class="math inline">T</span> the sort <span class="math inline">\tau</span> is the ordinary ultrapower <span class="math inline">E_\tau^{L(T)}/U_T</span>. For <span class="math inline">T\to T[S_u]</span>, represent a relation by a family <span class="math inline">X(u)</span> of raw profiles; send it to the family which at <span class="math inline">uv</span> is <span class="math inline">[X(u)^v]</span>. Send an individual family <span class="math inline">a(u)</span> at <span class="math inline">uv</span> to the action of the path <span class="math inline">v</span> on <span class="math inline">a(u)</span>. The separation lemma makes this independent of representatives, since at each good <span class="math inline">u</span> it applies to <span class="math inline">S_u</span>. Successive sections and the path actions compose, giving functoriality. Interpret current application by ordinary ultrapower application, reading the empty-string extension in each factor. Truth uses the ultrafilter truth value. At <span class="math inline">o</span> this gives exactly the local sorts and extensions defined above.</p>
+<p>Two different relational entities at <span class="math inline">T</span> are distinguished as profiles by some future and tuple there. Indeed for a large set of <span class="math inline">u</span> their chosen representatives have unequal extensions at a large set of leaves of some separating <span class="math inline">S_u</span>. At each such leaf choose a tuple witnessing extension disagreement. On a large subset the orientation of the disagreement is constant, by the ultrafilter law. On the remaining leaves use arbitrary tuples. The resulting tuple of ultrapower entities at <span class="math inline">T[S_u]</span> separates their extensions. Equal entities have identical transported extensions by the well-definedness already proved. This identifies the presentation with a typed intensional premodel whose relational entities are the corresponding actual outgoing profiles. The empty tuple case identifies proposition identity with agreement of truth throughout the cone.</p>
+<h2 id="comprehension-and-truth-at-each-object">Comprehension and truth at each object</h2>
+<p>Use the ordinary local Boolean operations and quantifiers on <span class="math inline">E</span>. Boolean operations, application and binders producing propositions can equivalently be treated as the nullary case of the following profile construction. To construct an abstract <span class="math inline">\lambda\bar x.\phi(\bar x,\bar a)</span> at <span class="math inline">o</span>, fix raw representatives of its relational parameters. At each finite string <span class="math inline">s</span> give it the extension of all tuples <span class="math inline">\bar b</span> for which the body holds locally on <span class="math inline">E</span> with arguments <span class="math inline">\bar b</span> and parameters <span class="math inline">\bar a^s</span>. Here <span class="math inline">\bar a^s</span> uses the path action on individuals and the classes of the sections of the chosen representatives for relations. Evaluation of the body uses only proper subterms. Replacing parameter representatives changes none of the resulting profile classes, by separation by refinement applied to the finite list of parameters.</p>
+<p>For clarity, the same rule defines each compound proposition-valued term: at <span class="math inline">s</span> compute its local Boolean operation, equality, application, or quantifier on the shifted free parameters, evaluating proper subterms locally. The output is the resulting nullary profile. Thus an equality formula tracks entity equality at each stage, although its current Boolean truth uses equality in <span class="math inline">E</span>. Partial application, when used, retains the remaining argument tuple in its raw extension: apply the section of the function to the shifted supplied arguments followed by that tuple. The same section computation therefore applies.</p>
+<p>The rule commutes with sections. With representatives held fixed, taking the section at <span class="math inline">s</span> and constructing the abstract on the <span class="math inline">s</span>-shifted parameters give equivalent raw profiles: at a further <span class="math inline">v</span> the parameters are the iterated sections, and replacing the temporary representatives of their classes changes further extensions only on a small set of leaves in each testing tree. This argument works separately for each fixed initial string <span class="math inline">s</span>; pointwise shift of an equivalence class at a named branching index is not assumed to be intrinsic. At a front the section families are intrinsic modulo its ultrafilter.</p>
+<p>At <span class="math inline">T</span>, interpret a term on parameter families by the family of its values on <span class="math inline">E</span>, modulo <span class="math inline">U_T</span>. The section rule just proved shows that this commutes with transport to every <span class="math inline">T[S_u]</span>. Ordinary Łoś induction gives, for every formula <span class="math inline">\phi</span> and tuple of parameter families, <span class="math display">T\models\phi([\bar a(u)])\quad\Longleftrightarrow\quad
+ \{u:E\models\phi(\bar a(u))\}\in U_T .</span> For quantifiers, witnesses at the good leaves assemble to an admitted ultrapower object of that sort. For lambda, the constructed extension at the empty string has exactly the indicated application values. At every further front the computation agrees by transport, so the admitted profile is the required action-semantics denotation at all arrows. Propositional equality and the defined box agree with the action reading by separation. This proves term closure, including modal formulas, and hence gives a C action model. In particular every object has the same complete pure theory as <span class="math inline">o</span>.</p>
+<h2 id="the-numerical-counterexample">The numerical counterexample</h2>
+<p>The root admits any specified current subset of any baseline sort: assign it to the empty-string extension of a raw profile. For <span class="math inline">\nu=(et)t</span>, at type <span class="math inline">\nu t</span> take the actual extension consisting of the denotations of the standard Frege numerals. In the native <a href="../index.html#background/arithmetic">definition of finite cardinality</a>, the premises for an inductive property are current membership of zero and closure under successor at the current point. The displayed extension satisfies both premises, and every inductive property contains those denotations. Thus the actual <span class="math inline">\mathbb N_e</span> at <span class="math inline">o</span> is exactly this set. The <span class="math inline">k</span>th numeral counts exactly the current individual properties with <span class="math inline">k</span> members by the ordinary finite successor/removal induction. All finite individual sets occur as actual extensions, and the individual domain is infinite, so the numerals are distinct as entities: on a current property with exactly <span class="math inline">k</span> members the <span class="math inline">k</span>th numeral applies and each different numeral fails. It follows that zero is never a successor on the numbers and that successor is injective there, so <span class="math inline">I^*_e</span> holds. Pure Łoś gives <span class="math inline">\Box I^*_e</span>.</p>
+<p>Define an admitted root tester <span class="math inline">X^{\nu t}</span> by taking every extension full except that its extension at each one-edge branching address <span class="math inline">i</span> excludes the <span class="math inline">i</span>th standard numeral. Fix a current number, the <span class="math inline">m</span>th numeral. Its transport at any front is the constant family of <span class="math inline">m</span>th numerals, since the numeral is a closed term and term transport was proved above. The tester can miss that family only if the leaf has the one-edge address <span class="math inline">m</span>. In any tree that leaf is absent or belongs to a single branch of a <span class="math inline">U</span>-node, hence has measure zero. Therefore every current number necessarily satisfies <span class="math inline">X</span>.</p>
+<p>Take <span class="math inline">T</span> consisting of one branching node with leaves <span class="math inline">i</span>. The ultrapower element <span class="math inline">b=[i\mapsto\text{the }i\text{th numeral}]</span> is a number by Łoś. At this front <span class="math inline">X</span> fails of <span class="math inline">b</span> at every leaf, hence at the object. This witnesses failure of weak inextensibility at <span class="math inline">o</span>.</p>
+<h2 id="logical-necessity">Logical Necessity</h2>
+<p>At <span class="math inline">o</span> assign distinct individuals to the individual names. For each signature sentence realized at <span class="math inline">o</span> under some assignment select a witnessing assignment. Choose a distinct deterministic letter <span class="math inline">j</span> whose mark sends the finitely many individual names’ initially assigned values to their required values. Distinct letters exist by the multiplicities in the construction. For each relational constant, on the entire subtree of strings beginning with <span class="math inline">j</span> put a raw representative of its required value, with <span class="math inline">j</span> removed from the address. Use empty extensions for unused pieces. The assignment defines a single admitted root profile for each constant. At the one-edge deterministic front for <span class="math inline">j</span> these constants take the required values exactly, since its ultrafilter is principal. Thus any realizable named pure matrix is possible. Conversely, if a transported tuple at any front satisfies a pure matrix, pure Łoś gives a local witness at <span class="math inline">o</span> for its existential closure. This is the dual of the Logical Necessity schema for every list of distinct matching constants. Interpreting the constants globally over the rooted category amounts to assigning their transported values at each object.</p>
+<h2 id="further-consequences-in-this-model">Further consequences in this model</h2>
+<p>Every specified front transports onto each relational type. A target family assigns one raw representative to every leaf. Put that profile on the entire subtree below its leaf; distinct leaves are incomparable, so the prescriptions agree. This gives a source relational entity transporting to the whole target family. The same construction on each local factor gives the lift across arbitrary refinements. Ordinary BF therefore holds necessarily at every relational type. At individual type it fails: choose distinct individuals <span class="math inline">a_i</span> and use a tester which excludes <span class="math inline">a_i</span> at the one-edge branching path <span class="math inline">i</span>, with all other extensions full. Every fixed individual necessarily satisfies it, while the ultrapower individual <span class="math inline">[i\mapsto a_i]</span> fails it at the one-step front.</p>
+<p>At each type choose an external well-order of <span class="math inline">E_\sigma</span>. Give a binary relation that same extension at every string. Every section is the same baseline well-order, which orders every nonempty admitted current property at the baseline. Łoś then makes the one chosen relation a well-order at every front. This gives Modal Well-Ordering, including its individual instance.</p>
+<p>The nullary profile true only at the empty string is a true atom at the base. At every proper front its transport is bottom, because all leaf addresses are nonempty. It is therefore a true strong atom; pure Łoś gives necessary Strong Actuality. There are infinitely many propositions: singleton deterministic-letter paths are nonzero and pairwise disjoint. The numeral argument above therefore gives the Axioms of Infinity both at <span class="math inline">e</span> and at <span class="math inline">t</span>, necessarily.</p>
+<h2 id="strong-atomicity-at-every-relational-type">Strong Atomicity at every relational type</h2>
+<p>First compare any two fronts <span class="math inline">T,R</span>. For every subset <span class="math inline">B</span> of their common leaves, <span class="math inline">B\in U_T</span> if and only if <span class="math inline">B\in U_R</span>. This follows by well-founded induction on <span class="math inline">T</span>. If both trees stop, the assertion is immediate. If their root choices differ, they have no common leaves. At a matching deterministic letter use the induction hypothesis for its child. At matching ultrafilter nodes use it for each corresponding pair of children and then take the same <span class="math inline">U</span>-quantifier on their truth values. In particular the common leaves are either null for both ultrafilters or conull for both, and the two traces agree in the latter case.</p>
+<p>For nonbottom <span class="math inline">F</span>, choose a front <span class="math inline">T</span> whose <span class="math inline">F_u</span> are nonempty on a large leaf set <span class="math inline">H</span>. Choose one tuple <span class="math inline">b_u\in F_u</span> for each <span class="math inline">u\in H</span>. Build a raw profile <span class="math inline">A</span> having extension <span class="math inline">\{b_u\}</span> exactly at those leaf addresses, with all other extensions empty. It is nonbottom and <span class="math inline">A\le F</span>. For any other relation <span class="math inline">Y</span>, the ultrafilter <span class="math inline">U_T</span> decides whether <span class="math inline">b_u\in Y_u</span> almost everywhere on <span class="math inline">H</span> or its complement there. In the first case <span class="math inline">A\le Y</span>: at any testing front <span class="math inline">R</span> the set of counterexample leaves is a subset of <span class="math inline">L(R)\cap L(T)</span> which is null for <span class="math inline">U_T</span>, hence also for <span class="math inline">U_R</span> by the comparison just proved. In the second case the same proof gives <span class="math inline">A\le\neg Y</span>. Thus <span class="math inline">A</span> is a Boolean atom.</p>
+<p>Each section <span class="math inline">A^s</span> is bottom or has the same form at the subtree rooted at <span class="math inline">s</span>. For an address inside <span class="math inline">T</span>, restrict to its descendant chosen leaves: if they are null at that subtree the common-leaf comparison makes the restriction bottom, and if conull the same decision argument makes the restriction an atom. At an address outside <span class="math inline">T</span> it is identically empty. By Łoś, every transport of <span class="math inline">A</span> satisfies the disjunction of bottom and atom. This is exactly the persistence of decisions in the map’s <a href="../index.html#background/atoms">strong-atom definition</a>. Hence <span class="math inline">A</span> is a strong atom; pure Łoś gives necessary Strong Atomicity at every relational type.</p>
+<p>The empty-string proposition above guards <span class="math inline">\Box_{\ne}p</span> for each truth <span class="math inline">p</span> at the base, since it is impossible after every proper refinement. This is the <a href="finite-multisets-free-words.html">identity-only guard argument</a>. Pure Łoś transfers the resulting universal statement to every front.</p>
+<h2 id="a-countable-family-of-propositions-without-a-supremum">A countable family of propositions without a supremum</h2>
+<p>For <span class="math inline">n\ge1</span> take the front <span class="math inline">T_n</span> with exactly <span class="math inline">n</span> levels of branching nodes and no deterministic steps. Let <span class="math inline">p_n</span> be the raw proposition true exactly on its leaf addresses. These are distinct Boolean atoms by the common-leaf argument. At the base the set of these propositions and a graph pairing them with distinct standard Frege numerals are admitted actual extensions. Thus this is countable in the map’s internal relational formulation.</p>
+<p>Let <span class="math inline">J</span> be an upper bound and choose a raw representative. At each <span class="math inline">T_n</span> its truth is large. Hence <span class="math display">D_n=\{i:\{v:iv\in J,\ |v|=n-1,\ v\text{ consists of branching
+ labels}\}\text{ is large in }U_{T_{n-1}}\}\in U,</span> where <span class="math inline">T_0=o</span>. At each <span class="math inline">i</span> take the largest <span class="math inline">k\le i</span> such that <span class="math inline">i\in D_1\cap\cdots\cap D_k</span>, defaulting to <span class="math inline">1</span> if there is no positive such <span class="math inline">k</span>. Call it <span class="math inline">n(i)</span>. For each fixed <span class="math inline">m</span>, the common intersection of <span class="math inline">D_1,\ldots,D_m</span> and <span class="math inline">\{i:i\ge m\}</span> belongs to <span class="math inline">U</span>, so <span class="math inline">n(i)\ge m</span> almost everywhere. Also <span class="math inline">i\in D_{n(i)}</span> almost everywhere.</p>
+<p>Form the front <span class="math inline">R</span> with a branching root and the subtree <span class="math inline">T_{n(i)-1}</span> at child <span class="math inline">i</span>. It sees <span class="math inline">J</span> true by the ultrafilter equation. The overlap of its leaves with those of <span class="math inline">T_n</span> has measure zero for each fixed <span class="math inline">n</span>, since <span class="math inline">\{i:n(i)=n\}</span> has measure zero. The atom <span class="math inline">p_R</span> concentrated on the leaves of <span class="math inline">R</span> is therefore disjoint from every <span class="math inline">p_n</span>. Its complement is an upper bound for the family. Yet <span class="math inline">J\not\le\neg p_R</span>, since <span class="math inline">R</span> sees both <span class="math inline">J</span> and <span class="math inline">p_R</span> true. No upper bound is least. In particular the propositional instance of Countable Boolean Completeness fails.</p>
+<h2 id="tame-rigidity-and-the-failure-of-rigid-power">Tame Rigidity and the failure of Rigid Power</h2>
+<p>Write <span class="math inline">h[D]</span> for the set of pointwise transports of tuples in a current extension <span class="math inline">D</span> along a specified arrow <span class="math inline">h</span>. A relation <span class="math inline">X</span> with actual extension <span class="math inline">D</span> is weakly rigid at the base if and only if for <strong>every</strong> front <span class="math inline">T</span>, the extension of its transport there is precisely <span class="math inline">T[D]</span>.</p>
+<p>For the forward direction, weak persistence gives the inclusion of <span class="math inline">T[D]</span>. For the reverse inclusion suppose a tuple <span class="math inline">b=[u\mapsto b_u]</span> in the extension at <span class="math inline">T</span> is outside <span class="math inline">T[D]</span>. Form a root relation <span class="math inline">A</span> with extension <span class="math inline">\{b_u\}</span> on each leaf <span class="math inline">u</span> of <span class="math inline">T</span> and empty elsewhere. For any <span class="math inline">a\in D</span>, the leaves of <span class="math inline">T</span> where the transported value of <span class="math inline">a</span> equals <span class="math inline">b_u</span> form a <span class="math inline">U_T</span>-null set. At any other testing front <span class="math inline">R</span>, coincidence with <span class="math inline">A</span> can occur only on the common leaves and is contained in this same null set. The common-leaf comparison makes it <span class="math inline">U_R</span>-null. Thus every <span class="math inline">a\in D</span> necessarily satisfies <span class="math inline">\neg A</span>, but <span class="math inline">b</span> fails that tester at <span class="math inline">T</span>. This contradicts weak inextensibility. The converse follows directly from the definitions of weak persistence and weak inextensibility: every future member comes from a current member. Exact images compose along refinements, so this description also proves that a weakly rigid relation at the base is fully rigid. Pure Łoś gives necessary Tame Rigidity.</p>
+<p>Fix <span class="math inline">\nu=(et)t</span>, the type of individual cardinalities. Two countably infinite subsets of <span class="math inline">E_\nu</span> have different behavior.</p>
+<ol type="1">
+<li>The set <span class="math inline">V</span> of standard Frege numeral entities cannot be the actual extension of a weakly rigid relation. If <span class="math inline">Y</span> with extension <span class="math inline">V</span> is weakly persistent, at the one-step branching front the actual extension of <span class="math inline">Y</span> contains every transported fixed numeral. For a chosen raw representative this says <span class="math inline">D_n=\{i:\mathbf n\in Y_i\}\in U</span> for each standard <span class="math inline">n</span>, where <span class="math inline">\mathbf n</span> is the baseline numeral entity. Choose <span class="math inline">n(i)</span> tending to infinity modulo <span class="math inline">U</span> with <span class="math inline">i\in D_{n(i)}</span> almost everywhere by the finite-intersection diagonal of the preceding section. Then <span class="math inline">[i\mapsto\mathbf{n(i)}]</span> belongs to the extension there, and it is distinct from every transported standard numeral. This contradicts the exact image characterization.</li>
+<li>A different countably infinite set <span class="math inline">C\subset E_\nu</span> is the current extension of a rigid relation <span class="math inline">B</span>. Choose distinct deterministic letters <span class="math inline">l_n</span> and let <span class="math inline">p_n</span> be the proposition true only on the one-edge address <span class="math inline">l_n</span>. Embed propositions into <span class="math inline">E_\nu</span> by the constant-in- arguments relation <span class="math inline">K(p)=\lambda Z^{et}.p</span>, and put <span class="math inline">C=\{K(p_n):n\in\mathbb N\}</span>. The constant embedding preserves distinctness and commutes with transport. Give <span class="math inline">B</span> extension <span class="math inline">C</span> at the empty string, extension <span class="math inline">\{\bot_\nu,K(q)\}</span> at every one-edge <span class="math inline">l_n</span>, and extension <span class="math inline">\{\bot_\nu\}</span> elsewhere, with <span class="math inline">q</span> true only at the empty string. A front beginning with a branching node sends every element of <span class="math inline">C</span> to bottom. A front consisting of the sole edge <span class="math inline">l_n</span> sends that element to <span class="math inline">K(q)</span> and all others to bottom. Every other proper front again sends them all to bottom. Thus these extensions give exactly the transported images at every front, proving rigidity.</li>
+</ol>
+<p>Choose a bijection <span class="math inline">\beta:E_\nu\to E_\nu</span> taking <span class="math inline">C</span> onto <span class="math inline">V</span>. Such a bijection exists: <span class="math inline">E_\nu</span> is uncountable since arbitrary subsets of countably many deterministic-letter addresses give distinct propositions, and <span class="math inline">K</span> embeds them. Choose two distinct deterministic letters <span class="math inline">j,k</span>. The section maps <span class="math inline">\pi_j,\pi_k:E_\nu\to E_\nu</span> are well-defined on classes because these one-edge fronts have principal ultrafilters. Arbitrary values at <span class="math inline">j,k</span> can be simultaneously prescribed on raw profiles by prefixing representatives in their two disjoint subtrees. Define <span class="math display">D=\{x\in E_\nu:\pi_k x=\beta(\pi_j x)\}.</span> Let <span class="math inline">F</span> have actual extension <span class="math inline">D</span> and full extension at every nonempty address. It is rigid. Indeed <span class="math inline">D</span> maps onto the entire cardinality sort at every proper front. At a front starting with <span class="math inline">j</span>, lift a given target along the residual front in the <span class="math inline">j</span>-subtree, then prescribe its <span class="math inline">\beta</span>-mate in the <span class="math inline">k</span>-subtree. For a front starting with <span class="math inline">k</span>, use <span class="math inline">\beta^{-1}</span> in the other subtree. A front starting with a third deterministic letter or a branching node uses neither subtree: choose both values freely subject to the displayed equation. The lifting along the specified front is available for the relational type <span class="math inline">\nu</span> by the subtree prescription in the Barcan proof above. The root exact-image calculation now gives rigidity of <span class="math inline">F</span>.</p>
+<p>At the deterministic <span class="math inline">j</span>-front, the rigid relation <span class="math inline">B</span> with extension <span class="math inline">C</span> is a subrelation of <span class="math inline">\pi_j F=\top</span>. It cannot be the <span class="math inline">j</span>-transport of a weakly rigid <span class="math inline">Y\le F</span> at the root. For if <span class="math inline">D_Y</span> is its current extension, exact images would give <span class="math display">D_Y\subseteq D,\qquad \pi_j[D_Y]=C,\qquad
+ \pi_k[D_Y]=\beta(\pi_j[D_Y])=V.</span> The <span class="math inline">k</span>-transport of <span class="math inline">Y</span> would then be rigid with actual extension <span class="math inline">V</span>, contradicting part 1. The property of being a rigid subrelation of <span class="math inline">F</span> is weakly persistent in C. Its <span class="math inline">j</span>-transport nevertheless contains <span class="math inline">B</span> outside the image of its actual extension, so by the exact-image test it is not weakly rigid. This refutes Rigid Power. Weakly Rigid Power fails as well, since weak and full rigidity agree throughout the model.</p>
+<h2 id="analytic-necessitism-at-relational-types">Analytic Necessitism at relational types</h2>
+<p>At every relational type <span class="math inline">\sigma</span>, a real number structure is possible, but none can have both rigid numbers and necessarily distinct numbers. This refutes Analytic Necessitism and its second-order form; the instance <span class="math inline">\sigma=t</span> suffices. We use the map’s <a href="https://github.com/zwlgzwlg/Logical-Maps/blob/4bb9287187ed7cb09567eb3a6302cb896c986ec4/logical-maps/topics/classicism/background/arithmetic.md">definition of a real number structure</a>.</p>
+<p>First consider a countably infinite actual extension <span class="math inline">D=\{a_0,a_1,\ldots\}</span> of pairwise distinct entities of any type. Suppose each pair is necessarily distinct, and <span class="math inline">D</span> is the actual extension of a weakly rigid property <span class="math inline">N</span>. For each <span class="math inline">m</span> choose sections <span class="math inline">a_{m,i}</span> representing the transport of <span class="math inline">a_m</span> to the one-step branching front. For each fixed <span class="math inline">k</span>, the set <span class="math inline">G_k</span> of indices <span class="math inline">i</span> where all of <span class="math inline">a_{0,i},\ldots,a_{k,i}</span> are in <span class="math inline">N_i</span> and are pairwise distinct is in <span class="math inline">U</span>. This uses weak persistence for the fixed list, necessary distinctness for its finitely many pairs, and the one-step ultrapower truth rule. Define <span class="math inline">k(i)</span> to be the largest <span class="math inline">k\le i</span> with <span class="math inline">i\in G_k</span> when this set is nonempty, and <span class="math inline">0</span> otherwise. These good sets are nested; <span class="math inline">k(i)</span> tends to infinity modulo <span class="math inline">U</span> and <span class="math inline">i\in G_{k(i)}</span> almost everywhere. Thus <span class="math inline">b=[i\mapsto a_{k(i),i}]</span> is a number for <span class="math inline">N</span> at this front. For each fixed <span class="math inline">m</span>, almost every <span class="math inline">i</span> has <span class="math inline">k(i)&gt;m</span> and <span class="math inline">a_{k(i),i}\ne a_{m,i}</span>, so <span class="math inline">b</span> is different from the image of each member of <span class="math inline">D</span>. This contradicts exact images. Consequently no such extension of necessarily distinct entities can be the number extension of a rigid structure.</p>
+<p>At the base, every real number structure has a countably infinite number extension. The actual orbit of zero under its successor function is the actual extension of an admitted property. Peano induction makes this orbit exhaust the numbers; successor injectivity and exclusion of zero from its range make all the ordinary iterates distinct. Hence the preceding argument rules out any proposed rigid witness.</p>
+<p>For existence, distinguish propositions by their truth values at countably many deterministic one-edge fronts. Arbitrary subsets of these letters give distinct propositions. At any other relational type constant-in-arguments abstraction injects propositions into the type, since its argument types are nonempty. Choose disjoint copies of <span class="math inline">\mathbb N</span> and <span class="math inline">\mathcal P(\mathbb N)</span> in the baseline sort. Their number and real predicates, successor graph and membership graph are all admitted actual extensions. With ordinary zero this is a real number structure: Peano induction holds, and every current subset of the numbers is represented by its corresponding real. This proves the antecedent already at the designated point. If the baseline individual set <span class="math inline">A</span> is chosen with <span class="math inline">|A|\ge 2^{\aleph_0}</span>, the same argument refutes the individual instance too.</p>
+<h2 id="paper-references">Paper references</h2>
+<ul>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — §§3.4–3.5, pp. 55–61</li>
+<li><strong>Background: Continuum Contingency.</strong> Barton, Neil, and Zachary Goodsell. Continuum Contingency. Draft dated 14 October 2026, 47 pages. Stitches a ground model of set theory to the canonical model of a forcing extension to show that Classicism with □Rigid Comprehension, □Relational Choice and an axiom of infinity is consistent with first- and second-order continuum contingency, together with □Atomicity at type t (Theorem 21) or with Recombination (Theorem 22, which refutes Atomicity at type t, Corollary 23); formalizes the coin-toss argument (Theorem 9). Read directly on 19 October 2026; locators refer to this draft. — §5.8, eq. (29)</li>
+<li><strong>Background: Logical Combinatorialism.</strong> Bacon, Andrew (2020). Logical Combinatorialism. Philosophical Review 129(4), 537–589. As cited in Classicism, §§2.5 and 3.5. Read directly for the import of 22 September 2026; section, footnote and page locators refer to the published pagination. — Appendix A.3</li>
+</ul>
+</body></html>

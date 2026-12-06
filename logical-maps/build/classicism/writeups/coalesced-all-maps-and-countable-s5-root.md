@@ -5,6 +5,7 @@
 ## Package
 
 - **Axiom of Infinity (type e).** There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
+- **Axiom of Infinity (type t).** There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
 - **□Atomicity.** Necessarily, every non-bottom entity of each relational type has an atom below it.
 - **□Rigid Comprehension.** Necessarily, every relation, including a proposition, is coextensive with a rigid one.
 - **□5-necessities are ND-necessary.** Necessarily, whatever is 5-necessary is ND-necessary. In C this is the identity $\Box_5=\Box_{\ne}$.
@@ -31,19 +32,23 @@
 
 ## Definition
 
-The components are $A$, the model of symmetry-constrained-full-all-maps (three individuals, all $27$ maps as arrows), and $B$, the model of full-infinite-s5 with $W=\mathbb N$ and a single individual, each evaluated at its root. Coalesce them at a new root as in Definition E.2. The root's individuals are the natural numbers, sent by the distinguished arrows into $A$ and $B$ by arbitrary fixed maps. Evaluation point: the root. Interpretation of Σ, fixed for this record: every constant of Σ is relational, and each denotes the top element of its type.
+The components are $A$, the model of [[symmetry-constrained-full-all-maps]] (three individuals, all $27$ maps as arrows), and $B$, the model of [[full-infinite-s5]] with $W=\mathbb N$ and a single individual, each evaluated at its root. Coalesce them at a new root as in Definition E.2. The root's individuals are the natural numbers, sent by the distinguished arrows into $A$ and $B$ by arbitrary fixed maps. Evaluation point: the root.
+
+The components are those of the construction above.
 
 The root has one distinguished arrow to the root of each component, and every arrow from the root into a component factors through it.
 
 Root domains are as full as compatibility allows: a root proposition is a choice, for each component, of a proposition of that component’s root domain, together with a truth value at the root’s identity arrow, and a root entity of a relational type is likewise a family of component entities with a root component that is an arbitrary function of the root arguments.
 
-*A member of the group Coalesced sums at a new root, which supplies this definition with the record's settings, and the arguments marked as shared.*
+Interpretation of Σ, fixed for this record: every constant of Σ is relational, and each denotes the top element of its type. Where the construction above interprets Σ otherwise, this replaces that interpretation on the model's pure reduct, with the same category, arrow action, domains and evaluation point; a pure formula denotes what it did, by induction on terms.
+
+*A member of the group Coalesced sums, which supplies this definition with the record's settings, and the arguments marked as shared.*
 
 ## Arguments
 
 ### Fails Mathematical Possibilism.
 
-The root has infinitely many individuals. Its proposition algebra is the product of a two-element algebra, the finite proposition algebra of the all-maps component and the powerset of the countable S5 worlds. All three factors are atomic, as is every nontrivial principal interval. Current extensions at the root are full, so countably many of the thresholds inject into H. Code the atomless Cantor regular-open algebra at a higher type by subsets of these thresholds. Its carrier is small by the countable-subset power argument in the revised full-action verdict. It cannot be an entailment interval.
+The root has infinitely many individuals. Its proposition algebra is the product of a two-element algebra, the finite proposition algebra of the all-maps component and the powerset of the countable S5 worlds. All three factors are atomic, as is every nontrivial principal interval. Actual extensions at the root are full, so countably many of the thresholds inject into H. Code the atomless Cantor regular-open algebra at a higher type by subsets of these thresholds. Its carrier is small by the countable-subset power argument in the revised full-action verdict. It cannot be an entailment interval.
 
 *Address: `coalesced-all-maps-and-countable-s5-root#mathematical-possibilism`. By OpenAI Codex (GPT-6), prompted by Andrew Bacon, 2026-11-16.*
 
@@ -53,11 +58,13 @@ Intensional Choice fails at the root of $A$ (symmetry-constrained-full-all-maps,
 
 *Address: `coalesced-all-maps-and-countable-s5-root#intensional-choice`. By GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 23 October 2026; checked and recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-28.*
 
-### Holds Axiom of Infinity (type e).
+### Holds Axiom of Infinity (type e), Axiom of Infinity (type t).
 
-There are infinitely many individuals at the root, and identity there is literal. Every set of root entities is the root component of a root property, so the finite cardinalities at the root are the standard ones, and none of them holds of the universal property of individuals. (The Axiom of There are infinitely many distinct finite cardinalities at type $t$ by full root extensions.)
+There are infinitely many individuals at the root, and identity there is literal. Every set of root entities is the root component of a root property, so the finite cardinalities at the root are the standard ones, and none of them holds of the universal property of individuals. Likewise at type $t$: a root proposition is a truth value with a proposition of $A$ and a set of worlds of $B$, so there are continuum many, and none of the standard finite cardinalities holds of the universal property of propositions.
 
 *Address: `coalesced-all-maps-and-countable-s5-root#infinity`. By GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 23 October 2026; checked and recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-28.*
+
+*Revised 2026-12-03 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr:* The Axiom of Infinity (type t) restored, lost on 16 November 2026 when its route through Mathematical Possibilism went, which left a garbled sentence here.
 
 ### Holds □Atomicity, □Rigid Comprehension, □5-necessities are ND-necessary. Fails □Truths are 5-necessary.
 
@@ -93,7 +100,7 @@ At type $t$. There are continuum many root propositions and every set of root tu
 
 The functionality of a subrelation is evaluated at the root’s identity arrow only, while the subrelation condition is boxed; so for a serial root relation take the subrelation whose root component is a functional choice from the root component, by choice in the metatheory, and whose component parts are empty. Where some component refutes Relational Choice at its root, as when the components are complete for C, its necessitation fails.
 
-*From the group *Coalesced sums at a new root*, shared argument `coalesced-sums#relational-choice-free-root`. It requires that A root entity of a relational type has a root component that is an arbitrary function of the root arguments. Here: The root domains are as full as compatibility allows. By Cian Dorr, recorded by Claude Fable 5.1 (Anthropic), 2026-09-22.*
+*From the group *Coalesced sums*, shared argument `coalesced-sums#relational-choice-free-root`. It requires that A root entity of a relational type has a root component that is an arbitrary function of the root arguments. Here: The root domains are as full as compatibility allows. By Cian Dorr, recorded by Claude Fable 5.1 (Anthropic), 2026-09-22.*
 
 *Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* The three complete members' copies stated once; "Its necessitation fails, since some component refutes Relational Choice at its root" became conditional on that, since in the all-finite-domains member every component satisfies Relational Choice.
 
@@ -101,7 +108,7 @@ The functionality of a subrelation is evaluated at the root’s identity arrow o
 
 The singleton root proposition witnesses Actuality.
 
-*Source: Classicism, Appendix E, p. 83. From the group *Coalesced sums at a new root*, shared argument `coalesced-sums#actuality-singleton-root`. It requires that The actual-world proposition $a$ is in the domain and entails every truth, and no world outside $a$ sees a world in $a$. Here: The singleton root proposition, true at the root's identity arrow and nowhere in a component, is in the domain and entails every truth; the components have no arrows back to the root (Classicism, Appendix E, p. 83, on the distinctness-preserving collapse). By Andrew Bacon and Cian Dorr, 2026-09-17.*
+*Source: Classicism, Appendix E, p. 83. From the group *Coalesced sums*, shared argument `coalesced-sums#actuality-singleton-root`. It requires that The actual-world proposition $a$ is in the domain and entails every truth, and no world outside $a$ sees a world in $a$. Here: The singleton root proposition, true at the root's identity arrow and nowhere in a component, is in the domain and entails every truth; the components have no arrows back to the root (Classicism, Appendix E, p. 83, on the distinctness-preserving collapse). By Andrew Bacon and Cian Dorr, 2026-09-17.*
 
 *Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* The three members' versions stated once.
 
@@ -109,7 +116,7 @@ The singleton root proposition witnesses Actuality.
 
 Let $N$ and $M$ be two components whose roots satisfy Actuality, with true atoms $a_N$ and $a_M$, and let $P$ be the root proposition false at the root, with component $a_N$ at $N$, $a_M$ at $M$ and bottom elsewhere. $P$ is possible, and it is a self-atom: under the distinguished arrow into $N$ it becomes $a_N$, and a true atom is a self-atom, as it entails every truth, including the truth that it entails every truth; likewise at $M$; and at the root it is false. It is not an atom, since the root proposition with component $a_N$ alone lies strictly below it. So Self-atoms are atoms (type t) fails at the root, and with it Self-atoms are strong atoms (type t).
 
-*From the group *Coalesced sums at a new root*, shared argument `coalesced-sums#self-atom-of-two-actual-components`. It requires that At least two components are action models whose roots satisfy Actuality, and the root domain contains every family of component propositions with a truth value at the root (the fullest root domains). Here: $A$ and $B$ are action models whose roots satisfy Actuality, and the root domains are the fullest. By Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 25 October 2026.*
+*From the group *Coalesced sums*, shared argument `coalesced-sums#self-atom-of-two-actual-components`. It requires that At least two components are action models whose roots satisfy Actuality, and the root domain contains every family of component propositions with a truth value at the root (the fullest root domains). Here: $A$ and $B$ are action models whose roots satisfy Actuality, and the root domains are the fullest. By Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 25 October 2026.*
 
 ### Fails □Potential Infinity (type e).
 

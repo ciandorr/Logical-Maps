@@ -20,6 +20,8 @@
   --open: #e2e5d9;
   --open-ink: #65705f;
   --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
   --node-fill: #f8f7f0;
   --node-stroke: #98a68b;
   --junction: #52634b;
@@ -59,6 +61,8 @@
   --open: #243327;
   --open-ink: #a2b398;
   --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
   --node-fill: #19261c;
   --node-stroke: #627957;
   --junction: #b3c1a7;
@@ -338,7 +342,7 @@ Result — Source: Misc., Lean <code>Classicism.Map.five_and_strong_atomicity_t_
 <p>Strong atoms are necessarily strong: if <span class="math inline">\operatorname{SAtom}(w)</span>, then 5 gives <span class="math inline">\Box\Diamond w</span> and 4 gives <span class="math inline">\Box\Box\forall Y\,(w\le Y\lor w\le\neg Y)</span>, so <span class="math inline">\Box\operatorname{SAtom}(w)</span>. Let <span class="math inline">q:=\exists w\, .\,\Box\operatorname{SAtom}(w)\land w</span>. Then <span class="math inline">\Box q</span>: if <span class="math inline">\Diamond\neg q</span>, Strong Atomicity gives a strong atom <span class="math inline">w\le\neg q</span>, and <span class="math inline">\Box\Box\operatorname{SAtom}(w)</span> by the above and 4, so at a world where <span class="math inline">w</span> holds, as one does since <span class="math inline">\Diamond w</span>, <span class="math inline">q</span> holds too, contradicting <span class="math inline">w\le\neg q</span>. Next, <span class="math inline">q\to\forall p\, .\,p\to\Box\Diamond p</span> is a theorem of C: given <span class="math inline">\Box\operatorname{SAtom}(w_0)\land w_0</span> and a true <span class="math inline">p</span>, T twice gives <span class="math inline">w_0\le p</span> or <span class="math inline">w_0\le\neg p</span>, and the second contradicts <span class="math inline">w_0\land p</span>; and <span class="math inline">\Box\operatorname{SAtom}(w_0)</span> gives <span class="math inline">\Box\Diamond w_0</span>, so <span class="math inline">w_0\le p</span> gives <span class="math inline">\Box\Diamond p</span>. Necessitating this theorem and applying K to <span class="math inline">\Box q</span> gives <span class="math inline">\Box\forall p\, .\,p\to\Box\Diamond p</span>, which yields each closed instance of <span class="math inline">\Box</span>B.</p>
 <h2 id="notes">Notes</h2>
 <p>5 is equivalent to ND in C, by the recorded results, so this gives □ND from ND and Strong Atomicity (type t). 5 is used only to make the strong atoms necessarily possible. Atoms do not suffice: ND with □Atomicity (type t) does not give □ND, by the recorded models.</p>
-<p>Strengthened by [[five-and-self-atomicity-t-imply-necessary-b]]: self-atoms serve for strong atoms.</p>
+<p>Strengthened by <a class="xref" data-xref="five-and-self-atomicity-t-imply-necessary-b" data-default="1" href="../index.html#result/five-and-self-atomicity-t-imply-necessary-b">5 ∧ Self-Atomicity (type t) ⇒ □B</a>: self-atoms serve for strong atoms.</p>
 <h2 id="revisions">Revisions</h2>
 <ul>
 <li><strong>2026-10-25</strong> (Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 25 October 2026) — (minor) Cross-reference to the Self-Atomicity and bridge-principle records added; the record is unchanged.</li>

@@ -1,0 +1,354 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>A split root before the integer stages</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>A split root before the integer stages</h1></header><p>Functional Choice, full necessity of distinctness and Strong Actuality can hold at a point with an accessible 5-necessary proposition that fails two-hat necessity. Another proposition there is two-hat necessary and fails distinctness-preserving necessity. The construction uses the modal tests of the <a href="symmetric-integer-paired-stages.html">symmetric integer stages</a>.</p>
+<h2 id="the-two-kinds-of-objects">The two kinds of objects</h2>
+<p>Use the symmetric integer-stage coefficient category: each stage <span class="math inline">n</span> has, at each coordinate <span class="math inline">i</span>, uncountably many paired points and one additional singleton block exactly when <span class="math inline">i\le n</span>. Arrows are products of block-respecting maps with free-word labels; symmetries are the empty-word products of ordinary block automorphisms. Treat the coefficient points as auxiliary. The actual individual sort is a singleton at every object. For each old stage <span class="math inline">v</span> add arrows <span class="math inline">h_v:r\to v</span> and <span class="math inline">j_v:v\to r</span> from and to one new object. For every ordinary arrow <span class="math inline">f:u\to v</span> set <span class="math inline">fh_u=h_v</span> and <span class="math inline">j_vf=j_u</span>. Put <span class="math inline">j_vh_v=1_r</span>. Each old hom-set <span class="math inline">u\to v</span> also contains the new arrow <span class="math inline">k_{uv}=h_vj_u</span>, distinct from the ordinary arrows. These rules give an associative category: a path which passes through <span class="math inline">r</span> reduces to the unique such arrow with its endpoints, while wholly ordinary paths retain the original composition.</p>
+<p>Construct the domains by induction on type. Let <span class="math inline">A_w</span> be the product of the argument domains at <span class="math inline">w</span>. A root relation is a pair <span class="math display">x=(E,(V_v)_v),\qquad E\subseteq A_r,\quad V_v\subseteq A_v,</span> where each <span class="math inline">V_v</span> is invariant under the full coefficient symmetry group at <span class="math inline">v</span>. At an old stage <span class="math inline">u</span>, a relation consists of an ordinary source-pinned and target-equivariant profile on the enlarged tuple domains and a return coordinate <span class="math inline">x</span> in the root domain of this relation’s type. The ordinary pin bound is countable as in the source model. Ordinary arrows precompose the first component and preserve <span class="math inline">x</span>. The map <span class="math inline">j_u</span> reads <span class="math inline">x</span>. The image <span class="math inline">h_u(x)</span> of a displayed root relation has ordinary extension <span class="math inline">V_v</span> at every ordinary arrow ending in <span class="math inline">v</span>, and return coordinate <span class="math inline">x</span>. The arrows <span class="math inline">k_{uv}</span> act by composition. The symmetry requirement on the <span class="math inline">V_v</span> makes each <span class="math inline">h_u(x)</span> admitted.</p>
+<p>To abstract at the root, take the satisfaction extension at <span class="math inline">r</span> and at each <span class="math inline">h_v</span> on the transported parameters. Every such parameter is fixed under the target symmetry, so the new extensions satisfy the root requirement. To abstract at an upper stage, use ordinary evaluation on the entire transported parameters, and compute the return coordinate by root abstraction on their <span class="math inline">j</span>-images. Agreement on the union of the ordinary pins gives equal transported whole parameters, since every ordinary map leaves the return coordinate unchanged. Induction on terms consequently gives the action law both on ordinary arrows and on <span class="math inline">h,j</span>, including abstraction over new arguments. A difference of two profiles is detected by a tuple at an ordinary coordinate or by the distinct root returns. This supplies a model of C.</p>
+<h2 id="root-choice-and-distinctness">Root choice and distinctness</h2>
+<p>Every arrow out of <span class="math inline">r</span> has a left inverse, so all types satisfy ND there. Given a current serial relation with relational output, select for each input <span class="math inline">a</span> an allowed whole entity <span class="math inline">y_a</span>. At the identity give the operation the required actual extension. At <span class="math inline">h_v</span> prescribe on inputs <span class="math inline">h_v(a)</span> the actual extension of <span class="math inline">h_v(y_a)</span>, and use empty output extensions on remaining inputs. The inputs <span class="math inline">h_v(a)</span> are distinct and fixed by the entire target symmetry group. The prescribed output extensions are invariant as well. The root thus admits the operation, and its value on <span class="math inline">a</span> is precisely <span class="math inline">y_a</span> as a whole entity. This proves Functional Choice.</p>
+<p>The scalar <span class="math inline">a</span> supported only at <span class="math inline">1_r</span> is a true atom. Its transport at <span class="math inline">v</span> has bottom ordinary component and return <span class="math inline">a</span>; its only true arrow from <span class="math inline">v</span> is <span class="math inline">j_v</span>, so this too is an atom. The same description survives under ordinary and absorbed arrows or returns to <span class="math inline">r</span>, proving Strong Actuality. Every current truth is two-hat necessary. Use <span class="math inline">a</span> as the true witness: at <span class="math inline">h_v</span> take a current upper truth with full ordinary component and bottom return. The only continuation making <span class="math inline">h_v a</span> true is <span class="math inline">j_v</span>, after which this upper truth is permanently impossible. Hence <span class="math inline">\Diamond_{\ne} a</span> at the identity cannot recur at any <span class="math inline">h_v</span> in the two-hat test. An arbitrary true proposition therefore passes that test at <span class="math inline">r</span>.</p>
+<h2 id="two-successive-failures-of-necessity-comparison">Two successive failures of necessity comparison</h2>
+<p>At the ordinary stage <span class="math inline">0</span> take <span class="math inline">P</span> true on ordinary arrows exactly when the target stage is less than <span class="math inline">1</span>. Give it top root return, making all its reset extensions true. Let <span class="math inline">u:0\to1</span> be the ordinary inclusion. For every true <span class="math inline">q</span> at <span class="math inline">0</span> and every true <span class="math inline">s</span> at <span class="math inline">1</span>, their ordinary components still have countable pins. To see <span class="math inline">\Diamond_{\ne}q</span> at <span class="math inline">u</span>, send the new singleton on a return <span class="math inline">v</span> to one point of a fresh doublet disjoint from the pin of <span class="math inline">s</span>, fixing the ordinary points. Then <span class="math inline">vu=1_0</span>. On the next forward map <span class="math inline">x</span> collapse that doublet onto the singleton. The composite <span class="math inline">xv</span> fixes <span class="math inline">s</span>’s pin. Thus <span class="math inline">q</span> holds at <span class="math inline">vu</span> and <span class="math inline">s</span> at <span class="math inline">xv</span>. Since <span class="math inline">P</span> is false at <span class="math inline">u</span>, it fails two-hat necessity.</p>
+<p>For the positive 5-test use the ordinary property <span class="math inline">Y</span> accepting all scalar inputs if the target stage is below <span class="math inline">1</span>, and otherwise accepting exactly those whose ordinary component has a pin omitting the coordinate-<span class="math inline">1</span> singleton. Give <span class="math inline">Y</span> top root return. The test is invariant and admitted. At a marked target an ordinary scalar testing preservation of its singleton, with arbitrary root return, witnesses a failure. Therefore <span class="math inline">\forall z\,Yz=P</span> including the new coordinates. For any current <span class="math inline">z</span>, enlarge an ordinary pin <span class="math inline">N</span> by the partners in coordinate <span class="math inline">1</span>. Take as a true guard <span class="math inline">q</span> the ordinary empty-word endomorphisms of <span class="math inline">0</span> injective on <span class="math inline">N</span>, with bottom return. A return or reset makes this guard permanently bottom; an ordinary arrow at which <span class="math inline">\Diamond_{\ne}q</span> holds must be injective on <span class="math inline">N</span>. It cannot carry a member of a protected pair onto the target singleton, so its image carries a pin for <span class="math inline">z</span> omitting that singleton. Hence <span class="math inline">Yz</span> is two-hat necessary and therefore 5-necessary for every current <span class="math inline">z</span>. The native Barcan formula for <span class="math inline">\Box_5</span> gives <span class="math inline">\Box_5P</span>.</p>
+<p>For the other comparison, on ordinary arrows let <span class="math inline">D</span> mean that the target has the coordinate-<span class="math inline">0</span> singleton; again use top root return. Guard by the true test of ordinary empty-word endomorphisms fixing that singleton, with bottom return. On an arrow to a negative stage the singleton lands in a doublet, and the true ordinary test of injectivity on that doublet also has bottom return. Every return making the first guard true collapses the doublet, after which the second test is impossible; reset arrows cannot make either guard true. This proves two-hat necessity of <span class="math inline">D</span>. Given any current truth at stage zero, move the singleton into a doublet outside its ordinary pin on an arrow to stage <span class="math inline">-1</span>, and then collapse that doublet onto the singleton on the return. The composite fixes the pin, witnessing possibility of that truth at an arrow falsifying <span class="math inline">D</span>. Hence <span class="math inline">D</span> fails distinctness-preserving necessity.</p>
+<h2 id="root-comprehension-and-possibilism">Root comprehension and Possibilism</h2>
+<p>For any current tuple set <span class="math inline">E</span> the pair <span class="math inline">H_E=(E,(h_v[E])_v)</span> is admitted. Its extensions are the exact images of its actual extension along all arrows at the root and after every transport. It is therefore rigid. Conversely if <span class="math inline">F</span> is weakly rigid with actual extension <span class="math inline">E</span>, persistence gives <span class="math inline">h_v[E]\subseteq(h_vF)_1</span>. Any surplus tuple at <span class="math inline">v</span> has its entire symmetry orbit disjoint from <span class="math inline">h_v[E]</span>, whose members are individually fixed. A root tester full except for deleting that orbit from its extension at <span class="math inline">h_v</span> contradicts weak inextensibility. Thus <span class="math inline">F=H_E</span>. This gives local Rigid Comprehension and Tame Rigidity. If <span class="math inline">Z</span> at <span class="math inline">v</span> is a weakly rigid subrelation of <span class="math inline">h_vF</span>, set <span class="math inline">U=E\cap h_v^{-1}(Z_1)</span>. The rigid relation <span class="math inline">h_vH_U</span> has precisely <span class="math inline">Z</span>’s actual extension, so weak persistence and weak inextensibility in the two directions give <span class="math inline">h_vH_U=Z</span>. In particular <span class="math inline">Z</span> is rigid. Every arrow from <span class="math inline">r</span> therefore takes the old rigid or weakly rigid power property exactly onto its prescribed actual extension. This exactness persists by composition, giving both local power principles.</p>
+<p>The root Boolean algebra is the powerset of <span class="math inline">\{r\}\sqcup\mathbb Z</span>. Higher root relation algebras also have componentwise unions: each <span class="math inline">V_v</span> is an invariant subset and arbitrary unions are invariant. The root satisfies Boolean Completeness. Yet it fails propositional Barcan. At some <span class="math inline">v</span> a scalar that distinguishes ordinary free words with the same target is fixed by all coefficient symmetries and lies outside <span class="math inline">h_v[D_t(r)]</span>. Exclude this scalar only in the extension at <span class="math inline">h_v</span> of a root tester; all root propositions necessarily pass it.</p>
+<p>The benchmark of inexact individual ordinals is finite. In the singleton individual sort take the closed finite collection of uniform order/field Boolean tables for the threshold predicates, as in the <a class="xref" data-xref="forcing-possibilism-countably-many-arrows" href="../index.html#argument/forcing-possibilism-countably-many-arrows">finite threshold argument</a>. Zero and successor depend only on the two actual extension bits for relation and field. Any rigid family of these predicates has exactly the images of its current members at each arrow from <span class="math inline">r</span>, as just proved. Its limit is consequently a single order/field table uniformly on all ordinary arrows; the identity table is likewise finite. This supplies the finite bound independently of the number of upper stages. With unrestricted actual extensions any infinite carrier contains a countably infinite set larger than the benchmark. Every strictly smaller subset of that countable set is finite, so its finitely many subsets can be coded by finitely many members of the same countable set. Hence only finite carriers are revised-small at <span class="math inline">r</span>. The root powerset algebra has principal intervals representing every finite Boolean algebra and the needed isomorphisms are admitted by current fullness. This proves revised Mathematical Possibilism at the root.</p>
+<p>The claims here use ordinary proofs. The source integer-stage modal tests and the new reset-coordinate and splitting arguments received separate independent reviews.</p>
+<h2 id="self-atoms-and-number-structures-throughout-the-model">Self-atoms and number structures throughout the model</h2>
+<p>An upper relation with an ordinary occurrence transports to an upper relation instantiated at the ordinary identity. Such an instantiated upper relation always splits. Keep its pin fixed and choose an ordinary doublet outside it. At two ordinary arrows to the same stage with empty word, identify its points or send them to distinct points, keeping the entire prescribed pin as at the identity in both cases. The relation has the same extension containing the chosen tuple. Intersecting with the scalar doublet-coincidence test and its complement gives two nonzero parts. This argument applies at the actual occurrence, even when the original profile’s actual extension was empty. Thus an upper self-atom has no ordinary component. At <span class="math inline">r</span>, a relation having some inhabited <span class="math inline">V_v</span> acquires an ordinary occurrence after <span class="math inline">h_v</span> and therefore cannot be a self-atom. All nonzero root self-atoms are consequently supported at <span class="math inline">1_r</span> on one tuple. Similarly a nonzero upper self-atom with only a return component has such a singleton at <span class="math inline">r</span>: its return is possible and still meets the self-atom condition there. Both the root-only and sole-return singleton relations remain atoms under every transport on which they survive. Hence every self-atom is strong, necessarily at all relational types.</p>
+<p>There are continuum-many distinct root scalar labels from the independent truth bits at the stages. At every relational output type lift these by constant abstraction. Every arrow from <span class="math inline">r</span> acts injectively on these labels by its left inverse. At each upper stage use their <span class="math inline">h_v</span>-images; every ordinary, return and reset arrow carries their entire indexed family bijectively to that at its target. For any set of tuples of labels use its exact relation <span class="math inline">H_E</span> constructed above. The same construction at the next type lists the <span class="math inline">H_T</span> for every subset <span class="math inline">T</span> of the labelled tuples. This gives represented powers at every positive arity, with distinct labels remaining necessarily distinct. Now choose disjoint labels for the natural numbers and their subsets, and give them zero, successor and membership by these exact relations. At every stage the result is the standard full real structure with the represented powers required for Second-Order Analytic Necessitism. No real structure can occur at individual type, whose carrier is always a singleton.</p>
+<p>At any counting type the exact relation for the standard closed Frege numerals transports to just those same standard denotations, by parameter-free term transport. It is an inductive predicate cutting down the local Frege numbers to standard numeral values. There are infinitely many scalar labels at every stage, so the universal property of propositions is never counted by a finite cardinal. This gives necessary propositional Infinity. At every Peano type the arithmetic is standard, and under a necessary Peano guard the standard closed numbers have exact images and remain distinct. This also gives Necessity of Arithmetic and Arithmetic Necessitism.</p>
+<h2 id="paper-references">Paper references</h2>
+<ul>
+<li><strong>Background: The Bounds of Possibility.</strong> Dorr, Cian, John Hawthorne, and Juhani Yli-Vakkuri (2021). The Bounds of Possibility. Oxford University Press. Appendix D, Narrower Modalities in Higher-Order S4, pp. 400–409; locators follow the OUP corrected proof dated 9 May 2024. Its background logic HS4 (a primitive S4 operator over higher-order logic) is read into C by interpreting the primitive box as <span class="math inline">\lambda p\, .\,p=\top</span>, under which every theorem of HS4 is a theorem of C. — Appendix D, pp. 400–409. Two-hat necessity and the Barcan formula for 5-necessity.</li>
+</ul>
+</body></html>

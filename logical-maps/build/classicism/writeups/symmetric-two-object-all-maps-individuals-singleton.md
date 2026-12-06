@@ -8,11 +8,12 @@
 - **□Boolean Completeness (type t).** Necessarily, every property of propositions has a greatest lower bound.
 - **Axiom of Infinity (type t).** There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
 - **Boolean Completeness.** Every property of entities of a relational type has a greatest lower bound in that type.
-- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property with necessarily distinct instances. One sentence for each type $\sigma$.
+- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
 - **□Potential Infinity (type t).** Necessarily, for every natural number there could be at least that many propositions.
 - **¬ □BF (type t).** Necessarily, if every proposition necessarily has a property, then necessarily every proposition has it.
 - **¬ Atomicity (type t).** Every non-bottom proposition has an atom below it.
 - **¬ Actuality.** There is a true proposition that entails every true proposition.
+- **¬ Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
 - **¬ □Axiom of Infinity (type e).** Necessarily, there are not finitely many individuals.
 - **¬ □Axiom of Infinity (type t).** Necessarily, there are not finitely many propositions.
 - **¬ Axiom of Infinity (type e).** There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
@@ -26,7 +27,9 @@
 
 ## Definition
 
-A symmetric ideally-full model on two objects, $W_0$ with base $\mathbb N$ and $W_1$ with base $\{0\}$, the arrows being all maps between the bases; write $!$ for the arrow $W_0\to W_1$ and $c_n$ for the arrow $W_1\to W_0$ with value $n$. The symmetry group is $\operatorname{Sym}(\mathbb N)$ at $W_0$ and trivial at $W_1$. Both objects carry the ideal of finite sets. Evaluation point: $1_{W_0}$.
+A symmetric ideally-full model in the sense of Dorr's draft (Definitions 15–18): each object $V$ carries a group $G_V$ of arrows $V\to V$, its [[symmetry-constraint|symmetries]], the arrows act on a base of points (usually the individuals), and the pinning sets at each object are its finite sets of base points. The relational domains hold exactly the symmetric intensions [[pinning|pinned down]] by a finite set.
+
+A symmetric ideally-full model on two objects, $W_0$ with base $\mathbb N$ and $W_1$ with base $\{0\}$, the arrows being all maps between the bases; write $!$ for the arrow $W_0\to W_1$ and $c_n$ for the arrow $W_1\to W_0$ with value $n$. The symmetry group is $\operatorname{Sym}(\mathbb N)$ at $W_0$ and trivial at $W_1$. Both objects carry the ideal of finite sets. Evaluation point: $1_{W_0}$. Without the symmetry this is [[finite-support-two-object-all-maps]].
 
 Individuals, fixed for this record: there is a single individual at every object. The arrows still act on the base as the construction says, and the base still supplies the pinning sets and the symmetry groups.
 
@@ -53,6 +56,12 @@ At $W_1$ symmetry forces a proposition to contain all the $c_n$ or none, so ther
 A proposition at $W_0$ pinned down by $S$ is, by symmetry, a set of patterns of identification on $S$ together with a bit for $!$: the part over $W_0$ is atomless, a pattern on $S$ splitting into its extensions to $S\cup\{a\}$, and the atom $\{!\}$ is false; so Atomicity (type $t$) and Actuality fail. Boolean Completeness holds at $W_0$ (the group's argument, with the hull conditions), and at $W_1$, which has four propositions, at type $t$; so it holds at type $t$ at every world.
 
 *Write-up: [symmetric-two-object-all-maps](symmetric-two-object-all-maps.html). Address: `symmetric-two-object-all-maps-individuals-singleton#propositions`. By Cian Dorr, 29 October 2026 (the construction); Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 29 October 2026 (the verification).*
+
+### Fails Mathematical Possibilism.
+
+The singleton exit is the sole atom. The cylinder of any endomap with a fixed finite restriction splits on a fresh equality of images. Mathematical Possibilism would require arbitrarily many propositional atoms by representing the finite power algebras.
+
+*Write-up: [finite-scalar-atoms-exclude-mathematical-possibilism](finite-scalar-atoms-exclude-mathematical-possibilism.html). Address: `symmetric-two-object-all-maps-individuals-singleton#finite-scalar-atom-obstruction`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Axiom of Infinity (type t).
 

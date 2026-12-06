@@ -22,8 +22,16 @@ record statement; it assumes no separate automorphism or invariance principle.
 
 namespace Classicism.Meta.Research.NPC
 
+/-- □ND and Atomicity at `t` give No Pure Contingency. This was the map's record
+`c5-and-atomicity-t-imply-no-pure-contingency` until 3 December 2026, when it was folded into
+`c5-and-atomicity-imply-no-pure-contingency` (whose Map proof uses it); its statement is
+therefore given here rather than from `Statements`. -/
 theorem c5_and_atomicity_t_imply_no_pure_contingency :
-    Classicism.Statements.c5_and_atomicity_t_imply_no_pure_contingency := by
+    ∀ {Sig : Classicism.Meta.Signature} (_ : Sig.Admitted) (Ax : Classicism.Meta.AxiomSet Sig),
+      Classicism.Meta.AxiomSet.Entails Ax Classicism.P.NecNecessityOfDistinctness.schemaIn →
+      Classicism.Meta.AxiomSet.Entails Ax Classicism.P.AtomicityT.schemaIn →
+      Classicism.Meta.AxiomSet.Entails Ax
+        (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency) := by
   intro Sig _ Ax hnd hat
   exact schema_of_logical_laws
     (NPCPureAction.logicalLaws NPCAtomSwap.primitiveLaws) Ax hnd hat

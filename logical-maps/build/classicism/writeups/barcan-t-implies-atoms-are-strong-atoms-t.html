@@ -20,6 +20,8 @@
   --open: #e2e5d9;
   --open-ink: #65705f;
   --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
   --node-fill: #f8f7f0;
   --node-stroke: #98a68b;
   --junction: #52634b;
@@ -59,6 +61,8 @@
   --open: #243327;
   --open-ink: #a2b398;
   --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
   --node-fill: #19261c;
   --node-stroke: #627957;
   --junction: #b3c1a7;
@@ -336,7 +340,7 @@ Result — Source: Misc., Lean <code>Classicism.Map.barcan_t_implies_atoms_are_s
 <h2 id="proof">Proof</h2>
 <p>Let <span class="math inline">w</span> be an atom. For each <span class="math inline">q</span>, <span class="math inline">w\le q\lor w\le\neg q</span> is true and, being a disjunction of two necessities, necessary by 4; so <span class="math inline">\forall q\, .\,\Box(w\le q\lor w\le\neg q)</span>. BF (type t), for the property <span class="math inline">\lambda q\, .\,w\le q\lor w\le\neg q</span>, gives <span class="math inline">\Box\forall q\, .\,w\le q\lor w\le\neg q</span>. With <span class="math inline">w\ne\bot</span>, <span class="math inline">w</span> is a strong atom. This is the argument of Bacon’s Exercise 8.12 (the recorded derivation of Strong Atomicity from Atomicity and BF) with its use of Atomicity removed.</p>
 <h2 id="notes">Notes</h2>
-<p>Refactors [[atomicity-t-and-bf-t-imply-strong-atomicity-t]], which the engine now derives from this and [[atomicity-t-and-atoms-are-strong-atoms-t-imply-strong-atomicity-t]].</p>
+<p>Refactors <a class="xref" data-xref="atomicity-t-and-bf-t-imply-strong-atomicity-t" data-default="1" href="../index.html#result/atomicity-t-and-bf-t-imply-strong-atomicity-t">Atomicity (type t) ∧ BF (type t) ⇒ Strong Atomicity (type t)</a>, which the engine now derives from this and <a class="xref" data-xref="atomicity-t-and-atoms-are-strong-atoms-t-imply-strong-atomicity-t" data-default="1" href="../index.html#result/atomicity-t-and-atoms-are-strong-atoms-t-imply-strong-atomicity-t">Atomicity (type t) ∧ Atoms are strong atoms (type t) ⇒ Strong Atomicity (type t)</a>.</p>
 <h2 id="sources">Sources</h2>
 <ul>
 <li><strong>Dorr 25 Oct</strong> — Cian Dorr, the notion of a self-atom and the bridge principles, 25 October 2026; the proof by Claude Fable 5.1 (Anthropic) the same day, from the survey of Strong Atomicity results that Cian Dorr requested (session transcript of 25 October 2026).</li>

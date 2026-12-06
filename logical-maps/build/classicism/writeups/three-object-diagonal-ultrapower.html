@@ -1,0 +1,350 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Three-object chain into a diagonal ultrapower</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Three-object chain into a diagonal ultrapower</h1></header><p>Boolean Completeness at every relational type can hold where Arithmetic Necessitism fails. The failure is at the individual-type numbers. They are weakly inextensible at the evaluation point, as follows from local Boolean Completeness. At its immediate successor an admitted tester separates the current numbers from one new number farther along the chain. This prevents the numbers from being fully rigid at the evaluation point. OpenAI Codex (GPT-6), prompted by Daniel Kodsi, supplied this model and its verification on 26 November 2026.</p>
+<h2 id="three-levels-of-domains">Three levels of domains</h2>
+<p>Take the thin category <span class="math inline">r\to s\to t</span>, with the composite and the identities. Work in external ZFC. Let <span class="math inline">H</span> be the full one-world extensional hierarchy over individuals <span class="math inline">\mathbb N</span>. At type <span class="math inline">\rho=\bar\sigma t</span> its carrier is the powerset of the tuples of its argument types. In particular <span class="math inline">H_t</span> as a proposition sort has two elements. At the extensionalist sink, also denoted by <span class="math inline">t</span>, take the many-sorted ultrapower <span class="math inline">{}^*H</span> of this structure over a nonprincipal ultrafilter on the positive integers. Include typed incidence, application and the logical operations. Its diagonal copy <span class="math inline">\delta H</span> is an elementary substructure. Internal relations are realized as actual sets of ultrapower tuples by their incidence predicates; extensionality for each type transfers. A lambda term at the sink denotes the class of the factor denotations, by induction on the term and Łoś’s theorem. In particular, the value of any term with diagonal parameters is the corresponding diagonal entity, including at types with new, nondiagonal arguments.</p>
+<p>At <span class="math inline">r</span> and <span class="math inline">s</span> use <span class="math inline">\mathbb N</span> as the individual carrier. The first arrow acts by the identity and the second by <span class="math inline">\delta</span>. Construct relational types in order of type complexity. For <span class="math inline">\rho=\bar\sigma t</span> let <span class="math inline">T_w=\prod_i D_{\sigma_i}(w)</span>. For zero arguments the product has one member. Use the carriers</p>
+<p><span class="math display">D_\rho(s)=\mathcal P(T_s)\times{}^*H_\rho,\qquad
+D_\rho(r)=\mathcal P(T_r)\times\mathcal P(T_s)\times\delta H_\rho .</span></p>
+<p>The entries are the successive extensions of a relation. An extension at <span class="math inline">s</span> is read on all <span class="math inline">s</span>-arguments, and a sink entity on all sink arguments. For example, the final extension of a diagonal entity <span class="math inline">\delta B</span> is its entire ultrapower interpretation. Transport drops the earlier entries of these pairs and triples. It is associative and the displayed domains contain the resulting values. Interpret individual constants by <span class="math inline">0</span> and its images, and relational constants by top.</p>
+<p>These domains are closed under all typed terms with parameters. A lambda term at either non-sink object has the unrestricted actual extension consisting of the tuples satisfying its body there. The same applies to its extension at <span class="math inline">s</span> when evaluated with the transported root parameters. At the sink evaluate the term on the transported free parameters and range the bound arguments over their full sink domains. Its value belongs to <span class="math inline">{}^*H</span> by term closure there. If the free parameters came from <span class="math inline">r</span>, their sink values are diagonal, so this whole sink value is diagonal. Thus a root term has a triple of the required kind, and a middle term has an allowed pair. Application uses the same extension evaluation on transported arguments. This verifies the action-model closure criterion for C. The ultrafilter and the many-sorted ultrapower are part of the ZFC construction. For the verdicts below one may equivalently fix this elementary ultrapower and its diagonal embedding at the outset.</p>
+<h2 id="completeness-and-the-numbers">Completeness and the numbers</h2>
+<p>At each relational type order at <span class="math inline">r</span> is componentwise inclusion, since entailment tests all reachable extensions and all tuples there. On the diagonal sink factor one has <span class="math inline">\delta B\subseteq\delta C</span> iff <span class="math inline">B\subseteq C</span> in <span class="math inline">H</span>, by elementarity. Hence this factor is order-isomorphic to an externally complete powerset. Together with the two earlier powersets this makes <span class="math inline">D_\rho(r)</span> complete. In particular the family selected by any current property has a greatest lower bound. At proposition type the three carriers have eight, four and two elements, respectively, each a finite Boolean algebra. Thus the root also satisfies necessary Boolean Completeness at proposition type. The ninth numeral counted at that type has no instance anywhere, so Potential Infinity at that type fails.</p>
+<p>Both <span class="math inline">r</span> and <span class="math inline">s</span> have an admitted property with identity extension exactly the denotations of the standard individual-type numerals and empty later extensions. It contains zero and is closed under successor at the identity. Thus the impredicative numbers at <span class="math inline">r</span> and <span class="math inline">s</span> are exactly those numerals. For each standard <span class="math inline">k</span>, the <span class="math inline">k</span>th numeral counts exactly the properties with <span class="math inline">k</span> current instances, by induction using the actual identity in the Frege successor. No such numeral counts the universal property of individuals at <span class="math inline">r</span> or <span class="math inline">s</span>, where the individuals are <span class="math inline">\mathbb N</span>. At the sink, the Axiom of Infinity at <span class="math inline">e</span> transfers from <span class="math inline">H</span>. In particular the Peano conditions <span class="math inline">I_e^*</span> hold at all three objects, by the recorded implication from the Axiom of Infinity to Potential Infinity.</p>
+<p>In factor <span class="math inline">j</span> let <span class="math inline">B_j</span> be the property of cardinalities whose extension is the first <span class="math inline">j+1</span> numeral denotations, from zero through <span class="math inline">j</span>. The sequence represents an admitted property <span class="math inline">B</span> at the sink. It contains the diagonal denotation of every standard numeral, by the cofinite test. It omits the number represented by the sequence of <span class="math inline">(j+1)</span>st numerals, which is a number there by transfer. At <span class="math inline">s</span> take a tester with full actual extension and sink value <span class="math inline">B</span>. Every individual-type number at <span class="math inline">s</span> is a standard numeral; it passes this tester necessarily since a closed numeral transports to that same numeral. But <span class="math inline">\mathbb N_e</span> does not entail the tester, as the missing sink number shows. This is exactly failure of weak inextensibility at <span class="math inline">s</span>. Consequently <span class="math inline">\mathbb N_e</span> fails rigidity at <span class="math inline">r</span> despite <span class="math inline">\Box I_e^*</span> there. This refutes Arithmetic Necessitism.</p>
+<h2 id="further-verdicts">Further verdicts</h2>
+<p><strong>Strong Atomicity.</strong> At each root relational type take a nonzero extension of a given relation. At either unrestricted powerset extension choose a singleton tuple contained in it. At the last extension, a nonempty diagonal relation <span class="math inline">\delta B</span> comes from a nonempty <span class="math inline">B</span> in <span class="math inline">H</span>. Choose a member and take its diagonal singleton, which remains a singleton on all sink tuples by elementarity. Put the singleton in the chosen extension and the empty set elsewhere. This is an atom below the original relation. After any transport, its sole extension either disappears or is still a singleton in the corresponding coordinate algebra. It consequently entails every relation there or its complement. Thus it is a strong atom. At <span class="math inline">s</span> the unrestricted actual extension and the internal extension at the sink give the same argument, using internal singletons of arbitrary sink tuples. These singletons exist at <span class="math inline">t</span> by comprehension. This proves necessary Strong Atomicity at all relational types.</p>
+<p><strong>Barcan.</strong> The three transports on propositions project the eight, four and two element Boolean algebras onto their respective codomains. In particular every possible proposition has an actual preimage at the source of any arrow. This yields BF at <span class="math inline">t</span> throughout the chain. For a failure at a relational type consider the <span class="math inline">et</span>-properties at <span class="math inline">s</span>. Those lifted from <span class="math inline">r</span> have diagonal sink value. The middle property whose sink value is the singleton of the individual represented by <span class="math inline">(j)_j</span> has nondiagonal sink value. Indeed if that sink singleton were <span class="math inline">\delta B</span>, elementarity would force <span class="math inline">B</span> to be a singleton, whose diagonal individual would be standard. Now take a root tester of properties with full extension at the root, middle extension exactly the set of middle properties having diagonal sink value, and top extension at the sink. Every root argument satisfies it necessarily. The exhibited middle argument fails it, disproving BF at type <span class="math inline">et</span>.</p>
+<p><strong>Well-Ordering.</strong> In ZFC choose external well-orders of the type carriers at <span class="math inline">r</span> and <span class="math inline">s</span>. Their graphs with empty later extensions are admitted and each well-orders every nonempty current property. At <span class="math inline">t</span> each type’s well-ordering sentence transfers from <span class="math inline">H</span>, since the full hierarchy there admits the graph of an external well-order. Hence the root satisfies necessary Well-Ordering at every type.</p>
+<h2 id="paper-references">Paper references</h2>
+<ul>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — §3.5, pp. 58–61; Appendix D, Definitions D.1–D.3 and Proposition D.4, pp. 73–74. Action models and closure of the typed domains.</li>
+<li><strong>Background: Continuum Contingency.</strong> Barton, Neil, and Zachary Goodsell. Continuum Contingency. Draft dated 14 October 2026, 47 pages. Stitches a ground model of set theory to the canonical model of a forcing extension to show that Classicism with □Rigid Comprehension, □Relational Choice and an axiom of infinity is consistent with first- and second-order continuum contingency, together with □Atomicity at type t (Theorem 21) or with Recombination (Theorem 22, which refutes Atomicity at type t, Corollary 23); formalizes the coin-toss argument (Theorem 9). Read directly on 19 October 2026; locators refer to this draft. — §5.8, eq. (29). Arithmetic Necessitism.</li>
+</ul>
+</body></html>

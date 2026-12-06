@@ -4,7 +4,7 @@
 
 ## Package
 
-- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property with necessarily distinct instances. One sentence for each type $\sigma$.
+- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
 - **Gallin Extensional Comprehension.** Every relation is coextensive with one that is persistent and has a persistent pointwise negation. This is the source’s comparison with Gallin’s different rigidity convention.
 - **□Atomicity.** Necessarily, every non-bottom entity of each relational type has an atom below it.
 - **□BF.** Necessarily, the Barcan Formula holds at every type. The predicate formulation closes the formula schema using lambda abstraction.
@@ -38,7 +38,7 @@
 
 ## Definition
 
-The full action model on the two-element group $\{1,k\}$ with $k^2=1$: the construction of Classicism p. 59 (record full-idempotent-monoid) with the two-arrow multiplication changed to $k^2=1$. Evaluate at the sole object. The propositions at the evaluation object are the subsets of the two arrows out of it, four in all, and every intension of a full model is present.
+The full action model on the two-element group $\{1,k\}$ with $k^2=1$: the construction of Classicism p. 59 ([[full-idempotent-monoid]]) with the two-arrow multiplication changed to $k^2=1$. Evaluate at the sole object. The propositions at the evaluation object are the subsets of the two arrows out of it, four in all, and every intension of a full model is present. The model is the full [[action-model|action model]] on this category: every intension of every relational type is present at every object.
 
 Individuals, fixed for this record: there is a single individual at every object, and every arrow sends it to the single individual at its target.
 

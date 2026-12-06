@@ -20,6 +20,8 @@
   --open: #e2e5d9;
   --open-ink: #65705f;
   --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
   --node-fill: #f8f7f0;
   --node-stroke: #98a68b;
   --junction: #52634b;
@@ -59,6 +61,8 @@
   --open: #243327;
   --open-ink: #a2b398;
   --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
   --node-fill: #19261c;
   --node-stroke: #627957;
   --junction: #b3c1a7;
@@ -335,9 +339,9 @@ Result — Source: Misc., Lean <code>Classicism.Map.atomicity_t_and_intensional_
 <li><strong>Atomicity.</strong> Every non-bottom entity of each relational type has an atom below it.</li>
 </ul>
 <h2 id="proof">Proof</h2>
-<p>Let <span class="math inline">X^{\bar\sigma t}\ne\bot</span>, so that <span class="math inline">\Diamond\exists\bar x\, .\,X\bar x</span> by Intensionality. Atomicity (type t) gives an atom <span class="math inline">w\le\exists\bar x\, .\,X\bar x</span>. Intensional Choice (polyadic form), applied to <span class="math inline">\lambda\bar x\, .\,w\to X\bar x</span>, which is necessarily instantiated, gives a necessarily uniquely instantiated <span class="math inline">G</span> with <span class="math inline">A_w:=\lambda\bar x\, .\,w\land G\bar x\le X</span>. By [[unique-instance-copies]], <span class="math inline">A_w</span> is an atom because <span class="math inline">w</span> is one.</p>
+<p>Let <span class="math inline">X^{\bar\sigma t}\ne\bot</span>, so that <span class="math inline">\Diamond\exists\bar x\, .\,X\bar x</span> by Intensionality. Atomicity (type t) gives an atom <span class="math inline">w\le\exists\bar x\, .\,X\bar x</span>. Intensional Choice (polyadic form), applied to <span class="math inline">\lambda\bar x\, .\,w\to X\bar x</span>, which is necessarily instantiated, gives a necessarily uniquely instantiated <span class="math inline">G</span> with <span class="math inline">A_w:=\lambda\bar x\, .\,w\land G\bar x\le X</span>. By <a class="xref" data-xref="unique-instance-copies" data-default="1" href="../index.html#background/atoms/unique-instance-copies">Lemma (copies of propositions along a uniquely instantiated property)</a>, <span class="math inline">A_w</span> is an atom because <span class="math inline">w</span> is one.</p>
 <h2 id="notes">Notes</h2>
-<p>The Intensional Choice counterpart of [[atomicity-t-and-bf-imply-atomicity]]: there BF supplies an instance <span class="math inline">\bar x</span> of <span class="math inline">X</span> and the atom is <span class="math inline">\lambda\bar y\, .\,w\land\bar y=\bar x</span>; here Intensional Choice supplies an instance that may vary from world to world.</p>
+<p>The Intensional Choice counterpart of <a class="xref" data-xref="atomicity-t-and-bf-imply-atomicity" data-default="1" href="atomicity-t-and-bf-imply-atomicity.html">Atomicity (type t) ∧ BF ⇒ Atomicity</a>: there BF supplies an instance <span class="math inline">\bar x</span> of <span class="math inline">X</span> and the atom is <span class="math inline">\lambda\bar y\, .\,w\land\bar y=\bar x</span>; here Intensional Choice supplies an instance that may vary from world to world.</p>
 <h2 id="sources">Sources</h2>
 <ul>
 <li><strong>Dorr 30 Oct</strong> — Cian Dorr, observation of 30 October 2026 (session transcript).</li>

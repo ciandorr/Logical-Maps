@@ -16,7 +16,7 @@ By contraposition. A routine induction shows that $\operatorname{Suc}_e^{\,k}(\m
 
 ## Notes
 
-The converse fails, by a compactness argument that a nonstandard model would witness. The map does not yet record such a model, so the schema-to-axiom direction stays open rather than refuted.
+The ultraproduct [[hyperfinite-retracts-of-infinite-sites]] witnesses failure of the converse. Its root satisfies every standard finite lower bound while an internal finite cardinality counts the whole domain at this type.
 
 ## Sources
 

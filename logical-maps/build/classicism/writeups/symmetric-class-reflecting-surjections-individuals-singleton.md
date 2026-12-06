@@ -6,10 +6,13 @@
 
 - **Truths are ND-necessary.** Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.
 - **Atomlessness.** Atomlessness in the displayed closed propositional formulation.
+- **□Tame Rigidity.** Necessarily, every weakly rigid relation, including a proposition, is rigid.
+- **□Countable Boolean Completeness.** Necessarily, every countable property of entities of a relational type has a least upper bound in that type, with countability relative to a type $\sigma$ as in Countable Boolean Completeness; one instance for each $\sigma$.
+- **□Truths are ND-necessary.** Necessarily, every truth is ND-necessary. In C this is the identity $\Box_{\ne}=\lambda p\, .\,p$.
 - **BF.** The Barcan Formula at every type. The predicate formulation closes the formula schema using lambda abstraction.
 - **Analytic Necessitism.** If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type $\sigma$.
 - **Second-Order Analytic Necessitism.** If there could be a real number structure, there is a rigid one, necessarily a real number structure, together with represented powers of every arity up to $n$: rigid properties of rigid relations among the structure's numbers and reals that necessarily represent every relation on them. One sentence for each type $\sigma$ and each $n\ge1$.
-- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property with necessarily distinct instances. One sentence for each type $\sigma$.
+- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
 - **□Self-atoms are atoms.** Necessarily, at each relational type, every self-atom is an atom.
 - **□Self-atoms are strong atoms.** Necessarily, at each relational type, every self-atom is a strong atom: it necessarily entails every entity of the type or its negation.
 - **No Pure Contingency.** Each closed sentence of the pure language, if true, is necessary. This is a sentence schema, not a quantifier over propositions.
@@ -27,7 +30,9 @@
 
 ## Definition
 
-A symmetric ideally-full intensional action model over one object, the set of natural numbers, equipped with an equivalence relation $E$ that has infinitely many classes, each infinite. Its arrows are the surjections $h$ of that set that reflect $E$ ($hx\mathrel Ehy$ only if $x\mathrel Ey$), so that an arrow identifies two points only if they are in the same class; these are closed under composition. Its symmetry group is the automorphism group of $E$, the permutations that map classes onto classes. The evaluation point is the identity arrow.
+A symmetric ideally-full model in the sense of Dorr's draft (Definitions 15–18): each object $V$ carries a group $G_V$ of arrows $V\to V$, its [[symmetry-constraint|symmetries]], the arrows act on a base of points (usually the individuals), and the pinning sets at each object are its finite sets of base points. The relational domains hold exactly the symmetric intensions [[pinning|pinned down]] by a finite set.
+
+A symmetric ideally-full intensional action model over one object, the set of natural numbers, equipped with an equivalence relation $E$ that has infinitely many classes, each infinite. Its arrows are the surjections $h$ of that set that reflect $E$ ($hx\mathrel Ehy$ only if $x\mathrel Ey$), so that an arrow identifies two points only if they are in the same class; these are closed under composition. Its symmetry group is the automorphism group of $E$, the permutations that map classes onto classes. The evaluation point is the identity arrow. It varies [[symmetric-infinite-classes]], whose arrows are all the surjections.
 
 Individuals, fixed for this record: there is a single individual at every object. The arrows still act on the base as the construction says, and the base still supplies the pinning sets and the symmetry groups.
 
@@ -48,6 +53,12 @@ For finite $N$, let $\delta_N$ be the set of arrows that are injective on $N$ an
 Let $p$ be possible, pinned down by $N$, containing $h$. Choose $m\ne m^{\prime}$ in a class disjoint from $N$, and let $q$ be the arrows in $p$ that send $m$ and $m^{\prime}$ into one class: symmetric, pinned down by $N\cup\{m,m^{\prime}\}$, and $q\le p$. Arrows agreeing with $h$ on $N$ may send $m$ and $m^{\prime}$ into one class not met by $h(N)$, or into two such classes, and both are in $p$; so $q$ is possible and $q\ne p$.
 
 *Address: `symmetric-class-reflecting-surjections-individuals-singleton#atomlessness`. By Claude Opus 5.5 (Anthropic), at Cian Dorr's direction, 2026-10-16.*
+
+### Holds □Tame Rigidity, □Countable Boolean Completeness, □Truths are ND-necessary.
+
+A weakly rigid relation has exact direct-image extensions. Choose preimages of the finitely many target points pinning a proposed new member, and move its other involved classes to target classes with distinct fresh source ancestors. A reflecting finite prescription then lifts that member to the actual extension. For countable joins, all members of a numerically indexed family are fixed by the stabilizer of the indexing pin. Each is genuinely pinned by that set: compare two maps agreeing there with one common extension that splits each source class into only finitely many target classes. Their rowwise union is therefore an admitted supremum.
+
+*Write-up: [symmetric-class-reflecting-surjections](symmetric-class-reflecting-surjections.html). Address: `symmetric-class-reflecting-surjections-individuals-singleton#tame-and-countable-joins`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, with two independent Codex reviews, 2026-11-27.*
 
 ### Holds BF.
 
@@ -126,7 +137,7 @@ Each constant of Σ denotes what the closed pure term $\top_\tau$ of its type de
 
 ## Notes
 
-Found on 16 October 2026 to show that the closed pure sentence "each individual is contingently distinct from some other, but no functional relation takes each individual to an individual contingently distinct from it" is consistent with C, a premise of maximalism-incompatible-with-modalized-relational-choice. Unlike symmetric-infinite-classes, whose arrows are all surjections, its arrows never merge classes; that makes every truth ND-necessary there, and it separates the Truth-implies-necessity principles from Transversal. The nearest recorded model, symmetric-all-surjections (Base 1), differs from it on Transversal. Boolean Completeness, Inextensible and Weakly Inextensible Comprehension fail (added later on 16 October), the arguments for them in symmetric-all-surjections needing arrows that cannot split a class. Left unknown: Countable Boolean Completeness, and the rigidity family (Tame Rigidity, Rigid Power, Rigid Rigidity and their weak forms), whose recorded arguments assume all surjections or section arrows, the latter failing here. No Lean verification is claimed.
+Found on 16 October 2026 to show that the closed pure sentence "each individual is contingently distinct from some other, but no functional relation takes each individual to an individual contingently distinct from it" is consistent with C, a premise of maximalism-incompatible-with-modalized-relational-choice. Unlike symmetric-infinite-classes, whose arrows are all surjections, its arrows never merge classes; that makes every truth ND-necessary there, and it separates the Truth-implies-necessity principles from Transversal. The nearest recorded model, symmetric-all-surjections (Base 1), differs from it on Transversal. Boolean Completeness, Inextensible and Weakly Inextensible Comprehension fail (added later on 16 October), the arguments for them in symmetric-all-surjections needing arrows that cannot split a class. A subsequent argument establishes necessary Countable Boolean Completeness and necessary Tame Rigidity at all types. Rigid Power, Rigid Rigidity and their weak forms remain open here. No Lean verification is claimed.
 
 ## Sources
 

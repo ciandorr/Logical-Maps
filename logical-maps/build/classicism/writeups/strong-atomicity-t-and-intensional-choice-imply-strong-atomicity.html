@@ -20,6 +20,8 @@
   --open: #e2e5d9;
   --open-ink: #65705f;
   --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
   --node-fill: #f8f7f0;
   --node-stroke: #98a68b;
   --junction: #52634b;
@@ -59,6 +61,8 @@
   --open: #243327;
   --open-ink: #a2b398;
   --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
   --node-fill: #19261c;
   --node-stroke: #627957;
   --junction: #b3c1a7;
@@ -335,9 +339,9 @@ Result — Source: Misc., Lean <code>Classicism.Map.strong_atomicity_t_and_inten
 <li><strong>Strong Atomicity.</strong> At each relational type, every possible entity (one distinct from bottom) is entailed by a strong atom: a possible entity that necessarily entails every entity of the type or its negation. The right-to-left direction is a theorem of C; the principle records the substantive direction.</li>
 </ul>
 <h2 id="proof">Proof</h2>
-<p>Let <span class="math inline">X^{\bar\sigma t}\ne\bot</span>, so that <span class="math inline">\Diamond\exists\bar x\, .\,X\bar x</span> by Intensionality. Strong Atomicity (type t) gives a strong atom <span class="math inline">w\le\exists\bar x\, .\,X\bar x</span>. Intensional Choice (polyadic form), applied to <span class="math inline">\lambda\bar x\, .\,w\to X\bar x</span>, which is necessarily instantiated, gives a necessarily uniquely instantiated <span class="math inline">G</span> with <span class="math inline">A_w:=\lambda\bar x\, .\,w\land G\bar x\le X</span>. By [[unique-instance-copies]], <span class="math inline">A_w</span> is a strong atom because <span class="math inline">w</span> is one.</p>
+<p>Let <span class="math inline">X^{\bar\sigma t}\ne\bot</span>, so that <span class="math inline">\Diamond\exists\bar x\, .\,X\bar x</span> by Intensionality. Strong Atomicity (type t) gives a strong atom <span class="math inline">w\le\exists\bar x\, .\,X\bar x</span>. Intensional Choice (polyadic form), applied to <span class="math inline">\lambda\bar x\, .\,w\to X\bar x</span>, which is necessarily instantiated, gives a necessarily uniquely instantiated <span class="math inline">G</span> with <span class="math inline">A_w:=\lambda\bar x\, .\,w\land G\bar x\le X</span>. By <a class="xref" data-xref="unique-instance-copies" data-default="1" href="../index.html#background/atoms/unique-instance-copies">Lemma (copies of propositions along a uniquely instantiated property)</a>, <span class="math inline">A_w</span> is a strong atom because <span class="math inline">w</span> is one.</p>
 <h2 id="notes">Notes</h2>
-<p>The Intensional Choice counterpart of the boxed [[necessary-strong-atomicity-t-and-necessary-bf-imply-necessary-strong-atomicity]], whose unboxed form the engine derives. The engine also derives it, from [[atomicity-t-and-intensional-choice-imply-atomicity]], [[atoms-are-strong-atoms-t-and-intensional-choice-imply-atoms-are-strong-atoms-r]] and [[atomicity-r-and-atoms-are-strong-atoms-r-imply-strong-atomicity-r]]; recorded directly at Cian Dorr’s request.</p>
+<p>The Intensional Choice counterpart of the boxed <a class="xref" data-xref="necessary-strong-atomicity-t-and-necessary-bf-imply-necessary-strong-atomicity" data-default="1" href="../index.html#result/necessary-strong-atomicity-t-and-necessary-bf-imply-necessary-strong-atomicity">□Strong Atomicity (type t) ∧ □BF ⇒ □Strong Atomicity</a>, whose unboxed form the engine derives. The engine also derives it, from <a class="xref" data-xref="atomicity-t-and-intensional-choice-imply-atomicity" data-default="1" href="../index.html#result/atomicity-t-and-intensional-choice-imply-atomicity">Atomicity (type t) ∧ Intensional Choice ⇒ Atomicity</a>, <a class="xref" data-xref="atoms-are-strong-atoms-t-and-intensional-choice-imply-atoms-are-strong-atoms-r" data-default="1" href="../index.html#result/atoms-are-strong-atoms-t-and-intensional-choice-imply-atoms-are-strong-atoms-r">Atoms are strong atoms (type t) ∧ Intensional Choice ⇒ Atoms are strong atoms</a> and <a class="xref" data-xref="atomicity-r-and-atoms-are-strong-atoms-r-imply-strong-atomicity-r" data-default="1" href="../index.html#result/atomicity-r-and-atoms-are-strong-atoms-r-imply-strong-atomicity-r">Atomicity ∧ Atoms are strong atoms ⇒ Strong Atomicity</a>; recorded directly at Cian Dorr’s request.</p>
 <h2 id="sources">Sources</h2>
 <ul>
 <li><strong>Dorr 30 Oct</strong> — Cian Dorr, observation of 30 October 2026 (session transcript).</li>

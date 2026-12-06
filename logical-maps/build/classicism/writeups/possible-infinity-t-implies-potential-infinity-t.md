@@ -16,7 +16,11 @@ The Axiom of Infinity at type $t$ implies Potential Infinity there, in C ([[axio
 
 ## Notes
 
-So Potential Infinity (type $t$) is the weakest of the infinity principles at this type that the map records. Whether the converse holds is open; see the notes to [[potential-infinity-t]].
+So Potential Infinity (type $t$) is the weakest of the infinity principles at this type that the map records. The converse fails in [[absorbing-entrance-hyperfinite-group]], even with necessary Boolean Completeness at type $t$.
+
+## Revisions
+
+- **2026-11-26** (OpenAI Codex (GPT-6), prompted by Daniel Kodsi) — The new hyperfinite entrance makes the recorded implication strict.
 
 ## Sources
 

@@ -10,11 +10,12 @@
 - **Axiom of Infinity (type t).** There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
 - **Actuality.** There is a true proposition that entails every true proposition.
 - **Boolean Completeness.** Every property of entities of a relational type has a greatest lower bound in that type.
-- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property with necessarily distinct instances. One sentence for each type $\sigma$.
+- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
 - **Truths are ND-necessary.** Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.
 - **□Potential Infinity (type t).** Necessarily, for every natural number there could be at least that many propositions.
 - **¬ □BF (type t).** Necessarily, if every proposition necessarily has a property, then necessarily every proposition has it.
 - **¬ Atomicity (type t).** Every non-bottom proposition has an atom below it.
+- **¬ Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
 - **¬ □Axiom of Infinity (type e).** Necessarily, there are not finitely many individuals.
 - **¬ □Axiom of Infinity (type t).** Necessarily, there are not finitely many propositions.
 - **¬ Axiom of Infinity (type e).** There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
@@ -28,7 +29,9 @@
 
 ## Definition
 
-A symmetric ideally-full model on two objects. $W_0$ has base $\mathbb N$ with a fixed pair $\{0,1\}$, and $W_1$ has base $\{0\}$. The arrows $W_0\to W_0$ are the permutations preserving $\{0,1\}$ setwise, the surjections $h$ with $h0=h1$ (the collapsers), and the constant maps $k_n$; there is one arrow $!:W_0\to W_1$, an arrow $c_n:W_1\to W_0$ with value $n$ for each $n$, and the identity of $W_1$. These are closed under composition: $c_n\circ!=k_n$, $!\circ c_n=1_{W_1}$, $h\circ c_n=c_{hn}$, and a composite with a collapser or a constant collapses $\{0,1\}$ and is a surjection or a constant. The symmetry group is the permutations preserving $\{0,1\}$ at $W_0$ and trivial at $W_1$. Both objects carry the ideal of finite sets. Evaluation point: $1_{W_0}$.
+A symmetric ideally-full model in the sense of Dorr's draft (Definitions 15–18): each object $V$ carries a group $G_V$ of arrows $V\to V$, its [[symmetry-constraint|symmetries]], the arrows act on a base of points (usually the individuals), and the pinning sets at each object are its finite sets of base points. The relational domains hold exactly the symmetric intensions [[pinning|pinned down]] by a finite set.
+
+A symmetric ideally-full model on two objects. $W_0$ has base $\mathbb N$ with a fixed pair $\{0,1\}$, and $W_1$ has base $\{0\}$. The arrows $W_0\to W_0$ are the permutations preserving $\{0,1\}$ setwise, the surjections $h$ with $h0=h1$ (the collapsers), and the constant maps $k_n$; there is one arrow $!:W_0\to W_1$, an arrow $c_n:W_1\to W_0$ with value $n$ for each $n$, and the identity of $W_1$. These are closed under composition: $c_n\circ!=k_n$, $!\circ c_n=1_{W_1}$, $h\circ c_n=c_{hn}$, and a composite with a collapser or a constant collapses $\{0,1\}$ and is a surjection or a constant. The symmetry group is the permutations preserving $\{0,1\}$ at $W_0$ and trivial at $W_1$. Both objects carry the ideal of finite sets. Evaluation point: $1_{W_0}$. $W_0$ is the one-object model [[symmetric-collapse-pair]], with a point added as in [[symmetric-two-object-all-maps]].
 
 Individuals, fixed for this record: there is a single individual at every object. The arrows still act on the base as the construction says, and the base still supplies the pinning sets and the symmetry groups.
 
@@ -61,6 +64,12 @@ At $W_0$ the symmetry group is a true strong atom: its transport along a symmetr
 As in symmetric-collapse-pair: the proposition $\{h:W_0\to W_0 : h0=h1\}$ has no atom below it. A proposition $q$ below it containing $h$ and pinned down by $S\supseteq\{0,1\}$ contains every arrow agreeing with $h$ on $S$; for $x\notin S$ two collapsers agreeing with $h$ on $S$ send $x$ to $h0$ and outside $h[S]$ respectively, and they are separated by $\{h\in q : hx=h0\}$, symmetric and pinned down by $S\cup\{x\}$.
 
 *Address: `symmetric-collapse-pair-and-point-individuals-singleton#atomicity`. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-29.*
+
+### Fails Mathematical Possibilism.
+
+The symmetry group and the unique exit to the point give two atoms. A finite restriction of any remaining map, including a constant, extends to collapsers differing on a fresh merge. Mathematical Possibilism would require arbitrarily many propositional atoms by representing the finite power algebras.
+
+*Write-up: [finite-scalar-atoms-exclude-mathematical-possibilism](finite-scalar-atoms-exclude-mathematical-possibilism.html). Address: `symmetric-collapse-pair-and-point-individuals-singleton#finite-scalar-atom-obstruction`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Axiom of Infinity (type t).
 

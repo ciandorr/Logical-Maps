@@ -1,0 +1,362 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Atomic paired stages with 5-necessity strictly above two-hat necessity</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Atomic paired stages with 5-necessity strictly above two-hat necessity</h1></header><p>Atomicity at all relational types can hold at every world while a 5-necessary proposition fails to be two-hat necessary at the evaluation world. Every truth at every stage is 5-necessary. The model also satisfies Mathematical Possibilism and both necessary rigid powers. It uses the <a href="fixed-or-collapsed-pairs.html">paired-stage modal tests</a> and the <a href="truncation-words.html">truncation method for atomicity</a>.</p>
+<h2 id="maps-cutoffs-and-pins">Maps, cutoffs and pins</h2>
+<p>At integer stage <span class="math inline">n</span>, coordinate <span class="math inline">i</span> has ordinary pairs <span class="math inline">B_\xi=\{(\xi,0),(\xi,1)\}</span> indexed by <span class="math inline">\xi&lt;\omega_1</span>. It also has one distinguished singleton <span class="math inline">a</span> when <span class="math inline">i\le n</span>. Coordinates are disjoint. These are auxiliary sites; the object-language individual domain is a singleton at every stage.</p>
+<p>For each <span class="math inline">\alpha&lt;\omega_1</span> give each coordinate a partition at resolution <span class="math inline">\alpha</span>. Every site of a pair <span class="math inline">B_\xi</span> for <span class="math inline">\xi&lt;\alpha</span> forms its own cell. The remaining ordinary sites and the distinguished singleton, if present, together form one tail cell. An ordinary coefficient <span class="math inline">g:n\to m</span> preserves coordinate labels, sends each ordinary pair either identically to itself or constantly to one point, and sends each distinguished singleton to any site in the same coordinate subject to the following condition: at each resolution <span class="math inline">\alpha</span>, inputs in a common cell have outputs in a common cell. Call such maps nonexpansive. Both this condition and the fixed-or-collapsed requirement are preserved by composition.</p>
+<p>An arrow <span class="math inline">(g,\gamma,w)</span> has a cutoff <span class="math inline">\gamma\le\omega_1</span> and a word in a countable free alphabet. Cutoff <span class="math inline">\omega_1</span> places no extra restriction. A bounded cutoff <span class="math inline">\gamma&lt;\omega_1</span> requires <span class="math inline">g</span> to be constant on every source cell at resolution <span class="math inline">\gamma</span>, separately in each coordinate. Composition takes the composite coefficient, the minimum of the cutoffs, and the concatenation of words with the later word on the left. Indeed if the first map is constant on the cells at the smaller cutoff then so is the composite. If the second map has the smaller cutoff, nonexpansiveness of the first sends each of those cells into one cell of that resolution; the second is constant on it. The identity has cutoff <span class="math inline">\omega_1</span> and empty word.</p>
+<p>A relational entity at <span class="math inline">n</span> has one extension at each arrow out of <span class="math inline">n</span>. Some countable set <span class="math inline">S</span> of source sites and some <span class="math inline">\beta&lt;\omega_1</span> support the profile in the following sense: the extension is the same for arrows with the same target and word, the same <span class="math inline">\min(\gamma,\beta)</span>, and the same values of <span class="math inline">g</span> on <span class="math inline">S</span>. There is no restriction on admissible extensions beyond this. Transport by precomposition is supported on <span class="math inline">g[S]</span> and the same <span class="math inline">\beta</span>. Arrows agreeing in the displayed data transport each whole supported parameter equally: composing either one with the same continuation preserves agreement on <span class="math inline">S</span>, on the cutoff truncated at <span class="math inline">\beta</span>, and on target and word. A common pin and bound for finitely many parameters therefore support their lambda abstract, by evaluating the matrix on all the tuples at the target. This proves the usual term-closure and quantification clauses of the action semantics of C. Any given actual extension is available, for example by assigning it on every arrow with the current target and the empty extension elsewhere.</p>
+<p>For each stage <span class="math inline">n</span> and <span class="math inline">\alpha</span> define an idempotent endomorphism <span class="math inline">t_\alpha</span> with cutoff <span class="math inline">\alpha</span> and empty word. Its coefficient fixes the sites below <span class="math inline">\alpha</span> in each coordinate. In the tail send everything to the distinguished singleton if present, and otherwise to the first member of <span class="math inline">B_\alpha</span>. This is constant on every <span class="math inline">\alpha</span>-cell. For resolutions at most <span class="math inline">\alpha</span>, sites in the common tail either remain there or move within it. For larger resolutions any common tail lies inside the old <span class="math inline">\alpha</span>-tail and is collapsed. This proves nonexpansiveness. Its image is countable across all coordinates. Given any countable pin <span class="math inline">S</span>, taking <span class="math inline">\alpha</span> greater than the levels of all its ordinary sites makes <span class="math inline">t_\alpha</span> fix <span class="math inline">S</span>, including its distinguished singletons.</p>
+<h2 id="necessary-atomicity-and-countable-completeness">Necessary Atomicity and countable completeness</h2>
+<p>Every bounded-cutoff arrow <span class="math inline">h=(g,\gamma,w)</span> is isolated. A tester can specify the word, target, and the exact cutoff using the bound <span class="math inline">\gamma+1</span>. It can specify the value of <span class="math inline">g</span> on one representative of every <span class="math inline">\gamma</span>-cell in every coordinate: there are only countably many. All maps of cutoff <span class="math inline">\gamma</span> are constant on these cells. Thus any single tuple on just this arrow, with empty other extensions, is an admitted atom.</p>
+<p>If a nonempty relation is instantiated on an unbounded-cutoff arrow <span class="math inline">h</span>, choose <span class="math inline">t_\alpha</span> fixing its pin with <span class="math inline">\alpha</span> also at least its support bound. The bounded-cutoff arrow <span class="math inline">ht_\alpha</span> has the same target, word, pin values and truncated cutoff, so the same tuple belongs to its extension. Hence every nonzero relation contains an atom. This works at each relational type and stage. Current fullness gives the standard numeral denotations as the current numbers of every counting type; an internally countable family is externally countable. The union of countably many supported profiles is supported by the union of their countable site pins and the supremum of their countably many bounds, still below <span class="math inline">\omega_1</span>. This gives Countable Boolean Completeness necessarily.</p>
+<h2 id="the-two-modal-tests">The two modal tests</h2>
+<p>Use the hat criterion from <a href="fixed-or-collapsed-pairs.html">the untruncated model</a>. At <span class="math inline">h</span>, <span class="math inline">\Diamond_{\ne}q</span> means that for every true target <span class="math inline">r</span> there are successive arrows <span class="math inline">v,x</span> with <span class="math inline">q</span> true at <span class="math inline">vh</span> and <span class="math inline">r</span> true at <span class="math inline">xv</span>.</p>
+<p>At stage <span class="math inline">n</span> let <span class="math inline">P</span> say the target <span class="math inline">m</span> satisfies <span class="math inline">m\le n</span>, i.e. coordinate <span class="math inline">n+1</span> still lacks a distinguished singleton. The ordinary inclusion <span class="math inline">u:n\to n+1</span> has empty word and unbounded cutoff. Given any true <span class="math inline">q</span> at <span class="math inline">n</span> and true <span class="math inline">r</span> at <span class="math inline">n+1</span>, choose <span class="math inline">\xi</span> beyond every ordinary site in their two pins. At coordinate <span class="math inline">n+1</span> let <span class="math inline">v:n+1\to n</span> fix all pairs below <span class="math inline">\xi</span> and send its entire tail, including the new singleton, to one member of <span class="math inline">B_\xi</span>. Let <span class="math inline">x:n\to n+1</span> fix all pairs below <span class="math inline">\xi</span> and send the entire tail to the singleton. These tail replacements are nonexpansive by the calculation for <span class="math inline">t_\alpha</span>. Give both arrows unbounded cutoff and empty word; use identities on every other coordinate. Then <span class="math inline">vu</span> fixes the pin of <span class="math inline">q</span> and <span class="math inline">xv</span> fixes the pin of <span class="math inline">r</span>, including the new singleton. Both have the identity’s word, cutoff and target. Thus <span class="math inline">\Diamond_{\ne}q</span> holds at <span class="math inline">u</span> although <span class="math inline">P</span> is false there. No true guard witnesses two-hat necessity of <span class="math inline">P</span>.</p>
+<p>For 5-necessity of <span class="math inline">P</span>, use the target-specific property <span class="math inline">Y</span> with full extensions when <span class="math inline">m\le n</span>, and otherwise containing exactly those propositions admitting a pin omitting the distinguished singleton of coordinate <span class="math inline">n+1</span>. A bound on the cutoff is permitted in such a pin. At <span class="math inline">m&gt;n</span> the test of whether an empty-word endomorphism fixes that singleton has no pin omitting it. Given any proposed pin missing the singleton and any proposed cutoff bound, choose a tail beyond its ordinary sites and collapse that tail, including the singleton, to a member of its first pair while retaining unbounded cutoff. This fails the test and agrees with the identity on the entire proposed pin. Hence <span class="math inline">\forall z\,Yz=P</span> as entities. Given a current <span class="math inline">z</span>, enlarge its site pin by the partners in coordinate <span class="math inline">n+1</span>. Use the true guard of empty-word endomorphisms fixing the enlarged pin. Suppose <span class="math inline">\Diamond_{\ne}q</span>; some return meets this guard. Therefore the outgoing coefficient is injective on the enlarged pin and cannot send one of its pinned ordinary pairs to a singleton. The image of the original site pin still supports the transported <span class="math inline">z</span> with its original cutoff bound. Thus <span class="math inline">Yz</span> is two-hat necessary for each current <span class="math inline">z</span>. It follows that each <span class="math inline">Yz</span> is 5-necessary and the C Barcan theorem for <span class="math inline">\Box_5</span> gives <span class="math inline">\Box_5P</span>.</p>
+<p>Let <span class="math inline">T</span> say that <span class="math inline">m\ge n</span>, so the coordinate-<span class="math inline">n</span> singleton <span class="math inline">a</span> is present. Use the guard consisting of empty-word endomorphisms fixing <span class="math inline">a</span>. At a false target, <span class="math inline">h(a)=b</span> has a mate <span class="math inline">b&#39;</span>. The true target test fixing <span class="math inline">b,b&#39;</span> defeats every return to the guard because such a return must collapse the pair onto <span class="math inline">a</span>. Hence <span class="math inline">\hat{\hat\Box}T</span>. For any true <span class="math inline">q</span> at <span class="math inline">n</span>, the exit <span class="math inline">n\to n-1</span> sending the tail from a fresh pair level to one member of that pair, and the return sending that tail to <span class="math inline">a</span>, have composite fixing the pin of <span class="math inline">q</span>. Use unbounded cutoffs and empty words. Thus <span class="math inline">\Diamond q</span> at the exit and <span class="math inline">T</span> is false, refuting <span class="math inline">\Box_{\ne}T</span>.</p>
+<p>The conjunction <span class="math inline">D=P\land T</span>, saying that the target stage is <span class="math inline">n</span>, is now 5-necessary. For any true <span class="math inline">p</span> with support <span class="math inline">(S,\beta)</span> use the guard of empty-word endomorphisms fixing <span class="math inline">S</span> and all its ordinary partners, with cutoff at least <span class="math inline">\beta</span>. If <span class="math inline">\Diamond_{\ne}q</span> at an endomorphism <span class="math inline">h</span> then a return meets the guard, so <span class="math inline">h</span> has empty word and cutoff at least <span class="math inline">\beta</span>. Each pinned pair must remain injective, and therefore be fixed pointwise. Moving a pinned singleton to an ordinary point would again defeat ND-possibility by testing that point and its mate. Thus <span class="math inline">h</span> agrees with the identity on every site of <span class="math inline">S</span> and on the truncated cutoff, giving <span class="math inline">p</span> at <span class="math inline">h</span>. This proves two-hat necessity of <span class="math inline">D\to p</span>, hence 5-necessity of <span class="math inline">D\to p</span> and of <span class="math inline">p</span>. All these arguments hold at every stage.</p>
+<h2 id="rigid-powers">Rigid powers</h2>
+<p>If <span class="math inline">F</span> is weakly rigid with actual extension <span class="math inline">E</span>, then <span class="math inline">F_h=h[E]</span> for every bounded-cutoff arrow <span class="math inline">h</span>. Persistence gives the forward image inclusion. For the reverse, use a tester full except at the isolated <span class="math inline">h</span>, where its extension is precisely <span class="math inline">h[E]</span>. Each current member necessarily passes this tester, so weak inextensibility gives the required inclusion.</p>
+<p>Choose <span class="math inline">t=t_\alpha</span> fixing a site pin of <span class="math inline">F</span>, with <span class="math inline">\alpha</span> at least its bound. Then <span class="math inline">F_t=E=t[E]</span>. Since <span class="math inline">t^2=t</span>, it fixes every member of <span class="math inline">E</span>. At any arrow <span class="math inline">h</span>, the support condition gives <span class="math inline">F_h=F_{ht}</span> and the latter arrow has bounded cutoff. Thus <span class="math inline">F_h=ht[E]=h[E]</span> at every arrow. Exact image extensions make <span class="math inline">F</span> hereditarily rigid: the actual extension after <span class="math inline">h</span> is <span class="math inline">h[E]</span> and the next extension after <span class="math inline">k</span> is exactly <span class="math inline">k[h[E]]</span>. This gives necessary Tame Rigidity.</p>
+<p>For every <span class="math inline">E&#39;\subseteq E</span> the exact-image table <span class="math inline">h\mapsto h[E&#39;]</span> is admitted. Indeed <span class="math inline">h[E&#39;]=ht[E&#39;]</span>, and <span class="math inline">ht</span> depends only on the target and word, the coefficient on the countable image of <span class="math inline">t</span>, and the cutoff truncated at <span class="math inline">\alpha</span>. It is rigid by the same exact-image calculation. At <span class="math inline">h</span>, a weakly rigid or rigid <span class="math inline">G\le hF</span> is determined by its actual extension <span class="math inline">D&#39;\subseteq h[E]</span>. Take <span class="math inline">E&#39;=E\cap h^{-1}[D&#39;]</span>. The exact-image profile of <span class="math inline">E&#39;</span> entails <span class="math inline">F</span>, and after <span class="math inline">h</span> is coextensive with <span class="math inline">G</span>, hence identical to it since both are weakly rigid. Thus every possible member of either power of <span class="math inline">F</span> is already the image of a current power member, and all the current power members transport to such members by rigidity. Both power properties have exact-image extensions and are rigid. This proves both necessary rigid powers.</p>
+<h2 id="mathematical-possibilism-analysis-and-the-signature">Mathematical Possibilism, analysis and the signature</h2>
+<p>The individual domain is a singleton and all actual extensions are available. At the ordinal type consider the finite set of entities represented by a single extensional table on the current individual order and field at all arrows. Zero, successor and the inexact ordinal limit of a rigid family with actual members in this set are again of this form. For the limit use that such a rigid family, having only finitely many current members, is exactly the finite union of their haecceities by persistence and weak inextensibility. These finite tables form an available induction predicate. Thus the inexact ordinals are finite in number. Any infinite carrier has a countably infinite power-closed subcollection exceeding this benchmark, since it can code all powersets of its finite subsets by full current graphs. Each revised-small CBA is finite and is realized below the union of the requisite finite number of isolated propositional atoms. This proves Mathematical Possibilism.</p>
+<p>For each subset of the integer stage labels and each relational type take the target-specific profile full exactly on arrows whose target belongs to that subset. All stages are reachable; transport preserves the labels and carries the codes bijectively. As in <a href="symmetric-integer-paired-stages.html">the paired-stage analytic construction</a>, arbitrary sets of tuples of these codes have target-specific relations with exact-image extensions, including the entire families of such relations at each finite arity. Take continuum many codes for the standard numbers and reals and their represented powers. The resulting structure and powers are rigid and represent every current relation’s restriction everywhere. At the individual type there is no real structure. This proves Second-Order Analytic Necessitism. Independently, full current subsets and graphs give the usual standard second-order analytical theory wherever a real structure is present. Target-specific well-order extensions give Modal Well-Ordering.</p>
+<p>To refute ordinary Barcan at <span class="math inline">t</span>, choose a cutoff-zero arrow <span class="math inline">h</span> of empty word and use a tester full except at that isolated arrow, where it contains exactly the image of the source proposition domain. Every current proposition necessarily passes. At the target the proposition distinguishing cutoff zero from positive cutoffs is outside the image: compare two continuations with the same constant-per-coordinate map, target and word, but cutoffs zero and one. Their composites with <span class="math inline">h</span> are the same while the target proposition separates them.</p>
+<p>Stage and coordinate translation by one preserves the partitions, cutoffs and pins. With a single propositional name given the value top this proves No Signature Contingency. Alternatively give the name the <a href="integer-stages-paired-individuals-glued-constants.html">last-letter interpretation</a>. For each realizable pure one-variable matrix choose one witness. A distinct letter for each witness lets the name reproduce its entire profile after the corresponding loop with identity coefficient and unbounded cutoff. A countable union of witness site pins and the supremum of their countably many cutoff bounds support the name. Pure homogeneity at all stages gives the converse witnessed direction. This proves Logical Necessity in the second interpretation; use the rooted unfolding for coherent named values.</p>
+<p>Full Boolean Completeness at <span class="math inline">t</span> fails. Take the current property containing the atoms supported singly at <span class="math inline">t_\alpha</span> just for nonzero limit ordinals <span class="math inline">\alpha&lt;\omega_1</span>. These addresses are all distinct by their cutoff. A join must include each selected address, and must exclude each unselected <span class="math inline">t_\gamma</span> because the complement of its singleton atom is an upper bound. Yet every root profile is eventually constant along <span class="math inline">t_\alpha</span>: all sufficiently high <span class="math inline">t_\alpha</span> fix its site pin and exceed its cutoff bound, so agree with the identity on its support. Both the limit ordinals and their complementary successors are cofinal. Thus the join cannot exist.</p>
+<p>To see directly that Atoms are self-atoms fails, take an isolated cutoff-zero endomorphism <span class="math inline">h</span> whose coefficient sends the whole of each coordinate to a single site, using its distinguished singleton whenever present. Its singleton address is an atom. After <span class="math inline">h</span> the atom holds at the identity; it also holds at a distinct <span class="math inline">t_\alpha</span> with unboundedly many choices of <span class="math inline">\alpha</span> fixing every chosen image site, since <span class="math inline">t_\alpha h=h</span>. Those two continuation addresses are distinguishable by their cutoffs, so this transported true proposition is not an atom.</p>
+<p>At every stage all current subsets are available and the standard numeral denotations form an inductive current test at every counting type. Conversely every inductive test contains all standard numeral denotations. At each relational counting type the stage-label codes give infinitely many distinct objects, so all finite sizes occur and the standard numerals are distinct. Transport commutes with those closed terms and hence maps the current number extension bijectively to the target number extension. These are exact images after every arrow; the natural number property is rigid and the numbers necessarily distinct. At the singleton individual type the Peano guard is false. This gives Arithmetic Necessitism and the usual sentence-level Necessity of Arithmetic. In particular the Axiom of Infinity at type <span class="math inline">t</span> holds everywhere.</p>
+<h2 id="paper-references">Paper references</h2>
+<ul>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — Appendices D and E, supported action models and truncations.</li>
+<li><strong>Background: The Bounds of Possibility.</strong> Dorr, Cian, John Hawthorne, and Juhani Yli-Vakkuri (2021). The Bounds of Possibility. Oxford University Press. Appendix D, Narrower Modalities in Higher-Order S4, pp. 400–409; locators follow the OUP corrected proof dated 9 May 2024. Its background logic HS4 (a primitive S4 operator over higher-order logic) is read into C by interpreting the primitive box as <span class="math inline">\lambda p\, .\,p=\top</span>, under which every theorem of HS4 is a theorem of C. — Appendix D, hats and Barcan for 5-necessity.</li>
+</ul>
+</body></html>

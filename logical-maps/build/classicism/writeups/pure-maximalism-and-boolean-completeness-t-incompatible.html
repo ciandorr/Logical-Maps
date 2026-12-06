@@ -1,0 +1,384 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Maximalism excludes a countable join of propositions</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Maximalism excludes a countable join of propositions</h1></header><p>It was already known that pure Maximalism is incompatible with Boolean Completeness at all relational types, and indeed with Countable Boolean Completeness: Countable Boolean Completeness gives the Necessity of Arithmetic (<a class="xref" data-xref="countable-boolean-completeness-implies-necessity-of-arithmetic" data-default="1" href="countable-boolean-completeness-implies-necessity-of-arithmetic.html">Countable Boolean Completeness ⇒ Necessity of Arithmetic</a>), which pure Maximalism refutes (<a class="xref" data-xref="possibility-and-necessity-of-arithmetic-incompatible" data-default="1" href="../index.html#result/possibility-and-necessity-of-arithmetic-incompatible">Maximalism (pure) ∧ Necessity of Arithmetic ⇒ ⊥</a>). What is new here is that the type-<span class="math inline">t</span> case of Boolean Completeness is already enough.</p>
+<p>At every pure Maximalist point, one fixed, purely definable family of propositions indexed by the Frege numbers of individuals has no least upper bound. So pure Maximalism is incompatible with local Boolean Completeness at type <span class="math inline">t</span>, and so is signature Maximalism, which includes the pure possibility instances. The proof has three steps.</p>
+<ol type="1">
+<li>A pure sentence <span class="math inline">G</span> and pure numerical labels <span class="math inline">J(n)</span> such that, under <span class="math inline">G</span>, distinct numbers have incompatible labels and every label is necessarily possible. A partition model shows that <span class="math inline">G</span> is consistent with C.</li>
+<li>At a pure Maximalist point, Boolean Completeness at type <span class="math inline">t</span> gives a least upper bound <span class="math inline">s</span> of the propositions <span class="math inline">G\land J(n)</span>, <span class="math inline">n\in\mathbb N_e</span>, a family countable relative to <span class="math inline">e</span>. This is its only use. Leastness of <span class="math inline">s</span> yields a Barcan inference for numerical quantifiers restricted by <span class="math inline">G</span>.</li>
+<li>With that inference, Goodsell’s induction gives every arithmetic sentence the same truth value at all possible <span class="math inline">G</span>-points. But Maximalism makes a Rosser sentence possibly true and possibly false together with <span class="math inline">G</span>.</li>
+</ol>
+<p>The sections under “Further observations” strengthen the result in several directions; none of them is needed for it.</p>
+<h2 id="a-pure-recurrent-numerical-label">A pure recurrent numerical label</h2>
+<p>Write <span class="math inline">N=\mathbb N_e</span>, <span class="math inline">S=\operatorname{Suc}_e</span> and <span class="math inline">I=I_e^*</span>. Call a property of individuals infinite when no member of <span class="math inline">N</span> counts it. Let <span class="math inline">D(k)</span> say that there are a property <span class="math inline">U</span> counted by <span class="math inline">k</span> and a binary relation <span class="math inline">R</span> on individuals such that the properties <span class="math inline">R(x,-)</span>, for <span class="math inline">Ux</span>, are infinite and pairwise disjoint for distinct <span class="math inline">x</span>. Put</p>
+<p><span class="math display">J(n)=D(Sn)\land\forall k\in N.\,D(k)\to k\le Sn,\qquad
+ G=\Box\bigl(\mathrm{C5}\land I\land\forall n\in N.\,\Diamond J(n)\bigr).</span></p>
+<p>Here <span class="math inline">\mathrm{C5}</span> may be taken as the single sentence <span class="math inline">\Box\mathrm{ND}_t</span>, which gives the map’s C5 consequences. Given <span class="math inline">I</span>, <span class="math inline">J(n)</span> and <span class="math inline">J(m)</span> together give <span class="math inline">Sn=Sm</span> by the two maximality clauses, hence <span class="math inline">n=m</span>. By 4, <span class="math inline">G</span> implies <span class="math inline">\Box G</span>, so every point accessible from a <span class="math inline">G</span>-point is a <span class="math inline">G</span>-point. Under <span class="math inline">G</span>, each proposition <span class="math inline">d_n=G\land J(n)</span> with <span class="math inline">n\in N</span> is possible. Two further C5 consequences are used below: under <span class="math inline">G</span>, every identity between propositions and every negated such identity is necessary, and <span class="math inline">\Diamond\Box A\to\Box A</span>.</p>
+<p><strong><span class="math inline">G</span> is consistent.</strong> Let <span class="math inline">A</span> be a countably infinite set of individuals. The worlds of a single S5 clique are the ordered partitions of <span class="math inline">A</span> into finitely many nonempty infinite blocks. Individuals and relations transport identically between worlds. The permutations of <span class="math inline">A</span> act on the worlds and recursively on the types. At a relational type with joint argument domain <span class="math inline">L</span>, the domain consists of the subsets of <span class="math inline">W\times L</span> fixed by the pointwise stabilizer of some finite subset of <span class="math inline">A</span>. A term evaluated on parameters is invariant under their common stabilizer, including when it quantifies over a whole domain, so abstraction stays within the domains. Distinct relations differ on some tuple at some world. This is the finitely supported S5 semantics of <a href="profinite-s5-boolean-algebras.html">the profinite Boolean model</a>.</p>
+<p>The constant property holding of exactly the standard numerals has empty support, since the numerals are closed pure terms, and it is inductive; so <span class="math inline">N</span> consists of exactly these numerals at every world. Every finite subset of <span class="math inline">A</span> is a constant extension with finite support. Hence, by induction on standard <span class="math inline">m</span> (the Frege successor removes a single instance), the <span class="math inline">m</span>th numeral counts exactly the <span class="math inline">m</span>-element extensions. So the numerals are distinct, <span class="math inline">I</span> holds everywhere, and a property of individuals is infinite exactly when its extension is infinite.</p>
+<p>Let <span class="math inline">w=(B_1,\ldots,B_h)</span>. Every unary extension at <span class="math inline">w</span> is finite or cofinite on each block, because the permutations that fix its finite support and preserve each block act transitively on the rest of the block. So every infinite extension is cofinite on some block, and two disjoint infinite extensions cannot be cofinite on the same block. Conversely, for <span class="math inline">k\le h</span>, choose <span class="math inline">k</span> individuals as tags and match them to <span class="math inline">k</span> different blocks. The set of tags is a property in the model. The extension associating each tag with its block extends to a relation supported by the tags: on the orbit of <span class="math inline">w</span> under permutations fixing the tags, transport the extension equivariantly, and use the empty extension elsewhere. This is well defined because the stabilizer of an ordered partition preserves each block. Hence <span class="math inline">D(\bar k)</span> holds at <span class="math inline">w</span> exactly when <span class="math inline">k\le h</span>, and <span class="math inline">J(\bar n)</span> holds exactly at the worlds with <span class="math inline">n+1</span> blocks. Every such world is accessible from every world, so <span class="math inline">G</span> holds.</p>
+<h2 id="what-a-least-upper-bound-would-imply">What a least upper bound would imply</h2>
+<p>Let <span class="math inline">r</span> be a pure Maximalist point, and suppose <span class="math inline">s</span> is a least upper bound there of the family</p>
+<p><span class="math display">\lambda p^t.\,\exists n\in N.\,p=d_n.</span></p>
+<p>This is a single closed pure family, indexed by the term <span class="math inline">n\mapsto d_n</span>. Boolean Completeness, stated for greatest lower bounds, gives its least upper bound by complementation. Maximalism gives <span class="math inline">\Diamond G</span>, hence <span class="math inline">I</span> at <span class="math inline">r</span> by the C theorem <span class="math inline">\Diamond I\to I</span>. Each <span class="math inline">n\in N</span> remains a number at a <span class="math inline">G</span>-point, where <span class="math inline">d_n</span> is possible; so each <span class="math inline">d_n</span> is nonzero. Distinct numbers at <span class="math inline">r</span> remain distinct at accessible points where <span class="math inline">I</span> holds, so by uniqueness of the labels under <span class="math inline">G</span> the propositions <span class="math inline">d_n</span> for distinct <span class="math inline">n</span> are disjoint. In particular the indexing is injective.</p>
+<p><strong>Step 1: <span class="math inline">s</span> covers the label of every possible number.</strong> Each upper-bound fact <span class="math inline">d_n\le s</span>, for <span class="math inline">n\in N</span> at <span class="math inline">r</span>, is an identity and so necessary. Let</p>
+<p><span class="math display">T=\exists k\in N.\,J(k)\land d_{Sk}\le s.</span></p>
+<p>For each <span class="math inline">n\in N</span>, <span class="math inline">d_n\le T</span>: wherever <span class="math inline">d_n</span> holds, <span class="math inline">J(n)</span> holds, <span class="math inline">n</span> is still a number and <span class="math inline">d_{Sn}\le s</span> still holds. By leastness <span class="math inline">s\le T</span>, and this too is necessary. Now take any accessible <span class="math inline">G</span>-point and argue there by induction on the property <span class="math inline">\lambda n.\,d_n\le s</span>. The base case <span class="math inline">d_0\le s</span> holds there. Suppose <span class="math inline">d_n\le s</span>, and take a point where <span class="math inline">d_n</span> holds. There <span class="math inline">s</span> holds, hence <span class="math inline">T</span>; by uniqueness its witness <span class="math inline">k</span> is <span class="math inline">n</span>, so <span class="math inline">d_{Sn}\le s</span>. Thus <span class="math inline">d_{Sn}\le s</span> is possible at the <span class="math inline">G</span>-point, and by C5 it holds there. So at <span class="math inline">r</span></p>
+<p><span class="math display">\Box\bigl(G\to\forall n\in N.\,d_n\le s\bigr).</span></p>
+<p>This step reaches numbers that are not numbers at <span class="math inline">r</span>: it combines leastness at <span class="math inline">r</span> with Peano induction at the accessible point.</p>
+<p><strong>Step 2: a guarded numerical Barcan inference.</strong> Let <span class="math inline">X(n)</span> be any formula with parameters at <span class="math inline">r</span>, and suppose that at <span class="math inline">r</span>, <span class="math inline">\forall n\in N.\,\Box(G\to X(n))</span>. Let</p>
+<p><span class="math display">T_X=\exists k\in N.\,J(k)\land\Box(G\to X(k)).</span></p>
+<p>By 4, each <span class="math inline">d_n</span> entails <span class="math inline">T_X</span>, so <span class="math inline">s\le T_X</span>. Take any accessible <span class="math inline">G</span>-point and any number <span class="math inline">n</span> there. By Step 1, <span class="math inline">d_n\le s</span>; at a point where <span class="math inline">d_n</span> holds, <span class="math inline">s</span> and hence <span class="math inline">T_X</span> hold, and uniqueness gives <span class="math inline">\Box(G\to X(n))</span>. So <span class="math inline">\Diamond\Box(G\to X(n))</span> at the <span class="math inline">G</span>-point, hence <span class="math inline">\Box(G\to X(n))</span> by C5, hence <span class="math inline">X(n)</span>. We have proved at <span class="math inline">r</span></p>
+<p><span class="math display">(\forall n\in N.\,\Box(G\to X(n)))\quad\Longrightarrow\quad
+ \Box\bigl(G\to\forall n\in N.\,X(n)\bigr).</span></p>
+<p>Lean verifies the countability predicate for this family at its counting type, and the numerical Barcan inference from its join. <a href="../lean/Classicism/Results/Research/RecurrentCells.lean">Guarded Barcan derivation</a></p>
+<h2 id="arithmetic-gives-the-contradiction">Arithmetic gives the contradiction</h2>
+<p>For every arithmetical formula <span class="math inline">A</span> and tuple <span class="math inline">\bar n</span> of numbers at <span class="math inline">r</span>, either <span class="math inline">\Box(G\to A(\bar n))</span> or <span class="math inline">\Box(G\to\neg A(\bar n))</span>. The proof is by induction on <span class="math inline">A</span>. For numerical identity and the graphs of the arithmetic operations, this follows from the persistence of numberhood, distinctness and arithmetic facts under <span class="math inline">G</span>, by <a href="countable-boolean-completeness-implies-necessity-of-arithmetic.html">Goodsell’s arithmetic lemmas</a>. Boolean connectives are immediate. For a universal quantifier: if every number at <span class="math inline">r</span> gives the positive disjunct for the instance, the guarded Barcan inference applies; otherwise some number gives the negative disjunct, and since it remains a number, the universal is false at every <span class="math inline">G</span>-point. This is Goodsell’s induction for the Necessity of Arithmetic with <span class="math inline">G</span> as guard. The Lean theorem <code>one_join_decides_arithmetic</code> composes the join argument with induction on the map’s arithmetic syntax; it covers every closed arithmetic sentence and derives the atomic facts for the addition and multiplication graphs. <a href="../lean/Classicism/Results/Research/GuardedArithmetic.lean">Guarded arithmetic induction</a> · <a href="../lean/Classicism/Results/Research/RecurrentArithmetic.lean">Proof from one join</a></p>
+<p>The arithmetical sentences <span class="math inline">A</span> such that pure C proves <span class="math inline">G\to A</span> form a recursively enumerable extension of Peano arithmetic, which is consistent by the partition model and includes PA since <span class="math inline">G\to I</span>. By Rosser’s theorem, choose a closed arithmetical <span class="math inline">A</span> independent of it. Then <span class="math inline">G\land A</span> and <span class="math inline">G\land\neg A</span> are C-consistent pure sentences, so Maximalism makes both possible at <span class="math inline">r</span>, contradicting the uniform verdict just proved. Given the C-consistency of these two sentences, Lean verifies the inconsistency of the pure Maximalism and local propositional Boolean Completeness schemas; the partition model and the appeal to Rosser’s theorem are the ordinary mathematical inputs. <a href="../lean/Classicism/Results/Research/RecurrentPossibility.lean">Inconsistency from the two consistent possibilities</a></p>
+<p>This is the effective-arithmetic argument of the map’s <a href="../index.html#result/possibility-and-necessity-of-arithmetic-incompatible">Maximalism incompatibility with Necessity of Arithmetic</a>.</p>
+<h2 id="further-observations">Further observations</h2>
+<p>The rest of this page strengthens the result; none of it is used above.</p>
+<h3 id="a-single-sentence-without-a-complete-predecessor">A single sentence without a complete predecessor</h3>
+<p>With <span class="math inline">A</span> the independent sentence from the proof, put <span class="math display">P=\Diamond(G\land A)\land\Diamond(G\land\neg A).</span> <span class="math inline">P</span> is a C-consistent pure sentence, since it holds at every pure Maximalist point. If <span class="math inline">P</span> is possible at a point, both possibilities hold there by 4. They give <span class="math inline">\Diamond G</span>, and the proof above used Maximalism only for <span class="math inline">\Diamond G</span> and these two possibilities. So no point with local propositional Boolean Completeness can see <span class="math inline">P</span>.</p>
+<p><strong>Disjoint incomplete intervals.</strong> At each pure Maximalist point there are arbitrarily many disjoint principal intervals exhibiting the obstruction. Let <span class="math inline">H</span> be <span class="math inline">G</span>, or <span class="math inline">G\land\Diamond q</span> for a closed pure <span class="math inline">q</span> with <span class="math inline">H</span> consistent. <span class="math inline">H</span> persists, since under C5 possibilities are necessary, and every <span class="math inline">J(n)</span> remains necessarily possible under it. The proof with <span class="math inline">H</span> in place of <span class="math inline">G</span> shows that the family <span class="math inline">H\land J(n)</span>, <span class="math inline">n\in N</span>, has no least upper bound in the principal interval below <span class="math inline">H</span>: for any upper bound <span class="math inline">u</span> in the whole algebra, <span class="math inline">u\land H</span> is an upper bound in the interval, so a least upper bound in the interval would be one in the whole algebra.</p>
+<p>By Rosser’s theorem for C under the guard <span class="math inline">H</span>, choose a closed arithmetical <span class="math inline">B</span> with <span class="math inline">H\land B</span> and <span class="math inline">H\land\neg B</span> both consistent. Each persists, by the Necessity of Arithmetic under C5 and <span class="math inline">I</span> (<a class="xref" data-xref="c5-implies-necessity-of-arithmetic" data-default="1" href="c5-implies-necessity-of-arithmetic.html">□ND ⇒ Necessity of Arithmetic</a>), and keeps the recurrence of every <span class="math inline">J(n)</span>. At a pure Maximalist point they are disjoint nonzero propositions whose principal intervals both lack the corresponding countable joins. Repeating the construction at each finite node, in the metatheory, gives a binary tree of such incomplete intervals below <span class="math inline">G</span>.</p>
+<h3 id="every-infinite-subfamily-of-the-standard-cells-lacks-a-supremum">Every infinite subfamily of the standard cells lacks a supremum</h3>
+<p>Let <span class="math inline">\bar k</span> be the <span class="math inline">k</span>th standard numeral at <span class="math inline">r</span>. For every infinite set <span class="math inline">K\subseteq\mathbb N</span> in the metatheory, the set <span class="math inline">\{d_{\bar k}:k\in K\}</span> has no least upper bound among <strong>all</strong> propositions at <span class="math inline">r</span>, ordered by necessary implication, even though <span class="math inline">K</span> need not be the extension of any property at <span class="math inline">r</span>.</p>
+<p>Suppose <span class="math inline">s</span> were its least upper bound. The standard cells are nonzero and pairwise disjoint. So <span class="math inline">d_{\bar k}\le s</span> for <span class="math inline">k\in K</span>, and for standard <span class="math inline">k\notin K</span>, <span class="math inline">\neg d_{\bar k}</span> is an upper bound, so <span class="math inline">d_{\bar k}\le\neg s</span>. These identities are necessary, and each <span class="math inline">d_{\bar k}</span> remains possible at every accessible <span class="math inline">G</span>-point. So at each such point the numerical property <span class="math inline">Q(k):=(d_k\le s)</span> holds, among the standard numbers, of exactly those in <span class="math inline">K</span>.</p>
+<p>Within the <span class="math inline">G</span>-cone every arithmetic formula with <span class="math inline">Q</span> as an extra predicate has a settled truth value on numbers. <span class="math inline">Q(k)</span> is an identity of propositions, so under C5 both it and its negation are necessary, and the usual induction establishing settled truth extends to <span class="math inline">Q</span>, using the Barcan formula for numerical quantifiers. This covers the order and counting predicates below.</p>
+<p>The proposition <span class="math display">T=\exists k\in N.\,J(k)\land\exists l\in N.\,k&lt;l\land Q(l)</span> is an upper bound of the selected cells: for <span class="math inline">k\in K</span> choose a larger <span class="math inline">l\in K</span>; wherever <span class="math inline">d_{\bar k}</span> holds, <span class="math inline">\bar k&lt;\bar l</span> and <span class="math inline">d_{\bar l}\le s</span>. So <span class="math inline">s\le T</span>. At an accessible <span class="math inline">G</span>-point, suppose <span class="math inline">Q(k)</span>. At a point where <span class="math inline">d_k</span> holds, <span class="math inline">s</span> and hence <span class="math inline">T</span> hold; the unique <span class="math inline">J</span>-index there is <span class="math inline">k</span>, so some <span class="math inline">l&gt;k</span> has <span class="math inline">Q(l)</span>. By settledness, this holds back at the <span class="math inline">G</span>-point. So at every accessible <span class="math inline">G</span>-point <span class="math inline">Q</span> is nonempty with no largest member.</p>
+<p>Peano arithmetic with induction for <span class="math inline">Q</span> then gives, for every <span class="math inline">n</span>, exactly one <span class="math inline">n</span>th <span class="math inline">Q</span>-member in increasing order, starting at rank zero. A rank predicate counts <span class="math inline">Q</span> below <span class="math inline">k</span> using coded finite bit sequences; induction with <span class="math inline">Q</span> as parameter supplies the membership code on each such interval; least-number induction gives the first <span class="math inline">Q</span>-member and the least one above any given member, so every rank exists. Write <span class="math inline">L(k,n)</span> for “<span class="math inline">k</span> is the <span class="math inline">n</span>th <span class="math inline">Q</span>-member”; it is settled within the cone. For standard <span class="math inline">k\in K</span>, its rank is the standard number of members of <span class="math inline">K</span> below <span class="math inline">k</span>, since <span class="math inline">Q</span>’s values on the finitely many standard numbers below <span class="math inline">k</span> are fixed.</p>
+<p>Let <span class="math inline">X(n)</span> be any formula with parameters at <span class="math inline">r</span>, and suppose that <span class="math inline">\Box(G\to X(\bar i))</span> holds at <span class="math inline">r</span> for each standard <span class="math inline">i</span>. Then <span class="math display">T_X=\exists k,n\in N.\,J(k)\land L(k,n)\land\Box(G\to X(n))</span> is another upper bound of the selected cells: on <span class="math inline">d_{\bar k}</span> take the standard rank of <span class="math inline">k</span> and the corresponding premise. So <span class="math inline">s\le T_X</span>. At an accessible <span class="math inline">G</span>-point and for any number <span class="math inline">n</span> there, let <span class="math inline">k</span> be the <span class="math inline">Q</span>-member of rank <span class="math inline">n</span>, and take a point where <span class="math inline">d_k</span> holds. There <span class="math inline">s</span> and hence <span class="math inline">T_X</span> hold, and uniqueness of the <span class="math inline">J</span>-index and of the rank give <span class="math inline">\Box(G\to X(n))</span>. By C5, <span class="math inline">X(n)</span> holds back at the <span class="math inline">G</span>-point. This is a guarded <span class="math inline">\omega</span>-rule for every <span class="math inline">X</span>.</p>
+<p>Now induct in the metatheory on arithmetic formulas at standard inputs. The atomic cases take their standard values at every <span class="math inline">G</span>-point. A universal true in standard arithmetic holds by the guarded <span class="math inline">\omega</span>-rule applied to its standard instances; a false one has a standard counterexample. So every accessible <span class="math inline">G</span>-point agrees with standard arithmetic on all sentences. But Maximalism makes both signs of the independent sentence for the consistent effective <span class="math inline">G</span>-theory possible together with <span class="math inline">G</span>, a contradiction.</p>
+<p><strong>Principal intervals.</strong> If a proposition <span class="math inline">p</span> at <span class="math inline">r</span> lies above infinitely many standard cells, its principal interval <span class="math inline">[\bot,p]</span> is not externally countably complete: for any infinite subfamily below <span class="math inline">p</span> and any upper bound <span class="math inline">b</span> in the full algebra, <span class="math inline">b\land p</span> is an upper bound in the interval, so a least upper bound in the interval would be one in the full algebra. Hence an externally countably complete principal interval contains only finitely many standard cells.</p>
+<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. One researcher found the least-upper-bound argument and its application to newly available numbers; a second constructed the pure finite-support partition model. Two researchers independently checked both parts, and three more on the coordinating team reviewed the partition calculation, the passage between accessible Peano points and the arithmetic contradiction. The incompleteness step follows Goodsell’s Theorem 11. Two further researchers independently obtained the argument for arbitrary infinite subfamilies.</p>
+<h2 id="paper-references">Paper references</h2>
+<ul>
+<li><strong>Background: <a href="https://doi.org/10.1007/s10992-024-09760-9">Arithmetic is Necessary</a>.</strong> Goodsell, Zachary (2024). Arithmetic is Necessary. Journal of Philosophical Logic 53(4), pp. 1145–1159. DOI 10.1007/s10992-024-09760-9. Imported from the draft dated 5 June 2024, 28 pages. Derives the necessity of arithmetic in the logic HKC (H plus K plus Countable Boolean Completeness) and shows that Boolean Completeness is inconsistent with the maximalization of any recursively enumerable extension of HK consistent with I, answering the question of Classicism, §2.6. Locators still refer to the draft’s pages and numbering, pending a check against the published version. — Theorem 9, pp. 19–21, and Theorem 11, pp. 24–26.</li>
+</ul>
+</body></html>

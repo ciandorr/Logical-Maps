@@ -17,7 +17,7 @@ Let $w$ witness Vicinity: $w$ is true and $\forall t(t\to\Box(w\to\Diamond t))$.
 
 ## Notes
 
-Vicinity alone is not known to suffice; see the conjecture. With Actuality in place of Vicinity the result holds without BF.
+Vicinity alone suffices by [[vicinity-implies-five-implies-two-hat]]. The proof above exhibits the local propositional Barcan argument for the two-hat operator.
 
 ## Sources
 

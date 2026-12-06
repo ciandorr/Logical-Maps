@@ -20,6 +20,8 @@
   --open: #e2e5d9;
   --open-ink: #65705f;
   --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
   --node-fill: #f8f7f0;
   --node-stroke: #98a68b;
   --junction: #52634b;
@@ -59,6 +61,8 @@
   --open: #243327;
   --open-ink: #a2b398;
   --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
   --node-fill: #19261c;
   --node-stroke: #627957;
   --junction: #b3c1a7;
@@ -337,7 +341,7 @@ Result — Source: Misc., Lean <code>Classicism.Map.barcan_t_and_necessary_actua
 <h2 id="proof">Proof</h2>
 <p>Write <span class="math inline">A(w):=w\land\forall q\, .\,q\to w\le q</span>, so that □Actuality is <span class="math inline">\Box\exists w\, .\,A(w)</span>. Let <span class="math inline">\Diamond p</span>. With □Actuality this gives <span class="math inline">\Diamond(p\land\exists w\, .\,A(w))</span>, that is, <span class="math inline">\Diamond\exists w\, .\,p\land A(w)</span>, and BF at type <span class="math inline">t</span>, in its dual form, gives some <span class="math inline">w</span> with <span class="math inline">\Diamond(p\land A(w))</span>. Put <span class="math inline">s:=p\land A(w)</span>. Then <span class="math inline">\Diamond s</span> and <span class="math inline">s\le p</span>. It remains to show <span class="math inline">\Box(s\to\operatorname{Atom}_t(s))</span>, by an argument in C, which may therefore be necessitated. Suppose <span class="math inline">s</span>. Then <span class="math inline">A(w)</span>, so <span class="math inline">w</span> is true and entails every truth; in particular <span class="math inline">w\le s</span>, while <span class="math inline">s\le w</span> since <span class="math inline">A(w)</span> entails <span class="math inline">w</span>; so <span class="math inline">s=w</span>. And <span class="math inline">w</span> is an atom: if <span class="math inline">z\le w</span>, then either <span class="math inline">z</span> is true, so <span class="math inline">w\le z</span> and <span class="math inline">z=w</span>, or <span class="math inline">\neg z</span> is true, so <span class="math inline">z\le w\le\neg z</span> and <span class="math inline">z=\bot</span>. So <span class="math inline">s</span> is an atom, and <span class="math inline">s</span> is a self-atom below <span class="math inline">p</span>.</p>
 <h2 id="notes">Notes</h2>
-<p>Under BF at every type, [[self-atomicity-t-and-bf-imply-self-atomicity-r]] lifts the conclusion to [[self-atomicity-r]], so BF and □Actuality give Self-Atomicity. The self-atom is the conjunction of <span class="math inline">p</span> with “<span class="math inline">w</span> is a true atom”; conjoining <span class="math inline">p</span> puts it below <span class="math inline">p</span> without appeal to B or ND, since <span class="math inline">w\le p</span> itself is only known to hold possibly.</p>
+<p>Under BF at every type, <a class="xref" data-xref="self-atomicity-t-and-bf-imply-self-atomicity-r" data-default="1" href="../index.html#result/self-atomicity-t-and-bf-imply-self-atomicity-r">Self-Atomicity (type t) ∧ BF ⇒ Self-Atomicity</a> lifts the conclusion to <a class="xref" data-xref="self-atomicity-r" data-default="1" href="../index.html#principle/self-atomicity-r">Self-Atomicity</a>, so BF and □Actuality give Self-Atomicity. The self-atom is the conjunction of <span class="math inline">p</span> with “<span class="math inline">w</span> is a true atom”; conjoining <span class="math inline">p</span> puts it below <span class="math inline">p</span> without appeal to B or ND, since <span class="math inline">w\le p</span> itself is only known to hold possibly.</p>
 <h2 id="sources">Sources</h2>
 <ul>
 <li><strong>Dorr 28 Oct</strong> — Cian Dorr, argument of 28 October 2026 that BF and □Actuality give Self-Atomicity (session transcript).</li>

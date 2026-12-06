@@ -24,15 +24,15 @@ with $m\circ h_n=h_{m+n}$. An entity of relational type at $r$ is a pair $(A,b)$
 - $b$ is a target entity that is *eventually stationary*: $S^{N+1}b=S^Nb$ for some $N$;
 - its transport along $h_n$ is $S^nb$.
 
-The pair is indeed the whole intension. Its row at $1_r$ is $A$, and its row at $h_n$ is the
-identity row of $S^nb$; compatibility with composition is $m\cdot(h_n\cdot F)=h_{m+n}\cdot F$.
+The pair is indeed the whole intension. Its extension at $1_r$ is $A$, and its extension at $h_n$ is the
+actual extension of $S^nb$; compatibility with composition is $m\cdot(h_n\cdot F)=h_{m+n}\cdot F$.
 Equality at $r$ is equality of the pairs. Evaluation point: $1_r$. The constants of Σ denote top
 elements, which are fixed by the successor.
 
 ## A model of C
 
-The target is a full action model. At the entrance, the current extension of every term's
-denotation is admitted, since current extensions are unrestricted. So it is enough that the
+The target is a full action model. At the entrance, the actual extension of every term's
+denotation is admitted, since actual extensions are unrestricted. So it is enough that the
 target part of each term's denotation is eventually stationary. By naturality of the target
 semantics, that target part is the target denotation of the term with its parameters
 transported. Choose $N$ beyond the stages of the term's finitely many parameters. From $N$ on,
@@ -47,11 +47,11 @@ domain; only its free parameters need a common stage.
 At $r$, at every relational type, two kinds of singleton are admitted:
 
 - **one current tuple**, with target part $0$;
-- **one target coordinate** $(n,\bar a)$, with empty current extension and target part
+- **one target coordinate** $(n,\bar a)$, with empty actual extension and target part
   $\delta_{n,\bar a}$. The successor carries this to $\delta_{n-1,\bar a}$, and after $n+1$
   steps to $0$, so it is eventually stationary.
 
-**Every nonzero entity at $r$ contains one of them**, since its current extension or some row
+**Every nonzero entity at $r$ contains one of them**, since its actual extension or some extension
 of its target part is nonempty. Each is an atom, because the order is inclusion of complete
 profiles.
 

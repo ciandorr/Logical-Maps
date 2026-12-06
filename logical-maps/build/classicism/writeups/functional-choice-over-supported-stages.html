@@ -1,0 +1,374 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Functional Choice with accessible failures of choice and rigid power</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Functional Choice with accessible failures of choice and rigid power</h1></header><p>Functional Choice can hold while Relational Choice, Transversal Choice and Transversal all fail at a single accessible point. In the same model another accessible point fails both Rigid Power and Weakly Rigid Power. The construction works in ZFC.</p>
+<h2 id="the-arrows">The arrows</h2>
+<p>Use objects <span class="math inline">r,u,v</span> and countably many copies <span class="math inline">s_n</span> of a site stage <span class="math inline">s</span>. They have no ordinary arrows between copies. Apart from the arrows through <span class="math inline">r</span>, the arrows at each <span class="math inline">s</span> are the bounded partial-injection, finite-tag and free-word monoid on a countable set of sites partitioned into infinitely many infinite classes. Take <span class="math inline">G_s</span> to be the group of equivalence-preserving permutations of these sites. At both <span class="math inline">u</span> and <span class="math inline">v</span> the ordinary loops are the group <span class="math inline">G</span> of permutations of a countably infinite set <span class="math inline">A</span>. The ordinary arrows <span class="math inline">u\to v</span> are <span class="math inline">ig</span> for <span class="math inline">g\in G</span>, with <span class="math inline">gi=ig</span>. There are no other ordinary arrows between these three objects. The designated symmetry groups for the profile conditions are <span class="math inline">G_s</span> at <span class="math inline">s</span>, <span class="math inline">G</span> at <span class="math inline">u</span> and the trivial group at <span class="math inline">v</span>.</p>
+<p>For each <span class="math inline">b</span> among the site stages and <span class="math inline">u,v</span> add <span class="math inline">h_b:r\to b</span> and <span class="math inline">j_b:b\to r</span>, with <span class="math inline">j_bh_b=1_r</span>. Every ordinary arrow <span class="math inline">m:b\to c</span> satisfies <span class="math inline">m h_b=h_c</span> and <span class="math inline">j_c m=j_b</span>. Include the reset arrows <span class="math inline">h_cj_b:b\to c</span> as distinct from the ordinary arrows. Composites passing through <span class="math inline">r</span> are uniquely determined by their endpoints. Individuals form a singleton <span class="math inline">\{*\}</span> at every object. The elements of <span class="math inline">A</span> are auxiliary labels for the group arrows. Relational names may be interpreted by top and individual names by <span class="math inline">*</span>.</p>
+<h2 id="typed-domains">Typed domains</h2>
+<p>At relational type <span class="math inline">\tau=\bar\sigma t</span>, let <span class="math inline">B_b</span> be the tuples of argument entities at <span class="math inline">b</span>. These domains have already been defined at lower types. An <span class="math inline">r</span>-entity consists of an actual extension <span class="math inline">R\subseteq B_r</span> and one extension <span class="math inline">V_b\subseteq B_b</span> for every other object. Require <span class="math inline">V_b</span> invariant under its designated target symmetry group. All these extensions are otherwise independent.</p>
+<p>At <span class="math inline">b\ne r</span> an entity consists of a profile on the ordinary arrows out of <span class="math inline">b</span> and one whole <span class="math inline">r</span>-entity as its return coordinate. The ordinary extensions at <span class="math inline">s</span> use the <a href="bounded-partial-injections.html">finite pins and tag cutoffs</a>. An ordinary <span class="math inline">u</span> profile has one extension at each <span class="math inline">g:u\to u</span> and <span class="math inline">ig:u\to v</span>. For each endpoint the extension depends on <span class="math inline">g</span> restricted to a finite set of inputs. At the <span class="math inline">u</span> endpoint postcomposition by <span class="math inline">a\in G</span> acts equivariantly on the extension. At the <span class="math inline">v</span> endpoint there is no target equivariance restriction. Ordinary <span class="math inline">v</span> profiles are arbitrary tables of extensions over its group. The return coordinate at each object is unrestricted.</p>
+<p>An ordinary arrow transports a profile by right translation on its ordinary extensions and fixes its return coordinate. The arrow <span class="math inline">j_b</span> projects to that coordinate. The <span class="math inline">b</span>-entity <span class="math inline">h_b(R,(V_c)_c)</span> has the original <span class="math inline">r</span>-entity as return coordinate and the extension <span class="math inline">V_c</span> at <strong>every</strong> ordinary arrow ending at <span class="math inline">c</span>. This last rule includes the <span class="math inline">u\to v</span> arrows. Thus <span class="math inline">m h_b=h_c</span> holds on all types; the other composition rules follow from the projection. Profiles with different current or extensions at the entrances are distinguished by an application at the specified arrow. A difference between return coordinates is detected after <span class="math inline">j_b</span>, possibly followed by an <span class="math inline">h_c</span>.</p>
+<p>For an abstract at <span class="math inline">r</span> take its actual extension at <span class="math inline">r</span> and its extension at each <span class="math inline">c</span> on the parameters transported by <span class="math inline">h_c</span>. These transported parameters are fixed by the chosen symmetries. At a designated symmetry, equivariance of evaluation follows by induction: an invertible loop transports the tuple bijectively, and right composition by it permutes the arrows out of the point in the modal clause. For an abstract at <span class="math inline">b\ne r</span>, evaluate the ordinary extensions at their targets on all target arguments and use its value on the returned parameters for the return coordinate. The common pin and cutoff of the parameters suffice at <span class="math inline">s</span>. At <span class="math inline">u</span>, two arrows to the same endpoint agreeing on the parameter pins transport the parameters equally as whole entities: any ordinary postcomposition preserves that agreement, and every reset ignores it. There is no restriction to check at <span class="math inline">v</span>. The same facts handle partial application. These computations give typed term closure and the standard extensional-separation clause for C action models.</p>
+<h2 id="choice-at-the-root-and-its-failure-at-the-site-stage">Choice at the root and its failure at the site stage</h2>
+<p>Given a serial relation at <span class="math inline">r</span>, choose one allowed output <span class="math inline">Y_a</span> for each input <span class="math inline">a</span>. Write the output type as <span class="math inline">\bar\beta t</span>. At <span class="math inline">r</span> use the selecting operation’s extension prescribed on <span class="math inline">(a,\bar z)</span> by <span class="math inline">Y_a(\bar z)</span>. At <span class="math inline">b</span> prescribe its extension on <span class="math inline">(h_ba,\bar z)</span> by the current application of <span class="math inline">h_bY_a</span> to <span class="math inline">\bar z</span>. Set the extension empty on inputs outside the image. Each <span class="math inline">h_b</span> is injective because <span class="math inline">j_bh_b=1_r</span>. The transported inputs and output profiles are fixed by the designated group, so these are admissible extensions even for an arbitrary original choice. Application now recovers the whole <span class="math inline">Y_a</span>, including every extension at the entrance. This proves Functional Choice for all allowed types.</p>
+<p>For a site <span class="math inline">a</span> let <span class="math inline">p_a</span> at <span class="math inline">s</span> have the ordinary extensions testing whether the partial injection is defined on <span class="math inline">a</span>, and bottom return coordinate. They are distinct, and symmetries take <span class="math inline">p_a</span> to <span class="math inline">p_{g a}</span>. A current class of codes has a property pinned by one of its members, with bottom on return. Any current set of tuples invariant under the stabilizer of a finite pin <span class="math inline">P</span> can be realized with bottom on return: use its image under <span class="math inline">\pi</span> at coefficients agreeing with <span class="math inline">\pi\in G_s</span> on <span class="math inline">P</span>, and the empty extension otherwise. The current serial relation requiring a code to choose a different code from the same class, with noncodes related to themselves, has no selector. A permutation fixing the selection pin and an input in a fresh class could move its chosen classmate. The corresponding equivalence relation has no transversal either.</p>
+<p>Suppose a classifier selected one property from every coextension class. For a fresh site class <span class="math inline">C</span> its chosen representative <span class="math inline">Y</span> would be fixed by the subgroup preserving <span class="math inline">C</span> and fixing the classifier’s pin. This remains literal equality of whole profiles because ordinary symmetries fix all return coordinates. Moving a pin of <span class="math inline">Y</span> off itself within the site classes, outside that fixed pin, gives two pins of the same representative. A partial identity on the original pin preserves the extension of <span class="math inline">Y</span>; postcomposing with a swap of <span class="math inline">C</span> and a fresh class leaves the second pin’s data unchanged and changes that extension. This is the <a href="bounded-partial-injections.html">two-pin contradiction</a> at propositional argument type. Hence all three choice principles fail at <span class="math inline">s</span>. The same partial identity preserves any currently true proposition pinned there and falsifies the live-input test of a fresh site. Thus Actuality also fails at <span class="math inline">s</span>.</p>
+<h2 id="an-accessible-failure-of-both-powers">An accessible failure of both powers</h2>
+<p>Fix an auxiliary label <span class="math inline">d\in A</span>. For each <span class="math inline">a\in A</span> define a scalar <span class="math inline">p_a</span> at <span class="math inline">u</span> which is false on ordinary <span class="math inline">u</span> loops, is true at <span class="math inline">ig</span> exactly when <span class="math inline">g(a)=d</span>, and has bottom return coordinate. It is pinned by <span class="math inline">\{a\}</span>. At <span class="math inline">v</span> its image <span class="math inline">ip_a</span> has the analogous extension over the ordinary <span class="math inline">v</span> group. These scalars are pairwise distinct at each point: to test <span class="math inline">a</span>, choose a permutation carrying it to <span class="math inline">d</span>. Right translation gives <span class="math inline">g p_a=p_{g a}</span> and <span class="math inline">g(ip_a)=ip_{g a}</span>.</p>
+<p>At <span class="math inline">u</span> define a property <span class="math inline">F</span> of propositions whose ordinary extensions are the full set of these codes at the corresponding endpoint. After every return or reset take the singleton consisting of the bottom scalar. Its return coordinate is the <span class="math inline">r</span> property with extension <span class="math inline">\{\bot\}</span> at each endpoint. Each extension is the exact direct image of the current set along the arrow. The same is true after any transport. Exact images give persistence; any tester necessarily satisfied by the current members contains their images at each arrow. Thus <span class="math inline">F</span> is rigid.</p>
+<p>At <span class="math inline">v</span> take <span class="math inline">W=\{ip_a:a\in C\}</span> for some infinite coinfinite <span class="math inline">C\subset A</span>. Form the property with extension <span class="math inline">gW</span> at each ordinary loop <span class="math inline">g</span> and with the same singleton return coordinate. Its extensions, including the returns of its transports, are again exact direct images. It is a rigid subrelation of <span class="math inline">iF</span>. Its ordinary extensions are allowed at <span class="math inline">v</span>, whereas no stabilizer of a finite set fixes this whole property: outside any finite set a transposition can exchange a member and a nonmember of <span class="math inline">C</span>.</p>
+<p>For every property <span class="math inline">Y</span> of propositions at <span class="math inline">u</span>, the whole <span class="math inline">v</span>-entity <span class="math inline">iY</span> is fixed by the stabilizer of a finite subset of <span class="math inline">A</span>. Indeed if <span class="math inline">P</span> pins <span class="math inline">Y</span> and <span class="math inline">a</span> fixes <span class="math inline">P</span> pointwise, the ordinary extensions at <span class="math inline">l i a</span> and <span class="math inline">l i</span> coincide for each <span class="math inline">l\in G</span>. The return is unchanged. The same statement holds for <span class="math inline">igY</span> with the conjugate stabilizer. Use a tester with top on ordinary <span class="math inline">u</span> loops and return, and with the constant extension on <span class="math inline">iG</span> consisting of all <span class="math inline">v</span> properties fixed by some such stabilizer. The tester is admitted at <span class="math inline">u</span>, and along each <span class="math inline">u</span>-arrow it holds of the image of every current property. It misses the constructed rigid subrelation at <span class="math inline">i</span>. Consequently the property of being a rigid subrelation of <span class="math inline">F</span> fails weak inextensibility. The same witness is weakly rigid and refutes weak inextensibility for the property of weakly rigid subrelations of <span class="math inline">F</span>.</p>
+<h2 id="the-local-algebra">The local algebra</h2>
+<p>Entailment at <span class="math inline">r</span> is inclusion in each of its four extensions: the return equations account for every further observation. At each type the algebra is the powerset of the disjoint union of the root tuples and the sets of target orbits under their designated groups. All unions and intersections exist, and every nonempty element contains an atom. At propositional type this is <span class="math inline">\mathcal P(\{r,u,v\}\sqcup\{s_n:n\in\omega\})</span>. The scalar with sole nonempty extension at <span class="math inline">r</span> is a true strong atom. After <span class="math inline">h_b</span> it holds only upon returning to <span class="math inline">r</span>, where it tests the same one bit of any other proposition. Hence it still entails or excludes any proposition there. Every <span class="math inline">r</span>-truth is possible again after every arrow by <span class="math inline">j_b</span>; the root-only truth itself is false at <span class="math inline">h_b</span>. It is therefore a truth at <span class="math inline">r</span> which fails ND-necessity. Finally the scalar true only in the <span class="math inline">s</span> extension is a root atom. At <span class="math inline">h_s</span> it is true throughout the ordinary core and splits into the zero-tag part and its complement there, so it is not a self-atom.</p>
+<h2 id="rigid-subrelations-at-the-root">Rigid subrelations at the root</h2>
+<p>For any current tuple set <span class="math inline">E</span> take the profile <span class="math inline">H_E</span> with actual extension <span class="math inline">E</span> and extension <span class="math inline">h_b[E]</span> at every other object. These extensions are pointwise fixed by the designated symmetries, and each is the exact direct image along every further arrow. Thus <span class="math inline">H_E</span> is rigid. Any weakly rigid relation <span class="math inline">F</span> with actual extension <span class="math inline">E</span> must equal <span class="math inline">H_E</span>: test weak inextensibility with <span class="math inline">H_E</span> for one inclusion and use persistence for the other. This proves local Rigid Comprehension and Tame Rigidity.</p>
+<p>Given a weakly rigid subrelation <span class="math inline">Z</span> of <span class="math inline">h_bF</span>, pull its actual extension back to a subset <span class="math inline">D</span> of <span class="math inline">E</span> by the injection <span class="math inline">h_b</span>. The rigid property <span class="math inline">h_bH_D</span> has exactly that extension, so it equals <span class="math inline">Z</span>. Indeed two weakly rigid coextensions entail one another by persistence of each and weak inextensibility of the other. The same construction applies to rigid subrelations. Every such subrelation at any future point is therefore the transport of one at the root, and every transport from the root remains such a subrelation. This gives exact extensions for both power properties throughout the cone, proving both powers at the root. The failure at the finite-pin stage proved above distinguishes the local and necessary forms. <a href="#plenitude-and-subrelations-of-a-rigid-bound">Cutting a rigid relation using Plenitude</a></p>
+<h2 id="mathematical-possibilism-arithmetic-and-analysis">Mathematical Possibilism, arithmetic and analysis</h2>
+<p>At ordinal type there are only finitely many truth tables on the extensional order and field of a singleton. For any one table use that same table on the actual order and field at every endpoint. This defines a whole root entity, and its image anywhere uses the same table on every outgoing arrow. The current property of this finite set is admitted. Zero and successor preserve the uniform-table condition. A rigid family whose current members have uniform tables has at every arrow exactly their images: test by the finite disjunction of their haecceities and use inextensibility and persistence. Its limit is again a single extensional table, since well-orderhood of relations on one individual is computed identically everywhere. Thus all inexact ordinals at <span class="math inline">r</span> belong to this finite palette. The <a href="bounded-partial-injections.html">finite ordinal bound and power-closed test</a> now apply. Every infinite carrier has a countable power-closed subset strictly larger than the finite ordinal benchmark since all actual extensions at <span class="math inline">r</span> are admitted. Each finite Boolean algebra occurs as the interval of a union of finitely many different site atoms in the root scalar algebra, with an admitted comparison graph. This is revised Mathematical Possibilism.</p>
+<p>At each relational type there are continuum many distinct labels <span class="math inline">a</span> at <span class="math inline">r</span>: specify full or empty extension independently at each <span class="math inline">s_n</span>. Their images <span class="math inline">h_ba</span> are pairwise distinct everywhere by the returns. Every arrow carries them to the corresponding labels at its endpoint. For each set of tuples of labels, the relation giving exactly those tuples at <span class="math inline">r</span> and their corresponding tuples at every other stage is admitted. Its extension at each designated group is invariant since that group fixes all transported root labels. All extensions along paths are exact images, including at every return, so the relation is rigid. The same construction works on sets of such canonical relations as the next level of labels. On distinct labels install the ordinary naturals and their powerset, with the ordinary zero, successor and membership. Every actual predicate on these numbers has its trace coded by a real, at each object, and every inductive predicate contains the ordinary zero and all its standard iterates. For each finite arity take all canonical relations corresponding to subsets of tuples of number and real labels. The rigid property of those relations represents every current relation’s restriction to the labels at every stage. This verifies every Second-Order Analytic Necessitism instance through the cone; none of the singleton individual stages admits a real structure at <span class="math inline">e</span>.</p>
+<p>At each counting type the current property of the denotations of the standard Frege numerals can be represented at every object. The denotations are fixed by the symmetries, so their set can be used as a constant ordinary extension at each endpoint, and at the root the actual extension is arbitrary. This property is inductive and rules out extra Frege numbers. At every relational counting type any finite set of the coherent labels is represented, so distinct numeral terms are distinguished by their finite counting behavior. Their sets of denotations therefore have exact direct-image extensions under all arrows, with necessarily distinct members. This proves Arithmetic Necessitism; the individual Peano guard is false everywhere. In particular the propositional domain is infinite and no Frege number counts it, necessarily.</p>
+<h2 id="two-returns-from-one-site">Two returns from one site</h2>
+<p>Give one exceptional site <span class="math inline">s_0</span> two different returns <span class="math inline">j,j&#39;:s_0\to r</span>. Both split its entrance, both absorb postcomposition with its ordinary loops in the sense <span class="math inline">jm=j</span> and <span class="math inline">j&#39;m=j&#39;</span>, and each gives its own arrows <span class="math inline">h_cj,h_cj&#39;</span> to all the other stages. For instance <span class="math inline">(h_dj_c)(h_cj&#39;)=h_dj&#39;</span>. At <span class="math inline">s_0</span> give every relation two independent whole return coordinates. Its image from <span class="math inline">r</span> has the same source entity in both positions. Existing source extensions at all <span class="math inline">h_c</span> and the entire root algebra are unchanged. Term evaluation simply uses the corresponding returned parameters for each coordinate.</p>
+<p>The root-only truth <span class="math inline">q</span> is the unique true scalar atom. It holds at the starting point, and any path on which it is currently true has target <span class="math inline">r</span> and is its identity. Thus <span class="math inline">q</span> is a self-atom. After the exceptional entrance it has empty ordinary extensions and two nonzero return coordinates, both equal to <span class="math inline">q</span>. The two independent profiles retaining just one of these coordinates are disjoint nonzero parts of the transported proposition. Consequently <span class="math inline">q</span> fails to be strong; since it is the unique true atom, Strong Actuality fails too. Other root atoms can have nonempty extensions at the entrances, but they are false at the starting point.</p>
+<p>The choice operation still prescribes the extension on each <span class="math inline">h_c</span>-input using the corresponding transported output. The identical source value in the two return positions gives the required whole identity at the exceptional site. Both rigid powers at the root still use exact images <span class="math inline">H_E</span>, now returning along either arrow. All the labelled real structures, their powers and the finite ordinal tables are also coherent under both returns. At the site stage the ordinary pair obstruction takes both return coordinates bottom. At <span class="math inline">u,v</span> the residue test uses its same singleton reset data. Thus the previous positive and negative results, apart from the scalar strong-atom and Strong Actuality assertions altered above, give the indicated verdicts in this variant.</p>
+<h2 id="plenitude-and-subrelations-of-a-rigid-bound">Plenitude and subrelations of a rigid bound</h2>
+<p>At any point satisfying Plenitude, every represented current subset of a rigid relation <span class="math inline">F</span> is coextensive with a rigid subrelation of <span class="math inline">F</span>. With a weakly rigid bound the same construction gives a weakly rigid subrelation. This restricts countermodel searches for Functional Choice implying Rigid Power.</p>
+<p>Let <span class="math inline">P</span> be the property specifying the subset. The current graph which assigns <span class="math inline">\top</span> to a tuple in <span class="math inline">P</span> and <span class="math inline">\bot</span> to any other tuple is functional. Plenitude gives an operation <span class="math inline">c</span> realizing this graph at the current point. Thus each current tuple has <span class="math inline">c(\bar a)=\top</span> or <span class="math inline">c(\bar a)=\bot</span>, and its chosen identity persists. The polyadic form of Plenitude suffices for arbitrary finite tuples.</p>
+<p>Consider <span class="math inline">F\land c</span>. Each current member persists by the weak persistence of <span class="math inline">F</span> and its positive identity for <span class="math inline">c</span>. If a tester <span class="math inline">W</span> necessarily contains each current member, then <span class="math inline">c(\bar a)\to W(\bar a)</span> is necessary for every current member of <span class="math inline">F</span>. For a member with negative identity for <span class="math inline">c</span> this follows from its necessary falsity. Weak inextensibility of <span class="math inline">F</span> gives <span class="math inline">F\land c\le W</span>. This proves weak rigidity, and the same reasoning applies with <span class="math inline">\neg c</span>.</p>
+<p>Now suppose <span class="math inline">F</span> is rigid. Each current member necessarily satisfies <span class="math inline">c(\bar a)=\top\lor c(\bar a)=\bot</span>, so weak inextensibility of <span class="math inline">F</span> gives this disjunction on every <span class="math inline">F</span>-member at every successor. The preceding persistence and tester proofs can therefore be repeated at every successor. Thus <span class="math inline">F\land c</span> and <span class="math inline">F\land\neg c</span> are both rigid. The first has the requested actual extension.</p>
+<h3 id="an-action-model-consequence">An action-model consequence</h3>
+<p>Suppose at a point <span class="math inline">r</span> that every external set of current tuples is an admitted actual extension. Assume also that every rigid relation <span class="math inline">F</span> has at each arrow <span class="math inline">h:r\to v</span> the extension <span class="math inline">h[F_r]</span>, the precise direct image of its current members. If <span class="math inline">r</span> satisfies Plenitude, then it satisfies Rigid Power.</p>
+<p>Indeed, given a rigid <span class="math inline">Z\le hF</span>, take the preimage of its actual extension among the current members of <span class="math inline">F</span>. The first part of the argument gives this preimage a rigid representative <span class="math inline">Y\le F</span>. Exact images give <span class="math inline">hY</span> and <span class="math inline">Z</span> precisely the same current members, hence <span class="math inline">hY=Z</span> by uniqueness of rigid coextensions. Every eligible subrelation at every future point is therefore an image of an eligible current subrelation. Conversely rigidity and entailment persist. The power predicate thus has exact extensions at every arrow from <span class="math inline">r</span>. Composition gives the same property of each transported power predicate, proving rigidity throughout the cone. If all weakly rigid source bounds have exact extensions at every source arrow, this argument also yields Weakly Rigid Power. Exactness makes each such bound fully rigid; any weakly rigid future <span class="math inline">Z</span> with the same extension as the constructed rigid <span class="math inline">hY</span> is identical to it.</p>
+<p>There is a useful criterion for individual arrows. Suppose distinctness of current tuples is necessary, and let <span class="math inline">j:v\to r</span> satisfy <span class="math inline">jh=1_r</span>. For <span class="math inline">b\in (hF)_v</span> put <span class="math inline">a=jb</span>. Each current tuple <span class="math inline">x</span> necessarily satisfies <span class="math inline">\Diamond(x=a)\to x=a</span>, since even the current inequality would persist. Weak inextensibility gives this test at <span class="math inline">b</span>. At <span class="math inline">v</span>, <span class="math inline">b=ha</span> is possible via <span class="math inline">j</span>, so <span class="math inline">b=ha</span> there. If <span class="math inline">a</span> were outside <span class="math inline">F_r</span>, every member of <span class="math inline">F_r</span> would be necessarily distinct from <span class="math inline">a</span>, contradicting <span class="math inline">ha\in(hF)_v</span>. Weak persistence gives the reverse inclusion. Such an arrow therefore has exact extensions on every weakly rigid source bound. In particular the preceding consequence applies to a current-full Functional Choice point if every outgoing arrow has a categorical left inverse. Functional Choice supplies the required Plenitude and necessary distinctness at the source.</p>
+<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, obtained this restriction on 27 November 2026. Two other GPT-6 research agents independently checked the Plenitude argument and its application to exact images.</p>
+<h2 id="paper-references">Paper references</h2>
+<ul>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — Appendix D, action models.</li>
+</ul>
+</body></html>

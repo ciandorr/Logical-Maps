@@ -20,6 +20,8 @@
   --open: #e2e5d9;
   --open-ink: #65705f;
   --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
   --node-fill: #f8f7f0;
   --node-stroke: #98a68b;
   --junction: #52634b;
@@ -59,6 +61,8 @@
   --open: #243327;
   --open-ink: #a2b398;
   --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
   --node-fill: #19261c;
   --node-stroke: #627957;
   --junction: #b3c1a7;
@@ -336,7 +340,7 @@ Result — Source: Misc., Lean <code>Classicism.Map.strong_atomicity_t_implies_s
 <h2 id="proof">Proof</h2>
 <p>A strong atom is a self-atom. From <span class="math inline">\Box\forall Y\, .\,W\le Y\lor W\le\neg Y</span>, reason under the box: if <span class="math inline">W</span> is true it is not bottom, and an entity that is not bottom and lies below every entity of its type or its negation is an atom, since a strict part <span class="math inline">Z</span> of <span class="math inline">W</span> has <span class="math inline">W\le\neg Z</span> (else <span class="math inline">W\le Z</span> and <span class="math inline">Z=W</span>), so <span class="math inline">Z\le W\le\neg Z</span> is bottom. Hence <span class="math inline">\Box(W\to\operatorname{Atom}(W))</span>, and with <span class="math inline">W\ne\bot</span>, <span class="math inline">\operatorname{SelfAtom}(W)</span>. The strong atom below a possible entity is therefore a self-atom below it.</p>
 <h2 id="notes">Notes</h2>
-<p>Self-Atomicity is a weakening of Strong Atomicity: the fork model [[full-three-object-fork]] and the monoid model [[full-monoid-ac-equals-bc]] satisfy it, with Atomicity and Strong Actuality, and fail them.</p>
+<p>Self-Atomicity is a weakening of Strong Atomicity: the fork model <a class="xref" data-xref="full-three-object-fork" data-default="1" href="full-three-object-fork.html">Full action model: three-object fork with a merged composite</a> and the monoid model <a class="xref" data-xref="full-monoid-ac-equals-bc" data-default="1" href="full-monoid-ac-equals-bc.html">Full action model: the monoid with ac = bc</a> satisfy it, with Atomicity and Strong Actuality, and fail them.</p>
 <h2 id="sources">Sources</h2>
 <ul>
 <li><strong>Dorr 25 Oct</strong> — Cian Dorr, the notion of a self-atom and the bridge principles, 25 October 2026; the proof by Claude Fable 5.1 (Anthropic) the same day, from the survey of Strong Atomicity results that Cian Dorr requested (session transcript of 25 October 2026).</li>

@@ -20,6 +20,8 @@
   --open: #e2e5d9;
   --open-ink: #65705f;
   --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
   --node-fill: #f8f7f0;
   --node-stroke: #98a68b;
   --junction: #52634b;
@@ -59,6 +61,8 @@
   --open: #243327;
   --open-ink: #a2b398;
   --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
   --node-fill: #19261c;
   --node-stroke: #627957;
   --junction: #b3c1a7;
@@ -336,7 +340,7 @@ Result — Source: Philosophical Introduction to HOL (2024), Lean <code>Classici
 <h2 id="proof">Proof</h2>
 <p>A strong atom is an atom: from <span class="math inline">\Box\forall q\, .\,w\le q\lor w\le\neg q</span>, T gives <span class="math inline">\forall q\, .\,w\le q\lor w\le\neg q</span>, and with <span class="math inline">w\ne\bot</span> this is <span class="math inline">\operatorname{Atom}_t(w)</span>. A possible <span class="math inline">p</span> is a non-bottom <span class="math inline">p</span>. So the strong atom below <span class="math inline">p</span> is an atom below it.</p>
 <h2 id="notes">Notes</h2>
-<p>Strong Atomicity (type t) is equivalent to Atomicity (type t) together with [[atoms-are-strong-atoms-t]]; see [[strong-atomicity-t-implies-atoms-are-strong-atoms-t]].</p>
+<p>Strong Atomicity (type t) is equivalent to Atomicity (type t) together with <a class="xref" data-xref="atoms-are-strong-atoms-t" data-default="1" href="../index.html#principle/atoms-are-strong-atoms-t">Atoms are strong atoms (type t)</a>; see <a class="xref" data-xref="strong-atomicity-t-implies-atoms-are-strong-atoms-t" data-default="1" href="../index.html#result/strong-atomicity-t-implies-atoms-are-strong-atoms-t">Strong Atomicity (type t) ⇒ Atoms are strong atoms (type t)</a>.</p>
 <h2 id="revisions">Revisions</h2>
 <ul>
 <li><strong>2026-10-25</strong> (Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 25 October 2026) — (minor) Cross-reference to the Self-Atomicity and bridge-principle records added; the record is unchanged.</li>

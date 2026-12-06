@@ -1,6 +1,6 @@
 # Atomicity ∧ □Rigid Comprehension ⇒ Necessity of Second-Order Analysis
 
-<p class='cert'>Result — Source: Could the truths of mathematics have been different? (draft); produced by Andrew Bacon (Theorem 5.2, proved as Theorem C.2 in Appendix C.2); read into the map's formulation by Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell, 23 October 2026; recorded by Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell, 23 October 2026.</p>
+<p class='cert'>Result — Source: Could the truths of mathematics have been different? (2026); produced by Andrew Bacon (Theorem 5.2, proved as Theorem C.2 in Appendix C.2); read into the map's formulation by Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell, 23 October 2026; recorded by Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell, 23 October 2026.</p>
 
 ## Premises
 

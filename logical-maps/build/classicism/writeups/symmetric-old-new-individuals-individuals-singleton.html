@@ -20,6 +20,8 @@
   --open: #e2e5d9;
   --open-ink: #65705f;
   --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
   --node-fill: #f8f7f0;
   --node-stroke: #98a68b;
   --junction: #52634b;
@@ -59,6 +61,8 @@
   --open: #243327;
   --open-ink: #a2b398;
   --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
   --node-fill: #19261c;
   --node-stroke: #627957;
   --junction: #b3c1a7;
@@ -340,7 +344,7 @@ Model — Source: Misc.; produced by Claude Fable 5.1 (Anthropic), prompted by C
 <li><strong>□Truths are 5-necessary.</strong> Necessarily, every truth is 5-necessary: necessary under every S5 operator. In C this is the identity <span class="math inline">\Box_5=\lambda p\, .\,p</span>.</li>
 <li><strong>Countable Boolean Completeness.</strong> Every countable property of entities of a relational type has a least upper bound in that type, where a property is countable relative to a type <span class="math inline">\sigma</span> when it injects into the finite cardinalities of properties of type <span class="math inline">\sigma</span>; one instance for each <span class="math inline">\sigma</span>.</li>
 <li><strong>□Countable Boolean Completeness.</strong> Necessarily, every countable property of entities of a relational type has a least upper bound in that type, with countability relative to a type <span class="math inline">\sigma</span> as in Countable Boolean Completeness; one instance for each <span class="math inline">\sigma</span>.</li>
-<li><strong>Arithmetic Necessitism.</strong> Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at <span class="math inline">\sigma</span> form a rigid property with necessarily distinct instances. One sentence for each type <span class="math inline">\sigma</span>.</li>
+<li><strong>Arithmetic Necessitism.</strong> Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at <span class="math inline">\sigma</span> form a rigid property. One sentence for each type <span class="math inline">\sigma</span>.</li>
 <li><strong>¬ Strong Atomicity (type t).</strong> Every possible proposition is entailed by a strong atom, one that is possible and necessarily entails every proposition or its negation.</li>
 <li><strong>¬ Infinity Schema (type t).</strong> There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.</li>
 <li><strong>¬ Two-hat necessities are ND-necessary.</strong> Whatever is two-hat necessary is ND-necessary: the distinctness-preserving modality agrees with its hat.</li>
@@ -356,6 +360,7 @@ Model — Source: Misc.; produced by Claude Fable 5.1 (Anthropic), prompted by C
 <li><strong>¬ Maximalism (signature Σ).</strong> The Maximalism schema for the fixed nonlogical signature Σ: every closed identity of its language not provable in C(Σ) is false.</li>
 </ul>
 <h2 id="definition">Definition</h2>
+<p>A symmetric ideally-full model in the sense of Dorr’s draft (Definitions 15–18): each object <span class="math inline">V</span> carries a group <span class="math inline">G_V</span> of arrows <span class="math inline">V\to V</span>, its <a class="xref" data-xref="symmetry-constraint" href="../index.html#background/models/symmetry-constraint">symmetries</a>, the arrows act on a base of points (usually the individuals), and the pinning sets at each object are its finite sets of base points. The relational domains hold exactly the symmetric intensions <a class="xref" data-xref="pinning" href="../index.html#background/models/pinning">pinned down</a> by a finite set.</p>
 <p>A symmetric ideally-full intensional action model over two objects, <span class="math inline">E</span> and <span class="math inline">O</span>, with individuals <span class="math inline">\mathbb N</span> at <span class="math inline">E</span> and <span class="math inline">\mathbb N\sqcup\mathbb N&#39;</span> at <span class="math inline">O</span>, <span class="math inline">\mathbb N&#39;</span> a disjoint copy of <span class="math inline">\mathbb N</span>; members of <span class="math inline">\mathbb N</span> at <span class="math inline">O</span> are old, members of <span class="math inline">\mathbb N&#39;</span> new. The arrows are injections: from <span class="math inline">E</span> to <span class="math inline">E</span> all injections of <span class="math inline">\mathbb N</span>; from <span class="math inline">E</span> to <span class="math inline">O</span> the injections with range among the old individuals; from <span class="math inline">O</span> to <span class="math inline">E</span> all injections into <span class="math inline">\mathbb N</span>; from <span class="math inline">O</span> to <span class="math inline">O</span> the permutations preserving old and new (<span class="math inline">G_O</span>) and the injections with range among the old (<span class="math inline">K</span>). The symmetry groups are all permutations of <span class="math inline">\mathbb N</span> at <span class="math inline">E</span> and <span class="math inline">G_O</span> at <span class="math inline">O</span>, and both objects carry the ideal of finite sets. The evaluation point is the identity arrow on <span class="math inline">E</span>.</p>
 <p>Individuals, fixed for this record: there is a single individual at every object. The arrows still act on the base as the construction says, and the base still supplies the pinning sets and the symmetry groups.</p>
 <p>Interpretation of Σ, fixed for this record: every constant of Σ is relational, and each denotes the top element of its type.</p>

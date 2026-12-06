@@ -20,6 +20,8 @@
   --open: #e2e5d9;
   --open-ink: #65705f;
   --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
   --node-fill: #f8f7f0;
   --node-stroke: #98a68b;
   --junction: #52634b;
@@ -59,6 +61,8 @@
   --open: #243327;
   --open-ink: #a2b398;
   --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
   --node-fill: #19261c;
   --node-stroke: #627957;
   --junction: #b3c1a7;
@@ -343,7 +347,7 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 </ul>
 <p><strong>This is a model of C.</strong> Every logical operation is <span class="math inline">\Gamma</span>-equivariant, since <span class="math inline">\Gamma</span> permutes each domain. So the intension of a <span class="math inline">\lambda</span>-abstract is supported by the union of its parameters’ supports, and the domains are closed under the terms of C. An H-provable equivalence holds at every arrow under every assignment, so the two abstractions are the same intension. Evaluation point: <span class="math inline">1_r</span>. The constants of Σ denote top elements, which every swap fixes.</p>
 <h2 id="intensional-choice-holds-at-r">Intensional Choice holds at <span class="math inline">r</span></h2>
-<p>Let <span class="math inline">F</span>, of type <span class="math inline">\sigma t</span>, be necessarily instantiated at <span class="math inline">r</span>. Then its rows at <span class="math inline">1_r</span> and at <span class="math inline">a</span> are nonempty. Pick <span class="math inline">x</span> in the first and <span class="math inline">y</span> in the second, and let <span class="math inline">G</span> hold of <span class="math inline">x</span> at <span class="math inline">1_r</span> and of <span class="math inline">y</span> at <span class="math inline">a</span>.</p>
+<p>Let <span class="math inline">F</span>, of type <span class="math inline">\sigma t</span>, be necessarily instantiated at <span class="math inline">r</span>. Then its extensions at <span class="math inline">1_r</span> and at <span class="math inline">a</span> are nonempty. Pick <span class="math inline">x</span> in the first and <span class="math inline">y</span> in the second, and let <span class="math inline">G</span> hold of <span class="math inline">x</span> at <span class="math inline">1_r</span> and of <span class="math inline">y</span> at <span class="math inline">a</span>.</p>
 <ul>
 <li><span class="math inline">G</span> is supported by the union of the supports of <span class="math inline">x</span> and <span class="math inline">y</span>, so it is admitted.</li>
 <li><span class="math inline">G\le F</span>.</li>
@@ -351,8 +355,8 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 </ul>
 <p>So <span class="math inline">\Box\exists!z\,.\,Gz</span> holds at <span class="math inline">r</span>, and Intensional Choice holds there at every type, including <span class="math inline">e</span>. This uses two picks, not choice.</p>
 <h2 id="intensional-choice-fails-at-s-at-type-e">Intensional Choice fails at <span class="math inline">s</span>, at type <span class="math inline">e</span></h2>
-<p>Fix a bijection <span class="math inline">\nu:\mathbb N\to\mathbb Z</span>, and let <span class="math inline">F</span>, of type <span class="math inline">et</span> at <span class="math inline">s</span>, hold at the arrow <span class="math inline">\nu(n)</span> of <span class="math inline">A_n^0</span> and <span class="math inline">A_n^1</span>. Each pair is invariant under the swaps, so <span class="math inline">F</span> has empty support and is admitted. Every row is nonempty, so <span class="math inline">\Box\exists x\,.\,Fx</span> holds at <span class="math inline">s</span>.</p>
-<p>Suppose <span class="math inline">G\le F</span> is admitted and necessarily uniquely instantiated, with support <span class="math inline">N</span>. Take <span class="math inline">n\notin N</span>. The row of <span class="math inline">G</span> at <span class="math inline">\nu(n)</span> is a singleton inside the <span class="math inline">n</span>th pair. The swap of exactly the <span class="math inline">n</span>th pair lies in <span class="math inline">\Gamma_N</span>, so it fixes <span class="math inline">G</span>. It also fixes the arrow <span class="math inline">\nu(n)</span>. So it fixes that singleton row, but it exchanges the pair’s two members, which is impossible.</p>
+<p>Fix a bijection <span class="math inline">\nu:\mathbb N\to\mathbb Z</span>, and let <span class="math inline">F</span>, of type <span class="math inline">et</span> at <span class="math inline">s</span>, hold at the arrow <span class="math inline">\nu(n)</span> of <span class="math inline">A_n^0</span> and <span class="math inline">A_n^1</span>. Each pair is invariant under the swaps, so <span class="math inline">F</span> has empty support and is admitted. Every extension is nonempty, so <span class="math inline">\Box\exists x\,.\,Fx</span> holds at <span class="math inline">s</span>.</p>
+<p>Suppose <span class="math inline">G\le F</span> is admitted and necessarily uniquely instantiated, with support <span class="math inline">N</span>. Take <span class="math inline">n\notin N</span>. The extension of <span class="math inline">G</span> at <span class="math inline">\nu(n)</span> is a singleton inside the <span class="math inline">n</span>th pair. The swap of exactly the <span class="math inline">n</span>th pair lies in <span class="math inline">\Gamma_N</span>, so it fixes <span class="math inline">G</span>. It also fixes the arrow <span class="math inline">\nu(n)</span>. So it fixes that singleton extension, but it exchanges the pair’s two members, which is impossible.</p>
 <p>Hence Intensional Choice at <span class="math inline">e</span> fails at <span class="math inline">s</span>. Since <span class="math inline">a</span> leads from <span class="math inline">r</span> to <span class="math inline">s</span>, □Intensional Choice fails at <span class="math inline">r</span>.</p>
 <h2 id="the-other-verdicts">The other verdicts</h2>
 <p><strong>□Boolean Completeness.</strong> At every object and relational type, the order is inclusion of tagged sets. The actual instances of a property with support <span class="math inline">N</span> form a family invariant under <span class="math inline">\Gamma_N</span>, so their union is supported by <span class="math inline">N</span>. It is admitted, and it is their least upper bound.</p>

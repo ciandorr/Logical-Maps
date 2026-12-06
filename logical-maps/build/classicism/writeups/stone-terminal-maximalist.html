@@ -1,0 +1,363 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Maximalism with revised Mathematical Possibilism</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Maximalism with revised Mathematical Possibilism</h1></header><p>For each set-sized free relational signature <span class="math inline">\Sigma</span> there is a C action model satisfying both signature Maximalism and revised Mathematical Possibilism at every admitted carrier type. The same construction transfers pure Maximalism. The version with the signature-definable old component also satisfies signature Possibility+. The construction and proof are due to OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026. Work in ZFC.</p>
+<h2 id="the-old-model-and-the-sinks">The old model and the sinks</h2>
+<p>Start with a set-sized signature-Maximalist model <span class="math inline">K,w</span>. One choice is the <a href="coalesced-definable-root-signature.html">signature-definable coalesced root</a>. Take <span class="math inline">I=D_e(w)</span> as the new root’s individuals. There is an entrance to <span class="math inline">w</span>, identity on individuals, and its composites with every old arrow out of <span class="math inline">w</span>. More generally one may take finitely many independent old entrances with compatible interpretations of the individual names.</p>
+<p>Fix a strong limit cardinal <span class="math inline">\mu</span> larger than the cardinal bound on the ordinal codes calculated below. Take a set of representatives of all nontrivial complete Boolean algebras of size <span class="math inline">&lt;\mu</span>, their Boolean product <span class="math inline">L</span>, and its Stone space <span class="math inline">X</span>. For each ultrafilter <span class="math inline">x\in X</span> add an entrance to an extensionalist sink whose Henkin model is the functionally full one over one individual. It has the same finite discrete domain <span class="math inline">F_\tau</span> at every fixed type <span class="math inline">\tau</span> as every other such sink. The external components have no arrows back to the root. The root initially has only its identity loop.</p>
+<p>At a root relational type <span class="math inline">\tau=\sigma_1\cdots\sigma_n t</span>, choose independently</p>
+<ol type="1">
+<li>any current subset of the product of the root argument domains,</li>
+<li>any whole entity of <span class="math inline">D_\tau(w)</span> as the old value, and</li>
+<li>any locally constant function <span class="math inline">X\to F_\tau</span> as the family of sink values.</li>
+</ol>
+<p>For a second old component use a second independent coordinate. These definitions recurse on the argument types. The prescribed value at each entrance gives all extensions at its composites by old transport. Root individuals go to the sole sink individual. Give each relational signature constant its old value, an arbitrary actual extension and a homogeneous sink interpretation. The signatures at the old entrances must agree with this assignment.</p>
+<p>These domains are closed under terms with parameters. At an old entrance the term is evaluated on the transported assignment in the old model. At a sink the resulting whole denotation is a function of the finite tuple of parameter values in the same fixed finite structure. Their tuple map is locally constant. The calculation includes abstraction and quantification over the target domains, including arguments outside the image of an entrance. Every resulting actual extension is admitted. Thus the ordinary action-model soundness theorem applies with the original theoremhood clause for Logical Equivalence. All old possibilities remain accessible by composition, proving the Maximalism transfer. For Possibility+ the entrance into the signature-definable point preserves the eligible individual tuple and its inequalities with named individuals, so its old prescribed witness still works.</p>
+<h2 id="bounding-the-inexact-ordinals">Bounding the inexact ordinals</h2>
+<p>Let <span class="math inline">\rho=(e\to e\to t)\to(e\to t)\to t</span>, and <span class="math inline">H</span> be the set of actual <span class="math inline">\rho</span>-entities satisfying the impredicative inexact ordinal predicate. Its constructors test well-orderhood, passage to a strict initial segment, and limits of rigid families. Let <span class="math inline">Z</span> consist of exactly those <span class="math inline">\rho</span>-entities whose current application depends only on the extensions of their order and field on <span class="math inline">I</span>, and whose sink section is constant. The root admits <span class="math inline">Z</span> as the actual extension of a test predicate. <a href="https://github.com/andrew-bacon/Logical-Maps/blob/82133f4969047baa6ce02700483c9741c5857699/logical-maps/topics/classicism/verification/finite-power-ch/Classicism/Results/MathematicalContingency/InductiveOrdinals.lean">Ordinal definitions</a></p>
+<p>Zero is in <span class="math inline">Z</span>. Current well-orderhood depends only on the order and field, because all subcollections are available as actual extensions. At each sink the calculation is identical. If <span class="math inline">z\in Z</span>, the current order and field below a candidate cut point are determined extensionally by the original order, field and point. Thus the successor of <span class="math inline">z</span> is in <span class="math inline">Z</span> as well.</p>
+<p>Suppose <span class="math inline">Y</span> is rigid and its current members all lie in <span class="math inline">Z</span>. Let <span class="math inline">S\subseteq F_\rho</span> collect the common sink values of its current members. Define a tester with current and old extensions everywhere top and sink predicate constantly <span class="math inline">S</span>. Every current member of <span class="math inline">Y</span> satisfies this tester necessarily. Inextensibility therefore forces every sink <span class="math inline">Y</span>-member into <span class="math inline">S</span>, even members with no known root preimage. Conversely persistence puts each value in <span class="math inline">S</span> in <span class="math inline">Y</span> at every sink. The sink extension of <span class="math inline">Y</span> is consequently the same set <span class="math inline">S</span> everywhere. The limit tests well-orderhood and the applications of the current <span class="math inline">Y</span>-members. Those applications are extensional in the order and field, and the identical sink calculation now gives a constant value. Thus the limit lies in <span class="math inline">Z</span>. Instantiating the ordinal definition with this test gives <span class="math inline">H\subseteq Z</span>.</p>
+<p>There are at most <span class="math inline">B=2^{|\mathcal P(I^2)\times\mathcal P(I)|}</span> extension-invariant actual extensions, one whole old coordinate from <span class="math inline">D_\rho(w)</span>, and one value in the finite <span class="math inline">F_\rho</span>. This bounds the number of whole root ordinal entities independently of <span class="math inline">X</span>. The old coordinates for several components contribute their finite product. Choose <span class="math inline">\mu</span> greater than this bound and than <span class="math inline">\aleph_0</span> by taking a supremum of a strictly increasing sequence of beth iterates.</p>
+<h2 id="smallness-and-representing-algebras">Smallness and representing algebras</h2>
+<p>If a current carrier has size at least <span class="math inline">\mu</span>, take a subset <span class="math inline">Y</span> of size <span class="math inline">\mu&gt;|H|</span>. For every strictly smaller <span class="math inline">A\subseteq Y</span>, its powerset has size <span class="math inline">2^{|A|}&lt;\mu</span>. Choose a subset of <span class="math inline">Y</span> of that size, biject it with the subsets of <span class="math inline">A</span>, and take the membership incidence as the power-coding graph. Current fullness admits the subset, the code set and the graph. Every subextension has exactly one code, including when several properties share that subextension. This makes <span class="math inline">Y</span> power-closed in the sense of the revised smallness test. Consequently every revised-small CBA has size below <span class="math inline">\mu</span>. Current fullness also means that a CBA in the root satisfies the ordinary complete Boolean algebra laws for all its subsets. <a href="https://github.com/zwlgzwlg/Logical-Maps/blob/4bb9287187ed7cb09567eb3a6302cb896c986ec4/logical-maps/topics/classicism/principles/forcing-possibilism.yaml">Revised definition</a></p>
+<p>The root proposition algebra is <span class="math inline">2\times D_t(w)\times\operatorname{Clop}(X)</span> with componentwise entailment, since the box checks the root, all old composites and every sink. Stone representation identifies the clopen order with <span class="math inline">L</span>. In the product, the element supported at the unit of one algebra factor has precisely that algebra as its principal lower interval. Use root and old coordinates bottom to retain that interval in the root algebra. The trivial algebra is the interval below bottom. In each case the mixed graph of the order isomorphism is an admitted current relation. This gives the required interval for every revised-small CBA in one model.</p>
+<p>Lean proves the joint verdict for a concrete identity-loop catalogue. For each countable signature whose constants have closed types, <code>maximalist_mathematical_possibilism</code> constructs one model satisfying signature and pure Maximalism in their official distinctness forms and revised Mathematical Possibilism at every type. Its catalogue contains every Boolean algebra on every subset of a fixed bounding type. The proof bounds the actual native inexact ordinals and derives a strong-limit cut above them. Full current unary and binary relations let the native represented-power test exclude every carrier of at least that size. The mixed graph then realizes the complete principal entailment interval. The corollary <code>joint_complete_theory</code> gives a consistent complete theory entailing all three schemata in a signature with one proposition constant. <a href="../lean/Classicism/Coalesced/StonePossibilism.lean">Joint theorem and complete theory in Lean</a> · <a href="../lean/Classicism/Coalesced/StoneSmall.lean">Revised smallness in Lean</a> · <a href="../lean/Classicism/Coalesced/StoneOrdinalBound.lean">Inexact ordinal bound in Lean</a> · <a href="../lean/Classicism/Coalesced/StoneCatalogue.lean">Bounded catalogue in Lean</a></p>
+<p>Two other verdicts use this calculation. The regular-open algebra of Cantor space is an atomless complete factor. Its supporting proposition has no atom below it and yet is a self-atom: at each sink where it is true it equals the top of the two-valued algebra. For each of the listed discrete-loop examples an old point fails propositional Boolean Completeness (the signature-definable root or the finite-support permutation point). Its offending family can be placed in the corresponding old principal interval and is admitted as a current predicate. A root supremum would lie in that interval and supply an old supremum. Finally, unrestricted current graphs admit well-orders and the graphs of ordinary transversals and relational choices.</p>
+<h2 id="propositional-infinity-at-the-root-and-finite-ordinary-sinks">Propositional infinity at the root and finite ordinary sinks</h2>
+<p>The root proposition carrier contains the factor <span class="math inline">\mathcal P(\omega)</span>, and the ordinary standard Frege numerals are exactly its current numbers. Indeed their external set is the extension of an admitted current inductive property, and every inductive property contains each standard iterate. Each numeral counts just the extensions of its finite size, so none counts the universal root proposition property. This proves the unboxed Axiom of Infinity at <span class="math inline">t</span> for each choice of root loops and old components. In the Cantor-loop cases an arbitrary actual extension can be assigned constantly on the loop group.</p>
+<p>An ordinary one-world sink has one individual and two propositions. Its second numeral at <span class="math inline">e</span> and third at <span class="math inline">t</span> belong to the corresponding Frege number properties by successor closure. They have no instances, even possibly, since the sink sees only itself. Thus both necessary Potential Infinity principles fail. The pure sentence <span class="math inline">\exists p\,(p\land\Diamond\neg p)</span> holds at the root, witnessed by the proposition true on the root loops and false at the exits. At an ordinary sink it is impossible, so B for pure sentences fails as well. <a href="../index.html#background/arithmetic">Frege arithmetic</a></p>
+<h2 id="varying-the-loops-and-old-components">Varying the loops and old components</h2>
+<p>For a root group or monoid <span class="math inline">M</span> let every external exit absorb precomposition by a loop. The designated root symmetry subgroup is trivial. A root relation now has a table of ordinary extensions indexed by <span class="math inline">M</span>, transported by right translation. On the discrete examples every such table is admitted. To bound ordinals require extension invariance at every loop and constant sink value. This condition is stable under translation. For rigid <span class="math inline">Y</span> with current member set <span class="math inline">U</span>, its extension at <span class="math inline">m</span> is exactly <span class="math inline">mU</span>. Persistence gives one inclusion. For the reverse, use the tester with extension <span class="math inline">mU</span> at <span class="math inline">m</span> and top everywhere else. Inextensibility forces that extension inclusion. For a group one can instead apply persistence along the inverse. The sink tester above has top at all loops. The old induction now applies at each loop and the bound on its extension factor becomes <span class="math inline">B^{|M|}</span>, still fixed before <span class="math inline">\mu</span>.</p>
+<p>For a single loop, the proposition supported at the identity is a true strong atom and witnesses the ND-necessity of every current truth. For the two-element group the identity singleton remains a strong atom, and its nontrivial translate refutes Truths are ND-necessary. To see the latter, take a truth false at the other loop; any true guard can return to truth from that loop along its inverse.</p>
+<p>The paired old components give a Barcan counterexample. At the old pure definable point a property <span class="math inline">F</span> has a possible instance but no current proposition possibly satisfies it. Give a new property old value <span class="math inline">F</span> on that branch and empty extensions elsewhere. The old existential witness remains accessible. Every new root argument has an old value and hence cannot possibly witness the property on that branch. For the pure expansion with one name reinterpreted as top, the pure Possibility+ instances survive verbatim. The closed identity of that free name with top holds there although it is not C-provable in the free signature.</p>
+<p>Other members use <a href="stone-terminal-left-inverses.html">two different left inverses</a>, <a href="stone-terminal-cantor.html">Cantor group loops</a>, or <a href="stone-terminal-permutation.html">an old permutation component</a>. The Lean library verifies the identity-loop action construction, term closure, coordinate order, rigid-family uniformity, and transfer of Maximalism. The loop variants use the ordinary mathematical proof above. The catalogue specialization of the identity-loop model also has the joint Lean theorem. <a href="../lean/Classicism/Coalesced/StoneMaximalist.lean">Maximalism in Lean</a> · <a href="../lean/Classicism/Coalesced/StoneCurrent.lean">Actual extensions and graphs in Lean</a></p>
+<h2 id="paper-references">Paper references</h2>
+<ul>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — Appendix D, action models, and Appendix E, coalesced sums.</li>
+</ul>
+</body></html>

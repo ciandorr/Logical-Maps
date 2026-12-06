@@ -1,0 +1,352 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Atomic return sites with failures of choice and rigid power</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Atomic return sites with failures of choice and rigid power</h1></header><p>Functional Choice and Mathematical Possibilism can hold where every accessible relation algebra is atomic, yet all three choice principles and both rigid powers fail at a single accessible site. The one-return model also satisfies necessary Self-atoms are strong atoms. Replacing one return by two makes the unique true atom at the source fail to be strong. The construction combines <a href="functional-choice-over-supported-stages.html">Functional Choice with returns</a>, <a href="bounded-partial-injections.html">bounded partial injections</a> and <a href="finite-multisets-free-words.html">finite multisets with free words</a>.</p>
+<h2 id="the-model">The model</h2>
+<p>Use a root <span class="math inline">r</span> and countably many sites <span class="math inline">s_j</span>, with singleton individuals everywhere. At each site partition a countable auxiliary set <span class="math inline">A</span> into infinitely many infinite classes, and let <span class="math inline">G</span> be its entire equivalence-preserving permutation group. An ordinary site loop has data <span class="math inline">(f,k,v,w)</span>. Here <span class="math inline">f</span> is a partial injection on <span class="math inline">A</span>, <span class="math inline">k\in\omega\cup\{\infty\}</span> bounds its domain size when finite, <span class="math inline">v</span> is a finite multiset on <span class="math inline">I=\omega_1</span> and <span class="math inline">w</span> is a word on a countably infinite alphabet. Compose the partial maps, take the minimum tag, add multisets and concatenate words with the later word on the left. The group <span class="math inline">G</span> acts by its full-domain maps at infinite tag, zero multiset and empty word.</p>
+<p>Give each <span class="math inline">s_j</span> an entrance <span class="math inline">h_j:r\to s_j</span> and a return <span class="math inline">j_j:s_j\to r</span>, with <span class="math inline">j_jh_j=1_r</span>, <span class="math inline">a h_j=h_j</span>, <span class="math inline">j_j a=j_j</span> for ordinary loops there. Include all reset arrows <span class="math inline">h_i j_j</span> between sites, distinct from ordinary arrows. In the two-return version provide <span class="math inline">s_0</span> with two distinct choices of <span class="math inline">j_0</span>, each obeying the same equations. There are no further arrows. Use a single propositional name interpreted as top.</p>
+<p>At relational type a root entity is a current tuple subset <span class="math inline">R</span> and a <span class="math inline">G</span>-invariant tuple subset <span class="math inline">V_i</span> at each site. These extensions are independent. A site entity consists of an ordinary extension profile and an independent whole root entity for each of its returns. The ordinary profile is left-equivariant under <span class="math inline">G</span>. It admits a finite <span class="math inline">P\subset A</span>, a finite cutoff <span class="math inline">b</span> and a countable <span class="math inline">Q\subset I</span> such that its whole extension depends only on <span class="math inline">f|_P</span>, <span class="math inline">\min(k,b)</span>, <span class="math inline">|v|</span>, <span class="math inline">v|_Q</span> and <span class="math inline">w</span>. The entrance sends the root entity to the constant ordinary table <span class="math inline">V_i</span> with that entire entity in each return position. Ordinary arrows shift the ordinary table and preserve the returns. Returns are coordinate projections.</p>
+<p>Agreement on these controls persists under common postcomposition, so it implies agreement of whole transported parameters. The images of the live members of <span class="math inline">P</span> pin an ordinary transport; the same <span class="math inline">b,Q</span> suffice. In abstraction use the union of the finitely many parameter pins and maximum cutoff. The tuple of transported parameters then determines a whole extension for all new arguments. At an entrance the transported parameters are fixed by <span class="math inline">G</span>, so the computed extension is invariant, even on arguments moved by <span class="math inline">G</span>. At a return use the abstract evaluated on the respective root parameters. This gives the term and composition laws. Every difference of whole entities is visible at an address and tuple.</p>
+<h2 id="atomicity-at-every-point">Atomicity at every point</h2>
+<p>At <span class="math inline">r</span> the algebra is a product of the powerset of the current tuples and the powersets of orbit sets at the sites. Every nonzero element contains an atom. At a site, any occupied return contains the matching return-only copy of a root atom. For an occupied ordinary extension at <span class="math inline">(f,k,v,w)</span> and tuple <span class="math inline">x</span>, take a finite tag <span class="math inline">k&#39;</span> and an injection <span class="math inline">f&#39;</span> with domain of size exactly <span class="math inline">k&#39;</span> such that <span class="math inline">f&#39;|_P=f|_P</span> and <span class="math inline">\min(k&#39;,b)=\min(k,b)</span>. When <span class="math inline">k&lt;b</span> keep <span class="math inline">k</span>; otherwise choose <span class="math inline">k&#39;\ge\max(b,|P\cap\operatorname{dom}f|)</span> and use fresh sites to fill the available places. Keep <span class="math inline">v,w</span> unchanged. The original extension still contains <span class="math inline">x</span>.</p>
+<p>Support a new relation just on the simultaneous <span class="math inline">G</span>-orbit of <span class="math inline">((f&#39;,k&#39;,v,w),x)</span>, with bottom at the returns. Its partial pin is the entire finite domain of <span class="math inline">f&#39;</span>, its cutoff is <span class="math inline">k&#39;+1</span>, and the finite multiset together with its word is isolated by <span class="math inline">|v|,v|_{\operatorname{supp}v},w</span>. At the specified tag the matching domain exhausts the whole coefficient, so these data suffice for the orbit test. Any inhabited subrelation must contain the whole orbit by equivariance. This gives an atom at any arity.</p>
+<p>In contrast, <strong>no relation instantiated at a site’s identity is then an atom</strong>. Its whole extension keeps the given tuple at every sufficiently large finite tag on a partial identity which agrees on its finite pin, at the same zero multiset and empty word. Two such distinct tags give disjoint, separately admissible nonempty parts. There is no true scalar atom at the site.</p>
+<p>With a single return per site, every self-atom at <span class="math inline">r</span> must have all extensions at the sites empty since any nonempty one would instantiate the self-atom at a site. Its actual extension is then a singleton and it has no other coordinate. Its images are that root atom or its single return-only copy. A site self-atom can have no ordinary occurrence for the same reason. Upon return its nonzero whole coordinate must be a root self-atom, so it too is a return-only copy of a current singleton. These all remain atoms or become bottom. This proves the necessary all-type self-atom strength implication. The root-only scalar is a true strong atom. In the two-return case this same unique true root atom is a self-atom but after <span class="math inline">h_0</span> splits into the two independent copies on the returns. Strong Actuality consequently fails at the root in that version.</p>
+<h2 id="a-single-sites-missing-choices-and-powers">A single site’s missing choices and powers</h2>
+<p>For every <span class="math inline">a\in A</span> the scalar <span class="math inline">p_a</span> tests whether <span class="math inline">f(a)</span> is live and has bottom returns. It codes <span class="math inline">a</span> equivariantly. The usual two-support proof of failure of Transversal applies: use the property with actual extension the <span class="math inline">p_z</span> from a single fresh class, force the selected representative to have two pins disjoint off the selector’s pin, and take a partial identity on the first that erases the added points of the second. In this test set tag to infinity, multiset to zero and word to empty. Postcomposing by a class swap gives the contradiction. Independent return coordinates do not affect either comparison. The same classmate and class-selector relations refute Relational Choice and Transversal Choice. <a href="bounded-partial-injections.html">Details of the two-support and class arguments</a></p>
+<p>To refute the powers, choose different single letters <span class="math inline">d,k</span> and for <span class="math inline">i\in I</span> choose pairwise distinct nonzero scalars <span class="math inline">q_i</span> supported on degree-zero words, with bottom on returns. Their ordinary contents are independent of the partial coefficient and tag. There are continuum many subsets of words. Define <span class="math inline">x_i</span> by grafting <span class="math inline">q_i</span> on the degree-zero word suffix <span class="math inline">d</span>: at <span class="math inline">wd</span> use the <span class="math inline">w</span>-bit of <span class="math inline">q_i</span>. The sole positive-degree occurrence of <span class="math inline">x_i</span> is at multiset <span class="math inline">\delta_i</span> and word <span class="math inline">k</span>, at every partial coefficient and tag. All other extensions and all returns are bottom. Each <span class="math inline">x_i</span> needs only the multiset pin <span class="math inline">\{i\}</span>. Translation by <span class="math inline">d</span> gives <span class="math inline">q_i</span>.</p>
+<p>For <span class="math inline">D=\{x_i:i\in I\}</span> take the exact-image relation <span class="math inline">F</span> whose ordinary extension at <span class="math inline">a</span> is <span class="math inline">a[D]</span> and whose return coordinate on every return is the root haecceity of the bottom scalar. Its ordinary extensions have empty pins: degree zero has only one multiset; at degree one <span class="math inline">\delta_j</span> only <span class="math inline">x_j</span> can survive and its residual marker, if present, depends on the word alone; at higher degrees all values are bottom. The return haecceity gives exactly the image at every reset, since all members of <span class="math inline">D</span> return to bottom. Consequently <span class="math inline">F</span> is admitted and rigid.</p>
+<p>Choose <span class="math inline">J\subset I</span> such that both <span class="math inline">J</span> and its complement are uncountable. Put <span class="math inline">U=\{q_i:i\in J\}</span>. Its exact-image relation <span class="math inline">Z</span> is admitted with empty pins and the same haecceity on each return, since every positive degree kills every member of <span class="math inline">U</span>. It is rigid and below <span class="math inline">dF</span>. Suppose <span class="math inline">Y\le F</span> is weakly rigid with actual extension <span class="math inline">E\subseteq D</span>. At every ordinary address its extension is exactly <span class="math inline">a[E]</span>, where <span class="math inline">a</span> specifies just the multiset and word. Weak persistence gives one inclusion. For the other, any surplus <span class="math inline">z</span> lies in <span class="math inline">a[D]</span> and is invariant under the partial-coordinate group. A tester can delete precisely <span class="math inline">z</span> at this multiset and word, at <strong>every</strong> partial coefficient and tag, and be full throughout the reset sector. This is an admissible tester, and necessarily accepts every member of <span class="math inline">E</span>, contradicting weak inextensibility if <span class="math inline">z</span> is present.</p>
+<p>Thus if any ordinary transport of <span class="math inline">Y</span> at the empty multiset and word <span class="math inline">d</span> were <span class="math inline">Z</span>, then <span class="math inline">E=\{x_i:i\in J\}</span>. At the empty word and multiset <span class="math inline">\delta_j</span>, the exact extension would now contain the nonzero residual <span class="math inline">k</span>-marker exactly for <span class="math inline">j\in J</span>. Two fresh labels outside its countable multiset pin contradict the profile condition. Finally the higher tester which deletes <span class="math inline">Z</span> at empty multiset and word <span class="math inline">d</span>, for every partial coefficient and tag, is admissible since <span class="math inline">Z</span> is <span class="math inline">G</span>-invariant. It has full return coordinates. It necessarily accepts each current weakly rigid subrelation of <span class="math inline">F</span> and misses <span class="math inline">Z</span> as a member of the future power. Both canonical powers therefore fail weak inextensibility at a site.</p>
+<p>The site’s exact even finite tags at empty word and zero multiset form a countable family of scalar propositions. Their standard-numeral indexing is invariant, so its graph is represented as an actual extension. If a supremum existed, it would contain all the even tags and avoid every odd finite tag since the complement of each odd tag bounds the family. At the empty partial map all sufficiently large finite tags have the same observation for any given scalar. Thus this countable family has no join. The <a href="dedekind-finite-small-algebras-at-bounded-partial-injections.html">Dedekind-finite clopen algebra</a> additionally witnesses failure of revised Mathematical Possibilism at this site.</p>
+<h2 id="the-source">The source</h2>
+<p>The <a href="functional-choice-over-supported-stages.html">split-return construction</a> gives Functional Choice at <span class="math inline">r</span>: given selected outputs <span class="math inline">y_a</span>, at site <span class="math inline">i</span> prescribe the desired current output extensions on the distinct embedded inputs <span class="math inline">h_i a</span>, from <span class="math inline">h_i y_a</span>, leaving other inputs empty. These inputs and outputs are fixed by <span class="math inline">G</span>, making the prescriptions admissible. The choices give the selected <em>whole</em> outputs because extensions at the entrances and the actual extension at the root specify a root entity. This argument works with two returns too.</p>
+<p>For every current tuple set <span class="math inline">E</span> the core’s relation with extensions at the sites <span class="math inline">h_i[E]</span> is rigid by exact images. Any weakly rigid coextension equals it, by persistence and weak inextensibility. Every future weak subrelation of a root bound lifts by choosing the inverse image of its actual extension inside <span class="math inline">E</span> and using this rigid representative. The resulting transport agrees with the future relation by uniqueness of weakly rigid coextensions. These facts prove local Rigid Comprehension, Tame and both powers. The free extensions at the root give Boolean Completeness and Well-Ordering. Its root-only scalar is lost on every entrance even though every actual truth remains possible by returning, so truths need not be ND-necessary.</p>
+<p>The singleton individual yields the finite bound on the inexact ordinals. All external current graphs exist and finite unions of the scalar site atoms provide all finite Boolean intervals, proving revised Mathematical Possibilism at the root. The countably many extensions at the sites separately encode continuum-many root labels of every relational type; the returns keep their transported copies distinct. Sets of tuples of corresponding labels and their higher power families have exact-image extensions, since they are invariant in every ordinary sector. They supply the necessary full real structures and their families of all restrictions for Second-Order Analytic Necessitism. At each point the denotations of the standard numerals give an admitted current test, as they are fixed by its symmetries; finite subsets of the labels distinguish numerals at each relational type. Thus Arithmetic Necessitism and necessary Infinity at <span class="math inline">t</span> hold too. <a href="functional-choice-over-supported-stages.html">Ordinal, power-family and Frege-number verification</a></p>
+<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. Two other GPT-6 researchers reviewed the product’s atom and rigid-subset arguments. The multiset graft construction extends the finite-multiset power obstruction to the reset sites.</p>
+</body></html>

@@ -20,6 +20,8 @@
   --open: #e2e5d9;
   --open-ink: #65705f;
   --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
   --node-fill: #f8f7f0;
   --node-stroke: #98a68b;
   --junction: #52634b;
@@ -59,6 +61,8 @@
   --open: #243327;
   --open-ink: #a2b398;
   --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
   --node-fill: #19261c;
   --node-stroke: #627957;
   --junction: #b3c1a7;
@@ -339,17 +343,15 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <p><strong>The target <span class="math inline">s</span>.</strong> Its arrows <span class="math inline">s\to s</span> are <span class="math inline">1</span> and an idempotent <span class="math inline">k\ne1</span>. It carries the full action-model domains over one individual. An entity of relational type is a pair of extensions <span class="math inline">(U,V)</span>, at <span class="math inline">1</span> and at <span class="math inline">k</span>, and <span class="math inline">k\cdot(U,V)=(V,V)</span>.</p>
 <p><strong>The entrance <span class="math inline">r</span>.</strong> It has only its identity, and arrows <span class="math inline">h_n:r\to s</span> (<span class="math inline">n\in\mathbb N</span>) and <span class="math inline">b:r\to s</span>, with <span class="math inline">k\circ h_n=b</span> and <span class="math inline">k\circ b=b</span>. An entity of relational type at <span class="math inline">r</span> is:</p>
 <ul>
-<li>an arbitrary current extension, together with</li>
+<li>an arbitrary actual extension, together with</li>
 <li>target entities <span class="math inline">d_n</span> (its transports along the <span class="math inline">h_n</span>) and <span class="math inline">d_\infty</span> (along <span class="math inline">b</span>),</li>
 </ul>
 <p>subject to</p>
-<p><span class="math display">
-k\cdot d_n=d_\infty,\qquad k\cdot d_\infty=d_\infty,\qquad d_n=d_\infty\text{ for all but finitely many }n .
-</span></p>
+<p><span class="math display">k\cdot d_n=d_\infty,\qquad k\cdot d_\infty=d_\infty,\qquad d_n=d_\infty\text{ for all but finitely many }n .</span></p>
 <p>Write <span class="math inline">d_\infty=(V,V)</span> and <span class="math inline">d_n=(U_n,V)</span>. Then <span class="math inline">U_n=V</span> for all but finitely many <span class="math inline">n</span>.</p>
 <p>Evaluation point: <span class="math inline">1_r</span>. The constants of Σ denote top elements.</p>
 <h2 id="a-model-of-c">A model of C</h2>
-<p>Current extensions are unrestricted, and logical constants have constant target parts. So, as in the stationary entrance, it is enough to check the target parts of a term with parameters.</p>
+<p>Actual extensions are unrestricted, and logical constants have constant target parts. So, as in the stationary entrance, it is enough to check the target parts of a term with parameters.</p>
 <ul>
 <li><strong>Cofiniteness.</strong> Let <span class="math inline">X</span> be the union of the parameters’ finitely many exceptional indices. Outside <span class="math inline">X</span>, the transported parameters at <span class="math inline">h_n</span> and at <span class="math inline">b</span> coincide, so the term’s denotations there coincide.</li>
 <li><strong>Fixed by <span class="math inline">k</span>.</strong> At <span class="math inline">b</span> the parameters are fixed by <span class="math inline">k</span>, so by naturality the term’s denotation there is fixed by <span class="math inline">k</span>.</li>
@@ -363,7 +365,7 @@ k\cdot d_n=d_\infty,\qquad k\cdot d_\infty=d_\infty,\qquad d_n=d_\infty\text{ fo
 </ul>
 <p><strong>Every nonzero entity at <span class="math inline">r</span> contains one of them.</strong> Consider where it is nonempty:</p>
 <ul>
-<li>in its current extension, or at an exceptional <span class="math inline">h_n</span>: immediate;</li>
+<li>in its actual extension, or at an exceptional <span class="math inline">h_n</span>: immediate;</li>
 <li>in <span class="math inline">V</span>, its extension at <span class="math inline">b</span>: then pick <span class="math inline">\bar a\in V</span> and an <span class="math inline">n</span> outside its exceptions, so that <span class="math inline">\bar a\in U_n</span>.</li>
 </ul>
 <p>There is no atom at <span class="math inline">b</span> itself.</p>

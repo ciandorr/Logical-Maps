@@ -1,0 +1,361 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Free words with supported flips of individual pairs</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Free words with supported flips of individual pairs</h1></header><p><strong>Theorem.</strong> Logical Necessity, necessary Rigid Comprehension, necessary Rigid Power, ordinary Barcan at every type and necessary Strong Actuality can hold together while Relational Choice and Transversal Choice fail. The same witness refutes ordinary and Modal Well-Ordering. A signature with one propositional constant suffices.</p>
+<h2 id="the-action-model">The action model</h2>
+<p>Take one object with arrows the free monoid <span class="math inline">M</span> on an infinite alphabet. Write <span class="math inline">vh</span> for the composite that first follows <span class="math inline">h</span>. Its individuals are <span class="math inline">A=\omega_1\times\{0,1\}</span>, with pairs <span class="math inline">\{(i,0),(i,1)\}</span>. Every arrow acts as the identity on individuals. A separate group <span class="math inline">G</span> acts by all independent flips within the pairs. This group fixes the words. A countable atom support for an entity is a set of individuals whose pointwise stabilizer in <span class="math inline">G</span> fixes the entity.</p>
+<p>Recursively, for a relational type <span class="math inline">\tau=\alpha_1\ldots\alpha_k t</span>, let <span class="math inline">T_\tau=D_{\alpha_1}\times\cdots\times D_{\alpha_k}</span>. An entity is a profile of arbitrary subsets <span class="math inline">F_v\subseteq T_\tau</span>, one for each word, which as a whole has countable atom support. Put <span class="math inline">(gF)_v=g[F_v]</span> for <span class="math inline">g\in G</span> using its componentwise action on tuples. Arrow transport is <span class="math inline">(h\cdot F)_v=F_{vh}</span>. It commutes with the group action. In particular <span class="math inline">D_t=\mathcal P(M)</span>, all its members having empty atom support. Denotations of terms belong to these domains: <span class="math inline">G</span> preserves application, equality, truth, quantification over the indicated invariant domains and arrow composition; the union of the finitely many parameter supports therefore supports the full profile of a lambda. The current extension of a relational entity has its support too. Conversely any supported subset of the local tuple domain occurs as an actual extension, for instance in a constant profile. This gives a C action interpretation.</p>
+<p>The free monoid uses the usual <a href="full-free-monoid-glued-constants.html">gluing of constants</a>. The group action on individuals is a symmetry imposed on admitted profiles; the words themselves carry no atom movement.</p>
+<h2 id="logical-necessity-and-the-signature">Logical Necessity and the signature</h2>
+<p>A pure sentence has the same truth value at every word since there is one object. For each realizable pure matrix and ordered list of variable types choose one witnessing tuple at that object. There are countably many such choices. Use an alphabet of size at least <span class="math inline">\max(\aleph_0,|\Sigma|)</span>, supplying a separate last letter for each instance with distinct matching constant names. Interpret a participating relational constant on a word <span class="math inline">v j</span> by the extension at <span class="math inline">v</span> of its witness for that matrix, where <span class="math inline">j</span> labels the instance; take unused extensions empty. Each constant uses at most countably many different witness supports, so their union supports its interpretation. Transport along <span class="math inline">j</span> gives the whole witness entity. Thus every existential pure instance true at the object is possible at the named tuple. Any instance realized at an arrow conversely gives a witness at the same object. These are the required directions of Logical Necessity. If global assignments of constants are used, take the rooted unfolding and interpret a constant at a history by transport of its designated root value.</p>
+<p>This covers every purely relational signature. One individual name can also be interpreted by a fixed atom <span class="math inline">a</span>. Permuting the labels of pairs and flipping within pairs acts transitively on atoms, normalizes <span class="math inline">G</span>, and preserves the supported hierarchy. A realizing tuple involving an individual can therefore be chosen with that individual’s value <span class="math inline">a</span> before gluing the relational witnesses. Two individual names cannot be handled here: their equality is fixed by every word, whereas the two matrices <span class="math inline">x=y</span> and <span class="math inline">x\ne y</span> both have witnesses.</p>
+<p>For a signature with only propositional constants the construction already works with countably many pairs and finite atom supports: propositional witnesses themselves all have empty support.</p>
+<h2 id="rigid-comprehension-and-rigid-power">Rigid comprehension and rigid power</h2>
+<p>Let <span class="math inline">E</span> be the actual extension of an admitted relation of type <span class="math inline">\tau</span>. Define <span class="math inline">R_E</span> by</p>
+<p><span class="math display">(R_E)_w=w[E],</span></p>
+<p>where <span class="math inline">w</span> transports each component of an argument tuple. The set <span class="math inline">E</span> has a countable support; the same set supports <span class="math inline">R_E</span> since arrow transport commutes with <span class="math inline">G</span>. The actual extension is <span class="math inline">E</span>. At every history <span class="math inline">h</span>, the future extension at <span class="math inline">v</span> is <span class="math inline">v[h[E]]</span>. Thus current members persist. If a tester <span class="math inline">Y</span> is necessarily true of each current member of <span class="math inline">h[E]</span>, every member of the extension at <span class="math inline">v</span> is the <span class="math inline">v</span>-image of such a member and satisfies <span class="math inline">Y</span> there. This is weak inextensibility at every history. Hence <span class="math inline">R_E</span> is rigid. Applying this construction to the actual extension of every relation gives necessary Rigid Comprehension.</p>
+<p>Conversely a rigid relation with actual extension <span class="math inline">E</span> is <span class="math inline">R_E</span>, by uniqueness of rigid coextensions (mutual inclusion from persistence and inextensibility). If <span class="math inline">F=R_E</span> and a rigid <span class="math inline">R_U</span> at history <span class="math inline">h</span> lies below <span class="math inline">h\cdot F</span>, then <span class="math inline">U\subseteq h[E]</span>. The set <span class="math inline">E&#39;=E\cap h^{-1}[U]</span> is supported since <span class="math inline">h</span> commutes with <span class="math inline">G</span>, and <span class="math inline">h[E&#39;]=U</span>. Hence <span class="math inline">R_{E&#39;}</span> is a rigid subrelation of <span class="math inline">F</span> and <span class="math inline">h\cdot R_{E&#39;}=R_U</span> as entire profiles. In the other direction every image of a current rigid subrelation of <span class="math inline">F</span> is a rigid subrelation of <span class="math inline">h\cdot F</span>. The property of being a rigid subrelation of <span class="math inline">F</span> therefore has at every history exactly the images of its actual extension. It is rigid by the same characterization, giving necessary Rigid Power.</p>
+<h2 id="barcan-atoms-and-infinity">Barcan, atoms and infinity</h2>
+<p>Every arrow transport is onto at every type. It is identity on individuals. Given a relational entity <span class="math inline">F</span> and a word <span class="math inline">h</span>, prescribe <span class="math inline">H_{vh}=F_v</span>, using the empty extension at words outside that suffix. Right cancellation makes the extensions consistent, and <span class="math inline">H</span> retains an atom support of <span class="math inline">F</span>. Then <span class="math inline">h\cdot H=F</span>. Quantifier surjectivity gives ordinary BF necessarily.</p>
+<p>A profile with one tuple at one word <span class="math inline">w</span> and empty extensions elsewhere is admitted: the tuple has countable support. Under any transport it has one tuple at one word or is bottom, by right cancellation. Thus it is a strong atom, deciding each local relation or its complement at every arrow. Every nonzero relation contains such an atom; this gives necessary Strong Atomicity at every relational type. The singleton proposition <span class="math inline">\{\varepsilon\}</span> is true and is a strong atom at the evaluation point. The same construction can be used at each stage, giving necessary Strong Actuality.</p>
+<p>At any counting type, the external set of standard Frege numeral denotations is invariant under <span class="math inline">G</span> because the numerals are closed terms. Its constant profile is an admitted current inductive predicate. Current numbers therefore consist exactly of standard numeral denotations. The infinite individual and proposition domains have no finite Frege count at any stage.</p>
+<h2 id="failure-of-choice">Failure of choice</h2>
+<p>Let two individuals be equivalent just when they are in the same pair. Its constant-profile graph is equivariant with empty support. For any proposed transversal, take its countable support and flip a pair disjoint from that support. The flip preserves the actual extension and interchanges the two members of that pair, so the extension cannot contain exactly one. Thus Transversal Choice fails.</p>
+<p>For Relational Choice consider the serial membership relation from individual properties to individuals, permitting every output on an empty property. If a functional subrelation selected from it, its current extension would be fixed by the flip of some unsupported pair. The constant profile of that pair as an individual property is itself fixed by the flip. The selected output must belong to the pair and be fixed by the flip, which is impossible. Likewise no supported linear ordering of the individuals can compare the two elements of a fresh pair antisymmetrically. These failures hold at every stage.</p>
+<h2 id="intensional-choice-and-the-number-of-words">Intensional Choice and the number of words</h2>
+<p>Use the countable-support hierarchy on <span class="math inline">\omega_1</span> pairs described above. With a countably infinite alphabet, Intensional Choice holds necessarily at every type. With an uncountable alphabet, it already fails for a property of individuals. One propositional constant suffices for Logical Necessity in both cases.</p>
+<p>Suppose first that the alphabet is countable. Its set of finite words is countable. If <span class="math inline">F</span> is necessarily instantiated, use countable choice in the metatheory to select <span class="math inline">a_w\in F_w</span> at every word <span class="math inline">w</span>. At each word give <span class="math inline">Y</span> the extension <span class="math inline">\{a_w\}</span>. The union of countably many countable supports of the <span class="math inline">a_w</span> supports this entire profile, since the flips fix the words. Thus <span class="math inline">Y\le F</span> and <span class="math inline">Y</span> is necessarily uniquely instantiated. This works also for tuples, taking the union of the finitely many component supports. The argument applies at the unique object under every assignment.</p>
+<p>For an uncountable alphabet, index the pairs by <span class="math inline">i&lt;\omega_1</span>, write them as <span class="math inline">C_i</span>, and fix distinct letters <span class="math inline">j_i</span>. Define an individual property <span class="math inline">F</span> by <span class="math inline">F_{j_i}=C_i</span> and <span class="math inline">F_w=A</span> at every other word. Every flip fixes <span class="math inline">F</span>, and all its extensions are nonempty. If <span class="math inline">Y\le F</span> were necessarily uniquely instantiated, a countable support of <span class="math inline">Y</span> would miss both members of some <span class="math inline">C_i</span>. The transposition of those two members fixes <span class="math inline">Y</span> and fixes the word <span class="math inline">j_i</span>. It exchanges the two elements of <span class="math inline">C_i</span>, although it must preserve the singleton <span class="math inline">Y_{j_i}\subseteq C_i</span>. This refutes Intensional Choice at the individual input type.</p>
+<h2 id="boolean-completeness-at-every-type">Boolean completeness at every type</h2>
+<p>Let <span class="math inline">E</span> be the actual extension of an admitted family of relations. The pointwise stabilizer of the family’s countable support preserves <span class="math inline">E</span> as a set of entities. Define <span class="math inline">L_w=\bigcup_{F\in E} F_w</span> at every word. Each permutation in this stabilizer fixes <span class="math inline">w</span> and permutes the relations in <span class="math inline">E</span>, so it preserves <span class="math inline">L_w</span>. The common support therefore admits the entire profile <span class="math inline">L</span>. Entailment compares relations by inclusion at every word, which makes <span class="math inline">L</span> the least upper bound of <span class="math inline">E</span>. This proves necessary Boolean Completeness at all relational types for either alphabet size.</p>
+<h2 id="paper-references">Paper references</h2>
+<ul>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — §§3.4–3.5, pp. 55–61</li>
+<li><strong>Background: Logical Combinatorialism.</strong> Bacon, Andrew (2020). Logical Combinatorialism. Philosophical Review 129(4), 537–589. As cited in Classicism, §§2.5 and 3.5. Read directly for the import of 22 September 2026; section, footnote and page locators refer to the published pagination. — Appendix A.3. Gluing interpretations of constants.</li>
+</ul>
+</body></html>

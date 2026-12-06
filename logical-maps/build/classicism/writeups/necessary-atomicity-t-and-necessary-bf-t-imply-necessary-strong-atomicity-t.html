@@ -20,6 +20,8 @@
   --open: #e2e5d9;
   --open-ink: #65705f;
   --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
   --node-fill: #f8f7f0;
   --node-stroke: #98a68b;
   --junction: #52634b;
@@ -59,6 +61,8 @@
   --open: #243327;
   --open-ink: #a2b398;
   --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
   --node-fill: #19261c;
   --node-stroke: #627957;
   --junction: #b3c1a7;
@@ -335,10 +339,10 @@ Result — Source: Misc., Lean <code>Classicism.Map.necessary_atomicity_t_and_ne
 <li><strong>□Strong Atomicity (type t).</strong> Necessarily, every possible proposition is entailed by a strong atom, one that is possible and necessarily entails every proposition or its negation.</li>
 </ul>
 <h2 id="proof">Proof</h2>
-<p>The proof of [[atomicity-t-and-bf-t-imply-strong-atomicity-t]] uses its premises only at finitely many closed instances and nothing beyond C. So for each closed instance of the conclusion, C proves the conditional from the corresponding premise instances to it. Necessitate that theorem and apply K with the boxed premise instances. Generalization over the admitted types is metalinguistic; no type quantifier is placed inside the box.</p>
+<p>The proof of <a class="xref" data-xref="atomicity-t-and-bf-t-imply-strong-atomicity-t" data-default="1" href="../index.html#result/atomicity-t-and-bf-t-imply-strong-atomicity-t">Atomicity (type t) ∧ BF (type t) ⇒ Strong Atomicity (type t)</a> uses its premises only at finitely many closed instances and nothing beyond C. So for each closed instance of the conclusion, C proves the conditional from the corresponding premise instances to it. Necessitate that theorem and apply K with the boxed premise instances. Generalization over the admitted types is metalinguistic; no type quantifier is placed inside the box.</p>
 <h2 id="notes">Notes</h2>
-<p>Boxed counterpart of [[atomicity-t-and-bf-t-imply-strong-atomicity-t]].</p>
-<p>Now derived through the boxed bridge results [[necessary-barcan-t-implies-necessary-atoms-are-strong-atoms-t]] and [[necessary-atomicity-t-and-necessary-atoms-are-strong-atoms-t-imply-necessary-strong-atomicity-t]].</p>
+<p>Boxed counterpart of <a class="xref" data-xref="atomicity-t-and-bf-t-imply-strong-atomicity-t" data-default="1" href="../index.html#result/atomicity-t-and-bf-t-imply-strong-atomicity-t">Atomicity (type t) ∧ BF (type t) ⇒ Strong Atomicity (type t)</a>.</p>
+<p>Now derived through the boxed bridge results <a class="xref" data-xref="necessary-barcan-t-implies-necessary-atoms-are-strong-atoms-t" data-default="1" href="../index.html#result/necessary-barcan-t-implies-necessary-atoms-are-strong-atoms-t">□BF (type t) ⇒ □Atoms are strong atoms (type t)</a> and <a class="xref" data-xref="necessary-atomicity-t-and-necessary-atoms-are-strong-atoms-t-imply-necessary-strong-atomicity-t" data-default="1" href="../index.html#result/necessary-atomicity-t-and-necessary-atoms-are-strong-atoms-t-imply-necessary-strong-atomicity-t">□Atomicity (type t) ∧ □Atoms are strong atoms (type t) ⇒ □Strong Atomicity (type t)</a>.</p>
 <h2 id="revisions">Revisions</h2>
 <ul>
 <li><strong>2026-10-25</strong> (Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 25 October 2026) — (minor) Cross-reference to the Self-Atomicity and bridge-principle records added; the record is unchanged.</li>

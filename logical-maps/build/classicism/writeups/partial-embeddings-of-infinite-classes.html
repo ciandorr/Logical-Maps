@@ -1,0 +1,355 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Distinctness-preserving necessity on partial embeddings of equivalence classes</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Distinctness-preserving necessity on partial embeddings of equivalence classes</h1></header><p>A true proposition can have a distinctness-preserving necessity guard even when coextension classes have no transversal. In one example every relational algebra is atomic and there is Logical Necessity. In another, the scalar algebra is atomless and complete, every relational algebra has countable joins, and a particular family of unary relations has no join. A third satisfies Mathematical Possibilism with the same obstruction to a transversal.</p>
+<h2 id="coefficients-and-their-two-modal-calculations">Coefficients and their two modal calculations</h2>
+<p>Start with the <a href="bounded-partial-injections.html">bounded partial injections</a>. Partition the set <span class="math inline">A</span> of sites into infinitely many infinite classes. Write <span class="math inline">G</span> for the permutations preserving the equivalence relation in both directions. Restrict the coefficient <span class="math inline">f</span> to be a partial injection <strong>preserving and reflecting</strong> equivalence on its live domain. Thus every restriction of a class automorphism is a permissible coefficient. The product of two permissible maps is permissible. Undefined sites go to the default point when the sites are individuals. Retain the independent free word. At relational types use exactly the extensions determined by the word, the indicated tag information and the restriction of <span class="math inline">f</span> to some pin <span class="math inline">P</span>, with the usual equivariance under postcomposition by <span class="math inline">G</span>. A finite-pin model uses countably many countable classes. A countable-pin model uses <span class="math inline">\aleph_1</span> classes of size <span class="math inline">\aleph_1</span>. Application, abstraction and intensional extensionality follow as in the bounded partial-injection model: agreement on the observed data survives left composition, the image of the live part of a source pin pins the transport, and every class automorphism still acts.</p>
+<p>In the finite-pin setting a tag <span class="math inline">k\in\omega\cup\{\infty\}</span> bounds the rank when finite, composition takes the minimum, and a profile can read <span class="math inline">\min(k,b)</span> for some finite <span class="math inline">b</span>. In the countable-pin setting with singleton individuals, use the same ranks but allow the extension to read the exact tag. In the countable-pin setting with moving individuals, omit the rank and the tag entirely. The word alphabet is countably infinite. The signature can have just one propositional name.</p>
+<p>Let <span class="math inline">p</span> be any true proposition with pin <span class="math inline">P</span>. Use the true scalar <span class="math inline">q</span> requiring an empty word and every site in <span class="math inline">P</span> to be live. With a cutoff <span class="math inline">b</span> also require tag at least <span class="math inline">b</span>; with exact observation require tag <span class="math inline">\infty</span>. If <span class="math inline">q</span> can be recovered beyond <span class="math inline">h</span>, the word at <span class="math inline">h</span> is already empty, its tag meets the requirement and every site in <span class="math inline">P</span> is live. The partial class embedding <span class="math inline">h|_P</span> extends to some <span class="math inline">\pi\in G</span>: first complete the partial bijection on classes and then the bijections on their elements. The complement on each side has the full ambient cardinality. Equivariance gives <span class="math inline">p(\pi)=p(1)</span>, and pinning gives <span class="math inline">p(h)=p(\pi)</span>. Thus <span class="math inline">q\land\Box(\Diamond q\to p)</span> holds. This proves that every truth is ND-necessary, necessarily since the model has one object. It adapts Dorr’s <a href="symmetric-class-reflecting-surjections.html">guard for class-reflecting surjections</a>.</p>
+<p>For comparison the earlier, unrestricted <a href="bounded-partial-injections.html">bounded partial injections</a> and <a href="symmetric-infinite-classes-glued-constants.html">surjection product with classes</a> admit all permutations as units at the empty word and identity tag. In those original models the three forms of necessity agree, even though some truths fail 5-necessity. Let <span class="math inline">U</span> be this group of all permutation units, including the ones outside <span class="math inline">G</span>. The extension <span class="math inline">O</span> of propositions true at every member of <span class="math inline">U</span> is invariant under <span class="math inline">G</span>, since right multiplication by a class automorphism permutes <span class="math inline">U</span>. The operator with this same extension at every arrow is therefore admitted with empty pin. Applied to <span class="math inline">p</span> at <span class="math inline">h</span> it tests <span class="math inline">p(uh)</span> for every <span class="math inline">u\in U</span>. These orbits are equivalence classes, so the operator satisfies the S5 laws at every stage. A 5-necessary <span class="math inline">p</span> holds in particular at every <span class="math inline">u\in U</span>. The guard requiring the empty word, a sufficiently high tag when present, and a live injective restriction to the pin is return-closed. On this guard the pin restriction extends to an arbitrary permutation; its values need not respect classes in these original models. The value of <span class="math inline">p</span> is therefore true. This proves <span class="math inline">\Box(\Box_5p\to\Box_{\ne}p)</span> universally. Choose two distinct sites in one class and let <span class="math inline">p</span> require their images to be live and in one class. The proposition is true and fails at a unit taking the pair to different classes. It fails 5-necessity by the same S5 operator. These two original-model statements are pure and pass through the compactness interpretation of names.</p>
+<h2 id="selection-analysis-and-signatures">Selection, analysis and signatures</h2>
+<p>Write <span class="math inline">p_x</span> for the scalar testing liveness of site <span class="math inline">x</span>. Under <span class="math inline">f</span> it becomes <span class="math inline">p_{fx}</span> if <span class="math inline">x</span> lives and bottom otherwise. Distinct sites give distinct scalars by the partial identity on a singleton. The current set of codes of any class is realized by a property pinned on one member: at <span class="math inline">f</span> use the class of that member’s image when it is live. Generally any set of current tuples invariant under the pointwise stabilizer of <span class="math inline">P</span> is an actual extension. Assign its <span class="math inline">\pi</span>-image when <span class="math inline">f|_P=\pi|_P</span> for some <span class="math inline">\pi\in G</span>, and the empty extension otherwise. The possible matching permutations agree on the value of the extension.</p>
+<p>The <a href="bounded-partial-injections.html">two-pin proof</a> of failure of Transversal now applies to these properties of scalar codes. A classifier with pin <span class="math inline">P</span> would select a unique representative <span class="math inline">Y</span> of a class <span class="math inline">C</span> disjoint from <span class="math inline">P</span>. Move a pin <span class="math inline">S\supseteq P</span> of <span class="math inline">Y</span> off itself outside <span class="math inline">P</span> by a class automorphism fixing <span class="math inline">P</span> and preserving <span class="math inline">C</span>. This leaves <span class="math inline">Y</span> unchanged by uniqueness. The partial identity on <span class="math inline">S</span> retains <span class="math inline">C</span> as its extension. If followed by a class swap fixing <span class="math inline">P</span> and moving <span class="math inline">C</span>, the composite agrees with this partial identity on the moved pin of <span class="math inline">Y</span>, but equivariance requires its extension to move. The same class symmetries prevent a transversal of the actual equivalence relation on codes, and prevent a selection for the relation requesting a different code in the input’s class. Thus Transversal, Transversal Choice and Relational Choice all fail.</p>
+<p>At a tagged model a true scalar with a pin <span class="math inline">P</span> is still true if a site outside <span class="math inline">P</span> is deleted from the identity at tag <span class="math inline">\infty</span>. Separating this case by the site’s liveness splits the scalar, so no true atom exists. The untagged case has the same split. Since there is just one object, a nonzero self-atom would be instantiated as an atom at that object. This excludes propositional Self-Atomicity as well as Actuality.</p>
+<p>The <a href="bounded-partial-injections.html">word-label construction</a> gives continuum many distinct labels at each relational type, distinguished by the first letter of a future word. Any subset of their tuples and its transported exact images is available. The number and real carriers, the arithmetic and membership graphs and all the finite-arity families of subset representatives therefore have the required rigid exact images. Natural-number labels exhaust the Frege numbers under the Peano guard, by testing with the invariant current set of standard numeral values. In the moving-individual case, a common countable pin of a proposed real structure fixes its numeral orbit pointwise. The orbit itself is an admitted inductive property by the actual-extension construction. Every subset of these numbers is admitted by the same pin. Extensionality forces each corresponding real individual to be fixed by the pointwise stabilizer. Its only fixed individuals are the countably many pinned sites and the default. This is incompatible with the continuum many real labels required by comprehension. At singleton individual type no such structure is possible either. This proves Arithmetic Necessitism and Second-Order Analytic Necessitism in the three settings.</p>
+<p>For names interpreted by top the one-object construction has No Signature Contingency. Alternatively add Logical Necessity by the <a href="bounded-partial-injections.html">finite last-letter gluing argument</a>. In our signature with one propositional name, choose one witnessed input and one distinct final letter for each of finitely many witnessed matrices, prescribing the name on the corresponding word cones. A finite union of their pins and the greatest of the finitely many cutoffs suffice. For every possible instance the transported name is already a current input at this object. Compactness preserves the complete pure theory while realizing all instances. Every pure verdict used here is a sentence or a schema of such sentences.</p>
+<h2 id="rank-bounds-and-joins">Rank bounds and joins</h2>
+<p>With finite pins and truncated tags, an inhabited relation at any address is also inhabited at a finite tag saturated by an allowed coefficient of that rank. Match the given values on its pin and pad the rank with a fresh source class for each fresh target class, keeping all prescribed dead sites dead. Its post-<span class="math inline">G</span> orbit together with the chosen tuple is an atom, as in the original bounded model. The original <a href="dedekind-finite-small-algebras-at-bounded-partial-injections.html">Dedekind-finite clopen algebra</a> still precludes Mathematical Possibilism. Every finite live/dead pattern used to distinguish its codes is realized by a partial identity. The proof of completeness and Dedekind finiteness uses the same full class-automorphism group. The family testing the individual even tags still lacks a supremum because every profile reads only a finite cutoff.</p>
+<p>With countably many sites allowed in a pin, the union of countably many pins is a pin. In both countable-pin settings each externally countable family has a pointwise join: the coordinatewise union is equivariant, and a common pin now suffices at every word and every exact tag. The current numeral cut described above makes the native countability graph an external countability witness. Countable Boolean Completeness therefore holds necessarily at every relational type.</p>
+<p>When the tag is read exactly, fix a countably infinite set <span class="math inline">P</span> and take the scalar requiring all of <span class="math inline">P</span> live. It can occur only at tag <span class="math inline">\infty</span>. Any nonzero subscalar can be split by the liveness of a fresh site outside its pin together with <span class="math inline">P</span>. Restrict the witnessing coefficient to the old pin and then extend it on the fresh site, assigning an image compatible with its class. This proves failure of scalar Atomicity. Yet every word-specific zero-tag address is a scalar atom, giving arbitrarily many finite Boolean intervals. Since individuals form a singleton and a countable set of entities always has a common pin, the <a href="bounded-partial-injections.html">finite benchmark argument</a> gives revised Mathematical Possibilism.</p>
+<p>At tag one and the empty word, each condition that a specified site <span class="math inline">x</span> lives is an atom <span class="math inline">a_x</span>. The current family of these atoms for <span class="math inline">x</span> in a fixed class <span class="math inline">C</span> is admitted. A least upper bound would contain all its members and exclude every <span class="math inline">a_y</span> with <span class="math inline">y\notin C</span>, by comparison with its complement. Live singleton maps on <span class="math inline">x\in C</span> and <span class="math inline">y\notin C</span> outside the putative bound’s pin agree on that pin, and the tag and word agree. This contradiction refutes full Boolean Completeness at scalar type.</p>
+<h2 id="a-complete-atomless-scalar-algebra-without-higher-type-completeness">A complete atomless scalar algebra without higher-type completeness</h2>
+<p>In the untagged setting a scalar is a function of the word <span class="math inline">w</span> and the live subset <span class="math inline">D\cap P</span> of its pin. Any two partial embeddings with the same live subset there differ on its live images by a target automorphism. Conversely every such truth function defines a scalar. Every nonzero scalar splits by the liveness of a fresh site, so atomlessness holds necessarily.</p>
+<p>For an admitted family <span class="math inline">\mathcal F</span> of scalars choose a pin <span class="math inline">P</span> whose pointwise stabilizer preserves its actual extension. At <span class="math inline">(w,D)</span> define <span class="math inline">u</span> to hold if some member is true at <span class="math inline">(w,D&#39;)</span> with <span class="math inline">D&#39;\cap P=D\cap P</span>. This admitted scalar bounds the family. To see it is least, suppose a competing upper bound pinned on <span class="math inline">Q</span> fails at <span class="math inline">(w,D)</span>. If <span class="math inline">u</span> held there, choose a witnessing member <span class="math inline">s</span> with pin <span class="math inline">L</span> and such a <span class="math inline">D&#39;</span>. A class automorphism fixing <span class="math inline">P</span> can move <span class="math inline">L\setminus P</span> off <span class="math inline">Q</span>. The moved member still belongs to <span class="math inline">\mathcal F</span>. Its required live bits on its moved pin and the bits of <span class="math inline">D</span> on <span class="math inline">Q</span> agree on their overlap. Realize their union by a partial identity at the same word. The moved member then holds and the competing upper bound fails, a contradiction. Consequently Boolean Completeness at <span class="math inline">t</span> holds necessarily.</p>
+<p>For higher-type failure take the family indexed by one class <span class="math inline">C</span> whose member at <span class="math inline">x</span> has the singleton extension <span class="math inline">\{p_{fx}\}</span> when <span class="math inline">x</span> lives, and the empty extension otherwise. These individual predicates of scalars have pin <span class="math inline">x</span>, and the family is an actual extension with a pin in <span class="math inline">C</span>. For each <span class="math inline">y\notin C</span> the tester which omits <span class="math inline">p_{fy}</span> if <span class="math inline">y</span> lives and otherwise omits nothing is an upper bound by partial injectivity. Any proposed supremum with pin <span class="math inline">P</span> has the same extension at the two singleton maps <span class="math inline">x\mapsto z</span> and <span class="math inline">y\mapsto z</span> where <span class="math inline">x\in C</span>, <span class="math inline">y\notin C</span> and both are outside <span class="math inline">P</span>. Its extension must contain <span class="math inline">p_z</span> at the first and omit it at the second. Thus Boolean Completeness at all relational types fails. The lack of scalar atoms also prevents representation of the two-element Boolean algebra by a principal interval and refutes revised Mathematical Possibilism.</p>
+<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. Independent GPT-6 researchers checked the guards, the unrestricted permutation operator, the class obstructions, the scalar joins and the higher-type counterexample.</p>
+<h2 id="paper-references">Paper references</h2>
+<ul>
+<li><strong>Background: Boolean Completeness does not imply Rigid Comprehension.</strong> Dorr, Cian. Boolean Completeness does not imply Rigid Comprehension. Unpublished draft in progress, 30 July 2026, 27 pages. All page, proposition and lemma locators for this source refer to that draft. Parts of the draft were drafted with AI assistance; its mathematical claims are attributed to the author. — Section 3, symmetric models and finite pinning.</li>
+</ul>
+</body></html>

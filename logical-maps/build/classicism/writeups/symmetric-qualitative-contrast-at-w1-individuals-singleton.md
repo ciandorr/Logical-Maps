@@ -4,13 +4,19 @@
 
 ## Package
 
+- **Well-Ordering.** Every type, including e, is well-ordered by some relation.
+- **□Intensional Choice.** Necessarily, if a property is necessarily instantiated, then some property entailing it is necessarily uniquely instantiated.
 - **□ND.** Necessarily, distinct things of any type are necessarily distinct.
 - **Relational Choice.** Every serial binary relation has a functional subrelation.
 - **□Transversal.** Necessarily, there is a property of properties that picks out exactly one property from each coextension class, that is, exactly one property coextensive with any given property.
 - **Necessity of Second-Order Analysis.** Every second-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type $\sigma$ and each second-order analytical sentence.
 - **Axiom of Infinity (type t).** There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
-- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property with necessarily distinct instances. One sentence for each type $\sigma$.
+- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
 - **□Axiom of Infinity (type t).** Necessarily, there are not finitely many propositions.
+- **¬ Actuality.** There is a true proposition that entails every true proposition.
+- **¬ Atomicity (type t).** Every non-bottom proposition has an atom below it.
+- **¬ Boolean Completeness (type t).** Every property of propositions has a greatest lower bound.
+- **¬ Countable Boolean Completeness.** Every countable property of entities of a relational type has a least upper bound in that type, where a property is countable relative to a type $\sigma$ when it injects into the finite cardinalities of properties of type $\sigma$; one instance for each $\sigma$.
 - **¬ Atomlessness.** Atomlessness in the displayed closed propositional formulation.
 - **¬ Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
 - **¬ Axiom of Infinity (type e).** There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
@@ -24,7 +30,9 @@
 
 ## Definition
 
-The construction of symmetric-qualitative-contrast (Bacon and Dorr, Appendix D, p. 79): two objects $W_0$ and $W_1$, both copies of $\mathbb N$, all permutations of $\mathbb N$ as the arrows between any pair of objects, the ideal of finite sets at each, and the symmetry groups $G_{W_0}$ = all permutations and $G_{W_1}$ trivial. Evaluation point: $W_1$, at its identity arrow.
+A symmetric ideally-full model in the sense of Dorr's draft (Definitions 15–18): each object $V$ carries a group $G_V$ of arrows $V\to V$, its [[symmetry-constraint|symmetries]], the arrows act on a base of points (usually the individuals), and the pinning sets at each object are its finite sets of base points. The relational domains hold exactly the symmetric intensions [[pinning|pinned down]] by a finite set.
+
+The construction of [[symmetric-qualitative-contrast]] (Bacon and Dorr, Appendix D, p. 79): two objects $W_0$ and $W_1$, both copies of $\mathbb N$, all permutations of $\mathbb N$ as the arrows between any pair of objects, the ideal of finite sets at each, and the symmetry groups $G_{W_0}$ = all permutations and $G_{W_1}$ trivial. Evaluation point: $W_1$, at its identity arrow.
 
 Individuals, fixed for this record: there is a single individual at every object. The arrows still act on the base as the construction says, and the base still supplies the pinning sets and the symmetry groups.
 
@@ -33,6 +41,12 @@ Interpretation of Σ, fixed for this record: every constant of Σ is relational,
 *A member of the group Symmetric ideally-full models, which supplies this definition with the record's settings, and the arguments marked as shared.*
 
 ## Arguments
+
+### Holds Well-Ordering, □Intensional Choice. Fails Actuality, Atomicity (type t), Boolean Completeness (type t), Countable Boolean Completeness.
+
+A well-order of any current type is represented by using its graph on all arrows into the object with trivial symmetries and the empty extension elsewhere. For any nonzero proposition confined to this object, take an arrow it contains and a fresh coefficient outside its finite pin. Testing the image of that coefficient splits the proposition by permuting two fresh inputs. The object-only truth therefore contains no atom, and no atom is true here. The countable nonjoin at this same point is the family in the necessary-countable-boolean-completeness argument of symmetric-qualitative-contrast. Neither its counting graph nor its permutations require moving actual individuals. The proof of Intensional Choice at both objects in that record also applies with singleton individuals. The objects reached from either evaluation are the same.
+
+*Address: `symmetric-qualitative-contrast-at-w1-individuals-singleton#trivial-target-extensions`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds □ND.
 
@@ -63,6 +77,12 @@ The numerals at $t$ form a property pinned down by $\varnothing$, so finite card
 Any two arrows into $W_0$ differ by a member of $G_{W_0}$, so a proposition contains all of them or none; the proposition $q_0$ of the arrows into $W_0$, pinned down by $\varnothing$, is an atom. A nonzero set of arrows into $W_1$, pinned down by a finite $N$, is split by the value of the arrow at a point outside $N$; so the propositions below a proposition number $1$, $2$ or infinitely many. But $\bot$, $q_0$, $\neg q_0$ and $\top$ form a complete four-element Boolean algebra, so Forcing Possibilism fails.
 
 *Address: `symmetric-qualitative-contrast-at-w1-individuals-singleton#atom-at-w0`. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-28.*
+
+### Fails Mathematical Possibilism.
+
+Arrows to the fully symmetric object give the only atom. At the trivially symmetric target, two permutations can agree on the finite pin and take a fresh input to different values. Mathematical Possibilism would require arbitrarily many propositional atoms by representing the finite power algebras.
+
+*Write-up: [finite-scalar-atoms-exclude-mathematical-possibilism](finite-scalar-atoms-exclude-mathematical-possibilism.html). Address: `symmetric-qualitative-contrast-at-w1-individuals-singleton#finite-scalar-atom-obstruction`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Holds Arithmetic Necessitism.
 

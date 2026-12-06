@@ -7,7 +7,7 @@
 - **Possible Infinity (type t).** Possibly there are not finitely many propositions: the Axiom of Infinity at this type, under a diamond.
 - **Analytic Necessitism.** If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type $\sigma$.
 - **Second-Order Analytic Necessitism.** If there could be a real number structure, there is a rigid one, necessarily a real number structure, together with represented powers of every arity up to $n$: rigid properties of rigid relations among the structure's numbers and reals that necessarily represent every relation on them. One sentence for each type $\sigma$ and each $n\ge1$.
-- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property with necessarily distinct instances. One sentence for each type $\sigma$.
+- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
 - **□Truths are 5-necessary.** Necessarily, every truth is 5-necessary: necessary under every S5 operator. In C this is the identity $\Box_5=\lambda p\, .\,p$.
 - **□Atomicity.** Necessarily, every non-bottom entity of each relational type has an atom below it.
 - **□Self-atoms are atoms.** Necessarily, at each relational type, every self-atom is an atom.
@@ -44,7 +44,7 @@
 
 ## Definition
 
-Use two objects $W_0$ and $W_1$. The arrows are the identities, one arrow $h\colon W_0\to W_1$, and the powers $s^n$ ($n\ge0$) of one endomorphism $s$ of $W_1$, which compose as $s^m\circ s^n=s^{m+n}$ and $s^n\circ h=h$, $h$ being the only arrow from $W_0$ to $W_1$; there is no arrow from $W_1$ to $W_0$. Evaluate at $W_0$.
+Use two objects $W_0$ and $W_1$. The arrows are the identities, one arrow $h\colon W_0\to W_1$, and the powers $s^n$ ($n\ge0$) of one endomorphism $s$ of $W_1$, which compose as $s^m\circ s^n=s^{m+n}$ and $s^n\circ h=h$, $h$ being the only arrow from $W_0$ to $W_1$; there is no arrow from $W_1$ to $W_0$. Evaluate at $W_0$. This is [[full-two-object-chain]] with an infinite monoid of endomorphisms at the second object. The model is the full [[action-model|action model]] on this category: every intension of every relational type is present at every object.
 
 Individuals, fixed for this record: there is a single individual at every object, and every arrow sends it to the single individual at its target.
 

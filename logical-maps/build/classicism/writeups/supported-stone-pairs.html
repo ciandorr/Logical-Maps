@@ -1,0 +1,359 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Mathematical Possibilism and both rigid powers without Relational Choice</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Mathematical Possibilism and both rigid powers without Relational Choice</h1></header><p>An outer Stone-sink root preserves the signature Possibility+, rigid powers and failures of choice of the <a href="supported-pairs-descriptor-powers.html">supported-pairs point</a>, while realizing revised Mathematical Possibilism. The representing factor must accommodate Boolean algebras that are complete for supported families. The construction works in ZFC.</p>
+<h2 id="the-boolean-factor">The Boolean factor</h2>
+<p>Let <span class="math inline">G=\prod_{i\in\mathbb N} C_2</span> act by independently swapping the options in each pair of the old point <span class="math inline">K</span>. Write <span class="math inline">H_F=\{g:g|_F=0\}</span> for finite <span class="math inline">F\subseteq\mathbb N</span>. A set or element has finite support when some <span class="math inline">H_F</span> fixes it. The old individual domain <span class="math inline">J</span>, old point and all its carriers are chosen first.</p>
+<p>Choose a strong limit cardinal <span class="math inline">\mu</span> of uncountable cofinality exceeding the bound in the ordinal calculation below. For example iterate powersets above that bound for <span class="math inline">\omega_1</span> stages and take the limit. Form the following set of presentations: for each finite <span class="math inline">F</span> and nonzero cardinal <span class="math inline">\lambda&lt;\mu</span>, take all nontrivial Boolean algebras on <span class="math inline">\lambda</span> with an action of <span class="math inline">H_F</span> by automorphisms such that every element has finite support and every finitely supported subset has a supremum. For an <span class="math inline">H_F</span>-action, finite support means being fixed by some <span class="math inline">H_{F\cup E}</span> with <span class="math inline">E</span> finite. These conditions are conditions on ordinary sets and functions in ZFC.</p>
+<p>Write <span class="math inline">C_F=(C_2)^F</span>, so <span class="math inline">G=C_F\times H_F</span>. For each presentation <span class="math inline">A</span> include the algebra <span class="math inline">K_A=A^{C_F}</span> with its <span class="math inline">G</span>-action: <span class="math inline">C_F</span> translates coordinate indices and <span class="math inline">H_F</span> acts on their values. The product is finite. Every element is finitely supported. A supported family has a coordinatewise supremum, since each projected family is supported for the <span class="math inline">H_F</span>-action on <span class="math inline">A</span>. The factor at the identity of <span class="math inline">C_F</span> is a principal interval isomorphic to <span class="math inline">A</span> by an isomorphism equivariant under <span class="math inline">H_F</span>.</p>
+<p>Take <span class="math inline">L</span> to consist of the finitely supported elements in the product of all these <span class="math inline">K_A</span>, with the action in each coordinate just defined. Its finite Boolean operations are those of the product. For any finitely supported family in <span class="math inline">L</span>, each projection is a supported family, and the vector of coordinate suprema is fixed by every group element fixing the family. This vector belongs to <span class="math inline">L</span> and is its supremum. For each <span class="math inline">A</span> the unit concentrated on its identity coordinate, with all other components zero, has precisely <span class="math inline">A</span> as its lower interval.</p>
+<p>Use the <strong>external</strong> Stone space <span class="math inline">X=\operatorname{Ult}(L)</span>. The group acts on ultrafilters by direct image. Every clopen is <span class="math inline">\hat l</span> for a finitely supported <span class="math inline">l\in L</span>. For any supported family <span class="math inline">S\subseteq L</span> the closure of <span class="math inline">\bigcup_{l\in S}\hat l</span> is <span class="math inline">\widehat{\bigvee S}</span>. Indeed a nonempty clopen below this upper bound and disjoint from every member would contradict leastness. This restricted closure fact supplies everything required below. Individual ultrafilters need not have finite support.</p>
+<h2 id="the-action-model">The action model</h2>
+<p>Adjoin a root with its identity as sole loop, one entrance to <span class="math inline">K</span>, and one entrance to a full one-world, single-individual hierarchy for each <span class="math inline">x\in X</span>. The old entrance is the identity on individuals <span class="math inline">J</span>; every sink entrance maps individuals to its one individual. All proper arrows include their old postcomposites. At a root relational type take three independent coordinates:</p>
+<ul>
+<li>any finitely supported actual tuple extension;</li>
+<li>any whole entity at <span class="math inline">K</span>;</li>
+<li>any locally constant map <span class="math inline">X\to D^{\rm leaf}_\tau</span>.</li>
+</ul>
+<p>Each fixed sink type is finite. A section into it therefore has finitely many clopen fibres, whose union of supports supports the whole section. The group action on old values is inherited from <span class="math inline">K</span>, and on the sink family it permutes the sink objects. Thus all root entities have finite support. Give the public names their old coordinates, invariant actual extensions and homogeneous sink values. Term closure at the current identity follows by equivariance. At the old entrance use full old evaluation. At a sink all parameters are constant on a common clopen neighbourhood, so the whole resulting section is locally constant even for abstraction and quantification. The construction is a C action model. The entrance preserving individuals transfers signature Possibility+ by composition.</p>
+<h2 id="the-ordinal-bound-and-revised-smallness">The ordinal bound and revised smallness</h2>
+<p>Let <span class="math inline">\rho=(eet)(et)t</span> be the type of the inexact ordinal entities and <span class="math inline">H</span> the root extension of the inductively generated ordinal property. Consider the invariant current test for <span class="math inline">\rho</span>-entities whose current table depends only on the actual extensions of the order and field, and whose sink section is constant. The zero ordinal has this property. The formula for current well-orderhood uses the applications of the order and field and quantifies over the same available subsets for any coextensive inputs. It therefore depends only on their actual extensions even when these subsets are restricted to supported extensions. Restriction to a strict initial segment likewise depends extensionally on the original order, field and cut point. Successor preserves the test. If a rigid family has current members passing the test, collect their constant sink values in <span class="math inline">S\subseteq D^{\rm leaf}_\rho</span>. The tester constantly <span class="math inline">S</span> at all leaves and top elsewhere necessarily accepts every current member. By weak inextensibility and persistence the sink value of the family is exactly <span class="math inline">S</span> everywhere. The limit formula checks current well-orderhood and the current members’ extensional tables, and its value at every sink is the same. Induction bounds <span class="math inline">H</span> by this test, as in the <a href="stone-terminal-maximalist.html">Stone ordinal calculation</a>. Consequently <span class="math display">|H|\le 2^{|\mathcal P(J^2)\times\mathcal P(J)|}\cdot |D_\rho(K)|\cdot |D^{\rm leaf}_\rho|.</span> All factors were fixed before choosing <span class="math inline">\mu</span>.</p>
+<p>Every member of <span class="math inline">H</span> is also fixed by all of <span class="math inline">G</span>. The collection of globally fixed ordinal-type entities is an invariant actual extension. Zero is fixed and successor sends a fixed input to a fixed output. If <span class="math inline">Y</span> is rigid and each current member is fixed, <span class="math inline">gY</span> and <span class="math inline">Y</span> are weakly rigid and currently coextensive for every <span class="math inline">g</span>. Two such relations are equal: by weak persistence the second necessarily contains every current member of the first, so weak inextensibility entails inclusion, and conversely. Thus <span class="math inline">Y</span> is fixed, and so is its limit. Ordinal induction gives the assertion. This fixedness matters because the injection in the smallness definition must be an available graph.</p>
+<p>Now take a current carrier <span class="math inline">B</span> of external size at least <span class="math inline">\mu</span>. Its elements each have one of countably many finite supports. Since <span class="math inline">\operatorname{cf}(\mu)&gt;\omega</span>, there is a finite <span class="math inline">F</span> fixing every element of some <span class="math inline">Y\subseteq B</span> of size <span class="math inline">\mu</span> individually. Every subset of <span class="math inline">Y</span> and every graph on its finite powers is an available actual extension. Since <span class="math inline">H</span> is fixed pointwise and has size below <span class="math inline">\mu</span>, an external injection from <span class="math inline">H</span> to <span class="math inline">Y</span> has supported graph and there is no injection the other way. Thus <span class="math inline">H&lt;Y</span> in the required internal sense. For a subcollection <span class="math inline">A&lt;Y</span> its cardinality <span class="math inline">\kappa</span> is externally below <span class="math inline">\mu</span>: any external bijection of these pointwise-fixed sets would be supported. Choose <span class="math inline">2^\kappa&lt;\mu</span> members of <span class="math inline">Y</span> and code all the subsets of <span class="math inline">A</span> by an incidence graph on them. The graph and the code set are supported. This supplies PowerClosed<span class="math inline">(Y)</span> for the native arbitrary-subcollection definition. Hence every revised-small <span class="math inline">B</span> has cardinality below <span class="math inline">\mu</span>.</p>
+<p>For such a small current CBA, choose a finite <span class="math inline">F</span> fixing its carrier and order. Every subset of its extension with finite <span class="math inline">H_F</span>-support is an admitted current predicate, so its external order has a supremum for every such subset and is a Boolean algebra. Transport the carrier and its <span class="math inline">H_F</span> action by a bijection to its cardinal. The resulting presentation occurs in the construction of <span class="math inline">L</span>; the isomorphism back to the original carrier is <span class="math inline">H_F</span>-equivariant by construction. The root proposition algebra has order <span class="math inline">\mathbf2\times D_t(K)\times L</span>. With zero in the current and old coordinates, the unit of the chosen presentation’s identity coordinate therefore realizes exactly the desired interval. The graph of the isomorphism is supported by <span class="math inline">F</span> and is an admitted current relation. The trivial Boolean algebra is realized below bottom. This verifies Mathematical Possibilism at every carrier type.</p>
+<h2 id="rigidity-powers-and-choice">Rigidity, powers and choice</h2>
+<p>For a weakly rigid outer bound <span class="math inline">E</span> with current tuple set <span class="math inline">U</span>, its old coordinate <span class="math inline">f</span> is weakly rigid at <span class="math inline">K</span> and <span class="math inline">f</span> has exactly the projected extension <span class="math inline">\pi(U)</span>. Indeed this image has finite support, so the old tester with precisely that actual extension and top old trace is available at <span class="math inline">K</span>. In the outer model use this old tester with top elsewhere. Weak persistence of <span class="math inline">E</span> gives <span class="math inline">\pi(U)\subseteq f_{\rm cur}</span> and weak inextensibility gives the reverse. For any old tester necessary on <span class="math inline">f_{\rm cur}</span>, give an outer tester that old value and top elsewhere; the original weak inextensibility forces <span class="math inline">f</span> below it. Weak persistence survives to the old entrance because a weakly rigid bound is necessarily weakly persistent (apply inextensibility to the test <span class="math inline">a\mapsto\Box E(a)</span>). At <span class="math inline">K</span> weakly rigid bounds are fully rigid, with both powers fully rigid. All the leaves are extensionalist sinks. Hence <span class="math inline">E</span> is fully rigid.</p>
+<p>Given a rigid old subrelation <span class="math inline">z\le f</span>, take <span class="math inline">U&#39;=U\cap\pi^{-1}(z_{\rm cur})</span>. Its image is <span class="math inline">z_{\rm cur}</span> and this extension is supported. For each of the finitely many leaf tuple values <span class="math inline">v</span>, let <span class="math inline">O_v</span> be the union of the clopens where a member of <span class="math inline">U&#39;</span> takes value <span class="math inline">v</span>. Their family has finite support, since <span class="math inline">U&#39;</span> does and the homogeneous sink tuple <span class="math inline">v</span> is fixed. Its closure is therefore clopen by the supremum property of <span class="math inline">L</span>. Give the lift actual extension <span class="math inline">U&#39;</span>, old coordinate <span class="math inline">z</span> and leaf membership for <span class="math inline">v</span> on <span class="math inline">\overline{O_v}</span>. This is an admitted relation below <span class="math inline">E</span>. Every current member persists. Any tester necessary on the current members covers <span class="math inline">z</span> on the old side by weak inextensibility and covers each closed leaf value since its corresponding clopen contains <span class="math inline">O_v</span>. Thus the lift is weakly rigid and hence fully rigid.</p>
+<p>For completeness this also tests all subrelations appearing only at a sink. For <span class="math inline">U</span> itself the membership region of <span class="math inline">v</span> at the leaves is the closure of its current-image union: persistence gives one inclusion and the supported tester using those clopen closures in each of the finitely many tuple coordinates gives the reverse by inextensibility. If an outer tester necessary on all current rigid subrelations were false of a sink subrelation, take a nonempty clopen neighbourhood on which that subrelation, the bound and the tester values are constant. Every tuple of the subrelation then has a dense open realization by a current <span class="math inline">U</span>-member in that neighbourhood. Intersect these finitely many open dense sets, choose one realization for each tuple at a common leaf, and take the finite union of their root tuple-haecceities. It is rigid and below <span class="math inline">E</span> but fails the tester at that leaf. This contradiction, and the rigid lifts at <span class="math inline">K</span> just proved, give weak inextensibility for the power. The two power predicates agree throughout: at any further old point the finite-descriptor bound is a finite union of transported tuple-haecceities, so weak and full rigidity coincide for its subrelations. At <span class="math inline">K</span> its common power is fully rigid, as it is at the sinks. It follows that both local powers are fully rigid at the outer root. <a href="stone-terminal-cantor-finite-rigid-support.html">Old lifting proof</a></p>
+<p>The fixed labels still request one of their two interchangeable options; finite current support precludes a functional choice. The representatives with the bottom old value and everywhere-bottom sink section give a supported transversal for coextension at every type. An atom of the outer relation lattice has just one nonzero coordinate. A current atom is a singleton that vanishes on every exit. An old-coordinate atom is strong by the old theorem. A pure sink-coordinate atom is concentrated on an atomic member of <span class="math inline">L</span> and one fixed sink tuple; at every leaf it becomes either bottom or that singleton, and it vanishes at the old entrance. Thus all atoms are strong. The root-only proposition is a true strong atom: at the identity it is an atom and every proper arrow sends it to bottom. It also witnesses the distinctness-preserving necessity of every root truth. The infinite root individual set and the invariant inductive test of standard numerals give the individual Infinity Axiom. The old missing propositional join remains absent in its principal interval: the witness family from <span class="math inline">K</span>, with outer current and sink coordinates bottom, is an invariant current family. Any ambient supremum could be intersected with the old-coordinate unit. At a one-world single-individual sink each standard finite-type domain is finite. Hence the necessary Peano guard fails at every fixed type, giving Arithmetic Necessitism vacuously. Necessity of Analysis fails since the old component has two successors disagreeing in the guarded analysis schema.</p>
+<p>Construction by OpenAI GPT-6, prompted by Daniel Kodsi, 27 November 2026. An independent AI reviewer checked the finite-index algebra, supported comparisons with the ordinal benchmark, clopen closure and the lift of both powers.</p>
+<h2 id="paper-references">Paper references</h2>
+<ul>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — §3.6 and Appendix E, pp. 62–64 and 80–83</li>
+</ul>
+</body></html>

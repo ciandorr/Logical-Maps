@@ -1,0 +1,371 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Functional Choice without either rigid power</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Functional Choice without either rigid power</h1></header><p>The universal property of individuals is rigid at every point. At the designated point Functional Choice holds, but a rigid subproperty of that universal property becomes available at an entrance and violates a test necessarily passed by every current weakly rigid subproperty. The construction changes the ideal of finite sets in the <a href="reduced-power-retraction.html">reduced-power retraction</a> to the ideal of countable subsets of <span class="math inline">\omega_1</span> and takes generic entrances. It works in ZFC.</p>
+<h2 id="the-types-and-entrances">The types and entrances</h2>
+<p>Start with a countable elementary substructure <span class="math inline">M</span> of <span class="math inline">H_{(\beth_\omega)^+}</span>. The latter has Choice, Collection and all powersets needed in the following fixed finite-type constructions. At each subsequent root use the same internal definitions in its elementary extension. Write <span class="math inline">I=\omega_1^M</span> and <span class="math inline">\mathcal I=[I]^{\le\aleph_0}</span> internally. In each such <span class="math inline">M</span> form two typed domains <span class="math inline">R,S</span> with <span class="math inline">R_e=S_e=\omega^M</span>. For a relation type <span class="math inline">\tau=\bar\sigma t</span> let <span class="math inline">B_R=\prod_i R_{\sigma_i}</span> and <span class="math inline">B_S=\prod_i S_{\sigma_i}</span>, using a singleton for the empty tuple. Set <span class="math display">R_\tau=\mathcal P(B_R)\times(\mathcal P(B_S)^I/{=_{\mathcal I}}),
+ \qquad S_\tau=\mathcal P(B_S)\times R_\tau .</span> The equivalence compares whole extensions off an internally countable set. The first extension gives current application. Write <span class="math inline">\pi(C,X)=X</span> at <span class="math inline">S</span>. For each <span class="math inline">X=(A,[f])</span> choose a representative <span class="math inline">f_X</span> internally and put <span class="math inline">h_yX=(f_X(y),X)</span> for <span class="math inline">y\in I</span>. At <span class="math inline">e</span> both virtual maps are the identity. In particular <span class="math inline">\pi h_y=1</span> for these virtual maps.</p>
+<p>The designated object is <span class="math inline">r(M)</span>. Take a child <span class="math inline">s(N,k)</span> for every generic ultrafilter on the quotient Boolean algebra <span class="math inline">\mathcal P(I)^M/\mathcal I^M</span>, generic over this countable structure. Let <span class="math inline">j:M\to N</span> be the associated ultrapower by the internally represented functions and <span class="math inline">k=[y\mapsto y]</span>. The entrance acts by <span class="math inline">a\mapsto ja</span> on individuals and by <span class="math display">X\longmapsto ((j f_X)(k),jX)</span> on relations. Its child <span class="math inline">s(N,k)</span> has one child <span class="math inline">r(N)</span>, with map <span class="math inline">\pi</span>. Iterate through finite histories, always using fresh successor objects and composing the indicated transports. Every stage remains externally countable. Łoś’s theorem applies using the internal choice witnesses; well-foundedness of subsequent ultrapowers is unnecessary. Every nonzero quotient condition occurs in a generic branch. For the signature verdict use a single propositional name with current bit false and with entrance support <span class="math inline">C</span> such that both <span class="math inline">C</span> and its complement are internally uncountable. The pure arguments below work under every interpretation.</p>
+<p>Every <span class="math inline">j</span> is onto its target <span class="math inline">\omega</span> when restricted to its source <span class="math inline">\omega</span>. Indeed, for each represented <span class="math inline">v:I\to\omega^M</span>, conditions contained in one fiber of <span class="math inline">v</span> are dense: an internally uncountable positive condition cannot be an internally countable union of internally countable intersections. The generic meets this dense set. In contrast choose an internal injection <span class="math inline">D:I\to\mathcal P(\omega)</span>. The real <span class="math inline">(jD)(k)</span> differs from <span class="math inline">jA</span> for every old <span class="math inline">A\subseteq\omega</span> since each fiber of <span class="math inline">D</span> is null. Both facts apply at every iteration.</p>
+<h2 id="term-closure">Term closure</h2>
+<p>For each fixed finite type, choose the representative-selection functions in the initial model and take their elementary images on descendants. A term’s local truth calculation uses current application, entity equality, Boolean operations and the quantifiers over the indicated internal domain. For an abstract at <span class="math inline">R</span>, use its actual extension for the first extension. Its second coordinate is the germ of the extensions at <span class="math inline">S</span> given by evaluating the matrix on all current bound arguments there with parameters transported by <span class="math inline">h_y</span>. For an abstract at <span class="math inline">S</span>, take its actual extension and as its return coordinate use the just-defined <span class="math inline">R</span>-abstract on the projected parameters. The same rule with no bound arguments computes propositions, and partial application evaluates the supplied arguments in the appropriate extension. This simultaneous recursion first defines the <span class="math inline">R</span> case of each term using the local evaluations of proper subterms. Its <span class="math inline">S</span> case can then use that <span class="math inline">R</span> case. Each fixed calculation is an internal set-theoretic definition.</p>
+<p>At a genuine entrance, changing representatives of finitely many parameters affects only a null set of indices. The entire extension of the abstract at <span class="math inline">s(N,k)</span> therefore equals the extension at <span class="math inline">k</span> of the elementary image of its root representative, including when quantification ranges over new arguments in <span class="math inline">N</span>. The return coordinates coincide by elementary transfer of the root term on <span class="math inline">j</span>-images. Partial application has the same whole-extension agreement off the finite union of exceptional sets. Terms commute with <span class="math inline">\pi</span> by construction. A difference between root entities is seen in the actual extension or on a positive set of differing extensions at the entrances. In the latter case choose a generic containing the difference set and use a distinguishing argument tuple in its ultrapower. At <span class="math inline">s</span> any difference outside the actual extension is visible after projection. This verifies term transport and extensional separation for the C action semantics.</p>
+<h2 id="the-selector-and-the-missing-subset">The selector and the missing subset</h2>
+<p>At <span class="math inline">r(M)</span> choose internally an allowed whole output <span class="math inline">d_x</span> for each input <span class="math inline">x</span> of a currently serial relation. For an output type <span class="math inline">\bar\beta t</span> prescribe the selector’s actual extension on <span class="math inline">(x,\bar z)</span> by the current application of <span class="math inline">d_x</span>. At virtual index <span class="math inline">y</span> prescribe its extension on <span class="math inline">(h_yx,\bar z)</span> by the current application of <span class="math inline">h_y d_x</span>, and use the empty extension on other inputs. The assignments agree because <span class="math inline">h_y</span> is injective. For each fixed <span class="math inline">x</span>, application recovers the chosen whole <span class="math inline">d_x</span>: the actual extensions agree and its entrance data agree modulo the ideal. This proves Functional Choice at all its types.</p>
+<p>The universal individual property <span class="math inline">U</span> is rigid throughout the cone since every individual transport is bijective. If an individual property <span class="math inline">Y</span> is weakly rigid at a root, write <span class="math inline">A\subseteq\omega</span> for its actual extension. Its members persist, and for every individual <span class="math inline">a</span> outside <span class="math inline">A</span> the inequality tester <span class="math inline">x\ne a</span> necessarily holds of each present member, so <span class="math inline">Y\le(\lambda x\, .\,x\ne a)</span>. As no new individuals occur, the extension at every continuation is exactly the image of <span class="math inline">A</span>. This also makes <span class="math inline">Y</span> fully rigid.</p>
+<p>Define a root tester <span class="math inline">T</span> of individual properties with full actual extension. Its <span class="math inline">y</span>th extension at the entrance contains exactly those <span class="math inline">S</span> properties whose actual extension differs from <span class="math inline">D(y)</span>. At every root descendant the transported tester has full actual extension. At each subsequent generic entrance the excluded extension is the new real given by the transported <span class="math inline">D</span> and that entrance’s index. It differs from the image of every subset in the immediately preceding model, including the transported original <span class="math inline">A</span>. Thus every current weakly rigid subproperty of <span class="math inline">U</span> necessarily satisfies <span class="math inline">T</span>.</p>
+<p>At the first entrance put <span class="math inline">A&#39;=(jD)(k)</span>. Internally at <span class="math inline">r(N)</span> the property <span class="math inline">K=(A&#39;,[y\mapsto A&#39;])</span> has exact image extensions throughout its cone, by bijectivity on individuals. At <span class="math inline">s(N,k)</span> the property <span class="math inline">(A&#39;,K)</span> likewise has exact image extensions. It is a rigid subproperty of the transported <span class="math inline">U</span>, and fails the transported <span class="math inline">T</span> there. The properties of rigid and of weakly rigid subrelations of <span class="math inline">U</span> both fail weak inextensibility at the root. This refutes Rigid Power and Weakly Rigid Power.</p>
+<h2 id="the-size-of-a-weakly-rigid-extension">The size of a weakly rigid extension</h2>
+<p>Work inside the current root model when assigning cardinalities to present extensions. Suppose a weakly rigid <span class="math inline">F=(E,[V])</span> has uncountable <span class="math inline">E</span>. Every <span class="math inline">x\in E</span> satisfies <span class="math inline">h_yx\in V(y)</span> on a conull set, since a positive set of exceptions would occur in a generic branch and contradict persistence. This criterion is internal for all <span class="math inline">x</span> in <span class="math inline">E</span>. Choose distinct <span class="math inline">x_\gamma\in E</span> for <span class="math inline">\gamma&lt;\omega_1</span>. Recursively choose distinct <span class="math inline">y_\gamma</span> with <span class="math inline">h_{y_\gamma}x_\gamma\in V(y_\gamma)</span>. Use a tester with full actual extension, excluding just that last tuple at <span class="math inline">y_\gamma</span>, and full on all other extensions. Because every <span class="math inline">h_y</span> is injective, each fixed tuple is excluded at most once. This statement transfers to the root descendants, and their entrance generics avoid its exceptional set for each previously fixed tuple. Every present member thus necessarily passes, while a generic through the uncountable set of selected indices supplies a later member not passing. This contradicts weak inextensibility.</p>
+<p>For an internally countable current <span class="math inline">E</span>, form <span class="math inline">H_E=(E,[y\mapsto h_y[E]])</span>. Every generic embedding sends each internal countable set onto the pointwise image of its members, by applying surjectivity on <span class="math inline">\omega</span> to an internal enumeration. It follows that <span class="math inline">H_E</span> has exact direct-image extensions along each entrance, each return and all compositions, making it fully rigid. A weakly rigid coextension equals <span class="math inline">H_E</span> by persistence and weak inextensibility. At <span class="math inline">s</span>, if <span class="math inline">Z=(T,H)</span> is weakly rigid, the actual extension of <span class="math inline">H</span> is <span class="math inline">\pi[T]</span>. Persistence gives one inclusion. For the other use the tester with full actual extension at <span class="math inline">s</span>, root extension at the return <span class="math inline">\pi[T]</span> and all its extensions at the entrances full. It necessarily holds of each <span class="math inline">z\in T</span>, including along all subsequent returns by elementary embedding. Any root tester necessarily holding of each member of <span class="math inline">\pi[T]</span> similarly lifts with full actual extension at <span class="math inline">s</span>. Thus <span class="math inline">H</span> is weakly rigid on return, using also persistence of <span class="math inline">Z</span> through that return. It is rigid by the root result. Hence <span class="math inline">Z</span> is itself fully rigid as its proper continuations all go through <span class="math inline">H</span>. This gives necessary Tame Rigidity. An uncountable actual extension has no weakly rigid coextension, and the root proposition sort furnishes such an extension.</p>
+<p>For full Inextensible Comprehension the same bound holds without persistence. Let <span class="math inline">F=(E,[V])</span> be inextensible. Weak inextensibility at an entrance forces its actual extension at the return into the projection of its actual extension at <span class="math inline">s</span> by the full-return tester above. Therefore <span class="math inline">E\subseteq\pi[V(y)]</span> on a conull set of indices, simultaneously for this entire extension; any positive set of exceptions has a generic through it. If <span class="math inline">E</span> were uncountable, choose <span class="math inline">y_\gamma</span> distinct in this set and tuples in <span class="math inline">V(y_\gamma)</span> with pairwise different projections in <span class="math inline">E</span>. The tester omitting just the selected tuple at each selected index, full elsewhere, can exclude <span class="math inline">h_yx</span> at most once for each fixed <span class="math inline">x</span>. It contradicts weak inextensibility just as above. In contrast an actual extension with empty extensions at the entrances at <span class="math inline">r</span>, or with bottom return at <span class="math inline">s</span>, is always a weakly inextensible coextension: each tester already accepts the required tuples at the actual extension and at all its subsequent elementary root images.</p>
+<h2 id="algebras-comprehension-and-choice">Algebras, comprehension and choice</h2>
+<p>At a root, for every actual extension <span class="math inline">E</span> take its coextension with extension <span class="math inline">\pi^{-1}[E]</span> at each virtual entrance (with the projection acting coordinatewise). Along every entrance the original root input and its projected image agree on membership, including for new tuples at subsequent roots. At <span class="math inline">s</span>, membership of every tuple agrees with membership of its projection after the return. Thus this coextension and its complement are both persistent. This gives Gallin Extensional Comprehension at the root. An internal well-order on each current carrier exists, and the root relation using the chosen <span class="math inline">r</span>-order and the constant <span class="math inline">s</span>-order on extensions at the entrances is a necessary well-order. Its defining well-order assertions transfer between elementary stages.</p>
+<p>The algebra at <span class="math inline">r</span> is a product of the current powerset and the sequence-extension algebra modulo the countable ideal. Any positive germ splits by partitioning its uncountable set of occupied indices into two uncountable sets. The only atoms at <span class="math inline">r</span> are therefore current singletons with empty germ. At <span class="math inline">s</span> the atoms are the current singletons with bottom return and the atoms of the return factor with empty actual extension. A current root singleton becomes an atom on the return factor at every entrance and returns to its elementary image. A current-only <span class="math inline">s</span> singleton goes to bottom upon return. This proves necessary strongness of all atoms and necessary Strong Actuality via the true current singleton at each kind. A nonzero scalar germ alone has no atom below it.</p>
+<p>Every family that is countable in the native sense admits an internal enumeration: at each kind all current internal relations exist and the internal natural numbers enumerate the Frege numerals. In the map’s countability relation choose the least assigned number for each member. The componentwise union of countably many extensions gives their join in the germ algebra, since a countable union of null sets is null. Products with the actual-extension powersets preserve these joins, also at <span class="math inline">s</span>. Thus Countable Boolean Completeness holds necessarily at all types. Full propositional Boolean Completeness fails: partition <span class="math inline">I</span> into <span class="math inline">\omega_1</span> uncountable blocks internally. Any upper bound of their scalar germs contains all but countably many points of each block. Remove one member of the upper bound from each block. This strictly lowers it modulo the ideal while leaving it an upper bound, and the tested family is admitted by the full actual extension.</p>
+<p>At propositional input let the Barcan tester be full currently and at index <span class="math inline">y</span> admit only the virtual images of <span class="math inline">h_y</span>. Every present input necessarily passes, by the pointwise definition, which persists at elementary root descendants. At a genuine entrance, a scalar with the same return as an admitted input and the opposite current bit lies outside the image, since the return uniquely determines that input. It fails the tester there.</p>
+<h2 id="arithmetic-and-analysis">Arithmetic and analysis</h2>
+<p>Each current internal subset of a type is represented. In particular the set of values of the standard Frege numerals is a current inductive predicate at either kind. All stages are <span class="math inline">\omega</span>-standard and all types are internally infinite, so every natural finite size occurs, the numerals are distinct, and their values are precisely the number property at that type. The denotation of each numeral transports to that of the same numeral; the number property has exact image extensions along every continuation. This proves Arithmetic Necessitism and necessary Axioms of Infinity at <span class="math inline">e</span> and <span class="math inline">t</span>.</p>
+<p>The root scalar sort carries an internal real-number structure: partition <span class="math inline">I</span> into countably many uncountable blocks to give distinct labels for all internal subsets of <span class="math inline">\omega</span>, and use full actual extensions for the arithmetic and membership graphs. In any real-number structure there the internal current real carrier has size at least the internal continuum, since all internal subsets of its numbers are tested. Such a carrier cannot have a weakly rigid extension by the size calculation. This refutes Analytic Necessitism. At either kind, every real-number structure nonetheless computes the full ordinary analysis of its underlying set model, including all internal relations of each finite arity. This follows from the current powersets at all types and the ordinary categoricity of the full real structure inside that model. All the successive set models are elementarily equivalent. Consequently every fixed parameter-free sentence of full second-order analysis has the same truth value at all possible real structures throughout the cone, as required for Necessity of Second-Order Analysis.</p>
+<h2 id="self-atoms-the-hats-and-the-signature">Self-atoms, the hats and the signature</h2>
+<p>At a root a relation <span class="math inline">X</span> with a nonzero germ is instantiated on a generic entrance through its occupied extensions. The transported relation has both that inhabited extension and the nonzero return <span class="math inline">jX</span>. It splits there, so <span class="math inline">X</span> is not a self-atom. Any remaining self-atom is a singleton actual extension with empty germ. At an entrance, a self-atom with inhabited actual extension is already an atom. One with empty actual extension has a nonzero self-atom return, since every instantiation of its return is an instantiation after a return path. This proves necessary strongness of self-atoms at every type. A nonzero scalar germ alone has no self-atom below it.</p>
+<p>The true current-only scalar at an entrance becomes bottom after the return. It witnesses ND-necessity for every truth there. At a root let <span class="math inline">a</span> be the scalar with true current bit and empty germ. At every later root it is true, and any original root truth remains true there by elementarity. At every entrance <span class="math inline">a</span> is false and is not ND-possible, by the current-only entrance guard. In the definition of two-hat necessity take <span class="math inline">a</span> as the hat guard. This proves two-hat necessity of each root truth, hence necessarily at all stages by the entrance calculation. On the other hand every true root guard is again possible after an entrance via its return, while <span class="math inline">a</span> is false at the entrance. Thus <span class="math inline">a</span> is not ND-necessary at the root.</p>
+<p>The sole named scalar cannot equal any pure closed term, since the current truth of a closed term at the virtual entrance has no parameters and hence is independent of <span class="math inline">y</span>. Its root germ is constant. This gives Independence in the one-name signature. The four-element Boolean algebra is realized on four scalar labels using actual extensions and is revised-small by the finite-power bound. Its two atoms would map to two distinct interval atoms; each atom of a principal interval is a global atom. The root proposition algebra has exactly one, so Mathematical Possibilism fails.</p>
+<h2 id="larger-ideals-and-analytic-necessity">Larger ideals and analytic necessity</h2>
+<p>For an internally infinite cardinal <span class="math inline">\lambda</span> equal to the continuum or its power-set cardinal, use <span class="math inline">I=\lambda^+</span> and quotient by the ideal of sets of size at most <span class="math inline">\lambda</span>. All these parameters and their required finite-type powersets lie in the same <span class="math inline">H_{(\beth_\omega)^+}</span>. A generic embedding <span class="math inline">j</span> maps every set of size at most <span class="math inline">\lambda</span> onto the pointwise image of its members: for an internal function from <span class="math inline">I</span> into such a set, every positive condition has a positive refinement on a single fiber. Thus <span class="math inline">j(\lambda)=j[\lambda]</span>, while each fixed injection <span class="math inline">D:I\to\mathcal P(\lambda)</span> gives a subset <span class="math inline">(jD)(k)</span> different from the elementary image of every old subset. All cardinalities and powersets here are internal to the set model in use.</p>
+<p>The preceding proof of the weak-rigidity and inextensibility bound now rules out actual extensions larger than <span class="math inline">\lambda</span>. Run the diagonal recursion for <span class="math inline">\lambda^+</span> steps, picking a fresh index in each required conull set. Conversely <span class="math inline">H_E</span> is a rigid exact-image representative for each <span class="math inline">|E|\le\lambda</span> by surjectivity on <span class="math inline">E</span>. The arguments for the algebra, atoms, selection, the hats and arithmetic continue to apply: a positive index set splits into two positive sets, the ideal absorbs countable unions, and a partition into <span class="math inline">\lambda^+</span> positive blocks gives the missing full join.</p>
+<p>To test rigid power, take a family <span class="math inline">E=\{p_\xi:\xi&lt;\lambda\}</span> of distinct root scalars, using disjoint positive supports in the entrance germ. Its canonical representative <span class="math inline">F=H_E</span> is rigid. Every root weakly rigid subproperty of <span class="math inline">F</span> has actual extension <span class="math inline">E_A=\{p_\xi:\xi\in A\}</span> for an internal <span class="math inline">A\subseteq\lambda</span>, and equals <span class="math inline">H_{E_A}</span>. At virtual index <span class="math inline">y</span> let the tester omit just properties whose actual extension is <span class="math inline">h_y[E_{D(y)}]</span>. Its extension at the root is full. As <span class="math inline">h_y</span> is injective, the virtual exclusion can apply to a fixed canonical <span class="math inline">H_{E_A}</span> only on a null set, and the same calculation holds at all further roots by elementary embedding. At the first generic entrance, let <span class="math inline">T</span> be the excluded extension, now given by applying the virtual map at <span class="math inline">k</span> to the subset of elementary labels indexed by <span class="math inline">(jD)(k)</span>. Its size is at most <span class="math inline">j\lambda</span>. It occurs as the actual extension of the entrance property <span class="math inline">(T,H_{\pi[T]})</span>. This property is rigid: at the return its extension is exactly <span class="math inline">\pi[T]</span>, and <span class="math inline">H_{\pi[T]}</span> has exact images at every later arrow. It entails the transported bound, since these extensions are contained in its corresponding exact extensions. Thus the same two power principles fail at the larger fixed carrier.</p>
+<p>At every relational type there is a coherent family of at least continuum many distinct root labels. One may use the scalars above for <span class="math inline">t</span>, and the constant-in-the-arguments relation with value a chosen scalar at the other types; evaluation on any arguments recovers the scalar. Every transport of a root label is injective through its retained elementary return. Give separate labels to the natural numbers and to all their subsets. Use canonical exact-image relations <span class="math inline">H_E</span> for these carriers, the successor graph and membership, whose sizes are at most the continuum. Their members remain distinct throughout the cone. At every continuation, including an entrance with additional current relations, the current sets of indices determined on the number labels are internal subsets of <span class="math inline">\omega</span>. The generic embedding carries the old set of reals onto the new one because its size is at most <span class="math inline">\lambda</span>. Thus the real labels still represent every current subset of the number labels. Induction gives the usual natural numbers there, so the structure is necessarily a real structure. At <span class="math inline">e</span> the individual domain remains countable with full current internal extensions and cannot carry a real structure at any stage. This proves Analytic Necessitism for both larger ideals.</p>
+<p>If <span class="math inline">\lambda</span> is the continuum, every actual real structure at <span class="math inline">t</span> has at least continuum many real members. A represented unary power would have at least <span class="math inline">2^{\lambda}</span> distinct current members since every internal subset of those reals is tested. Its representing family must be rigid, contradicting the bound of <span class="math inline">\lambda</span>. Thus Second-Order Analytic Necessitism fails there.</p>
+<p>If <span class="math inline">\lambda</span> is the cardinality of the power set of the continuum, fix any finite arity and take all <span class="math inline">H_B</span> for internal relations <span class="math inline">B</span> on the tuples from the number and real labels. Each is rigid and bounded by the carriers. The family of all these <span class="math inline">H_B</span> itself has size at most <span class="math inline">\lambda</span>, so its canonical exact-image property is rigid. At any later stage every relation restricts to an internal subset of the appropriate label tuples. The embeddings map the entire old power set of these tuples onto the new one since its size is at most <span class="math inline">\lambda</span>. Hence the current restriction agrees with some transported <span class="math inline">H_B</span> at each continuation, as the represented-power clause requires. All standard finite arities are covered. Second-Order Analytic Necessitism consequently holds together with the failures of both general rigid powers.</p>
+<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, constructed this countable-ideal variant on 27 November 2026. Two other AI researchers independently checked the generic ultrapowers, term closure, selection operation and both failures of rigid power. An independent review also checked the bounds, atom calculations, comprehension and analytical verdicts. A further independent review checked the two cardinal cutoffs and all clauses of the represented powers.</p>
+<h2 id="paper-references">Paper references</h2>
+<ul>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — §§3.4–3.5, pp. 55–61, typed intensional action models</li>
+</ul>
+</body></html>

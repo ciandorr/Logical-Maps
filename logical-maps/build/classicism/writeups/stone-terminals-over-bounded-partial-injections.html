@@ -1,0 +1,349 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Signature Possibility+ and Mathematical Possibilism without Transversal</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Signature Possibility+ and Mathematical Possibilism without Transversal</h1></header><p>There is a C model of signature Possibility+ and revised Mathematical Possibilism in which coextension classes of properties of propositions have no transversal. The two choice principles also fail, and some countable family of propositions has no join. Work in ZFC.</p>
+<h2 id="the-root-and-its-exits">The root and its exits</h2>
+<p>Fix an old signature Possibility+ point <span class="math inline">v</span>, for example the <a href="coalesced-definable-root-signature.html">signature-definable root</a>. Its individual domain <span class="math inline">I</span> is the individual domain at the new point. All core arrows act by the identity on <span class="math inline">I</span>. The entrance into <span class="math inline">v</span> acts by the identity on individuals and absorbs every preceding core arrow. Include its composites with all old arrows. There is also an absorbing entrance to a functionally full, singleton-individual extensionalist sink for every point of the Stone space described below.</p>
+<p>Take an auxiliary set of <span class="math inline">\kappa^+</span> equivalence classes of <span class="math inline">\kappa^+</span> sites each, with class-preserving permutation group <span class="math inline">G=\operatorname{Aut}(A,E)</span> (classes can be exchanged). A core arrow consists of a partial injection <span class="math inline">f</span> of sites, a tag <span class="math inline">k\in\omega\cup\{\infty\}</span> and a word <span class="math inline">w</span> in a countably infinite alphabet. At a finite tag require <span class="math inline">|\operatorname{dom} f|\le k</span>. Compose partial injections and words and take the minimum of tags. Core extensions of relations are equivariant for target postcomposition by <span class="math inline">G</span>. For each profile, their dependence on the arrow factors through <span class="math inline">f|_P,\min(k,b),w</span> for some <span class="math inline">|P|\le\kappa</span> and finite <span class="math inline">b</span>. The pin and bound are specific to the profile. <a href="bounded-partial-injections.html">Partial-injection action</a></p>
+<p>At each relational type add two independent coordinates to the extensions at core arrows, one whole old entity at <span class="math inline">v</span> and one locally constant section of the finite discrete sink carrier <span class="math inline">F_\tau</span> over the Stone space. Every core transport preserves these two coordinates. The interpretation of a relational name has its prescribed old value, constant sink value and bottom extensions at core arrows; interpret individual names by their old values. Parameter transport in the core depends on the common pin, cutoff and word because agreement there persists under left composition. At an old target abstraction is ordinary old abstraction. At sinks the finite list of parameter values is locally constant and all sinks have the same structure. Thus the profiles are closed under typed abstraction, including quantification over the entire target domains. Identity of profiles is detected at an arrow and tuple. This gives the C action model. The old entrance preserves each eligible tuple of individuals and its distinctness from the names in the instance. Signature Possibility+ therefore transfers. <a href="stone-terminal-maximalist.html">Stone exits and signature transfer</a></p>
+<p>We will use the following fact about actual extensions. For a set <span class="math inline">V</span> of tuples invariant under <span class="math inline">G_P</span>, the pointwise stabilizer of <span class="math inline">P</span>, assign extension at core arrows <span class="math inline">\pi[V]</span> whenever <span class="math inline">f|_P=\pi|_P</span> for some <span class="math inline">\pi\in G</span>, and the empty extension otherwise. Two matching permutations differ on the right by an element of <span class="math inline">G_P</span>, so this is well defined and equivariant. Take bottom at both kinds of exits. In particular, every subset of a set of at most <span class="math inline">\kappa</span> typed entities is represented in an actual extension, since the union of their pins has size at most <span class="math inline">\kappa</span>. This also applies to a graph between two such sets.</p>
+<h2 id="a-bound-independent-of-the-number-of-sites">A bound independent of the number of sites</h2>
+<p>At <span class="math inline">\rho=(eet)(et)t</span> consider the set <span class="math inline">Z</span> of profiles with a single extensional truth table on the order and field subsets of <span class="math inline">I^2</span> and <span class="math inline">I</span> at every core arrow, arbitrary whole old coordinate, and one constant sink value. Every member of <span class="math inline">Z</span> is fixed by every core transport. Its cardinality is at most <span class="math display">B=2^{|\mathcal P(I^2)\times\mathcal P(I)|}\,|D_\rho(v)|\,|F_\rho|.</span> This estimate precedes the choices of <span class="math inline">\kappa</span> and the Stone space. The set <span class="math inline">Z</span> is an admissible current test by the preceding fact for the empty stabilizer pin.</p>
+<p>Zero and ordinal successor preserve the test. Every subset of <span class="math inline">I</span> and every current relation on its elements is represented, since all individuals are fixed by <span class="math inline">G</span>. Hence actual well-orderhood is extensional at every core arrow. Taking the initial segment below a specified point also uses only its current order and field. At every singleton sink the same calculation yields the same value.</p>
+<p>For a rigid family with current member set <span class="math inline">U\subseteq Z</span>, use the tester whose extension at core arrows is <span class="math inline">U</span> at every arrow and whose old and sink coordinates are top. This profile is equivariant since its members are fixed by the core. Every current family member necessarily satisfies it. Inextensibility therefore bounds every extension at core arrows of the family by <span class="math inline">U</span>, while persistence and fixedness give the reverse inclusion. At sinks instead use a tester with top core and old parts and with constant sink predicate the set of sink values of members of <span class="math inline">U</span>. Inextensibility and persistence give equality there as well. The ordinal limit now tests the same extensional table on orders and fields across the core, and has one constant sink value. Thus <span class="math inline">Z</span> contains all inexact ordinals by induction under the native three constructors. <a href="stone-terminal-maximalist.html">Ordinal constructors</a></p>
+<p>Choose an infinite strong limit <span class="math inline">\mu&gt;B</span>, then choose <span class="math inline">\kappa\ge\mu</span>. Let <span class="math inline">L</span> be the Boolean product of representatives of all nontrivial complete Boolean algebras of cardinality below <span class="math inline">\mu</span> and use the Stone space of <span class="math inline">L</span> for the sinks. For a carrier of size at least <span class="math inline">\mu</span>, choose a subset <span class="math inline">Y</span> of cardinality <span class="math inline">\mu</span>. A single pin fixes <span class="math inline">Y</span> pointwise together with all actual ordinal codes. All graphs comparing these sets are admitted. Thus <span class="math inline">Y</span> strictly exceeds the ordinal benchmark. An internally strictly smaller subextension <span class="math inline">A\subseteq Y</span> has external size <span class="math inline">&lt;\mu</span>, since an external bijection between it and <span class="math inline">Y</span> would be admitted. Choose inside <span class="math inline">Y</span> a set of <span class="math inline">2^{|A|}</span> codes for the subsets of <span class="math inline">A</span>. Both the code set and the membership graph are admitted by the same pin. Consequently <span class="math inline">Y</span> is power-closed and the original carrier fails revised smallness.</p>
+<p>Every revised-small CBA therefore has external size <span class="math inline">&lt;\mu</span>. Every subset of its carrier is admitted, so it is externally complete. Clopens of the sink space form <span class="math inline">L</span> under entailment. A proposition with empty core and old parts and sink part the unit of the corresponding factor has a principal interval isomorphic to the given algebra. The one-element algebra uses bottom. The interval and the given carrier have size <span class="math inline">&lt;\mu</span> and their isomorphism is an admitted graph. This verifies revised Mathematical Possibilism at every type.</p>
+<h2 id="the-missing-selections-and-join">The missing selections and join</h2>
+<p>For each site <span class="math inline">a</span> let <span class="math inline">p_a</span> be the proposition testing that <span class="math inline">f(a)</span> is defined, with old and sink values bottom. The codes are distinct and <span class="math inline">\pi p_a=p_{\pi a}</span>. For each class <span class="math inline">C</span> there is a property with actual extension <span class="math inline">\{p_a:a\in C\}</span>, obtained by pinning one member <span class="math inline">c</span> and taking the extension of codes in the class of <span class="math inline">f(c)</span> whenever that value is defined. A putative classifier with pin <span class="math inline">P</span> selects a representative <span class="math inline">Y</span> of this extension for a class <span class="math inline">C</span> disjoint from <span class="math inline">P</span>. Uniqueness fixes <span class="math inline">Y</span> under the joint stabilizer of <span class="math inline">P</span> pointwise and <span class="math inline">C</span> setwise. Enlarge its pin <span class="math inline">S</span> to include <span class="math inline">P</span>. Move <span class="math inline">S</span> by such a permutation to <span class="math inline">S&#39;</span> disjoint from <span class="math inline">S</span> off <span class="math inline">P</span>, so both pin the same <span class="math inline">Y</span>. The infinite-tag partial identity on <span class="math inline">S</span> forces the actual extension on that arrow to remain the codes of <span class="math inline">C</span>. After postcomposition by a permutation fixing <span class="math inline">P</span> and exchanging <span class="math inline">C</span> with a fresh class, the restrictions on <span class="math inline">S&#39;</span> still agree. The extensions must coincide by pinning and differ by equivariance. Hence Transversal fails at propositional argument type.</p>
+<p>The invariant relation requiring a code to choose a different code in its class, and noncodes to choose themselves, has no choice function. A permutation fixing its pin and a fresh input code could move the chosen classmate. Likewise there is no transversal of the equivalence relation with these code classes and singleton noncode classes. Both current relations exist by the actual-extension construction.</p>
+<p>The propositions supported at exactly the even finite tags, one proposition per tag with bottom at both exits, form an admitted current family. Its indexing graph by standard Frege numerals is invariant, and these numerals are pairwise distinct because there are arbitrarily large finite sets of codes. The invariant current predicate of the standard numerals excludes additional Frege numbers by induction. Each odd-tag complement bounds the family. Its supremum would distinguish all sufficiently large even and odd tags on the empty coefficient and empty word, contrary to its finite cutoff. Finally, given any currently true proposition with pin <span class="math inline">P</span>, the infinite-tag partial identity on <span class="math inline">P</span> preserves its truth. At this arrow a currently true live-input test for a fresh site is false. No current truth therefore entails every current truth.</p>
+<h2 id="paper-references">Paper references</h2>
+<ul>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — Appendices D and E, action models and coalesced sums.</li>
+</ul>
+</body></html>

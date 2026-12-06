@@ -34,7 +34,7 @@
 - **¬ □Rigid Power.** Necessarily, if a relation is rigid, so is the property of being a rigid relation that entails it.
 - **¬ Weakly Rigid Power.** If a relation is weakly rigid, so is the property of being a weakly rigid relation that entails it.
 - **¬ □Weakly Rigid Power.** Necessarily, if a relation is weakly rigid, so is the property of being a weakly rigid relation that entails it.
-- **¬ Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property with necessarily distinct instances. One sentence for each type $\sigma$.
+- **¬ Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
 - **¬ Necessity of Analysis.** Every first-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type $\sigma$ and each first-order analytical sentence.
 - **¬ Self-atoms are atoms (type t).** Every self-atom is an atom.
 - **¬ Self-atoms are strong atoms (type t).** Every self-atom is a strong atom.
@@ -45,13 +45,17 @@
 
 ## Definition
 
-Let $T$ be C with Extensionality, Well-Ordering at every type and $I^*$ (zero is not a successor and successor is injective on the finite cardinalities of individuals). $T$ holds in the full standard model on $\mathbb N$, by choice in the metatheory, so $T+\operatorname{Con}(T)$ is consistent, and by Gödel's second incompleteness theorem so is $T+\neg\operatorname{Con}(T)$. Take one-world Henkin models $M_1$ of $T+\operatorname{Con}(T)$ and $M_2$ of $T+\neg\operatorname{Con}(T)$, as action models with one object and only its identity arrow, and coalesce them at a new root as in Definition E.2. The root's individuals are the pairs of an individual of $M_1$ and one of $M_2$. Evaluation point: the root. Interpretation of Σ, fixed for this record: every constant of Σ is relational, and each denotes the top element of its type.
+Let $T$ be C with Extensionality, Well-Ordering at every type and $I^*$ (zero is not a successor and successor is injective on the finite cardinalities of individuals). $T$ holds in the full standard model on $\mathbb N$, by choice in the metatheory, so $T+\operatorname{Con}(T)$ is consistent, and by Gödel's second incompleteness theorem so is $T+\neg\operatorname{Con}(T)$. Take one-world Henkin models $M_1$ of $T+\operatorname{Con}(T)$ and $M_2$ of $T+\neg\operatorname{Con}(T)$, as action models with one object and only its identity arrow, and coalesce them at a new root as in Definition E.2. The root's individuals are the pairs of an individual of $M_1$ and one of $M_2$. Evaluation point: the root.
+
+The components are those of the construction above.
 
 The root has one distinguished arrow to the root of each component, and every arrow from the root into a component factors through it.
 
 Root domains are as full as compatibility allows: a root proposition is a choice, for each component, of a proposition of that component’s root domain, together with a truth value at the root’s identity arrow, and a root entity of a relational type is likewise a family of component entities with a root component that is an arbitrary function of the root arguments.
 
-*A member of the group Coalesced sums at a new root, which supplies this definition with the record's settings, and the arguments marked as shared.*
+Interpretation of Σ, fixed for this record: every constant of Σ is relational, and each denotes the top element of its type. Where the construction above interprets Σ otherwise, this replaces that interpretation on the model's pure reduct, with the same category, arrow action, domains and evaluation point; a pure formula denotes what it did, by induction on terms.
+
+*A member of the group Coalesced sums, which supplies this definition with the record's settings, and the arguments marked as shared.*
 
 ## Arguments
 
@@ -138,11 +142,17 @@ The worlds are the root and the two component worlds, and a closed sentence hold
 
 *Address: `coalesced-two-extensional-arithmetics-root#necessary-axiom-of-infinity-e`. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-31.*
 
+### 
+
+The record leaves open which one-world Henkin models $M_1$ of $T+\operatorname{Con}(T)$ and $M_2$ of $T+\neg\operatorname{Con}(T)$ are taken, and some choice of them makes CH contingent at the type $\sigma:=((et)t)t$. Let $X$ be the sentence $\forall\mathfrak R\,.\,\operatorname{Real}_\sigma(\mathfrak R)\to\operatorname{CH}(\mathfrak R)$. First, $T+\operatorname{Con}(T)+X$ and $T+\operatorname{Con}(T)+\neg X$ are both consistent: the full standard model on $\mathbb N$, built in $L$, satisfies $T$ (choice holding in $L$), $\operatorname{Con}(T)$ (its numbers being standard) and $X$ (its real number structures at $\sigma$ being isomorphic to the true one, so that $X$ there is CH, true in $L$); built in a Cohen extension where CH fails, it satisfies $\neg X$ instead; and consistency, being arithmetical, is absolute between $V$, $L$ and a forcing extension. Second, $T$ does not prove $\operatorname{Con}(T)$ (Gödel's second theorem; $T$ is consistent and recursively axiomatized), so $T+X$ and $T+\neg X$ do not both prove it: for one of them, say $T+Y$ with $Y$ one of $X$ and $\neg X$, the theory $T+\neg\operatorname{Con}(T)+Y$ is consistent. Take $M_2$ a Henkin model of it and $M_1$ a Henkin model of $T+\operatorname{Con}(T)+\neg Y$. Each component has a real number structure at $\sigma$, as in the argument for the failure of the Necessity of Analysis, and all of them at one world are isomorphic, so they agree on CH. The root sees both component worlds; at one of them some real number structure satisfies CH and at the other some falsifies it, so neither $\Box\forall\mathfrak R\,.\,\operatorname{Real}_\sigma(\mathfrak R)\to\operatorname{CH}(\mathfrak R)$ nor its negative counterpart holds at the root. Whether some choice of components makes CH non-contingent depends also on the root's own real number structures and has not been checked.
+
+*Address: `coalesced-two-extensional-arithmetics-root#ch-depends-on-the-components`. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-03.*
+
 ### Holds Relational Choice.
 
 The functionality of a subrelation is evaluated at the root’s identity arrow only, while the subrelation condition is boxed; so for a serial root relation take the subrelation whose root component is a functional choice from the root component, by choice in the metatheory, and whose component parts are empty. Where some component refutes Relational Choice at its root, as when the components are complete for C, its necessitation fails.
 
-*From the group *Coalesced sums at a new root*, shared argument `coalesced-sums#relational-choice-free-root`. It requires that A root entity of a relational type has a root component that is an arbitrary function of the root arguments. Here: The root domains are as full as compatibility allows. By Cian Dorr, recorded by Claude Fable 5.1 (Anthropic), 2026-09-22.*
+*From the group *Coalesced sums*, shared argument `coalesced-sums#relational-choice-free-root`. It requires that A root entity of a relational type has a root component that is an arbitrary function of the root arguments. Here: The root domains are as full as compatibility allows. By Cian Dorr, recorded by Claude Fable 5.1 (Anthropic), 2026-09-22.*
 
 *Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* The three complete members' copies stated once; "Its necessitation fails, since some component refutes Relational Choice at its root" became conditional on that, since in the all-finite-domains member every component satisfies Relational Choice.
 
@@ -150,7 +160,7 @@ The functionality of a subrelation is evaluated at the root’s identity arrow o
 
 The singleton root proposition witnesses Actuality.
 
-*Source: Classicism, Appendix E, p. 83. From the group *Coalesced sums at a new root*, shared argument `coalesced-sums#actuality-singleton-root`. It requires that The actual-world proposition $a$ is in the domain and entails every truth, and no world outside $a$ sees a world in $a$. Here: The singleton root proposition, true at the root's identity arrow and nowhere in a component, is in the domain and entails every truth; the components have no arrows back to the root (Classicism, Appendix E, p. 83, on the distinctness-preserving collapse). By Andrew Bacon and Cian Dorr, 2026-09-17.*
+*Source: Classicism, Appendix E, p. 83. From the group *Coalesced sums*, shared argument `coalesced-sums#actuality-singleton-root`. It requires that The actual-world proposition $a$ is in the domain and entails every truth, and no world outside $a$ sees a world in $a$. Here: The singleton root proposition, true at the root's identity arrow and nowhere in a component, is in the domain and entails every truth; the components have no arrows back to the root (Classicism, Appendix E, p. 83, on the distinctness-preserving collapse). By Andrew Bacon and Cian Dorr, 2026-09-17.*
 
 *Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* The three members' versions stated once.
 
@@ -158,7 +168,7 @@ The singleton root proposition witnesses Actuality.
 
 Let $N$ and $M$ be two components whose roots satisfy Actuality, with true atoms $a_N$ and $a_M$, and let $P$ be the root proposition false at the root, with component $a_N$ at $N$, $a_M$ at $M$ and bottom elsewhere. $P$ is possible, and it is a self-atom: under the distinguished arrow into $N$ it becomes $a_N$, and a true atom is a self-atom, as it entails every truth, including the truth that it entails every truth; likewise at $M$; and at the root it is false. It is not an atom, since the root proposition with component $a_N$ alone lies strictly below it. So Self-atoms are atoms (type t) fails at the root, and with it Self-atoms are strong atoms (type t).
 
-*From the group *Coalesced sums at a new root*, shared argument `coalesced-sums#self-atom-of-two-actual-components`. It requires that At least two components are action models whose roots satisfy Actuality, and the root domain contains every family of component propositions with a truth value at the root (the fullest root domains). Here: Both components are one-world Henkin models, where the top proposition is the true atom; the root domains are the fullest. By Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 25 October 2026.*
+*From the group *Coalesced sums*, shared argument `coalesced-sums#self-atom-of-two-actual-components`. It requires that At least two components are action models whose roots satisfy Actuality, and the root domain contains every family of component propositions with a truth value at the root (the fullest root domains). Here: Both components are one-world Henkin models, where the top proposition is the true atom; the root domains are the fullest. By Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 25 October 2026.*
 
 ### Holds Truths are ND-necessary.
 

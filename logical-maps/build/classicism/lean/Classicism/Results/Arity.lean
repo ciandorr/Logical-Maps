@@ -661,6 +661,14 @@ theorem necessary_completeness_c5_necessary_plenitude {σ' σ : Type} [Ty σ'] [
   modal_K _ _ (modal_K _ _ (nec% (Proofs.c5_and_completeness_imply_plenitude (σ' := σ') (σ := σ)))
     hbc) (modal_four _ hnd)
 
+/-- In `C5`, `□`Actuality gives `□`Rigid Comprehension at `σ → t`: Proposition 2.10
+necessitated, `□ND` boxed by `4`. -/
+theorem c5_necessary_actuality_necessary_rigid_comprehension {σ : Type} [Ty σ] :
+    P.NecActuality → P.NecNecessityOfDistinctness Prop → P.NecRigidComprehension (σ → Prop) :=
+  fun hna hnd =>
+    modal_K _ _ (modal_K _ _ (nec% (Proofs.c5_and_actuality_imply_rigid_comprehension (σ := σ)))
+      hna) (modal_four _ hnd)
+
 /-- The boxed step of Atomicity: `□`Atomicity at `t` and `□`BF at `σ` give `□`Atomicity at
 `σ → t`, the record `atomicity-t-and-bf-imply-atomicity` at `σ → t` necessitated. -/
 theorem necAtomicity_step {σ : Type} [Ty σ] :
@@ -694,6 +702,7 @@ theorem fregean_actuality_necessary_actuality : P.FregeanAxiom → P.Actuality �
   Classicism.c5_and_persistent_comprehension_imply_gallin
   Classicism.c5_and_necessary_rigid_comprehension_imply_necessary_gallin_comprehension
   Classicism.necessary_completeness_c5_necessary_plenitude
+  Classicism.c5_necessary_actuality_necessary_rigid_comprehension
   Classicism.atom_rc_rigid_power Classicism.natom_nrc_nec_rigid_power Classicism.nsl_nrc_nrp_nbf
 
 #classicism_entails Classicism.actuality_implies_persistent_comprehension_r
@@ -710,6 +719,7 @@ theorem fregean_actuality_necessary_actuality : P.FregeanAxiom → P.Actuality �
   Classicism.c5_and_persistent_comprehension_imply_gallin
   Classicism.c5_and_necessary_rigid_comprehension_imply_necessary_gallin_comprehension
   Classicism.necessary_completeness_c5_necessary_plenitude
+  Classicism.c5_necessary_actuality_necessary_rigid_comprehension
   Classicism.atom_rc_rigid_power Classicism.natom_nrc_nec_rigid_power Classicism.nsl_nrc_nrp_nbf
 
 /-! ## 3. The metalogic -/
@@ -1113,6 +1123,22 @@ theorem c5_and_atomicity_imply_necessary_plenitude :
     (Entails.trans
       (Entails.union c5_and_atomicity_imply_necessary_completeness (Entails.union_left _ _))
       necessary_completeness_c5_necessary_plenitude.listEntails)
+
+/-- `c5-and-necessary-completeness-imply-necessary-plenitude`, at every output type:
+Proposition 2.14 necessitated. -/
+theorem c5_and_necessary_completeness_imply_necessary_plenitude :
+    P.NecNecessityOfDistinctness.schema ∪ P.NecBooleanCompleteness.schema ⟹ P.NecPlenitude.schema :=
+  Entails.mono_right (schema_subset_args₂ _)
+    (Entails.trans (Entails.union (Entails.union_right _ _) (Entails.union_left _ _))
+      necessary_completeness_c5_necessary_plenitude.listEntails)
+
+/-- `c5-and-necessary-actuality-imply-necessary-rigid-comprehension`, at every arity:
+Proposition 2.10 necessitated, the record at `σ → t` vectorized. -/
+theorem c5_and_necessary_actuality_imply_necessary_rigid_comprehension :
+    P.NecNecessityOfDistinctness.schema ∪ P.NecActuality.schema ⟹ P.NecRigidComprehension.schema :=
+  Entails.mono_right (schema_subset_args _)
+    (Entails.trans (Entails.union (Entails.union_right _ _) (Entails.union_left _ _))
+      c5_necessary_actuality_necessary_rigid_comprehension.listEntails)
 
 /-- Actuality from its form Actual Profile: over the empty list of argument
 types is Actuality, on the nose. -/

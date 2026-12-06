@@ -1,6 +1,6 @@
 # Full Boolean-valued model: one atom and an atomless component [built in L]
 
-<p class='cert'>Model — Source: Could the truths of mathematics have been different? (draft); produced by Andrew Bacon (underlying Boolean-valued construction); OpenAI Codex (GPT-6), prompted by Zachary Goodsell, 27 September 2026 (singleton-base specialization and verification of the recorded choice and atomicity claims); recorded by OpenAI Codex (GPT-6), prompted by Zachary Goodsell, 27 September 2026.</p>
+<p class='cert'>Model — Source: Could the truths of mathematics have been different? (2026); produced by Andrew Bacon (underlying Boolean-valued construction); OpenAI Codex (GPT-6), prompted by Zachary Goodsell, 27 September 2026 (singleton-base specialization and verification of the recorded choice and atomicity claims); recorded by OpenAI Codex (GPT-6), prompted by Zachary Goodsell, 27 September 2026.</p>
 
 ## Package
 
@@ -9,7 +9,7 @@
 - **□Intensional Choice.** Necessarily, if a property is necessarily instantiated, then some property entailing it is necessarily uniquely instantiated.
 - **□Transversal Choice.** Necessarily, every equivalence relation, at any type including e, has a transversal, that is, a property with exactly one instance in each of its cells.
 - **Axiom of Infinity (type t).** There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
-- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property with necessarily distinct instances. One sentence for each type $\sigma$.
+- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
 - **□Axiom of Infinity (type t).** Necessarily, there are not finitely many propositions.
 - **¬ Atomicity (type t).** Every non-bottom proposition has an atom below it.
 - **¬ □Boolean Completeness (type t).** Necessarily, every property of propositions has a greatest lower bound.
@@ -87,7 +87,7 @@ $B$ is infinite and identity is crisp. The crisp characteristic function of the 
 
 ### Fails □Boolean Completeness (type t).
 
-For the algebra fixed in the definition. Take a countable maximal antichain $(a_n)$ in $A$, put $w_n:=(0,\neg a_n)$, choose $c_n\in A$, and let $X$ of type $t\to t$ have $\rho X(w_n)=c_n$ and $0$ elsewhere. With $s$ the fuzzy subset of $\omega$ given by the $c_n$, a direct computation gives $\rho[\![\exists y\, .\,\operatorname{GLB}_t(y,X)]\!]=\bigvee_{U\subseteq\omega}[\![s=\check U]\!]$, the value of "$s$ is a ground set". Forcing with $A$ adds a Cohen real; taking the $c_n$ to be its coordinates, $[\![s=\check U]\!]=0_A$ for every $U$, so the closed instance of Boolean Completeness (type $t$) has value exactly $a$: true, and not necessary. Whether it is necessary for an algebra adding no reals is open.
+For the algebra fixed in the definition. Take a countable maximal antichain $(a_n)$ in $A$, put $w_n:=(0,\neg a_n)$, choose $c_n\in A$, and let $X$ of type $t\to t$ have $\rho X(w_n)=c_n$ and $0$ elsewhere. With $s$ the fuzzy subset of $\omega$ given by the $c_n$, a direct computation gives $\rho[\![\exists y\, .\,\operatorname{GLB}_t(y,X)]\!]=\bigvee_{U\subseteq\omega}[\![s=\check U]\!]$, the value of "$s$ is a ground set". Forcing with $A$ adds a Cohen real; taking the $c_n$ to be its coordinates, $[\![s=\check U]\!]=0_A$ for every $U$, so the closed instance of Boolean Completeness (type $t$) has value exactly $a$: true, and not necessary. For a comparison with forcing that adds no reals, [[boolean-valued-cohen-with-fixed-analysis-universe-constructible]] uses countably closed forcing adding a subset of $\omega_1$. Necessary propositional Boolean Completeness fails there as well, although necessary Countable Boolean Completeness holds.
 
 *By Claude Fable 5.1 (Anthropic), at Cian Dorr's request, 2026-10-03.*
 
@@ -139,11 +139,13 @@ As $\Box p$ is $p=\top$, it suffices that the Axiom of Infinity at type $t$ has 
 
 At type $t$, for the analytical sentence $\Phi$ saying that every real is constructible: membership of a real in $L$ is $\Sigma^1_2$ (Shoenfield), so $\Phi$ is $\Pi^1_3$, a first-order analytical sentence, the reals of a real number structure standing for the sets of its numbers. Write $\pi,\rho$ for the projections of $B=\mathbf 2\times A$ onto the atom's coordinate and $A$. As in the argument for the contingency of CH, the $\pi$-coordinate of a box-free sentence of the kind used there, whose relation variables are only applied to carrier elements, with identity only between those, is its truth in the full model over $L$ and the $\rho$-coordinate its value in $L^A$, and both have real number structures on subsets of $D_t=B$. $L\models\Phi$, while forcing with $A$ adds a Cohen real over $L$, not constructible, and Shoenfield absoluteness makes the $\Sigma^1_2$ definition of constructibility mean the same in $L^A$; so $\Phi$ has value $0_A$ there. Real number structures being isomorphic within each coordinate, $\forall\mathfrak R\, .\,\operatorname{Real}_t(\mathfrak R)\to\Phi(\mathfrak R)$ has value $(1,0_A)$ and $\forall\mathfrak R\, .\,\operatorname{Real}_t(\mathfrak R)\to\neg\Phi(\mathfrak R)$ has value $(0,1_A)$. As $\Box p$ is $p=\top$, both disjuncts of the instance are $\bot$.
 
-*From the group *Full Boolean-valued models*, shared argument `full-boolean-valued#necessity-of-analysis-constructible`. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-25.*
+*From the group *Full Boolean-valued models*, shared argument `full-boolean-valued#necessity-of-analysis-constructible`. It requires that Forcing with $A$ adds a real: some subset of $\omega$ in $V^A$ is not in the universe of the construction. Here: Either way forcing with $A$ adds a Cohen real. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-25.*
 
 *Revised 2026-10-29 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, from a correction by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, in Daniel Kodsi's pull request:* The transfer is stated for the fragment the argument uses, as in the corrected argument ch-contingent of full-boolean-valued-atom-and-atomless; it does not hold for every box-free sentence. The verdict is unchanged.
 
 *Revised 2026-11-26 by Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell:* Reworded for real number structures as numbers and reals with a membership relation (Background, Analysis), in place of complete ordered fields. The verdict is unchanged.
+
+*Revised 2026-12-01 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr:* Now requires adds-a-real: the argument uses a Cohen real over $L$, and the group's countably closed members add no reals.
 
 ### Fails Axiom of Infinity (type e), Infinity Schema (type e), Possible Infinity (type e).
 

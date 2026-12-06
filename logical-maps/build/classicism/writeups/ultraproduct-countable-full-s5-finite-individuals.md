@@ -28,11 +28,11 @@
 
 ## Definition
 
-For $n\ge1$ let $M_n$ be the full S5 model with the worlds $\mathbb N$ and $n$ individuals: the full action model on a category in which there is exactly one arrow between any two objects, with the same $n$ individuals at every object, fixed by every arrow, evaluated at one object. Regard each $M_n$ as a many-sorted first-order structure, with a sort for each type, application, the logical constants, the constants of Σ, and a predicate $T$ on the sort of $t$ for truth at the evaluation object. Let $U$ be a nonprincipal ultrafilter on the positive integers, and $M:=\prod_nM_n/U$, the evaluation point being the class of the factors' evaluation objects. By Łoś's theorem a first-order sentence holds in $M$ iff it holds in $M_n$ for $U$-many $n$. $M$ is a Henkin model of C, and a sentence of the object language is true in $M$ iff it is true in $U$-many $M_n$ (see the write-up). It is not full.
+For $n\ge1$ let $M_n$ be the full S5 model with the worlds $\mathbb N$ and $n$ individuals: the full action model on a category with the objects $\mathbb N$ and exactly one arrow between any two of them, with the same $n$ individuals at every object, fixed by every arrow, evaluated at one object. $U$ is a nonprincipal ultrafilter on the positive integers. Regard each factor as a many-sorted first-order structure, with sorts for the arrows and for each type, composition, transport, application, the logical constants, the constants of Σ, and a predicate on the sort of $t$ for truth at the evaluation point. By Łoś's theorem a first-order sentence holds in the ultraproduct of the factors over $U$ iff it holds in $U$-many factors. The conditions on a model of C (closure under each fixed term among them) and the truth of each fixed sentence of the object language are such sentences, one at a time, so the ultraproduct is a Henkin model of C, and a sentence of the object language is true in it iff it is true in $U$-many factors (see the write-ups). It is not full: its domains consist of the internal entities, hyperfinite where the factors are finite. The model is the ultraproduct $M$ of the factors over $U$ itself, its evaluation point being the class of the factors' evaluation points.
 
 Interpretation of Σ, fixed for these records: every constant of Σ is relational, and each denotes the top element of its type in every factor, hence in $M$.
 
-*A member of the group Ultraproducts of full S5 models, which supplies this definition with the record's settings, and the arguments marked as shared.*
+*A member of the group Ultraproducts and hyperfinite models, which supplies this definition with the record's settings, and the arguments marked as shared.*
 
 ## Arguments
 
@@ -52,31 +52,31 @@ In the factor with n fixed individuals the n+2 length thresholds (including the 
 
 Each instance of each of these schemata is a sentence true in every factor, so true in $M$. The full domains contain every function, which gives the choice principles, Rigid Comprehension and Well-Ordering; constant domains give BF; identity is crisp, which gives ND; the algebras are atomic, the worlds being the atoms and every true proposition entailed by the actual one; and any two worlds are related by an automorphism, so a true pure sentence is necessary. All of this holds at every world.
 
-*Write-up: [ultraproduct-finite-full-s5](ultraproduct-finite-full-s5.html). From the group *Ultraproducts of full S5 models*, shared argument `s5-ultraproducts#transfer`. By GPT-6 Astra (OpenAI), prompted by Daniel Kodsi; checked and recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-25.*
+*Write-up: [ultraproduct-finite-full-s5](ultraproduct-finite-full-s5.html). From the group *Ultraproducts and hyperfinite models*, shared argument `ultraproducts-and-hyperfinite-models#transfer`. By GPT-6 Astra (OpenAI), prompted by Daniel Kodsi; checked and recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-25.*
 
 ### Holds □Axiom of Infinity (type t).
 
 In each factor, the full S5 model on the worlds $\mathbb N$, every object is reachable, has a proposition for every set of worlds, infinitely many, and is full, so the topic argument necessary-axiom-of-infinity-propositions gives $\Box$ of the Axiom of Infinity at type $t$ there. It is a sentence true in every factor, so true in $M$.
 
-*From the group *Ultraproducts of full S5 models*, shared argument `s5-ultraproducts#necessary-axiom-of-infinity-t`. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-31.*
+*From the group *Ultraproducts and hyperfinite models*, shared argument `ultraproducts-and-hyperfinite-models#necessary-axiom-of-infinity-t`. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-31.*
 
 ### Holds Infinity Schema (type e).
 
 The instance of the Infinity Schema (type $e$) asking for $k$ distinct individuals holds in $M_n$ for $n\ge k$, a cofinite set of $n$, hence in $U$.
 
-*Write-up: [ultraproduct-finite-full-s5](ultraproduct-finite-full-s5.html). From the group *Ultraproducts of full S5 models*, shared argument `s5-ultraproducts#infinity-e`. By GPT-6 Astra (OpenAI), prompted by Daniel Kodsi; checked and recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-25.*
+*Write-up: [ultraproduct-finite-full-s5](ultraproduct-finite-full-s5.html). From the group *Ultraproducts and hyperfinite models*, shared argument `ultraproducts-and-hyperfinite-models#infinity-e`. By GPT-6 Astra (OpenAI), prompted by Daniel Kodsi; checked and recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-25.*
 
 ### Fails Possible Infinity (type e).
 
 In $M_n$, at every world, the domains being full, the finite cardinalities are the standard ones, and the $n$-th counts the universal property of individuals. So $\Box\exists Z\, .\,\operatorname{FiniteCardinality}_e(Z)\land Z(\lambda u\, .\,\top)$ is true in every factor, hence in $M$, where the witnessing cardinality is nonstandard.
 
-*Write-up: [ultraproduct-finite-full-s5](ultraproduct-finite-full-s5.html). From the group *Ultraproducts of full S5 models*, shared argument `s5-ultraproducts#possible-infinity-e`. By GPT-6 Astra (OpenAI), prompted by Daniel Kodsi; checked and recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-25.*
+*Write-up: [ultraproduct-finite-full-s5](ultraproduct-finite-full-s5.html). From the group *Ultraproducts and hyperfinite models*, shared argument `ultraproducts-and-hyperfinite-models#possible-infinity-e`. By GPT-6 Astra (OpenAI), prompted by Daniel Kodsi; checked and recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-25.*
 
 ### Holds No Contingency (signature Σ), B for sentences of Σ.
 
 Each constant of Σ denotes what the closed pure term $\top_\tau$ of its type denotes, so a closed sentence of the language of Σ denotes what the pure sentence with $\top_\tau$ in place of each constant denotes; if true it is necessary by No Pure Contingency, which holds here. So No Contingency (signature Σ) holds, and B for sentences of Σ with it: a true Σ-sentence is necessary, hence necessarily possible.
 
-*General argument `arguments/sigma-top-npc`. It requires that Every constant of Σ is relational, and each denotes the top element of its type. Here: This is the interpretation the definition fixes. By Cian Dorr (observation); recorded by Claude Opus 5.5 (Anthropic), 2026-10-02.*
+*General argument `arguments/sigma-top-npc`. It requires that Every constant of Σ is relational, and each denotes the top element of its type. Here: This is the interpretation. By Cian Dorr (observation); recorded by Claude Opus 5.5 (Anthropic), 2026-10-02.*
 
 *Revised 2026-10-03 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* The argument sigma-single-top, for Σ a single constant of type $t$ denoting $\top$, stated for every interpretation of Σ by top elements, now that such interpretations have no individual constants. It replaces that argument and nc-sigma-homogeneous, which reached the same verdicts through an individual constant when the model's automorphisms carry every individual to every other. With an individual constant and no such automorphisms the verdicts were unknown in 19 models, and nowhere did the individual constants settle a verdict differently.
 
@@ -84,7 +84,7 @@ Each constant of Σ denotes what the closed pure term $\top_\tau$ of its type de
 
 Let $c\in\Sigma$ have relational type $\tau$, so $c=\top_\tau$ necessarily. Witnessed Possibility fails for the pure formula $x\ne\top_\tau$, witnessed by $\bot_\tau$ but impossible of $c$; Separated Structure fails since $\lambda x\, .\,x$ and $\lambda x\, .\,\top_\tau$ agree on $c$ and differ; Independence (signature Σ) fails since $c$ denotes what the closed pure term $\top_\tau$ denotes; Distinctness Maximalism (signature Σ) fails since $c=\top_\tau$ is a true identity that C(Σ) does not prove.
 
-*General argument `arguments/sigma-top`. It requires that Every constant of Σ is relational, and each denotes the top element of its type. Here: This is the interpretation the definition fixes. By Claude Fable 5.1 (Anthropic), at Cian Dorr’s request, 2026-09-22.*
+*General argument `arguments/sigma-top`. It requires that Every constant of Σ is relational, and each denotes the top element of its type. Here: This is the interpretation. By Claude Fable 5.1 (Anthropic), at Cian Dorr’s request, 2026-09-22.*
 
 *Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* Moved from the group finite-support-one-object to the topic; it uses nothing about the model.
 

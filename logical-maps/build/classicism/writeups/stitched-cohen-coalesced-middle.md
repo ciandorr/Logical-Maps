@@ -37,9 +37,9 @@ $h\colon r\to s$, $a\colon s\to A$, $b\colon s\to B$, and the composites $ah$ an
 arrows out of an object is a proposition, so there are sixteen propositions at $r$, eight at $s$, and
 two at each of $A$ and $B$.
 
-**The terminals.**
+**The extensionalist sinks.**
 
-- $A$ is the full extensional one-world hierarchy over $\mathbb N$ built in $V$.
+- $A$ is the type hierarchy over $\mathbb N$ built in $V$, functionally full in the sense of $V$.
 - $B$ is the same hierarchy built in $V[G]$.
 
 **The middle world $s$.** It is the coalesced sum of $A$ and $B$, with the fullest domains.
@@ -101,7 +101,7 @@ entity.
   interpretation of a term in $A$ is computed by recursion within $A$, so it is absolute and stays in
   $A$'s domains.
 - **At $s$.** The domains are the fullest ones, so an abstraction's $s$-extension is just some subset in
-  $V[G]$. Its terminal components are the interpretations in $A$ and $B$, and application commutes with
+  $V[G]$. Its sink components are the interpretations in $A$ and $B$, and application commutes with
   $a$ and $b$.
 - **At $r$.** An abstraction with root parameters has a ground root extension and an invariant
   transport, by the forcing lemma. Equality of root entities is equality of profiles, by (3).
@@ -135,7 +135,7 @@ entity.
 - **No BF at type $et$.** The root entity $Y_{D_{r,et}}$ holds necessarily of every root entity of type
   $et$. But at $s$ it misses $X$.
 - **No Atomicity at type $(et)t$.**
-  - The property $F$ of being one of the $s$-entities that are not images of root entities, with empty terminal components, is a nonzero root entity.
+  - The property $F$ of being one of the $s$-entities that are not images of root entities, with empty sink components, is a nonzero root entity.
   - A nonzero $W\le F$ with a single instance at $s$ would have that instance invariantly named, and so it would be an image. That is a contradiction.
   - So $W$ has two instances, and a ground coordinate test at $s$ splits it.
 - **No ND at type $t$.** $\{1_r\}$ and $\bot$ are distinct at $r$, but both become $\bot$ at $s$.

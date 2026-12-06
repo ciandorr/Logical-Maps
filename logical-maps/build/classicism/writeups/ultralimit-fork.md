@@ -11,7 +11,8 @@
 - **□Rigid Power.** Necessarily, if a relation is rigid, so is the property of being a rigid relation that entails it.
 - **□Transversal Choice.** Necessarily, every equivalence relation, at any type including e, has a transversal, that is, a property with exactly one instance in each of its cells.
 - **□Truths are 5-necessary.** Necessarily, every truth is 5-necessary: necessary under every S5 operator. In C this is the identity $\Box_5=\lambda p\, .\,p$.
-- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property with necessarily distinct instances. One sentence for each type $\sigma$.
+- **Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
+- **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
 - **Axiom of Infinity (type t).** There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
 - **Infinity Schema (type t).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
 - **Truths are ND-necessary.** Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.
@@ -98,6 +99,12 @@ The category is a poset: no non-identity arrow has a retraction. The actual-worl
 At the root, at type $t$. A root proposition is any choice of truth values at $o$, $s$ and the $n$s, so the root propositions are continuum many, and the root being extensionally full there is a real number structure of propositions at it: its carrier, order, sum, product and natural numbers are the extensions at $o$ of root entities, and every subset of the carrier is the extension of a subproperty, so it is complete. A rigid one, necessarily a real number structure, is impossible: transport along $h_1$ reads only a proposition's value at $1$, and the root proposition differing from $p$ at $o$ alone is in the domain, so no proposition is determined by its transport along $h_1$; but an instance $x$ of a rigid carrier $X$ is, since for $y$ with $h_1\cdot y=h_1\cdot x$ persistence gives $h_1\cdot y\in X_{h_1}$, inextensibility $Xy$, and necessary distinctness $y=x$.
 
 *By Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell, 2026-10-23.*
+
+### Holds Mathematical Possibilism.
+
+Singleton individuals at every object bound the ordinal benchmark by three. Root extensions are unrestricted, so an infinite complete Boolean algebra contains a countably infinite power-closed set exceeding that benchmark. Finite algebras are represented by the separately addressable terminal atoms.
+
+*Write-up: [countable-bases-and-mathematical-possibilism](countable-bases-and-mathematical-possibilism.html). Address: `ultralimit-fork#ordinal-benchmark-and-scalar-intervals`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
 
 ### Fails Analytic Necessitism.
 

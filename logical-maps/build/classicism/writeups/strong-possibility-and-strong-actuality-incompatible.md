@@ -1,6 +1,6 @@
 # Strong Possibility (pure) ∧ Strong Actuality ⇒ ⊥
 
-<p class='cert'>Result — Source: Misc.; produced by GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 22 October 2026; recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 28 October 2026.</p>
+<p class='cert'>Result — Source: Misc., Lean `Classicism.Map.strong_possibility_and_strong_actuality_incompatible`; produced by GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 22 October 2026; recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 28 October 2026.</p>
 
 ## Premises
 
@@ -13,6 +13,7 @@
 
 ## Proof
 
+Pure Strong Possibility alone gives the contradiction by [[strong-possibility-r-inconsistent]].
 (1) Reflection: if $U$ is a closed sentence $\forall\bar x\,\theta(\bar x)$ with $\theta$ a Boolean combination of identities between terms, then $\Diamond_{\ne}U\to U$ is a theorem of C. For suppose $\theta(\bar a)$ fails. Let $q$ be the conjunction of the negations of the identities in $\theta(\bar a)$ that are false; $q$ is true. Necessarily, if $\Diamond q$ then those identities are still false, since an identity, once true, is necessary (NI); and the true ones are still true, by NI. So necessarily, if $\Diamond q$ then $\theta(\bar a)$ fails and $U$ is false: $q$ witnesses $\Box_{\ne}\neg U$, which is $\neg\Diamond_{\ne}U$. (2) Let $D(w):=\forall p\, .\,w\le p\lor w\le\neg p$, a term of type $t$, and $U_t:=\forall w\, .\,w=\bot\lor D(w)\ne\top$, "nothing is a strong atom", $\Diamond w$ being $w\ne\bot$ and $\Box D(w)$ being $D(w)=\top$. $U_t$ is of the form in (1). (3) $U_t$ is consistent with Maximalist Classicism: at the root of coalesced-pinned-substitutions-root, Maximalism (pure) and Atomlessness hold, and a strong atom $w$ has no possible proposition strictly below it, since a possible $q\le w$ has $w\le q$ or $w\le\neg q$, and the second gives $q\le\neg q$, so $q=\bot$. (4) So Strong Possibility (pure) gives $\Diamond_{\ne}U_t$, hence $U_t$ by (1); but Strong Actuality says that some true proposition, which is then possible, is a strong atom.
 
 ## Notes

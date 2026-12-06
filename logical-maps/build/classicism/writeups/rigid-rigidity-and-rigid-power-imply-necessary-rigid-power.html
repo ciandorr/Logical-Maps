@@ -20,6 +20,8 @@
   --open: #e2e5d9;
   --open-ink: #65705f;
   --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
   --node-fill: #f8f7f0;
   --node-stroke: #98a68b;
   --junction: #52634b;
@@ -59,6 +61,8 @@
   --open: #243327;
   --open-ink: #a2b398;
   --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
   --node-fill: #19261c;
   --node-stroke: #627957;
   --junction: #b3c1a7;
@@ -335,9 +339,9 @@ Result — Source: Misc., Lean <code>Classicism.Map.rigid_rigidity_and_rigid_pow
 <li><strong>□Rigid Power.</strong> Necessarily, if a relation is rigid, so is the property of being a rigid relation that entails it.</li>
 </ul>
 <h2 id="proof">Proof</h2>
-<p>Let <span class="math inline">R:=\lambda X\, .\,\operatorname{Rigid}(X)</span> and <span class="math inline">Z:=\lambda F\, .\,\operatorname{Rigid}(\lambda X\, .\,\operatorname{Rigid}(X)\land X\le F)</span>. By Rigid Power, every <span class="math inline">F</span> with <span class="math inline">RF</span> has <span class="math inline">ZF</span>, and so <span class="math inline">\Box ZF</span>, since rigidity, if true, is necessary ([[rigid-necessary]]). Rigid Rigidity makes <span class="math inline">R</span> rigid, so in particular inextensible; at the actual world, by T, this says that if every <span class="math inline">F</span> with <span class="math inline">RF</span> has <span class="math inline">\Box ZF</span> then <span class="math inline">R\le Z</span>. So <span class="math inline">R\le Z</span>, that is, <span class="math inline">\Box\forall F\, .\,\operatorname{Rigid}(F)\to \operatorname{Rigid}(\lambda X\, .\,\operatorname{Rigid}(X)\land X\le F)</span>, which is □Rigid Power.</p>
+<p>Let <span class="math inline">R:=\lambda X\, .\,\operatorname{Rigid}(X)</span> and <span class="math inline">Z:=\lambda F\, .\,\operatorname{Rigid}(\lambda X\, .\,\operatorname{Rigid}(X)\land X\le F)</span>. By Rigid Power, every <span class="math inline">F</span> with <span class="math inline">RF</span> has <span class="math inline">ZF</span>, and so <span class="math inline">\Box ZF</span>, since rigidity, if true, is necessary (<a class="xref" data-xref="rigid-necessary" data-default="1" href="../index.html#background/rigidity/rigid-necessary">Lemma (rigidity, if true, is necessary)</a>). Rigid Rigidity makes <span class="math inline">R</span> rigid, so in particular inextensible; at the actual world, by T, this says that if every <span class="math inline">F</span> with <span class="math inline">RF</span> has <span class="math inline">\Box ZF</span> then <span class="math inline">R\le Z</span>. So <span class="math inline">R\le Z</span>, that is, <span class="math inline">\Box\forall F\, .\,\operatorname{Rigid}(F)\to \operatorname{Rigid}(\lambda X\, .\,\operatorname{Rigid}(X)\land X\le F)</span>, which is □Rigid Power.</p>
 <h2 id="notes">Notes</h2>
-<p>The instance of Rigid Rigidity used is the one at the type of <span class="math inline">F</span>, together with Rigid Power at the same type. Since □BF and Rigid Power imply Rigid Rigidity ([[necessary-barcan-and-rigid-power-imply-rigid-rigidity]]), □BF and Rigid Power imply □Rigid Power.</p>
+<p>The instance of Rigid Rigidity used is the one at the type of <span class="math inline">F</span>, together with Rigid Power at the same type. Since □BF and Rigid Power imply Rigid Rigidity (<a class="xref" data-xref="necessary-barcan-and-rigid-power-imply-rigid-rigidity" data-default="1" href="../index.html#result/necessary-barcan-and-rigid-power-imply-rigid-rigidity">□BF ∧ Rigid Power ⇒ Rigid Rigidity</a>), □BF and Rigid Power imply □Rigid Power.</p>
 <h2 id="sources">Sources</h2>
 <ul>
 <li><strong>Astra via Kodsi 26 Oct</strong> — GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, A recurrent-colour countermodel, research note of 26 October 2026, §11 (unpaginated), in Daniel Kodsi’s pull request #18 of 26 October 2026 (branch classicism-integration-2026-10-26 of github.com/dkodsi/Logical-Maps).</li>

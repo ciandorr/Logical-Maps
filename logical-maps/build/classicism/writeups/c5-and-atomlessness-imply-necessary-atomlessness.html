@@ -20,6 +20,8 @@
   --open: #e2e5d9;
   --open-ink: #65705f;
   --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
   --node-fill: #f8f7f0;
   --node-stroke: #98a68b;
   --junction: #52634b;
@@ -59,6 +61,8 @@
   --open: #243327;
   --open-ink: #a2b398;
   --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
   --node-fill: #19261c;
   --node-stroke: #627957;
   --junction: #b3c1a7;
@@ -335,9 +339,9 @@ Result — Source: Misc., Lean <code>Classicism.Map.c5_and_atomlessness_imply_ne
 <li><strong>□Atomlessness.</strong> Necessarily, every possible proposition has a possible proposition strictly below it.</li>
 </ul>
 <h2 id="proof">Proof</h2>
-<p>In C, <span class="math inline">\Diamond p</span> is equivalent to <span class="math inline">p\ne\bot</span> and <span class="math inline">q\le p</span> is the identity <span class="math inline">q\land p=q</span>, so Atomlessness is equivalent to a closed formula built from identities by connectives and quantifiers. Under C5, BF holds ([[necessary-nd-implies-bf]]), and every such formula denotes <span class="math inline">\top</span> or <span class="math inline">\bot</span>: identities do by ND and NI, connectives preserve this, and if every instance of <span class="math inline">\forall x\,\varphi</span> is <span class="math inline">\top</span> then BF makes <span class="math inline">\forall x\,\varphi</span> necessary, so <span class="math inline">\top</span>. So if Atomlessness is true it is <span class="math inline">\top</span>, and hence necessary.</p>
+<p>In C, <span class="math inline">\Diamond p</span> is equivalent to <span class="math inline">p\ne\bot</span> and <span class="math inline">q\le p</span> is the identity <span class="math inline">q\land p=q</span>, so Atomlessness is equivalent to a closed formula built from identities by connectives and quantifiers. Under C5, BF holds (<a class="xref" data-xref="necessary-nd-implies-bf" data-default="1" href="../index.html#result/necessary-nd-implies-bf">□ND ⇒ BF</a>), and every such formula denotes <span class="math inline">\top</span> or <span class="math inline">\bot</span>: identities do by ND and NI, connectives preserve this, and if every instance of <span class="math inline">\forall x\,\varphi</span> is <span class="math inline">\top</span> then BF makes <span class="math inline">\forall x\,\varphi</span> necessary, so <span class="math inline">\top</span>. So if Atomlessness is true it is <span class="math inline">\top</span>, and hence necessary.</p>
 <h2 id="notes">Notes</h2>
-<p>C5 does not give No Pure Contingency without Atomicity ([[c5-and-atomicity-imply-no-pure-contingency]]), which Atomlessness excludes, so this does not follow from [[no-pure-contingency-and-atomlessness-imply-necessary-atomlessness]].</p>
+<p>C5 does not give No Pure Contingency without Atomicity (<a class="xref" data-xref="c5-and-atomicity-imply-no-pure-contingency" data-default="1" href="c5-and-atomicity-imply-no-pure-contingency.html">□ND ∧ Atomicity ⇒ No Pure Contingency</a>), which Atomlessness excludes, so this does not follow from <a class="xref" data-xref="no-pure-contingency-and-atomlessness-imply-necessary-atomlessness" data-default="1" href="../index.html#result/no-pure-contingency-and-atomlessness-imply-necessary-atomlessness">No Pure Contingency ∧ Atomlessness ⇒ □Atomlessness</a>.</p>
 <h2 id="sources">Sources</h2>
 <ul>
 <li><strong>Opus 29 Oct</strong> — Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 29 October 2026, while adding □Atomlessness at Cian Dorr’s request.</li>

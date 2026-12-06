@@ -1,4 +1,4 @@
-# Coalesced sum: exits into pointed components for Σ, definable root
+# Coalesced sum: exits into components for Σ, definable root
 
 Cian Dorr gave the definable root on 20 October 2026
 (coalesced-definable-root). GPT-6 Astra (OpenAI), prompted by Cian Dorr,
@@ -14,7 +14,7 @@ claimed.
 Let $\Sigma^{+}$ be $\Sigma$, with an individual constant $d$ added if
 $\Sigma$ has none. C($\Sigma^{+}$) is conservative over C($\Sigma$).
 
-- **Components.** A set $A$ of pointed action models for
+- **Components.** A set $A$ of action models for
   $\mathcal L(\Sigma^{+})$, with disjoint objects and arrows, complete for
   C($\Sigma^{+}$): every closed sentence consistent with C($\Sigma^{+}$) is
   true at the distinguished object $V_{\mathfrak A}$ of some
@@ -46,7 +46,7 @@ $\Sigma$ has none. C($\Sigma^{+}$) is conservative over C($\Sigma$).
 
 The differences from coalesced-definable-root: the components interpret the
 signature and are complete for C($\Sigma^{+}$), not only for C; one exit
-into each pointed component replaces the arrows for every interpretation of
+into each component replaces the arrows for every interpretation of
 $d$ into every object; and the constants of $\Sigma$ are not at the top but
 keep their own descriptors, with root extensions left to choice.
 
@@ -240,7 +240,7 @@ infinite principal interval of $2\times L$ has an infinite $L$-factor;
 completeness of the product interval would make this factor complete.
 
 **The small complete algebra.** At every root relation type,
-an arbitrary set of current tuples is allowed as the identity row,
+an arbitrary set of current tuples is allowed as the actual extension,
 independently of its old descriptor (take the everywhere-bottom term).
 Consequently every current subset and every graph between the fixed
 current carriers used below is admitted, including at the types of the
@@ -262,7 +262,7 @@ the complete algebra of regular opens of Cantor space, with its order, by
 a root subset and a root graph. Its size is continuum: a countable
 clopen basis bounds the number of open sets above, and Boolean joins
 of subfamilies of a countably infinite disjoint family of nonzero
-clopens give continuum many distinct regular opens. Full current rows
+clopens give continuum many distinct regular opens. Full actual extensions
 make this an internal complete Boolean algebra for the actual order
 and all actual subcollections.
 
@@ -326,7 +326,7 @@ what makes the verdicts turn on how many constants $\Sigma$ has.
 ## The number of relational constants and the two-world cell
 
 *Added 26 November 2026 by OpenAI Codex (GPT-6), prompted by Daniel Kodsi.
-The two-world cell and its pointed completeness were proved in the October
+The two-world cell and its completeness were proved in the October
 work used in [[strong-possibility-incompatible-with-barcan-t]].*
 
 **Atoms are self-atoms at the root if and only if there are infinitely many
@@ -349,7 +349,7 @@ of that proof decides every closed sentence of $\mathcal L(\Sigma^+)$ under
 $\beta$. Indeed all relational names in such a sentence have their fixed
 bottom values throughout the cone. All individual names denote the sole
 individual there and can be replaced by a single individual variable.
-The pointed finite-structure argument applies to that variable as well.
+The finite-structure argument applies to that variable as well.
 Thus $[\beta]$ is an atom of $L$, and $(0,[\beta])$ is an atom in
 $2\times L$. At an exit where $\beta$ holds, that atom transports to
 $\beta=\top$. It is true there, and a four-element Boolean algebra
@@ -360,7 +360,7 @@ a self-atom, refuting the scheme already at type $t$.
 relational constants.** Consider an input type $\tau=\bar\sigma t$. Fix a
 closed tuple $\bar d$ of argument terms in $\mathcal L(\Sigma^+)$, with
 any individual name at $e$ and bottom at other types. For arity zero take
-the empty tuple. Give a root property empty current extension and descriptor
+the empty tuple. Give a root property empty actual extension and descriptor
 
 $$
 \lambda Y^\tau\, .\, \beta\land Y[\bar d]\ne\top\land Y[\bar d]\ne\bot .
@@ -386,7 +386,7 @@ $s=\forall\bar y\, .\,c[\bar y]$ (just $c$ at arity zero). In the resulting
 theorem substitute $\lambda\bar y\, .\,p$ for $c$, where $p$ is fresh.
 Quantification of an input-independent proposition over nonempty sorts
 gives that proposition. Thus C proves $v(p)$ uniformly and hence
-$\forall p\, .\,v(p)$. This and the full identity row give
+$\forall p\, .\,v(p)$. This and the full actual extension give
 $\Box\forall p\, .\,Xp$ at the root. Together with the preceding proof,
 $\mathrm{BF}_t$ holds here exactly when the signature has infinitely many
 relational constants. Freshness concerns relation symbols; the construction
@@ -405,21 +405,6 @@ infinite, its individual constants are infinite and the earlier
 individual-sort argument applies. In both cases apply
 [[weakly-rigid-power-implies-tame-rigidity]]. This leaves the finite
 signatures for the all-type weak power question in this family.
-
-**Strong Possibility in these signatures.** The denotation of $\beta$
-itself at the root is $(0,[\beta])$. Its current bit is zero because the
-root has infinitely many propositions, as witnessed by the pairwise
-incompatible, consistent individual-cardinality sentences. Thus
-$\operatorname{Atom}_t(\beta)$ is consistent with Maximalism in this very
-signature. It is a universal Boolean combination of identities, so the
-reflection lemma of [[strong-possibility-and-strong-actuality-incompatible]]
-applies in the fixed language. Strong Possibility (signature $\Sigma$)
-therefore gives $\operatorname{Atom}_t(\beta)$. At every $\beta$-point
-$\beta$ equals top in the four-element algebra, which proves in
-C($\Sigma$) that $\beta$ is not a self-atom. Hence Strong Possibility
-(signature $\Sigma$) is incompatible with Atoms are self-atoms (type $t$)
-under the finite-relational-constant hypothesis. The result for the pure
-language is recorded at [[strong-possibility-incompatible-with-atoms-are-self-atoms-t]].
 
 ## Power at the singleton-individual root
 
@@ -458,7 +443,7 @@ and satisfies both power principles. For any arity the separate
 
 Suppose $F$ is weakly rigid and a tester $W$ holds necessarily of each
 current rigid $X\le F$. At any component point $W$ holds of **every**
-weakly rigid $Z\le F$ having externally finite current extension.
+weakly rigid $Z\le F$ having externally finite actual extension.
 The tuples of $Z$ may be unnamed at that point. The general
 [[finite-subrelations-of-rigid-bounds|finite-subrelation lemma]] applies
 in any C model, including to transported nonstandard counts. The
@@ -470,7 +455,7 @@ ones.
 Let $u,w$ be the descriptors of $F,W$, and let $S$ consist of
 the descriptor tuples of actual members of $F$. By persistence
 $\vdash u(\bar s)$ for each $\bar s\in S$. The root tester with full
-actual row and arbitrary descriptor $v$ shows by weak inextensibility
+actual extension and arbitrary descriptor $v$ shows by weak inextensibility
 and completeness of the old components that
 $$
   (\forall\bar s\in S\;\vdash v(\bar s))
@@ -535,7 +520,7 @@ application and quantification. This works with Henkin domains, because
 the transformed relation is given by a lambda term. All closed
 descriptors are fixed.
 
-Use a tester with full actual row and descriptor saying that, if
+Use a tester with full actual extension and descriptor saying that, if
 the Fregean Axiom holds, every relation argument is fixed by all such
 transpositions and each individual argument is one of the individual
 names of $\Sigma^+$. This necessarily holds on all root members, hence
@@ -586,7 +571,7 @@ $$
           \bigvee_{k\in K}d(\bar x)=\bar k_e\Big).
 $$
 In particular every weakly rigid bound below the Frege numbers at $e$
-has finite descriptor support, even when its current row contains
+has finite descriptor support, even when its actual extension contains
 many entities in each descriptor fibre. The same holds whenever $d$
 is C-provably injective on $u$. Both canonical powers of these bounds
 are fully rigid.
@@ -594,14 +579,14 @@ are fully rigid.
 Let $S$ be the descriptor tuples of the actual $F$-members. Every
 $\bar s\in S$ satisfies $\vdash u(\bar s)$. Each $d(\bar s)$ is
 C-provably equal to a standard numeral: the actual set of standard
-numeral denotations is an available identity row of an inductive
+numeral denotations is an available actual extension of an inductive
 predicate at the root, and equality of two closed terms there implies
 provable identity by completeness of the old components.
 
 Suppose infinitely many standard indices occur on $S$. Let $\Delta$
 say that $I_e^*$ holds and that $d[u]$ is cofinal in $\mathbb N_e$.
-This is consistent: interpret the free constants in a full classical
-one-world hierarchy over $e=\mathbb N$. Its Frege numbers at $e$
+This is consistent: interpret the free constants in the functionally full
+Henkin model over $e=\mathbb N$. Its Frege numbers at $e$
 are standard, and each provable $u(\bar s)$ and
 $d(\bar s)=\bar k_e$ holds there. An infinite subset of these standard
 indices is cofinal.
@@ -622,7 +607,7 @@ $$
      (i\le d(\bar x)\to\neg\mathrm{Prf}_T(i,\bot))
 $$
 is C-provable on each $\bar s\in S$. Weak inextensibility, applied
-to the full current row with old descriptor $v$, gives
+to the full actual extension with old descriptor $v$, gives
 $\mathrm C(\Theta)\vdash\forall\bar x\,(u(\bar x)\to v(\bar x))$.
 The cofinality conjunct of $\Delta$ now implies $T\vdash\mathrm{Con}(T)$,
 contrary to Gödel's second incompleteness theorem. The arithmetic

@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Two additional GPT-6 agents independently reviewed the reduced construction and finite-ordinal argument.
   date: '2026-11-26'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, mixed reduced-power retraction, 26 November 2026.
 - The map's reduced-power retraction and retraction with countably many sections.

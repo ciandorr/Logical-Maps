@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Two further OpenAI Codex (GPT-6) agents independently reviewed rigid real structures, both Boolean completeness verdicts and the forcing argument.
   date: '2026-11-26'
-  lean: none
+  lean: stated
 sources:
 - Andrew Bacon, Could the truths of mathematics have been different?, online appendix §B.2, full Boolean-valued semantics.
 - Neil Barton and Zachary Goodsell, Continuum Contingency, Theorem 20, for the continuum collapse.

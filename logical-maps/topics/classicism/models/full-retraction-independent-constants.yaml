@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, two independent reviews of the construction and its local verdicts, 26 November 2026
   date: '2026-11-26'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, independent interpretation of the constants by involutions, 26 November 2026.
 - Bacon and Dorr, Classicism, §3.5, the two-object retraction.

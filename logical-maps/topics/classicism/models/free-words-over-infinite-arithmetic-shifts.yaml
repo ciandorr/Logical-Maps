@@ -8,7 +8,7 @@ certificate:
   - A second OpenAI Codex (GPT-6) agent, prompted by Daniel Kodsi, checked the shifted component semantics, new and old Frege numbers, rigid lifts and power failures, and the Boolean and ordinal arguments on 27 November 2026.
   - 'For the single-individual version (formerly the model free-words-over-infinite-arithmetic-shifts-one-individual): A second OpenAI Codex (GPT-6) agent, prompted by Daniel Kodsi, checked the singleton ordinal bound and revised Mathematical Possibilism, the scalar arithmetic and CH witnesses, and the rigid lifting and power arguments on 27 November 2026.'
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - Cian Dorr's coalesced arithmetics and the four arithmetic and CH components of the free-word construction.
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, replacing each classical component by its internal action on the additive monoid of natural numbers, 27 November 2026.

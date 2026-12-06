@@ -6,7 +6,7 @@ certificate:
     Stone-terminal constructions of OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26–27 November 2026
   recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 3 December 2026
   date: '2026-12-03'
-  lean: none
+  lean: stated
 sources:
 - The Stone-terminal constructions of OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26–27 November 2026,
   in particular [[stonean-finite-terminals]], whose arguments are adapted here.

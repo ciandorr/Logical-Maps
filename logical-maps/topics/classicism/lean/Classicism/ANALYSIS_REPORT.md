@@ -140,4 +140,53 @@ No record's mathematical content was changed.
 
 ## Lean status
 
-(filled in below from `lean-check`)
+`python3 scripts/pmap.py lean-check classicism --update`, after a full build of `Classicism`:
+
+```
+classicism: building Classicism …
+classicism: OK (pending proofs remain)
+```
+
+The three proofs export only `propext` and `Quot.sound` (`#print axioms` on the Map
+wrappers); no `sorry`, no new axioms.
+
+**Verified** (`lean: verified`, set by `--update`):
+
+- `second-order-analytic-necessitism-implies-analytic-necessitism`
+- `necessity-of-second-order-analysis-implies-necessity-of-analysis`
+- `necessity-of-second-order-analysis-implies-non-contingency-of-ch`
+
+**Newly stated** (`none` → `stated`): every other result whose premises or conclusion
+include one of the five principles:
+
+- `analytic-necessitism-and-countable-boolean-completeness-imply-arithmetic-necessitism`
+- `analytic-necessitism-and-necessary-potential-infinity-t-imply-possible-infinity-t`
+- `analytic-necessitism-and-transversal-imply-arithmetic-necessitism`
+- `analytic-necessitism-implies-necessity-of-analysis`
+- `atomicity-and-necessary-rigid-comprehension-imply-necessity-of-second-order-analysis`
+- `c5-and-necessary-rigid-comprehension-imply-second-order-analytic-necessitism`
+- `mathematical-possibilism-and-relational-choice-incompatible-with-non-contingency-of-ch`
+- `maximalism-incompatible-with-necessity-of-analysis`
+- `maximalism-incompatible-with-non-contingency-of-ch`
+- `necessary-rigid-comprehension-rigid-power-and-necessary-axiom-of-infinity-e-imply-necessity-of-second-order-analysis`
+- `necessary-rigid-comprehension-rigid-power-and-necessary-axiom-of-infinity-t-imply-necessity-of-second-order-analysis`
+- `necessary-rigid-comprehension-rigid-power-and-necessary-potential-infinity-e-imply-necessity-of-second-order-analysis`
+- `necessary-rigid-comprehension-rigid-power-and-necessary-potential-infinity-t-imply-necessity-of-second-order-analysis`
+- `necessary-transversal-and-necessity-of-analysis-imply-necessity-of-arithmetic`
+- `no-pure-contingency-implies-necessity-of-second-order-analysis`
+- `second-order-analytic-necessitism-implies-necessity-of-second-order-analysis`
+
+Also 171 model records. Their statements had been skipped while some principle in their
+verdicts had no Lean definition, and `Statements.lean` grew from 829 to 1353 declarations:
+
+`absorbing-entrance-hyperfinite-group`, `absorbing-entrance-swappable-pairs`, `atomic-partial-multiset-site-with-return`, `boolean-retraction-disagreeing-arithmetic`, `boolean-retraction-fixed-ch`, `boolean-valued-cohen-with-fixed-analysis`, `boolean-valued-collapse-without-new-reals`, `bounded-partial-injections-logical-necessity`, `bounded-partial-injections`, `cantor-entrance-to-nonstandard-cantor-arithmetic`, `cardinal-ideal-retraction-with-cohen-returns`, `cardinal-ideal-retraction-with-continuum-collapse`, `closed-cohen-forcing-with-free-words`, `coalesced-all-finite-individual-domains`, `coalesced-all-maps-and-countable-s5-root`, `coalesced-analytic-agreement-disagreeing-arithmetic`, `coalesced-constant-indexed-root`, `coalesced-definable-root-signature`, `coalesced-definable-root-unary-signature`, `coalesced-definable-root`, `coalesced-finite-support-involution`, `coalesced-finite-support-rigid-root`, `coalesced-maximalist-root`, `coalesced-pinned-interpretations-root`, `coalesced-pinned-substitutions-ch-root`, `coalesced-pinned-substitutions-nonstandard-root`, `coalesced-pinned-substitutions-one-world-root`, `coalesced-pinned-substitutions-root`, `coalesced-pinned-substitutions-truncations-root`, `coalesced-single-individual-root`, `coalesced-substitutions-fullest-root`, `coalesced-swappable-pairs-root`, `coalesced-two-extensional-arithmetics-root`, `coalesced-two-extensional-ch-models-root`, `cofinite-entrance-idempotent`, `countable-entrances-with-finite-ideal-returns`, `countable-ideal-retraction`, `countable-terminal-fan-new-individual`, `countable-words-supported-pair-flips`, `countably-many-sections`, `countably-pinned-partial-injections`, `entrance-to-one-nonstandard-classical`, `entrance-to-one-nonstandard-group`, `finite-cohen-forcing-with-free-words`, `finite-support-cantor-fan`, `finite-support-dyadic-roundings`, `finite-support-identity-or-collapse-surjections`, `finite-support-identity-or-collapse`, `finite-support-monotone-maps`, `finite-support-monotone-surjections`, `finite-support-pair-injections-or-collapses`, `finite-support-permutations-and-doubled-points`, `finite-support-permutations`, `finite-support-sections-and-projection`, `finite-support-single-flip-sections`, `finite-support-truncated-shifts`, `finite-support-truncations`, `finite-support-two-object-all-maps-at-singleton`, `finite-support-two-object-all-maps`, `finite-witness-trees-over-diagonal-ultrapowers`, `free-witness-words-over-diagonal-ultrapowers`, `free-words-over-disagreeing-arithmetics`, `free-words-over-infinite-arithmetic-shifts`, `free-words-supported-pair-flips`, `full-boolean-valued-atom-and-atomless`, `full-boolean-valued-atom-and-cohen-real`, `full-double-retraction-glued-constants`, `full-free-monoid-glued-constants-singleton`, `full-free-monoid-glued-constants`, `full-free-product-glued-constants`, `full-henkin-finite-base`, `full-henkin-infinite-base`, `full-henkin-singleton-base`, `full-idempotent-monoid`, `full-involution-group`, `full-monoid-ac-equals-bc`, `full-omega-chain-new-individuals`, `full-permutation-group-infinite-set`, `full-retraction-independent-constants`, `full-surjection-monoid`, `full-three-object-fork`, `full-two-object-chain-free-loop`, `full-two-object-chain-new-individual`, `full-two-object-chain`, `full-two-object-retract`, `functional-choice-over-atomic-partial-multiset-sites-two-returns`, `functional-choice-over-atomic-partial-multiset-sites`, `functional-choice-over-supported-stages`, `functional-choice-with-two-site-returns`, `graded-maps-with-a-preserved-pair`, `henkin-without-relational-choice`, `hyperfinite-retracts-of-infinite-sites`, `injective-entrances-to-old-and-new-individuals`, `integer-stages-with-decreasing-subgroups`, `iterated-ultrafilter-fronts`, `mixed-reduced-power-retraction`, `modalized-cohen-cloud`, `modalized-cohen-idempotent-sum`, `modalized-lottery-cloud`, `one-new-individual-upper-point`, `paired-individuals-two-object-surjective-at-v`, `paired-individuals-two-object-surjective`, `paired-individuals-two-object`, `paired-stages-with-zero-arrows`, `partial-embeddings-of-infinite-classes`, `partitioned-graded-maps-with-free-words`, `periodic-entrance-over-finite-cycles`, `periodic-integer-entrance`, `pinned-substitutions-over-rooted-components`, `principal-entrances-over-cardinal-ideals`, `principal-entrances-with-an-ultrafilter-return`, `principal-entrances-with-generic-returns`, `profinite-cosets-with-finite-stabilizers`, `profinite-s5-fixed-world`, `profinite-s5-regular-world`, `reduced-power-retraction`, `sequence-cover-reduced-retraction`, `split-return-between-two-permutation-sites`, `split-root-before-integer-stages`, `stationary-entrance-successor`, `stitched-ch-reversing`, `stitched-cohen-extension`, `stitched-countably-closed-collapse`, `stone-terminal-root`, `stone-terminals-disagreeing-arithmetic`, `stone-terminals-fixed-ch`, `stone-terminals-standard-arithmetic`, `stone-words-disagreeing-arithmetic`, `stone-words-fixed-ch`, `stone-words-standard-arithmetic`, `stonean-finite-terminals`, `supported-boolean-complete-component`, `supported-boolean-complete-predecessor`, `supported-pairs-descriptor-powers`, `supported-product-free-monoids-glued-constants`, `supported-product-surjections-glued-constants`, `symmetric-all-surjections`, `symmetric-boolean-prefix-recurrent-colours`, `symmetric-class-reflecting-surjections`, `symmetric-cohen-classes-disagreeing-arithmetic`, `symmetric-cohen-classes-with-new-numbers`, `symmetric-collapse-pair-and-point`, `symmetric-collapse-pair`, `symmetric-finite-compression-entrance`, `symmetric-infinite-classes-glued-constants`, `symmetric-infinite-classes`, `symmetric-integer-paired-stages`, `symmetric-permutations-infinite-classes`, `symmetric-qualitative-contrast-at-w1`, `symmetric-qualitative-contrast`, `symmetric-qualitative-links`, `symmetric-range-gap-without-actuality`, `symmetric-range-gap`, `symmetric-recurrent-colours`, `symmetric-surjections-free-words-glued-monoid-words-idempotent`, `symmetric-surjections-free-words-glued`, `symmetric-two-object-all-maps`, `symmetric-two-object-unpinned`, `symmetry-constrained-full-all-maps`, `symmetry-constrained-full-collapse`, `symmetry-constrained-full-point-and-three-forward`, `symmetry-constrained-full-point-and-three`, `three-object-diagonal-ultrapower`, `truncated-paired-stages`, `truncation-words`, `two-returning-sites-with-named-witnesses`, `ultralimit-fork`, `ultraproduct-finite-binary-trees`, `uncountable-words-supported-pair-flips`, `universal-actual-diagonal-tails`, `universal-boolean-retraction`
+
+## Build
+
+The machine had about 4 CPUs, about 15 GiB of memory and no swap. The first full
+`lake build Classicism` (Mathlib from the cache, the library from scratch) ran for 1924 s and
+peaked at 14.1 GB in use. `Classicism.Certified.Derivations`, an existing module, was killed
+for memory (exit 137) under parallel load. A second `lake build Classicism` finished the
+remaining modules in 624 s, peaking at 7.5 GB: `Build completed successfully (2435 jobs)`.
+`Certified/Analysis.lean` alone elaborates in about 7 s. `pmap.py validate` printed
+`classicism: 153 principles, 636 results, 649 models — OK`.

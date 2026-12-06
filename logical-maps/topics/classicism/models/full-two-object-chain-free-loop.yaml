@@ -6,7 +6,7 @@ certificate:
   recorded_by: Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell, 19 October 2026
   checked_by: []
   date: '2026-10-19'
-  lean: none
+  lean: stated
 sources:
 - Original construction of 19 October 2026, to settle the recorded conjecture
   possible-infinity-t-implies-axiom-of-infinity-t; the full action model on the category described, which

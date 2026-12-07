@@ -11,7 +11,7 @@ certificate:
   checked_by:
   - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, two independent reviews of the ordinary proof
   date: '2026-11-26'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, local representation of Frege arithmetic in a real number structure, 26 November 2026.
 source_names:

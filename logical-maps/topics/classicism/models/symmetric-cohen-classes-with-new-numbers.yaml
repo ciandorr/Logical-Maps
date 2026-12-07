@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Two other OpenAI Codex agents independently reviewed the model, the support and forcing arguments and the failure of weak inextensibility, 27 November 2026.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, original construction and verification, 27 November 2026.
 source_names:

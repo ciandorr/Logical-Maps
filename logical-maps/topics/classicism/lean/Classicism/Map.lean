@@ -1499,6 +1499,18 @@ theorem no_pure_contingency_implies_necessity_of_arithmetic : Statements.no_pure
 theorem c5_implies_necessity_of_arithmetic : Statements.c5_implies_necessity_of_arithmetic := by
   map_cert c5_entails_necessityOfArithmetic
 
+/-- `second-order-analytic-necessitism-implies-analytic-necessitism` -/
+theorem second_order_analytic_necessitism_implies_analytic_necessitism : Statements.second_order_analytic_necessitism_implies_analytic_necessitism := by
+  map_cert secondOrderAnalyticNecessitism_entails_analyticNecessitism
+
+/-- `necessity-of-second-order-analysis-implies-necessity-of-analysis` -/
+theorem necessity_of_second_order_analysis_implies_necessity_of_analysis : Statements.necessity_of_second_order_analysis_implies_necessity_of_analysis := by
+  map_cert necessityOfSecondOrderAnalysis_entails_necessityOfAnalysis
+
+/-- `necessity-of-second-order-analysis-implies-non-contingency-of-ch` -/
+theorem necessity_of_second_order_analysis_implies_non_contingency_of_ch : Statements.necessity_of_second_order_analysis_implies_non_contingency_of_ch := by
+  map_cert necessityOfSecondOrderAnalysis_entails_nonContingencyOfCH
+
 /-- `c5-implies-necessary-rigid-power` -/
 theorem c5_implies_necessary_rigid_power : Statements.c5_implies_necessary_rigid_power := by
   map_cert Meta.c5_implies_necessary_rigid_power

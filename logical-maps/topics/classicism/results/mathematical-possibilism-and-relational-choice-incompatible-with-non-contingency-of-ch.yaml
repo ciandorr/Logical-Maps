@@ -17,7 +17,7 @@ certificate:
     by Zachary Goodsell, 26 November 2026
   checked_by: []
   date: '2026-11-16'
-  lean: none
+  lean: stated
 sources:
 - Andrew Bacon, finite-power forcing proof of cardinal CH contingency, checkpoint 151 version 349 (14 November
   2026), formalized by OpenAI Codex, prompted by Andrew Bacon.

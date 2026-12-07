@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Three independent OpenAI Codex (GPT-6) researchers checked the periodic orbit split, terminal self-atoms and completeness. Two checked the additional choice, rigidity and arithmetic arguments.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, periodic suborbits in an integer action and the distinction between propositional and higher-type atomicity, 27 November 2026.
 source_names:

@@ -11,7 +11,7 @@ certificate:
   recorded_by: Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell, 23 October 2026
   checked_by: []
   date: '2026-10-23'
-  lean: none
+  lean: stated
 sources:
 - Neil Barton and Zachary Goodsell, Continuum Contingency, draft of 14 October 2026, §5.9, Theorem 7, whose
   induction this runs on an arbitrary rigid real number structure instead of the rigid properties of

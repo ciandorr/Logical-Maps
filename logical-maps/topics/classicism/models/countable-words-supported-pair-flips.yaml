@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Independently reviewed by a second OpenAI Codex (GPT-6) agent, prompted by Daniel Kodsi, 26 November 2026
   date: '2026-11-26'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, combination of free-word gluing with supported individual pairs and direct-image rigidification, 26 November 2026.
 - The map's full-free-monoid-glued-constants model for the single-object word action and gluing; the relational choice conjecture write-up for supported reversals of pairs.

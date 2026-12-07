@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Two additional OpenAI Codex (GPT-6) agents independently reviewed the model and its verdicts.
   date: '2026-11-26'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, reduced-power retraction, 26 November 2026.
 - The map's full two-object retraction and iterated-ultrafilter-front constructions.

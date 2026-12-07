@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Two additional GPT-6 research agents independently reviewed the ordinal and typed Barcan arguments.
   date: '2026-11-26'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, countable terminal fan, 26 November 2026.
 - The map's full two-object chain with a new individual and the bounded-individual ordinal test.

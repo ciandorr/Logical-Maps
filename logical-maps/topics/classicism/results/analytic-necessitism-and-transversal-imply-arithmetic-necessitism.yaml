@@ -11,7 +11,7 @@ certificate:
   checked_by:
   - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, two independent reviews of the ordinary proof, 26 November 2026
   date: '2026-11-26'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026, constructing a possible real structure from a coextension transversal and transferring rigidity to the Frege numbers.
 - Dedekind categoricity for the Peano numbers, as used in the map's real-structures-isomorphic background lemma recorded 26 November 2026.

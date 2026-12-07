@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Independent OpenAI Codex (GPT-6) review of the equivariant action, finite-orbit comprehension, two powers, scalar witnesses and word assignment, 27 November 2026
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, the periodic-source orbit obstruction and this translation-homogeneous version, 27 November 2026.
 - The word assignment and integer translations used in the paired integer-stage models.

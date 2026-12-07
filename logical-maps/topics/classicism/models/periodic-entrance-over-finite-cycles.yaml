@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - An independent OpenAI Codex (GPT-6) researcher checked the shared-domain variant, the regular orbit of the zero-residue selector and the represented analytical powers.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, the periodic action on finite cycles of unbounded orders, 27 November 2026.
 source_names:

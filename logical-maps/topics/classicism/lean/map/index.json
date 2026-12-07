@@ -6,7 +6,7 @@
      "file": "Classicism/Results/Records/Choice.lean"}],
    "certificate":
    {"name": "Classicism.Map.zorn_r_implies_well_ordering_r",
-    "lines": [1698, 1700],
+    "lines": [1710, 1712],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "witnessed-possibility-r-implies-independence-signature-r":
@@ -17,7 +17,7 @@
    "certificate":
    {"name":
     "Classicism.Map.witnessed_possibility_r_implies_independence_signature_r",
-    "lines": [2100, 2103],
+    "lines": [2112, 2115],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "witnessed-possibility-incompatible-with-nd":
@@ -63,7 +63,7 @@
    "certificate":
    {"name":
     "Classicism.Map.well_ordering_weak_rigid_comprehension_and_bf_imply_modal_well_ordering",
-    "lines": [1706, 1708],
+    "lines": [1718, 1720],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "well-ordering-r-implies-transversal-choice-r":
@@ -73,7 +73,7 @@
      "file": "Classicism/Results/Records/Choice.lean"}],
    "certificate":
    {"name": "Classicism.Map.well_ordering_r_implies_transversal_choice_r",
-    "lines": [1666, 1668],
+    "lines": [1678, 1680],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "weakly-rigid-weak-rigidity-implies-rigid-rigidity":
@@ -84,7 +84,7 @@
      "file": "Classicism/Results/Records/Comprehension.lean"}],
    "certificate":
    {"name": "Classicism.Map.weakly_rigid_weak_rigidity_implies_rigid_rigidity",
-    "lines": [1558, 1560],
+    "lines": [1570, 1572],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "weakly-rigid-weak-rigidity-implies-necessary-weakly-rigid-weak-rigidity":
@@ -96,7 +96,7 @@
    "certificate":
    {"name":
     "Classicism.Map.weakly_rigid_weak_rigidity_implies_necessary_weakly_rigid_weak_rigidity",
-    "lines": [1566, 1568],
+    "lines": [1578, 1580],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "weakly-rigid-weak-rigidity-implies-necessary-tame-rigidity":
@@ -108,7 +108,7 @@
    "certificate":
    {"name":
     "Classicism.Map.weakly_rigid_weak_rigidity_implies_necessary_tame_rigidity",
-    "lines": [1554, 1556],
+    "lines": [1566, 1568],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "weakly-rigid-power-implies-tame-rigidity":
@@ -118,7 +118,7 @@
      "file": "Classicism/Results/Records/Comprehension.lean"}],
    "certificate":
    {"name": "Classicism.Map.weakly_rigid_power_implies_tame_rigidity",
-    "lines": [1514, 1516],
+    "lines": [1526, 1528],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "weakly-rigid-power-implies-rigid-power":
@@ -128,7 +128,7 @@
      "file": "Classicism/Results/Records/Comprehension.lean"}],
    "certificate":
    {"name": "Classicism.Map.weakly_rigid_power_implies_rigid_power",
-    "lines": [1518, 1520],
+    "lines": [1530, 1532],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "weak-rigid-comprehension-r-implies-weakly-inextensible-comprehension-r":
@@ -192,7 +192,7 @@
      "file": "Classicism/Results/Records/Box5.lean"}],
    "certificate":
    {"name": "Classicism.Map.vicinity_implies_five_implies_two_hat",
-    "lines": [2157, 2159],
+    "lines": [2169, 2171],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "vicinity-boolean-completeness-t-and-relational-choice-imply-actuality":
@@ -204,7 +204,7 @@
    "certificate":
    {"name":
     "Classicism.Map.vicinity_boolean_completeness_t_and_relational_choice_imply_actuality",
-    "lines": [2139, 2141],
+    "lines": [2151, 2153],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "vicinity-and-weakly-inextensible-comprehension-imply-actuality":
@@ -240,7 +240,7 @@
    "certificate":
    {"name":
     "Classicism.Map.vicinity_and_relational_choice_imply_transversal_choice",
-    "lines": [2135, 2137],
+    "lines": [2147, 2149],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "vicinity-and-barcan-t-imply-two-hat-implies-nd":
@@ -250,7 +250,7 @@
      "file": "Classicism/Results/Records/Necessity.lean"}],
    "certificate":
    {"name": "Classicism.Map.vicinity_and_barcan_t_imply_two_hat_implies_nd",
-    "lines": [1874, 1876],
+    "lines": [1886, 1888],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "vicinity-and-barcan-t-imply-five-implies-two-hat":
@@ -261,7 +261,7 @@
      "file": "Classicism/Results/Records/Box5.lean"}],
    "certificate":
    {"name": "Classicism.Map.vicinity_and_barcan_t_imply_five_implies_two_hat",
-    "lines": [2161, 2163],
+    "lines": [2173, 2175],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "vicinity-and-atomicity-t-imply-actuality":
@@ -271,7 +271,7 @@
      "file": "Classicism/Results/Records/Box5.lean"}],
    "certificate":
    {"name": "Classicism.Map.vicinity_and_atomicity_t_imply_actuality",
-    "lines": [2165, 2167],
+    "lines": [2177, 2179],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "two-hat-implies-nd-and-five-implies-two-hat-imply-five-implies-nd":
@@ -283,7 +283,7 @@
    "certificate":
    {"name":
     "Classicism.Map.two_hat_implies_nd_and_five_implies_two_hat_imply_five_implies_nd",
-    "lines": [1810, 1812],
+    "lines": [1822, 1824],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "truths-are-nd-necessary-and-nd-imply-fregean-axiom":
@@ -305,7 +305,7 @@
      "file": "Classicism/Results/Records/Necessity.lean"}],
    "certificate":
    {"name": "Classicism.Map.truth_implies_two_hat_implies_truth_implies_five",
-    "lines": [1794, 1796],
+    "lines": [1806, 1808],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "truth-implies-two-hat-implies-five-implies-two-hat":
@@ -316,7 +316,7 @@
      "file": "Classicism/Results/Records/Necessity.lean"}],
    "certificate":
    {"name": "Classicism.Map.truth_implies_two_hat_implies_five_implies_two_hat",
-    "lines": [1790, 1792],
+    "lines": [1802, 1804],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "truth-implies-nd-implies-truth-implies-five":
@@ -326,7 +326,7 @@
      "file": "Classicism/Results/Records/Necessity.lean"}],
    "certificate":
    {"name": "Classicism.Map.truth_implies_nd_implies_truth_implies_five",
-    "lines": [1786, 1788],
+    "lines": [1798, 1800],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "truth-implies-nd-implies-five-implies-nd":
@@ -336,7 +336,7 @@
      "file": "Classicism/Results/Records/Necessity.lean"}],
    "certificate":
    {"name": "Classicism.Map.truth_implies_nd_implies_five_implies_nd",
-    "lines": [1782, 1784],
+    "lines": [1794, 1796],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "transversal-choice-r-implies-zorn-r":
@@ -346,7 +346,7 @@
      "file": "Classicism/Results/Records/Choice.lean"}],
    "certificate":
    {"name": "Classicism.Map.transversal_choice_r_implies_zorn_r",
-    "lines": [1694, 1696],
+    "lines": [1706, 1708],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "transversal-choice-r-implies-transversal-r":
@@ -424,7 +424,7 @@
      "file": "Classicism/Results/Other/Shallow.lean"}],
    "certificate":
    {"name": "Classicism.Map.tame_rigidity_and_bf_t_imply_necessary_bf_t",
-    "lines": [1992, 1994],
+    "lines": [2004, 2006],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "tame-rigidity-and-bf-relational-imply-necessary-bf-relational":
@@ -436,7 +436,7 @@
    "certificate":
    {"name":
     "Classicism.Map.tame_rigidity_and_bf_relational_imply_necessary_bf_relational",
-    "lines": [1614, 1616],
+    "lines": [1626, 1628],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "tame-rigidity-and-barcan-imply-necessary-barcan":
@@ -447,18 +447,18 @@
      "file": "Classicism/Results/Records/Comprehension.lean"}],
    "certificate":
    {"name": "Classicism.Map.tame_rigidity_and_barcan_imply_necessary_barcan",
-    "lines": [1618, 1620],
+    "lines": [1630, 1632],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "strong-possibility-signature-r-inconsistent":
   {"proofs":
    [{"name":
      "Classicism.Meta.StrongPossibilityMap.strong_possibility_signature_r_inconsistent",
-     "lines": [33, 37],
+     "lines": [37, 41],
      "file": "Classicism/Results/Research/StrongPossibilityMap.lean"}],
    "certificate":
    {"name": "Classicism.Map.strong_possibility_signature_r_inconsistent",
-    "lines": [2427, 2429],
+    "lines": [2439, 2441],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "strong-possibility-signature-r-implies-distinctness-signature-r":
@@ -493,11 +493,11 @@
   {"proofs":
    [{"name":
      "Classicism.Meta.StrongPossibilityMap.strong_possibility_r_inconsistent",
-     "lines": [14, 17],
+     "lines": [18, 21],
      "file": "Classicism/Results/Research/StrongPossibilityMap.lean"}],
    "certificate":
    {"name": "Classicism.Map.strong_possibility_r_inconsistent",
-    "lines": [2423, 2425],
+    "lines": [2435, 2437],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "strong-possibility-r-implies-distinctness-schema-r":
@@ -511,7 +511,7 @@
      "Classicism/Results/SentenceSchemas/PossibilityDistinctness.lean"}],
    "certificate":
    {"name": "Classicism.Map.strong_possibility_r_implies_distinctness_schema_r",
-    "lines": [2033, 2035],
+    "lines": [2045, 2047],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "strong-possibility-incompatible-with-barcan-t":
@@ -533,7 +533,7 @@
    "certificate":
    {"name":
     "Classicism.Map.strong_possibility_and_two_hat_implies_nd_incompatible",
-    "lines": [2045, 2047],
+    "lines": [2057, 2059],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "strong-possibility-and-truths-are-nd-necessary-incompatible":
@@ -544,7 +544,7 @@
    "certificate":
    {"name":
     "Classicism.Map.strong_possibility_and_truths_are_nd_necessary_incompatible",
-    "lines": [2041, 2043],
+    "lines": [2053, 2055],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "strong-possibility-and-strong-actuality-incompatible":
@@ -566,7 +566,7 @@
      "file": "Classicism/Results/Other/Meta.lean"}],
    "certificate":
    {"name": "Classicism.Map.strong_possibility_and_infinity_e_incompatible",
-    "lines": [2037, 2039],
+    "lines": [2049, 2051],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "strong-atomicity-weak-rigid-comprehension-and-relational-choice-imply-intensional-choice":
@@ -578,7 +578,7 @@
    "certificate":
    {"name":
     "Classicism.Map.strong_atomicity_weak_rigid_comprehension_and_relational_choice_imply_intensional_choice",
-    "lines": [1714, 1716],
+    "lines": [1726, 1728],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "strong-atomicity-t-necessary-rigid-comprehension-and-rigid-power-imply-bf-t":
@@ -589,7 +589,7 @@
    "certificate":
    {"name":
     "Classicism.Map.strong_atomicity_t_necessary_rigid_comprehension_and_rigid_power_imply_bf_t",
-    "lines": [1718, 1720],
+    "lines": [1730, 1732],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "strong-atomicity-t-implies-two-hat-implies-nd":
@@ -599,7 +599,7 @@
      "file": "Classicism/Results/Records/Necessity.lean"}],
    "certificate":
    {"name": "Classicism.Map.strong_atomicity_t_implies_two_hat_implies_nd",
-    "lines": [1882, 1884],
+    "lines": [1894, 1896],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "strong-atomicity-t-implies-strong-actuality":
@@ -679,7 +679,7 @@
    "certificate":
    {"name":
     "Classicism.Map.strong_atomicity_t_and_intensional_choice_imply_strong_atomicity",
-    "lines": [2269, 2270],
+    "lines": [2281, 2282],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "strong-atomicity-r-implies-strong-atomicity-t":
@@ -736,7 +736,7 @@
    "certificate":
    {"name":
     "Classicism.Map.strong_atomicity_necessary_rigid_comprehension_and_rigid_power_imply_bf_relational",
-    "lines": [1722, 1724],
+    "lines": [1734, 1736],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "strong-atomicity-and-rigid-comprehension-imply-necessary-strong-atomicity":
@@ -751,7 +751,7 @@
    "certificate":
    {"name":
     "Classicism.Map.strong_atomicity_and_rigid_comprehension_imply_necessary_strong_atomicity",
-    "lines": [1940, 1943],
+    "lines": [1952, 1955],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "strong-atomicity-and-rigid-comprehension-imply-necessary-rigid-comprehension":
@@ -766,7 +766,7 @@
    "certificate":
    {"name":
     "Classicism.Map.strong_atomicity_and_rigid_comprehension_imply_necessary_rigid_comprehension",
-    "lines": [1945, 1955],
+    "lines": [1957, 1967],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "strong-actuality-implies-actuality":
@@ -808,7 +808,7 @@
    "certificate":
    {"name":
     "Classicism.Map.separated_structure_r_implies_possibly_witnessed_possibility_r",
-    "lines": [2075, 2078],
+    "lines": [2087, 2090],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "separated-structure-r-implies-independence-signature-r":
@@ -819,7 +819,7 @@
    "certificate":
    {"name":
     "Classicism.Map.separated_structure_r_implies_independence_signature_r",
-    "lines": [2095, 2098],
+    "lines": [2107, 2110],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "separated-structure-incompatible-with-nd":
@@ -841,7 +841,7 @@
    "certificate":
    {"name":
     "Classicism.Map.self_atoms_are_strong_atoms_t_implies_self_atoms_are_strong_atoms_r",
-    "lines": [2257, 2258],
+    "lines": [2269, 2270],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "self-atoms-are-strong-atoms-t-implies-self-atoms-are-atoms-t":
@@ -905,7 +905,7 @@
    "certificate":
    {"name":
     "Classicism.Map.self_atoms_are_atoms_t_implies_self_atoms_are_atoms_r",
-    "lines": [2251, 2252],
+    "lines": [2263, 2264],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "self-atoms-are-atoms-t-and-bf-imply-self-atoms-are-atoms-r":
@@ -1000,7 +1000,7 @@
    "certificate":
    {"name":
     "Classicism.Map.self_atomicity_t_and_intensional_choice_imply_self_atomicity_r",
-    "lines": [2275, 2276],
+    "lines": [2287, 2288],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "self-atomicity-t-and-bf-imply-self-atomicity-r":
@@ -1085,6 +1085,14 @@
     "lines": [327, 329],
     "file": "Classicism/MapAtoms.lean",
     "axioms": ["propext", "Quot.sound"]}},
+  "second-order-analytic-necessitism-implies-analytic-necessitism":
+  {"proofs": [],
+   "certificate":
+   {"name":
+    "Classicism.Map.second_order_analytic_necessitism_implies_analytic_necessitism",
+    "lines": [1502, 1504],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
   "rigid-rigidity-implies-necessary-rigid-rigidity":
   {"proofs":
    [{"name":
@@ -1093,7 +1101,7 @@
      "file": "Classicism/Results/Records/Comprehension.lean"}],
    "certificate":
    {"name": "Classicism.Map.rigid_rigidity_implies_necessary_rigid_rigidity",
-    "lines": [1546, 1548],
+    "lines": [1558, 1560],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "rigid-rigidity-implies-necessary-barcan":
@@ -1103,7 +1111,7 @@
      "file": "Classicism/Results/Arity.lean"}],
    "certificate":
    {"name": "Classicism.Map.rigid_rigidity_implies_necessary_barcan",
-    "lines": [1582, 1584],
+    "lines": [1594, 1596],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "rigid-rigidity-and-rigid-power-imply-necessary-rigid-power":
@@ -1115,7 +1123,7 @@
    "certificate":
    {"name":
     "Classicism.Map.rigid_rigidity_and_rigid_power_imply_necessary_rigid_power",
-    "lines": [2000, 2003],
+    "lines": [2012, 2015],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "rigid-rigidity-and-necessary-tame-rigidity-imply-weakly-rigid-weak-rigidity":
@@ -1127,7 +1135,7 @@
    "certificate":
    {"name":
     "Classicism.Map.rigid_rigidity_and_necessary_tame_rigidity_imply_weakly_rigid_weak_rigidity",
-    "lines": [1562, 1564],
+    "lines": [1574, 1576],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "rigid-comprehension-r-implies-weak-rigid-comprehension-r":
@@ -1210,7 +1218,7 @@
      "file": "Classicism/Results/Other/Shallow.lean"}],
    "certificate":
    {"name": "Classicism.Map.rigid_comprehension_and_bf_t_imply_necessary_bf_t",
-    "lines": [1996, 1998],
+    "lines": [2008, 2010],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "rigid-comprehension-and-bf-imply-necessary-bf":
@@ -1267,7 +1275,7 @@
    "certificate":
    {"name":
     "Classicism.Map.relational_choice_and_boolean_completeness_imply_actuality",
-    "lines": [1936, 1938],
+    "lines": [1948, 1950],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "pure-distinctness-and-separated-structure-imply-signature-distinctness":
@@ -1279,7 +1287,7 @@
    "certificate":
    {"name":
     "Classicism.Map.pure_distinctness_and_separated_structure_imply_signature_distinctness",
-    "lines": [2105, 2109],
+    "lines": [2117, 2121],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "pure-b-and-pure-possibility-incompatible":
@@ -1306,7 +1314,7 @@
    "certificate":
    {"name":
     "Classicism.Map.potential_infinity_t_and_pure_b_imply_necessary_potential_infinity_t",
-    "lines": [2344, 2346],
+    "lines": [2356, 2358],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "potential-infinity-t-and-bf-t-imply-axiom-of-infinity-t":
@@ -1318,7 +1326,7 @@
    "certificate":
    {"name":
     "Classicism.Map.potential_infinity_t_and_bf_t_imply_axiom_of_infinity_t",
-    "lines": [2356, 2358],
+    "lines": [2368, 2370],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "potential-infinity-e-and-pure-b-imply-necessary-potential-infinity-e":
@@ -1330,7 +1338,7 @@
    "certificate":
    {"name":
     "Classicism.Map.potential_infinity_e_and_pure_b_imply_necessary_potential_infinity_e",
-    "lines": [2320, 2322],
+    "lines": [2332, 2334],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "potential-infinity-e-and-bf-imply-axiom-of-infinity-e":
@@ -1342,7 +1350,7 @@
    "certificate":
    {"name":
     "Classicism.Map.potential_infinity_e_and_bf_imply_axiom_of_infinity_e",
-    "lines": [2352, 2354],
+    "lines": [2364, 2366],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "possibly-witnessed-possibility-r-implies-witnessed-possibility-r":
@@ -1366,7 +1374,7 @@
    "certificate":
    {"name":
     "Classicism.Map.possibly_witnessed_possibility_r_implies_separated_structure_r",
-    "lines": [2080, 2083],
+    "lines": [2092, 2095],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "possible-infinity-t-implies-potential-infinity-t":
@@ -1377,7 +1385,7 @@
      "file": "Classicism/Results/Records/Infinity.lean"}],
    "certificate":
    {"name": "Classicism.Map.possible_infinity_t_implies_potential_infinity_t",
-    "lines": [2332, 2334],
+    "lines": [2344, 2346],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "possible-infinity-t-and-no-pure-contingency-imply-axiom-of-infinity-t":
@@ -1411,7 +1419,7 @@
      "file": "Classicism/Results/Records/Infinity.lean"}],
    "certificate":
    {"name": "Classicism.Map.possible_infinity_e_implies_potential_infinity_e",
-    "lines": [2308, 2310],
+    "lines": [2320, 2322],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "possible-infinity-e-and-no-pure-contingency-imply-axiom-of-infinity-e":
@@ -1502,7 +1510,7 @@
    "certificate":
    {"name":
     "Classicism.Map.possibility_and_necessary_strong_atomicity_t_incompatible",
-    "lines": [2233, 2235],
+    "lines": [2245, 2247],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "possibility-and-necessary-rigid-power-incompatible":
@@ -1528,7 +1536,7 @@
    "certificate":
    {"name":
     "Classicism.Map.possibility_and_necessary_relational_choice_incompatible",
-    "lines": [2025, 2027],
+    "lines": [2037, 2039],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "possibility-and-necessary-potential-infinity-t-incompatible":
@@ -1544,7 +1552,7 @@
    "certificate":
    {"name":
     "Classicism.Map.possibility_and_necessary_potential_infinity_t_incompatible",
-    "lines": [2348, 2350],
+    "lines": [2360, 2362],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "possibility-and-necessary-potential-infinity-e-incompatible":
@@ -1560,7 +1568,7 @@
    "certificate":
    {"name":
     "Classicism.Map.possibility_and_necessary_potential_infinity_e_incompatible",
-    "lines": [2324, 2326],
+    "lines": [2336, 2338],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "possibility-and-necessary-intensional-choice-incompatible":
@@ -1571,7 +1579,7 @@
    "certificate":
    {"name":
     "Classicism.Map.possibility_and_necessary_intensional_choice_incompatible",
-    "lines": [2241, 2243],
+    "lines": [2253, 2255],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "possibility-and-necessary-barcan-t-incompatible":
@@ -1613,7 +1621,7 @@
    "certificate":
    {"name":
     "Classicism.Map.possibility_and_necessary_atoms_are_self_atoms_t_incompatible",
-    "lines": [2237, 2239],
+    "lines": [2249, 2251],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "plenitude-r-implies-distinctness-necessary-r":
@@ -1683,7 +1691,7 @@
    "certificate":
    {"name":
     "Classicism.Map.no_pure_contingency_and_well_ordering_imply_necessary_well_ordering",
-    "lines": [2017, 2019],
+    "lines": [2029, 2031],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "no-pure-contingency-and-weakly-rigid-power-imply-necessary-weakly-rigid-power":
@@ -1694,7 +1702,7 @@
    "certificate":
    {"name":
     "Classicism.Map.no_pure_contingency_and_weakly_rigid_power_imply_necessary_weakly_rigid_power",
-    "lines": [1542, 1544],
+    "lines": [1554, 1556],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "no-pure-contingency-and-weakly-inextensible-comprehension-imply-necessary-weakly-inextensible-comprehension":
@@ -1738,7 +1746,7 @@
    "certificate":
    {"name":
     "Classicism.Map.no_pure_contingency_and_two_hat_implies_nd_necessity_imply_necessary_two_hat_implies_nd_necessity",
-    "lines": [1906, 1908],
+    "lines": [1918, 1920],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "no-pure-contingency-and-truth-implies-two-hat-necessity-imply-necessary-truth-implies-two-hat-necessity":
@@ -1749,7 +1757,7 @@
    "certificate":
    {"name":
     "Classicism.Map.no_pure_contingency_and_truth_implies_two_hat_necessity_imply_necessary_truth_implies_two_hat_necessity",
-    "lines": [1894, 1896],
+    "lines": [1906, 1908],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "no-pure-contingency-and-truth-implies-five-necessity-imply-necessary-truth-implies-five-necessity":
@@ -1760,7 +1768,7 @@
    "certificate":
    {"name":
     "Classicism.Map.no_pure_contingency_and_truth_implies_five_necessity_imply_necessary_truth_implies_five_necessity",
-    "lines": [1890, 1892],
+    "lines": [1902, 1904],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "no-pure-contingency-and-transversal-imply-necessary-transversal":
@@ -1990,7 +1998,7 @@
    "certificate":
    {"name":
     "Classicism.Map.no_pure_contingency_and_modalized_relational_choice_imply_necessary_modalized_relational_choice",
-    "lines": [1766, 1768],
+    "lines": [1778, 1780],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "no-pure-contingency-and-intensional-choice-imply-necessary-intensional-choice":
@@ -2077,7 +2085,7 @@
    "certificate":
    {"name":
     "Classicism.Map.no_pure_contingency_and_five_implies_two_hat_necessity_imply_necessary_five_implies_two_hat_necessity",
-    "lines": [1898, 1900],
+    "lines": [1910, 1912],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "no-pure-contingency-and-five-implies-nd-necessity-imply-necessary-five-implies-nd-necessity":
@@ -2088,7 +2096,7 @@
    "certificate":
    {"name":
     "Classicism.Map.no_pure_contingency_and_five_implies_nd_necessity_imply_necessary_five_implies_nd_necessity",
-    "lines": [1902, 1904],
+    "lines": [1914, 1916],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "no-pure-contingency-and-extensionality-imply-necessary-extensionality":
@@ -2153,7 +2161,7 @@
    "certificate":
    {"name":
     "Classicism.Map.no_pure_contingency_and_bf_relational_imply_necessary_bf_relational",
-    "lines": [1610, 1612],
+    "lines": [1622, 1624],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "no-pure-contingency-and-bf-imply-necessary-bf":
@@ -2228,7 +2236,7 @@
    "certificate":
    {"name":
     "Classicism.Map.no_pure_contingency_and_atomlessness_imply_necessary_atomlessness",
-    "lines": [2013, 2015],
+    "lines": [2025, 2027],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "no-pure-contingency-and-atomicity-t-imply-necessary-atomicity-t":
@@ -2307,6 +2315,22 @@
     "lines": [771, 773],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
+  "necessity-of-second-order-analysis-implies-non-contingency-of-ch":
+  {"proofs": [],
+   "certificate":
+   {"name":
+    "Classicism.Map.necessity_of_second_order_analysis_implies_non_contingency_of_ch",
+    "lines": [1510, 1512],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "necessity-of-second-order-analysis-implies-necessity-of-analysis":
+  {"proofs": [],
+   "certificate":
+   {"name":
+    "Classicism.Map.necessity_of_second_order_analysis_implies_necessity_of_analysis",
+    "lines": [1506, 1508],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
   "necessary-well-ordering-r-implies-well-ordering-r":
   {"proofs":
    [{"name":
@@ -2315,7 +2339,7 @@
      "file": "Classicism/Results/Records/Choice.lean"}],
    "certificate":
    {"name": "Classicism.Map.necessary_well_ordering_r_implies_well_ordering_r",
-    "lines": [1670, 1672],
+    "lines": [1682, 1684],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-well-ordering-r-implies-necessary-transversal-choice-r":
@@ -2327,7 +2351,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_well_ordering_r_implies_necessary_transversal_choice_r",
-    "lines": [1674, 1676],
+    "lines": [1686, 1688],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-well-ordering-and-intensional-choice-imply-modal-well-ordering":
@@ -2339,7 +2363,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_well_ordering_and_intensional_choice_imply_modal_well_ordering",
-    "lines": [1690, 1692],
+    "lines": [1702, 1704],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-weakly-rigid-weak-rigidity-r-implies-weakly-rigid-weak-rigidity-r":
@@ -2351,7 +2375,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_weakly_rigid_weak_rigidity_r_implies_weakly_rigid_weak_rigidity_r",
-    "lines": [1570, 1572],
+    "lines": [1582, 1584],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-weakly-rigid-power-r-implies-weakly-rigid-power-r":
@@ -2363,7 +2387,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_weakly_rigid_power_r_implies_weakly_rigid_power_r",
-    "lines": [1526, 1528],
+    "lines": [1538, 1540],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-weakly-rigid-power-implies-necessary-tame-rigidity":
@@ -2375,7 +2399,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_weakly_rigid_power_implies_necessary_tame_rigidity",
-    "lines": [1530, 1532],
+    "lines": [1542, 1544],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-weakly-rigid-power-implies-necessary-rigid-power":
@@ -2387,7 +2411,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_weakly_rigid_power_implies_necessary_rigid_power",
-    "lines": [1534, 1536],
+    "lines": [1546, 1548],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-weakly-inextensible-comprehension-r-implies-weakly-inextensible-comprehension-r":
@@ -2440,7 +2464,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_weak_rigid_comprehension_implies_necessary_boolean_completeness",
-    "lines": [2125, 2127],
+    "lines": [2137, 2139],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-vicinity-implies-vicinity":
@@ -2467,7 +2491,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_vicinity_implies_necessary_five_implies_two_hat",
-    "lines": [2173, 2175],
+    "lines": [2185, 2187],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-vicinity-boolean-completeness-t-and-relational-choice-imply-necessary-actuality":
@@ -2484,7 +2508,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_vicinity_boolean_completeness_t_and_relational_choice_imply_necessary_actuality",
-    "lines": [2147, 2149],
+    "lines": [2159, 2161],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-vicinity-and-necessary-weakly-inextensible-comprehension-imply-necessary-actuality":
@@ -2513,7 +2537,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_vicinity_and_necessary_truths_are_nd_necessary_imply_necessary_actuality",
-    "lines": [2121, 2123],
+    "lines": [2133, 2135],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-vicinity-and-necessary-relational-choice-imply-necessary-transversal-choice":
@@ -2530,7 +2554,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_vicinity_and_necessary_relational_choice_imply_necessary_transversal_choice",
-    "lines": [2143, 2145],
+    "lines": [2155, 2157],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-vicinity-and-necessary-barcan-t-imply-necessary-two-hat-implies-nd":
@@ -2542,7 +2566,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_vicinity_and_necessary_barcan_t_imply_necessary_two_hat_implies_nd",
-    "lines": [1878, 1880],
+    "lines": [1890, 1892],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-vicinity-and-necessary-atomicity-t-imply-necessary-actuality":
@@ -2559,7 +2583,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_vicinity_and_necessary_atomicity_t_imply_necessary_actuality",
-    "lines": [2177, 2179],
+    "lines": [2189, 2191],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-two-hat-implies-nd-necessity-implies-two-hat-implies-nd-necessity":
@@ -2571,7 +2595,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_two_hat_implies_nd_necessity_implies_two_hat_implies_nd_necessity",
-    "lines": [1870, 1872],
+    "lines": [1882, 1884],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-two-hat-implies-nd-implies-necessary-five-implies-two-hat":
@@ -2583,7 +2607,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_two_hat_implies_nd_implies_necessary_five_implies_two_hat",
-    "lines": [1918, 1920],
+    "lines": [1930, 1932],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-two-hat-implies-nd-and-five-implies-two-hat-imply-five-implies-nd":
@@ -2595,7 +2619,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_two_hat_implies_nd_and_five_implies_two_hat_imply_five_implies_nd",
-    "lines": [1850, 1852],
+    "lines": [1862, 1864],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-truths-are-nd-necessary-implies-truths-are-nd-necessary":
@@ -2607,7 +2631,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_truths_are_nd_necessary_implies_truths_are_nd_necessary",
-    "lines": [1988, 1990],
+    "lines": [2000, 2002],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-truth-implies-two-hat-necessity-implies-truth-implies-two-hat-necessity":
@@ -2619,7 +2643,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_truth_implies_two_hat_necessity_implies_truth_implies_two_hat_necessity",
-    "lines": [1858, 1860],
+    "lines": [1870, 1872],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-truth-implies-two-hat-implies-truth-implies-five":
@@ -2631,7 +2655,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_truth_implies_two_hat_implies_truth_implies_five",
-    "lines": [1834, 1836],
+    "lines": [1846, 1848],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-truth-implies-two-hat-implies-five-implies-two-hat":
@@ -2643,7 +2667,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_truth_implies_two_hat_implies_five_implies_two_hat",
-    "lines": [1830, 1832],
+    "lines": [1842, 1844],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-truth-implies-nd-implies-necessary-truth-implies-five":
@@ -2655,7 +2679,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_truth_implies_nd_implies_necessary_truth_implies_five",
-    "lines": [1826, 1828],
+    "lines": [1838, 1840],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-truth-implies-nd-implies-necessary-five-implies-nd":
@@ -2667,7 +2691,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_truth_implies_nd_implies_necessary_five_implies_nd",
-    "lines": [1822, 1824],
+    "lines": [1834, 1836],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-truth-implies-five-necessity-implies-truth-implies-five-necessity":
@@ -2679,7 +2703,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_truth_implies_five_necessity_implies_truth_implies_five_necessity",
-    "lines": [1854, 1856],
+    "lines": [1866, 1868],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-transversal-r-implies-transversal-r":
@@ -2713,7 +2737,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_transversal_choice_r_implies_necessary_well_ordering_r",
-    "lines": [1702, 1704],
+    "lines": [1714, 1716],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-transversal-choice-r-implies-necessary-transversal-r":
@@ -2795,7 +2819,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_tame_rigidity_and_rigid_power_imply_weakly_rigid_power",
-    "lines": [1522, 1524],
+    "lines": [1534, 1536],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-tame-rigidity-and-necessary-weak-rigid-comprehension-imply-necessary-rigid-comprehension":
@@ -2819,7 +2843,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_tame_rigidity_and_necessary_rigid_power_imply_necessary_weakly_rigid_power",
-    "lines": [1538, 1540],
+    "lines": [1550, 1552],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-strong-atomicity-t-implies-strong-atomicity-t":
@@ -2843,7 +2867,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_strong_atomicity_t_implies_necessary_two_hat_implies_nd",
-    "lines": [1886, 1888],
+    "lines": [1898, 1900],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-strong-atomicity-t-implies-necessary-strong-actuality":
@@ -2917,7 +2941,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_strong_atomicity_t_and_necessary_intensional_choice_imply_necessary_strong_atomicity",
-    "lines": [2272, 2273],
+    "lines": [2284, 2285],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-strong-atomicity-t-and-necessary-bf-imply-necessary-strong-atomicity":
@@ -3019,7 +3043,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_strong_atomicity_and_necessary_rigid_comprehension_imply_necessary_bf_relational",
-    "lines": [1734, 1736],
+    "lines": [1746, 1748],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-strong-actuality-implies-strong-actuality":
@@ -3067,7 +3091,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_self_atoms_are_strong_atoms_t_implies_necessary_self_atoms_are_strong_atoms_r",
-    "lines": [2260, 2261],
+    "lines": [2272, 2273],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-self-atoms-are-strong-atoms-t-implies-necessary-self-atoms-are-atoms-t":
@@ -3171,7 +3195,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_self_atoms_are_atoms_t_implies_necessary_self_atoms_are_atoms_r",
-    "lines": [2254, 2255],
+    "lines": [2266, 2267],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-self-atoms-are-atoms-t-and-necessary-bf-imply-necessary-self-atoms-are-atoms-r":
@@ -3325,7 +3349,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_self_atomicity_t_and_necessary_intensional_choice_imply_necessary_self_atomicity_r",
-    "lines": [2278, 2279],
+    "lines": [2290, 2291],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-self-atomicity-t-and-necessary-bf-imply-necessary-self-atomicity-r":
@@ -3446,7 +3470,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_rigid_rigidity_r_implies_rigid_rigidity_r",
-    "lines": [1550, 1552],
+    "lines": [1562, 1564],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-rigid-power-r-implies-rigid-power-r":
@@ -3580,7 +3604,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_relational_choice_and_necessary_intensional_choice_imply_necessary_modalized_relational_choice",
-    "lines": [1762, 1764],
+    "lines": [1774, 1776],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-relational-choice-and-intensional-choice-imply-modalized-relational-choice":
@@ -3592,7 +3616,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_relational_choice_and_intensional_choice_imply_modalized_relational_choice",
-    "lines": [1746, 1748],
+    "lines": [1758, 1760],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-potential-infinity-t-implies-potential-infinity-t":
@@ -3604,7 +3628,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_potential_infinity_t_implies_potential_infinity_t",
-    "lines": [2336, 2338],
+    "lines": [2348, 2350],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-potential-infinity-e-implies-potential-infinity-e":
@@ -3616,7 +3640,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_potential_infinity_e_implies_potential_infinity_e",
-    "lines": [2312, 2314],
+    "lines": [2324, 2326],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-plenitude-r-implies-plenitude-r":
@@ -3717,7 +3741,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_modalized_relational_choice_r_implies_modalized_relational_choice_r",
-    "lines": [1750, 1752],
+    "lines": [1762, 1764],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-modalized-relational-choice-implies-necessary-relational-choice":
@@ -3729,7 +3753,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_modalized_relational_choice_implies_necessary_relational_choice",
-    "lines": [1758, 1760],
+    "lines": [1770, 1772],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-modalized-relational-choice-implies-necessary-intensional-choice":
@@ -3741,7 +3765,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_modalized_relational_choice_implies_necessary_intensional_choice",
-    "lines": [1754, 1756],
+    "lines": [1766, 1768],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-modal-five-implies-necessary-self-atoms-are-strong-atoms-r":
@@ -3860,7 +3884,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_gallin_comprehension_implies_necessary_strong_actuality",
-    "lines": [1634, 1636],
+    "lines": [1646, 1648],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-gallin-comprehension-implies-necessary-rigid-comprehension":
@@ -3977,7 +4001,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_five_implies_two_hat_necessity_implies_five_implies_two_hat_necessity",
-    "lines": [1862, 1864],
+    "lines": [1874, 1876],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-five-implies-two-hat-and-truth-implies-five-imply-truth-implies-two-hat":
@@ -3989,7 +4013,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_five_implies_two_hat_and_truth_implies_five_imply_truth_implies_two_hat",
-    "lines": [1846, 1848],
+    "lines": [1858, 1860],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-five-implies-nd-necessity-implies-five-implies-nd-necessity":
@@ -4001,7 +4025,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_five_implies_nd_necessity_implies_five_implies_nd_necessity",
-    "lines": [1866, 1868],
+    "lines": [1878, 1880],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-five-implies-nd-implies-two-hat-implies-nd":
@@ -4013,7 +4037,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_five_implies_nd_implies_two_hat_implies_nd",
-    "lines": [1818, 1820],
+    "lines": [1830, 1832],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-five-implies-nd-implies-five-implies-two-hat":
@@ -4025,7 +4049,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_five_implies_nd_implies_five_implies_two_hat",
-    "lines": [1838, 1840],
+    "lines": [1850, 1852],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-five-implies-nd-and-necessary-truth-implies-five-imply-necessary-truth-implies-nd":
@@ -4037,7 +4061,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_five_implies_nd_and_necessary_truth_implies_five_imply_necessary_truth_implies_nd",
-    "lines": [1842, 1844],
+    "lines": [1854, 1856],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-extensionality-r-implies-extensionality-r":
@@ -4073,7 +4097,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_distinctness_necessary_t_implies_necessary_two_hat_implies_nd",
-    "lines": [1814, 1816],
+    "lines": [1826, 1828],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-distinctness-necessary-t-implies-necessary-distinctness-necessary-r":
@@ -4262,7 +4286,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_boolean_completeness_implies_necessary_weakly_inextensible_comprehension",
-    "lines": [2117, 2119],
+    "lines": [2129, 2131],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-bf-atomicity-and-rigid-comprehension-imply-necessary-rigid-power":
@@ -4274,7 +4298,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_bf_atomicity_and_rigid_comprehension_imply_necessary_rigid_power",
-    "lines": [1654, 1656],
+    "lines": [1666, 1668],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-bf-and-actuality-imply-inextensible-comprehension":
@@ -4341,7 +4365,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_barcan_relational_implies_necessary_barcan_t",
-    "lines": [1602, 1604],
+    "lines": [1614, 1616],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-barcan-relational-implies-necessary-atoms-are-strong-atoms-r":
@@ -4370,7 +4394,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_barcan_relational_implies_barcan_relational",
-    "lines": [1606, 1608],
+    "lines": [1618, 1620],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-barcan-r-implies-necessary-functionality-r":
@@ -4404,7 +4428,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_barcan_r_implies_necessary_barcan_relational",
-    "lines": [1598, 1600],
+    "lines": [1610, 1612],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-barcan-r-implies-barcan-r":
@@ -4426,7 +4450,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_barcan_and_rigid_power_imply_rigid_rigidity",
-    "lines": [1586, 1588],
+    "lines": [1598, 1600],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-axiom-of-infinity-t-implies-necessary-potential-infinity-t":
@@ -4438,7 +4462,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_axiom_of_infinity_t_implies_necessary_potential_infinity_t",
-    "lines": [2340, 2342],
+    "lines": [2352, 2354],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-axiom-of-infinity-t-implies-axiom-of-infinity-t":
@@ -4450,7 +4474,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_axiom_of_infinity_t_implies_axiom_of_infinity_t",
-    "lines": [2296, 2297],
+    "lines": [2308, 2309],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-axiom-of-infinity-e-implies-necessary-potential-infinity-e":
@@ -4462,7 +4486,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_axiom_of_infinity_e_implies_necessary_potential_infinity_e",
-    "lines": [2316, 2318],
+    "lines": [2328, 2330],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-axiom-of-infinity-e-implies-axiom-of-infinity-e":
@@ -4474,7 +4498,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_axiom_of_infinity_e_implies_axiom_of_infinity_e",
-    "lines": [2293, 2294],
+    "lines": [2305, 2306],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-atoms-are-strong-atoms-t-implies-necessary-atoms-are-self-atoms-t":
@@ -4536,7 +4560,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_atoms_are_strong_atoms_t_and_necessary_intensional_choice_imply_necessary_atoms_are_strong_atoms_r",
-    "lines": [2290, 2291],
+    "lines": [2302, 2303],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-atoms-are-strong-atoms-t-and-necessary-actuality-imply-necessary-strong-actuality":
@@ -4661,7 +4685,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_atoms_are_self_atoms_t_and_necessary_intensional_choice_imply_necessary_atoms_are_self_atoms_r",
-    "lines": [2284, 2285],
+    "lines": [2296, 2297],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-atoms-are-self-atoms-r-implies-necessary-atoms-are-self-atoms-t":
@@ -4743,7 +4767,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_atomlessness_implies_necessary_axiom_of_infinity_t",
-    "lines": [2299, 2300],
+    "lines": [2311, 2312],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-atomlessness-implies-necessary-atoms-are-strong-atoms-r":
@@ -4771,7 +4795,7 @@
      "file": "Classicism/Results/Other/Shallow.lean"}],
    "certificate":
    {"name": "Classicism.Map.necessary_atomlessness_implies_atomlessness",
-    "lines": [1984, 1986],
+    "lines": [1996, 1998],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-atomicity-t-implies-atomicity-t":
@@ -4793,7 +4817,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_atomicity_t_and_necessary_wic_imply_necessary_actuality",
-    "lines": [1662, 1664],
+    "lines": [1674, 1676],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-atomicity-t-and-necessary-intensional-choice-imply-necessary-atomicity":
@@ -4809,7 +4833,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_atomicity_t_and_necessary_intensional_choice_imply_necessary_atomicity",
-    "lines": [2266, 2267],
+    "lines": [2278, 2279],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-atomicity-t-and-necessary-bf-t-imply-necessary-strong-atomicity-t":
@@ -4939,7 +4963,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_atomicity_and_necessary_rigid_comprehension_imply_necessary_rigid_power",
-    "lines": [1730, 1732],
+    "lines": [1742, 1744],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-atomicity-and-necessary-bf-t-imply-necessary-strong-atomicity-t":
@@ -4967,7 +4991,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_atomicity_and_necessary_bf_relational_imply_necessary_strong_atomicity",
-    "lines": [1626, 1628],
+    "lines": [1638, 1640],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-atomicity-and-necessary-bf-imply-necessary-strong-atomicity":
@@ -5032,7 +5056,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_actuality_implies_necessary_persistent_comprehension",
-    "lines": [1646, 1648],
+    "lines": [1658, 1660],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-actuality-implies-necessary-five-implies-two-hat":
@@ -5044,7 +5068,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_actuality_implies_necessary_five_implies_two_hat",
-    "lines": [1914, 1916],
+    "lines": [1926, 1928],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-actuality-implies-actuality":
@@ -5066,7 +5090,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_actuality_and_necessary_two_hat_implies_nd_imply_necessary_strong_actuality",
-    "lines": [1926, 1928],
+    "lines": [1938, 1940],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-actuality-and-necessary-truths-are-nd-necessary-imply-necessary-inextensible-comprehension":
@@ -5083,7 +5107,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_actuality_and_necessary_truths_are_nd_necessary_imply_necessary_inextensible_comprehension",
-    "lines": [2113, 2115],
+    "lines": [2125, 2127],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-actuality-and-necessary-self-atoms-are-strong-atoms-t-imply-necessary-strong-actuality":
@@ -5117,7 +5141,7 @@
    "certificate":
    {"name":
     "Classicism.Map.necessary_actuality_and_necessary_five_implies_nd_necessity_imply_necessary_inextensible_comprehension",
-    "lines": [2181, 2183],
+    "lines": [2193, 2195],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-actuality-and-necessary-bf-t-imply-necessary-strong-actuality":
@@ -5156,7 +5180,7 @@
      "file": "Classicism/Results/Records/C5.lean"}],
    "certificate":
    {"name": "Classicism.Map.nd_t_and_bf_t_imply_necessary_nd_t",
-    "lines": [2009, 2011],
+    "lines": [2021, 2023],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "nd-and-strong-actuality-imply-gallin-comprehension":
@@ -5167,7 +5191,7 @@
      "file": "Classicism/Results/Arity.lean"}],
    "certificate":
    {"name": "Classicism.Map.nd_and_strong_actuality_imply_gallin_comprehension",
-    "lines": [1638, 1640],
+    "lines": [1650, 1652],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "nd-and-bf-imply-necessary-nd":
@@ -5189,7 +5213,7 @@
    "certificate":
    {"name":
     "Classicism.Map.modalized_relational_choice_implies_relational_choice",
-    "lines": [1742, 1744],
+    "lines": [1754, 1756],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "modalized-relational-choice-implies-necessary-modalized-relational-choice":
@@ -5204,7 +5228,7 @@
    "certificate":
    {"name":
     "Classicism.Map.modalized_relational_choice_implies_necessary_modalized_relational_choice",
-    "lines": [2193, 2195],
+    "lines": [2205, 2207],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "modalized-relational-choice-implies-intensional-choice":
@@ -5216,7 +5240,7 @@
    "certificate":
    {"name":
     "Classicism.Map.modalized_relational_choice_implies_intensional_choice",
-    "lines": [1738, 1740],
+    "lines": [1750, 1752],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "modal-well-ordering-r-implies-necessary-well-ordering-r":
@@ -5228,7 +5252,7 @@
    "certificate":
    {"name":
     "Classicism.Map.modal_well_ordering_r_implies_necessary_well_ordering_r",
-    "lines": [1686, 1688],
+    "lines": [1698, 1700],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "modal-well-ordering-r-implies-necessary-intensional-choice-r":
@@ -5240,7 +5264,7 @@
    "certificate":
    {"name":
     "Classicism.Map.modal_well_ordering_r_implies_necessary_intensional_choice_r",
-    "lines": [1682, 1684],
+    "lines": [1694, 1696],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "modal-well-ordering-r-implies-intensional-choice-r":
@@ -5251,7 +5275,7 @@
      "file": "Classicism/Results/Records/Choice.lean"}],
    "certificate":
    {"name": "Classicism.Map.modal_well_ordering_r_implies_intensional_choice_r",
-    "lines": [1678, 1680],
+    "lines": [1690, 1692],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "modal-well-ordering-implies-necessary-modalized-relational-choice":
@@ -5263,7 +5287,7 @@
    "certificate":
    {"name":
     "Classicism.Map.modal_well_ordering_implies_necessary_modalized_relational_choice",
-    "lines": [1774, 1776],
+    "lines": [1786, 1788],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "modal-well-ordering-implies-modalized-relational-choice":
@@ -5275,7 +5299,7 @@
    "certificate":
    {"name":
     "Classicism.Map.modal_well_ordering_implies_modalized_relational_choice",
-    "lines": [1770, 1772],
+    "lines": [1782, 1784],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "modal-freedom-signature-r-implies-no-pure-contingency-r":
@@ -5358,7 +5382,7 @@
    "certificate":
    {"name":
     "Classicism.Map.maximalist_distinctness_incompatible_with_necessary_weakly_inextensible_comprehension_r",
-    "lines": [2217, 2219],
+    "lines": [2229, 2231],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "maximalist-distinctness-incompatible-with-necessary-vicinity":
@@ -5369,7 +5393,7 @@
    "certificate":
    {"name":
     "Classicism.Map.maximalist_distinctness_incompatible_with_necessary_vicinity",
-    "lines": [2225, 2227],
+    "lines": [2237, 2239],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "maximalist-distinctness-incompatible-with-necessary-two-hat-implies-nd-necessity":
@@ -5380,7 +5404,7 @@
    "certificate":
    {"name":
     "Classicism.Map.maximalist_distinctness_incompatible_with_necessary_two_hat_implies_nd_necessity",
-    "lines": [2209, 2211],
+    "lines": [2221, 2223],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "maximalist-distinctness-incompatible-with-necessary-truth-implies-two-hat-necessity":
@@ -5391,7 +5415,7 @@
    "certificate":
    {"name":
     "Classicism.Map.maximalist_distinctness_incompatible_with_necessary_truth_implies_two_hat_necessity",
-    "lines": [2205, 2207],
+    "lines": [2217, 2219],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "maximalist-distinctness-incompatible-with-necessary-truth-implies-five-necessity":
@@ -5402,7 +5426,7 @@
    "certificate":
    {"name":
     "Classicism.Map.maximalist_distinctness_incompatible_with_necessary_truth_implies_five_necessity",
-    "lines": [2201, 2203],
+    "lines": [2213, 2215],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "maximalist-distinctness-incompatible-with-necessary-transversal-r":
@@ -5413,7 +5437,7 @@
    "certificate":
    {"name":
     "Classicism.Map.maximalist_distinctness_incompatible_with_necessary_transversal_r",
-    "lines": [2245, 2247],
+    "lines": [2257, 2259],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "maximalist-distinctness-incompatible-with-necessary-tractarianism-r":
@@ -5435,7 +5459,7 @@
    "certificate":
    {"name":
     "Classicism.Map.maximalist_distinctness_incompatible_with_necessary_tame_rigidity_r",
-    "lines": [2221, 2223],
+    "lines": [2233, 2235],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "maximalist-distinctness-incompatible-with-necessary-rigid-comprehension-r":
@@ -5468,7 +5492,7 @@
    "certificate":
    {"name":
     "Classicism.Map.maximalist_distinctness_incompatible_with_necessary_five_implies_nd_necessity",
-    "lines": [2213, 2215],
+    "lines": [2225, 2227],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "maximalist-distinctness-incompatible-with-necessary-boolean-completeness-t":
@@ -5479,7 +5503,7 @@
    "certificate":
    {"name":
     "Classicism.Map.maximalist_distinctness_incompatible_with_necessary_boolean_completeness_t",
-    "lines": [2229, 2231],
+    "lines": [2241, 2243],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "maximalist-distinctness-incompatible-with-necessary-boolean-completeness-r":
@@ -5512,7 +5536,7 @@
    "certificate":
    {"name":
     "Classicism.Map.maximalist_distinctness_incompatible_with_necessary_atomlessness",
-    "lines": [2021, 2023],
+    "lines": [2033, 2035],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "maximalist-distinctness-incompatible-with-necessary-atomicity-t":
@@ -5598,7 +5622,7 @@
      "file": "Classicism/Results/SentenceSchemas/SeparatedStructure.lean"}],
    "certificate":
    {"name": "Classicism.Map.logical_necessity_r_implies_separated_structure_r",
-    "lines": [2085, 2088],
+    "lines": [2097, 2100],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "logical-necessity-r-implies-no-pure-contingency-r":
@@ -5619,7 +5643,7 @@
    "certificate":
    {"name":
     "Classicism.Map.logical_necessity_r_implies_modal_freedom_signature_r",
-    "lines": [2090, 2093],
+    "lines": [2102, 2105],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "inextensible-comprehension-r-implies-weakly-inextensible-comprehension-r":
@@ -5641,7 +5665,7 @@
      "file": "Classicism/Results/Records/Comprehension.lean"}],
    "certificate":
    {"name": "Classicism.Map.gallin_comprehension_implies_strong_actuality",
-    "lines": [1630, 1632],
+    "lines": [1642, 1644],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "gallin-comprehension-implies-nd":
@@ -5790,7 +5814,7 @@
    "certificate":
    {"name":
     "Classicism.Map.five_implies_two_hat_and_truth_implies_five_imply_truth_implies_two_hat",
-    "lines": [1806, 1808],
+    "lines": [1818, 1820],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "five-implies-nd-implies-two-hat-implies-nd":
@@ -5800,7 +5824,7 @@
      "file": "Classicism/Results/Records/Necessity.lean"}],
    "certificate":
    {"name": "Classicism.Map.five_implies_nd_implies_two_hat_implies_nd",
-    "lines": [1778, 1780],
+    "lines": [1790, 1792],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "five-implies-nd-implies-five-implies-two-hat":
@@ -5810,7 +5834,7 @@
      "file": "Classicism/Results/Records/Necessity.lean"}],
    "certificate":
    {"name": "Classicism.Map.five_implies_nd_implies_five_implies_two_hat",
-    "lines": [1798, 1800],
+    "lines": [1810, 1812],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "five-implies-nd-and-truth-implies-five-imply-truth-implies-nd":
@@ -5822,7 +5846,7 @@
    "certificate":
    {"name":
     "Classicism.Map.five_implies_nd_and_truth_implies_five_imply_truth_implies_nd",
-    "lines": [1802, 1804],
+    "lines": [1814, 1816],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "five-and-strong-atomicity-t-imply-necessary-b":
@@ -5949,7 +5973,7 @@
    "certificate":
    {"name":
     "Classicism.Map.distinctness_signature_r_implies_witnessed_possibility_r",
-    "lines": [2070, 2073],
+    "lines": [2082, 2085],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "distinctness-signature-r-implies-separated-structure-r":
@@ -5960,7 +5984,7 @@
    "certificate":
    {"name":
     "Classicism.Map.distinctness_signature_r_implies_separated_structure_r",
-    "lines": [2065, 2068],
+    "lines": [2077, 2080],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "distinctness-signature-r-implies-distinctness-schema-r":
@@ -5982,7 +6006,7 @@
      "file": "Classicism/Results/Other/Meta.lean"}],
    "certificate":
    {"name": "Classicism.Map.distinctness_schema_r_implies_possible_infinity_t",
-    "lines": [2029, 2031],
+    "lines": [2041, 2043],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "distinctness-schema-r-implies-possible-infinity-e":
@@ -6051,7 +6075,7 @@
    "certificate":
    {"name":
     "Classicism.Map.distinctness_necessary_t_and_inextensible_comprehension_imply_weakly_rigid_power",
-    "lines": [1967, 1977],
+    "lines": [1979, 1989],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "distinctness-necessary-r-implies-distinctness-necessary-t":
@@ -6075,7 +6099,7 @@
    "certificate":
    {"name":
     "Classicism.Map.countable_boolean_completeness_and_potential_infinity_t_imply_possible_infinity_t",
-    "lines": [2360, 2362],
+    "lines": [2372, 2374],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "converse-witnessed-possibility-r-implies-no-pure-contingency-r":
@@ -6115,7 +6139,7 @@
      "file": "Classicism/Results/Arity.lean"}],
    "certificate":
    {"name": "Classicism.Map.c5_implies_tame_rigidity",
-    "lines": [1506, 1508],
+    "lines": [1518, 1520],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "c5-implies-necessity-of-arithmetic":
@@ -6138,7 +6162,7 @@
      "file": "Classicism/Results/Arity.lean"}],
    "certificate":
    {"name": "Classicism.Map.c5_implies_necessary_tame_rigidity",
-    "lines": [1510, 1512],
+    "lines": [1522, 1524],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "c5-implies-necessary-rigid-power":
@@ -6151,7 +6175,7 @@
      "file": "Classicism/Results/Arity.lean"}],
    "certificate":
    {"name": "Classicism.Map.c5_implies_necessary_rigid_power",
-    "lines": [1502, 1504],
+    "lines": [1514, 1516],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "c5-implies-arithmetic-necessitism":
@@ -6183,7 +6207,7 @@
    "certificate":
    {"name":
     "Classicism.Map.c5_and_necessary_strong_actuality_imply_necessary_gallin_comprehension",
-    "lines": [1642, 1644],
+    "lines": [1654, 1656],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "c5-and-necessary-rigid-comprehension-imply-necessary-gallin-comprehension":
@@ -6207,7 +6231,7 @@
    "certificate":
    {"name":
     "Classicism.Map.c5_and_necessary_persistent_comprehension_imply_necessary_gallin",
-    "lines": [1650, 1652],
+    "lines": [1662, 1664],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "c5-and-necessary-completeness-imply-necessary-plenitude":
@@ -6265,7 +6289,7 @@
      "file": "Classicism/Results/Other/Shallow.lean"}],
    "certificate":
    {"name": "Classicism.Map.c5_and_atomlessness_imply_necessary_atomlessness",
-    "lines": [2005, 2007],
+    "lines": [2017, 2019],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "c5-and-atomicity-imply-no-pure-contingency":
@@ -6276,7 +6300,7 @@
      "file": "Classicism/Results/Research/NPCC5Atomicity.lean"}],
    "certificate":
    {"name": "Classicism.Map.c5_and_atomicity_imply_no_pure_contingency",
-    "lines": [1957, 1960],
+    "lines": [1969, 1972],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "c5-and-atomicity-imply-necessary-atomicity":
@@ -6351,7 +6375,7 @@
    "certificate":
    {"name":
     "Classicism.Map.boolean_completeness_and_modalized_relational_choice_imply_necessary_transversal",
-    "lines": [2131, 2133],
+    "lines": [2143, 2145],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "bf-weak-rigid-comprehension-atomicity-and-relational-choice-imply-intensional-choice":
@@ -6363,7 +6387,7 @@
    "certificate":
    {"name":
     "Classicism.Map.bf_weak_rigid_comprehension_atomicity_and_relational_choice_imply_intensional_choice",
-    "lines": [1710, 1712],
+    "lines": [1722, 1724],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "barcan-t-implies-atoms-are-strong-atoms-t":
@@ -6395,7 +6419,7 @@
      "file": "Classicism/Results/Records/Comprehension.lean"}],
    "certificate":
    {"name": "Classicism.Map.barcan_relational_implies_barcan_t",
-    "lines": [1594, 1596],
+    "lines": [1606, 1608],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "barcan-relational-implies-atoms-are-strong-atoms-r":
@@ -6436,7 +6460,7 @@
      "file": "Classicism/Results/Records/Comprehension.lean"}],
    "certificate":
    {"name": "Classicism.Map.barcan_r_implies_barcan_relational",
-    "lines": [1590, 1592],
+    "lines": [1602, 1604],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "barcan-and-weakly-rigid-power-imply-weakly-rigid-weak-rigidity":
@@ -6448,7 +6472,7 @@
    "certificate":
    {"name":
     "Classicism.Map.barcan_and_weakly_rigid_power_imply_weakly_rigid_weak_rigidity",
-    "lines": [1574, 1576],
+    "lines": [1586, 1588],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "barcan-and-weakly-rigid-power-imply-necessary-tame-rigidity":
@@ -6460,7 +6484,7 @@
    "certificate":
    {"name":
     "Classicism.Map.barcan_and_weakly_rigid_power_imply_necessary_tame_rigidity",
-    "lines": [1578, 1580],
+    "lines": [1590, 1592],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "barcan-and-intensional-choice-imply-necessary-intensional-choice":
@@ -6475,7 +6499,7 @@
    "certificate":
    {"name":
     "Classicism.Map.barcan_and_intensional_choice_imply_necessary_intensional_choice",
-    "lines": [2189, 2191],
+    "lines": [2201, 2203],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "axiom-of-infinity-t-implies-potential-infinity-t":
@@ -6486,7 +6510,7 @@
      "file": "Classicism/Results/Records/Infinity.lean"}],
    "certificate":
    {"name": "Classicism.Map.axiom_of_infinity_t_implies_potential_infinity_t",
-    "lines": [2328, 2330],
+    "lines": [2340, 2342],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "axiom-of-infinity-t-implies-possible-infinity-t":
@@ -6507,7 +6531,7 @@
      "file": "Classicism/Results/Other/Meta.lean"}],
    "certificate":
    {"name": "Classicism.Map.axiom_of_infinity_t_implies_infinity_t",
-    "lines": [2053, 2055],
+    "lines": [2065, 2067],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "axiom-of-infinity-e-implies-potential-infinity-e":
@@ -6518,7 +6542,7 @@
      "file": "Classicism/Results/Records/Infinity.lean"}],
    "certificate":
    {"name": "Classicism.Map.axiom_of_infinity_e_implies_potential_infinity_e",
-    "lines": [2304, 2306],
+    "lines": [2316, 2318],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "axiom-of-infinity-e-implies-possible-infinity-e":
@@ -6539,7 +6563,7 @@
      "file": "Classicism/Results/Other/Meta.lean"}],
    "certificate":
    {"name": "Classicism.Map.axiom_of_infinity_e_implies_infinity_e",
-    "lines": [2049, 2051],
+    "lines": [2061, 2063],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "atoms-are-strong-atoms-t-implies-atoms-are-self-atoms-t":
@@ -6579,7 +6603,7 @@
    "certificate":
    {"name":
     "Classicism.Map.atoms_are_strong_atoms_t_and_intensional_choice_imply_atoms_are_strong_atoms_r",
-    "lines": [2287, 2288],
+    "lines": [2299, 2300],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "atoms-are-strong-atoms-t-and-actuality-imply-strong-actuality":
@@ -6655,7 +6679,7 @@
    "certificate":
    {"name":
     "Classicism.Map.atoms_are_self_atoms_t_and_intensional_choice_imply_atoms_are_self_atoms_r",
-    "lines": [2281, 2282],
+    "lines": [2293, 2294],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "atoms-are-self-atoms-r-implies-atoms-are-self-atoms-t":
@@ -6704,7 +6728,7 @@
      "file": "Classicism/Results/Other/Meta.lean"}],
    "certificate":
    {"name": "Classicism.Map.atomlessness_implies_infinity_t",
-    "lines": [2057, 2061],
+    "lines": [2069, 2073],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "atomlessness-implies-axiom-of-infinity-t":
@@ -6746,7 +6770,7 @@
    "certificate":
    {"name":
     "Classicism.Map.atomicity_t_and_weakly_inextensible_comprehension_imply_actuality",
-    "lines": [1658, 1660],
+    "lines": [1670, 1672],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "atomicity-t-and-intensional-choice-imply-atomicity":
@@ -6761,7 +6785,7 @@
      "file": "Classicism/Results/Arity.lean"}],
    "certificate":
    {"name": "Classicism.Map.atomicity_t_and_intensional_choice_imply_atomicity",
-    "lines": [2263, 2264],
+    "lines": [2275, 2276],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "atomicity-t-and-bf-t-imply-strong-atomicity-t":
@@ -6868,7 +6892,7 @@
    "certificate":
    {"name":
     "Classicism.Map.atomicity_and_rigid_comprehension_imply_weakly_rigid_power",
-    "lines": [1962, 1965],
+    "lines": [1974, 1977],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "atomicity-and-rigid-comprehension-imply-rigid-power":
@@ -6880,7 +6904,7 @@
    "certificate":
    {"name":
     "Classicism.Map.atomicity_and_rigid_comprehension_imply_rigid_power",
-    "lines": [1726, 1728],
+    "lines": [1738, 1740],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "atomicity-and-bf-relational-imply-strong-atomicity":
@@ -6895,7 +6919,7 @@
      "file": "Classicism/Results/Arity.lean"}],
    "certificate":
    {"name": "Classicism.Map.atomicity_and_bf_relational_imply_strong_atomicity",
-    "lines": [1622, 1624],
+    "lines": [1634, 1636],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "atomicity-and-bf-imply-strong-atomicity":
@@ -6930,7 +6954,7 @@
    "certificate":
    {"name":
     "Classicism.Map.arithmetic_necessitism_and_necessary_potential_infinity_t_imply_possible_infinity_t",
-    "lines": [2364, 2366],
+    "lines": [2376, 2378],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "actuality-incompatible-with-atomlessness":
@@ -6999,7 +7023,7 @@
      "file": "Classicism/Results/Records/Necessity.lean"}],
    "certificate":
    {"name": "Classicism.Map.actuality_implies_five_implies_two_hat",
-    "lines": [1910, 1912],
+    "lines": [1922, 1924],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "actuality-and-two-hat-implies-nd-imply-strong-actuality":
@@ -7011,7 +7035,7 @@
    "certificate":
    {"name":
     "Classicism.Map.actuality_and_two_hat_implies_nd_imply_strong_actuality",
-    "lines": [1922, 1924],
+    "lines": [1934, 1936],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "actuality-and-truths-are-nd-necessary-imply-strong-actuality":
@@ -7067,7 +7091,7 @@
    "certificate":
    {"name":
     "Classicism.Map.actuality_and_five_implies_nd_necessity_imply_inextensible_comprehension",
-    "lines": [2169, 2171],
+    "lines": [2181, 2183],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "actuality-and-bf-t-imply-strong-actuality":
@@ -31316,7 +31340,7 @@
       "file": "Classicism/Principles/Infinity.lean"}],
     "certificate":
     {"name": "Classicism.Map.potential_infinity_t.possible_peano",
-     "lines": [2393, 2396],
+     "lines": [2405, 2408],
      "file": "Classicism/Map.lean",
      "axioms": ["propext", "Quot.sound"]}},
    "peano":
@@ -31336,7 +31360,7 @@
       "file": "Classicism/Principles/Infinity.lean"}],
     "certificate":
     {"name": "Classicism.Map.potential_infinity_t.peano",
-     "lines": [2388, 2391],
+     "lines": [2400, 2403],
      "file": "Classicism/Map.lean",
      "axioms": ["propext", "Quot.sound"]}},
    "at-least":
@@ -31356,7 +31380,7 @@
       "file": "Classicism/Principles/Infinity.lean"}],
     "certificate":
     {"name": "Classicism.Map.potential_infinity_t.at_least",
-     "lines": [2398, 2401],
+     "lines": [2410, 2413],
      "file": "Classicism/Map.lean",
      "axioms": ["propext", "Quot.sound"]}}},
   "potential-infinity-e":
@@ -31377,7 +31401,7 @@
       "file": "Classicism/Principles/Infinity.lean"}],
     "certificate":
     {"name": "Classicism.Map.potential_infinity_e.possible_peano",
-     "lines": [2373, 2376],
+     "lines": [2385, 2388],
      "file": "Classicism/Map.lean",
      "axioms": ["propext", "Quot.sound"]}},
    "peano":
@@ -31397,7 +31421,7 @@
       "file": "Classicism/Principles/Infinity.lean"}],
     "certificate":
     {"name": "Classicism.Map.potential_infinity_e.peano",
-     "lines": [2368, 2371],
+     "lines": [2380, 2383],
      "file": "Classicism/Map.lean",
      "axioms": ["propext", "Quot.sound"]}},
    "at-least":
@@ -31417,7 +31441,7 @@
       "file": "Classicism/Principles/Infinity.lean"}],
     "certificate":
     {"name": "Classicism.Map.potential_infinity_e.at_least",
-     "lines": [2378, 2381],
+     "lines": [2390, 2393],
      "file": "Classicism/Map.lean",
      "axioms": ["propext", "Quot.sound"]}}},
   "plenitude-r":
@@ -31598,7 +31622,7 @@
       "file": "Classicism/Principles/Infinity.lean"}],
     "certificate":
     {"name": "Classicism.Map.necessary_potential_infinity_t.peano",
-     "lines": [2413, 2416],
+     "lines": [2425, 2428],
      "file": "Classicism/Map.lean",
      "axioms": ["propext", "Quot.sound"]}},
    "at-least":
@@ -31618,7 +31642,7 @@
       "file": "Classicism/Principles/Infinity.lean"}],
     "certificate":
     {"name": "Classicism.Map.necessary_potential_infinity_t.at_least",
-     "lines": [2418, 2421],
+     "lines": [2430, 2433],
      "file": "Classicism/Map.lean",
      "axioms": ["propext", "Quot.sound"]}}},
   "necessary-potential-infinity-e":
@@ -31639,7 +31663,7 @@
       "file": "Classicism/Principles/Infinity.lean"}],
     "certificate":
     {"name": "Classicism.Map.necessary_potential_infinity_e.peano",
-     "lines": [2403, 2406],
+     "lines": [2415, 2418],
      "file": "Classicism/Map.lean",
      "axioms": ["propext", "Quot.sound"]}},
    "at-least":
@@ -31659,7 +31683,7 @@
       "file": "Classicism/Principles/Infinity.lean"}],
     "certificate":
     {"name": "Classicism.Map.necessary_potential_infinity_e.at_least",
-     "lines": [2408, 2411],
+     "lines": [2420, 2423],
      "file": "Classicism/Map.lean",
      "axioms": ["propext", "Quot.sound"]}}},
   "necessary-plenitude-r":
@@ -32388,7 +32412,7 @@
       "file": "Classicism/Principles/Arithmetic.lean"}],
     "certificate":
     {"name": "Classicism.Map.arithmetic_necessitism.distinctness",
-     "lines": [2383, 2386],
+     "lines": [2395, 2398],
      "file": "Classicism/Map.lean",
      "axioms": ["propext", "Quot.sound"]}}},
   "actuality":

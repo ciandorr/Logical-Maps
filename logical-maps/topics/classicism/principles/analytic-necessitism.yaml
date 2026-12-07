@@ -74,3 +74,4 @@ changes:
     (Background, Analysis), in place of complete ordered fields, at Zachary Goodsell's direction. The two
     kinds of structure define each other rigidly at each type (Background,
     [[real-structures-and-fields]]), so every instance says what it said.
+lean_def: (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.analyticNecessitism)

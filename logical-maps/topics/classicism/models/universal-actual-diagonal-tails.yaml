@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Two additional GPT-6 agents independently reviewed the fixed point, Baire construction and diagonal-tail obstruction.
   date: '2026-11-26'
-  lean: none
+  lean: stated
 sources:
 - GPT-6 Astra (OpenAI), prompted by Cian Dorr, diagonal-tail permutation countermodel to Transversal, 30 October 2026.
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, isolated fixed world and universal Boolean components, 26 November 2026.

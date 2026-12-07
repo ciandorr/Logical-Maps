@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Two other OpenAI Codex researchers checked the typed construction, the generic and elementary arrows, Functional Choice and the failure of Tame Rigidity. A separate review checked the finite bound for rigid relations.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.
 source_names:

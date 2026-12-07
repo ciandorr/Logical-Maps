@@ -26,6 +26,15 @@ purpose: >-
 # Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): settings rewritten for the merged
 # group reduced-power-retractions; same construction.
 arguments:
+- holds: [finite-inextensibility-r]
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-07'
+  writeup: countable-entrances-with-finite-ideal-returns
+  text: >-
+    Every inextensible root relation has finite actual extension (write-up, "Rigid bounds at the
+    root"). The root is an elementary substructure with standard $\omega$, so such an extension is
+    internally finite, of some size $n$, and the relation is counted by $\operatorname{Suc}^n\mathbf 0$:
+    it is [[finite-relations|finite]].
 - id: alternating-ideals
   holds: [functional-choice-r, rigid-power-r]
   fails: [tame-rigidity-r]

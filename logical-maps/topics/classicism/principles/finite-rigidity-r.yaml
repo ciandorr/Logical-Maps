@@ -1,0 +1,15 @@
+id: finite-rigidity-r
+name: Finite Rigidity
+category: comprehension
+statement: Every rigid relation, including a proposition, is finite.
+formal: $\forall F^{\bar\sigma t}\, .\,\operatorname{Rigid}(F)\to\operatorname{Finite}(F)$
+date: '2026-12-07'
+sources:
+- Cian Dorr, suggestion of 2 December 2026.
+source_names:
+- Dorr 2 Dec
+references: []
+notes: >-
+  Due to Cian Dorr. $\operatorname{Finite}(F)$ says that some finite cardinality holds of $F$
+  ([[finite-relations]]). Its instance for propositions is trivial, every proposition being finite.
+  With the Axiom of Infinity it refutes □BF and Rigid Comprehension; it implies Rigid Power.

@@ -1,0 +1,13 @@
+id: finite-inextensibility-r
+name: Finite Inextensibility
+category: comprehension
+statement: Every inextensible relation, including a proposition, is finite.
+formal: $\forall F^{\bar\sigma t}\, .\,\operatorname{Inextensible}(F)\to\operatorname{Finite}(F)$
+date: '2026-12-07'
+sources:
+- Cian Dorr, suggestion of 7 December 2026.
+source_names:
+- Dorr 7 Dec
+references: []
+notes: >-
+  Due to Cian Dorr. The variant of [[finite-rigidity-r]] with "inextensible"; see [[finite-relations]] for $\operatorname{Finite}$. Since rigid relations are inextensible, it implies Finite Rigidity. With the Axiom of Infinity it refutes Inextensible Comprehension.

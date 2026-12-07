@@ -1,0 +1,21 @@
+id: finite-rigidity-implies-rigid-power
+premises:
+- finite-rigidity-r
+conclusion: rigid-power-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: Cian Dorr, 2 December 2026
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 7 December 2026
+  checked_by: []
+  date: '2026-12-07'
+  lean: none
+sources:
+- Cian Dorr, suggestion of 2 December 2026.
+source_names:
+- Dorr 2 Dec
+proof: >-
+  Fix the type tuple and a rigid $F$. Finite Rigidity makes $F$ [[finite-relations|finite]], and the [[internally-finite-rigid-power|internally
+  finite bound lemma]] then makes the power property $\lambda X\, .\,\operatorname{Rigid}(X)\land X\le F$ rigid.
+references: []
+notes: ''

@@ -1,0 +1,26 @@
+id: >-
+  weakly-inextensible-comprehension-and-axiom-of-infinity-t-incompatible-with-finite-weak-inextensibility
+premises:
+- weakly-inextensible-comprehension-r
+- axiom-of-infinity-t
+- finite-weak-inextensibility-r
+conclusion: 'false'
+status: proved
+certificate:
+  source_id: misc
+  produced_by: Cian Dorr, 7 December 2026
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 7 December 2026
+  checked_by: []
+  date: '2026-12-07'
+  lean: none
+sources:
+- Cian Dorr, suggestion of 7 December 2026.
+source_names:
+- Dorr 7 Dec
+proof: >-
+  Weakly Inextensible Comprehension at type $t\to t$ gives a weakly inextensible $Y$ coextensive with $\lambda
+  p^t\, .\,\top$. Finite Weak Inextensibility makes $Y$ [[finite-relations|finite]], and a finite cardinality
+  that holds of $Y$ holds of the coextensive $\lambda p^t\, .\,\top$, which the Axiom of Infinity at type $t$
+  denies.
+references: []
+notes: ''

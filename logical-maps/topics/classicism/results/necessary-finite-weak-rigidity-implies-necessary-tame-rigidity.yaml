@@ -1,0 +1,26 @@
+id: necessary-finite-weak-rigidity-implies-necessary-tame-rigidity
+premises:
+- necessary-finite-weak-rigidity-r
+conclusion: necessary-tame-rigidity-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: Claude Opus 5.5 (Anthropic), 7 December 2026, from a suggestion of Cian Dorr
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 7 December 2026
+  checked_by: []
+  date: '2026-12-07'
+  lean: none
+sources:
+- Cian Dorr, suggestion of 2 December 2026.
+source_names:
+- Dorr 2 Dec
+proof: >-
+  The argument of [[finite-weak-rigidity-implies-tame-rigidity]] uses its premises only at the conclusion’s
+  type tuple and nothing beyond C. So for each closed instance, C proves the conditional from the premise instances
+  to the conclusion instance. Necessitate that theorem and apply K with the boxed premise instances.
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.5, pp. 16–17
+  note: Necessitation of theorems, K and 4.
+notes: ''

@@ -1138,3 +1138,51 @@ arguments:
   choice: uses
   text: >-
     There is one individual at every accessible object. The three closed length thresholds are well-ordered, length at least one, and impossible. They are closed under successor. If a rigid family currently consists of some of these thresholds, persistence preserves its members and inextensibility bounds every future member by the finite disjunction of identity to those same closed terms. Hence its limit is the greatest of its current thresholds, or zero for an empty family. The three terms give a definable induction predicate, so H is finite. Root extensions are arbitrary. Every infinite carrier therefore contains a countable power-closed Y larger than H. A small complete Boolean algebra is finite: with k atoms it is represented by the proposition true just at the first k entrances, since arbitrary subsets of these entrances and the root isomorphism relation are available.
+
+- id: finite-rigidity-root-components
+  when: {root-arrows: [distinguished, interpretations, component-entrances, single-entrance, countable-entrances]}
+  requires: [free-root-component, complete-components]
+  fails: [finite-rigidity-r]
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-07'
+  text: >-
+    The identity is the only arrow into the root, so a root entity's value there, its actual
+    extension, can be changed at will while its old values are kept. Let $c$ be the root entity of type
+    $tt$ denoted by $\lambda p\, .\,\bot$. For each set $A$ of root propositions let $x_A$ have actual
+    extension $A$ and the old values of $c$; and let $F$, of type $(tt)t$, have actual extension
+    $\{x_A\}$ (for every $A$) and the old values of $\lambda X\, .\,X=\lambda p\, .\,\bot$, so that in
+    each component $F$ is the haecceity of the transport of $c$. $F$ is persistent, every member being
+    $c$ at every arrow into a component. It is weakly inextensible at the root: a tester necessarily
+    true of every $x_A$ contains them at the root and, at every arrow into a component, the transport
+    of $c$, which is all that $F$ holds of there. In the components $F$ is a haecceity, rigid in C;
+    so $F$ is rigid. Its actual extension is infinite: the components being complete for C, pairwise
+    C-inequivalent closed pure sentences denote pairwise distinct root propositions, so there are
+    infinitely many root propositions and infinitely many sets $A$. Nor is $F$
+    [[finite-relations|finite]] at the root: the root entity whose actual extension is the set of
+    cardinalities that hold there only of relations with finite actual extension (and whose old
+    values are any) holds of $\mathbf 0$ and is closed under successor. So Finite Rigidity fails at
+    type $(tt)t$.
+
+- id: finite-rigidity-substitution-roots
+  when: {root-arrows: [interpretations-and-substitutions]}
+  fails: [finite-rigidity-r]
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-07'
+  text: >-
+    The root's individuals are the countably many individual constants of $\Sigma^+$. For each set $A$
+    of them let $x_A$ be the root property of individuals with value $A$ at every arrow into the root
+    (the identity and every map of the constants) and, at every interpretation arrow into $V$, the
+    value there of $\lambda y\, .\,\bot$. It is pinned down by $\varnothing$ and its transports are in
+    the component domains, so it is a root entity in both the finitely pinned and the fullest
+    domains; and every map $f$ fixes it, $f\cdot x_A=x_A$. Let $F$, of type $(et)t$, have value
+    $\{x_A\}$ (for every $A$) at every arrow into the root and, at the interpretation arrows, the
+    haecceity of the value of $\lambda y\, .\,\bot$; it is likewise a root entity, fixed by the maps.
+    $F$ is persistent, its members being fixed by the maps and going to $\lambda y\, .\,\bot$ in the
+    components. It is weakly inextensible at every world of the root: a tester necessarily true there
+    of every member of $F$ contains every $x_A$ at every later arrow into the root and the value of
+    $\lambda y\, .\,\bot$ at every later arrow into a component, which is all that $F$ holds of. In the
+    components $F$ is a haecceity. So $F$ is rigid, and its actual extension is infinite. It is not
+    [[finite-relations|finite]] at the root: the root entity pinned down by $\varnothing$ whose value
+    at every arrow into the root is the set of cardinalities that hold, at the identity, only of
+    relations with finite actual extension (with the old values of any closed term) holds of
+    $\mathbf 0$ and is closed under successor. So Finite Rigidity fails at type $(et)t$.

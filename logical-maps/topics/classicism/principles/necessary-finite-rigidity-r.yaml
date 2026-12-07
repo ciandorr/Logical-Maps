@@ -1,0 +1,12 @@
+id: necessary-finite-rigidity-r
+name: □Finite Rigidity
+category: comprehension
+statement: Necessarily, every rigid relation, including a proposition, is finite.
+formal: $\Box\forall F^{\bar\sigma t}\, .\,\operatorname{Rigid}(F)\to\operatorname{Finite}(F)$
+date: '2026-12-07'
+sources:
+- Cian Dorr, suggestion of 2 December 2026.
+source_names:
+- Dorr 2 Dec
+references: []
+notes: The necessitated form of [[finite-rigidity-r]].

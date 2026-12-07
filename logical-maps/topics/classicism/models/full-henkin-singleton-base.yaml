@@ -35,7 +35,16 @@ lean:
 
 # 29 October 2026: the definition, the Σ interpretation and the two arguments (the Fregean Axiom and
 # Functional Choice; the failure of the Infinity schema at type e) are now the henkin group's.
-arguments: []
+arguments:
+- holds: [finite-weak-inextensibility-r, necessary-finite-weak-inextensibility-r]
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-07'
+  text: >-
+    There is one world and one individual, so every type is finite, by induction on types. So every relation
+    has a finite extension, of some size $n$, and is counted by $\operatorname{Suc}^n\mathbf 0$, a
+    finite cardinality; C proves this for each $n$. Every relation is therefore
+    [[finite-relations|finite]], so Finite Weak Inextensibility holds, and since there is one world so does its
+    necessitation; the other finiteness principles follow.
 
 # migration: text of the old notes that no argument holds, verbatim. Their arguments of 20 and 22
 # September for verdicts now derived (the one-world principles, the pure schemata, No Contingency

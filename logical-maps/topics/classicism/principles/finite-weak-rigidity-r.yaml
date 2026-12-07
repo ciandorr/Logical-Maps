@@ -1,0 +1,16 @@
+id: finite-weak-rigidity-r
+name: Finite Weak Rigidity
+category: comprehension
+statement: Every weakly rigid relation, including a proposition, is finite.
+formal: $\forall F^{\bar\sigma t}\, .\,\operatorname{WeaklyRigid}(F)\to\operatorname{Finite}(F)$
+date: '2026-12-07'
+sources:
+- Cian Dorr, suggestion of 2 December 2026.
+source_names:
+- Dorr 2 Dec
+references: []
+notes: >-
+  Due to Cian Dorr. The variant of [[finite-rigidity-r]] with "weakly rigid"; see
+  [[finite-relations]] for $\operatorname{Finite}$. Since a weakly rigid finite relation is rigid,
+  it implies Tame Rigidity, and it is equivalent to Finite Rigidity together with Tame Rigidity. With the Axiom of Infinity it refutes BF and Weak Rigid
+  Comprehension; it implies Weakly Rigid Power.

@@ -42,7 +42,16 @@ lean:
   meets:
     finitely-many-individuals: Classicism.Meta.Intensional.Henkin.fin_two_finitelyMany
     several-individuals: Classicism.Meta.Intensional.Henkin.fin_two_several
-arguments: []
+arguments:
+- holds: [finite-weak-inextensibility-r, necessary-finite-weak-inextensibility-r]
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-07'
+  text: >-
+    There is one world and finitely many individuals, so every type is finite, by induction on types. So every relation
+    has a finite extension, of some size $n$, and is counted by $\operatorname{Suc}^n\mathbf 0$, a
+    finite cardinality; C proves this for each $n$. Every relation is therefore
+    [[finite-relations|finite]], so Finite Weak Inextensibility holds, and since there is one world so does its
+    necessitation; the other finiteness principles follow.
 notes: >-
   With independent constants (the generated variant), it witnesses the consistency of Independence
   (signature Σ) with Extensionality and the failure of both Infinity schemata, for every finite Σ whose

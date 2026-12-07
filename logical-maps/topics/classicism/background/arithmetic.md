@@ -1,32 +1,58 @@
 # Cardinality, arithmetic and analysis
 
-The Axiom of Infinity is stated with Frege's cardinality apparatus. At a type
-$\sigma$, a *cardinality* is an entity of type $(\sigma t)t$, and:
+The Axiom of Infinity is stated with Frege's cardinality apparatus. At a tuple
+of types $\bar\sigma$, a *cardinality* is an entity of type $(\bar\sigma t)t$, and:
 
 $$
 \begin{aligned}
-\mathbf{0}_\sigma&:=\lambda X^{\sigma t}\, .\,\forall u^\sigma\, .\,\neg Xu,\\
-\operatorname{Suc}_\sigma(Z)&:=\lambda X^{\sigma t}\, .\,\exists y^\sigma\, .\,
-  Xy\land Z(\lambda u^\sigma\, .\,Xu\land u\ne y),\\
-\operatorname{FiniteCardinality}_\sigma(Z)&:=\forall W^{((\sigma t)t)t}\, .\,
-  \bigl(W\mathbf{0}_\sigma\land\forall Y\, .\,WY\to W(\operatorname{Suc}_\sigma Y)\bigr)\to WZ.
+\mathbf{0}_{\bar\sigma}&:=\lambda X^{\bar\sigma t}\, .\,\forall\bar u\, .\,\neg X\bar u,\\
+\operatorname{Suc}_{\bar\sigma}(Z)&:=\lambda X^{\bar\sigma t}\, .\,\exists\bar y\, .\,
+  X\bar y\land Z(\lambda\bar u\, .\,X\bar u\land\bar u\ne\bar y),\\
+\operatorname{FiniteCardinality}_{\bar\sigma}(Z)&:=\forall W^{((\bar\sigma t)t)t}\, .\,
+  \bigl(W\mathbf{0}_{\bar\sigma}\land\forall Y\, .\,WY\to W(\operatorname{Suc}_{\bar\sigma} Y)\bigr)\to WZ,
 \end{aligned}
 $$
 
-So $\mathbf{0}_\sigma$ is the cardinality of the empty property,
-$\operatorname{Suc}_\sigma$ adds one to a cardinality, and
-$\operatorname{FiniteCardinality}_\sigma$ collects the cardinalities reached from
-$\mathbf{0}_\sigma$ by finitely many successors, in the impredicative sense
+where $\bar u\ne\bar y$ abbreviates $\neg\bigwedge_i u_i=y_i$. Mostly $\bar\sigma$ is a single
+type $\sigma$, and then cardinalities count properties; the tuple form counts relations, as in
+[[finite-relations]].
+
+So $\mathbf{0}_{\bar\sigma}$ is the cardinality of the empty relation,
+$\operatorname{Suc}_{\bar\sigma}$ adds one to a cardinality, and
+$\operatorname{FiniteCardinality}_{\bar\sigma}$ collects the cardinalities reached from
+$\mathbf{0}_{\bar\sigma}$ by finitely many successors, in the impredicative sense
 that they fall under every property of cardinalities that holds of
-$\mathbf{0}_\sigma$ and of a successor whenever it holds of the cardinality
-succeeded. In C, $\mathbf{0}_\sigma$ and the successor of a finite cardinality are
-finite cardinalities, and a finite cardinality that holds of a property holds of every
-property coextensive with it
-{lean: Classicism.finiteCardinality_zero, Classicism.finiteCardinality_suc, Classicism.finiteCardinality_coext}.
+$\mathbf{0}_{\bar\sigma}$ and of a successor whenever it holds of the cardinality
+succeeded. In C, $\mathbf{0}_{\bar\sigma}$ and the successor of a finite cardinality are
+finite cardinalities, and a finite cardinality that holds of a relation holds of every
+relation coextensive with it
+{lean: Classicism.finiteCardinality_zero, Classicism.finiteCardinality_suc, Classicism.finiteCardinality_coext}
+(the Lean library has the case of a single type).
 Every type used here ends
 in $t$, so all of them are admitted, and no type $\sigma\sigma$ is needed;
 that is why the axiom is not put in the Dedekind form, which would ask for an
 injective non-surjective operation from $\sigma$ to $\sigma$.
+
+::: definition {#finite-relations}
+title: finite relations
+---
+A relation $X^{\bar\sigma t}$, including a property or a proposition, is *finite* if some
+finite cardinality holds of it:
+
+$$
+\operatorname{Finite}(X):=\exists Z^{(\bar\sigma t)t}\, .\,
+\operatorname{FiniteCardinality}_{\bar\sigma}(Z)\land ZX.
+$$
+
+At a single type $\sigma$, the Axiom of Infinity at $\sigma$ says that
+$\lambda x^\sigma\, .\,\top$ is not finite. For a relation, $\operatorname{Finite}(X)$ agrees
+with $\operatorname{Fin}(X)$ in [[internally-finite-rigid-power]], which counts the relation's
+tuple codes instead: the coding is a bijection, so a count of either transfers to the other, by
+induction on the count. Every proposition is finite, counted by $\mathbf 0_{()}$ or
+$\operatorname{Suc}_{()}\mathbf 0_{()}$. A finite relation need not be rigid; but a weakly rigid
+finite relation is rigid, since it equals its rigid representative
+([[internally-finite-rigid-power]]).
+:::
 
 Countable Boolean Completeness and the Necessity of Arithmetic follow
 Goodsell, *Arithmetic is Necessary*, which leaves the type $\nu$ of numbers,
@@ -239,7 +265,8 @@ type $\sigma$:
    then $X\subseteq X^\prime$.
 
 Part 1 is the second fact, and parts 2 and 3 the third, in the proof of
-[[necessary-infinity-injective-successor]].
+[[necessary-infinity-injective-successor]]. The same proofs work at a tuple of types $\bar\sigma$,
+with relations, tuples and $\bar u\ne\bar y$ in place of properties, entities and $u\ne y$.
 
 *Proof.* Throughout, a finite cardinality that holds of a property holds of every property
 coextensive with it.

@@ -1,0 +1,21 @@
+id: finite-weak-inextensibility-implies-finite-inextensibility
+premises:
+- finite-weak-inextensibility-r
+conclusion: finite-inextensibility-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: Cian Dorr, 7 December 2026
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 7 December 2026
+  checked_by: []
+  date: '2026-12-07'
+  lean: none
+sources:
+- Cian Dorr, suggestion of 7 December 2026.
+source_names:
+- Dorr 7 Dec
+proof: >-
+  At each type tuple, an inextensible relation is weakly inextensible (Background), so Finite Weak Inextensibility
+  makes it finite.
+references: []
+notes: ''

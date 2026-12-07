@@ -468,3 +468,34 @@ arguments:
     Adding the second uncountable cardinal's worth of Cohen reals
     preserves cardinals and makes CH false. The source and the forcing
     site both admit a real structure at propositional type.
+- id: finite-root-bounds
+  when: {ground: [universe]}
+  holds: [finite-inextensibility-r, finite-weak-rigidity-r]
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-07'
+  choice: uses
+  writeup: reduced-power-retraction
+  text: >-
+    At the root every inextensible relation and every weakly rigid relation has a finite actual
+    extension: these are the arguments of the write-up's sections "Inextensible comprehension" and
+    "Finite weakly rigid bounds at the root", which the mixed and universal models and the models with
+    terminals repeat with their testers full on the new coordinates. The root's actual extensions are
+    arbitrary sets of tuples, so a finite one of size $n$ is counted by
+    $\operatorname{Suc}^n\mathbf 0$, and these relations are [[finite-relations|finite]].
+- id: infinite-rigid-relations-at-sites
+  when: {ground: [universe]}
+  fails: [necessary-finite-rigidity-r]
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-07'
+  choice: uses
+  writeup: reduced-power-retraction
+  text: >-
+    At a site of kind $s$ an entity of relational type is a pair of an actual extension and a return
+    coordinate, and by the write-up's section "Weak rigidity at a return and both necessary powers"
+    $G=(S,H)$ is rigid whenever $H$ is rigid at $r$ with actual extension $j[S]$, every proper
+    continuation going through the return. At the type $\sigma=tt$, whose site carrier is infinite,
+    fix $x$ at the root and let $S$ be all the site entities with return coordinate $x$: one for each
+    set of site propositions, infinitely many. With $H$ the haecceity of $x$, $G$ is rigid with an
+    infinite extension, and since the site's actual extensions are arbitrary sets, it is not
+    [[finite-relations|finite]] there. The first entrance is a Łoś ultrapower of such a site, so
+    Finite Rigidity fails at a world the root sees.

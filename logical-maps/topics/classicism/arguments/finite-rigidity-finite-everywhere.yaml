@@ -1,0 +1,12 @@
+id: finite-rigidity-finite-everywhere
+requires: [finitely-many-arrows-everywhere, finitely-many-individuals-everywhere]
+holds: [finite-weak-inextensibility-r, necessary-finite-weak-inextensibility-r]
+by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+date: '2026-12-07'
+text: >-
+  As in [[analysis-finite-everywhere]], every type is finite at every object reachable from the
+  evaluation point. So every relation there has a finite extension, of some size $n$, and a relation
+  whose extension is exactly $n$ distinct tuples is counted by $\operatorname{Suc}^n\mathbf 0$, a
+  finite cardinality; C proves this for each $n$, and the model satisfies C. Every relation is
+  therefore [[finite-relations|finite]] at every reachable object, rigid or not, and Finite
+  Weak Inextensibility holds there with its necessitation, and with it the other finiteness principles. No choice is used.

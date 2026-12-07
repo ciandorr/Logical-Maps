@@ -3754,8 +3754,8 @@ function renderResults() {
   renderHistory();
 }
 // ---------------------------------------------------------------- progress over time
-// Two kinds of view. Contributions: the size of each day's work, by the dates the records carry,
-// from the records themselves. Open share and counts: the settled counts of the published branch,
+// Two kinds of view. Contributions: the size of what went live each day, by the day the Changes
+// list files it under, from the records themselves. Open share and counts: the settled counts of the published branch,
 // one point a day (pmap.py history), and this build as a dashed last step: the whole map under the
 // topic background alone, whatever is shown.
 const historyView = { kind: 'two', measure: 'size', width: 0, key: '' };
@@ -3770,20 +3770,21 @@ function contributionDays() {
     if (!days.has(date)) days.set(date, { date, principles: 0, results: 0, models: 0, verdicts: 0 });
     days.get(date)[k]++;
   };
-  for (const x of P) add(x.date, 'principles');
-  for (const x of R) add(x.certificate.date, 'results');
+  // Each by the day it went live (liveDate), as the Changes list files it and the other two views count.
+  for (const x of P) add(liveDate(x, x.date), 'principles');
+  for (const x of R) add(liveDate(x, x.certificate.date), 'results');
   const seen = new Set();
   for (const m of MODELS) {
     if (m.companion_of) continue;
     if (!m.variant_of) {
-      add(m.certificate.date, 'models');
-      for (const h of m.history || []) if ((h.satisfies || []).length || (h.violates || []).length) add(String(h.date || ''), 'verdicts');
+      add(liveDate(m, m.certificate.date), 'models');
+      for (const h of m.history || []) if ((h.satisfies || []).length || (h.violates || []).length) add(liveDate(h, String(h.date || '')), 'verdicts');
     }
     const since = [m.certificate.date || '', ...(m.history || []).map(h => String(h.date || ''))].sort().pop();
     (m.arguments || []).forEach((a, i) => {
       const date = String(a.date || m.certificate.date || ''), key = SHARED_ARGUMENT.has(a) ? SHARED_ARGUMENT.get(a) : `${m.id}#${i}`;
       if (date <= since || a.standing === 'conjectured' || a.withdrawn || !(a.holds || []).length && !(a.fails || []).length || seen.has(key)) return;
-      seen.add(key); add(date, 'verdicts');
+      seen.add(key); add(liveDate(a, date), 'verdicts');
     });
   }
   return [...days.values()].sort((a, b) => a.date.localeCompare(b.date))
@@ -3949,7 +3950,7 @@ function renderContributions(el, width, days) {
       document.getElementById('changes-filter').scrollIntoView?.({ block: 'nearest' });
     });
   });
-  document.getElementById('history-note').textContent = 'Each day’s work, by the dates on the records: a new principle, result or model counts 1, and an argument adding verdicts on a model already on the map counts ½, once however many models share it. Revisions do not count.';
+  document.getElementById('history-note').textContent = 'What went live each day: a new principle, result or model counts 1, and an argument adding verdicts on a model already on the map counts ½, once however many models share it. Revisions do not count.';
 }
 function historyRange(after, p) {
   if (p.live) return `after ${shortDate(after)}`;

@@ -1,11 +1,11 @@
 # Maximalism excludes a countable join of propositions
 
-It was already known that pure Maximalism is incompatible with Boolean Completeness at all relational types, and indeed with Countable Boolean Completeness: Countable Boolean Completeness gives the Necessity of Arithmetic ([[countable-boolean-completeness-implies-necessity-of-arithmetic]]), which pure Maximalism refutes ([[possibility-and-necessity-of-arithmetic-incompatible]]). What is new here is that the type-$t$ case of Boolean Completeness is already enough.
+It was already known that pure Maximalism is incompatible with Boolean Completeness at all relational types, and indeed with Countable Boolean Completeness: Countable Boolean Completeness gives the Necessity of Arithmetic ([[countable-boolean-completeness-implies-necessity-of-arithmetic]]), which pure Maximalism refutes ([[possibility-and-necessity-of-arithmetic-incompatible]]). What is new here is that the type-$t$ case of Countable Boolean Completeness, [[countable-boolean-completeness-t]], is already enough.
 
-At every pure Maximalist point, one fixed, purely definable family of propositions indexed by the Frege numbers of individuals has no least upper bound. So pure Maximalism is incompatible with local Boolean Completeness at type $t$, and so is signature Maximalism, which includes the pure possibility instances. The proof has three steps.
+At every pure Maximalist point, one fixed, purely definable family of propositions indexed by the Frege numbers of individuals has no least upper bound. So pure Maximalism is incompatible with local Countable Boolean Completeness at type $t$, already with countability relative to $e$, and so is signature Maximalism, which includes the pure possibility instances. The proof has three steps.
 
 1. A pure sentence $G$ and pure numerical labels $J(n)$ such that, under $G$, distinct numbers have incompatible labels and every label is necessarily possible. A partition model shows that $G$ is consistent with C.
-2. At a pure Maximalist point, Boolean Completeness at type $t$ gives a least upper bound $s$ of the propositions $G\land J(n)$, $n\in\mathbb N_e$, a family countable relative to $e$. This is its only use. Leastness of $s$ yields a Barcan inference for numerical quantifiers restricted by $G$.
+2. At a pure Maximalist point, Countable Boolean Completeness at type $t$ gives a least upper bound $s$ of the propositions $G\land J(n)$, $n\in\mathbb N_e$, a family countable relative to $e$. This is its only use. Leastness of $s$ yields a Barcan inference for numerical quantifiers restricted by $G$.
 3. With that inference, Goodsell's induction gives every arithmetic sentence the same truth value at all possible $G$-points. But Maximalism makes a Rosser sentence possibly true and possibly false together with $G$.
 
 The sections under "Further observations" strengthen the result in several directions; none of them is needed for it.
@@ -35,7 +35,7 @@ $$
       \lambda p^t.\,\exists n\in N.\,p=d_n.
 $$
 
-This is a single closed pure family, indexed by the term $n\mapsto d_n$. Boolean Completeness, stated for greatest lower bounds, gives its least upper bound by complementation. Maximalism gives $\Diamond G$, hence $I$ at $r$ by the C theorem $\Diamond I\to I$. Each $n\in N$ remains a number at a $G$-point, where $d_n$ is possible; so each $d_n$ is nonzero. Distinct numbers at $r$ remain distinct at accessible points where $I$ holds, so by uniqueness of the labels under $G$ the propositions $d_n$ for distinct $n$ are disjoint. In particular the indexing is injective.
+This is a single closed pure family, indexed by the term $n\mapsto d_n$. Countable Boolean Completeness at type $t$, with countability relative to $e$, gives its least upper bound $s$: the family is countable relative to $e$ because, as shown next, the indexing is injective. Maximalism gives $\Diamond G$, hence $I$ at $r$ by the C theorem $\Diamond I\to I$. Each $n\in N$ remains a number at a $G$-point, where $d_n$ is possible; so each $d_n$ is nonzero. Distinct numbers at $r$ remain distinct at accessible points where $I$ holds, so by uniqueness of the labels under $G$ the propositions $d_n$ for distinct $n$ are disjoint. In particular the indexing is injective.
 
 **Step 1: $s$ covers the label of every possible number.** Each upper-bound fact $d_n\le s$, for $n\in N$ at $r$, is an identity and so necessary. Let
 

@@ -124,7 +124,7 @@ $$
 The second conjunct says that a world from which an $n$-world is possible is already an $n$-world:
 once one has left the actual world, there is no way back to it. A world where $\mathrm{NoReturn}$
 holds is a *no-return world*. The witness $n$ is unique, since two actual-world propositions entail
-each other.
+each other. On the map, $\mathrm{NoReturn}$ is the principle [[vanishing-actuality|Vanishing Actuality]].
 
 **Notation.** For a no-return world $z$, write $\mathbf n_z$ for the witness, the actual-world
 proposition of $z$: the smallest proposition at $z$ that is true at $z$. If the singleton $\{z\}$

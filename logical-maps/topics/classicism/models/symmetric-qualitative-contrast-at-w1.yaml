@@ -69,7 +69,7 @@ meets:
 arguments:
 - id: trivial-target-extensions
   holds: [well-ordering-r, necessary-intensional-choice-r]
-  fails: [actuality, atomicity-t, boolean-completeness-t, countable-boolean-completeness-r]
+  fails: [actuality, atomicity-t, boolean-completeness-t, countable-boolean-completeness-t]
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
@@ -108,7 +108,7 @@ arguments:
     extension of a functional subrelation in the domain.
 - id: transfer-from-w0
   when: {individuals: base}
-  fails: [necessary-relational-choice-r, boolean-completeness-t, countable-boolean-completeness-r]
+  fails: [necessary-relational-choice-r, boolean-completeness-t, countable-boolean-completeness-t]
   holds: [necessary-intensional-choice-r]
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
   date: '2026-10-28'

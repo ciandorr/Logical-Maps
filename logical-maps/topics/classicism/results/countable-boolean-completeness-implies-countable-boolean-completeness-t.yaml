@@ -1,0 +1,21 @@
+id: countable-boolean-completeness-implies-countable-boolean-completeness-t
+premises:
+- countable-boolean-completeness-r
+conclusion: countable-boolean-completeness-t
+status: proved
+certificate:
+  source_id: misc
+  produced_by: Claude Opus 5.5 (Anthropic), 7 December 2026, from a suggestion of Cian Dorr
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 7 December 2026
+  checked_by: []
+  date: '2026-12-07'
+  lean: none
+sources:
+- Cian Dorr, suggestion of 6 December 2026.
+source_names:
+- Dorr 6 Dec
+proof: >-
+  Each instance of Countable Boolean Completeness (type t) is the instance of Countable Boolean Completeness
+  with $\tau=t$ and the same $\sigma$.
+references: []
+notes: ''

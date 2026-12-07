@@ -117,7 +117,7 @@ arguments:
     structure there has the ordinary natural numbers, their full powerset and
     all external relations on them. Each fixed sentence transfers by Łoś.
 - id: incomplete-proposition-algebra
-  fails: [atomicity-t, boolean-completeness-t, countable-boolean-completeness-r]
+  fails: [atomicity-t, boolean-completeness-t, countable-boolean-completeness-t]
   choice: uses
   writeup: reduced-power-retraction
   text: >-

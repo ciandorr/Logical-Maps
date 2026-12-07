@@ -102,7 +102,7 @@ arguments:
     model therefore fails propositional BF.
 - id: countable-completeness
   when: {individuals: base}
-  fails: [countable-boolean-completeness-r, boolean-completeness-t]
+  fails: [countable-boolean-completeness-t, boolean-completeness-t]
   choice: free
   writeup: injective-entrances-to-old-and-new-individuals
   text: >-

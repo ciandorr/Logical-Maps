@@ -464,7 +464,7 @@ arguments:
   when: {frame: profinite}
   requires: [profinite-regular-point]
   holds: [well-ordering-r]
-  fails: [actuality, boolean-completeness-t, countable-boolean-completeness-r]
+  fails: [actuality, boolean-completeness-t, countable-boolean-completeness-t]
   choice: uses
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
   date: '2026-11-26'

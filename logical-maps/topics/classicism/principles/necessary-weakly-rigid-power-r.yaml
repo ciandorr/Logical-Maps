@@ -1,6 +1,6 @@
 id: necessary-weakly-rigid-power-r
 name: □Weakly Rigid Power
-category: comprehension
+category: rigidity
 statement: Necessarily, if a relation is weakly rigid, so is the property of being a weakly rigid relation
   that entails it.
 formal: $\Box\forall F^{\bar\sigma t}\, .\,\operatorname{WeaklyRigid}(F)\to\operatorname{WeaklyRigid}(\lambda

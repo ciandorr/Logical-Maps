@@ -93,7 +93,7 @@ arguments:
     their common leaves. Their ultrafilters therefore decide every subrelation of this profile,
     while each path section is bottom or an atom of the same form.
 - id: no-countable-propositional-join
-  fails: [countable-boolean-completeness-r, boolean-completeness-t]
+  fails: [countable-boolean-completeness-t, boolean-completeness-t]
   choice: uses
   writeup: iterated-ultrafilter-fronts
   text: >-

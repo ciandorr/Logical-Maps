@@ -621,7 +621,7 @@ arguments:
 
 - id: countable-boolean-completeness-t
   requires: [no-least-pinned-cover]
-  fails: [countable-boolean-completeness-r]
+  fails: [countable-boolean-completeness-t]
   by: Claude Opus 5.5 (Anthropic), at Cian Dorr's direction
   date: '2026-10-16'
   choice: free

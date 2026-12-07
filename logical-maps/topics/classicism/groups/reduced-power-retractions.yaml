@@ -321,7 +321,7 @@ arguments:
 - id: local-tests
   when: {terminals: [mixed, fixed]}
   holds: [modal-well-ordering-r, necessary-strong-actuality, independence-signature-r]
-  fails: [countable-boolean-completeness-r, atomicity-t, rigid-comprehension-r]
+  fails: [countable-boolean-completeness-t, atomicity-t, rigid-comprehension-r]
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses

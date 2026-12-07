@@ -138,7 +138,7 @@ arguments:
     contains arrows moving any given point of $\mathbb N$, so the truth $\mathrm{fix}^{VV}_N$ is not 5-necessary.
 - when: {individuals: own}
   fails:
-  - countable-boolean-completeness-r
+  - countable-boolean-completeness-t
   - boolean-completeness-t
   by: Claude Opus 5.5 (Anthropic), at Cian Dorr's direction
   date: '2026-10-16'

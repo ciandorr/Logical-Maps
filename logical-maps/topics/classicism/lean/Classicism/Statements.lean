@@ -4828,15 +4828,6 @@ def pure_distinctness_implies_infinity_t : Prop :=
     Classicism.Meta.AxiomSet.Entails Ax (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.distinctnessC) →
     Classicism.Meta.AxiomSet.Entails Ax (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
 
-/-- `pure-maximalism-and-boolean-completeness-t-incompatible`
-
-Maximalism (pure) ∧ Boolean Completeness (type t) ⇒ ⊥ -/
-def pure_maximalism_and_boolean_completeness_t_incompatible : Prop :=
-  ∀ {Sig : Classicism.Meta.Signature} (_ : Sig.Admitted) (Ax : Classicism.Meta.AxiomSet Sig),
-    Classicism.Meta.AxiomSet.Entails Ax (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.distinctnessC) →
-    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.BooleanCompletenessT.schemaIn →
-    ¬ Classicism.Meta.AxiomSet.Consistent Ax
-
 /-- `pure-possibility-implies-axiom-of-infinity-t`
 
 Maximalism (pure) ⇒ Axiom of Infinity (type t) -/

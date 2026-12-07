@@ -136,7 +136,7 @@ arguments:
 - id: finite-rank
   when: {observations: [cutoff, cutoff-moving]}
   holds: [necessary-atomicity-r]
-  fails: [boolean-completeness-t, countable-boolean-completeness-r, forcing-possibilism]
+  fails: [boolean-completeness-t, countable-boolean-completeness-t, forcing-possibilism]
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
@@ -147,7 +147,7 @@ arguments:
 - id: word-labels-and-even-tags
   when: {coefficients: arbitrary, observations: [cutoff, cutoff-moving]}
   holds: [second-order-analytic-necessitism, arithmetic-necessitism]
-  fails: [countable-boolean-completeness-r, boolean-completeness-t]
+  fails: [countable-boolean-completeness-t, boolean-completeness-t]
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses

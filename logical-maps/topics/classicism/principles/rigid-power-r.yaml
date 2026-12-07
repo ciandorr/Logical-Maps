@@ -1,6 +1,6 @@
 id: rigid-power-r
 name: Rigid Power
-category: comprehension
+category: rigidity
 statement: If a relation is rigid, so is the property of being a rigid relation that entails it.
 formal: $\forall F^{\bar\sigma t}\, .\,\operatorname{Rigid}(F)\to\operatorname{Rigid}(\lambda X^{\bar\sigma
   t}\, .\,\operatorname{Rigid}(X)\land X\le F)$

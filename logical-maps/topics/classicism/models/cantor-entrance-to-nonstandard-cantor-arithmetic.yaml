@@ -80,7 +80,7 @@ arguments:
     and the same ground sign of CH.
 - id: atomlessness-and-choice
   holds: [necessary-atomlessness, modal-well-ordering-r, necessary-modalized-relational-choice-r, necessary-vicinity, necessary-five-implies-nd-necessity, independence-signature-r]
-  fails: [forcing-possibilism, weakly-inextensible-comprehension-r, truth-implies-five-necessity, countable-boolean-completeness-r, witnessed-possibility-r]
+  fails: [forcing-possibilism, weakly-inextensible-comprehension-r, truth-implies-five-necessity, countable-boolean-completeness-t, witnessed-possibility-r]
   choice: uses
   writeup: cantor-entrance-to-nonstandard-cantor-arithmetic
   text: >-

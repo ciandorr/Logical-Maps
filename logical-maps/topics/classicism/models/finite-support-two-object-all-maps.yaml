@@ -153,7 +153,7 @@ arguments:
 - when: {individuals: own}
   fails:
   - boolean-completeness-t
-  - countable-boolean-completeness-r
+  - countable-boolean-completeness-t
   by: Claude Fable 5.1 (Anthropic), prompted by Cian Dorr
   date: '2026-09-25'
   text: 'Any set $F$ of propositions is the extension of the profile $\langle h,p\rangle\mapsto\{i : i\cdot

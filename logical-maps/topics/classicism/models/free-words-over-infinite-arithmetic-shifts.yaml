@@ -100,7 +100,7 @@ arguments:
     admitted. Thus the rigidity predicates also have exact image extensions.
 - id: missing-subfamilies
   when: {individuals: arrays}
-  fails: [rigid-power-r, weakly-rigid-power-r, boolean-completeness-t, countable-boolean-completeness-r]
+  fails: [rigid-power-r, weakly-rigid-power-r, boolean-completeness-t, countable-boolean-completeness-t]
   choice: uses
   writeup: free-words-over-infinite-arithmetic-shifts
   text: >-
@@ -144,7 +144,7 @@ arguments:
     number which no property can ever realize.
 - id: missing-subfamilies-one-individual
   when: {individuals: singleton}
-  fails: [rigid-power-r, weakly-rigid-power-r, boolean-completeness-t, countable-boolean-completeness-r]
+  fails: [rigid-power-r, weakly-rigid-power-r, boolean-completeness-t, countable-boolean-completeness-t]
   choice: uses
   writeup: free-words-over-infinite-arithmetic-shifts
   text: >-

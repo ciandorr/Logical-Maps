@@ -40,7 +40,7 @@ purpose: >-
 arguments:
 - id: possibilism-and-incompleteness
   holds: [forcing-possibilism]
-  fails: [countable-boolean-completeness-r, boolean-completeness-t, atomicity-t]
+  fails: [countable-boolean-completeness-t, boolean-completeness-t, atomicity-t]
   choice: uses
   writeup: mixed-reduced-power-retraction
   text: >-

@@ -53,7 +53,7 @@ arguments:
     The successor's number given by the sequence of these numerals fails the tester.
 - id: atomlessness
   holds: [necessary-atomlessness]
-  fails: [boolean-completeness-t, countable-boolean-completeness-r]
+  fails: [boolean-completeness-t, countable-boolean-completeness-t]
   choice: uses
   writeup: symmetric-cohen-classes-with-new-numbers
   text: >-
@@ -115,7 +115,7 @@ arguments:
 - id: supported-relations
   when: {individuals: labels}
   holds: [necessary-atomlessness]
-  fails: [boolean-completeness-t, countable-boolean-completeness-r, plenitude-r,
+  fails: [boolean-completeness-t, countable-boolean-completeness-t, plenitude-r,
     weak-rigid-comprehension-r, relational-choice-r]
   choice: uses
   writeup: symmetric-cohen-classes-with-new-numbers

@@ -1,6 +1,6 @@
 id: finite-rigidity-r
 name: Finite Rigidity
-category: comprehension
+category: rigidity
 statement: Every rigid relation, including a proposition, is finite.
 formal: $\forall F^{\bar\sigma t}\, .\,\operatorname{Rigid}(F)\to\operatorname{Finite}(F)$
 date: '2026-12-07'

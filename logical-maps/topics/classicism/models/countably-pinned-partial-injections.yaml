@@ -40,7 +40,7 @@ arguments:
     zero-tag atoms. The pointwise graph of the isomorphism has a common pin.
 - id: class-and-word-tests
   holds: [necessary-axiom-of-infinity-t, arithmetic-necessitism, second-order-analytic-necessitism]
-  fails: [infinity-e, transversal-r, transversal-choice-r, relational-choice-r, boolean-completeness-t, countable-boolean-completeness-r]
+  fails: [infinity-e, transversal-r, transversal-choice-r, relational-choice-r, boolean-completeness-t, countable-boolean-completeness-t]
   choice: uses
   writeup: bounded-partial-injections
   text: >-

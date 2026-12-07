@@ -1,0 +1,19 @@
+id: countable-boolean-completeness-t
+name: Countable Boolean Completeness (type t)
+category: lattice
+statement: Every countable property of propositions has a least upper bound, where a property is countable
+  relative to a type $\sigma$ when it injects into the finite cardinalities of properties of type $\sigma$;
+  one instance for each $\sigma$.
+formal: $\forall X^{tt}\, .\,\operatorname{Ctbl}_{\sigma,t}(X)\to\exists p\, .\,\operatorname{LUB}_t(p,X)$
+definitions: 'where $\operatorname{LUB}_t(p,X):=\forall q\, .\,(\forall r\, .\,Xr\to r\le q)\leftrightarrow
+  p\le q$: the upper bounds of $X$ are exactly the propositions entailed by $p$.'
+date: '2026-12-07'
+sources:
+- Cian Dorr, suggestion of 6 December 2026.
+source_names:
+- Dorr 6 Dec
+references: []
+notes: >-
+  The type $t$ instance of [[countable-boolean-completeness-r]], and the countable case of
+  [[boolean-completeness-t]]. See Background for $\operatorname{Ctbl}$. Its instance with $\sigma=e$
+  already conflicts with Maximalism (pure).

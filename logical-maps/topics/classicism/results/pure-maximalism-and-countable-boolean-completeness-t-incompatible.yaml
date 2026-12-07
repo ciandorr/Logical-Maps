@@ -1,5 +1,5 @@
-id: pure-maximalism-and-boolean-completeness-t-incompatible
-premises: [distinctness-schema-r, boolean-completeness-t]
+id: pure-maximalism-and-countable-boolean-completeness-t-incompatible
+premises: [distinctness-schema-r, countable-boolean-completeness-t]
 conclusion: false
 status: proved
 certificate:
@@ -9,7 +9,7 @@ certificate:
   checked_by:
   - Two further GPT-6 researchers independently reviewed the finite-support partition model, the upper-bound argument at newly available numbers, and the arithmetic contradiction.
   date: '2026-11-27'
-  lean: stated
+  lean: none
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026, the partition model and its recurrent family of propositions.
 - Zachary Goodsell, Arithmetic is Necessary, Theorems 9 and 11, the arithmetic induction and incompleteness arguments.
@@ -25,8 +25,8 @@ proof: >-
   S5 model of finitely supported relations on countably many individuals,
   whose worlds are the ordered partitions into finitely many infinite
   blocks, shows G consistent. Suppose the propositions G-and-J(n), for n
-  among the Frege numbers of individuals, had a least upper bound s at a
-  pure Maximalist point. Leastness, with induction at any possible
+  among the Frege numbers of individuals, a family countable relative to e,
+  had a least upper bound s at a pure Maximalist point. Leastness, with induction at any possible
   G-point, makes s cover the label of every number there, including
   numbers not available at the start. Testing s against an arbitrary
   numerically indexed formula yields the Barcan inference for numerical
@@ -39,7 +39,7 @@ notes: >-
   Already the least upper bound of one closed family of propositions,
   countable relative to e, is impossible. The incompatibility with
   signature Maximalism follows because it includes the pure possibility
-  instances. The Boolean Completeness premise is the local (unboxed) one.
+  instances. The premise is the local (unboxed) Countable Boolean Completeness at type t, and only its instance with countability relative to e is used.
   A strengthening in the write-up shows that every infinite subfamily,
   chosen in the metatheory, of one sequence of closed pure propositions
   lacks a least upper bound.

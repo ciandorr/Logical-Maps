@@ -165,7 +165,7 @@ arguments:
 - when: {individuals: own}
   id: countable-boolean-completeness-t
   fails:
-  - countable-boolean-completeness-r
+  - countable-boolean-completeness-t
   - boolean-completeness-t
   by: Claude Opus 5.5 (Anthropic), at Cian Dorr's direction
   date: '2026-10-16'

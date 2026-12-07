@@ -1,6 +1,6 @@
 id: necessary-finite-weak-rigidity-r
 name: □Finite Weak Rigidity
-category: comprehension
+category: rigidity
 statement: Necessarily, every weakly rigid relation, including a proposition, is finite.
 formal: $\Box\forall F^{\bar\sigma t}\, .\,\operatorname{WeaklyRigid}(F)\to\operatorname{Finite}(F)$
 date: '2026-12-07'

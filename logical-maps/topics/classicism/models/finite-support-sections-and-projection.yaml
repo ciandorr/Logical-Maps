@@ -303,6 +303,16 @@ arguments:
     the numbers at every type are the distinct numerals with standard sum and product, and an
     arithmetical sentence holds at every world iff it is true.
 - when: {individuals: own}
+  fails: [countable-boolean-completeness-t]
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-07'
+  text: >-
+    The family of the $a_{2m}$ in the argument boolean-completeness-t has no least upper bound, and it
+    is countable relative to $e$: the numerals at $e$ are standard and pairwise distinct, the
+    individuals being infinite, and extensional fullness puts in the domain the relation pairing
+    $a_{2m}$ with the $m$-th numeral. So Countable Boolean Completeness (type t) fails, with
+    countability relative to $e$.
+- when: {individuals: own}
   id: boolean-completeness-t
   fails: [boolean-completeness-t, forcing-possibilism]
   choice: free

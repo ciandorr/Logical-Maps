@@ -798,7 +798,7 @@ arguments:
 - id: substitution-root-infinity-and-countable-completeness
   requires: [pinned-substitution-root]
   holds: [axiom-of-infinity-e]
-  fails: [countable-boolean-completeness-r]
+  fails: [countable-boolean-completeness-t]
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts
   date: '2026-10-30'
   choice: free
@@ -1091,7 +1091,7 @@ arguments:
 
 - id: restricted-boolean-completeness-t
   when: {root-arrows: countable-entrances}
-  fails: [boolean-completeness-t, countable-boolean-completeness-r]
+  fails: [boolean-completeness-t, countable-boolean-completeness-t]
   choice: free
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by
     Claude Opus 5.5 (Anthropic), prompted by Cian Dorr

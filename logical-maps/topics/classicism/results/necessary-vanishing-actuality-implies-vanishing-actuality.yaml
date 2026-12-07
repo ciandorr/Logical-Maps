@@ -1,0 +1,25 @@
+id: necessary-vanishing-actuality-implies-vanishing-actuality
+premises:
+- necessary-vanishing-actuality
+conclusion: vanishing-actuality
+status: proved
+certificate:
+  source_id: misc
+  produced_by: Claude Opus 5.5 (Anthropic), 7 December 2026, from a suggestion of Cian Dorr
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 7 December 2026
+  checked_by: []
+  date: '2026-12-07'
+  lean: none
+sources:
+- Cian Dorr, suggestion of 4 December 2026.
+source_names:
+- Dorr 4 Dec
+proof: >-
+  At each admitted closed instance $\phi$, T gives $\Box\phi\to\phi$. Apply this to every instance in the boxed
+  premise, preserving its type and formula side conditions.
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.5, p. 16
+  note: T for the fixed background modality.
+notes: ''

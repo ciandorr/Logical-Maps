@@ -1,0 +1,15 @@
+id: necessary-countable-boolean-completeness-t
+name: □Countable Boolean Completeness (type t)
+category: lattice
+statement: Necessarily, every countable property of propositions has a least upper bound, with countability
+  relative to a type $\sigma$ as in Countable Boolean Completeness (type t); one instance for each $\sigma$.
+formal: $\Box\forall X^{tt}\, .\,\operatorname{Ctbl}_{\sigma,t}(X)\to\exists p\, .\,\operatorname{LUB}_t(p,X)$
+definitions: 'where $\operatorname{LUB}_t(p,X):=\forall q\, .\,(\forall r\, .\,Xr\to r\le q)\leftrightarrow
+  p\le q$: the upper bounds of $X$ are exactly the propositions entailed by $p$.'
+date: '2026-12-07'
+sources:
+- Cian Dorr, suggestion of 6 December 2026.
+source_names:
+- Dorr 6 Dec
+references: []
+notes: The necessitated form of [[countable-boolean-completeness-t]].

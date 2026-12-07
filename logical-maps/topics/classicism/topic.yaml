@@ -93,6 +93,8 @@ principle_categories:
   name: More Boolean structure
 - id: comprehension
   name: Comprehension
+- id: rigidity
+  name: Rigidity
 - id: choice
   name: Choice and Plenitude
 - id: infinity

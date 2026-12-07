@@ -1,6 +1,6 @@
 id: necessary-finite-inextensibility-r
 name: □Finite Inextensibility
-category: comprehension
+category: rigidity
 statement: Necessarily, every inextensible relation, including a proposition, is finite.
 formal: $\Box\forall F^{\bar\sigma t}\, .\,\operatorname{Inextensible}(F)\to\operatorname{Finite}(F)$
 date: '2026-12-07'

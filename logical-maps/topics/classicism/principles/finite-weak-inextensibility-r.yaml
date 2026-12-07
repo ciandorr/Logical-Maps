@@ -1,6 +1,6 @@
 id: finite-weak-inextensibility-r
 name: Finite Weak Inextensibility
-category: comprehension
+category: rigidity
 statement: Every weakly inextensible relation, including a proposition, is finite.
 formal: $\forall F^{\bar\sigma t}\, .\,\operatorname{WeaklyInextensible}(F)\to\operatorname{Finite}(F)$
 date: '2026-12-07'

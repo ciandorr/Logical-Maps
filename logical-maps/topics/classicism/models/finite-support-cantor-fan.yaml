@@ -171,7 +171,7 @@ arguments:
     $V$ is finite and full.
 - when: {individuals: own}
   id: boolean-completeness-t
-  fails: [boolean-completeness-t, countable-boolean-completeness-r, forcing-possibilism, pure-b-r]
+  fails: [boolean-completeness-t, countable-boolean-completeness-t, forcing-possibilism, pure-b-r]
   choice: free
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
   date: '2026-10-29'

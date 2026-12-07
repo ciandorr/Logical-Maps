@@ -3852,8 +3852,25 @@ def compact_viewer_payload(payload: dict) -> dict:
       report is marked `auto_from_rows` and the viewer rebuilds it.
     - A model argument occurring more than once (a group's shared arguments, copied into every
       member and generated variant) is stored once in `shared_arguments` and cited as `{"$ref": i}`.
+    - The Lean links (`{"label", "url"}` objects, some nine thousand), whose URLs share one prefix
+      pinned to the build's commit, keep only what follows it, marked by a leading `@`; the prefix
+      is stored once as `lean_url_base`.
     The input is not modified."""
     out = dict(payload)
+    base = _lean_url_base(payload)
+    if base:
+        def strip(x):
+            if isinstance(x, list):
+                return [strip(v) for v in x]
+            if isinstance(x, dict):
+                if (isinstance(x.get("url"), str) and x["url"].startswith(base)
+                        and set(x) <= {"label", "url"}):
+                    return {**x, "url": "@" + x["url"][len(base):]}
+                return {k: strip(v) for k, v in x.items()}
+            return x
+        out = {k: strip(v) for k, v in out.items()}
+        out["lean_url_base"] = base
+        payload = out
     lp = payload.get("lynchpins")
     if isinstance(lp, dict) and lp.get("reports"):
         strings: list[str] = []
@@ -3899,6 +3916,21 @@ def compact_viewer_payload(payload: dict) -> dict:
                 for a in m["arguments"]]} if m.get("arguments") else m
             for m in payload.get("models", [])]
     return out
+
+
+def _lean_url_base(payload: dict) -> str | None:
+    """The commit-pinned prefix of the payload's Lean links: the topic's `lean.source_url`
+    template up to `{file}`, with the commit the links carry."""
+    template = ((payload.get("topic") or {}).get("lean") or {}).get("source_url") or ""
+    if "{commit}" not in template or "{file}" not in template:
+        return None
+    head, tail = template.split("{file}")[0].split("{commit}")
+    pattern = _re.compile(_re.escape(head) + r"[0-9a-f]{7,40}" + _re.escape(tail))
+    for key in ("results", "models", "background_items"):
+        m = pattern.search(json.dumps(payload.get(key) or [], ensure_ascii=False))
+        if m:
+            return m.group(0)
+    return None
 
 
 HOST_FILE_LIMIT = 25 * 2 ** 20        # bytes: the website host serves no larger file

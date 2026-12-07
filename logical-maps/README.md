@@ -144,7 +144,6 @@ produces it too, and the viewer offers it as the first download. Unpack it anywh
   README.md           the semantics, the record formats, and the sourcing rules
   AGENTS.md CLAUDE.md the same rules in imperative form, picked up automatically by coding agents
   data.json           the records, with the background and extraction prose included
-  derived.json        every ordered pair's verdict, the classes, and each package's closure
   topics/<topic>/     the editable YAML tree, write-ups, checks, and the source documents
   scripts/ schema/ viewer/ Makefile requirements.txt
 ```

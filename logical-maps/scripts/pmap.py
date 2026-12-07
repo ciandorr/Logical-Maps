@@ -4929,7 +4929,7 @@ def lean_check(topic_id: str, update: bool = False) -> bool:
 #   AGENTS.md / CLAUDE.md the same rules in imperative form, auto-read by agents
 #   MAP.md                every principle, proof, model and derived verdict
 #   OPEN-QUESTIONS.md     everything the map does not settle, and how to settle it
-#   data.json derived.json  the same content structured
+#   data.json             the same records structured
 #   scripts/ schema/ viewer/ topics/ Makefile requirements.txt
 # so that `python3 scripts/pmap.py validate` works straight after unzipping.
 
@@ -5420,11 +5420,11 @@ def bundle_readme_md(topic_id: str, data: dict, an: dict) -> str:
          f"3. **`topics/{topic_id}/extraction.md`** — how the records were read out of the sources, "
          "which transcription decisions were made, and what was deliberately left out.",
          f"4. **`topics/{topic_id}/sources/`** — the original papers.", "",
-         "`data.json` and `derived.json` hold the same content structured, if you would rather "
-         "compute over it than read it.", "",
+         "`data.json` holds the same records structured, if you would rather compute over them than "
+         "read them; `scripts.pmap.Engine` recomputes the derived verdicts.", "",
          "## Layout", "", "```",
          f"MAP.md OPEN-QUESTIONS.md      the map as prose",
-         f"data.json derived.json        records, and every derived verdict",
+         f"data.json                    the records, structured",
          f"topics/{topic_id}/",
          f"  topic.yaml                  title, source catalog, categories, viewer packages",
          f"  background/<page>.md        the framework in full, one topic per page" if (TOPICS / topic_id / "background").is_dir()
@@ -5577,7 +5577,7 @@ def bundle_agents_md(topic_id: str, data: dict) -> str:
             "`scripts.pmap.load_topic` and `Engine` with proved-only records: `entails`, `excludes`, "
             "and `separates` answer different questions. Keep optional assumptions in the queried "
             "premise set, not the engine background, so a countermodel must actually satisfy them.\n\n"
-            "`MAP.md`, `derived.json`, and `OPEN-QUESTIONS.md` are searchable references; do not "
+            "`MAP.md` and `OPEN-QUESTIONS.md` are searchable references; do not "
             "read the entire database or compute all rankings for one question. Unknown in the "
             "records does not mean false or open in the literature. Once the local evidence is "
             "identified, work on the mathematics; distinguish a new argument from recorded evidence. "
@@ -5634,51 +5634,9 @@ def bundle_agents_md(topic_id: str, data: dict) -> str:
         "- Never set `lean: verified` by hand. Only `pmap lean-check` may conclude that, and only",
         "for a proof that inhabits the generated statement without `sorryAx`.", "",
         "## Reading the derived state", "",
-        "`MAP.md` §6 and `derived.json` are computed from the proved records by closure. Do not "
+        "`MAP.md` §6 is computed from the proved records by closure. Do not "
         "hand-edit them; they regenerate. If a verdict looks wrong, the fix is in the YAML.", "",
     ]) + "\n"
-
-
-def bundle_derived_json(data: dict, an: dict, lynch=None) -> dict:
-    names = {FALSE: "⊥", **{p["id"]: p["name"] for p in data["principles"]}}
-    pairs = []
-    for (a, b), v in sorted(an["pair"].items()):
-        row = {"from": a, "to": b, "status": v["status"]}
-        if v.get("via"):
-            row["via"] = v["via"]
-        if v.get("models"):
-            row["models"] = v["models"]
-        pairs.append(row)
-    packages = []
-    for P in _premise_packages(data):
-        res = an["engine"].package(P)
-        packages.append({"premises": P, **res})
-    for pre in data["topic"].get("background_presets", []):
-        packages.append({"id": pre["id"], "name": pre["name"], "premises": pre["principles"],
-                         **an["engine"].package(pre["principles"])})
-    return {
-        "note": "Derived by closure over proved records only; conjectures excluded. "
-                "status excludes means implication to a negation; independent means a countermodel to the positive implication; "
-                "inconsistent means the antecedent implies False. No explosion is used. "
-                "status open means not recorded, not false. lynchpins scores each open question by the other open questions "
-                "either answer would settle, under each background preset, and is skipped for a sparse map; a question is S ⊢ c "
-                "for S at most two principle classes and c a class or False, a model check is deciding a principle in a recorded model. "
-                "progress is the share of implication questions with up to two premises settled under each background: "
-                "S ⇒ c for S at most two principle classes and c a class or False, counted only when no smaller premise set "
-                "already proves or excludes c, and settled alike by a proof, an exclusion or a fitting model. "
-                "Regenerate with pmap.py; do not hand-edit.",
-        "generated": _dt.datetime.now(_dt.timezone.utc).isoformat(timespec="seconds"),
-        "principle_names": {k: v for k, v in names.items() if k != FALSE},
-        "classes": an["classes"],
-        "pairs": pairs,
-        "counts": {s: sum(1 for p in pairs if p["status"] == s) for s in ("implies", "excludes", "independent", "inconsistent", "open")},
-        "unknown_in_model": an["unknown"],
-        "packages": packages,
-        "lynchpins": lynch if lynch is not None else lynchpin_report(data, sparse_ok=False),
-        "progress": progress_report(data),
-        "problems": an["problems"],
-        "infos": an["infos"],
-    }
 
 
 def bundle_topic(topic_id: str, *, data: dict | None = None, an: dict | None = None, base: dict | None = None) -> Path:
@@ -5721,10 +5679,8 @@ def bundle_topic(topic_id: str, *, data: dict | None = None, an: dict | None = N
         (root / "MAP.md").write_text(bundle_map_md(topic_id, data, an), encoding="utf-8")
         (root / "OPEN-QUESTIONS.md").write_text(bundle_open_md(topic_id, data, an, lynch), encoding="utf-8")
         (root / "data.json").write_text(json.dumps(
-            enriched_payload(topic_id, {"json": "data.json", "derived": "derived.json"}, base=base),
+            enriched_payload(topic_id, {"json": "data.json"}, base=base),
             indent=1, ensure_ascii=False), encoding="utf-8")
-        # Compact: indentation costs ~0.6 MiB of the zip, and Cloudflare Pages refuses files over 25 MiB.
-        (root / "derived.json").write_text(json.dumps(bundle_derived_json(data, an, lynch), separators=(",", ":"), ensure_ascii=False), encoding="utf-8")
         (root / "Makefile").write_text(
             "PY ?= python3\n.PHONY: validate status build checks lean\n"
             "validate: ; $(PY) scripts/pmap.py validate\n"

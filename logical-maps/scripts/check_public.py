@@ -17,6 +17,10 @@ CREDENTIAL = re.compile(rb'(?:gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]
                         rb'https://api\.cloudflare\.com/client/v4/pages/webhooks/deploy_hooks/[A-Za-z0-9-]+)')
 
 
+# Cloudflare Pages, which serves the website, refuses a deployment with any file over 25 MiB.
+MAX_SITE_FILE = 25 * 1024 * 1024
+
+
 def forbidden(path):
     return any(fnmatch(part, pattern) for part in PurePosixPath(path).parts for pattern in FORBIDDEN)
 
@@ -54,6 +58,8 @@ def check_worktree(root, failures):
             elif path.is_dir():
                 walk(path)
             else:
+                if rel.startswith('logical-maps/build/') and path.stat().st_size > MAX_SITE_FILE:
+                    failures.add(f'{rel}: {path.stat().st_size / 2**20:.1f} MiB, over the website host\'s 25 MiB limit per file')
                 inspect(path.read_bytes(), rel, failures)
     walk(root)
     tracked = subprocess.check_output(['git', '-C', str(root), 'ls-files', '-z']).split(b'\0')
@@ -99,7 +105,8 @@ def main():
         for failure in sorted(failures):
             print('FAIL:', failure)
         raise SystemExit(1)
-    print('PASS: public files and nested archives contain no prohibited private paths or recognised credentials.')
+    print('PASS: public files and nested archives contain no prohibited private paths or recognised credentials, '
+          'and no build file exceeds the website host\'s 25 MiB limit.')
 
 
 if __name__ == '__main__':

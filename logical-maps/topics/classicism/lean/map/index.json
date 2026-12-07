@@ -454,7 +454,7 @@
   {"proofs":
    [{"name":
      "Classicism.Meta.StrongPossibilityMap.strong_possibility_signature_r_inconsistent",
-     "lines": [33, 37],
+     "lines": [37, 41],
      "file": "Classicism/Results/Research/StrongPossibilityMap.lean"}],
    "certificate":
    {"name": "Classicism.Map.strong_possibility_signature_r_inconsistent",
@@ -493,7 +493,7 @@
   {"proofs":
    [{"name":
      "Classicism.Meta.StrongPossibilityMap.strong_possibility_r_inconsistent",
-     "lines": [14, 17],
+     "lines": [18, 21],
      "file": "Classicism/Results/Research/StrongPossibilityMap.lean"}],
    "certificate":
    {"name": "Classicism.Map.strong_possibility_r_inconsistent",

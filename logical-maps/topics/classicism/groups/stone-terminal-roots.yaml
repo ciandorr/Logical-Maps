@@ -310,7 +310,7 @@ arguments:
 - id: cantor-neighbourhood
   when: {catalogue: [representatives, bounded], terminals: singleton, loops: cantor}
   holds: [vicinity]
-  fails: [actuality, countable-boolean-completeness-r, boolean-completeness-t]
+  fails: [actuality, countable-boolean-completeness-t, boolean-completeness-t]
   choice: uses
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
   date: '2026-11-26'

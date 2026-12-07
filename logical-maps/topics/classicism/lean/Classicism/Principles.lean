@@ -4,6 +4,7 @@ import Classicism.Principles.Extensionality
 import Classicism.Principles.Lattice
 import Classicism.Principles.Instances
 import Classicism.Principles.Comprehension
+import Classicism.Principles.Rigidity
 import Classicism.Principles.Choice
 import Classicism.Principles.Infinity
 import Classicism.Principles.Schematic
@@ -24,6 +25,7 @@ One definition per principle of the map with a shallow statement, named as the m
 | `Principles/Lattice.lean` | `lattice`: Atomicity, Boolean Completeness, Actuality, Strong Atomicity |
 | `Principles/Instances.lean` | `instances`: the principles at `t` kept beside their general forms |
 | `Principles/Comprehension.lean` | `comprehension`: the comprehension principles |
+| `Principles/Rigidity.lean` | `rigidity`: Finite Rigidity and its variants (Tame Rigidity, Rigid Power and the rest of the category are in `Comprehension.lean`) |
 | `Principles/Choice.lean` | `choice`: Choice, Plenitude, Transversals |
 | `Principles/Infinity.lean` | `infinity`: the Axioms of Infinity and Possible Infinity |
 | `Principles/Schematic.lean` | `schematic`: Truths are ND-necessary |

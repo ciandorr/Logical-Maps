@@ -13,3 +13,4 @@ source_names:
 - Dorr 6 Dec
 references: []
 notes: The necessitated form of [[countable-boolean-completeness-t]].
+lean_def: Classicism.P.NecCountableBooleanCompletenessT.schemaIn

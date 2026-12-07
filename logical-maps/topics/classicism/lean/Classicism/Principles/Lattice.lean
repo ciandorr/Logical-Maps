@@ -127,6 +127,13 @@ def Actuality : Prop := ∃ p : Prop, p ∧ ∀ q : Prop, q → p ≤ q
 /-- `necessary-actuality`: Actuality boxed. -/
 def NecActuality : Prop := □ Actuality
 
+/-- `vanishing-actuality`: `∃p. p ∧ (∀q. q → p ≤ q) ∧ □(◇p → p)`, a true proposition
+entailing every truth that is, necessarily, impossible if false. -/
+def VanishingActuality : Prop :=
+  ∃ p : Prop, p ∧ (∀ q : Prop, q → p ≤ q) ∧ □ (◇ p → p)
+/-- `necessary-vanishing-actuality`: Vanishing Actuality boxed. -/
+def NecVanishingActuality : Prop := □ VanishingActuality
+
 /-- `actuality`, form `actual-profile`, at `σ`, for one argument: `∀x. ∃Y. Yx ∧ ∀Z. Zx → Y ≤ Z`, every
 individual of the type has a true property entailing every property it has. The map's
 principle is over finite argument tuples; this is the unary instance, and its nullary

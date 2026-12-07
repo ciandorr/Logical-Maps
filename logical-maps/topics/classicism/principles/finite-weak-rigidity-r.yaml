@@ -14,3 +14,4 @@ notes: >-
   [[finite-relations]] for $\operatorname{Finite}$. Since a weakly rigid finite relation is rigid,
   it implies Tame Rigidity, and it is equivalent to Finite Rigidity together with Tame Rigidity. With the Axiom of Infinity it refutes BF and Weak Rigid
   Comprehension; it implies Weakly Rigid Power.
+lean_def: Classicism.P.FiniteWeakRigidity.listSchemaIn

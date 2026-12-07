@@ -11,3 +11,4 @@ source_names:
 references: []
 notes: >-
   Due to Cian Dorr. The variant of [[finite-rigidity-r]] with "inextensible"; see [[finite-relations]] for $\operatorname{Finite}$. Since rigid relations are inextensible, it implies Finite Rigidity. With the Axiom of Infinity it refutes Inextensible Comprehension.
+lean_def: Classicism.P.FiniteInextensibility.listSchemaIn

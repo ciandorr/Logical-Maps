@@ -13,3 +13,4 @@ notes: >-
   Due to Cian Dorr. $\operatorname{Finite}(F)$ says that some finite cardinality holds of $F$
   ([[finite-relations]]). Its instance for propositions is trivial, every proposition being finite.
   With the Axiom of Infinity it refutes □BF and Rigid Comprehension; it implies Rigid Power.
+lean_def: Classicism.P.FiniteRigidity.listSchemaIn

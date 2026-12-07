@@ -41,7 +41,7 @@ arguments:
     self-atom that splits at the new root.
 - id: witnesses-and-even-coordinates
   holds: [barcan-r, necessary-barcan-t]
-  fails: [necessary-barcan-relational, countable-boolean-completeness-r, boolean-completeness-t]
+  fails: [necessary-barcan-relational, countable-boolean-completeness-t, boolean-completeness-t]
   choice: free
   writeup: sequence-cover-of-periodic-integer-entrance
   text: >-

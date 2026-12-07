@@ -10,3 +10,4 @@ source_names:
 - Dorr 2 Dec
 references: []
 notes: The necessitated form of [[finite-weak-rigidity-r]].
+lean_def: Classicism.P.NecFiniteWeakRigidity.listSchemaIn

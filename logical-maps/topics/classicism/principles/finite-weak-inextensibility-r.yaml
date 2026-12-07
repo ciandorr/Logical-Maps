@@ -11,3 +11,4 @@ source_names:
 references: []
 notes: >-
   Due to Cian Dorr. The variant of [[finite-rigidity-r]] with "weakly inextensible"; see [[finite-relations]] for $\operatorname{Finite}$. It implies Finite Inextensibility and Finite Weak Rigidity. With the Axiom of Infinity it refutes Weakly Inextensible Comprehension.
+lean_def: Classicism.P.FiniteWeakInextensibility.listSchemaIn

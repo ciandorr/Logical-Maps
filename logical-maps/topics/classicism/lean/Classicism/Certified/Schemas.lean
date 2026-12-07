@@ -70,6 +70,12 @@ Ty-parameter, also its list form: `P.listQuoted`, the instance at a list of type
   Classicism.P.NecBarcanRelational Classicism.P.WellOrdering Classicism.P.NecWellOrdering
   Classicism.P.ModalWellOrdering Classicism.P.Zorn Classicism.P.ModalizedRelationalChoice
   Classicism.P.NecModalizedRelationalChoice Classicism.P.ArithmeticNecessitism
+  Classicism.P.CountableBooleanCompletenessT Classicism.P.NecCountableBooleanCompletenessT
+  Classicism.P.VanishingActuality Classicism.P.NecVanishingActuality
+  Classicism.P.FiniteRigidity Classicism.P.NecFiniteRigidity
+  Classicism.P.FiniteWeakRigidity Classicism.P.NecFiniteWeakRigidity
+  Classicism.P.FiniteInextensibility Classicism.P.NecFiniteInextensibility
+  Classicism.P.FiniteWeakInextensibility Classicism.P.NecFiniteWeakInextensibility
   -- the equivalent forms (`Principles/`)
   Classicism.P.ModalKDual Classicism.P.ModalTDual Classicism.P.ModalFourDual
   Classicism.P.ConverseBarcanDual Classicism.P.ModalBDual Classicism.P.NecModalBDual

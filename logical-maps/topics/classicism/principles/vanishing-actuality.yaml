@@ -16,3 +16,4 @@ notes: >-
   sentence NoReturn of [[parameter-free-separation]], where it is the first conjunct of the term with
   the coding property. In C it is equivalent to Actuality together with [[truths-are-nd-necessary]],
   and so it implies Strong Actuality.
+lean_def: Classicism.P.VanishingActuality.schemaIn

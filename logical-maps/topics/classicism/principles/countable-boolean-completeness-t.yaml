@@ -17,3 +17,4 @@ notes: >-
   The type $t$ instance of [[countable-boolean-completeness-r]], and the countable case of
   [[boolean-completeness-t]]. See Background for $\operatorname{Ctbl}$. Its instance with $\sigma=e$
   already conflicts with Maximalism (pure).
+lean_def: Classicism.P.CountableBooleanCompletenessT.schemaIn

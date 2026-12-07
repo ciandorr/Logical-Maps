@@ -1059,6 +1059,17 @@ const SHARED_ARGUMENT = new WeakMap();
     }
   }
   if (LP) delete LP.strings;
+  // Lean links keep only what follows the commit-pinned prefix, marked by a leading '@'.
+  const base = D.lean_url_base;
+  if (base) {
+    const walk = x => {
+      if (Array.isArray(x)) { for (const v of x) if (v && typeof v === 'object') walk(v); return; }
+      if (typeof x.url === 'string' && x.url[0] === '@') x.url = base + x.url.slice(1);
+      for (const k in x) { const v = x[k]; if (v && typeof v === 'object') walk(v); }
+    };
+    walk(D);
+    delete D.lean_url_base;
+  }
   const shared = D.shared_arguments;
   if (shared) {
     for (const m of D.models || []) {

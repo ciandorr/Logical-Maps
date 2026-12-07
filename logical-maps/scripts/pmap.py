@@ -4956,7 +4956,7 @@ def zip_tree(root: Path, base: str, dest: Path, *, exclude_top: tuple = ()) -> P
     import zipfile
     if dest.exists():
         dest.unlink()
-    with zipfile.ZipFile(dest, "w", zipfile.ZIP_DEFLATED) as z:
+    with zipfile.ZipFile(dest, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
         for path in sorted(root.rglob("*")):
             rel = path.relative_to(root)
             if any(_ignored(part) for part in rel.parts) or rel.parts[0] in exclude_top:
@@ -5723,7 +5723,8 @@ def bundle_topic(topic_id: str, *, data: dict | None = None, an: dict | None = N
         (root / "data.json").write_text(json.dumps(
             enriched_payload(topic_id, {"json": "data.json", "derived": "derived.json"}, base=base),
             indent=1, ensure_ascii=False), encoding="utf-8")
-        (root / "derived.json").write_text(json.dumps(bundle_derived_json(data, an, lynch), indent=1, ensure_ascii=False), encoding="utf-8")
+        # Compact: indentation costs ~0.6 MiB of the zip, and Cloudflare Pages refuses files over 25 MiB.
+        (root / "derived.json").write_text(json.dumps(bundle_derived_json(data, an, lynch), separators=(",", ":"), ensure_ascii=False), encoding="utf-8")
         (root / "Makefile").write_text(
             "PY ?= python3\n.PHONY: validate status build checks lean\n"
             "validate: ; $(PY) scripts/pmap.py validate\n"

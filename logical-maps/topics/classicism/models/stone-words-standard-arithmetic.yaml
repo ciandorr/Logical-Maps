@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, independent mathematical reviews of the construction and verdicts
   date: '2026-11-26'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, infinite-individual variant of the homogeneous Stone-terminal model, 26 November 2026.
 - Cian Dorr's coalesced constructions with classical Henkin components.

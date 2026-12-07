@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, independent mathematical review
   date: '2026-11-26'
-  lean: none
+  lean: stated
 sources:
 - Neil Barton and Zachary Goodsell, Continuum Contingency, §7.1, §7.2.5 and §8, Definition 1, Lemmas 15–19 and Theorem 20.
 - Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 25 October 2026, stitched-ch-reversing, noting that the bare collapse preserves reals.

@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Two additional GPT-6 research agents independently reviewed the ordinal bound, choice and Barcan arguments.
   date: '2026-11-26'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, retraction with countably many sections, 26 November 2026.
 - Andrew Bacon and Cian Dorr, Classicism, full action models and the two-object retraction.

@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Two further GPT-6 researchers independently checked the forcing, full analytical semantics and exclusion of all candidate represented powers.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - Andrew Bacon, Could the truths of mathematics have been different?, online appendix §B.2, full Boolean-valued semantics.
 - The map's Boolean-valued collapse without new reals for the designated-atom calculation.

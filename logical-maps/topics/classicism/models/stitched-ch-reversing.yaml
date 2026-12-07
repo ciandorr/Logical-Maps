@@ -8,7 +8,7 @@ certificate:
   recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 25 October 2026
   checked_by: []
   date: '2026-10-25'
-  lean: none
+  lean: stated
 sources:
 - Neil Barton and Zachary Goodsell, Continuum Contingency, draft of October 2026, §7.1 (V-decisive
   forcing), §8 (the stitching construction, Definition 1 and Lemmas 11–19) and Theorem 20.

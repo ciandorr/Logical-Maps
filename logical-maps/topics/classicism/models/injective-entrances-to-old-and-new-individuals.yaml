@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Independently reviewed by two further OpenAI Codex (GPT-6) agents, 26 November 2026
   date: '2026-11-26'
-  lean: none
+  lean: stated
 sources:
 - "Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 6 October 2026: the symmetric old-and-new model and obstruction to Inextensible Comprehension, with later verification by Claude Opus 5.5."
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026, the single new individual and the independent root with unrestricted injective entrances.

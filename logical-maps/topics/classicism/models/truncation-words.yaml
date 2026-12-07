@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Two additional GPT-6 agents independently checked the signature construction and necessary Atomicity without Actuality.
   date: '2026-11-26'
-  lean: none
+  lean: stated
 sources:
 - Andrew Bacon and Cian Dorr, Classicism, Appendix D, Proposition D.5(6), truncation example.
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, regular-cardinal truncations with free words, 26 November 2026.

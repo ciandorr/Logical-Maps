@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Independent OpenAI Codex (GPT-6) reviewers, prompted by Daniel Kodsi, checked the coefficient composition, modal guards, rigid powers and cutoff bounds, 27 November 2026.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, nonexpansive tail coefficients and cutoff construction, 27 November 2026.
 - The integer stages of paired individuals, the fixed-or-collapsed modal tests, and the finite-support truncation models.

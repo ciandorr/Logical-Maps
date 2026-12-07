@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Two independent GPT-6 researchers checked the generic partition argument, the bound on inextensible extensions, the missing rigid subproperty and the analytic representations.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, principal entrances with generic returns and retractions over cardinal ideals, 27 November 2026.
 source_names: [Codex via Kodsi]

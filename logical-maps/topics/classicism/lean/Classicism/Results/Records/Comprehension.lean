@@ -370,4 +370,74 @@ theorem necessary_gallin_comprehension_implies_necessary_strong_actuality :
     NecGallinExtensionalComprehension (Prop → Prop) → NecStrongActuality :=
   modal_K _ _ (nec% gallin_comprehension_implies_strong_actuality)
 
+/-! ### Finite Rigidity and its variants (7 December 2026)
+
+Each record is stated for properties, `F : σ → t`; its list form, the one the map states, is
+the record over relations of every argument tuple (`Principles/Rigidity.lean`). -/
+
+/-- `finite-weak-inextensibility-implies-finite-inextensibility`: an inextensible relation is
+weakly inextensible, by `T`. -/
+theorem finite_weak_inextensibility_implies_finite_inextensibility {σ : Type} [Ty σ] :
+    FiniteWeakInextensibility σ → FiniteInextensibility σ :=
+  fun h F hF => h F (weaklyInextensible_of_inextensible hF)
+/-- `finite-inextensibility-implies-finite-rigidity`: a rigid relation is inextensible. -/
+theorem finite_inextensibility_implies_finite_rigidity {σ : Type} [Ty σ] :
+    FiniteInextensibility σ → FiniteRigidity σ := fun h F hF => h F hF.2
+/-- `finite-weak-rigidity-implies-finite-rigidity`: a rigid relation is weakly rigid, by `T`. -/
+theorem finite_weak_rigidity_implies_finite_rigidity {σ : Type} [Ty σ] :
+    FiniteWeakRigidity σ → FiniteRigidity σ := fun h F hF => h F (weaklyRigid_of_rigid hF)
+/-- `finite-weak-inextensibility-implies-finite-weak-rigidity`: a weakly rigid relation is
+weakly inextensible. -/
+theorem finite_weak_inextensibility_implies_finite_weak_rigidity {σ : Type} [Ty σ] :
+    FiniteWeakInextensibility σ → FiniteWeakRigidity σ := fun h F hF => h F hF.2
+/-- `tame-rigidity-and-finite-rigidity-imply-finite-weak-rigidity`: a weakly rigid relation is
+rigid by Tame Rigidity, and so finite. -/
+theorem tame_rigidity_and_finite_rigidity_imply_finite_weak_rigidity {σ : Type} [Ty σ] :
+    TameRigidity (σ → Prop) → FiniteRigidity σ → FiniteWeakRigidity σ :=
+  fun t h F hF => h F (t F hF)
+
+/-- `necessary-finite-rigidity-r-implies-finite-rigidity-r`: `T`. -/
+theorem necessary_finite_rigidity_r_implies_finite_rigidity_r {σ : Type} [Ty σ] :
+    NecFiniteRigidity σ → FiniteRigidity σ := box_elim
+/-- `necessary-finite-weak-rigidity-r-implies-finite-weak-rigidity-r`: `T`. -/
+theorem necessary_finite_weak_rigidity_r_implies_finite_weak_rigidity_r {σ : Type} [Ty σ] :
+    NecFiniteWeakRigidity σ → FiniteWeakRigidity σ := box_elim
+/-- `necessary-finite-inextensibility-r-implies-finite-inextensibility-r`: `T`. -/
+theorem necessary_finite_inextensibility_r_implies_finite_inextensibility_r {σ : Type} [Ty σ] :
+    NecFiniteInextensibility σ → FiniteInextensibility σ := box_elim
+/-- `necessary-finite-weak-inextensibility-r-implies-finite-weak-inextensibility-r`: `T`. -/
+theorem necessary_finite_weak_inextensibility_r_implies_finite_weak_inextensibility_r
+    {σ : Type} [Ty σ] :
+    NecFiniteWeakInextensibility σ → FiniteWeakInextensibility σ := box_elim
+
+/-- `necessary-finite-weak-inextensibility-implies-necessary-finite-inextensibility`: the
+unboxed record, necessitated. -/
+theorem necessary_finite_weak_inextensibility_implies_necessary_finite_inextensibility
+    {σ : Type} [Ty σ] :
+    NecFiniteWeakInextensibility σ → NecFiniteInextensibility σ :=
+  modal_K _ _ (nec% (finite_weak_inextensibility_implies_finite_inextensibility (σ := σ)))
+/-- `necessary-finite-inextensibility-implies-necessary-finite-rigidity`: the unboxed record,
+necessitated. -/
+theorem necessary_finite_inextensibility_implies_necessary_finite_rigidity {σ : Type} [Ty σ] :
+    NecFiniteInextensibility σ → NecFiniteRigidity σ :=
+  modal_K _ _ (nec% (finite_inextensibility_implies_finite_rigidity (σ := σ)))
+/-- `necessary-finite-weak-rigidity-implies-necessary-finite-rigidity`: the unboxed record,
+necessitated. -/
+theorem necessary_finite_weak_rigidity_implies_necessary_finite_rigidity {σ : Type} [Ty σ] :
+    NecFiniteWeakRigidity σ → NecFiniteRigidity σ :=
+  modal_K _ _ (nec% (finite_weak_rigidity_implies_finite_rigidity (σ := σ)))
+/-- `necessary-finite-weak-inextensibility-implies-necessary-finite-weak-rigidity`: the
+unboxed record, necessitated. -/
+theorem necessary_finite_weak_inextensibility_implies_necessary_finite_weak_rigidity
+    {σ : Type} [Ty σ] :
+    NecFiniteWeakInextensibility σ → NecFiniteWeakRigidity σ :=
+  modal_K _ _ (nec% (finite_weak_inextensibility_implies_finite_weak_rigidity (σ := σ)))
+/-- `necessary-tame-rigidity-and-necessary-finite-rigidity-imply-necessary-finite-weak-rigidity`:
+the unboxed record, necessitated. -/
+theorem necessary_tame_rigidity_and_necessary_finite_rigidity_imply_necessary_finite_weak_rigidity
+    {σ : Type} [Ty σ] :
+    NecTameRigidity (σ → Prop) → NecFiniteRigidity σ → NecFiniteWeakRigidity σ := fun h₁ h₂ =>
+  modal_K _ _ (modal_K _ _
+    (nec% (tame_rigidity_and_finite_rigidity_imply_finite_weak_rigidity (σ := σ))) h₁) h₂
+
 end Classicism.Proofs

@@ -10,6 +10,7 @@ certificate:
   checked_by: []
   date: '2026-12-07'
   lean: none
+  lean_ref: Classicism.Map.necessary_finite_inextensibility_implies_necessary_finite_rigidity
 sources:
 - Cian Dorr, suggestion of 7 December 2026.
 source_names:

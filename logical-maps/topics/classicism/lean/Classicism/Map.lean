@@ -2440,4 +2440,129 @@ theorem strong_possibility_r_inconsistent : Statements.strong_possibility_r_inco
 theorem strong_possibility_signature_r_inconsistent : Statements.strong_possibility_signature_r_inconsistent :=
   Meta.StrongPossibilityMap.strong_possibility_signature_r_inconsistent
 
+/-! ## Countable Boolean Completeness at `t`, Vanishing Actuality and Finite Rigidity (7 December 2026)
+
+The finiteness principles are stated in list form (`Principles/Rigidity.lean`), so their
+records are certified by their list entailments. -/
+
+/-- `countable-boolean-completeness-implies-countable-boolean-completeness-t` -/
+theorem countable_boolean_completeness_implies_countable_boolean_completeness_t : Statements.countable_boolean_completeness_implies_countable_boolean_completeness_t := by
+  map_cert Proofs.countable_boolean_completeness_implies_countable_boolean_completeness_t.entails
+
+/-- `necessary-countable-boolean-completeness-implies-necessary-countable-boolean-completeness-t` -/
+theorem necessary_countable_boolean_completeness_implies_necessary_countable_boolean_completeness_t : Statements.necessary_countable_boolean_completeness_implies_necessary_countable_boolean_completeness_t := by
+  map_cert Proofs.necessary_countable_boolean_completeness_implies_necessary_countable_boolean_completeness_t.entails
+
+/-- `necessary-countable-boolean-completeness-t-implies-countable-boolean-completeness-t` -/
+theorem necessary_countable_boolean_completeness_t_implies_countable_boolean_completeness_t : Statements.necessary_countable_boolean_completeness_t_implies_countable_boolean_completeness_t := by
+  map_cert Proofs.necessary_countable_boolean_completeness_t_implies_countable_boolean_completeness_t.entails
+
+/-- `boolean-completeness-t-implies-countable-boolean-completeness-t` -/
+theorem boolean_completeness_t_implies_countable_boolean_completeness_t : Statements.boolean_completeness_t_implies_countable_boolean_completeness_t := by
+  map_cert Proofs.boolean_completeness_t_implies_countable_boolean_completeness_t.entails
+
+/-- `necessary-boolean-completeness-t-implies-necessary-countable-boolean-completeness-t` -/
+theorem necessary_boolean_completeness_t_implies_necessary_countable_boolean_completeness_t : Statements.necessary_boolean_completeness_t_implies_necessary_countable_boolean_completeness_t := by
+  map_cert Proofs.necessary_boolean_completeness_t_implies_necessary_countable_boolean_completeness_t.entails
+
+/-- `vanishing-actuality-implies-actuality` -/
+theorem vanishing_actuality_implies_actuality : Statements.vanishing_actuality_implies_actuality := by
+  map_cert Proofs.vanishing_actuality_implies_actuality.entails
+
+/-- `vanishing-actuality-implies-truths-are-nd-necessary` -/
+theorem vanishing_actuality_implies_truths_are_nd_necessary : Statements.vanishing_actuality_implies_truths_are_nd_necessary := by
+  map_cert Proofs.vanishing_actuality_implies_truths_are_nd_necessary.entails
+
+/-- `actuality-and-truths-are-nd-necessary-imply-vanishing-actuality` -/
+theorem actuality_and_truths_are_nd_necessary_imply_vanishing_actuality : Statements.actuality_and_truths_are_nd_necessary_imply_vanishing_actuality := by
+  map_cert Proofs.actuality_and_truths_are_nd_necessary_imply_vanishing_actuality.entails
+
+/-- `necessary-vanishing-actuality-implies-vanishing-actuality` -/
+theorem necessary_vanishing_actuality_implies_vanishing_actuality : Statements.necessary_vanishing_actuality_implies_vanishing_actuality := by
+  map_cert Proofs.necessary_vanishing_actuality_implies_vanishing_actuality.entails
+
+/-- `necessary-vanishing-actuality-implies-necessary-actuality` -/
+theorem necessary_vanishing_actuality_implies_necessary_actuality : Statements.necessary_vanishing_actuality_implies_necessary_actuality := by
+  map_cert Proofs.necessary_vanishing_actuality_implies_necessary_actuality.entails
+
+/-- `necessary-vanishing-actuality-implies-necessary-truths-are-nd-necessary` -/
+theorem necessary_vanishing_actuality_implies_necessary_truths_are_nd_necessary : Statements.necessary_vanishing_actuality_implies_necessary_truths_are_nd_necessary := by
+  map_cert Proofs.necessary_vanishing_actuality_implies_necessary_truths_are_nd_necessary.entails
+
+/-- `necessary-actuality-and-necessary-truths-are-nd-necessary-imply-necessary-vanishing-actuality` -/
+theorem necessary_actuality_and_necessary_truths_are_nd_necessary_imply_necessary_vanishing_actuality : Statements.necessary_actuality_and_necessary_truths_are_nd_necessary_imply_necessary_vanishing_actuality := by
+  map_cert Proofs.necessary_actuality_and_necessary_truths_are_nd_necessary_imply_necessary_vanishing_actuality.entails
+
+/-- `no-pure-contingency-and-countable-boolean-completeness-t-imply-necessary-countable-boolean-completeness-t` -/
+theorem no_pure_contingency_and_countable_boolean_completeness_t_imply_necessary_countable_boolean_completeness_t : Statements.no_pure_contingency_and_countable_boolean_completeness_t_imply_necessary_countable_boolean_completeness_t := by
+  map_cert (Entails.mono_right (Ax₃ := P.NecCountableBooleanCompletenessT.schema) (by map_box) (npc_union_entails_box_pure P.CountableBooleanCompletenessT.schema_closedTypes))
+
+/-- `no-pure-contingency-and-vanishing-actuality-imply-necessary-vanishing-actuality` -/
+theorem no_pure_contingency_and_vanishing_actuality_imply_necessary_vanishing_actuality : Statements.no_pure_contingency_and_vanishing_actuality_imply_necessary_vanishing_actuality := by
+  map_cert (Entails.mono_right (Ax₃ := P.NecVanishingActuality.schema) (by map_box) (npc_union_entails_box_pure P.VanishingActuality.schema_closedTypes))
+
+/-- `finite-weak-inextensibility-implies-finite-inextensibility` -/
+theorem finite_weak_inextensibility_implies_finite_inextensibility : Statements.finite_weak_inextensibility_implies_finite_inextensibility := by
+  map_cert Proofs.finite_weak_inextensibility_implies_finite_inextensibility.listEntails
+
+/-- `finite-inextensibility-implies-finite-rigidity` -/
+theorem finite_inextensibility_implies_finite_rigidity : Statements.finite_inextensibility_implies_finite_rigidity := by
+  map_cert Proofs.finite_inextensibility_implies_finite_rigidity.listEntails
+
+/-- `finite-weak-rigidity-implies-finite-rigidity` -/
+theorem finite_weak_rigidity_implies_finite_rigidity : Statements.finite_weak_rigidity_implies_finite_rigidity := by
+  map_cert Proofs.finite_weak_rigidity_implies_finite_rigidity.listEntails
+
+/-- `finite-weak-inextensibility-implies-finite-weak-rigidity` -/
+theorem finite_weak_inextensibility_implies_finite_weak_rigidity : Statements.finite_weak_inextensibility_implies_finite_weak_rigidity := by
+  map_cert Proofs.finite_weak_inextensibility_implies_finite_weak_rigidity.listEntails
+
+/-- `tame-rigidity-and-finite-rigidity-imply-finite-weak-rigidity` -/
+theorem tame_rigidity_and_finite_rigidity_imply_finite_weak_rigidity : Statements.tame_rigidity_and_finite_rigidity_imply_finite_weak_rigidity := by
+  map_cert Proofs.tame_rigidity_and_finite_rigidity_imply_finite_weak_rigidity.listEntails
+
+/-- `necessary-finite-rigidity-r-implies-finite-rigidity-r` -/
+theorem necessary_finite_rigidity_r_implies_finite_rigidity_r : Statements.necessary_finite_rigidity_r_implies_finite_rigidity_r := by
+  map_cert Proofs.necessary_finite_rigidity_r_implies_finite_rigidity_r.listEntails
+
+/-- `necessary-finite-weak-rigidity-r-implies-finite-weak-rigidity-r` -/
+theorem necessary_finite_weak_rigidity_r_implies_finite_weak_rigidity_r : Statements.necessary_finite_weak_rigidity_r_implies_finite_weak_rigidity_r := by
+  map_cert Proofs.necessary_finite_weak_rigidity_r_implies_finite_weak_rigidity_r.listEntails
+
+/-- `necessary-finite-inextensibility-r-implies-finite-inextensibility-r` -/
+theorem necessary_finite_inextensibility_r_implies_finite_inextensibility_r : Statements.necessary_finite_inextensibility_r_implies_finite_inextensibility_r := by
+  map_cert Proofs.necessary_finite_inextensibility_r_implies_finite_inextensibility_r.listEntails
+
+/-- `necessary-finite-weak-inextensibility-r-implies-finite-weak-inextensibility-r` -/
+theorem necessary_finite_weak_inextensibility_r_implies_finite_weak_inextensibility_r : Statements.necessary_finite_weak_inextensibility_r_implies_finite_weak_inextensibility_r := by
+  map_cert Proofs.necessary_finite_weak_inextensibility_r_implies_finite_weak_inextensibility_r.listEntails
+
+/-- `necessary-finite-weak-inextensibility-implies-necessary-finite-inextensibility` -/
+theorem necessary_finite_weak_inextensibility_implies_necessary_finite_inextensibility : Statements.necessary_finite_weak_inextensibility_implies_necessary_finite_inextensibility := by
+  map_cert Proofs.necessary_finite_weak_inextensibility_implies_necessary_finite_inextensibility.listEntails
+
+/-- `necessary-finite-inextensibility-implies-necessary-finite-rigidity` -/
+theorem necessary_finite_inextensibility_implies_necessary_finite_rigidity : Statements.necessary_finite_inextensibility_implies_necessary_finite_rigidity := by
+  map_cert Proofs.necessary_finite_inextensibility_implies_necessary_finite_rigidity.listEntails
+
+/-- `necessary-finite-weak-rigidity-implies-necessary-finite-rigidity` -/
+theorem necessary_finite_weak_rigidity_implies_necessary_finite_rigidity : Statements.necessary_finite_weak_rigidity_implies_necessary_finite_rigidity := by
+  map_cert Proofs.necessary_finite_weak_rigidity_implies_necessary_finite_rigidity.listEntails
+
+/-- `necessary-finite-weak-inextensibility-implies-necessary-finite-weak-rigidity` -/
+theorem necessary_finite_weak_inextensibility_implies_necessary_finite_weak_rigidity : Statements.necessary_finite_weak_inextensibility_implies_necessary_finite_weak_rigidity := by
+  map_cert Proofs.necessary_finite_weak_inextensibility_implies_necessary_finite_weak_rigidity.listEntails
+
+/-- `necessary-tame-rigidity-and-necessary-finite-rigidity-imply-necessary-finite-weak-rigidity` -/
+theorem necessary_tame_rigidity_and_necessary_finite_rigidity_imply_necessary_finite_weak_rigidity : Statements.necessary_tame_rigidity_and_necessary_finite_rigidity_imply_necessary_finite_weak_rigidity := by
+  map_cert Proofs.necessary_tame_rigidity_and_necessary_finite_rigidity_imply_necessary_finite_weak_rigidity.listEntails
+
+/-- `maximalist-distinctness-incompatible-with-necessary-vanishing-actuality`: □Vanishing
+Actuality gives □Actuality, which Maximalism refutes. -/
+theorem maximalist_distinctness_incompatible_with_necessary_vanishing_actuality :
+    Statements.maximalist_distinctness_incompatible_with_necessary_vanishing_actuality :=
+  fun hS Ax h₁ h₂ => maximalist_distinctness_incompatible_with_necessary_actuality hS Ax h₁
+    (AxiomSet.Entails.trans h₂ (AxiomSet.Entails.ofPure
+      Proofs.necessary_vanishing_actuality_implies_necessary_actuality.entails))
+
 end Classicism.Map

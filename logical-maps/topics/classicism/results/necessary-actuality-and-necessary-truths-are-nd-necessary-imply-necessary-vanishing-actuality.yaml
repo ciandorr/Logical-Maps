@@ -12,6 +12,7 @@ certificate:
   checked_by: []
   date: '2026-12-07'
   lean: none
+  lean_ref: Classicism.Map.necessary_actuality_and_necessary_truths_are_nd_necessary_imply_necessary_vanishing_actuality
 sources:
 - Cian Dorr, suggestion of 4 December 2026.
 source_names:

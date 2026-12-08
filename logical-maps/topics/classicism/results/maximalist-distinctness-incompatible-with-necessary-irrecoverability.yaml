@@ -1,0 +1,26 @@
+id: maximalist-distinctness-incompatible-with-necessary-irrecoverability
+premises:
+- distinctness-schema-r
+- necessary-irrecoverability
+conclusion: 'false'
+status: proved
+certificate:
+  source_id: misc
+  produced_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 7 December 2026
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 7 December 2026
+  checked_by: []
+  date: '2026-12-07'
+  lean: none
+sources:
+- >-
+  Cian Dorr, observation of 8 October 2026 that Maximalism (pure) excludes the necessitation of any pure principle
+  that is not a theorem of C; the refuting model as recorded in full-omega-chain-new-individuals.
+source_names:
+- Dorr 8 Oct
+proof: >-
+  Irrecoverability fails in full-omega-chain-new-individuals, a model of C; so the closed pure sentence is
+  not a theorem of C and its negation is consistent with C. The possibility form of Maximalism (pure) makes
+  that negation possible, and the boxed principle makes the sentence necessary.
+references: []
+notes: >-
+  Instance of the pattern of maximalist-distinctness-incompatible-with-necessary-boolean-completeness-r.

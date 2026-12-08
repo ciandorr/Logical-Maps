@@ -1,0 +1,76 @@
+id: full-folded-involution
+name: 'Full action model: an arrow into an involution that fixes it'
+certificate:
+  source_id: misc
+  produced_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 7 December 2026
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 7 December 2026
+  checked_by: []
+  date: '2026-12-07'
+  lean: none
+sources:
+- Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 7 December 2026, in a discussion of Grz and its
+  necessitation.
+source_names:
+- Claude Opus 5.5, 7 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §3.5, pp. 58–61; Appendix D, pp. 73–74
+  note: Full action models.
+group: full-action-models
+settings:
+  construction: >-
+    Two objects $W_0$ and $W_1$. Out of $W_0$ there are its identity and one arrow $f:W_0\to W_1$; out
+    of $W_1$ there are its identity and an involution $k$, with $k\circ k=1$ and $k\circ f=f$; no arrow
+    leads from $W_1$ to $W_0$. Evaluated at the identity of $W_0$. The worlds there are the identity and
+    $f$, and $f$ sees only itself; the propositions there are the four sets of these two arrows. At
+    $W_1$ the two arrows $1$ and $k$ see each other, and the four propositions there separate them.
+  individuals: singleton
+  sigma: top
+purpose: >-
+  Shows that Grz does not imply its necessitation, and so that BF (type $t$) fails: at the evaluation
+  point the worlds form a two-element chain, but at the second world new propositions separate two
+  worlds, swapped by the involution, that the evaluation point's propositions cannot tell apart.
+meets:
+  sigma-apart: The construction does not mention Σ.
+  individuals-apart: The construction does not specify the individuals.
+  nonidentity-arrow: The arrow $f$.
+  nonepic-arrow: $k\circ f=1\circ f$ with $k\ne1$.
+  fixed-arrow: $f$ is fixed by $k\ne1$.
+  unretracted-arrow: No arrow leads from $W_1$ back to $W_0$, so $f$ has no retraction.
+  irreversible-arrow: The world $f$ sees only itself, where the actual-world proposition, the singleton
+    of the identity of $W_0$, is false.
+  actual-world-isolated: The actual-world proposition, the singleton of the identity of $W_0$, is in the
+    domain, the model being full; no arrow leads back to $W_0$.
+  finitely-many-propositions: The propositions at $W_0$ are the four sets of its two arrows.
+  finitely-many-propositions-everywhere: Each object has two arrows out of it and four propositions.
+  boundedly-many-propositions: Each object has four propositions.
+  finitely-many-arrows-everywhere: Two arrows leave each object.
+  unique-retractions-everywhere: Out of $W_0$ only the identity has a retraction, itself; out of $W_1$
+    the arrows form a group, and inverses are unique.
+  retracted-arrows-invertible-everywhere: Out of $W_0$ only the identity has a retraction; out of $W_1$
+    every arrow is invertible.
+  comparable-free-arrows: Out of $W_0$ only the identity is fixed only by the identity, $f$ being fixed
+    by $k$.
+  comparable-free-arrows-everywhere: Out of $W_0$ only the identity is fixed only by the identity; out of
+    $W_1$ both arrows are, and $k=k\circ1$.
+  uniquely-factored-free-arrows-everywhere: Out of $W_0$ the identity factors through itself only by the
+    identity and not through $f$; out of $W_1$ the arrows form a group, so factorizations are unique.
+arguments:
+- holds: [grz]
+  fails: [necessary-truths-are-nd-necessary]
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-07'
+  text: >-
+    At the evaluation point the worlds are the identity and $f$, and $f$ sees only itself. Let $p$ be
+    true there. If $f\in p$, at $f$ the proposition $p$ is true and can never be lost. Otherwise $p$ is
+    false only at $f$, from which it is never regained, so $p\land\Box(\neg p\to\Box\neg p)$ holds at the
+    identity. So Grz holds. At the world $f$ the quantifier ranges over the propositions at $W_1$, among
+    them the singleton of its identity; it is true at the identity of $W_1$, false at $k$, and true again
+    at $k\circ k=1$, so at no world where it is true is it necessarily impossible if false. So Grz fails at
+    $f$, and □Grz fails. Nor is that singleton ND-necessary at $f$: any proposition true at the identity
+    of $W_1$ is possible at $k$, where the singleton is false; so Truths are ND-necessary fails at $f$.
+notes: >-
+  Built for the discussion of [[grz]] and its necessitation. The arrow $f$ is not an
+  epimorphism, and the propositions at $W_1$ are not all transports of propositions at $W_0$: the
+  transports along $f$ are only the two that do not separate $1$ from $k$.

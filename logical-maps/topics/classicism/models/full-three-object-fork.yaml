@@ -53,6 +53,19 @@ meets:
     left multiple of the one before.'
   free-nonepic-composite: $d=g_1\circ h=g_2\circ h$ with $g_1\ne g_2$, and $d$ is fixed only by $1_U$.
 arguments:
+- id: grz-finite-partial-orders
+  holds: [necessary-grz]
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-07'
+  text: >-
+    Out of each object the arrows, ordered by $x\le m\circ x$, form a finite partial order: out of
+    $W_0$ the chain $1<h<d$, out of $V$ the identity below $g_1$ and $g_2$, and out of $U$ the identity
+    alone, no arrow leading back. In a full model every set of arrows out of an object is a proposition
+    there, and when the arrows out of the object form a finite partial order Grz holds at its identity:
+    given $p$ true there, take a world in $p$ with no later world in $p$ but itself, where $p$ is true
+    and, once lost, cannot be regained. A closed sentence holds at an arrow just when it holds at the
+    identity of its target, so Grz holds at every world.
+
 - fails:
   - necessary-self-atoms-are-atoms-t
   by: Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 25 October 2026

@@ -1,0 +1,18 @@
+id: everything-entails-its-nd-necessity
+name: Everything Entails Its ND-Necessity
+category: necessity-varieties
+statement: Every proposition entails that it is ND-necessary.
+formal: $\forall p\, .\,p\le\Box_{\ne}p$
+definitions: where $\Box_{\ne}p:=\exists q\, .\,q\land\Box(\Diamond q\to p)$, and $p\le q$ is $\Box(p\to q)$.
+date: '2026-12-07'
+sources:
+- Cian Dorr and Claude Opus 5.5 (Anthropic), discussion of 7 December 2026.
+source_names:
+- Dorr and Claude 7 Dec
+references: []
+notes: >-
+  The necessitation *de re* of [[truths-are-nd-necessary]]: $\forall p\,.\,\Box(p\to\Box_{\ne}p)$,
+  with the quantifier outside the box. It lies between that principle and its necessitation, and with
+  BF (type $t$) it is equivalent to the necessitation. It is recorded because [[grz]] is equivalent in
+  C to it together with [[irrecoverability]], while Grz does not imply □Truths are ND-necessary
+  without BF. Formulated by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr; named by Cian Dorr.

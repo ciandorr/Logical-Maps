@@ -1,0 +1,27 @@
+id: necessary-truths-are-nd-necessary-and-necessary-irrecoverability-imply-necessary-grz
+premises:
+- necessary-truths-are-nd-necessary
+- necessary-irrecoverability
+conclusion: necessary-grz
+status: proved
+certificate:
+  source_id: misc
+  produced_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 7 December 2026
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 7 December 2026
+  checked_by: []
+  date: '2026-12-07'
+  lean: none
+sources:
+- Cian Dorr and Claude Opus 5.5 (Anthropic), discussion of 7 December 2026.
+source_names:
+- Dorr and Claude 7 Dec
+proof: >-
+  By [[necessary-truths-are-nd-necessary-implies-everything-entails-its-nd-necessity]] and [[everything-entails-its-nd-necessity-and-irrecoverability-imply-grz]],
+  C proves that □Truths are ND-necessary and Irrecoverability together imply Grz. Necessitate that theorem;
+  □Truths are ND-necessary gives its own necessitation by 4, and K with the boxed premises gives □Grz.
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.5, pp. 16–17
+  note: Necessitation of theorems, K and 4.
+notes: ''

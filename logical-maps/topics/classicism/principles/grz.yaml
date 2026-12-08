@@ -1,0 +1,55 @@
+id: grz
+name: Grz
+category: coarse
+statement: Every truth could be true and necessarily impossible if false.
+formal: $\forall p\, .\,p\to\Diamond(p\land\Box(\neg p\to\Box\neg p))$
+date: '2026-12-07'
+sources:
+- Cian Dorr, suggestion of 7 December 2026; the principle is the Grzegorczyk axiom of modal logic.
+source_names:
+- Dorr 7 Dec
+references: []
+notes: >-
+  The Grzegorczyk axiom of modal logic, here with its propositional variable bound by an
+  object-language quantifier. A proposition true and necessarily impossible if false cannot be lost and
+  then regained; the principle says that every truth could be true in that way. Suggested by Cian Dorr,
+  together with the argument that it implies [[truths-are-nd-necessary]].
+
+
+  In C, Grz is equivalent to the conjunction of [[everything-entails-its-nd-necessity]] and
+  [[irrecoverability]]. Its proof, through the self-recurrence form below, gives more than Grz says:
+  for every proposition $p$ there is, necessarily, a world as Grz describes after any world where $p$
+  is true, so that Grz is necessary *de re*. With BF (type $t$) the quantifier can be moved inside the
+  box, so that Grz is then equivalent to its necessitation. Without BF it is not: in
+  [[full-folded-involution]] Grz holds but fails at the second world, where new propositions separate
+  two worlds that the actual world's propositions cannot.
+
+
+  In a full action model, Grz holds at a world just when the worlds it sees, ordered
+  by accessibility, form a partial order with no infinite strictly ascending chain:
+  [[truths-are-nd-necessary]] asks for the partial order, and [[irrecoverability]] for the absence of
+  such chains. Bacon's consistency result for Maximalism over C together with Grz concerns maximal
+  extensions of the logic C + Grz, not Maximalism added to Grz; Maximalism (pure) is incompatible with
+  □Grz.
+variants:
+- id: standard
+  name: Standard form
+  statement: A proposition is true if, necessarily, it is true wherever it is necessarily true if true.
+  formal: $\forall p\, .\,\Box(\Box(p\to\Box p)\to p)\to p$
+  equivalence: 'Contrapose the standard form at $q$: $\neg q\to\Diamond(\Box(q\to\Box q)\land\neg q)$.
+    Put $q:=\neg p$; this is the official form at $p$. The same steps lead back.'
+- id: self-recurrence
+  name: Self-recurrence form
+  statement: 'No self-recurring proposition is possible: if, necessarily, wherever a proposition is true
+    it could become false and then true again, the proposition is impossible.'
+  formal: $\forall s\, .\,\Box(s\to\Diamond(\neg s\land\Diamond s))\to\Box\neg s$
+  equivalence: 'Write $G(p)$ for $p\land\Box(\neg p\to\Box\neg p)$. Official to form: suppose $s$ is
+    necessarily self-recurring and possible. If $s$ is true, Grz gives a world with $G(s)$, where $s$
+    cannot be lost and regained, against its self-recurrence. If $s$ is false, apply Grz to
+    $x:=\neg s\land\Diamond s$, which is true: at the world $v$ it gives, $\Diamond s$ gives a later world
+    $z$ with $s$, where $x$ is false; by self-recurrence $z$ sees a world with $\neg s\land\Diamond s$,
+    that is with $x$; so $x$ is lost and regained after $v$, against $\Box(\neg x\to\Box\neg x)$ at $v$.
+    Form to official: let $p$ be true and suppose $\neg\Diamond G(p)$. Put $s:=p\land\neg\Diamond G(p)$.
+    Wherever $s$ holds, T gives $\neg G(p)$, so a later world has $\neg p$, hence $\neg s$, and a world
+    after that has $p$; there $\neg\Diamond G(p)$ still holds, by 4, so $s$ holds. So $s$ is necessarily
+    self-recurring; it is true, hence possible, against the form. The argument uses T and 4 of C.'

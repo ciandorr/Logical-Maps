@@ -1,0 +1,38 @@
+id: irrecoverability
+name: Irrecoverability
+category: coarse
+statement: Every truth could be true in such a way that, once it has been given up, it can be regained
+  only at worlds from which everything now true is still possible.
+formal: $\forall p\, .\,p\to\Diamond(p\land\forall q\, .\,q\to\Box(\neg p\to\Box(p\to\Diamond q)))$
+date: '2026-12-07'
+sources:
+- Cian Dorr and Claude Opus 5.5 (Anthropic), discussion of 7 December 2026.
+source_names:
+- Dorr and Claude 7 Dec
+references: []
+notes: >-
+  Formulated by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a discussion of
+  [[grz]]; named by Cian Dorr. Read with the neighbourhood of a world as the worlds from which every
+  proposition true there is still possible: every truth could be true in such a way that, once it is
+  given up, leaving the neighbourhood loses it for good. It holds in S5, where every world is in every
+  neighbourhood, so it does not exclude clusters of worlds; it is the part of Grz that excludes
+  ascending chains, and in C, Grz is equivalent to it together with
+  [[everything-entails-its-nd-necessity]].
+
+
+  In a full action model it holds at a world just when no infinite strictly
+  ascending chain of worlds, ordered by accessibility with mutually accessible worlds identified,
+  starts there. In restricted models it can hold where such chains exist, as in
+  [[finite-support-truncated-shifts]], whose propositions, the finite and cofinite sets of worlds, each
+  change their truth value only finitely often along the chain.
+variants:
+- id: neighbourhood
+  name: Neighbourhood form
+  statement: Every truth could be true in such a way that, once it has been given up, it is lost for good
+    at every world from which something now true is impossible.
+  formal: $\forall p\, .\,p\to\Diamond(p\land\forall q\, .\,q\to\Box(\neg p\to\Box(\neg\Diamond q\to\Box\neg p)))$
+  equivalence: 'For fixed $p$ and $q$ the two matrices are necessarily equivalent. Official to form: at a
+    world after $\neg p$, the official matrix gives $\Box(\neg\Diamond q\to\neg p)$, and since
+    $\neg\Diamond q\to\Box\neg\Diamond q$ by 4, it gives $\Box(\neg\Diamond q\to\Box\neg p)$. Form to
+    official: $\Box(\neg\Diamond q\to\Box\neg p)$ gives $\Box(\neg\Diamond q\to\neg p)$ by T, which is
+    $\Box(p\to\Diamond q)$.'

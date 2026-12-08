@@ -1,0 +1,13 @@
+id: necessary-irrecoverability
+name: □Irrecoverability
+category: coarse
+statement: Necessarily, every truth could be true in such a way that, once it has been given up, it can
+  be regained only at worlds from which everything then true is still possible.
+formal: $\Box\forall p\, .\,p\to\Diamond(p\land\forall q\, .\,q\to\Box(\neg p\to\Box(p\to\Diamond q)))$
+date: '2026-12-07'
+sources:
+- Cian Dorr and Claude Opus 5.5 (Anthropic), discussion of 7 December 2026.
+source_names:
+- Dorr and Claude 7 Dec
+references: []
+notes: The necessitated form of [[irrecoverability]].

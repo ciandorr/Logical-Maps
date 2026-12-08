@@ -74,6 +74,17 @@ meets:
   finitely-many-individuals-somewhere: $W_0$, reached by its identity, has one individual.
   sigma-top: This is the interpretation the definition fixes.
 arguments:
+- id: irrecoverability-even-stages
+  fails: [irrecoverability]
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-07'
+  text: >-
+    Let $p$ be the set of arrows $f_{0k}$ with $k$ even, true at the identity. A world where $p$ is true
+    is some $f_{0,2j}$; there the quantifier over $q$ ranges over the propositions at $W_{2j}$, among them
+    the singleton of its identity, which is true. The later world $f_{0,2j+1}$ has $\neg p$ and the world
+    $f_{0,2j+2}$ after it has $p$, but from there no world sees $W_{2j}$ again, so the singleton is not
+    possible. So no world has $p$ together with the matrix of Irrecoverability.
+
 - id: potential-infinity-e
   holds:
   - necessary-potential-infinity-e

@@ -75,7 +75,15 @@ meets:
   irreversible-arrow: >-
     The arrow $k$: $x\circ k=k$ for both arrows $x$, so no composite with it is the identity.
 
-arguments: []
+arguments:
+- id: grz-two-worlds
+  holds: [grz]
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-07'
+  text: >-
+    The worlds are $1$ and $k$; $1$ sees $k$, and $k$ sees only $k\circ k=k$. Let $p$ be true at $1$. If
+    $k\in p$, at $k$ the proposition $p$ is true and cannot be lost. Otherwise $p$ is false only at $k$,
+    from which it is never regained, so $p\land\Box(\neg p\to\Box\neg p)$ holds at $1$.
 
 # 6 October 2026 (Claude Opus 5.5, at Cian Dorr's direction): verdicts now given by the topic's
 # general arguments (full-atomicity, full-rigid-comprehension, full-epic-barcan, invertible-arrows,

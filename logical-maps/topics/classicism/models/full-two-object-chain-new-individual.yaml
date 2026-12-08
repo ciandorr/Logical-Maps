@@ -65,6 +65,16 @@ meets:
   retracted-arrows-invertible-everywhere: 'No non-identity arrow has a retraction: nothing returns from
     $W_1$.'
 arguments:
+- id: grz-two-worlds
+  holds: [grz]
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-07'
+  text: >-
+    At $W_0$ the worlds are the identity and $f$, and $f$ sees only itself. Let $p$ be true at the
+    identity. If $f\in p$, at $f$ the proposition $p$ is true and cannot be lost. Otherwise $p$ is false
+    only at $f$, from which it is never regained, so $p\land\Box(\neg p\to\Box\neg p)$ holds at the
+    identity.
+
 - id: barcan-e
   fails:
   - barcan-r

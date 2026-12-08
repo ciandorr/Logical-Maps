@@ -77,6 +77,16 @@ meets:
 # naming the verdict, and attribution sentences, are dropped from the texts, their content being in
 # holds, fails, by and date.
 arguments:
+- id: grz-finite-cofinite
+  holds: [grz]
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-07'
+  text: >-
+    The finitely pinned propositions are the finite and cofinite sets of arrows, and $k_n$ sees exactly
+    the $k_{n+m}$. Let $p$ be true at $k_0$. If $p$ is cofinite, at every $k_n$ beyond its last
+    non-member $p$ is true and cannot be lost. If $p$ is finite, at its last member $p$ is true and false
+    at every later world. Either way some world has $p\land\Box(\neg p\to\Box\neg p)$, so Grz holds.
+
 - holds:
   - necessary-self-atoms-are-atoms-r
   - necessary-self-atoms-are-strong-atoms-r

@@ -78,7 +78,7 @@ Consequently $\operatorname{Max}(T)$ is consistent when $T$ is any of:
 - Classicism (Corollary 18.1);
 - Classicism plus any combination of [[atomicity-r|Atomicity]], [[actuality|Actuality]] and
   the [[barcan-r|Barcan Formula]], each with or without its necessitation (Corollary 18.2);
-- Classicism plus any combination of the McKinsey and Grzegorczyk axioms and their
+- Classicism plus any combination of the McKinsey and [[grz|Grzegorczyk]] axioms and their
   necessitations (Proposition 18.8);
 - the theory of all intensionally full models (Corollary 18.3);
 - the theory of all extensionally full models, with or without Boolean Completeness (Corollary
@@ -229,7 +229,7 @@ models, such as Actuality itself, changes nothing. Classicism plus the
 [[necessary-barcan-r|necessitated Barcan Formula]] should follow the same way, given a
 completeness theorem (not yet written out or checked) for models in which all transports are
 surjective. The plain [[barcan-r|Barcan Formula]] is open. The argument does not reach theories
-that forbid clusters of worlds (such as Grzegorczyk's axiom) or rule out an actual-world
+that forbid clusters of worlds (such as [[grz|Grzegorczyk's axiom]]) or rule out an actual-world
 proposition (such as [[atomlessness|Atomlessness]]); theories with B are covered by Bacon's
 Proposition 18.9 above.
 

@@ -1,0 +1,31 @@
+id: barcan-t-and-grz-imply-necessary-grz
+premises:
+- barcan-t
+- grz
+conclusion: necessary-grz
+status: proved
+certificate:
+  source_id: misc
+  produced_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 7 December 2026
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 7 December 2026
+  checked_by: []
+  date: '2026-12-07'
+  lean: none
+sources:
+- Cian Dorr and Claude Opus 5.5 (Anthropic), discussion of 7 December 2026.
+source_names:
+- Dorr and Claude 7 Dec
+proof: >-
+  Write $G(p):=p\land\Box(\neg p\to\Box\neg p)$. For each $p$, put $s:=p\land\neg\Diamond G(p)$. As in the
+  self-recurrence form of [[grz]], $s$ is necessarily self-recurring: wherever $s$ holds, T gives $\neg G(p)$,
+  so a later world has $\neg p$ and a world after it has $p$, where $\neg\Diamond G(p)$ persists by 4. Grz
+  in that form gives $\Box\neg s$, that is, $\Box(p\to\Diamond G(p))$. This holds for every $p$; BF (type $t$)
+  with $X:=\lambda p\,.\,p\to\Diamond G(p)$ moves the quantifier inside the box.
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.5, pp. 16–17
+  note: Necessitation of theorems, K and 4.
+notes: >-
+  The first part, that Grz is necessary *de re*, uses no BF. In [[full-folded-involution]], where BF (type
+  $t$) fails, Grz holds and □Grz fails.

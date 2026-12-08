@@ -1,0 +1,26 @@
+id: necessary-grz-implies-necessary-truths-are-nd-necessary
+premises:
+- necessary-grz
+conclusion: necessary-truths-are-nd-necessary
+status: proved
+certificate:
+  source_id: misc
+  produced_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 7 December 2026
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 7 December 2026
+  checked_by: []
+  date: '2026-12-07'
+  lean: none
+sources:
+- Cian Dorr, suggestion of 7 December 2026.
+source_names:
+- Dorr 7 Dec
+proof: >-
+  The arguments of [[grz-implies-everything-entails-its-nd-necessity]] and [[everything-entails-its-nd-necessity-implies-truths-are-nd-necessary]]
+  use nothing beyond C, so C proves that Grz implies Truths are ND-necessary. Necessitate that theorem and
+  apply K with the boxed premise.
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.5, pp. 16–17
+  note: Necessitation of theorems, K and 4.
+notes: ''

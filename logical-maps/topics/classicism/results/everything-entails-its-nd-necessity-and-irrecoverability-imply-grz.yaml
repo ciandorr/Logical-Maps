@@ -1,0 +1,32 @@
+id: everything-entails-its-nd-necessity-and-irrecoverability-imply-grz
+premises:
+- everything-entails-its-nd-necessity
+- irrecoverability
+conclusion: grz
+status: proved
+certificate:
+  source_id: misc
+  produced_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 7 December 2026
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 7 December 2026
+  checked_by: []
+  date: '2026-12-07'
+  lean: none
+sources:
+- Cian Dorr and Claude Opus 5.5 (Anthropic), discussion of 7 December 2026.
+source_names:
+- Dorr and Claude 7 Dec
+proof: >-
+  Let $p$ be true. Irrecoverability gives a world $x$ with $p$ and, for every $q$ true there, $\Box(\neg p\to\Box(p\to\Diamond
+  q))$. By Everything Entails Its ND-Necessity, $p$ is ND-necessary at $x$: some $s$ true at $x$ has $\Box(\Diamond
+  s\to p)$. Suppose a world $y$ after $x$ has $\neg p$ and a world $z$ after $y$ has $p$. Irrecoverability
+  with $q:=s$ gives $\Diamond s$ at $z$, so $\Diamond s$ at $y$ by 4, so $p$ at $y$, a contradiction. So $\Box(\neg
+  p\to\Box\neg p)$ at $x$, and $x$ witnesses Grz for $p$.
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.5, pp. 16–17
+  note: Necessitation of theorems, K and 4.
+notes: >-
+  Truths are ND-necessary at the evaluation world does not suffice: in a full model whose root sees a two-world
+  cluster, the root has Truths are ND-necessary and Irrecoverability, but Grz fails for the proposition true
+  at the root and at one world of the cluster.

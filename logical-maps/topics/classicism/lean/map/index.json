@@ -274,6 +274,28 @@
     "lines": [2177, 2179],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
+  "vanishing-actuality-implies-truths-are-nd-necessary":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.vanishing_actuality_implies_truths_are_nd_necessary",
+     "lines": [1296, 1302],
+     "file": "Classicism/Results/Records/Lattice.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.vanishing_actuality_implies_truths_are_nd_necessary",
+    "lines": [2472, 2474],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "vanishing-actuality-implies-actuality":
+  {"proofs":
+   [{"name": "Classicism.Proofs.vanishing_actuality_implies_actuality",
+     "lines": [1287, 1289],
+     "file": "Classicism/Results/Records/Lattice.lean"}],
+   "certificate":
+   {"name": "Classicism.Map.vanishing_actuality_implies_actuality",
+    "lines": [2468, 2470],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
   "two-hat-implies-nd-and-five-implies-two-hat-imply-five-implies-nd":
   {"proofs":
    [{"name":
@@ -402,6 +424,18 @@
    {"name":
     "Classicism.Map.tame_rigidity_and_weak_rigid_comprehension_imply_rigid_comprehension",
     "lines": [1458, 1460],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "tame-rigidity-and-finite-rigidity-imply-finite-weak-rigidity":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.tame_rigidity_and_finite_rigidity_imply_finite_weak_rigidity",
+     "lines": [393, 397],
+     "file": "Classicism/Results/Records/Comprehension.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.tame_rigidity_and_finite_rigidity_imply_finite_weak_rigidity",
+    "lines": [2520, 2522],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "tame-rigidity-and-countable-boolean-completeness-imply-arithmetic-necessitism":
@@ -1738,6 +1772,17 @@
     "lines": [880, 882],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
+  "no-pure-contingency-and-vanishing-actuality-imply-necessary-vanishing-actuality":
+  {"proofs":
+   [{"name": "Classicism.Meta.npc_union_entails_box_pure",
+     "lines": [73, 77],
+     "file": "Classicism/Results/SentenceSchemas/Contingency.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.no_pure_contingency_and_vanishing_actuality_imply_necessary_vanishing_actuality",
+    "lines": [2500, 2502],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
   "no-pure-contingency-and-two-hat-implies-nd-necessity-imply-necessary-two-hat-implies-nd-necessity":
   {"proofs":
    [{"name": "Classicism.Meta.npc_twoHatImpliesNd_entails_nec",
@@ -2108,6 +2153,17 @@
    {"name":
     "Classicism.Map.no_pure_contingency_and_extensionality_imply_necessary_extensionality",
     "lines": [812, 814],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "no-pure-contingency-and-countable-boolean-completeness-t-imply-necessary-countable-boolean-completeness-t":
+  {"proofs":
+   [{"name": "Classicism.Meta.npc_union_entails_box_pure",
+     "lines": [73, 77],
+     "file": "Classicism/Results/SentenceSchemas/Contingency.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.no_pure_contingency_and_countable_boolean_completeness_t_imply_necessary_countable_boolean_completeness_t",
+    "lines": [2496, 2498],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "no-pure-contingency-and-countable-boolean-completeness-imply-necessary-countable-boolean-completeness":
@@ -2586,6 +2642,42 @@
     "lines": [2189, 2191],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
+  "necessary-vanishing-actuality-implies-vanishing-actuality":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.necessary_vanishing_actuality_implies_vanishing_actuality",
+     "lines": [1316, 1318],
+     "file": "Classicism/Results/Records/Lattice.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.necessary_vanishing_actuality_implies_vanishing_actuality",
+    "lines": [2480, 2482],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "necessary-vanishing-actuality-implies-necessary-truths-are-nd-necessary":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.necessary_vanishing_actuality_implies_necessary_truths_are_nd_necessary",
+     "lines": [1324, 1328],
+     "file": "Classicism/Results/Records/Lattice.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.necessary_vanishing_actuality_implies_necessary_truths_are_nd_necessary",
+    "lines": [2488, 2490],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "necessary-vanishing-actuality-implies-necessary-actuality":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.necessary_vanishing_actuality_implies_necessary_actuality",
+     "lines": [1319, 1323],
+     "file": "Classicism/Results/Records/Lattice.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.necessary_vanishing_actuality_implies_necessary_actuality",
+    "lines": [2484, 2486],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
   "necessary-two-hat-implies-nd-necessity-implies-two-hat-implies-nd-necessity":
   {"proofs":
    [{"name":
@@ -2844,6 +2936,18 @@
    {"name":
     "Classicism.Map.necessary_tame_rigidity_and_necessary_rigid_power_imply_necessary_weakly_rigid_power",
     "lines": [1550, 1552],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "necessary-tame-rigidity-and-necessary-finite-rigidity-imply-necessary-finite-weak-rigidity":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.necessary_tame_rigidity_and_necessary_finite_rigidity_imply_necessary_finite_weak_rigidity",
+     "lines": [435, 441],
+     "file": "Classicism/Results/Records/Comprehension.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.necessary_tame_rigidity_and_necessary_finite_rigidity_imply_necessary_finite_weak_rigidity",
+    "lines": [2556, 2558],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-strong-atomicity-t-implies-strong-atomicity-t":
@@ -4064,6 +4168,102 @@
     "lines": [1854, 1856],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
+  "necessary-finite-weak-rigidity-r-implies-finite-weak-rigidity-r":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.necessary_finite_weak_rigidity_r_implies_finite_weak_rigidity_r",
+     "lines": [402, 404],
+     "file": "Classicism/Results/Records/Comprehension.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.necessary_finite_weak_rigidity_r_implies_finite_weak_rigidity_r",
+    "lines": [2528, 2530],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "necessary-finite-weak-rigidity-implies-necessary-finite-rigidity":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.necessary_finite_weak_rigidity_implies_necessary_finite_rigidity",
+     "lines": [424, 428],
+     "file": "Classicism/Results/Records/Comprehension.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.necessary_finite_weak_rigidity_implies_necessary_finite_rigidity",
+    "lines": [2548, 2550],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "necessary-finite-weak-inextensibility-r-implies-finite-weak-inextensibility-r":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.necessary_finite_weak_inextensibility_r_implies_finite_weak_inextensibility_r",
+     "lines": [408, 411],
+     "file": "Classicism/Results/Records/Comprehension.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.necessary_finite_weak_inextensibility_r_implies_finite_weak_inextensibility_r",
+    "lines": [2536, 2538],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "necessary-finite-weak-inextensibility-implies-necessary-finite-weak-rigidity":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.necessary_finite_weak_inextensibility_implies_necessary_finite_weak_rigidity",
+     "lines": [429, 434],
+     "file": "Classicism/Results/Records/Comprehension.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.necessary_finite_weak_inextensibility_implies_necessary_finite_weak_rigidity",
+    "lines": [2552, 2554],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "necessary-finite-weak-inextensibility-implies-necessary-finite-inextensibility":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.necessary_finite_weak_inextensibility_implies_necessary_finite_inextensibility",
+     "lines": [413, 418],
+     "file": "Classicism/Results/Records/Comprehension.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.necessary_finite_weak_inextensibility_implies_necessary_finite_inextensibility",
+    "lines": [2540, 2542],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "necessary-finite-rigidity-r-implies-finite-rigidity-r":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.necessary_finite_rigidity_r_implies_finite_rigidity_r",
+     "lines": [399, 401],
+     "file": "Classicism/Results/Records/Comprehension.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.necessary_finite_rigidity_r_implies_finite_rigidity_r",
+    "lines": [2524, 2526],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "necessary-finite-inextensibility-r-implies-finite-inextensibility-r":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.necessary_finite_inextensibility_r_implies_finite_inextensibility_r",
+     "lines": [405, 407],
+     "file": "Classicism/Results/Records/Comprehension.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.necessary_finite_inextensibility_r_implies_finite_inextensibility_r",
+    "lines": [2532, 2534],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "necessary-finite-inextensibility-implies-necessary-finite-rigidity":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.necessary_finite_inextensibility_implies_necessary_finite_rigidity",
+     "lines": [419, 423],
+     "file": "Classicism/Results/Records/Comprehension.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.necessary_finite_inextensibility_implies_necessary_finite_rigidity",
+    "lines": [2544, 2546],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
   "necessary-extensionality-r-implies-extensionality-r":
   {"proofs":
    [{"name":
@@ -4184,6 +4384,18 @@
     "lines": [571, 573],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
+  "necessary-countable-boolean-completeness-t-implies-countable-boolean-completeness-t":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.necessary_countable_boolean_completeness_t_implies_countable_boolean_completeness_t",
+     "lines": [178, 181],
+     "file": "Classicism/Results/Records/Infinity.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.necessary_countable_boolean_completeness_t_implies_countable_boolean_completeness_t",
+    "lines": [2456, 2458],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
   "necessary-countable-boolean-completeness-r-implies-countable-boolean-completeness-r":
   {"proofs":
    [{"name":
@@ -4194,6 +4406,18 @@
    {"name":
     "Classicism.Map.necessary_countable_boolean_completeness_r_implies_countable_boolean_completeness_r",
     "lines": [1414, 1416],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "necessary-countable-boolean-completeness-implies-necessary-countable-boolean-completeness-t":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.necessary_countable_boolean_completeness_implies_necessary_countable_boolean_completeness_t",
+     "lines": [173, 177],
+     "file": "Classicism/Results/Records/Infinity.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.necessary_countable_boolean_completeness_implies_necessary_countable_boolean_completeness_t",
+    "lines": [2452, 2454],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-countable-boolean-completeness-implies-arithmetic-necessitism":
@@ -4222,6 +4446,18 @@
    {"name":
     "Classicism.Map.necessary_completeness_and_necessary_actuality_imply_necessary_weak_rigid_comprehension",
     "lines": [1486, 1488],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "necessary-boolean-completeness-t-implies-necessary-countable-boolean-completeness-t":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.necessary_boolean_completeness_t_implies_necessary_countable_boolean_completeness_t",
+     "lines": [188, 193],
+     "file": "Classicism/Results/Records/Infinity.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.necessary_boolean_completeness_t_implies_necessary_countable_boolean_completeness_t",
+    "lines": [2464, 2466],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-boolean-completeness-t-implies-boolean-completeness-t":
@@ -5093,6 +5329,18 @@
     "lines": [1938, 1940],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
+  "necessary-actuality-and-necessary-truths-are-nd-necessary-imply-necessary-vanishing-actuality":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.necessary_actuality_and_necessary_truths_are_nd_necessary_imply_necessary_vanishing_actuality",
+     "lines": [1329, 1333],
+     "file": "Classicism/Results/Records/Lattice.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.necessary_actuality_and_necessary_truths_are_nd_necessary_imply_necessary_vanishing_actuality",
+    "lines": [2492, 2494],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
   "necessary-actuality-and-necessary-truths-are-nd-necessary-imply-necessary-inextensible-comprehension":
   {"proofs":
    [{"name": "Classicism.Meta.AxiomSet.entails_ofPure_of_unbox",
@@ -5394,6 +5642,18 @@
    {"name":
     "Classicism.Map.maximalist_distinctness_incompatible_with_necessary_vicinity",
     "lines": [2237, 2239],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "maximalist-distinctness-incompatible-with-necessary-vanishing-actuality":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.necessary_vanishing_actuality_implies_necessary_actuality",
+     "lines": [1319, 1323],
+     "file": "Classicism/Results/Records/Lattice.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.maximalist_distinctness_incompatible_with_necessary_vanishing_actuality",
+    "lines": [2560, 2566],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "maximalist-distinctness-incompatible-with-necessary-two-hat-implies-nd-necessity":
@@ -5869,6 +6129,50 @@
     "lines": [217, 219],
     "file": "Classicism/MapAtoms.lean",
     "axioms": ["propext", "Quot.sound"]}},
+  "finite-weak-rigidity-implies-finite-rigidity":
+  {"proofs":
+   [{"name": "Classicism.Proofs.finite_weak_rigidity_implies_finite_rigidity",
+     "lines": [386, 388],
+     "file": "Classicism/Results/Records/Comprehension.lean"}],
+   "certificate":
+   {"name": "Classicism.Map.finite_weak_rigidity_implies_finite_rigidity",
+    "lines": [2512, 2514],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "finite-weak-inextensibility-implies-finite-weak-rigidity":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.finite_weak_inextensibility_implies_finite_weak_rigidity",
+     "lines": [389, 392],
+     "file": "Classicism/Results/Records/Comprehension.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.finite_weak_inextensibility_implies_finite_weak_rigidity",
+    "lines": [2516, 2518],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "finite-weak-inextensibility-implies-finite-inextensibility":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.finite_weak_inextensibility_implies_finite_inextensibility",
+     "lines": [378, 382],
+     "file": "Classicism/Results/Records/Comprehension.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.finite_weak_inextensibility_implies_finite_inextensibility",
+    "lines": [2504, 2506],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "finite-inextensibility-implies-finite-rigidity":
+  {"proofs":
+   [{"name": "Classicism.Proofs.finite_inextensibility_implies_finite_rigidity",
+     "lines": [383, 385],
+     "file": "Classicism/Results/Records/Comprehension.lean"}],
+   "certificate":
+   {"name": "Classicism.Map.finite_inextensibility_implies_finite_rigidity",
+    "lines": [2508, 2510],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
   "extensionality-r-implies-rigid-comprehension-r":
   {"proofs":
    [{"name": "Classicism.extensionality_r_implies_rigid_comprehension_r",
@@ -6088,6 +6392,18 @@
    {"name":
     "Classicism.Map.distinctness_necessary_r_implies_distinctness_necessary_t",
     "lines": [318, 320],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "countable-boolean-completeness-implies-countable-boolean-completeness-t":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.countable_boolean_completeness_implies_countable_boolean_completeness_t",
+     "lines": [168, 172],
+     "file": "Classicism/Results/Records/Infinity.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.countable_boolean_completeness_implies_countable_boolean_completeness_t",
+    "lines": [2448, 2450],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "countable-boolean-completeness-and-potential-infinity-t-imply-possible-infinity-t":
@@ -6324,6 +6640,18 @@
    "certificate":
    {"name": "Classicism.Map.c5_and_actuality_imply_rigid_comprehension",
     "lines": [274, 276],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "boolean-completeness-t-implies-countable-boolean-completeness-t":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.boolean_completeness_t_implies_countable_boolean_completeness_t",
+     "lines": [182, 187],
+     "file": "Classicism/Results/Records/Infinity.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.boolean_completeness_t_implies_countable_boolean_completeness_t",
+    "lines": [2460, 2462],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "boolean-completeness-r-implies-weakly-inextensible-comprehension-r":
@@ -7036,6 +7364,18 @@
    {"name":
     "Classicism.Map.actuality_and_two_hat_implies_nd_imply_strong_actuality",
     "lines": [1934, 1936],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "actuality-and-truths-are-nd-necessary-imply-vanishing-actuality":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.actuality_and_truths_are_nd_necessary_imply_vanishing_actuality",
+     "lines": [1304, 1314],
+     "file": "Classicism/Results/Records/Lattice.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.actuality_and_truths_are_nd_necessary_imply_vanishing_actuality",
+    "lines": [2476, 2478],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "actuality-and-truths-are-nd-necessary-imply-strong-actuality":
@@ -31235,7 +31575,7 @@
       "lines": [205, 207],
       "file": "Classicism/Principles/Coarse.lean"},
      {"name": "Classicism.P.TractarianismDual.listQuoted",
-      "lines": [79, 79],
+      "lines": [85, 85],
       "file": "Classicism/Certified/Schemas.lean"}],
     "certificate":
     {"name": "Classicism.Map.tractarianism_r.dual_polyadic",
@@ -31287,17 +31627,17 @@
   {"dual":
    {"proofs":
     [{"name": "Classicism.P.StrongAtomicity.to_dual",
-      "lines": [165, 171],
+      "lines": [172, 178],
       "file": "Classicism/Principles/Lattice.lean"},
      {"name": "Classicism.P.StrongAtomicity.of_dual",
-      "lines": [173, 179],
+      "lines": [180, 186],
       "file": "Classicism/Principles/Lattice.lean"}],
     "definitions":
     [{"name": "Classicism.P.StrongAtomicity",
-      "lines": [154, 156],
+      "lines": [161, 163],
       "file": "Classicism/Principles/Lattice.lean"},
      {"name": "Classicism.P.StrongAtomicityDual",
-      "lines": [157, 160],
+      "lines": [164, 167],
       "file": "Classicism/Principles/Lattice.lean"}],
     "certificate":
     {"name": "Classicism.Map.strong_atomicity_r.dual",
@@ -31517,7 +31857,7 @@
       "lines": [226, 227],
       "file": "Classicism/Principles/Coarse.lean"},
      {"name": "Classicism.P.NecTractarianismDual.listQuoted",
-      "lines": [80, 80],
+      "lines": [86, 86],
       "file": "Classicism/Certified/Schemas.lean"}],
     "certificate":
     {"name": "Classicism.Map.necessary_tractarianism_r.dual_polyadic",
@@ -31569,17 +31909,17 @@
   {"dual":
    {"proofs":
     [{"name": "Classicism.P.NecStrongAtomicity.to_dual",
-      "lines": [191, 193],
+      "lines": [198, 200],
       "file": "Classicism/Principles/Lattice.lean"},
      {"name": "Classicism.P.NecStrongAtomicity.of_dual",
-      "lines": [194, 196],
+      "lines": [201, 203],
       "file": "Classicism/Principles/Lattice.lean"}],
     "definitions":
     [{"name": "Classicism.P.NecStrongAtomicity",
-      "lines": [183, 184],
+      "lines": [190, 191],
       "file": "Classicism/Principles/Lattice.lean"},
      {"name": "Classicism.P.NecStrongAtomicityDual",
-      "lines": [185, 186],
+      "lines": [192, 193],
       "file": "Classicism/Principles/Lattice.lean"}],
     "certificate":
     {"name": "Classicism.Map.necessary_strong_atomicity_r.dual",
@@ -31839,7 +32179,7 @@
       "lines": [117, 118],
       "file": "Classicism/Principles/Coarse.lean"},
      {"name": "Classicism.P.NecNecessityOfDistinctnessDual.listQuoted",
-      "lines": [77, 77],
+      "lines": [83, 83],
       "file": "Classicism/Certified/Schemas.lean"}],
     "certificate":
     {"name": "Classicism.Map.necessary_distinctness_necessary_r.dual_polyadic",
@@ -31962,7 +32302,7 @@
       "lines": [155, 156],
       "file": "Classicism/Principles/Coarse.lean"},
      {"name": "Classicism.P.NecBarcanDual.listQuoted",
-      "lines": [78, 78],
+      "lines": [84, 84],
       "file": "Classicism/Certified/Schemas.lean"}],
     "certificate":
     {"name": "Classicism.Map.necessary_barcan_r.dual_polyadic",
@@ -32181,7 +32521,7 @@
       "lines": [100, 101],
       "file": "Classicism/Principles/Coarse.lean"},
      {"name": "Classicism.P.NecessityOfDistinctnessDual.listQuoted",
-      "lines": [77, 77],
+      "lines": [83, 83],
       "file": "Classicism/Certified/Schemas.lean"}],
     "certificate":
     {"name": "Classicism.Map.distinctness_necessary_r.dual_polyadic",
@@ -32325,7 +32665,7 @@
       "lines": [134, 135],
       "file": "Classicism/Principles/Coarse.lean"},
      {"name": "Classicism.P.BarcanDual.listQuoted",
-      "lines": [78, 78],
+      "lines": [84, 84],
       "file": "Classicism/Certified/Schemas.lean"}],
     "certificate":
     {"name": "Classicism.Map.barcan_r.dual_polyadic",
@@ -32569,7 +32909,11 @@
    "file": "Classicism/Principles/Comprehension.lean"},
   "Classicism.P.Vicinity":
   {"name": "Classicism.P.Vicinity",
-   "lines": [137, 139],
+   "lines": [144, 146],
+   "file": "Classicism/Principles/Lattice.lean"},
+  "Classicism.P.VanishingActuality":
+  {"name": "Classicism.P.VanishingActuality",
+   "lines": [130, 133],
    "file": "Classicism/Principles/Lattice.lean"},
   "Classicism.P.TwoHatImpliesNdNecessity":
   {"name": "Classicism.P.TwoHatImpliesNdNecessity",
@@ -32629,15 +32973,15 @@
    "file": "Classicism/Principles/Instances.lean"},
   "Classicism.P.StrongAtomicityDual":
   {"name": "Classicism.P.StrongAtomicityDual",
-   "lines": [157, 160],
+   "lines": [164, 167],
    "file": "Classicism/Principles/Lattice.lean"},
   "Classicism.P.StrongAtomicity":
   {"name": "Classicism.P.StrongAtomicity",
-   "lines": [154, 156],
+   "lines": [161, 163],
    "file": "Classicism/Principles/Lattice.lean"},
   "Classicism.P.StrongActuality":
   {"name": "Classicism.P.StrongActuality",
-   "lines": [143, 145],
+   "lines": [150, 152],
    "file": "Classicism/Principles/Lattice.lean"},
   "Classicism.P.Serial":
   {"name": "Classicism.P.Serial",
@@ -32645,35 +32989,35 @@
    "file": "Classicism/Principles/Choice.lean"},
   "Classicism.P.SelfAtomsAreStrongAtomsT":
   {"name": "Classicism.P.SelfAtomsAreStrongAtomsT",
-   "lines": [152, 153],
+   "lines": [159, 160],
    "file": "Classicism/Principles/Instances.lean"},
   "Classicism.P.SelfAtomsAreStrongAtoms":
   {"name": "Classicism.P.SelfAtomsAreStrongAtoms",
-   "lines": [229, 230],
+   "lines": [236, 237],
    "file": "Classicism/Principles/Lattice.lean"},
   "Classicism.P.SelfAtomsAreAtomsT":
   {"name": "Classicism.P.SelfAtomsAreAtomsT",
-   "lines": [148, 149],
+   "lines": [155, 156],
    "file": "Classicism/Principles/Instances.lean"},
   "Classicism.P.SelfAtomsAreAtoms":
   {"name": "Classicism.P.SelfAtomsAreAtoms",
-   "lines": [224, 225],
+   "lines": [231, 232],
    "file": "Classicism/Principles/Lattice.lean"},
   "Classicism.P.SelfAtomicityT":
   {"name": "Classicism.P.SelfAtomicityT",
-   "lines": [140, 141],
+   "lines": [147, 148],
    "file": "Classicism/Principles/Instances.lean"},
   "Classicism.P.SelfAtomicity":
   {"name": "Classicism.P.SelfAtomicity",
-   "lines": [213, 215],
+   "lines": [220, 222],
    "file": "Classicism/Principles/Lattice.lean"},
   "Classicism.P.SelfAtom":
   {"name": "Classicism.P.SelfAtom",
-   "lines": [209, 211],
+   "lines": [216, 218],
    "file": "Classicism/Principles/Lattice.lean"},
   "Classicism.P.SAtom":
   {"name": "Classicism.P.SAtom",
-   "lines": [151, 153],
+   "lines": [158, 160],
    "file": "Classicism/Principles/Lattice.lean"},
   "Classicism.P.S5Op":
   {"name": "Classicism.P.S5Op",
@@ -32801,7 +33145,11 @@
    "file": "Classicism/Principles/Comprehension.lean"},
   "Classicism.P.NecVicinity":
   {"name": "Classicism.P.NecVicinity",
-   "lines": [140, 141],
+   "lines": [147, 148],
+   "file": "Classicism/Principles/Lattice.lean"},
+  "Classicism.P.NecVanishingActuality":
+  {"name": "Classicism.P.NecVanishingActuality",
+   "lines": [134, 135],
    "file": "Classicism/Principles/Lattice.lean"},
   "Classicism.P.NecTwoHatImpliesNdNecessity":
   {"name": "Classicism.P.NecTwoHatImpliesNdNecessity",
@@ -32853,39 +33201,39 @@
    "file": "Classicism/Principles/Instances.lean"},
   "Classicism.P.NecStrongAtomicityDual":
   {"name": "Classicism.P.NecStrongAtomicityDual",
-   "lines": [185, 186],
+   "lines": [192, 193],
    "file": "Classicism/Principles/Lattice.lean"},
   "Classicism.P.NecStrongAtomicity":
   {"name": "Classicism.P.NecStrongAtomicity",
-   "lines": [183, 184],
+   "lines": [190, 191],
    "file": "Classicism/Principles/Lattice.lean"},
   "Classicism.P.NecStrongActuality":
   {"name": "Classicism.P.NecStrongActuality",
-   "lines": [146, 147],
+   "lines": [153, 154],
    "file": "Classicism/Principles/Lattice.lean"},
   "Classicism.P.NecSelfAtomsAreStrongAtomsT":
   {"name": "Classicism.P.NecSelfAtomsAreStrongAtomsT",
-   "lines": [154, 155],
+   "lines": [161, 162],
    "file": "Classicism/Principles/Instances.lean"},
   "Classicism.P.NecSelfAtomsAreStrongAtoms":
   {"name": "Classicism.P.NecSelfAtomsAreStrongAtoms",
-   "lines": [231, 232],
+   "lines": [238, 239],
    "file": "Classicism/Principles/Lattice.lean"},
   "Classicism.P.NecSelfAtomsAreAtomsT":
   {"name": "Classicism.P.NecSelfAtomsAreAtomsT",
-   "lines": [150, 151],
+   "lines": [157, 158],
    "file": "Classicism/Principles/Instances.lean"},
   "Classicism.P.NecSelfAtomsAreAtoms":
   {"name": "Classicism.P.NecSelfAtomsAreAtoms",
-   "lines": [226, 227],
+   "lines": [233, 234],
    "file": "Classicism/Principles/Lattice.lean"},
   "Classicism.P.NecSelfAtomicityT":
   {"name": "Classicism.P.NecSelfAtomicityT",
-   "lines": [142, 143],
+   "lines": [149, 150],
    "file": "Classicism/Principles/Instances.lean"},
   "Classicism.P.NecSelfAtomicity":
   {"name": "Classicism.P.NecSelfAtomicity",
-   "lines": [216, 217],
+   "lines": [223, 224],
    "file": "Classicism/Principles/Lattice.lean"},
   "Classicism.P.NecRigidRigidity":
   {"name": "Classicism.P.NecRigidRigidity",
@@ -33027,10 +33375,30 @@
   {"name": "Classicism.P.NecFiveImpliesNdNecessity",
    "lines": [75, 76],
    "file": "Classicism/Principles/Schematic.lean"},
+  "Classicism.P.NecFiniteWeakRigidity":
+  {"name": "Classicism.P.NecFiniteWeakRigidity",
+   "lines": [32, 33],
+   "file": "Classicism/Principles/Rigidity.lean"},
+  "Classicism.P.NecFiniteWeakInextensibility":
+  {"name": "Classicism.P.NecFiniteWeakInextensibility",
+   "lines": [44, 45],
+   "file": "Classicism/Principles/Rigidity.lean"},
+  "Classicism.P.NecFiniteRigidity":
+  {"name": "Classicism.P.NecFiniteRigidity",
+   "lines": [27, 28],
+   "file": "Classicism/Principles/Rigidity.lean"},
+  "Classicism.P.NecFiniteInextensibility":
+  {"name": "Classicism.P.NecFiniteInextensibility",
+   "lines": [38, 39],
+   "file": "Classicism/Principles/Rigidity.lean"},
   "Classicism.P.NecExtensionality":
   {"name": "Classicism.P.NecExtensionality",
    "lines": [22, 23],
    "file": "Classicism/Principles/Extensionality.lean"},
+  "Classicism.P.NecCountableBooleanCompletenessT":
+  {"name": "Classicism.P.NecCountableBooleanCompletenessT",
+   "lines": [141, 143],
+   "file": "Classicism/Principles/Instances.lean"},
   "Classicism.P.NecCountableBooleanCompleteness":
   {"name": "Classicism.P.NecCountableBooleanCompleteness",
    "lines": [118, 120],
@@ -33085,19 +33453,19 @@
    "file": "Classicism/Principles/Infinity.lean"},
   "Classicism.P.NecAtomsAreStrongAtomsT":
   {"name": "Classicism.P.NecAtomsAreStrongAtomsT",
-   "lines": [158, 159],
+   "lines": [165, 166],
    "file": "Classicism/Principles/Instances.lean"},
   "Classicism.P.NecAtomsAreStrongAtoms":
   {"name": "Classicism.P.NecAtomsAreStrongAtoms",
-   "lines": [236, 237],
+   "lines": [243, 244],
    "file": "Classicism/Principles/Lattice.lean"},
   "Classicism.P.NecAtomsAreSelfAtomsT":
   {"name": "Classicism.P.NecAtomsAreSelfAtomsT",
-   "lines": [146, 147],
+   "lines": [153, 154],
    "file": "Classicism/Principles/Instances.lean"},
   "Classicism.P.NecAtomsAreSelfAtoms":
   {"name": "Classicism.P.NecAtomsAreSelfAtoms",
-   "lines": [221, 222],
+   "lines": [228, 229],
    "file": "Classicism/Principles/Lattice.lean"},
   "Classicism.P.NecAtomlessness":
   {"name": "Classicism.P.NecAtomlessness",
@@ -33193,7 +33561,7 @@
    "file": "Classicism/Principles/Choice.lean"},
   "Classicism.P.Instantiated":
   {"name": "Classicism.P.Instantiated",
-   "lines": [207, 208],
+   "lines": [214, 215],
    "file": "Classicism/Principles/Lattice.lean"},
   "Classicism.P.InextensibleComprehension":
   {"name": "Classicism.P.InextensibleComprehension",
@@ -33239,6 +33607,22 @@
   {"name": "Classicism.P.FiveImpliesNdNecessity",
    "lines": [62, 63],
    "file": "Classicism/Principles/Schematic.lean"},
+  "Classicism.P.FiniteWeakRigidity":
+  {"name": "Classicism.P.FiniteWeakRigidity",
+   "lines": [30, 31],
+   "file": "Classicism/Principles/Rigidity.lean"},
+  "Classicism.P.FiniteWeakInextensibility":
+  {"name": "Classicism.P.FiniteWeakInextensibility",
+   "lines": [41, 43],
+   "file": "Classicism/Principles/Rigidity.lean"},
+  "Classicism.P.FiniteRigidity":
+  {"name": "Classicism.P.FiniteRigidity",
+   "lines": [25, 26],
+   "file": "Classicism/Principles/Rigidity.lean"},
+  "Classicism.P.FiniteInextensibility":
+  {"name": "Classicism.P.FiniteInextensibility",
+   "lines": [35, 37],
+   "file": "Classicism/Principles/Rigidity.lean"},
   "Classicism.P.Extensionality":
   {"name": "Classicism.P.Extensionality",
    "lines": [20, 21],
@@ -33259,6 +33643,10 @@
   {"name": "Classicism.P.DiaNe",
    "lines": [19, 20],
    "file": "Classicism/Principles/Schematic.lean"},
+  "Classicism.P.CountableBooleanCompletenessT":
+  {"name": "Classicism.P.CountableBooleanCompletenessT",
+   "lines": [138, 140],
+   "file": "Classicism/Principles/Instances.lean"},
   "Classicism.P.CountableBooleanCompleteness":
   {"name": "Classicism.P.CountableBooleanCompleteness",
    "lines": [113, 116],
@@ -33345,19 +33733,19 @@
    "file": "Classicism/Principles/Infinity.lean"},
   "Classicism.P.AtomsAreStrongAtomsT":
   {"name": "Classicism.P.AtomsAreStrongAtomsT",
-   "lines": [156, 157],
+   "lines": [163, 164],
    "file": "Classicism/Principles/Instances.lean"},
   "Classicism.P.AtomsAreStrongAtoms":
   {"name": "Classicism.P.AtomsAreStrongAtoms",
-   "lines": [234, 235],
+   "lines": [241, 242],
    "file": "Classicism/Principles/Lattice.lean"},
   "Classicism.P.AtomsAreSelfAtomsT":
   {"name": "Classicism.P.AtomsAreSelfAtomsT",
-   "lines": [144, 145],
+   "lines": [151, 152],
    "file": "Classicism/Principles/Instances.lean"},
   "Classicism.P.AtomsAreSelfAtoms":
   {"name": "Classicism.P.AtomsAreSelfAtoms",
-   "lines": [219, 220],
+   "lines": [226, 227],
    "file": "Classicism/Principles/Lattice.lean"},
   "Classicism.P.Atomlessness":
   {"name": "Classicism.P.Atomlessness",
@@ -33393,7 +33781,7 @@
    "file": "Classicism/Principles/Lattice.lean"},
   "Classicism.P.ActualProfile":
   {"name": "Classicism.P.ActualProfile",
-   "lines": [130, 135],
+   "lines": [137, 142],
    "file": "Classicism/Principles/Lattice.lean"}},
  "declarations":
  {"Classicism.weaklyRigid_of_rigid":
@@ -33440,35 +33828,35 @@
    "axioms": ["propext"]},
   "Classicism.reach_comparable":
   {"name": "Classicism.reach_comparable",
-   "lines": [543, 554],
+   "lines": [551, 562],
    "file": "Classicism/Background/Arithmetic.lean",
    "errors": [],
    "classicism": "C⁻",
    "axioms": []},
   "Classicism.potentialInfinity_of_iStar":
   {"name": "Classicism.potentialInfinity_of_iStar",
-   "lines": [333, 352],
+   "lines": [341, 360],
    "file": "Classicism/Background/Arithmetic.lean",
    "errors": [],
    "classicism": "C⁻",
    "axioms": ["propext", "Classicism.em", "Quot.sound"]},
   "Classicism.potentialInfinity_of_dia":
   {"name": "Classicism.potentialInfinity_of_dia",
-   "lines": [354, 362],
+   "lines": [362, 370],
    "file": "Classicism/Background/Arithmetic.lean",
    "errors": [],
    "classicism": "C⁻",
    "axioms": ["propext", "Classicism.em"]},
   "Classicism.potentialInfinity_of_axiomOfInfinity":
   {"name": "Classicism.potentialInfinity_of_axiomOfInfinity",
-   "lines": [364, 376],
+   "lines": [372, 384],
    "file": "Classicism/Background/Arithmetic.lean",
    "errors": [],
    "classicism": "C⁻",
    "axioms": ["Classicism.em"]},
   "Classicism.possibleInfinity_of_weaklyInextensible":
   {"name": "Classicism.possibleInfinity_of_weaklyInextensible",
-   "lines": [666, 712],
+   "lines": [674, 720],
    "file": "Classicism/Background/Arithmetic.lean",
    "errors": [],
    "classicism": "C⁻",
@@ -33587,7 +33975,7 @@
    "axioms": ["propext"]},
   "Classicism.lowerPeano_of_iStar":
   {"name": "Classicism.lowerPeano_of_iStar",
-   "lines": [497, 508],
+   "lines": [505, 516],
    "file": "Classicism/Background/Arithmetic.lean",
    "errors": [],
    "classicism": "C⁻",
@@ -33678,14 +34066,14 @@
    "axioms": ["propext"]},
   "Classicism.iStar_of_potentialInfinity":
   {"name": "Classicism.iStar_of_potentialInfinity",
-   "lines": [307, 321],
+   "lines": [315, 329],
    "file": "Classicism/Background/Arithmetic.lean",
    "errors": [],
    "classicism": "C⁻",
    "axioms": ["propext", "Classicism.em"]},
   "Classicism.iStar_of_lowerPeano":
   {"name": "Classicism.iStar_of_lowerPeano",
-   "lines": [510, 515],
+   "lines": [518, 523],
    "file": "Classicism/Background/Arithmetic.lean",
    "errors": [],
    "classicism": "C⁻",
@@ -33706,63 +34094,63 @@
    "axioms": ["propext"]},
   "Classicism.finiteCardinality_zero":
   {"name": "Classicism.finiteCardinality_zero",
-   "lines": [125, 126],
+   "lines": [133, 134],
    "file": "Classicism/Background/Arithmetic.lean",
    "errors": [],
    "classicism": "C⁻",
    "axioms": []},
   "Classicism.finiteCardinality_suc":
   {"name": "Classicism.finiteCardinality_suc",
-   "lines": [128, 130],
+   "lines": [136, 138],
    "file": "Classicism/Background/Arithmetic.lean",
    "errors": [],
    "classicism": "C⁻",
    "axioms": []},
   "Classicism.finiteCardinality_subset":
   {"name": "Classicism.finiteCardinality_subset",
-   "lines": [246, 258],
+   "lines": [254, 266],
    "file": "Classicism/Background/Arithmetic.lean",
    "errors": [],
    "classicism": "C⁻",
    "axioms": ["Classicism.em"]},
   "Classicism.finiteCardinality_remove":
   {"name": "Classicism.finiteCardinality_remove",
-   "lines": [225, 236],
+   "lines": [233, 244],
    "file": "Classicism/Background/Arithmetic.lean",
    "errors": [],
    "classicism": "C⁻",
    "axioms": ["Classicism.em"]},
   "Classicism.finiteCardinality_exchange":
   {"name": "Classicism.finiteCardinality_exchange",
-   "lines": [201, 223],
+   "lines": [209, 231],
    "file": "Classicism/Background/Arithmetic.lean",
    "errors": [],
    "classicism": "C⁻",
    "axioms": ["Classicism.em"]},
   "Classicism.finiteCardinality_eq_of_dia_common":
   {"name": "Classicism.finiteCardinality_eq_of_dia_common",
-   "lines": [282, 301],
+   "lines": [290, 309],
    "file": "Classicism/Background/Arithmetic.lean",
    "errors": [],
    "classicism": "C⁻",
    "axioms": ["propext", "Classicism.em"]},
   "Classicism.finiteCardinality_coext":
   {"name": "Classicism.finiteCardinality_coext",
-   "lines": [132, 141],
+   "lines": [140, 149],
    "file": "Classicism/Background/Arithmetic.lean",
    "errors": [],
    "classicism": "C⁻",
    "axioms": []},
   "Classicism.finiteCardinality_box":
   {"name": "Classicism.finiteCardinality_box",
-   "lines": [181, 187],
+   "lines": [189, 195],
    "file": "Classicism/Background/Arithmetic.lean",
    "errors": [],
    "classicism": "C⁻",
    "axioms": ["propext"]},
   "Classicism.finiteCardinality_add":
   {"name": "Classicism.finiteCardinality_add",
-   "lines": [238, 244],
+   "lines": [246, 252],
    "file": "Classicism/Background/Arithmetic.lean",
    "errors": [],
    "classicism": "C⁻",
@@ -33825,7 +34213,7 @@
    "axioms": ["propext", "Classicism.em"]},
   "Classicism.counts_bounded":
   {"name": "Classicism.counts_bounded",
-   "lines": [630, 664],
+   "lines": [638, 672],
    "file": "Classicism/Background/Arithmetic.lean",
    "errors": [],
    "classicism": "C⁻",
@@ -34021,7 +34409,7 @@
    "axioms": ["propext"]},
   "Classicism.P.SelfAtom":
   {"name": "Classicism.P.SelfAtom",
-   "lines": [209, 211],
+   "lines": [216, 218],
    "file": "Classicism/Principles/Lattice.lean",
    "errors": [],
    "classicism": "C⁻",

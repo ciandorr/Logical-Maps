@@ -36,6 +36,10 @@ theorem TruthsAreNDNecessary.of_dual :
   (em (BoxNe p)).elim (fun h => h) fun hn =>
     absurd hp (d (¬ p) (by show ¬ BoxNe (¬ ¬ p); rw [not_not_eq]; exact hn))
 
+/-- `everything-entails-its-nd-necessity`: `∀p. □(p → □_≠p)`, Truths are ND-necessary
+necessitated *de re*. -/
+def EverythingEntailsItsNDNecessity : Prop := ∀ p : Prop, □ (p → BoxNe p)
+
 /-! ## Varieties of necessity
 
 The Background's *Hats, two-hat necessity and 5-necessity*: the hat of an operator, two-hat

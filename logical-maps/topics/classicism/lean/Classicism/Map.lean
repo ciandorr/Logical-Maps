@@ -2565,4 +2565,81 @@ theorem maximalist_distinctness_incompatible_with_necessary_vanishing_actuality 
     (AxiomSet.Entails.trans h₂ (AxiomSet.Entails.ofPure
       Proofs.necessary_vanishing_actuality_implies_necessary_actuality.entails))
 
+
+/-! ## Grz, Irrecoverability and Everything Entails Its ND-Necessity (7 December 2026)
+
+Shallow records in `Results/Records/Necessity.lean`; the forms of Grz and Irrecoverability
+in `Principles/Coarse.lean`. -/
+
+/-- `everything-entails-its-nd-necessity-implies-truths-are-nd-necessary` -/
+theorem everything_entails_its_nd_necessity_implies_truths_are_nd_necessary : Statements.everything_entails_its_nd_necessity_implies_truths_are_nd_necessary := by
+  map_cert Proofs.everything_entails_its_nd_necessity_implies_truths_are_nd_necessary.entails
+
+/-- `necessary-truths-are-nd-necessary-implies-everything-entails-its-nd-necessity` -/
+theorem necessary_truths_are_nd_necessary_implies_everything_entails_its_nd_necessity : Statements.necessary_truths_are_nd_necessary_implies_everything_entails_its_nd_necessity := by
+  map_cert Proofs.necessary_truths_are_nd_necessary_implies_everything_entails_its_nd_necessity.entails
+
+/-- `barcan-t-and-everything-entails-its-nd-necessity-imply-necessary-truths-are-nd-necessary` -/
+theorem barcan_t_and_everything_entails_its_nd_necessity_imply_necessary_truths_are_nd_necessary : Statements.barcan_t_and_everything_entails_its_nd_necessity_imply_necessary_truths_are_nd_necessary := by
+  map_cert Proofs.barcan_t_and_everything_entails_its_nd_necessity_imply_necessary_truths_are_nd_necessary.entails
+
+/-- `grz-implies-irrecoverability` -/
+theorem grz_implies_irrecoverability : Statements.grz_implies_irrecoverability := by
+  map_cert Proofs.grz_implies_irrecoverability.entails
+
+/-- `necessary-grz-implies-grz` -/
+theorem necessary_grz_implies_grz : Statements.necessary_grz_implies_grz := by
+  map_cert Proofs.necessary_grz_implies_grz.entails
+
+/-- `necessary-irrecoverability-implies-irrecoverability` -/
+theorem necessary_irrecoverability_implies_irrecoverability : Statements.necessary_irrecoverability_implies_irrecoverability := by
+  map_cert Proofs.necessary_irrecoverability_implies_irrecoverability.entails
+
+/-- `necessary-grz-implies-necessary-irrecoverability` -/
+theorem necessary_grz_implies_necessary_irrecoverability : Statements.necessary_grz_implies_necessary_irrecoverability := by
+  map_cert Proofs.necessary_grz_implies_necessary_irrecoverability.entails
+
+/-- `grz-implies-everything-entails-its-nd-necessity` -/
+theorem grz_implies_everything_entails_its_nd_necessity : Statements.grz_implies_everything_entails_its_nd_necessity := by
+  map_cert Proofs.grz_implies_everything_entails_its_nd_necessity.entails
+
+/-- `everything-entails-its-nd-necessity-and-irrecoverability-imply-grz` -/
+theorem everything_entails_its_nd_necessity_and_irrecoverability_imply_grz : Statements.everything_entails_its_nd_necessity_and_irrecoverability_imply_grz := by
+  map_cert Proofs.everything_entails_its_nd_necessity_and_irrecoverability_imply_grz.entails
+
+/-- `barcan-t-and-grz-imply-necessary-grz` -/
+theorem barcan_t_and_grz_imply_necessary_grz : Statements.barcan_t_and_grz_imply_necessary_grz := by
+  map_cert Proofs.barcan_t_and_grz_imply_necessary_grz.entails
+
+/-- `necessary-grz-implies-necessary-truths-are-nd-necessary` -/
+theorem necessary_grz_implies_necessary_truths_are_nd_necessary : Statements.necessary_grz_implies_necessary_truths_are_nd_necessary := by
+  map_cert Proofs.necessary_grz_implies_necessary_truths_are_nd_necessary.entails
+
+/-- `necessary-truths-are-nd-necessary-and-necessary-irrecoverability-imply-necessary-grz` -/
+theorem necessary_truths_are_nd_necessary_and_necessary_irrecoverability_imply_necessary_grz : Statements.necessary_truths_are_nd_necessary_and_necessary_irrecoverability_imply_necessary_grz := by
+  map_cert Proofs.necessary_truths_are_nd_necessary_and_necessary_irrecoverability_imply_necessary_grz.entails
+
+/-- `no-pure-contingency-and-grz-imply-necessary-grz` -/
+theorem no_pure_contingency_and_grz_imply_necessary_grz : Statements.no_pure_contingency_and_grz_imply_necessary_grz := by
+  map_cert (Entails.mono_right (Ax₃ := P.NecGrz.schema) (by map_box) (npc_union_entails_box_pure P.Grz.schema_closedTypes))
+
+/-- `no-pure-contingency-and-irrecoverability-imply-necessary-irrecoverability` -/
+theorem no_pure_contingency_and_irrecoverability_imply_necessary_irrecoverability : Statements.no_pure_contingency_and_irrecoverability_imply_necessary_irrecoverability := by
+  map_cert (Entails.mono_right (Ax₃ := P.NecIrrecoverability.schema) (by map_box) (npc_union_entails_box_pure P.Irrecoverability.schema_closedTypes))
+
+/-- `grz`, form `standard` -/
+theorem grz.standard : Statements.grz.standard := by
+  map_form P.Grz.to_standard.entails
+    P.Grz.of_standard.entails
+
+/-- `grz`, form `self-recurrence` -/
+theorem grz.self_recurrence : Statements.grz.self_recurrence := by
+  map_form P.Grz.to_self_recurrence.entails
+    P.Grz.of_self_recurrence.entails
+
+/-- `irrecoverability`, form `neighbourhood` -/
+theorem irrecoverability.neighbourhood : Statements.irrecoverability.neighbourhood := by
+  map_form P.Irrecoverability.to_neighbourhood.entails
+    P.Irrecoverability.of_neighbourhood.entails
+
 end Classicism.Map

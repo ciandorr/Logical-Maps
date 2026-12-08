@@ -10,3 +10,4 @@ source_names:
 - Dorr 7 Dec
 references: []
 notes: The necessitated form of [[grz]]. Given BF (type $t$) it follows from Grz; without BF it does not.
+lean_def: Classicism.P.NecGrz.schemaIn

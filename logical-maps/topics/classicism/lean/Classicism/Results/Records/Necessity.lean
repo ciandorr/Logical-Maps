@@ -369,4 +369,105 @@ theorem necessary_five_implies_nd_necessity_implies_five_implies_nd_necessity :
 theorem necessary_two_hat_implies_nd_necessity_implies_two_hat_implies_nd_necessity :
     NecTwoHatImpliesNdNecessity → TwoHatImpliesNdNecessity := box_elim
 
+/-! ### Grz, Irrecoverability and Everything Entails Its ND-Necessity (7 December 2026) -/
+
+/-- `everything-entails-its-nd-necessity-implies-truths-are-nd-necessary`: `T`. -/
+theorem everything_entails_its_nd_necessity_implies_truths_are_nd_necessary :
+    EverythingEntailsItsNDNecessity → TruthsAreNDNecessary := fun h p hp => box_elim (h p) hp
+
+/-- `necessary-truths-are-nd-necessary-implies-everything-entails-its-nd-necessity`: the
+instance at `p`, necessitated, and `K` (the Converse Barcan Formula). -/
+theorem necessary_truths_are_nd_necessary_implies_everything_entails_its_nd_necessity :
+    NecTruthsAreNDNecessary → EverythingEntailsItsNDNecessity := fun h p =>
+  modal_K _ _ (nec% (fun (c : TruthsAreNDNecessary) => c p)) h
+
+/-- `barcan-t-and-everything-entails-its-nd-necessity-imply-necessary-truths-are-nd-necessary`:
+BF at `λp. p → □_≠p`. -/
+theorem barcan_t_and_everything_entails_its_nd_necessity_imply_necessary_truths_are_nd_necessary :
+    BarcanT → EverythingEntailsItsNDNecessity → NecTruthsAreNDNecessary := fun bf h =>
+  bf (fun p => p → BoxNe p) h
+
+/-- `grz-implies-irrecoverability`: where `p` is true and necessarily impossible if false,
+`□(p → ◇q)` holds vacuously after `¬p`. -/
+theorem grz_irrecoverability_step (p : Prop) :
+    (p ∧ □ (¬ p → □ (¬ p))) → p ∧ ∀ q : Prop, q → □ (¬ p → □ (p → ◇ q)) := fun h =>
+  ⟨h.1, fun q _ => modal_K _ _ (nec% (fun (f : ¬ p → □ (¬ p)) (n : ¬ p) =>
+    box_imp_of_box_not p (◇ q) (f n))) h.2⟩
+
+/-- `grz-implies-irrecoverability`. -/
+theorem grz_implies_irrecoverability : Grz → Irrecoverability := fun g p hp =>
+  dia_mono _ _ (nec% (grz_irrecoverability_step p)) (g p hp)
+
+/-- `necessary-grz-implies-grz`: `T`. -/
+theorem necessary_grz_implies_grz : NecGrz → Grz := box_elim
+/-- `necessary-irrecoverability-implies-irrecoverability`: `T`. -/
+theorem necessary_irrecoverability_implies_irrecoverability :
+    NecIrrecoverability → Irrecoverability := box_elim
+/-- `necessary-grz-implies-necessary-irrecoverability`: the unboxed record, necessitated. -/
+theorem necessary_grz_implies_necessary_irrecoverability : NecGrz → NecIrrecoverability :=
+  modal_K _ _ (nec% grz_implies_irrecoverability)
+
+/-- `z := p ∧ ¬□_≠p` necessarily self-recurs: at a world with `z`, `¬□_≠p` at `z` gives
+`◇(◇z ∧ ¬p)`. -/
+theorem nd_failure_recurrent (p : Prop) :
+    (p ∧ ¬ BoxNe p) → ◇ (¬ (p ∧ ¬ BoxNe p) ∧ ◇ (p ∧ ¬ BoxNe p)) := fun h =>
+  have h₁ : ◇ (¬ (◇ (p ∧ ¬ BoxNe p) → p)) :=
+    dia_not_of_not_box _ fun hb => h.2 ⟨_, h, hb⟩
+  dia_mono _ _ (nec% (fun (a : ¬ (◇ (p ∧ ¬ BoxNe p) → p)) =>
+    (⟨fun hz => a fun _ => hz.1,
+      (em (◇ (p ∧ ¬ BoxNe p))).elim (fun d => d) fun n => (a fun d => (n d).elim).elim⟩ :
+      ¬ (p ∧ ¬ BoxNe p) ∧ ◇ (p ∧ ¬ BoxNe p)))) h₁
+
+/-- `¬(p ∧ ¬□_≠p)` gives `p → □_≠p`. -/
+theorem nd_failure_step (p : Prop) : ¬ (p ∧ ¬ BoxNe p) → p → BoxNe p := fun h hp =>
+  (em (BoxNe p)).elim (fun b => b) fun n => (h ⟨hp, n⟩).elim
+
+/-- `grz-implies-everything-entails-its-nd-necessity`: by the self-recurrence form of Grz
+at `p ∧ ¬□_≠p`. -/
+theorem grz_implies_everything_entails_its_nd_necessity :
+    Grz → EverythingEntailsItsNDNecessity := fun g p =>
+  modal_K _ _ (nec% (nd_failure_step p)) (Grz.to_self_recurrence g _ (nec% (nd_failure_recurrent p)))
+
+/-- After a world where `□(◇s → p)`, a world with `¬p` and `□(p → ◇s)` has `□¬p`: were
+`p` possible there, so would `◇s` be, and so `p`. -/
+theorem irrecoverability_grz_step (p s : Prop) :
+    □ (◇ s → p) → (¬ p → □ (p → ◇ s)) → ¬ p → □ (¬ p) := fun hb f n =>
+  box_not_of_not_dia p fun d => n (box_elim hb (dia_dia s (dia_mono _ _ (f n) d)))
+
+/-- The matrix of Irrecoverability, with `p → □_≠p`, gives that of Grz. -/
+theorem irrecoverability_grz_matrix (p : Prop) :
+    ((p ∧ ∀ q : Prop, q → □ (¬ p → □ (p → ◇ q))) ∧ (p → BoxNe p)) →
+      p ∧ □ (¬ p → □ (¬ p)) := fun h =>
+  (h.2 h.1.1).elim fun s hs =>
+    ⟨h.1.1, modal_K _ _ (modal_K _ _ (nec% (irrecoverability_grz_step p s)) (modal_four _ hs.2))
+      (h.1.2 s hs.1)⟩
+
+/-- `everything-entails-its-nd-necessity-and-irrecoverability-imply-grz`. -/
+theorem everything_entails_its_nd_necessity_and_irrecoverability_imply_grz :
+    EverythingEntailsItsNDNecessity → Irrecoverability → Grz := fun e i p hp =>
+  dia_mono _ _ (nec% (irrecoverability_grz_matrix p)) (dia_and_of_dia_box _ _ (i p hp) (e p))
+
+/-- `barcan-t-and-grz-imply-necessary-grz`: Grz gives `□(p → ◇(p ∧ □(¬p → □¬p)))` for
+each `p`, through its self-recurrence form; BF moves the quantifier inside. -/
+theorem barcan_t_and_grz_imply_necessary_grz : BarcanT → Grz → NecGrz := fun bf g =>
+  bf (fun p => p → ◇ (p ∧ □ (¬ p → □ (¬ p))))
+    (fun p => (Grz.to_self_recurrence g).box_instance p)
+
+/-- `necessary-grz-implies-necessary-truths-are-nd-necessary`: Grz gives Everything Entails
+Its ND-Necessity, and so Truths are ND-necessary, necessitated. -/
+theorem necessary_grz_implies_necessary_truths_are_nd_necessary :
+    NecGrz → NecTruthsAreNDNecessary :=
+  modal_K _ _ (nec% (fun (g : Grz) =>
+    everything_entails_its_nd_necessity_implies_truths_are_nd_necessary
+      (grz_implies_everything_entails_its_nd_necessity g)))
+
+/-- `necessary-truths-are-nd-necessary-and-necessary-irrecoverability-imply-necessary-grz`:
+`□`Truths are ND-necessary gives `□`Everything Entails Its ND-Necessity by `4`; then the
+unboxed record, necessitated. -/
+theorem necessary_truths_are_nd_necessary_and_necessary_irrecoverability_imply_necessary_grz :
+    NecTruthsAreNDNecessary → NecIrrecoverability → NecGrz := fun h₁ h₂ =>
+  modal_K _ _ (modal_K _ _ (nec% everything_entails_its_nd_necessity_and_irrecoverability_imply_grz)
+    (modal_K _ _ (nec% necessary_truths_are_nd_necessary_implies_everything_entails_its_nd_necessity)
+      (modal_four _ h₁))) h₂
+
 end Classicism.Proofs

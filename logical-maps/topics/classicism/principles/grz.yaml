@@ -33,12 +33,20 @@ notes: >-
   □Grz.
 variants:
 - id: standard
+  lean:
+    ref: Classicism.P.GrzStandard.schemaIn
+    equivalence_ref: Classicism.Map.grz.standard
+    status: stated
   name: Standard form
   statement: A proposition is true if, necessarily, it is true wherever it is necessarily true if true.
   formal: $\forall p\, .\,\Box(\Box(p\to\Box p)\to p)\to p$
   equivalence: 'Contrapose the standard form at $q$: $\neg q\to\Diamond(\Box(q\to\Box q)\land\neg q)$.
     Put $q:=\neg p$; this is the official form at $p$. The same steps lead back.'
 - id: self-recurrence
+  lean:
+    ref: Classicism.P.GrzSelfRecurrence.schemaIn
+    equivalence_ref: Classicism.Map.grz.self_recurrence
+    status: stated
   name: Self-recurrence form
   statement: 'No self-recurring proposition is possible: if, necessarily, wherever a proposition is true
     it could become false and then true again, the proposition is impossible.'
@@ -53,3 +61,4 @@ variants:
     Wherever $s$ holds, T gives $\neg G(p)$, so a later world has $\neg p$, hence $\neg s$, and a world
     after that has $p$; there $\neg\Diamond G(p)$ still holds, by 4, so $s$ holds. So $s$ is necessarily
     self-recurring; it is true, hence possible, against the form. The argument uses T and 4 of C.'
+lean_def: Classicism.P.Grz.schemaIn

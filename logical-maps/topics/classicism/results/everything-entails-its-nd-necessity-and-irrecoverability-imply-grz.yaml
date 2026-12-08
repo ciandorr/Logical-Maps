@@ -10,7 +10,8 @@ certificate:
   recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 7 December 2026
   checked_by: []
   date: '2026-12-07'
-  lean: none
+  lean: stated
+  lean_ref: Classicism.Map.everything_entails_its_nd_necessity_and_irrecoverability_imply_grz
 sources:
 - Cian Dorr and Claude Opus 5.5 (Anthropic), discussion of 7 December 2026.
 source_names:

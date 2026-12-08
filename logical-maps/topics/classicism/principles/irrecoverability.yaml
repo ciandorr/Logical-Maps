@@ -30,7 +30,7 @@ variants:
   lean:
     ref: Classicism.P.IrrecoverabilityNeighbourhood.schemaIn
     equivalence_ref: Classicism.Map.irrecoverability.neighbourhood
-    status: stated
+    status: verified
   name: Neighbourhood form
   statement: Every truth could be true in such a way that, once it has been given up, it is lost for good
     at every world from which something now true is impossible.

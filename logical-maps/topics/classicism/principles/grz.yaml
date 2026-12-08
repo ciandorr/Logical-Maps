@@ -36,7 +36,7 @@ variants:
   lean:
     ref: Classicism.P.GrzStandard.schemaIn
     equivalence_ref: Classicism.Map.grz.standard
-    status: stated
+    status: verified
   name: Standard form
   statement: A proposition is true if, necessarily, it is true wherever it is necessarily true if true.
   formal: $\forall p\, .\,\Box(\Box(p\to\Box p)\to p)\to p$
@@ -46,7 +46,7 @@ variants:
   lean:
     ref: Classicism.P.GrzSelfRecurrence.schemaIn
     equivalence_ref: Classicism.Map.grz.self_recurrence
-    status: stated
+    status: verified
   name: Self-recurrence form
   statement: 'No self-recurring proposition is possible: if, necessarily, wherever a proposition is true
     it could become false and then true again, the proposition is impossible.'

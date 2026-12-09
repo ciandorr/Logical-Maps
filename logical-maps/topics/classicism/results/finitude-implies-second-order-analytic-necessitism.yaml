@@ -1,0 +1,29 @@
+id: finitude-implies-second-order-analytic-necessitism
+premises:
+- finitude-r
+conclusion: second-order-analytic-necessitism
+status: proved
+certificate:
+  source_id: misc
+  produced_by: Cian Dorr, 9 December 2026
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 9 December 2026
+  checked_by: []
+  date: '2026-12-09'
+  lean: none
+sources:
+- Cian Dorr, suggestion of 9 December 2026.
+source_names:
+- Dorr 9 Dec
+proof: >-
+  Fix $\sigma$. A real number structure at $\sigma$ has numbers on which its successor is injective and misses
+  its zero, so by Dedekind finiteness and subrelations ([[finite-subrelations-and-minimal-instances]]) $\lambda
+  x^\sigma\,.\,\top$ is not finite: $\operatorname{Real}_\sigma(\mathfrak R)$ implies the Axiom of Infinity
+  at $\sigma$. Necessitating, the possibility of a real number structure at $\sigma$ gives $\Diamond\operatorname{AxInf}_\sigma$,
+  hence Potential Infinity at $\sigma$ ([[potential-infinity-forms]]), which Finitude refutes ([[finitude-and-potential-infinity-e-incompatible]],
+  whose argument applies at every type). So there could be no real number structure at any type, and every
+  instance of Second-Order Analytic Necessitism holds because its antecedent is false.
+references: []
+notes: >-
+  Through the results from Second-Order Analytic Necessitism, Finitude also gives Analytic Necessitism, the
+  Necessity of Analysis, the Necessity of Second-Order Analysis and the Non-contingency of the Continuum Hypothesis,
+  all vacuously.

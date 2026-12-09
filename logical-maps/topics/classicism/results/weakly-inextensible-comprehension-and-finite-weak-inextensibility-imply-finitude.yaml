@@ -1,0 +1,27 @@
+id: weakly-inextensible-comprehension-and-finite-weak-inextensibility-imply-finitude
+premises:
+- weakly-inextensible-comprehension-r
+- finite-weak-inextensibility-r
+conclusion: finitude-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: Cian Dorr, 9 December 2026
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 9 December 2026
+  checked_by: []
+  date: '2026-12-09'
+  lean: none
+sources:
+- Cian Dorr, suggestion of 9 December 2026.
+source_names:
+- Dorr 9 Dec
+proof: >-
+  At each tuple of types $\bar\sigma$, Weakly Inextensible Comprehension gives a weakly inextensible $Y$ coextensive
+  with $\lambda\bar x^{\bar\sigma}\,.\,\top$. Finite Weak Inextensibility makes $Y$ [[finite-relations|finite]],
+  and a finite cardinality that holds of a relation holds of every coextensive one, so $\lambda\bar x\,.\,\top$
+  is finite.
+references: []
+notes: >-
+  Replaces the two results that Weakly Inextensible Comprehension, Finite Weak Inextensibility and the Axiom
+  of Infinity (type $e$, type $t$) are jointly inconsistent; those follow through [[finitude-and-potential-infinity-e-incompatible]]
+  and [[finitude-and-potential-infinity-t-incompatible]].

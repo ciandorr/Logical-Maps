@@ -1,0 +1,28 @@
+id: finitude-and-potential-infinity-t-incompatible
+premises:
+- finitude-r
+- potential-infinity-t
+conclusion: 'false'
+status: proved
+certificate:
+  source_id: misc
+  produced_by: Cian Dorr, 9 December 2026
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 9 December 2026
+  checked_by: []
+  date: '2026-12-09'
+  lean: none
+sources:
+- Cian Dorr, suggestion of 9 December 2026.
+source_names:
+- Dorr 9 Dec
+proof: >-
+  Potential Infinity at $t$ is equivalent to $I^*_t$ ([[potential-infinity-forms]]): zero is not a successor
+  and $\operatorname{Suc}_t$ is injective on $\mathbb N_t$. Finitude at the type $\nu_t=(t t)t$ of the numbers
+  makes $\mathbb N_t$ finite ([[finite-subrelations-and-minimal-instances]]), and $\operatorname{Suc}_t$ would
+  then be a bijection between $\mathbb N_t$ and the subproperty of successors, which omits $\mathbf 0$, contrary
+  to Dedekind finiteness (the same lemma).
+references: []
+notes: >-
+  So Finitude excludes even the possibility of ever more propositions: the numbers counted at $t$ are entities
+  of a type that Finitude makes finite. Since the Axiom of Infinity and Possible Infinity at $t$ imply Potential
+  Infinity at $t$, Finitude excludes them too, and □Finitude excludes Possible Infinity.

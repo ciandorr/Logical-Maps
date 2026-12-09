@@ -1,0 +1,33 @@
+id: finitude-implies-necessary-atomicity
+premises:
+- finitude-r
+conclusion: necessary-atomicity-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: Cian Dorr, 9 December 2026
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 9 December 2026
+  checked_by: []
+  date: '2026-12-09'
+  lean: none
+sources:
+- Cian Dorr, suggestion of 9 December 2026.
+source_names:
+- Dorr 9 Dec
+proof: >-
+  This internalizes the argument that finite Boolean algebras are atomic. Fix a relational type $\tau$ and
+  a non-bottom $x^\tau$. The property $P:=\lambda z^\tau\,.\,z\le_\tau x\land\neg(z\le_\tau\neg_\tau z)$ of
+  non-bottom entities below $x$ has the instance $x$, and it is finite by Finitude at $\tau$ and [[finite-subrelations-and-minimal-instances]].
+  Since $\le_\tau$ is transitive and antisymmetric, $P$ has a $\le_\tau$-minimal instance $y$ (the same lemma).
+  Then $y$ is an atom: if $z\le y$ and $z\ne y$, then $z$ is bottom, else $z$ would be an instance of $P$ below
+  $y$; and a bottom $z$ is below $y$ and differs from the non-bottom $y$.
+
+
+  This argument uses nothing beyond C. Finitude is necessary when true (the necessitated form of [[finitude-r]]),
+  so necessitating the argument gives the boxed conclusion.
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.5, pp. 16–17
+  note: Necessitation of theorems, K and 4.
+notes: ''

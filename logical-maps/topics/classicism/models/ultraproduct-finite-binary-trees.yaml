@@ -67,6 +67,15 @@ arguments:
     A numeral larger than every propositional carrier in the tree cannot count any property at
     any successor. Both fixed assertions transfer, although the numeral witnessing them may vary
     across the factors. At individual type there is exactly one individual everywhere.
+- id: finitude
+  holds: [finitude-r]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-09'
+  text: >-
+    Each factor is a full action model on a finite tree with one individual, so finitely many arrows
+    leave each vertex, and the topic argument finitely-many-arrows-and-individuals gives Finitude
+    there. Each instance is a sentence true in every factor, so true in the ultraproduct.
 - id: subtree-restriction
   holds: [necessary-barcan-r, necessary-boolean-completeness-r]
   choice: free

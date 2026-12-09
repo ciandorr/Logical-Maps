@@ -1,0 +1,30 @@
+id: finitude-implies-necessary-finite-weak-inextensibility
+premises:
+- finitude-r
+conclusion: necessary-finite-weak-inextensibility-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: Cian Dorr, 9 December 2026
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 9 December 2026
+  checked_by: []
+  date: '2026-12-09'
+  lean: none
+sources:
+- Cian Dorr, suggestion of 9 December 2026.
+source_names:
+- Dorr 9 Dec
+proof: >-
+  Every relation of type $\bar\sigma t$ is a subrelation of $\lambda\bar x^{\bar\sigma}\,.\,\top$, so by Finitude
+  and [[finite-subrelations-and-minimal-instances]] every relation is finite, in particular every weakly inextensible
+  one.
+
+
+  This argument uses nothing beyond C. Finitude is necessary when true (the necessitated form of [[finitude-r]]),
+  so necessitating the argument gives the boxed conclusion.
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.5, pp. 16–17
+  note: Necessitation of theorems, K and 4.
+notes: ''

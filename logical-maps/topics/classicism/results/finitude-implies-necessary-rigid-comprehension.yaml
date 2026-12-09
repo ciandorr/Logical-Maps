@@ -1,0 +1,40 @@
+id: finitude-implies-necessary-rigid-comprehension
+premises:
+- finitude-r
+conclusion: necessary-rigid-comprehension-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: Cian Dorr, 9 December 2026
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 9 December 2026
+  checked_by: []
+  date: '2026-12-09'
+  lean: none
+sources:
+- Cian Dorr, suggestion of 9 December 2026.
+source_names:
+- Dorr 9 Dec
+proof: >-
+  Fix a tuple of types $\bar\sigma$. By induction on the finite cardinality $Z$, every $X$ with $ZX$ is coextensive
+  with a rigid relation. For $\mathbf 0_{\bar\sigma}$, $X$ is coextensive with $\lambda\bar x\,.\,\bot$, which
+  is rigid, trivially persistent and inextensible. If $X\bar y$ and $Z(X-\bar y)$, let $Y^\prime$ be rigid
+  and coextensive with $X-\bar y$, and put $Y:=\lambda\bar x\,.\,Y^\prime\bar x\lor\bar x=\bar y$, which is
+  coextensive with $X$. The haecceity $\lambda\bar x\,.\,\bar x=\bar y$ is rigid ([[haecceities-rigid]], whose
+  argument works for tuples), and a union of two rigid relations is rigid: necessarily each is persistent and
+  so is the union, and if every instance of the union is necessarily an instance of $X$, then each is below
+  $X$ by its inextensibility, so the union is too; rigidity being necessary when true ([[rigid-necessary]]),
+  this reasoning holds at every world. By Finitude and [[finite-subrelations-and-minimal-instances]] every
+  relation is finite, so every relation is coextensive with a rigid one.
+
+
+  This argument uses nothing beyond C. Finitude is necessary when true (the necessitated form of [[finitude-r]]),
+  so necessitating the argument gives the boxed conclusion.
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.5, pp. 16–17
+  note: Necessitation of theorems, K and 4.
+notes: >-
+  Keeps adding haecceities: a finite relation is coextensive with a finite disjunction of haecceities. With
+  [[rigid-comprehension-r]] and [[finite-rigidity-r]] this shows that Finitude is equivalent to Rigid Comprehension
+  together with Finite Rigidity.

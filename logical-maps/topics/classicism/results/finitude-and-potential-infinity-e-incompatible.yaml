@@ -1,0 +1,28 @@
+id: finitude-and-potential-infinity-e-incompatible
+premises:
+- finitude-r
+- potential-infinity-e
+conclusion: 'false'
+status: proved
+certificate:
+  source_id: misc
+  produced_by: Cian Dorr, 9 December 2026
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 9 December 2026
+  checked_by: []
+  date: '2026-12-09'
+  lean: none
+sources:
+- Cian Dorr, suggestion of 9 December 2026.
+source_names:
+- Dorr 9 Dec
+proof: >-
+  Potential Infinity at $e$ is equivalent to $I^*_e$ ([[potential-infinity-forms]]): zero is not a successor
+  and $\operatorname{Suc}_e$ is injective on $\mathbb N_e$. Finitude at the type $\nu_e=(e t)t$ of the numbers
+  makes $\mathbb N_e$ finite ([[finite-subrelations-and-minimal-instances]]), and $\operatorname{Suc}_e$ would
+  then be a bijection between $\mathbb N_e$ and the subproperty of successors, which omits $\mathbf 0$, contrary
+  to Dedekind finiteness (the same lemma).
+references: []
+notes: >-
+  So Finitude excludes even the possibility of ever more individuals: the numbers counted at $e$ are entities
+  of a type that Finitude makes finite. Since the Axiom of Infinity and Possible Infinity at $e$ imply Potential
+  Infinity at $e$, Finitude excludes them too, and □Finitude excludes Possible Infinity.

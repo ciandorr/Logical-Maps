@@ -1,0 +1,27 @@
+id: necessary-barcan-and-finite-rigidity-imply-finitude
+premises:
+- necessary-barcan-r
+- finite-rigidity-r
+conclusion: finitude-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: Cian Dorr, 9 December 2026
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 9 December 2026
+  checked_by: []
+  date: '2026-12-09'
+  lean: none
+sources:
+- Cian Dorr, suggestion of 9 December 2026.
+source_names:
+- Dorr 9 Dec
+proof: >-
+  □BF makes $T:=\lambda\bar x^{\bar\sigma}\,.\,\top$ rigid at every tuple of types $\bar\sigma$: it is necessarily
+  weakly persistent, trivially, and necessarily weakly inextensible, since weak inextensibility of $T$ is $\forall
+  X\,.\,(\forall\bar x\,.\,\Box X\bar x)\to\Box\forall\bar x\,.\,X\bar x$, BF applied once for each place,
+  and □BF makes that necessary. Finite Rigidity makes $T$ [[finite-relations|finite]].
+references: []
+notes: >-
+  Given □BF, Finite Rigidity therefore amounts to Finitude. Since Finite Weak Rigidity implies Tame Rigidity,
+  and Tame Rigidity with BF gives □BF, this also gives BF + Finite Weak Rigidity ⇒ Finitude. Replaces the result
+  that □BF, Finite Rigidity and the Axiom of Infinity (type $e$) are jointly inconsistent.

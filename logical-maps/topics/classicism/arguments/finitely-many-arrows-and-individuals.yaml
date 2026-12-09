@@ -1,0 +1,13 @@
+id: finitely-many-arrows-and-individuals
+requires: [full-model, finitely-many-arrows-everywhere, finitely-many-individuals-everywhere]
+choice: free
+holds: [finitude-r]
+by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+date: '2026-12-09'
+text: >-
+  At every reachable object there are finitely many arrows out of it and finitely many individuals, so
+  by induction on types the intensions of each type at a reachable object are finitely many: an
+  intension of a relational type assigns a value to each of finitely many arrows and finitely many
+  argument tuples. The model being full, the domain of each type there is that finite set of intensions,
+  and the numeral $\operatorname{Suc}^n\mathbf 0$ for its size $n$, a closed term, counts the universal
+  relation of any tuple of types at the identity arrow. So Finitude holds at the evaluation world.

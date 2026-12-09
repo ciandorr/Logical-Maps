@@ -123,6 +123,18 @@ arguments:
     worlds being the atoms and every true proposition entailed by the actual one; and any two worlds are
     related by an automorphism, so a true pure sentence is necessary. All of this holds at every world.
 
+- id: finitude
+  when: {factors: finite-worlds}
+  holds: [finitude-r]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-09'
+  text: >-
+    Each factor $M_n$ is a full action model with finitely many arrows out of each object and $n$
+    individuals, so the topic argument finitely-many-arrows-and-individuals gives Finitude there. Each
+    instance is a sentence true in every factor, so true in $M$, where the counting numerals are
+    nonstandard.
+
 - id: necessary-axiom-of-infinity-t
   when: {factors: countable-worlds}
   holds: [necessary-axiom-of-infinity-t]

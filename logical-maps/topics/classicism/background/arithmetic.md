@@ -286,6 +286,38 @@ coextensive with it.
    of $X$ is $y$ or an instance of $X^\prime-y$, and in either case an instance of $X^\prime$. $\square$
 :::
 
+::: lemma {#finite-subrelations-and-minimal-instances}
+title: subrelations, injections and minimal instances of finite relations
+credit: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 9 December 2026
+---
+In C, at a tuple of types $\bar\sigma$:
+
+1. *Subrelations.* Every subrelation of a [[finite-relations|finite]] relation is finite.
+2. *Dedekind finiteness.* No finite relation $X$ is in bijection with a subrelation $X^\prime$ of
+   itself that omits one of its instances.
+3. *Minimal instances.* If $X$ is finite and has an instance, and $R$ is transitive and
+   antisymmetric on $X$, then some instance $\bar x$ of $X$ is $R$-minimal:
+   $\forall\bar y\, .\,X\bar y\land R\bar y\bar x\to\bar y=\bar x$.
+
+*Proof.* 1. By induction on the finite cardinality $Z$, for every $X$ with $ZX$. If
+$\mathbf 0_{\bar\sigma}X$ and $Y\subseteq X$, then $Y$ has no instances and $\mathbf 0_{\bar\sigma}Y$.
+If $\operatorname{Suc}_{\bar\sigma}(Z)$ holds of $X$, some $\bar y$ has $X\bar y$ and $Z(X-\bar y)$.
+Given $Y\subseteq X$: if $\neg Y\bar y$, then $Y\subseteq X-\bar y$, which is finite by the induction
+hypothesis; if $Y\bar y$, then $Y-\bar y\subseteq X-\bar y$ is counted by some finite cardinality $V$,
+and $\operatorname{Suc}_{\bar\sigma}(V)$ holds of $Y$ by definition.
+
+2. A finite cardinality holding of a relation holds of its image under a bijection, by induction on
+the count as in [[finite-relations]]. So the cardinality of $X$ holds of $X^\prime$, and part 4 of
+[[finite-cardinality-arithmetic]] gives $X\subseteq X^\prime$, contrary to the omitted instance.
+
+3. By induction on the finite cardinality of $X$. A relation counted by $\mathbf 0_{\bar\sigma}$
+has no instance. Let $X\bar y$ and $Z(X-\bar y)$. If $X-\bar y$ has no instance, $\bar y$ is
+minimal. Otherwise $X-\bar y$ has a minimal instance $\bar m$. If $R\bar y\bar m$, then $\bar y$ is
+minimal in $X$: an instance $\bar z\ne\bar y$ with $R\bar z\bar y$ has $R\bar z\bar m$ by
+transitivity, so $\bar z=\bar m$, and then $R\bar m\bar y$ and $R\bar y\bar m$ give $\bar m=\bar y$
+by antisymmetry, which is absurd. If not $R\bar y\bar m$, then $\bar m$ stays minimal in $X$. $\square$
+:::
+
 ::: lemma {#numbers-with-a-common-instance}
 title: numbers that could hold of one property are identical
 lean: [Classicism.finiteCardinality_eq_of_dia_common]

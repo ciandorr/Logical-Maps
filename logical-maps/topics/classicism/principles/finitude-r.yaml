@@ -1,0 +1,41 @@
+id: finitude-r
+name: Finitude
+category: infinity
+statement: >-
+  Every type is finite: for every tuple of types, including a single type, the universal relation is finite.
+formal: $\operatorname{Finite}(\lambda\bar x^{\bar\sigma}\,.\,\top)$
+variants:
+- id: necessitated
+  name: Necessitated form
+  statement: Necessarily, every type is finite.
+  formal: $\Box\operatorname{Finite}(\lambda\bar x^{\bar\sigma}\,.\,\top)$
+  equivalence: >-
+    From the necessitated form to Finitude by T. Conversely (Cian Dorr, 9 December 2026): fix a tuple of types
+    $\bar\sigma$ and suppose that possibly $\lambda\bar x^{\bar\sigma}\,.\,\top$ is not finite. At such a world
+    every number counted at $\bar\sigma$ holds of some relation, so, as in part 3 of [[potential-infinity-forms]]
+    and its necessitation, every number possibly holds of some relation, and by part 1 zero is not a successor
+    and successor is injective on the numbers counted at $\bar\sigma$ (the lemma's proofs carry over to tuples,
+    as in [[finite-cardinality-arithmetic]]). But Finitude at the type $(\bar\sigma t)t$ of those numbers makes
+    them a finite property, and successor would be a bijection between it and the subproperty of successors,
+    which omits zero, contrary to Dedekind finiteness ([[finite-subrelations-and-minimal-instances]]).
+date: '2026-12-09'
+sources:
+- Cian Dorr, suggestion of 9 December 2026.
+source_names:
+- Dorr 9 Dec
+references: []
+notes: >-
+  Due to Cian Dorr. See [[finite-relations]] for $\operatorname{Finite}$. At a single type $\sigma$ the instance
+  says that there are finitely many entities of type $\sigma$; at $e$ and $t$ it is the negation of the Axiom
+  of Infinity ([[axiom-of-infinity-e]], [[axiom-of-infinity-t]]). Since every relation is a subrelation of
+  the universal one, Finitude says that every relation is finite ([[finitude-implies-necessary-finite-weak-inextensibility]]).
+  It is equivalent to Rigid Comprehension together with Finite Rigidity, and likewise with the weak, inextensible
+  and weakly inextensible variants. Applied at the type $\nu_\sigma=(\sigma t)t$ of the numbers it refutes
+  Potential Infinity at $\sigma$: there is a finite bound on how many entities of each type there could be.
+  Finitude is necessary when true (the necessitated form), so no boxed form is recorded.
+changes:
+- date: '2026-12-09'
+  by: Claude Opus 5.5 (Anthropic), at Cian Dorr's direction
+  summary: >-
+    □Finitude retired, since Finitude implies it (Cian Dorr's argument, now the equivalence of the necessitated
+    form); its results removed, and model verdicts for it recorded for Finitude.

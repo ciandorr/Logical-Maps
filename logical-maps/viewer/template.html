@@ -1039,9 +1039,10 @@ const DATA = /*__PMAP_DATA__*/null;
 // Each model's copy of a shared argument (a group's, the topic's, or a parent's shared with its
 // variants), mapped to the one it copies, so that the argument can be counted once.
 const SHARED_ARGUMENT = new WeakMap();
-(function decodePayload(D) {
-  if (!D) return;
-  const LP = D.lynchpins, S = (LP && LP.strings) || [];
+// The commit-pinned prefix of the Lean links, kept for the parts of the payload loaded later.
+const LEAN_URL_BASE = (DATA && DATA.lean_url_base) || '';
+function decodeLynchpins(LP) {
+  const S = (LP && LP.strings) || [];
   const ID_FIELDS = new Set(['premises', 'premise_sets', 'conclusion', 'conclusions', 'principle', 'model']);
   const dec = v => Array.isArray(v) ? v.map(dec) : typeof v === 'number' ? S[v] : v;
   for (const rep of (LP && LP.reports) || []) {
@@ -1059,17 +1060,22 @@ const SHARED_ARGUMENT = new WeakMap();
     }
   }
   if (LP) delete LP.strings;
-  // Lean links keep only what follows the commit-pinned prefix, marked by a leading '@'.
-  const base = D.lean_url_base;
-  if (base) {
-    const walk = x => {
-      if (Array.isArray(x)) { for (const v of x) if (v && typeof v === 'object') walk(v); return; }
-      if (typeof x.url === 'string' && x.url[0] === '@') x.url = base + x.url.slice(1);
-      for (const k in x) { const v = x[k]; if (v && typeof v === 'object') walk(v); }
-    };
-    walk(D);
-    delete D.lean_url_base;
-  }
+}
+// Lean links keep only what follows the commit-pinned prefix, marked by a leading '@'.
+function restoreLeanUrls(D) {
+  if (!LEAN_URL_BASE) return;
+  const walk = x => {
+    if (Array.isArray(x)) { for (const v of x) if (v && typeof v === 'object') walk(v); return; }
+    if (typeof x.url === 'string' && x.url[0] === '@') x.url = LEAN_URL_BASE + x.url.slice(1);
+    for (const k in x) { const v = x[k]; if (v && typeof v === 'object') walk(v); }
+  };
+  walk(D);
+}
+(function decodePayload(D) {
+  if (!D) return;
+  decodeLynchpins(D.lynchpins);
+  restoreLeanUrls(D);
+  delete D.lean_url_base;
   const shared = D.shared_arguments;
   if (shared) {
     for (const m of D.models || []) {
@@ -1083,6 +1089,36 @@ const SHARED_ARGUMENT = new WeakMap();
     delete D.shared_arguments;
   }
 })(DATA);
+// Parts of the payload the page loads when first needed (PAGE_CHUNKS in scripts/pmap.py), each
+// from a script beside the page that sets window.PMAP_CHUNKS[name]. needChunk(name) starts the
+// load and returns null once the part is in DATA (or when the page has it inline), else
+// 'loading' or 'failed'; onChunkLoaded repaints what was waiting for it.
+const chunkStatus = {};
+function needChunk(name) {
+  const file = (DATA.chunks || {})[name];
+  if (!file || chunkStatus[name] === 'loaded') return null;
+  if (!chunkStatus[name]) {
+    chunkStatus[name] = 'loading';
+    const done = status => { chunkStatus[name] = status; onChunkLoaded(name); };
+    const el = document.createElement('script');
+    el.src = file;
+    el.onload = () => {
+      const part = (window.PMAP_CHUNKS || {})[name];
+      if (!part) return done('failed');
+      delete window.PMAP_CHUNKS[name];
+      decodeLynchpins(part.lynchpins);
+      restoreLeanUrls(part);
+      Object.assign(DATA, part);
+      done('loaded');
+    };
+    el.onerror = () => done('failed');
+    document.head.appendChild(el);
+  }
+  return chunkStatus[name];
+}
+function onChunkLoaded(name) {
+  if (name === 'conjectures' && state.tab === 'open') renderLynchpins();
+}
 const FALSE = "false";
 const TRUE = "⊤"; // Display-only ID, outside the record ID alphabet.
 const papers = DATA.papers || [];
@@ -4208,6 +4244,19 @@ function unstoredQuestions(rep, shown) {
   return Math.max(0, p.open - stored);
 }
 function renderLynchpins() {
+  // The rankings and progress counts come with the conjectures part of the payload.
+  const pending = state.tab === 'open' ? needChunk('conjectures') : null;
+  if (pending) {
+    const progress = document.getElementById('open-progress'), coreProgress = document.getElementById('open-core-progress');
+    if (progress) progress.hidden = true;
+    if (coreProgress) coreProgress.hidden = true;
+    const note = pending === 'failed' ? 'The conjectures data could not be loaded.' : 'Loading…';
+    for (const id of ['lynchpins', 'open-core', 'open-auto', 'open-recorded']) {
+      const el = document.getElementById(id), body = el && el.querySelector('.lynchpin-body');
+      if (body) body.innerHTML = el.open ? `<p class="note">${note}</p>` : '';
+    }
+    return;
+  }
   renderProgress();
   const stored = DATA.lynchpins || {};
   // Inconsistent under the selected evidence or under all of it: neither section applies.

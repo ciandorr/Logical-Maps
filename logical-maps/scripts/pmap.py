@@ -3936,6 +3936,33 @@ def _lean_url_base(payload: dict) -> str | None:
 HOST_FILE_LIMIT = 25 * 2 ** 20        # bytes: the website host serves no larger file
 VIEWER_PAYLOAD_TARGET = 20 * 2 ** 20  # bytes: what the page's data is cut to when it would exceed this
 RANKING_LISTED = 30                   # the rows the viewer lists from a ranking
+# Parts of the viewer payload that the page loads only when first needed, each from its own
+# script beside the page (a script, not a fetch, so that a copy opened from disk works too).
+# data.json keeps them inline. Each part's keys are those its viewer code alone reads.
+PAGE_CHUNKS = {"conjectures": ("lynchpins", "progress")}
+
+
+def write_page_chunks(payload: dict, where: Path) -> dict:
+    """The page's payload: `payload` without the PAGE_CHUNKS keys, which go to scripts
+    `<name>-<hash>.js` in `where` that set `window.PMAP_CHUNKS[name]`; `chunks` maps each name to
+    its file. Stale chunk scripts in `where` are removed. The input is not modified."""
+    import hashlib
+    page = dict(payload)
+    files = {}
+    for name, keys in PAGE_CHUNKS.items():
+        part = {k: page.pop(k) for k in keys if k in page}
+        for old in where.glob(f"{name}-*.js"):
+            old.unlink()
+        if not part:
+            continue
+        text = json.dumps(part, ensure_ascii=False, separators=(",", ":"))
+        digest = hashlib.sha256(text.encode("utf-8")).hexdigest()[:10]
+        files[name] = f"{name}-{digest}.js"
+        (where / files[name]).write_text(
+            f"(window.PMAP_CHUNKS=window.PMAP_CHUNKS||{{}})[{json.dumps(name)}]={text};\n", encoding="utf-8")
+    if files:
+        page["chunks"] = files
+    return page
 
 
 def _ranking_selections(payload: dict) -> list:
@@ -4127,7 +4154,8 @@ def build_topic(topic_id: str, out: Path | None = None, *, fragment: bool = Fals
     (outdir / "data.json").write_text(json.dumps(viewer_payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     bundle_topic(topic_id, data=data, an=an, base=base)
     html = TEMPLATE.read_text(encoding="utf-8").replace("<!--__PMAP_THEME__-->", theme_head(topic_id, math_path=None if out else 'math'))
-    blob = json.dumps(viewer_payload, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    page_payload = write_page_chunks(viewer_payload, (out or outdir / "index.html").parent)
+    blob = json.dumps(page_payload, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     html = html.replace("/*__PMAP_DATA__*/null", blob)
     html = html.replace("__PMAP_TITLE__", payload["topic"]["title"])
     if not fragment:
@@ -4139,7 +4167,8 @@ def build_topic(topic_id: str, out: Path | None = None, *, fragment: bool = Fals
     out = out or page
     out.write_text(html, encoding="utf-8")
     if out == page:
-        for f in (page, outdir / "data.json", outdir / "source.zip", outdir / f"{topic_id}-map.zip"):
+        chunk_files = [outdir / f for f in (page_payload.get("chunks") or {}).values()]
+        for f in (page, outdir / "data.json", outdir / "source.zip", outdir / f"{topic_id}-map.zip", *chunk_files):
             if f.exists() and f.stat().st_size > HOST_FILE_LIMIT:
                 print(f"WARNING: {f.relative_to(ROOT)} is {f.stat().st_size / 2 ** 20:.1f} MiB; "
                       "the website host serves no file over 25 MiB", file=sys.stderr)
@@ -5251,37 +5280,27 @@ def bundle_map_md(topic_id: str, data: dict, an: dict) -> str:
         o += ["None."]
     o += [""]
     o += [f"### 6.3 Refuted single-premise implications ({len(ind)})", "",
-          "Read *A ⇏ B*: assuming A alone does not yield B, as the named model shows.", ""]
-    if ind:
-        o += ["| From | To | Witness model |", "| --- | --- | --- |"]
-        o += [f"| {names.get(a,a)} | {names.get(b,b)} | {', '.join('`%s`' % m for m in pair[(a,b)].get('models', []))} |" for a, b in ind]
-    else:
-        o += ["None."]
-    o += ["", f"### 6.4 Open single-premise pairs ({len(an['open_pairs'])})", "",
+          "Not listed. *A ⇏ B* is witnessed by every model whose derived verdicts include A and "
+          "refute B; section 5 gives each model's recorded verdicts, and the engine closes them "
+          "under the results. To list the witnesses for a pair, or everything a set of premises "
+          "entails, excludes, leaves refuted or leaves open, run from the bundle root:", "",
+          "```python",
+          "import sys; sys.path.insert(0, \"scripts\"); import pmap",
+          f"d = pmap.load_topic(\"{topic_id}\"); ok = lambda x: x[\"status\"] == \"proved\"",
+          "E = pmap.Engine([p[\"id\"] for p in d[\"principles\"]], [r for r in d[\"results\"] if ok(r)],",
+          "                [m for m in d[\"models\"] if ok(m)], d[\"topic\"].get(\"background\", []))",
+          "E.pair(\"A\", \"B\")              # implies / excludes / independent (with models) / open",
+          "E.separates(P=[\"A\"], c=\"B\")     # (witness models, via)",
+          "E.package([\"A\", \"C\"])         # entails / excludes / separated / open / inconsistent",
+          "```", ""]
+    o += [f"### 6.4 Open single-premise pairs ({len(an['open_pairs'])})", "",
           "Listed in `OPEN-QUESTIONS.md`.", ""]
 
     exc = sorted(k for k, v in pair.items() if v["status"] == "excludes")
-    o += [f"### Negative implications ({len(exc)})", "",
+    o += [f"### 6.5 Negative implications ({len(exc)})", "",
           "Read A ⇒ ¬B: A and B cannot hold together. This does not by itself witness a model of A.", ""]
     o += [f"- {label(a)} ⇒ ¬ {label(b)}; via {', '.join(pair[(a,b)]['via'])}." for a, b in exc] or ["None."]
     o += [""]
-    packs = _premise_packages(data)
-    if packs:
-        o += ["### 6.5 What the recorded premise packages entail", "",
-              "Every multi-premise package used by a proved result, with its full consequence set.", ""]
-        for P in packs:
-            res = E.package(P)
-            o += [f"#### {' + '.join(names.get(x, x) for x in P)}", ""]
-            o += ["Assumes: " + ", ".join(f"`{x}`" for x in P) + ".", ""]
-            if res["inconsistent"]:
-                o += ["**Inconsistent:** these premises imply False via " + ", ".join(res["via"]) + ". No consequences by explosion are listed.", ""]
-                continue
-            o += ["- Rules out (entails their negations): " + (", ".join(label(x) for x in res["excludes"]) or "nothing further")]
-            o += ["- Entails: " + (", ".join(label(x) for x in res["entails"]) if res["entails"] else "nothing further") ]
-            o += ["- Refuted (a model satisfies the package and violates these): "
-                  + (", ".join(label(x) for x in res["separated"]) if res["separated"] else "nothing")]
-            o += ["- Open: " + (", ".join(label(x) for x in res["open"]) if res["open"] else "nothing") , ""]
-
     extras = {k: v for k, v in hand.items() if k not in {x["id"] for x in data["results"] + data["models"]}}
     if extras:
         o += ["## 7. Additional write-ups", "",

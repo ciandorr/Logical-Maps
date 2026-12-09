@@ -319,3 +319,82 @@ There is a further cofinality restriction. In a given set-sized point, take an u
 There is no represented cofinal family of classes indexed by a represented well-order of labels. Such a family need only be functional modulo the equivalence relation. For each label $i$, the segment through its assigned class has a transversal. Apply Relational Choice to select one whole such predicate $T_i$ for each $i$, allowing arbitrary outputs off the label domain. For each class use the first index whose segment covers it, and retain the member of the class selected by this $T_i$. This defines an admitted transversal of $Q$, a contradiction.
 
 The external well-order on the original quotient is an additional hypothesis. The unrestricted Relational Choice conjecture remains open. These restrictions were obtained by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, on 27 November 2026. Two additional GPT-6 researchers independently checked the order comparison on ill-founded inputs and the numerical tree argument. The hierarchy and cofinality refinements were checked separately.
+
+## Attempts at a countermodel (December 2026)
+
+Between 28 November and 9 December 2026 several routes to a model of C with
+Relational Choice and without Transversal Choice were tried. None produced a
+model, and none suggested a proof of the implication. This section records the
+routes and where each stopped. Nothing in it has been independently checked.
+
+1. **Krivine's realizability models.** In Krivine's models of non-extensional
+   set theory a choice principle on names holds while the reals of the
+   extensional quotient cannot be well-ordered (J.-L. Krivine, *A program for
+   the full axiom of choice*, Logical Methods in Computer Science 17(3), 2021,
+   §4). A typed version appears to give
+   a model of H with Relational Choice at every type in which type $e$ cannot
+   be well-ordered. That argument has not been checked and is not recorded on
+   the map. It does not give a model of C, because provably equivalent formulas
+   denote different propositions there.
+2. **Symmetric and ideally full action models.** The two orbit arguments above
+   cover these for any symmetry group: where Relational Choice holds, so does
+   Transversal. In particular a selector cannot be added, inside the same
+   construction, to a model that refutes Transversal, such as
+   `symmetric-infinite-classes`. At the time of writing every recorded model
+   that refutes Transversal also refutes Relational Choice.
+3. **Full action models.** These satisfy Transversal at every type with no
+   appeal to choice. For a property with extension $A$ at the evaluation point,
+   take the intension that has extension $A$ there and is empty at every other
+   arrow. The class of these intensions contains exactly one property with each
+   extension.
+4. **A generic selector in a choiceless universe.** Start from a symmetric
+   model of set theory with atoms in which an equivalence relation on the atoms
+   has no transversal, and force a selector with small conditions, letting the
+   symmetries act on names. OpenAI Codex (GPT-6), prompted by Zachary Goodsell,
+   carried this out on 7 December 2026 for the properties definable from
+   individual parameters: one relation selects an instance of each of them, and
+   the universe still has no transversal. The full action model computed in
+   that universe does not satisfy Relational Choice, since for each class it
+   contains a property whose extension is that class at every arrow. It also
+   satisfies Actuality, hence Vicinity.
+5. **Closing a generic selector under comprehension.** Take the least family
+   of intensions that contains the individuals and the selector and is closed
+   under comprehension relativized to the family, built in stages, and force
+   selector values for the properties that appear at each stage. A transversal
+   in the family would be a set of the choiceless universe, so its absence
+   would be inherited. The construction needs the following: for each finite
+   set of individuals, the points ever selected from properties definable over
+   that set are fewer than the size of a forcing condition. Otherwise the
+   selected points reach every class, and the first selected point in each
+   class is a transversal. Whether this holds is open. The natural proof, by
+   restriction to a small family of classes, is circular.
+
+Two facts found along the way restrict a countermodel further.
+
+**A transversal below every truth.** Suppose Relational Choice holds from
+$\sigma t$ to $\sigma$, that $E$ is necessarily an equivalence relation on
+$\sigma$, and that $p$ is true. Let $E_p$ relate $x$ to $y$ when
+$\Box(p\to(Ex)y)$. Then $E_p$ is an equivalence relation with a transversal.
+For if $E_p$ relates $c$ to $c'$, the rows $\lambda y\, .\,\Box(p\to(Ec)y)$ and
+$\lambda y\, .\,\Box(p\to(Ec')y)$ are necessarily coextensive, by 4, K and the
+necessity of $E$ being an equivalence relation. They are therefore identical,
+so selecting an instance of each row selects once per class. The
+assumption on $E$ costs nothing: the relation that holds of $x,y$ when $x=y$,
+or $(Ex)y$, $(Ey)x$ and $\forall z\, .\,(Ex)z\leftrightarrow(Ey)z$, is provably
+an equivalence relation and is coextensive with $E$ when $E$ is one. So if $E$
+has no transversal, then for every truth $p$ there are $c,c'$ with $(Ec)c'$
+and $\Diamond(p\land\neg(Ec)c')$.
+
+**Vicinity over one object.** Take an action model with one object whose
+arrows are maps of the individuals, and in which every injective arrow is
+invertible, for example all surjections of $\mathbb N$. Then Vicinity holds
+exactly when some true proposition in the
+domain contains only invertible arrows. A witness entails $a\ne b$ for all
+distinct individuals $a,b$, so its arrows are injective; conversely an
+invertible arrow can be undone. Over a group of arrows $\top$ is therefore a
+witness whatever the domains are, and no such frame separates the two
+principles.
+
+The analysis in this section is by Claude Fable 5.2 (Anthropic), prompted by
+Zachary Goodsell, 28 November to 9 December 2026, except for the forcing
+credited in item 4.

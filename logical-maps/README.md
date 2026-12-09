@@ -61,7 +61,7 @@ viewer/template.html                  the map; data embedded at build
 topics/<topic>/writeups/<id>.md       optional hand-written write-up (LaTeX math ok); otherwise generated from the record
 topics/<topic>/lean/                  Lean sources, copied into the build when present
 topics/<topic>/verification/          standalone replay packages (their own Lake projects and proof data); kept in the repository, left out of the site's downloads
-build/<topic>/                        index.html (viewer), data.json, source.zip, <topic>-map.zip, writeups/<id>.{md,html}, sources/, lean/, math/, favicon.png
+build/<topic>/                        index.html (viewer), conjectures-<hash>.js (the Conjectures tab's data, loaded when the tab opens; data.json has it inline), data.json, source.zip, <topic>-map.zip, writeups/<id>.{md,html}, sources/, lean/, math/, favicon.png
 ```
 
 ```

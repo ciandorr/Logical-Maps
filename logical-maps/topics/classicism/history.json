@@ -459,16 +459,55 @@
   },
   {
    "date": "2026-11-26",
-   "commit": "9fdfb2c8",
+   "commit": "35e36a69",
    "principles": 153,
-   "results": 612,
-   "models": 236,
-   "questions": 641273,
-   "settled": 597678,
-   "core_questions": 34699,
-   "core_settled": 34249,
-   "lean_settled": 306398,
-   "core_lean_settled": 26539
+   "results": 627,
+   "models": 289,
+   "questions": 638363,
+   "settled": 614991,
+   "core_questions": 34768,
+   "core_settled": 34533,
+   "lean_settled": 306945,
+   "core_lean_settled": 26605
+  },
+  {
+   "date": "2026-11-27",
+   "commit": "308cd0ab",
+   "principles": 153,
+   "results": 649,
+   "models": 492,
+   "questions": 617368,
+   "settled": 608540,
+   "core_questions": 33349,
+   "core_settled": 33326,
+   "lean_settled": 302140,
+   "core_lean_settled": 26004
+  },
+  {
+   "date": "2026-11-28",
+   "commit": "2d9210ce",
+   "principles": 153,
+   "results": 649,
+   "models": 494,
+   "questions": 617368,
+   "settled": 608582,
+   "core_questions": 33349,
+   "core_settled": 33330,
+   "lean_settled": 302140,
+   "core_lean_settled": 26004
+  },
+  {
+   "date": "2026-12-06",
+   "commit": "4ee75664",
+   "principles": 153,
+   "results": 629,
+   "models": 648,
+   "questions": 617368,
+   "settled": 608648,
+   "core_questions": 33349,
+   "core_settled": 33329,
+   "lean_settled": 302140,
+   "core_lean_settled": 26004
   }
  ]
 }

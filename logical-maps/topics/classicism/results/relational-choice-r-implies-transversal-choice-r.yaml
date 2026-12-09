@@ -42,3 +42,7 @@ notes: >-
   ([[vicinity-and-relational-choice-imply-transversal-choice]], from GPT-6 Astra, prompted by Daniel
   Kodsi). So a model separating Relational Choice from Transversal Choice must falsify Vicinity, and
   hence ND at type $t$ and Actuality.
+
+  Update of 9 December 2026: several constructions of a countermodel were tried without success
+  (Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell). The last section of the write-up,
+  "Attempts at a countermodel", lists the routes and where each stopped. The question remains open.

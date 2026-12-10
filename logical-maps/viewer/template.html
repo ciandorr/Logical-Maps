@@ -187,7 +187,10 @@
   body.resizing-panes, body.resizing-panes * { cursor: var(--resize-cursor) !important; user-select: none !important; }
   .graph-area { position: relative; overflow: hidden; min-width: 0; }
   .graph-workspace { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) 9px var(--details-height, 230px); min-width: 0; min-height: 0; overflow: hidden; }
-  .graph-details { display: flex; flex-direction: column; min-width: 0; min-height: 0; overflow: hidden; background: var(--panel); }
+  .graph-details { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr) auto; min-width: 0; min-height: 0; overflow: hidden; background: var(--panel); }
+  /* With the related principles open, the readout keeps the left column and the lists take the
+     right one at full height, so neither pushes the other, or the selection's name, out of view. */
+  .graph-details.with-related { grid-template-columns: minmax(230px, 1fr) minmax(0, 1.6fr); }
   #graph-details-hint { flex: none; margin: 0; padding: 8px 12px; color: var(--ink-3); font-size: 13px; }
   #graph { grid-row: 2; width: 100%; height: 100%; min-height: 0; display: block; cursor: grab; touch-action: none; }
   #graph:active { cursor: grabbing; }
@@ -836,9 +839,42 @@
   .relation-legend .legend-actions .lnk + .lnk::before { content: '·'; color: var(--ink-3); margin: 0 7px 0 4px; }
   .relation-foot { flex: none; min-width: 0; padding: 5px 12px; border-top: 1px solid var(--line); background: var(--panel); font-size: 12px; }
   .relation-foot[hidden] { display: none; }
-  .graph-details > .relation-legend { order: 0; }
-  .graph-details > .pop, .graph-details > p { order: 1; }
-  .graph-details > .relation-foot { order: 2; }
+  .graph-details > .relation-legend { grid-column: 1 / -1; grid-row: 1; }
+  .graph-details > .pop, .graph-details > p { grid-column: 1; grid-row: 2; }
+  .graph-details > .relation-foot { grid-column: 1; grid-row: 3; }
+  .graph-details > .related { grid-column: 2; grid-row: 2 / 4; }
+  .related { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); min-width: 0; min-height: 0; border-left: 1px solid var(--line); }
+  .related[hidden] { display: none; }
+  .related-col { display: flex; flex-direction: column; min-width: 0; min-height: 0; }
+  .related-col + .related-col { border-left: 1px solid var(--line); }
+  .related-col h3 { flex: none; display: flex; align-items: baseline; gap: 6px; margin: 0; padding: 7px 12px 4px; font: 500 11px var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
+  .related-col h3 .n, .related-sub .n { font-variant-numeric: tabular-nums; letter-spacing: 0; }
+  .related-col h3 i, .related-sub i { width: 12px; height: 10px; border: 1px solid var(--node-stroke); border-radius: 2px; display: inline-block; align-self: center; }
+  .related-col h3 i.entailed { background: var(--rel-entailed); } .related-sub i.excluded { background: var(--rel-excluded); border-color: var(--indep); }
+  .related-col ul { flex: 1; min-height: 0; overflow: auto; list-style: none; margin: 0; padding: 0 12px 8px; font-size: 13px; line-height: 1.35; }
+  .related-col li { display: flex; align-items: baseline; gap: 6px; padding: 2px 0; }
+  .related-col li.step { border-top: 1px solid var(--line); margin-top: 2px; padding-top: 4px; }
+  .related-col li .lnk.name { flex: 0 1 auto; min-width: 0; text-align: left; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .related-col li.on .lnk.name { color: var(--ink-3); }
+  .related-col .conj-mark { flex: none; color: var(--conj); font-weight: 700; cursor: help; }
+  .related-col .row-end { margin-left: auto; flex: none; display: inline-flex; align-items: baseline; gap: 6px; }
+  .related-col .cost { color: var(--ink-3); font-size: 11.5px; font-variant-numeric: tabular-nums; }
+  .related-col .on-mark { color: var(--ink-3); font-size: 12px; cursor: default; }
+  .related-col button.add { padding: 0 7px; font-size: 13px; line-height: 1.3; }
+  .related-col button.add:disabled { opacity: .45; cursor: not-allowed; }
+  .related-sub { display: flex; align-items: baseline; gap: 6px; margin: 9px 0 2px; font: 500 11px var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
+  .related-col .empty, .related-note { color: var(--ink-3); font-size: 12.5px; padding: 2px 0; }
+  .related-note { grid-column: 1 / -1; padding: 8px 12px; margin: 0; }
+  .relation-legend .lnk[data-related-toggle][aria-pressed="true"] { font-weight: 600; }
+  /* Beside the lists, the consistency line keeps to one line; its full text is its tooltip. */
+  .graph-details.with-related > .relation-foot { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  /* The docked readout: a principle's name and statement on one line where they fit. */
+  .graph-details .pop .pop-line .pop-t { display: inline; margin-right: .45em; }
+  .graph-details .pop .pop-line .pop-s { display: inline; }
+  @media (max-width: 760px) {
+    .graph-details.with-related { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr) auto minmax(0, 1.4fr); }
+    .graph-details > .related { grid-column: 1; grid-row: 4; border-left: 0; border-top: 1px solid var(--line); }
+  }
   .relation-legend .key { display: inline-flex; flex: none; align-items: center; gap: 5px; }
   .relation-legend .key i { width: 14px; height: 12px; border: 1px solid var(--node-stroke); border-radius: 2px; display: inline-block; background: var(--node-fill); }
   .relation-legend .key.entailed i { background: var(--rel-entailed); color: var(--human); }
@@ -1005,6 +1041,7 @@
           <div id="relation-legend" class="relation-legend" role="status" aria-live="polite" hidden></div>
           <p id="graph-details-hint">Select a principle, conjunction or arrow to see its details and logical relations here. Shift-click to add or remove principles.</p>
           <div id="graph-details-foot" class="relation-foot" role="status" aria-live="polite" hidden></div>
+          <section id="graph-related" class="related" aria-label="Related principles" hidden></section>
         </aside>
         </div>
       </section>
@@ -1015,7 +1052,7 @@
             <div id="lat-warning" class="graph-warning" role="alert" hidden></div>
             <div class="graph-tools"><div class="graph-search"><input class="search" id="lat-search" type="search" placeholder="Find a principle…" aria-label="Find a principle on the lattice" aria-describedby="lat-search-status" autocomplete="off"><span id="lat-search-status" role="status" aria-live="polite"></span></div><div class="graph-tool-buttons"><button class="btn small" id="lat-flip" aria-pressed="false" title="Turn the diagram over, so the stronger conjunctions sit at the top">Flip</button><button class="btn small" id="lat-fit">Fit</button></div></div>
           </div>
-          <aside id="lat-detail" class="graph-details" aria-label="Lattice selection details"><div id="lat-legend" class="relation-legend" role="status" aria-live="polite" hidden></div><p id="lat-hint"></p><div id="lat-detail-foot" class="relation-foot" role="status" aria-live="polite" hidden></div></aside>
+          <aside id="lat-detail" class="graph-details" aria-label="Lattice selection details"><div id="lat-legend" class="relation-legend" role="status" aria-live="polite" hidden></div><p id="lat-hint"></p><div id="lat-detail-foot" class="relation-foot" role="status" aria-live="polite" hidden></div><section id="lat-related" class="related" aria-label="Related principles" hidden></section></aside>
         </div>
       </section>
       <section class="pane" id="pane-models"><div class="list" id="models"></div></section>
@@ -2897,6 +2934,7 @@ function applySelection() {
   });
   document.querySelectorAll('#pr-filters .principle-name, #lat-filters .principle-name').forEach(button => button.setAttribute('aria-pressed', baseMembers.has(button.dataset.principle)));
 
+  renderRelated();
   if (implicit || state.tab !== 'graph' || !layout) { legend.hidden = true; setDetailFoot('graph-details-foot', null); return; }
   legend.hidden = false;
   const key = (kind, label) => `<span class="key ${kind}"><i aria-hidden="true"></i>${label} <span class="n">${counts[kind]}</span></span>`;
@@ -5196,7 +5234,10 @@ function renderDetail() {
   } else if (sel.type === 'principle') {
     for (const mid of [sel.id]) {
       const m = byPid.get(mid);
-      h += `<div class="pop-t">${sel.negative ? '¬' : ''}${esc(m.name)}</div>${sel.negative ? '<p class="note">Negation of the following principle:</p>' : ''}<div class="pop-s">${esc(m.statement)}</div>${m.formal ? `<div class="formal">${esc(m.formal)}</div>` : ''}${m.definitions ? `<div class="defs">${fmt(m.definitions)}</div>` : ''}${(m.variants || []).length ? `<div class="pop-l">Also stated in ${m.variants.length === 1 ? 'an equivalent form' : m.variants.length + ' equivalent forms'}: ${m.variants.map(v => esc(v.name)).join(', ')}. See details.</div>` : ''}${m.lean && m.lean.ref ? `<div class="pop-l">Lean: <code>${esc(m.lean.ref)}</code></div>` : ''}${sourceSummary([m])}`;
+      // Docked under a diagram, the pane's height is scarce: the name and the statement share a
+      // line where they fit, and the sources, other forms and Lean name are left to the details page.
+      if (selectionInLegend()) h += `<div class="pop-line"><span class="pop-t">${sel.negative ? '¬' : ''}${esc(m.name)}</span>${sel.negative ? '<span class="pop-s">Negation of:</span> ' : ''}<span class="pop-s">${esc(m.statement)}</span></div>${m.formal ? `<div class="formal">${esc(m.formal)}</div>` : ''}${m.definitions ? `<div class="defs">${fmt(m.definitions)}</div>` : ''}`;
+      else h += `<div class="pop-t">${sel.negative ? '¬' : ''}${esc(m.name)}</div>${sel.negative ? '<p class="note">Negation of the following principle:</p>' : ''}<div class="pop-s">${esc(m.statement)}</div>${m.formal ? `<div class="formal">${esc(m.formal)}</div>` : ''}${m.definitions ? `<div class="defs">${fmt(m.definitions)}</div>` : ''}${(m.variants || []).length ? `<div class="pop-l">Also stated in ${m.variants.length === 1 ? 'an equivalent form' : m.variants.length + ' equivalent forms'}: ${m.variants.map(v => esc(v.name)).join(', ')}. See details.</div>` : ''}${m.lean && m.lean.ref ? `<div class="pop-l">Lean: <code>${esc(m.lean.ref)}</code></div>` : ''}${sourceSummary([m])}`;
       const exclusion = (state.tab === 'graph' ? graphBackgroundExcluded : state.tab === 'models' ? theoryExcluded : backgroundExcluded).get(mid);
       if (exclusion) h += `<div class="${sel.negative ? 'note' : 'ex-bad'}">${sel.negative ? 'This negation follows from the background' : 'Ruled out by the background'} (⇒ ¬${esc(m.name)}).</div><ul>${exclusion.via.map(id => `<li><button class="lnk" data-result="${id}">${resultStmt(byRid.get(id))}</button> ${certBadges(byRid.get(id))}</li>`).join('')}</ul>`;
     }
@@ -5323,6 +5364,194 @@ function select(sel, extend = false) {
   if (state.tab === 'lattice' && typeof renderLattice === 'function') renderLattice();
 }
 
+// ---------------------------------------------------------------- related principles
+// Beside the readout on both diagrams: what the selection entails or excludes, and what entails
+// it, so that a reader can grow the diagram one relevant principle at a time. A name previews
+// on hover and opens the principle's page; + puts it on the diagram, and on the lattice says
+// first how many nodes that would add. The verdicts are the shading's own (the graph context,
+// so the source filters and Lean-only apply), with conjectures added and marked "?".
+// Nearest first: a principle comes after every listed principle that lies strictly between it
+// and the selection, so the first rows are the selection's immediate neighbours.
+const RELATED_KEY = 'logical-maps-related-open';
+let relatedOpen = (() => { try { return localStorage.getItem(RELATED_KEY) !== '0'; } catch (_) { return true; } })();
+function setRelatedOpen(open) {
+  relatedOpen = open;
+  try { localStorage.setItem(RELATED_KEY, open ? '1' : '0'); } catch (_) {}
+  document.querySelectorAll('[data-related-toggle]').forEach(b => b.setAttribute('aria-pressed', String(open)));
+  renderRelated();
+}
+// The selection, as literals of named principles, or nothing to relate.
+function relatedLiterals() {
+  if (state.focus == null || state.focus === TRUE || state.focus === FALSE) return [];
+  const literals = expressionLiterals(state.focus);
+  return literals.length && literals.every(l => byPid.has(baseId(l))) ? literals : [];
+}
+function relatedToggle() {
+  if (!relatedLiterals().length) return '';
+  return `<button class="lnk" data-related-toggle aria-pressed="${relatedOpen}" title="${relatedOpen ? 'Hide' : 'Show'} the principles that follow from the selection and those that imply it, to add to the diagram">related</button>`;
+}
+let relatedCache = {key: null, value: null};
+function relatedFor(literals) {
+  const key = latticeEvidenceVersion + '|' + [...background].sort() + '|' + [...negativeBackground].sort() + '|' + latticeKey(literals);
+  if (relatedCache.key === key) return relatedCache.value;
+  const positive = literals.filter(l => !isNegative(l)), negative = literals.filter(isNegative).map(baseId);
+  const G = graphInferenceE, conjectural = via => !!via && via.some(id => byRid.get(id)?.status === 'conjectured');
+  let value;
+  if (G.conflict(positive, negative)) value = {inconsistent: true};
+  else {
+    const closure = new Map(), C = x => closure.get(x) || closure.set(x, G.cl([x]).facts).get(x);
+    const facts = G.cl(positive).facts, conjFacts = EC.cl(positive).facts, chosen = new Set(literals.map(baseId));
+    const follows = [], excluded = [], implies = [];
+    for (const q of ids) {
+      if (chosen.has(q) || inBackground(q) || literalFollows(q) || literalFollows(negate(q))) continue;
+      // The selection entails q.
+      let down = facts.has(q) ? 'proved' : conjFacts.has(q) && conjectural(EC.entails(positive, q)) ? 'conjectured' : null;
+      // q entails every selected literal.
+      let up = 'proved';
+      for (const l of literals) {
+        const proved = isNegative(l) ? !!G.conflict([q, baseId(l)]) : C(q).has(l);
+        if (proved) continue;
+        const conj = isNegative(l) ? conjectural(EC.conflict([q, baseId(l)])?.via) : conjectural(EC.entails([q], l));
+        if (!conj) { up = null; break; }
+        up = 'conjectured';
+      }
+      // Equivalents are the readout's to list, with their own show and replace.
+      if (down === 'proved' && up === 'proved') continue;
+      if (down) follows.push({id: q, status: down});
+      if (up) implies.push({id: q, status: up});
+      if (!down) {
+        const exclusion = G.conflict([...positive, q], negative) ? 'proved' : conjectural(EC.conflict([...positive, q], negative)?.via) ? 'conjectured' : null;
+        if (exclusion) excluded.push({id: q, status: exclusion});
+      }
+    }
+    // Depth: 1 + the deepest listed principle strictly between this one and the selection.
+    const rank = (list, between) => {
+      const depth = new Map(), members = list.map(r => r.id);
+      const d = q => {
+        if (depth.has(q)) return depth.get(q);
+        depth.set(q, 1);
+        let v = 1;
+        for (const r of members) if (r !== q && between(r, q)) v = Math.max(v, 1 + d(r));
+        depth.set(q, v); return v;
+      };
+      for (const r of list) r.depth = d(r.id);
+      return list.sort((a, b) => a.depth - b.depth || (a.status === b.status ? 0 : a.status === 'proved' ? -1 : 1) || byName(a.id, b.id));
+    };
+    const strictly = (a, b) => C(a).has(b) && !C(b).has(a);   // a strictly entails b
+    value = {
+      follows: rank(follows, (r, q) => strictly(r, q)),      // selection ⇒ r ⇒ q
+      implies: rank(implies, (r, q) => strictly(q, r)),      // q ⇒ r ⇒ selection
+      excluded: rank(excluded, (r, q) => strictly(q, r)),    // the weakest incompatible principles first
+    };
+  }
+  relatedCache = {key, value};
+  return value;
+}
+function renderRelated() {
+  for (const [tab, id, paneId] of [['graph', 'graph-related', 'graph-details'], ['lattice', 'lat-related', 'lat-detail']]) {
+    const el = document.getElementById(id), pane = document.getElementById(paneId);
+    if (!el || !pane) continue;
+    const literals = state.tab === tab && !(tab === 'graph' && !layout) ? relatedLiterals() : [];
+    const open = relatedOpen && literals.length > 0;
+    el.hidden = !open; pane.classList.toggle('with-related', open);
+    if (open) fillRelated(el, literals, tab);
+    else if (tab === 'lattice') relatedCostToken++;
+  }
+}
+function fillRelated(el, literals, tab) {
+  const rel = relatedFor(literals), plural = literals.length > 1, onLattice = tab === 'lattice';
+  if (rel.inconsistent) {
+    el.innerHTML = `<p class="related-note">The selection is inconsistent with the background: it entails everything, and only what is itself inconsistent entails it.</p>`;
+    return;
+  }
+  const where = onLattice ? 'the lattice' : 'the graph';
+  const row = (r, i, list) => {
+    const shown = literalShown(r.id), step = i > 0 && list[i - 1].depth !== r.depth;
+    const conj = r.status === 'conjectured' ? '<span class="conj-mark" title="Only by way of a conjecture">?</span>' : '';
+    const end = shown ? `<span class="on-mark" title="Already on ${where}">✓</span>`
+      : `${onLattice && !lattice.capped ? `<span class="cost" data-cost-for="${esc(r.id)}">…</span>` : ''}<button class="btn small add" data-related-add="${esc(r.id)}" title="Add ${esc(name(r.id))} to ${where}" aria-label="Add ${esc(name(r.id))} to ${where}">+</button>`;
+    return `<li class="${shown ? 'on' : ''}${step ? ' step' : ''}"><button class="lnk name" data-open-principle="${esc(r.id)}">${esc(name(r.id))}</button>${conj}<span class="row-end">${end}</span></li>`;
+  };
+  const list = items => items.map(row).join('');
+  const none = text => `<li class="empty">${text}</li>`;
+  const it = plural ? 'them' : 'it';
+  el.innerHTML = `<div class="related-col"><h3 title="Principles that follow from the selection${plural ? ' (all of it together)' : ''}, nearest first"><i class="entailed" aria-hidden="true"></i>Follows from ${it} <span class="n">${rel.follows.length}</span></h3><ul>`
+    + (list(rel.follows) || none('Nothing further is known to follow.'))
+    + (rel.excluded.length ? `<li class="related-sub" title="Principles the selection rules out, weakest first"><i class="excluded" aria-hidden="true"></i>Excluded by ${it} <span class="n">${rel.excluded.length}</span></li>` + list(rel.excluded) : '')
+    + `</ul></div><div class="related-col"><h3 title="Principles that entail ${plural ? 'every selected principle' : 'the selection'}, nearest first">${plural ? 'Implies all of them' : 'Implies it'} <span class="n">${rel.implies.length}</span></h3><ul>`
+    + (list(rel.implies) || none('Nothing is known to imply ' + it + '.'))
+    + '</ul></div>';
+  wire(el);
+  el.querySelectorAll('[data-related-add]').forEach(b => b.addEventListener('click', () => addRelated(b.dataset.relatedAdd)));
+  if (onLattice) scheduleLatticeCosts(el);
+}
+function addRelated(q) {
+  setLiteralShown(q, true);
+  redrawAfterShowing();
+  renderDetail();
+}
+// How many nodes the lattice would have with one more literal: the build's own search over
+// closures, without the labels and arrows, stopping at the cap. null when past it.
+function latticeSizeWith(extra) {
+  const shown = [...lattice.shown, extra], memo = latticeMemo(), key = 'size|' + latticeKey(shown);
+  if (memo.has(key)) return memo.get(key);
+  const bit = new Map(shown.map((l, i) => [l, 1n << BigInt(i)]));
+  const nodes = new Map(), seen = new Set();
+  let over = false;
+  const add = (premises, pmask) => {
+    if (seen.has(pmask)) return null;
+    seen.add(pmask);
+    const gens = latticeClosure(premises, shown), k = latticeKey(gens);
+    if (nodes.has(k)) return null;
+    if (nodes.size >= LATTICE_CAP) { over = true; return null; }
+    const n = {gens, mask: gens.reduce((m, l) => m | bit.get(l), 0n)};
+    nodes.set(k, n);
+    return n;
+  };
+  const queue = [add([], 0n)];
+  while (queue.length && !over) {
+    const n = queue.shift();
+    for (const l of shown) {
+      if (n.mask & bit.get(l)) continue;
+      const m = add([...n.gens, l], n.mask | bit.get(l));
+      if (over) break;
+      if (m) queue.push(m);
+    }
+  }
+  // The floor is drawn even when nothing chosen is inconsistent.
+  const pos = shown.filter(l => !isNegative(l)), neg = shown.filter(isNegative).map(baseId);
+  const size = over ? null : nodes.size + (graphInferenceE.conflict(pos, neg) ? 0 : 1);
+  memo.set(key, size);
+  return size;
+}
+// Filled in a few rows at a time, so the lists appear at once and the counts follow.
+let relatedCostToken = 0;
+function scheduleLatticeCosts(el) {
+  const token = ++relatedCostToken, current = lattice.nodes.length;
+  const spans = [...el.querySelectorAll('[data-cost-for]')];
+  const step = () => {
+    if (token !== relatedCostToken) return;
+    const start = performance.now();
+    while (spans.length && performance.now() - start < 14) {
+      const span = spans.shift();
+      if (!span.isConnected) continue;
+      const q = span.dataset.costFor, size = latticeSizeWith(q), button = span.parentElement.querySelector('[data-related-add]');
+      if (size == null) {
+        span.textContent = 'too many';
+        span.title = `Adding ${name(q)} would give more than ${LATTICE_CAP} conjunctions, more than the lattice draws.`;
+        if (button) { button.disabled = true; button.title = span.title; }
+      } else {
+        const more = size - current;
+        span.textContent = '+' + more;
+        span.title = more ? `${more} more node${more === 1 ? '' : 's'}: ${size} in all` : 'No new node: it is equivalent to a conjunction already drawn, which it names';
+        if (button) button.title = `Add ${name(q)} to the lattice: ${span.title}`;
+      }
+    }
+    if (spans.length) setTimeout(step, 0);
+  };
+  setTimeout(step, 0);
+}
+
 // ---------------------------------------------------------------- header
 function renderHeader() {
   document.getElementById('title').textContent = T.title;
@@ -5447,11 +5676,11 @@ const selectionInLegend = () => state.tab === 'graph' || state.tab === 'lattice'
 function selectionToolbar() {
   const sel = state.selected;
   const literals = sel?.type === 'principle' ? [(sel.negative ? '!' : '') + sel.id] : sel?.type === 'selection' ? sel.premises : null;
-  if (!literals) return '';
-  const inner = (sel.type === 'principle' ? '<button class="lnk" data-goto="1">details</button>' : '') + selectionActions(literals);
+  const inner = (literals ? (sel.type === 'principle' ? '<button class="lnk" data-goto="1">details</button>' : '') + selectionActions(literals) : '') + relatedToggle();
   return inner ? `<span class="legend-actions">${inner}</span>` : '';
 }
 function wireLegendActions(el) {
+  el.querySelector('[data-related-toggle]')?.addEventListener('click', () => setRelatedOpen(!relatedOpen));
   el.querySelectorAll('[data-selection-action]').forEach(b =>
     b.addEventListener('click', () => applySelectionAction(b.dataset.selectionAction)));
   el.querySelector('[data-goto]')?.addEventListener('click', () => {
@@ -5462,6 +5691,7 @@ function setDetailFoot(id, line) {
   const foot = document.getElementById(id);
   if (!foot) return;
   foot.hidden = !line;
+  foot.title = line ? line.text : '';
   foot.innerHTML = line ? `<span class="rel-status ${line.kind}">${esc(line.text)}</span>`
     + (line.lean ? ' <span class="badge lean verified">Lean ✓</span>' : '') : '';
 }
@@ -6040,14 +6270,14 @@ function latticeEntails(premises, conclusions) {
 }
 // The chosen principles that this conjunction is known to entail: one
 // closure from the engine, read once per chosen literal.
-function latticeClosure(premises) {
+function latticeClosure(premises, shown = lattice.shown) {
   const positive = premises.filter(p => !isNegative(p)), negative = premises.filter(isNegative).map(baseId);
   // The same reading as latticeHolds, short-circuited: an inconsistent meet
   // entails everything, so it closes to the whole of what is shown, which is
   // the floor.
-  if (graphInferenceE.conflict(positive, negative)) return lattice.shown.slice();
+  if (graphInferenceE.conflict(positive, negative)) return shown.slice();
   const facts = graphInferenceE.cl(positive).facts;
-  return lattice.shown.filter(p => isNegative(p) ? !!graphInferenceE.conflict([...positive, baseId(p)], negative) : facts.has(p));
+  return shown.filter(p => isNegative(p) ? !!graphInferenceE.conflict([...positive, baseId(p)], negative) : facts.has(p));
 }
 const latticeKey = gens => gens.slice().sort().join('|');
 
@@ -6495,6 +6725,7 @@ function latticeShade(svg) {
   }
   applyGraphSearch();
   renderLatticeLegend(lattice.capped || implicit ? null : base, counts);
+  renderRelated();
   document.getElementById('lat-hint').hidden = !!state.selected;
   document.getElementById('lat-hint').textContent = 'Click a principle name, an ∧ or an arrow for its details.';
 }
@@ -6774,7 +7005,7 @@ renderAll(true);
 renderLattice();
 requestAnimationFrame(fit);
 // A topic may open on another tab than the graph (topic.yaml default_tab).
-for (const id of ['pr-filters', 'lat-filters', 'models', 'open', 'pop']) wirePreviews(document.getElementById(id));
+for (const id of ['pr-filters', 'lat-filters', 'models', 'open', 'pop', 'graph-related', 'lat-related']) wirePreviews(document.getElementById(id));
 if (T.default_tab && T.default_tab !== 'graph') document.querySelector(`.tab[data-tab="${T.default_tab}"]:not([hidden])`)?.click();
 // A link to a Background page or item, #background/<page>[/<item>], opens it.
 if (BG_PAGES.length && /^#background(\/|$)/.test(window.location.hash || '')) { showTab('background'); showBackgroundPage(bgRoute().page, bgRoute().item, false); }

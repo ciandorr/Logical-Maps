@@ -77,10 +77,11 @@ try {
   w.select(null);
   d.querySelector('.tab[data-tab="graph"]').click();
 
-  // In the pane one principle gives way to its negation; and when a selected principle is off
-  // the diagram the line offers Show in place of Hide.
+  // When a selected principle is off the diagram the line offers Show in place of Hide. (The pane
+  // no longer offers to negate one principle of a joint selection.)
   w.select({type: 'principle', id: 'a'}); w.select({type: 'principle', id: 'c'}, true);
-  d.getElementById('pop').querySelector('[data-negate-selection="c"]').click();
+  assert.equal(d.getElementById('pop').querySelector('[data-negate-selection]'), null, 'No negate control');
+  w.select({type: 'selection', premises: ['a', '!c']});
   assert.deepEqual(JSON.parse(w.eval('JSON.stringify(state.focus)')), ['a', '!c']);
   assert.deepEqual([...d.querySelectorAll('#pop .selection-list .name')].map(b => b.textContent), ['A', '¬C']);
   const legend = d.getElementById('relation-legend');

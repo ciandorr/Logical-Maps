@@ -839,7 +839,9 @@
   .relation-legend .legend-actions .lnk + .lnk::before { content: '·'; color: var(--ink-3); margin: 0 7px 0 4px; }
   .relation-foot { flex: none; min-width: 0; padding: 5px 12px; border-top: 1px solid var(--line); background: var(--panel); font-size: 12px; }
   .relation-foot[hidden] { display: none; }
-  .graph-details > .relation-legend { grid-column: 1 / -1; grid-row: 1; }
+  /* In the grid a percentage cap would resolve against the legend's own row and clip it; cap it
+     against the pane's height instead, so one line of keys always fits without scrolling. */
+  .graph-details > .relation-legend { grid-column: 1 / -1; grid-row: 1; max-height: calc(var(--details-height, 230px) * .6); }
   .graph-details > .pop, .graph-details > p { grid-column: 1; grid-row: 2; }
   .graph-details > .relation-foot { grid-column: 1; grid-row: 3; }
   .graph-details > .related { grid-column: 2; grid-row: 2 / 4; }
@@ -2937,7 +2939,7 @@ function applySelection() {
   if (implicit || state.tab !== 'graph' || !layout) { legend.hidden = true; setDetailFoot('graph-details-foot', null); return; }
   legend.hidden = false;
   const key = (kind, label) => `<span class="key ${kind}"><i aria-hidden="true"></i>${label} <span class="n">${counts[kind]}</span></span>`;
-  const keys = key('entailed', 'entailed') + key('excluded', 'excluded') + key('consistent', 'consistent') + key('separated', 'negation is consistent');
+  const keys = key('entailed', 'entailed') + key('excluded', 'excluded') + key('consistent', 'consistent') + key('separated', 'negation consistent');
   // The keys and the actions only: the pane below already names the selection.
   legend.innerHTML = `${keys}${selectionToolbar()}`;
   wireLegendActions(legend);
@@ -5082,11 +5084,6 @@ function wire(el) {
   const opensPage = !!el.closest('#pane-models');
   el.querySelectorAll('button[data-principle]').forEach(b => b.addEventListener('click', ev => opensPage ? openPage({ type: 'principle', id: b.dataset.principle }) : select({ type: 'principle', id: b.dataset.principle }, ev.shiftKey || ev.metaKey || ev.ctrlKey)));
   el.querySelectorAll('button[data-remove-selection]').forEach(b => b.addEventListener('click', () => select({type: 'principle', id: b.dataset.removeSelection}, true)));
-  // One principle of a joint selection gives way to its negation; the rest stay as they are.
-  el.querySelectorAll('button[data-negate-selection]').forEach(b => b.addEventListener('click', () => {
-    const l = b.dataset.negateSelection, premises = [...new Set((state.selected?.premises || []).map(p => p === l ? negate(l) : p))];
-    select(premises.length === 1 ? {type: 'principle', id: premises[0]} : {type: 'selection', premises});
-  }));
   el.querySelectorAll('button[data-selection-action]').forEach(b => b.addEventListener('click', () => applySelectionAction(b.dataset.selectionAction)));
   el.querySelectorAll('button[data-equivalent-show]').forEach(b => b.addEventListener('click', () => toggleEquivalent(b.dataset.equivalentShow)));
   el.querySelectorAll('button[data-equivalent-replace]').forEach(b => b.addEventListener('click', () => replaceWithEquivalent(b.dataset.equivalentReplace)));
@@ -5189,7 +5186,7 @@ function renderDetail() {
   let h = '';
   if (sel.type === 'selection') {
     h += `<div class="pop-t">${esc(expressionName(sel.premises))}</div>`;
-    h += `<ul class="selection-list">${sel.premises.map(literal => `<li><button class="lnk name" data-open-principle="${esc(baseId(literal))}">${esc(name(literal))}</button><button class="lnk" data-negate-selection="${esc(literal)}" title="Select ${esc(name(negate(literal)))} in its place" aria-label="Replace ${esc(name(literal))} by its negation">negate</button><button class="lnk" data-remove-selection="${esc(literal)}" aria-label="Remove ${esc(name(literal))} from selection">remove</button></li>`).join('')}</ul>`;
+    h += `<ul class="selection-list">${sel.premises.map(literal => `<li><button class="lnk name" data-open-principle="${esc(baseId(literal))}">${esc(name(literal))}</button><button class="lnk" data-remove-selection="${esc(literal)}" aria-label="Remove ${esc(name(literal))} from selection">remove</button></li>`).join('')}</ul>`;
     h += `<div class="links">${explorerLink(sel.premises)}</div>`;
     h += equivalentList(sel.premises);
 
@@ -6742,7 +6739,7 @@ function renderLatticeLegend(base, counts = null) {
   if (base == null) { legend.hidden = true; setDetailFoot('lat-detail-foot', null); return; }
   legend.hidden = false;
   const key = (kind, label) => `<span class="key ${kind}"><i aria-hidden="true"></i>${label} <span class="n">${counts[kind]}</span></span>`;
-  const keys = counts ? key('entailed', 'entailed') + key('excluded', 'excluded') + key('consistent', 'consistent') + key('separated', 'negation is consistent') : '';
+  const keys = counts ? key('entailed', 'entailed') + key('excluded', 'excluded') + key('consistent', 'consistent') + key('separated', 'negation consistent') : '';
   legend.innerHTML = keys + selectionToolbar();
   wireLegendActions(legend);
   setDetailFoot('lat-detail-foot', selectionConsistencyLine(consistencyStatus(expressionLiterals(base))));

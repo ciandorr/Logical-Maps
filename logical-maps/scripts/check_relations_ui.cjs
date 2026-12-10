@@ -26,7 +26,7 @@ const pop=()=>d.getElementById('pop');
 function fixedKeys(doc) {
   const keys=[...doc.querySelectorAll('#relation-legend .key')];
   assert.deepEqual(keys.map(k=>k.classList[1]),['entailed','excluded','consistent','separated'],'The legend keeps exactly four keys in the same order');
-  assert.deepEqual(keys.map(k=>[...k.childNodes].filter(n=>n.nodeType===3).map(n=>n.textContent).join('').trim()),['entailed','excluded','consistent','negation is consistent']);
+  assert.deepEqual(keys.map(k=>[...k.childNodes].filter(n=>n.nodeType===3).map(n=>n.textContent).join('').trim()),['entailed','excluded','consistent','negation consistent']);
 }
 try{
   const normalFill=w.getComputedStyle(node('e').querySelector('rect')).fill;
@@ -63,7 +63,7 @@ try{
   assert.ok([...d.querySelectorAll('#relation-legend .legend-actions .lnk')].map(b=>b.textContent).includes('details'),
     'And the controls that act on the selection are on this line');
   fixedKeys(d);
-  for(const key of ['entailed 1','excluded 2','consistent 2','negation is consistent 4']) assert.ok(legend().textContent.includes(key),`legend shows ${key}: ${legend().textContent}`);
+  for(const key of ['entailed 1','excluded 2','consistent 2','negation consistent 4']) assert.ok(legend().textContent.includes(key),`legend shows ${key}: ${legend().textContent}`);
   assert.equal(d.querySelector('[data-compare-arm]'),null);
   assert.ok([...legend().querySelectorAll('.key i')].every(i=>!i.textContent),'Legend swatches use colour alone');
 

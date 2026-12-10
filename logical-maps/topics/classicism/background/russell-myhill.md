@@ -174,7 +174,7 @@ $$
 $$
 NoReturn is the principle [[vanishing-actuality|Vanishing Actuality]]. In a modal model, NoReturn is true at a world iff there is a strongest proposition true there, and no world it sees where that proposition is false sees a world where it is true.   So long as recorder-worlds only need to be attached to NoReturn-worlds, we can distinguish the *first* old world seen by a recorder-world from all the other old worlds it must also see (by the transitivity of accessibility) : from the perspective of a recorder-world, a proposition is true at the first visible old world iff it is true at some visible old world which sees all visible old worlds.   $C(p,q)$ then says, intuitively speaking: 'NoReturn is true, $\operatorname{Old}(q)$, and $p$ is the strongest proposition that is true at the first $q$-world visible from each non-$q$ world that sees no non-$q$ world other than itself'.  Since the old $A$-worlds are exactly the ones immediately seen by such non-$q$ worlds, this will hold exactly when $p$ agrees with $A$ on the old worlds. 
 
-All of this is spelled out precisely in the write-up of [[parameter-free-separation]].
+All of this is spelled out precisely in [the theorem's write-up](writeups/parameter-free-separation.html){data-open-writeup-page="parameter-free-separation"}.
 
 This method works for any extension $T$ of Classicism whose models are closed under the operation used: adding recorders, an anchor pair and a new root.  This covers many of the cases listed in [[maximalized-classicism-inconsistent-results]].
 

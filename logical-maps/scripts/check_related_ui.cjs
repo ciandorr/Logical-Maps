@@ -47,7 +47,11 @@ const names = (el, col) => rows(el, col).map(li => li.querySelector('[data-open-
     row('b').querySelector('[data-related-add]').click();
     assert.equal(w.eval("state.excluded.has('b')"), false, '+ shows it on the graph');
     assert.deepEqual(JSON.parse(w.eval('JSON.stringify(expressionLiterals(state.focus))')), ['a'], 'The selection stays');
-    assert.ok(row('b').querySelector('.on-mark'), 'Now marked as shown');
+    assert.equal(row('b').querySelector('[data-related-add]').textContent, '–', 'Now offered for removal');
+    row('b').querySelector('[data-related-add]').click();
+    assert.equal(w.eval("state.excluded.has('b')"), true, '– hides it again');
+    assert.equal(row('b').querySelector('[data-related-add]').textContent, '+');
+    row('b').querySelector('[data-related-add]').click();
     // The toggle on the legend hides the column and is remembered.
     const toggle = () => d.querySelector('#relation-legend [data-related-toggle]');
     assert.equal(toggle().getAttribute('aria-pressed'), 'true');
@@ -73,6 +77,17 @@ const names = (el, col) => rows(el, col).map(li => li.querySelector('[data-open-
       li.querySelector('[data-related-add]').click();
       assert.equal(w.eval('lattice.nodes.length'), before + predicted, `Adding ${id} adds the ${predicted} nodes it said`);
       assert.ok(w.eval(`lattice.shown.includes('${id}')`));
+      await sleep(200);
+    }
+    // And – takes each off again, removing exactly the nodes it said.
+    for (const id of ['g', 'd', 'b']) {
+      const li = [...latRelated.querySelectorAll('li')].find(li => li.querySelector(`[data-open-principle="${id}"]`));
+      assert.equal(li.querySelector('[data-related-add]').textContent, '–');
+      const predicted = Number(li.querySelector('.cost').textContent.replace('−', ''));
+      const before = w.eval('lattice.nodes.length');
+      li.querySelector('[data-related-add]').click();
+      assert.equal(w.eval('lattice.nodes.length'), before - predicted, `Removing ${id} removes the ${predicted} nodes it said`);
+      assert.ok(!w.eval(`lattice.shown.includes('${id}')`));
       await sleep(200);
     }
     assert.deepEqual(errors, []);

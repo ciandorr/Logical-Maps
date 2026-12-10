@@ -859,7 +859,6 @@
   .related-col .conj-mark { flex: none; color: var(--conj); font-weight: 700; cursor: help; }
   .related-col .row-end { margin-left: auto; flex: none; display: inline-flex; align-items: baseline; gap: 6px; }
   .related-col .cost { color: var(--ink-3); font-size: 11.5px; font-variant-numeric: tabular-nums; }
-  .related-col .on-mark { color: var(--ink-3); font-size: 12px; cursor: default; }
   .related-col button.add { padding: 0 7px; font-size: 13px; line-height: 1.3; }
   .related-col button.add:disabled { opacity: .45; cursor: not-allowed; }
   .related-sub { display: flex; align-items: baseline; gap: 6px; margin: 9px 0 2px; font: 500 11px var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
@@ -5468,8 +5467,8 @@ function fillRelated(el, literals, tab) {
   const row = (r, i, list) => {
     const shown = literalShown(r.id), step = i > 0 && list[i - 1].depth !== r.depth;
     const conj = r.status === 'conjectured' ? '<span class="conj-mark" title="Only by way of a conjecture">?</span>' : '';
-    const end = shown ? `<span class="on-mark" title="Already on ${where}">✓</span>`
-      : `${onLattice && !lattice.capped ? `<span class="cost" data-cost-for="${esc(r.id)}">…</span>` : ''}<button class="btn small add" data-related-add="${esc(r.id)}" title="Add ${esc(name(r.id))} to ${where}" aria-label="Add ${esc(name(r.id))} to ${where}">+</button>`;
+    const verb = shown ? 'Remove' : 'Add', prep = shown ? 'from' : 'to';
+    const end = `${onLattice && !lattice.capped ? `<span class="cost" data-cost-for="${esc(r.id)}">…</span>` : ''}<button class="btn small add" data-related-add="${esc(r.id)}" data-related-shown="${shown}" title="${verb} ${esc(name(r.id))} ${prep} ${where}" aria-label="${verb} ${esc(name(r.id))} ${prep} ${where}">${shown ? '–' : '+'}</button>`;
     return `<li class="${shown ? 'on' : ''}${step ? ' step' : ''}"><button class="lnk name" data-open-principle="${esc(r.id)}">${esc(name(r.id))}</button>${conj}<span class="row-end">${end}</span></li>`;
   };
   const list = items => items.map(row).join('');
@@ -5482,18 +5481,18 @@ function fillRelated(el, literals, tab) {
     + (list(rel.implies) || none('Nothing is known to imply ' + it + '.'))
     + '</ul></div>';
   wire(el);
-  el.querySelectorAll('[data-related-add]').forEach(b => b.addEventListener('click', () => addRelated(b.dataset.relatedAdd)));
+  el.querySelectorAll('[data-related-add]').forEach(b => b.addEventListener('click', () => showRelated(b.dataset.relatedAdd, b.dataset.relatedShown !== 'true')));
   if (onLattice) scheduleLatticeCosts(el);
 }
-function addRelated(q) {
-  setLiteralShown(q, true);
+function showRelated(q, shown) {
+  setLiteralShown(q, shown);
   redrawAfterShowing();
   renderDetail();
 }
 // How many nodes the lattice would have with one more literal: the build's own search over
 // closures, without the labels and arrows, stopping at the cap. null when past it.
-function latticeSizeWith(extra) {
-  const shown = [...lattice.shown, extra], memo = latticeMemo(), key = 'size|' + latticeKey(shown);
+function latticeSizeOf(shown) {
+  const memo = latticeMemo(), key = 'size|' + latticeKey(shown);
   if (memo.has(key)) return memo.get(key);
   const bit = new Map(shown.map((l, i) => [l, 1n << BigInt(i)]));
   const nodes = new Map(), seen = new Set();
@@ -5535,7 +5534,16 @@ function scheduleLatticeCosts(el) {
     while (spans.length && performance.now() - start < 14) {
       const span = spans.shift();
       if (!span.isConnected) continue;
-      const q = span.dataset.costFor, size = latticeSizeWith(q), button = span.parentElement.querySelector('[data-related-add]');
+      const q = span.dataset.costFor, button = span.parentElement.querySelector('[data-related-add]');
+      if (lattice.shown.includes(q)) {
+        // Taking a principle off: never past the cap, so always a count.
+        const size = latticeSizeOf(lattice.shown.filter(l => l !== q)), fewer = current - size;
+        span.textContent = '−' + fewer;
+        span.title = fewer ? `${fewer} fewer node${fewer === 1 ? '' : 's'}: ${size} in all` : 'No node goes: it names a node that stays as a conjunction';
+        if (button) button.title = `Remove ${name(q)} from the lattice: ${span.title}`;
+        continue;
+      }
+      const size = latticeSizeOf([...lattice.shown, q]);
       if (size == null) {
         span.textContent = 'too many';
         span.title = `Adding ${name(q)} would give more than ${LATTICE_CAP} conjunctions, more than the lattice draws.`;

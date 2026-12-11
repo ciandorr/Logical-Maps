@@ -49,8 +49,8 @@ try {
   checkHint(true);
   w.select({type: 'principle', id: 'a'}); checkHint(false);
   w.eval("selectGraphEdge(graphEdgesByKey.get('ab'))"); checkHint(false);
-  d.querySelector('.detail-close').click(); checkHint(false);
-  w.select(null); checkHint(true);
+  d.querySelector('.detail-close').click(); checkHint(true);  // closing the docked readout clears the selection
+  assert.equal(w.eval('state.focus'), null);
 
   // An arrow states itself once. The drawn form is shown separately only when
   // the background let the graph drop a premise or contrapose it, and the

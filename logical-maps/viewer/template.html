@@ -5273,7 +5273,13 @@ function renderDetail() {
     if (sel.type === 'result' && sel.premises) h += edgeContext(sel.premises, sel.conclusion);
   }
   el.innerHTML = '<button class="lnk detail-close" aria-label="Close details">×</button>' + h; el.hidden = false; el.scrollTop = 0; wire(el);
-  el.querySelector('.detail-close').addEventListener('click', () => { el.hidden = true; });
+  // Docked under a diagram the readout is the selection's, so closing it clears the selection, as a
+  // click on the diagram's empty ground does. Elsewhere the popup only closes.
+  el.querySelector('.detail-close').addEventListener('click', () => {
+    if (!['graph-details', 'lat-detail'].includes(el.parentElement.id)) { el.hidden = true; return; }
+    if (state.tab === 'lattice') lattice.selected = null;
+    select(null);
+  });
   // A verdict's details are on its model's page, where a derived one opens in place.
   el.querySelector('button[data-goto]')?.addEventListener('click', () => { openPage(sel.type === 'model-verdict' ? { type: 'model', id: sel.id, jump: sel.principle } : sel); el.hidden = true; });
   const anchor = popAt ? { ...popAt } : null;

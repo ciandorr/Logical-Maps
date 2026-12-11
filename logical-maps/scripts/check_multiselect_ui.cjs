@@ -49,10 +49,13 @@ try {
   assert.equal(pop.hidden, false, 'Docked descriptions stay available during graph interactions');
   pop.querySelector('.detail-close').click();
   assert.equal(pop.hidden, true);
-  assert.equal(graph.innerHTML, drawing, 'Closing details does not redraw the graph');
+  assert.equal(w.eval('state.focus'), null, 'Closing the docked details clears the selection, as a click on empty ground does');
+  assert.equal(graph.querySelectorAll('.node.selected').length, 0, 'Nothing is left marked selected');
+  assert.equal(graph.querySelectorAll('.node').length, new w.DOMParser().parseFromString('<svg xmlns="http://www.w3.org/2000/svg">' + drawing + '</svg>', 'image/svg+xml').querySelectorAll('.node').length, 'The graph is not laid out again');
   assert.equal(d.querySelector('.graph-workspace').children.length, 3, 'The graph, divider and details keep their reserved space');
   assert.equal(d.getElementById('relation-legend').parentElement.id, 'graph-details');
 
+  pointer(label('a'));
   shift('b'); selected(['a', 'b']); // A entails B; both remain selected.
   assert.equal(w.eval('state.selected.type'), 'selection');
   assert.match(d.getElementById('graph-details-foot').textContent, /Consistent/);

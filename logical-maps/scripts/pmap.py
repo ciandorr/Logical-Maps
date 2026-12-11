@@ -1938,9 +1938,13 @@ def lean_checked(data: dict) -> dict | None:
 
 
 # ---------------------------------------------------------------------------- progress history
-# The settled counts over time, for the chart on the Changes tab: one point for each day of the
-# published branch's first-parent history (its last commit that day), for the whole map under the
-# topic background alone. Each commit is loaded by its own pmap.py, which knows its record
+# The settled counts over time, for the chart on the Changes tab: one point for each day on which
+# the published site changed, for the whole map under the topic background alone. The site is
+# deployed from the committed build, so a day counts when a commit of the published branch's
+# first-parent history changed the topic's data.json, and its point is the last such commit that
+# day. Days with source changes only did not go live; neither did commits a fast-forward brought
+# into the first-parent history with their own earlier dates (as on 6 December 2026). The Changes
+# tab's publication ledger dates records the same way. Each commit is loaded by its own pmap.py, which knows its record
 # format; only the engine's inputs are kept, and today's Lynchpins counts them, so the series
 # stays comparable. Bump HISTORY_VERSION when what counts as a question changes: `pmap.py
 # history` then recounts every point. The ledger is written only by that command, never by a
@@ -2018,12 +2022,14 @@ def _history_inputs(topic_id: str, commit: str) -> dict | None:
 
 
 def update_history(topic_id: str, ref: str = HISTORY_REF, rebuild: bool = False) -> Path:
-    """Add to the ledger a point for each day of ref's first-parent history it lacks."""
+    """Rewrite the ledger with a point for each day on which ref's first-parent history changed the
+    topic's build (the day it went live), reusing the points it already has."""
     import subprocess
     path = history_path(topic_id)
     old = json.loads(path.read_text()) if path.exists() else {}
     known = {} if rebuild or old.get("version") != HISTORY_VERSION else {x["commit"]: x for x in old.get("points", [])}
-    log = subprocess.run(["git", "log", ref, "--first-parent", "--format=%H %cd", "--date=short"],
+    file = (BUILD / topic_id / "data.json").relative_to(ROOT.parent).as_posix()
+    log = subprocess.run(["git", "log", ref, "--first-parent", "--format=%H %cd", "--date=short", "--", file],
                          cwd=ROOT.parent, capture_output=True, text=True, check=True).stdout.split("\n")
     last = {}
     for line in reversed([x for x in log if x.strip()]):   # oldest first; a later commit that day replaces an earlier one

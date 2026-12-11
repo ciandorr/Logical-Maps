@@ -120,19 +120,6 @@
    "core_lean_settled": 0
   },
   {
-   "date": "2026-10-02",
-   "commit": "778bf2b1",
-   "principles": 97,
-   "results": 265,
-   "models": 36,
-   "questions": 67131,
-   "settled": 52199,
-   "core_questions": 7761,
-   "core_settled": 7268,
-   "lean_settled": 0,
-   "core_lean_settled": 0
-  },
-  {
    "date": "2026-10-04",
    "commit": "e10eff57",
    "principles": 97,
@@ -225,20 +212,7 @@
   },
   {
    "date": "2026-10-11",
-   "commit": "758cc6d5",
-   "principles": 121,
-   "results": 374,
-   "models": 142,
-   "questions": 188007,
-   "settled": 155319,
-   "core_questions": 15339,
-   "core_settled": 14681,
-   "lean_settled": 80420,
-   "core_lean_settled": 11167
-  },
-  {
-   "date": "2026-10-12",
-   "commit": "67d100b9",
+   "commit": "4686960c",
    "principles": 121,
    "results": 374,
    "models": 142,
@@ -328,19 +302,6 @@
    "core_lean_settled": 14392
   },
   {
-   "date": "2026-10-25",
-   "commit": "599faef0",
-   "principles": 139,
-   "results": 459,
-   "models": 178,
-   "questions": 347491,
-   "settled": 304887,
-   "core_questions": 22746,
-   "core_settled": 22144,
-   "lean_settled": 123977,
-   "core_lean_settled": 14402
-  },
-  {
    "date": "2026-10-28",
    "commit": "6f15ef5c",
    "principles": 158,
@@ -367,34 +328,8 @@
    "core_lean_settled": 14252
   },
   {
-   "date": "2026-10-31",
-   "commit": "693fd559",
-   "principles": 147,
-   "results": 572,
-   "models": 232,
-   "questions": 603217,
-   "settled": 560225,
-   "core_questions": 35045,
-   "core_settled": 34606,
-   "lean_settled": 127027,
-   "core_lean_settled": 14689
-  },
-  {
-   "date": "2026-11-01",
-   "commit": "f2211edd",
-   "principles": 147,
-   "results": 572,
-   "models": 232,
-   "questions": 603217,
-   "settled": 560225,
-   "core_questions": 35045,
-   "core_settled": 34606,
-   "lean_settled": 135648,
-   "core_lean_settled": 15342
-  },
-  {
    "date": "2026-11-02",
-   "commit": "8293ae6b",
+   "commit": "baaf7c13",
    "principles": 149,
    "results": 593,
    "models": 234,
@@ -407,7 +342,7 @@
   },
   {
    "date": "2026-11-03",
-   "commit": "d8c1b363",
+   "commit": "1587dedc",
    "principles": 149,
    "results": 593,
    "models": 234,
@@ -415,8 +350,8 @@
    "settled": 532941,
    "core_questions": 33148,
    "core_settled": 32719,
-   "lean_settled": 264847,
-   "core_lean_settled": 25156
+   "lean_settled": 263954,
+   "core_lean_settled": 25104
   },
   {
    "date": "2026-11-04",
@@ -428,19 +363,6 @@
    "settled": 532941,
    "core_questions": 33148,
    "core_settled": 32719,
-   "lean_settled": 267120,
-   "core_lean_settled": 25198
-  },
-  {
-   "date": "2026-11-24",
-   "commit": "df7aec60",
-   "principles": 153,
-   "results": 596,
-   "models": 234,
-   "questions": 647684,
-   "settled": 531211,
-   "core_questions": 34614,
-   "core_settled": 32694,
    "lean_settled": 267120,
    "core_lean_settled": 25198
   },
@@ -459,46 +381,46 @@
   },
   {
    "date": "2026-11-26",
-   "commit": "35e36a69",
+   "commit": "4bb92871",
    "principles": 153,
-   "results": 627,
-   "models": 289,
-   "questions": 638363,
-   "settled": 614991,
-   "core_questions": 34768,
-   "core_settled": 34533,
-   "lean_settled": 306945,
-   "core_lean_settled": 26605
-  },
-  {
-   "date": "2026-11-27",
-   "commit": "308cd0ab",
-   "principles": 153,
-   "results": 649,
-   "models": 492,
-   "questions": 617368,
-   "settled": 608540,
-   "core_questions": 33349,
-   "core_settled": 33326,
-   "lean_settled": 302140,
-   "core_lean_settled": 26004
-  },
-  {
-   "date": "2026-11-28",
-   "commit": "2d9210ce",
-   "principles": 153,
-   "results": 649,
-   "models": 494,
-   "questions": 617368,
-   "settled": 608582,
-   "core_questions": 33349,
-   "core_settled": 33330,
-   "lean_settled": 302140,
-   "core_lean_settled": 26004
+   "results": 612,
+   "models": 236,
+   "questions": 641273,
+   "settled": 597678,
+   "core_questions": 34699,
+   "core_settled": 34249,
+   "lean_settled": 306398,
+   "core_lean_settled": 26539
   },
   {
    "date": "2026-12-06",
-   "commit": "4ee75664",
+   "commit": "e45983b1",
+   "principles": 153,
+   "results": 629,
+   "models": 648,
+   "questions": 617368,
+   "settled": 608648,
+   "core_questions": 33349,
+   "core_settled": 33329,
+   "lean_settled": 302140,
+   "core_lean_settled": 26004
+  },
+  {
+   "date": "2026-12-09",
+   "commit": "c8a19e52",
+   "principles": 153,
+   "results": 629,
+   "models": 648,
+   "questions": 617368,
+   "settled": 608648,
+   "core_questions": 33349,
+   "core_settled": 33329,
+   "lean_settled": 302140,
+   "core_lean_settled": 26004
+  },
+  {
+   "date": "2026-12-10",
+   "commit": "97028c01",
    "principles": 153,
    "results": 629,
    "models": 648,

@@ -187,3 +187,5 @@ lean:
     finitely-many-individuals-somewhere: 'Classicism.Meta.Intensional.Premodel.FinitelyManyIndividualsEverywhere.somewhere Classicism.Meta.Intensional.R2Meets.omega_finitelyManyIndividualsEverywhere'
     trivial-left-stabilisers-everywhere: 'Classicism.Meta.Intensional.R2Meets.omega_trivialLeftStabilisersEverywhere'
     relationally-epic-arrows: 'Classicism.Meta.Intensional.R2Meets.preorder_relationallyEpicArrows _'
+    comparable-free-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.linear_comparableFreeArrowsEverywhere _'
+    uniquely-factored-free-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.preorder_uniquelyFactoredFreeArrowsEverywhere _'

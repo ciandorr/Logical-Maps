@@ -237,6 +237,158 @@ theorem preorder_relationallyEpicArrows {P : Type} [Preorder P] {Sig : Signature
     (A : Premodel Sig P) : A.RelationallyEpicArrows :=
   fun _ _ => ⟨fun _ _ _ => Subsingleton.elim _ _⟩
 
+/-- In a full model, infinitely many arrows out of an object give it infinitely many propositions:
+their singletons. -/
+theorem full_infinite_prop {C : Type} [SmallCategory C] (De : C ⥤ Type) (W₀ : C)
+    (ne : ∀ W : C, Nonempty (De.obj W)) {V : C} (h : Infinite (Σ U : C, V ⟶ U)) :
+    Infinite ((SmallFull.fullModel De W₀ ne).Dom V (.rel .t)) := by
+  have := SmallFull.tuple_infinite h
+  change Infinite (Set (Σ U : C, PUnit × (V ⟶ U)))
+  exact Infinite.of_injective (fun x => ({x} : Set _)) Set.singleton_injective
+
+/-- In the chain with a free loop, every reachable object has an arrow to `W₁`, out of which the
+powers of the loop are infinitely many arrows. -/
+theorem chainLoop_infinitelyManyPropositionsEventuallyEverywhere {D : SmallFull.ChainLoop ⥤ Type}
+    {nD : ∀ W : SmallFull.ChainLoop, Nonempty (D.obj W)} :
+    (SmallFull.fullModel D (SmallFull.ChainLoop.w0 : SmallFull.ChainLoop) nD).InfinitelyManyPropositionsEventuallyEverywhere := by
+  have hinf : Infinite (Σ U : SmallFull.ChainLoop, SmallFull.ChainLoop.w1 ⟶ U) :=
+    Infinite.of_injective (fun n : ℕ => (⟨SmallFull.ChainLoop.w1, (n : SmallFull.ChainLoopHom .w1 .w1)⟩ :
+      Σ U : SmallFull.ChainLoop, SmallFull.ChainLoop.w1 ⟶ U))
+      fun _ _ e => eq_of_heq (Sigma.mk.inj_iff.mp e).2
+  intro V _
+  cases V
+  · exact ⟨SmallFull.ChainLoop.w1, (() : SmallFull.ChainLoopHom .w0 .w1), full_infinite_prop _ _ _ hinf⟩
+  · exact ⟨SmallFull.ChainLoop.w1, 𝟙 _, full_infinite_prop _ _ _ hinf⟩
+
+/-! ### Comparable and uniquely factored free arrows -/
+
+/-- In a linear order any two arrows out of an object are comparable. -/
+theorem linear_comparableFreeArrowsEverywhere {P : Type} [LinearOrder P] {Sig : Signature}
+    (A : Premodel Sig P) : A.ComparableFreeArrowsEverywhere := by
+  intro V _ U U' k k' _ _
+  rcases le_total U U' with h | h
+  · exact Or.inl ⟨homOfLE h, Subsingleton.elim _ _⟩
+  · exact Or.inr ⟨homOfLE h, Subsingleton.elim _ _⟩
+
+/-- In a preorder factorizations are unique. -/
+theorem preorder_uniquelyFactoredFreeArrowsEverywhere {P : Type} [Preorder P] {Sig : Signature}
+    (A : Premodel Sig P) : A.UniquelyFactoredFreeArrowsEverywhere :=
+  fun _ _ _ _ _ _ _ _ _ _ => Subsingleton.elim _ _
+
+/-- In the idempotent monoid only `1` is free (`k ∘ k = k`). -/
+theorem idem_free (m : SingleObj.star Idem ⟶ SingleObj.star Idem) (hm : Premodel.FreeArrow m) :
+    (show Idem from m) = 1 := by
+  have key : ∀ x : Idem, (Idem.k * x = x → Idem.k = 1) → x = 1 := by
+    intro x; cases x
+    · intro; rfl
+    · intro h; exact absurd (h (Idem.mul_k _)) Idem.k_ne_one
+  exact key _ fun e => hm (Idem.k : SingleObj.star Idem ⟶ _) e
+
+theorem idem_comparableFreeArrowsEverywhere : (MSet.model Idem).ComparableFreeArrowsEverywhere := by
+  intro V _ U U' a a' ha ha'
+  cases V; cases U; cases U'
+  have e1 := idem_free a ha
+  have e2 := idem_free a' ha'
+  exact Or.inl ⟨(1 : Idem), by
+    show (1 : Idem) * (show Idem from a) = (show Idem from a')
+    rw [one_mul]; exact e1.trans e2.symm⟩
+
+/-- In the idempotent monoid `m·h = 1` only for `m = h = 1`. -/
+theorem idem_uniquelyFactoredFreeArrowsEverywhere :
+    (MSet.model Idem).UniquelyFactoredFreeArrowsEverywhere := by
+  intro V _ U T h a ha m m' e e'
+  cases V; cases U; cases T
+  have hk1 := idem_free a ha
+  have e : (show Idem from m) * (show Idem from h) = (show Idem from a) := e
+  have e' : (show Idem from m') * (show Idem from h) = (show Idem from a) := e'
+  rw [hk1] at e e'
+  show (show Idem from m) = (show Idem from m')
+  revert e e'
+  generalize (show Idem from m) = x
+  generalize (show Idem from m') = y
+  generalize (show Idem from h) = z
+  cases x <;> cases y <;> cases z <;> decide
+
+theorem nat_comparable (k k' : ℕ) : (∃ m : ℕ, Nat.add k m = k') ∨ ∃ m : ℕ, Nat.add k' m = k := by
+  rcases le_total k k' with h | h
+  · exact Or.inl ⟨k' - k, by show k + (k' - k) = k'; omega⟩
+  · exact Or.inr ⟨k - k', by show k' + (k - k') = k; omega⟩
+
+theorem nat_cancel (h m m' k : ℕ) (e : Nat.add h m = k) (e' : Nat.add h m' = k) : m = m' := by
+  have e : h + m = k := e
+  have e' : h + m' = k := e'
+  omega
+
+section LoopExit
+open SmallFull
+variable {D : LoopExit ⥤ Type} {nD : ∀ W : LoopExit, Nonempty (D.obj W)}
+
+/-- In the free loop with an exit, the powers of the loop are comparable, and so is the exit
+with each of them. -/
+theorem loopExit_comparableFreeArrowsEverywhere :
+    (fullModel D (LoopExit.r : LoopExit) nD).ComparableFreeArrowsEverywhere := by
+  intro V _ U U' k k' _ _
+  cases V <;> cases U <;> cases U'
+  · exact nat_comparable k k'
+  · exact Or.inl ⟨(), rfl⟩
+  · exact Or.inr ⟨(), rfl⟩
+  · exact Or.inl ⟨(), rfl⟩
+  · exact Empty.elim k
+  · exact Empty.elim k
+  · exact Empty.elim k'
+  · exact Or.inl ⟨(), rfl⟩
+
+theorem loopExit_uniquelyFactoredFreeArrowsEverywhere :
+    (fullModel D (LoopExit.r : LoopExit) nD).UniquelyFactoredFreeArrowsEverywhere := by
+  intro V _ U T h k _ m m' e e'
+  cases V <;> cases U <;> cases T
+  · exact nat_cancel h m m' k e e'
+  · rfl
+  · exact Empty.elim m
+  · rfl
+  · exact Empty.elim h
+  · exact Empty.elim h
+  · exact Empty.elim m
+  · rfl
+
+end LoopExit
+
+section ChainLoop
+open SmallFull
+variable {D : ChainLoop ⥤ Type} {nD : ∀ W : ChainLoop, Nonempty (D.obj W)}
+
+theorem chainLoop_comparableFreeArrowsEverywhere :
+    (fullModel D (ChainLoop.w0 : ChainLoop) nD).ComparableFreeArrowsEverywhere := by
+  intro V _ U U' k k' _ _
+  cases V <;> cases U <;> cases U'
+  · exact Or.inl ⟨(), rfl⟩
+  · exact Or.inl ⟨(), rfl⟩
+  · exact Or.inr ⟨(), rfl⟩
+  · exact Or.inl ⟨(0 : ℕ), rfl⟩
+  · exact Empty.elim k
+  · exact Empty.elim k
+  · exact Empty.elim k'
+  · exact nat_comparable k k'
+
+/-- The arrow `h : W₀ → W₁` is fixed by the loop, so not free. -/
+theorem chainLoop_not_free (k : (ChainLoop.w0 : ChainLoop) ⟶ ChainLoop.w1) :
+    ¬ Premodel.FreeArrow k := fun hk => Nat.one_ne_zero (hk (1 : ℕ) rfl)
+
+theorem chainLoop_uniquelyFactoredFreeArrowsEverywhere :
+    (fullModel D (ChainLoop.w0 : ChainLoop) nD).UniquelyFactoredFreeArrowsEverywhere := by
+  intro V _ U T h k hk m m' e e'
+  cases V <;> cases U <;> cases T
+  · rfl
+  · rfl
+  · exact Empty.elim m
+  · exact absurd hk (chainLoop_not_free k)
+  · exact Empty.elim h
+  · exact Empty.elim h
+  · exact Empty.elim m
+  · exact nat_cancel h m m' k e e'
+
+end ChainLoop
+
 end R2Meets
 
 end Classicism.Meta.Intensional

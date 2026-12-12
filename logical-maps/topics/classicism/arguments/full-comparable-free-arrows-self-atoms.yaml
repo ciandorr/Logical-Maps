@@ -13,3 +13,6 @@ text: 'Let $I$ be a self-atom of a relational type at the evaluation object. For
   the identity, $I$ has no other pair at $k$, and no pair of $I$ sits at a proper left multiple of $k$.
   If $I$ had pairs at two arrows $k\ne k^{\prime}$, both fixed only by identities, comparability would
   make one a proper left multiple of the other. So $I$ is a singleton, an atom.'
+lean:
+- holds: self-atoms-are-atoms-r
+  ref: Classicism.Map.Arguments.full_comparable_free_arrows_self_atoms.self_atoms_are_atoms_r

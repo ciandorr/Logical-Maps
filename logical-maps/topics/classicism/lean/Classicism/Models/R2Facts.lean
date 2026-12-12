@@ -3,6 +3,7 @@ import Classicism.Models.L6Facts
 import Classicism.Results.Other.R2Finite
 import Classicism.Certified.L4
 import Classicism.Semantics.Glued
+import Classicism.Results.Arity
 
 /-!
 # Semantic facts behind the counting arguments (R2, 12 December 2026)
@@ -81,6 +82,12 @@ theorem holdsAx_nsoa_of_finitude (hF : B.HoldsAx P.Finitude.listSchema) :
   intro xs
   exact (B.holds_imp M _ _ _ _).2 fun hR =>
     absurd ⟨V, k, (holds_existsBlock_tuple B M _ (strTys σ) _ _).2 ⟨xs, hR⟩⟩ hN
+
+/-- An entailment carries holding at a world: soundness at the world's arrow. -/
+theorem holds_at_of_entails {Ax₁ Ax₂ : AxiomSet Signature.pure} (e : Ax₁ ⟹ Ax₂) {W : C}
+    (h : B.W₀ ⟶ W) (h₁ : ∀ a, Ax₁ a → B.Holds h a .nil) : ∀ a, Ax₂ a → B.Holds h a .nil :=
+  fun a ha => B.sound M h (fun b hb => hb.elim (B.axioms_holds M h b) (h₁ b)) (e a ha) .nil
+    (fun _ hq => nomatch hq)
 
 end Finitude
 

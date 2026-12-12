@@ -249,6 +249,8 @@ lean:
     finitely-many-individuals-everywhere: 'Classicism.Meta.Intensional.Premodel.OneIndividual.finitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.R2Meets.mset_oneIndividual _)'
     boundedly-many-propositions: 'Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.idem_finitelyManyArrowsEverywhere)'
     fixed-arrow: 'Classicism.Meta.Intensional.R2Meets.idem_fixedArrow'
+    comparable-free-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.idem_comparableFreeArrowsEverywhere'
+    uniquely-factored-free-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.idem_uniquelyFactoredFreeArrowsEverywhere'
   verdicts:
   - fails: atoms-are-self-atoms-t
     ref: Classicism.Map.Models.full_idempotent_monoid.atoms_are_self_atoms_t

@@ -183,6 +183,9 @@ lean:
     # cloud/r2-finite-counting (12 December 2026)
     finitely-many-individuals-everywhere: 'Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _'
     fixed-arrow: 'Classicism.Meta.Intensional.R2Meets.chainLoop_fixedArrow'
+    infinitely-many-propositions-eventually-everywhere: 'Classicism.Meta.Intensional.R2Meets.chainLoop_infinitelyManyPropositionsEventuallyEverywhere'
+    comparable-free-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.chainLoop_comparableFreeArrowsEverywhere'
+    uniquely-factored-free-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.chainLoop_uniquelyFactoredFreeArrowsEverywhere'
   variants:
     individuals-fixed-infinite:
       model: Classicism.Meta.Intensional.SmallFull.chainLoopNatModel
@@ -211,3 +214,6 @@ lean:
         infinitely-many-individuals-everywhere: 'Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals_everywhere _'
         # cloud/r2-finite-counting (12 December 2026)
         fixed-arrow: 'Classicism.Meta.Intensional.R2Meets.chainLoop_fixedArrow'
+        infinitely-many-propositions-eventually-everywhere: 'Classicism.Meta.Intensional.R2Meets.chainLoop_infinitelyManyPropositionsEventuallyEverywhere'
+        comparable-free-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.chainLoop_comparableFreeArrowsEverywhere'
+        uniquely-factored-free-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.chainLoop_uniquelyFactoredFreeArrowsEverywhere'

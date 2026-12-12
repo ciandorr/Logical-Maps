@@ -16,3 +16,6 @@ text: >-
   ([[possible-infinity-e-implies-potential-infinity-e]]), and the model is a model of C. So Potential
   Infinity holds at the identity arrow of every reachable object, and its necessitation at the evaluation
   point. No choice is used.
+lean:
+- holds: necessary-potential-infinity-e
+  ref: Classicism.Map.Arguments.necessary_potential_infinity_individuals.necessary_potential_infinity_e

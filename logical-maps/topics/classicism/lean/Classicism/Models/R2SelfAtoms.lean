@@ -149,6 +149,85 @@ theorem holds_box_selfAtomicityT_of_trivial (hF : B.Full) (hT : B.TrivialLeftSta
   rw [IEnv.nil_eq (B.push k IEnv.nil)]
   exact B.holds_selfAtomicityT_of_free M hF (𝟙 _ ≫ k) fun {U} l => hT (𝟙 _ ≫ k) l
 
+omit M in
+/-- In a full model an atom of propositions is the singleton of each of its members. -/
+theorem full_atom_eq_singleton (hF : B.Full) {V : C} (y : B.Dom V (.rel .t)) (hy : B.AtomAt y)
+    {t : Tuple B.inner .t V} (ht : t ∈ B.incl .t V y) : B.incl .t V y = {t} := by
+  obtain ⟨z, hz⟩ := hF .t V {t}
+  by_contra hne
+  have := ((hy z).1 ⟨by rw [hz]; exact Set.singleton_subset_iff.2 ht, by rw [hz]; exact fun e => hne e.symm⟩)
+  rw [hz] at this
+  exact Set.singleton_ne_empty _ this
+
+omit M in
+/-- Transport of a proposition along `k` contains the identity iff the proposition contains `k`. -/
+theorem mem_map_id_iff {W V : C} (k : W ⟶ V) (a : B.Dom W (.rel .t)) :
+    (⟨V, PUnit.unit, 𝟙 V⟩ : Tuple B.inner .t V) ∈ B.incl .t V (((B.inner (.rel .t)).map k) a) ↔
+      (⟨V, PUnit.unit, k⟩ : Tuple B.inner .t W) ∈ B.incl .t W a := by
+  rw [B.incl_map, Intension.mem_map, Category.comp_id]
+
+/-- **Self-atoms are atoms (`t`) at a world whose free arrows are comparable**, in a full model: a
+self-atom's transport along each of its arrows `k` is an atom containing the identity, so `{𝟙}`;
+then `k` is free and no proper left multiple of `k` is in it, and two of its arrows, being free,
+would be comparable, so one a proper left multiple of the other. So it is a singleton, an atom. -/
+theorem holds_selfAtomsAreAtomsT_of_comparable (hF : B.Full) {W : C} (h : B.W₀ ⟶ W)
+    (hC : ComparableFreeAt W) : B.Holds h P.SelfAtomsAreAtomsT.quoted .nil := by
+  simp only [P.SelfAtomsAreAtomsT.quoted, B.holds_forall M, B.holds_imp M, B.holds_iff M,
+    B.holds_conj M, B.holds_neg M, B.holds_box M]
+  simp only [B.holds_eq M, B.sem_disj M, B.sem_neg M, B.sem_var, IEnv.get, B.sem_bot M, IEnv.get_map]
+  simp only [B.atomAt_iff_quoted]
+  rintro a ⟨ha, hb⟩
+  -- the transport along a member `k` is `{𝟙}`
+  have key : ∀ {U : C} (k : W ⟶ U), (⟨U, PUnit.unit, k⟩ : Tuple B.inner .t W) ∈ B.incl .t W a →
+      B.incl .t U (((B.inner (.rel .t)).map k) a) = {⟨U, PUnit.unit, 𝟙 U⟩} := by
+    intro U k hk
+    have hat : B.AtomAt (((B.inner (.rel .t)).map k) a) := hb k fun himp =>
+      (fun h1 => h1.2 h1.1) (himp (by
+        rw [B.holds_var]
+        exact (B.mem_map_id_iff k a).2 hk))
+    exact B.full_atom_eq_singleton hF _ hat ((B.mem_map_id_iff k a).2 hk)
+  have mem_key : ∀ {U U' : C} (k : W ⟶ U) (m : U ⟶ U'),
+      (⟨U, PUnit.unit, k⟩ : Tuple B.inner .t W) ∈ B.incl .t W a →
+      (⟨U', PUnit.unit, k ≫ m⟩ : Tuple B.inner .t W) ∈ B.incl .t W a →
+      (⟨U', PUnit.unit, m⟩ : Tuple B.inner .t U) = ⟨U, PUnit.unit, 𝟙 U⟩ := by
+    intro U U' k m hk hkm
+    have : (⟨U', PUnit.unit, m⟩ : Tuple B.inner .t U) ∈ B.incl .t U (((B.inner (.rel .t)).map k) a) := by
+      rw [B.incl_map, Intension.mem_map]; exact hkm
+    rw [key k hk] at this
+    exact this
+  have free : ∀ {U : C} (k : W ⟶ U), (⟨U, PUnit.unit, k⟩ : Tuple B.inner .t W) ∈ B.incl .t W a →
+      FreeArrow k := by
+    intro U k hk m e
+    have := mem_key k m hk (by rw [e]; exact hk)
+    exact B.tuple_t_eq this
+  obtain ⟨⟨U, ⟨⟩, k⟩, hk⟩ := Set.nonempty_iff_ne_empty.2 ha
+  apply B.atomAt_of_singleton a ⟨U, PUnit.unit, k⟩
+  ext ⟨U', ⟨⟩, k'⟩
+  rw [Set.mem_singleton_iff]
+  constructor
+  · intro hk'
+    rcases hC k k' (free k hk) (free k' hk') with ⟨m, e⟩ | ⟨m, e⟩
+    · have := mem_key k m hk (by rw [e]; exact hk')
+      have hUU : U' = U := congrArg Sigma.fst this
+      subst hUU
+      have := B.tuple_t_eq this
+      rw [← e, this, Category.comp_id]
+    · have := mem_key k' m hk' (by rw [e]; exact hk)
+      have hUU : U = U' := congrArg Sigma.fst this
+      subst hUU
+      have := B.tuple_t_eq this
+      rw [← e, this, Category.comp_id]
+  · intro e; rw [e]; exact hk
+
+/-- **Necessary Self-atoms are atoms (`t`)** in a full model with comparable free arrows everywhere. -/
+theorem holds_box_selfAtomsAreAtomsT_of_comparable (hF : B.Full)
+    (hC : B.ComparableFreeArrowsEverywhere) :
+    B.Holds (𝟙 B.W₀) (Term.box P.SelfAtomsAreAtomsT.quoted) .nil := by
+  rw [B.holds_box M]
+  intro V k
+  rw [IEnv.nil_eq (B.push k IEnv.nil)]
+  exact B.holds_selfAtomsAreAtomsT_of_comparable M hF (𝟙 _ ≫ k) (hC (𝟙 _ ≫ k))
+
 end Premodel
 
 end Classicism.Meta.Intensional

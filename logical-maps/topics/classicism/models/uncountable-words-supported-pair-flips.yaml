@@ -46,3 +46,14 @@ meets:
     At the sole object, as in split-proposition.
   uncountable-alphabet: The alphabet is uncountable.
 arguments: []
+# cloud/r4-external-stone (12 December 2026): the group's Lean family (frame free-words) at this alphabet.
+lean:
+  param: Classicism.Meta.Intensional.R4Ext.FreeWords.Pair
+  meets:
+    uncountable-alphabet: Classicism.Meta.Intensional.R4Ext.FreeWords.pair_uncountableAlphabet
+    disjoint-persistent-propositions: Classicism.Meta.Intensional.R4Ext.FreeWords.disjointPersistentPropositions (α := Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)
+    disjoint-persistent-propositions-somewhere: Classicism.Meta.Intensional.R4Ext.FreeWords.disjointPersistentPropositionsSomewhere (α := Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)
+    crossing-persistent-propositions: Classicism.Meta.Intensional.R4Ext.FreeWords.crossingPersistentPropositions (α := Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)
+    crossing-persistent-propositions-somewhere: Classicism.Meta.Intensional.R4Ext.FreeWords.crossingPersistentPropositionsSomewhere (α := Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)
+    split-proposition: Classicism.Meta.Intensional.R4Ext.FreeWords.splitProposition (α := Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)
+    split-proposition-somewhere: Classicism.Meta.Intensional.R4Ext.FreeWords.splitPropositionSomewhere (α := Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)

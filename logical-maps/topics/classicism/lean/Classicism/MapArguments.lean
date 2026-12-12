@@ -18,6 +18,8 @@ import Classicism.MapFrameArguments
 import Classicism.MapL6Arguments
 -- cloud/l7-finite-support-group (12 December 2026)
 import Classicism.MapL7Arguments
+-- cloud/r4-external-stone (12 December 2026)
+import Classicism.MapR4Arguments
 
 /-!
 # The map's general arguments, certified

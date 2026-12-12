@@ -162,8 +162,10 @@ conditions:
   text: No root is attached, and the evaluation point is a world of the S5 component.
 - id: countable-alphabet
   text: The word alphabet is countably infinite and the signature countable.
+  lean: Classicism.Meta.Intensional.R4Ext.FreeWords.CountableAlphabet
 - id: uncountable-alphabet
   text: The word alphabet is uncountable, with enough letters for the named instances.
+  lean: Classicism.Meta.Intensional.R4Ext.FreeWords.UncountableAlphabet
 # From profinite-s5-boolean-algebras' parameters (2 December 2026).
 - id: profinite-stone-worlds
   text: The worlds are countably many fixed points, one regular orbit of the Cantor group, and the induced
@@ -265,6 +267,9 @@ arguments:
     Each transport is onto. The suffix lift of a profile $F$ along $h$ prescribes $F_v$ on
     words $vh$ and an empty extension elsewhere. Right cancellation makes it well defined and atom
     support is preserved. Individual transport is identity.
+  lean:
+  - holds: necessary-barcan-r
+    ref: Classicism.Map.Arguments.externally_supported_action_models.suffix_lift_barcan.necessary_barcan_r
 - id: strong-atoms
   when: {frame: free-words}
   holds: [necessary-strong-atomicity-r, necessary-strong-actuality]
@@ -277,6 +282,9 @@ arguments:
     singleton of the same form or bottom, hence decides every subrelation or its complement.
     These strong atoms cover each nonzero relation. The singleton of the identity word is a
     true strong proposition atom.
+  lean:
+  - holds: necessary-strong-actuality
+    ref: Classicism.Map.Arguments.externally_supported_action_models.strong_atoms.necessary_strong_actuality
 - id: infinity
   when: {frame: free-words}
   holds: [necessary-axiom-of-infinity-e, necessary-axiom-of-infinity-t]
@@ -287,6 +295,11 @@ arguments:
   text: >-
     The standard numerals form an equivariant inductive current property. No standard numeral
     counts all individuals or all propositions; both carriers are infinite.
+  lean:
+  - holds: necessary-axiom-of-infinity-e
+    ref: Classicism.Map.Arguments.externally_supported_action_models.infinity.necessary_axiom_of_infinity_e
+  - holds: necessary-axiom-of-infinity-t
+    ref: Classicism.Map.Arguments.externally_supported_action_models.infinity.necessary_axiom_of_infinity_t
 - id: unsupported-pair
   when: {frame: free-words}
   fails: [relational-choice-r, transversal-choice-r, well-ordering-r]
@@ -299,6 +312,13 @@ arguments:
     The constant profile of their pair is unchanged, but neither possible output of the
     membership selector is fixed. For a transversal of the pair equivalence the same
     flip rules out single occupancy. It also rules out an antisymmetric total ordering.
+  lean:
+  - fails: relational-choice-r
+    ref: Classicism.Map.Arguments.externally_supported_action_models.unsupported_pair.relational_choice_r
+  - fails: transversal-choice-r
+    ref: Classicism.Map.Arguments.externally_supported_action_models.unsupported_pair.transversal_choice_r
+  - fails: well-ordering-r
+    ref: Classicism.Map.Arguments.externally_supported_action_models.unsupported_pair.well_ordering_r
 - id: countable-word-choice
   when: {frame: free-words}
   requires: [countable-alphabet]
@@ -336,6 +356,9 @@ arguments:
     If a common atom support fixes the current family of relations, it also fixes the
     union of their extensions at every word. These extensions therefore form an admitted relation.
     Since entailment is inclusion at each word, this relation is the least upper bound.
+  lean:
+  - holds: necessary-boolean-completeness-r
+    ref: Classicism.Map.Arguments.externally_supported_action_models.unions_at_each_arrow.necessary_boolean_completeness_r
 - id: small-atomless-regular-open-algebra
   when: {frame: free-words}
   fails: [forcing-possibilism]
@@ -487,3 +510,14 @@ arguments:
     orbit and take empty extensions elsewhere. The construction commutes with the entire
     world stabilizer. Its range is therefore an admitted actual extension selecting exactly
     one representative per coextension class.
+
+# cloud/r4-external-stone (12 December 2026, Claude Opus 5.5 (Anthropic), prompted by Cian Dorr): the
+# group's Lean family is the frame free-words over the (infinite) word alphabet (Models/R4FreeWords.lean): one
+# object with the free monoid on the alphabet, ω₁ pairs of individuals flipped by (ZMod 2)^ω₁,
+# countable support, the pure language.
+lean:
+  binder: '(α : Type) [Infinite α]'
+  var: α
+  model: Classicism.Meta.Intensional.R4Ext.FreeWords.model {param}
+  is_model: Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel {param}
+  settings: {frame: free-words}

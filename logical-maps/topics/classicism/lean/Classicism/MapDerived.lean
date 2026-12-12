@@ -10597,4 +10597,172 @@ theorem symmetric_old_new_individuals.axiom_of_infinity_e : Statements.Models.sy
 theorem symmetric_old_new_individuals.independence_signature_r : Statements.Models.symmetric_old_new_individuals.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.OldNew.base)), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.OldNew.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.OldNew.base))) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.OldNew.base))) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.OldNew.base)))⟩
 
+/-- `free-words-supported-pair-flips`: □BF holds, by `externally-supported-action-models`'s argument `suffix-lift-barcan`. -/
+theorem free_words_supported_pair_flips.necessary_barcan_r : Statements.Models.free_words_supported_pair_flips.necessary_barcan_r :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ), Classicism.Map.Arguments.externally_supported_action_models.suffix_lift_barcan.necessary_barcan_r (ℕ) ⟩
+
+/-- `free-words-supported-pair-flips`: □Strong Actuality holds, by `externally-supported-action-models`'s argument `strong-atoms`. -/
+theorem free_words_supported_pair_flips.necessary_strong_actuality : Statements.Models.free_words_supported_pair_flips.necessary_strong_actuality :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ), Classicism.Map.Arguments.externally_supported_action_models.strong_atoms.necessary_strong_actuality (ℕ) ⟩
+
+/-- `free-words-supported-pair-flips`: □Axiom of Infinity (type e) holds, by `externally-supported-action-models`'s argument `infinity`. -/
+theorem free_words_supported_pair_flips.necessary_axiom_of_infinity_e : Statements.Models.free_words_supported_pair_flips.necessary_axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ), Classicism.Map.Arguments.externally_supported_action_models.infinity.necessary_axiom_of_infinity_e (ℕ) ⟩
+
+/-- `free-words-supported-pair-flips`: □Axiom of Infinity (type t) holds, by `externally-supported-action-models`'s argument `infinity`. -/
+theorem free_words_supported_pair_flips.necessary_axiom_of_infinity_t : Statements.Models.free_words_supported_pair_flips.necessary_axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ), Classicism.Map.Arguments.externally_supported_action_models.infinity.necessary_axiom_of_infinity_t (ℕ) ⟩
+
+/-- `free-words-supported-pair-flips`: Relational Choice fails, by `externally-supported-action-models`'s argument `unsupported-pair`. -/
+theorem free_words_supported_pair_flips.relational_choice_r : Statements.Models.free_words_supported_pair_flips.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ), Classicism.Map.Arguments.externally_supported_action_models.unsupported_pair.relational_choice_r (ℕ) ⟩
+
+/-- `free-words-supported-pair-flips`: Transversal Choice fails, by `externally-supported-action-models`'s argument `unsupported-pair`. -/
+theorem free_words_supported_pair_flips.transversal_choice_r : Statements.Models.free_words_supported_pair_flips.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ), Classicism.Map.Arguments.externally_supported_action_models.unsupported_pair.transversal_choice_r (ℕ) ⟩
+
+/-- `free-words-supported-pair-flips`: Well-Ordering fails, by `externally-supported-action-models`'s argument `unsupported-pair`. -/
+theorem free_words_supported_pair_flips.well_ordering_r : Statements.Models.free_words_supported_pair_flips.well_ordering_r :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ), Classicism.Map.Arguments.externally_supported_action_models.unsupported_pair.well_ordering_r (ℕ) ⟩
+
+/-- `free-words-supported-pair-flips`: □Boolean Completeness holds, by `externally-supported-action-models`'s argument `unions-at-each-arrow`. -/
+theorem free_words_supported_pair_flips.necessary_boolean_completeness_r : Statements.Models.free_words_supported_pair_flips.necessary_boolean_completeness_r :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ), Classicism.Map.Arguments.externally_supported_action_models.unions_at_each_arrow.necessary_boolean_completeness_r (ℕ) ⟩
+
+/-- `free-words-supported-pair-flips`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem free_words_supported_pair_flips.modal_dot_three : Statements.Models.free_words_supported_pair_flips.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)) (Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ)) (Classicism.Meta.Intensional.R4Ext.FreeWords.crossingPersistentPropositions (α := ℕ))⟩
+
+/-- `free-words-supported-pair-flips`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem free_words_supported_pair_flips.necessary_modal_dot_three : Statements.Models.free_words_supported_pair_flips.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)) (Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ)) (Classicism.Meta.Intensional.R4Ext.FreeWords.crossingPersistentPropositionsSomewhere (α := ℕ))⟩
+
+/-- `free-words-supported-pair-flips`: .2 fails, by the argument `disjoint-persistent-dot-two`. -/
+theorem free_words_supported_pair_flips.modal_dot_two : Statements.Models.free_words_supported_pair_flips.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ), Classicism.Map.Arguments.disjoint_persistent_dot_two.modal_dot_two (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)) (Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ)) (Classicism.Meta.Intensional.R4Ext.FreeWords.disjointPersistentPropositions (α := ℕ))⟩
+
+/-- `free-words-supported-pair-flips`: □.2 fails, by the argument `disjoint-persistent-necessary-dot-two`. -/
+theorem free_words_supported_pair_flips.necessary_modal_dot_two : Statements.Models.free_words_supported_pair_flips.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ), Classicism.Map.Arguments.disjoint_persistent_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)) (Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ)) (Classicism.Meta.Intensional.R4Ext.FreeWords.disjointPersistentPropositionsSomewhere (α := ℕ))⟩
+
+/-- `free-words-supported-pair-flips`: McKinsey fails, by the argument `split-proposition-mckinsey`. -/
+theorem free_words_supported_pair_flips.mckinsey : Statements.Models.free_words_supported_pair_flips.mckinsey :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ), Classicism.Map.Arguments.split_proposition_mckinsey.mckinsey (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)) (Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ)) (Classicism.Meta.Intensional.R4Ext.FreeWords.splitProposition (α := ℕ))⟩
+
+/-- `free-words-supported-pair-flips`: □McKinsey fails, by the argument `split-proposition-necessary-mckinsey`. -/
+theorem free_words_supported_pair_flips.necessary_mckinsey : Statements.Models.free_words_supported_pair_flips.necessary_mckinsey :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ), Classicism.Map.Arguments.split_proposition_necessary_mckinsey.necessary_mckinsey (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)) (Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ)) (Classicism.Meta.Intensional.R4Ext.FreeWords.splitPropositionSomewhere (α := ℕ))⟩
+
+/-- `countable-words-supported-pair-flips`: □BF holds, by `externally-supported-action-models`'s argument `suffix-lift-barcan`. -/
+theorem countable_words_supported_pair_flips.necessary_barcan_r : Statements.Models.countable_words_supported_pair_flips.necessary_barcan_r :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ), Classicism.Map.Arguments.externally_supported_action_models.suffix_lift_barcan.necessary_barcan_r (ℕ) ⟩
+
+/-- `countable-words-supported-pair-flips`: □Strong Actuality holds, by `externally-supported-action-models`'s argument `strong-atoms`. -/
+theorem countable_words_supported_pair_flips.necessary_strong_actuality : Statements.Models.countable_words_supported_pair_flips.necessary_strong_actuality :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ), Classicism.Map.Arguments.externally_supported_action_models.strong_atoms.necessary_strong_actuality (ℕ) ⟩
+
+/-- `countable-words-supported-pair-flips`: □Axiom of Infinity (type e) holds, by `externally-supported-action-models`'s argument `infinity`. -/
+theorem countable_words_supported_pair_flips.necessary_axiom_of_infinity_e : Statements.Models.countable_words_supported_pair_flips.necessary_axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ), Classicism.Map.Arguments.externally_supported_action_models.infinity.necessary_axiom_of_infinity_e (ℕ) ⟩
+
+/-- `countable-words-supported-pair-flips`: □Axiom of Infinity (type t) holds, by `externally-supported-action-models`'s argument `infinity`. -/
+theorem countable_words_supported_pair_flips.necessary_axiom_of_infinity_t : Statements.Models.countable_words_supported_pair_flips.necessary_axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ), Classicism.Map.Arguments.externally_supported_action_models.infinity.necessary_axiom_of_infinity_t (ℕ) ⟩
+
+/-- `countable-words-supported-pair-flips`: Relational Choice fails, by `externally-supported-action-models`'s argument `unsupported-pair`. -/
+theorem countable_words_supported_pair_flips.relational_choice_r : Statements.Models.countable_words_supported_pair_flips.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ), Classicism.Map.Arguments.externally_supported_action_models.unsupported_pair.relational_choice_r (ℕ) ⟩
+
+/-- `countable-words-supported-pair-flips`: Transversal Choice fails, by `externally-supported-action-models`'s argument `unsupported-pair`. -/
+theorem countable_words_supported_pair_flips.transversal_choice_r : Statements.Models.countable_words_supported_pair_flips.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ), Classicism.Map.Arguments.externally_supported_action_models.unsupported_pair.transversal_choice_r (ℕ) ⟩
+
+/-- `countable-words-supported-pair-flips`: Well-Ordering fails, by `externally-supported-action-models`'s argument `unsupported-pair`. -/
+theorem countable_words_supported_pair_flips.well_ordering_r : Statements.Models.countable_words_supported_pair_flips.well_ordering_r :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ), Classicism.Map.Arguments.externally_supported_action_models.unsupported_pair.well_ordering_r (ℕ) ⟩
+
+/-- `countable-words-supported-pair-flips`: □Boolean Completeness holds, by `externally-supported-action-models`'s argument `unions-at-each-arrow`. -/
+theorem countable_words_supported_pair_flips.necessary_boolean_completeness_r : Statements.Models.countable_words_supported_pair_flips.necessary_boolean_completeness_r :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ), Classicism.Map.Arguments.externally_supported_action_models.unions_at_each_arrow.necessary_boolean_completeness_r (ℕ) ⟩
+
+/-- `countable-words-supported-pair-flips`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem countable_words_supported_pair_flips.modal_dot_three : Statements.Models.countable_words_supported_pair_flips.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)) (Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ)) (Classicism.Meta.Intensional.R4Ext.FreeWords.crossingPersistentPropositions (α := ℕ))⟩
+
+/-- `countable-words-supported-pair-flips`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem countable_words_supported_pair_flips.necessary_modal_dot_three : Statements.Models.countable_words_supported_pair_flips.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)) (Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ)) (Classicism.Meta.Intensional.R4Ext.FreeWords.crossingPersistentPropositionsSomewhere (α := ℕ))⟩
+
+/-- `countable-words-supported-pair-flips`: .2 fails, by the argument `disjoint-persistent-dot-two`. -/
+theorem countable_words_supported_pair_flips.modal_dot_two : Statements.Models.countable_words_supported_pair_flips.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ), Classicism.Map.Arguments.disjoint_persistent_dot_two.modal_dot_two (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)) (Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ)) (Classicism.Meta.Intensional.R4Ext.FreeWords.disjointPersistentPropositions (α := ℕ))⟩
+
+/-- `countable-words-supported-pair-flips`: □.2 fails, by the argument `disjoint-persistent-necessary-dot-two`. -/
+theorem countable_words_supported_pair_flips.necessary_modal_dot_two : Statements.Models.countable_words_supported_pair_flips.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ), Classicism.Map.Arguments.disjoint_persistent_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)) (Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ)) (Classicism.Meta.Intensional.R4Ext.FreeWords.disjointPersistentPropositionsSomewhere (α := ℕ))⟩
+
+/-- `countable-words-supported-pair-flips`: McKinsey fails, by the argument `split-proposition-mckinsey`. -/
+theorem countable_words_supported_pair_flips.mckinsey : Statements.Models.countable_words_supported_pair_flips.mckinsey :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ), Classicism.Map.Arguments.split_proposition_mckinsey.mckinsey (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)) (Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ)) (Classicism.Meta.Intensional.R4Ext.FreeWords.splitProposition (α := ℕ))⟩
+
+/-- `countable-words-supported-pair-flips`: □McKinsey fails, by the argument `split-proposition-necessary-mckinsey`. -/
+theorem countable_words_supported_pair_flips.necessary_mckinsey : Statements.Models.countable_words_supported_pair_flips.necessary_mckinsey :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ), Classicism.Map.Arguments.split_proposition_necessary_mckinsey.necessary_mckinsey (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)) (Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ)) (Classicism.Meta.Intensional.R4Ext.FreeWords.splitPropositionSomewhere (α := ℕ))⟩
+
+/-- `uncountable-words-supported-pair-flips`: □BF holds, by `externally-supported-action-models`'s argument `suffix-lift-barcan`. -/
+theorem uncountable_words_supported_pair_flips.necessary_barcan_r : Statements.Models.uncountable_words_supported_pair_flips.necessary_barcan_r :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair), Classicism.Map.Arguments.externally_supported_action_models.suffix_lift_barcan.necessary_barcan_r (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair) ⟩
+
+/-- `uncountable-words-supported-pair-flips`: □Strong Actuality holds, by `externally-supported-action-models`'s argument `strong-atoms`. -/
+theorem uncountable_words_supported_pair_flips.necessary_strong_actuality : Statements.Models.uncountable_words_supported_pair_flips.necessary_strong_actuality :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair), Classicism.Map.Arguments.externally_supported_action_models.strong_atoms.necessary_strong_actuality (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair) ⟩
+
+/-- `uncountable-words-supported-pair-flips`: □Axiom of Infinity (type e) holds, by `externally-supported-action-models`'s argument `infinity`. -/
+theorem uncountable_words_supported_pair_flips.necessary_axiom_of_infinity_e : Statements.Models.uncountable_words_supported_pair_flips.necessary_axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair), Classicism.Map.Arguments.externally_supported_action_models.infinity.necessary_axiom_of_infinity_e (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair) ⟩
+
+/-- `uncountable-words-supported-pair-flips`: □Axiom of Infinity (type t) holds, by `externally-supported-action-models`'s argument `infinity`. -/
+theorem uncountable_words_supported_pair_flips.necessary_axiom_of_infinity_t : Statements.Models.uncountable_words_supported_pair_flips.necessary_axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair), Classicism.Map.Arguments.externally_supported_action_models.infinity.necessary_axiom_of_infinity_t (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair) ⟩
+
+/-- `uncountable-words-supported-pair-flips`: Relational Choice fails, by `externally-supported-action-models`'s argument `unsupported-pair`. -/
+theorem uncountable_words_supported_pair_flips.relational_choice_r : Statements.Models.uncountable_words_supported_pair_flips.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair), Classicism.Map.Arguments.externally_supported_action_models.unsupported_pair.relational_choice_r (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair) ⟩
+
+/-- `uncountable-words-supported-pair-flips`: Transversal Choice fails, by `externally-supported-action-models`'s argument `unsupported-pair`. -/
+theorem uncountable_words_supported_pair_flips.transversal_choice_r : Statements.Models.uncountable_words_supported_pair_flips.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair), Classicism.Map.Arguments.externally_supported_action_models.unsupported_pair.transversal_choice_r (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair) ⟩
+
+/-- `uncountable-words-supported-pair-flips`: Well-Ordering fails, by `externally-supported-action-models`'s argument `unsupported-pair`. -/
+theorem uncountable_words_supported_pair_flips.well_ordering_r : Statements.Models.uncountable_words_supported_pair_flips.well_ordering_r :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair), Classicism.Map.Arguments.externally_supported_action_models.unsupported_pair.well_ordering_r (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair) ⟩
+
+/-- `uncountable-words-supported-pair-flips`: □Boolean Completeness holds, by `externally-supported-action-models`'s argument `unions-at-each-arrow`. -/
+theorem uncountable_words_supported_pair_flips.necessary_boolean_completeness_r : Statements.Models.uncountable_words_supported_pair_flips.necessary_boolean_completeness_r :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair), Classicism.Map.Arguments.externally_supported_action_models.unions_at_each_arrow.necessary_boolean_completeness_r (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair) ⟩
+
+/-- `uncountable-words-supported-pair-flips`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem uncountable_words_supported_pair_flips.modal_dot_three : Statements.Models.uncountable_words_supported_pair_flips.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)) (Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)) (Classicism.Meta.Intensional.R4Ext.FreeWords.crossingPersistentPropositions (α := Classicism.Meta.Intensional.R4Ext.FreeWords.Pair))⟩
+
+/-- `uncountable-words-supported-pair-flips`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem uncountable_words_supported_pair_flips.necessary_modal_dot_three : Statements.Models.uncountable_words_supported_pair_flips.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)) (Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)) (Classicism.Meta.Intensional.R4Ext.FreeWords.crossingPersistentPropositionsSomewhere (α := Classicism.Meta.Intensional.R4Ext.FreeWords.Pair))⟩
+
+/-- `uncountable-words-supported-pair-flips`: .2 fails, by the argument `disjoint-persistent-dot-two`. -/
+theorem uncountable_words_supported_pair_flips.modal_dot_two : Statements.Models.uncountable_words_supported_pair_flips.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair), Classicism.Map.Arguments.disjoint_persistent_dot_two.modal_dot_two (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)) (Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)) (Classicism.Meta.Intensional.R4Ext.FreeWords.disjointPersistentPropositions (α := Classicism.Meta.Intensional.R4Ext.FreeWords.Pair))⟩
+
+/-- `uncountable-words-supported-pair-flips`: □.2 fails, by the argument `disjoint-persistent-necessary-dot-two`. -/
+theorem uncountable_words_supported_pair_flips.necessary_modal_dot_two : Statements.Models.uncountable_words_supported_pair_flips.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair), Classicism.Map.Arguments.disjoint_persistent_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)) (Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)) (Classicism.Meta.Intensional.R4Ext.FreeWords.disjointPersistentPropositionsSomewhere (α := Classicism.Meta.Intensional.R4Ext.FreeWords.Pair))⟩
+
+/-- `uncountable-words-supported-pair-flips`: McKinsey fails, by the argument `split-proposition-mckinsey`. -/
+theorem uncountable_words_supported_pair_flips.mckinsey : Statements.Models.uncountable_words_supported_pair_flips.mckinsey :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair), Classicism.Map.Arguments.split_proposition_mckinsey.mckinsey (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)) (Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)) (Classicism.Meta.Intensional.R4Ext.FreeWords.splitProposition (α := Classicism.Meta.Intensional.R4Ext.FreeWords.Pair))⟩
+
+/-- `uncountable-words-supported-pair-flips`: □McKinsey fails, by the argument `split-proposition-necessary-mckinsey`. -/
+theorem uncountable_words_supported_pair_flips.necessary_mckinsey : Statements.Models.uncountable_words_supported_pair_flips.necessary_mckinsey :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair), Classicism.Map.Arguments.split_proposition_necessary_mckinsey.necessary_mckinsey (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)) (Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)) (Classicism.Meta.Intensional.R4Ext.FreeWords.splitPropositionSomewhere (α := Classicism.Meta.Intensional.R4Ext.FreeWords.Pair))⟩
+
 end Classicism.Map.Models

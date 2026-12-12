@@ -30,6 +30,7 @@ import Classicism.Models.FrameConditions
 import Classicism.Models.SmallFull
 import Classicism.Models.L6Conditions
 import Classicism.Models.FiniteSupportL7
+import Classicism.Models.R4FreeWords
 
 /-!
 # Generated statements: models' verdicts
@@ -10955,6 +10956,174 @@ def Models.symmetric_old_new_individuals.axiom_of_infinity_e : Prop :=
 def Models.symmetric_old_new_individuals.independence_signature_r : Prop :=
   (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.OldNew.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.OldNew.base))).Admitted ∧ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.OldNew.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.OldNew.base))).IsModel ∧ ¬ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.OldNew.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.OldNew.base))).HoldsAx (Classicism.Meta.AxiomSet.independence _)
 
+/-- `free-words-supported-pair-flips`: □BF holds. -/
+def Models.free_words_supported_pair_flips.necessary_barcan_r : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).IsModel ∧ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).HoldsAx Classicism.P.NecBarcan.schemaIn
+
+/-- `free-words-supported-pair-flips`: □Strong Actuality holds. -/
+def Models.free_words_supported_pair_flips.necessary_strong_actuality : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).IsModel ∧ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).HoldsAx Classicism.P.NecStrongActuality.schemaIn
+
+/-- `free-words-supported-pair-flips`: □Axiom of Infinity (type e) holds. -/
+def Models.free_words_supported_pair_flips.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).IsModel ∧ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
+/-- `free-words-supported-pair-flips`: □Axiom of Infinity (type t) holds. -/
+def Models.free_words_supported_pair_flips.necessary_axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).IsModel ∧ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).HoldsAx Classicism.P.NecAxiomOfInfinityT.schemaIn
+
+/-- `free-words-supported-pair-flips`: Relational Choice fails. -/
+def Models.free_words_supported_pair_flips.relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).HoldsAx Classicism.P.RelationalChoice.schemaIn
+
+/-- `free-words-supported-pair-flips`: Transversal Choice fails. -/
+def Models.free_words_supported_pair_flips.transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
+/-- `free-words-supported-pair-flips`: Well-Ordering fails. -/
+def Models.free_words_supported_pair_flips.well_ordering_r : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).HoldsAx Classicism.P.WellOrdering.schemaIn
+
+/-- `free-words-supported-pair-flips`: □Boolean Completeness holds. -/
+def Models.free_words_supported_pair_flips.necessary_boolean_completeness_r : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).IsModel ∧ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).HoldsAx Classicism.P.NecBooleanCompleteness.schemaIn
+
+/-- `free-words-supported-pair-flips`: .3 fails. -/
+def Models.free_words_supported_pair_flips.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `free-words-supported-pair-flips`: □.3 fails. -/
+def Models.free_words_supported_pair_flips.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `free-words-supported-pair-flips`: .2 fails. -/
+def Models.free_words_supported_pair_flips.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).HoldsAx Classicism.P.DotTwo.schemaIn
+
+/-- `free-words-supported-pair-flips`: □.2 fails. -/
+def Models.free_words_supported_pair_flips.necessary_modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).HoldsAx Classicism.P.NecDotTwo.schemaIn
+
+/-- `free-words-supported-pair-flips`: McKinsey fails. -/
+def Models.free_words_supported_pair_flips.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `free-words-supported-pair-flips`: □McKinsey fails. -/
+def Models.free_words_supported_pair_flips.necessary_mckinsey : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).HoldsAx Classicism.P.NecMcKinsey.schemaIn
+
+/-- `countable-words-supported-pair-flips`: □BF holds. -/
+def Models.countable_words_supported_pair_flips.necessary_barcan_r : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).IsModel ∧ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).HoldsAx Classicism.P.NecBarcan.schemaIn
+
+/-- `countable-words-supported-pair-flips`: □Strong Actuality holds. -/
+def Models.countable_words_supported_pair_flips.necessary_strong_actuality : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).IsModel ∧ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).HoldsAx Classicism.P.NecStrongActuality.schemaIn
+
+/-- `countable-words-supported-pair-flips`: □Axiom of Infinity (type e) holds. -/
+def Models.countable_words_supported_pair_flips.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).IsModel ∧ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
+/-- `countable-words-supported-pair-flips`: □Axiom of Infinity (type t) holds. -/
+def Models.countable_words_supported_pair_flips.necessary_axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).IsModel ∧ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).HoldsAx Classicism.P.NecAxiomOfInfinityT.schemaIn
+
+/-- `countable-words-supported-pair-flips`: Relational Choice fails. -/
+def Models.countable_words_supported_pair_flips.relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).HoldsAx Classicism.P.RelationalChoice.schemaIn
+
+/-- `countable-words-supported-pair-flips`: Transversal Choice fails. -/
+def Models.countable_words_supported_pair_flips.transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
+/-- `countable-words-supported-pair-flips`: Well-Ordering fails. -/
+def Models.countable_words_supported_pair_flips.well_ordering_r : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).HoldsAx Classicism.P.WellOrdering.schemaIn
+
+/-- `countable-words-supported-pair-flips`: □Boolean Completeness holds. -/
+def Models.countable_words_supported_pair_flips.necessary_boolean_completeness_r : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).IsModel ∧ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).HoldsAx Classicism.P.NecBooleanCompleteness.schemaIn
+
+/-- `countable-words-supported-pair-flips`: .3 fails. -/
+def Models.countable_words_supported_pair_flips.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `countable-words-supported-pair-flips`: □.3 fails. -/
+def Models.countable_words_supported_pair_flips.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `countable-words-supported-pair-flips`: .2 fails. -/
+def Models.countable_words_supported_pair_flips.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).HoldsAx Classicism.P.DotTwo.schemaIn
+
+/-- `countable-words-supported-pair-flips`: □.2 fails. -/
+def Models.countable_words_supported_pair_flips.necessary_modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).HoldsAx Classicism.P.NecDotTwo.schemaIn
+
+/-- `countable-words-supported-pair-flips`: McKinsey fails. -/
+def Models.countable_words_supported_pair_flips.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `countable-words-supported-pair-flips`: □McKinsey fails. -/
+def Models.countable_words_supported_pair_flips.necessary_mckinsey : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).HoldsAx Classicism.P.NecMcKinsey.schemaIn
+
+/-- `uncountable-words-supported-pair-flips`: □BF holds. -/
+def Models.uncountable_words_supported_pair_flips.necessary_barcan_r : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)).IsModel ∧ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)).HoldsAx Classicism.P.NecBarcan.schemaIn
+
+/-- `uncountable-words-supported-pair-flips`: □Strong Actuality holds. -/
+def Models.uncountable_words_supported_pair_flips.necessary_strong_actuality : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)).IsModel ∧ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)).HoldsAx Classicism.P.NecStrongActuality.schemaIn
+
+/-- `uncountable-words-supported-pair-flips`: □Axiom of Infinity (type e) holds. -/
+def Models.uncountable_words_supported_pair_flips.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)).IsModel ∧ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
+/-- `uncountable-words-supported-pair-flips`: □Axiom of Infinity (type t) holds. -/
+def Models.uncountable_words_supported_pair_flips.necessary_axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)).IsModel ∧ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)).HoldsAx Classicism.P.NecAxiomOfInfinityT.schemaIn
+
+/-- `uncountable-words-supported-pair-flips`: Relational Choice fails. -/
+def Models.uncountable_words_supported_pair_flips.relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)).HoldsAx Classicism.P.RelationalChoice.schemaIn
+
+/-- `uncountable-words-supported-pair-flips`: Transversal Choice fails. -/
+def Models.uncountable_words_supported_pair_flips.transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
+/-- `uncountable-words-supported-pair-flips`: Well-Ordering fails. -/
+def Models.uncountable_words_supported_pair_flips.well_ordering_r : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)).HoldsAx Classicism.P.WellOrdering.schemaIn
+
+/-- `uncountable-words-supported-pair-flips`: □Boolean Completeness holds. -/
+def Models.uncountable_words_supported_pair_flips.necessary_boolean_completeness_r : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)).IsModel ∧ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)).HoldsAx Classicism.P.NecBooleanCompleteness.schemaIn
+
+/-- `uncountable-words-supported-pair-flips`: .3 fails. -/
+def Models.uncountable_words_supported_pair_flips.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `uncountable-words-supported-pair-flips`: □.3 fails. -/
+def Models.uncountable_words_supported_pair_flips.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `uncountable-words-supported-pair-flips`: .2 fails. -/
+def Models.uncountable_words_supported_pair_flips.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)).HoldsAx Classicism.P.DotTwo.schemaIn
+
+/-- `uncountable-words-supported-pair-flips`: □.2 fails. -/
+def Models.uncountable_words_supported_pair_flips.necessary_modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)).HoldsAx Classicism.P.NecDotTwo.schemaIn
+
+/-- `uncountable-words-supported-pair-flips`: McKinsey fails. -/
+def Models.uncountable_words_supported_pair_flips.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `uncountable-words-supported-pair-flips`: □McKinsey fails. -/
+def Models.uncountable_words_supported_pair_flips.necessary_mckinsey : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)).HoldsAx Classicism.P.NecMcKinsey.schemaIn
+
 /-- argument `barcan-d6`: BF holds in every model meeting its conditions. -/
 def Arguments.barcan_d6.barcan_r : Prop :=
   ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.D6Surjective A → (A).HoldsAx Classicism.P.Barcan.schemaIn
@@ -11298,6 +11467,38 @@ def Arguments.coalesced_sums.self_atomicity_component.self_atomicity_t : Prop :=
 /-- `coalesced-sums`, argument `self-atomicity-component`: Atoms are self-atoms (type t) fails in every model meeting its conditions. -/
 def Arguments.coalesced_sums.self_atomicity_component.atoms_are_self_atoms_t : Prop :=
   ∀ (D : Classicism.Meta.Coalesced.SumData), Classicism.Meta.Coalesced.SumData.CompleteComponents D → Classicism.Meta.Coalesced.SumData.DistinguishedArrows D → Classicism.Meta.Coalesced.SumData.FullestDomains D → ¬ ((Classicism.Meta.Coalesced.SumData.model D)).HoldsAx Classicism.P.AtomsAreSelfAtomsT.schemaIn
+
+/-- `externally-supported-action-models`, argument `suffix-lift-barcan`: □BF holds in every model meeting its conditions. -/
+def Arguments.externally_supported_action_models.suffix_lift_barcan.necessary_barcan_r : Prop :=
+  ∀ (α : Type) [Infinite α], ((Classicism.Meta.Intensional.R4Ext.FreeWords.model α)).HoldsAx Classicism.P.NecBarcan.schemaIn
+
+/-- `externally-supported-action-models`, argument `strong-atoms`: □Strong Actuality holds in every model meeting its conditions. -/
+def Arguments.externally_supported_action_models.strong_atoms.necessary_strong_actuality : Prop :=
+  ∀ (α : Type) [Infinite α], ((Classicism.Meta.Intensional.R4Ext.FreeWords.model α)).HoldsAx Classicism.P.NecStrongActuality.schemaIn
+
+/-- `externally-supported-action-models`, argument `infinity`: □Axiom of Infinity (type e) holds in every model meeting its conditions. -/
+def Arguments.externally_supported_action_models.infinity.necessary_axiom_of_infinity_e : Prop :=
+  ∀ (α : Type) [Infinite α], ((Classicism.Meta.Intensional.R4Ext.FreeWords.model α)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
+/-- `externally-supported-action-models`, argument `infinity`: □Axiom of Infinity (type t) holds in every model meeting its conditions. -/
+def Arguments.externally_supported_action_models.infinity.necessary_axiom_of_infinity_t : Prop :=
+  ∀ (α : Type) [Infinite α], ((Classicism.Meta.Intensional.R4Ext.FreeWords.model α)).HoldsAx Classicism.P.NecAxiomOfInfinityT.schemaIn
+
+/-- `externally-supported-action-models`, argument `unsupported-pair`: Relational Choice fails in every model meeting its conditions. -/
+def Arguments.externally_supported_action_models.unsupported_pair.relational_choice_r : Prop :=
+  ∀ (α : Type) [Infinite α], ¬ ((Classicism.Meta.Intensional.R4Ext.FreeWords.model α)).HoldsAx Classicism.P.RelationalChoice.schemaIn
+
+/-- `externally-supported-action-models`, argument `unsupported-pair`: Transversal Choice fails in every model meeting its conditions. -/
+def Arguments.externally_supported_action_models.unsupported_pair.transversal_choice_r : Prop :=
+  ∀ (α : Type) [Infinite α], ¬ ((Classicism.Meta.Intensional.R4Ext.FreeWords.model α)).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
+/-- `externally-supported-action-models`, argument `unsupported-pair`: Well-Ordering fails in every model meeting its conditions. -/
+def Arguments.externally_supported_action_models.unsupported_pair.well_ordering_r : Prop :=
+  ∀ (α : Type) [Infinite α], ¬ ((Classicism.Meta.Intensional.R4Ext.FreeWords.model α)).HoldsAx Classicism.P.WellOrdering.schemaIn
+
+/-- `externally-supported-action-models`, argument `unions-at-each-arrow`: □Boolean Completeness holds in every model meeting its conditions. -/
+def Arguments.externally_supported_action_models.unions_at_each_arrow.necessary_boolean_completeness_r : Prop :=
+  ∀ (α : Type) [Infinite α], ((Classicism.Meta.Intensional.R4Ext.FreeWords.model α)).HoldsAx Classicism.P.NecBooleanCompleteness.schemaIn
 
 /-- `finite-support-one-object`, argument `tame-rigidity`: Tame Rigidity holds in every model meeting its conditions. -/
 def Arguments.finite_support_one_object.tame_rigidity.tame_rigidity_r : Prop :=

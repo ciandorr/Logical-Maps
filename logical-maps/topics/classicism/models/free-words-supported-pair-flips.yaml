@@ -49,3 +49,13 @@ notes: >-
   The symmetric-surjection free-word models already separate bare Logical Necessity from
   choice. Here necessary Rigid Comprehension, necessary Rigid Power, necessary BF and
   necessary Strong Actuality hold together in the separating model.
+# cloud/r4-external-stone (12 December 2026): the group's Lean family (frame free-words) at this alphabet.
+lean:
+  param: ℕ
+  meets:
+    disjoint-persistent-propositions: Classicism.Meta.Intensional.R4Ext.FreeWords.disjointPersistentPropositions (α := ℕ)
+    disjoint-persistent-propositions-somewhere: Classicism.Meta.Intensional.R4Ext.FreeWords.disjointPersistentPropositionsSomewhere (α := ℕ)
+    crossing-persistent-propositions: Classicism.Meta.Intensional.R4Ext.FreeWords.crossingPersistentPropositions (α := ℕ)
+    crossing-persistent-propositions-somewhere: Classicism.Meta.Intensional.R4Ext.FreeWords.crossingPersistentPropositionsSomewhere (α := ℕ)
+    split-proposition: Classicism.Meta.Intensional.R4Ext.FreeWords.splitProposition (α := ℕ)
+    split-proposition-somewhere: Classicism.Meta.Intensional.R4Ext.FreeWords.splitPropositionSomewhere (α := ℕ)

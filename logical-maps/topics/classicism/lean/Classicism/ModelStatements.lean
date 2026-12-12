@@ -26,6 +26,7 @@ import Classicism.Models.CoalescedInterpretationSums
 import Classicism.Models.Henkin
 import Classicism.Models.GluedFreeMonoid
 import Classicism.Models.GluedFreeProduct
+import Classicism.Models.FiniteSupportL7
 
 /-!
 # Generated statements: models' verdicts
@@ -1839,6 +1840,30 @@ def Models.full_free_product_glued_constants.transversal_choice_r : Prop :=
 def Models.full_free_product_glued_constants.distinctness_necessary_t : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.NecessityOfDistinctnessT.schemaIn
 
+/-- `finite-support-permutations`: Axiom of Infinity (type e) holds. -/
+def Models.finite_support_permutations.axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.Perms.model).IsModel ∧ (Classicism.Meta.Intensional.Perms.model).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
+
+/-- `finite-support-permutations`: Boolean Completeness (type t) fails. -/
+def Models.finite_support_permutations.boolean_completeness_t : Prop :=
+  (Classicism.Meta.Intensional.Perms.model).IsModel ∧ ¬ (Classicism.Meta.Intensional.Perms.model).HoldsAx Classicism.P.BooleanCompletenessT.schemaIn
+
+/-- `finite-support-permutations`: Weakly Inextensible Comprehension fails. -/
+def Models.finite_support_permutations.weakly_inextensible_comprehension_r : Prop :=
+  (Classicism.Meta.Intensional.Perms.model).IsModel ∧ ¬ (Classicism.Meta.Intensional.Perms.model).HoldsAx Classicism.P.WeaklyInextensibleComprehension.schemaIn
+
+/-- `finite-support-permutations`: Infinity Schema (type e) holds. -/
+def Models.finite_support_permutations.infinity_e : Prop :=
+  (Classicism.Meta.Intensional.Perms.model).IsModel ∧ (Classicism.Meta.Intensional.Perms.model).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityE)
+
+/-- `finite-support-permutations`: Axiom of Infinity (type t) holds. -/
+def Models.finite_support_permutations.axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.Perms.model).IsModel ∧ (Classicism.Meta.Intensional.Perms.model).HoldsAx Classicism.P.AxiomOfInfinityT.schemaIn
+
+/-- `finite-support-permutations`: Infinity Schema (type t) holds. -/
+def Models.finite_support_permutations.infinity_t : Prop :=
+  (Classicism.Meta.Intensional.Perms.model).IsModel ∧ (Classicism.Meta.Intensional.Perms.model).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
+
 /-- `finite-support-permutations`: No Pure Contingency holds. -/
 def Models.finite_support_permutations.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.Perms.model).IsModel ∧ (Classicism.Meta.Intensional.Perms.model).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
@@ -1867,6 +1892,30 @@ def Models.finite_support_permutations_sigma_independent_pair.atomlessness : Pro
 def Models.finite_support_permutations_sigma_independent_pair.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.Perms.model).IsModel ∧ ¬ (Classicism.Meta.Intensional.Perms.model).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
 
+/-- `finite-support-permutations-sigma-independent-pair`: Axiom of Infinity (type e) holds. -/
+def Models.finite_support_permutations_sigma_independent_pair.axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.Perms.model).IsModel ∧ (Classicism.Meta.Intensional.Perms.model).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
+
+/-- `finite-support-permutations-sigma-independent-pair`: Boolean Completeness (type t) fails. -/
+def Models.finite_support_permutations_sigma_independent_pair.boolean_completeness_t : Prop :=
+  (Classicism.Meta.Intensional.Perms.model).IsModel ∧ ¬ (Classicism.Meta.Intensional.Perms.model).HoldsAx Classicism.P.BooleanCompletenessT.schemaIn
+
+/-- `finite-support-permutations-sigma-independent-pair`: Weakly Inextensible Comprehension fails. -/
+def Models.finite_support_permutations_sigma_independent_pair.weakly_inextensible_comprehension_r : Prop :=
+  (Classicism.Meta.Intensional.Perms.model).IsModel ∧ ¬ (Classicism.Meta.Intensional.Perms.model).HoldsAx Classicism.P.WeaklyInextensibleComprehension.schemaIn
+
+/-- `finite-support-permutations-sigma-independent-pair`: Infinity Schema (type e) holds. -/
+def Models.finite_support_permutations_sigma_independent_pair.infinity_e : Prop :=
+  (Classicism.Meta.Intensional.Perms.model).IsModel ∧ (Classicism.Meta.Intensional.Perms.model).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityE)
+
+/-- `finite-support-permutations-sigma-independent-pair`: Axiom of Infinity (type t) holds. -/
+def Models.finite_support_permutations_sigma_independent_pair.axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.Perms.model).IsModel ∧ (Classicism.Meta.Intensional.Perms.model).HoldsAx Classicism.P.AxiomOfInfinityT.schemaIn
+
+/-- `finite-support-permutations-sigma-independent-pair`: Infinity Schema (type t) holds. -/
+def Models.finite_support_permutations_sigma_independent_pair.infinity_t : Prop :=
+  (Classicism.Meta.Intensional.Perms.model).IsModel ∧ (Classicism.Meta.Intensional.Perms.model).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
+
 /-- `finite-support-permutations-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.finite_support_permutations_sigma_independent_pair.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.Perms.model).IsModel ∧ (Classicism.Meta.Intensional.Perms.model).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
@@ -1875,9 +1924,33 @@ def Models.finite_support_permutations_sigma_independent_pair.no_pure_contingenc
 def Models.finite_support_permutations_sigma_independent_pair.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.Perms.model).IsModel ∧ (Classicism.Meta.Intensional.Perms.model).HoldsAx Classicism.P.TransversalChoice.schemaIn
 
+/-- `finite-support-monotone-surjections`: Axiom of Infinity (type e) holds. -/
+def Models.finite_support_monotone_surjections.axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
+
+/-- `finite-support-monotone-surjections`: Boolean Completeness (type t) fails. -/
+def Models.finite_support_monotone_surjections.boolean_completeness_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx Classicism.P.BooleanCompletenessT.schemaIn
+
+/-- `finite-support-monotone-surjections`: Weakly Inextensible Comprehension fails. -/
+def Models.finite_support_monotone_surjections.weakly_inextensible_comprehension_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx Classicism.P.WeaklyInextensibleComprehension.schemaIn
+
 /-- `finite-support-monotone-surjections`: BF holds. -/
 def Models.finite_support_monotone_surjections.barcan_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx Classicism.P.Barcan.schemaIn
+
+/-- `finite-support-monotone-surjections`: Infinity Schema (type e) holds. -/
+def Models.finite_support_monotone_surjections.infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityE)
+
+/-- `finite-support-monotone-surjections`: Axiom of Infinity (type t) holds. -/
+def Models.finite_support_monotone_surjections.axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx Classicism.P.AxiomOfInfinityT.schemaIn
+
+/-- `finite-support-monotone-surjections`: Infinity Schema (type t) holds. -/
+def Models.finite_support_monotone_surjections.infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
 
 /-- `finite-support-monotone-surjections`: No Pure Contingency holds. -/
 def Models.finite_support_monotone_surjections.no_pure_contingency_r : Prop :=
@@ -1907,9 +1980,33 @@ def Models.finite_support_monotone_surjections_sigma_independent_pair.distinctne
 def Models.finite_support_monotone_surjections_sigma_independent_pair.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
 
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: Axiom of Infinity (type e) holds. -/
+def Models.finite_support_monotone_surjections_sigma_independent_pair.axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
+
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: Boolean Completeness (type t) fails. -/
+def Models.finite_support_monotone_surjections_sigma_independent_pair.boolean_completeness_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx Classicism.P.BooleanCompletenessT.schemaIn
+
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: Weakly Inextensible Comprehension fails. -/
+def Models.finite_support_monotone_surjections_sigma_independent_pair.weakly_inextensible_comprehension_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx Classicism.P.WeaklyInextensibleComprehension.schemaIn
+
 /-- `finite-support-monotone-surjections-sigma-independent-pair`: BF holds. -/
 def Models.finite_support_monotone_surjections_sigma_independent_pair.barcan_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx Classicism.P.Barcan.schemaIn
+
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: Infinity Schema (type e) holds. -/
+def Models.finite_support_monotone_surjections_sigma_independent_pair.infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityE)
+
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: Axiom of Infinity (type t) holds. -/
+def Models.finite_support_monotone_surjections_sigma_independent_pair.axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx Classicism.P.AxiomOfInfinityT.schemaIn
+
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: Infinity Schema (type t) holds. -/
+def Models.finite_support_monotone_surjections_sigma_independent_pair.infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
 
 /-- `finite-support-monotone-surjections-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.finite_support_monotone_surjections_sigma_independent_pair.no_pure_contingency_r : Prop :=
@@ -1919,9 +2016,33 @@ def Models.finite_support_monotone_surjections_sigma_independent_pair.no_pure_co
 def Models.finite_support_monotone_surjections_sigma_independent_pair.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx Classicism.P.TransversalChoice.schemaIn
 
+/-- `finite-support-monotone-maps`: Axiom of Infinity (type e) holds. -/
+def Models.finite_support_monotone_maps.axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
+
 /-- `finite-support-monotone-maps`: BF fails. -/
 def Models.finite_support_monotone_maps.barcan_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.Barcan.schemaIn
+
+/-- `finite-support-monotone-maps`: Boolean Completeness (type t) fails. -/
+def Models.finite_support_monotone_maps.boolean_completeness_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.BooleanCompletenessT.schemaIn
+
+/-- `finite-support-monotone-maps`: Weakly Inextensible Comprehension fails. -/
+def Models.finite_support_monotone_maps.weakly_inextensible_comprehension_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.WeaklyInextensibleComprehension.schemaIn
+
+/-- `finite-support-monotone-maps`: Infinity Schema (type e) holds. -/
+def Models.finite_support_monotone_maps.infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityE)
+
+/-- `finite-support-monotone-maps`: Axiom of Infinity (type t) holds. -/
+def Models.finite_support_monotone_maps.axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.AxiomOfInfinityT.schemaIn
+
+/-- `finite-support-monotone-maps`: Infinity Schema (type t) holds. -/
+def Models.finite_support_monotone_maps.infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
 
 /-- `finite-support-monotone-maps`: No Pure Contingency holds. -/
 def Models.finite_support_monotone_maps.no_pure_contingency_r : Prop :=
@@ -1939,9 +2060,33 @@ def Models.finite_support_monotone_maps_sigma_top.atomlessness : Prop :=
 def Models.finite_support_monotone_maps_sigma_top.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
 
+/-- `finite-support-monotone-maps-sigma-top`: Axiom of Infinity (type e) holds. -/
+def Models.finite_support_monotone_maps_sigma_top.axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
+
 /-- `finite-support-monotone-maps-sigma-top`: BF fails. -/
 def Models.finite_support_monotone_maps_sigma_top.barcan_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.Barcan.schemaIn
+
+/-- `finite-support-monotone-maps-sigma-top`: Boolean Completeness (type t) fails. -/
+def Models.finite_support_monotone_maps_sigma_top.boolean_completeness_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.BooleanCompletenessT.schemaIn
+
+/-- `finite-support-monotone-maps-sigma-top`: Weakly Inextensible Comprehension fails. -/
+def Models.finite_support_monotone_maps_sigma_top.weakly_inextensible_comprehension_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.WeaklyInextensibleComprehension.schemaIn
+
+/-- `finite-support-monotone-maps-sigma-top`: Infinity Schema (type e) holds. -/
+def Models.finite_support_monotone_maps_sigma_top.infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityE)
+
+/-- `finite-support-monotone-maps-sigma-top`: Axiom of Infinity (type t) holds. -/
+def Models.finite_support_monotone_maps_sigma_top.axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.AxiomOfInfinityT.schemaIn
+
+/-- `finite-support-monotone-maps-sigma-top`: Infinity Schema (type t) holds. -/
+def Models.finite_support_monotone_maps_sigma_top.infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
 
 /-- `finite-support-monotone-maps-sigma-top`: No Pure Contingency holds. -/
 def Models.finite_support_monotone_maps_sigma_top.no_pure_contingency_r : Prop :=
@@ -1967,9 +2112,33 @@ def Models.finite_support_monotone_maps_sigma_independent_pair.atomlessness : Pr
 def Models.finite_support_monotone_maps_sigma_independent_pair.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
 
+/-- `finite-support-monotone-maps-sigma-independent-pair`: Axiom of Infinity (type e) holds. -/
+def Models.finite_support_monotone_maps_sigma_independent_pair.axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
+
 /-- `finite-support-monotone-maps-sigma-independent-pair`: BF fails. -/
 def Models.finite_support_monotone_maps_sigma_independent_pair.barcan_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.Barcan.schemaIn
+
+/-- `finite-support-monotone-maps-sigma-independent-pair`: Boolean Completeness (type t) fails. -/
+def Models.finite_support_monotone_maps_sigma_independent_pair.boolean_completeness_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.BooleanCompletenessT.schemaIn
+
+/-- `finite-support-monotone-maps-sigma-independent-pair`: Weakly Inextensible Comprehension fails. -/
+def Models.finite_support_monotone_maps_sigma_independent_pair.weakly_inextensible_comprehension_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.WeaklyInextensibleComprehension.schemaIn
+
+/-- `finite-support-monotone-maps-sigma-independent-pair`: Infinity Schema (type e) holds. -/
+def Models.finite_support_monotone_maps_sigma_independent_pair.infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityE)
+
+/-- `finite-support-monotone-maps-sigma-independent-pair`: Axiom of Infinity (type t) holds. -/
+def Models.finite_support_monotone_maps_sigma_independent_pair.axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.AxiomOfInfinityT.schemaIn
+
+/-- `finite-support-monotone-maps-sigma-independent-pair`: Infinity Schema (type t) holds. -/
+def Models.finite_support_monotone_maps_sigma_independent_pair.infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
 
 /-- `finite-support-monotone-maps-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.finite_support_monotone_maps_sigma_independent_pair.no_pure_contingency_r : Prop :=
@@ -1978,6 +2147,10 @@ def Models.finite_support_monotone_maps_sigma_independent_pair.no_pure_contingen
 /-- `finite-support-monotone-maps-sigma-independent-pair`: Transversal Choice holds. -/
 def Models.finite_support_monotone_maps_sigma_independent_pair.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
+/-- `finite-support-identity-or-collapse`: Axiom of Infinity (type e) holds. -/
+def Models.finite_support_identity_or_collapse.axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
 
 /-- `finite-support-identity-or-collapse`: Actuality holds. -/
 def Models.finite_support_identity_or_collapse.actuality : Prop :=
@@ -1994,6 +2167,22 @@ def Models.finite_support_identity_or_collapse.atomicity_t : Prop :=
 /-- `finite-support-identity-or-collapse`: BF fails. -/
 def Models.finite_support_identity_or_collapse.barcan_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.Barcan.schemaIn
+
+/-- `finite-support-identity-or-collapse`: Boolean Completeness (type t) fails. -/
+def Models.finite_support_identity_or_collapse.boolean_completeness_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.BooleanCompletenessT.schemaIn
+
+/-- `finite-support-identity-or-collapse`: Infinity Schema (type e) holds. -/
+def Models.finite_support_identity_or_collapse.infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityE)
+
+/-- `finite-support-identity-or-collapse`: Axiom of Infinity (type t) holds. -/
+def Models.finite_support_identity_or_collapse.axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.AxiomOfInfinityT.schemaIn
+
+/-- `finite-support-identity-or-collapse`: Infinity Schema (type t) holds. -/
+def Models.finite_support_identity_or_collapse.infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
 
 /-- `finite-support-identity-or-collapse`: No Pure Contingency holds. -/
 def Models.finite_support_identity_or_collapse.no_pure_contingency_r : Prop :=
@@ -2015,6 +2204,10 @@ def Models.finite_support_identity_or_collapse.no_contingency_signature_r : Prop
 def Models.finite_support_identity_or_collapse_sigma_true_atom.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
 
+/-- `finite-support-identity-or-collapse-sigma-true-atom`: Axiom of Infinity (type e) holds. -/
+def Models.finite_support_identity_or_collapse_sigma_true_atom.axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
+
 /-- `finite-support-identity-or-collapse-sigma-true-atom`: Actuality holds. -/
 def Models.finite_support_identity_or_collapse_sigma_true_atom.actuality : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.Actuality.schemaIn
@@ -2031,6 +2224,22 @@ def Models.finite_support_identity_or_collapse_sigma_true_atom.atomicity_t : Pro
 def Models.finite_support_identity_or_collapse_sigma_true_atom.barcan_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.Barcan.schemaIn
 
+/-- `finite-support-identity-or-collapse-sigma-true-atom`: Boolean Completeness (type t) fails. -/
+def Models.finite_support_identity_or_collapse_sigma_true_atom.boolean_completeness_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.BooleanCompletenessT.schemaIn
+
+/-- `finite-support-identity-or-collapse-sigma-true-atom`: Infinity Schema (type e) holds. -/
+def Models.finite_support_identity_or_collapse_sigma_true_atom.infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityE)
+
+/-- `finite-support-identity-or-collapse-sigma-true-atom`: Axiom of Infinity (type t) holds. -/
+def Models.finite_support_identity_or_collapse_sigma_true_atom.axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.AxiomOfInfinityT.schemaIn
+
+/-- `finite-support-identity-or-collapse-sigma-true-atom`: Infinity Schema (type t) holds. -/
+def Models.finite_support_identity_or_collapse_sigma_true_atom.infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
+
 /-- `finite-support-identity-or-collapse-sigma-true-atom`: No Pure Contingency holds. -/
 def Models.finite_support_identity_or_collapse_sigma_true_atom.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
@@ -2042,6 +2251,10 @@ def Models.finite_support_identity_or_collapse_sigma_true_atom.transversal_choic
 /-- `finite-support-identity-or-collapse-sigma-independent-pair`: Boolean Completeness fails. -/
 def Models.finite_support_identity_or_collapse_sigma_independent_pair.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
+
+/-- `finite-support-identity-or-collapse-sigma-independent-pair`: Axiom of Infinity (type e) holds. -/
+def Models.finite_support_identity_or_collapse_sigma_independent_pair.axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
 
 /-- `finite-support-identity-or-collapse-sigma-independent-pair`: Actuality holds. -/
 def Models.finite_support_identity_or_collapse_sigma_independent_pair.actuality : Prop :=
@@ -2059,6 +2272,22 @@ def Models.finite_support_identity_or_collapse_sigma_independent_pair.atomicity_
 def Models.finite_support_identity_or_collapse_sigma_independent_pair.barcan_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.Barcan.schemaIn
 
+/-- `finite-support-identity-or-collapse-sigma-independent-pair`: Boolean Completeness (type t) fails. -/
+def Models.finite_support_identity_or_collapse_sigma_independent_pair.boolean_completeness_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.BooleanCompletenessT.schemaIn
+
+/-- `finite-support-identity-or-collapse-sigma-independent-pair`: Infinity Schema (type e) holds. -/
+def Models.finite_support_identity_or_collapse_sigma_independent_pair.infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityE)
+
+/-- `finite-support-identity-or-collapse-sigma-independent-pair`: Axiom of Infinity (type t) holds. -/
+def Models.finite_support_identity_or_collapse_sigma_independent_pair.axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.AxiomOfInfinityT.schemaIn
+
+/-- `finite-support-identity-or-collapse-sigma-independent-pair`: Infinity Schema (type t) holds. -/
+def Models.finite_support_identity_or_collapse_sigma_independent_pair.infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
+
 /-- `finite-support-identity-or-collapse-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.finite_support_identity_or_collapse_sigma_independent_pair.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
@@ -2066,6 +2295,10 @@ def Models.finite_support_identity_or_collapse_sigma_independent_pair.no_pure_co
 /-- `finite-support-identity-or-collapse-sigma-independent-pair`: Transversal Choice holds. -/
 def Models.finite_support_identity_or_collapse_sigma_independent_pair.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
+/-- `finite-support-identity-or-collapse-surjections`: Axiom of Infinity (type e) holds. -/
+def Models.finite_support_identity_or_collapse_surjections.axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
 
 /-- `finite-support-identity-or-collapse-surjections`: Actuality holds. -/
 def Models.finite_support_identity_or_collapse_surjections.actuality : Prop :=
@@ -2079,9 +2312,25 @@ def Models.finite_support_identity_or_collapse_surjections.atomicity_r : Prop :=
 def Models.finite_support_identity_or_collapse_surjections.atomicity_t : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.AtomicityT.schemaIn
 
+/-- `finite-support-identity-or-collapse-surjections`: Boolean Completeness (type t) fails. -/
+def Models.finite_support_identity_or_collapse_surjections.boolean_completeness_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.BooleanCompletenessT.schemaIn
+
 /-- `finite-support-identity-or-collapse-surjections`: BF holds. -/
 def Models.finite_support_identity_or_collapse_surjections.barcan_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.Barcan.schemaIn
+
+/-- `finite-support-identity-or-collapse-surjections`: Infinity Schema (type e) holds. -/
+def Models.finite_support_identity_or_collapse_surjections.infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityE)
+
+/-- `finite-support-identity-or-collapse-surjections`: Axiom of Infinity (type t) holds. -/
+def Models.finite_support_identity_or_collapse_surjections.axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.AxiomOfInfinityT.schemaIn
+
+/-- `finite-support-identity-or-collapse-surjections`: Infinity Schema (type t) holds. -/
+def Models.finite_support_identity_or_collapse_surjections.infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
 
 /-- `finite-support-identity-or-collapse-surjections`: No Pure Contingency holds. -/
 def Models.finite_support_identity_or_collapse_surjections.no_pure_contingency_r : Prop :=
@@ -2103,6 +2352,10 @@ def Models.finite_support_identity_or_collapse_surjections.no_contingency_signat
 def Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
 
+/-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: Axiom of Infinity (type e) holds. -/
+def Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
+
 /-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: Actuality holds. -/
 def Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.actuality : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.Actuality.schemaIn
@@ -2115,9 +2368,25 @@ def Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.atomi
 def Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.atomicity_t : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.AtomicityT.schemaIn
 
+/-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: Boolean Completeness (type t) fails. -/
+def Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.boolean_completeness_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.BooleanCompletenessT.schemaIn
+
 /-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: BF holds. -/
 def Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.barcan_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.Barcan.schemaIn
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: Infinity Schema (type e) holds. -/
+def Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityE)
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: Axiom of Infinity (type t) holds. -/
+def Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.AxiomOfInfinityT.schemaIn
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: Infinity Schema (type t) holds. -/
+def Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
 
 /-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: No Pure Contingency holds. -/
 def Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.no_pure_contingency_r : Prop :=
@@ -2131,6 +2400,10 @@ def Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.trans
 def Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
 
+/-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: Axiom of Infinity (type e) holds. -/
+def Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
+
 /-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: Actuality holds. -/
 def Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.actuality : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.Actuality.schemaIn
@@ -2143,9 +2416,25 @@ def Models.finite_support_identity_or_collapse_surjections_sigma_independent_pai
 def Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.atomicity_t : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.AtomicityT.schemaIn
 
+/-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: Boolean Completeness (type t) fails. -/
+def Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.boolean_completeness_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.BooleanCompletenessT.schemaIn
+
 /-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: BF holds. -/
 def Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.barcan_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.Barcan.schemaIn
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: Infinity Schema (type e) holds. -/
+def Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityE)
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: Axiom of Infinity (type t) holds. -/
+def Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.AxiomOfInfinityT.schemaIn
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: Infinity Schema (type t) holds. -/
+def Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
 
 /-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.no_pure_contingency_r : Prop :=
@@ -2154,6 +2443,34 @@ def Models.finite_support_identity_or_collapse_surjections_sigma_independent_pai
 /-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: Transversal Choice holds. -/
 def Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
+/-- `finite-support-truncations`: Tame Rigidity holds. -/
+def Models.finite_support_truncations.tame_rigidity_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx Classicism.P.TameRigidity.schemaIn
+
+/-- `finite-support-truncations`: Axiom of Infinity (type e) holds. -/
+def Models.finite_support_truncations.axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
+
+/-- `finite-support-truncations`: Atomicity holds. -/
+def Models.finite_support_truncations.atomicity_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx Classicism.P.Atomicity.schemaIn
+
+/-- `finite-support-truncations`: Weakly Inextensible Comprehension fails. -/
+def Models.finite_support_truncations.weakly_inextensible_comprehension_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx Classicism.P.WeaklyInextensibleComprehension.schemaIn
+
+/-- `finite-support-truncations`: Infinity Schema (type e) holds. -/
+def Models.finite_support_truncations.infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityE)
+
+/-- `finite-support-truncations`: Axiom of Infinity (type t) holds. -/
+def Models.finite_support_truncations.axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx Classicism.P.AxiomOfInfinityT.schemaIn
+
+/-- `finite-support-truncations`: Infinity Schema (type t) holds. -/
+def Models.finite_support_truncations.infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
 
 /-- `finite-support-truncations`: No Pure Contingency holds. -/
 def Models.finite_support_truncations.no_pure_contingency_r : Prop :=
@@ -2179,6 +2496,38 @@ def Models.finite_support_truncations_sigma_independent_pair.actuality : Prop :=
 def Models.finite_support_truncations_sigma_independent_pair.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
 
+/-- `finite-support-truncations-sigma-independent-pair`: Tame Rigidity holds. -/
+def Models.finite_support_truncations_sigma_independent_pair.tame_rigidity_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx Classicism.P.TameRigidity.schemaIn
+
+/-- `finite-support-truncations-sigma-independent-pair`: Axiom of Infinity (type e) holds. -/
+def Models.finite_support_truncations_sigma_independent_pair.axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
+
+/-- `finite-support-truncations-sigma-independent-pair`: Atomicity holds. -/
+def Models.finite_support_truncations_sigma_independent_pair.atomicity_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx Classicism.P.Atomicity.schemaIn
+
+/-- `finite-support-truncations-sigma-independent-pair`: Boolean Completeness (type t) fails. -/
+def Models.finite_support_truncations_sigma_independent_pair.boolean_completeness_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx Classicism.P.BooleanCompletenessT.schemaIn
+
+/-- `finite-support-truncations-sigma-independent-pair`: Weakly Inextensible Comprehension fails. -/
+def Models.finite_support_truncations_sigma_independent_pair.weakly_inextensible_comprehension_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx Classicism.P.WeaklyInextensibleComprehension.schemaIn
+
+/-- `finite-support-truncations-sigma-independent-pair`: Infinity Schema (type e) holds. -/
+def Models.finite_support_truncations_sigma_independent_pair.infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityE)
+
+/-- `finite-support-truncations-sigma-independent-pair`: Axiom of Infinity (type t) holds. -/
+def Models.finite_support_truncations_sigma_independent_pair.axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx Classicism.P.AxiomOfInfinityT.schemaIn
+
+/-- `finite-support-truncations-sigma-independent-pair`: Infinity Schema (type t) holds. -/
+def Models.finite_support_truncations_sigma_independent_pair.infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
+
 /-- `finite-support-truncations-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.finite_support_truncations_sigma_independent_pair.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
@@ -2187,9 +2536,37 @@ def Models.finite_support_truncations_sigma_independent_pair.no_pure_contingency
 def Models.finite_support_truncations_sigma_independent_pair.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx Classicism.P.TransversalChoice.schemaIn
 
+/-- `finite-support-dyadic-roundings`: Tame Rigidity holds. -/
+def Models.finite_support_dyadic_roundings.tame_rigidity_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.TameRigidity.schemaIn
+
+/-- `finite-support-dyadic-roundings`: Axiom of Infinity (type e) holds. -/
+def Models.finite_support_dyadic_roundings.axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
+
 /-- `finite-support-dyadic-roundings`: Actuality holds. -/
 def Models.finite_support_dyadic_roundings.actuality : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.Actuality.schemaIn
+
+/-- `finite-support-dyadic-roundings`: Atomicity holds. -/
+def Models.finite_support_dyadic_roundings.atomicity_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.Atomicity.schemaIn
+
+/-- `finite-support-dyadic-roundings`: Boolean Completeness (type t) fails. -/
+def Models.finite_support_dyadic_roundings.boolean_completeness_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.BooleanCompletenessT.schemaIn
+
+/-- `finite-support-dyadic-roundings`: Infinity Schema (type e) holds. -/
+def Models.finite_support_dyadic_roundings.infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityE)
+
+/-- `finite-support-dyadic-roundings`: Axiom of Infinity (type t) holds. -/
+def Models.finite_support_dyadic_roundings.axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.AxiomOfInfinityT.schemaIn
+
+/-- `finite-support-dyadic-roundings`: Infinity Schema (type t) holds. -/
+def Models.finite_support_dyadic_roundings.infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
 
 /-- `finite-support-dyadic-roundings`: No Pure Contingency holds. -/
 def Models.finite_support_dyadic_roundings.no_pure_contingency_r : Prop :=
@@ -2215,9 +2592,37 @@ def Models.finite_support_dyadic_roundings_sigma_true_atom.barcan_r : Prop :=
 def Models.finite_support_dyadic_roundings_sigma_true_atom.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
 
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: Tame Rigidity holds. -/
+def Models.finite_support_dyadic_roundings_sigma_true_atom.tame_rigidity_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.TameRigidity.schemaIn
+
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: Axiom of Infinity (type e) holds. -/
+def Models.finite_support_dyadic_roundings_sigma_true_atom.axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
+
 /-- `finite-support-dyadic-roundings-sigma-true-atom`: Actuality holds. -/
 def Models.finite_support_dyadic_roundings_sigma_true_atom.actuality : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.Actuality.schemaIn
+
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: Atomicity holds. -/
+def Models.finite_support_dyadic_roundings_sigma_true_atom.atomicity_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.Atomicity.schemaIn
+
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: Boolean Completeness (type t) fails. -/
+def Models.finite_support_dyadic_roundings_sigma_true_atom.boolean_completeness_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.BooleanCompletenessT.schemaIn
+
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: Infinity Schema (type e) holds. -/
+def Models.finite_support_dyadic_roundings_sigma_true_atom.infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityE)
+
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: Axiom of Infinity (type t) holds. -/
+def Models.finite_support_dyadic_roundings_sigma_true_atom.axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.AxiomOfInfinityT.schemaIn
+
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: Infinity Schema (type t) holds. -/
+def Models.finite_support_dyadic_roundings_sigma_true_atom.infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
 
 /-- `finite-support-dyadic-roundings-sigma-true-atom`: No Pure Contingency holds. -/
 def Models.finite_support_dyadic_roundings_sigma_true_atom.no_pure_contingency_r : Prop :=
@@ -2235,9 +2640,37 @@ def Models.finite_support_dyadic_roundings_sigma_independent_pair.barcan_r : Pro
 def Models.finite_support_dyadic_roundings_sigma_independent_pair.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
 
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: Tame Rigidity holds. -/
+def Models.finite_support_dyadic_roundings_sigma_independent_pair.tame_rigidity_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.TameRigidity.schemaIn
+
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: Axiom of Infinity (type e) holds. -/
+def Models.finite_support_dyadic_roundings_sigma_independent_pair.axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
+
 /-- `finite-support-dyadic-roundings-sigma-independent-pair`: Actuality holds. -/
 def Models.finite_support_dyadic_roundings_sigma_independent_pair.actuality : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.Actuality.schemaIn
+
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: Atomicity holds. -/
+def Models.finite_support_dyadic_roundings_sigma_independent_pair.atomicity_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.Atomicity.schemaIn
+
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: Boolean Completeness (type t) fails. -/
+def Models.finite_support_dyadic_roundings_sigma_independent_pair.boolean_completeness_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.BooleanCompletenessT.schemaIn
+
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: Infinity Schema (type e) holds. -/
+def Models.finite_support_dyadic_roundings_sigma_independent_pair.infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityE)
+
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: Axiom of Infinity (type t) holds. -/
+def Models.finite_support_dyadic_roundings_sigma_independent_pair.axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.AxiomOfInfinityT.schemaIn
+
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: Infinity Schema (type t) holds. -/
+def Models.finite_support_dyadic_roundings_sigma_independent_pair.infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
 
 /-- `finite-support-dyadic-roundings-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.finite_support_dyadic_roundings_sigma_independent_pair.no_pure_contingency_r : Prop :=
@@ -2247,13 +2680,41 @@ def Models.finite_support_dyadic_roundings_sigma_independent_pair.no_pure_contin
 def Models.finite_support_dyadic_roundings_sigma_independent_pair.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.TransversalChoice.schemaIn
 
+/-- `finite-support-truncated-shifts`: Tame Rigidity holds. -/
+def Models.finite_support_truncated_shifts.tame_rigidity_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.TameRigidity.schemaIn
+
+/-- `finite-support-truncated-shifts`: Axiom of Infinity (type e) holds. -/
+def Models.finite_support_truncated_shifts.axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
+
 /-- `finite-support-truncated-shifts`: Actuality holds. -/
 def Models.finite_support_truncated_shifts.actuality : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.Actuality.schemaIn
 
+/-- `finite-support-truncated-shifts`: Atomicity holds. -/
+def Models.finite_support_truncated_shifts.atomicity_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.Atomicity.schemaIn
+
+/-- `finite-support-truncated-shifts`: Boolean Completeness (type t) fails. -/
+def Models.finite_support_truncated_shifts.boolean_completeness_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.BooleanCompletenessT.schemaIn
+
 /-- `finite-support-truncated-shifts`: BF holds. -/
 def Models.finite_support_truncated_shifts.barcan_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.Barcan.schemaIn
+
+/-- `finite-support-truncated-shifts`: Infinity Schema (type e) holds. -/
+def Models.finite_support_truncated_shifts.infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityE)
+
+/-- `finite-support-truncated-shifts`: Axiom of Infinity (type t) holds. -/
+def Models.finite_support_truncated_shifts.axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.AxiomOfInfinityT.schemaIn
+
+/-- `finite-support-truncated-shifts`: Infinity Schema (type t) holds. -/
+def Models.finite_support_truncated_shifts.infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
 
 /-- `finite-support-truncated-shifts`: No Pure Contingency holds. -/
 def Models.finite_support_truncated_shifts.no_pure_contingency_r : Prop :=
@@ -2275,13 +2736,41 @@ def Models.finite_support_truncated_shifts.no_contingency_signature_r : Prop :=
 def Models.finite_support_truncated_shifts_sigma_true_atom.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
 
+/-- `finite-support-truncated-shifts-sigma-true-atom`: Tame Rigidity holds. -/
+def Models.finite_support_truncated_shifts_sigma_true_atom.tame_rigidity_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.TameRigidity.schemaIn
+
+/-- `finite-support-truncated-shifts-sigma-true-atom`: Axiom of Infinity (type e) holds. -/
+def Models.finite_support_truncated_shifts_sigma_true_atom.axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
+
 /-- `finite-support-truncated-shifts-sigma-true-atom`: Actuality holds. -/
 def Models.finite_support_truncated_shifts_sigma_true_atom.actuality : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.Actuality.schemaIn
 
+/-- `finite-support-truncated-shifts-sigma-true-atom`: Atomicity holds. -/
+def Models.finite_support_truncated_shifts_sigma_true_atom.atomicity_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.Atomicity.schemaIn
+
+/-- `finite-support-truncated-shifts-sigma-true-atom`: Boolean Completeness (type t) fails. -/
+def Models.finite_support_truncated_shifts_sigma_true_atom.boolean_completeness_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.BooleanCompletenessT.schemaIn
+
 /-- `finite-support-truncated-shifts-sigma-true-atom`: BF holds. -/
 def Models.finite_support_truncated_shifts_sigma_true_atom.barcan_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.Barcan.schemaIn
+
+/-- `finite-support-truncated-shifts-sigma-true-atom`: Infinity Schema (type e) holds. -/
+def Models.finite_support_truncated_shifts_sigma_true_atom.infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityE)
+
+/-- `finite-support-truncated-shifts-sigma-true-atom`: Axiom of Infinity (type t) holds. -/
+def Models.finite_support_truncated_shifts_sigma_true_atom.axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.AxiomOfInfinityT.schemaIn
+
+/-- `finite-support-truncated-shifts-sigma-true-atom`: Infinity Schema (type t) holds. -/
+def Models.finite_support_truncated_shifts_sigma_true_atom.infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
 
 /-- `finite-support-truncated-shifts-sigma-true-atom`: No Pure Contingency holds. -/
 def Models.finite_support_truncated_shifts_sigma_true_atom.no_pure_contingency_r : Prop :=
@@ -2290,6 +2779,26 @@ def Models.finite_support_truncated_shifts_sigma_true_atom.no_pure_contingency_r
 /-- `finite-support-truncated-shifts-sigma-true-atom`: Transversal Choice holds. -/
 def Models.finite_support_truncated_shifts_sigma_true_atom.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
+/-- `finite-support-pair-injections-or-collapses`: Axiom of Infinity (type e) holds. -/
+def Models.finite_support_pair_injections_or_collapses.axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
+
+/-- `finite-support-pair-injections-or-collapses`: Boolean Completeness (type t) fails. -/
+def Models.finite_support_pair_injections_or_collapses.boolean_completeness_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).HoldsAx Classicism.P.BooleanCompletenessT.schemaIn
+
+/-- `finite-support-pair-injections-or-collapses`: Infinity Schema (type e) holds. -/
+def Models.finite_support_pair_injections_or_collapses.infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityE)
+
+/-- `finite-support-pair-injections-or-collapses`: Axiom of Infinity (type t) holds. -/
+def Models.finite_support_pair_injections_or_collapses.axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).HoldsAx Classicism.P.AxiomOfInfinityT.schemaIn
+
+/-- `finite-support-pair-injections-or-collapses`: Infinity Schema (type t) holds. -/
+def Models.finite_support_pair_injections_or_collapses.infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
 
 /-- `finite-support-pair-injections-or-collapses`: No Pure Contingency holds. -/
 def Models.finite_support_pair_injections_or_collapses.no_pure_contingency_r : Prop :=
@@ -2322,6 +2831,26 @@ def Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.at
 /-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: Rigid Power fails. -/
 def Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).HoldsAx Classicism.P.RigidPower.schemaIn
+
+/-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: Axiom of Infinity (type e) holds. -/
+def Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
+
+/-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: Boolean Completeness (type t) fails. -/
+def Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.boolean_completeness_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).HoldsAx Classicism.P.BooleanCompletenessT.schemaIn
+
+/-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: Infinity Schema (type e) holds. -/
+def Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityE)
+
+/-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: Axiom of Infinity (type t) holds. -/
+def Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).HoldsAx Classicism.P.AxiomOfInfinityT.schemaIn
+
+/-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: Infinity Schema (type t) holds. -/
+def Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
 
 /-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.no_pure_contingency_r : Prop :=
@@ -3759,9 +4288,21 @@ def Arguments.coalesced_sums.self_atomicity_component.self_atomicity_t : Prop :=
 def Arguments.coalesced_sums.self_atomicity_component.atoms_are_self_atoms_t : Prop :=
   ∀ (D : Classicism.Meta.Coalesced.SumData), Classicism.Meta.Coalesced.SumData.CompleteComponents D → Classicism.Meta.Coalesced.SumData.DistinguishedArrows D → Classicism.Meta.Coalesced.SumData.FullestDomains D → ¬ ((Classicism.Meta.Coalesced.SumData.model D)).HoldsAx Classicism.P.AtomsAreSelfAtomsT.schemaIn
 
+/-- `finite-support-one-object`, argument `tame-rigidity`: Tame Rigidity holds in every model meeting its conditions. -/
+def Arguments.finite_support_one_object.tame_rigidity.tame_rigidity_r : Prop :=
+  ∀ (M : Type) [Monoid M] [MulAction M ℕ] [FaithfulSMul M ℕ], Classicism.Meta.Intensional.MonoidModel.ArrowsFinitelyDetermined M → ((Classicism.Meta.Intensional.MonoidModel.model M)).HoldsAx Classicism.P.TameRigidity.schemaIn
+
+/-- `finite-support-one-object`, argument `axiom-of-infinity`: Axiom of Infinity (type e) holds in every model meeting its conditions. -/
+def Arguments.finite_support_one_object.axiom_of_infinity.axiom_of_infinity_e : Prop :=
+  ∀ (M : Type) [Monoid M] [MulAction M ℕ] [FaithfulSMul M ℕ], ((Classicism.Meta.Intensional.MonoidModel.model M)).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
+
 /-- `finite-support-one-object`, argument `actual-world`: Actuality holds in every model meeting its conditions. -/
 def Arguments.finite_support_one_object.actual_world.actuality : Prop :=
   ∀ (M : Type) [Monoid M] [MulAction M ℕ] [FaithfulSMul M ℕ], Classicism.Meta.Intensional.MonoidModel.ActualWorldPinned M → ((Classicism.Meta.Intensional.MonoidModel.model M)).HoldsAx Classicism.P.Actuality.schemaIn
+
+/-- `finite-support-one-object`, argument `atomicity`: Atomicity holds in every model meeting its conditions. -/
+def Arguments.finite_support_one_object.atomicity.atomicity_r : Prop :=
+  ∀ (M : Type) [Monoid M] [MulAction M ℕ] [FaithfulSMul M ℕ], Classicism.Meta.Intensional.MonoidModel.PinnedAtoms M → ((Classicism.Meta.Intensional.MonoidModel.model M)).HoldsAx Classicism.P.Atomicity.schemaIn
 
 /-- `finite-support-one-object`, argument `collapsing-atomless`: Atomicity fails in every model meeting its conditions. -/
 def Arguments.finite_support_one_object.collapsing_atomless.atomicity_r : Prop :=
@@ -3774,6 +4315,14 @@ def Arguments.finite_support_one_object.collapsing_atomless.atomicity_t : Prop :
 /-- `finite-support-one-object`, argument `barcan-positive`: BF fails in every model meeting its conditions. -/
 def Arguments.finite_support_one_object.barcan_positive.barcan_r : Prop :=
   ∀ (M : Type) [Monoid M] [MulAction M ℕ] [FaithfulSMul M ℕ], Classicism.Meta.Intensional.MonoidModel.PositivePreserving M → ¬ ((Classicism.Meta.Intensional.MonoidModel.model M)).HoldsAx Classicism.P.Barcan.schemaIn
+
+/-- `finite-support-one-object`, argument `boolean-completeness-t`: Boolean Completeness (type t) fails in every model meeting its conditions. -/
+def Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t : Prop :=
+  ∀ (M : Type) [Monoid M] [MulAction M ℕ] [FaithfulSMul M ℕ], Classicism.Meta.Intensional.MonoidModel.NoLeastPinnedCover M → ¬ ((Classicism.Meta.Intensional.MonoidModel.model M)).HoldsAx Classicism.P.BooleanCompletenessT.schemaIn
+
+/-- `finite-support-one-object`, argument `weakly-inextensible-comprehension`: Weakly Inextensible Comprehension fails in every model meeting its conditions. -/
+def Arguments.finite_support_one_object.weakly_inextensible_comprehension.weakly_inextensible_comprehension_r : Prop :=
+  ∀ (M : Type) [Monoid M] [MulAction M ℕ] [FaithfulSMul M ℕ], Classicism.Meta.Intensional.MonoidModel.EvensAvoidable M → ¬ ((Classicism.Meta.Intensional.MonoidModel.model M)).HoldsAx Classicism.P.WeaklyInextensibleComprehension.schemaIn
 
 /-- `henkin`, argument `extensionality`: Extensionality holds in every model meeting its conditions. -/
 def Arguments.henkin.extensionality.extensionality_r : Prop :=

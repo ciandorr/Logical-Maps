@@ -248,6 +248,9 @@ lean:
     one-object-action-model: Classicism.Meta.Intensional.MonoidModel.oneObject (Equiv.Perm ℕ)
     # cloud/l7-finite-support-group (12 December 2026)
     no-least-pinned-cover: Classicism.Meta.Intensional.Monoids.perm_noLeastPinnedCover
+    infinitely-many-propositions: Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.perm_noLeastPinnedCover
+    infinitely-many-individuals: Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Equiv.Perm ℕ)
+    evens-avoidable: Classicism.Meta.Intensional.Monoids.perm_evensAvoidable
   is_model: Classicism.Meta.Intensional.Perms.model_isModel
   verdicts:
   - holds: distinctness-necessary-r

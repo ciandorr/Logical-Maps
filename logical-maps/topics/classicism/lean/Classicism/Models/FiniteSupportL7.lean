@@ -287,6 +287,60 @@ theorem holds_tameRigidity_of (hD : ArrowsFinitelyDetermined M) (ρ : RTy) :
     rw [eq_of_heq e, Args.map_comp]
     exact hZ _ (hWP x0 h0 (star M) k) (star M) k1
 
+/-! ### `evens-avoidable`, and Weakly Inextensible Comprehension -/
+
+variable (M) in
+/-- `evens-avoidable`: for every finite `N₀` there are an arrow `i` fixing `N₀` pointwise, an even
+`b`, and a finite `N'` such that no arrow agreeing with `i` on `N'` sends an even number to `b`. -/
+def EvensAvoidable : Prop :=
+  ∀ N₀ : Set ℕ, N₀.Finite → ∃ i : M, (∀ x ∈ N₀, i • x = x) ∧ ∃ b : ℕ, Even b ∧
+    ∃ N' : Set ℕ, N'.Finite ∧ ∀ g : M, (∀ x ∈ N', g • x = i • x) → ∀ c : ℕ, Even c → g • c ≠ b
+
+/-- The property of being even, constantly: pinned down by `∅`. -/
+abbrev evens : Intension (model M).inner (.arr .e .t) (star M) := {t | @Even ℕ _ t.2.1.1}
+
+/-- **Weakly Inextensible Comprehension fails at `e → t`** where `evens-avoidable` holds, for the
+property of being even: a coextensive `Y`, pinned down by a finite `N₀`, holds of `b` at the
+arrow `i` fixing `N₀`, but the least property pinned down by `N'` including the evens
+(`leastAbove`), which necessarily holds of what `Y` actually holds of, does not. -/
+theorem not_wic_of_evensAvoidable (hE : EvensAvoidable M) :
+    ¬ (model M).Holds (𝟙 (star M)) (P.WeaklyInextensibleComprehension.quoted (.arr .e .t)) .nil := by
+  have isModel : (model M).IsModel := MonoidModel.model_isModel M
+  simp only [P.WeaklyInextensibleComprehension.quoted,
+    (model M).holds_forall isModel, (model M).holds_imp isModel, (model M).holds_conj isModel,
+    (model M).holds_exists isModel, Premodel.holds_coextR isModel,
+    (model M).holds_box isModel, Premodel.holds_inclR isModel, Premodel.sem_boxR isModel,
+    Premodel.sem_var, IEnv.get, IEnv.get_map, (model M).incl_map, Intension.mem_map,
+    Set.mem_ofPred_eq, Category.comp_id, Category.id_comp]
+  intro H
+  obtain ⟨X, hX⟩ := Premodel.ideal_pinned_inner (natAction M) (.arr .e .t) (star M) evens
+    ⟨∅, Set.finite_empty, fun _ _ _ _ => rfl⟩
+  have hX' : (model M).incl _ (star M) X = evens := hX
+  obtain ⟨Y, hWI, hco⟩ := H X
+  obtain ⟨N₀, hN₀, hYpin⟩ := Premodel.ideal_inner_finPinned (natAction M) (.rel (.arr .e .t)) (star M) Y
+  obtain ⟨i, hi, b, hb, N', hN', hav⟩ := hE N₀ hN₀
+  obtain ⟨Z, hZ⟩ := Premodel.ideal_pinned_inner (natAction M) (.arr .e .t) (star M)
+    (leastAbove M {c | Even c} N') ⟨N', hN', leastAbove_pinned M _ N'⟩
+  have hZ' : (model M).incl _ (star M) Z = leastAbove M {c | Even c} N' := hZ
+  have hY1 : (⟨star M, ((b, PUnit.unit), (1 : M))⟩ : Tuple (model M).inner (.arr .e .t) (star M)) ∈
+      (model M).incl _ (star M) Y :=
+    (hco (b, PUnit.unit)).1 (by rw [hX']; exact hb)
+  have hYi : (⟨star M, ((b, PUnit.unit), (i : star M ⟶ star M))⟩ :
+      Tuple (model M).inner (.arr .e .t) (star M)) ∈ (model M).incl _ (star M) Y :=
+    (mem_iff_of_pinnedR M hYpin (g := 1) (g' := i)
+      (fun x hx => by rw [one_smul, hi x hx]) _).1 hY1
+  have hiZ := hWI Z (fun x hx U k => by
+    obtain rfl : U = star M := Subsingleton.elim _ _
+    have hx' : @Even ℕ _ x.1 := by
+      have := (hco x).2 hx
+      rw [hX'] at this
+      exact this
+    rw [hZ']
+    exact ⟨arrow k, fun _ _ => rfl, x.1, hx', rfl⟩) (i : star M ⟶ star M) (b, PUnit.unit) hYi
+  rw [hZ'] at hiZ
+  obtain ⟨g', hg', c, hc, e⟩ := hiZ
+  exact hav g' hg' c hc e.symm
+
 /-! ### The Axiom of Infinity at `e` -/
 
 variable (M) in

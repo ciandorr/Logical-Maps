@@ -252,6 +252,8 @@ lean:
     d6-surjective: Classicism.Meta.Intensional.MonoidModel.d6Surjective_of_surjective _ fun k => k.2.2.1
     # cloud/l7-finite-support-group (12 December 2026)
     no-least-pinned-cover: Classicism.Meta.Intensional.Monoids.monoSurj01_noLeastPinnedCover
+    infinitely-many-propositions: Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.monoSurj01_noLeastPinnedCover
+    infinitely-many-individuals: Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.monoSurj01)
   verdicts:
   - fails: boolean-completeness-r
     ref: Classicism.Map.Models.finite_support_identity_or_collapse_surjections.boolean_completeness_r

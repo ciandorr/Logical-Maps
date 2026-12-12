@@ -49,6 +49,41 @@ theorem noLeastPinnedCover_ofPred {ι : Type} (P : ι → M → Prop)
     exact ⟨h, ⟨f, ⟨_, ⟨i, rfl⟩, hi⟩, fun x hx => hfh x (Nat.lt_succ_of_le (hn x hx))⟩, N', hN',
       fun g hg ⟨_, ⟨j, rfl⟩, hj⟩ => hout g hg j hj⟩
 
+/-- **Infinitely many propositions** where `no-least-pinned-cover` holds: with finitely many, the
+intersection of the finitely pinned supersets of any union, pinned down by the union of their
+pinning sets, would be its least finitely pinned superset. -/
+theorem infinitelyManyPropositions_of_noLeastPinnedCover (h : NoLeastPinnedCover M) :
+    (model M).InfinitelyManyPropositions := by
+  obtain ⟨F, -, hno⟩ := h
+  by_contra hfin
+  have : Finite ((model M).Dom (star M) (.rel .t)) := not_infinite_iff_finite.1 hfin
+  let Q : Set ((model M).Dom (star M) (.rel .t)) := {q | ⋃₀ F ⊆ (model M).Incl _ (star M) q}
+  have hN : ∀ q : (model M).Dom (star M) (.rel .t), ∃ N : Set ℕ, N.Finite ∧
+      (model M).PinnedO (.rel .t) N ((model M).Incl _ (star M) q) := fun q => finPinned'_Incl q
+  choose N hNf hNp using hN
+  let q0 : Prop' M := ⋂ q ∈ Q, (model M).Incl _ (star M) q
+  apply hno
+  refine ⟨q0, ⟨⋃ q ∈ Q, N q, (Set.toFinite Q).biUnion fun q _ => hNf q, ?_⟩, ?_, ?_⟩
+  · rw [pinnedO_iff]
+    intro g g' ha
+    simp only [q0, Set.mem_iInter]
+    refine forall_congr' fun q => forall_congr' fun hq => mem_iff_of_pinned (hNp q) fun x hx => ?_
+    exact ha x (Set.mem_biUnion hq hx)
+  · intro t ht
+    simp only [q0, Set.mem_iInter]
+    exact fun q hq => hq ht
+  · intro q' hq' hsub
+    obtain ⟨u, hu⟩ := exists_inner hq'
+    intro t ht
+    simp only [q0, Set.mem_iInter] at ht
+    rw [← hu]
+    exact ht u (by show ⋃₀ F ⊆ _; rw [hu]; exact hsub)
+
+variable (M) in
+/-- The individuals are `ℕ`: `infinitely-many-individuals`. -/
+theorem infinitelyManyIndividuals : (model M).InfinitelyManyIndividuals :=
+  inferInstanceAs (Infinite ℕ)
+
 end Classicism.Meta.Intensional.MonoidModel
 
 namespace Classicism.Meta.Intensional.Monoids
@@ -313,5 +348,65 @@ theorem shifts_arrowsFinitelyDetermined : ArrowsFinitelyDetermined shifts := by
   obtain ⟨n, e⟩ := k.2
   obtain rfl : k = Shifts.k n := Subtype.ext e
   exact ⟨_, Set.toFinite _, Shifts.k_pinned n⟩
+
+/-! ### `evens-avoidable`: Parts 1, 2, 3 and 6 -/
+
+theorem perm_evensAvoidable : EvensAvoidable (Equiv.Perm ℕ) := by
+  intro N₀ hN₀
+  obtain ⟨n, hn⟩ := exists_bound hN₀
+  refine ⟨Equiv.swap (2 * n + 2) (2 * n + 3), fun x hx => ?_, 2 * n + 2, ⟨n + 1, by omega⟩,
+    {2 * n + 3}, Set.toFinite _, fun g hg c hc e => ?_⟩
+  · have := hn x hx
+    exact Equiv.swap_apply_of_ne_of_ne (by omega) (by omega)
+  · have ho : g (2 * n + 3) = 2 * n + 2 := (hg _ rfl).trans (Equiv.swap_apply_right _ _)
+    have := g.injective (e.trans ho.symm)
+    obtain ⟨r, hr⟩ := hc
+    omega
+
+theorem monoSurj_evensAvoidable : EvensAvoidable monoSurj := by
+  intro N₀ hN₀
+  obtain ⟨n, hn⟩ := exists_bound hN₀
+  refine ⟨⟨rep (n + 1), rep_mono _, rep_surj _⟩, fun x hx => ?_, 2 * n + 4, ⟨n + 2, by omega⟩,
+    Set.Iio (2 * n + 7), Set.finite_Iio _, fun g hg c hc e => ?_⟩
+  · exact rep_apply_of_le (by have := hn x hx; omega)
+  · have hv : ∀ x, x < 2 * n + 7 → (g : F) x = rep (n + 1) x := fun x hx => hg x hx
+    obtain ⟨r, hr⟩ := hc
+    change (g : F) c = 2 * n + 4 at e
+    by_cases hc' : c < 2 * n + 7
+    · rw [hv c hc'] at e
+      by_cases h1 : c < n + 2
+      · rw [rep_apply_of_le (by omega)] at e; omega
+      · rw [rep_apply_of_lt (by omega)] at e; omega
+    · have := g.2.1 (Nat.le_of_lt_succ (show 2 * n + 6 < c + 1 by omega))
+      rw [hv _ (by omega), rep_apply_of_lt (by omega), e] at this
+      omega
+
+theorem mono_evensAvoidable : EvensAvoidable mono := by
+  intro N₀ hN₀
+  obtain ⟨n, hn⟩ := exists_bound hN₀
+  refine ⟨⟨raise id n, raise_mono monotone_id n⟩, fun x hx => ?_, 2 * n + 4, ⟨n + 2, by omega⟩,
+    Set.Iio (2 * n + 5), Set.finite_Iio _, fun g hg c hc e => ?_⟩
+  · exact raise_apply_of_le (hn x hx)
+  · have hv : ∀ x, x < 2 * n + 5 → (g : F) x = raise id n x := fun x hx => hg x hx
+    obtain ⟨r, hr⟩ := hc
+    change (g : F) c = 2 * n + 4 at e
+    have hr' : ∀ x, raise id n x = if n < x then x + 1 else x := fun x => rfl
+    by_cases hc' : c < 2 * n + 5
+    · rw [hv c hc', hr'] at e
+      split_ifs at e <;> omega
+    · have := g.2 (Nat.le_of_lt_succ (show 2 * n + 4 < c + 1 by omega))
+      rw [hv _ (by omega), hr', e] at this
+      split_ifs at this <;> omega
+
+theorem truncs_evensAvoidable : EvensAvoidable truncs := by
+  intro N₀ hN₀
+  obtain ⟨n, hn⟩ := exists_bound hN₀
+  refine ⟨Truncs.g n, fun x hx => ?_, 2 * n + 2, ⟨n + 1, by omega⟩,
+    {n, n + 1}, Set.toFinite _, fun g hg c hc e => ?_⟩
+  · show min x n = x
+    exact min_eq_left (hn x hx)
+  · rw [Truncs.eq_g_of_agree n g hg] at e
+    change min c n = 2 * n + 2 at e
+    omega
 
 end Classicism.Meta.Intensional.Monoids

@@ -240,6 +240,9 @@ lean:
     one-object-action-model: Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.truncs)
     # cloud/l7-finite-support-group (12 December 2026)
     no-least-pinned-cover: Classicism.Meta.Intensional.Monoids.truncs_noLeastPinnedCover
+    infinitely-many-propositions: Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.truncs_noLeastPinnedCover
+    infinitely-many-individuals: Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.truncs)
+    evens-avoidable: Classicism.Meta.Intensional.Monoids.truncs_evensAvoidable
     pinned-atoms: Classicism.Meta.Intensional.MonoidModel.pinnedAtoms_of_singletons Classicism.Meta.Intensional.Monoids.Truncs.singletons
     arrows-finitely-determined: Classicism.Meta.Intensional.Monoids.truncs_arrowsFinitelyDetermined
   verdicts:

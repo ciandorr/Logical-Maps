@@ -324,6 +324,7 @@ conditions:
     For every finite $N_0\subseteq\mathbb N$ there are an arrow $i$ fixing $N_0$ pointwise, an even
     $b$, and a finite $N^{\prime}$ such that no arrow agreeing with $i$ on $N^{\prime}$ sends an
     even number to $b$.
+  lean: Classicism.Meta.Intensional.MonoidModel.EvensAvoidable
 
 - id: actual-world-pinned
   text: >-
@@ -681,6 +682,9 @@ arguments:
   - date: '2026-10-02'
     by: Claude Opus 5.5 (Anthropic), at Cian Dorr's direction
     note: Stated once for the group, the witness moving to the condition evens-avoidable.
+  lean:
+  - fails: weakly-inextensible-comprehension-r
+    ref: Classicism.Map.Arguments.finite_support_one_object.weakly_inextensible_comprehension.weakly_inextensible_comprehension_r
 - id: weakly-inextensible-scalar-even-codes
   when: {individuals: singleton}
   requires: [evens-avoidable]

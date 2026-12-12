@@ -56,4 +56,15 @@ theorem tame_rigidity_r : Statements.Arguments.finite_support_one_object.tame_ri
 
 end tame_rigidity
 
+namespace weakly_inextensible_comprehension
+
+/-- No property coextensive with being even is weakly inextensible
+(`MonoidModel.not_wic_of_evensAvoidable`). -/
+theorem weakly_inextensible_comprehension_r :
+    Statements.Arguments.finite_support_one_object.weakly_inextensible_comprehension.weakly_inextensible_comprehension_r :=
+  fun M _ _ _ h => verdict_fails (model_isModel M)
+    (not_holdsAx_of ⟨.arr .e .t, by simp, rfl⟩ (not_wic_of_evensAvoidable h)) |>.2
+
+end weakly_inextensible_comprehension
+
 end Classicism.Map.Arguments.finite_support_one_object

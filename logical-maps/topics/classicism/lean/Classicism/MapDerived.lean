@@ -1485,6 +1485,30 @@ theorem full_free_product_glued_constants.transversal_choice_r : Statements.Mode
 theorem full_free_product_glued_constants.distinctness_necessary_t : Statements.Models.full_free_product_glued_constants.distinctness_necessary_t :=
   ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeProductSites), Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeProductSites)) (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeProductSites)) (Classicism.Meta.Intensional.FreeProductSites.unretracted)⟩
 
+/-- `finite-support-permutations`: Axiom of Infinity (type e) holds, by `finite-support-one-object`'s argument `axiom-of-infinity`. -/
+theorem finite_support_permutations.axiom_of_infinity_e : Statements.Models.finite_support_permutations.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.finite_support_one_object.axiom_of_infinity.axiom_of_infinity_e (Equiv.Perm ℕ) ⟩
+
+/-- `finite-support-permutations`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
+theorem finite_support_permutations.boolean_completeness_t : Statements.Models.finite_support_permutations.boolean_completeness_t :=
+  ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Equiv.Perm ℕ) (Classicism.Meta.Intensional.Monoids.perm_noLeastPinnedCover)⟩
+
+/-- `finite-support-permutations`: Weakly Inextensible Comprehension fails, by `finite-support-one-object`'s argument `weakly-inextensible-comprehension`. -/
+theorem finite_support_permutations.weakly_inextensible_comprehension_r : Statements.Models.finite_support_permutations.weakly_inextensible_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.finite_support_one_object.weakly_inextensible_comprehension.weakly_inextensible_comprehension_r (Equiv.Perm ℕ) (Classicism.Meta.Intensional.Monoids.perm_evensAvoidable)⟩
+
+/-- `finite-support-permutations`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_permutations.infinity_e : Statements.Models.finite_support_permutations.infinity_e :=
+  ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.Perms.model) (Classicism.Meta.Intensional.Perms.model_isModel) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Equiv.Perm ℕ))⟩
+
+/-- `finite-support-permutations`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_permutations.axiom_of_infinity_t : Statements.Models.finite_support_permutations.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.Perms.model) (Classicism.Meta.Intensional.Perms.model_isModel) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.perm_noLeastPinnedCover)⟩
+
+/-- `finite-support-permutations`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_permutations.infinity_t : Statements.Models.finite_support_permutations.infinity_t :=
+  ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.Perms.model) (Classicism.Meta.Intensional.Perms.model_isModel) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.perm_noLeastPinnedCover)⟩
+
 /-- `finite-support-permutations`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_permutations.no_pure_contingency_r : Statements.Models.finite_support_permutations.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.Perms.model) (Classicism.Meta.Intensional.Perms.model_isModel) (Classicism.Meta.Intensional.MonoidModel.oneObject (Equiv.Perm ℕ))⟩
@@ -1513,6 +1537,30 @@ theorem finite_support_permutations_sigma_independent_pair.atomlessness : Statem
 theorem finite_support_permutations_sigma_independent_pair.boolean_completeness_r : Statements.Models.finite_support_permutations_sigma_independent_pair.boolean_completeness_r :=
   Classicism.Map.Models.finite_support_permutations.boolean_completeness_r
 
+/-- `finite-support-permutations-sigma-independent-pair`: Axiom of Infinity (type e) holds, by `finite-support-one-object`'s argument `axiom-of-infinity`. -/
+theorem finite_support_permutations_sigma_independent_pair.axiom_of_infinity_e : Statements.Models.finite_support_permutations_sigma_independent_pair.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.finite_support_one_object.axiom_of_infinity.axiom_of_infinity_e (Equiv.Perm ℕ) ⟩
+
+/-- `finite-support-permutations-sigma-independent-pair`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
+theorem finite_support_permutations_sigma_independent_pair.boolean_completeness_t : Statements.Models.finite_support_permutations_sigma_independent_pair.boolean_completeness_t :=
+  ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Equiv.Perm ℕ) (Classicism.Meta.Intensional.Monoids.perm_noLeastPinnedCover)⟩
+
+/-- `finite-support-permutations-sigma-independent-pair`: Weakly Inextensible Comprehension fails, by `finite-support-one-object`'s argument `weakly-inextensible-comprehension`. -/
+theorem finite_support_permutations_sigma_independent_pair.weakly_inextensible_comprehension_r : Statements.Models.finite_support_permutations_sigma_independent_pair.weakly_inextensible_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.finite_support_one_object.weakly_inextensible_comprehension.weakly_inextensible_comprehension_r (Equiv.Perm ℕ) (Classicism.Meta.Intensional.Monoids.perm_evensAvoidable)⟩
+
+/-- `finite-support-permutations-sigma-independent-pair`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_permutations_sigma_independent_pair.infinity_e : Statements.Models.finite_support_permutations_sigma_independent_pair.infinity_e :=
+  ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.Perms.model) (Classicism.Meta.Intensional.Perms.model_isModel) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Equiv.Perm ℕ))⟩
+
+/-- `finite-support-permutations-sigma-independent-pair`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_permutations_sigma_independent_pair.axiom_of_infinity_t : Statements.Models.finite_support_permutations_sigma_independent_pair.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.Perms.model) (Classicism.Meta.Intensional.Perms.model_isModel) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.perm_noLeastPinnedCover)⟩
+
+/-- `finite-support-permutations-sigma-independent-pair`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_permutations_sigma_independent_pair.infinity_t : Statements.Models.finite_support_permutations_sigma_independent_pair.infinity_t :=
+  ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.Perms.model) (Classicism.Meta.Intensional.Perms.model_isModel) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.perm_noLeastPinnedCover)⟩
+
 /-- `finite-support-permutations-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_permutations_sigma_independent_pair.no_pure_contingency_r : Statements.Models.finite_support_permutations_sigma_independent_pair.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.Perms.model) (Classicism.Meta.Intensional.Perms.model_isModel) (Classicism.Meta.Intensional.MonoidModel.oneObject (Equiv.Perm ℕ))⟩
@@ -1521,9 +1569,33 @@ theorem finite_support_permutations_sigma_independent_pair.no_pure_contingency_r
 theorem finite_support_permutations_sigma_independent_pair.transversal_choice_r : Statements.Models.finite_support_permutations_sigma_independent_pair.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.Perms.model) (Classicism.Meta.Intensional.Perms.model_isModel) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
+/-- `finite-support-monotone-surjections`: Axiom of Infinity (type e) holds, by `finite-support-one-object`'s argument `axiom-of-infinity`. -/
+theorem finite_support_monotone_surjections.axiom_of_infinity_e : Statements.Models.finite_support_monotone_surjections.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.finite_support_one_object.axiom_of_infinity.axiom_of_infinity_e (Classicism.Meta.Intensional.Monoids.monoSurj) ⟩
+
+/-- `finite-support-monotone-surjections`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
+theorem finite_support_monotone_surjections.boolean_completeness_t : Statements.Models.finite_support_monotone_surjections.boolean_completeness_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.monoSurj) (Classicism.Meta.Intensional.Monoids.monoSurj_noLeastPinnedCover)⟩
+
+/-- `finite-support-monotone-surjections`: Weakly Inextensible Comprehension fails, by `finite-support-one-object`'s argument `weakly-inextensible-comprehension`. -/
+theorem finite_support_monotone_surjections.weakly_inextensible_comprehension_r : Statements.Models.finite_support_monotone_surjections.weakly_inextensible_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.finite_support_one_object.weakly_inextensible_comprehension.weakly_inextensible_comprehension_r (Classicism.Meta.Intensional.Monoids.monoSurj) (Classicism.Meta.Intensional.Monoids.monoSurj_evensAvoidable)⟩
+
 /-- `finite-support-monotone-surjections`: BF holds, by the argument `barcan-d6`. -/
 theorem finite_support_monotone_surjections.barcan_r : Statements.Models.finite_support_monotone_surjections.barcan_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.barcan_d6.barcan_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.d6Surjective_of_surjective _ fun k => k.2.2)⟩
+
+/-- `finite-support-monotone-surjections`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_monotone_surjections.infinity_e : Statements.Models.finite_support_monotone_surjections.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.monoSurj))⟩
+
+/-- `finite-support-monotone-surjections`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_monotone_surjections.axiom_of_infinity_t : Statements.Models.finite_support_monotone_surjections.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.monoSurj_noLeastPinnedCover)⟩
+
+/-- `finite-support-monotone-surjections`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_monotone_surjections.infinity_t : Statements.Models.finite_support_monotone_surjections.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.monoSurj_noLeastPinnedCover)⟩
 
 /-- `finite-support-monotone-surjections`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_monotone_surjections.no_pure_contingency_r : Statements.Models.finite_support_monotone_surjections.no_pure_contingency_r :=
@@ -1553,9 +1625,33 @@ theorem finite_support_monotone_surjections_sigma_independent_pair.distinctness_
 theorem finite_support_monotone_surjections_sigma_independent_pair.boolean_completeness_r : Statements.Models.finite_support_monotone_surjections_sigma_independent_pair.boolean_completeness_r :=
   Classicism.Map.Models.finite_support_monotone_surjections.boolean_completeness_r
 
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: Axiom of Infinity (type e) holds, by `finite-support-one-object`'s argument `axiom-of-infinity`. -/
+theorem finite_support_monotone_surjections_sigma_independent_pair.axiom_of_infinity_e : Statements.Models.finite_support_monotone_surjections_sigma_independent_pair.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.finite_support_one_object.axiom_of_infinity.axiom_of_infinity_e (Classicism.Meta.Intensional.Monoids.monoSurj) ⟩
+
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
+theorem finite_support_monotone_surjections_sigma_independent_pair.boolean_completeness_t : Statements.Models.finite_support_monotone_surjections_sigma_independent_pair.boolean_completeness_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.monoSurj) (Classicism.Meta.Intensional.Monoids.monoSurj_noLeastPinnedCover)⟩
+
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: Weakly Inextensible Comprehension fails, by `finite-support-one-object`'s argument `weakly-inextensible-comprehension`. -/
+theorem finite_support_monotone_surjections_sigma_independent_pair.weakly_inextensible_comprehension_r : Statements.Models.finite_support_monotone_surjections_sigma_independent_pair.weakly_inextensible_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.finite_support_one_object.weakly_inextensible_comprehension.weakly_inextensible_comprehension_r (Classicism.Meta.Intensional.Monoids.monoSurj) (Classicism.Meta.Intensional.Monoids.monoSurj_evensAvoidable)⟩
+
 /-- `finite-support-monotone-surjections-sigma-independent-pair`: BF holds, by the argument `barcan-d6`. -/
 theorem finite_support_monotone_surjections_sigma_independent_pair.barcan_r : Statements.Models.finite_support_monotone_surjections_sigma_independent_pair.barcan_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.barcan_d6.barcan_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.d6Surjective_of_surjective _ fun k => k.2.2)⟩
+
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_monotone_surjections_sigma_independent_pair.infinity_e : Statements.Models.finite_support_monotone_surjections_sigma_independent_pair.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.monoSurj))⟩
+
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_monotone_surjections_sigma_independent_pair.axiom_of_infinity_t : Statements.Models.finite_support_monotone_surjections_sigma_independent_pair.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.monoSurj_noLeastPinnedCover)⟩
+
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_monotone_surjections_sigma_independent_pair.infinity_t : Statements.Models.finite_support_monotone_surjections_sigma_independent_pair.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.monoSurj_noLeastPinnedCover)⟩
 
 /-- `finite-support-monotone-surjections-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_monotone_surjections_sigma_independent_pair.no_pure_contingency_r : Statements.Models.finite_support_monotone_surjections_sigma_independent_pair.no_pure_contingency_r :=
@@ -1565,9 +1661,33 @@ theorem finite_support_monotone_surjections_sigma_independent_pair.no_pure_conti
 theorem finite_support_monotone_surjections_sigma_independent_pair.transversal_choice_r : Statements.Models.finite_support_monotone_surjections_sigma_independent_pair.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
+/-- `finite-support-monotone-maps`: Axiom of Infinity (type e) holds, by `finite-support-one-object`'s argument `axiom-of-infinity`. -/
+theorem finite_support_monotone_maps.axiom_of_infinity_e : Statements.Models.finite_support_monotone_maps.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.finite_support_one_object.axiom_of_infinity.axiom_of_infinity_e (Classicism.Meta.Intensional.Monoids.mono) ⟩
+
 /-- `finite-support-monotone-maps`: BF fails, by `finite-support-one-object`'s argument `barcan-positive`. -/
 theorem finite_support_monotone_maps.barcan_r : Statements.Models.finite_support_monotone_maps.barcan_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.finite_support_one_object.barcan_positive.barcan_r (Classicism.Meta.Intensional.Monoids.mono) (Classicism.Map.Meets.finite_support_monotone_maps.positive_preserving)⟩
+
+/-- `finite-support-monotone-maps`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
+theorem finite_support_monotone_maps.boolean_completeness_t : Statements.Models.finite_support_monotone_maps.boolean_completeness_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.mono) (Classicism.Meta.Intensional.Monoids.mono_noLeastPinnedCover)⟩
+
+/-- `finite-support-monotone-maps`: Weakly Inextensible Comprehension fails, by `finite-support-one-object`'s argument `weakly-inextensible-comprehension`. -/
+theorem finite_support_monotone_maps.weakly_inextensible_comprehension_r : Statements.Models.finite_support_monotone_maps.weakly_inextensible_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.finite_support_one_object.weakly_inextensible_comprehension.weakly_inextensible_comprehension_r (Classicism.Meta.Intensional.Monoids.mono) (Classicism.Meta.Intensional.Monoids.mono_evensAvoidable)⟩
+
+/-- `finite-support-monotone-maps`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_monotone_maps.infinity_e : Statements.Models.finite_support_monotone_maps.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.mono))⟩
+
+/-- `finite-support-monotone-maps`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_monotone_maps.axiom_of_infinity_t : Statements.Models.finite_support_monotone_maps.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.mono_noLeastPinnedCover)⟩
+
+/-- `finite-support-monotone-maps`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_monotone_maps.infinity_t : Statements.Models.finite_support_monotone_maps.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.mono_noLeastPinnedCover)⟩
 
 /-- `finite-support-monotone-maps`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_monotone_maps.no_pure_contingency_r : Statements.Models.finite_support_monotone_maps.no_pure_contingency_r :=
@@ -1585,9 +1705,33 @@ theorem finite_support_monotone_maps_sigma_top.atomlessness : Statements.Models.
 theorem finite_support_monotone_maps_sigma_top.boolean_completeness_r : Statements.Models.finite_support_monotone_maps_sigma_top.boolean_completeness_r :=
   Classicism.Map.Models.finite_support_monotone_maps.boolean_completeness_r
 
+/-- `finite-support-monotone-maps-sigma-top`: Axiom of Infinity (type e) holds, by `finite-support-one-object`'s argument `axiom-of-infinity`. -/
+theorem finite_support_monotone_maps_sigma_top.axiom_of_infinity_e : Statements.Models.finite_support_monotone_maps_sigma_top.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.finite_support_one_object.axiom_of_infinity.axiom_of_infinity_e (Classicism.Meta.Intensional.Monoids.mono) ⟩
+
 /-- `finite-support-monotone-maps-sigma-top`: BF fails, by `finite-support-one-object`'s argument `barcan-positive`. -/
 theorem finite_support_monotone_maps_sigma_top.barcan_r : Statements.Models.finite_support_monotone_maps_sigma_top.barcan_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.finite_support_one_object.barcan_positive.barcan_r (Classicism.Meta.Intensional.Monoids.mono) (Classicism.Map.Meets.finite_support_monotone_maps.positive_preserving)⟩
+
+/-- `finite-support-monotone-maps-sigma-top`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
+theorem finite_support_monotone_maps_sigma_top.boolean_completeness_t : Statements.Models.finite_support_monotone_maps_sigma_top.boolean_completeness_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.mono) (Classicism.Meta.Intensional.Monoids.mono_noLeastPinnedCover)⟩
+
+/-- `finite-support-monotone-maps-sigma-top`: Weakly Inextensible Comprehension fails, by `finite-support-one-object`'s argument `weakly-inextensible-comprehension`. -/
+theorem finite_support_monotone_maps_sigma_top.weakly_inextensible_comprehension_r : Statements.Models.finite_support_monotone_maps_sigma_top.weakly_inextensible_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.finite_support_one_object.weakly_inextensible_comprehension.weakly_inextensible_comprehension_r (Classicism.Meta.Intensional.Monoids.mono) (Classicism.Meta.Intensional.Monoids.mono_evensAvoidable)⟩
+
+/-- `finite-support-monotone-maps-sigma-top`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_monotone_maps_sigma_top.infinity_e : Statements.Models.finite_support_monotone_maps_sigma_top.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.mono))⟩
+
+/-- `finite-support-monotone-maps-sigma-top`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_monotone_maps_sigma_top.axiom_of_infinity_t : Statements.Models.finite_support_monotone_maps_sigma_top.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.mono_noLeastPinnedCover)⟩
+
+/-- `finite-support-monotone-maps-sigma-top`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_monotone_maps_sigma_top.infinity_t : Statements.Models.finite_support_monotone_maps_sigma_top.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.mono_noLeastPinnedCover)⟩
 
 /-- `finite-support-monotone-maps-sigma-top`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_monotone_maps_sigma_top.no_pure_contingency_r : Statements.Models.finite_support_monotone_maps_sigma_top.no_pure_contingency_r :=
@@ -1613,9 +1757,33 @@ theorem finite_support_monotone_maps_sigma_independent_pair.atomlessness : State
 theorem finite_support_monotone_maps_sigma_independent_pair.boolean_completeness_r : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.boolean_completeness_r :=
   Classicism.Map.Models.finite_support_monotone_maps.boolean_completeness_r
 
+/-- `finite-support-monotone-maps-sigma-independent-pair`: Axiom of Infinity (type e) holds, by `finite-support-one-object`'s argument `axiom-of-infinity`. -/
+theorem finite_support_monotone_maps_sigma_independent_pair.axiom_of_infinity_e : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.finite_support_one_object.axiom_of_infinity.axiom_of_infinity_e (Classicism.Meta.Intensional.Monoids.mono) ⟩
+
 /-- `finite-support-monotone-maps-sigma-independent-pair`: BF fails, by `finite-support-one-object`'s argument `barcan-positive`. -/
 theorem finite_support_monotone_maps_sigma_independent_pair.barcan_r : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.barcan_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.finite_support_one_object.barcan_positive.barcan_r (Classicism.Meta.Intensional.Monoids.mono) (Classicism.Map.Meets.finite_support_monotone_maps.positive_preserving)⟩
+
+/-- `finite-support-monotone-maps-sigma-independent-pair`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
+theorem finite_support_monotone_maps_sigma_independent_pair.boolean_completeness_t : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.boolean_completeness_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.mono) (Classicism.Meta.Intensional.Monoids.mono_noLeastPinnedCover)⟩
+
+/-- `finite-support-monotone-maps-sigma-independent-pair`: Weakly Inextensible Comprehension fails, by `finite-support-one-object`'s argument `weakly-inextensible-comprehension`. -/
+theorem finite_support_monotone_maps_sigma_independent_pair.weakly_inextensible_comprehension_r : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.weakly_inextensible_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.finite_support_one_object.weakly_inextensible_comprehension.weakly_inextensible_comprehension_r (Classicism.Meta.Intensional.Monoids.mono) (Classicism.Meta.Intensional.Monoids.mono_evensAvoidable)⟩
+
+/-- `finite-support-monotone-maps-sigma-independent-pair`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_monotone_maps_sigma_independent_pair.infinity_e : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.mono))⟩
+
+/-- `finite-support-monotone-maps-sigma-independent-pair`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_monotone_maps_sigma_independent_pair.axiom_of_infinity_t : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.mono_noLeastPinnedCover)⟩
+
+/-- `finite-support-monotone-maps-sigma-independent-pair`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_monotone_maps_sigma_independent_pair.infinity_t : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.mono_noLeastPinnedCover)⟩
 
 /-- `finite-support-monotone-maps-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_monotone_maps_sigma_independent_pair.no_pure_contingency_r : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.no_pure_contingency_r :=
@@ -1624,6 +1792,10 @@ theorem finite_support_monotone_maps_sigma_independent_pair.no_pure_contingency_
 /-- `finite-support-monotone-maps-sigma-independent-pair`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem finite_support_monotone_maps_sigma_independent_pair.transversal_choice_r : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
+
+/-- `finite-support-identity-or-collapse`: Axiom of Infinity (type e) holds, by `finite-support-one-object`'s argument `axiom-of-infinity`. -/
+theorem finite_support_identity_or_collapse.axiom_of_infinity_e : Statements.Models.finite_support_identity_or_collapse.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.finite_support_one_object.axiom_of_infinity.axiom_of_infinity_e (Classicism.Meta.Intensional.Monoids.mono01) ⟩
 
 /-- `finite-support-identity-or-collapse`: Actuality holds, by `finite-support-one-object`'s argument `actual-world`. -/
 theorem finite_support_identity_or_collapse.actuality : Statements.Models.finite_support_identity_or_collapse.actuality :=
@@ -1640,6 +1812,22 @@ theorem finite_support_identity_or_collapse.atomicity_t : Statements.Models.fini
 /-- `finite-support-identity-or-collapse`: BF fails, by `finite-support-one-object`'s argument `barcan-positive`. -/
 theorem finite_support_identity_or_collapse.barcan_r : Statements.Models.finite_support_identity_or_collapse.barcan_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.finite_support_one_object.barcan_positive.barcan_r (Classicism.Meta.Intensional.Monoids.mono01) (Classicism.Map.Meets.finite_support_identity_or_collapse.positive_preserving)⟩
+
+/-- `finite-support-identity-or-collapse`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
+theorem finite_support_identity_or_collapse.boolean_completeness_t : Statements.Models.finite_support_identity_or_collapse.boolean_completeness_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.mono01) (Classicism.Meta.Intensional.Monoids.mono01_noLeastPinnedCover)⟩
+
+/-- `finite-support-identity-or-collapse`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_identity_or_collapse.infinity_e : Statements.Models.finite_support_identity_or_collapse.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.mono01))⟩
+
+/-- `finite-support-identity-or-collapse`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_identity_or_collapse.axiom_of_infinity_t : Statements.Models.finite_support_identity_or_collapse.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.mono01_noLeastPinnedCover)⟩
+
+/-- `finite-support-identity-or-collapse`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_identity_or_collapse.infinity_t : Statements.Models.finite_support_identity_or_collapse.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.mono01_noLeastPinnedCover)⟩
 
 /-- `finite-support-identity-or-collapse`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_identity_or_collapse.no_pure_contingency_r : Statements.Models.finite_support_identity_or_collapse.no_pure_contingency_r :=
@@ -1661,6 +1849,10 @@ theorem finite_support_identity_or_collapse.no_contingency_signature_r : Stateme
 theorem finite_support_identity_or_collapse_sigma_true_atom.boolean_completeness_r : Statements.Models.finite_support_identity_or_collapse_sigma_true_atom.boolean_completeness_r :=
   Classicism.Map.Models.finite_support_identity_or_collapse.boolean_completeness_r
 
+/-- `finite-support-identity-or-collapse-sigma-true-atom`: Axiom of Infinity (type e) holds, by `finite-support-one-object`'s argument `axiom-of-infinity`. -/
+theorem finite_support_identity_or_collapse_sigma_true_atom.axiom_of_infinity_e : Statements.Models.finite_support_identity_or_collapse_sigma_true_atom.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.finite_support_one_object.axiom_of_infinity.axiom_of_infinity_e (Classicism.Meta.Intensional.Monoids.mono01) ⟩
+
 /-- `finite-support-identity-or-collapse-sigma-true-atom`: Actuality holds, by `finite-support-one-object`'s argument `actual-world`. -/
 theorem finite_support_identity_or_collapse_sigma_true_atom.actuality : Statements.Models.finite_support_identity_or_collapse_sigma_true_atom.actuality :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.finite_support_one_object.actual_world.actuality (Classicism.Meta.Intensional.Monoids.mono01) (Classicism.Meta.Intensional.MonoidModel.actualWorldPinned_of_onePinned _ Classicism.Meta.Intensional.Monoids.Mono01.onePinned)⟩
@@ -1677,6 +1869,22 @@ theorem finite_support_identity_or_collapse_sigma_true_atom.atomicity_t : Statem
 theorem finite_support_identity_or_collapse_sigma_true_atom.barcan_r : Statements.Models.finite_support_identity_or_collapse_sigma_true_atom.barcan_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.finite_support_one_object.barcan_positive.barcan_r (Classicism.Meta.Intensional.Monoids.mono01) (Classicism.Map.Meets.finite_support_identity_or_collapse.positive_preserving)⟩
 
+/-- `finite-support-identity-or-collapse-sigma-true-atom`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
+theorem finite_support_identity_or_collapse_sigma_true_atom.boolean_completeness_t : Statements.Models.finite_support_identity_or_collapse_sigma_true_atom.boolean_completeness_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.mono01) (Classicism.Meta.Intensional.Monoids.mono01_noLeastPinnedCover)⟩
+
+/-- `finite-support-identity-or-collapse-sigma-true-atom`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_identity_or_collapse_sigma_true_atom.infinity_e : Statements.Models.finite_support_identity_or_collapse_sigma_true_atom.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.mono01))⟩
+
+/-- `finite-support-identity-or-collapse-sigma-true-atom`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_identity_or_collapse_sigma_true_atom.axiom_of_infinity_t : Statements.Models.finite_support_identity_or_collapse_sigma_true_atom.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.mono01_noLeastPinnedCover)⟩
+
+/-- `finite-support-identity-or-collapse-sigma-true-atom`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_identity_or_collapse_sigma_true_atom.infinity_t : Statements.Models.finite_support_identity_or_collapse_sigma_true_atom.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.mono01_noLeastPinnedCover)⟩
+
 /-- `finite-support-identity-or-collapse-sigma-true-atom`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_identity_or_collapse_sigma_true_atom.no_pure_contingency_r : Statements.Models.finite_support_identity_or_collapse_sigma_true_atom.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.mono01))⟩
@@ -1688,6 +1896,10 @@ theorem finite_support_identity_or_collapse_sigma_true_atom.transversal_choice_r
 /-- `finite-support-identity-or-collapse-sigma-independent-pair`: Boolean Completeness fails, by its member's certificate, on the same model (`Classicism.Map.Models.finite_support_identity_or_collapse.boolean_completeness_r`). -/
 theorem finite_support_identity_or_collapse_sigma_independent_pair.boolean_completeness_r : Statements.Models.finite_support_identity_or_collapse_sigma_independent_pair.boolean_completeness_r :=
   Classicism.Map.Models.finite_support_identity_or_collapse.boolean_completeness_r
+
+/-- `finite-support-identity-or-collapse-sigma-independent-pair`: Axiom of Infinity (type e) holds, by `finite-support-one-object`'s argument `axiom-of-infinity`. -/
+theorem finite_support_identity_or_collapse_sigma_independent_pair.axiom_of_infinity_e : Statements.Models.finite_support_identity_or_collapse_sigma_independent_pair.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.finite_support_one_object.axiom_of_infinity.axiom_of_infinity_e (Classicism.Meta.Intensional.Monoids.mono01) ⟩
 
 /-- `finite-support-identity-or-collapse-sigma-independent-pair`: Actuality holds, by `finite-support-one-object`'s argument `actual-world`. -/
 theorem finite_support_identity_or_collapse_sigma_independent_pair.actuality : Statements.Models.finite_support_identity_or_collapse_sigma_independent_pair.actuality :=
@@ -1705,6 +1917,22 @@ theorem finite_support_identity_or_collapse_sigma_independent_pair.atomicity_t :
 theorem finite_support_identity_or_collapse_sigma_independent_pair.barcan_r : Statements.Models.finite_support_identity_or_collapse_sigma_independent_pair.barcan_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.finite_support_one_object.barcan_positive.barcan_r (Classicism.Meta.Intensional.Monoids.mono01) (Classicism.Map.Meets.finite_support_identity_or_collapse.positive_preserving)⟩
 
+/-- `finite-support-identity-or-collapse-sigma-independent-pair`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
+theorem finite_support_identity_or_collapse_sigma_independent_pair.boolean_completeness_t : Statements.Models.finite_support_identity_or_collapse_sigma_independent_pair.boolean_completeness_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.mono01) (Classicism.Meta.Intensional.Monoids.mono01_noLeastPinnedCover)⟩
+
+/-- `finite-support-identity-or-collapse-sigma-independent-pair`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_identity_or_collapse_sigma_independent_pair.infinity_e : Statements.Models.finite_support_identity_or_collapse_sigma_independent_pair.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.mono01))⟩
+
+/-- `finite-support-identity-or-collapse-sigma-independent-pair`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_identity_or_collapse_sigma_independent_pair.axiom_of_infinity_t : Statements.Models.finite_support_identity_or_collapse_sigma_independent_pair.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.mono01_noLeastPinnedCover)⟩
+
+/-- `finite-support-identity-or-collapse-sigma-independent-pair`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_identity_or_collapse_sigma_independent_pair.infinity_t : Statements.Models.finite_support_identity_or_collapse_sigma_independent_pair.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.mono01_noLeastPinnedCover)⟩
+
 /-- `finite-support-identity-or-collapse-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_identity_or_collapse_sigma_independent_pair.no_pure_contingency_r : Statements.Models.finite_support_identity_or_collapse_sigma_independent_pair.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.mono01))⟩
@@ -1712,6 +1940,10 @@ theorem finite_support_identity_or_collapse_sigma_independent_pair.no_pure_conti
 /-- `finite-support-identity-or-collapse-sigma-independent-pair`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem finite_support_identity_or_collapse_sigma_independent_pair.transversal_choice_r : Statements.Models.finite_support_identity_or_collapse_sigma_independent_pair.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
+
+/-- `finite-support-identity-or-collapse-surjections`: Axiom of Infinity (type e) holds, by `finite-support-one-object`'s argument `axiom-of-infinity`. -/
+theorem finite_support_identity_or_collapse_surjections.axiom_of_infinity_e : Statements.Models.finite_support_identity_or_collapse_surjections.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.finite_support_one_object.axiom_of_infinity.axiom_of_infinity_e (Classicism.Meta.Intensional.Monoids.monoSurj01) ⟩
 
 /-- `finite-support-identity-or-collapse-surjections`: Actuality holds, by `finite-support-one-object`'s argument `actual-world`. -/
 theorem finite_support_identity_or_collapse_surjections.actuality : Statements.Models.finite_support_identity_or_collapse_surjections.actuality :=
@@ -1725,9 +1957,25 @@ theorem finite_support_identity_or_collapse_surjections.atomicity_r : Statements
 theorem finite_support_identity_or_collapse_surjections.atomicity_t : Statements.Models.finite_support_identity_or_collapse_surjections.atomicity_t :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.finite_support_one_object.collapsing_atomless.atomicity_t (Classicism.Meta.Intensional.Monoids.monoSurj01) (Classicism.Map.Meets.finite_support_identity_or_collapse_surjections.collapse_unpinned)⟩
 
+/-- `finite-support-identity-or-collapse-surjections`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
+theorem finite_support_identity_or_collapse_surjections.boolean_completeness_t : Statements.Models.finite_support_identity_or_collapse_surjections.boolean_completeness_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.monoSurj01) (Classicism.Meta.Intensional.Monoids.monoSurj01_noLeastPinnedCover)⟩
+
 /-- `finite-support-identity-or-collapse-surjections`: BF holds, by the argument `barcan-d6`. -/
 theorem finite_support_identity_or_collapse_surjections.barcan_r : Statements.Models.finite_support_identity_or_collapse_surjections.barcan_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.barcan_d6.barcan_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.d6Surjective_of_surjective _ fun k => k.2.2.1)⟩
+
+/-- `finite-support-identity-or-collapse-surjections`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_identity_or_collapse_surjections.infinity_e : Statements.Models.finite_support_identity_or_collapse_surjections.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.monoSurj01))⟩
+
+/-- `finite-support-identity-or-collapse-surjections`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_identity_or_collapse_surjections.axiom_of_infinity_t : Statements.Models.finite_support_identity_or_collapse_surjections.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.monoSurj01_noLeastPinnedCover)⟩
+
+/-- `finite-support-identity-or-collapse-surjections`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_identity_or_collapse_surjections.infinity_t : Statements.Models.finite_support_identity_or_collapse_surjections.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.monoSurj01_noLeastPinnedCover)⟩
 
 /-- `finite-support-identity-or-collapse-surjections`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_identity_or_collapse_surjections.no_pure_contingency_r : Statements.Models.finite_support_identity_or_collapse_surjections.no_pure_contingency_r :=
@@ -1749,6 +1997,10 @@ theorem finite_support_identity_or_collapse_surjections.no_contingency_signature
 theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.boolean_completeness_r : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.boolean_completeness_r :=
   Classicism.Map.Models.finite_support_identity_or_collapse_surjections.boolean_completeness_r
 
+/-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: Axiom of Infinity (type e) holds, by `finite-support-one-object`'s argument `axiom-of-infinity`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.axiom_of_infinity_e : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.finite_support_one_object.axiom_of_infinity.axiom_of_infinity_e (Classicism.Meta.Intensional.Monoids.monoSurj01) ⟩
+
 /-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: Actuality holds, by `finite-support-one-object`'s argument `actual-world`. -/
 theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.actuality : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.actuality :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.finite_support_one_object.actual_world.actuality (Classicism.Meta.Intensional.Monoids.monoSurj01) (Classicism.Meta.Intensional.MonoidModel.actualWorldPinned_of_onePinned _ Classicism.Meta.Intensional.Monoids.MonoSurj01.onePinned)⟩
@@ -1761,9 +2013,25 @@ theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.atomicit
 theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.atomicity_t : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.atomicity_t :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.finite_support_one_object.collapsing_atomless.atomicity_t (Classicism.Meta.Intensional.Monoids.monoSurj01) (Classicism.Map.Meets.finite_support_identity_or_collapse_surjections.collapse_unpinned)⟩
 
+/-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.boolean_completeness_t : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.boolean_completeness_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.monoSurj01) (Classicism.Meta.Intensional.Monoids.monoSurj01_noLeastPinnedCover)⟩
+
 /-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: BF holds, by the argument `barcan-d6`. -/
 theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.barcan_r : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.barcan_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.barcan_d6.barcan_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.d6Surjective_of_surjective _ fun k => k.2.2.1)⟩
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.infinity_e : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.monoSurj01))⟩
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.axiom_of_infinity_t : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.monoSurj01_noLeastPinnedCover)⟩
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.infinity_t : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.monoSurj01_noLeastPinnedCover)⟩
 
 /-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.no_pure_contingency_r : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.no_pure_contingency_r :=
@@ -1777,6 +2045,10 @@ theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.transver
 theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.boolean_completeness_r : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.boolean_completeness_r :=
   Classicism.Map.Models.finite_support_identity_or_collapse_surjections.boolean_completeness_r
 
+/-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: Axiom of Infinity (type e) holds, by `finite-support-one-object`'s argument `axiom-of-infinity`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.axiom_of_infinity_e : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.finite_support_one_object.axiom_of_infinity.axiom_of_infinity_e (Classicism.Meta.Intensional.Monoids.monoSurj01) ⟩
+
 /-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: Actuality holds, by `finite-support-one-object`'s argument `actual-world`. -/
 theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.actuality : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.actuality :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.finite_support_one_object.actual_world.actuality (Classicism.Meta.Intensional.Monoids.monoSurj01) (Classicism.Meta.Intensional.MonoidModel.actualWorldPinned_of_onePinned _ Classicism.Meta.Intensional.Monoids.MonoSurj01.onePinned)⟩
@@ -1789,9 +2061,25 @@ theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.a
 theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.atomicity_t : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.atomicity_t :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.finite_support_one_object.collapsing_atomless.atomicity_t (Classicism.Meta.Intensional.Monoids.monoSurj01) (Classicism.Map.Meets.finite_support_identity_or_collapse_surjections.collapse_unpinned)⟩
 
+/-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.boolean_completeness_t : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.boolean_completeness_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.monoSurj01) (Classicism.Meta.Intensional.Monoids.monoSurj01_noLeastPinnedCover)⟩
+
 /-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: BF holds, by the argument `barcan-d6`. -/
 theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.barcan_r : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.barcan_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.barcan_d6.barcan_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.d6Surjective_of_surjective _ fun k => k.2.2.1)⟩
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.infinity_e : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.monoSurj01))⟩
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.axiom_of_infinity_t : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.monoSurj01_noLeastPinnedCover)⟩
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.infinity_t : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.monoSurj01_noLeastPinnedCover)⟩
 
 /-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.no_pure_contingency_r : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.no_pure_contingency_r :=
@@ -1800,6 +2088,34 @@ theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.n
 /-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.transversal_choice_r : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
+
+/-- `finite-support-truncations`: Tame Rigidity holds, by `finite-support-one-object`'s argument `tame-rigidity`. -/
+theorem finite_support_truncations.tame_rigidity_r : Statements.Models.finite_support_truncations.tame_rigidity_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.finite_support_one_object.tame_rigidity.tame_rigidity_r (Classicism.Meta.Intensional.Monoids.truncs) (Classicism.Meta.Intensional.Monoids.truncs_arrowsFinitelyDetermined)⟩
+
+/-- `finite-support-truncations`: Axiom of Infinity (type e) holds, by `finite-support-one-object`'s argument `axiom-of-infinity`. -/
+theorem finite_support_truncations.axiom_of_infinity_e : Statements.Models.finite_support_truncations.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.finite_support_one_object.axiom_of_infinity.axiom_of_infinity_e (Classicism.Meta.Intensional.Monoids.truncs) ⟩
+
+/-- `finite-support-truncations`: Atomicity holds, by `finite-support-one-object`'s argument `atomicity`. -/
+theorem finite_support_truncations.atomicity_r : Statements.Models.finite_support_truncations.atomicity_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.finite_support_one_object.atomicity.atomicity_r (Classicism.Meta.Intensional.Monoids.truncs) (Classicism.Meta.Intensional.MonoidModel.pinnedAtoms_of_singletons Classicism.Meta.Intensional.Monoids.Truncs.singletons)⟩
+
+/-- `finite-support-truncations`: Weakly Inextensible Comprehension fails, by `finite-support-one-object`'s argument `weakly-inextensible-comprehension`. -/
+theorem finite_support_truncations.weakly_inextensible_comprehension_r : Statements.Models.finite_support_truncations.weakly_inextensible_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.finite_support_one_object.weakly_inextensible_comprehension.weakly_inextensible_comprehension_r (Classicism.Meta.Intensional.Monoids.truncs) (Classicism.Meta.Intensional.Monoids.truncs_evensAvoidable)⟩
+
+/-- `finite-support-truncations`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_truncations.infinity_e : Statements.Models.finite_support_truncations.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.truncs))⟩
+
+/-- `finite-support-truncations`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_truncations.axiom_of_infinity_t : Statements.Models.finite_support_truncations.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.truncs_noLeastPinnedCover)⟩
+
+/-- `finite-support-truncations`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_truncations.infinity_t : Statements.Models.finite_support_truncations.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.truncs_noLeastPinnedCover)⟩
 
 /-- `finite-support-truncations`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_truncations.no_pure_contingency_r : Statements.Models.finite_support_truncations.no_pure_contingency_r :=
@@ -1825,6 +2141,38 @@ theorem finite_support_truncations_sigma_independent_pair.actuality : Statements
 theorem finite_support_truncations_sigma_independent_pair.boolean_completeness_r : Statements.Models.finite_support_truncations_sigma_independent_pair.boolean_completeness_r :=
   Classicism.Map.Models.finite_support_truncations.boolean_completeness_r
 
+/-- `finite-support-truncations-sigma-independent-pair`: Tame Rigidity holds, by `finite-support-one-object`'s argument `tame-rigidity`. -/
+theorem finite_support_truncations_sigma_independent_pair.tame_rigidity_r : Statements.Models.finite_support_truncations_sigma_independent_pair.tame_rigidity_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.finite_support_one_object.tame_rigidity.tame_rigidity_r (Classicism.Meta.Intensional.Monoids.truncs) (Classicism.Meta.Intensional.Monoids.truncs_arrowsFinitelyDetermined)⟩
+
+/-- `finite-support-truncations-sigma-independent-pair`: Axiom of Infinity (type e) holds, by `finite-support-one-object`'s argument `axiom-of-infinity`. -/
+theorem finite_support_truncations_sigma_independent_pair.axiom_of_infinity_e : Statements.Models.finite_support_truncations_sigma_independent_pair.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.finite_support_one_object.axiom_of_infinity.axiom_of_infinity_e (Classicism.Meta.Intensional.Monoids.truncs) ⟩
+
+/-- `finite-support-truncations-sigma-independent-pair`: Atomicity holds, by `finite-support-one-object`'s argument `atomicity`. -/
+theorem finite_support_truncations_sigma_independent_pair.atomicity_r : Statements.Models.finite_support_truncations_sigma_independent_pair.atomicity_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.finite_support_one_object.atomicity.atomicity_r (Classicism.Meta.Intensional.Monoids.truncs) (Classicism.Meta.Intensional.MonoidModel.pinnedAtoms_of_singletons Classicism.Meta.Intensional.Monoids.Truncs.singletons)⟩
+
+/-- `finite-support-truncations-sigma-independent-pair`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
+theorem finite_support_truncations_sigma_independent_pair.boolean_completeness_t : Statements.Models.finite_support_truncations_sigma_independent_pair.boolean_completeness_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.truncs) (Classicism.Meta.Intensional.Monoids.truncs_noLeastPinnedCover)⟩
+
+/-- `finite-support-truncations-sigma-independent-pair`: Weakly Inextensible Comprehension fails, by `finite-support-one-object`'s argument `weakly-inextensible-comprehension`. -/
+theorem finite_support_truncations_sigma_independent_pair.weakly_inextensible_comprehension_r : Statements.Models.finite_support_truncations_sigma_independent_pair.weakly_inextensible_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.finite_support_one_object.weakly_inextensible_comprehension.weakly_inextensible_comprehension_r (Classicism.Meta.Intensional.Monoids.truncs) (Classicism.Meta.Intensional.Monoids.truncs_evensAvoidable)⟩
+
+/-- `finite-support-truncations-sigma-independent-pair`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_truncations_sigma_independent_pair.infinity_e : Statements.Models.finite_support_truncations_sigma_independent_pair.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.truncs))⟩
+
+/-- `finite-support-truncations-sigma-independent-pair`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_truncations_sigma_independent_pair.axiom_of_infinity_t : Statements.Models.finite_support_truncations_sigma_independent_pair.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.truncs_noLeastPinnedCover)⟩
+
+/-- `finite-support-truncations-sigma-independent-pair`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_truncations_sigma_independent_pair.infinity_t : Statements.Models.finite_support_truncations_sigma_independent_pair.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.truncs_noLeastPinnedCover)⟩
+
 /-- `finite-support-truncations-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_truncations_sigma_independent_pair.no_pure_contingency_r : Statements.Models.finite_support_truncations_sigma_independent_pair.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.truncs))⟩
@@ -1833,9 +2181,37 @@ theorem finite_support_truncations_sigma_independent_pair.no_pure_contingency_r 
 theorem finite_support_truncations_sigma_independent_pair.transversal_choice_r : Statements.Models.finite_support_truncations_sigma_independent_pair.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
+/-- `finite-support-dyadic-roundings`: Tame Rigidity holds, by `finite-support-one-object`'s argument `tame-rigidity`. -/
+theorem finite_support_dyadic_roundings.tame_rigidity_r : Statements.Models.finite_support_dyadic_roundings.tame_rigidity_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.finite_support_one_object.tame_rigidity.tame_rigidity_r (Classicism.Meta.Intensional.Monoids.pow2) (Classicism.Meta.Intensional.Monoids.pow2_arrowsFinitelyDetermined)⟩
+
+/-- `finite-support-dyadic-roundings`: Axiom of Infinity (type e) holds, by `finite-support-one-object`'s argument `axiom-of-infinity`. -/
+theorem finite_support_dyadic_roundings.axiom_of_infinity_e : Statements.Models.finite_support_dyadic_roundings.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.finite_support_one_object.axiom_of_infinity.axiom_of_infinity_e (Classicism.Meta.Intensional.Monoids.pow2) ⟩
+
 /-- `finite-support-dyadic-roundings`: Actuality holds, by `finite-support-one-object`'s argument `actual-world`. -/
 theorem finite_support_dyadic_roundings.actuality : Statements.Models.finite_support_dyadic_roundings.actuality :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.finite_support_one_object.actual_world.actuality (Classicism.Meta.Intensional.Monoids.pow2) (Classicism.Meta.Intensional.MonoidModel.actualWorldPinned_of_onePinned _ Classicism.Meta.Intensional.Monoids.Pow2.onePinned)⟩
+
+/-- `finite-support-dyadic-roundings`: Atomicity holds, by `finite-support-one-object`'s argument `atomicity`. -/
+theorem finite_support_dyadic_roundings.atomicity_r : Statements.Models.finite_support_dyadic_roundings.atomicity_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.finite_support_one_object.atomicity.atomicity_r (Classicism.Meta.Intensional.Monoids.pow2) (Classicism.Meta.Intensional.MonoidModel.pinnedAtoms_of_singletons Classicism.Meta.Intensional.Monoids.Pow2.singletons)⟩
+
+/-- `finite-support-dyadic-roundings`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
+theorem finite_support_dyadic_roundings.boolean_completeness_t : Statements.Models.finite_support_dyadic_roundings.boolean_completeness_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.pow2) (Classicism.Meta.Intensional.Monoids.pow2_noLeastPinnedCover)⟩
+
+/-- `finite-support-dyadic-roundings`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_dyadic_roundings.infinity_e : Statements.Models.finite_support_dyadic_roundings.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.pow2))⟩
+
+/-- `finite-support-dyadic-roundings`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_dyadic_roundings.axiom_of_infinity_t : Statements.Models.finite_support_dyadic_roundings.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.pow2_noLeastPinnedCover)⟩
+
+/-- `finite-support-dyadic-roundings`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_dyadic_roundings.infinity_t : Statements.Models.finite_support_dyadic_roundings.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.pow2_noLeastPinnedCover)⟩
 
 /-- `finite-support-dyadic-roundings`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_dyadic_roundings.no_pure_contingency_r : Statements.Models.finite_support_dyadic_roundings.no_pure_contingency_r :=
@@ -1861,9 +2237,37 @@ theorem finite_support_dyadic_roundings_sigma_true_atom.barcan_r : Statements.Mo
 theorem finite_support_dyadic_roundings_sigma_true_atom.boolean_completeness_r : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.boolean_completeness_r :=
   Classicism.Map.Models.finite_support_dyadic_roundings.boolean_completeness_r
 
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: Tame Rigidity holds, by `finite-support-one-object`'s argument `tame-rigidity`. -/
+theorem finite_support_dyadic_roundings_sigma_true_atom.tame_rigidity_r : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.tame_rigidity_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.finite_support_one_object.tame_rigidity.tame_rigidity_r (Classicism.Meta.Intensional.Monoids.pow2) (Classicism.Meta.Intensional.Monoids.pow2_arrowsFinitelyDetermined)⟩
+
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: Axiom of Infinity (type e) holds, by `finite-support-one-object`'s argument `axiom-of-infinity`. -/
+theorem finite_support_dyadic_roundings_sigma_true_atom.axiom_of_infinity_e : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.finite_support_one_object.axiom_of_infinity.axiom_of_infinity_e (Classicism.Meta.Intensional.Monoids.pow2) ⟩
+
 /-- `finite-support-dyadic-roundings-sigma-true-atom`: Actuality holds, by `finite-support-one-object`'s argument `actual-world`. -/
 theorem finite_support_dyadic_roundings_sigma_true_atom.actuality : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.actuality :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.finite_support_one_object.actual_world.actuality (Classicism.Meta.Intensional.Monoids.pow2) (Classicism.Meta.Intensional.MonoidModel.actualWorldPinned_of_onePinned _ Classicism.Meta.Intensional.Monoids.Pow2.onePinned)⟩
+
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: Atomicity holds, by `finite-support-one-object`'s argument `atomicity`. -/
+theorem finite_support_dyadic_roundings_sigma_true_atom.atomicity_r : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.atomicity_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.finite_support_one_object.atomicity.atomicity_r (Classicism.Meta.Intensional.Monoids.pow2) (Classicism.Meta.Intensional.MonoidModel.pinnedAtoms_of_singletons Classicism.Meta.Intensional.Monoids.Pow2.singletons)⟩
+
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
+theorem finite_support_dyadic_roundings_sigma_true_atom.boolean_completeness_t : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.boolean_completeness_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.pow2) (Classicism.Meta.Intensional.Monoids.pow2_noLeastPinnedCover)⟩
+
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_dyadic_roundings_sigma_true_atom.infinity_e : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.pow2))⟩
+
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_dyadic_roundings_sigma_true_atom.axiom_of_infinity_t : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.pow2_noLeastPinnedCover)⟩
+
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_dyadic_roundings_sigma_true_atom.infinity_t : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.pow2_noLeastPinnedCover)⟩
 
 /-- `finite-support-dyadic-roundings-sigma-true-atom`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_dyadic_roundings_sigma_true_atom.no_pure_contingency_r : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.no_pure_contingency_r :=
@@ -1881,9 +2285,37 @@ theorem finite_support_dyadic_roundings_sigma_independent_pair.barcan_r : Statem
 theorem finite_support_dyadic_roundings_sigma_independent_pair.boolean_completeness_r : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.boolean_completeness_r :=
   Classicism.Map.Models.finite_support_dyadic_roundings.boolean_completeness_r
 
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: Tame Rigidity holds, by `finite-support-one-object`'s argument `tame-rigidity`. -/
+theorem finite_support_dyadic_roundings_sigma_independent_pair.tame_rigidity_r : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.tame_rigidity_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.finite_support_one_object.tame_rigidity.tame_rigidity_r (Classicism.Meta.Intensional.Monoids.pow2) (Classicism.Meta.Intensional.Monoids.pow2_arrowsFinitelyDetermined)⟩
+
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: Axiom of Infinity (type e) holds, by `finite-support-one-object`'s argument `axiom-of-infinity`. -/
+theorem finite_support_dyadic_roundings_sigma_independent_pair.axiom_of_infinity_e : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.finite_support_one_object.axiom_of_infinity.axiom_of_infinity_e (Classicism.Meta.Intensional.Monoids.pow2) ⟩
+
 /-- `finite-support-dyadic-roundings-sigma-independent-pair`: Actuality holds, by `finite-support-one-object`'s argument `actual-world`. -/
 theorem finite_support_dyadic_roundings_sigma_independent_pair.actuality : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.actuality :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.finite_support_one_object.actual_world.actuality (Classicism.Meta.Intensional.Monoids.pow2) (Classicism.Meta.Intensional.MonoidModel.actualWorldPinned_of_onePinned _ Classicism.Meta.Intensional.Monoids.Pow2.onePinned)⟩
+
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: Atomicity holds, by `finite-support-one-object`'s argument `atomicity`. -/
+theorem finite_support_dyadic_roundings_sigma_independent_pair.atomicity_r : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.atomicity_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.finite_support_one_object.atomicity.atomicity_r (Classicism.Meta.Intensional.Monoids.pow2) (Classicism.Meta.Intensional.MonoidModel.pinnedAtoms_of_singletons Classicism.Meta.Intensional.Monoids.Pow2.singletons)⟩
+
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
+theorem finite_support_dyadic_roundings_sigma_independent_pair.boolean_completeness_t : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.boolean_completeness_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.pow2) (Classicism.Meta.Intensional.Monoids.pow2_noLeastPinnedCover)⟩
+
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_dyadic_roundings_sigma_independent_pair.infinity_e : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.pow2))⟩
+
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_dyadic_roundings_sigma_independent_pair.axiom_of_infinity_t : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.pow2_noLeastPinnedCover)⟩
+
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_dyadic_roundings_sigma_independent_pair.infinity_t : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.pow2_noLeastPinnedCover)⟩
 
 /-- `finite-support-dyadic-roundings-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_dyadic_roundings_sigma_independent_pair.no_pure_contingency_r : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.no_pure_contingency_r :=
@@ -1893,13 +2325,41 @@ theorem finite_support_dyadic_roundings_sigma_independent_pair.no_pure_contingen
 theorem finite_support_dyadic_roundings_sigma_independent_pair.transversal_choice_r : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
+/-- `finite-support-truncated-shifts`: Tame Rigidity holds, by `finite-support-one-object`'s argument `tame-rigidity`. -/
+theorem finite_support_truncated_shifts.tame_rigidity_r : Statements.Models.finite_support_truncated_shifts.tame_rigidity_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.finite_support_one_object.tame_rigidity.tame_rigidity_r (Classicism.Meta.Intensional.Monoids.shifts) (Classicism.Meta.Intensional.Monoids.shifts_arrowsFinitelyDetermined)⟩
+
+/-- `finite-support-truncated-shifts`: Axiom of Infinity (type e) holds, by `finite-support-one-object`'s argument `axiom-of-infinity`. -/
+theorem finite_support_truncated_shifts.axiom_of_infinity_e : Statements.Models.finite_support_truncated_shifts.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.finite_support_one_object.axiom_of_infinity.axiom_of_infinity_e (Classicism.Meta.Intensional.Monoids.shifts) ⟩
+
 /-- `finite-support-truncated-shifts`: Actuality holds, by `finite-support-one-object`'s argument `actual-world`. -/
 theorem finite_support_truncated_shifts.actuality : Statements.Models.finite_support_truncated_shifts.actuality :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.finite_support_one_object.actual_world.actuality (Classicism.Meta.Intensional.Monoids.shifts) (Classicism.Meta.Intensional.MonoidModel.actualWorldPinned_of_onePinned _ Classicism.Meta.Intensional.Monoids.Shifts.onePinned)⟩
 
+/-- `finite-support-truncated-shifts`: Atomicity holds, by `finite-support-one-object`'s argument `atomicity`. -/
+theorem finite_support_truncated_shifts.atomicity_r : Statements.Models.finite_support_truncated_shifts.atomicity_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.finite_support_one_object.atomicity.atomicity_r (Classicism.Meta.Intensional.Monoids.shifts) (Classicism.Meta.Intensional.MonoidModel.pinnedAtoms_of_singletons Classicism.Meta.Intensional.Monoids.Shifts.singletons)⟩
+
+/-- `finite-support-truncated-shifts`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
+theorem finite_support_truncated_shifts.boolean_completeness_t : Statements.Models.finite_support_truncated_shifts.boolean_completeness_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.shifts) (Classicism.Meta.Intensional.Monoids.shifts_noLeastPinnedCover)⟩
+
 /-- `finite-support-truncated-shifts`: BF holds, by the argument `barcan-d6`. -/
 theorem finite_support_truncated_shifts.barcan_r : Statements.Models.finite_support_truncated_shifts.barcan_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.barcan_d6.barcan_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.d6Surjective_of_surjective _ Classicism.Meta.Intensional.Monoids.Shifts.surj)⟩
+
+/-- `finite-support-truncated-shifts`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_truncated_shifts.infinity_e : Statements.Models.finite_support_truncated_shifts.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.shifts))⟩
+
+/-- `finite-support-truncated-shifts`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_truncated_shifts.axiom_of_infinity_t : Statements.Models.finite_support_truncated_shifts.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.shifts_noLeastPinnedCover)⟩
+
+/-- `finite-support-truncated-shifts`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_truncated_shifts.infinity_t : Statements.Models.finite_support_truncated_shifts.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.shifts_noLeastPinnedCover)⟩
 
 /-- `finite-support-truncated-shifts`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_truncated_shifts.no_pure_contingency_r : Statements.Models.finite_support_truncated_shifts.no_pure_contingency_r :=
@@ -1921,13 +2381,41 @@ theorem finite_support_truncated_shifts.no_contingency_signature_r : Statements.
 theorem finite_support_truncated_shifts_sigma_true_atom.boolean_completeness_r : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.boolean_completeness_r :=
   Classicism.Map.Models.finite_support_truncated_shifts.boolean_completeness_r
 
+/-- `finite-support-truncated-shifts-sigma-true-atom`: Tame Rigidity holds, by `finite-support-one-object`'s argument `tame-rigidity`. -/
+theorem finite_support_truncated_shifts_sigma_true_atom.tame_rigidity_r : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.tame_rigidity_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.finite_support_one_object.tame_rigidity.tame_rigidity_r (Classicism.Meta.Intensional.Monoids.shifts) (Classicism.Meta.Intensional.Monoids.shifts_arrowsFinitelyDetermined)⟩
+
+/-- `finite-support-truncated-shifts-sigma-true-atom`: Axiom of Infinity (type e) holds, by `finite-support-one-object`'s argument `axiom-of-infinity`. -/
+theorem finite_support_truncated_shifts_sigma_true_atom.axiom_of_infinity_e : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.finite_support_one_object.axiom_of_infinity.axiom_of_infinity_e (Classicism.Meta.Intensional.Monoids.shifts) ⟩
+
 /-- `finite-support-truncated-shifts-sigma-true-atom`: Actuality holds, by `finite-support-one-object`'s argument `actual-world`. -/
 theorem finite_support_truncated_shifts_sigma_true_atom.actuality : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.actuality :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.finite_support_one_object.actual_world.actuality (Classicism.Meta.Intensional.Monoids.shifts) (Classicism.Meta.Intensional.MonoidModel.actualWorldPinned_of_onePinned _ Classicism.Meta.Intensional.Monoids.Shifts.onePinned)⟩
 
+/-- `finite-support-truncated-shifts-sigma-true-atom`: Atomicity holds, by `finite-support-one-object`'s argument `atomicity`. -/
+theorem finite_support_truncated_shifts_sigma_true_atom.atomicity_r : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.atomicity_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.finite_support_one_object.atomicity.atomicity_r (Classicism.Meta.Intensional.Monoids.shifts) (Classicism.Meta.Intensional.MonoidModel.pinnedAtoms_of_singletons Classicism.Meta.Intensional.Monoids.Shifts.singletons)⟩
+
+/-- `finite-support-truncated-shifts-sigma-true-atom`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
+theorem finite_support_truncated_shifts_sigma_true_atom.boolean_completeness_t : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.boolean_completeness_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.shifts) (Classicism.Meta.Intensional.Monoids.shifts_noLeastPinnedCover)⟩
+
 /-- `finite-support-truncated-shifts-sigma-true-atom`: BF holds, by the argument `barcan-d6`. -/
 theorem finite_support_truncated_shifts_sigma_true_atom.barcan_r : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.barcan_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.barcan_d6.barcan_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.d6Surjective_of_surjective _ Classicism.Meta.Intensional.Monoids.Shifts.surj)⟩
+
+/-- `finite-support-truncated-shifts-sigma-true-atom`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_truncated_shifts_sigma_true_atom.infinity_e : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.shifts))⟩
+
+/-- `finite-support-truncated-shifts-sigma-true-atom`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_truncated_shifts_sigma_true_atom.axiom_of_infinity_t : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.shifts_noLeastPinnedCover)⟩
+
+/-- `finite-support-truncated-shifts-sigma-true-atom`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_truncated_shifts_sigma_true_atom.infinity_t : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.shifts_noLeastPinnedCover)⟩
 
 /-- `finite-support-truncated-shifts-sigma-true-atom`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_truncated_shifts_sigma_true_atom.no_pure_contingency_r : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.no_pure_contingency_r :=
@@ -1936,6 +2424,26 @@ theorem finite_support_truncated_shifts_sigma_true_atom.no_pure_contingency_r : 
 /-- `finite-support-truncated-shifts-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem finite_support_truncated_shifts_sigma_true_atom.transversal_choice_r : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
+
+/-- `finite-support-pair-injections-or-collapses`: Axiom of Infinity (type e) holds, by `finite-support-one-object`'s argument `axiom-of-infinity`. -/
+theorem finite_support_pair_injections_or_collapses.axiom_of_infinity_e : Statements.Models.finite_support_pair_injections_or_collapses.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.finite_support_one_object.axiom_of_infinity.axiom_of_infinity_e (Classicism.Meta.Intensional.Monoids.pairInjCol) ⟩
+
+/-- `finite-support-pair-injections-or-collapses`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
+theorem finite_support_pair_injections_or_collapses.boolean_completeness_t : Statements.Models.finite_support_pair_injections_or_collapses.boolean_completeness_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.pairInjCol) (Classicism.Meta.Intensional.Monoids.pairInjCol_noLeastPinnedCover)⟩
+
+/-- `finite-support-pair-injections-or-collapses`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_pair_injections_or_collapses.infinity_e : Statements.Models.finite_support_pair_injections_or_collapses.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.pairInjCol))⟩
+
+/-- `finite-support-pair-injections-or-collapses`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_pair_injections_or_collapses.axiom_of_infinity_t : Statements.Models.finite_support_pair_injections_or_collapses.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.pairInjCol_noLeastPinnedCover)⟩
+
+/-- `finite-support-pair-injections-or-collapses`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_pair_injections_or_collapses.infinity_t : Statements.Models.finite_support_pair_injections_or_collapses.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.pairInjCol_noLeastPinnedCover)⟩
 
 /-- `finite-support-pair-injections-or-collapses`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_pair_injections_or_collapses.no_pure_contingency_r : Statements.Models.finite_support_pair_injections_or_collapses.no_pure_contingency_r :=
@@ -1968,6 +2476,26 @@ theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.atoml
 /-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: Rigid Power fails, by its member's certificate, on the same model (`Classicism.Map.Models.finite_support_pair_injections_or_collapses.rigid_power_r`). -/
 theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.rigid_power_r : Statements.Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.rigid_power_r :=
   Classicism.Map.Models.finite_support_pair_injections_or_collapses.rigid_power_r
+
+/-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: Axiom of Infinity (type e) holds, by `finite-support-one-object`'s argument `axiom-of-infinity`. -/
+theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.axiom_of_infinity_e : Statements.Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.finite_support_one_object.axiom_of_infinity.axiom_of_infinity_e (Classicism.Meta.Intensional.Monoids.pairInjCol) ⟩
+
+/-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
+theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.boolean_completeness_t : Statements.Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.boolean_completeness_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.pairInjCol) (Classicism.Meta.Intensional.Monoids.pairInjCol_noLeastPinnedCover)⟩
+
+/-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.infinity_e : Statements.Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.pairInjCol))⟩
+
+/-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.axiom_of_infinity_t : Statements.Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.pairInjCol_noLeastPinnedCover)⟩
+
+/-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.infinity_t : Statements.Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.pairInjCol_noLeastPinnedCover)⟩
 
 /-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.no_pure_contingency_r : Statements.Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.no_pure_contingency_r :=

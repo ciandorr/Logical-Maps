@@ -116,3 +116,21 @@ lean:
     coherent-retractions: Classicism.Meta.Intensional.SmallFull.s5_coherent
     nonidentity-arrow: Classicism.Meta.Intensional.SmallFull.s5_nonidentity
     infinitely-many-propositions: Classicism.Meta.Intensional.SmallFull.s5_infinitely_many
+  variants:
+    individuals-fixed-infinite:
+      model: Classicism.Meta.Intensional.SmallFull.s5NatModel
+      is_model: Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _
+      meets:
+        full-model: Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _
+        full-action-model: Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _
+        extensionally-full: Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)
+        identity-singletons: Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)
+        invertible-arrows: Classicism.Meta.Intensional.SmallFull.s5_invertible
+        epic-arrows: Classicism.Meta.Intensional.SmallFull.s5Nat_epic
+        retractions: Classicism.Meta.Intensional.SmallFull.s5_retractions
+        unique-retractions-everywhere: Classicism.Meta.Intensional.SmallFull.s5_unique_retractions
+        returning-arrow: Classicism.Meta.Intensional.SmallFull.s5_returning
+        coherent-retractions: Classicism.Meta.Intensional.SmallFull.s5_coherent
+        nonidentity-arrow: Classicism.Meta.Intensional.SmallFull.s5_nonidentity
+        infinitely-many-propositions: Classicism.Meta.Intensional.SmallFull.s5_infinitely_many
+        infinitely-many-individuals: Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _

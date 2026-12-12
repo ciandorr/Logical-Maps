@@ -50,15 +50,24 @@ abbrev fork : VTable := ⟨forkTable, by decide⟩
 /-- `full-three-object-fork`, at `W₀`. -/
 noncomputable abbrev forkModel : Premodel Signature.pure fork.Ob := unitModel (0 : Fin 3)
 
-theorem fork_nonidentity : forkModel.NonidentityArrow := fork.nonidentity _ _ _ (by decide)
-theorem fork_unretracted : forkModel.UnretractedArrow := fork.unretracted _ _ _ (by decide)
-theorem fork_nonepic : forkModel.NonepicArrow := fork.nonepic _ _ _ (by decide)
-theorem fork_isolated : forkModel.ActualWorldIsolated := fork.isolated _ _ _ (by decide)
-theorem fork_unique_retractions : forkModel.UniqueRetractionsEverywhere :=
+/-- The variant `individuals-fixed-infinite`: the individuals `ℕ`, fixed by every arrow. -/
+noncomputable abbrev forkNatModel : Premodel Signature.pure fork.Ob := natModel ((0 : Fin 3) : fork.Ob)
+
+section
+variable {D : fork.Ob ⥤ Type} {nD : ∀ W : fork.Ob, Nonempty (D.obj W)}
+-- The conditions on arrows hold whatever the individuals.
+
+theorem fork_nonidentity : (fullModel D ((0 : Fin 3) : fork.Ob) nD).NonidentityArrow := fork.nonidentity _ _ _ (by decide)
+theorem fork_unretracted : (fullModel D ((0 : Fin 3) : fork.Ob) nD).UnretractedArrow := fork.unretracted _ _ _ (by decide)
+theorem fork_nonepic : (fullModel D ((0 : Fin 3) : fork.Ob) nD).NonepicArrow := fork.nonepic _ _ _ (by decide)
+theorem fork_isolated : (fullModel D ((0 : Fin 3) : fork.Ob) nD).ActualWorldIsolated := fork.isolated _ _ _ (by decide)
+theorem fork_unique_retractions : (fullModel D ((0 : Fin 3) : fork.Ob) nD).UniqueRetractionsEverywhere :=
   fork.unique_retractions _ _ _ (by decide)
-theorem fork_finitely_many_everywhere : forkModel.FinitelyManyPropositionsEverywhere :=
+theorem fork_finitely_many_everywhere : (fullModel D ((0 : Fin 3) : fork.Ob) nD).FinitelyManyPropositionsEverywhere :=
   finitely_many_everywhere _ _ _
-theorem fork_finitely_many : forkModel.FinitelyManyPropositions := finitely_many_of_finite _ _ _
+theorem fork_finitely_many : (fullModel D ((0 : Fin 3) : fork.Ob) nD).FinitelyManyPropositions := finitely_many_of_finite _ _ _
+
+end
 
 /-! ### The diamond -/
 
@@ -85,13 +94,22 @@ abbrev diamond : VTable := ⟨diamondTable, by decide⟩
 /-- `full-diamond`, at `W₀`. -/
 noncomputable abbrev diamondModel : Premodel Signature.pure diamond.Ob := unitModel (0 : Fin 4)
 
-theorem diamond_nonidentity : diamondModel.NonidentityArrow := diamond.nonidentity _ _ _ (by decide)
-theorem diamond_unretracted : diamondModel.UnretractedArrow := diamond.unretracted _ _ _ (by decide)
-theorem diamond_isolated : diamondModel.ActualWorldIsolated := diamond.isolated _ _ _ (by decide)
-theorem diamond_finitely_many_everywhere : diamondModel.FinitelyManyPropositionsEverywhere :=
+/-- The variant `individuals-fixed-infinite`: the individuals `ℕ`, fixed by every arrow. -/
+noncomputable abbrev diamondNatModel : Premodel Signature.pure diamond.Ob := natModel ((0 : Fin 4) : diamond.Ob)
+
+section
+variable {D : diamond.Ob ⥤ Type} {nD : ∀ W : diamond.Ob, Nonempty (D.obj W)}
+-- The conditions on arrows hold whatever the individuals.
+
+theorem diamond_nonidentity : (fullModel D ((0 : Fin 4) : diamond.Ob) nD).NonidentityArrow := diamond.nonidentity _ _ _ (by decide)
+theorem diamond_unretracted : (fullModel D ((0 : Fin 4) : diamond.Ob) nD).UnretractedArrow := diamond.unretracted _ _ _ (by decide)
+theorem diamond_isolated : (fullModel D ((0 : Fin 4) : diamond.Ob) nD).ActualWorldIsolated := diamond.isolated _ _ _ (by decide)
+theorem diamond_finitely_many_everywhere : (fullModel D ((0 : Fin 4) : diamond.Ob) nD).FinitelyManyPropositionsEverywhere :=
   finitely_many_everywhere _ _ _
-theorem diamond_finitely_many : diamondModel.FinitelyManyPropositions :=
+theorem diamond_finitely_many : (fullModel D ((0 : Fin 4) : diamond.Ob) nD).FinitelyManyPropositions :=
   finitely_many_of_finite _ _ _
+
+end
 
 /-! ### The folded involution -/
 
@@ -113,16 +131,25 @@ abbrev folded : VTable := ⟨foldedTable, by decide⟩
 /-- `full-folded-involution`, at `W₀`. -/
 noncomputable abbrev foldedModel : Premodel Signature.pure folded.Ob := unitModel (0 : Fin 2)
 
-theorem folded_nonidentity : foldedModel.NonidentityArrow := folded.nonidentity _ _ _ (by decide)
-theorem folded_unretracted : foldedModel.UnretractedArrow := folded.unretracted _ _ _ (by decide)
-theorem folded_nonepic : foldedModel.NonepicArrow := folded.nonepic _ _ _ (by decide)
-theorem folded_isolated : foldedModel.ActualWorldIsolated := folded.isolated _ _ _ (by decide)
-theorem folded_unique_retractions : foldedModel.UniqueRetractionsEverywhere :=
+/-- The variant `individuals-fixed-infinite`: the individuals `ℕ`, fixed by every arrow. -/
+noncomputable abbrev foldedNatModel : Premodel Signature.pure folded.Ob := natModel ((0 : Fin 2) : folded.Ob)
+
+section
+variable {D : folded.Ob ⥤ Type} {nD : ∀ W : folded.Ob, Nonempty (D.obj W)}
+-- The conditions on arrows hold whatever the individuals.
+
+theorem folded_nonidentity : (fullModel D ((0 : Fin 2) : folded.Ob) nD).NonidentityArrow := folded.nonidentity _ _ _ (by decide)
+theorem folded_unretracted : (fullModel D ((0 : Fin 2) : folded.Ob) nD).UnretractedArrow := folded.unretracted _ _ _ (by decide)
+theorem folded_nonepic : (fullModel D ((0 : Fin 2) : folded.Ob) nD).NonepicArrow := folded.nonepic _ _ _ (by decide)
+theorem folded_isolated : (fullModel D ((0 : Fin 2) : folded.Ob) nD).ActualWorldIsolated := folded.isolated _ _ _ (by decide)
+theorem folded_unique_retractions : (fullModel D ((0 : Fin 2) : folded.Ob) nD).UniqueRetractionsEverywhere :=
   folded.unique_retractions _ _ _ (by decide)
-theorem folded_finitely_many_everywhere : foldedModel.FinitelyManyPropositionsEverywhere :=
+theorem folded_finitely_many_everywhere : (fullModel D ((0 : Fin 2) : folded.Ob) nD).FinitelyManyPropositionsEverywhere :=
   finitely_many_everywhere _ _ _
-theorem folded_finitely_many : foldedModel.FinitelyManyPropositions :=
+theorem folded_finitely_many : (fullModel D ((0 : Fin 2) : folded.Ob) nD).FinitelyManyPropositions :=
   finitely_many_of_finite _ _ _
+
+end
 
 /-! ### The involution with an exit -/
 
@@ -144,15 +171,24 @@ abbrev invExit : VTable := ⟨invExitTable, by decide⟩
 /-- `full-involution-with-exit`, at `R`. -/
 noncomputable abbrev invExitModel : Premodel Signature.pure invExit.Ob := unitModel (0 : Fin 2)
 
-theorem invExit_nonidentity : invExitModel.NonidentityArrow := invExit.nonidentity _ _ _ (by decide)
-theorem invExit_unretracted : invExitModel.UnretractedArrow := invExit.unretracted _ _ _ (by decide)
-theorem invExit_returning : invExitModel.ReturningArrow := invExit.returning _ _ _ (by decide)
-theorem invExit_unique_retractions : invExitModel.UniqueRetractionsEverywhere :=
+/-- The variant `individuals-fixed-infinite`: the individuals `ℕ`, fixed by every arrow. -/
+noncomputable abbrev invExitNatModel : Premodel Signature.pure invExit.Ob := natModel ((0 : Fin 2) : invExit.Ob)
+
+section
+variable {D : invExit.Ob ⥤ Type} {nD : ∀ W : invExit.Ob, Nonempty (D.obj W)}
+-- The conditions on arrows hold whatever the individuals.
+
+theorem invExit_nonidentity : (fullModel D ((0 : Fin 2) : invExit.Ob) nD).NonidentityArrow := invExit.nonidentity _ _ _ (by decide)
+theorem invExit_unretracted : (fullModel D ((0 : Fin 2) : invExit.Ob) nD).UnretractedArrow := invExit.unretracted _ _ _ (by decide)
+theorem invExit_returning : (fullModel D ((0 : Fin 2) : invExit.Ob) nD).ReturningArrow := invExit.returning _ _ _ (by decide)
+theorem invExit_unique_retractions : (fullModel D ((0 : Fin 2) : invExit.Ob) nD).UniqueRetractionsEverywhere :=
   invExit.unique_retractions _ _ _ (by decide)
-theorem invExit_finitely_many_everywhere : invExitModel.FinitelyManyPropositionsEverywhere :=
+theorem invExit_finitely_many_everywhere : (fullModel D ((0 : Fin 2) : invExit.Ob) nD).FinitelyManyPropositionsEverywhere :=
   finitely_many_everywhere _ _ _
-theorem invExit_finitely_many : invExitModel.FinitelyManyPropositions :=
+theorem invExit_finitely_many : (fullModel D ((0 : Fin 2) : invExit.Ob) nD).FinitelyManyPropositions :=
   finitely_many_of_finite _ _ _
+
+end
 
 /-! ### The retract, at its second object -/
 
@@ -175,18 +211,27 @@ abbrev retractT : VTable := ⟨retractTable, by decide⟩
 /-- `full-two-object-retract-at-w1`, at `W₁`. -/
 noncomputable abbrev retractW1Model : Premodel Signature.pure retractT.Ob := unitModel (1 : Fin 2)
 
-theorem retractW1_nonidentity : retractW1Model.NonidentityArrow :=
+/-- The variant `individuals-fixed-infinite`: the individuals `ℕ`, fixed by every arrow. -/
+noncomputable abbrev retractW1NatModel : Premodel Signature.pure retractT.Ob := natModel ((1 : Fin 2) : retractT.Ob)
+
+section
+variable {D : retractT.Ob ⥤ Type} {nD : ∀ W : retractT.Ob, Nonempty (D.obj W)}
+-- The conditions on arrows hold whatever the individuals.
+
+theorem retractW1_nonidentity : (fullModel D ((1 : Fin 2) : retractT.Ob) nD).NonidentityArrow :=
   retractT.nonidentity _ _ _ (by decide)
-theorem retractW1_unretracted : retractW1Model.UnretractedArrow :=
+theorem retractW1_unretracted : (fullModel D ((1 : Fin 2) : retractT.Ob) nD).UnretractedArrow :=
   retractT.unretracted _ _ _ (by decide)
-theorem retractW1_nonepic : retractW1Model.NonepicArrow := retractT.nonepic _ _ _ (by decide)
-theorem retractW1_isolated : retractW1Model.ActualWorldIsolated := retractT.isolated _ _ _ (by decide)
-theorem retractW1_unique_retractions : retractW1Model.UniqueRetractionsEverywhere :=
+theorem retractW1_nonepic : (fullModel D ((1 : Fin 2) : retractT.Ob) nD).NonepicArrow := retractT.nonepic _ _ _ (by decide)
+theorem retractW1_isolated : (fullModel D ((1 : Fin 2) : retractT.Ob) nD).ActualWorldIsolated := retractT.isolated _ _ _ (by decide)
+theorem retractW1_unique_retractions : (fullModel D ((1 : Fin 2) : retractT.Ob) nD).UniqueRetractionsEverywhere :=
   retractT.unique_retractions _ _ _ (by decide)
-theorem retractW1_finitely_many_everywhere : retractW1Model.FinitelyManyPropositionsEverywhere :=
+theorem retractW1_finitely_many_everywhere : (fullModel D ((1 : Fin 2) : retractT.Ob) nD).FinitelyManyPropositionsEverywhere :=
   finitely_many_everywhere _ _ _
-theorem retractW1_finitely_many : retractW1Model.FinitelyManyPropositions :=
+theorem retractW1_finitely_many : (fullModel D ((1 : Fin 2) : retractT.Ob) nD).FinitelyManyPropositions :=
   finitely_many_of_finite _ _ _
+
+end
 
 /-! ### The chain with a new individual -/
 

@@ -89,35 +89,44 @@ instance : SmallCategory ChainLoop where
 /-- `full-two-object-chain-free-loop`, at `W₀`. -/
 noncomputable abbrev chainLoopModel : Premodel Signature.pure ChainLoop := unitModel ChainLoop.w0
 
+/-- The variant `individuals-fixed-infinite`: the individuals `ℕ`, fixed by every arrow. -/
+noncomputable abbrev chainLoopNatModel : Premodel Signature.pure ChainLoop := natModel (ChainLoop.w0 : ChainLoop)
+
+section
+variable {D : ChainLoop ⥤ Type} {nD : ∀ W : ChainLoop, Nonempty (D.obj W)}
+-- The conditions on arrows hold whatever the individuals.
+
 /-- `h : W₀ → W₁`. -/
 def chainLoopH : ChainLoop.w0 ⟶ ChainLoop.w1 := (() : ChainLoopHom .w0 .w1)
 
 /-- The powers `sⁿ : W₁ → W₁`. -/
 def chainLoopS (n : ℕ) : ChainLoop.w1 ⟶ ChainLoop.w1 := (n : ChainLoopHom .w1 .w1)
 
-theorem chainLoop_nonidentity : chainLoopModel.NonidentityArrow :=
+theorem chainLoop_nonidentity : (fullModel D (ChainLoop.w0 : ChainLoop) nD).NonidentityArrow :=
   nonidentity_of_ne _ _ _ chainLoopH (by decide)
 
-theorem chainLoop_unretracted : chainLoopModel.UnretractedArrow :=
+theorem chainLoop_unretracted : (fullModel D (ChainLoop.w0 : ChainLoop) nD).UnretractedArrow :=
   unretracted _ _ _ chainLoopH fun m => Empty.elim m
 
 /-- `h ; s⁰ = h ; s¹` with `s⁰ ≠ s¹`. -/
-theorem chainLoop_nonepic : chainLoopModel.NonepicArrow :=
+theorem chainLoop_nonepic : (fullModel D (ChainLoop.w0 : ChainLoop) nD).NonepicArrow :=
   ⟨ChainLoop.w1, ChainLoop.w1, chainLoopH, chainLoopS 0, chainLoopS 1,
     fun e => Nat.zero_ne_one e, rfl⟩
 
-theorem chainLoop_isolated : chainLoopModel.ActualWorldIsolated :=
+theorem chainLoop_isolated : (fullModel D (ChainLoop.w0 : ChainLoop) nD).ActualWorldIsolated :=
   isolated _ _ _ fun {V} i j _ => by
     cases V with
     | w0 => rfl
     | w1 => exact Empty.elim j
 
 /-- Two arrows leave `W₀`: its identity and `h`. -/
-theorem chainLoop_finitely_many : chainLoopModel.FinitelyManyPropositions :=
+theorem chainLoop_finitely_many : (fullModel D (ChainLoop.w0 : ChainLoop) nD).FinitelyManyPropositions :=
   finitely_many _ _ _ (by
     have : ∀ U : ChainLoop, Finite (ChainLoop.w0 ⟶ U) := fun U => by
       cases U <;> exact inferInstanceAs (Finite Unit)
     infer_instance)
+
+end
 
 /-! ### The free loop with an exit -/
 
@@ -174,17 +183,24 @@ instance : SmallCategory LoopExit where
 /-- `full-free-loop-with-exit`, at `R`. -/
 noncomputable abbrev loopExitModel : Premodel Signature.pure LoopExit := unitModel LoopExit.r
 
+/-- The variant `individuals-fixed-infinite`: the individuals `ℕ`, fixed by every arrow. -/
+noncomputable abbrev loopExitNatModel : Premodel Signature.pure LoopExit := natModel (LoopExit.r : LoopExit)
+
+section
+variable {D : LoopExit ⥤ Type} {nD : ∀ W : LoopExit, Nonempty (D.obj W)}
+-- The conditions on arrows hold whatever the individuals.
+
 /-- The exit `f : R → T`. -/
 def loopExitF : LoopExit.r ⟶ LoopExit.t := (() : LoopExitHom .r .t)
 
-theorem loopExit_nonidentity : loopExitModel.NonidentityArrow :=
+theorem loopExit_nonidentity : (fullModel D (LoopExit.r : LoopExit) nD).NonidentityArrow :=
   nonidentity_of_ne _ _ _ loopExitF (by decide)
 
-theorem loopExit_unretracted : loopExitModel.UnretractedArrow :=
+theorem loopExit_unretracted : (fullModel D (LoopExit.r : LoopExit) nD).UnretractedArrow :=
   unretracted _ _ _ loopExitF fun m => Empty.elim m
 
 /-- `sⁿ ; sᵐ = 1` only for `n = m = 0`. -/
-theorem loopExit_isolated : loopExitModel.ActualWorldIsolated :=
+theorem loopExit_isolated : (fullModel D (LoopExit.r : LoopExit) nD).ActualWorldIsolated :=
   isolated _ _ _ fun {V} i j e => by
     cases V with
     | r =>
@@ -194,11 +210,11 @@ theorem loopExit_isolated : loopExitModel.ActualWorldIsolated :=
     | t => exact Empty.elim j
 
 /-- The powers of the loop are infinitely many arrows out of `R`. -/
-theorem loopExit_infinitely_many : loopExitModel.InfinitelyManyPropositions :=
+theorem loopExit_infinitely_many : (fullModel D (LoopExit.r : LoopExit) nD).InfinitelyManyPropositions :=
   infinitely_many _ _ _ (sigma_infinite_of LoopExit.r (V := LoopExit.r) (inferInstanceAs (Infinite ℕ)))
 
 /-- `sⁿ` has a retraction only for `n = 0`, and then only `s⁰`; nothing returns from `T`. -/
-theorem loopExit_unique_retractions : loopExitModel.UniqueRetractionsEverywhere := by
+theorem loopExit_unique_retractions : (fullModel D (LoopExit.r : LoopExit) nD).UniqueRetractionsEverywhere := by
   intro V U _ k r r' e e'
   cases V <;> cases U
   · have e₁ : (show ℕ from k) + (show ℕ from r) = 0 := e
@@ -207,6 +223,8 @@ theorem loopExit_unique_retractions : loopExitModel.UniqueRetractionsEverywhere 
   · exact Empty.elim r
   · exact Empty.elim k
   · rfl
+
+end
 
 /-! ### The infinite S5 model -/
 
@@ -224,29 +242,43 @@ def S5.pt (n : ℕ) : S5 := n
 /-- `full-infinite-s5`, at the object `0`. -/
 noncomputable abbrev s5Model : Premodel Signature.pure S5 := unitModel (S5.pt 0)
 
-theorem s5_invertible : s5Model.InvertibleArrows := fun _ _ => ⟨(), rfl, rfl⟩
+/-- The variant `individuals-fixed-infinite`: the individuals `ℕ`, fixed by every arrow. -/
+noncomputable abbrev s5NatModel : Premodel Signature.pure S5 := natModel (S5.pt 0 : S5)
 
-theorem s5_epic : s5Model.EpicArrows :=
-  fun _ _ => ⟨⟨fun _ _ _ => rfl⟩, fun y => ⟨y, Subsingleton.elim (α := Unit) _ _⟩⟩
+section
+variable {D : S5 ⥤ Type} {nD : ∀ W : S5, Nonempty (D.obj W)}
+-- The conditions on arrows hold whatever the individuals.
 
-theorem s5_retractions : s5Model.Retractions := fun _ => ⟨(), rfl⟩
+theorem s5_invertible : (fullModel D (S5.pt 0 : S5) nD).InvertibleArrows := fun _ _ => ⟨(), rfl, rfl⟩
 
-theorem s5_unique_retractions : s5Model.UniqueRetractionsEverywhere := fun _ _ _ _ _ _ => rfl
+theorem s5_retractions : (fullModel D (S5.pt 0 : S5) nD).Retractions := fun _ => ⟨(), rfl⟩
 
-theorem s5_coherent : s5Model.CoherentRetractions :=
+theorem s5_unique_retractions : (fullModel D (S5.pt 0 : S5) nD).UniqueRetractionsEverywhere := fun _ _ _ _ _ _ => rfl
+
+theorem s5_coherent : (fullModel D (S5.pt 0 : S5) nD).CoherentRetractions :=
   ⟨fun _ => (), fun _ => rfl, fun _ _ => rfl⟩
 
 /-- The arrow to the object `1`, undone by the arrow back. -/
-theorem s5_returning : s5Model.ReturningArrow :=
+theorem s5_returning : (fullModel D (S5.pt 0 : S5) nD).ReturningArrow :=
   ⟨S5.pt 1, (), (), rfl, fun e => (show (1 : ℕ) ≠ 0 by decide) (congrArg Sigma.fst e)⟩
 
-theorem s5_nonidentity : s5Model.NonidentityArrow :=
+theorem s5_nonidentity : (fullModel D (S5.pt 0 : S5) nD).NonidentityArrow :=
   nonidentity_of_ne _ _ _ (V := S5.pt 1) () (show (1 : ℕ) ≠ 0 by decide)
 
 /-- One arrow to each of the infinitely many objects. -/
-theorem s5_infinitely_many : s5Model.InfinitelyManyPropositions :=
+theorem s5_infinitely_many : (fullModel D (S5.pt 0 : S5) nD).InfinitelyManyPropositions :=
   infinitely_many _ _ _ (Infinite.of_injective
     (fun n : ℕ => (⟨S5.pt n, ()⟩ : Σ U : S5, S5.pt 0 ⟶ U)) fun _ _ e => congrArg Sigma.fst e)
+
+end
+
+/-- With one individual every arrow is onto the individuals. -/
+theorem s5_epic : s5Model.EpicArrows :=
+  fun _ _ => ⟨⟨fun _ _ _ => rfl⟩, fun y => ⟨y, Subsingleton.elim (α := Unit) _ _⟩⟩
+
+/-- With the individuals fixed by every arrow, likewise. -/
+theorem s5Nat_epic : s5NatModel.EpicArrows :=
+  fun _ _ => ⟨⟨fun _ _ _ => rfl⟩, fun y => ⟨y, rfl⟩⟩
 
 /-! ### The monoid `⟨a, b, c ∣ ac = bc⟩` -/
 
@@ -319,9 +351,18 @@ instance : Infinite ACBC :=
 
 end ACBC
 
+/-- The variant `individuals-fixed-infinite` of `full-monoid-ac-equals-bc`. -/
+noncomputable abbrev acbcNatModel : Premodel Signature.pure (SingleObj ACBC) :=
+  natModel (SingleObj.star ACBC)
+
+section
+variable {D : SingleObj ACBC ⥤ Type} {nD : ∀ W : SingleObj ACBC, Nonempty (D.obj W)}
+-- `MSet.model ACBC` is the full model with one individual; the conditions on arrows hold whatever
+-- the individuals.
+
 open ACBC in
 /-- `c` has no retraction: `m ∘ c` is longer than `1`. -/
-theorem acbc_unretracted : (MSet.model ACBC).UnretractedArrow :=
+theorem acbc_unretracted : (fullModel D (SingleObj.star ACBC) nD).UnretractedArrow :=
   ⟨SingleObj.star ACBC, (c : SingleObj.star ACBC ⟶ SingleObj.star ACBC), fun m e => by
     have e' : (show ACBC from m) * c = 1 := e
     have := congrArg len e'
@@ -330,22 +371,22 @@ theorem acbc_unretracted : (MSet.model ACBC).UnretractedArrow :=
 
 open ACBC in
 /-- `a ∘ c = b ∘ c` with `a ≠ b`. -/
-theorem acbc_nonepic : (MSet.model ACBC).NonepicArrow :=
+theorem acbc_nonepic : (fullModel D (SingleObj.star ACBC) nD).NonepicArrow :=
   ⟨SingleObj.star ACBC, SingleObj.star ACBC, (c : SingleObj.star ACBC ⟶ SingleObj.star ACBC),
     (a : SingleObj.star ACBC ⟶ SingleObj.star ACBC), (b : SingleObj.star ACBC ⟶ SingleObj.star ACBC),
     a_ne_b, ac_eq_bc⟩
 
 open ACBC in
-theorem acbc_nonidentity : (MSet.model ACBC).NonidentityArrow :=
-  mset_nonidentity c fun e => by
-    have := congrArg len e
+theorem acbc_nonidentity : (fullModel D (SingleObj.star ACBC) nD).NonidentityArrow :=
+  nonidentity_of_endo _ _ _ (c : SingleObj.star ACBC ⟶ SingleObj.star ACBC) fun e => by
+    have := congrArg len (e.trans (SingleObj.id_as_one ACBC _))
     rw [len_c, len_one] at this
     omega
 
 open ACBC in
 /-- `m n = 1` only for `m = n = 1`, by length. -/
-theorem acbc_isolated : (MSet.model ACBC).ActualWorldIsolated :=
-  isolated (MSet.unitAction ACBC) (SingleObj.star ACBC) (fun _ => ⟨()⟩) fun {V} i j e => by
+theorem acbc_isolated : (fullModel D (SingleObj.star ACBC) nD).ActualWorldIsolated :=
+  isolated _ _ _ fun {V} i j e => by
     obtain rfl : V = SingleObj.star ACBC := Subsingleton.elim _ _
     have e' : (show ACBC from j) * (show ACBC from i) = 1 := e
     have hl := congrArg len e'
@@ -356,7 +397,7 @@ theorem acbc_isolated : (MSet.model ACBC).ActualWorldIsolated :=
 
 open ACBC in
 /-- Only `1` has a retraction, and only `1`. -/
-theorem acbc_unique_retractions : (MSet.model ACBC).UniqueRetractionsEverywhere := by
+theorem acbc_unique_retractions : (fullModel D (SingleObj.star ACBC) nD).UniqueRetractionsEverywhere := by
   intro V U _ k r r' e e'
   obtain rfl : V = SingleObj.star ACBC := Subsingleton.elim _ _
   obtain rfl : U = SingleObj.star ACBC := Subsingleton.elim _ _
@@ -370,8 +411,10 @@ theorem acbc_unique_retractions : (MSet.model ACBC).UniqueRetractionsEverywhere 
     one_of _ (show ACBC from k) (e'.trans (SingleObj.id_as_one ACBC _))
   exact h₁.trans h₂.symm
 
-theorem acbc_infinitely_many : (MSet.model ACBC).InfinitelyManyPropositions :=
-  mset_infinitely_many_propositions ACBC
+theorem acbc_infinitely_many : (fullModel D (SingleObj.star ACBC) nD).InfinitelyManyPropositions :=
+  infinitely_many _ _ _ (sigma_infinite_of _ (V := SingleObj.star ACBC) (inferInstanceAs (Infinite ACBC)))
+
+end
 
 /-! ### The `ω`-chain with new individuals -/
 

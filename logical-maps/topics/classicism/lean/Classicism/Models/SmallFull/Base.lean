@@ -169,6 +169,21 @@ theorem fewer_after {V : C} (k : W₀ ⟶ V) (hk : (⟨V, k⟩ : Σ V : C, W₀ 
     have := Fintype.card_le_of_injective (g ∘ f') (hg.comp hf)
     simp at this
 
+/-! ### Infinitely many fixed individuals
+
+The group's variant `individuals-fixed-infinite`: the same infinite set `ℕ` of individuals at every
+object, every arrow acting as the identity. -/
+
+/-- The constant action `ℕ`. -/
+def natDe (C : Type) [SmallCategory C] : C ⥤ Type := (Functor.const C).obj ℕ
+
+/-- The full model with the individuals `ℕ`, fixed by every arrow. -/
+noncomputable abbrev natModel (W₀ : C) : Premodel Signature.pure C :=
+  fullModel (natDe C) W₀ (fun _ => ⟨(0 : ℕ)⟩)
+
+theorem natModel_infinitely_many_individuals (W₀ : C) : (natModel W₀).InfinitelyManyIndividuals :=
+  inferInstanceAs (Infinite ℕ)
+
 /-! ### Partial orders
 
 In the category of a partial order there is at most one arrow between two objects, and an

@@ -170,3 +170,18 @@ lean:
     nonepic-arrow: Classicism.Meta.Intensional.SmallFull.chainLoop_nonepic
     actual-world-isolated: Classicism.Meta.Intensional.SmallFull.chainLoop_isolated
     finitely-many-propositions: Classicism.Meta.Intensional.SmallFull.chainLoop_finitely_many
+  variants:
+    individuals-fixed-infinite:
+      model: Classicism.Meta.Intensional.SmallFull.chainLoopNatModel
+      is_model: Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _
+      meets:
+        full-model: Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _
+        full-action-model: Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _
+        extensionally-full: Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)
+        identity-singletons: Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)
+        nonidentity-arrow: Classicism.Meta.Intensional.SmallFull.chainLoop_nonidentity
+        unretracted-arrow: Classicism.Meta.Intensional.SmallFull.chainLoop_unretracted
+        nonepic-arrow: Classicism.Meta.Intensional.SmallFull.chainLoop_nonepic
+        actual-world-isolated: Classicism.Meta.Intensional.SmallFull.chainLoop_isolated
+        finitely-many-propositions: Classicism.Meta.Intensional.SmallFull.chainLoop_finitely_many
+        infinitely-many-individuals: Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _

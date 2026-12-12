@@ -29,6 +29,14 @@ theorem full_henkin_singleton_base.functional_choice_r : Statements.Models.full_
 theorem full_henkin_singleton_base.infinity_e : Statements.Models.full_henkin_singleton_base.infinity_e :=
   ⟨Classicism.Meta.Intensional.Henkin.isModel (Unit), Classicism.Map.Arguments.henkin.finitely_many_individuals.infinity_e (Unit) (Classicism.Meta.Intensional.Henkin.unit_finitelyMany)⟩
 
+/-- `full-henkin-singleton-base`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_henkin_singleton_base.arithmetic_necessitism : Statements.Models.full_henkin_singleton_base.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.Henkin.isModel (Unit), Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.Henkin.model (Unit)) (Classicism.Meta.Intensional.Henkin.isModel (Unit)) (Classicism.Meta.Intensional.Henkin.extFull (Unit))⟩
+
+/-- `full-henkin-singleton-base`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_henkin_singleton_base.necessity_of_arithmetic : Statements.Models.full_henkin_singleton_base.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.Henkin.isModel (Unit), Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.Henkin.model (Unit)) (Classicism.Meta.Intensional.Henkin.isModel (Unit)) (Classicism.Meta.Intensional.Henkin.extFull (Unit))⟩
+
 /-- `full-henkin-singleton-base`: Axiom of Infinity (type e) fails, by the argument `one-individual`. -/
 theorem full_henkin_singleton_base.axiom_of_infinity_e : Statements.Models.full_henkin_singleton_base.axiom_of_infinity_e :=
   ⟨Classicism.Meta.Intensional.Henkin.isModel (Unit), Classicism.Map.Arguments.one_individual.axiom_of_infinity_e (Classicism.Meta.Intensional.Henkin.model (Unit)) (Classicism.Meta.Intensional.Henkin.isModel (Unit)) (Classicism.Meta.Intensional.Henkin.oneIndividual Unit)⟩
@@ -57,6 +65,10 @@ theorem full_henkin_infinite_base.extensionality_r : Statements.Models.full_henk
 theorem full_henkin_infinite_base.functional_choice_r : Statements.Models.full_henkin_infinite_base.functional_choice_r :=
   ⟨Classicism.Meta.Intensional.Henkin.isModel (ℕ), Classicism.Map.Arguments.henkin.functional_choice.functional_choice_r (ℕ) ⟩
 
+/-- `full-henkin-infinite-base`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_henkin_infinite_base.arithmetic_necessitism : Statements.Models.full_henkin_infinite_base.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.Henkin.isModel (ℕ), Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.Henkin.model (ℕ)) (Classicism.Meta.Intensional.Henkin.isModel (ℕ)) (Classicism.Meta.Intensional.Henkin.extFull (ℕ))⟩
+
 /-- `full-henkin-infinite-base`: Axiom of Infinity (type e) holds, by the argument `infinitely-many-individuals`. -/
 theorem full_henkin_infinite_base.axiom_of_infinity_e : Statements.Models.full_henkin_infinite_base.axiom_of_infinity_e :=
   ⟨Classicism.Meta.Intensional.Henkin.isModel (ℕ), Classicism.Map.Arguments.infinitely_many_individuals.axiom_of_infinity_e (Classicism.Meta.Intensional.Henkin.model (ℕ)) (Classicism.Meta.Intensional.Henkin.isModel (ℕ)) (Classicism.Meta.Intensional.Henkin.extFull (ℕ)) (Classicism.Meta.Intensional.Henkin.infinitelyManyIndividuals ℕ)⟩
@@ -68,6 +80,10 @@ theorem full_henkin_infinite_base.infinity_e : Statements.Models.full_henkin_inf
 /-- `full-henkin-infinite-base`: □Axiom of Infinity (type e) holds, by the argument `necessary-axiom-of-infinity-individuals`. -/
 theorem full_henkin_infinite_base.necessary_axiom_of_infinity_e : Statements.Models.full_henkin_infinite_base.necessary_axiom_of_infinity_e :=
   ⟨Classicism.Meta.Intensional.Henkin.isModel (ℕ), Classicism.Map.Arguments.necessary_axiom_of_infinity_individuals.necessary_axiom_of_infinity_e (Classicism.Meta.Intensional.Henkin.model (ℕ)) (Classicism.Meta.Intensional.Henkin.isModel (ℕ)) (Classicism.Meta.Intensional.Henkin.finiteExtensionPropertiesEverywhere (ℕ)) (Classicism.Meta.Intensional.Henkin.nat_infinitelyManyIndividualsEverywhere)⟩
+
+/-- `full-henkin-infinite-base`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_henkin_infinite_base.necessity_of_arithmetic : Statements.Models.full_henkin_infinite_base.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.Henkin.isModel (ℕ), Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.Henkin.model (ℕ)) (Classicism.Meta.Intensional.Henkin.isModel (ℕ)) (Classicism.Meta.Intensional.Henkin.extFull (ℕ))⟩
 
 /-- `full-henkin-infinite-base`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_henkin_infinite_base.transversal_choice_r : Statements.Models.full_henkin_infinite_base.transversal_choice_r :=
@@ -85,6 +101,10 @@ theorem full_henkin_infinite_base_sigma_independent.extensionality_r : Statement
 theorem full_henkin_infinite_base_sigma_independent.functional_choice_r : Statements.Models.full_henkin_infinite_base_sigma_independent.functional_choice_r :=
   ⟨Classicism.Meta.Intensional.Henkin.isModel (ℕ), Classicism.Map.Arguments.henkin.functional_choice.functional_choice_r (ℕ) ⟩
 
+/-- `full-henkin-infinite-base-sigma-independent`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_henkin_infinite_base_sigma_independent.arithmetic_necessitism : Statements.Models.full_henkin_infinite_base_sigma_independent.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.Henkin.isModel (ℕ), Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.Henkin.model (ℕ)) (Classicism.Meta.Intensional.Henkin.isModel (ℕ)) (Classicism.Meta.Intensional.Henkin.extFull (ℕ))⟩
+
 /-- `full-henkin-infinite-base-sigma-independent`: Axiom of Infinity (type e) holds, by the argument `infinitely-many-individuals`. -/
 theorem full_henkin_infinite_base_sigma_independent.axiom_of_infinity_e : Statements.Models.full_henkin_infinite_base_sigma_independent.axiom_of_infinity_e :=
   ⟨Classicism.Meta.Intensional.Henkin.isModel (ℕ), Classicism.Map.Arguments.infinitely_many_individuals.axiom_of_infinity_e (Classicism.Meta.Intensional.Henkin.model (ℕ)) (Classicism.Meta.Intensional.Henkin.isModel (ℕ)) (Classicism.Meta.Intensional.Henkin.extFull (ℕ)) (Classicism.Meta.Intensional.Henkin.infinitelyManyIndividuals ℕ)⟩
@@ -96,6 +116,10 @@ theorem full_henkin_infinite_base_sigma_independent.infinity_e : Statements.Mode
 /-- `full-henkin-infinite-base-sigma-independent`: □Axiom of Infinity (type e) holds, by the argument `necessary-axiom-of-infinity-individuals`. -/
 theorem full_henkin_infinite_base_sigma_independent.necessary_axiom_of_infinity_e : Statements.Models.full_henkin_infinite_base_sigma_independent.necessary_axiom_of_infinity_e :=
   ⟨Classicism.Meta.Intensional.Henkin.isModel (ℕ), Classicism.Map.Arguments.necessary_axiom_of_infinity_individuals.necessary_axiom_of_infinity_e (Classicism.Meta.Intensional.Henkin.model (ℕ)) (Classicism.Meta.Intensional.Henkin.isModel (ℕ)) (Classicism.Meta.Intensional.Henkin.finiteExtensionPropertiesEverywhere (ℕ)) (Classicism.Meta.Intensional.Henkin.nat_infinitelyManyIndividualsEverywhere)⟩
+
+/-- `full-henkin-infinite-base-sigma-independent`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_henkin_infinite_base_sigma_independent.necessity_of_arithmetic : Statements.Models.full_henkin_infinite_base_sigma_independent.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.Henkin.isModel (ℕ), Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.Henkin.model (ℕ)) (Classicism.Meta.Intensional.Henkin.isModel (ℕ)) (Classicism.Meta.Intensional.Henkin.extFull (ℕ))⟩
 
 /-- `full-henkin-infinite-base-sigma-independent`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_henkin_infinite_base_sigma_independent.transversal_choice_r : Statements.Models.full_henkin_infinite_base_sigma_independent.transversal_choice_r :=
@@ -112,6 +136,14 @@ theorem full_henkin_finite_base.functional_choice_r : Statements.Models.full_hen
 /-- `full-henkin-finite-base`: Infinity Schema (type e) fails, by `henkin`'s argument `finitely-many-individuals`. -/
 theorem full_henkin_finite_base.infinity_e : Statements.Models.full_henkin_finite_base.infinity_e :=
   ⟨Classicism.Meta.Intensional.Henkin.isModel (Fin 2), Classicism.Map.Arguments.henkin.finitely_many_individuals.infinity_e (Fin 2) (Classicism.Meta.Intensional.Henkin.fin_two_finitelyMany)⟩
+
+/-- `full-henkin-finite-base`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_henkin_finite_base.arithmetic_necessitism : Statements.Models.full_henkin_finite_base.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.Henkin.isModel (Fin 2), Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.Henkin.model (Fin 2)) (Classicism.Meta.Intensional.Henkin.isModel (Fin 2)) (Classicism.Meta.Intensional.Henkin.extFull (Fin 2))⟩
+
+/-- `full-henkin-finite-base`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_henkin_finite_base.necessity_of_arithmetic : Statements.Models.full_henkin_finite_base.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.Henkin.isModel (Fin 2), Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.Henkin.model (Fin 2)) (Classicism.Meta.Intensional.Henkin.isModel (Fin 2)) (Classicism.Meta.Intensional.Henkin.extFull (Fin 2))⟩
 
 /-- `full-henkin-finite-base`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_henkin_finite_base.transversal_choice_r : Statements.Models.full_henkin_finite_base.transversal_choice_r :=
@@ -133,9 +165,21 @@ theorem full_henkin_finite_base_sigma_independent.functional_choice_r : Statemen
 theorem full_henkin_finite_base_sigma_independent.infinity_e : Statements.Models.full_henkin_finite_base_sigma_independent.infinity_e :=
   ⟨Classicism.Meta.Intensional.Henkin.isModel (Fin 2), Classicism.Map.Arguments.henkin.finitely_many_individuals.infinity_e (Fin 2) (Classicism.Meta.Intensional.Henkin.fin_two_finitelyMany)⟩
 
+/-- `full-henkin-finite-base-sigma-independent`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_henkin_finite_base_sigma_independent.arithmetic_necessitism : Statements.Models.full_henkin_finite_base_sigma_independent.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.Henkin.isModel (Fin 2), Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.Henkin.model (Fin 2)) (Classicism.Meta.Intensional.Henkin.isModel (Fin 2)) (Classicism.Meta.Intensional.Henkin.extFull (Fin 2))⟩
+
+/-- `full-henkin-finite-base-sigma-independent`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_henkin_finite_base_sigma_independent.necessity_of_arithmetic : Statements.Models.full_henkin_finite_base_sigma_independent.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.Henkin.isModel (Fin 2), Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.Henkin.model (Fin 2)) (Classicism.Meta.Intensional.Henkin.isModel (Fin 2)) (Classicism.Meta.Intensional.Henkin.extFull (Fin 2))⟩
+
 /-- `full-henkin-finite-base-sigma-independent`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_henkin_finite_base_sigma_independent.transversal_choice_r : Statements.Models.full_henkin_finite_base_sigma_independent.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.Henkin.isModel (Fin 2), Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.Henkin.model (Fin 2)) (Classicism.Meta.Intensional.Henkin.isModel (Fin 2)) (Classicism.Meta.Intensional.Henkin.extFull (Fin 2))⟩
+
+/-- `full-idempotent-monoid`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_idempotent_monoid.arithmetic_necessitism : Statements.Models.full_idempotent_monoid.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Idem))⟩
 
 /-- `full-idempotent-monoid`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_idempotent_monoid.modal_dot_three : Statements.Models.full_idempotent_monoid.modal_dot_three :=
@@ -197,6 +241,10 @@ theorem full_idempotent_monoid.necessary_relational_choice_r : Statements.Models
 theorem full_idempotent_monoid.necessary_transversal_choice_r : Statements.Models.full_idempotent_monoid.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Idem))⟩
 
+/-- `full-idempotent-monoid`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_idempotent_monoid.necessity_of_arithmetic : Statements.Models.full_idempotent_monoid.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Idem))⟩
+
 /-- `full-idempotent-monoid`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem full_idempotent_monoid.no_pure_contingency_r : Statements.Models.full_idempotent_monoid.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
@@ -252,6 +300,10 @@ theorem full_idempotent_monoid.independence_signature_r : Statements.Models.full
 /-- `full-idempotent-monoid`: No Contingency (signature Σ) holds, by the argument `sigma-top-npc`. -/
 theorem full_idempotent_monoid.no_contingency_signature_r : Statements.Models.full_idempotent_monoid.no_contingency_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem), Classicism.Map.Arguments.sigma_top_npc.no_contingency_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem)) (Classicism.Meta.Intensional.Premodel.holdsAx_interp_ofPure.2 ((Classicism.Map.Models.full_idempotent_monoid.no_pure_contingency_r).2))⟩
+
+/-- `full-idempotent-monoid-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_idempotent_monoid_sigma_true_atom.arithmetic_necessitism : Statements.Models.full_idempotent_monoid_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Idem))⟩
 
 /-- `full-idempotent-monoid-sigma-true-atom`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_idempotent_monoid_sigma_true_atom.modal_dot_three : Statements.Models.full_idempotent_monoid_sigma_true_atom.modal_dot_three :=
@@ -313,6 +365,10 @@ theorem full_idempotent_monoid_sigma_true_atom.necessary_relational_choice_r : S
 theorem full_idempotent_monoid_sigma_true_atom.necessary_transversal_choice_r : Statements.Models.full_idempotent_monoid_sigma_true_atom.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Idem))⟩
 
+/-- `full-idempotent-monoid-sigma-true-atom`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_idempotent_monoid_sigma_true_atom.necessity_of_arithmetic : Statements.Models.full_idempotent_monoid_sigma_true_atom.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Idem))⟩
+
 /-- `full-idempotent-monoid-sigma-true-atom`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem full_idempotent_monoid_sigma_true_atom.no_pure_contingency_r : Statements.Models.full_idempotent_monoid_sigma_true_atom.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
@@ -360,6 +416,10 @@ theorem full_idempotent_monoid_sigma_true_atom.transversal_choice_r : Statements
 /-- `full-idempotent-monoid-sigma-true-atom`: ND (type t) fails, by the argument `unretracted-arrow`. -/
 theorem full_idempotent_monoid_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_idempotent_monoid_sigma_true_atom.distinctness_necessary_t :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Idem) (Classicism.Map.Meets.full_idempotent_monoid.unretracted)⟩
+
+/-- `full-involution-group`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_involution_group.arithmetic_necessitism : Statements.Models.full_involution_group.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol))⟩
 
 /-- `full-involution-group`: Gallin Extensional Comprehension holds, by the argument `coherent-retractions`. -/
 theorem full_involution_group.gallin_extensional_comprehension_r : Statements.Models.full_involution_group.gallin_extensional_comprehension_r :=
@@ -409,6 +469,10 @@ theorem full_involution_group.necessary_relational_choice_r : Statements.Models.
 theorem full_involution_group.necessary_transversal_choice_r : Statements.Models.full_involution_group.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol))⟩
 
+/-- `full-involution-group`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_involution_group.necessity_of_arithmetic : Statements.Models.full_involution_group.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol))⟩
+
 /-- `full-involution-group`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem full_involution_group.no_pure_contingency_r : Statements.Models.full_involution_group.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
@@ -456,6 +520,10 @@ theorem full_involution_group.independence_signature_r : Statements.Models.full_
 /-- `full-involution-group`: No Contingency (signature Σ) holds, by the argument `sigma-top-npc`. -/
 theorem full_involution_group.no_contingency_signature_r : Statements.Models.full_involution_group.no_contingency_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol), Classicism.Map.Arguments.sigma_top_npc.no_contingency_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol)) (Classicism.Meta.Intensional.Premodel.holdsAx_interp_ofPure.2 ((Classicism.Map.Models.full_involution_group.no_pure_contingency_r).2))⟩
+
+/-- `full-involution-group-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_involution_group_sigma_true_atom.arithmetic_necessitism : Statements.Models.full_involution_group_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol))⟩
 
 /-- `full-involution-group-sigma-true-atom`: Gallin Extensional Comprehension holds, by the argument `coherent-retractions`. -/
 theorem full_involution_group_sigma_true_atom.gallin_extensional_comprehension_r : Statements.Models.full_involution_group_sigma_true_atom.gallin_extensional_comprehension_r :=
@@ -505,6 +573,10 @@ theorem full_involution_group_sigma_true_atom.necessary_relational_choice_r : St
 theorem full_involution_group_sigma_true_atom.necessary_transversal_choice_r : Statements.Models.full_involution_group_sigma_true_atom.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol))⟩
 
+/-- `full-involution-group-sigma-true-atom`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_involution_group_sigma_true_atom.necessity_of_arithmetic : Statements.Models.full_involution_group_sigma_true_atom.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol))⟩
+
 /-- `full-involution-group-sigma-true-atom`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem full_involution_group_sigma_true_atom.no_pure_contingency_r : Statements.Models.full_involution_group_sigma_true_atom.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
@@ -544,6 +616,10 @@ theorem full_involution_group_sigma_true_atom.necessary_rigid_power_r : Statemen
 /-- `full-involution-group-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_involution_group_sigma_true_atom.transversal_choice_r : Statements.Models.full_involution_group_sigma_true_atom.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol))⟩
+
+/-- `full-involution-group-sigma-opposite-singletons`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_involution_group_sigma_opposite_singletons.arithmetic_necessitism : Statements.Models.full_involution_group_sigma_opposite_singletons.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol))⟩
 
 /-- `full-involution-group-sigma-opposite-singletons`: Gallin Extensional Comprehension holds, by the argument `coherent-retractions`. -/
 theorem full_involution_group_sigma_opposite_singletons.gallin_extensional_comprehension_r : Statements.Models.full_involution_group_sigma_opposite_singletons.gallin_extensional_comprehension_r :=
@@ -593,6 +669,10 @@ theorem full_involution_group_sigma_opposite_singletons.necessary_relational_cho
 theorem full_involution_group_sigma_opposite_singletons.necessary_transversal_choice_r : Statements.Models.full_involution_group_sigma_opposite_singletons.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol))⟩
 
+/-- `full-involution-group-sigma-opposite-singletons`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_involution_group_sigma_opposite_singletons.necessity_of_arithmetic : Statements.Models.full_involution_group_sigma_opposite_singletons.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol))⟩
+
 /-- `full-involution-group-sigma-opposite-singletons`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem full_involution_group_sigma_opposite_singletons.no_pure_contingency_r : Statements.Models.full_involution_group_sigma_opposite_singletons.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
@@ -632,6 +712,10 @@ theorem full_involution_group_sigma_opposite_singletons.necessary_rigid_power_r 
 /-- `full-involution-group-sigma-opposite-singletons`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_involution_group_sigma_opposite_singletons.transversal_choice_r : Statements.Models.full_involution_group_sigma_opposite_singletons.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol))⟩
+
+/-- `full-permutation-group-infinite-set`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_permutation_group_infinite_set.arithmetic_necessitism : Statements.Models.full_permutation_group_infinite_set.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ), Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full (Equiv.Perm ℕ)))⟩
 
 /-- `full-permutation-group-infinite-set`: Gallin Extensional Comprehension holds, by the argument `coherent-retractions`. -/
 theorem full_permutation_group_infinite_set.gallin_extensional_comprehension_r : Statements.Models.full_permutation_group_infinite_set.gallin_extensional_comprehension_r :=
@@ -681,6 +765,10 @@ theorem full_permutation_group_infinite_set.necessary_relational_choice_r : Stat
 theorem full_permutation_group_infinite_set.necessary_transversal_choice_r : Statements.Models.full_permutation_group_infinite_set.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.MSet.model_full (Equiv.Perm ℕ)))⟩
 
+/-- `full-permutation-group-infinite-set`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_permutation_group_infinite_set.necessity_of_arithmetic : Statements.Models.full_permutation_group_infinite_set.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ), Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full (Equiv.Perm ℕ)))⟩
+
 /-- `full-permutation-group-infinite-set`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem full_permutation_group_infinite_set.no_pure_contingency_r : Statements.Models.full_permutation_group_infinite_set.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
@@ -728,6 +816,10 @@ theorem full_permutation_group_infinite_set.independence_signature_r : Statement
 /-- `full-permutation-group-infinite-set`: No Contingency (signature Σ) holds, by the argument `sigma-top-npc`. -/
 theorem full_permutation_group_infinite_set.no_contingency_signature_r : Statements.Models.full_permutation_group_infinite_set.no_contingency_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ)), Classicism.Map.Arguments.sigma_top_npc.no_contingency_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ))) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ))) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ))) (Classicism.Meta.Intensional.Premodel.holdsAx_interp_ofPure.2 ((Classicism.Map.Models.full_permutation_group_infinite_set.no_pure_contingency_r).2))⟩
+
+/-- `full-permutation-group-infinite-set-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_permutation_group_infinite_set_sigma_true_atom.arithmetic_necessitism : Statements.Models.full_permutation_group_infinite_set_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ), Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full (Equiv.Perm ℕ)))⟩
 
 /-- `full-permutation-group-infinite-set-sigma-true-atom`: Gallin Extensional Comprehension holds, by the argument `coherent-retractions`. -/
 theorem full_permutation_group_infinite_set_sigma_true_atom.gallin_extensional_comprehension_r : Statements.Models.full_permutation_group_infinite_set_sigma_true_atom.gallin_extensional_comprehension_r :=
@@ -777,6 +869,10 @@ theorem full_permutation_group_infinite_set_sigma_true_atom.necessary_relational
 theorem full_permutation_group_infinite_set_sigma_true_atom.necessary_transversal_choice_r : Statements.Models.full_permutation_group_infinite_set_sigma_true_atom.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.MSet.model_full (Equiv.Perm ℕ)))⟩
 
+/-- `full-permutation-group-infinite-set-sigma-true-atom`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_permutation_group_infinite_set_sigma_true_atom.necessity_of_arithmetic : Statements.Models.full_permutation_group_infinite_set_sigma_true_atom.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ), Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full (Equiv.Perm ℕ)))⟩
+
 /-- `full-permutation-group-infinite-set-sigma-true-atom`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem full_permutation_group_infinite_set_sigma_true_atom.no_pure_contingency_r : Statements.Models.full_permutation_group_infinite_set_sigma_true_atom.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
@@ -816,6 +912,10 @@ theorem full_permutation_group_infinite_set_sigma_true_atom.necessary_rigid_powe
 /-- `full-permutation-group-infinite-set-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_permutation_group_infinite_set_sigma_true_atom.transversal_choice_r : Statements.Models.full_permutation_group_infinite_set_sigma_true_atom.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ), Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full (Equiv.Perm ℕ)))⟩
+
+/-- `full-permutation-group-infinite-set-sigma-independent-pair`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_permutation_group_infinite_set_sigma_independent_pair.arithmetic_necessitism : Statements.Models.full_permutation_group_infinite_set_sigma_independent_pair.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ), Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full (Equiv.Perm ℕ)))⟩
 
 /-- `full-permutation-group-infinite-set-sigma-independent-pair`: Gallin Extensional Comprehension holds, by the argument `coherent-retractions`. -/
 theorem full_permutation_group_infinite_set_sigma_independent_pair.gallin_extensional_comprehension_r : Statements.Models.full_permutation_group_infinite_set_sigma_independent_pair.gallin_extensional_comprehension_r :=
@@ -865,6 +965,10 @@ theorem full_permutation_group_infinite_set_sigma_independent_pair.necessary_rel
 theorem full_permutation_group_infinite_set_sigma_independent_pair.necessary_transversal_choice_r : Statements.Models.full_permutation_group_infinite_set_sigma_independent_pair.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.MSet.model_full (Equiv.Perm ℕ)))⟩
 
+/-- `full-permutation-group-infinite-set-sigma-independent-pair`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_permutation_group_infinite_set_sigma_independent_pair.necessity_of_arithmetic : Statements.Models.full_permutation_group_infinite_set_sigma_independent_pair.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ), Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full (Equiv.Perm ℕ)))⟩
+
 /-- `full-permutation-group-infinite-set-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem full_permutation_group_infinite_set_sigma_independent_pair.no_pure_contingency_r : Statements.Models.full_permutation_group_infinite_set_sigma_independent_pair.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
@@ -905,6 +1009,10 @@ theorem full_permutation_group_infinite_set_sigma_independent_pair.necessary_rig
 theorem full_permutation_group_infinite_set_sigma_independent_pair.transversal_choice_r : Statements.Models.full_permutation_group_infinite_set_sigma_independent_pair.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ), Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full (Equiv.Perm ℕ)))⟩
 
+/-- `full-surjection-monoid`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_surjection_monoid.arithmetic_necessitism : Statements.Models.full_surjection_monoid.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj))⟩
+
 /-- `full-surjection-monoid`: □Atomicity holds, by the argument `full-atomicity`. -/
 theorem full_surjection_monoid.necessary_atomicity_r : Statements.Models.full_surjection_monoid.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj)⟩
@@ -944,6 +1052,10 @@ theorem full_surjection_monoid.necessary_relational_choice_r : Statements.Models
 /-- `full-surjection-monoid`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
 theorem full_surjection_monoid.necessary_transversal_choice_r : Statements.Models.full_surjection_monoid.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj))⟩
+
+/-- `full-surjection-monoid`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_surjection_monoid.necessity_of_arithmetic : Statements.Models.full_surjection_monoid.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj))⟩
 
 /-- `full-surjection-monoid`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem full_surjection_monoid.no_pure_contingency_r : Statements.Models.full_surjection_monoid.no_pure_contingency_r :=
@@ -1001,6 +1113,10 @@ theorem full_surjection_monoid.independence_signature_r : Statements.Models.full
 theorem full_surjection_monoid.no_contingency_signature_r : Statements.Models.full_surjection_monoid.no_contingency_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj), Classicism.Map.Arguments.sigma_top_npc.no_contingency_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj)) (Classicism.Meta.Intensional.Premodel.holdsAx_interp_ofPure.2 ((Classicism.Map.Models.full_surjection_monoid.no_pure_contingency_r).2))⟩
 
+/-- `full-surjection-monoid-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_surjection_monoid_sigma_true_atom.arithmetic_necessitism : Statements.Models.full_surjection_monoid_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj))⟩
+
 /-- `full-surjection-monoid-sigma-true-atom`: □Atomicity holds, by the argument `full-atomicity`. -/
 theorem full_surjection_monoid_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_surjection_monoid_sigma_true_atom.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj)⟩
@@ -1040,6 +1156,10 @@ theorem full_surjection_monoid_sigma_true_atom.necessary_relational_choice_r : S
 /-- `full-surjection-monoid-sigma-true-atom`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
 theorem full_surjection_monoid_sigma_true_atom.necessary_transversal_choice_r : Statements.Models.full_surjection_monoid_sigma_true_atom.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj))⟩
+
+/-- `full-surjection-monoid-sigma-true-atom`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_surjection_monoid_sigma_true_atom.necessity_of_arithmetic : Statements.Models.full_surjection_monoid_sigma_true_atom.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj))⟩
 
 /-- `full-surjection-monoid-sigma-true-atom`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem full_surjection_monoid_sigma_true_atom.no_pure_contingency_r : Statements.Models.full_surjection_monoid_sigma_true_atom.no_pure_contingency_r :=
@@ -1089,6 +1209,10 @@ theorem full_surjection_monoid_sigma_true_atom.modal_dot_two : Statements.Models
 theorem full_surjection_monoid_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_surjection_monoid_sigma_true_atom.distinctness_necessary_t :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.FullActionModels.surj_unretracted)⟩
 
+/-- `full-surjection-monoid-sigma-independent-pair`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_surjection_monoid_sigma_independent_pair.arithmetic_necessitism : Statements.Models.full_surjection_monoid_sigma_independent_pair.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj))⟩
+
 /-- `full-surjection-monoid-sigma-independent-pair`: □Atomicity holds, by the argument `full-atomicity`. -/
 theorem full_surjection_monoid_sigma_independent_pair.necessary_atomicity_r : Statements.Models.full_surjection_monoid_sigma_independent_pair.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj)⟩
@@ -1128,6 +1252,10 @@ theorem full_surjection_monoid_sigma_independent_pair.necessary_relational_choic
 /-- `full-surjection-monoid-sigma-independent-pair`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
 theorem full_surjection_monoid_sigma_independent_pair.necessary_transversal_choice_r : Statements.Models.full_surjection_monoid_sigma_independent_pair.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj))⟩
+
+/-- `full-surjection-monoid-sigma-independent-pair`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_surjection_monoid_sigma_independent_pair.necessity_of_arithmetic : Statements.Models.full_surjection_monoid_sigma_independent_pair.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj))⟩
 
 /-- `full-surjection-monoid-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem full_surjection_monoid_sigma_independent_pair.no_pure_contingency_r : Statements.Models.full_surjection_monoid_sigma_independent_pair.no_pure_contingency_r :=
@@ -1176,6 +1304,10 @@ theorem full_surjection_monoid_sigma_independent_pair.modal_dot_two : Statements
 /-- `full-surjection-monoid-sigma-independent-pair`: ND (type t) fails, by the argument `unretracted-arrow`. -/
 theorem full_surjection_monoid_sigma_independent_pair.distinctness_necessary_t : Statements.Models.full_surjection_monoid_sigma_independent_pair.distinctness_necessary_t :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.FullActionModels.surj_unretracted)⟩
+
+/-- `full-two-object-chain`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_two_object_chain.arithmetic_necessitism : Statements.Models.full_two_object_chain.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
 /-- `full-two-object-chain`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_two_object_chain.modal_dot_three : Statements.Models.full_two_object_chain.modal_dot_three :=
@@ -1245,6 +1377,10 @@ theorem full_two_object_chain.necessary_relational_choice_r : Statements.Models.
 theorem full_two_object_chain.necessary_transversal_choice_r : Statements.Models.full_two_object_chain.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
+/-- `full-two-object-chain`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_two_object_chain.necessity_of_arithmetic : Statements.Models.full_two_object_chain.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-two-object-chain`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
 theorem full_two_object_chain.fregean_axiom : Statements.Models.full_two_object_chain.fregean_axiom :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.FullActionModels.chain_nonidentity)⟩
@@ -1288,6 +1424,10 @@ theorem full_two_object_chain.distinctness_necessary_t : Statements.Models.full_
 /-- `full-two-object-chain`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
 theorem full_two_object_chain.independence_signature_r : Statements.Models.full_two_object_chain.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _))⟩
+
+/-- `full-two-object-chain-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_two_object_chain_sigma_true_atom.arithmetic_necessitism : Statements.Models.full_two_object_chain_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
 /-- `full-two-object-chain-sigma-true-atom`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_two_object_chain_sigma_true_atom.modal_dot_three : Statements.Models.full_two_object_chain_sigma_true_atom.modal_dot_three :=
@@ -1357,6 +1497,10 @@ theorem full_two_object_chain_sigma_true_atom.necessary_relational_choice_r : St
 theorem full_two_object_chain_sigma_true_atom.necessary_transversal_choice_r : Statements.Models.full_two_object_chain_sigma_true_atom.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
+/-- `full-two-object-chain-sigma-true-atom`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_two_object_chain_sigma_true_atom.necessity_of_arithmetic : Statements.Models.full_two_object_chain_sigma_true_atom.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-two-object-chain-sigma-true-atom`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
 theorem full_two_object_chain_sigma_true_atom.fregean_axiom : Statements.Models.full_two_object_chain_sigma_true_atom.fregean_axiom :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.FullActionModels.chain_nonidentity)⟩
@@ -1396,6 +1540,10 @@ theorem full_two_object_chain_sigma_true_atom.transversal_choice_r : Statements.
 /-- `full-two-object-chain-sigma-true-atom`: ND (type t) fails, by the argument `unretracted-arrow`. -/
 theorem full_two_object_chain_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_two_object_chain_sigma_true_atom.distinctness_necessary_t :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.FullActionModels.chain_unretracted)⟩
+
+/-- `full-two-object-retract`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_two_object_retract.arithmetic_necessitism : Statements.Models.full_two_object_retract.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
 /-- `full-two-object-retract`: Gallin Extensional Comprehension holds, by the argument `coherent-retractions`. -/
 theorem full_two_object_retract.gallin_extensional_comprehension_r : Statements.Models.full_two_object_retract.gallin_extensional_comprehension_r :=
@@ -1452,6 +1600,10 @@ theorem full_two_object_retract.necessary_relational_choice_r : Statements.Model
 /-- `full-two-object-retract`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
 theorem full_two_object_retract.necessary_transversal_choice_r : Statements.Models.full_two_object_retract.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-two-object-retract`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_two_object_retract.necessity_of_arithmetic : Statements.Models.full_two_object_retract.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
 /-- `full-two-object-retract`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
 theorem full_two_object_retract.strong_atomicity_t : Statements.Models.full_two_object_retract.strong_atomicity_t :=
@@ -1513,6 +1665,10 @@ theorem full_two_object_retract.transversal_choice_r : Statements.Models.full_tw
 theorem full_two_object_retract.independence_signature_r : Statements.Models.full_two_object_retract.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _))⟩
 
+/-- `full-two-object-retract-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_two_object_retract_sigma_true_atom.arithmetic_necessitism : Statements.Models.full_two_object_retract_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-two-object-retract-sigma-true-atom`: Gallin Extensional Comprehension holds, by the argument `coherent-retractions`. -/
 theorem full_two_object_retract_sigma_true_atom.gallin_extensional_comprehension_r : Statements.Models.full_two_object_retract_sigma_true_atom.gallin_extensional_comprehension_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.coherent_retractions.gallin_extensional_comprehension_r (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.FullActionModels.retract_coherent)⟩
@@ -1568,6 +1724,10 @@ theorem full_two_object_retract_sigma_true_atom.necessary_relational_choice_r : 
 /-- `full-two-object-retract-sigma-true-atom`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
 theorem full_two_object_retract_sigma_true_atom.necessary_transversal_choice_r : Statements.Models.full_two_object_retract_sigma_true_atom.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-two-object-retract-sigma-true-atom`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_two_object_retract_sigma_true_atom.necessity_of_arithmetic : Statements.Models.full_two_object_retract_sigma_true_atom.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
 /-- `full-two-object-retract-sigma-true-atom`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
 theorem full_two_object_retract_sigma_true_atom.strong_atomicity_t : Statements.Models.full_two_object_retract_sigma_true_atom.strong_atomicity_t :=
@@ -1625,6 +1785,10 @@ theorem full_two_object_retract_sigma_true_atom.necessary_strong_actuality : Sta
 theorem full_two_object_retract_sigma_true_atom.transversal_choice_r : Statements.Models.full_two_object_retract_sigma_true_atom.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
+/-- `full-infinite-s5`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_infinite_s5.arithmetic_necessitism : Statements.Models.full_infinite_s5.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-infinite-s5`: Gallin Extensional Comprehension holds, by the argument `coherent-retractions`. -/
 theorem full_infinite_s5.gallin_extensional_comprehension_r : Statements.Models.full_infinite_s5.gallin_extensional_comprehension_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.coherent_retractions.gallin_extensional_comprehension_r (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.s5_coherent)⟩
@@ -1672,6 +1836,10 @@ theorem full_infinite_s5.necessary_relational_choice_r : Statements.Models.full_
 /-- `full-infinite-s5`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
 theorem full_infinite_s5.necessary_transversal_choice_r : Statements.Models.full_infinite_s5.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-infinite-s5`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_infinite_s5.necessity_of_arithmetic : Statements.Models.full_infinite_s5.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
 /-- `full-infinite-s5`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
 theorem full_infinite_s5.fregean_axiom : Statements.Models.full_infinite_s5.fregean_axiom :=
@@ -1729,6 +1897,10 @@ theorem full_infinite_s5.transversal_choice_r : Statements.Models.full_infinite_
 theorem full_infinite_s5.independence_signature_r : Statements.Models.full_infinite_s5.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _))⟩
 
+/-- `full-infinite-s5-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_infinite_s5_sigma_true_atom.arithmetic_necessitism : Statements.Models.full_infinite_s5_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-infinite-s5-sigma-true-atom`: Gallin Extensional Comprehension holds, by the argument `coherent-retractions`. -/
 theorem full_infinite_s5_sigma_true_atom.gallin_extensional_comprehension_r : Statements.Models.full_infinite_s5_sigma_true_atom.gallin_extensional_comprehension_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.coherent_retractions.gallin_extensional_comprehension_r (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.s5_coherent)⟩
@@ -1776,6 +1948,10 @@ theorem full_infinite_s5_sigma_true_atom.necessary_relational_choice_r : Stateme
 /-- `full-infinite-s5-sigma-true-atom`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
 theorem full_infinite_s5_sigma_true_atom.necessary_transversal_choice_r : Statements.Models.full_infinite_s5_sigma_true_atom.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-infinite-s5-sigma-true-atom`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_infinite_s5_sigma_true_atom.necessity_of_arithmetic : Statements.Models.full_infinite_s5_sigma_true_atom.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
 /-- `full-infinite-s5-sigma-true-atom`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
 theorem full_infinite_s5_sigma_true_atom.fregean_axiom : Statements.Models.full_infinite_s5_sigma_true_atom.fregean_axiom :=
@@ -1828,6 +2004,10 @@ theorem full_infinite_s5_sigma_true_atom.necessary_strong_actuality : Statements
 /-- `full-infinite-s5-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_infinite_s5_sigma_true_atom.transversal_choice_r : Statements.Models.full_infinite_s5_sigma_true_atom.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_infinite_s5_individuals_fixed_infinite.arithmetic_necessitism : Statements.Models.full_infinite_s5_individuals_fixed_infinite.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
 /-- `full-infinite-s5-individuals-fixed-infinite`: Gallin Extensional Comprehension holds, by the argument `coherent-retractions`. -/
 theorem full_infinite_s5_individuals_fixed_infinite.gallin_extensional_comprehension_r : Statements.Models.full_infinite_s5_individuals_fixed_infinite.gallin_extensional_comprehension_r :=
@@ -1889,6 +2069,10 @@ theorem full_infinite_s5_individuals_fixed_infinite.necessary_relational_choice_
 theorem full_infinite_s5_individuals_fixed_infinite.necessary_transversal_choice_r : Statements.Models.full_infinite_s5_individuals_fixed_infinite.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
+/-- `full-infinite-s5-individuals-fixed-infinite`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_infinite_s5_individuals_fixed_infinite.necessity_of_arithmetic : Statements.Models.full_infinite_s5_individuals_fixed_infinite.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
 /-- `full-infinite-s5-individuals-fixed-infinite`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
 theorem full_infinite_s5_individuals_fixed_infinite.fregean_axiom : Statements.Models.full_infinite_s5_individuals_fixed_infinite.fregean_axiom :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.s5_nonidentity)⟩
@@ -1928,6 +2112,10 @@ theorem full_infinite_s5_individuals_fixed_infinite.transversal_choice_r : State
 /-- `full-infinite-s5-individuals-fixed-infinite`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
 theorem full_infinite_s5_individuals_fixed_infinite.independence_signature_r : Statements.Models.full_infinite_s5_individuals_fixed_infinite.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _))⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.arithmetic_necessitism : Statements.Models.full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
 /-- `full-infinite-s5-individuals-fixed-infinite-sigma-true-atom`: Gallin Extensional Comprehension holds, by the argument `coherent-retractions`. -/
 theorem full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.gallin_extensional_comprehension_r : Statements.Models.full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.gallin_extensional_comprehension_r :=
@@ -1989,6 +2177,10 @@ theorem full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.necessary_re
 theorem full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.necessary_transversal_choice_r : Statements.Models.full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
+/-- `full-infinite-s5-individuals-fixed-infinite-sigma-true-atom`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.necessity_of_arithmetic : Statements.Models.full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
 /-- `full-infinite-s5-individuals-fixed-infinite-sigma-true-atom`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
 theorem full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.fregean_axiom : Statements.Models.full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.fregean_axiom :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.s5_nonidentity)⟩
@@ -2024,6 +2216,10 @@ theorem full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.necessary_st
 /-- `full-infinite-s5-individuals-fixed-infinite-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.transversal_choice_r : Statements.Models.full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
+/-- `full-two-object-chain-free-loop`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_two_object_chain_free_loop.arithmetic_necessitism : Statements.Models.full_two_object_chain_free_loop.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
 /-- `full-two-object-chain-free-loop`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_two_object_chain_free_loop.modal_dot_three : Statements.Models.full_two_object_chain_free_loop.modal_dot_three :=
@@ -2081,6 +2277,10 @@ theorem full_two_object_chain_free_loop.necessary_relational_choice_r : Statemen
 theorem full_two_object_chain_free_loop.necessary_transversal_choice_r : Statements.Models.full_two_object_chain_free_loop.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
+/-- `full-two-object-chain-free-loop`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_two_object_chain_free_loop.necessity_of_arithmetic : Statements.Models.full_two_object_chain_free_loop.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-two-object-chain-free-loop`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
 theorem full_two_object_chain_free_loop.strong_atomicity_t : Statements.Models.full_two_object_chain_free_loop.strong_atomicity_t :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.chainLoop_nonepic)⟩
@@ -2128,6 +2328,10 @@ theorem full_two_object_chain_free_loop.distinctness_necessary_t : Statements.Mo
 /-- `full-two-object-chain-free-loop`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
 theorem full_two_object_chain_free_loop.independence_signature_r : Statements.Models.full_two_object_chain_free_loop.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _))⟩
+
+/-- `full-two-object-chain-free-loop-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_two_object_chain_free_loop_sigma_true_atom.arithmetic_necessitism : Statements.Models.full_two_object_chain_free_loop_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
 /-- `full-two-object-chain-free-loop-sigma-true-atom`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_two_object_chain_free_loop_sigma_true_atom.modal_dot_three : Statements.Models.full_two_object_chain_free_loop_sigma_true_atom.modal_dot_three :=
@@ -2185,6 +2389,10 @@ theorem full_two_object_chain_free_loop_sigma_true_atom.necessary_relational_cho
 theorem full_two_object_chain_free_loop_sigma_true_atom.necessary_transversal_choice_r : Statements.Models.full_two_object_chain_free_loop_sigma_true_atom.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
+/-- `full-two-object-chain-free-loop-sigma-true-atom`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_two_object_chain_free_loop_sigma_true_atom.necessity_of_arithmetic : Statements.Models.full_two_object_chain_free_loop_sigma_true_atom.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-two-object-chain-free-loop-sigma-true-atom`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
 theorem full_two_object_chain_free_loop_sigma_true_atom.strong_atomicity_t : Statements.Models.full_two_object_chain_free_loop_sigma_true_atom.strong_atomicity_t :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.chainLoop_nonepic)⟩
@@ -2228,6 +2436,10 @@ theorem full_two_object_chain_free_loop_sigma_true_atom.transversal_choice_r : S
 /-- `full-two-object-chain-free-loop-sigma-true-atom`: ND (type t) fails, by the argument `unretracted-arrow`. -/
 theorem full_two_object_chain_free_loop_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_two_object_chain_free_loop_sigma_true_atom.distinctness_necessary_t :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.chainLoop_unretracted)⟩
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite.arithmetic_necessitism : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
 /-- `full-two-object-chain-free-loop-individuals-fixed-infinite`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_two_object_chain_free_loop_individuals_fixed_infinite.modal_dot_three : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite.modal_dot_three :=
@@ -2297,6 +2509,10 @@ theorem full_two_object_chain_free_loop_individuals_fixed_infinite.necessary_rel
 theorem full_two_object_chain_free_loop_individuals_fixed_infinite.necessary_transversal_choice_r : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite.necessity_of_arithmetic : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
 /-- `full-two-object-chain-free-loop-individuals-fixed-infinite`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
 theorem full_two_object_chain_free_loop_individuals_fixed_infinite.strong_atomicity_t : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite.strong_atomicity_t :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.chainLoop_nonepic)⟩
@@ -2328,6 +2544,10 @@ theorem full_two_object_chain_free_loop_individuals_fixed_infinite.distinctness_
 /-- `full-two-object-chain-free-loop-individuals-fixed-infinite`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
 theorem full_two_object_chain_free_loop_individuals_fixed_infinite.independence_signature_r : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _))⟩
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.arithmetic_necessitism : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
 /-- `full-two-object-chain-free-loop-individuals-fixed-infinite-sigma-true-atom`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.modal_dot_three : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.modal_dot_three :=
@@ -2397,6 +2617,10 @@ theorem full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_at
 theorem full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.necessary_transversal_choice_r : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite-sigma-true-atom`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.necessity_of_arithmetic : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
 /-- `full-two-object-chain-free-loop-individuals-fixed-infinite-sigma-true-atom`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
 theorem full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.strong_atomicity_t : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.strong_atomicity_t :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.chainLoop_nonepic)⟩
@@ -2424,6 +2648,10 @@ theorem full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_at
 /-- `full-two-object-chain-free-loop-individuals-fixed-infinite-sigma-true-atom`: ND (type t) fails, by the argument `unretracted-arrow`. -/
 theorem full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.distinctness_necessary_t :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.chainLoop_unretracted)⟩
+
+/-- `full-two-object-double-retraction`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_two_object_double_retraction.arithmetic_necessitism : Statements.Models.full_two_object_double_retraction.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
 /-- `full-two-object-double-retraction`: .2 holds, by the argument `directed-dot-two`. -/
 theorem full_two_object_double_retraction.modal_dot_two : Statements.Models.full_two_object_double_retraction.modal_dot_two :=
@@ -2464,6 +2692,10 @@ theorem full_two_object_double_retraction.necessary_relational_choice_r : Statem
 /-- `full-two-object-double-retraction`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
 theorem full_two_object_double_retraction.necessary_transversal_choice_r : Statements.Models.full_two_object_double_retraction.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-two-object-double-retraction`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_two_object_double_retraction.necessity_of_arithmetic : Statements.Models.full_two_object_double_retraction.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
 /-- `full-two-object-double-retraction`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
 theorem full_two_object_double_retraction.strong_atomicity_t : Statements.Models.full_two_object_double_retraction.strong_atomicity_t :=
@@ -2525,6 +2757,10 @@ theorem full_two_object_double_retraction.necessary_modal_dot_two : Statements.M
 theorem full_two_object_double_retraction.independence_signature_r : Statements.Models.full_two_object_double_retraction.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _))⟩
 
+/-- `full-two-object-double-retraction-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_two_object_double_retraction_sigma_true_atom.arithmetic_necessitism : Statements.Models.full_two_object_double_retraction_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-two-object-double-retraction-sigma-true-atom`: .2 holds, by the argument `directed-dot-two`. -/
 theorem full_two_object_double_retraction_sigma_true_atom.modal_dot_two : Statements.Models.full_two_object_double_retraction_sigma_true_atom.modal_dot_two :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.doubleRetraction_directed)⟩
@@ -2564,6 +2800,10 @@ theorem full_two_object_double_retraction_sigma_true_atom.necessary_relational_c
 /-- `full-two-object-double-retraction-sigma-true-atom`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
 theorem full_two_object_double_retraction_sigma_true_atom.necessary_transversal_choice_r : Statements.Models.full_two_object_double_retraction_sigma_true_atom.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-two-object-double-retraction-sigma-true-atom`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_two_object_double_retraction_sigma_true_atom.necessity_of_arithmetic : Statements.Models.full_two_object_double_retraction_sigma_true_atom.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
 /-- `full-two-object-double-retraction-sigma-true-atom`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
 theorem full_two_object_double_retraction_sigma_true_atom.strong_atomicity_t : Statements.Models.full_two_object_double_retraction_sigma_true_atom.strong_atomicity_t :=
@@ -2621,6 +2861,10 @@ theorem full_two_object_double_retraction_sigma_true_atom.transversal_choice_r :
 theorem full_two_object_double_retraction_sigma_true_atom.necessary_modal_dot_two : Statements.Models.full_two_object_double_retraction_sigma_true_atom.necessary_modal_dot_two :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.undirected_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.FullActionModels.doubleRetraction_undirected_somewhere)⟩
 
+/-- `full-three-object-fork`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_three_object_fork.arithmetic_necessitism : Statements.Models.full_three_object_fork.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-three-object-fork`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_three_object_fork.modal_dot_three : Statements.Models.full_three_object_fork.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.comparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.fork_comparable)⟩
@@ -2676,6 +2920,10 @@ theorem full_three_object_fork.necessary_relational_choice_r : Statements.Models
 /-- `full-three-object-fork`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
 theorem full_three_object_fork.necessary_transversal_choice_r : Statements.Models.full_three_object_fork.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-three-object-fork`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_three_object_fork.necessity_of_arithmetic : Statements.Models.full_three_object_fork.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
 /-- `full-three-object-fork`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
 theorem full_three_object_fork.strong_atomicity_t : Statements.Models.full_three_object_fork.strong_atomicity_t :=
@@ -2737,6 +2985,10 @@ theorem full_three_object_fork.distinctness_necessary_t : Statements.Models.full
 theorem full_three_object_fork.independence_signature_r : Statements.Models.full_three_object_fork.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _))⟩
 
+/-- `full-three-object-fork-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_three_object_fork_sigma_true_atom.arithmetic_necessitism : Statements.Models.full_three_object_fork_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-three-object-fork-sigma-true-atom`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_three_object_fork_sigma_true_atom.modal_dot_three : Statements.Models.full_three_object_fork_sigma_true_atom.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.comparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.fork_comparable)⟩
@@ -2793,6 +3045,10 @@ theorem full_three_object_fork_sigma_true_atom.necessary_relational_choice_r : S
 theorem full_three_object_fork_sigma_true_atom.necessary_transversal_choice_r : Statements.Models.full_three_object_fork_sigma_true_atom.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
+/-- `full-three-object-fork-sigma-true-atom`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_three_object_fork_sigma_true_atom.necessity_of_arithmetic : Statements.Models.full_three_object_fork_sigma_true_atom.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-three-object-fork-sigma-true-atom`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
 theorem full_three_object_fork_sigma_true_atom.strong_atomicity_t : Statements.Models.full_three_object_fork_sigma_true_atom.strong_atomicity_t :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.fork_nonepic)⟩
@@ -2848,6 +3104,10 @@ theorem full_three_object_fork_sigma_true_atom.necessary_modal_dot_two : Stateme
 /-- `full-three-object-fork-sigma-true-atom`: ND (type t) fails, by the argument `unretracted-arrow`. -/
 theorem full_three_object_fork_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_three_object_fork_sigma_true_atom.distinctness_necessary_t :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.fork_unretracted)⟩
+
+/-- `full-three-object-fork-individuals-fixed-infinite`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_three_object_fork_individuals_fixed_infinite.arithmetic_necessitism : Statements.Models.full_three_object_fork_individuals_fixed_infinite.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
 /-- `full-three-object-fork-individuals-fixed-infinite`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_three_object_fork_individuals_fixed_infinite.modal_dot_three : Statements.Models.full_three_object_fork_individuals_fixed_infinite.modal_dot_three :=
@@ -2917,6 +3177,10 @@ theorem full_three_object_fork_individuals_fixed_infinite.necessary_relational_c
 theorem full_three_object_fork_individuals_fixed_infinite.necessary_transversal_choice_r : Statements.Models.full_three_object_fork_individuals_fixed_infinite.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
+/-- `full-three-object-fork-individuals-fixed-infinite`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_three_object_fork_individuals_fixed_infinite.necessity_of_arithmetic : Statements.Models.full_three_object_fork_individuals_fixed_infinite.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
 /-- `full-three-object-fork-individuals-fixed-infinite`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
 theorem full_three_object_fork_individuals_fixed_infinite.strong_atomicity_t : Statements.Models.full_three_object_fork_individuals_fixed_infinite.strong_atomicity_t :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.fork_nonepic)⟩
@@ -2960,6 +3224,10 @@ theorem full_three_object_fork_individuals_fixed_infinite.distinctness_necessary
 /-- `full-three-object-fork-individuals-fixed-infinite`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
 theorem full_three_object_fork_individuals_fixed_infinite.independence_signature_r : Statements.Models.full_three_object_fork_individuals_fixed_infinite.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _))⟩
+
+/-- `full-three-object-fork-individuals-fixed-infinite-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.arithmetic_necessitism : Statements.Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
 /-- `full-three-object-fork-individuals-fixed-infinite-sigma-true-atom`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.modal_dot_three : Statements.Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.modal_dot_three :=
@@ -3029,6 +3297,10 @@ theorem full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.necess
 theorem full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.necessary_transversal_choice_r : Statements.Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
+/-- `full-three-object-fork-individuals-fixed-infinite-sigma-true-atom`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.necessity_of_arithmetic : Statements.Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
 /-- `full-three-object-fork-individuals-fixed-infinite-sigma-true-atom`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
 theorem full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.strong_atomicity_t : Statements.Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.strong_atomicity_t :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.fork_nonepic)⟩
@@ -3069,6 +3341,10 @@ theorem full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.necess
 theorem full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.distinctness_necessary_t :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.fork_unretracted)⟩
 
+/-- `full-monoid-ac-equals-bc`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_monoid_ac_equals_bc.arithmetic_necessitism : Statements.Models.full_monoid_ac_equals_bc.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC))⟩
+
 /-- `full-monoid-ac-equals-bc`: □Atomicity holds, by the argument `full-atomicity`. -/
 theorem full_monoid_ac_equals_bc.necessary_atomicity_r : Statements.Models.full_monoid_ac_equals_bc.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC)⟩
@@ -3104,6 +3380,10 @@ theorem full_monoid_ac_equals_bc.necessary_relational_choice_r : Statements.Mode
 /-- `full-monoid-ac-equals-bc`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
 theorem full_monoid_ac_equals_bc.necessary_transversal_choice_r : Statements.Models.full_monoid_ac_equals_bc.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC))⟩
+
+/-- `full-monoid-ac-equals-bc`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_monoid_ac_equals_bc.necessity_of_arithmetic : Statements.Models.full_monoid_ac_equals_bc.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC))⟩
 
 /-- `full-monoid-ac-equals-bc`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem full_monoid_ac_equals_bc.no_pure_contingency_r : Statements.Models.full_monoid_ac_equals_bc.no_pure_contingency_r :=
@@ -3173,6 +3453,10 @@ theorem full_monoid_ac_equals_bc.independence_signature_r : Statements.Models.fu
 theorem full_monoid_ac_equals_bc.no_contingency_signature_r : Statements.Models.full_monoid_ac_equals_bc.no_contingency_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC), Classicism.Map.Arguments.sigma_top_npc.no_contingency_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC)) (Classicism.Meta.Intensional.Premodel.holdsAx_interp_ofPure.2 ((Classicism.Map.Models.full_monoid_ac_equals_bc.no_pure_contingency_r).2))⟩
 
+/-- `full-monoid-ac-equals-bc-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_monoid_ac_equals_bc_sigma_true_atom.arithmetic_necessitism : Statements.Models.full_monoid_ac_equals_bc_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC))⟩
+
 /-- `full-monoid-ac-equals-bc-sigma-true-atom`: □Atomicity holds, by the argument `full-atomicity`. -/
 theorem full_monoid_ac_equals_bc_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_monoid_ac_equals_bc_sigma_true_atom.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC)⟩
@@ -3208,6 +3492,10 @@ theorem full_monoid_ac_equals_bc_sigma_true_atom.necessary_relational_choice_r :
 /-- `full-monoid-ac-equals-bc-sigma-true-atom`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
 theorem full_monoid_ac_equals_bc_sigma_true_atom.necessary_transversal_choice_r : Statements.Models.full_monoid_ac_equals_bc_sigma_true_atom.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC))⟩
+
+/-- `full-monoid-ac-equals-bc-sigma-true-atom`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_monoid_ac_equals_bc_sigma_true_atom.necessity_of_arithmetic : Statements.Models.full_monoid_ac_equals_bc_sigma_true_atom.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC))⟩
 
 /-- `full-monoid-ac-equals-bc-sigma-true-atom`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem full_monoid_ac_equals_bc_sigma_true_atom.no_pure_contingency_r : Statements.Models.full_monoid_ac_equals_bc_sigma_true_atom.no_pure_contingency_r :=
@@ -3269,6 +3557,10 @@ theorem full_monoid_ac_equals_bc_sigma_true_atom.modal_dot_two : Statements.Mode
 theorem full_monoid_ac_equals_bc_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_monoid_ac_equals_bc_sigma_true_atom.distinctness_necessary_t :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.SmallFull.acbc_unretracted)⟩
 
+/-- `full-monoid-ac-equals-bc-sigma-independent-pair`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_monoid_ac_equals_bc_sigma_independent_pair.arithmetic_necessitism : Statements.Models.full_monoid_ac_equals_bc_sigma_independent_pair.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC))⟩
+
 /-- `full-monoid-ac-equals-bc-sigma-independent-pair`: □Atomicity holds, by the argument `full-atomicity`. -/
 theorem full_monoid_ac_equals_bc_sigma_independent_pair.necessary_atomicity_r : Statements.Models.full_monoid_ac_equals_bc_sigma_independent_pair.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC)⟩
@@ -3304,6 +3596,10 @@ theorem full_monoid_ac_equals_bc_sigma_independent_pair.necessary_relational_cho
 /-- `full-monoid-ac-equals-bc-sigma-independent-pair`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
 theorem full_monoid_ac_equals_bc_sigma_independent_pair.necessary_transversal_choice_r : Statements.Models.full_monoid_ac_equals_bc_sigma_independent_pair.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC))⟩
+
+/-- `full-monoid-ac-equals-bc-sigma-independent-pair`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_monoid_ac_equals_bc_sigma_independent_pair.necessity_of_arithmetic : Statements.Models.full_monoid_ac_equals_bc_sigma_independent_pair.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC))⟩
 
 /-- `full-monoid-ac-equals-bc-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem full_monoid_ac_equals_bc_sigma_independent_pair.no_pure_contingency_r : Statements.Models.full_monoid_ac_equals_bc_sigma_independent_pair.no_pure_contingency_r :=
@@ -3365,6 +3661,10 @@ theorem full_monoid_ac_equals_bc_sigma_independent_pair.modal_dot_two : Statemen
 theorem full_monoid_ac_equals_bc_sigma_independent_pair.distinctness_necessary_t : Statements.Models.full_monoid_ac_equals_bc_sigma_independent_pair.distinctness_necessary_t :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.SmallFull.acbc_unretracted)⟩
 
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite.arithmetic_necessitism : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
 /-- `full-monoid-ac-equals-bc-individuals-fixed-infinite`: □Atomicity holds, by the argument `full-atomicity`. -/
 theorem full_monoid_ac_equals_bc_individuals_fixed_infinite.necessary_atomicity_r : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
@@ -3412,6 +3712,10 @@ theorem full_monoid_ac_equals_bc_individuals_fixed_infinite.necessary_relational
 /-- `full-monoid-ac-equals-bc-individuals-fixed-infinite`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
 theorem full_monoid_ac_equals_bc_individuals_fixed_infinite.necessary_transversal_choice_r : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite.necessity_of_arithmetic : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
 /-- `full-monoid-ac-equals-bc-individuals-fixed-infinite`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem full_monoid_ac_equals_bc_individuals_fixed_infinite.no_pure_contingency_r : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite.no_pure_contingency_r :=
@@ -3465,6 +3769,10 @@ theorem full_monoid_ac_equals_bc_individuals_fixed_infinite.independence_signatu
 theorem full_monoid_ac_equals_bc_individuals_fixed_infinite.no_contingency_signature_r : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite.no_contingency_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _), Classicism.Map.Arguments.sigma_top_npc.no_contingency_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Intensional.Premodel.holdsAx_interp_ofPure.2 ((Classicism.Map.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite.no_pure_contingency_r).2))⟩
 
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.arithmetic_necessitism : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
 /-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-true-atom`: □Atomicity holds, by the argument `full-atomicity`. -/
 theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
@@ -3513,6 +3821,10 @@ theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.nece
 theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.necessary_transversal_choice_r : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-true-atom`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.necessity_of_arithmetic : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
 /-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-true-atom`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.no_pure_contingency_r : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
@@ -3556,6 +3868,10 @@ theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.moda
 /-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-true-atom`: ND (type t) fails, by the argument `unretracted-arrow`. -/
 theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.distinctness_necessary_t :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.acbc_unretracted)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-independent-pair`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.arithmetic_necessitism : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
 /-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-independent-pair`: □Atomicity holds, by the argument `full-atomicity`. -/
 theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.necessary_atomicity_r : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.necessary_atomicity_r :=
@@ -3605,6 +3921,10 @@ theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pa
 theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.necessary_transversal_choice_r : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-independent-pair`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.necessity_of_arithmetic : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
 /-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.no_pure_contingency_r : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
@@ -3648,6 +3968,10 @@ theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pa
 /-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-independent-pair`: ND (type t) fails, by the argument `unretracted-arrow`. -/
 theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.distinctness_necessary_t : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.distinctness_necessary_t :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.acbc_unretracted)⟩
+
+/-- `full-two-object-chain-new-individual`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_two_object_chain_new_individual.arithmetic_necessitism : Statements.Models.full_two_object_chain_new_individual.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.chainNew_full)⟩
 
 /-- `full-two-object-chain-new-individual`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_two_object_chain_new_individual.modal_dot_three : Statements.Models.full_two_object_chain_new_individual.modal_dot_three :=
@@ -3713,6 +4037,10 @@ theorem full_two_object_chain_new_individual.necessary_relational_choice_r : Sta
 theorem full_two_object_chain_new_individual.necessary_transversal_choice_r : Statements.Models.full_two_object_chain_new_individual.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.chainNew_full))⟩
 
+/-- `full-two-object-chain-new-individual`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_two_object_chain_new_individual.necessity_of_arithmetic : Statements.Models.full_two_object_chain_new_individual.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.chainNew_full)⟩
+
 /-- `full-two-object-chain-new-individual`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
 theorem full_two_object_chain_new_individual.fregean_axiom : Statements.Models.full_two_object_chain_new_individual.fregean_axiom :=
   ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_full) (Classicism.Meta.Intensional.SmallFull.chainNew_nonidentity)⟩
@@ -3740,6 +4068,10 @@ theorem full_two_object_chain_new_individual.distinctness_necessary_t : Statemen
 /-- `full-two-object-chain-new-individual`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
 theorem full_two_object_chain_new_individual.independence_signature_r : Statements.Models.full_two_object_chain_new_individual.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.chainNew_isModel), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.chainNew_isModel)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SmallFull.chainNew_isModel))⟩
+
+/-- `full-two-object-chain-new-individual-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_two_object_chain_new_individual_sigma_true_atom.arithmetic_necessitism : Statements.Models.full_two_object_chain_new_individual_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.chainNew_full)⟩
 
 /-- `full-two-object-chain-new-individual-sigma-true-atom`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_two_object_chain_new_individual_sigma_true_atom.modal_dot_three : Statements.Models.full_two_object_chain_new_individual_sigma_true_atom.modal_dot_three :=
@@ -3805,6 +4137,10 @@ theorem full_two_object_chain_new_individual_sigma_true_atom.necessary_relationa
 theorem full_two_object_chain_new_individual_sigma_true_atom.necessary_transversal_choice_r : Statements.Models.full_two_object_chain_new_individual_sigma_true_atom.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.chainNew_full))⟩
 
+/-- `full-two-object-chain-new-individual-sigma-true-atom`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_two_object_chain_new_individual_sigma_true_atom.necessity_of_arithmetic : Statements.Models.full_two_object_chain_new_individual_sigma_true_atom.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.chainNew_full)⟩
+
 /-- `full-two-object-chain-new-individual-sigma-true-atom`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
 theorem full_two_object_chain_new_individual_sigma_true_atom.fregean_axiom : Statements.Models.full_two_object_chain_new_individual_sigma_true_atom.fregean_axiom :=
   ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_full) (Classicism.Meta.Intensional.SmallFull.chainNew_nonidentity)⟩
@@ -3828,6 +4164,10 @@ theorem full_two_object_chain_new_individual_sigma_true_atom.transversal_choice_
 /-- `full-two-object-chain-new-individual-sigma-true-atom`: ND (type t) fails, by the argument `unretracted-arrow`. -/
 theorem full_two_object_chain_new_individual_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_two_object_chain_new_individual_sigma_true_atom.distinctness_necessary_t :=
   ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_full) (Classicism.Meta.Intensional.SmallFull.chainNew_unretracted)⟩
+
+/-- `full-omega-chain-new-individuals`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_omega_chain_new_individuals.arithmetic_necessitism : Statements.Models.full_omega_chain_new_individuals.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.omega_full)⟩
 
 /-- `full-omega-chain-new-individuals`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_omega_chain_new_individuals.modal_dot_three : Statements.Models.full_omega_chain_new_individuals.modal_dot_three :=
@@ -3881,6 +4221,10 @@ theorem full_omega_chain_new_individuals.necessary_relational_choice_r : Stateme
 theorem full_omega_chain_new_individuals.necessary_transversal_choice_r : Statements.Models.full_omega_chain_new_individuals.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.omega_full))⟩
 
+/-- `full-omega-chain-new-individuals`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_omega_chain_new_individuals.necessity_of_arithmetic : Statements.Models.full_omega_chain_new_individuals.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.omega_full)⟩
+
 /-- `full-omega-chain-new-individuals`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
 theorem full_omega_chain_new_individuals.fregean_axiom : Statements.Models.full_omega_chain_new_individuals.fregean_axiom :=
   ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.SmallFull.omega_full) (Classicism.Meta.Intensional.SmallFull.omega_nonidentity)⟩
@@ -3916,6 +4260,10 @@ theorem full_omega_chain_new_individuals.distinctness_necessary_t : Statements.M
 /-- `full-omega-chain-new-individuals`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
 theorem full_omega_chain_new_individuals.independence_signature_r : Statements.Models.full_omega_chain_new_individuals.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.omega_isModel), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.omega_isModel)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SmallFull.omega_isModel))⟩
+
+/-- `full-omega-chain-new-individuals-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_omega_chain_new_individuals_sigma_true_atom.arithmetic_necessitism : Statements.Models.full_omega_chain_new_individuals_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.omega_full)⟩
 
 /-- `full-omega-chain-new-individuals-sigma-true-atom`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_omega_chain_new_individuals_sigma_true_atom.modal_dot_three : Statements.Models.full_omega_chain_new_individuals_sigma_true_atom.modal_dot_three :=
@@ -3969,6 +4317,10 @@ theorem full_omega_chain_new_individuals_sigma_true_atom.necessary_relational_ch
 theorem full_omega_chain_new_individuals_sigma_true_atom.necessary_transversal_choice_r : Statements.Models.full_omega_chain_new_individuals_sigma_true_atom.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.omega_full))⟩
 
+/-- `full-omega-chain-new-individuals-sigma-true-atom`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_omega_chain_new_individuals_sigma_true_atom.necessity_of_arithmetic : Statements.Models.full_omega_chain_new_individuals_sigma_true_atom.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.omega_full)⟩
+
 /-- `full-omega-chain-new-individuals-sigma-true-atom`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
 theorem full_omega_chain_new_individuals_sigma_true_atom.fregean_axiom : Statements.Models.full_omega_chain_new_individuals_sigma_true_atom.fregean_axiom :=
   ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.SmallFull.omega_full) (Classicism.Meta.Intensional.SmallFull.omega_nonidentity)⟩
@@ -4000,6 +4352,10 @@ theorem full_omega_chain_new_individuals_sigma_true_atom.transversal_choice_r : 
 /-- `full-omega-chain-new-individuals-sigma-true-atom`: ND (type t) fails, by the argument `unretracted-arrow`. -/
 theorem full_omega_chain_new_individuals_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_omega_chain_new_individuals_sigma_true_atom.distinctness_necessary_t :=
   ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.SmallFull.omega_full) (Classicism.Meta.Intensional.SmallFull.omega_unretracted)⟩
+
+/-- `countable-terminal-fan-new-individual`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem countable_terminal_fan_new_individual.arithmetic_necessitism : Statements.Models.countable_terminal_fan_new_individual.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fan_isModel, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.fan_full)⟩
 
 /-- `countable-terminal-fan-new-individual`: McKinsey holds, by the argument `dead-end-mckinsey`. -/
 theorem countable_terminal_fan_new_individual.mckinsey : Statements.Models.countable_terminal_fan_new_individual.mckinsey :=
@@ -4045,6 +4401,10 @@ theorem countable_terminal_fan_new_individual.necessary_relational_choice_r : St
 theorem countable_terminal_fan_new_individual.necessary_transversal_choice_r : Statements.Models.countable_terminal_fan_new_individual.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fan_isModel, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.fan_full))⟩
 
+/-- `countable-terminal-fan-new-individual`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem countable_terminal_fan_new_individual.necessity_of_arithmetic : Statements.Models.countable_terminal_fan_new_individual.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fan_isModel, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.fan_full)⟩
+
 /-- `countable-terminal-fan-new-individual`: Relational Choice holds, by the argument `relational-choice-full`. -/
 theorem countable_terminal_fan_new_individual.relational_choice_r : Statements.Models.countable_terminal_fan_new_individual.relational_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fan_isModel, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel) (Classicism.Meta.Intensional.SmallFull.fan_full)⟩
@@ -4068,6 +4428,10 @@ theorem countable_terminal_fan_new_individual.modal_dot_two : Statements.Models.
 /-- `countable-terminal-fan-new-individual`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
 theorem countable_terminal_fan_new_individual.independence_signature_r : Statements.Models.countable_terminal_fan_new_individual.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fan_isModel), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fan_isModel)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SmallFull.fan_isModel))⟩
+
+/-- `countable-terminal-fan-new-individual-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem countable_terminal_fan_new_individual_sigma_true_atom.arithmetic_necessitism : Statements.Models.countable_terminal_fan_new_individual_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fan_isModel, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.fan_full)⟩
 
 /-- `countable-terminal-fan-new-individual-sigma-true-atom`: McKinsey holds, by the argument `dead-end-mckinsey`. -/
 theorem countable_terminal_fan_new_individual_sigma_true_atom.mckinsey : Statements.Models.countable_terminal_fan_new_individual_sigma_true_atom.mckinsey :=
@@ -4113,6 +4477,10 @@ theorem countable_terminal_fan_new_individual_sigma_true_atom.necessary_relation
 theorem countable_terminal_fan_new_individual_sigma_true_atom.necessary_transversal_choice_r : Statements.Models.countable_terminal_fan_new_individual_sigma_true_atom.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fan_isModel, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.fan_full))⟩
 
+/-- `countable-terminal-fan-new-individual-sigma-true-atom`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem countable_terminal_fan_new_individual_sigma_true_atom.necessity_of_arithmetic : Statements.Models.countable_terminal_fan_new_individual_sigma_true_atom.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fan_isModel, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.fan_full)⟩
+
 /-- `countable-terminal-fan-new-individual-sigma-true-atom`: Relational Choice holds, by the argument `relational-choice-full`. -/
 theorem countable_terminal_fan_new_individual_sigma_true_atom.relational_choice_r : Statements.Models.countable_terminal_fan_new_individual_sigma_true_atom.relational_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fan_isModel, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel) (Classicism.Meta.Intensional.SmallFull.fan_full)⟩
@@ -4132,6 +4500,10 @@ theorem countable_terminal_fan_new_individual_sigma_true_atom.transversal_choice
 /-- `countable-terminal-fan-new-individual-sigma-true-atom`: .2 fails, by the argument `undirected-dot-two`. -/
 theorem countable_terminal_fan_new_individual_sigma_true_atom.modal_dot_two : Statements.Models.countable_terminal_fan_new_individual_sigma_true_atom.modal_dot_two :=
   ⟨Classicism.Meta.Intensional.SmallFull.fan_isModel, Classicism.Map.Arguments.undirected_dot_two.modal_dot_two (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel) (Classicism.Meta.Intensional.SmallFull.fan_full) (Classicism.Meta.Intensional.SmallFull.fan_undirected)⟩
+
+/-- `countably-many-sections`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem countably_many_sections.arithmetic_necessitism : Statements.Models.countably_many_sections.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.sections_full)⟩
 
 /-- `countably-many-sections`: Gallin Extensional Comprehension holds, by the argument `coherent-retractions`. -/
 theorem countably_many_sections.gallin_extensional_comprehension_r : Statements.Models.countably_many_sections.gallin_extensional_comprehension_r :=
@@ -4185,6 +4557,10 @@ theorem countably_many_sections.necessary_relational_choice_r : Statements.Model
 theorem countably_many_sections.necessary_transversal_choice_r : Statements.Models.countably_many_sections.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.sections_full))⟩
 
+/-- `countably-many-sections`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem countably_many_sections.necessity_of_arithmetic : Statements.Models.countably_many_sections.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.sections_full)⟩
+
 /-- `countably-many-sections`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
 theorem countably_many_sections.strong_atomicity_t : Statements.Models.countably_many_sections.strong_atomicity_t :=
   ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_nonepic)⟩
@@ -4224,6 +4600,10 @@ theorem countably_many_sections.necessary_strong_actuality : Statements.Models.c
 /-- `countably-many-sections`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem countably_many_sections.transversal_choice_r : Statements.Models.countably_many_sections.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.sections_full)⟩
+
+/-- `countably-many-sections-sigma-top`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem countably_many_sections_sigma_top.arithmetic_necessitism : Statements.Models.countably_many_sections_sigma_top.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.sections_full)⟩
 
 /-- `countably-many-sections-sigma-top`: Gallin Extensional Comprehension holds, by the argument `coherent-retractions`. -/
 theorem countably_many_sections_sigma_top.gallin_extensional_comprehension_r : Statements.Models.countably_many_sections_sigma_top.gallin_extensional_comprehension_r :=
@@ -4277,6 +4657,10 @@ theorem countably_many_sections_sigma_top.necessary_relational_choice_r : Statem
 theorem countably_many_sections_sigma_top.necessary_transversal_choice_r : Statements.Models.countably_many_sections_sigma_top.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.sections_full))⟩
 
+/-- `countably-many-sections-sigma-top`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem countably_many_sections_sigma_top.necessity_of_arithmetic : Statements.Models.countably_many_sections_sigma_top.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.sections_full)⟩
+
 /-- `countably-many-sections-sigma-top`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
 theorem countably_many_sections_sigma_top.strong_atomicity_t : Statements.Models.countably_many_sections_sigma_top.strong_atomicity_t :=
   ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_nonepic)⟩
@@ -4320,6 +4704,10 @@ theorem countably_many_sections_sigma_top.transversal_choice_r : Statements.Mode
 /-- `countably-many-sections-sigma-top`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
 theorem countably_many_sections_sigma_top.independence_signature_r : Statements.Models.countably_many_sections_sigma_top.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.sections_isModel), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.sections_isModel)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SmallFull.sections_isModel))⟩
+
+/-- `countably-many-sections-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem countably_many_sections_sigma_true_atom.arithmetic_necessitism : Statements.Models.countably_many_sections_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.sections_full)⟩
 
 /-- `countably-many-sections-sigma-true-atom`: Gallin Extensional Comprehension holds, by the argument `coherent-retractions`. -/
 theorem countably_many_sections_sigma_true_atom.gallin_extensional_comprehension_r : Statements.Models.countably_many_sections_sigma_true_atom.gallin_extensional_comprehension_r :=
@@ -4373,6 +4761,10 @@ theorem countably_many_sections_sigma_true_atom.necessary_relational_choice_r : 
 theorem countably_many_sections_sigma_true_atom.necessary_transversal_choice_r : Statements.Models.countably_many_sections_sigma_true_atom.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.sections_full))⟩
 
+/-- `countably-many-sections-sigma-true-atom`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem countably_many_sections_sigma_true_atom.necessity_of_arithmetic : Statements.Models.countably_many_sections_sigma_true_atom.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.sections_full)⟩
+
 /-- `countably-many-sections-sigma-true-atom`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
 theorem countably_many_sections_sigma_true_atom.strong_atomicity_t : Statements.Models.countably_many_sections_sigma_true_atom.strong_atomicity_t :=
   ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_nonepic)⟩
@@ -4412,6 +4804,10 @@ theorem countably_many_sections_sigma_true_atom.necessary_strong_actuality : Sta
 /-- `countably-many-sections-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem countably_many_sections_sigma_true_atom.transversal_choice_r : Statements.Models.countably_many_sections_sigma_true_atom.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.sections_full)⟩
+
+/-- `countably-many-sections-sigma-independent-pair`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem countably_many_sections_sigma_independent_pair.arithmetic_necessitism : Statements.Models.countably_many_sections_sigma_independent_pair.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.sections_full)⟩
 
 /-- `countably-many-sections-sigma-independent-pair`: Gallin Extensional Comprehension holds, by the argument `coherent-retractions`. -/
 theorem countably_many_sections_sigma_independent_pair.gallin_extensional_comprehension_r : Statements.Models.countably_many_sections_sigma_independent_pair.gallin_extensional_comprehension_r :=
@@ -4465,6 +4861,10 @@ theorem countably_many_sections_sigma_independent_pair.necessary_relational_choi
 theorem countably_many_sections_sigma_independent_pair.necessary_transversal_choice_r : Statements.Models.countably_many_sections_sigma_independent_pair.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.sections_full))⟩
 
+/-- `countably-many-sections-sigma-independent-pair`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem countably_many_sections_sigma_independent_pair.necessity_of_arithmetic : Statements.Models.countably_many_sections_sigma_independent_pair.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.sections_full)⟩
+
 /-- `countably-many-sections-sigma-independent-pair`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
 theorem countably_many_sections_sigma_independent_pair.strong_atomicity_t : Statements.Models.countably_many_sections_sigma_independent_pair.strong_atomicity_t :=
   ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_nonepic)⟩
@@ -4504,6 +4904,10 @@ theorem countably_many_sections_sigma_independent_pair.necessary_strong_actualit
 /-- `countably-many-sections-sigma-independent-pair`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem countably_many_sections_sigma_independent_pair.transversal_choice_r : Statements.Models.countably_many_sections_sigma_independent_pair.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.sections_full)⟩
+
+/-- `full-diamond`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_diamond.arithmetic_necessitism : Statements.Models.full_diamond.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
 /-- `full-diamond`: McKinsey holds, by the argument `dead-end-mckinsey`. -/
 theorem full_diamond.mckinsey : Statements.Models.full_diamond.mckinsey :=
@@ -4565,6 +4969,10 @@ theorem full_diamond.necessary_relational_choice_r : Statements.Models.full_diam
 theorem full_diamond.necessary_transversal_choice_r : Statements.Models.full_diamond.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
+/-- `full-diamond`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_diamond.necessity_of_arithmetic : Statements.Models.full_diamond.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-diamond`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
 theorem full_diamond.fregean_axiom : Statements.Models.full_diamond.fregean_axiom :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.diamond_nonidentity)⟩
@@ -4608,6 +5016,10 @@ theorem full_diamond.distinctness_necessary_t : Statements.Models.full_diamond.d
 /-- `full-diamond`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
 theorem full_diamond.independence_signature_r : Statements.Models.full_diamond.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _))⟩
+
+/-- `full-diamond-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_diamond_sigma_true_atom.arithmetic_necessitism : Statements.Models.full_diamond_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
 /-- `full-diamond-sigma-true-atom`: McKinsey holds, by the argument `dead-end-mckinsey`. -/
 theorem full_diamond_sigma_true_atom.mckinsey : Statements.Models.full_diamond_sigma_true_atom.mckinsey :=
@@ -4669,6 +5081,10 @@ theorem full_diamond_sigma_true_atom.necessary_relational_choice_r : Statements.
 theorem full_diamond_sigma_true_atom.necessary_transversal_choice_r : Statements.Models.full_diamond_sigma_true_atom.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
+/-- `full-diamond-sigma-true-atom`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_diamond_sigma_true_atom.necessity_of_arithmetic : Statements.Models.full_diamond_sigma_true_atom.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-diamond-sigma-true-atom`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
 theorem full_diamond_sigma_true_atom.fregean_axiom : Statements.Models.full_diamond_sigma_true_atom.fregean_axiom :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.diamond_nonidentity)⟩
@@ -4708,6 +5124,10 @@ theorem full_diamond_sigma_true_atom.transversal_choice_r : Statements.Models.fu
 /-- `full-diamond-sigma-true-atom`: ND (type t) fails, by the argument `unretracted-arrow`. -/
 theorem full_diamond_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_diamond_sigma_true_atom.distinctness_necessary_t :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.diamond_unretracted)⟩
+
+/-- `full-diamond-individuals-fixed-infinite`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_diamond_individuals_fixed_infinite.arithmetic_necessitism : Statements.Models.full_diamond_individuals_fixed_infinite.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
 /-- `full-diamond-individuals-fixed-infinite`: McKinsey holds, by the argument `dead-end-mckinsey`. -/
 theorem full_diamond_individuals_fixed_infinite.mckinsey : Statements.Models.full_diamond_individuals_fixed_infinite.mckinsey :=
@@ -4781,6 +5201,10 @@ theorem full_diamond_individuals_fixed_infinite.necessary_relational_choice_r : 
 theorem full_diamond_individuals_fixed_infinite.necessary_transversal_choice_r : Statements.Models.full_diamond_individuals_fixed_infinite.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
+/-- `full-diamond-individuals-fixed-infinite`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_diamond_individuals_fixed_infinite.necessity_of_arithmetic : Statements.Models.full_diamond_individuals_fixed_infinite.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
 /-- `full-diamond-individuals-fixed-infinite`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
 theorem full_diamond_individuals_fixed_infinite.fregean_axiom : Statements.Models.full_diamond_individuals_fixed_infinite.fregean_axiom :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.diamond_nonidentity)⟩
@@ -4808,6 +5232,10 @@ theorem full_diamond_individuals_fixed_infinite.distinctness_necessary_t : State
 /-- `full-diamond-individuals-fixed-infinite`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
 theorem full_diamond_individuals_fixed_infinite.independence_signature_r : Statements.Models.full_diamond_individuals_fixed_infinite.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _))⟩
+
+/-- `full-diamond-individuals-fixed-infinite-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_diamond_individuals_fixed_infinite_sigma_true_atom.arithmetic_necessitism : Statements.Models.full_diamond_individuals_fixed_infinite_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
 /-- `full-diamond-individuals-fixed-infinite-sigma-true-atom`: McKinsey holds, by the argument `dead-end-mckinsey`. -/
 theorem full_diamond_individuals_fixed_infinite_sigma_true_atom.mckinsey : Statements.Models.full_diamond_individuals_fixed_infinite_sigma_true_atom.mckinsey :=
@@ -4881,6 +5309,10 @@ theorem full_diamond_individuals_fixed_infinite_sigma_true_atom.necessary_relati
 theorem full_diamond_individuals_fixed_infinite_sigma_true_atom.necessary_transversal_choice_r : Statements.Models.full_diamond_individuals_fixed_infinite_sigma_true_atom.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
+/-- `full-diamond-individuals-fixed-infinite-sigma-true-atom`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_diamond_individuals_fixed_infinite_sigma_true_atom.necessity_of_arithmetic : Statements.Models.full_diamond_individuals_fixed_infinite_sigma_true_atom.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
 /-- `full-diamond-individuals-fixed-infinite-sigma-true-atom`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
 theorem full_diamond_individuals_fixed_infinite_sigma_true_atom.fregean_axiom : Statements.Models.full_diamond_individuals_fixed_infinite_sigma_true_atom.fregean_axiom :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.diamond_nonidentity)⟩
@@ -4904,6 +5336,10 @@ theorem full_diamond_individuals_fixed_infinite_sigma_true_atom.transversal_choi
 /-- `full-diamond-individuals-fixed-infinite-sigma-true-atom`: ND (type t) fails, by the argument `unretracted-arrow`. -/
 theorem full_diamond_individuals_fixed_infinite_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_diamond_individuals_fixed_infinite_sigma_true_atom.distinctness_necessary_t :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.diamond_unretracted)⟩
+
+/-- `full-folded-involution`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_folded_involution.arithmetic_necessitism : Statements.Models.full_folded_involution.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
 /-- `full-folded-involution`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_folded_involution.modal_dot_three : Statements.Models.full_folded_involution.modal_dot_three :=
@@ -4961,6 +5397,10 @@ theorem full_folded_involution.necessary_relational_choice_r : Statements.Models
 theorem full_folded_involution.necessary_transversal_choice_r : Statements.Models.full_folded_involution.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
+/-- `full-folded-involution`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_folded_involution.necessity_of_arithmetic : Statements.Models.full_folded_involution.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-folded-involution`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
 theorem full_folded_involution.strong_atomicity_t : Statements.Models.full_folded_involution.strong_atomicity_t :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.folded_nonepic)⟩
@@ -5016,6 +5456,10 @@ theorem full_folded_involution.distinctness_necessary_t : Statements.Models.full
 /-- `full-folded-involution`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
 theorem full_folded_involution.independence_signature_r : Statements.Models.full_folded_involution.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _))⟩
+
+/-- `full-folded-involution-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_folded_involution_sigma_true_atom.arithmetic_necessitism : Statements.Models.full_folded_involution_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
 /-- `full-folded-involution-sigma-true-atom`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_folded_involution_sigma_true_atom.modal_dot_three : Statements.Models.full_folded_involution_sigma_true_atom.modal_dot_three :=
@@ -5073,6 +5517,10 @@ theorem full_folded_involution_sigma_true_atom.necessary_relational_choice_r : S
 theorem full_folded_involution_sigma_true_atom.necessary_transversal_choice_r : Statements.Models.full_folded_involution_sigma_true_atom.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
+/-- `full-folded-involution-sigma-true-atom`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_folded_involution_sigma_true_atom.necessity_of_arithmetic : Statements.Models.full_folded_involution_sigma_true_atom.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-folded-involution-sigma-true-atom`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
 theorem full_folded_involution_sigma_true_atom.strong_atomicity_t : Statements.Models.full_folded_involution_sigma_true_atom.strong_atomicity_t :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.folded_nonepic)⟩
@@ -5124,6 +5572,10 @@ theorem full_folded_involution_sigma_true_atom.transversal_choice_r : Statements
 /-- `full-folded-involution-sigma-true-atom`: ND (type t) fails, by the argument `unretracted-arrow`. -/
 theorem full_folded_involution_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_folded_involution_sigma_true_atom.distinctness_necessary_t :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.folded_unretracted)⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_folded_involution_individuals_fixed_infinite.arithmetic_necessitism : Statements.Models.full_folded_involution_individuals_fixed_infinite.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
 /-- `full-folded-involution-individuals-fixed-infinite`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_folded_involution_individuals_fixed_infinite.modal_dot_three : Statements.Models.full_folded_involution_individuals_fixed_infinite.modal_dot_three :=
@@ -5193,6 +5645,10 @@ theorem full_folded_involution_individuals_fixed_infinite.necessary_relational_c
 theorem full_folded_involution_individuals_fixed_infinite.necessary_transversal_choice_r : Statements.Models.full_folded_involution_individuals_fixed_infinite.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
+/-- `full-folded-involution-individuals-fixed-infinite`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_folded_involution_individuals_fixed_infinite.necessity_of_arithmetic : Statements.Models.full_folded_involution_individuals_fixed_infinite.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
 /-- `full-folded-involution-individuals-fixed-infinite`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
 theorem full_folded_involution_individuals_fixed_infinite.strong_atomicity_t : Statements.Models.full_folded_involution_individuals_fixed_infinite.strong_atomicity_t :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.folded_nonepic)⟩
@@ -5232,6 +5688,10 @@ theorem full_folded_involution_individuals_fixed_infinite.distinctness_necessary
 /-- `full-folded-involution-individuals-fixed-infinite`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
 theorem full_folded_involution_individuals_fixed_infinite.independence_signature_r : Statements.Models.full_folded_involution_individuals_fixed_infinite.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _))⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_folded_involution_individuals_fixed_infinite_sigma_true_atom.arithmetic_necessitism : Statements.Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
 /-- `full-folded-involution-individuals-fixed-infinite-sigma-true-atom`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_folded_involution_individuals_fixed_infinite_sigma_true_atom.modal_dot_three : Statements.Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.modal_dot_three :=
@@ -5301,6 +5761,10 @@ theorem full_folded_involution_individuals_fixed_infinite_sigma_true_atom.necess
 theorem full_folded_involution_individuals_fixed_infinite_sigma_true_atom.necessary_transversal_choice_r : Statements.Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
+/-- `full-folded-involution-individuals-fixed-infinite-sigma-true-atom`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_folded_involution_individuals_fixed_infinite_sigma_true_atom.necessity_of_arithmetic : Statements.Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
 /-- `full-folded-involution-individuals-fixed-infinite-sigma-true-atom`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
 theorem full_folded_involution_individuals_fixed_infinite_sigma_true_atom.strong_atomicity_t : Statements.Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.strong_atomicity_t :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.folded_nonepic)⟩
@@ -5336,6 +5800,10 @@ theorem full_folded_involution_individuals_fixed_infinite_sigma_true_atom.transv
 /-- `full-folded-involution-individuals-fixed-infinite-sigma-true-atom`: ND (type t) fails, by the argument `unretracted-arrow`. -/
 theorem full_folded_involution_individuals_fixed_infinite_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.distinctness_necessary_t :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.folded_unretracted)⟩
+
+/-- `full-free-loop-with-exit`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_free_loop_with_exit.arithmetic_necessitism : Statements.Models.full_free_loop_with_exit.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
 /-- `full-free-loop-with-exit`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_free_loop_with_exit.modal_dot_three : Statements.Models.full_free_loop_with_exit.modal_dot_three :=
@@ -5393,6 +5861,10 @@ theorem full_free_loop_with_exit.necessary_relational_choice_r : Statements.Mode
 theorem full_free_loop_with_exit.necessary_transversal_choice_r : Statements.Models.full_free_loop_with_exit.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
+/-- `full-free-loop-with-exit`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_free_loop_with_exit.necessity_of_arithmetic : Statements.Models.full_free_loop_with_exit.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-free-loop-with-exit`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
 theorem full_free_loop_with_exit.fregean_axiom : Statements.Models.full_free_loop_with_exit.fregean_axiom :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.loopExit_nonidentity)⟩
@@ -5444,6 +5916,10 @@ theorem full_free_loop_with_exit.distinctness_necessary_t : Statements.Models.fu
 /-- `full-free-loop-with-exit`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
 theorem full_free_loop_with_exit.independence_signature_r : Statements.Models.full_free_loop_with_exit.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _))⟩
+
+/-- `full-free-loop-with-exit-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_free_loop_with_exit_sigma_true_atom.arithmetic_necessitism : Statements.Models.full_free_loop_with_exit_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
 /-- `full-free-loop-with-exit-sigma-true-atom`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_free_loop_with_exit_sigma_true_atom.modal_dot_three : Statements.Models.full_free_loop_with_exit_sigma_true_atom.modal_dot_three :=
@@ -5501,6 +5977,10 @@ theorem full_free_loop_with_exit_sigma_true_atom.necessary_relational_choice_r :
 theorem full_free_loop_with_exit_sigma_true_atom.necessary_transversal_choice_r : Statements.Models.full_free_loop_with_exit_sigma_true_atom.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
+/-- `full-free-loop-with-exit-sigma-true-atom`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_free_loop_with_exit_sigma_true_atom.necessity_of_arithmetic : Statements.Models.full_free_loop_with_exit_sigma_true_atom.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-free-loop-with-exit-sigma-true-atom`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
 theorem full_free_loop_with_exit_sigma_true_atom.fregean_axiom : Statements.Models.full_free_loop_with_exit_sigma_true_atom.fregean_axiom :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.loopExit_nonidentity)⟩
@@ -5548,6 +6028,10 @@ theorem full_free_loop_with_exit_sigma_true_atom.transversal_choice_r : Statemen
 /-- `full-free-loop-with-exit-sigma-true-atom`: ND (type t) fails, by the argument `unretracted-arrow`. -/
 theorem full_free_loop_with_exit_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_free_loop_with_exit_sigma_true_atom.distinctness_necessary_t :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.loopExit_unretracted)⟩
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite.arithmetic_necessitism : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
 /-- `full-free-loop-with-exit-individuals-fixed-infinite`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_free_loop_with_exit_individuals_fixed_infinite.modal_dot_three : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite.modal_dot_three :=
@@ -5617,6 +6101,10 @@ theorem full_free_loop_with_exit_individuals_fixed_infinite.necessary_relational
 theorem full_free_loop_with_exit_individuals_fixed_infinite.necessary_transversal_choice_r : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
+/-- `full-free-loop-with-exit-individuals-fixed-infinite`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite.necessity_of_arithmetic : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
 /-- `full-free-loop-with-exit-individuals-fixed-infinite`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
 theorem full_free_loop_with_exit_individuals_fixed_infinite.fregean_axiom : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite.fregean_axiom :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.loopExit_nonidentity)⟩
@@ -5652,6 +6140,10 @@ theorem full_free_loop_with_exit_individuals_fixed_infinite.distinctness_necessa
 /-- `full-free-loop-with-exit-individuals-fixed-infinite`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
 theorem full_free_loop_with_exit_individuals_fixed_infinite.independence_signature_r : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _))⟩
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.arithmetic_necessitism : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
 /-- `full-free-loop-with-exit-individuals-fixed-infinite-sigma-true-atom`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.modal_dot_three : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.modal_dot_three :=
@@ -5721,6 +6213,10 @@ theorem full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.nece
 theorem full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_transversal_choice_r : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
+/-- `full-free-loop-with-exit-individuals-fixed-infinite-sigma-true-atom`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.necessity_of_arithmetic : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
 /-- `full-free-loop-with-exit-individuals-fixed-infinite-sigma-true-atom`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
 theorem full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.fregean_axiom : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.fregean_axiom :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.loopExit_nonidentity)⟩
@@ -5752,6 +6248,10 @@ theorem full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.tran
 /-- `full-free-loop-with-exit-individuals-fixed-infinite-sigma-true-atom`: ND (type t) fails, by the argument `unretracted-arrow`. -/
 theorem full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.distinctness_necessary_t :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.loopExit_unretracted)⟩
+
+/-- `full-involution-with-exit`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_involution_with_exit.arithmetic_necessitism : Statements.Models.full_involution_with_exit.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
 /-- `full-involution-with-exit`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_involution_with_exit.modal_dot_three : Statements.Models.full_involution_with_exit.modal_dot_three :=
@@ -5813,6 +6313,10 @@ theorem full_involution_with_exit.necessary_relational_choice_r : Statements.Mod
 theorem full_involution_with_exit.necessary_transversal_choice_r : Statements.Models.full_involution_with_exit.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
+/-- `full-involution-with-exit`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_involution_with_exit.necessity_of_arithmetic : Statements.Models.full_involution_with_exit.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-involution-with-exit`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
 theorem full_involution_with_exit.fregean_axiom : Statements.Models.full_involution_with_exit.fregean_axiom :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.invExit_nonidentity)⟩
@@ -5864,6 +6368,10 @@ theorem full_involution_with_exit.distinctness_necessary_t : Statements.Models.f
 /-- `full-involution-with-exit`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
 theorem full_involution_with_exit.independence_signature_r : Statements.Models.full_involution_with_exit.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _))⟩
+
+/-- `full-involution-with-exit-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_involution_with_exit_sigma_true_atom.arithmetic_necessitism : Statements.Models.full_involution_with_exit_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
 /-- `full-involution-with-exit-sigma-true-atom`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_involution_with_exit_sigma_true_atom.modal_dot_three : Statements.Models.full_involution_with_exit_sigma_true_atom.modal_dot_three :=
@@ -5925,6 +6433,10 @@ theorem full_involution_with_exit_sigma_true_atom.necessary_relational_choice_r 
 theorem full_involution_with_exit_sigma_true_atom.necessary_transversal_choice_r : Statements.Models.full_involution_with_exit_sigma_true_atom.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
+/-- `full-involution-with-exit-sigma-true-atom`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_involution_with_exit_sigma_true_atom.necessity_of_arithmetic : Statements.Models.full_involution_with_exit_sigma_true_atom.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-involution-with-exit-sigma-true-atom`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
 theorem full_involution_with_exit_sigma_true_atom.fregean_axiom : Statements.Models.full_involution_with_exit_sigma_true_atom.fregean_axiom :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.invExit_nonidentity)⟩
@@ -5972,6 +6484,10 @@ theorem full_involution_with_exit_sigma_true_atom.transversal_choice_r : Stateme
 /-- `full-involution-with-exit-sigma-true-atom`: ND (type t) fails, by the argument `unretracted-arrow`. -/
 theorem full_involution_with_exit_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_involution_with_exit_sigma_true_atom.distinctness_necessary_t :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.invExit_unretracted)⟩
+
+/-- `full-involution-with-exit-individuals-fixed-infinite`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite.arithmetic_necessitism : Statements.Models.full_involution_with_exit_individuals_fixed_infinite.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
 /-- `full-involution-with-exit-individuals-fixed-infinite`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_involution_with_exit_individuals_fixed_infinite.modal_dot_three : Statements.Models.full_involution_with_exit_individuals_fixed_infinite.modal_dot_three :=
@@ -6045,6 +6561,10 @@ theorem full_involution_with_exit_individuals_fixed_infinite.necessary_relationa
 theorem full_involution_with_exit_individuals_fixed_infinite.necessary_transversal_choice_r : Statements.Models.full_involution_with_exit_individuals_fixed_infinite.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
+/-- `full-involution-with-exit-individuals-fixed-infinite`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite.necessity_of_arithmetic : Statements.Models.full_involution_with_exit_individuals_fixed_infinite.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
 /-- `full-involution-with-exit-individuals-fixed-infinite`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
 theorem full_involution_with_exit_individuals_fixed_infinite.fregean_axiom : Statements.Models.full_involution_with_exit_individuals_fixed_infinite.fregean_axiom :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.invExit_nonidentity)⟩
@@ -6080,6 +6600,10 @@ theorem full_involution_with_exit_individuals_fixed_infinite.distinctness_necess
 /-- `full-involution-with-exit-individuals-fixed-infinite`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
 theorem full_involution_with_exit_individuals_fixed_infinite.independence_signature_r : Statements.Models.full_involution_with_exit_individuals_fixed_infinite.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _))⟩
+
+/-- `full-involution-with-exit-individuals-fixed-infinite-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.arithmetic_necessitism : Statements.Models.full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
 /-- `full-involution-with-exit-individuals-fixed-infinite-sigma-true-atom`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.modal_dot_three : Statements.Models.full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.modal_dot_three :=
@@ -6153,6 +6677,10 @@ theorem full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.nec
 theorem full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_transversal_choice_r : Statements.Models.full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
+/-- `full-involution-with-exit-individuals-fixed-infinite-sigma-true-atom`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.necessity_of_arithmetic : Statements.Models.full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
 /-- `full-involution-with-exit-individuals-fixed-infinite-sigma-true-atom`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
 theorem full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.fregean_axiom : Statements.Models.full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.fregean_axiom :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.invExit_nonidentity)⟩
@@ -6184,6 +6712,10 @@ theorem full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.tra
 /-- `full-involution-with-exit-individuals-fixed-infinite-sigma-true-atom`: ND (type t) fails, by the argument `unretracted-arrow`. -/
 theorem full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.distinctness_necessary_t :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.invExit_unretracted)⟩
+
+/-- `full-two-object-retract-at-w1`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_two_object_retract_at_w1.arithmetic_necessitism : Statements.Models.full_two_object_retract_at_w1.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
 /-- `full-two-object-retract-at-w1`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_two_object_retract_at_w1.modal_dot_three : Statements.Models.full_two_object_retract_at_w1.modal_dot_three :=
@@ -6236,6 +6768,10 @@ theorem full_two_object_retract_at_w1.necessary_relational_choice_r : Statements
 /-- `full-two-object-retract-at-w1`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
 theorem full_two_object_retract_at_w1.necessary_transversal_choice_r : Statements.Models.full_two_object_retract_at_w1.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-two-object-retract-at-w1`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_two_object_retract_at_w1.necessity_of_arithmetic : Statements.Models.full_two_object_retract_at_w1.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
 /-- `full-two-object-retract-at-w1`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
 theorem full_two_object_retract_at_w1.strong_atomicity_t : Statements.Models.full_two_object_retract_at_w1.strong_atomicity_t :=
@@ -6293,6 +6829,10 @@ theorem full_two_object_retract_at_w1.distinctness_necessary_t : Statements.Mode
 theorem full_two_object_retract_at_w1.independence_signature_r : Statements.Models.full_two_object_retract_at_w1.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _))⟩
 
+/-- `full-two-object-retract-at-w1-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_two_object_retract_at_w1_sigma_true_atom.arithmetic_necessitism : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-two-object-retract-at-w1-sigma-true-atom`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_two_object_retract_at_w1_sigma_true_atom.modal_dot_three : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.comparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.retractW1_comparable)⟩
@@ -6345,6 +6885,10 @@ theorem full_two_object_retract_at_w1_sigma_true_atom.necessary_relational_choic
 theorem full_two_object_retract_at_w1_sigma_true_atom.necessary_transversal_choice_r : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
+/-- `full-two-object-retract-at-w1-sigma-true-atom`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_two_object_retract_at_w1_sigma_true_atom.necessity_of_arithmetic : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-two-object-retract-at-w1-sigma-true-atom`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
 theorem full_two_object_retract_at_w1_sigma_true_atom.strong_atomicity_t : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.strong_atomicity_t :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.retractW1_nonepic)⟩
@@ -6396,6 +6940,10 @@ theorem full_two_object_retract_at_w1_sigma_true_atom.transversal_choice_r : Sta
 /-- `full-two-object-retract-at-w1-sigma-true-atom`: ND (type t) fails, by the argument `unretracted-arrow`. -/
 theorem full_two_object_retract_at_w1_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.distinctness_necessary_t :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.retractW1_unretracted)⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite.arithmetic_necessitism : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
 /-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_two_object_retract_at_w1_individuals_fixed_infinite.modal_dot_three : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite.modal_dot_three :=
@@ -6461,6 +7009,10 @@ theorem full_two_object_retract_at_w1_individuals_fixed_infinite.necessary_relat
 theorem full_two_object_retract_at_w1_individuals_fixed_infinite.necessary_transversal_choice_r : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite.necessity_of_arithmetic : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
 /-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
 theorem full_two_object_retract_at_w1_individuals_fixed_infinite.strong_atomicity_t : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite.strong_atomicity_t :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.retractW1_nonepic)⟩
@@ -6500,6 +7052,10 @@ theorem full_two_object_retract_at_w1_individuals_fixed_infinite.distinctness_ne
 /-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
 theorem full_two_object_retract_at_w1_individuals_fixed_infinite.independence_signature_r : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _))⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.arithmetic_necessitism : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
 /-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.modal_dot_three : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.modal_dot_three :=
@@ -6565,6 +7121,10 @@ theorem full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom
 theorem full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.necessary_transversal_choice_r : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.necessity_of_arithmetic : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
 /-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
 theorem full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.strong_atomicity_t : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.strong_atomicity_t :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.retractW1_nonepic)⟩
@@ -6600,6 +7160,10 @@ theorem full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom
 /-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: ND (type t) fails, by the argument `unretracted-arrow`. -/
 theorem full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.distinctness_necessary_t :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.retractW1_unretracted)⟩
+
+/-- `full-free-monoid-glued-constants`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_free_monoid_glued_constants.arithmetic_necessitism : Statements.Models.full_free_monoid_glued_constants.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread), Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeMonoidThread)))⟩
 
 /-- `full-free-monoid-glued-constants`: □Atomicity holds, by the argument `full-atomicity`. -/
 theorem full_free_monoid_glued_constants.necessary_atomicity_r : Statements.Models.full_free_monoid_glued_constants.necessary_atomicity_r :=
@@ -6649,6 +7213,10 @@ theorem full_free_monoid_glued_constants.necessary_relational_choice_r : Stateme
 theorem full_free_monoid_glued_constants.necessary_transversal_choice_r : Statements.Models.full_free_monoid_glued_constants.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeMonoidThread)))⟩
 
+/-- `full-free-monoid-glued-constants`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_free_monoid_glued_constants.necessity_of_arithmetic : Statements.Models.full_free_monoid_glued_constants.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread), Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeMonoidThread)))⟩
+
 /-- `full-free-monoid-glued-constants`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem full_free_monoid_glued_constants.no_pure_contingency_r : Statements.Models.full_free_monoid_glued_constants.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.FreeMonoidMembers.thread_oneObject)⟩
@@ -6684,6 +7252,10 @@ theorem full_free_monoid_glued_constants.necessary_modal_dot_two : Statements.Mo
 /-- `full-free-monoid-glued-constants`: ND (type t) fails, by the argument `unretracted-arrow`. -/
 theorem full_free_monoid_glued_constants.distinctness_necessary_t : Statements.Models.full_free_monoid_glued_constants.distinctness_necessary_t :=
   ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread), Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.FreeMonoidMembers.thread_unretracted)⟩
+
+/-- `full-free-monoid-glued-constants-singleton`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_free_monoid_glued_constants_singleton.arithmetic_necessitism : Statements.Models.full_free_monoid_glued_constants_singleton.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton), Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeMonoidSingleton)))⟩
 
 /-- `full-free-monoid-glued-constants-singleton`: □Atomicity holds, by the argument `full-atomicity`. -/
 theorem full_free_monoid_glued_constants_singleton.necessary_atomicity_r : Statements.Models.full_free_monoid_glued_constants_singleton.necessary_atomicity_r :=
@@ -6728,6 +7300,10 @@ theorem full_free_monoid_glued_constants_singleton.necessary_relational_choice_r
 /-- `full-free-monoid-glued-constants-singleton`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
 theorem full_free_monoid_glued_constants_singleton.necessary_transversal_choice_r : Statements.Models.full_free_monoid_glued_constants_singleton.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeMonoidSingleton)))⟩
+
+/-- `full-free-monoid-glued-constants-singleton`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_free_monoid_glued_constants_singleton.necessity_of_arithmetic : Statements.Models.full_free_monoid_glued_constants_singleton.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton), Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeMonoidSingleton)))⟩
 
 /-- `full-free-monoid-glued-constants-singleton`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem full_free_monoid_glued_constants_singleton.no_pure_contingency_r : Statements.Models.full_free_monoid_glued_constants_singleton.no_pure_contingency_r :=
@@ -6781,6 +7357,10 @@ theorem full_free_monoid_glued_constants_singleton.necessary_modal_dot_two : Sta
 theorem full_free_monoid_glued_constants_singleton.distinctness_necessary_t : Statements.Models.full_free_monoid_glued_constants_singleton.distinctness_necessary_t :=
   ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton), Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.FreeMonoidMembers.singleton_unretracted)⟩
 
+/-- `full-double-retraction-glued-constants`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_double_retraction_glued_constants.arithmetic_necessitism : Statements.Models.full_double_retraction_glued_constants.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites), Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.doubleRetractionSites)))⟩
+
 /-- `full-double-retraction-glued-constants`: □Atomicity holds, by the argument `full-atomicity`. -/
 theorem full_double_retraction_glued_constants.necessary_atomicity_r : Statements.Models.full_double_retraction_glued_constants.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites), Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.doubleRetractionSites))⟩
@@ -6820,6 +7400,10 @@ theorem full_double_retraction_glued_constants.necessary_relational_choice_r : S
 /-- `full-double-retraction-glued-constants`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
 theorem full_double_retraction_glued_constants.necessary_transversal_choice_r : Statements.Models.full_double_retraction_glued_constants.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.doubleRetractionSites)))⟩
+
+/-- `full-double-retraction-glued-constants`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_double_retraction_glued_constants.necessity_of_arithmetic : Statements.Models.full_double_retraction_glued_constants.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites), Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.doubleRetractionSites)))⟩
 
 /-- `full-double-retraction-glued-constants`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
 theorem full_double_retraction_glued_constants.strong_atomicity_t : Statements.Models.full_double_retraction_glued_constants.strong_atomicity_t :=
@@ -6885,6 +7469,10 @@ theorem full_double_retraction_glued_constants.necessary_modal_dot_two : Stateme
 theorem full_double_retraction_glued_constants.distinctness_necessary_t : Statements.Models.full_double_retraction_glued_constants.distinctness_necessary_t :=
   ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites), Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.DoubleRetractionSites.unretracted)⟩
 
+/-- `full-free-product-glued-constants`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem full_free_product_glued_constants.arithmetic_necessitism : Statements.Models.full_free_product_glued_constants.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeProductSites), Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeProductSites)) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeProductSites)))⟩
+
 /-- `full-free-product-glued-constants`: □Atomicity holds, by the argument `full-atomicity`. -/
 theorem full_free_product_glued_constants.necessary_atomicity_r : Statements.Models.full_free_product_glued_constants.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeProductSites), Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeProductSites)) (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeProductSites))⟩
@@ -6916,6 +7504,10 @@ theorem full_free_product_glued_constants.necessary_relational_choice_r : Statem
 /-- `full-free-product-glued-constants`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
 theorem full_free_product_glued_constants.necessary_transversal_choice_r : Statements.Models.full_free_product_glued_constants.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeProductSites), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeProductSites)) (Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeProductSites)))⟩
+
+/-- `full-free-product-glued-constants`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem full_free_product_glued_constants.necessity_of_arithmetic : Statements.Models.full_free_product_glued_constants.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeProductSites), Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeProductSites)) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeProductSites)))⟩
 
 /-- `full-free-product-glued-constants`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem full_free_product_glued_constants.no_pure_contingency_r : Statements.Models.full_free_product_glued_constants.no_pure_contingency_r :=
@@ -6977,6 +7569,10 @@ theorem finite_support_permutations.boolean_completeness_t : Statements.Models.f
 theorem finite_support_permutations.weakly_inextensible_comprehension_r : Statements.Models.finite_support_permutations.weakly_inextensible_comprehension_r :=
   ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.finite_support_one_object.weakly_inextensible_comprehension.weakly_inextensible_comprehension_r (Equiv.Perm ℕ) (Classicism.Meta.Intensional.Monoids.perm_evensAvoidable)⟩
 
+/-- `finite-support-permutations`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem finite_support_permutations.arithmetic_necessitism : Statements.Models.finite_support_permutations.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.Perms.model) (Classicism.Meta.Intensional.Perms.model_isModel) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
+
 /-- `finite-support-permutations`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
 theorem finite_support_permutations.infinity_e : Statements.Models.finite_support_permutations.infinity_e :=
   ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.Perms.model) (Classicism.Meta.Intensional.Perms.model_isModel) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Equiv.Perm ℕ))⟩
@@ -7008,6 +7604,10 @@ theorem finite_support_permutations.necessary_relational_choice_r : Statements.M
 /-- `finite-support-permutations`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
 theorem finite_support_permutations.necessary_transversal_choice_r : Statements.Models.finite_support_permutations.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.Perms.model) (Classicism.Meta.Intensional.Perms.model_isModel) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-permutations`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem finite_support_permutations.necessity_of_arithmetic : Statements.Models.finite_support_permutations.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.Perms.model) (Classicism.Meta.Intensional.Perms.model_isModel) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
 /-- `finite-support-permutations`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_permutations.no_pure_contingency_r : Statements.Models.finite_support_permutations.no_pure_contingency_r :=
@@ -7053,6 +7653,10 @@ theorem finite_support_permutations_sigma_independent_pair.boolean_completeness_
 theorem finite_support_permutations_sigma_independent_pair.weakly_inextensible_comprehension_r : Statements.Models.finite_support_permutations_sigma_independent_pair.weakly_inextensible_comprehension_r :=
   ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.finite_support_one_object.weakly_inextensible_comprehension.weakly_inextensible_comprehension_r (Equiv.Perm ℕ) (Classicism.Meta.Intensional.Monoids.perm_evensAvoidable)⟩
 
+/-- `finite-support-permutations-sigma-independent-pair`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem finite_support_permutations_sigma_independent_pair.arithmetic_necessitism : Statements.Models.finite_support_permutations_sigma_independent_pair.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.Perms.model) (Classicism.Meta.Intensional.Perms.model_isModel) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
+
 /-- `finite-support-permutations-sigma-independent-pair`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
 theorem finite_support_permutations_sigma_independent_pair.infinity_e : Statements.Models.finite_support_permutations_sigma_independent_pair.infinity_e :=
   ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.Perms.model) (Classicism.Meta.Intensional.Perms.model_isModel) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Equiv.Perm ℕ))⟩
@@ -7085,6 +7689,10 @@ theorem finite_support_permutations_sigma_independent_pair.necessary_relational_
 theorem finite_support_permutations_sigma_independent_pair.necessary_transversal_choice_r : Statements.Models.finite_support_permutations_sigma_independent_pair.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.Perms.model) (Classicism.Meta.Intensional.Perms.model_isModel) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
 
+/-- `finite-support-permutations-sigma-independent-pair`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem finite_support_permutations_sigma_independent_pair.necessity_of_arithmetic : Statements.Models.finite_support_permutations_sigma_independent_pair.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.Perms.model) (Classicism.Meta.Intensional.Perms.model_isModel) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
+
 /-- `finite-support-permutations-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_permutations_sigma_independent_pair.no_pure_contingency_r : Statements.Models.finite_support_permutations_sigma_independent_pair.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.Perms.model) (Classicism.Meta.Intensional.Perms.model_isModel) (Classicism.Meta.Intensional.MonoidModel.oneObject (Equiv.Perm ℕ))⟩
@@ -7108,6 +7716,10 @@ theorem finite_support_monotone_surjections.boolean_completeness_t : Statements.
 /-- `finite-support-monotone-surjections`: Weakly Inextensible Comprehension fails, by `finite-support-one-object`'s argument `weakly-inextensible-comprehension`. -/
 theorem finite_support_monotone_surjections.weakly_inextensible_comprehension_r : Statements.Models.finite_support_monotone_surjections.weakly_inextensible_comprehension_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.finite_support_one_object.weakly_inextensible_comprehension.weakly_inextensible_comprehension_r (Classicism.Meta.Intensional.Monoids.monoSurj) (Classicism.Meta.Intensional.Monoids.monoSurj_evensAvoidable)⟩
+
+/-- `finite-support-monotone-surjections`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem finite_support_monotone_surjections.arithmetic_necessitism : Statements.Models.finite_support_monotone_surjections.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
 /-- `finite-support-monotone-surjections`: BF holds, by the argument `barcan-d6`. -/
 theorem finite_support_monotone_surjections.barcan_r : Statements.Models.finite_support_monotone_surjections.barcan_r :=
@@ -7161,6 +7773,10 @@ theorem finite_support_monotone_surjections.necessary_relational_choice_r : Stat
 theorem finite_support_monotone_surjections.necessary_transversal_choice_r : Statements.Models.finite_support_monotone_surjections.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
 
+/-- `finite-support-monotone-surjections`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem finite_support_monotone_surjections.necessity_of_arithmetic : Statements.Models.finite_support_monotone_surjections.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
+
 /-- `finite-support-monotone-surjections`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_monotone_surjections.no_pure_contingency_r : Statements.Models.finite_support_monotone_surjections.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.monoSurj))⟩
@@ -7204,6 +7820,10 @@ theorem finite_support_monotone_surjections_sigma_independent_pair.boolean_compl
 /-- `finite-support-monotone-surjections-sigma-independent-pair`: Weakly Inextensible Comprehension fails, by `finite-support-one-object`'s argument `weakly-inextensible-comprehension`. -/
 theorem finite_support_monotone_surjections_sigma_independent_pair.weakly_inextensible_comprehension_r : Statements.Models.finite_support_monotone_surjections_sigma_independent_pair.weakly_inextensible_comprehension_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.finite_support_one_object.weakly_inextensible_comprehension.weakly_inextensible_comprehension_r (Classicism.Meta.Intensional.Monoids.monoSurj) (Classicism.Meta.Intensional.Monoids.monoSurj_evensAvoidable)⟩
+
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem finite_support_monotone_surjections_sigma_independent_pair.arithmetic_necessitism : Statements.Models.finite_support_monotone_surjections_sigma_independent_pair.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
 /-- `finite-support-monotone-surjections-sigma-independent-pair`: BF holds, by the argument `barcan-d6`. -/
 theorem finite_support_monotone_surjections_sigma_independent_pair.barcan_r : Statements.Models.finite_support_monotone_surjections_sigma_independent_pair.barcan_r :=
@@ -7257,6 +7877,10 @@ theorem finite_support_monotone_surjections_sigma_independent_pair.necessary_rel
 theorem finite_support_monotone_surjections_sigma_independent_pair.necessary_transversal_choice_r : Statements.Models.finite_support_monotone_surjections_sigma_independent_pair.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
 
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem finite_support_monotone_surjections_sigma_independent_pair.necessity_of_arithmetic : Statements.Models.finite_support_monotone_surjections_sigma_independent_pair.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
+
 /-- `finite-support-monotone-surjections-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_monotone_surjections_sigma_independent_pair.no_pure_contingency_r : Statements.Models.finite_support_monotone_surjections_sigma_independent_pair.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.monoSurj))⟩
@@ -7284,6 +7908,10 @@ theorem finite_support_monotone_maps.boolean_completeness_t : Statements.Models.
 /-- `finite-support-monotone-maps`: Weakly Inextensible Comprehension fails, by `finite-support-one-object`'s argument `weakly-inextensible-comprehension`. -/
 theorem finite_support_monotone_maps.weakly_inextensible_comprehension_r : Statements.Models.finite_support_monotone_maps.weakly_inextensible_comprehension_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.finite_support_one_object.weakly_inextensible_comprehension.weakly_inextensible_comprehension_r (Classicism.Meta.Intensional.Monoids.mono) (Classicism.Meta.Intensional.Monoids.mono_evensAvoidable)⟩
+
+/-- `finite-support-monotone-maps`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem finite_support_monotone_maps.arithmetic_necessitism : Statements.Models.finite_support_monotone_maps.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
 /-- `finite-support-monotone-maps`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem finite_support_monotone_maps.modal_dot_three : Statements.Models.finite_support_monotone_maps.modal_dot_three :=
@@ -7329,6 +7957,10 @@ theorem finite_support_monotone_maps.necessary_relational_choice_r : Statements.
 theorem finite_support_monotone_maps.necessary_transversal_choice_r : Statements.Models.finite_support_monotone_maps.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
 
+/-- `finite-support-monotone-maps`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem finite_support_monotone_maps.necessity_of_arithmetic : Statements.Models.finite_support_monotone_maps.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
+
 /-- `finite-support-monotone-maps`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_monotone_maps.no_pure_contingency_r : Statements.Models.finite_support_monotone_maps.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.mono))⟩
@@ -7364,6 +7996,10 @@ theorem finite_support_monotone_maps_sigma_top.boolean_completeness_t : Statemen
 /-- `finite-support-monotone-maps-sigma-top`: Weakly Inextensible Comprehension fails, by `finite-support-one-object`'s argument `weakly-inextensible-comprehension`. -/
 theorem finite_support_monotone_maps_sigma_top.weakly_inextensible_comprehension_r : Statements.Models.finite_support_monotone_maps_sigma_top.weakly_inextensible_comprehension_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.finite_support_one_object.weakly_inextensible_comprehension.weakly_inextensible_comprehension_r (Classicism.Meta.Intensional.Monoids.mono) (Classicism.Meta.Intensional.Monoids.mono_evensAvoidable)⟩
+
+/-- `finite-support-monotone-maps-sigma-top`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem finite_support_monotone_maps_sigma_top.arithmetic_necessitism : Statements.Models.finite_support_monotone_maps_sigma_top.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
 /-- `finite-support-monotone-maps-sigma-top`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem finite_support_monotone_maps_sigma_top.modal_dot_three : Statements.Models.finite_support_monotone_maps_sigma_top.modal_dot_three :=
@@ -7409,6 +8045,10 @@ theorem finite_support_monotone_maps_sigma_top.necessary_relational_choice_r : S
 theorem finite_support_monotone_maps_sigma_top.necessary_transversal_choice_r : Statements.Models.finite_support_monotone_maps_sigma_top.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
 
+/-- `finite-support-monotone-maps-sigma-top`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem finite_support_monotone_maps_sigma_top.necessity_of_arithmetic : Statements.Models.finite_support_monotone_maps_sigma_top.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
+
 /-- `finite-support-monotone-maps-sigma-top`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_monotone_maps_sigma_top.no_pure_contingency_r : Statements.Models.finite_support_monotone_maps_sigma_top.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.mono))⟩
@@ -7452,6 +8092,10 @@ theorem finite_support_monotone_maps_sigma_independent_pair.boolean_completeness
 /-- `finite-support-monotone-maps-sigma-independent-pair`: Weakly Inextensible Comprehension fails, by `finite-support-one-object`'s argument `weakly-inextensible-comprehension`. -/
 theorem finite_support_monotone_maps_sigma_independent_pair.weakly_inextensible_comprehension_r : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.weakly_inextensible_comprehension_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.finite_support_one_object.weakly_inextensible_comprehension.weakly_inextensible_comprehension_r (Classicism.Meta.Intensional.Monoids.mono) (Classicism.Meta.Intensional.Monoids.mono_evensAvoidable)⟩
+
+/-- `finite-support-monotone-maps-sigma-independent-pair`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem finite_support_monotone_maps_sigma_independent_pair.arithmetic_necessitism : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
 /-- `finite-support-monotone-maps-sigma-independent-pair`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem finite_support_monotone_maps_sigma_independent_pair.modal_dot_three : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.modal_dot_three :=
@@ -7497,6 +8141,10 @@ theorem finite_support_monotone_maps_sigma_independent_pair.necessary_relational
 theorem finite_support_monotone_maps_sigma_independent_pair.necessary_transversal_choice_r : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
 
+/-- `finite-support-monotone-maps-sigma-independent-pair`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem finite_support_monotone_maps_sigma_independent_pair.necessity_of_arithmetic : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
+
 /-- `finite-support-monotone-maps-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_monotone_maps_sigma_independent_pair.no_pure_contingency_r : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.mono))⟩
@@ -7532,6 +8180,10 @@ theorem finite_support_identity_or_collapse.barcan_r : Statements.Models.finite_
 /-- `finite-support-identity-or-collapse`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
 theorem finite_support_identity_or_collapse.boolean_completeness_t : Statements.Models.finite_support_identity_or_collapse.boolean_completeness_t :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.mono01) (Classicism.Meta.Intensional.Monoids.mono01_noLeastPinnedCover)⟩
+
+/-- `finite-support-identity-or-collapse`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem finite_support_identity_or_collapse.arithmetic_necessitism : Statements.Models.finite_support_identity_or_collapse.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
 /-- `finite-support-identity-or-collapse`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem finite_support_identity_or_collapse.modal_dot_three : Statements.Models.finite_support_identity_or_collapse.modal_dot_three :=
@@ -7576,6 +8228,10 @@ theorem finite_support_identity_or_collapse.necessary_relational_choice_r : Stat
 /-- `finite-support-identity-or-collapse`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
 theorem finite_support_identity_or_collapse.necessary_transversal_choice_r : Statements.Models.finite_support_identity_or_collapse.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-identity-or-collapse`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem finite_support_identity_or_collapse.necessity_of_arithmetic : Statements.Models.finite_support_identity_or_collapse.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
 /-- `finite-support-identity-or-collapse`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_identity_or_collapse.no_pure_contingency_r : Statements.Models.finite_support_identity_or_collapse.no_pure_contingency_r :=
@@ -7625,6 +8281,10 @@ theorem finite_support_identity_or_collapse_sigma_true_atom.barcan_r : Statement
 theorem finite_support_identity_or_collapse_sigma_true_atom.boolean_completeness_t : Statements.Models.finite_support_identity_or_collapse_sigma_true_atom.boolean_completeness_t :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.mono01) (Classicism.Meta.Intensional.Monoids.mono01_noLeastPinnedCover)⟩
 
+/-- `finite-support-identity-or-collapse-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem finite_support_identity_or_collapse_sigma_true_atom.arithmetic_necessitism : Statements.Models.finite_support_identity_or_collapse_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
+
 /-- `finite-support-identity-or-collapse-sigma-true-atom`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem finite_support_identity_or_collapse_sigma_true_atom.modal_dot_three : Statements.Models.finite_support_identity_or_collapse_sigma_true_atom.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Monoids.mono01_crossing)⟩
@@ -7669,6 +8329,10 @@ theorem finite_support_identity_or_collapse_sigma_true_atom.necessary_relational
 theorem finite_support_identity_or_collapse_sigma_true_atom.necessary_transversal_choice_r : Statements.Models.finite_support_identity_or_collapse_sigma_true_atom.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
 
+/-- `finite-support-identity-or-collapse-sigma-true-atom`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem finite_support_identity_or_collapse_sigma_true_atom.necessity_of_arithmetic : Statements.Models.finite_support_identity_or_collapse_sigma_true_atom.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
+
 /-- `finite-support-identity-or-collapse-sigma-true-atom`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_identity_or_collapse_sigma_true_atom.no_pure_contingency_r : Statements.Models.finite_support_identity_or_collapse_sigma_true_atom.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.mono01))⟩
@@ -7708,6 +8372,10 @@ theorem finite_support_identity_or_collapse_sigma_independent_pair.barcan_r : St
 /-- `finite-support-identity-or-collapse-sigma-independent-pair`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
 theorem finite_support_identity_or_collapse_sigma_independent_pair.boolean_completeness_t : Statements.Models.finite_support_identity_or_collapse_sigma_independent_pair.boolean_completeness_t :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.mono01) (Classicism.Meta.Intensional.Monoids.mono01_noLeastPinnedCover)⟩
+
+/-- `finite-support-identity-or-collapse-sigma-independent-pair`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem finite_support_identity_or_collapse_sigma_independent_pair.arithmetic_necessitism : Statements.Models.finite_support_identity_or_collapse_sigma_independent_pair.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
 /-- `finite-support-identity-or-collapse-sigma-independent-pair`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem finite_support_identity_or_collapse_sigma_independent_pair.modal_dot_three : Statements.Models.finite_support_identity_or_collapse_sigma_independent_pair.modal_dot_three :=
@@ -7753,6 +8421,10 @@ theorem finite_support_identity_or_collapse_sigma_independent_pair.necessary_rel
 theorem finite_support_identity_or_collapse_sigma_independent_pair.necessary_transversal_choice_r : Statements.Models.finite_support_identity_or_collapse_sigma_independent_pair.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
 
+/-- `finite-support-identity-or-collapse-sigma-independent-pair`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem finite_support_identity_or_collapse_sigma_independent_pair.necessity_of_arithmetic : Statements.Models.finite_support_identity_or_collapse_sigma_independent_pair.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
+
 /-- `finite-support-identity-or-collapse-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_identity_or_collapse_sigma_independent_pair.no_pure_contingency_r : Statements.Models.finite_support_identity_or_collapse_sigma_independent_pair.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.mono01))⟩
@@ -7784,6 +8456,10 @@ theorem finite_support_identity_or_collapse_surjections.atomicity_t : Statements
 /-- `finite-support-identity-or-collapse-surjections`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
 theorem finite_support_identity_or_collapse_surjections.boolean_completeness_t : Statements.Models.finite_support_identity_or_collapse_surjections.boolean_completeness_t :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.monoSurj01) (Classicism.Meta.Intensional.Monoids.monoSurj01_noLeastPinnedCover)⟩
+
+/-- `finite-support-identity-or-collapse-surjections`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem finite_support_identity_or_collapse_surjections.arithmetic_necessitism : Statements.Models.finite_support_identity_or_collapse_surjections.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
 /-- `finite-support-identity-or-collapse-surjections`: BF holds, by the argument `barcan-d6`. -/
 theorem finite_support_identity_or_collapse_surjections.barcan_r : Statements.Models.finite_support_identity_or_collapse_surjections.barcan_r :=
@@ -7837,6 +8513,10 @@ theorem finite_support_identity_or_collapse_surjections.necessary_relational_cho
 theorem finite_support_identity_or_collapse_surjections.necessary_transversal_choice_r : Statements.Models.finite_support_identity_or_collapse_surjections.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
 
+/-- `finite-support-identity-or-collapse-surjections`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem finite_support_identity_or_collapse_surjections.necessity_of_arithmetic : Statements.Models.finite_support_identity_or_collapse_surjections.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
+
 /-- `finite-support-identity-or-collapse-surjections`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_identity_or_collapse_surjections.no_pure_contingency_r : Statements.Models.finite_support_identity_or_collapse_surjections.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.monoSurj01))⟩
@@ -7880,6 +8560,10 @@ theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.atomicit
 /-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
 theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.boolean_completeness_t : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.boolean_completeness_t :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.monoSurj01) (Classicism.Meta.Intensional.Monoids.monoSurj01_noLeastPinnedCover)⟩
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.arithmetic_necessitism : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
 /-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: BF holds, by the argument `barcan-d6`. -/
 theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.barcan_r : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.barcan_r :=
@@ -7933,6 +8617,10 @@ theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.necessar
 theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.necessary_transversal_choice_r : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
 
+/-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.necessity_of_arithmetic : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
+
 /-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.no_pure_contingency_r : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.monoSurj01))⟩
@@ -7968,6 +8656,10 @@ theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.a
 /-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
 theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.boolean_completeness_t : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.boolean_completeness_t :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.monoSurj01) (Classicism.Meta.Intensional.Monoids.monoSurj01_noLeastPinnedCover)⟩
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.arithmetic_necessitism : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
 /-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: BF holds, by the argument `barcan-d6`. -/
 theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.barcan_r : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.barcan_r :=
@@ -8021,6 +8713,10 @@ theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.n
 theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.necessary_transversal_choice_r : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
 
+/-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.necessity_of_arithmetic : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
+
 /-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.no_pure_contingency_r : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.monoSurj01))⟩
@@ -8048,6 +8744,10 @@ theorem finite_support_truncations.atomicity_r : Statements.Models.finite_suppor
 /-- `finite-support-truncations`: Weakly Inextensible Comprehension fails, by `finite-support-one-object`'s argument `weakly-inextensible-comprehension`. -/
 theorem finite_support_truncations.weakly_inextensible_comprehension_r : Statements.Models.finite_support_truncations.weakly_inextensible_comprehension_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.finite_support_one_object.weakly_inextensible_comprehension.weakly_inextensible_comprehension_r (Classicism.Meta.Intensional.Monoids.truncs) (Classicism.Meta.Intensional.Monoids.truncs_evensAvoidable)⟩
+
+/-- `finite-support-truncations`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem finite_support_truncations.arithmetic_necessitism : Statements.Models.finite_support_truncations.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
 /-- `finite-support-truncations`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem finite_support_truncations.modal_dot_three : Statements.Models.finite_support_truncations.modal_dot_three :=
@@ -8097,6 +8797,10 @@ theorem finite_support_truncations.necessary_relational_choice_r : Statements.Mo
 theorem finite_support_truncations.necessary_transversal_choice_r : Statements.Models.finite_support_truncations.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
 
+/-- `finite-support-truncations`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem finite_support_truncations.necessity_of_arithmetic : Statements.Models.finite_support_truncations.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
+
 /-- `finite-support-truncations`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_truncations.no_pure_contingency_r : Statements.Models.finite_support_truncations.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.truncs))⟩
@@ -8144,6 +8848,10 @@ theorem finite_support_truncations_sigma_independent_pair.boolean_completeness_t
 /-- `finite-support-truncations-sigma-independent-pair`: Weakly Inextensible Comprehension fails, by `finite-support-one-object`'s argument `weakly-inextensible-comprehension`. -/
 theorem finite_support_truncations_sigma_independent_pair.weakly_inextensible_comprehension_r : Statements.Models.finite_support_truncations_sigma_independent_pair.weakly_inextensible_comprehension_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.finite_support_one_object.weakly_inextensible_comprehension.weakly_inextensible_comprehension_r (Classicism.Meta.Intensional.Monoids.truncs) (Classicism.Meta.Intensional.Monoids.truncs_evensAvoidable)⟩
+
+/-- `finite-support-truncations-sigma-independent-pair`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem finite_support_truncations_sigma_independent_pair.arithmetic_necessitism : Statements.Models.finite_support_truncations_sigma_independent_pair.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
 /-- `finite-support-truncations-sigma-independent-pair`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem finite_support_truncations_sigma_independent_pair.modal_dot_three : Statements.Models.finite_support_truncations_sigma_independent_pair.modal_dot_three :=
@@ -8193,6 +8901,10 @@ theorem finite_support_truncations_sigma_independent_pair.necessary_relational_c
 theorem finite_support_truncations_sigma_independent_pair.necessary_transversal_choice_r : Statements.Models.finite_support_truncations_sigma_independent_pair.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
 
+/-- `finite-support-truncations-sigma-independent-pair`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem finite_support_truncations_sigma_independent_pair.necessity_of_arithmetic : Statements.Models.finite_support_truncations_sigma_independent_pair.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
+
 /-- `finite-support-truncations-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_truncations_sigma_independent_pair.no_pure_contingency_r : Statements.Models.finite_support_truncations_sigma_independent_pair.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.truncs))⟩
@@ -8224,6 +8936,10 @@ theorem finite_support_dyadic_roundings.atomicity_r : Statements.Models.finite_s
 /-- `finite-support-dyadic-roundings`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
 theorem finite_support_dyadic_roundings.boolean_completeness_t : Statements.Models.finite_support_dyadic_roundings.boolean_completeness_t :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.pow2) (Classicism.Meta.Intensional.Monoids.pow2_noLeastPinnedCover)⟩
+
+/-- `finite-support-dyadic-roundings`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem finite_support_dyadic_roundings.arithmetic_necessitism : Statements.Models.finite_support_dyadic_roundings.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
 /-- `finite-support-dyadic-roundings`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem finite_support_dyadic_roundings.modal_dot_three : Statements.Models.finite_support_dyadic_roundings.modal_dot_three :=
@@ -8273,6 +8989,10 @@ theorem finite_support_dyadic_roundings.necessary_relational_choice_r : Statemen
 theorem finite_support_dyadic_roundings.necessary_transversal_choice_r : Statements.Models.finite_support_dyadic_roundings.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
 
+/-- `finite-support-dyadic-roundings`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem finite_support_dyadic_roundings.necessity_of_arithmetic : Statements.Models.finite_support_dyadic_roundings.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
+
 /-- `finite-support-dyadic-roundings`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_dyadic_roundings.no_pure_contingency_r : Statements.Models.finite_support_dyadic_roundings.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.pow2))⟩
@@ -8320,6 +9040,10 @@ theorem finite_support_dyadic_roundings_sigma_true_atom.atomicity_r : Statements
 /-- `finite-support-dyadic-roundings-sigma-true-atom`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
 theorem finite_support_dyadic_roundings_sigma_true_atom.boolean_completeness_t : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.boolean_completeness_t :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.pow2) (Classicism.Meta.Intensional.Monoids.pow2_noLeastPinnedCover)⟩
+
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem finite_support_dyadic_roundings_sigma_true_atom.arithmetic_necessitism : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
 /-- `finite-support-dyadic-roundings-sigma-true-atom`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem finite_support_dyadic_roundings_sigma_true_atom.modal_dot_three : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.modal_dot_three :=
@@ -8369,6 +9093,10 @@ theorem finite_support_dyadic_roundings_sigma_true_atom.necessary_relational_cho
 theorem finite_support_dyadic_roundings_sigma_true_atom.necessary_transversal_choice_r : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
 
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem finite_support_dyadic_roundings_sigma_true_atom.necessity_of_arithmetic : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
+
 /-- `finite-support-dyadic-roundings-sigma-true-atom`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_dyadic_roundings_sigma_true_atom.no_pure_contingency_r : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.pow2))⟩
@@ -8408,6 +9136,10 @@ theorem finite_support_dyadic_roundings_sigma_independent_pair.atomicity_r : Sta
 /-- `finite-support-dyadic-roundings-sigma-independent-pair`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
 theorem finite_support_dyadic_roundings_sigma_independent_pair.boolean_completeness_t : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.boolean_completeness_t :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.pow2) (Classicism.Meta.Intensional.Monoids.pow2_noLeastPinnedCover)⟩
+
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem finite_support_dyadic_roundings_sigma_independent_pair.arithmetic_necessitism : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
 /-- `finite-support-dyadic-roundings-sigma-independent-pair`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem finite_support_dyadic_roundings_sigma_independent_pair.modal_dot_three : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.modal_dot_three :=
@@ -8457,6 +9189,10 @@ theorem finite_support_dyadic_roundings_sigma_independent_pair.necessary_relatio
 theorem finite_support_dyadic_roundings_sigma_independent_pair.necessary_transversal_choice_r : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
 
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem finite_support_dyadic_roundings_sigma_independent_pair.necessity_of_arithmetic : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
+
 /-- `finite-support-dyadic-roundings-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_dyadic_roundings_sigma_independent_pair.no_pure_contingency_r : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.pow2))⟩
@@ -8488,6 +9224,10 @@ theorem finite_support_truncated_shifts.atomicity_r : Statements.Models.finite_s
 /-- `finite-support-truncated-shifts`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
 theorem finite_support_truncated_shifts.boolean_completeness_t : Statements.Models.finite_support_truncated_shifts.boolean_completeness_t :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.shifts) (Classicism.Meta.Intensional.Monoids.shifts_noLeastPinnedCover)⟩
+
+/-- `finite-support-truncated-shifts`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem finite_support_truncated_shifts.arithmetic_necessitism : Statements.Models.finite_support_truncated_shifts.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
 /-- `finite-support-truncated-shifts`: BF holds, by the argument `barcan-d6`. -/
 theorem finite_support_truncated_shifts.barcan_r : Statements.Models.finite_support_truncated_shifts.barcan_r :=
@@ -8541,6 +9281,10 @@ theorem finite_support_truncated_shifts.necessary_relational_choice_r : Statemen
 theorem finite_support_truncated_shifts.necessary_transversal_choice_r : Statements.Models.finite_support_truncated_shifts.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
 
+/-- `finite-support-truncated-shifts`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem finite_support_truncated_shifts.necessity_of_arithmetic : Statements.Models.finite_support_truncated_shifts.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
+
 /-- `finite-support-truncated-shifts`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_truncated_shifts.no_pure_contingency_r : Statements.Models.finite_support_truncated_shifts.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.shifts))⟩
@@ -8584,6 +9328,10 @@ theorem finite_support_truncated_shifts_sigma_true_atom.atomicity_r : Statements
 /-- `finite-support-truncated-shifts-sigma-true-atom`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
 theorem finite_support_truncated_shifts_sigma_true_atom.boolean_completeness_t : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.boolean_completeness_t :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.shifts) (Classicism.Meta.Intensional.Monoids.shifts_noLeastPinnedCover)⟩
+
+/-- `finite-support-truncated-shifts-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem finite_support_truncated_shifts_sigma_true_atom.arithmetic_necessitism : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
 /-- `finite-support-truncated-shifts-sigma-true-atom`: BF holds, by the argument `barcan-d6`. -/
 theorem finite_support_truncated_shifts_sigma_true_atom.barcan_r : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.barcan_r :=
@@ -8637,6 +9385,10 @@ theorem finite_support_truncated_shifts_sigma_true_atom.necessary_relational_cho
 theorem finite_support_truncated_shifts_sigma_true_atom.necessary_transversal_choice_r : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
 
+/-- `finite-support-truncated-shifts-sigma-true-atom`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem finite_support_truncated_shifts_sigma_true_atom.necessity_of_arithmetic : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
+
 /-- `finite-support-truncated-shifts-sigma-true-atom`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_truncated_shifts_sigma_true_atom.no_pure_contingency_r : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.shifts))⟩
@@ -8656,6 +9408,10 @@ theorem finite_support_pair_injections_or_collapses.axiom_of_infinity_e : Statem
 /-- `finite-support-pair-injections-or-collapses`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
 theorem finite_support_pair_injections_or_collapses.boolean_completeness_t : Statements.Models.finite_support_pair_injections_or_collapses.boolean_completeness_t :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.pairInjCol) (Classicism.Meta.Intensional.Monoids.pairInjCol_noLeastPinnedCover)⟩
+
+/-- `finite-support-pair-injections-or-collapses`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem finite_support_pair_injections_or_collapses.arithmetic_necessitism : Statements.Models.finite_support_pair_injections_or_collapses.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
 /-- `finite-support-pair-injections-or-collapses`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem finite_support_pair_injections_or_collapses.modal_dot_three : Statements.Models.finite_support_pair_injections_or_collapses.modal_dot_three :=
@@ -8701,6 +9457,10 @@ theorem finite_support_pair_injections_or_collapses.necessary_relational_choice_
 theorem finite_support_pair_injections_or_collapses.necessary_transversal_choice_r : Statements.Models.finite_support_pair_injections_or_collapses.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
 
+/-- `finite-support-pair-injections-or-collapses`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem finite_support_pair_injections_or_collapses.necessity_of_arithmetic : Statements.Models.finite_support_pair_injections_or_collapses.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
+
 /-- `finite-support-pair-injections-or-collapses`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_pair_injections_or_collapses.no_pure_contingency_r : Statements.Models.finite_support_pair_injections_or_collapses.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.pairInjCol))⟩
@@ -8745,6 +9505,10 @@ theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.axiom
 theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.boolean_completeness_t : Statements.Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.boolean_completeness_t :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.pairInjCol) (Classicism.Meta.Intensional.Monoids.pairInjCol_noLeastPinnedCover)⟩
 
+/-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.arithmetic_necessitism : Statements.Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
+
 /-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.modal_dot_three : Statements.Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Monoids.pairInjCol_crossing)⟩
@@ -8788,6 +9552,10 @@ theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.neces
 /-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
 theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.necessary_transversal_choice_r : Statements.Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.necessary_transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.necessity_of_arithmetic : Statements.Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
 /-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.no_pure_contingency_r : Statements.Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.no_pure_contingency_r :=
@@ -8953,6 +9721,10 @@ theorem coalesced_all_finite_individual_domains.relational_choice_r : Statements
 theorem coalesced_all_finite_individual_domains.actuality : Statements.Models.coalesced_all_finite_individual_domains.actuality :=
   ⟨Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel), Classicism.Map.Arguments.coalesced_sums.actuality_singleton_root.actuality (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel) (Classicism.Meta.Coalesced.AllFinite.actualWorldIsolated)⟩
 
+/-- `coalesced-all-finite-individual-domains`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem coalesced_all_finite_individual_domains.arithmetic_necessitism : Statements.Models.coalesced_all_finite_individual_domains.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel), Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)) (Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Coalesced.AllFinite.full)⟩
+
 /-- `coalesced-all-finite-individual-domains`: B for pure sentences fails, by the argument `fewer-propositions-after`. -/
 theorem coalesced_all_finite_individual_domains.pure_b_r : Statements.Models.coalesced_all_finite_individual_domains.pure_b_r :=
   ⟨Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel), Classicism.Map.Arguments.fewer_propositions_after.pure_b_r (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)) (Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)) (Classicism.Meta.Coalesced.AllFinite.fewerPropositionsAfter)⟩
@@ -8988,6 +9760,10 @@ theorem coalesced_all_finite_individual_domains.infinity_t : Statements.Models.c
 /-- `coalesced-all-finite-individual-domains`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
 theorem coalesced_all_finite_individual_domains.truths_are_nd_necessary : Statements.Models.coalesced_all_finite_individual_domains.truths_are_nd_necessary :=
   ⟨Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel), Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)) (Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)) (Classicism.Meta.Coalesced.AllFinite.actualWorldIsolated)⟩
+
+/-- `coalesced-all-finite-individual-domains`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem coalesced_all_finite_individual_domains.necessity_of_arithmetic : Statements.Models.coalesced_all_finite_individual_domains.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel), Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)) (Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Coalesced.AllFinite.full)⟩
 
 /-- `coalesced-all-finite-individual-domains`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
 theorem coalesced_all_finite_individual_domains.necessary_relational_choice_r : Statements.Models.coalesced_all_finite_individual_domains.necessary_relational_choice_r :=
@@ -9101,6 +9877,10 @@ theorem coalesced_definable_root.truths_are_nd_necessary : Statements.Models.coa
 theorem coalesced_definable_root.independence_signature_r : Statements.Models.coalesced_definable_root.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Coalesced.definableRoot_isModel), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Coalesced.definableRoot) (Classicism.Meta.Coalesced.definableRoot_isModel)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Coalesced.definableRoot_isModel)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Coalesced.definableRoot_isModel))⟩
 
+/-- `symmetry-constrained-full-collapse`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem symmetry_constrained_full_collapse.arithmetic_necessitism : Statements.Models.symmetry_constrained_full_collapse.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.extFull (M := Classicism.Meta.Intensional.SymFull.permsCollapses))⟩
+
 /-- `symmetry-constrained-full-collapse`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem symmetry_constrained_full_collapse.modal_dot_three : Statements.Models.symmetry_constrained_full_collapse.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.comparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.permsCollapses_comparable)⟩
@@ -9129,6 +9909,10 @@ theorem symmetry_constrained_full_collapse.necessary_grz : Statements.Models.sym
 theorem symmetry_constrained_full_collapse.truths_are_nd_necessary : Statements.Models.symmetry_constrained_full_collapse.truths_are_nd_necessary :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.actualWorldIsolated (M := Classicism.Meta.Intensional.SymFull.permsCollapses))⟩
 
+/-- `symmetry-constrained-full-collapse`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem symmetry_constrained_full_collapse.necessity_of_arithmetic : Statements.Models.symmetry_constrained_full_collapse.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.extFull (M := Classicism.Meta.Intensional.SymFull.permsCollapses))⟩
+
 /-- `symmetry-constrained-full-collapse`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem symmetry_constrained_full_collapse.no_pure_contingency_r : Statements.Models.symmetry_constrained_full_collapse.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
@@ -9152,6 +9936,10 @@ theorem symmetry_constrained_full_collapse.independence_signature_r : Statements
 /-- `symmetry-constrained-full-collapse`: No Contingency (signature Σ) holds, by the argument `sigma-top-npc`. -/
 theorem symmetry_constrained_full_collapse.no_contingency_signature_r : Statements.Models.symmetry_constrained_full_collapse.no_contingency_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses), Classicism.Map.Arguments.sigma_top_npc.no_contingency_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses)) (Classicism.Meta.Intensional.Premodel.holdsAx_interp_ofPure.2 ((Classicism.Map.Models.symmetry_constrained_full_collapse.no_pure_contingency_r).2))⟩
+
+/-- `symmetry-constrained-full-collapse-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem symmetry_constrained_full_collapse_sigma_true_atom.arithmetic_necessitism : Statements.Models.symmetry_constrained_full_collapse_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.extFull (M := Classicism.Meta.Intensional.SymFull.permsCollapses))⟩
 
 /-- `symmetry-constrained-full-collapse-sigma-true-atom`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem symmetry_constrained_full_collapse_sigma_true_atom.modal_dot_three : Statements.Models.symmetry_constrained_full_collapse_sigma_true_atom.modal_dot_three :=
@@ -9181,6 +9969,10 @@ theorem symmetry_constrained_full_collapse_sigma_true_atom.necessary_grz : State
 theorem symmetry_constrained_full_collapse_sigma_true_atom.truths_are_nd_necessary : Statements.Models.symmetry_constrained_full_collapse_sigma_true_atom.truths_are_nd_necessary :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.actualWorldIsolated (M := Classicism.Meta.Intensional.SymFull.permsCollapses))⟩
 
+/-- `symmetry-constrained-full-collapse-sigma-true-atom`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem symmetry_constrained_full_collapse_sigma_true_atom.necessity_of_arithmetic : Statements.Models.symmetry_constrained_full_collapse_sigma_true_atom.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.extFull (M := Classicism.Meta.Intensional.SymFull.permsCollapses))⟩
+
 /-- `symmetry-constrained-full-collapse-sigma-true-atom`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem symmetry_constrained_full_collapse_sigma_true_atom.no_pure_contingency_r : Statements.Models.symmetry_constrained_full_collapse_sigma_true_atom.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
@@ -9196,6 +9988,10 @@ theorem symmetry_constrained_full_collapse_sigma_true_atom.necessary_mckinsey : 
 /-- `symmetry-constrained-full-collapse-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem symmetry_constrained_full_collapse_sigma_true_atom.transversal_choice_r : Statements.Models.symmetry_constrained_full_collapse_sigma_true_atom.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.extFull (M := Classicism.Meta.Intensional.SymFull.permsCollapses))⟩
+
+/-- `symmetry-constrained-full-all-maps`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem symmetry_constrained_full_all_maps.arithmetic_necessitism : Statements.Models.symmetry_constrained_full_all_maps.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.extFull (M := Classicism.Meta.Intensional.SymFull.allMaps))⟩
 
 /-- `symmetry-constrained-full-all-maps`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem symmetry_constrained_full_all_maps.modal_dot_three : Statements.Models.symmetry_constrained_full_all_maps.modal_dot_three :=
@@ -9225,6 +10021,10 @@ theorem symmetry_constrained_full_all_maps.necessary_grz : Statements.Models.sym
 theorem symmetry_constrained_full_all_maps.truths_are_nd_necessary : Statements.Models.symmetry_constrained_full_all_maps.truths_are_nd_necessary :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.actualWorldIsolated (M := Classicism.Meta.Intensional.SymFull.allMaps))⟩
 
+/-- `symmetry-constrained-full-all-maps`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem symmetry_constrained_full_all_maps.necessity_of_arithmetic : Statements.Models.symmetry_constrained_full_all_maps.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.extFull (M := Classicism.Meta.Intensional.SymFull.allMaps))⟩
+
 /-- `symmetry-constrained-full-all-maps`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem symmetry_constrained_full_all_maps.no_pure_contingency_r : Statements.Models.symmetry_constrained_full_all_maps.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
@@ -9248,6 +10048,10 @@ theorem symmetry_constrained_full_all_maps.independence_signature_r : Statements
 /-- `symmetry-constrained-full-all-maps`: No Contingency (signature Σ) holds, by the argument `sigma-top-npc`. -/
 theorem symmetry_constrained_full_all_maps.no_contingency_signature_r : Statements.Models.symmetry_constrained_full_all_maps.no_contingency_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps), Classicism.Map.Arguments.sigma_top_npc.no_contingency_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps)) (Classicism.Meta.Intensional.Premodel.holdsAx_interp_ofPure.2 ((Classicism.Map.Models.symmetry_constrained_full_all_maps.no_pure_contingency_r).2))⟩
+
+/-- `symmetry-constrained-full-all-maps-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem symmetry_constrained_full_all_maps_sigma_true_atom.arithmetic_necessitism : Statements.Models.symmetry_constrained_full_all_maps_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.extFull (M := Classicism.Meta.Intensional.SymFull.allMaps))⟩
 
 /-- `symmetry-constrained-full-all-maps-sigma-true-atom`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem symmetry_constrained_full_all_maps_sigma_true_atom.modal_dot_three : Statements.Models.symmetry_constrained_full_all_maps_sigma_true_atom.modal_dot_three :=
@@ -9277,6 +10081,10 @@ theorem symmetry_constrained_full_all_maps_sigma_true_atom.necessary_grz : State
 theorem symmetry_constrained_full_all_maps_sigma_true_atom.truths_are_nd_necessary : Statements.Models.symmetry_constrained_full_all_maps_sigma_true_atom.truths_are_nd_necessary :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.actualWorldIsolated (M := Classicism.Meta.Intensional.SymFull.allMaps))⟩
 
+/-- `symmetry-constrained-full-all-maps-sigma-true-atom`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem symmetry_constrained_full_all_maps_sigma_true_atom.necessity_of_arithmetic : Statements.Models.symmetry_constrained_full_all_maps_sigma_true_atom.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.extFull (M := Classicism.Meta.Intensional.SymFull.allMaps))⟩
+
 /-- `symmetry-constrained-full-all-maps-sigma-true-atom`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem symmetry_constrained_full_all_maps_sigma_true_atom.no_pure_contingency_r : Statements.Models.symmetry_constrained_full_all_maps_sigma_true_atom.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
@@ -9292,6 +10100,10 @@ theorem symmetry_constrained_full_all_maps_sigma_true_atom.necessary_mckinsey : 
 /-- `symmetry-constrained-full-all-maps-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem symmetry_constrained_full_all_maps_sigma_true_atom.transversal_choice_r : Statements.Models.symmetry_constrained_full_all_maps_sigma_true_atom.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.extFull (M := Classicism.Meta.Intensional.SymFull.allMaps))⟩
+
+/-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-extensionally-full`. -/
+theorem symmetry_constrained_full_all_maps_sigma_independent_pair.arithmetic_necessitism : Statements.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.extFull (M := Classicism.Meta.Intensional.SymFull.allMaps))⟩
 
 /-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem symmetry_constrained_full_all_maps_sigma_independent_pair.modal_dot_three : Statements.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.modal_dot_three :=
@@ -9321,6 +10133,10 @@ theorem symmetry_constrained_full_all_maps_sigma_independent_pair.necessary_grz 
 theorem symmetry_constrained_full_all_maps_sigma_independent_pair.truths_are_nd_necessary : Statements.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.truths_are_nd_necessary :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.actualWorldIsolated (M := Classicism.Meta.Intensional.SymFull.allMaps))⟩
 
+/-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
+theorem symmetry_constrained_full_all_maps_sigma_independent_pair.necessity_of_arithmetic : Statements.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.necessity_of_arithmetic :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.extFull (M := Classicism.Meta.Intensional.SymFull.allMaps))⟩
+
 /-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem symmetry_constrained_full_all_maps_sigma_independent_pair.no_pure_contingency_r : Statements.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
@@ -9345,6 +10161,10 @@ theorem symmetric_qualitative_contrast.relational_choice_r : Statements.Models.s
 theorem symmetric_qualitative_contrast.axiom_of_infinity_e : Statements.Models.symmetric_qualitative_contrast.axiom_of_infinity_e :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.contrastBase), Classicism.Map.Arguments.symmetric_ideally_full.axiom_of_infinity_e.axiom_of_infinity_e (Classicism.Meta.Intensional.SymIdeal.contrastBase) (Classicism.Meta.Intensional.SymIdeal.contrast_infinitelyManyIndividuals)⟩
 
+/-- `symmetric-qualitative-contrast`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-finitely-pinned`. -/
+theorem symmetric_qualitative_contrast.arithmetic_necessitism : Statements.Models.symmetric_qualitative_contrast.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.contrastBase), Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.contrastBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.contrastBase)) (Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.contrastBase))⟩
+
 /-- `symmetric-qualitative-contrast`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
 theorem symmetric_qualitative_contrast.independence_signature_r : Statements.Models.symmetric_qualitative_contrast.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.contrastBase)), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.contrastBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.contrastBase))) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.contrastBase))) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.contrastBase)))⟩
@@ -9357,6 +10177,10 @@ theorem symmetric_qualitative_contrast_sigma_true_atom.relational_choice_r : Sta
 theorem symmetric_qualitative_contrast_sigma_true_atom.axiom_of_infinity_e : Statements.Models.symmetric_qualitative_contrast_sigma_true_atom.axiom_of_infinity_e :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.contrastBase), Classicism.Map.Arguments.symmetric_ideally_full.axiom_of_infinity_e.axiom_of_infinity_e (Classicism.Meta.Intensional.SymIdeal.contrastBase) (Classicism.Meta.Intensional.SymIdeal.contrast_infinitelyManyIndividuals)⟩
 
+/-- `symmetric-qualitative-contrast-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-finitely-pinned`. -/
+theorem symmetric_qualitative_contrast_sigma_true_atom.arithmetic_necessitism : Statements.Models.symmetric_qualitative_contrast_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.contrastBase), Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.contrastBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.contrastBase)) (Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.contrastBase))⟩
+
 /-- `symmetric-qualitative-contrast-sigma-independent-pair`: Relational Choice fails, by `symmetric-ideally-full`'s argument `relational-choice`. -/
 theorem symmetric_qualitative_contrast_sigma_independent_pair.relational_choice_r : Statements.Models.symmetric_qualitative_contrast_sigma_independent_pair.relational_choice_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.contrastBase), Classicism.Map.Arguments.symmetric_ideally_full.relational_choice.relational_choice_r (Classicism.Meta.Intensional.SymIdeal.contrastBase) (Classicism.Meta.Intensional.SymIdeal.contrast_transposable)⟩
@@ -9364,6 +10188,10 @@ theorem symmetric_qualitative_contrast_sigma_independent_pair.relational_choice_
 /-- `symmetric-qualitative-contrast-sigma-independent-pair`: Axiom of Infinity (type e) holds, by `symmetric-ideally-full`'s argument `axiom-of-infinity-e`. -/
 theorem symmetric_qualitative_contrast_sigma_independent_pair.axiom_of_infinity_e : Statements.Models.symmetric_qualitative_contrast_sigma_independent_pair.axiom_of_infinity_e :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.contrastBase), Classicism.Map.Arguments.symmetric_ideally_full.axiom_of_infinity_e.axiom_of_infinity_e (Classicism.Meta.Intensional.SymIdeal.contrastBase) (Classicism.Meta.Intensional.SymIdeal.contrast_infinitelyManyIndividuals)⟩
+
+/-- `symmetric-qualitative-contrast-sigma-independent-pair`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-finitely-pinned`. -/
+theorem symmetric_qualitative_contrast_sigma_independent_pair.arithmetic_necessitism : Statements.Models.symmetric_qualitative_contrast_sigma_independent_pair.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.contrastBase), Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.contrastBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.contrastBase)) (Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.contrastBase))⟩
 
 /-- `symmetric-all-surjections`: Relational Choice fails, by `symmetric-ideally-full`'s argument `relational-choice`. -/
 theorem symmetric_all_surjections.relational_choice_r : Statements.Models.symmetric_all_surjections.relational_choice_r :=
@@ -9380,6 +10208,10 @@ theorem symmetric_all_surjections.barcan_r : Statements.Models.symmetric_all_sur
 /-- `symmetric-all-surjections`: Boolean Completeness holds, by `symmetric-ideally-full`'s argument `boolean-completeness`. -/
 theorem symmetric_all_surjections.boolean_completeness_r : Statements.Models.symmetric_all_surjections.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj) (Classicism.Meta.Intensional.SymIdeal.allSurj_hullConditions)⟩
+
+/-- `symmetric-all-surjections`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-finitely-pinned`. -/
+theorem symmetric_all_surjections.arithmetic_necessitism : Statements.Models.symmetric_all_surjections.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj), Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)) (Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj))⟩
 
 /-- `symmetric-all-surjections`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem symmetric_all_surjections.modal_dot_three : Statements.Models.symmetric_all_surjections.modal_dot_three :=
@@ -9425,6 +10257,10 @@ theorem symmetric_all_surjections_sigma_independent_pair.barcan_r : Statements.M
 theorem symmetric_all_surjections_sigma_independent_pair.boolean_completeness_r : Statements.Models.symmetric_all_surjections_sigma_independent_pair.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj) (Classicism.Meta.Intensional.SymIdeal.allSurj_hullConditions)⟩
 
+/-- `symmetric-all-surjections-sigma-independent-pair`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-finitely-pinned`. -/
+theorem symmetric_all_surjections_sigma_independent_pair.arithmetic_necessitism : Statements.Models.symmetric_all_surjections_sigma_independent_pair.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj), Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)) (Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj))⟩
+
 /-- `symmetric-all-surjections-sigma-independent-pair`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem symmetric_all_surjections_sigma_independent_pair.modal_dot_three : Statements.Models.symmetric_all_surjections_sigma_independent_pair.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)) (Classicism.Meta.Intensional.SymIdeal.allSurj_crossing)⟩
@@ -9468,6 +10304,10 @@ theorem symmetric_collapse_pair.actuality : Statements.Models.symmetric_collapse
 /-- `symmetric-collapse-pair`: Boolean Completeness holds, by `symmetric-ideally-full`'s argument `boolean-completeness`. -/
 theorem symmetric_collapse_pair.boolean_completeness_r : Statements.Models.symmetric_collapse_pair.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair) (Classicism.Meta.Intensional.SymIdeal.collapsePair_hullConditions)⟩
+
+/-- `symmetric-collapse-pair`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-finitely-pinned`. -/
+theorem symmetric_collapse_pair.arithmetic_necessitism : Statements.Models.symmetric_collapse_pair.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair), Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair))⟩
 
 /-- `symmetric-collapse-pair`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem symmetric_collapse_pair.modal_dot_three : Statements.Models.symmetric_collapse_pair.modal_dot_three :=
@@ -9525,6 +10365,10 @@ theorem symmetric_collapse_pair_sigma_true_atom.actuality : Statements.Models.sy
 theorem symmetric_collapse_pair_sigma_true_atom.boolean_completeness_r : Statements.Models.symmetric_collapse_pair_sigma_true_atom.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair) (Classicism.Meta.Intensional.SymIdeal.collapsePair_hullConditions)⟩
 
+/-- `symmetric-collapse-pair-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-finitely-pinned`. -/
+theorem symmetric_collapse_pair_sigma_true_atom.arithmetic_necessitism : Statements.Models.symmetric_collapse_pair_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair), Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair))⟩
+
 /-- `symmetric-collapse-pair-sigma-true-atom`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem symmetric_collapse_pair_sigma_true_atom.modal_dot_three : Statements.Models.symmetric_collapse_pair_sigma_true_atom.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.SymIdeal.collapsePair_crossing)⟩
@@ -9573,6 +10417,10 @@ theorem symmetric_collapse_pair_sigma_independent_pair.actuality : Statements.Mo
 theorem symmetric_collapse_pair_sigma_independent_pair.boolean_completeness_r : Statements.Models.symmetric_collapse_pair_sigma_independent_pair.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair) (Classicism.Meta.Intensional.SymIdeal.collapsePair_hullConditions)⟩
 
+/-- `symmetric-collapse-pair-sigma-independent-pair`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-finitely-pinned`. -/
+theorem symmetric_collapse_pair_sigma_independent_pair.arithmetic_necessitism : Statements.Models.symmetric_collapse_pair_sigma_independent_pair.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair), Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair))⟩
+
 /-- `symmetric-collapse-pair-sigma-independent-pair`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem symmetric_collapse_pair_sigma_independent_pair.modal_dot_three : Statements.Models.symmetric_collapse_pair_sigma_independent_pair.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.SymIdeal.collapsePair_crossing)⟩
@@ -9612,6 +10460,10 @@ theorem symmetric_two_object_unpinned.axiom_of_infinity_t : Statements.Models.sy
 /-- `symmetric-two-object-unpinned`: Boolean Completeness holds, by `symmetric-ideally-full`'s argument `boolean-completeness`. -/
 theorem symmetric_two_object_unpinned.boolean_completeness_r : Statements.Models.symmetric_two_object_unpinned.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.twoBase) (Classicism.Meta.Intensional.SymIdeal.two_hullConditions)⟩
+
+/-- `symmetric-two-object-unpinned`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-finitely-pinned`. -/
+theorem symmetric_two_object_unpinned.arithmetic_necessitism : Statements.Models.symmetric_two_object_unpinned.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase), Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.twoBase))⟩
 
 /-- `symmetric-two-object-unpinned`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem symmetric_two_object_unpinned.modal_dot_three : Statements.Models.symmetric_two_object_unpinned.modal_dot_three :=
@@ -9665,6 +10517,10 @@ theorem symmetric_two_object_unpinned_sigma_true_atom.axiom_of_infinity_t : Stat
 theorem symmetric_two_object_unpinned_sigma_true_atom.boolean_completeness_r : Statements.Models.symmetric_two_object_unpinned_sigma_true_atom.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.twoBase) (Classicism.Meta.Intensional.SymIdeal.two_hullConditions)⟩
 
+/-- `symmetric-two-object-unpinned-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-finitely-pinned`. -/
+theorem symmetric_two_object_unpinned_sigma_true_atom.arithmetic_necessitism : Statements.Models.symmetric_two_object_unpinned_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase), Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.twoBase))⟩
+
 /-- `symmetric-two-object-unpinned-sigma-true-atom`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem symmetric_two_object_unpinned_sigma_true_atom.modal_dot_three : Statements.Models.symmetric_two_object_unpinned_sigma_true_atom.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymIdeal.two_crossing)⟩
@@ -9712,6 +10568,10 @@ theorem symmetric_two_object_unpinned_sigma_independent_pair.axiom_of_infinity_t
 /-- `symmetric-two-object-unpinned-sigma-independent-pair`: Boolean Completeness holds, by `symmetric-ideally-full`'s argument `boolean-completeness`. -/
 theorem symmetric_two_object_unpinned_sigma_independent_pair.boolean_completeness_r : Statements.Models.symmetric_two_object_unpinned_sigma_independent_pair.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.twoBase) (Classicism.Meta.Intensional.SymIdeal.two_hullConditions)⟩
+
+/-- `symmetric-two-object-unpinned-sigma-independent-pair`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-finitely-pinned`. -/
+theorem symmetric_two_object_unpinned_sigma_independent_pair.arithmetic_necessitism : Statements.Models.symmetric_two_object_unpinned_sigma_independent_pair.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase), Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.twoBase))⟩
 
 /-- `symmetric-two-object-unpinned-sigma-independent-pair`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem symmetric_two_object_unpinned_sigma_independent_pair.modal_dot_three : Statements.Models.symmetric_two_object_unpinned_sigma_independent_pair.modal_dot_three :=
@@ -9764,6 +10624,10 @@ theorem symmetric_range_gap.barcan_r : Statements.Models.symmetric_range_gap.bar
 /-- `symmetric-range-gap`: Boolean Completeness holds, by `symmetric-ideally-full`'s argument `boolean-completeness`. -/
 theorem symmetric_range_gap.boolean_completeness_r : Statements.Models.symmetric_range_gap.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap) (Classicism.Meta.Intensional.SymIdeal.rangeGap_hullConditions)⟩
+
+/-- `symmetric-range-gap`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-finitely-pinned`. -/
+theorem symmetric_range_gap.arithmetic_necessitism : Statements.Models.symmetric_range_gap.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap), Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap))⟩
 
 /-- `symmetric-range-gap`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem symmetric_range_gap.modal_dot_three : Statements.Models.symmetric_range_gap.modal_dot_three :=
@@ -9825,6 +10689,10 @@ theorem symmetric_range_gap_sigma_true_atom.barcan_r : Statements.Models.symmetr
 theorem symmetric_range_gap_sigma_true_atom.boolean_completeness_r : Statements.Models.symmetric_range_gap_sigma_true_atom.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap) (Classicism.Meta.Intensional.SymIdeal.rangeGap_hullConditions)⟩
 
+/-- `symmetric-range-gap-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-finitely-pinned`. -/
+theorem symmetric_range_gap_sigma_true_atom.arithmetic_necessitism : Statements.Models.symmetric_range_gap_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap), Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap))⟩
+
 /-- `symmetric-range-gap-sigma-true-atom`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem symmetric_range_gap_sigma_true_atom.modal_dot_three : Statements.Models.symmetric_range_gap_sigma_true_atom.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymIdeal.rangeGap_crossing)⟩
@@ -9877,6 +10745,10 @@ theorem symmetric_range_gap_sigma_independent_pair.barcan_r : Statements.Models.
 theorem symmetric_range_gap_sigma_independent_pair.boolean_completeness_r : Statements.Models.symmetric_range_gap_sigma_independent_pair.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap) (Classicism.Meta.Intensional.SymIdeal.rangeGap_hullConditions)⟩
 
+/-- `symmetric-range-gap-sigma-independent-pair`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-finitely-pinned`. -/
+theorem symmetric_range_gap_sigma_independent_pair.arithmetic_necessitism : Statements.Models.symmetric_range_gap_sigma_independent_pair.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap), Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap))⟩
+
 /-- `symmetric-range-gap-sigma-independent-pair`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem symmetric_range_gap_sigma_independent_pair.modal_dot_three : Statements.Models.symmetric_range_gap_sigma_independent_pair.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymIdeal.rangeGap_crossing)⟩
@@ -9920,6 +10792,10 @@ theorem symmetric_range_gap_without_actuality.barcan_r : Statements.Models.symme
 /-- `symmetric-range-gap-without-actuality`: Boolean Completeness holds, by `symmetric-ideally-full`'s argument `boolean-completeness`. -/
 theorem symmetric_range_gap_without_actuality.boolean_completeness_r : Statements.Models.symmetric_range_gap_without_actuality.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct) (Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct_hullConditions)⟩
+
+/-- `symmetric-range-gap-without-actuality`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-finitely-pinned`. -/
+theorem symmetric_range_gap_without_actuality.arithmetic_necessitism : Statements.Models.symmetric_range_gap_without_actuality.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct), Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)) (Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct))⟩
 
 /-- `symmetric-range-gap-without-actuality`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem symmetric_range_gap_without_actuality.modal_dot_three : Statements.Models.symmetric_range_gap_without_actuality.modal_dot_three :=
@@ -9969,6 +10845,10 @@ theorem symmetric_range_gap_without_actuality_sigma_independent_pair.barcan_r : 
 theorem symmetric_range_gap_without_actuality_sigma_independent_pair.boolean_completeness_r : Statements.Models.symmetric_range_gap_without_actuality_sigma_independent_pair.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct) (Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct_hullConditions)⟩
 
+/-- `symmetric-range-gap-without-actuality-sigma-independent-pair`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-finitely-pinned`. -/
+theorem symmetric_range_gap_without_actuality_sigma_independent_pair.arithmetic_necessitism : Statements.Models.symmetric_range_gap_without_actuality_sigma_independent_pair.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct), Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)) (Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct))⟩
+
 /-- `symmetric-range-gap-without-actuality-sigma-independent-pair`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem symmetric_range_gap_without_actuality_sigma_independent_pair.modal_dot_three : Statements.Models.symmetric_range_gap_without_actuality_sigma_independent_pair.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)) (Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct_crossing)⟩
@@ -10013,6 +10893,10 @@ theorem symmetric_qualitative_links.barcan_r : Statements.Models.symmetric_quali
 theorem symmetric_qualitative_links.actuality : Statements.Models.symmetric_qualitative_links.actuality :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.QualitativeLinks.base), Classicism.Map.Arguments.symmetric_ideally_full.actuality.actuality (Classicism.Meta.Intensional.QualitativeLinks.base) (Classicism.Meta.Intensional.QualitativeLinks.symmetryGroupPinned)⟩
 
+/-- `symmetric-qualitative-links`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-finitely-pinned`. -/
+theorem symmetric_qualitative_links.arithmetic_necessitism : Statements.Models.symmetric_qualitative_links.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.QualitativeLinks.base), Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.QualitativeLinks.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.QualitativeLinks.base)) (Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.QualitativeLinks.base))⟩
+
 /-- `symmetric-qualitative-links`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
 theorem symmetric_qualitative_links.truths_are_nd_necessary : Statements.Models.symmetric_qualitative_links.truths_are_nd_necessary :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.QualitativeLinks.base), Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.QualitativeLinks.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.QualitativeLinks.base)) (Classicism.Meta.Intensional.QualitativeLinks.actualWorldIsolated)⟩
@@ -10053,6 +10937,10 @@ theorem symmetric_qualitative_links_sigma_true_atom.barcan_r : Statements.Models
 theorem symmetric_qualitative_links_sigma_true_atom.actuality : Statements.Models.symmetric_qualitative_links_sigma_true_atom.actuality :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.QualitativeLinks.base), Classicism.Map.Arguments.symmetric_ideally_full.actuality.actuality (Classicism.Meta.Intensional.QualitativeLinks.base) (Classicism.Meta.Intensional.QualitativeLinks.symmetryGroupPinned)⟩
 
+/-- `symmetric-qualitative-links-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-finitely-pinned`. -/
+theorem symmetric_qualitative_links_sigma_true_atom.arithmetic_necessitism : Statements.Models.symmetric_qualitative_links_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.QualitativeLinks.base), Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.QualitativeLinks.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.QualitativeLinks.base)) (Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.QualitativeLinks.base))⟩
+
 /-- `symmetric-qualitative-links-sigma-true-atom`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
 theorem symmetric_qualitative_links_sigma_true_atom.truths_are_nd_necessary : Statements.Models.symmetric_qualitative_links_sigma_true_atom.truths_are_nd_necessary :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.QualitativeLinks.base), Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.QualitativeLinks.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.QualitativeLinks.base)) (Classicism.Meta.Intensional.QualitativeLinks.actualWorldIsolated)⟩
@@ -10085,6 +10973,10 @@ theorem symmetric_qualitative_links_sigma_independent_pair.barcan_r : Statements
 theorem symmetric_qualitative_links_sigma_independent_pair.actuality : Statements.Models.symmetric_qualitative_links_sigma_independent_pair.actuality :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.QualitativeLinks.base), Classicism.Map.Arguments.symmetric_ideally_full.actuality.actuality (Classicism.Meta.Intensional.QualitativeLinks.base) (Classicism.Meta.Intensional.QualitativeLinks.symmetryGroupPinned)⟩
 
+/-- `symmetric-qualitative-links-sigma-independent-pair`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-finitely-pinned`. -/
+theorem symmetric_qualitative_links_sigma_independent_pair.arithmetic_necessitism : Statements.Models.symmetric_qualitative_links_sigma_independent_pair.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.QualitativeLinks.base), Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.QualitativeLinks.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.QualitativeLinks.base)) (Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.QualitativeLinks.base))⟩
+
 /-- `symmetric-qualitative-links-sigma-independent-pair`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
 theorem symmetric_qualitative_links_sigma_independent_pair.truths_are_nd_necessary : Statements.Models.symmetric_qualitative_links_sigma_independent_pair.truths_are_nd_necessary :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.QualitativeLinks.base), Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.QualitativeLinks.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.QualitativeLinks.base)) (Classicism.Meta.Intensional.QualitativeLinks.actualWorldIsolated)⟩
@@ -10101,6 +10993,10 @@ theorem symmetric_qualitative_links_sigma_independent_pair.no_pure_contingency_r
 theorem symmetric_qualitative_contrast_at_w1.axiom_of_infinity_e : Statements.Models.symmetric_qualitative_contrast_at_w1.axiom_of_infinity_e :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.contrastBaseW₁), Classicism.Map.Arguments.symmetric_ideally_full.axiom_of_infinity_e.axiom_of_infinity_e (Classicism.Meta.Intensional.SymIdeal.contrastBaseW₁) (Classicism.Meta.Intensional.SymIdeal.contrastW₁_infinitelyManyIndividuals)⟩
 
+/-- `symmetric-qualitative-contrast-at-w1`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-finitely-pinned`. -/
+theorem symmetric_qualitative_contrast_at_w1.arithmetic_necessitism : Statements.Models.symmetric_qualitative_contrast_at_w1.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.contrastBaseW₁), Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.contrastBaseW₁)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.contrastBaseW₁)) (Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.contrastBaseW₁))⟩
+
 /-- `symmetric-qualitative-contrast-at-w1`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
 theorem symmetric_qualitative_contrast_at_w1.independence_signature_r : Statements.Models.symmetric_qualitative_contrast_at_w1.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.contrastBaseW₁)), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.contrastBaseW₁)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.contrastBaseW₁))) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.contrastBaseW₁))) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.contrastBaseW₁)))⟩
@@ -10108,6 +11004,10 @@ theorem symmetric_qualitative_contrast_at_w1.independence_signature_r : Statemen
 /-- `symmetric-qualitative-contrast-at-w1-sigma-independent-pair`: Axiom of Infinity (type e) holds, by `symmetric-ideally-full`'s argument `axiom-of-infinity-e`. -/
 theorem symmetric_qualitative_contrast_at_w1_sigma_independent_pair.axiom_of_infinity_e : Statements.Models.symmetric_qualitative_contrast_at_w1_sigma_independent_pair.axiom_of_infinity_e :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.contrastBaseW₁), Classicism.Map.Arguments.symmetric_ideally_full.axiom_of_infinity_e.axiom_of_infinity_e (Classicism.Meta.Intensional.SymIdeal.contrastBaseW₁) (Classicism.Meta.Intensional.SymIdeal.contrastW₁_infinitelyManyIndividuals)⟩
+
+/-- `symmetric-qualitative-contrast-at-w1-sigma-independent-pair`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-finitely-pinned`. -/
+theorem symmetric_qualitative_contrast_at_w1_sigma_independent_pair.arithmetic_necessitism : Statements.Models.symmetric_qualitative_contrast_at_w1_sigma_independent_pair.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.contrastBaseW₁), Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.contrastBaseW₁)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.contrastBaseW₁)) (Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.contrastBaseW₁))⟩
 
 /-- `symmetric-collapse-pair-and-point`: Relational Choice fails, by `symmetric-ideally-full`'s argument `relational-choice`. -/
 theorem symmetric_collapse_pair_and_point.relational_choice_r : Statements.Models.symmetric_collapse_pair_and_point.relational_choice_r :=
@@ -10128,6 +11028,10 @@ theorem symmetric_collapse_pair_and_point.actuality : Statements.Models.symmetri
 /-- `symmetric-collapse-pair-and-point`: Boolean Completeness holds, by `symmetric-ideally-full`'s argument `boolean-completeness`. -/
 theorem symmetric_collapse_pair_and_point.boolean_completeness_r : Statements.Models.symmetric_collapse_pair_and_point.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.ptBase) (Classicism.Meta.Intensional.SymIdeal.pt_hullConditions)⟩
+
+/-- `symmetric-collapse-pair-and-point`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-finitely-pinned`. -/
+theorem symmetric_collapse_pair_and_point.arithmetic_necessitism : Statements.Models.symmetric_collapse_pair_and_point.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase), Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.ptBase))⟩
 
 /-- `symmetric-collapse-pair-and-point`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem symmetric_collapse_pair_and_point.modal_dot_three : Statements.Models.symmetric_collapse_pair_and_point.modal_dot_three :=
@@ -10177,6 +11081,10 @@ theorem symmetric_collapse_pair_and_point_sigma_true_atom.actuality : Statements
 theorem symmetric_collapse_pair_and_point_sigma_true_atom.boolean_completeness_r : Statements.Models.symmetric_collapse_pair_and_point_sigma_true_atom.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.ptBase) (Classicism.Meta.Intensional.SymIdeal.pt_hullConditions)⟩
 
+/-- `symmetric-collapse-pair-and-point-sigma-true-atom`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-finitely-pinned`. -/
+theorem symmetric_collapse_pair_and_point_sigma_true_atom.arithmetic_necessitism : Statements.Models.symmetric_collapse_pair_and_point_sigma_true_atom.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase), Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.ptBase))⟩
+
 /-- `symmetric-collapse-pair-and-point-sigma-true-atom`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem symmetric_collapse_pair_and_point_sigma_true_atom.modal_dot_three : Statements.Models.symmetric_collapse_pair_and_point_sigma_true_atom.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymIdeal.pt_crossing)⟩
@@ -10221,6 +11129,10 @@ theorem symmetric_collapse_pair_and_point_sigma_independent_pair.actuality : Sta
 theorem symmetric_collapse_pair_and_point_sigma_independent_pair.boolean_completeness_r : Statements.Models.symmetric_collapse_pair_and_point_sigma_independent_pair.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.ptBase) (Classicism.Meta.Intensional.SymIdeal.pt_hullConditions)⟩
 
+/-- `symmetric-collapse-pair-and-point-sigma-independent-pair`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-finitely-pinned`. -/
+theorem symmetric_collapse_pair_and_point_sigma_independent_pair.arithmetic_necessitism : Statements.Models.symmetric_collapse_pair_and_point_sigma_independent_pair.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase), Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.ptBase))⟩
+
 /-- `symmetric-collapse-pair-and-point-sigma-independent-pair`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem symmetric_collapse_pair_and_point_sigma_independent_pair.modal_dot_three : Statements.Models.symmetric_collapse_pair_and_point_sigma_independent_pair.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymIdeal.pt_crossing)⟩
@@ -10261,6 +11173,10 @@ theorem symmetric_two_object_all_maps.axiom_of_infinity_t : Statements.Models.sy
 theorem symmetric_two_object_all_maps.boolean_completeness_r : Statements.Models.symmetric_two_object_all_maps.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.allMapsBase), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.allMapsBase) (Classicism.Meta.Intensional.SymIdeal.allMaps_hullConditions)⟩
 
+/-- `symmetric-two-object-all-maps`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-finitely-pinned`. -/
+theorem symmetric_two_object_all_maps.arithmetic_necessitism : Statements.Models.symmetric_two_object_all_maps.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.allMapsBase), Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.allMapsBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.allMapsBase)) (Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.allMapsBase))⟩
+
 /-- `symmetric-two-object-all-maps`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem symmetric_two_object_all_maps.modal_dot_three : Statements.Models.symmetric_two_object_all_maps.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.allMapsBase), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.allMapsBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.allMapsBase)) (Classicism.Meta.Intensional.SymIdeal.allMaps_crossing)⟩
@@ -10297,6 +11213,10 @@ theorem symmetric_two_object_all_maps_sigma_independent_pair.axiom_of_infinity_t
 theorem symmetric_two_object_all_maps_sigma_independent_pair.boolean_completeness_r : Statements.Models.symmetric_two_object_all_maps_sigma_independent_pair.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.allMapsBase), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.allMapsBase) (Classicism.Meta.Intensional.SymIdeal.allMaps_hullConditions)⟩
 
+/-- `symmetric-two-object-all-maps-sigma-independent-pair`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-finitely-pinned`. -/
+theorem symmetric_two_object_all_maps_sigma_independent_pair.arithmetic_necessitism : Statements.Models.symmetric_two_object_all_maps_sigma_independent_pair.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.allMapsBase), Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.allMapsBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.allMapsBase)) (Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.allMapsBase))⟩
+
 /-- `symmetric-two-object-all-maps-sigma-independent-pair`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem symmetric_two_object_all_maps_sigma_independent_pair.modal_dot_three : Statements.Models.symmetric_two_object_all_maps_sigma_independent_pair.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.allMapsBase), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.allMapsBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.allMapsBase)) (Classicism.Meta.Intensional.SymIdeal.allMaps_crossing)⟩
@@ -10328,6 +11248,10 @@ theorem symmetric_infinite_classes.barcan_r : Statements.Models.symmetric_infini
 /-- `symmetric-infinite-classes`: Boolean Completeness holds, by `symmetric-ideally-full`'s argument `boolean-completeness`. -/
 theorem symmetric_infinite_classes.boolean_completeness_r : Statements.Models.symmetric_infinite_classes.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses) (Classicism.Meta.Intensional.SymIdeal.infClasses_hullConditions)⟩
+
+/-- `symmetric-infinite-classes`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-finitely-pinned`. -/
+theorem symmetric_infinite_classes.arithmetic_necessitism : Statements.Models.symmetric_infinite_classes.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses), Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)) (Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses))⟩
 
 /-- `symmetric-infinite-classes`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem symmetric_infinite_classes.modal_dot_three : Statements.Models.symmetric_infinite_classes.modal_dot_three :=
@@ -10369,6 +11293,10 @@ theorem symmetric_infinite_classes_sigma_independent_pair.barcan_r : Statements.
 theorem symmetric_infinite_classes_sigma_independent_pair.boolean_completeness_r : Statements.Models.symmetric_infinite_classes_sigma_independent_pair.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses) (Classicism.Meta.Intensional.SymIdeal.infClasses_hullConditions)⟩
 
+/-- `symmetric-infinite-classes-sigma-independent-pair`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-finitely-pinned`. -/
+theorem symmetric_infinite_classes_sigma_independent_pair.arithmetic_necessitism : Statements.Models.symmetric_infinite_classes_sigma_independent_pair.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses), Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)) (Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses))⟩
+
 /-- `symmetric-infinite-classes-sigma-independent-pair`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem symmetric_infinite_classes_sigma_independent_pair.modal_dot_three : Statements.Models.symmetric_infinite_classes_sigma_independent_pair.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)) (Classicism.Meta.Intensional.SymIdeal.infClasses_crossing)⟩
@@ -10396,6 +11324,10 @@ theorem symmetric_permutations_infinite_classes.axiom_of_infinity_e : Statements
 /-- `symmetric-permutations-infinite-classes`: BF holds, by `symmetric-ideally-full`'s argument `barcan-surjective`. -/
 theorem symmetric_permutations_infinite_classes.barcan_r : Statements.Models.symmetric_permutations_infinite_classes.barcan_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.permInfClasses), Classicism.Map.Arguments.symmetric_ideally_full.barcan_surjective.barcan_r (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.permInfClasses) (Classicism.Meta.Intensional.SymIdeal.permInfClasses_surjectiveArrows) (fun _ _ h => h)⟩
+
+/-- `symmetric-permutations-infinite-classes`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-finitely-pinned`. -/
+theorem symmetric_permutations_infinite_classes.arithmetic_necessitism : Statements.Models.symmetric_permutations_infinite_classes.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.permInfClasses), Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.permInfClasses)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.permInfClasses)) (Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.permInfClasses))⟩
 
 /-- `symmetric-permutations-infinite-classes`: □Axiom of Infinity (type e) holds, by the argument `necessary-axiom-of-infinity-individuals`. -/
 theorem symmetric_permutations_infinite_classes.necessary_axiom_of_infinity_e : Statements.Models.symmetric_permutations_infinite_classes.necessary_axiom_of_infinity_e :=
@@ -10425,6 +11357,10 @@ theorem symmetric_permutations_infinite_classes_sigma_independent_pair.axiom_of_
 theorem symmetric_permutations_infinite_classes_sigma_independent_pair.barcan_r : Statements.Models.symmetric_permutations_infinite_classes_sigma_independent_pair.barcan_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.permInfClasses), Classicism.Map.Arguments.symmetric_ideally_full.barcan_surjective.barcan_r (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.permInfClasses) (Classicism.Meta.Intensional.SymIdeal.permInfClasses_surjectiveArrows) (fun _ _ h => h)⟩
 
+/-- `symmetric-permutations-infinite-classes-sigma-independent-pair`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-finitely-pinned`. -/
+theorem symmetric_permutations_infinite_classes_sigma_independent_pair.arithmetic_necessitism : Statements.Models.symmetric_permutations_infinite_classes_sigma_independent_pair.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.permInfClasses), Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.permInfClasses)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.permInfClasses)) (Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.permInfClasses))⟩
+
 /-- `symmetric-permutations-infinite-classes-sigma-independent-pair`: □Axiom of Infinity (type e) holds, by the argument `necessary-axiom-of-infinity-individuals`. -/
 theorem symmetric_permutations_infinite_classes_sigma_independent_pair.necessary_axiom_of_infinity_e : Statements.Models.symmetric_permutations_infinite_classes_sigma_independent_pair.necessary_axiom_of_infinity_e :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.permInfClasses), Classicism.Map.Arguments.necessary_axiom_of_infinity_individuals.necessary_axiom_of_infinity_e (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.permInfClasses)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.permInfClasses)) (Classicism.Meta.Intensional.SymBase.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.permInfClasses)) (Classicism.Meta.Intensional.Premodel.InfinitelyManyIndividuals.everywhere (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _) (Classicism.Meta.Intensional.SymIdeal.infinitelyManyIndividuals Classicism.Meta.Intensional.SymIdeal.permInfClasses))⟩
@@ -10444,6 +11380,10 @@ theorem symmetric_class_reflecting_surjections.axiom_of_infinity_e : Statements.
 /-- `symmetric-class-reflecting-surjections`: BF holds, by `symmetric-ideally-full`'s argument `barcan-surjective`. -/
 theorem symmetric_class_reflecting_surjections.barcan_r : Statements.Models.symmetric_class_reflecting_surjections.barcan_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.classReflect), Classicism.Map.Arguments.symmetric_ideally_full.barcan_surjective.barcan_r (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.classReflect) (Classicism.Meta.Intensional.SymIdeal.classReflect_surjectiveArrows) (fun _ _ h => h)⟩
+
+/-- `symmetric-class-reflecting-surjections`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-finitely-pinned`. -/
+theorem symmetric_class_reflecting_surjections.arithmetic_necessitism : Statements.Models.symmetric_class_reflecting_surjections.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.classReflect), Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.classReflect)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.classReflect)) (Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.classReflect))⟩
 
 /-- `symmetric-class-reflecting-surjections`: □Axiom of Infinity (type e) holds, by the argument `necessary-axiom-of-infinity-individuals`. -/
 theorem symmetric_class_reflecting_surjections.necessary_axiom_of_infinity_e : Statements.Models.symmetric_class_reflecting_surjections.necessary_axiom_of_infinity_e :=
@@ -10472,6 +11412,10 @@ theorem symmetric_class_reflecting_surjections_sigma_independent_pair.axiom_of_i
 /-- `symmetric-class-reflecting-surjections-sigma-independent-pair`: BF holds, by `symmetric-ideally-full`'s argument `barcan-surjective`. -/
 theorem symmetric_class_reflecting_surjections_sigma_independent_pair.barcan_r : Statements.Models.symmetric_class_reflecting_surjections_sigma_independent_pair.barcan_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.classReflect), Classicism.Map.Arguments.symmetric_ideally_full.barcan_surjective.barcan_r (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.classReflect) (Classicism.Meta.Intensional.SymIdeal.classReflect_surjectiveArrows) (fun _ _ h => h)⟩
+
+/-- `symmetric-class-reflecting-surjections-sigma-independent-pair`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-finitely-pinned`. -/
+theorem symmetric_class_reflecting_surjections_sigma_independent_pair.arithmetic_necessitism : Statements.Models.symmetric_class_reflecting_surjections_sigma_independent_pair.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.classReflect), Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.classReflect)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.classReflect)) (Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.classReflect))⟩
 
 /-- `symmetric-class-reflecting-surjections-sigma-independent-pair`: □Axiom of Infinity (type e) holds, by the argument `necessary-axiom-of-infinity-individuals`. -/
 theorem symmetric_class_reflecting_surjections_sigma_independent_pair.necessary_axiom_of_infinity_e : Statements.Models.symmetric_class_reflecting_surjections_sigma_independent_pair.necessary_axiom_of_infinity_e :=
@@ -10509,6 +11453,10 @@ theorem symmetric_finite_compression_entrance.axiom_of_infinity_t : Statements.M
 theorem symmetric_finite_compression_entrance.boolean_completeness_r : Statements.Models.symmetric_finite_compression_entrance.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.FiniteCompression.base Classicism.Meta.Intensional.FiniteCompression.A), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.FiniteCompression.base Classicism.Meta.Intensional.FiniteCompression.A) (Classicism.Meta.Intensional.FiniteCompression.hullConditions)⟩
 
+/-- `symmetric-finite-compression-entrance`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-finitely-pinned`. -/
+theorem symmetric_finite_compression_entrance.arithmetic_necessitism : Statements.Models.symmetric_finite_compression_entrance.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.FiniteCompression.base Classicism.Meta.Intensional.FiniteCompression.A), Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.FiniteCompression.base Classicism.Meta.Intensional.FiniteCompression.A)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.FiniteCompression.base Classicism.Meta.Intensional.FiniteCompression.A)) (Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.FiniteCompression.base Classicism.Meta.Intensional.FiniteCompression.A))⟩
+
 /-- `symmetric-finite-compression-entrance`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
 theorem symmetric_finite_compression_entrance.independence_signature_r : Statements.Models.symmetric_finite_compression_entrance.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.FiniteCompression.base Classicism.Meta.Intensional.FiniteCompression.A)), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.FiniteCompression.base Classicism.Meta.Intensional.FiniteCompression.A)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.FiniteCompression.base Classicism.Meta.Intensional.FiniteCompression.A))) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.FiniteCompression.base Classicism.Meta.Intensional.FiniteCompression.A))) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.FiniteCompression.base Classicism.Meta.Intensional.FiniteCompression.A)))⟩
@@ -10541,6 +11489,10 @@ theorem symmetric_finite_compression_entrance_sigma_independent_pair.axiom_of_in
 theorem symmetric_finite_compression_entrance_sigma_independent_pair.boolean_completeness_r : Statements.Models.symmetric_finite_compression_entrance_sigma_independent_pair.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.FiniteCompression.base Classicism.Meta.Intensional.FiniteCompression.A), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.FiniteCompression.base Classicism.Meta.Intensional.FiniteCompression.A) (Classicism.Meta.Intensional.FiniteCompression.hullConditions)⟩
 
+/-- `symmetric-finite-compression-entrance-sigma-independent-pair`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-finitely-pinned`. -/
+theorem symmetric_finite_compression_entrance_sigma_independent_pair.arithmetic_necessitism : Statements.Models.symmetric_finite_compression_entrance_sigma_independent_pair.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.FiniteCompression.base Classicism.Meta.Intensional.FiniteCompression.A), Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.FiniteCompression.base Classicism.Meta.Intensional.FiniteCompression.A)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.FiniteCompression.base Classicism.Meta.Intensional.FiniteCompression.A)) (Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.FiniteCompression.base Classicism.Meta.Intensional.FiniteCompression.A))⟩
+
 /-- `symmetric-recurrent-colours`: Relational Choice fails, by `symmetric-ideally-full`'s argument `relational-choice`. -/
 theorem symmetric_recurrent_colours.relational_choice_r : Statements.Models.symmetric_recurrent_colours.relational_choice_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.colourBase), Classicism.Map.Arguments.symmetric_ideally_full.relational_choice.relational_choice_r (Classicism.Meta.Intensional.SymIdeal.colourBase) (Classicism.Meta.Intensional.SymIdeal.colour_transposable)⟩
@@ -10560,6 +11512,10 @@ theorem symmetric_recurrent_colours.barcan_r : Statements.Models.symmetric_recur
 /-- `symmetric-recurrent-colours`: Boolean Completeness holds, by `symmetric-ideally-full`'s argument `boolean-completeness`. -/
 theorem symmetric_recurrent_colours.boolean_completeness_r : Statements.Models.symmetric_recurrent_colours.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.colourBase), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.colourBase) (Classicism.Meta.Intensional.SymIdeal.colour_hullConditions)⟩
+
+/-- `symmetric-recurrent-colours`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-finitely-pinned`. -/
+theorem symmetric_recurrent_colours.arithmetic_necessitism : Statements.Models.symmetric_recurrent_colours.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.colourBase), Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.colourBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.colourBase)) (Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.colourBase))⟩
 
 /-- `symmetric-recurrent-colours`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
 theorem symmetric_recurrent_colours.independence_signature_r : Statements.Models.symmetric_recurrent_colours.independence_signature_r :=
@@ -10585,6 +11541,10 @@ theorem symmetric_recurrent_colours_sigma_independent_pair.barcan_r : Statements
 theorem symmetric_recurrent_colours_sigma_independent_pair.boolean_completeness_r : Statements.Models.symmetric_recurrent_colours_sigma_independent_pair.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.colourBase), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.colourBase) (Classicism.Meta.Intensional.SymIdeal.colour_hullConditions)⟩
 
+/-- `symmetric-recurrent-colours-sigma-independent-pair`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-finitely-pinned`. -/
+theorem symmetric_recurrent_colours_sigma_independent_pair.arithmetic_necessitism : Statements.Models.symmetric_recurrent_colours_sigma_independent_pair.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.colourBase), Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.colourBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.colourBase)) (Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.colourBase))⟩
+
 /-- `symmetric-old-new-individuals`: Relational Choice fails, by `symmetric-ideally-full`'s argument `relational-choice`. -/
 theorem symmetric_old_new_individuals.relational_choice_r : Statements.Models.symmetric_old_new_individuals.relational_choice_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.OldNew.base), Classicism.Map.Arguments.symmetric_ideally_full.relational_choice.relational_choice_r (Classicism.Meta.Intensional.OldNew.base) (Classicism.Meta.Intensional.OldNew.transposable)⟩
@@ -10592,6 +11552,10 @@ theorem symmetric_old_new_individuals.relational_choice_r : Statements.Models.sy
 /-- `symmetric-old-new-individuals`: Axiom of Infinity (type e) holds, by `symmetric-ideally-full`'s argument `axiom-of-infinity-e`. -/
 theorem symmetric_old_new_individuals.axiom_of_infinity_e : Statements.Models.symmetric_old_new_individuals.axiom_of_infinity_e :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.OldNew.base), Classicism.Map.Arguments.symmetric_ideally_full.axiom_of_infinity_e.axiom_of_infinity_e (Classicism.Meta.Intensional.OldNew.base) (Classicism.Meta.Intensional.OldNew.infinitelyManyIndividuals)⟩
+
+/-- `symmetric-old-new-individuals`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-finitely-pinned`. -/
+theorem symmetric_old_new_individuals.arithmetic_necessitism : Statements.Models.symmetric_old_new_individuals.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.OldNew.base), Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.OldNew.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.OldNew.base)) (Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.OldNew.base))⟩
 
 /-- `symmetric-old-new-individuals`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
 theorem symmetric_old_new_individuals.independence_signature_r : Statements.Models.symmetric_old_new_individuals.independence_signature_r :=

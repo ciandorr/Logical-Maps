@@ -2,6 +2,7 @@ import Classicism.Certified.Arithmetic
 import Classicism.Semantics.Numerals
 import Classicism.Semantics.RigidityGeneric
 import Classicism.Results.SentenceSchemas.ArithmeticNecessitism
+import Classicism.Models.R1Conditions
 
 /-!
 # Arithmetic inside an intensional action model
@@ -680,6 +681,72 @@ include M in
 theorem holds_arithmeticNecessitism_of_extFull (hE : B.ExtFull) :
     B.HoldsAx P.ArithmeticNecessitism.schema :=
   holds_arithmeticNecessitism M fun k σ => numeralsCut_of_extFull M hE k σ
+
+
+/-! ### Finitely pinned models cut out the numerals -/
+
+omit M in
+/-- In a premodel of the pure language the value of a term does not depend on the arrow from the
+evaluation object, which only the constants read. -/
+theorem sem_indep : ∀ {Γ : Ctx} {σ : Ty} {W : C} (h h' : B.W₀ ⟶ W) (t : Term Signature.pure Γ σ)
+    (g : IEnv (B.Dom W) Γ), B.sem h t g = B.sem h' t g
+  | _, _, _, _, _, .var _, _ => rfl
+  | _, _, _, _, _, .const c, _ => nomatch c
+  | _, _, _, h, h', .app f a, g => by
+    show B.apply _ _ = B.apply _ _
+    rw [sem_indep h h' f g, sem_indep h h' a g]
+  | _, _, _, h, h', .lam b, g => by
+    ext ⟨U, ⟨x, a⟩, j⟩
+    rw [B.mem_sem_lam, B.mem_sem_lam, sem_indep (h ≫ j) (h' ≫ j) b]
+  | _, _, _, _, _, .and, _ | _, _, _, _, _, .or, _ | _, _, _, _, _, .not, _
+  | _, _, _, _, _, .all _, _ | _, _, _, _, _, .ex _, _ | _, _, _, _, _, .eq _, _
+  | _, _, _, _, _, .constR _, _ | _, _, _, _, _, .negR _, _ | _, _, _, _, _, .andR _, _
+  | _, _, _, _, _, .orR _, _ | _, _, _, _, _, .coextR _, _ | _, _, _, _, _, .boxR _, _
+  | _, _, _, _, _, .inclR _, _ => rfl
+
+/-- The numerals at a world do not depend on the arrow to it. -/
+theorem numeral_indep {W : C} (h h' : B.W₀ ⟶ W) (σ : Ty) :
+    Premodel.numeral M h σ = Premodel.numeral M h' σ := by
+  funext n
+  induction n with
+  | zero =>
+    apply B.Incl_injective _ W
+    rw [numeral_zero_spec, numeral_zero_spec, sem_indep]
+  | succ n ih =>
+    apply B.Incl_injective _ W
+    rw [numeral_succ_spec, numeral_succ_spec, ih, sem_indep]
+
+/-- **A finitely pinned model cuts out the numerals at every reachable world**: the intension whose
+value at each arrow is the set of numerals at its target is pinned down by `∅` (the numerals do not
+depend on the arrow) and symmetric under every arrow (transport carries numerals to numerals), so
+it is in the domain at the evaluation object, and its transport to a reachable world has the
+numerals there as its extension. -/
+theorem numeralsCut_of_finitelyPinned (hP : B.FinitelyPinnedDomains) {V : C} (k : B.W₀ ⟶ V)
+    (σ : Ty) : NumeralsCut M k σ := by
+  obtain ⟨P, -, hdom⟩ := hP
+  let Z : Intension B.inner (.arr (tC σ) .t) B.W₀ :=
+    {p | p.2.1.1 ∈ Set.range (Premodel.numeral M p.2.2 σ)}
+  obtain ⟨x, hx⟩ := hdom _ Z ⟨∅, Set.finite_empty, fun U h i _ => by
+      ext ⟨T, ⟨Y, u⟩, j⟩
+      show Y ∈ Set.range (Premodel.numeral M (h ≫ j) σ) ↔ Y ∈ Set.range (Premodel.numeral M (i ≫ j) σ)
+      rw [numeral_indep M (h ≫ j) (i ≫ j)]⟩
+    (fun U g _ => by
+      rintro ⟨Y, u⟩ j ⟨n, hn⟩
+      change Premodel.numeral M j σ n = Y at hn
+      subst Y
+      exact ⟨n, (map_numeral M j g σ n).symm⟩)
+  refine ⟨(B.inner (tP (tC σ))).map k x, Set.ext fun Y => ?_⟩
+  show (⟨V, (Y, PUnit.unit), 𝟙 V⟩ : Tuple B.inner (.arr (tC σ) .t) V) ∈
+    B.incl _ V ((B.inner (tP (tC σ))).map k x) ↔ _
+  rw [B.incl_map, Intension.mem_map, hx]
+  show Y ∈ Set.range (Premodel.numeral M (k ≫ 𝟙 V) σ) ↔ _
+  rw [Category.comp_id]
+
+include M in
+/-- Arithmetic Necessitism in a finitely pinned model. -/
+theorem holds_arithmeticNecessitism_of_finitelyPinned (hP : B.FinitelyPinnedDomains) :
+    B.HoldsAx P.ArithmeticNecessitism.schema :=
+  holds_arithmeticNecessitism M fun k σ => numeralsCut_of_finitelyPinned M hP k σ
 
 end Sem
 

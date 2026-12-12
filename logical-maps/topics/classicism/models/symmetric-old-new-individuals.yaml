@@ -312,6 +312,8 @@ lean:
   meets:
     transposable: Classicism.Meta.Intensional.OldNew.transposable
     infinitely-many-individuals: Classicism.Meta.Intensional.OldNew.infinitelyManyIndividuals
+    # cloud/r1-arithmetic-models (12 December 2026)
+    finitely-pinned-domains: Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.OldNew.base)
   verdicts:
   - holds: distinctness-necessary-r
     ref: Classicism.Map.Models.symmetric_old_new_individuals.distinctness_necessary_r

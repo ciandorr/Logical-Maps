@@ -349,3 +349,5 @@ lean:
     # cloud/l6-topic-arguments (12 December 2026)
     finite-extension-properties-everywhere: Classicism.Meta.Intensional.SymBase.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.QualitativeLinks.base)
     infinitely-many-individuals-everywhere: Classicism.Meta.Intensional.Premodel.InfinitelyManyIndividuals.everywhere (Classicism.Meta.Intensional.QualitativeLinks.oneObject) (Classicism.Meta.Intensional.QualitativeLinks.infinitelyManyIndividuals)
+    # cloud/r1-arithmetic-models (12 December 2026)
+    finitely-pinned-domains: Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.QualitativeLinks.base)

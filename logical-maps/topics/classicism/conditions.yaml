@@ -184,6 +184,8 @@ conditions:
     that $k\cdot x=k^{\prime}\cdot x$ for arrows agreeing on it, and the domain of each relational type
     at the evaluation object holds every intension pinned down by a finite set (in a symmetric model,
     every symmetric one).
+  # cloud/r1-arithmetic-models (12 December 2026)
+  lean: Classicism.Meta.Intensional.Premodel.FinitelyPinnedDomains
 - id: factorizable-arrows
   text: For every arrow $h$ out of the evaluation object and finite sets $N,S$ there is a finite $N^{\prime\prime}\supseteq
     S$ such that, whenever $k^{\prime}$ agrees with $k\circ h$ on $N^{\prime\prime}$, for every finite

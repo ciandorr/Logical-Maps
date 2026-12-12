@@ -35,3 +35,10 @@ withdrawn:
     instance at $e$ and so conflicted with this one). The construction is kept: it still gives the instance
     at its type, and with it, by categoricity across types ([[real-structures-isomorphic]]), the necessity
     of every (second-order) analytical sentence at every type, which other arguments already record.
+notes: >-
+  Pointer added 12 December 2026 by Claude Fable 5.2 (Anthropic), prompted by Cian Dorr: full models
+  with fixed individuals and finitely many arrows out of every object are now covered at every type by
+  analytic-necessitism-finitely-many-arrows-fixed-individuals, and those with a recurrent colouring of
+  the arrows by analytic-necessitism-recurrent-colouring, whose condition individuals-settled-for-
+  analysis treats type $e$ with fixed individuals. See the write-up analytic-necessitism-instance-by-
+  instance.

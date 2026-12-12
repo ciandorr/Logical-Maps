@@ -38,3 +38,11 @@ withdrawn:
     instance at $e$ and so conflicted with this one). The construction is kept: it still gives the instance
     at its type, and with it, by categoricity across types ([[real-structures-isomorphic]]), the necessity
     of every (second-order) analytical sentence at every type, which other arguments already record.
+notes: >-
+  Pointer added 12 December 2026 by Claude Fable 5.2 (Anthropic), prompted by Cian Dorr: with one
+  object the constant-intension construction is now run at every relational type whose argument tuples
+  are infinite, in analytic-necessitism-countable-propositions-one-individual and analytic-
+  necessitism-countable-propositions-and-individuals, which show the instances at $e$, $t$ and $e^kt$
+  to be vacuous when the propositions are countable; where the propositions are a continuum, analytic-
+  necessitism-recurrent-colouring covers every type by transported propositions in place of fixed
+  ones. See the write-up analytic-necessitism-instance-by-instance.

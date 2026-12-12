@@ -39,3 +39,13 @@ withdrawn:
     instance at $e$ and so conflicted with this one). The construction is kept: it still gives the instance
     at its type, and with it, by categoricity across types ([[real-structures-isomorphic]]), the necessity
     of every (second-order) analytical sentence at every type, which other arguments already record.
+notes: >-
+  Pointer added 12 December 2026 by Claude Fable 5.2 (Anthropic), prompted by Cian Dorr: the codomain-
+  only construction is now run at every relational type whose argument tuples are infinite, with the
+  base types and the types $e^kt$ treated separately, in analytic-necessitism-countable-propositions-
+  one-individual, analytic-necessitism-countable-propositions-and-individuals, analytic-necessitism-
+  finitely-many-arrows-fixed-individuals and analytic-necessitism-invariant-codomain-intensions; where
+  type $t$ itself carries a real number structure, analytic-necessitism-recurrent-colouring covers
+  every type, and analytic-necessitism-propositions-collapsed-after-an-arrow refutes the instance at
+  $t$ where an arrow collapses the propositions. See the write-up analytic-necessitism-instance-by-
+  instance.

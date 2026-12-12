@@ -122,3 +122,5 @@ import Classicism.MapL4Analysis
 import Classicism.MapL5
 -- cloud/r7-arithmetic-induction (12 December 2026)
 import Classicism.MapR7
+-- cloud/r6-result-models (12 December 2026)
+import Classicism.MapR6

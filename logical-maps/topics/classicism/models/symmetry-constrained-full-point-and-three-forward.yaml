@@ -178,3 +178,20 @@ notes: 'Cian Dorr''s two-world model, unfolded into this group: his model has on
   so the two models agree on every formula. It is point-and-three without the non-injective maps of $X$
   and the map back to $W_0$, which are what make the orbit of the $h_n$ there an atom that is not a
   self-atom.'
+# cloud/r6-result-models (12 December 2026)
+lean:
+  model: Classicism.Meta.Intensional.R6PointThreeForward.model
+  is_model: Classicism.Meta.Intensional.R6PointThreeForward.model_isModel
+  meets:
+    comparable-arrows: Classicism.Meta.Intensional.R6PointThreeForward.fwd_comparable
+    comparable-arrows-everywhere: Classicism.Meta.Intensional.R6PointThreeForward.fwd_comparable_everywhere
+    maximal-preorder-up-to-symmetry: Classicism.Meta.Intensional.R6PointThreeForward.fwd_maxPreorderSym
+    maximal-preorder-up-to-symmetry-everywhere: Classicism.Meta.Intensional.R6PointThreeForward.fwd_maxPreorderSym_everywhere
+    directed-arrows: Classicism.Meta.Intensional.R6PointThreeForward.fwd_directed
+    directed-arrows-everywhere: Classicism.Meta.Intensional.R6PointThreeForward.fwd_directed_everywhere
+    symmetric-dead-end: Classicism.Meta.Intensional.R6PointThreeForward.fwd_symmetricDeadEnd
+    symmetric-dead-end-everywhere: Classicism.Meta.Intensional.R6PointThreeForward.fwd_symmetricDeadEnd_everywhere
+    extensionally-full: Classicism.Meta.Intensional.R6PointThreeForward.fwd_extFull
+    finitely-many-propositions: Classicism.Meta.Intensional.R6PointThreeForward.fwd_finitely_many_propositions
+    finitely-many-propositions-everywhere: Classicism.Meta.Intensional.R6PointThreeForward.fwd_finitely_many_propositions_everywhere
+    rigid-haecceity-disjunctions: Classicism.Meta.Intensional.R6PointThreeForward.fwd_rhd

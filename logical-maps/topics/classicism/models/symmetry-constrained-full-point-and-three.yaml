@@ -170,3 +170,15 @@ notes: 'Added on 16 October 2026 as the witness for maximalism-incompatible-with
   witness it: No Pure Contingency holds there, and the sentence is false at the identity. Kept, at Cian
   Dorr''s wish, as an instructive member although it was not added to separate principles. No Lean
   verification is claimed.'
+# cloud/r6-result-models (12 December 2026)
+lean:
+  model: Classicism.Meta.Intensional.R6PointThree.model
+  is_model: Classicism.Meta.Intensional.R6PointThree.model_isModel
+  meets:
+    crossing-persistent-propositions-somewhere: Classicism.Meta.Intensional.R6PointThree.r6_crossing_somewhere
+    directed-arrows: Classicism.Meta.Intensional.R6PointThree.r6_directed
+    directed-arrows-everywhere: Classicism.Meta.Intensional.R6PointThree.r6_directed_everywhere
+    extensionally-full: Classicism.Meta.Intensional.R6PointThree.r6_extFull
+    finitely-many-propositions: Classicism.Meta.Intensional.R6PointThree.r6_finitely_many_propositions
+    finitely-many-propositions-everywhere: Classicism.Meta.Intensional.R6PointThree.r6_finitely_many_propositions_everywhere
+    rigid-haecceity-disjunctions: Classicism.Meta.Intensional.R6PointThree.r6_rhd

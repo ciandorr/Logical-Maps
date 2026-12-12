@@ -9133,6 +9133,14 @@ theorem symmetry_constrained_full_collapse.truths_are_nd_necessary : Statements.
 theorem symmetry_constrained_full_collapse.no_pure_contingency_r : Statements.Models.symmetry_constrained_full_collapse.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
 
+/-- `symmetry-constrained-full-collapse`: Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem symmetry_constrained_full_collapse.rigid_power_r : Statements.Models.symmetry_constrained_full_collapse.rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.rigid_power_tight.rigid_power_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.r6_rhd Classicism.Meta.Intensional.SymFull.permsCollapses)⟩
+
+/-- `symmetry-constrained-full-collapse`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem symmetry_constrained_full_collapse.necessary_rigid_power_r : Statements.Models.symmetry_constrained_full_collapse.necessary_rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.r6_rhd Classicism.Meta.Intensional.SymFull.permsCollapses)⟩
+
 /-- `symmetry-constrained-full-collapse`: McKinsey holds, by the argument `symmetric-dead-end-mckinsey`. -/
 theorem symmetry_constrained_full_collapse.mckinsey : Statements.Models.symmetry_constrained_full_collapse.mckinsey :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.symmetric_dead_end_mckinsey.mckinsey (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.permsCollapses_symmetricDeadEnd)⟩
@@ -9185,6 +9193,14 @@ theorem symmetry_constrained_full_collapse_sigma_true_atom.truths_are_nd_necessa
 theorem symmetry_constrained_full_collapse_sigma_true_atom.no_pure_contingency_r : Statements.Models.symmetry_constrained_full_collapse_sigma_true_atom.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
 
+/-- `symmetry-constrained-full-collapse-sigma-true-atom`: Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem symmetry_constrained_full_collapse_sigma_true_atom.rigid_power_r : Statements.Models.symmetry_constrained_full_collapse_sigma_true_atom.rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.rigid_power_tight.rigid_power_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.r6_rhd Classicism.Meta.Intensional.SymFull.permsCollapses)⟩
+
+/-- `symmetry-constrained-full-collapse-sigma-true-atom`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem symmetry_constrained_full_collapse_sigma_true_atom.necessary_rigid_power_r : Statements.Models.symmetry_constrained_full_collapse_sigma_true_atom.necessary_rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.r6_rhd Classicism.Meta.Intensional.SymFull.permsCollapses)⟩
+
 /-- `symmetry-constrained-full-collapse-sigma-true-atom`: McKinsey holds, by the argument `symmetric-dead-end-mckinsey`. -/
 theorem symmetry_constrained_full_collapse_sigma_true_atom.mckinsey : Statements.Models.symmetry_constrained_full_collapse_sigma_true_atom.mckinsey :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.symmetric_dead_end_mckinsey.mckinsey (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.permsCollapses_symmetricDeadEnd)⟩
@@ -9228,6 +9244,14 @@ theorem symmetry_constrained_full_all_maps.truths_are_nd_necessary : Statements.
 /-- `symmetry-constrained-full-all-maps`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem symmetry_constrained_full_all_maps.no_pure_contingency_r : Statements.Models.symmetry_constrained_full_all_maps.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
+
+/-- `symmetry-constrained-full-all-maps`: Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem symmetry_constrained_full_all_maps.rigid_power_r : Statements.Models.symmetry_constrained_full_all_maps.rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.rigid_power_tight.rigid_power_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.r6_rhd Classicism.Meta.Intensional.SymFull.allMaps)⟩
+
+/-- `symmetry-constrained-full-all-maps`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem symmetry_constrained_full_all_maps.necessary_rigid_power_r : Statements.Models.symmetry_constrained_full_all_maps.necessary_rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.r6_rhd Classicism.Meta.Intensional.SymFull.allMaps)⟩
 
 /-- `symmetry-constrained-full-all-maps`: McKinsey holds, by the argument `symmetric-dead-end-mckinsey`. -/
 theorem symmetry_constrained_full_all_maps.mckinsey : Statements.Models.symmetry_constrained_full_all_maps.mckinsey :=
@@ -9281,6 +9305,14 @@ theorem symmetry_constrained_full_all_maps_sigma_true_atom.truths_are_nd_necessa
 theorem symmetry_constrained_full_all_maps_sigma_true_atom.no_pure_contingency_r : Statements.Models.symmetry_constrained_full_all_maps_sigma_true_atom.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
 
+/-- `symmetry-constrained-full-all-maps-sigma-true-atom`: Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem symmetry_constrained_full_all_maps_sigma_true_atom.rigid_power_r : Statements.Models.symmetry_constrained_full_all_maps_sigma_true_atom.rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.rigid_power_tight.rigid_power_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.r6_rhd Classicism.Meta.Intensional.SymFull.allMaps)⟩
+
+/-- `symmetry-constrained-full-all-maps-sigma-true-atom`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem symmetry_constrained_full_all_maps_sigma_true_atom.necessary_rigid_power_r : Statements.Models.symmetry_constrained_full_all_maps_sigma_true_atom.necessary_rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.r6_rhd Classicism.Meta.Intensional.SymFull.allMaps)⟩
+
 /-- `symmetry-constrained-full-all-maps-sigma-true-atom`: McKinsey holds, by the argument `symmetric-dead-end-mckinsey`. -/
 theorem symmetry_constrained_full_all_maps_sigma_true_atom.mckinsey : Statements.Models.symmetry_constrained_full_all_maps_sigma_true_atom.mckinsey :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.symmetric_dead_end_mckinsey.mckinsey (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.allMaps_symmetricDeadEnd)⟩
@@ -9325,6 +9357,14 @@ theorem symmetry_constrained_full_all_maps_sigma_independent_pair.truths_are_nd_
 theorem symmetry_constrained_full_all_maps_sigma_independent_pair.no_pure_contingency_r : Statements.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
 
+/-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem symmetry_constrained_full_all_maps_sigma_independent_pair.rigid_power_r : Statements.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.rigid_power_tight.rigid_power_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.r6_rhd Classicism.Meta.Intensional.SymFull.allMaps)⟩
+
+/-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem symmetry_constrained_full_all_maps_sigma_independent_pair.necessary_rigid_power_r : Statements.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.necessary_rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.r6_rhd Classicism.Meta.Intensional.SymFull.allMaps)⟩
+
 /-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: McKinsey holds, by the argument `symmetric-dead-end-mckinsey`. -/
 theorem symmetry_constrained_full_all_maps_sigma_independent_pair.mckinsey : Statements.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.mckinsey :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.symmetric_dead_end_mckinsey.mckinsey (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.allMaps_symmetricDeadEnd)⟩
@@ -9336,6 +9376,90 @@ theorem symmetry_constrained_full_all_maps_sigma_independent_pair.necessary_mcki
 /-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem symmetry_constrained_full_all_maps_sigma_independent_pair.transversal_choice_r : Statements.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.extFull (M := Classicism.Meta.Intensional.SymFull.allMaps))⟩
+
+/-- `symmetry-constrained-full-point-and-three`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem symmetry_constrained_full_point_and_three.necessary_modal_dot_three : Statements.Models.symmetry_constrained_full_point_and_three.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.R6PointThree.model_isModel, Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.R6PointThree.model) (Classicism.Meta.Intensional.R6PointThree.model_isModel) (Classicism.Meta.Intensional.R6PointThree.r6_crossing_somewhere)⟩
+
+/-- `symmetry-constrained-full-point-and-three`: .2 holds, by the argument `directed-dot-two`. -/
+theorem symmetry_constrained_full_point_and_three.modal_dot_two : Statements.Models.symmetry_constrained_full_point_and_three.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.R6PointThree.model_isModel, Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.R6PointThree.model) (Classicism.Meta.Intensional.R6PointThree.model_isModel) (Classicism.Meta.Intensional.R6PointThree.r6_directed)⟩
+
+/-- `symmetry-constrained-full-point-and-three`: □.2 holds, by the argument `directed-necessary-dot-two`. -/
+theorem symmetry_constrained_full_point_and_three.necessary_modal_dot_two : Statements.Models.symmetry_constrained_full_point_and_three.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.R6PointThree.model_isModel, Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.R6PointThree.model) (Classicism.Meta.Intensional.R6PointThree.model_isModel) (Classicism.Meta.Intensional.R6PointThree.r6_directed_everywhere)⟩
+
+/-- `symmetry-constrained-full-point-and-three`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
+theorem symmetry_constrained_full_point_and_three.possible_infinity_t : Statements.Models.symmetry_constrained_full_point_and_three.possible_infinity_t :=
+  ⟨Classicism.Meta.Intensional.R6PointThree.model_isModel, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.R6PointThree.model) (Classicism.Meta.Intensional.R6PointThree.model_isModel) (Classicism.Meta.Intensional.R6PointThree.r6_finitely_many_propositions_everywhere)⟩
+
+/-- `symmetry-constrained-full-point-and-three`: Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem symmetry_constrained_full_point_and_three.rigid_power_r : Statements.Models.symmetry_constrained_full_point_and_three.rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.R6PointThree.model_isModel, Classicism.Map.Arguments.rigid_power_tight.rigid_power_r (Classicism.Meta.Intensional.R6PointThree.model) (Classicism.Meta.Intensional.R6PointThree.model_isModel) (Classicism.Meta.Intensional.R6PointThree.r6_rhd)⟩
+
+/-- `symmetry-constrained-full-point-and-three`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem symmetry_constrained_full_point_and_three.necessary_rigid_power_r : Statements.Models.symmetry_constrained_full_point_and_three.necessary_rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.R6PointThree.model_isModel, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.R6PointThree.model) (Classicism.Meta.Intensional.R6PointThree.model_isModel) (Classicism.Meta.Intensional.R6PointThree.r6_rhd)⟩
+
+/-- `symmetry-constrained-full-point-and-three`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem symmetry_constrained_full_point_and_three.transversal_choice_r : Statements.Models.symmetry_constrained_full_point_and_three.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.R6PointThree.model_isModel, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.R6PointThree.model) (Classicism.Meta.Intensional.R6PointThree.model_isModel) (Classicism.Meta.Intensional.R6PointThree.r6_extFull)⟩
+
+/-- `symmetry-constrained-full-point-and-three`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
+theorem symmetry_constrained_full_point_and_three.independence_signature_r : Statements.Models.symmetry_constrained_full_point_and_three.independence_signature_r :=
+  ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.R6PointThree.model_isModel), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.R6PointThree.model) (Classicism.Meta.Intensional.R6PointThree.model_isModel)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.R6PointThree.model_isModel)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.R6PointThree.model_isModel))⟩
+
+/-- `symmetry-constrained-full-point-and-three-forward`: .3 holds, by the argument `comparable-dot-three`. -/
+theorem symmetry_constrained_full_point_and_three_forward.modal_dot_three : Statements.Models.symmetry_constrained_full_point_and_three_forward.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.R6PointThreeForward.model_isModel, Classicism.Map.Arguments.comparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.R6PointThreeForward.model) (Classicism.Meta.Intensional.R6PointThreeForward.model_isModel) (Classicism.Meta.Intensional.R6PointThreeForward.fwd_comparable)⟩
+
+/-- `symmetry-constrained-full-point-and-three-forward`: □.3 holds, by the argument `comparable-necessary-dot-three`. -/
+theorem symmetry_constrained_full_point_and_three_forward.necessary_modal_dot_three : Statements.Models.symmetry_constrained_full_point_and_three_forward.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.R6PointThreeForward.model_isModel, Classicism.Map.Arguments.comparable_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.R6PointThreeForward.model) (Classicism.Meta.Intensional.R6PointThreeForward.model_isModel) (Classicism.Meta.Intensional.R6PointThreeForward.fwd_comparable_everywhere)⟩
+
+/-- `symmetry-constrained-full-point-and-three-forward`: .2 holds, by the argument `directed-dot-two`. -/
+theorem symmetry_constrained_full_point_and_three_forward.modal_dot_two : Statements.Models.symmetry_constrained_full_point_and_three_forward.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.R6PointThreeForward.model_isModel, Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.R6PointThreeForward.model) (Classicism.Meta.Intensional.R6PointThreeForward.model_isModel) (Classicism.Meta.Intensional.R6PointThreeForward.fwd_directed)⟩
+
+/-- `symmetry-constrained-full-point-and-three-forward`: □.2 holds, by the argument `directed-necessary-dot-two`. -/
+theorem symmetry_constrained_full_point_and_three_forward.necessary_modal_dot_two : Statements.Models.symmetry_constrained_full_point_and_three_forward.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.R6PointThreeForward.model_isModel, Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.R6PointThreeForward.model) (Classicism.Meta.Intensional.R6PointThreeForward.model_isModel) (Classicism.Meta.Intensional.R6PointThreeForward.fwd_directed_everywhere)⟩
+
+/-- `symmetry-constrained-full-point-and-three-forward`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
+theorem symmetry_constrained_full_point_and_three_forward.possible_infinity_t : Statements.Models.symmetry_constrained_full_point_and_three_forward.possible_infinity_t :=
+  ⟨Classicism.Meta.Intensional.R6PointThreeForward.model_isModel, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.R6PointThreeForward.model) (Classicism.Meta.Intensional.R6PointThreeForward.model_isModel) (Classicism.Meta.Intensional.R6PointThreeForward.fwd_finitely_many_propositions_everywhere)⟩
+
+/-- `symmetry-constrained-full-point-and-three-forward`: Grz holds, by the argument `maximal-preorder-up-to-symmetry-grz`. -/
+theorem symmetry_constrained_full_point_and_three_forward.grz : Statements.Models.symmetry_constrained_full_point_and_three_forward.grz :=
+  ⟨Classicism.Meta.Intensional.R6PointThreeForward.model_isModel, Classicism.Map.Arguments.maximal_preorder_up_to_symmetry_grz.grz (Classicism.Meta.Intensional.R6PointThreeForward.model) (Classicism.Meta.Intensional.R6PointThreeForward.model_isModel) (Classicism.Meta.Intensional.R6PointThreeForward.fwd_maxPreorderSym)⟩
+
+/-- `symmetry-constrained-full-point-and-three-forward`: □Grz holds, by the argument `maximal-preorder-up-to-symmetry-necessary-grz`. -/
+theorem symmetry_constrained_full_point_and_three_forward.necessary_grz : Statements.Models.symmetry_constrained_full_point_and_three_forward.necessary_grz :=
+  ⟨Classicism.Meta.Intensional.R6PointThreeForward.model_isModel, Classicism.Map.Arguments.maximal_preorder_up_to_symmetry_necessary_grz.necessary_grz (Classicism.Meta.Intensional.R6PointThreeForward.model) (Classicism.Meta.Intensional.R6PointThreeForward.model_isModel) (Classicism.Meta.Intensional.R6PointThreeForward.fwd_maxPreorderSym_everywhere)⟩
+
+/-- `symmetry-constrained-full-point-and-three-forward`: Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem symmetry_constrained_full_point_and_three_forward.rigid_power_r : Statements.Models.symmetry_constrained_full_point_and_three_forward.rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.R6PointThreeForward.model_isModel, Classicism.Map.Arguments.rigid_power_tight.rigid_power_r (Classicism.Meta.Intensional.R6PointThreeForward.model) (Classicism.Meta.Intensional.R6PointThreeForward.model_isModel) (Classicism.Meta.Intensional.R6PointThreeForward.fwd_rhd)⟩
+
+/-- `symmetry-constrained-full-point-and-three-forward`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem symmetry_constrained_full_point_and_three_forward.necessary_rigid_power_r : Statements.Models.symmetry_constrained_full_point_and_three_forward.necessary_rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.R6PointThreeForward.model_isModel, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.R6PointThreeForward.model) (Classicism.Meta.Intensional.R6PointThreeForward.model_isModel) (Classicism.Meta.Intensional.R6PointThreeForward.fwd_rhd)⟩
+
+/-- `symmetry-constrained-full-point-and-three-forward`: McKinsey holds, by the argument `symmetric-dead-end-mckinsey`. -/
+theorem symmetry_constrained_full_point_and_three_forward.mckinsey : Statements.Models.symmetry_constrained_full_point_and_three_forward.mckinsey :=
+  ⟨Classicism.Meta.Intensional.R6PointThreeForward.model_isModel, Classicism.Map.Arguments.symmetric_dead_end_mckinsey.mckinsey (Classicism.Meta.Intensional.R6PointThreeForward.model) (Classicism.Meta.Intensional.R6PointThreeForward.model_isModel) (Classicism.Meta.Intensional.R6PointThreeForward.fwd_symmetricDeadEnd)⟩
+
+/-- `symmetry-constrained-full-point-and-three-forward`: □McKinsey holds, by the argument `symmetric-dead-end-necessary-mckinsey`. -/
+theorem symmetry_constrained_full_point_and_three_forward.necessary_mckinsey : Statements.Models.symmetry_constrained_full_point_and_three_forward.necessary_mckinsey :=
+  ⟨Classicism.Meta.Intensional.R6PointThreeForward.model_isModel, Classicism.Map.Arguments.symmetric_dead_end_necessary_mckinsey.necessary_mckinsey (Classicism.Meta.Intensional.R6PointThreeForward.model) (Classicism.Meta.Intensional.R6PointThreeForward.model_isModel) (Classicism.Meta.Intensional.R6PointThreeForward.fwd_symmetricDeadEnd_everywhere)⟩
+
+/-- `symmetry-constrained-full-point-and-three-forward`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem symmetry_constrained_full_point_and_three_forward.transversal_choice_r : Statements.Models.symmetry_constrained_full_point_and_three_forward.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.R6PointThreeForward.model_isModel, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.R6PointThreeForward.model) (Classicism.Meta.Intensional.R6PointThreeForward.model_isModel) (Classicism.Meta.Intensional.R6PointThreeForward.fwd_extFull)⟩
+
+/-- `symmetry-constrained-full-point-and-three-forward`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
+theorem symmetry_constrained_full_point_and_three_forward.independence_signature_r : Statements.Models.symmetry_constrained_full_point_and_three_forward.independence_signature_r :=
+  ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.R6PointThreeForward.model_isModel), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.R6PointThreeForward.model) (Classicism.Meta.Intensional.R6PointThreeForward.model_isModel)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.R6PointThreeForward.model_isModel)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.R6PointThreeForward.model_isModel))⟩
 
 /-- `symmetric-qualitative-contrast`: Relational Choice fails, by `symmetric-ideally-full`'s argument `relational-choice`. -/
 theorem symmetric_qualitative_contrast.relational_choice_r : Statements.Models.symmetric_qualitative_contrast.relational_choice_r :=

@@ -4691,8 +4691,11 @@ function argumentSource(m, a) { return a.by ? null : sourceOf(m); }
 function shortAuthor(by) { return String(by || '').split(/ \(|[,;]/)[0].trim(); }
 function trawlChain(m, a) { return a.provenance ? (PROVENANCE.get(a.provenance)?.records || {})[m.companion_of || m.id] || null : null; }
 const isoDay = t => String(t || '').slice(0, 10);
+// On a model's page (and a grid cell's detail) the badge appears only when the verdict is proved in
+// Lean for that model: the general argument and the proof that the model meets its conditions. The
+// general argument's own badge belongs on the group's and the argument's pages (m.shared).
 function argumentTags(a, m) {
-  const forModel = m ? leanForArgument(m, a) : [], general = leanArgument(a);
+  const real = m && !m.shared, forModel = real ? leanForArgument(m, a) : [], general = real ? [] : leanArgument(a);
   const groups = vs => vs.map(v => ({title: (v.holds ? '✓ ' : '✗ ') + esc(name(v.holds || v.fails)), links: v.lean_links}));
   return (a.standing === 'conjectured' ? `<span class="badge conj">conjecture${a.tier ? ' · ' + esc(a.tier) : ''}</span>` : '')
     + (a.withdrawn ? '<span class="badge withdrawn">withdrawn</span>' : '')

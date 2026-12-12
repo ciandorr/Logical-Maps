@@ -11,7 +11,8 @@ certificate:
   recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 29 October 2026
   checked_by: []
   date: '2026-10-29'
-  lean: stated
+  lean: verified
+  lean_ref: Classicism.Map.strong_atomicity_t_rigid_comprehension_and_barcan_relational_imply_necessary_rigid_comprehension
 sources:
 - >-
   GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, Strong Leibniz and Rigid Comprehension propagate,

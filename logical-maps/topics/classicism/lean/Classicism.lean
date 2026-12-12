@@ -115,3 +115,6 @@ import Classicism.Completeness.Completeness
 import Classicism.Coalesced
 -- cloud/l1-principles (11 December 2026)
 import Classicism.MapAdvancedModal
+-- cloud/l4-older-results (11 December 2026)
+import Classicism.MapL4
+import Classicism.MapL4Analysis

@@ -131,6 +131,18 @@
     "lines": [1530, 1532],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
+  "weakly-inextensible-comprehension-and-finite-weak-inextensibility-imply-finitude":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.weakly_inextensible_comprehension_and_finite_weak_inextensibility_imply_finitude",
+     "lines": [538, 542],
+     "file": "Classicism/Results/Records/L4.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.weakly_inextensible_comprehension_and_finite_weak_inextensibility_imply_finitude",
+    "lines": [284, 286],
+    "file": "Classicism/MapL4.lean",
+    "axioms": ["propext", "Quot.sound"]}},
   "weak-rigid-comprehension-r-implies-weakly-inextensible-comprehension-r":
   {"proofs":
    [{"name":
@@ -184,6 +196,18 @@
    {"name": "Classicism.Map.weak_rigid_comprehension_and_nd_imply_plenitude",
     "lines": [978, 980],
     "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "weak-rigid-comprehension-and-finite-weak-rigidity-imply-finitude":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.weak_rigid_comprehension_and_finite_weak_rigidity_imply_finitude",
+     "lines": [532, 536],
+     "file": "Classicism/Results/Records/L4.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.weak_rigid_comprehension_and_finite_weak_rigidity_imply_finitude",
+    "lines": [280, 282],
+    "file": "Classicism/MapL4.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "vicinity-implies-five-implies-two-hat":
   {"proofs":
@@ -295,6 +319,22 @@
    {"name": "Classicism.Map.vanishing_actuality_implies_actuality",
     "lines": [2468, 2470],
     "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "vanishing-actuality-and-finite-rigidity-imply-finitude":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.vanishing_actuality_and_finite_rigidity_imply_finitude",
+     "lines": [644, 654],
+     "file": "Classicism/Results/Records/L4.lean"},
+    {"name":
+     "Classicism.Meta.vanishing_actuality_and_finite_rigidity_imply_finitude",
+     "lines": [200, 206],
+     "file": "Classicism/MapL4.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.vanishing_actuality_and_finite_rigidity_imply_finitude",
+    "lines": [292, 294],
+    "file": "Classicism/MapL4.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "two-hat-implies-nd-and-five-implies-two-hat-imply-five-implies-nd":
   {"proofs":
@@ -614,6 +654,22 @@
     "Classicism.Map.strong_atomicity_weak_rigid_comprehension_and_relational_choice_imply_intensional_choice",
     "lines": [1726, 1728],
     "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "strong-atomicity-t-rigid-comprehension-and-barcan-relational-imply-necessary-rigid-comprehension":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.strong_atomicity_t_rigid_comprehension_and_barcan_relational_imply_necessary_rigid_comprehension",
+     "lines": [353, 362],
+     "file": "Classicism/Results/Records/L4.lean"},
+    {"name":
+     "Classicism.Meta.strong_atomicity_t_rigid_comprehension_and_barcan_relational_imply_necessary_rigid_comprehension",
+     "lines": [64, 77],
+     "file": "Classicism/MapL4.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.strong_atomicity_t_rigid_comprehension_and_barcan_relational_imply_necessary_rigid_comprehension",
+    "lines": [224, 226],
+    "file": "Classicism/MapL4.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "strong-atomicity-t-necessary-rigid-comprehension-and-rigid-power-imply-bf-t":
   {"proofs":
@@ -965,6 +1021,18 @@
     "Classicism.Map.self_atoms_are_atoms_r_implies_self_atoms_are_atoms_t",
     "lines": [371, 373],
     "file": "Classicism/MapAtoms.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "self-atomicity-zorn-and-weak-rigid-comprehension-imply-intensional-choice":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.self_atomicity_zorn_and_weak_rigid_comprehension_imply_intensional_choice",
+     "lines": [150, 219],
+     "file": "Classicism/Results/Records/L4.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.self_atomicity_zorn_and_weak_rigid_comprehension_imply_intensional_choice",
+    "lines": [228, 230],
+    "file": "Classicism/MapL4.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "self-atomicity-t-implies-two-hat-implies-nd":
   {"proofs":
@@ -3643,6 +3711,18 @@
     "lines": [487, 489],
     "file": "Classicism/MapAtoms.lean",
     "axioms": ["propext", "Quot.sound"]}},
+  "necessary-self-atomicity-necessary-transversal-choice-and-necessary-weak-rigid-comprehension-imply-necessary-intensional-choice":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.necessary_self_atomicity_necessary_transversal_choice_and_necessary_weak_rigid_comprehension_imply_necessary_intensional_choice",
+     "lines": [233, 242],
+     "file": "Classicism/Results/Records/L4.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.necessary_self_atomicity_necessary_transversal_choice_and_necessary_weak_rigid_comprehension_imply_necessary_intensional_choice",
+    "lines": [232, 234],
+    "file": "Classicism/MapL4.lean",
+    "axioms": ["propext", "Quot.sound"]}},
   "necessary-rigid-rigidity-r-implies-rigid-rigidity-r":
   {"proofs":
    [{"name":
@@ -4877,6 +4957,34 @@
     "lines": [1598, 1600],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
+  "necessary-barcan-and-finite-rigidity-imply-finitude":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.necessary_barcan_and_finite_rigidity_imply_finitude",
+     "lines": [544, 547],
+     "file": "Classicism/Results/Records/L4.lean"},
+    {"name":
+     "Classicism.Meta.necessary_barcan_and_finite_rigidity_imply_finitude",
+     "lines": [192, 198],
+     "file": "Classicism/MapL4.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.necessary_barcan_and_finite_rigidity_imply_finitude",
+    "lines": [288, 290],
+    "file": "Classicism/MapL4.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "necessary-barcan-and-axiom-of-infinity-t-incompatible-with-finite-rigidity":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.necessary_barcan_and_axiom_of_infinity_t_incompatible_with_finite_rigidity",
+     "lines": [39, 44],
+     "file": "Classicism/Results/Records/L4.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.necessary_barcan_and_axiom_of_infinity_t_incompatible_with_finite_rigidity",
+    "lines": [220, 222],
+    "file": "Classicism/MapL4.lean",
+    "axioms": ["propext", "Quot.sound"]}},
   "necessary-axiom-of-infinity-t-implies-necessary-potential-infinity-t":
   {"proofs":
    [{"name":
@@ -5994,6 +6102,14 @@
     "lines": [2225, 2227],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "maximalist-distinctness-incompatible-with-necessary-finite-rigidity-r":
+  {"proofs": [],
+   "certificate":
+   {"name":
+    "Classicism.Map.maximalist_distinctness_incompatible_with_necessary_finite_rigidity_r",
+    "lines": [236, 238],
+    "file": "Classicism/MapL4.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "maximalist-distinctness-incompatible-with-necessary-boolean-completeness-t":
   {"proofs":
    [{"name": "Classicism.Meta.maximalist_necBooleanCompletenessT_inconsistent",
@@ -6434,6 +6550,115 @@
     "lines": [217, 219],
     "file": "Classicism/MapAtoms.lean",
     "axioms": ["propext", "Quot.sound"]}},
+  "finitude-implies-second-order-analytic-necessitism":
+  {"proofs": [],
+   "certificate":
+   {"name": "Classicism.Map.finitude_implies_second_order_analytic_necessitism",
+    "lines": [42, 44],
+    "file": "Classicism/MapL4Analysis.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "finitude-implies-necessary-well-ordering":
+  {"proofs":
+   [{"name": "Classicism.Proofs.finitude_implies_necessary_well_ordering",
+     "lines": [521, 524],
+     "file": "Classicism/Results/Records/L4.lean"},
+    {"name": "Classicism.Meta.finitude_implies_necessary_well_ordering",
+     "lines": [180, 184],
+     "file": "Classicism/MapL4.lean"}],
+   "certificate":
+   {"name": "Classicism.Map.finitude_implies_necessary_well_ordering",
+    "lines": [268, 270],
+    "file": "Classicism/MapL4.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "finitude-implies-necessary-rigid-comprehension":
+  {"proofs":
+   [{"name": "Classicism.Proofs.finitude_implies_necessary_rigid_comprehension",
+     "lines": [473, 476],
+     "file": "Classicism/Results/Records/L4.lean"},
+    {"name": "Classicism.Meta.finitude_implies_necessary_rigid_comprehension",
+     "lines": [174, 178],
+     "file": "Classicism/MapL4.lean"}],
+   "certificate":
+   {"name": "Classicism.Map.finitude_implies_necessary_rigid_comprehension",
+    "lines": [264, 266],
+    "file": "Classicism/MapL4.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "finitude-implies-necessary-finite-weak-inextensibility":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.finitude_implies_necessary_finite_weak_inextensibility",
+     "lines": [463, 467],
+     "file": "Classicism/Results/Records/L4.lean"},
+    {"name":
+     "Classicism.Meta.finitude_implies_necessary_finite_weak_inextensibility",
+     "lines": [168, 172],
+     "file": "Classicism/MapL4.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.finitude_implies_necessary_finite_weak_inextensibility",
+    "lines": [260, 262],
+    "file": "Classicism/MapL4.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "finitude-implies-necessary-atomicity":
+  {"proofs":
+   [{"name": "Classicism.Proofs.finitude_implies_necessary_atomicity",
+     "lines": [567, 570],
+     "file": "Classicism/Results/Records/L4.lean"},
+    {"name": "Classicism.Meta.finitude_implies_necessary_atomicity",
+     "lines": [186, 190],
+     "file": "Classicism/MapL4.lean"}],
+   "certificate":
+   {"name": "Classicism.Map.finitude_implies_necessary_atomicity",
+    "lines": [272, 274],
+    "file": "Classicism/MapL4.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "finitude-and-potential-infinity-t-incompatible":
+  {"proofs":
+   [{"name": "Classicism.Proofs.finitude_and_potential_infinity_t_incompatible",
+     "lines": [451, 453],
+     "file": "Classicism/Results/Records/L4.lean"}],
+   "certificate":
+   {"name": "Classicism.Map.finitude_and_potential_infinity_t_incompatible",
+    "lines": [256, 258],
+    "file": "Classicism/MapL4.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "finitude-and-potential-infinity-e-incompatible":
+  {"proofs":
+   [{"name": "Classicism.Proofs.finitude_and_potential_infinity_e_incompatible",
+     "lines": [447, 449],
+     "file": "Classicism/Results/Records/L4.lean"}],
+   "certificate":
+   {"name": "Classicism.Map.finitude_and_potential_infinity_e_incompatible",
+    "lines": [252, 254],
+    "file": "Classicism/MapL4.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "finite-weak-rigidity-implies-weakly-rigid-power":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.finite_weak_rigidity_implies_weakly_rigid_power",
+     "lines": [404, 408],
+     "file": "Classicism/Results/Records/L4.lean"},
+    {"name": "Classicism.Meta.finite_weak_rigidity_implies_weakly_rigid_power",
+     "lines": [134, 138],
+     "file": "Classicism/MapL4.lean"}],
+   "certificate":
+   {"name": "Classicism.Map.finite_weak_rigidity_implies_weakly_rigid_power",
+    "lines": [248, 250],
+    "file": "Classicism/MapL4.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "finite-weak-rigidity-implies-tame-rigidity":
+  {"proofs":
+   [{"name": "Classicism.Proofs.finite_weak_rigidity_implies_tame_rigidity",
+     "lines": [392, 396],
+     "file": "Classicism/Results/Records/L4.lean"},
+    {"name": "Classicism.Meta.finite_weak_rigidity_implies_tame_rigidity",
+     "lines": [122, 126],
+     "file": "Classicism/MapL4.lean"}],
+   "certificate":
+   {"name": "Classicism.Map.finite_weak_rigidity_implies_tame_rigidity",
+    "lines": [240, 242],
+    "file": "Classicism/MapL4.lean",
+    "axioms": ["propext", "Quot.sound"]}},
   "finite-weak-rigidity-implies-finite-rigidity":
   {"proofs":
    [{"name": "Classicism.Proofs.finite_weak_rigidity_implies_finite_rigidity",
@@ -6467,6 +6692,19 @@
     "Classicism.Map.finite_weak_inextensibility_implies_finite_inextensibility",
     "lines": [2504, 2506],
     "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "finite-rigidity-implies-rigid-power":
+  {"proofs":
+   [{"name": "Classicism.Proofs.finite_rigidity_implies_rigid_power",
+     "lines": [398, 402],
+     "file": "Classicism/Results/Records/L4.lean"},
+    {"name": "Classicism.Meta.finite_rigidity_implies_rigid_power",
+     "lines": [128, 132],
+     "file": "Classicism/MapL4.lean"}],
+   "certificate":
+   {"name": "Classicism.Map.finite_rigidity_implies_rigid_power",
+    "lines": [244, 246],
+    "file": "Classicism/MapL4.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "finite-inextensibility-implies-finite-rigidity":
   {"proofs":
@@ -7216,6 +7454,18 @@
     "Classicism.Map.barcan_and_intensional_choice_imply_necessary_intensional_choice",
     "lines": [2201, 2203],
     "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "barcan-and-axiom-of-infinity-t-incompatible-with-finite-weak-rigidity":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.barcan_and_axiom_of_infinity_t_incompatible_with_finite_weak_rigidity",
+     "lines": [32, 37],
+     "file": "Classicism/Results/Records/L4.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.barcan_and_axiom_of_infinity_t_incompatible_with_finite_weak_rigidity",
+    "lines": [216, 218],
+    "file": "Classicism/MapL4.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "axiom-of-infinity-t-implies-potential-infinity-t":
   {"proofs":

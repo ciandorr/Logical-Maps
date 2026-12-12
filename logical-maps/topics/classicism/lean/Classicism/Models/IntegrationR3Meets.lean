@@ -4,6 +4,7 @@ import Classicism.Models.R2Arrows
 import Classicism.Models.L6Meets
 import Classicism.Models.GluedFreeProduct
 import Classicism.Models.ContingentBarcan
+import Classicism.Models.FrameMeets
 import Classicism.Models.R3Meets
 import Classicism.Models.R3MeetsSym
 import Classicism.Models.R5FiniteImageTarget
@@ -30,6 +31,9 @@ models, preferring general lemmas.
   pinned, a non-injective arrow is irreversible (nothing composed after it is the identity).
 - `groupProp_pinned_of_all`: where every arrow from the base object to itself is a symmetry, the
   symmetry group is pinned down by `∅`.
+- R2's arrow conditions for the full retract and the retract with two retractions, by cases on
+  their few arrows (`comparable-free-arrows`, its `-everywhere` form,
+  `uniquely-factored-free-arrows-everywhere`).
 - `SymBase` with finitely many objects and individuals: R2's counting conditions
   (`finitely-many-arrows-everywhere`, `finitely-many-individuals-everywhere`,
   `boundedly-many-individuals`, `boundedly-many-propositions`).
@@ -414,6 +418,93 @@ theorem contingentBarcan_finitelyManyIndividualsSomewhere :
     ContingentBarcan.model.FinitelyManyIndividualsSomewhere :=
   ⟨ContingentBarcan.W₁, FunCat.arr (F := ContingentBarcan.cat) (i := ContingentBarcan.W₀)
     (j := ContingentBarcan.W₁) (fun _ => ()) trivial, inferInstanceAs (Finite Unit)⟩
+
+/-! ### R2's arrow conditions for the retracts -/
+
+section retracts
+
+open FullActionModels
+
+/-- Arrows into `W₀` (a point) are unique. -/
+theorem retract_hom_W₀ {V : retractCat.Ob} (f g : V ⟶ W₀) : f = g :=
+  FunCat.hom_ext (funext fun _ => rfl)
+
+/-- An arrow into `W₁` is fixed by `k` unless it is the identity function on `W₁`. -/
+theorem retract_free_into_W₁ {V : retractCat.Ob} (k : V ⟶ W₁)
+    (hk : Premodel.FreeArrow k) : ∃ e : V = W₁, ∀ x, FunCat.fn k x = cast (congrArg retractCat.X e) x := by
+  cases V with
+  | false =>
+    exfalso
+    refine rk_ne_id (hk rk (FunCat.hom_ext (funext fun u => ?_)))
+    show false = FunCat.fn k u
+    exact (k.2 : FunCat.fn k () = false).symm
+  | true =>
+    refine ⟨rfl, ?_⟩
+    rcases (k.2 : FunCat.fn k = id ∨ FunCat.fn k = fun _ => false) with h | h
+    · intro x; exact congrFun h x
+    · exfalso
+      refine rk_ne_id (hk rk (FunCat.hom_ext (funext fun u => ?_)))
+      show false = FunCat.fn k u
+      exact (congrFun h u).symm
+
+theorem retract_free_eq_id {k : W₁ ⟶ W₁} (hk : Premodel.FreeArrow k) : k = 𝟙 W₁ := by
+  obtain ⟨_, h⟩ := retract_free_into_W₁ k hk
+  exact FunCat.hom_ext (funext fun x => h x)
+
+/-- `comparable-free-arrows-everywhere` for the retract. -/
+theorem retract_comparableFreeArrowsEverywhere : retract.ComparableFreeArrowsEverywhere := by
+  intro V _ U U' k k' hk hk'
+  cases U' with
+  | false => exact Or.inl ⟨toW₀ U, retract_hom_W₀ _ _⟩
+  | true =>
+    cases U with
+    | false => exact Or.inr ⟨toW₀ _, retract_hom_W₀ _ _⟩
+    | true =>
+      obtain ⟨e, h⟩ := retract_free_into_W₁ k hk
+      obtain ⟨_, h'⟩ := retract_free_into_W₁ k' hk'
+      exact Or.inl ⟨𝟙 _, FunCat.hom_ext (funext fun x => (h x).trans (h' x).symm)⟩
+
+theorem retract_comparableFreeArrows : retract.ComparableFreeArrows :=
+  retract_comparableFreeArrowsEverywhere (𝟙 _)
+
+/-- `uniquely-factored-free-arrows-everywhere` for the retract. -/
+theorem retract_uniquelyFactoredFreeArrowsEverywhere : retract.UniquelyFactoredFreeArrowsEverywhere := by
+  intro V _ U T h k hk m m' hm hm'
+  cases T with
+  | false => exact retract_hom_W₀ _ _
+  | true =>
+    obtain ⟨e, hke⟩ := retract_free_into_W₁ k hk
+    subst e
+    cases U with
+    | false => exact FunCat.hom_ext (funext fun u => (m.2 : FunCat.fn m () = false).trans (m'.2 : FunCat.fn m' () = false).symm)
+    | true =>
+      rcases (h.2 : FunCat.fn h = id ∨ FunCat.fn h = fun _ => false) with hh | hh
+      · have h1 : h = 𝟙 _ := FunCat.hom_ext hh
+        subst h1
+        exact FunCat.hom_ext (funext fun x =>
+          (congrArg (fun f => FunCat.fn f x) hm).trans (congrArg (fun f => FunCat.fn f x) hm').symm)
+      · exfalso
+        have e1 : FunCat.fn h true = false := congrFun hh true
+        have e2 : FunCat.fn h false = false := congrFun hh false
+        have a : FunCat.fn m (FunCat.fn h true) = FunCat.fn k true := congrFun (congrArg FunCat.fn hm) true
+        have b : FunCat.fn m (FunCat.fn h false) = FunCat.fn k false := congrFun (congrArg FunCat.fn hm) false
+        have kt : FunCat.fn k true = true := hke true
+        have kf : FunCat.fn k false = false := hke false
+        rw [e1, kt] at a
+        rw [e2, kf] at b
+        exact Bool.false_ne_true (b.symm.trans a)
+
+/-- `comparable-free-arrows` for the retract with two retractions: every arrow out of `W₀` is
+determined by its target, so any two are comparable (freeness is not needed). -/
+theorem doubleRetraction_comparableFreeArrows : doubleRetraction.ComparableFreeArrows := by
+  intro U U' k k' _ _
+  cases U <;> cases U'
+  · exact Or.inl ⟨𝟙 _, rfl⟩
+  · exact Or.inl ⟨drh, rfl⟩
+  · exact Or.inr ⟨drh, rfl⟩
+  · exact Or.inl ⟨𝟙 _, rfl⟩
+
+end retracts
 
 end IntegrationR3
 

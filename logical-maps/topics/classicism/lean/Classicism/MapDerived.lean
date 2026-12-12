@@ -1937,6 +1937,10 @@ theorem full_two_object_retract.axiom_of_infinity_t : Statements.Models.full_two
 theorem full_two_object_retract.necessary_atomicity_r : Statements.Models.full_two_object_retract.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
 
+/-- `full-two-object-retract`: □Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-everywhere-self-atoms`. -/
+theorem full_two_object_retract.necessary_self_atoms_are_atoms_r : Statements.Models.full_two_object_retract.necessary_self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_comparable_free_arrows_everywhere_self_atoms.necessary_self_atoms_are_atoms_r (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.IntegrationR3.retract_comparableFreeArrowsEverywhere)⟩
+
 /-- `full-two-object-retract`: Self-Atomicity (type t) fails, by the argument `full-fixed-arrow-no-self-atom`. -/
 theorem full_two_object_retract.self_atomicity_t : Statements.Models.full_two_object_retract.self_atomicity_t :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.self_atomicity_t (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.retract_fixedArrow)⟩
@@ -1948,6 +1952,10 @@ theorem full_two_object_retract.atoms_are_self_atoms_t : Statements.Models.full_
 /-- `full-two-object-retract`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_two_object_retract.necessary_rigid_comprehension_r : Statements.Models.full_two_object_retract.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-two-object-retract`: □Self-atoms are strong atoms holds, by the argument `full-uniquely-factored-everywhere-self-atoms-strong`. -/
+theorem full_two_object_retract.necessary_self_atoms_are_strong_atoms_r : Statements.Models.full_two_object_retract.necessary_self_atoms_are_strong_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_uniquely_factored_everywhere_self_atoms_strong.necessary_self_atoms_are_strong_atoms_r (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.IntegrationR3.retract_comparableFreeArrowsEverywhere) (Classicism.Meta.Intensional.IntegrationR3.retract_uniquelyFactoredFreeArrowsEverywhere)⟩
 
 /-- `full-two-object-retract`: □Intensional Choice holds, by the argument `intensional-choice-well-ordering`. -/
 theorem full_two_object_retract.necessary_intensional_choice_r : Statements.Models.full_two_object_retract.necessary_intensional_choice_r :=
@@ -2097,6 +2105,10 @@ theorem full_two_object_retract_sigma_true_atom.axiom_of_infinity_t : Statements
 theorem full_two_object_retract_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_two_object_retract_sigma_true_atom.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
 
+/-- `full-two-object-retract-sigma-true-atom`: □Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-everywhere-self-atoms`. -/
+theorem full_two_object_retract_sigma_true_atom.necessary_self_atoms_are_atoms_r : Statements.Models.full_two_object_retract_sigma_true_atom.necessary_self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_comparable_free_arrows_everywhere_self_atoms.necessary_self_atoms_are_atoms_r (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.IntegrationR3.retract_comparableFreeArrowsEverywhere)⟩
+
 /-- `full-two-object-retract-sigma-true-atom`: Self-Atomicity (type t) fails, by the argument `full-fixed-arrow-no-self-atom`. -/
 theorem full_two_object_retract_sigma_true_atom.self_atomicity_t : Statements.Models.full_two_object_retract_sigma_true_atom.self_atomicity_t :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.self_atomicity_t (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.retract_fixedArrow)⟩
@@ -2108,6 +2120,10 @@ theorem full_two_object_retract_sigma_true_atom.atoms_are_self_atoms_t : Stateme
 /-- `full-two-object-retract-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_two_object_retract_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_two_object_retract_sigma_true_atom.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-two-object-retract-sigma-true-atom`: □Self-atoms are strong atoms holds, by the argument `full-uniquely-factored-everywhere-self-atoms-strong`. -/
+theorem full_two_object_retract_sigma_true_atom.necessary_self_atoms_are_strong_atoms_r : Statements.Models.full_two_object_retract_sigma_true_atom.necessary_self_atoms_are_strong_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_uniquely_factored_everywhere_self_atoms_strong.necessary_self_atoms_are_strong_atoms_r (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.IntegrationR3.retract_comparableFreeArrowsEverywhere) (Classicism.Meta.Intensional.IntegrationR3.retract_uniquelyFactoredFreeArrowsEverywhere)⟩
 
 /-- `full-two-object-retract-sigma-true-atom`: □Intensional Choice holds, by the argument `intensional-choice-well-ordering`. -/
 theorem full_two_object_retract_sigma_true_atom.necessary_intensional_choice_r : Statements.Models.full_two_object_retract_sigma_true_atom.necessary_intensional_choice_r :=
@@ -3253,6 +3269,10 @@ theorem full_two_object_double_retraction.axiom_of_infinity_t : Statements.Model
 theorem full_two_object_double_retraction.necessary_atomicity_r : Statements.Models.full_two_object_double_retraction.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
 
+/-- `full-two-object-double-retraction`: Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-self-atoms`. -/
+theorem full_two_object_double_retraction.self_atoms_are_atoms_r : Statements.Models.full_two_object_double_retraction.self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_comparable_free_arrows_self_atoms.self_atoms_are_atoms_r (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.IntegrationR3.doubleRetraction_comparableFreeArrows)⟩
+
 /-- `full-two-object-double-retraction`: Self-Atomicity (type t) fails, by the argument `full-fixed-arrow-no-self-atom`. -/
 theorem full_two_object_double_retraction.self_atomicity_t : Statements.Models.full_two_object_double_retraction.self_atomicity_t :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.self_atomicity_t (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.doubleRetraction_fixedArrow)⟩
@@ -3396,6 +3416,10 @@ theorem full_two_object_double_retraction_sigma_true_atom.axiom_of_infinity_t : 
 /-- `full-two-object-double-retraction-sigma-true-atom`: □Atomicity holds, by the argument `full-atomicity`. -/
 theorem full_two_object_double_retraction_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_two_object_double_retraction_sigma_true_atom.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-two-object-double-retraction-sigma-true-atom`: Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-self-atoms`. -/
+theorem full_two_object_double_retraction_sigma_true_atom.self_atoms_are_atoms_r : Statements.Models.full_two_object_double_retraction_sigma_true_atom.self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_comparable_free_arrows_self_atoms.self_atoms_are_atoms_r (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.IntegrationR3.doubleRetraction_comparableFreeArrows)⟩
 
 /-- `full-two-object-double-retraction-sigma-true-atom`: Self-Atomicity (type t) fails, by the argument `full-fixed-arrow-no-self-atom`. -/
 theorem full_two_object_double_retraction_sigma_true_atom.self_atomicity_t : Statements.Models.full_two_object_double_retraction_sigma_true_atom.self_atomicity_t :=

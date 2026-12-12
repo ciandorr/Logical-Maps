@@ -2328,6 +2328,10 @@ def Models.full_two_object_retract.axiom_of_infinity_t : Prop :=
 def Models.full_two_object_retract.necessary_atomicity_r : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.NecAtomicity.schemaIn
 
+/-- `full-two-object-retract`: □Self-atoms are atoms holds. -/
+def Models.full_two_object_retract.necessary_self_atoms_are_atoms_r : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.NecSelfAtomsAreAtoms.schemaIn
+
 /-- `full-two-object-retract`: Self-Atomicity (type t) fails. -/
 def Models.full_two_object_retract.self_atomicity_t : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.SelfAtomicityT.schemaIn
@@ -2339,6 +2343,10 @@ def Models.full_two_object_retract.atoms_are_self_atoms_t : Prop :=
 /-- `full-two-object-retract`: □Rigid Comprehension holds. -/
 def Models.full_two_object_retract.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
+
+/-- `full-two-object-retract`: □Self-atoms are strong atoms holds. -/
+def Models.full_two_object_retract.necessary_self_atoms_are_strong_atoms_r : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.NecSelfAtomsAreStrongAtoms.schemaIn
 
 /-- `full-two-object-retract`: □Intensional Choice holds. -/
 def Models.full_two_object_retract.necessary_intensional_choice_r : Prop :=
@@ -2488,6 +2496,10 @@ def Models.full_two_object_retract_sigma_true_atom.axiom_of_infinity_t : Prop :=
 def Models.full_two_object_retract_sigma_true_atom.necessary_atomicity_r : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.NecAtomicity.schemaIn
 
+/-- `full-two-object-retract-sigma-true-atom`: □Self-atoms are atoms holds. -/
+def Models.full_two_object_retract_sigma_true_atom.necessary_self_atoms_are_atoms_r : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.NecSelfAtomsAreAtoms.schemaIn
+
 /-- `full-two-object-retract-sigma-true-atom`: Self-Atomicity (type t) fails. -/
 def Models.full_two_object_retract_sigma_true_atom.self_atomicity_t : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.SelfAtomicityT.schemaIn
@@ -2499,6 +2511,10 @@ def Models.full_two_object_retract_sigma_true_atom.atoms_are_self_atoms_t : Prop
 /-- `full-two-object-retract-sigma-true-atom`: □Rigid Comprehension holds. -/
 def Models.full_two_object_retract_sigma_true_atom.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
+
+/-- `full-two-object-retract-sigma-true-atom`: □Self-atoms are strong atoms holds. -/
+def Models.full_two_object_retract_sigma_true_atom.necessary_self_atoms_are_strong_atoms_r : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.NecSelfAtomsAreStrongAtoms.schemaIn
 
 /-- `full-two-object-retract-sigma-true-atom`: □Intensional Choice holds. -/
 def Models.full_two_object_retract_sigma_true_atom.necessary_intensional_choice_r : Prop :=
@@ -3644,6 +3660,10 @@ def Models.full_two_object_double_retraction.axiom_of_infinity_t : Prop :=
 def Models.full_two_object_double_retraction.necessary_atomicity_r : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.NecAtomicity.schemaIn
 
+/-- `full-two-object-double-retraction`: Self-atoms are atoms holds. -/
+def Models.full_two_object_double_retraction.self_atoms_are_atoms_r : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.SelfAtomsAreAtoms.schemaIn
+
 /-- `full-two-object-double-retraction`: Self-Atomicity (type t) fails. -/
 def Models.full_two_object_double_retraction.self_atomicity_t : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.SelfAtomicityT.schemaIn
@@ -3787,6 +3807,10 @@ def Models.full_two_object_double_retraction_sigma_true_atom.axiom_of_infinity_t
 /-- `full-two-object-double-retraction-sigma-true-atom`: □Atomicity holds. -/
 def Models.full_two_object_double_retraction_sigma_true_atom.necessary_atomicity_r : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.NecAtomicity.schemaIn
+
+/-- `full-two-object-double-retraction-sigma-true-atom`: Self-atoms are atoms holds. -/
+def Models.full_two_object_double_retraction_sigma_true_atom.self_atoms_are_atoms_r : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.SelfAtomsAreAtoms.schemaIn
 
 /-- `full-two-object-double-retraction-sigma-true-atom`: Self-Atomicity (type t) fails. -/
 def Models.full_two_object_double_retraction_sigma_true_atom.self_atomicity_t : Prop :=

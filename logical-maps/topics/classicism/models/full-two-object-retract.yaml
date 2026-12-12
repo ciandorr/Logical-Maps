@@ -175,3 +175,6 @@ lean:
     fixed-arrow: 'Classicism.Meta.Intensional.R2Meets.retract_fixedArrow'
     # cloud/r3-sigma-interpretations (12 December 2026)
     actuality-contingent: 'Classicism.Meta.Intensional.R3.actualityContingent_of_full (A := Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.FullActionModels.retract_nonidentity)'
+    # integration round 3 (12 December 2026)
+    comparable-free-arrows-everywhere: Classicism.Meta.Intensional.IntegrationR3.retract_comparableFreeArrowsEverywhere
+    uniquely-factored-free-arrows-everywhere: Classicism.Meta.Intensional.IntegrationR3.retract_uniquelyFactoredFreeArrowsEverywhere

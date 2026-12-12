@@ -12,6 +12,7 @@ certificate:
   checked_by: []
   date: '2026-12-09'
   lean: none
+  lean_ref: Classicism.Map.necessary_grz_implies_necessary_mckinsey
 sources:
 - Cian Dorr, suggestion of 9 December 2026.
 source_names:

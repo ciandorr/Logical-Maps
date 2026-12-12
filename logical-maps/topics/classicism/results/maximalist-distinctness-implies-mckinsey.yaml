@@ -10,6 +10,7 @@ certificate:
   checked_by: []
   date: '2026-12-09'
   lean: none
+  lean_ref: Classicism.Map.maximalist_distinctness_implies_mckinsey
 sources:
 - Cian Dorr, suggestion of 9 December 2026.
 source_names:

@@ -13,6 +13,7 @@ certificate:
   checked_by: []
   date: '2026-12-09'
   lean: none
+  lean_ref: Classicism.Map.mckinsey_and_five_imply_fregean_axiom
 sources:
 - Cian Dorr, suggestion of 9 December 2026.
 source_names:

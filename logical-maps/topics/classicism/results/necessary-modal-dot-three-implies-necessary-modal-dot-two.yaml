@@ -12,6 +12,7 @@ certificate:
   checked_by: []
   date: '2026-12-11'
   lean: none
+  lean_ref: Classicism.Map.necessary_modal_dot_three_implies_necessary_modal_dot_two
 sources:
 - Cian Dorr, suggestion of 11 December 2026.
 source_names:

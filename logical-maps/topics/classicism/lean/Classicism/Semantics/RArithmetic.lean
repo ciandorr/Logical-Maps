@@ -322,6 +322,365 @@ theorem holds_arithmeticNecessitism
   rw [an_quoted_eq, B.holds_imp M]
   exact fun _ => holds_rigid_N M (𝟙 _) σ fun k => hC _ σ
 
+/-! ### Applying the quoted vocabulary -/
+
+variable {M}
+
+omit M in
+theorem apply_sem_lam {Γ : Ctx} {W : C} (h : B.W₀ ⟶ W) {σ : Ty} {ρ : RTy}
+    (b : Term Signature.pure (σ :: Γ) (.rel ρ)) (g : IEnv (B.Dom W) Γ) (a : B.Dom W σ) :
+    B.apply (B.sem h (.lam b) g) (B.Incl σ W a) = B.sem h b (.cons a g) := by
+  rw [B.apply_Incl]
+  ext ⟨U, y, j⟩
+  rw [Intension.mem_app, B.mem_sem_lam, ← B.push_cons, B.sem_push, Outer.map_rel,
+    Intension.mem_map, Category.comp_id]
+
+variable (M)
+
+theorem incl_zero_close {Γ : Ctx} {W : C} (h : B.W₀ ⟶ W) (σ : Ty) (g : IEnv (B.Dom W) Γ) :
+    B.Incl _ W (Premodel.numeral M h σ 0) = B.sem h (Arith.zero.term σ).close g := by
+  rw [B.sem_close, zero_term_eq]
+  exact numeral_zero_spec M h σ
+
+theorem incl_suc_app {Γ : Ctx} {W : C} (h : B.W₀ ⟶ W) (σ : Ty) (g : IEnv (B.Dom W) Γ)
+    (t : Term Signature.pure Γ (tC σ)) {Y : B.Dom W (tC σ)} (hY : B.Incl _ W Y = B.sem h t g) :
+    B.Incl _ W (sucE M h σ Y) = B.sem h (.app (Arith.suc.term σ).close t) g := by
+  show _ = B.apply (B.sem h (Arith.suc.term σ).close g) (B.sem h t g)
+  rw [B.sem_close, ← hY, suc_term_eq, apply_sem_lam, sucE_spec]
+
+variable {M}
+
+omit M in
+/-- A quoted ternary relation `λm n o. body`, closed, applied to three terms. -/
+theorem holds_app3_close {Γ : Ctx} {W : C} (h : B.W₀ ⟶ W) {τ : Ty}
+    (body : Formula Signature.pure [τ, τ, τ]) (g : IEnv (B.Dom W) Γ)
+    (s t u : Term Signature.pure Γ τ) {a b c : B.Dom W τ}
+    (ha : B.Incl τ W a = B.sem h s g) (hb : B.Incl τ W b = B.sem h t g)
+    (hc : B.Incl τ W c = B.sem h u g) :
+    B.Holds h (.app (.app (.app (Term.lam (.lam (.lam body))).close s) t) u) g ↔
+      B.Holds h body (.cons c (.cons b (.cons a .nil))) := by
+  rw [B.holds_app h g _ _ hc]
+  show _ ∈ B.apply (B.apply (B.sem h (Term.lam (.lam (.lam body))).close g) (B.sem h s g))
+    (B.sem h t g) ↔ _
+  rw [B.sem_close, ← ha, ← hb, apply_sem_lam, apply_sem_lam, B.mem_sem_lam, Category.comp_id,
+    B.push_id]
+  rfl
+
+theorem ren_ren3 {Γ : Ctx} {W : C} {τ : Ty} (x y z : Var Γ τ) (g : IEnv (B.Dom W) Γ) :
+    IEnv.ren (ren3 x y z) g = .cons (g.get x) (.cons (g.get y) (.cons (g.get z) .nil)) :=
+  IEnv.ext fun _ w => by
+    rcases w with _ | _ | _ | w
+    · rfl
+    · rfl
+    · rfl
+    · exact nomatch w
+
+/-! ### `Sum_σ` and `Prod_σ` read at a world -/
+
+/-- `Sum_σ(m, n, o)` read at a world: `(n, o)` is in every relation in the domain that relates
+`𝟎_σ` to `m` and passes from `(i, j)` to their successors for numbers `i`, `j`. -/
+def SumS {W : C} (h : B.W₀ ⟶ W) (σ : Ty) (m n o : B.Dom W (tC σ)) : Prop :=
+  ∀ R : B.Dom W (.rel (.arr (tC σ) (.arr (tC σ) .t))), (Premodel.numeral M h σ 0, m) ∈ rext R →
+    (∀ i j, IsNum M h σ i → IsNum M h σ j → (i, j) ∈ rext R → (sucE M h σ i, sucE M h σ j) ∈ rext R) →
+    (n, o) ∈ rext R
+
+/-- `Prod_σ(m, n, o)` read at a world. -/
+def ProdS {W : C} (h : B.W₀ ⟶ W) (σ : Ty) (m n o : B.Dom W (tC σ)) : Prop :=
+  ∀ R : B.Dom W (.rel (.arr (tC σ) (.arr (tC σ) .t))),
+    (Premodel.numeral M h σ 0, Premodel.numeral M h σ 0) ∈ rext R →
+    (∀ i j k, IsNum M h σ i → IsNum M h σ j → IsNum M h σ k → (i, j) ∈ rext R → SumS (M := M) h σ m j k →
+      (sucE M h σ i, k) ∈ rext R) →
+    (n, o) ∈ rext R
+
+theorem holds_SumBody {W : C} (h : B.W₀ ⟶ W) (σ : Ty) (m n o : B.Dom W (tC σ)) :
+    B.Holds h (SumBody σ) (.cons o (.cons n (.cons m .nil))) ↔ SumS (M := M) h σ m n o := by
+  rw [SumBody, B.holds_forall M]
+  refine forall_congr' fun R => ?_
+  rw [B.holds_imp M, B.holds_imp M, holds_app2 h _ _ _ _ (incl_zeroAt M h σ _) rfl,
+    holds_app2 h _ _ _ _ rfl rfl, B.holds_forall M]
+  refine imp_congr Iff.rfl (imp_congr (forall_congr' fun i => ?_) Iff.rfl)
+  rw [B.holds_forall M]
+  refine forall_congr' fun j => ?_
+  rw [B.holds_imp M, B.holds_imp M, B.holds_imp M, holds_NAt h, holds_NAt h,
+    holds_app2 h _ _ _ _ rfl rfl,
+    holds_app2 h _ _ _ _ (incl_sucAt M h Var.zero.succ _) (incl_sucAt M h Var.zero _)]
+  rfl
+
+theorem holds_SumBody_ren {Γ : Ctx} {W : C} (h : B.W₀ ⟶ W) (σ : Ty) (x y z : Var Γ (tC σ))
+    (g : IEnv (B.Dom W) Γ) :
+    B.Holds h ((SumBody σ).rename (ren3 x y z)) g ↔ SumS (M := M) h σ (g.get z) (g.get y) (g.get x) := by
+  unfold Holds
+  rw [B.sem_rename, ren_ren3]
+  exact holds_SumBody h σ _ _ _
+
+theorem holds_ProdBody {W : C} (h : B.W₀ ⟶ W) (σ : Ty) (m n o : B.Dom W (tC σ)) :
+    B.Holds h (ProdBody σ) (.cons o (.cons n (.cons m .nil))) ↔ ProdS (M := M) h σ m n o := by
+  rw [ProdBody, B.holds_forall M]
+  refine forall_congr' fun R => ?_
+  rw [B.holds_imp M, B.holds_imp M,
+    holds_app2 h _ _ _ _ (incl_zeroAt M h σ _) (incl_zeroAt M h σ _),
+    holds_app2 h _ _ _ _ rfl rfl, B.holds_forall M]
+  refine imp_congr Iff.rfl (imp_congr (forall_congr' fun i => ?_) Iff.rfl)
+  rw [B.holds_forall M]
+  refine forall_congr' fun j => ?_
+  rw [B.holds_forall M]
+  refine forall_congr' fun k => ?_
+  rw [B.holds_imp M, B.holds_imp M, B.holds_imp M, B.holds_imp M, B.holds_imp M,
+    holds_NAt h, holds_NAt h, holds_NAt h, holds_app2 h _ _ _ _ rfl rfl, holds_SumBody_ren h,
+    holds_app2 h _ _ _ _ (incl_sucAt M h Var.zero.succ.succ _) rfl]
+  rfl
+
+/-! ### `Sum_σ` and `Prod_σ` are standard on distinct numerals, given extensional fullness -/
+
+/-- Extensional fullness at a world, for the relational types of every arity. -/
+def ExtFullAt (W : C) : Prop :=
+  ∀ (ρ : RTy) (E : Set (Args B.inner ρ W)), ∃ x : B.Dom W (.rel ρ), (B.incl ρ W x).ext' B.inner = E
+
+omit M in
+theorem exists_rel {W : C} (hE : ExtFullAt (B := B) W) {τ : Ty} (P : B.Dom W τ → B.Dom W τ → Prop) :
+    ∃ R : B.Dom W (.rel (.arr τ (.arr τ .t))), ∀ x y, (x, y) ∈ rext R ↔ P x y := by
+  obtain ⟨R, hR⟩ := hE (.arr τ (.arr τ .t)) {a | P a.1 a.2.1}
+  refine ⟨R, fun x y => ?_⟩
+  show (x, (y, PUnit.unit)) ∈ (B.incl _ W R).ext' B.inner ↔ _
+  rw [hR]
+  rfl
+
+variable (M)
+
+theorem sumS_numeral {W : C} {h : B.W₀ ⟶ W} {σ : Ty} (hE : ExtFullAt (B := B) W)
+    (hD : NumeralsDistinct M h σ) (p q r : ℕ) :
+    SumS (M := M) h σ (Premodel.numeral M h σ p) (Premodel.numeral M h σ q)
+      (Premodel.numeral M h σ r) ↔ p + q = r := by
+  constructor
+  · intro H
+    obtain ⟨R, hR⟩ := exists_rel hE (fun x y =>
+      ∃ k, x = Premodel.numeral M h σ k ∧ y = Premodel.numeral M h σ (p + k))
+    have := H R ((hR _ _).2 ⟨0, rfl, rfl⟩) (fun i j _ _ hij => by
+      obtain ⟨k, rfl, rfl⟩ := (hR _ _).1 hij
+      exact (hR _ _).2 ⟨k + 1, rfl, rfl⟩)
+    obtain ⟨k, e1, e2⟩ := (hR _ _).1 this
+    rw [hD e1, hD e2]
+  · rintro rfl R h0 hs
+    have key : ∀ k, (Premodel.numeral M h σ k, Premodel.numeral M h σ (p + k)) ∈ rext R := by
+      intro k
+      induction k with
+      | zero => exact h0
+      | succ k ih => exact hs _ _ (isNum_numeral M h σ k) (isNum_numeral M h σ _) ih
+    exact key q
+
+theorem prodS_numeral {W : C} {h : B.W₀ ⟶ W} {σ : Ty} (hE : ExtFullAt (B := B) W)
+    (hD : NumeralsDistinct M h σ) (p q r : ℕ) :
+    ProdS (M := M) h σ (Premodel.numeral M h σ p) (Premodel.numeral M h σ q)
+      (Premodel.numeral M h σ r) ↔ p * q = r := by
+  have hC : NumeralsCut M h σ := numeralsCut_of_extFullAt M h σ hE
+  constructor
+  · intro H
+    obtain ⟨R, hR⟩ := exists_rel hE (fun x y =>
+      ∃ a, x = Premodel.numeral M h σ a ∧ y = Premodel.numeral M h σ (p * a))
+    have := H R ((hR _ _).2 ⟨0, rfl, rfl⟩) (fun i j k _ _ hk hij hs => by
+      obtain ⟨a, rfl, rfl⟩ := (hR _ _).1 hij
+      obtain ⟨c, rfl⟩ := eq_numeral_of_isNum M hC hk
+      have hc := (sumS_numeral M hE hD p (p * a) c).1 hs
+      refine (hR _ _).2 ⟨a + 1, rfl, ?_⟩
+      rw [← hc, Nat.mul_succ, Nat.add_comm])
+    obtain ⟨a, e1, e2⟩ := (hR _ _).1 this
+    rw [hD e1, hD e2]
+  · rintro rfl R h0 hs
+    have key : ∀ a, (Premodel.numeral M h σ a, Premodel.numeral M h σ (p * a)) ∈ rext R := by
+      intro a
+      induction a with
+      | zero => exact h0
+      | succ a ih =>
+        have := hs _ _ (Premodel.numeral M h σ (p * a + p)) (isNum_numeral M h σ a)
+          (isNum_numeral M h σ _) (isNum_numeral M h σ _) ih
+          ((sumS_numeral M hE hD _ _ _).2 (Nat.add_comm _ _))
+        exact this
+    exact key q
+
+end Sem
+
+/-! ### Arithmetical formulas: truth in `ℕ`, and in a model -/
+
+/-- The value of an arithmetical term in `ℕ`. -/
+def tval {k : Nat} (e : Fin k → ℕ) : ATerm k → ℕ
+  | .var i => e i
+  | .zero => 0
+  | .suc t => tval e t + 1
+
+/-- Truth of an arithmetical formula in `ℕ`. -/
+def Sat : ∀ {k : Nat}, AForm k → (Fin k → ℕ) → Prop
+  | _, .nat _, _ => True
+  | _, .sum t u v, e => tval e t + tval e u = tval e v
+  | _, .prod t u v, e => tval e t * tval e u = tval e v
+  | _, .eq t u, e => tval e t = tval e u
+  | _, .neg φ, e => ¬ Sat φ e
+  | _, .disj φ ψ, e => Sat φ e ∨ Sat ψ e
+  | _, .conj φ ψ, e => Sat φ e ∧ Sat ψ e
+  | _, .all φ, e => ∀ n, Sat φ (Fin.cons n e)
+
+namespace Sem
+
+variable {C : Type} [SmallCategory C] {B : Premodel Signature.pure C} (M : B.IsModel)
+
+/-- The assignment of the numerals to number variables. -/
+noncomputable def envOf {W : C} (h : B.W₀ ⟶ W) (σ : Ty) : ∀ {k : Nat}, (Fin k → ℕ) →
+    IEnv (B.Dom W) (numCtx σ k)
+  | 0, _ => .nil
+  | _ + 1, e => .cons (Premodel.numeral M h σ (e 0)) (envOf h σ fun i => e i.succ)
+
+theorem get_envOf {W : C} (h : B.W₀ ⟶ W) (σ : Ty) :
+    ∀ {k : Nat} (e : Fin k → ℕ) (i : Fin k),
+      (envOf M h σ e).get (numVar σ i) = Premodel.numeral M h σ (e i)
+  | _ + 1, _, ⟨0, _⟩ => rfl
+  | _ + 1, e, ⟨i + 1, hi⟩ => get_envOf h σ (fun i => e i.succ) ⟨i, Nat.lt_of_succ_lt_succ hi⟩
+
+theorem envOf_cons {W : C} (h : B.W₀ ⟶ W) (σ : Ty) {k : Nat} (n : ℕ) (e : Fin k → ℕ) :
+    (IEnv.cons (Premodel.numeral M h σ n) (envOf M h σ e) : IEnv (B.Dom W) (numCtx σ (k + 1))) =
+      envOf M h σ (Fin.cons n e : Fin (k + 1) → ℕ) := by
+  show _ = IEnv.cons _ (envOf M h σ _)
+  rw [Fin.cons_zero]
+  congr 2
+
+theorem incl_tval {W : C} (h : B.W₀ ⟶ W) (σ : Ty) {k : Nat} (e : Fin k → ℕ) :
+    ∀ t : ATerm k, B.Incl _ W (Premodel.numeral M h σ (tval e t)) = B.sem h (t.toTerm σ) (envOf M h σ e)
+  | .var i => by
+    show _ = B.Incl _ W ((envOf M h σ e).get (numVar σ i))
+    rw [get_envOf]; rfl
+  | .zero => incl_zero_close M h σ _
+  | .suc t => incl_suc_app M h σ _ _ (incl_tval h σ e t)
+
+/-- **An arithmetical formula holds at a world, under an assignment of numerals, iff it is true in
+`ℕ`**, where the model is extensionally full there and the numerals are distinct. -/
+theorem holds_toTerm {W : C} {h : B.W₀ ⟶ W} {σ : Ty} (hE : ExtFullAt (B := B) W)
+    (hD : NumeralsDistinct M h σ) :
+    ∀ {k : Nat} (φ : AForm k) (e : Fin k → ℕ),
+      B.Holds h (φ.toTerm σ) (envOf M h σ e) ↔ Sat φ e
+  | _, .nat t, e => by
+    rw [AForm.toTerm, holds_N_app (M := M) h _ _ (incl_tval M h σ e t)]
+    exact iff_true_intro (isNum_numeral M h σ _)
+  | _, .sum t u v, e => by
+    rw [AForm.toTerm, Sum_term_eq, holds_app3_close h _ _ _ _ _ (incl_tval M h σ e t)
+      (incl_tval M h σ e u) (incl_tval M h σ e v), holds_SumBody (M := M), sumS_numeral M hE hD]
+    rfl
+  | _, .prod t u v, e => by
+    rw [AForm.toTerm, Prod_term_eq, holds_app3_close h _ _ _ _ _ (incl_tval M h σ e t)
+      (incl_tval M h σ e u) (incl_tval M h σ e v), holds_ProdBody (M := M), prodS_numeral M hE hD]
+    rfl
+  | _, .eq t u, e => by
+    rw [AForm.toTerm, B.holds_eq M, ← incl_tval M h σ e t, ← incl_tval M h σ e u]
+    exact ⟨fun H => hD (B.Incl_injective _ W H), fun H => by rw [Sat] at H; rw [H]⟩
+  | _, .neg φ, e => by
+    rw [AForm.toTerm, B.holds_neg M, holds_toTerm hE hD φ e]; rfl
+  | _, .disj φ ψ, e => by
+    rw [AForm.toTerm, B.holds_disj M, holds_toTerm hE hD φ e, holds_toTerm hE hD ψ e]; rfl
+  | _, .conj φ ψ, e => by
+    rw [AForm.toTerm, B.holds_conj M, holds_toTerm hE hD φ e, holds_toTerm hE hD ψ e]; rfl
+  | _, .all φ, e => by
+    rw [AForm.toTerm, B.holds_forall M]
+    show _ ↔ ∀ n, Sat φ (Fin.cons n e)
+    constructor
+    · intro H n
+      have := (B.holds_imp M _ _ _ _).1 (H (Premodel.numeral M h σ n))
+        ((holds_N_app (M := M) h _ _ rfl).2 (isNum_numeral M h σ n))
+      rw [envOf_cons, holds_toTerm hE hD φ] at this
+      exact this
+    · intro H Y
+      rw [B.holds_imp M]
+      intro hN
+      rw [holds_N_app (M := M) h _ _ rfl] at hN
+      obtain ⟨n, rfl⟩ := eq_numeral_of_isNum M (numeralsCut_of_extFullAt M h σ hE) hN
+      rw [envOf_cons, holds_toTerm hE hD φ]
+      exact H n
+
+/-! ### `I_σ` gives distinct numerals -/
+
+/-- Where `I*_σ`'s body holds at a world, the numerals there are distinct: zero is no successor's
+value and successor is injective on numbers, so by induction. -/
+theorem numeralsDistinct_of_iStarBody {V : C} (h : B.W₀ ⟶ V) (σ : Ty)
+    (hz : ∀ a, Premodel.numeral M h σ 0 ≠ sucE M h σ (Premodel.numeral M h σ a))
+    (hs : ∀ a b, sucE M h σ (Premodel.numeral M h σ a) = sucE M h σ (Premodel.numeral M h σ b) →
+      Premodel.numeral M h σ a = Premodel.numeral M h σ b) :
+    NumeralsDistinct M h σ := by
+  intro a
+  induction a with
+  | zero =>
+    intro b hb
+    cases b with
+    | zero => rfl
+    | succ b => exact absurd hb (hz b)
+  | succ a ih =>
+    intro b hb
+    cases b with
+    | zero => exact absurd hb.symm (hz a)
+    | succ b => exact congrArg _ (ih (hs a b hb))
+
+/-- **`I_σ` holds at a world only where the numerals there are distinct**: were two to coincide,
+their transports would coincide at every world after (`map_numeral`), where `I*_σ` would fail. -/
+theorem numeralsDistinct_of_holds_arithI {W : C} (h : B.W₀ ⟶ W) (σ : Ty)
+    (hI : B.Holds h (arithI σ) .nil) : NumeralsDistinct M h σ := by
+  simp only [arithI] at hI
+  rw [B.holds_dia M] at hI
+  obtain ⟨V, k, hk⟩ := hI
+  have body : ∀ a b, IsNum M (h ≫ k) σ a → IsNum M (h ≫ k) σ b →
+      sucE M (h ≫ k) σ a ≠ Premodel.numeral M (h ≫ k) σ 0 ∧
+      (sucE M (h ≫ k) σ a = sucE M (h ≫ k) σ b → a = b) := by
+    intro a b ha hb
+    rw [B.holds_forall M] at hk
+    have hk := hk a
+    rw [B.holds_forall M] at hk
+    have hk := hk b
+    rw [B.holds_imp M, B.holds_imp M, holds_N_app (M := M) _ _ _ rfl,
+      holds_N_app (M := M) _ _ _ rfl, B.holds_conj M, B.holds_neg M, B.holds_imp M,
+      B.holds_eq M, B.holds_eq M, B.holds_eq M,
+      ← incl_zero_close M, ← incl_suc_app M _ σ _ (.var (.succ .zero)) rfl,
+      ← incl_suc_app M _ σ _ (.var .zero) rfl] at hk
+    obtain ⟨h1, h2⟩ := hk ha hb
+    exact ⟨fun e => h1 (congrArg _ e.symm),
+      fun e => B.Incl_injective _ V (h2 (congrArg _ e))⟩
+  have hV : NumeralsDistinct M (h ≫ k) σ := numeralsDistinct_of_iStarBody M (h ≫ k) σ
+    (fun a e => (body _ _ (isNum_numeral M _ σ a) (isNum_numeral M _ σ a)).1 e.symm)
+    (fun a b e => (body _ _ (isNum_numeral M _ σ a) (isNum_numeral M _ σ b)).2 e)
+  intro a b e
+  apply hV
+  rw [← map_numeral M h k, ← map_numeral M h k, e]
+
+include M in
+/-- **Necessity of Arithmetic holds where every reachable world is extensionally full**: at each
+world where `I_σ` holds the numerals are distinct (`numeralsDistinct_of_holds_arithI`), so an
+arithmetical sentence holds there iff it is true in `ℕ` (`holds_toTerm`); so `□(I_σ → A)` holds
+when `A` is true and `□(I_σ → ¬A)` when it is false. -/
+theorem holds_necessityOfArithmetic (hE : ∀ {V : C} (_ : B.W₀ ⟶ V), ExtFullAt (B := B) V) :
+    B.HoldsAx AxiomSet.necessityOfArithmetic := by
+  rintro _ ⟨σ, -, A, rfl⟩
+  show B.Holds (𝟙 _) _ .nil
+  have key : ∀ {V : C} (k : B.W₀ ⟶ V), B.Holds k (arithI σ) .nil →
+      (B.Holds k (A.toTerm σ) .nil ↔ Sat A Fin.elim0) := fun k hI =>
+    holds_toTerm M (hE k) (numeralsDistinct_of_holds_arithI M k σ hI) A Fin.elim0
+  rw [B.holds_disj M]
+  by_cases hA : Sat A Fin.elim0
+  · left
+    rw [B.holds_box M]
+    intro V k
+    rw [B.holds_imp M]
+    exact fun hI => (key _ hI).2 hA
+  · right
+    rw [B.holds_box M]
+    intro V k
+    rw [B.holds_imp M, B.holds_neg M]
+    exact fun hI hA' => hA ((key _ hI).1 hA')
+
+include M in
+/-- In an extensionally full model. -/
+theorem holds_necessityOfArithmetic_of_extFull (hE : B.ExtFull) :
+    B.HoldsAx AxiomSet.necessityOfArithmetic :=
+  holds_necessityOfArithmetic M fun {V} _ => fun ρ E => hE ρ V E
+
+include M in
+/-- Arithmetic Necessitism in an extensionally full model. -/
+theorem holds_arithmeticNecessitism_of_extFull (hE : B.ExtFull) :
+    B.HoldsAx P.ArithmeticNecessitism.schema :=
+  holds_arithmeticNecessitism M fun k σ => numeralsCut_of_extFull M hE k σ
+
 end Sem
 
 end Classicism.Meta.Intensional.RArith

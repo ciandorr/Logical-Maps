@@ -62,6 +62,7 @@ reachable object is the target of an arrow out of `W₀`.
 | `full-double-retraction-glued-constants`, `full-free-product-glued-constants` | `rigid-haecceity-disjunctions` |
 | `full-free-monoid-glued-constants` | `infinitely-many-individuals-everywhere`, `infinitely-many-propositions-everywhere` |
 | `full-free-monoid-glued-constants-singleton` | `infinitely-many-propositions-everywhere` |
+| `full-permutation-group-infinite-set`, `full-surjection-monoid` | `finite-extension-properties-everywhere`, `infinitely-many-propositions-everywhere` (`MSet.infinitelyManyPropositionsEverywhere`: an infinite monoid's full M-set model has infinitely many propositions) |
 | `henkin` (group `meets`), `full-henkin-infinite-base` | `finite-extension-properties-everywhere`; `infinitely-many-individuals-everywhere` |
 | the nine finite-support members on `ℕ` (`permutations`, `monotone-surjections`, `monotone-maps`, `identity-or-collapse`, `identity-or-collapse-surjections`, `truncations`, `dyadic-roundings`, `truncated-shifts`, `pair-injections-or-collapses`) | `codomain-intensions`, `finite-extension-properties-everywhere`, `infinitely-many-individuals(-everywhere)`, `infinitely-many-propositions(-everywhere)`. The two existing conditions `infinitely-many-individuals`/`-propositions` came free with the same lemmas, so the existing arguments `infinitely-many-individuals` and `infinitely-many-propositions` now reach these members too. |
 | the eight one-object symmetric members with Lean models (`symmetric-all-surjections`, `-collapse-pair`, `-range-gap`, `-range-gap-without-actuality`, `-qualitative-links`, `-infinite-classes`, `-permutations-infinite-classes`, `-class-reflecting-surjections`) | `finite-extension-properties-everywhere`, `infinitely-many-individuals-everywhere` |
@@ -72,7 +73,35 @@ checks.
 
 ### New certified model verdicts
 
-COUNTS
+Totals, from `lean-check`:
+
+- **Model verdicts certified:** 880 → **1212**. From arguments (`MapDerived.lean`): 800 → 1129, so
+  **329 new certificates derived from arguments**.
+- **Argument verdicts:** 61 in 50 arguments → **70 in 57 arguments**.
+
+The new arguments' share, from `pmap.lean_derived_verdicts`, is listed below. "Records" counts
+model records and "variants" their generated variants.
+
+| argument | verdict | records | variants |
+| --- | --- | --- | --- |
+| `necessary-relational-choice-codomain-intensions` | □Relational Choice holds | 20 | 23 |
+| `necessary-relational-choice-codomain-intensions` | □Transversal Choice holds | 20 | 23 |
+| `intensional-choice-well-ordering` | □Intensional Choice holds | 20 | 23 |
+| `necessary-axiom-of-infinity-individuals` | □Axiom of Infinity (`e`) holds | 19 | 25 |
+| `necessary-axiom-of-infinity-propositions` | □Axiom of Infinity (`t`) holds | 13 | 17 |
+| `potential-infinity-one-individual` | Potential Infinity (`e`) fails | 11 | 10 |
+| `rigid-power-tight` | Rigid Power holds | 9 | 10 |
+| `rigid-power-tight` | □Rigid Power holds | 9 | 10 |
+| `sigma-top-pure-b` | B (Σ) holds | 0 | 0 |
+| total | | 121 | 141 |
+
+`sigma-top-pure-b` reaches no Lean model yet. Its only model with a Lean model is
+`symmetric-recurrent-colours`, which has no Lean certificate of Pure B, the argument's `given`.
+
+The existing arguments `infinitely-many-individuals` (Axiom of Infinity and Infinity schema at `e`)
+and `infinitely-many-propositions` (at `t`) gained 44 certificates each, from the new meets on the
+finite-support members. The two counts do not add up exactly to the 329: some verdicts that the
+new arguments give were already certified by other routes, and the engine keeps the first.
 
 ## Skipped, and why
 
@@ -142,14 +171,32 @@ COUNTS
     intension" is meant for them, so they are not wired.
   - multi-object symmetric members and `full-double-retraction`/`free-product` glued models
     (`infinitely-many-…-everywhere`): need per-object counting.
-  - `full-permutation-group-infinite-set`, `full-surjection-monoid`
-    (`infinitely-many-propositions-everywhere`): needs a lemma that a full model with infinitely
-    many arrows out of `W₀` has infinitely many propositions. Easy, but not done.
 - **Choiceless variants** (`metatheory-*`) get nothing, by the map's rule.
 
 ## Build and check
 
-BUILD
+- Toolchain `leanprover/lean4:v4.33.1`, Mathlib from `lake exe cache get`.
+- **Full library build and audit** (`python3 scripts/pmap.py lean-check classicism --update`, after
+  the base library and `MapDerived` had been built once while iterating): **34 min** (2018 s).
+  Peak memory on the machine, sampled every 10 s: **10.6 GB**. A final incremental
+  `lean-check --update`, after the last `meets`, took 46 s.
+- Iterating: `lake build Classicism.MapDerived` after a change to the L6 files takes about 30 s;
+  the base library from a fresh checkout up to `MapArguments` took about 12 min.
+- lean-check summary (final run):
+
+```
+  principle definitions: 177/177
+  generated statements: 1411/1411
+  verified proofs: 633/1411
+  variants: 78/103 stated, 66 verified
+  model verdicts: 1212 stated, 1212 verified, in 102 models; 1129 of them from arguments
+  argument verdicts: 70 stated, 70 verified, in 57 arguments
+classicism: OK (pending proofs remain)
+```
+
+- `--update` also wrote `certificate.lean` statuses on records that the L1 merge made statable
+  (models such as `full-diamond`, and L1's new results and principles). These are the same
+  writes the L2 report notes; the merge may regenerate them.
 
 - No `sorry`, no new axioms. Every certificate rests on `propext`, `Classical.choice`,
   `Quot.sound` at most. `potInf_two` is a gated shallow theorem translated by

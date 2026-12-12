@@ -5,6 +5,7 @@ import Classicism.Models.Monoids
 import Classicism.Models.PairInjCollapse
 import Classicism.Models.Permutations
 import Classicism.Models.SymBase
+import Classicism.Models.FullActionModels
 
 /-!
 # Models meeting the conditions of L6
@@ -176,5 +177,40 @@ theorem finiteExtensionPropertiesEverywhere (S : SymBase) :
   exact ⟨X, by ext a; show _ ∈ S.model.incl (.arr (tP σ) .t) V X ↔ _; rw [hX']; rfl⟩
 
 end SymBase
+
+
+namespace MSet
+
+variable (M : Type) [Monoid M]
+
+/-- **A full M-set model on an infinite monoid has infinitely many propositions**: the singletons of
+the arrows are distinct propositions, all present. -/
+theorem infinitelyManyPropositions [Infinite M] : (model M).InfinitelyManyPropositions := by
+  let f : M → (model M).Dom (SingleObj.star M) (.rel .t) := fun m =>
+    Classical.choose (model_full M .t (SingleObj.star M) {arrow M m})
+  have hf : ∀ m, (model M).incl .t (SingleObj.star M) (f m) = {arrow M m} := fun m =>
+    Classical.choose_spec (model_full M .t (SingleObj.star M) {arrow M m})
+  refine Infinite.of_injective f fun m n e => arrow_injective M ?_
+  have := congrArg ((model M).incl .t (SingleObj.star M)) e
+  rw [hf, hf] at this
+  exact Set.singleton_eq_singleton_iff.1 this
+
+theorem infinitelyManyPropositionsEverywhere [Infinite M] :
+    (model M).InfinitelyManyPropositionsEverywhere :=
+  Premodel.InfinitelyManyPropositions.everywhere (Premodel.oneObject_of_subsingleton _)
+    (infinitelyManyPropositions M)
+
+end MSet
+
+namespace FullActionModels
+
+instance : Infinite surj := Infinite.of_injective
+  (fun n : ℕ => (⟨fun x => x - n, fun y => ⟨y + n, by show y + n - n = y; omega⟩⟩ : surj))
+  fun a b e => by
+    have := congrArg (fun f : surj => (f : Function.End ℕ) (a + b + 1)) e
+    change a + b + 1 - a = a + b + 1 - b at this
+    omega
+
+end FullActionModels
 
 end Classicism.Meta.Intensional

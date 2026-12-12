@@ -976,6 +976,10 @@ def Models.full_permutation_group_infinite_set.necessary_distinctness_necessary_
 def Models.full_permutation_group_infinite_set.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
 
+/-- `full-permutation-group-infinite-set`: □Axiom of Infinity (type t) holds. -/
+def Models.full_permutation_group_infinite_set.necessary_axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx Classicism.P.NecAxiomOfInfinityT.schemaIn
+
 /-- `full-permutation-group-infinite-set`: □Relational Choice holds. -/
 def Models.full_permutation_group_infinite_set.necessary_relational_choice_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
@@ -1068,6 +1072,10 @@ def Models.full_permutation_group_infinite_set_sigma_true_atom.necessary_distinc
 def Models.full_permutation_group_infinite_set_sigma_true_atom.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
 
+/-- `full-permutation-group-infinite-set-sigma-true-atom`: □Axiom of Infinity (type t) holds. -/
+def Models.full_permutation_group_infinite_set_sigma_true_atom.necessary_axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx Classicism.P.NecAxiomOfInfinityT.schemaIn
+
 /-- `full-permutation-group-infinite-set-sigma-true-atom`: □Relational Choice holds. -/
 def Models.full_permutation_group_infinite_set_sigma_true_atom.necessary_relational_choice_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
@@ -1152,6 +1160,10 @@ def Models.full_permutation_group_infinite_set_sigma_independent_pair.necessary_
 def Models.full_permutation_group_infinite_set_sigma_independent_pair.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
 
+/-- `full-permutation-group-infinite-set-sigma-independent-pair`: □Axiom of Infinity (type t) holds. -/
+def Models.full_permutation_group_infinite_set_sigma_independent_pair.necessary_axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx Classicism.P.NecAxiomOfInfinityT.schemaIn
+
 /-- `full-permutation-group-infinite-set-sigma-independent-pair`: □Relational Choice holds. -/
 def Models.full_permutation_group_infinite_set_sigma_independent_pair.necessary_relational_choice_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
@@ -1227,6 +1239,10 @@ def Models.full_surjection_monoid.necessary_intensional_choice_r : Prop :=
 /-- `full-surjection-monoid`: Truths are ND-necessary fails. -/
 def Models.full_surjection_monoid.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `full-surjection-monoid`: □Axiom of Infinity (type t) holds. -/
+def Models.full_surjection_monoid.necessary_axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.NecAxiomOfInfinityT.schemaIn
 
 /-- `full-surjection-monoid`: □Relational Choice holds. -/
 def Models.full_surjection_monoid.necessary_relational_choice_r : Prop :=
@@ -1316,6 +1332,10 @@ def Models.full_surjection_monoid_sigma_true_atom.necessary_intensional_choice_r
 def Models.full_surjection_monoid_sigma_true_atom.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
 
+/-- `full-surjection-monoid-sigma-true-atom`: □Axiom of Infinity (type t) holds. -/
+def Models.full_surjection_monoid_sigma_true_atom.necessary_axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.NecAxiomOfInfinityT.schemaIn
+
 /-- `full-surjection-monoid-sigma-true-atom`: □Relational Choice holds. -/
 def Models.full_surjection_monoid_sigma_true_atom.necessary_relational_choice_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
@@ -1395,6 +1415,10 @@ def Models.full_surjection_monoid_sigma_independent_pair.necessary_intensional_c
 /-- `full-surjection-monoid-sigma-independent-pair`: Truths are ND-necessary fails. -/
 def Models.full_surjection_monoid_sigma_independent_pair.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `full-surjection-monoid-sigma-independent-pair`: □Axiom of Infinity (type t) holds. -/
+def Models.full_surjection_monoid_sigma_independent_pair.necessary_axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.NecAxiomOfInfinityT.schemaIn
 
 /-- `full-surjection-monoid-sigma-independent-pair`: □Relational Choice holds. -/
 def Models.full_surjection_monoid_sigma_independent_pair.necessary_relational_choice_r : Prop :=

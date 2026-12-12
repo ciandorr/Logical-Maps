@@ -341,6 +341,23 @@ number structure, is the informative point: the symmetric propositions are
 countably many and no successor relation on infinitely many of them is finitely
 supported.
 
+**Several objects.** The same goes through object by object. If no reachable
+object has a real number structure at $e$, $t$ or $e^mt$ (Lemma 6 at the objects
+with symmetries and finite pins, finiteness at the others), and from every
+reachable object one can reach an object $U$ with a sequence of propositions in
+pairwise distinct orbits under its symmetry group $G_U$, then the codomain-only
+intensions with value $S^U_A$ at the arrows into such $U$, and empty elsewhere,
+are a carried separated continuum at each remaining type.
+
+**A failure.** Lemma 6 also refutes an instance. In the two-object model whose
+root carries finite pins and whose second object carries the improper ideal
+(`symmetric-two-object-unpinned`), the second object has a real number structure
+of propositions: the propositions "the arrow's range has a finite size in $A$"
+are symmetric and fixed by every permutation, and without pins any set of tuples
+of them is the extension at the identity of a symmetric relation. The root has
+none, by Lemma 6. The consequent of the instance at $t$ asks for a structure that
+is actually a real number structure, so the instance fails.
+
 ## 7. What the withdrawn arguments proved, and what is recorded now
 
 Each withdrawn argument built a carried separated continuum at one type ($tt$,
@@ -359,4 +376,6 @@ The general arguments recorded from this note:
 | `analytic-necessitism-countable-propositions-and-individuals` | codomain intensions; countably many propositions and individuals everywhere | holds |
 | `analytic-necessitism-finitely-many-arrows-fixed-individuals` | full; finitely many arrows everywhere; fixed individuals | holds |
 | `analytic-necessitism-symmetric-few-fixed-entities` | one object, symmetric, invariant codomain intensions; few fixed entities at $e$, $t$, $e^mt$; a sequence of propositions in distinct orbits | holds |
+| `analytic-necessitism-invariant-codomain-intensions` | invariant codomain intensions; no real number structure at $e$, $t$, $e^mt$ anywhere; sequences of propositions in distinct orbits within reach | holds |
+| `analytic-necessitism-no-real-number-structure-of-propositions` | a real number structure of propositions possible; none at the evaluation object | fails |
 | `analytic-necessitism-propositions-collapsed-after-an-arrow` | an arrow with finitely many transports of propositions; a real number structure of propositions possible | fails |

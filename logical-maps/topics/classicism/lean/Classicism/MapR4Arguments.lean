@@ -1,5 +1,6 @@
 import Classicism.MapModels
 import Classicism.Models.R4FreeWordsInfinity
+import Classicism.Models.R4ExtSupportRigid
 
 /-!
 # Group arguments of `externally-supported-action-models`, certified (R4, 12 December 2026)
@@ -90,5 +91,39 @@ theorem necessary_strong_actuality :
       FreeWords.uniqueRetractionsEverywhere).2) |>.2
 
 end strong_atoms
+
+namespace rigid_comprehension
+
+/-- The transport profile of a relation's actual extension is supported by what supports the
+relation, and is rigid (`R4Ext.extSup_holds_box_rigidComprehension`). -/
+theorem necessary_rigid_comprehension_r :
+    Statements.Arguments.externally_supported_action_models.rigid_comprehension.necessary_rigid_comprehension_r :=
+  fun α _ => verdict_holds (FreeWords.model_isModel α)
+    (holdsAx_indexed.2 fun ρ _ => extSup_holds_box_rigidComprehension FreeWords.countableSupport
+      (FreeWords.indivs α) (FreeWords.star α) _ (FreeWords.indivs_supported α) ρ) |>.2
+
+end rigid_comprehension
+
+namespace uncountable_word_choice
+
+/-- A letter for each pair; the flip of a pair outside a subproperty's countable support moves its
+instance at that pair's word (`FreeWords.not_ic`). -/
+theorem intensional_choice_r :
+    Statements.Arguments.externally_supported_action_models.uncountable_word_choice.intensional_choice_r :=
+  fun α _ h => verdict_fails (FreeWords.model_isModel α)
+    (not_holdsAx_of ⟨.e, trivial, rfl⟩ (FreeWords.not_ic h)) |>.2
+
+end uncountable_word_choice
+
+namespace countable_word_choice
+
+/-- An instance chosen at each of the countably many words; the union of their countable supports
+supports the choice (`FreeWords.holds_box_ic`; uses choice). -/
+theorem necessary_intensional_choice_r :
+    Statements.Arguments.externally_supported_action_models.countable_word_choice.necessary_intensional_choice_r :=
+  fun α _ h => verdict_holds (FreeWords.model_isModel α)
+    (holdsAx_indexed.2 fun σ _ => FreeWords.holds_box_ic h σ) |>.2
+
+end countable_word_choice
 
 end Classicism.Map.Arguments.externally_supported_action_models

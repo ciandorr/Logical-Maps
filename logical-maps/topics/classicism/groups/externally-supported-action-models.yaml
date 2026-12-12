@@ -244,6 +244,9 @@ arguments:
     image $h[E]$ under componentwise transport. It has the same atom support. At a later word
     $vh$ its instances are exactly the $v$-images of its instances at $h$. This gives both
     persistence and inextensibility at every word.
+  lean:
+  - holds: necessary-rigid-comprehension-r
+    ref: Classicism.Map.Arguments.externally_supported_action_models.rigid_comprehension.necessary_rigid_comprehension_r
 - id: rigid-power
   when: {frame: free-words}
   holds: [necessary-rigid-power-r]
@@ -331,6 +334,9 @@ arguments:
     Choose one member of each nonempty extension at the word of a necessarily instantiated property.
     A countable union of the chosen members' countable supports supports the whole profile
     of singleton extensions. The same argument applies at every word and every input type.
+  lean:
+  - holds: necessary-intensional-choice-r
+    ref: Classicism.Map.Arguments.externally_supported_action_models.countable_word_choice.necessary_intensional_choice_r
 - id: uncountable-word-choice
   when: {frame: free-words}
   requires: [uncountable-alphabet]
@@ -345,6 +351,9 @@ arguments:
     words. Every extension is invariant under every flip. The support of a proposed selector
     misses some pair, so flipping that pair fixes the selector and exchanges its
     two possible values at the designated word.
+  lean:
+  - fails: intensional-choice-r
+    ref: Classicism.Map.Arguments.externally_supported_action_models.uncountable_word_choice.intensional_choice_r
 - id: unions-at-each-arrow
   when: {frame: free-words}
   holds: [necessary-boolean-completeness-r]

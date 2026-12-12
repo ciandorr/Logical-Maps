@@ -109,8 +109,10 @@ parameters:
             The model is ideally full: every entity is pinned down by a finite set of numbers, and every
             intension pinned down by one is in the domain (Definitions D.1–D.3).
           infinitely-many-propositions: >-
-            The propositions that a given number is fixed by the arrow, one for each number, are pairwise
-            distinct, each pinned down by that number (the shared argument axiom-of-infinity-t).
+            In each member, the propositions that a given number is fixed by the arrow, one for each
+            number, are pairwise distinct, each pinned down by that number. (This is a fact about the
+            members' monoids, not about every monoid acting faithfully on $\mathbb N$: the trivial monoid
+            gives two propositions. The members with Lean models prove it in their own records.)
           infinitely-many-propositions-everywhere: >-
             The evaluation object is the only object, and its propositions are infinitely many (as for
             infinitely-many-propositions).
@@ -476,19 +478,25 @@ arguments:
 
 - id: axiom-of-infinity-t
   when: {frame: monoid-on-naturals}
+  requires: [infinitely-many-propositions]
   holds: [axiom-of-infinity-t]
   by: Claude Fable 5.1 (Anthropic), at Cian Dorr's direction
   date: '2026-09-20'
   text: >-
-    The propositions that a given number is fixed by the arrow, one for each number, are pairwise
-    distinct and each has that number as finite support, so there are infinitely many
-    propositions. The set of numerals at type $t$ is invariant under every arrow, hence has empty
+    There are infinitely many propositions (in the members, the propositions that a given number is
+    fixed by the arrow, one for each number). The set of numerals at type $t$ is invariant under every arrow, hence has empty
     support and lies in the domain, so finite cardinality is standard and no finite cardinality
     holds of the universal property.
   revisions:
   - date: '2026-10-02'
     by: Claude Opus 5.5 (Anthropic), at Cian Dorr's direction
     note: The type-$t$ half of the old argument, "individual" becoming "number", so that it covers the one-individual variants.
+  - date: '2026-12-12'
+    by: Claude Opus 5.5 (Anthropic), at Cian Dorr's direction
+    note: >-
+      Now requires infinitely-many-propositions. Without it the argument covered every monoid
+      acting faithfully on $\mathbb N$, the trivial one included, where Axiom of Infinity (type $t$)
+      fails (found by the Lean agent L7, 12 December 2026). The frame's members all meet the condition.
 
 
 

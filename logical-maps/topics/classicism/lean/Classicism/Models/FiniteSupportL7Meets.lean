@@ -79,10 +79,7 @@ theorem infinitelyManyPropositions_of_noLeastPinnedCover (h : NoLeastPinnedCover
     rw [← hu]
     exact ht u (by show ⋃₀ F ⊆ _; rw [hu]; exact hsub)
 
-variable (M) in
-/-- The individuals are `ℕ`: `infinitely-many-individuals`. -/
-theorem infinitelyManyIndividuals : (model M).InfinitelyManyIndividuals :=
-  inferInstanceAs (Infinite ℕ)
+-- `infinitelyManyIndividuals` is in `Models/L6Meets.lean` (integration, 12 December 2026).
 
 end Classicism.Meta.Intensional.MonoidModel
 

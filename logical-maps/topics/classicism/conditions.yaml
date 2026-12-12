@@ -68,8 +68,9 @@ conditions:
 - id: collapse-onto-point
   text: There are an individual $a$ and a necessarily instantiated property $F$ in the domain such that,
     for every finite set $N$ of individuals at the evaluation object, some arrow $h$ sends $N\cup\{a\}$
-    to a single individual $p$, and every individual $y\ne p$ in $F$'s extension at $h$ is moved by a
-    member $\sigma$ of the symmetry group that fixes $p$, with $\sigma\circ h$ again an arrow.
+    to a single individual $p$ outside $F$'s extension at $h$, and every individual $y$ in that extension
+    is moved by a member $\sigma$ of the symmetry group that fixes $p$, with $\sigma\circ h$ again an
+    arrow.
 - id: moved-instances
   text: There is a necessarily instantiated entity $F$ of some type $\sigma t$ in the domain at the
     evaluation object such that, for every finite set $N$ of points of the pinning base there, some arrow $h$ out of

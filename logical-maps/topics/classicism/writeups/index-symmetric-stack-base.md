@@ -158,3 +158,10 @@ Infinity at $t$ is necessary.
 
 The choices used are those of the stack's finiteness arguments (a sequence of distinct members of
 an infinite extension); everything else is explicit.
+
+## Choice
+
+Transversal Choice holds at the evaluation point: it concerns actual extensions only, and every set
+of tuples from $B$ is the layer-0 extension of a member of $B$, so a transversal chosen in the
+metatheory is the extension of a relation of the model. Relational Choice follows by the recorded
+implication.

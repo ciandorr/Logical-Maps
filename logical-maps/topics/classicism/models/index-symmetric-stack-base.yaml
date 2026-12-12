@@ -86,3 +86,12 @@ arguments:
     propositions are the power-set algebra of the pairs of a layer and either the truth value or a
     length, which is atomic. At a stage of depth one the top layer is arbitrary, and the stack's
     argument refutes Countable Boolean Completeness at $t$ there.
+- id: choice-at-the-base
+  choice: uses
+  holds: [transversal-choice-r]
+  writeup: index-symmetric-stack-base
+  text: >-
+    Transversal Choice concerns actual extensions only. At a base stage every set of tuples of
+    symmetric entities is the actual extension of a symmetric relation (all its other entries
+    empty), since its members are fixed by the permutations. So a transversal chosen in the
+    metatheory is the extension of a relation of the model.

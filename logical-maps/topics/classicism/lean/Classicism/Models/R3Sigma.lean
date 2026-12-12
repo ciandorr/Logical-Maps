@@ -396,6 +396,7 @@ theorem Full.isActualProp (hF : A.Full) :
 /-- **`actuality-contingent` in a full model with a non-identity arrow** out of the evaluation
 object: a world other than the identity lies outside `{1}`, and the identity sees the other
 arrow. -/
+@[elab_without_expected_type]
 theorem actualityContingent_of_full (hF : A.Full) (hN : A.NonidentityArrow) : ActualityContingent A := by
   obtain ⟨a, ha, hact⟩ := Full.isActualProp hF
   obtain ⟨V₁, k₁, hk₁⟩ := hN
@@ -416,6 +417,7 @@ theorem actualityContingent_of_full (hF : A.Full) (hN : A.NonidentityArrow) : Ac
 
 /-- **`irreversible-arrow` in a full model with an unretracted arrow**: from its target no
 composite is the identity, the only member of `{1}`. -/
+@[elab_without_expected_type]
 theorem irreversibleArrow_of_full (hF : A.Full) (hU : A.UnretractedArrow) : IrreversibleArrow A := by
   obtain ⟨a, ha, hact⟩ := Full.isActualProp hF
   obtain ⟨V, k, hk⟩ := hU

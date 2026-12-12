@@ -139,3 +139,5 @@ lean:
     codomain-intensions: 'Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.sections_full)'
     rigid-haecceity-disjunctions: 'Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.sections_full)'
     finite-extension-properties-everywhere: 'Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.sections_full))'
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    actuality-contingent: 'Classicism.Meta.Intensional.R3.actualityContingent_of_full (Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_nonidentity)'

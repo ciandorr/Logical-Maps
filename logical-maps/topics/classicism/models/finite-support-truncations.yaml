@@ -254,6 +254,8 @@ lean:
     evens-avoidable: Classicism.Meta.Intensional.Monoids.truncs_evensAvoidable
     pinned-atoms: Classicism.Meta.Intensional.MonoidModel.pinnedAtoms_of_singletons Classicism.Meta.Intensional.Monoids.Truncs.singletons
     arrows-finitely-determined: Classicism.Meta.Intensional.Monoids.truncs_arrowsFinitelyDetermined
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    independent-pair: 'Classicism.Meta.Intensional.R3.truncs_independentPair'
   verdicts:
   - fails: actuality
     ref: Classicism.Map.Models.finite_support_truncations.actuality

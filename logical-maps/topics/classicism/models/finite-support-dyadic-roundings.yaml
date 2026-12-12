@@ -295,6 +295,9 @@ lean:
     no-least-pinned-cover: Classicism.Meta.Intensional.Monoids.pow2_noLeastPinnedCover
     pinned-atoms: Classicism.Meta.Intensional.MonoidModel.pinnedAtoms_of_singletons Classicism.Meta.Intensional.Monoids.Pow2.singletons
     arrows-finitely-determined: Classicism.Meta.Intensional.Monoids.pow2_arrowsFinitelyDetermined
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    actuality-contingent: 'Classicism.Meta.Intensional.R3.actualityContingent_monoid (Classicism.Meta.Intensional.MonoidModel.actualWorldPinned_of_onePinned _ Classicism.Meta.Intensional.Monoids.Pow2.onePinned) Classicism.Meta.Intensional.R3.pow2_ne_one'
+    independent-pair: 'Classicism.Meta.Intensional.R3.pow2_independentPair'
   verdicts:
   - fails: barcan-r
     ref: Classicism.Map.Models.finite_support_dyadic_roundings.barcan_r

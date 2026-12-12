@@ -99,8 +99,12 @@ Counting proved models where □Atomlessness holds:
 The 4 left for FR are the two graded-maps models and the two Cohen-classes models (FR at their source
 is open).
 
-Open questions under `--background none` (`pmap.py lynchpins`): **57,833 at the start** of this
-session (commit 72058478). The count after my last change is in the closing section below.
+Open questions under `--background none` (`pmap.py lynchpins`): **57,833 before and 57,833 after**
+(1,056,899 of 1,114,732 settled both times). The new failures settle no question of up to two premises,
+because each of them already had other witnesses. What the work does change: no proved model is left as
+a candidate counterexample to □A ∧ □FWR ⇒ ⊥, and only the two graded-maps models are left for
+□A ∧ □FR ⇒ ⊥. The question □Atomlessness ∧ □Finite Weak Rigidity ⊬ ⊥ now carries the conjecture's
+bronze star, ranked #138 (544 / 198).
 
 ## Records problem found (not fixed)
 

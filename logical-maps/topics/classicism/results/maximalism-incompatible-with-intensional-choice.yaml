@@ -12,6 +12,7 @@ certificate:
   checked_by: []
   date: '2026-10-16'
   lean: stated
+  lean_ref: Classicism.Map.maximalism_incompatible_with_intensional_choice
 sources:
 - Cian Dorr, suggestion of 16 October 2026.
 - Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 16 October 2026, for the model witnessing the consistency premise

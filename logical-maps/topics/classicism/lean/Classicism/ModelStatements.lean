@@ -30,6 +30,7 @@ import Classicism.Models.FrameConditions
 import Classicism.Models.SmallFull
 import Classicism.Models.L6Conditions
 import Classicism.Models.FiniteSupportL7
+import Classicism.Models.R6PointThree
 
 /-!
 # Generated statements: models' verdicts
@@ -9694,6 +9695,30 @@ def Models.symmetry_constrained_full_all_maps_sigma_independent_pair.necessary_m
 /-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: Transversal Choice holds. -/
 def Models.symmetry_constrained_full_all_maps_sigma_independent_pair.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
+/-- `symmetry-constrained-full-point-and-three`: □.3 fails. -/
+def Models.symmetry_constrained_full_point_and_three.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.R6PointThree.model).IsModel ∧ ¬ (Classicism.Meta.Intensional.R6PointThree.model).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `symmetry-constrained-full-point-and-three`: .2 holds. -/
+def Models.symmetry_constrained_full_point_and_three.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.R6PointThree.model).IsModel ∧ (Classicism.Meta.Intensional.R6PointThree.model).HoldsAx Classicism.P.DotTwo.schemaIn
+
+/-- `symmetry-constrained-full-point-and-three`: □.2 holds. -/
+def Models.symmetry_constrained_full_point_and_three.necessary_modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.R6PointThree.model).IsModel ∧ (Classicism.Meta.Intensional.R6PointThree.model).HoldsAx Classicism.P.NecDotTwo.schemaIn
+
+/-- `symmetry-constrained-full-point-and-three`: Possible Infinity (type t) fails. -/
+def Models.symmetry_constrained_full_point_and_three.possible_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.R6PointThree.model).IsModel ∧ ¬ (Classicism.Meta.Intensional.R6PointThree.model).HoldsAx Classicism.P.PossibleInfinityT.schemaIn
+
+/-- `symmetry-constrained-full-point-and-three`: Transversal Choice holds. -/
+def Models.symmetry_constrained_full_point_and_three.transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.R6PointThree.model).IsModel ∧ (Classicism.Meta.Intensional.R6PointThree.model).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
+/-- `symmetry-constrained-full-point-and-three`: Independence (signature Σ) fails. -/
+def Models.symmetry_constrained_full_point_and_three.independence_signature_r : Prop :=
+  (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.R6PointThree.model) (Classicism.Meta.Intensional.R6PointThree.model_isModel)).Admitted ∧ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.R6PointThree.model) (Classicism.Meta.Intensional.R6PointThree.model_isModel)).IsModel ∧ ¬ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.R6PointThree.model) (Classicism.Meta.Intensional.R6PointThree.model_isModel)).HoldsAx (Classicism.Meta.AxiomSet.independence _)
 
 /-- `symmetric-qualitative-contrast`: Relational Choice fails. -/
 def Models.symmetric_qualitative_contrast.relational_choice_r : Prop :=

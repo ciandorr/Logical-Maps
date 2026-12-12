@@ -9337,6 +9337,30 @@ theorem symmetry_constrained_full_all_maps_sigma_independent_pair.necessary_mcki
 theorem symmetry_constrained_full_all_maps_sigma_independent_pair.transversal_choice_r : Statements.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.extFull (M := Classicism.Meta.Intensional.SymFull.allMaps))⟩
 
+/-- `symmetry-constrained-full-point-and-three`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem symmetry_constrained_full_point_and_three.necessary_modal_dot_three : Statements.Models.symmetry_constrained_full_point_and_three.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.R6PointThree.model_isModel, Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.R6PointThree.model) (Classicism.Meta.Intensional.R6PointThree.model_isModel) (Classicism.Meta.Intensional.R6PointThree.r6_crossing_somewhere)⟩
+
+/-- `symmetry-constrained-full-point-and-three`: .2 holds, by the argument `directed-dot-two`. -/
+theorem symmetry_constrained_full_point_and_three.modal_dot_two : Statements.Models.symmetry_constrained_full_point_and_three.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.R6PointThree.model_isModel, Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.R6PointThree.model) (Classicism.Meta.Intensional.R6PointThree.model_isModel) (Classicism.Meta.Intensional.R6PointThree.r6_directed)⟩
+
+/-- `symmetry-constrained-full-point-and-three`: □.2 holds, by the argument `directed-necessary-dot-two`. -/
+theorem symmetry_constrained_full_point_and_three.necessary_modal_dot_two : Statements.Models.symmetry_constrained_full_point_and_three.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.R6PointThree.model_isModel, Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.R6PointThree.model) (Classicism.Meta.Intensional.R6PointThree.model_isModel) (Classicism.Meta.Intensional.R6PointThree.r6_directed_everywhere)⟩
+
+/-- `symmetry-constrained-full-point-and-three`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
+theorem symmetry_constrained_full_point_and_three.possible_infinity_t : Statements.Models.symmetry_constrained_full_point_and_three.possible_infinity_t :=
+  ⟨Classicism.Meta.Intensional.R6PointThree.model_isModel, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.R6PointThree.model) (Classicism.Meta.Intensional.R6PointThree.model_isModel) (Classicism.Meta.Intensional.R6PointThree.r6_finitely_many_propositions_everywhere)⟩
+
+/-- `symmetry-constrained-full-point-and-three`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem symmetry_constrained_full_point_and_three.transversal_choice_r : Statements.Models.symmetry_constrained_full_point_and_three.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.R6PointThree.model_isModel, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.R6PointThree.model) (Classicism.Meta.Intensional.R6PointThree.model_isModel) (Classicism.Meta.Intensional.R6PointThree.r6_extFull)⟩
+
+/-- `symmetry-constrained-full-point-and-three`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
+theorem symmetry_constrained_full_point_and_three.independence_signature_r : Statements.Models.symmetry_constrained_full_point_and_three.independence_signature_r :=
+  ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.R6PointThree.model_isModel), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.R6PointThree.model) (Classicism.Meta.Intensional.R6PointThree.model_isModel)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.R6PointThree.model_isModel)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.R6PointThree.model_isModel))⟩
+
 /-- `symmetric-qualitative-contrast`: Relational Choice fails, by `symmetric-ideally-full`'s argument `relational-choice`. -/
 theorem symmetric_qualitative_contrast.relational_choice_r : Statements.Models.symmetric_qualitative_contrast.relational_choice_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.contrastBase), Classicism.Map.Arguments.symmetric_ideally_full.relational_choice.relational_choice_r (Classicism.Meta.Intensional.SymIdeal.contrastBase) (Classicism.Meta.Intensional.SymIdeal.contrast_transposable)⟩

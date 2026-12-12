@@ -310,6 +310,8 @@ lean:
     - Classicism.Models.L6Conditions
     # cloud/l7-finite-support-group (12 December 2026)
     - Classicism.Models.FiniteSupportL7
+    # cloud/r6-result-models (12 December 2026)
+    - Classicism.Models.R6PointThree
     holds: ({model}).IsModel ∧ ({model}).HoldsAx {def}
     fails: ({model}).IsModel ∧ ¬ ({model}).HoldsAx {def}
     relative_categories: [signature]

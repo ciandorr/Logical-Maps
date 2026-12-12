@@ -9,7 +9,8 @@ certificate:
   recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 7 December 2026
   checked_by: []
   date: '2026-12-07'
-  lean: stated
+  lean: verified
+  lean_ref: Classicism.Map.necessary_finite_weak_rigidity_implies_necessary_tame_rigidity
 sources:
 - Cian Dorr, suggestion of 2 December 2026.
 source_names:

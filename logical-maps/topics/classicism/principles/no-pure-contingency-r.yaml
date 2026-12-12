@@ -27,6 +27,10 @@ changes:
   summary: Added a reference to Logical Combinatorialism; the statement is unchanged.
 variants:
 - id: dual
+  # cloud/r3-sigma-interpretations (12 December 2026)
+  lean:
+    ref: (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.R3.noContingencyDual)
+    equivalence_ref: Classicism.Map.no_pure_contingency_r.dual
   name: Dual form
   statement: Each closed pure sentence, if possible, is true.
   formal: $\Diamond P\to P\quad(P\text{ a closed pure sentence})$

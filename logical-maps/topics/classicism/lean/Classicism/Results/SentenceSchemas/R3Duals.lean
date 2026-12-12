@@ -1,4 +1,5 @@
 import Classicism.Results.SentenceSchemas.WitnessedPossibility
+import Classicism.Syntax.R3Duals
 
 /-!
 # The dual forms of the sentence schemas of a signature
@@ -95,17 +96,18 @@ theorem r3_pwp_of_dual (b e g : Prop) : (□ ¬ b → □ g) → □ (g → ¬ e
   exact absurd he (not_dia_of_box_not e (modal_K _ _ h₂ (h₁ hb)))
 
 /-- Logical Necessity at `¬b` (`□¬b ↔ g`), with `g ↔ ¬e`: `◇b ↔ e`. -/
-theorem r3_ln_dual (b e g : Prop) : (□ ¬ b ↔ g) → (g ↔ ¬ e) → (◇ b ↔ e) := by
-  intro h₁ h₂
-  rw [dia_eq_not_box_not, h₁, h₂]
-  exact ⟨fun h => (em e).elim id fun hn => absurd hn h, fun he hn => hn he⟩
+theorem r3_ln_dual (b e g : Prop) : (□ ¬ b ↔ g) → (g → ¬ e) → (¬ e → g) → (◇ b ↔ e) := fun h₁ h₂ h₃ =>
+  ⟨fun hd => (em e).elim id fun hne => absurd hd (by
+      rw [dia_eq_not_box_not]; exact fun hn => hn (h₁.2 (h₃ hne))),
+    fun he => by rw [dia_eq_not_box_not]; exact fun hb => h₂ (h₁.1 hb) he⟩
 
 /-- The dual of Logical Necessity at `¬b` (`◇¬b ↔ e`), with `e ↔ ¬f`: `□b ↔ f`. -/
-theorem r3_ln_of_dual (b e f : Prop) : (◇ ¬ b ↔ e) → (e ↔ ¬ f) → (□ b ↔ f) := by
-  intro h₁ h₂
-  rw [dia_not_eq, h₂] at h₁
-  exact ⟨fun hb => (em f).elim id fun hn => absurd hb (h₁.2 hn),
-    fun hf => (em (□ b)).elim id fun hn => absurd hf (h₁.1 hn)⟩
+theorem r3_ln_of_dual (b e f : Prop) : (◇ ¬ b ↔ e) → (e → ¬ f) → (¬ f → e) → (□ b ↔ f) := fun h₁ h₂ h₃ =>
+  ⟨fun hb => (em f).elim id fun hnf => by
+      have h4 := h₁.2 (h₃ hnf)
+      rw [dia_not_eq] at h4
+      exact absurd hb h4,
+    fun hf => (em (□ b)).elim id fun hn => absurd hf (h₂ (h₁.1 (dia_not_of_not_box _ hn)))⟩
 
 /-- Modal Freedom at `¬a`, `¬b`: `□(a ∨ b)` gives `□a ∨ □b`. -/
 theorem r3_mf_dual (a b : Prop) : (◇ ¬ a ∧ ◇ ¬ b → ◇ (¬ a ∧ ¬ b)) → □ (a ∨ b) → □ a ∨ □ b := by
@@ -132,50 +134,6 @@ theorem r3_mf_of_dual (a b : Prop) : (□ (¬ a ∨ ¬ b) → □ ¬ a ∨ □ �
 
 namespace Meta
 
-/-! ### The dual schemas -/
-
-namespace AxiomSet.R3
-
-variable (Sig : Signature)
-
-/-- The dual of No Contingency: `◇P → P`. -/
-def noContingencyDual : AxiomSet Sig :=
-  fun a => a.closedTypes = true ∧ ∃ p : Sentence Sig, a = Term.imp (Term.dia p) p
-
-/-- The dual of B for the sentences of the signature: `◇□P → P`. -/
-def signatureBDual : AxiomSet Sig :=
-  fun a => a.closedTypes = true ∧ ∃ p : Sentence Sig, a = Term.imp (Term.dia (Term.box p)) p
-
-/-- The dual of Witnessed Possibility: `□P[c̄/x̄] → ∀x̄. P`. -/
-def witnessedPossibilityDual : AxiomSet Sig := fun a => a.closedTypes = true ∧
-  ∃ (cs : List Sig.Const) (P : Formula Signature.pure (Ctx.block (cs.map Sig.typeOf) [])),
-    cs.Nodup ∧ a = Term.imp (Term.box (Term.atConsts cs P)) (Term.ofPure (Term.forallBlock _ P))
-
-/-- The dual of Converse Witnessed Possibility: `(∀x̄. P) → □P[c̄/x̄]`. -/
-def converseWitnessedPossibilityDual : AxiomSet Sig := fun a => a.closedTypes = true ∧
-  ∃ (cs : List Sig.Const) (P : Formula Signature.pure (Ctx.block (cs.map Sig.typeOf) [])),
-    cs.Nodup ∧ a = Term.imp (Term.ofPure (Term.forallBlock _ P)) (Term.box (Term.atConsts cs P))
-
-/-- The dual of Possibly Witnessed Possibility: `□P[c̄/x̄] → □∀x̄. P`. -/
-def possiblyWitnessedPossibilityDual : AxiomSet Sig := fun a => a.closedTypes = true ∧
-  ∃ (cs : List Sig.Const) (P : Formula Signature.pure (Ctx.block (cs.map Sig.typeOf) [])),
-    cs.Nodup ∧
-      a = Term.imp (Term.box (Term.atConsts cs P)) (Term.box (Term.ofPure (Term.forallBlock _ P)))
-
-/-- The dual of Logical Necessity: `◇P[c̄/x̄] ↔ ∃x̄. P`. -/
-def logicalNecessityDual : AxiomSet Sig := fun a => a.closedTypes = true ∧
-  ∃ (cs : List Sig.Const) (P : Formula Signature.pure (Ctx.block (cs.map Sig.typeOf) [])),
-    cs.Nodup ∧ a = Term.iff (Term.dia (Term.atConsts cs P)) (Term.ofPure (Term.existsBlock _ P))
-
-/-- The dual of Modal Freedom: `□(P[c̄/x̄] ∨ Q[d̄/ȳ]) → □P[c̄/x̄] ∨ □Q[d̄/ȳ]`. -/
-def modalFreedomDual : AxiomSet Sig := fun a => a.closedTypes = true ∧
-  ∃ (cs ds : List Sig.Const) (P : Formula Signature.pure (Ctx.block (cs.map Sig.typeOf) []))
-    (Q : Formula Signature.pure (Ctx.block (ds.map Sig.typeOf) [])),
-    (cs ++ ds).Nodup ∧
-      a = Term.imp (Term.box (Term.disj (Term.atConsts cs P) (Term.atConsts ds Q)))
-        (Term.disj (Term.box (Term.atConsts cs P)) (Term.box (Term.atConsts ds Q)))
-
-end AxiomSet.R3
 
 open AxiomSet AxiomSet.R3
 
@@ -235,6 +193,128 @@ theorem r3_exists_imp_not_forall_neg {σs : List Ty} (P : Formula Signature.pure
   exact Derivable.impI (Derivable.notI (q := Term.top)
     (Derivable.existsBlock_forallBlock_neg _ (Derivable.weaken₁ Derivable.hyp₀) Derivable.hyp₀)
     (Derivable.existsBlock_forallBlock_neg _ (Derivable.weaken₁ Derivable.hyp₀) Derivable.hyp₀))
+
+/-! ### Two more block De Morgan laws -/
+
+namespace Derivable
+
+variable {Ax : AxiomSet Sig}
+
+/-- `∃x̄. ¬P` and `∀x̄. P` are contradictory. -/
+theorem r3_existsBlock_neg_forallBlock (σs : List Ty) {Γ : Ctx} {Δ : List (Formula Sig Γ)}
+    {P : Formula Sig (Ctx.block σs Γ)} {r : Formula Sig Γ}
+    (h₁ : Derivable Ax Δ (Term.existsBlock σs (Term.neg P)))
+    (h₂ : Derivable Ax Δ (Term.forallBlock σs P)) : Derivable Ax Δ r :=
+  exEBlock σs h₁ (notE (allEBlock_vars σs
+    (weaken (rename (Ren.wkBlock σs) h₂) (List.subset_cons_self _ _))) hyp₀)
+
+/-- `¬∃x̄. P` gives `∀x̄. ¬P`. -/
+theorem r3_forallBlock_neg_of_not_existsBlock (σs : List Ty) {Γ : Ctx} {Δ : List (Formula Sig Γ)}
+    {P : Formula Sig (Ctx.block σs Γ)} :
+    Derivable Ax (Term.neg (Term.existsBlock σs P) :: Δ) (Term.forallBlock σs (Term.neg P)) :=
+  allIBlock σs (orE (em P)
+    (notE (exIBlock_vars σs hyp₀) (weaken₁ (List.mem_map.2 ⟨_, List.mem_cons_self .., rfl⟩ |> hyp)))
+    hyp₀)
+
+end Derivable
+
+theorem r3_exists_neg_imp_not_forall {σs : List Ty} (P : Formula Signature.pure (Ctx.block σs [])) :
+    C.Theorem (Term.imp (Term.ofPure (Sig := Sig) (Term.existsBlock σs (Term.neg P)))
+      (Term.neg (Term.ofPure (Term.forallBlock σs P)))) := by
+  rw [Term.ofPure_existsBlock, Term.ofPure_forallBlock]
+  exact Derivable.impI (Derivable.notI (q := Term.top)
+    (Derivable.r3_existsBlock_neg_forallBlock _ (Derivable.weaken₁ Derivable.hyp₀) Derivable.hyp₀)
+    (Derivable.r3_existsBlock_neg_forallBlock _ (Derivable.weaken₁ Derivable.hyp₀) Derivable.hyp₀))
+
+theorem r3_not_exists_imp_forall_neg {σs : List Ty} (P : Formula Signature.pure (Ctx.block σs [])) :
+    C.Theorem (Term.imp (Term.neg (Term.ofPure (Sig := Sig) (Term.existsBlock σs P)))
+      (Term.ofPure (Term.forallBlock σs (Term.neg P)))) := by
+  rw [Term.ofPure_existsBlock, Term.ofPure_forallBlock]
+  exact Derivable.impI (Derivable.r3_forallBlock_neg_of_not_existsBlock _)
+
+theorem r3_forall_neg_imp_not_exists {σs : List Ty} (P : Formula Signature.pure (Ctx.block σs [])) :
+    C.Theorem (Term.imp (Term.ofPure (Sig := Sig) (Term.forallBlock σs (Term.neg P)))
+      (Term.neg (Term.ofPure (Term.existsBlock σs P)))) := by
+  rw [Term.ofPure_existsBlock, Term.ofPure_forallBlock]
+  exact Derivable.impI (Derivable.notI (q := Term.top)
+    (Derivable.existsBlock_forallBlock_neg _ Derivable.hyp₀ (Derivable.weaken₁ Derivable.hyp₀))
+    (Derivable.existsBlock_forallBlock_neg _ Derivable.hyp₀ (Derivable.weaken₁ Derivable.hyp₀)))
+
+/-! ### Witnessed Possibility, its kin, Logical Necessity and Modal Freedom -/
+
+theorem r3_witnessedPossibility_entails_dual : witnessedPossibility Sig ⟹ witnessedPossibilityDual Sig := by
+  rintro a ⟨hc, cs, P, hcs, rfl⟩
+  exact Theorem.mp₂ (Derivable.allE₃β
+    (Theorem.ofCMinus (C.TheoremMinus.ofPure r3_wp_dual.derivable)) _ _ _)
+    (Theorem.ax (witnessedPossibility_mem (P := Term.neg P) hcs (by (repeat rw [Term.closedTypes_atConsts] at hc); (repeat rw [Term.closedTypes_atConsts]); simp_all [Term.closedTypes_iff, Term.closedTypes_dia, Term.closedTypes_box, Term.closedTypes_conj, Term.closedTypes_disj, Term.closedTypes_neg, Term.closedTypes_ofPure, Term.closedTypes_atConsts, Term.closedTypes_forallBlock, Term.closedTypes_existsBlock])))
+    (Theorem.ofC (r3_not_forall_imp_exists_neg P))
+
+theorem r3_witnessedPossibilityDual_entails : witnessedPossibilityDual Sig ⟹ witnessedPossibility Sig := by
+  rintro a ⟨hc, cs, P, hcs, rfl⟩
+  exact Theorem.mp₂ (Derivable.allE₃β
+    (Theorem.ofCMinus (C.TheoremMinus.ofPure r3_wp_of_dual.derivable)) _ _ _)
+    (Theorem.ax (⟨(by (repeat rw [Term.closedTypes_atConsts] at hc); (repeat rw [Term.closedTypes_atConsts]); simp_all [Term.closedTypes_iff, Term.closedTypes_dia, Term.closedTypes_box, Term.closedTypes_conj, Term.closedTypes_disj, Term.closedTypes_neg, Term.closedTypes_ofPure, Term.closedTypes_atConsts, Term.closedTypes_forallBlock, Term.closedTypes_existsBlock]), cs, Term.neg P, hcs, rfl⟩ : witnessedPossibilityDual Sig _))
+    (Theorem.ofC (r3_exists_imp_not_forall_neg P))
+
+theorem r3_converseWitnessedPossibility_entails_dual :
+    converseWitnessedPossibility Sig ⟹ converseWitnessedPossibilityDual Sig := by
+  rintro a ⟨hc, cs, P, hcs, rfl⟩
+  exact Theorem.mp₂ (Derivable.allE₃β
+    (Theorem.ofCMinus (C.TheoremMinus.ofPure r3_cwp_dual.derivable)) _ _ _)
+    (Theorem.ax (converseWitnessedPossibility_mem (P := Term.neg P) hcs (by (repeat rw [Term.closedTypes_atConsts] at hc); (repeat rw [Term.closedTypes_atConsts]); simp_all [Term.closedTypes_iff, Term.closedTypes_dia, Term.closedTypes_box, Term.closedTypes_conj, Term.closedTypes_disj, Term.closedTypes_neg, Term.closedTypes_ofPure, Term.closedTypes_atConsts, Term.closedTypes_forallBlock, Term.closedTypes_existsBlock])))
+    (Theorem.ofC (r3_exists_neg_imp_not_forall P))
+
+theorem r3_converseWitnessedPossibilityDual_entails :
+    converseWitnessedPossibilityDual Sig ⟹ converseWitnessedPossibility Sig := by
+  rintro a ⟨hc, cs, P, hcs, rfl⟩
+  exact Theorem.mp₂ (Derivable.allE₃β
+    (Theorem.ofCMinus (C.TheoremMinus.ofPure r3_cwp_of_dual.derivable)) _ _ _)
+    (Theorem.ax (⟨(by (repeat rw [Term.closedTypes_atConsts] at hc); (repeat rw [Term.closedTypes_atConsts]); simp_all [Term.closedTypes_iff, Term.closedTypes_dia, Term.closedTypes_box, Term.closedTypes_conj, Term.closedTypes_disj, Term.closedTypes_neg, Term.closedTypes_ofPure, Term.closedTypes_atConsts, Term.closedTypes_forallBlock, Term.closedTypes_existsBlock]), cs, Term.neg P, hcs, rfl⟩ : converseWitnessedPossibilityDual Sig _))
+    (Theorem.ofC (r3_not_exists_imp_forall_neg P))
+
+theorem r3_possiblyWitnessedPossibility_entails_dual :
+    possiblyWitnessedPossibility Sig ⟹ possiblyWitnessedPossibilityDual Sig := by
+  rintro a ⟨hc, cs, P, hcs, rfl⟩
+  exact Theorem.mp₂ (Derivable.allE₃β
+    (Theorem.ofCMinus (C.TheoremMinus.ofPure r3_pwp_dual.derivable)) _ _ _)
+    (Theorem.ax (possiblyWitnessedPossibility_mem (P := Term.neg P) hcs (by (repeat rw [Term.closedTypes_atConsts] at hc); (repeat rw [Term.closedTypes_atConsts]); simp_all [Term.closedTypes_iff, Term.closedTypes_dia, Term.closedTypes_box, Term.closedTypes_conj, Term.closedTypes_disj, Term.closedTypes_neg, Term.closedTypes_ofPure, Term.closedTypes_atConsts, Term.closedTypes_forallBlock, Term.closedTypes_existsBlock])))
+    (Theorem.ofC (C.Theorem.nec (r3_not_forall_imp_exists_neg P)))
+
+theorem r3_possiblyWitnessedPossibilityDual_entails :
+    possiblyWitnessedPossibilityDual Sig ⟹ possiblyWitnessedPossibility Sig := by
+  rintro a ⟨hc, cs, P, hcs, rfl⟩
+  exact Theorem.mp₂ (Derivable.allE₃β
+    (Theorem.ofCMinus (C.TheoremMinus.ofPure r3_pwp_of_dual.derivable)) _ _ _)
+    (Theorem.ax (⟨(by (repeat rw [Term.closedTypes_atConsts] at hc); (repeat rw [Term.closedTypes_atConsts]); simp_all [Term.closedTypes_iff, Term.closedTypes_dia, Term.closedTypes_box, Term.closedTypes_conj, Term.closedTypes_disj, Term.closedTypes_neg, Term.closedTypes_ofPure, Term.closedTypes_atConsts, Term.closedTypes_forallBlock, Term.closedTypes_existsBlock]), cs, Term.neg P, hcs, rfl⟩ : possiblyWitnessedPossibilityDual Sig _))
+    (Theorem.ofC (C.Theorem.nec (r3_forall_neg_imp_not_exists P)))
+
+theorem r3_logicalNecessity_entails_dual : logicalNecessity Sig ⟹ logicalNecessityDual Sig := by
+  rintro a ⟨hc, cs, P, hcs, rfl⟩
+  exact Theorem.mp (Theorem.mp₂ (Derivable.allE₃β
+    (Theorem.ofCMinus (C.TheoremMinus.ofPure r3_ln_dual.derivable)) _ _ _)
+    (Theorem.ax (logicalNecessity_mem (P := Term.neg P) hcs (by (repeat rw [Term.closedTypes_atConsts] at hc); (repeat rw [Term.closedTypes_atConsts]); simp_all [Term.closedTypes_iff, Term.closedTypes_dia, Term.closedTypes_box, Term.closedTypes_conj, Term.closedTypes_disj, Term.closedTypes_neg, Term.closedTypes_ofPure, Term.closedTypes_atConsts, Term.closedTypes_forallBlock, Term.closedTypes_existsBlock])))
+    (Theorem.ofC (r3_forall_neg_imp_not_exists P)))
+    (Theorem.ofC (r3_not_exists_imp_forall_neg P))
+
+theorem r3_logicalNecessityDual_entails : logicalNecessityDual Sig ⟹ logicalNecessity Sig := by
+  rintro a ⟨hc, cs, P, hcs, rfl⟩
+  exact Theorem.mp (Theorem.mp₂ (Derivable.allE₃β
+    (Theorem.ofCMinus (C.TheoremMinus.ofPure r3_ln_of_dual.derivable)) _ _ _)
+    (Theorem.ax (⟨(by (repeat rw [Term.closedTypes_atConsts] at hc); (repeat rw [Term.closedTypes_atConsts]); simp_all [Term.closedTypes_iff, Term.closedTypes_dia, Term.closedTypes_box, Term.closedTypes_conj, Term.closedTypes_disj, Term.closedTypes_neg, Term.closedTypes_ofPure, Term.closedTypes_atConsts, Term.closedTypes_forallBlock, Term.closedTypes_existsBlock]), cs, Term.neg P, hcs, rfl⟩ : logicalNecessityDual Sig _))
+    (Theorem.ofC (r3_exists_neg_imp_not_forall P)))
+    (Theorem.ofC (r3_not_forall_imp_exists_neg P))
+
+theorem r3_modalFreedom_entails_dual : modalFreedom Sig ⟹ modalFreedomDual Sig := by
+  rintro a ⟨hc, cs, ds, P, Q, hcs, rfl⟩
+  exact Theorem.mp (Derivable.allE₂β
+    (Theorem.ofCMinus (C.TheoremMinus.ofPure r3_mf_dual.derivable)) _ _)
+    (Theorem.ax (modalFreedom_mem (P := Term.neg P) (Q := Term.neg Q) hcs (by (repeat rw [Term.closedTypes_atConsts] at hc); (repeat rw [Term.closedTypes_atConsts]); simp_all [Term.closedTypes_iff, Term.closedTypes_dia, Term.closedTypes_box, Term.closedTypes_conj, Term.closedTypes_disj, Term.closedTypes_neg, Term.closedTypes_ofPure, Term.closedTypes_atConsts, Term.closedTypes_forallBlock, Term.closedTypes_existsBlock]) (by (repeat rw [Term.closedTypes_atConsts] at hc); (repeat rw [Term.closedTypes_atConsts]); simp_all [Term.closedTypes_iff, Term.closedTypes_dia, Term.closedTypes_box, Term.closedTypes_conj, Term.closedTypes_disj, Term.closedTypes_neg, Term.closedTypes_ofPure, Term.closedTypes_atConsts, Term.closedTypes_forallBlock, Term.closedTypes_existsBlock])))
+
+theorem r3_modalFreedomDual_entails : modalFreedomDual Sig ⟹ modalFreedom Sig := by
+  rintro a ⟨hc, cs, ds, P, Q, hcs, rfl⟩
+  exact Theorem.mp (Derivable.allE₂β
+    (Theorem.ofCMinus (C.TheoremMinus.ofPure r3_mf_of_dual.derivable)) _ _)
+    (Theorem.ax (⟨(by (repeat rw [Term.closedTypes_atConsts] at hc); (repeat rw [Term.closedTypes_atConsts]); simp_all [Term.closedTypes_iff, Term.closedTypes_dia, Term.closedTypes_box, Term.closedTypes_conj, Term.closedTypes_disj, Term.closedTypes_neg, Term.closedTypes_ofPure, Term.closedTypes_atConsts, Term.closedTypes_forallBlock, Term.closedTypes_existsBlock]), cs, ds, Term.neg P, Term.neg Q, hcs, rfl⟩ : modalFreedomDual Sig _))
 
 end Meta
 

@@ -2,6 +2,7 @@ import Classicism.Certified.Signatures
 import Classicism.Certified.Arithmetic
 import Classicism.Certified.Analysis
 import Classicism.Coalesced.StoneCatalogueModel
+import Classicism.Syntax.R3Duals
 
 /-!
 # Generated statements
@@ -31221,6 +31222,14 @@ def boolean_completeness_t.lub : Prop :=
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.BooleanCompletenessT.schemaIn ↔
       Classicism.Meta.AxiomSet.Entails Ax Classicism.P.BooleanCompletenessTLUB.schemaIn
 
+/-- `converse-witnessed-possibility-r`, variant `dual`
+
+Converse Witnessed Possibility ⇔ Dual form -/
+def converse_witnessed_possibility_r.dual : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} (_ : Sig.Admitted) (Ax : Classicism.Meta.AxiomSet Sig),
+    Classicism.Meta.AxiomSet.Entails Ax (Classicism.Meta.AxiomSet.converseWitnessedPossibility _) ↔
+      Classicism.Meta.AxiomSet.Entails Ax (Classicism.Meta.AxiomSet.R3.converseWitnessedPossibilityDual _)
+
 /-- `distinctness-necessary-r`, variant `polyadic`
 
 ND ⇔ Polyadic form -/
@@ -31317,6 +31326,14 @@ def irrecoverability.neighbourhood : Prop :=
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.Irrecoverability.schemaIn ↔
       Classicism.Meta.AxiomSet.Entails Ax Classicism.P.IrrecoverabilityNeighbourhood.schemaIn
 
+/-- `logical-necessity-r`, variant `dual`
+
+Logical Necessity ⇔ Dual form -/
+def logical_necessity_r.dual : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} (_ : Sig.Admitted) (Ax : Classicism.Meta.AxiomSet Sig),
+    Classicism.Meta.AxiomSet.Entails Ax (Classicism.Meta.AxiomSet.logicalNecessity _) ↔
+      Classicism.Meta.AxiomSet.Entails Ax (Classicism.Meta.AxiomSet.R3.logicalNecessityDual _)
+
 /-- `mckinsey`, variant `settled`
 
 McKinsey ⇔ Settled form -/
@@ -31356,6 +31373,14 @@ def modal_five.dual : Prop :=
   ∀ {Sig : Classicism.Meta.Signature} (_ : Sig.Admitted) (Ax : Classicism.Meta.AxiomSet Sig),
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.ModalFive.schemaIn ↔
       Classicism.Meta.AxiomSet.Entails Ax Classicism.P.ModalFiveDual.schemaIn
+
+/-- `modal-freedom-signature-r`, variant `dual`
+
+Modal Freedom (signature Σ) ⇔ Dual form -/
+def modal_freedom_signature_r.dual : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} (_ : Sig.Admitted) (Ax : Classicism.Meta.AxiomSet Sig),
+    Classicism.Meta.AxiomSet.Entails Ax (Classicism.Meta.AxiomSet.modalFreedom _) ↔
+      Classicism.Meta.AxiomSet.Entails Ax (Classicism.Meta.AxiomSet.R3.modalFreedomDual _)
 
 /-- `necessary-atomicity-r`, variant `dual`
 
@@ -31613,6 +31638,22 @@ def necessary_weak_rigid_comprehension_r.persistent : Prop :=
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.NecWeakRigidComprehension.schemaIn ↔
       Classicism.Meta.AxiomSet.Entails Ax Classicism.P.NecWeakRigidComprehensionPersistent.schemaIn
 
+/-- `no-contingency-signature-r`, variant `dual`
+
+No Contingency (signature Σ) ⇔ Dual form -/
+def no_contingency_signature_r.dual : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} (_ : Sig.Admitted) (Ax : Classicism.Meta.AxiomSet Sig),
+    Classicism.Meta.AxiomSet.Entails Ax (Classicism.Meta.AxiomSet.noContingency _) ↔
+      Classicism.Meta.AxiomSet.Entails Ax (Classicism.Meta.AxiomSet.R3.noContingencyDual _)
+
+/-- `no-pure-contingency-r`, variant `dual`
+
+No Pure Contingency ⇔ Dual form -/
+def no_pure_contingency_r.dual : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} (_ : Sig.Admitted) (Ax : Classicism.Meta.AxiomSet Sig),
+    Classicism.Meta.AxiomSet.Entails Ax (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency) ↔
+      Classicism.Meta.AxiomSet.Entails Ax (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.R3.noContingencyDual)
+
 /-- `plenitude-r`, variant `polyadic`
 
 Plenitude ⇔ Polyadic form -/
@@ -31620,6 +31661,14 @@ def plenitude_r.polyadic : Prop :=
   ∀ {Sig : Classicism.Meta.Signature} (_ : Sig.Admitted) (Ax : Classicism.Meta.AxiomSet Sig),
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.Plenitude.schemaIn ↔
       Classicism.Meta.AxiomSet.Entails Ax Classicism.P.Plenitude.listSchemaIn
+
+/-- `possibly-witnessed-possibility-r`, variant `dual`
+
+Possibly Witnessed Possibility ⇔ Dual form -/
+def possibly_witnessed_possibility_r.dual : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} (_ : Sig.Admitted) (Ax : Classicism.Meta.AxiomSet Sig),
+    Classicism.Meta.AxiomSet.Entails Ax (Classicism.Meta.AxiomSet.possiblyWitnessedPossibility _) ↔
+      Classicism.Meta.AxiomSet.Entails Ax (Classicism.Meta.AxiomSet.R3.possiblyWitnessedPossibilityDual _)
 
 /-- `potential-infinity-e`, variant `peano`
 
@@ -31669,6 +31718,14 @@ def potential_infinity_t.at_least : Prop :=
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.PotentialInfinityT.schemaIn ↔
       Classicism.Meta.AxiomSet.Entails Ax Classicism.P.PotentialInfinityTAtLeast.schemaIn
 
+/-- `pure-b-r`, variant `dual`
+
+B for pure sentences ⇔ Dual form -/
+def pure_b_r.dual : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} (_ : Sig.Admitted) (Ax : Classicism.Meta.AxiomSet Sig),
+    Classicism.Meta.AxiomSet.Entails Ax (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.signatureB) ↔
+      Classicism.Meta.AxiomSet.Entails Ax (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.R3.signatureBDual)
+
 /-- `relational-choice-r`, variant `polyadic`
 
 Relational Choice ⇔ Polyadic form -/
@@ -31684,6 +31741,14 @@ def separated_structure_r.general : Prop :=
   ∀ {Sig : Classicism.Meta.Signature} (_ : Sig.Admitted) (Ax : Classicism.Meta.AxiomSet Sig),
     Classicism.Meta.AxiomSet.Entails Ax (Classicism.Meta.AxiomSet.separatedStructure _) ↔
       Classicism.Meta.AxiomSet.Entails Ax (Classicism.Meta.AxiomSet.generalSeparatedStructure _)
+
+/-- `signature-b-r`, variant `dual`
+
+B for sentences of Σ ⇔ Dual form -/
+def signature_b_r.dual : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} (_ : Sig.Admitted) (Ax : Classicism.Meta.AxiomSet Sig),
+    Classicism.Meta.AxiomSet.Entails Ax (Classicism.Meta.AxiomSet.signatureB _) ↔
+      Classicism.Meta.AxiomSet.Entails Ax (Classicism.Meta.AxiomSet.R3.signatureBDual _)
 
 /-- `strong-atomicity-r`, variant `dual`
 
@@ -31756,5 +31821,13 @@ def weak_rigid_comprehension_r.persistent : Prop :=
   ∀ {Sig : Classicism.Meta.Signature} (_ : Sig.Admitted) (Ax : Classicism.Meta.AxiomSet Sig),
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.WeakRigidComprehension.schemaIn ↔
       Classicism.Meta.AxiomSet.Entails Ax Classicism.P.WeakRigidComprehensionPersistent.schemaIn
+
+/-- `witnessed-possibility-r`, variant `dual`
+
+Witnessed Possibility ⇔ Dual form -/
+def witnessed_possibility_r.dual : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} (_ : Sig.Admitted) (Ax : Classicism.Meta.AxiomSet Sig),
+    Classicism.Meta.AxiomSet.Entails Ax (Classicism.Meta.AxiomSet.witnessedPossibility _) ↔
+      Classicism.Meta.AxiomSet.Entails Ax (Classicism.Meta.AxiomSet.R3.witnessedPossibilityDual _)
 
 end Classicism.Statements

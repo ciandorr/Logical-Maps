@@ -15,6 +15,10 @@ references:
 notes: ''
 variants:
 - id: dual
+  # cloud/r3-sigma-interpretations (12 December 2026)
+  lean:
+    ref: (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.R3.signatureBDual)
+    equivalence_ref: Classicism.Map.pure_b_r.dual
   name: Dual form
   statement: Each closed pure sentence that is possibly necessary is true.
   formal: $\Diamond\Box P\to P\quad(P\text{ a closed pure sentence})$

@@ -2,6 +2,7 @@ import Classicism.Certified.Signatures
 import Classicism.Certified.Arithmetic
 import Classicism.Certified.Analysis
 import Classicism.Coalesced.StoneCatalogueModel
+import Classicism.Syntax.R3Duals
 import Classicism.Semantics.IntensionalTheory
 import Classicism.Models.Permutations
 import Classicism.Models.Monoids
@@ -1292,6 +1293,14 @@ def Models.full_permutation_group_infinite_set_sigma_independent_pair.necessary_
 def Models.full_permutation_group_infinite_set_sigma_independent_pair.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx Classicism.P.TransversalChoice.schemaIn
 
+/-- `full-permutation-group-infinite-set-sigma-independent-pair`: Independence (signature Σ) holds. -/
+def Models.full_permutation_group_infinite_set_sigma_independent_pair.independence_signature_r : Prop :=
+  (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ))).Admitted ∧ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ))).IsModel ∧ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ))).HoldsAx (Classicism.Meta.AxiomSet.independence _)
+
+/-- `full-permutation-group-infinite-set-sigma-independent-pair`: Modal Freedom (signature Σ) fails. -/
+def Models.full_permutation_group_infinite_set_sigma_independent_pair.modal_freedom_signature_r : Prop :=
+  (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ))).Admitted ∧ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ))).IsModel ∧ ¬ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ))).HoldsAx (Classicism.Meta.AxiomSet.modalFreedom _)
+
 /-- `full-surjection-monoid`: □Atomicity holds. -/
 def Models.full_surjection_monoid.necessary_atomicity_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.NecAtomicity.schemaIn
@@ -1575,6 +1584,14 @@ def Models.full_surjection_monoid_sigma_independent_pair.modal_dot_two : Prop :=
 /-- `full-surjection-monoid-sigma-independent-pair`: ND (type t) fails. -/
 def Models.full_surjection_monoid_sigma_independent_pair.distinctness_necessary_t : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.NecessityOfDistinctnessT.schemaIn
+
+/-- `full-surjection-monoid-sigma-independent-pair`: Independence (signature Σ) holds. -/
+def Models.full_surjection_monoid_sigma_independent_pair.independence_signature_r : Prop :=
+  (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj)).Admitted ∧ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj)).IsModel ∧ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj)).HoldsAx (Classicism.Meta.AxiomSet.independence _)
+
+/-- `full-surjection-monoid-sigma-independent-pair`: Modal Freedom (signature Σ) fails. -/
+def Models.full_surjection_monoid_sigma_independent_pair.modal_freedom_signature_r : Prop :=
+  (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj)).Admitted ∧ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj)).HoldsAx (Classicism.Meta.AxiomSet.modalFreedom _)
 
 /-- `full-two-object-chain`: .3 holds. -/
 def Models.full_two_object_chain.modal_dot_three : Prop :=
@@ -7924,6 +7941,14 @@ def Models.finite_support_monotone_surjections_sigma_independent_pair.grz : Prop
 def Models.finite_support_monotone_surjections_sigma_independent_pair.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx Classicism.P.TransversalChoice.schemaIn
 
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: Independence (signature Σ) holds. -/
+def Models.finite_support_monotone_surjections_sigma_independent_pair.independence_signature_r : Prop :=
+  (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj))).Admitted ∧ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj))).IsModel ∧ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj))).HoldsAx (Classicism.Meta.AxiomSet.independence _)
+
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: Modal Freedom (signature Σ) fails. -/
+def Models.finite_support_monotone_surjections_sigma_independent_pair.modal_freedom_signature_r : Prop :=
+  (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj))).Admitted ∧ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj))).IsModel ∧ ¬ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj))).HoldsAx (Classicism.Meta.AxiomSet.modalFreedom _)
+
 /-- `finite-support-monotone-maps`: Axiom of Infinity (type e) holds. -/
 def Models.finite_support_monotone_maps.axiom_of_infinity_e : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
@@ -8163,6 +8188,14 @@ def Models.finite_support_monotone_maps_sigma_independent_pair.mckinsey : Prop :
 /-- `finite-support-monotone-maps-sigma-independent-pair`: Transversal Choice holds. -/
 def Models.finite_support_monotone_maps_sigma_independent_pair.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
+/-- `finite-support-monotone-maps-sigma-independent-pair`: Independence (signature Σ) holds. -/
+def Models.finite_support_monotone_maps_sigma_independent_pair.independence_signature_r : Prop :=
+  (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono))).Admitted ∧ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono))).IsModel ∧ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono))).HoldsAx (Classicism.Meta.AxiomSet.independence _)
+
+/-- `finite-support-monotone-maps-sigma-independent-pair`: Modal Freedom (signature Σ) fails. -/
+def Models.finite_support_monotone_maps_sigma_independent_pair.modal_freedom_signature_r : Prop :=
+  (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono))).Admitted ∧ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono))).IsModel ∧ ¬ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono))).HoldsAx (Classicism.Meta.AxiomSet.modalFreedom _)
 
 /-- `finite-support-identity-or-collapse`: Axiom of Infinity (type e) holds. -/
 def Models.finite_support_identity_or_collapse.axiom_of_infinity_e : Prop :=
@@ -8427,6 +8460,14 @@ def Models.finite_support_identity_or_collapse_sigma_independent_pair.mckinsey :
 /-- `finite-support-identity-or-collapse-sigma-independent-pair`: Transversal Choice holds. -/
 def Models.finite_support_identity_or_collapse_sigma_independent_pair.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
+/-- `finite-support-identity-or-collapse-sigma-independent-pair`: Independence (signature Σ) holds. -/
+def Models.finite_support_identity_or_collapse_sigma_independent_pair.independence_signature_r : Prop :=
+  (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01))).Admitted ∧ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01))).IsModel ∧ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01))).HoldsAx (Classicism.Meta.AxiomSet.independence _)
+
+/-- `finite-support-identity-or-collapse-sigma-independent-pair`: Modal Freedom (signature Σ) fails. -/
+def Models.finite_support_identity_or_collapse_sigma_independent_pair.modal_freedom_signature_r : Prop :=
+  (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01))).Admitted ∧ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01))).IsModel ∧ ¬ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01))).HoldsAx (Classicism.Meta.AxiomSet.modalFreedom _)
 
 /-- `finite-support-identity-or-collapse-surjections`: Axiom of Infinity (type e) holds. -/
 def Models.finite_support_identity_or_collapse_surjections.axiom_of_infinity_e : Prop :=
@@ -8704,6 +8745,14 @@ def Models.finite_support_identity_or_collapse_surjections_sigma_independent_pai
 def Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.TransversalChoice.schemaIn
 
+/-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: Independence (signature Σ) holds. -/
+def Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.independence_signature_r : Prop :=
+  (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01))).Admitted ∧ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01))).IsModel ∧ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01))).HoldsAx (Classicism.Meta.AxiomSet.independence _)
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: Modal Freedom (signature Σ) fails. -/
+def Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.modal_freedom_signature_r : Prop :=
+  (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01))).Admitted ∧ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01))).IsModel ∧ ¬ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01))).HoldsAx (Classicism.Meta.AxiomSet.modalFreedom _)
+
 /-- `finite-support-truncations`: Tame Rigidity holds. -/
 def Models.finite_support_truncations.tame_rigidity_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx Classicism.P.TameRigidity.schemaIn
@@ -8875,6 +8924,14 @@ def Models.finite_support_truncations_sigma_independent_pair.grz : Prop :=
 /-- `finite-support-truncations-sigma-independent-pair`: Transversal Choice holds. -/
 def Models.finite_support_truncations_sigma_independent_pair.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
+/-- `finite-support-truncations-sigma-independent-pair`: Independence (signature Σ) holds. -/
+def Models.finite_support_truncations_sigma_independent_pair.independence_signature_r : Prop :=
+  (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs))).Admitted ∧ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs))).IsModel ∧ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs))).HoldsAx (Classicism.Meta.AxiomSet.independence _)
+
+/-- `finite-support-truncations-sigma-independent-pair`: Modal Freedom (signature Σ) fails. -/
+def Models.finite_support_truncations_sigma_independent_pair.modal_freedom_signature_r : Prop :=
+  (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs))).Admitted ∧ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs))).IsModel ∧ ¬ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs))).HoldsAx (Classicism.Meta.AxiomSet.modalFreedom _)
 
 /-- `finite-support-dyadic-roundings`: Tame Rigidity holds. -/
 def Models.finite_support_dyadic_roundings.tame_rigidity_r : Prop :=
@@ -9147,6 +9204,14 @@ def Models.finite_support_dyadic_roundings_sigma_independent_pair.grz : Prop :=
 /-- `finite-support-dyadic-roundings-sigma-independent-pair`: Transversal Choice holds. -/
 def Models.finite_support_dyadic_roundings_sigma_independent_pair.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: Independence (signature Σ) holds. -/
+def Models.finite_support_dyadic_roundings_sigma_independent_pair.independence_signature_r : Prop :=
+  (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2))).Admitted ∧ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2))).IsModel ∧ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2))).HoldsAx (Classicism.Meta.AxiomSet.independence _)
+
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: Modal Freedom (signature Σ) fails. -/
+def Models.finite_support_dyadic_roundings_sigma_independent_pair.modal_freedom_signature_r : Prop :=
+  (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2))).Admitted ∧ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2))).IsModel ∧ ¬ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2))).HoldsAx (Classicism.Meta.AxiomSet.modalFreedom _)
 
 /-- `finite-support-truncated-shifts`: Tame Rigidity holds. -/
 def Models.finite_support_truncated_shifts.tame_rigidity_r : Prop :=
@@ -9487,6 +9552,14 @@ def Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.mc
 /-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: Transversal Choice holds. -/
 def Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
+/-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: Independence (signature Σ) holds. -/
+def Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.independence_signature_r : Prop :=
+  (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol))).Admitted ∧ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol))).IsModel ∧ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol))).HoldsAx (Classicism.Meta.AxiomSet.independence _)
+
+/-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: Modal Freedom (signature Σ) fails. -/
+def Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.modal_freedom_signature_r : Prop :=
+  (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol))).Admitted ∧ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol))).IsModel ∧ ¬ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol))).HoldsAx (Classicism.Meta.AxiomSet.modalFreedom _)
 
 /-- `coalesced-maximalist-root`: Intensional Choice fails. -/
 def Models.coalesced_maximalist_root.intensional_choice_r : Prop :=

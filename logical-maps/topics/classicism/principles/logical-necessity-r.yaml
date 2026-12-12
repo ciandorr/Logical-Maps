@@ -35,6 +35,10 @@ changes:
     is unchanged.
 variants:
 - id: dual
+  # cloud/r3-sigma-interpretations (12 December 2026)
+  lean:
+    ref: (Classicism.Meta.AxiomSet.R3.logicalNecessityDual _)
+    equivalence_ref: Classicism.Map.logical_necessity_r.dual
   name: Dual form
   statement: A pure formula is possible of distinct constants iff it holds of something.
   formal: $\Diamond P[\bar c/\bar x]\leftrightarrow(\exists\bar x\, .\,P)\quad(P\text{ pure, free variables

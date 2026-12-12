@@ -268,6 +268,8 @@ lean:
   - Classicism.Certified.Arithmetic
   - Classicism.Certified.Analysis
   - Classicism.Coalesced.StoneCatalogueModel
+  # cloud/r3-sigma-interpretations (12 December 2026)
+  - Classicism.Syntax.R3Duals
   namespace: Classicism
   definition_check: "example {Sig : Classicism.Meta.Signature} : Classicism.Meta.AxiomSet Sig :=\n  {def}"
   result:

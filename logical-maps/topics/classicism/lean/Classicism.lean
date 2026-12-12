@@ -116,3 +116,5 @@ import Classicism.Coalesced
 -- cloud/l4-older-results (11 December 2026)
 import Classicism.MapL4
 import Classicism.MapL4Analysis
+-- cloud/l5-arithmetic-analysis (12 December 2026)
+import Classicism.MapL5

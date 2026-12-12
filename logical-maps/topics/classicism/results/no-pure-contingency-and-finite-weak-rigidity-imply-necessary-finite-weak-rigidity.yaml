@@ -11,6 +11,7 @@ certificate:
   checked_by: []
   date: '2026-12-07'
   lean: stated
+  lean_ref: Classicism.Map.no_pure_contingency_and_finite_weak_rigidity_imply_necessary_finite_weak_rigidity
 sources:
 - Cian Dorr, suggestion of 7 December 2026.
 source_names:

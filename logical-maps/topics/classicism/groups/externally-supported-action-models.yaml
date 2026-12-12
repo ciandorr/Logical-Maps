@@ -286,6 +286,8 @@ arguments:
     These strong atoms cover each nonzero relation. The singleton of the identity word is a
     true strong proposition atom.
   lean:
+  - holds: necessary-strong-atomicity-r
+    ref: Classicism.Map.Arguments.externally_supported_action_models.strong_atoms.necessary_strong_atomicity_r
   - holds: necessary-strong-actuality
     ref: Classicism.Map.Arguments.externally_supported_action_models.strong_atoms.necessary_strong_actuality
 - id: infinity

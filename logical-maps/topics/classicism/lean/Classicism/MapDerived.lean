@@ -10605,6 +10605,10 @@ theorem free_words_supported_pair_flips.necessary_rigid_comprehension_r : Statem
 theorem free_words_supported_pair_flips.necessary_barcan_r : Statements.Models.free_words_supported_pair_flips.necessary_barcan_r :=
   ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ), Classicism.Map.Arguments.externally_supported_action_models.suffix_lift_barcan.necessary_barcan_r (ℕ) ⟩
 
+/-- `free-words-supported-pair-flips`: □Strong Atomicity holds, by `externally-supported-action-models`'s argument `strong-atoms`. -/
+theorem free_words_supported_pair_flips.necessary_strong_atomicity_r : Statements.Models.free_words_supported_pair_flips.necessary_strong_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ), Classicism.Map.Arguments.externally_supported_action_models.strong_atoms.necessary_strong_atomicity_r (ℕ) ⟩
+
 /-- `free-words-supported-pair-flips`: □Strong Actuality holds, by `externally-supported-action-models`'s argument `strong-atoms`. -/
 theorem free_words_supported_pair_flips.necessary_strong_actuality : Statements.Models.free_words_supported_pair_flips.necessary_strong_actuality :=
   ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ), Classicism.Map.Arguments.externally_supported_action_models.strong_atoms.necessary_strong_actuality (ℕ) ⟩
@@ -10664,6 +10668,10 @@ theorem countable_words_supported_pair_flips.necessary_rigid_comprehension_r : S
 /-- `countable-words-supported-pair-flips`: □BF holds, by `externally-supported-action-models`'s argument `suffix-lift-barcan`. -/
 theorem countable_words_supported_pair_flips.necessary_barcan_r : Statements.Models.countable_words_supported_pair_flips.necessary_barcan_r :=
   ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ), Classicism.Map.Arguments.externally_supported_action_models.suffix_lift_barcan.necessary_barcan_r (ℕ) ⟩
+
+/-- `countable-words-supported-pair-flips`: □Strong Atomicity holds, by `externally-supported-action-models`'s argument `strong-atoms`. -/
+theorem countable_words_supported_pair_flips.necessary_strong_atomicity_r : Statements.Models.countable_words_supported_pair_flips.necessary_strong_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ), Classicism.Map.Arguments.externally_supported_action_models.strong_atoms.necessary_strong_atomicity_r (ℕ) ⟩
 
 /-- `countable-words-supported-pair-flips`: □Strong Actuality holds, by `externally-supported-action-models`'s argument `strong-atoms`. -/
 theorem countable_words_supported_pair_flips.necessary_strong_actuality : Statements.Models.countable_words_supported_pair_flips.necessary_strong_actuality :=
@@ -10728,6 +10736,10 @@ theorem uncountable_words_supported_pair_flips.necessary_rigid_comprehension_r :
 /-- `uncountable-words-supported-pair-flips`: □BF holds, by `externally-supported-action-models`'s argument `suffix-lift-barcan`. -/
 theorem uncountable_words_supported_pair_flips.necessary_barcan_r : Statements.Models.uncountable_words_supported_pair_flips.necessary_barcan_r :=
   ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair), Classicism.Map.Arguments.externally_supported_action_models.suffix_lift_barcan.necessary_barcan_r (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair) ⟩
+
+/-- `uncountable-words-supported-pair-flips`: □Strong Atomicity holds, by `externally-supported-action-models`'s argument `strong-atoms`. -/
+theorem uncountable_words_supported_pair_flips.necessary_strong_atomicity_r : Statements.Models.uncountable_words_supported_pair_flips.necessary_strong_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair), Classicism.Map.Arguments.externally_supported_action_models.strong_atoms.necessary_strong_atomicity_r (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair) ⟩
 
 /-- `uncountable-words-supported-pair-flips`: □Strong Actuality holds, by `externally-supported-action-models`'s argument `strong-atoms`. -/
 theorem uncountable_words_supported_pair_flips.necessary_strong_actuality : Statements.Models.uncountable_words_supported_pair_flips.necessary_strong_actuality :=

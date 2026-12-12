@@ -1,6 +1,7 @@
 import Classicism.MapModels
 import Classicism.Models.R4FreeWordsInfinity
 import Classicism.Models.R4ExtSupportRigid
+import Classicism.Models.R4FreeWordsAtoms
 
 /-!
 # Group arguments of `externally-supported-action-models`, certified (R4, 12 December 2026)
@@ -89,6 +90,13 @@ theorem necessary_strong_actuality :
   fun α _ => verdict_holds (FreeWords.model_isModel α) (holdsAx_eq.2
     (holds_box_strongActuality_of_unique (FreeWords.model_isModel α) FreeWords.identitySingletons
       FreeWords.uniqueRetractionsEverywhere).2) |>.2
+
+/-- The singleton of a tuple at a word is supported, and along any word becomes a singleton or
+empty, words being right-cancellable (`FreeWords.holds_box_strongAtomicity`). -/
+theorem necessary_strong_atomicity_r :
+    Statements.Arguments.externally_supported_action_models.strong_atoms.necessary_strong_atomicity_r :=
+  fun α _ => verdict_holds (FreeWords.model_isModel α)
+    (holdsAx_indexed.2 fun ρ _ => FreeWords.holds_box_strongAtomicity ρ) |>.2
 
 end strong_atoms
 

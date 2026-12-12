@@ -103,6 +103,15 @@ Ty-parameter, also its list form: `P.listQuoted`, the instance at a list of type
   Classicism.P.NecPotentialInfinityEPeano Classicism.P.NecPotentialInfinityEAtLeast
   Classicism.P.NecPotentialInfinityTPeano Classicism.P.NecPotentialInfinityTAtLeast
 
+-- cloud/l1-principles (11 December 2026)
+#classicism_schema
+  Classicism.P.McKinsey Classicism.P.NecMcKinsey Classicism.P.DotTwo Classicism.P.NecDotTwo
+  Classicism.P.DotThree Classicism.P.NecDotThree Classicism.P.Finitude
+  Classicism.P.McKinseySettled Classicism.P.DotTwoConvergence
+  Classicism.P.DotThreeNoBranching Classicism.P.FinitudeNecessitated
+  Classicism.P.NecAtomicityTDual Classicism.P.NecBooleanCompletenessTLUB
+  Classicism.P.NecTruthsAreNDNecessaryDual
+
 /-! ### Every principle's schema is in the paper's language
 
 `P.X.schema_closedTypes`: each instance of a principle, at closed types, has only closed

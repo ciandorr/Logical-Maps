@@ -5,6 +5,8 @@ statement: 'The McKinsey axiom: whatever is necessarily possible is possibly nec
 formal: $\forall p\, .\,\Box\Diamond p\to\Diamond\Box p$
 variants:
 - id: settled
+  lean:
+    ref: Classicism.P.McKinseySettled.schemaIn
   name: Settled form
   statement: 'Every proposition could be settled: possibly necessary or possibly impossible.'
   formal: $\forall p\, .\,\Diamond(\Box p\lor\Box\neg p)$
@@ -26,3 +28,4 @@ notes: >-
   with 5 it gives the Fregean Axiom ([[mckinsey-and-five-imply-fregean-axiom]]). Unlike Grz it is not necessary
   *de re*: a world can see a dead end and also a world that sees none, as in [[full-folded-involution]]. With
   BF (type $t$) it gives the possibility of Extensionalism (Cian Dorr), which is not a principle of the map.
+lean_def: Classicism.P.McKinsey.schemaIn

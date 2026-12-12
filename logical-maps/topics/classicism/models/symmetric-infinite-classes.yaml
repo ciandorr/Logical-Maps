@@ -93,6 +93,29 @@ meets:
     class outside $N\cup Q$, the classes being infinite, by a class-preserving permutation fixing $N$
     pointwise.'
   finite-pinning: Every object carries the ideal of finite sets.
+  few-fixed-entities: >-
+    Identity is literal, and every entity is symmetric and pinned down by a finite set of points, so it
+    is fixed by the symmetries fixing that set pointwise, and a relation pinned down by the set has the
+    same extension at such a symmetry as at the identity. Take $F_0:=\varnothing$, let $F\supseteq F_0$
+    be finite, and write $G_F$ for the automorphisms of the equivalence relation fixing $F$ pointwise.
+    Let a proposition $p$, pinned down by a finite set $N$, be fixed by $G_F$. For $g\in G_F$, $i\in p$
+    iff $i\circ g\in p$, so $p$ is pinned down by $g(N)$ too. Take $g\in G_F$, moving the points of
+    $N\setminus F$ within their classes, with $g(N)\cap N\subseteq F$. For arrows $k,k^{\prime}$
+    agreeing on $F$ there is a surjection agreeing with $k$ on $N$ and with $k^{\prime}$ on $g(N)$, an
+    arrow; so $k\in p$ iff $k^{\prime}\in p$. So $p$ is pinned down by $F$; being symmetric, it is a
+    union of classes of restrictions to $F$ of arrows under composition with symmetries, and these
+    classes are finitely many (which values coincide and which are equivalent). In the same way an
+    entity $Y$ of type $e^mt$ fixed by $G_F$ is pinned down by $F$, and by symmetry its extension at an
+    arrow $k$ is invariant under the symmetries fixing $k(F)$ pointwise, which have finitely many orbits
+    on $m$-tuples of individuals (with one individual, one tuple); so such $Y$ are finitely many. The
+    individuals fixed by $G_F$ are the members of $F$, the classes being infinite (or the one
+    individual).
+  orbit-sequence-of-propositions: >-
+    The propositions $E_n$ ($n\ge1$) that the arrow is constant on $\{0,\dots,n\}$ are symmetric and
+    pinned down by that set. Transport along a symmetry $g$ carries the proposition of being constant on
+    $N$ to that of being constant on $g(N)$, and for sets $N\ne N^{\prime}$ of this kind these
+    propositions differ: an arrow constant on $N$, injective off $N$ and with other values there is
+    constant on no set not included in $N$. So $E_n$ and $E_m$ are in different orbits for $n\ne m$.
 arguments:
 - fails:
   - transversal-r

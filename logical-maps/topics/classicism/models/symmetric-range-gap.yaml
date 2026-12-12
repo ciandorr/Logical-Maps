@@ -124,6 +124,32 @@ meets:
     $M_0$ does not separate omits $0$ from its range, as does any arrow agreeing with it at $0$, so
     a prescription taken from the two of them extends by nonzero values to an arrow of that kind.
 
+  few-fixed-entities: >-
+    Identity is literal, and every entity is symmetric and pinned down by a finite set of points, so it
+    is fixed by the symmetries fixing that set pointwise, and a relation pinned down by the set has the
+    same extension at such a symmetry as at the identity. Take $F_0:=\{d\}$, $d$ the distinguished
+    individual$, let $F\supseteq F_0$ be finite, and write $G_F$ for the permutations fixing $d$ fixing
+    $F$ pointwise. Let a proposition $p$, pinned down by a finite set $N$, be fixed by $G_F$. For $g\in
+    G_F$, $i\in p$ iff $i\circ g\in p$, so $p$ is pinned down by $g(N)$ too. Arrows $k,k^{\prime}$
+    agreeing on $F$, which contains the distinguished individual $d$, both fix $d$, and are
+    permutations, or both omit $d$ from their range. Take $g\in G_F$ with $g(N)\cap N\subseteq F$ and,
+    in the first case, with $k^{\prime}(g(N\setminus F))$ disjoint from $k(N)$. In the first case the
+    two restrictions are jointly injective and extend to a permutation fixing $d$; in the second any
+    function agreeing with $k$ on $N$ and with $k^{\prime}$ on $g(N)$ and omitting $d$ elsewhere is an
+    arrow. Either way $k\in p$ iff $k^{\prime}\in p$. So $p$ is pinned down by $F$; being symmetric, it
+    is a union of classes of restrictions to $F$ of arrows under composition with symmetries, and these
+    classes are finitely many (which values coincide and which are $d$). In the same way an entity $Y$
+    of type $e^mt$ fixed by $G_F$ is pinned down by $F$, and by symmetry its extension at an arrow $k$
+    is invariant under the symmetries fixing $k(F)$ pointwise, which have finitely many orbits on
+    $m$-tuples of individuals (with one individual, one tuple); so such $Y$ are finitely many. The
+    individuals fixed by $G_F$ are the members of $F$ (or the one individual).
+  orbit-sequence-of-propositions: >-
+    The propositions $E_n$ ($n\ge1$) that the arrow is constant on $\{0,\dots,n\}$ are symmetric and
+    pinned down by that set. Transport along a symmetry $g$ carries the proposition of being constant on
+    $N$ to that of being constant on $g(N)$, and for sets $N\ne N^{\prime}$ of this kind these
+    propositions differ: an arrow constant on $N$, injective off $N$ and with other values there is
+    constant on no set not included in $N$ (such arrows exist for every finite $N$, among the functions
+    omitting the distinguished individual). So $E_n$ and $E_m$ are in different orbits for $n\ne m$.
 arguments:
 - holds:
   - necessary-atoms-are-self-atoms-r

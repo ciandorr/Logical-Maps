@@ -90,6 +90,29 @@ meets:
     with $h^{\prime}$ on $P$ and with $h$ on $Q$, which agree on $P\cap Q\subseteq M$, extend to an arrow, and
     there is only one arrow into $W_1$; (B2) a permutation fixing $N$ pointwise moves the finitely many points of
     $P$ outside $N$ off $Q$.'
+  no-real-number-structures-at-small-types: >-
+    At $W_1$ these types have finitely many entities: the arrows out of it are its identity and the
+    $c_n$, a symmetric proposition contains $c_n$ together with every $c_{g(n)}$, $g$ a symmetry of
+    $W_0$, there is one individual, and an entity of type $e^mt$ is determined by whether it contains
+    the one tuple tagged at the identity and by a set of orbits, under the symmetries of $W_0$, of
+    tuples $(\bar x,n)$ tagged at $c_n$, of which there are finitely many. At $W_0$ every entity is
+    symmetric and pinned down by a finite set, and Lemma 6 of the write-up analytic-necessitism-
+    instance-by-instance applies with $F_0=\varnothing$: let $F$ be finite and let a proposition $p$,
+    pinned down by $N$, be fixed by the permutations fixing $F$ pointwise; it is then pinned down by
+    $g(N)$ for each such $g$; taking $g$ with $g(N)\cap N\subseteq F$, any two maps $k,k^{\prime}$ of
+    $\mathbb N$ agreeing on $F$ are joined by a map agreeing with $k$ on $N$ and with $k^{\prime}$ on
+    $g(N)$, so $p$ is pinned down by $F$ and, being symmetric, is one of finitely many: a set of classes
+    of maps $F\to\mathbb N$ under composition with permutations, with or without the arrow into $W_1$.
+    Likewise an entity of type $e^mt$ fixed by them is pinned down by $F$, with its extension at $k$
+    invariant under the permutations fixing $k(F)$ pointwise; and the individuals fixed by them are the
+    members of $F$.
+  orbit-sequences-of-propositions-within-reach: >-
+    At $W_0$, which is reachable from $W_1$: the propositions $E_n$ ($n\ge1$) that the arrow is constant
+    on $\{0,\dots,n\}$, symmetric and pinned down by that set. Transport along a permutation $g$ carries
+    being constant on $N$ to being constant on $g(N)$, and these differ for sets $N\ne N^{\prime}$ with
+    at least two members, a map of $\mathbb N$ constant on $N$ and injective off it with other values
+    there being constant on no set not included in $N$. So $E_n$ and $E_m$ are in different orbits for
+    $n\ne m$.
 arguments:
 - id: point-cluster-mckinsey
   fails: [mckinsey]

@@ -120,6 +120,30 @@ meets:
     surjection: it is a collapser. There is one arrow into $W_1$. (B2) As for symmetric-collapse-pair: a
     permutation fixing $N\supseteq\{0,1\}$ pointwise preserves the pair and moves the finitely many points of
     $P\setminus N$ off $Q$.
+  no-real-number-structures-at-small-types: >-
+    At $W_1$ these types have finitely many entities: the arrows out of it are its identity and the
+    $c_n$, a symmetric proposition contains $c_n$ together with every $c_{g(n)}$, $g$ a symmetry of
+    $W_0$, there is one individual, and an entity of type $e^mt$ is determined by whether it contains
+    the one tuple tagged at the identity and by a set of orbits, under the symmetries of $W_0$, of
+    tuples $(\bar x,n)$ tagged at $c_n$, of which there are finitely many. At $W_0$ every entity is
+    symmetric and pinned down by a finite set, and Lemma 6 of the write-up analytic-necessitism-
+    instance-by-instance applies with $F_0=\{0,1\}$: let $F\supseteq\{0,1\}$ be finite and let a
+    proposition $p$, pinned down by $N$, be fixed by the symmetries fixing $F$ pointwise; it is then
+    pinned down by $g(N)$ for each such $g$. Arrows $k,k^{\prime}:W_0\to W_0$ agreeing on $F$ are both
+    permutations preserving the pair or both identify $0$ and $1$. Take $g$ with $g(N)\cap N\subseteq F$
+    and, in the first case, with $k^{\prime}(g(N\setminus F))$ disjoint from $k(N)$: in the first case
+    the two restrictions are jointly injective and extend to a permutation preserving the pair, in the
+    second a surjection agreeing with $k$ on $N$ and with $k^{\prime}$ on $g(N)$ is a collapser. So $p$
+    is pinned down by $F$ and, being symmetric, is one of finitely many. Likewise an entity of type
+    $e^mt$ fixed by them is pinned down by $F$, with its extension at $k$ invariant under the symmetries
+    fixing $k(F)$ pointwise; and the individuals fixed by them are the members of $F$.
+  orbit-sequences-of-propositions-within-reach: >-
+    At $W_0$, which is reachable from $W_1$: the propositions $E_n$ ($n\ge1$) that the arrow is constant
+    on $\{0,\dots,n\}$, a set including the pair, symmetric and pinned down by that set. Transport along
+    a symmetry $g$ carries being constant on $N$ to being constant on $g(N)$, and these differ for sets
+    $N\ne N^{\prime}$ including the pair, a collapser constant on $N$ and injective off it with other
+    values there being constant on no set not included in $N$. So $E_n$ and $E_m$ are in different
+    orbits for $n\ne m$.
 arguments:
 - id: barcan-at-root
   holds: [barcan-r]

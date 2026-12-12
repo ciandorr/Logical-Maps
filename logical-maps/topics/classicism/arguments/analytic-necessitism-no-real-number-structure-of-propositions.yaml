@@ -1,0 +1,13 @@
+id: analytic-necessitism-no-real-number-structure-of-propositions
+requires: [real-number-structure-of-propositions-possible, no-real-number-structure-of-propositions]
+choice: free
+fails: [analytic-necessitism]
+by: Claude Fable 5.2 (Anthropic), prompted by Cian Dorr
+date: '2026-12-12'
+writeup: analytic-necessitism-instance-by-instance
+text: >-
+  The instance at type $t$ fails. Its antecedent holds by the first condition. Its consequent gives a
+  structure that is necessarily, and so actually, a real number structure at type $t$, and by the second
+  condition there is none at the evaluation object. The failure is informative where the propositions
+  at the evaluation object are infinitely many: what is missing is a successor relation among them in
+  the domain. No choice is used.

@@ -104,6 +104,28 @@ meets:
     to the first object is a permutation and so separated by any set, while for arrows to the second,
     splicing is unconstrained, every function being an arrow; points are moved off a finite set by a permutation
     of the first object.'
+  real-number-structure-of-propositions-possible: >-
+    At the second object, where every symmetric intension is in the domain. For a set $A$ of positive
+    integers let $q_A$ be the proposition that the arrow, a function from the second object to itself,
+    has a finite range whose size is in $A$: symmetric, fixed by transport along every permutation, and
+    different for different $A$. A set of tuples of such propositions tagged at the identity generates,
+    under the symmetries, a symmetric intension with just those tuples as its extension at the identity
+    (it adds the same tuples tagged at the permutations). So the relations copying the numbers and their
+    sets onto the $q_{\{n\}}$ and the $q_A$ are in the domain, and they form a real number structure of
+    propositions there: leastness holds by induction in the metatheory and fullness because every set of
+    its numbers is the set of members of one of its reals.
+  no-real-number-structure-of-propositions: >-
+    At the first object every entity is symmetric and pinned down by a finite set, and Lemma 6 of the
+    write-up analytic-necessitism-instance-by-instance applies with $F_0=\varnothing$: let $F$ be finite
+    and let a proposition $p$, pinned down by $N$, be fixed by the permutations of the first object
+    fixing $F$ pointwise; it is then pinned down by $g(N)$ for each such $g$. Arrows $k,k^{\prime}$ with
+    one target agreeing on $F$ are joined by an arrow agreeing with $k$ on $N$ and with $k^{\prime}$ on
+    $g(N)$, for a suitable $g$ with $g(N)\cap N\subseteq F$: any function, when the target is the second
+    object, and a permutation, when it is the first, taking $g$ with $k^{\prime}(g(N\setminus F))$
+    disjoint from $k(N)$. So $p$ is pinned down by $F$ and, being symmetric, is a set of classes of
+    restrictions to $F$ under composition with permutations, of which there are finitely many. Only
+    finitely many propositions being fixed by those permutations, no successor relation among infinitely
+    many propositions is in the domain.
 arguments:
 - holds:
   - atoms-are-self-atoms-r

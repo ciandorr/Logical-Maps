@@ -577,3 +577,23 @@ conditions:
     The model has one object, with a symmetry group $G$ of arrows, and there is a sequence
     $p_1,p_2,\dots$ of propositions in the domain no two of which are carried to one another by
     transport along a symmetry.
+- id: no-real-number-structure-of-propositions
+  text: >-
+    There is no real number structure at type $t$ at the evaluation object: as when it has finitely many
+    propositions, or when its entities are symmetric and finitely pinned and only finitely many
+    propositions are fixed by the symmetries fixing any given finite set of points pointwise (write-up
+    analytic-necessitism-instance-by-instance, Lemma 6).
+- id: no-real-number-structures-at-small-types
+  text: >-
+    At no object reachable from the evaluation point is there a real number structure at type $e$, at
+    type $t$, or at a type $e^mt$ with $m\ge1$: as at an object with finitely many entities of these
+    types, or at one whose entities are symmetric and finitely pinned and where only finitely many
+    entities of each of these types are fixed by the symmetries fixing any given finite set of points
+    (including some fixed finite set) pointwise (write-up analytic-necessitism-instance-by-instance,
+    Lemma 6).
+- id: orbit-sequences-of-propositions-within-reach
+  text: >-
+    Write $G_U$ for the symmetry group of an object $U$. At some of the objects $U$ reachable from the
+    evaluation point a sequence $p^U_1,p^U_2,\dots$ of propositions is given no two of which are carried
+    to one another by transport along a member of $G_U$, and from every reachable object such an object
+    is reachable.

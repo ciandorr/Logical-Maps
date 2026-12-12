@@ -22,19 +22,20 @@ prompted by Cian Dorr. Base `46d09129` (`lean-base-2026-12-12`).
    engine does not derive from these and Lean-certified results are proved (see below).
 4. **Conditions defined** (`conditions.yaml` `lean:`): `sigma-true-atom`, `actuality-contingent`,
    `irreversible-arrow`, `independent-pair`, `sigma-independent-pair`.
-5. **Models meeting them**: `lean.meets` added for 33 Lean models of the pure language (and their
-   `individuals-fixed-infinite` variants' models): see the table.
-6. **Part 2**: nine `dual` variants of the sentence schemas got a `lean:` block and a certificate.
+5. **Models meeting them**: `lean.meets` added for 43 Lean models of the pure language (and their
+   `individuals-fixed-infinite` variants' models): see the lists below.
+6. **Part 2**: eleven variants got a `lean:` block and a certificate: nine `dual` forms of the
+   sentence schemas, and the `glb` forms of (necessary) Countable Boolean Completeness.
 
 New certified model verdicts (generated in `MapDerived.lean`, through the arguments):
-**147** (base: 2645 derived of 2728; see the lean-check lines below):
+**156** (model verdicts 2728 → 2884, from arguments 2645 → 2801):
 
 | argument | verdict | variants |
 |---|---|---|
-| `sigma-true-atom` | Independence (Σ) fails | 39 |
-| `sigma-true-atom-modal-freedom` | Modal Freedom (Σ) fails | 39 |
-| `sigma-true-atom-b` | B (Σ) fails | 23 |
-| `independent-pair` | Independence (Σ) holds, Modal Freedom (Σ) fails | 22 (44 verdicts) |
+| `sigma-true-atom` | Independence (Σ) fails | 41 of the 42 `sigma-true-atom` variants with a Lean model |
+| `sigma-true-atom-modal-freedom` | Modal Freedom (Σ) fails | 41 |
+| `sigma-true-atom-b` | B (Σ) fails | 24 (those meeting `irreversible-arrow`) |
+| `independent-pair` | Independence (Σ) holds, Modal Freedom (Σ) fails | 25 of the 30 `sigma-independent-pair` variants with a Lean model (50 verdicts) |
 
 The engine then settles from these, through Lean-certified results, the failures of Separated
 Structure, Witnessed Possibility, Distinctness (Σ) (from Independence (Σ) failing:
@@ -54,7 +55,9 @@ those verdicts were deliberately not proved separately (Cian's rule).
 | `MapR3Arguments.lean` | the argument certificates (`Classicism.Map.Arguments.<argument>.<principle>`); imported at the end of `MapArguments.lean`'s imports |
 | `Syntax/R3Duals.lean` | the dual schemas (`AxiomSet.R3.*Dual`), imported by `Statements.lean` (`topic.yaml` `lean.imports`) |
 | `Results/SentenceSchemas/R3Duals.lean` | their equivalences with the official forms: 13 propositional steps by `#classicism_derive`, two more block De Morgan derivations |
-| `MapR3.lean` | the nine variant certificates; imported at the end of `Classicism.lean` |
+| `Principles/R3.lean` | the GLB forms of Countable Boolean Completeness and their equivalences (`ctbl_neg`, `CountableBooleanCompleteness.to_glb`/`of_glb`, boxed) |
+| `Certified/R3Schema.lean`, `Certified/R3.lean` | their schemas (`#classicism_schema`, here rather than in the shared `Certified/Schemas.lean`, so that nothing above it is rebuilt; imported by `Statements.lean` through `topic.yaml`), and the gate, type and entailment audits |
+| `MapR3.lean` | the eleven variant certificates; imported at the end of `Classicism.lean` |
 
 ## The conditions as encoded (read this before unifying with R2)
 
@@ -102,7 +105,8 @@ arrow): `full-idempotent-monoid`ⁱ, `full-involution-group`, `full-permutation-
 `individuals-fixed-infinite` models where they have one); the finite-support
 `identity-or-collapse`, `identity-or-collapse-surjections`, `dyadic-roundings`,
 `truncated-shifts`; the symmetric `collapse-pair`ⁱ, `range-gap`ⁱ, `two-object-unpinned`,
-`collapse-pair-and-point`; `symmetry-constrained-full-collapse`ⁱ, `-all-maps`ⁱ.
+`collapse-pair-and-point`, `qualitative-contrast`, `qualitative-links`ⁱ;
+`symmetry-constrained-full-collapse`ⁱ, `-all-maps`ⁱ.
 
 `independent-pair`: finite-support `monotone-maps`, `monotone-surjections`,
 `identity-or-collapse`, `identity-or-collapse-surjections`, `truncations`, `dyadic-roundings`,
@@ -110,10 +114,19 @@ arrow): `full-idempotent-monoid`ⁱ, `full-involution-group`, `full-permutation-
 `surjection-monoid`, `monoid-ac-equals-bc` (and its fixed-infinite variant), `countably-many-sections`;
 symmetric `all-surjections`, `infinite-classes`, `collapse-pair`, `range-gap`,
 `range-gap-without-actuality`, `two-object-unpinned`, `two-object-all-maps`, `recurrent-colours`,
-`collapse-pair-and-point`; `symmetry-constrained-full-all-maps`. Each uses the record's pair where
+`collapse-pair-and-point`, `qualitative-contrast`, `qualitative-contrast-at-w1`;
+`symmetry-constrained-full-all-maps`. Each uses the record's pair where
 it could (sometimes with other pinning predicates for the same atoms, e.g. dyadic roundings).
 
 ## Part 2: variants
+
+Eleven variants now have `lean: {ref, equivalence_ref}` and a certificate in `MapR3.lean`.
+
+`countable-boolean-completeness-r#glb` and `necessary-countable-boolean-completeness-r#glb`: the
+greatest-lower-bound form, equivalent as for Boolean Completeness: `glb_neg_iff_lub` exchanges the
+least upper bound of `λw. X(¬w)` and the greatest lower bound of `X`, and `λw. X(¬w)` is countable
+relative to `σ` when `X` is (`ctbl_neg`: count `w` as `X` counts `¬w`; `¬` is injective, by
+`neg_neg_rel`). The boxed form by `K` and necessitation.
 
 Nine `dual` variants now have `lean: {ref, equivalence_ref}` and a certificate in `MapR3.lean`:
 `no-contingency-signature-r`, `no-pure-contingency-r`, `signature-b-r`, `pure-b-r`,
@@ -125,33 +138,32 @@ block quantifier is negated, a block De Morgan law of `C` (two new ones:
 
 ## Skipped, and why
 
-- **True-atom variants without `actuality-contingent` in Lean** (3): `symmetric-qualitative-contrast`,
-  `symmetric-qualitative-links`, `symmetric-entrance-qualitative-links`. Their actual-world
-  propositions are built in model-specific ways (`contrastBase` is not a one-object base;
-  qualitative links need the draft's extension step for collapsers); each needs its own proof that
-  every world sees a world outside the actual-world proposition. Not attempted for time.
-- **Independent-pair variants without `independent-pair` in Lean** (8):
+- **True-atom variant without `actuality-contingent` in Lean** (1):
+  `symmetric-entrance-qualitative-links` (`FixedPointEntrance.Qualitative.model`, an entrance
+  construction; its actual-world proposition is "true at `A` only", and the proof that every
+  world sees one outside it needs that model's arrows). Not attempted for time.
+- **Independent-pair variants without `independent-pair` in Lean** (5):
   `finite-support-two-object-all-maps` (`ContingentBarcan.model`, a two-object construction outside
-  `MonoidModel`), `symmetric-qualitative-contrast` and `-at-w1` (arrows `W₀ → W₁`), 
-  `symmetric-qualitative-links` (collapsers from the extension step),
+  `MonoidModel`; the record's pair is that of the full surjection monoid, among the arrows
+  `W₀ → W₀`, and would go through as `surjFull_independentPair` does once its tuples are
+  described); `symmetric-qualitative-links` (the record's `k`, `k'`, `l'` are collapsers given by
+  the draft's extension step; Lean has only the one explicit collapse `collapseFn`, which merges
+  `0, 1` and sends `2` to `1`, so `l'` with `l' 0 = l' 1 = 0`, `l' m = m` is missing);
   `symmetric-permutations-infinite-classes` and `symmetric-class-reflecting-surjections` (patterns
-  up to the class relation `cls`, needing class-respecting surjections built through
-  `Nat.unpair`), `symmetric-finite-compression-entrance`. `symIdeal_independentPair` and
-  `symBase_independentPair` would serve the class ones if generalized from `=` to an equivalence
-  relation the symmetries preserve.
+  up to the class relation `cls`, needing class-respecting bijections/surjections built through
+  `Nat.unpair`; `symIdeal_independentPair` would serve if generalized from `=` to an equivalence
+  relation the symmetries preserve); `symmetric-finite-compression-entrance` (its base is
+  `FiniteCompression.base`, not one-object).
 - **Other Σ arguments**: none further is reachable with these constructions. The group arguments on
   Σ principles (coalesced sums, expansions of pure reducts, Henkin's `independent`, glued
   interpretations…) are about other `sigma` values (`construction`, `glued`, `operator-name`,
   `independent`, …) that have no relative-model construction; `sigma-top`'s remaining verdicts
   (Witnessed Possibility, Separated Structure, Distinctness) are derived by the engine from its
   certified Independence failure.
-- **Variants not attempted** (16): `possibility-plus-r#dual`, `possibility-plus-signature-r#dual`
+- **Variants not attempted** (14): `possibility-plus-r#dual`, `possibility-plus-signature-r#dual`
   (consistency side conditions `C + ¬P consistent` that the dual's instances must match to the
   official form's under negation: needs a lemma on `Consistent` under double negation, and the
-  `possibilityPlusSig` individual-constant clauses); `countable-boolean-completeness-r#glb` and its
-  boxed form (needs `LUB y X¬ ↔ GLB ¬y X` at a relational type and the transfer of `Ctbl_σ` along
-  negation, in the shallow layer's gate-checked fragment, i.e. without `propext` on negations);
-  `intensional-choice-r#polyadic`, `necessary-intensional-choice-r#polyadic`,
+  `possibilityPlusSig` individual-constant clauses); `intensional-choice-r#polyadic`, `necessary-intensional-choice-r#polyadic`,
   `modalized-relational-choice-r#{entailing, polyadic, polyadic-entailing}` (need list-schema
   versions of the principles, `Results/Lists.lean`, not yet written for these);
   `vicinity`/`necessary-vicinity` `#{nd-necessity, two-hat-necessity, five-necessity}` (need

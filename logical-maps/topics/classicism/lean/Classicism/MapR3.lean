@@ -1,5 +1,6 @@
 import Classicism.Map
 import Classicism.Results.SentenceSchemas.R3Duals
+import Classicism.Certified.R3
 
 /-!
 # Certificates added on branch `cloud/r3-sigma-interpretations`
@@ -7,7 +8,8 @@ import Classicism.Results.SentenceSchemas.R3Duals
 The `dual` forms of No Contingency and B (for the signature and for pure sentences),
 Witnessed Possibility, Converse and Possibly Witnessed Possibility, Logical Necessity and Modal
 Freedom: each equivalent to the official form at every signature
-(`Results/SentenceSchemas/R3Duals.lean`).
+(`Results/SentenceSchemas/R3Duals.lean`); and the greatest-lower-bound forms of (necessary)
+Countable Boolean Completeness (`Principles/R3.lean`, certified in `Certified/R3.lean`).
 
 Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 12 December 2026.
 -/
@@ -53,5 +55,16 @@ theorem logical_necessity_r.dual : Statements.logical_necessity_r.dual := by
 /-- `modal-freedom-signature-r`, variant `dual`. -/
 theorem modal_freedom_signature_r.dual : Statements.modal_freedom_signature_r.dual := by
   map_form_sig Meta.r3_modalFreedom_entails_dual Meta.r3_modalFreedomDual_entails
+
+/-- `countable-boolean-completeness-r`, variant `glb`: the greatest-lower-bound form. -/
+theorem countable_boolean_completeness_r.glb : Statements.countable_boolean_completeness_r.glb := by
+  map_form P.CountableBooleanCompleteness.to_glb.entails
+    P.CountableBooleanCompleteness.of_glb.entails
+
+/-- `necessary-countable-boolean-completeness-r`, variant `glb`. -/
+theorem necessary_countable_boolean_completeness_r.glb :
+    Statements.necessary_countable_boolean_completeness_r.glb := by
+  map_form P.NecCountableBooleanCompleteness.to_glb.entails
+    P.NecCountableBooleanCompleteness.of_glb.entails
 
 end Classicism.Map

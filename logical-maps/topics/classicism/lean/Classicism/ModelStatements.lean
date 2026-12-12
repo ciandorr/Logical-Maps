@@ -3,6 +3,7 @@ import Classicism.Certified.Arithmetic
 import Classicism.Certified.Analysis
 import Classicism.Coalesced.StoneCatalogueModel
 import Classicism.Syntax.R3Duals
+import Classicism.Certified.R3Schema
 import Classicism.Semantics.IntensionalTheory
 import Classicism.Models.Permutations
 import Classicism.Models.Monoids

@@ -270,6 +270,7 @@ lean:
   - Classicism.Coalesced.StoneCatalogueModel
   # cloud/r3-sigma-interpretations (12 December 2026)
   - Classicism.Syntax.R3Duals
+  - Classicism.Certified.R3Schema
   namespace: Classicism
   definition_check: "example {Sig : Classicism.Meta.Signature} : Classicism.Meta.AxiomSet Sig :=\n  {def}"
   result:

@@ -17,6 +17,9 @@ references: []
 notes: The necessitated form of [[countable-boolean-completeness-r]].
 variants:
 - id: glb
+  lean:
+    ref: Classicism.P.NecCountableBooleanCompletenessGLB.schemaIn
+    equivalence_ref: Classicism.Map.necessary_countable_boolean_completeness_r.glb
   name: Greatest-lower-bound form
   statement: Necessarily, every countable property of entities of a relational type has a greatest lower
     bound in that type.

@@ -3,6 +3,7 @@ import Classicism.Certified.Arithmetic
 import Classicism.Certified.Analysis
 import Classicism.Coalesced.StoneCatalogueModel
 import Classicism.Syntax.R3Duals
+import Classicism.Certified.R3Schema
 
 /-!
 # Generated statements
@@ -31230,6 +31231,14 @@ def converse_witnessed_possibility_r.dual : Prop :=
     Classicism.Meta.AxiomSet.Entails Ax (Classicism.Meta.AxiomSet.converseWitnessedPossibility _) ↔
       Classicism.Meta.AxiomSet.Entails Ax (Classicism.Meta.AxiomSet.R3.converseWitnessedPossibilityDual _)
 
+/-- `countable-boolean-completeness-r`, variant `glb`
+
+Countable Boolean Completeness ⇔ Greatest-lower-bound form -/
+def countable_boolean_completeness_r.glb : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} (_ : Sig.Admitted) (Ax : Classicism.Meta.AxiomSet Sig),
+    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.CountableBooleanCompleteness.schemaIn ↔
+      Classicism.Meta.AxiomSet.Entails Ax Classicism.P.CountableBooleanCompletenessGLB.schemaIn
+
 /-- `distinctness-necessary-r`, variant `polyadic`
 
 ND ⇔ Polyadic form -/
@@ -31453,6 +31462,14 @@ def necessary_boolean_completeness_t.lub : Prop :=
   ∀ {Sig : Classicism.Meta.Signature} (_ : Sig.Admitted) (Ax : Classicism.Meta.AxiomSet Sig),
     Classicism.Meta.AxiomSet.Entails Ax Classicism.P.NecBooleanCompletenessT.schemaIn ↔
       Classicism.Meta.AxiomSet.Entails Ax Classicism.P.NecBooleanCompletenessTLUB.schemaIn
+
+/-- `necessary-countable-boolean-completeness-r`, variant `glb`
+
+□Countable Boolean Completeness ⇔ Greatest-lower-bound form -/
+def necessary_countable_boolean_completeness_r.glb : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} (_ : Sig.Admitted) (Ax : Classicism.Meta.AxiomSet Sig),
+    Classicism.Meta.AxiomSet.Entails Ax Classicism.P.NecCountableBooleanCompleteness.schemaIn ↔
+      Classicism.Meta.AxiomSet.Entails Ax Classicism.P.NecCountableBooleanCompletenessGLB.schemaIn
 
 /-- `necessary-distinctness-necessary-r`, variant `polyadic`
 

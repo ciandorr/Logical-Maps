@@ -146,6 +146,10 @@ lean:
   model: Classicism.Meta.Intensional.FullActionModels.retract
   is_model: Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _
   meets:
+    comparable-arrows: Classicism.Meta.Intensional.FullActionModels.retract_comparable
+    comparable-arrows-everywhere: Classicism.Meta.Intensional.FullActionModels.retract_comparable_everywhere
+    directed-arrows: Classicism.Meta.Intensional.FullActionModels.retract_directed
+    directed-arrows-everywhere: Classicism.Meta.Intensional.FullActionModels.retract_directed_everywhere
     nonepic-arrow: Classicism.Meta.Intensional.FullActionModels.retract_nonepic
     returning-arrow: Classicism.Meta.Intensional.FullActionModels.retract_returning
     coherent-retractions: Classicism.Meta.Intensional.FullActionModels.retract_coherent

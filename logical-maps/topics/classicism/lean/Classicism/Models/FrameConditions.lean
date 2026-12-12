@@ -119,6 +119,18 @@ point. -/
 def CrossingPersistentPropositionsSomewhere : Prop :=
   ∃ (V : C) (_ : A.W₀ ⟶ V), A.CrossingPersistentAt V
 
+/-- `maximal-preorder-up-to-symmetry`: the propositions at the evaluation object are symmetric,
+two arrows each later than the other are images of one another under a symmetry, and every
+nonempty set of arrows closed under symmetries has a member every later member of which is its
+image under a symmetry (`MaximalPreorderUpToSymmetryAt`, with the symmetries a family closed
+under inverses). -/
+def MaximalPreorderUpToSymmetry : Prop := A.MaximalPreorderUpToSymmetryAt A.W₀
+
+/-- `maximal-preorder-up-to-symmetry-everywhere`: so at every object reachable from the
+evaluation point. -/
+def MaximalPreorderUpToSymmetryEverywhere : Prop :=
+  ∀ {V : C} (_ : A.W₀ ⟶ V), A.MaximalPreorderUpToSymmetryAt V
+
 /-! ### Relations between the conditions -/
 
 variable {A}

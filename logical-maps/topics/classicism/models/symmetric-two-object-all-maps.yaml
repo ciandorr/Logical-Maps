@@ -147,6 +147,8 @@ notes: >-
 lean:
   param: Classicism.Meta.Intensional.SymIdeal.allMapsBase
   meets:
+    directed-arrows: Classicism.Meta.Intensional.SymIdeal.allMaps_directed
+    directed-arrows-everywhere: Classicism.Meta.Intensional.SymIdeal.allMaps_directed_everywhere
     finite-pinning: fun _ _ h => h
     infinitely-many-individuals: Classicism.Meta.Intensional.SymIdeal.allMaps_infinitelyManyIndividuals
     transposable: Classicism.Meta.Intensional.SymIdeal.allMaps_transposable

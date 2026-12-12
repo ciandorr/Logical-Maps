@@ -390,10 +390,12 @@ conditions:
     other, one is the image of the other under a symmetry; and every nonempty set of arrows closed under
     symmetries has a member $x$ such that every member of the set later than $x$ is an image of $x$ under
     a symmetry.
+  lean: Classicism.Meta.Intensional.Premodel.MaximalPreorderUpToSymmetry
 - id: maximal-preorder-up-to-symmetry-everywhere
   text: >-
     At every object reachable from the evaluation point the condition maximal-preorder-up-to-symmetry
     holds.
+  lean: Classicism.Meta.Intensional.Premodel.MaximalPreorderUpToSymmetryEverywhere
 - id: non-increasing-arrows
   text: >-
     Every proposition at the evaluation object is pinned down by a finite set of points, the points are

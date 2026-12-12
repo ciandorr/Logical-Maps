@@ -346,6 +346,8 @@ history:
 lean:
   param: Classicism.Meta.Intensional.SymIdeal.twoBase
   meets:
+    directed-arrows: Classicism.Meta.Intensional.SymIdeal.two_directed
+    directed-arrows-everywhere: Classicism.Meta.Intensional.SymIdeal.two_directed_everywhere
     transposable: Classicism.Meta.Intensional.SymIdeal.two_transposable
     infinitely-many-individuals: Classicism.Meta.Intensional.SymIdeal.two_infinitelyManyIndividuals
     separable-collapses: Classicism.Meta.Intensional.SymIdeal.two_separable

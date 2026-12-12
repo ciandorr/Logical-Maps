@@ -236,6 +236,7 @@ lean:
   model: Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj
   is_model: Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj
   meets:
+    undirected-arrows: Classicism.Meta.Intensional.FullActionModels.surj_undirected
     returning-arrow: Classicism.Meta.Intensional.FullActionModels.surj_returning
     infinitely-many-propositions: Classicism.Meta.Intensional.FullActionModels.mset_infinitely_many_propositions Classicism.Meta.Intensional.FullActionModels.surj
     epic-arrows: Classicism.Meta.Intensional.FullActionModels.surj_epic

@@ -224,6 +224,12 @@ lean:
   model: Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem
   is_model: Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem
   meets:
+    comparable-arrows: Classicism.Meta.Intensional.Idem.comparable
+    comparable-arrows-everywhere: Classicism.Meta.Intensional.Idem.comparable_everywhere
+    dead-end-arrow: Classicism.Meta.Intensional.Idem.dead_end
+    dead-end-arrows-everywhere: Classicism.Meta.Intensional.Idem.dead_end_everywhere
+    directed-arrows: Classicism.Meta.Intensional.Idem.directed
+    directed-arrows-everywhere: Classicism.Meta.Intensional.Idem.directed_everywhere
     nonepic-arrow: Classicism.Meta.Intensional.FullActionModels.idem_nonepic
     finitely-many-propositions-everywhere: Classicism.Meta.Intensional.FullActionModels.mset_finitely_many_everywhere Classicism.Meta.Intensional.Idem
     unretracted-arrow: Classicism.Map.Meets.full_idempotent_monoid.unretracted

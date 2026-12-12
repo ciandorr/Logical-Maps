@@ -152,6 +152,12 @@ lean:
   model: Classicism.Meta.Intensional.FullActionModels.chain
   is_model: Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _
   meets:
+    comparable-arrows: Classicism.Meta.Intensional.FullActionModels.chain_comparable
+    comparable-arrows-everywhere: Classicism.Meta.Intensional.FullActionModels.chain_comparable_everywhere
+    dead-end-arrow: Classicism.Meta.Intensional.FullActionModels.chain_dead_end
+    dead-end-arrows-everywhere: Classicism.Meta.Intensional.FullActionModels.chain_dead_end_everywhere
+    directed-arrows: Classicism.Meta.Intensional.FullActionModels.chain_directed
+    directed-arrows-everywhere: Classicism.Meta.Intensional.FullActionModels.chain_directed_everywhere
     fewer-propositions-after: Classicism.Meta.Intensional.FullActionModels.chain_fewer_propositions_after
     finitely-many-propositions-everywhere: Classicism.Meta.Intensional.FullActionModels.chain_finitely_many_everywhere
     epic-arrows: Classicism.Meta.Intensional.FullActionModels.chain_epic

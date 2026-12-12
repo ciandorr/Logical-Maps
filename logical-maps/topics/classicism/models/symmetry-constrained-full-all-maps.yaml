@@ -115,6 +115,10 @@ lean:
   model: Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps
   is_model: Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps
   meets:
+    maximal-preorder-up-to-symmetry: Classicism.Meta.Intensional.SymFull.allMaps_maxPreorderSym
+    maximal-preorder-up-to-symmetry-everywhere: Classicism.Meta.Intensional.SymFull.allMaps_maxPreorderSym_everywhere
+    directed-arrows: Classicism.Meta.Intensional.SymFull.allMaps_directed
+    directed-arrows-everywhere: Classicism.Meta.Intensional.SymFull.allMaps_directed_everywhere
     one-object-action-model: Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _
     finitely-many-propositions: Classicism.Meta.Intensional.SymFull.finitely_many_propositions (M := Classicism.Meta.Intensional.SymFull.allMaps)
     extensionally-full: Classicism.Meta.Intensional.SymFull.extFull (M := Classicism.Meta.Intensional.SymFull.allMaps)

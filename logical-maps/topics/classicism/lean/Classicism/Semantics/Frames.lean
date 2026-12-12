@@ -1,4 +1,5 @@
 import Classicism.Semantics.Arrows
+import Classicism.Semantics.Symmetric
 import Mathlib.CategoryTheory.Category.Preorder
 import Mathlib.CategoryTheory.SingleObj
 
@@ -203,6 +204,22 @@ def RecurrentPropositionAt (W : C) : Prop :=
   ∃ x : A.Dom W (.rel .t), A.Mem x (FrameWorld.here W) ∧
     ∀ s, A.Mem x s → ∃ t, s.Sees t ∧ ¬ A.Mem x t ∧ ∃ u, t.Sees u ∧ A.Mem x u
 
+/-- `t` is the image of `s` under a symmetry `g ∈ G` at the target of `s`. -/
+def SymImage (G : ∀ V : C, Set (V ⟶ V)) {W : C} (s t : FrameWorld W) : Prop :=
+  ∃ g ∈ G s.1, t = s.after g
+
+/-- The arrows out of `W` form a preorder with maximal members up to symmetry, for a family `G`
+of symmetries closed under inverses: the propositions at `W` are symmetric; of two worlds each
+later than the other, one is an image of the other under a symmetry; and every nonempty set of
+worlds closed under symmetries has a member every later member of which is an image of it under
+a symmetry. -/
+def MaximalPreorderUpToSymmetryAt (W : C) : Prop :=
+  ∃ G : ∀ V : C, Set (V ⟶ V), SymGroup G ∧
+    (∀ (x : A.Dom W (.rel .t)) (s : FrameWorld W), A.Mem x s → ∀ g ∈ G s.1, A.Mem x (s.after g)) ∧
+    (∀ s t : FrameWorld W, s.Sees t → t.Sees s → SymImage G s t ∨ SymImage G t s) ∧
+    ∀ S : Set (FrameWorld W), S.Nonempty → (∀ s ∈ S, ∀ g ∈ G s.1, s.after g ∈ S) →
+      ∃ s ∈ S, ∀ t ∈ S, s.Sees t → SymImage G s t
+
 /-! ### Reading a proposition after an arrow -/
 
 /-- A proposition variable pushed along arrows: its membership at the identity is membership of
@@ -389,6 +406,29 @@ theorem not_holds_grz_of_recurrent {W : C} (h : B.W₀ ⟶ W) (hR : B.RecurrentP
   obtain ⟨s, hs, hno⟩ := H x hx
   obtain ⟨t, hst, ht, u, htu, hu⟩ := hrec s hs
   exact hno t hst ht u htu hu
+
+/-- **Grz holds on a frame with maximal members up to symmetry**
+(`maximal-preorder-up-to-symmetry-grz`): at a maximal world `s` of a true proposition, a later
+world `t` from which the proposition is regained, at an image of `s`, sees `s` back through the
+inverse symmetry; so `t` is an image of `s`, or `s` of `t`, and the proposition holds at `t`. -/
+theorem holds_grz_of_maxPreorderSym {W : C} (h : B.W₀ ⟶ W)
+    (hP : B.MaximalPreorderUpToSymmetryAt W) : B.Holds h P.Grz.quoted .nil := by
+  obtain ⟨G, hG, hsym, hanti, hmax⟩ := hP
+  rw [holds_grz_iff M]
+  intro x hx
+  obtain ⟨s, hs, hsmax⟩ := hmax {s | B.Mem x s} ⟨_, hx⟩ fun s hs g hg => hsym x s hs g hg
+  refine ⟨s, hs, fun t hst ht u htu hu => ht ?_⟩
+  obtain ⟨g, hg, rfl⟩ := hsmax u hu (hst.trans htu)
+  obtain ⟨g', -, hgg', -⟩ := hG _ g hg
+  have hts : t.Sees s := htu.trans ⟨g', by simp only [FrameWorld.after]; rw [Category.assoc, hgg',
+    Category.comp_id]⟩
+  rcases hanti s t hst hts with ⟨g₂, hg₂, rfl⟩ | ⟨g₂, hg₂, rfl⟩
+  · exact hsym x s hs g₂ hg₂
+  · obtain ⟨g₂', hg₂', hg₂g₂', -⟩ := hG _ g₂ hg₂
+    have := hsym x _ hs g₂' hg₂'
+    obtain ⟨T, t⟩ := t
+    simp only [FrameWorld.after, Category.assoc, hg₂g₂', Category.comp_id] at this
+    exact this
 
 end Grz
 

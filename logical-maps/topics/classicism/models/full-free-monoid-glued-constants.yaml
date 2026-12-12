@@ -184,6 +184,13 @@ history:
 lean:
   param: Classicism.Meta.Intensional.freeMonoidThread
   meets:
+    recurrent-proposition: Classicism.Meta.Intensional.FreeMonoidMembers.thread_recurrent
+    undirected-arrows: Classicism.Meta.Intensional.FreeMonoidMembers.thread_undirected
+    undirected-arrows-somewhere: Classicism.Meta.Intensional.FreeMonoidMembers.thread_undirected_somewhere
+    incomparable-arrows: Classicism.Meta.Intensional.FreeMonoidMembers.thread_incomparable
+    incomparable-arrows-somewhere: Classicism.Meta.Intensional.FreeMonoidMembers.thread_incomparable_somewhere
+    split-proposition: Classicism.Meta.Intensional.FreeMonoidMembers.thread_split
+    split-proposition-somewhere: Classicism.Meta.Intensional.FreeMonoidMembers.thread_split_somewhere
     one-object-action-model: Classicism.Meta.Intensional.FreeMonoidMembers.thread_oneObject
     unretracted-arrow: Classicism.Meta.Intensional.FreeMonoidMembers.thread_unretracted
     infinitely-many-propositions: Classicism.Meta.Intensional.FreeMonoidMembers.thread_infinitely_many_propositions

@@ -192,6 +192,8 @@ notes: >-
 lean:
   param: Classicism.Meta.Intensional.SymIdeal.ptBase
   meets:
+    directed-arrows: Classicism.Meta.Intensional.SymIdeal.pt_directed
+    directed-arrows-everywhere: Classicism.Meta.Intensional.SymIdeal.pt_directed_everywhere
     finite-pinning: fun _ _ h => h
     infinitely-many-individuals: Classicism.Meta.Intensional.SymIdeal.pt_infinitelyManyIndividuals
     transposable: Classicism.Meta.Intensional.SymIdeal.pt_transposable

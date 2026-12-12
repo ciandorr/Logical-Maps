@@ -1652,6 +1652,10 @@ def Models.full_free_monoid_glued_constants.truths_are_nd_necessary : Prop :=
 def Models.full_free_monoid_glued_constants.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
 
+/-- `full-free-monoid-glued-constants`: Grz fails. -/
+def Models.full_free_monoid_glued_constants.grz : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.Grz.schemaIn
+
 /-- `full-free-monoid-glued-constants`: □Relational Choice holds. -/
 def Models.full_free_monoid_glued_constants.necessary_relational_choice_r : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
@@ -1703,6 +1707,10 @@ def Models.full_free_monoid_glued_constants_singleton.axiom_of_infinity_e : Prop
 /-- `full-free-monoid-glued-constants-singleton`: Possible Infinity (type e) fails. -/
 def Models.full_free_monoid_glued_constants_singleton.possible_infinity_e : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.PossibleInfinityE.schemaIn
+
+/-- `full-free-monoid-glued-constants-singleton`: Grz fails. -/
+def Models.full_free_monoid_glued_constants_singleton.grz : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.Grz.schemaIn
 
 /-- `full-free-monoid-glued-constants-singleton`: □Relational Choice holds. -/
 def Models.full_free_monoid_glued_constants_singleton.necessary_relational_choice_r : Prop :=
@@ -2632,6 +2640,14 @@ def Models.coalesced_definable_root.truths_are_nd_necessary : Prop :=
 def Models.coalesced_definable_root.independence_signature_r : Prop :=
   (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Coalesced.definableRoot) (Classicism.Meta.Coalesced.definableRoot_isModel)).Admitted ∧ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Coalesced.definableRoot) (Classicism.Meta.Coalesced.definableRoot_isModel)).IsModel ∧ ¬ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Coalesced.definableRoot) (Classicism.Meta.Coalesced.definableRoot_isModel)).HoldsAx (Classicism.Meta.AxiomSet.independence _)
 
+/-- `symmetry-constrained-full-collapse`: Grz holds. -/
+def Models.symmetry_constrained_full_collapse.grz : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx Classicism.P.Grz.schemaIn
+
+/-- `symmetry-constrained-full-collapse`: □Grz holds. -/
+def Models.symmetry_constrained_full_collapse.necessary_grz : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx Classicism.P.NecGrz.schemaIn
+
 /-- `symmetry-constrained-full-collapse`: Truths are ND-necessary holds. -/
 def Models.symmetry_constrained_full_collapse.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
@@ -2652,6 +2668,14 @@ def Models.symmetry_constrained_full_collapse.independence_signature_r : Prop :=
 def Models.symmetry_constrained_full_collapse.no_contingency_signature_r : Prop :=
   (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses)).Admitted ∧ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses)).IsModel ∧ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses)).HoldsAx (Classicism.Meta.AxiomSet.noContingency _)
 
+/-- `symmetry-constrained-full-collapse-sigma-true-atom`: Grz holds. -/
+def Models.symmetry_constrained_full_collapse_sigma_true_atom.grz : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx Classicism.P.Grz.schemaIn
+
+/-- `symmetry-constrained-full-collapse-sigma-true-atom`: □Grz holds. -/
+def Models.symmetry_constrained_full_collapse_sigma_true_atom.necessary_grz : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx Classicism.P.NecGrz.schemaIn
+
 /-- `symmetry-constrained-full-collapse-sigma-true-atom`: Truths are ND-necessary holds. -/
 def Models.symmetry_constrained_full_collapse_sigma_true_atom.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
@@ -2663,6 +2687,14 @@ def Models.symmetry_constrained_full_collapse_sigma_true_atom.no_pure_contingenc
 /-- `symmetry-constrained-full-collapse-sigma-true-atom`: Transversal Choice holds. -/
 def Models.symmetry_constrained_full_collapse_sigma_true_atom.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
+/-- `symmetry-constrained-full-all-maps`: Grz holds. -/
+def Models.symmetry_constrained_full_all_maps.grz : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.Grz.schemaIn
+
+/-- `symmetry-constrained-full-all-maps`: □Grz holds. -/
+def Models.symmetry_constrained_full_all_maps.necessary_grz : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.NecGrz.schemaIn
 
 /-- `symmetry-constrained-full-all-maps`: Truths are ND-necessary holds. -/
 def Models.symmetry_constrained_full_all_maps.truths_are_nd_necessary : Prop :=
@@ -2684,6 +2716,14 @@ def Models.symmetry_constrained_full_all_maps.independence_signature_r : Prop :=
 def Models.symmetry_constrained_full_all_maps.no_contingency_signature_r : Prop :=
   (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps)).Admitted ∧ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps)).IsModel ∧ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps)).HoldsAx (Classicism.Meta.AxiomSet.noContingency _)
 
+/-- `symmetry-constrained-full-all-maps-sigma-true-atom`: Grz holds. -/
+def Models.symmetry_constrained_full_all_maps_sigma_true_atom.grz : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.Grz.schemaIn
+
+/-- `symmetry-constrained-full-all-maps-sigma-true-atom`: □Grz holds. -/
+def Models.symmetry_constrained_full_all_maps_sigma_true_atom.necessary_grz : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.NecGrz.schemaIn
+
 /-- `symmetry-constrained-full-all-maps-sigma-true-atom`: Truths are ND-necessary holds. -/
 def Models.symmetry_constrained_full_all_maps_sigma_true_atom.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
@@ -2695,6 +2735,14 @@ def Models.symmetry_constrained_full_all_maps_sigma_true_atom.no_pure_contingenc
 /-- `symmetry-constrained-full-all-maps-sigma-true-atom`: Transversal Choice holds. -/
 def Models.symmetry_constrained_full_all_maps_sigma_true_atom.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
+/-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: Grz holds. -/
+def Models.symmetry_constrained_full_all_maps_sigma_independent_pair.grz : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.Grz.schemaIn
+
+/-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: □Grz holds. -/
+def Models.symmetry_constrained_full_all_maps_sigma_independent_pair.necessary_grz : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.NecGrz.schemaIn
 
 /-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: Truths are ND-necessary holds. -/
 def Models.symmetry_constrained_full_all_maps_sigma_independent_pair.truths_are_nd_necessary : Prop :=
@@ -3639,6 +3687,14 @@ def Arguments.maximal_partial_order_grz.grz : Prop :=
 /-- argument `maximal-partial-order-necessary-grz`: □Grz holds in every model meeting its conditions. -/
 def Arguments.maximal_partial_order_necessary_grz.necessary_grz : Prop :=
   ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.MaximalPartialOrderEverywhere A → (A).HoldsAx Classicism.P.NecGrz.schemaIn
+
+/-- argument `maximal-preorder-up-to-symmetry-grz`: Grz holds in every model meeting its conditions. -/
+def Arguments.maximal_preorder_up_to_symmetry_grz.grz : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.MaximalPreorderUpToSymmetry A → (A).HoldsAx Classicism.P.Grz.schemaIn
+
+/-- argument `maximal-preorder-up-to-symmetry-necessary-grz`: □Grz holds in every model meeting its conditions. -/
+def Arguments.maximal_preorder_up_to_symmetry_necessary_grz.necessary_grz : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.MaximalPreorderUpToSymmetryEverywhere A → (A).HoldsAx Classicism.P.NecGrz.schemaIn
 
 /-- argument `nd-necessity-isolated-actual-world`: Truths are ND-necessary holds in every model meeting its conditions. -/
 def Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary : Prop :=

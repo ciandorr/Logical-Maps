@@ -54,4 +54,29 @@ theorem grz : Statements.Arguments.recurrent_proposition_grz.grz := by
 
 end recurrent_proposition_grz
 
+namespace maximal_preorder_up_to_symmetry_grz
+
+/-- Grz holds where the arrows out of the evaluation object have maximal members up to symmetry
+(`Premodel.holds_grz_of_maxPreorderSym`). -/
+theorem grz : Statements.Arguments.maximal_preorder_up_to_symmetry_grz.grz := by
+  intro Sig C _ A M hP
+  rw [holdsAx_ofPure]
+  rintro _ rfl
+  exact holds_grz_of_maxPreorderSym (A.reduct_isModel M) (𝟙 _) hP
+
+end maximal_preorder_up_to_symmetry_grz
+
+namespace maximal_preorder_up_to_symmetry_necessary_grz
+
+/-- And necessarily, where they do at every reachable object. -/
+theorem necessary_grz :
+    Statements.Arguments.maximal_preorder_up_to_symmetry_necessary_grz.necessary_grz := by
+  intro Sig C _ A M hP
+  rw [holdsAx_ofPure]
+  rintro _ rfl
+  exact holdsSentence_box_of_forall (A.reduct_isModel M) fun k =>
+    holds_grz_of_maxPreorderSym (A.reduct_isModel M) k (hP k)
+
+end maximal_preorder_up_to_symmetry_necessary_grz
+
 end Classicism.Map.Arguments

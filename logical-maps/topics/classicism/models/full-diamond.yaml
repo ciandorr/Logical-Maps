@@ -67,3 +67,35 @@ arguments:
     partial order: given $p$ true there, take a world in $p$ with no later world in $p$ but itself. A
     closed sentence holds at an arrow just when it holds at the identity of its target, so Grz holds at
     every world.
+
+# Lean model added 11 December 2026 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+# (Classicism/Models/SmallFull/).
+lean:
+  model: Classicism.Meta.Intensional.SmallFull.diamondModel
+  is_model: Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _
+  meets:
+    full-model: Classicism.Meta.Intensional.FullActionModels.unitModel_full _
+    full-action-model: Classicism.Meta.Intensional.FullActionModels.unitModel_full _
+    extensionally-full: Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)
+    identity-singletons: Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)
+    one-individual: Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _
+    nonidentity-arrow: Classicism.Meta.Intensional.SmallFull.diamond_nonidentity
+    unretracted-arrow: Classicism.Meta.Intensional.SmallFull.diamond_unretracted
+    actual-world-isolated: Classicism.Meta.Intensional.SmallFull.diamond_isolated
+    finitely-many-propositions-everywhere: Classicism.Meta.Intensional.SmallFull.diamond_finitely_many_everywhere
+    finitely-many-propositions: Classicism.Meta.Intensional.SmallFull.diamond_finitely_many
+  variants:
+    individuals-fixed-infinite:
+      model: Classicism.Meta.Intensional.SmallFull.diamondNatModel
+      is_model: Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _
+      meets:
+        full-model: Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _
+        full-action-model: Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _
+        extensionally-full: Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)
+        identity-singletons: Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)
+        nonidentity-arrow: Classicism.Meta.Intensional.SmallFull.diamond_nonidentity
+        unretracted-arrow: Classicism.Meta.Intensional.SmallFull.diamond_unretracted
+        actual-world-isolated: Classicism.Meta.Intensional.SmallFull.diamond_isolated
+        finitely-many-propositions-everywhere: Classicism.Meta.Intensional.SmallFull.diamond_finitely_many_everywhere
+        finitely-many-propositions: Classicism.Meta.Intensional.SmallFull.diamond_finitely_many
+        infinitely-many-individuals: Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _

@@ -77,3 +77,39 @@ arguments:
 notes: 'A one-object companion to [[full-three-object-fork]]: Self-Atomicity, Atomicity, Strong Actuality
   and No Pure Contingency hold, all boxed, while Strong Atomicity (type t) and BF (type
   t) fail. The self-atom $\{a,b\}$ is not an atom.'
+
+# Lean model added 11 December 2026 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+# (Classicism/Models/SmallFull/).
+lean:
+  model: Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC
+  is_model: Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC
+  meets:
+    full-model: Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC
+    full-action-model: Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC
+    extensionally-full: Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC)
+    identity-singletons: Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC)
+    one-individual: Classicism.Map.Meets.mset_one_individual Classicism.Meta.Intensional.SmallFull.ACBC
+    one-object-action-model: Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _
+    nonidentity-arrow: Classicism.Meta.Intensional.SmallFull.acbc_nonidentity
+    unretracted-arrow: Classicism.Meta.Intensional.SmallFull.acbc_unretracted
+    nonepic-arrow: Classicism.Meta.Intensional.SmallFull.acbc_nonepic
+    actual-world-isolated: Classicism.Meta.Intensional.SmallFull.acbc_isolated
+    unique-retractions-everywhere: Classicism.Meta.Intensional.SmallFull.acbc_unique_retractions
+    infinitely-many-propositions: Classicism.Meta.Intensional.SmallFull.acbc_infinitely_many
+  variants:
+    individuals-fixed-infinite:
+      model: Classicism.Meta.Intensional.SmallFull.acbcNatModel
+      is_model: Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _
+      meets:
+        full-model: Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _
+        full-action-model: Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _
+        extensionally-full: Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)
+        identity-singletons: Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)
+        one-object-action-model: Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _
+        nonidentity-arrow: Classicism.Meta.Intensional.SmallFull.acbc_nonidentity
+        unretracted-arrow: Classicism.Meta.Intensional.SmallFull.acbc_unretracted
+        nonepic-arrow: Classicism.Meta.Intensional.SmallFull.acbc_nonepic
+        actual-world-isolated: Classicism.Meta.Intensional.SmallFull.acbc_isolated
+        unique-retractions-everywhere: Classicism.Meta.Intensional.SmallFull.acbc_unique_retractions
+        infinitely-many-propositions: Classicism.Meta.Intensional.SmallFull.acbc_infinitely_many
+        infinitely-many-individuals: Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _

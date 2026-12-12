@@ -113,3 +113,21 @@ arguments:
     There are only countably many closed pure propositional terms, whereas
     extensions on the sections give continuum many propositions. Interpret the
     single propositional name outside the denotations of the pure terms.
+
+# Lean model added 11 December 2026 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+# (Classicism/Models/SmallFull/).
+lean:
+  model: Classicism.Meta.Intensional.SmallFull.sectionsModel
+  is_model: Classicism.Meta.Intensional.SmallFull.sections_isModel
+  meets:
+    full-model: Classicism.Meta.Intensional.SmallFull.sections_full
+    full-action-model: Classicism.Meta.Intensional.SmallFull.sections_full
+    extensionally-full: Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.sections_full
+    identity-singletons: Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ Classicism.Meta.Intensional.SmallFull.sections_full
+    nonidentity-arrow: Classicism.Meta.Intensional.SmallFull.sections_nonidentity
+    retractions: Classicism.Meta.Intensional.SmallFull.sections_retractions
+    coherent-retractions: Classicism.Meta.Intensional.SmallFull.sections_coherent
+    unique-retractions-everywhere: Classicism.Meta.Intensional.SmallFull.sections_unique_retractions
+    infinitely-many-propositions: Classicism.Meta.Intensional.SmallFull.sections_infinitely_many
+    returning-arrow: Classicism.Meta.Intensional.SmallFull.sections_returning
+    nonepic-arrow: Classicism.Meta.Intensional.SmallFull.sections_nonepic

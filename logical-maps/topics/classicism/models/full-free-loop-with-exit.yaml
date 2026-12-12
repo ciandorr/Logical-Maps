@@ -75,3 +75,35 @@ notes: >-
   Suggested by Cian Dorr: the frame $\omega+1$ compressed to two objects by a non-invertible loop at the
   root. Since every world but $f$ ends at $R$, the inner quantifiers of Irrecoverability range over $R$'s
   own propositions, and the order of the worlds settles it.
+
+# Lean model added 11 December 2026 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+# (Classicism/Models/SmallFull/).
+lean:
+  model: Classicism.Meta.Intensional.SmallFull.loopExitModel
+  is_model: Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _
+  meets:
+    full-model: Classicism.Meta.Intensional.FullActionModels.unitModel_full _
+    full-action-model: Classicism.Meta.Intensional.FullActionModels.unitModel_full _
+    extensionally-full: Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)
+    identity-singletons: Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)
+    one-individual: Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _
+    nonidentity-arrow: Classicism.Meta.Intensional.SmallFull.loopExit_nonidentity
+    unretracted-arrow: Classicism.Meta.Intensional.SmallFull.loopExit_unretracted
+    actual-world-isolated: Classicism.Meta.Intensional.SmallFull.loopExit_isolated
+    infinitely-many-propositions: Classicism.Meta.Intensional.SmallFull.loopExit_infinitely_many
+    unique-retractions-everywhere: Classicism.Meta.Intensional.SmallFull.loopExit_unique_retractions
+  variants:
+    individuals-fixed-infinite:
+      model: Classicism.Meta.Intensional.SmallFull.loopExitNatModel
+      is_model: Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _
+      meets:
+        full-model: Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _
+        full-action-model: Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _
+        extensionally-full: Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)
+        identity-singletons: Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)
+        nonidentity-arrow: Classicism.Meta.Intensional.SmallFull.loopExit_nonidentity
+        unretracted-arrow: Classicism.Meta.Intensional.SmallFull.loopExit_unretracted
+        actual-world-isolated: Classicism.Meta.Intensional.SmallFull.loopExit_isolated
+        infinitely-many-propositions: Classicism.Meta.Intensional.SmallFull.loopExit_infinitely_many
+        unique-retractions-everywhere: Classicism.Meta.Intensional.SmallFull.loopExit_unique_retractions
+        infinitely-many-individuals: Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _

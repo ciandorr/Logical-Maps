@@ -157,3 +157,19 @@ notes: 'Every world has finitely many individuals and sees worlds with more, so 
   the haecceity of the individual $0$ is necessary of everything at $W_0$ and fails of $1$ after $f_{01}$.
   The numbers counted at type $e$ are rigid with necessarily distinct instances, though no world has more
   than finitely many individuals.'
+
+# Lean model added 11 December 2026 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+# (Classicism/Models/SmallFull/).
+lean:
+  model: Classicism.Meta.Intensional.SmallFull.omegaModel
+  is_model: Classicism.Meta.Intensional.SmallFull.omega_isModel
+  meets:
+    full-model: Classicism.Meta.Intensional.SmallFull.omega_full
+    full-action-model: Classicism.Meta.Intensional.SmallFull.omega_full
+    extensionally-full: Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.omega_full
+    identity-singletons: Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ Classicism.Meta.Intensional.SmallFull.omega_full
+    nonidentity-arrow: Classicism.Meta.Intensional.SmallFull.omega_nonidentity
+    unretracted-arrow: Classicism.Meta.Intensional.SmallFull.omega_unretracted
+    actual-world-isolated: Classicism.Meta.Intensional.SmallFull.omega_isolated
+    unique-retractions-everywhere: Classicism.Meta.Intensional.SmallFull.omega_unique_retractions
+    infinitely-many-propositions: Classicism.Meta.Intensional.SmallFull.omega_infinitely_many

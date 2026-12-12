@@ -43,6 +43,7 @@ settings:
       Universe, fixed for this record: the construction is carried out in a model of ZFC in which CH
       fails, as in a Cohen extension of any model of ZFC.
 meets:
+  adds-no-countable-sequences: $\operatorname{Col}(\omega_1,2^{\aleph_0})$ is countably closed.
   sigma-top: Every signature constant is relational and denotes top.
   one-individual: There is one individual.
   new-in-zfc: >-

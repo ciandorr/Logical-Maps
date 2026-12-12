@@ -1,0 +1,39 @@
+id: finite-rigidity-invariant-proposition-classes
+requires: [invariant-codomain-intensions, infinitely-many-propositions]
+choice: free
+fails: [finite-rigidity-r]
+by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 12 December 2026
+date: '2026-12-12'
+text: >-
+  The argument [[finite-rigidity-pinned-size-classes]] with propositions in place of individuals, which
+  needs only infinitely many propositions and so applies with a single individual. Call an intension
+  *codomain-constant* if its value at an arrow depends only on the arrow's codomain; transport keeps an
+  entity codomain-constant with the same values, and a codomain-constant entity whose values are closed
+  under the symmetries is in the domain. Let $V$ be the evaluation object. Transport by a symmetry $g$ of
+  $V$ is a bijection of each domain at $V$, $g^{-1}$ undoing it. For a set $S$ of $n$ propositions at
+  $V$, the disjunction $D_S$ of their haecceities has extension $S$ at $1_V$, identity being literal
+  there; its transport by $g$ has extension $(D_S)_g$, which is the image of $S$ under transport by $g$
+  (a symmetric entity has $Y_{g}=g\cdot Y_{1}$), again of size $n$. So the $D_S$ with $|S|=n$, for
+  different $n$, lie in different orbits of $G_V$ on entities of type $tt$, and since there are
+  infinitely many propositions there are such $S$ of every finite size. For a set $A$ of positive
+  integers let $Y_A$ be the codomain-constant intension of type $(tt)t$ whose value at an arrow into $V$
+  is the union of the $G_V$-orbits of the $D_S$ with $|S|\in A$, and $\varnothing$ at arrows into other
+  objects: its values are closed under the symmetries, so it is in the domain, and the $Y_A$ are pairwise
+  distinct. Let $C$ be the codomain-constant intension of type $((tt)t)t$ whose value at each arrow into
+  $U$ is the set of codomain-constant entities of type $(tt)t$ in the domain at $U$; each of these is
+  fixed by every transport, so $C$'s values are closed under the symmetries and $C$ is in the domain.
+  $C$ is persistent, since transport keeps entities codomain-constant. It is inextensible: at a world
+  $k$, every member $B$ of $C$ at a later world $mk$ is $(mk)\cdot Y$ for the codomain-constant $Y$ at
+  $V$ with $B$'s values at the codomains reachable from $mk$'s codomain and $\varnothing$ elsewhere (in
+  the domain, as $B$'s values are closed under the symmetries), and $k\cdot Y$ is a member of $C$ at
+  $k$; so a tester necessarily true at $k$ of the members of $C$ there is true at $mk$ of $B$. So $C$ is
+  rigid, with the infinitely many members $Y_A$ at $V$. It is not [[finite-relations|finite]] in the
+  model: the codomain-constant intension true at each arrow of the cardinalities that hold, at the
+  identity of its codomain, only of relations with finite extension there has values closed under the
+  symmetries (transport by a symmetry carries a symmetric relation's extension at the identity
+  bijectively onto that of its transport) and so is in the domain; it holds of $\mathbf 0$ and, identity
+  being literal at $1_V$, is closed under successor there, so a finite cardinality holding of $C$ would
+  give $C$ a finite extension. So Finite Rigidity fails at type $((tt)t)t$. No choice is used. In a model
+  without symmetries this is [[finite-rigidity-codomain-constants-propositions]] one type higher; the
+  point of the argument is that a symmetry requirement does not block it, since the symmetries preserve
+  the sizes of finite extensions.

@@ -508,3 +508,13 @@ conditions:
   text: >-
     Some proposition $p$ at the evaluation object contains the identity and recurs: after every arrow in $p$ there are a later arrow outside $p$ and a later arrow in $p$ after that.
   lean: Classicism.Meta.Intensional.Premodel.RecurrentProposition
+# Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 12 December 2026 (agent M6), for the general
+# argument finite-rigidity-invariant-proposition-classes.
+- id: invariant-codomain-intensions
+  text: >-
+    Write $G_U$ for the symmetry group of an object $U$ (its identity alone in a model without
+    symmetries), a group of arrows $U\to U$ acting on the domains at $U$ by transport. At every object
+    reachable from the evaluation point the domain of each relational type holds every intension whose
+    value at an arrow depends only on the arrow's codomain $U$ and is a set of tuples of entities at $U$
+    closed under transport by $G_U$; and identity at every type is literal at the identity arrow of the
+    evaluation object.

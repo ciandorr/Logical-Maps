@@ -148,3 +148,31 @@ arguments:
     source, it is necessarily empty, and a necessarily empty relation is weakly inextensible. So
     Finite Inextensibility fails, and with it Finite Weak Inextensibility. The individuals play no
     part.
+- id: sink-finite-rigidity
+  fails: [necessary-finite-rigidity-r]
+  choice: uses
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 12 December 2026
+  date: '2026-12-12'
+  text: >-
+    Finite Rigidity fails in the auxiliary model $E$, and so at the sink, which is accessible from the
+    source. In $E$ the arrows are the group $G$ of finite permutations, an entity of type $\tau t$ is a
+    ground finitely supported function to $B$, identity is crisp, and $\Box p$ holds just when $p=1$.
+    Call an entity *invariant* if every permutation fixes it. For a finite set $S$ of propositions the
+    disjunction $D_S$ of their haecceities has crisp values and extension exactly $S$; a permutation
+    carries it to $D_{gS}$, with $|gS|=|S|$. For a set $A$ of positive integers let $Y_A$ be the function
+    on entities of type $tt$ with value $1$ at the $D_S$ with $|S|\in A$ and $0$ elsewhere: it is
+    invariant (supported by $\varnothing$), so in $E_{(tt)t}$, and the $Y_A$ are pairwise distinct, $B$
+    being infinite. Let $C\in E_{((tt)t)t}$ have value $1$ at the invariant entities of type $(tt)t$ and
+    $0$ elsewhere; it is invariant, and its extension is the set of invariant entities, among them every
+    $Y_A$. $C$ is rigid: its values are crisp and invariant, so it holds of the same entities at every
+    world (each $g\cdot X$ with $X$ invariant is $X$), and a tester $Z$ with $\Box ZX$ for each current
+    member $X$ has $Z(X)=1$ for each of them, which gives $\Box\forall X\, .\,CX\to ZX$. Its extension is
+    infinite, while the Frege numbers of $E$ are standard (argument new-frege-number) and a standard
+    numeral counts only a finite crisp extension; so $C$ is not [[finite-relations|finite]], and Finite
+    Rigidity, a closed pure sentence at type $((tt)t)t$, fails in $E$. The sink is the external ultrapower
+    of $E$ with the same pure theory (Łoś), so Finite Rigidity fails there, and since the sink is reached
+    from the source by the arrows $h\pi$, □Finite Rigidity fails at the source. The individuals play no
+    part. Whether Finite Rigidity itself holds at the source is open: the analogue of $C$ there is not
+    inextensible, since a source tester whose germ is that of $C$ minus one $Y_{A_n}$ at the $n$th
+    coordinate, for distinct $A_n$, holds necessarily of each current member but not of the new member
+    $[Y_{A_n}]$ at the sink.

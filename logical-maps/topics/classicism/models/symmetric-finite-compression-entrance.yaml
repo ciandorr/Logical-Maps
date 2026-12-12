@@ -37,6 +37,13 @@ settings:
     accordingly. Both objects carry the ideal of finite sets. Evaluation point: $1_A$.'
   sigma: top
 meets:
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 12 December 2026 (agent M6): stated for the
+  # one-individual variant, where the base is not the individuals.
+  infinitely-many-propositions: >-
+    Fix $a\in N$. For $b\in N\setminus\{a\}$ the proposition $e_b:=\{k : k(a)=k(b)\}$, among the arrows out
+    of $A$ (each acting on $N$), is pinned down by $\{a,b\}$ and symmetric, the symmetries at $A$ and at
+    $B$ being injective on $N$; the $e_b$ are pairwise distinct, since a surjection of $N$ that identifies
+    $a$ with $b$ and nothing else is an arrow $A\to A$ in $e_b$ and in no other $e_{b'}$.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 3 December 2026, checking a survey's proposal:
   # with it the group derives full-continuum-everywhere, and the general argument
   # second-order-analysis-full-continuum applies.

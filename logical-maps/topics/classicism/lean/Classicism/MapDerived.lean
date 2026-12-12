@@ -149,6 +149,10 @@ theorem full_idempotent_monoid.second_order_analytic_necessitism : Statements.Mo
 theorem full_idempotent_monoid.necessity_of_second_order_analysis : Statements.Models.full_idempotent_monoid.necessity_of_second_order_analysis :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.analysis_finite_everywhere.necessity_of_second_order_analysis (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.R2Meets.idem_finitelyManyArrowsEverywhere) (Classicism.Meta.Intensional.Premodel.OneIndividual.finitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.R2Meets.mset_oneIndividual _))⟩
 
+/-- `full-idempotent-monoid`: Potential Infinity (type t) fails, by the argument `boundedly-many-propositions`. -/
+theorem full_idempotent_monoid.potential_infinity_t : Statements.Models.full_idempotent_monoid.potential_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.boundedly_many_propositions.potential_infinity_t (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.idem_finitelyManyArrowsEverywhere))⟩
+
 /-- `full-idempotent-monoid`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_idempotent_monoid.modal_dot_three : Statements.Models.full_idempotent_monoid.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.comparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.Idem.comparable)⟩
@@ -300,6 +304,10 @@ theorem full_idempotent_monoid_sigma_true_atom.second_order_analytic_necessitism
 /-- `full-idempotent-monoid-sigma-true-atom`: Necessity of Second-Order Analysis holds, by the argument `analysis-finite-everywhere`. -/
 theorem full_idempotent_monoid_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.full_idempotent_monoid_sigma_true_atom.necessity_of_second_order_analysis :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.analysis_finite_everywhere.necessity_of_second_order_analysis (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.R2Meets.idem_finitelyManyArrowsEverywhere) (Classicism.Meta.Intensional.Premodel.OneIndividual.finitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.R2Meets.mset_oneIndividual _))⟩
+
+/-- `full-idempotent-monoid-sigma-true-atom`: Potential Infinity (type t) fails, by the argument `boundedly-many-propositions`. -/
+theorem full_idempotent_monoid_sigma_true_atom.potential_infinity_t : Statements.Models.full_idempotent_monoid_sigma_true_atom.potential_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.boundedly_many_propositions.potential_infinity_t (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.idem_finitelyManyArrowsEverywhere))⟩
 
 /-- `full-idempotent-monoid-sigma-true-atom`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_idempotent_monoid_sigma_true_atom.modal_dot_three : Statements.Models.full_idempotent_monoid_sigma_true_atom.modal_dot_three :=
@@ -1621,6 +1629,10 @@ theorem full_two_object_retract.second_order_analytic_necessitism : Statements.M
 theorem full_two_object_retract.necessity_of_second_order_analysis : Statements.Models.full_two_object_retract.necessity_of_second_order_analysis :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.analysis_finite_everywhere.necessity_of_second_order_analysis (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.retract_finitelyManyArrowsEverywhere) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
 
+/-- `full-two-object-retract`: Potential Infinity (type t) fails, by the argument `boundedly-many-propositions`. -/
+theorem full_two_object_retract.potential_infinity_t : Statements.Models.full_two_object_retract.potential_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.boundedly_many_propositions.potential_infinity_t (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.retract_finitelyManyArrowsEverywhere))⟩
+
 /-- `full-two-object-retract`: Gallin Extensional Comprehension holds, by the argument `coherent-retractions`. -/
 theorem full_two_object_retract.gallin_extensional_comprehension_r : Statements.Models.full_two_object_retract.gallin_extensional_comprehension_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.coherent_retractions.gallin_extensional_comprehension_r (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.FullActionModels.retract_coherent)⟩
@@ -1768,6 +1780,10 @@ theorem full_two_object_retract_sigma_true_atom.second_order_analytic_necessitis
 /-- `full-two-object-retract-sigma-true-atom`: Necessity of Second-Order Analysis holds, by the argument `analysis-finite-everywhere`. -/
 theorem full_two_object_retract_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.full_two_object_retract_sigma_true_atom.necessity_of_second_order_analysis :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.analysis_finite_everywhere.necessity_of_second_order_analysis (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.retract_finitelyManyArrowsEverywhere) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `full-two-object-retract-sigma-true-atom`: Potential Infinity (type t) fails, by the argument `boundedly-many-propositions`. -/
+theorem full_two_object_retract_sigma_true_atom.potential_infinity_t : Statements.Models.full_two_object_retract_sigma_true_atom.potential_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.boundedly_many_propositions.potential_infinity_t (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.retract_finitelyManyArrowsEverywhere))⟩
 
 /-- `full-two-object-retract-sigma-true-atom`: Gallin Extensional Comprehension holds, by the argument `coherent-retractions`. -/
 theorem full_two_object_retract_sigma_true_atom.gallin_extensional_comprehension_r : Statements.Models.full_two_object_retract_sigma_true_atom.gallin_extensional_comprehension_r :=
@@ -2793,6 +2809,10 @@ theorem full_two_object_double_retraction.second_order_analytic_necessitism : St
 theorem full_two_object_double_retraction.necessity_of_second_order_analysis : Statements.Models.full_two_object_double_retraction.necessity_of_second_order_analysis :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.analysis_finite_everywhere.necessity_of_second_order_analysis (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.doubleRetraction_finitelyManyArrowsEverywhere) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
 
+/-- `full-two-object-double-retraction`: Potential Infinity (type t) fails, by the argument `boundedly-many-propositions`. -/
+theorem full_two_object_double_retraction.potential_infinity_t : Statements.Models.full_two_object_double_retraction.potential_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.boundedly_many_propositions.potential_infinity_t (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.doubleRetraction_finitelyManyArrowsEverywhere))⟩
+
 /-- `full-two-object-double-retraction`: .2 holds, by the argument `directed-dot-two`. -/
 theorem full_two_object_double_retraction.modal_dot_two : Statements.Models.full_two_object_double_retraction.modal_dot_two :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.doubleRetraction_directed)⟩
@@ -2925,6 +2945,10 @@ theorem full_two_object_double_retraction_sigma_true_atom.second_order_analytic_
 theorem full_two_object_double_retraction_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.full_two_object_double_retraction_sigma_true_atom.necessity_of_second_order_analysis :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.analysis_finite_everywhere.necessity_of_second_order_analysis (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.doubleRetraction_finitelyManyArrowsEverywhere) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
 
+/-- `full-two-object-double-retraction-sigma-true-atom`: Potential Infinity (type t) fails, by the argument `boundedly-many-propositions`. -/
+theorem full_two_object_double_retraction_sigma_true_atom.potential_infinity_t : Statements.Models.full_two_object_double_retraction_sigma_true_atom.potential_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.boundedly_many_propositions.potential_infinity_t (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.doubleRetraction_finitelyManyArrowsEverywhere))⟩
+
 /-- `full-two-object-double-retraction-sigma-true-atom`: .2 holds, by the argument `directed-dot-two`. -/
 theorem full_two_object_double_retraction_sigma_true_atom.modal_dot_two : Statements.Models.full_two_object_double_retraction_sigma_true_atom.modal_dot_two :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.doubleRetraction_directed)⟩
@@ -3052,6 +3076,10 @@ theorem full_three_object_fork.second_order_analytic_necessitism : Statements.Mo
 /-- `full-three-object-fork`: Necessity of Second-Order Analysis holds, by the argument `analysis-finite-everywhere`. -/
 theorem full_three_object_fork.necessity_of_second_order_analysis : Statements.Models.full_three_object_fork.necessity_of_second_order_analysis :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.analysis_finite_everywhere.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `full-three-object-fork`: Potential Infinity (type t) fails, by the argument `boundedly-many-propositions`. -/
+theorem full_three_object_fork.potential_infinity_t : Statements.Models.full_three_object_fork.potential_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.boundedly_many_propositions.potential_infinity_t (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _))⟩
 
 /-- `full-three-object-fork`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_three_object_fork.modal_dot_three : Statements.Models.full_three_object_fork.modal_dot_three :=
@@ -3201,6 +3229,10 @@ theorem full_three_object_fork_sigma_true_atom.second_order_analytic_necessitism
 theorem full_three_object_fork_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.full_three_object_fork_sigma_true_atom.necessity_of_second_order_analysis :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.analysis_finite_everywhere.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
 
+/-- `full-three-object-fork-sigma-true-atom`: Potential Infinity (type t) fails, by the argument `boundedly-many-propositions`. -/
+theorem full_three_object_fork_sigma_true_atom.potential_infinity_t : Statements.Models.full_three_object_fork_sigma_true_atom.potential_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.boundedly_many_propositions.potential_infinity_t (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _))⟩
+
 /-- `full-three-object-fork-sigma-true-atom`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_three_object_fork_sigma_true_atom.modal_dot_three : Statements.Models.full_three_object_fork_sigma_true_atom.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.comparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.fork_comparable)⟩
@@ -3333,6 +3365,10 @@ theorem full_three_object_fork_sigma_true_atom.necessary_modal_dot_two : Stateme
 theorem full_three_object_fork_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_three_object_fork_sigma_true_atom.distinctness_necessary_t :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.fork_unretracted)⟩
 
+/-- `full-three-object-fork-individuals-fixed-infinite`: Potential Infinity (type t) fails, by the argument `boundedly-many-propositions`. -/
+theorem full_three_object_fork_individuals_fixed_infinite.potential_infinity_t : Statements.Models.full_three_object_fork_individuals_fixed_infinite.potential_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.boundedly_many_propositions.potential_infinity_t (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _))⟩
+
 /-- `full-three-object-fork-individuals-fixed-infinite`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_three_object_fork_individuals_fixed_infinite.modal_dot_three : Statements.Models.full_three_object_fork_individuals_fixed_infinite.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.comparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fork_comparable)⟩
@@ -3452,6 +3488,10 @@ theorem full_three_object_fork_individuals_fixed_infinite.distinctness_necessary
 /-- `full-three-object-fork-individuals-fixed-infinite`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
 theorem full_three_object_fork_individuals_fixed_infinite.independence_signature_r : Statements.Models.full_three_object_fork_individuals_fixed_infinite.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _))⟩
+
+/-- `full-three-object-fork-individuals-fixed-infinite-sigma-true-atom`: Potential Infinity (type t) fails, by the argument `boundedly-many-propositions`. -/
+theorem full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.potential_infinity_t : Statements.Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.potential_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.boundedly_many_propositions.potential_infinity_t (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _))⟩
 
 /-- `full-three-object-fork-individuals-fixed-infinite-sigma-true-atom`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.modal_dot_three : Statements.Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.modal_dot_three :=
@@ -4161,6 +4201,10 @@ theorem full_two_object_chain_new_individual.second_order_analytic_necessitism :
 theorem full_two_object_chain_new_individual.necessity_of_second_order_analysis : Statements.Models.full_two_object_chain_new_individual.necessity_of_second_order_analysis :=
   ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.analysis_finite_everywhere.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.R2Meets.fin_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.chainNew_finitelyManyIndividualsEverywhere)⟩
 
+/-- `full-two-object-chain-new-individual`: Potential Infinity (type e) fails, by the argument `boundedly-many-individuals`. -/
+theorem full_two_object_chain_new_individual.potential_infinity_e : Statements.Models.full_two_object_chain_new_individual.potential_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.boundedly_many_individuals.potential_infinity_e (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.R2Meets.chainNew_boundedlyManyIndividuals)⟩
+
 /-- `full-two-object-chain-new-individual`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_two_object_chain_new_individual.modal_dot_three : Statements.Models.full_two_object_chain_new_individual.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.comparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_comparable)⟩
@@ -4288,6 +4332,10 @@ theorem full_two_object_chain_new_individual_sigma_true_atom.second_order_analyt
 /-- `full-two-object-chain-new-individual-sigma-true-atom`: Necessity of Second-Order Analysis holds, by the argument `analysis-finite-everywhere`. -/
 theorem full_two_object_chain_new_individual_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.full_two_object_chain_new_individual_sigma_true_atom.necessity_of_second_order_analysis :=
   ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.analysis_finite_everywhere.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.R2Meets.fin_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.chainNew_finitelyManyIndividualsEverywhere)⟩
+
+/-- `full-two-object-chain-new-individual-sigma-true-atom`: Potential Infinity (type e) fails, by the argument `boundedly-many-individuals`. -/
+theorem full_two_object_chain_new_individual_sigma_true_atom.potential_infinity_e : Statements.Models.full_two_object_chain_new_individual_sigma_true_atom.potential_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.boundedly_many_individuals.potential_infinity_e (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.R2Meets.chainNew_boundedlyManyIndividuals)⟩
 
 /-- `full-two-object-chain-new-individual-sigma-true-atom`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_two_object_chain_new_individual_sigma_true_atom.modal_dot_three : Statements.Models.full_two_object_chain_new_individual_sigma_true_atom.modal_dot_three :=
@@ -4613,6 +4661,10 @@ theorem full_omega_chain_new_individuals_sigma_true_atom.transversal_choice_r : 
 theorem full_omega_chain_new_individuals_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_omega_chain_new_individuals_sigma_true_atom.distinctness_necessary_t :=
   ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.SmallFull.omega_full) (Classicism.Meta.Intensional.SmallFull.omega_unretracted)⟩
 
+/-- `countable-terminal-fan-new-individual`: Potential Infinity (type e) fails, by the argument `boundedly-many-individuals`. -/
+theorem countable_terminal_fan_new_individual.potential_infinity_e : Statements.Models.countable_terminal_fan_new_individual.potential_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fan_isModel, Classicism.Map.Arguments.boundedly_many_individuals.potential_infinity_e (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel) (Classicism.Meta.Intensional.R2Meets.fan_boundedlyManyIndividuals)⟩
+
 /-- `countable-terminal-fan-new-individual`: McKinsey holds, by the argument `dead-end-mckinsey`. -/
 theorem countable_terminal_fan_new_individual.mckinsey : Statements.Models.countable_terminal_fan_new_individual.mckinsey :=
   ⟨Classicism.Meta.Intensional.SmallFull.fan_isModel, Classicism.Map.Arguments.dead_end_mckinsey.mckinsey (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel) (Classicism.Meta.Intensional.SmallFull.fan_dead_end)⟩
@@ -4685,6 +4737,10 @@ theorem countable_terminal_fan_new_individual.modal_dot_two : Statements.Models.
 theorem countable_terminal_fan_new_individual.independence_signature_r : Statements.Models.countable_terminal_fan_new_individual.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fan_isModel), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fan_isModel)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SmallFull.fan_isModel))⟩
 
+/-- `countable-terminal-fan-new-individual-sigma-true-atom`: Potential Infinity (type e) fails, by the argument `boundedly-many-individuals`. -/
+theorem countable_terminal_fan_new_individual_sigma_true_atom.potential_infinity_e : Statements.Models.countable_terminal_fan_new_individual_sigma_true_atom.potential_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fan_isModel, Classicism.Map.Arguments.boundedly_many_individuals.potential_infinity_e (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel) (Classicism.Meta.Intensional.R2Meets.fan_boundedlyManyIndividuals)⟩
+
 /-- `countable-terminal-fan-new-individual-sigma-true-atom`: McKinsey holds, by the argument `dead-end-mckinsey`. -/
 theorem countable_terminal_fan_new_individual_sigma_true_atom.mckinsey : Statements.Models.countable_terminal_fan_new_individual_sigma_true_atom.mckinsey :=
   ⟨Classicism.Meta.Intensional.SmallFull.fan_isModel, Classicism.Map.Arguments.dead_end_mckinsey.mckinsey (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel) (Classicism.Meta.Intensional.SmallFull.fan_dead_end)⟩
@@ -4752,6 +4808,10 @@ theorem countable_terminal_fan_new_individual_sigma_true_atom.transversal_choice
 /-- `countable-terminal-fan-new-individual-sigma-true-atom`: .2 fails, by the argument `undirected-dot-two`. -/
 theorem countable_terminal_fan_new_individual_sigma_true_atom.modal_dot_two : Statements.Models.countable_terminal_fan_new_individual_sigma_true_atom.modal_dot_two :=
   ⟨Classicism.Meta.Intensional.SmallFull.fan_isModel, Classicism.Map.Arguments.undirected_dot_two.modal_dot_two (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel) (Classicism.Meta.Intensional.SmallFull.fan_full) (Classicism.Meta.Intensional.SmallFull.fan_undirected)⟩
+
+/-- `countably-many-sections`: Potential Infinity (type e) fails, by the argument `boundedly-many-individuals`. -/
+theorem countably_many_sections.potential_infinity_e : Statements.Models.countably_many_sections.potential_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.boundedly_many_individuals.potential_infinity_e (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.R2Meets.sections_boundedlyManyIndividuals)⟩
 
 /-- `countably-many-sections`: Gallin Extensional Comprehension holds, by the argument `coherent-retractions`. -/
 theorem countably_many_sections.gallin_extensional_comprehension_r : Statements.Models.countably_many_sections.gallin_extensional_comprehension_r :=
@@ -4844,6 +4904,10 @@ theorem countably_many_sections.necessary_strong_actuality : Statements.Models.c
 /-- `countably-many-sections`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem countably_many_sections.transversal_choice_r : Statements.Models.countably_many_sections.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.sections_full)⟩
+
+/-- `countably-many-sections-sigma-top`: Potential Infinity (type e) fails, by the argument `boundedly-many-individuals`. -/
+theorem countably_many_sections_sigma_top.potential_infinity_e : Statements.Models.countably_many_sections_sigma_top.potential_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.boundedly_many_individuals.potential_infinity_e (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.R2Meets.sections_boundedlyManyIndividuals)⟩
 
 /-- `countably-many-sections-sigma-top`: Gallin Extensional Comprehension holds, by the argument `coherent-retractions`. -/
 theorem countably_many_sections_sigma_top.gallin_extensional_comprehension_r : Statements.Models.countably_many_sections_sigma_top.gallin_extensional_comprehension_r :=
@@ -4941,6 +5005,10 @@ theorem countably_many_sections_sigma_top.transversal_choice_r : Statements.Mode
 theorem countably_many_sections_sigma_top.independence_signature_r : Statements.Models.countably_many_sections_sigma_top.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.sections_isModel), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.sections_isModel)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SmallFull.sections_isModel))⟩
 
+/-- `countably-many-sections-sigma-true-atom`: Potential Infinity (type e) fails, by the argument `boundedly-many-individuals`. -/
+theorem countably_many_sections_sigma_true_atom.potential_infinity_e : Statements.Models.countably_many_sections_sigma_true_atom.potential_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.boundedly_many_individuals.potential_infinity_e (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.R2Meets.sections_boundedlyManyIndividuals)⟩
+
 /-- `countably-many-sections-sigma-true-atom`: Gallin Extensional Comprehension holds, by the argument `coherent-retractions`. -/
 theorem countably_many_sections_sigma_true_atom.gallin_extensional_comprehension_r : Statements.Models.countably_many_sections_sigma_true_atom.gallin_extensional_comprehension_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.coherent_retractions.gallin_extensional_comprehension_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_coherent)⟩
@@ -5032,6 +5100,10 @@ theorem countably_many_sections_sigma_true_atom.necessary_strong_actuality : Sta
 /-- `countably-many-sections-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem countably_many_sections_sigma_true_atom.transversal_choice_r : Statements.Models.countably_many_sections_sigma_true_atom.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.sections_full)⟩
+
+/-- `countably-many-sections-sigma-independent-pair`: Potential Infinity (type e) fails, by the argument `boundedly-many-individuals`. -/
+theorem countably_many_sections_sigma_independent_pair.potential_infinity_e : Statements.Models.countably_many_sections_sigma_independent_pair.potential_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.boundedly_many_individuals.potential_infinity_e (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.R2Meets.sections_boundedlyManyIndividuals)⟩
 
 /-- `countably-many-sections-sigma-independent-pair`: Gallin Extensional Comprehension holds, by the argument `coherent-retractions`. -/
 theorem countably_many_sections_sigma_independent_pair.gallin_extensional_comprehension_r : Statements.Models.countably_many_sections_sigma_independent_pair.gallin_extensional_comprehension_r :=
@@ -5136,6 +5208,10 @@ theorem full_diamond.second_order_analytic_necessitism : Statements.Models.full_
 /-- `full-diamond`: Necessity of Second-Order Analysis holds, by the argument `analysis-finite-everywhere`. -/
 theorem full_diamond.necessity_of_second_order_analysis : Statements.Models.full_diamond.necessity_of_second_order_analysis :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.analysis_finite_everywhere.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `full-diamond`: Potential Infinity (type t) fails, by the argument `boundedly-many-propositions`. -/
+theorem full_diamond.potential_infinity_t : Statements.Models.full_diamond.potential_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.boundedly_many_propositions.potential_infinity_t (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _))⟩
 
 /-- `full-diamond`: McKinsey holds, by the argument `dead-end-mckinsey`. -/
 theorem full_diamond.mckinsey : Statements.Models.full_diamond.mckinsey :=
@@ -5269,6 +5345,10 @@ theorem full_diamond_sigma_true_atom.second_order_analytic_necessitism : Stateme
 theorem full_diamond_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.full_diamond_sigma_true_atom.necessity_of_second_order_analysis :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.analysis_finite_everywhere.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
 
+/-- `full-diamond-sigma-true-atom`: Potential Infinity (type t) fails, by the argument `boundedly-many-propositions`. -/
+theorem full_diamond_sigma_true_atom.potential_infinity_t : Statements.Models.full_diamond_sigma_true_atom.potential_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.boundedly_many_propositions.potential_infinity_t (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _))⟩
+
 /-- `full-diamond-sigma-true-atom`: McKinsey holds, by the argument `dead-end-mckinsey`. -/
 theorem full_diamond_sigma_true_atom.mckinsey : Statements.Models.full_diamond_sigma_true_atom.mckinsey :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.dead_end_mckinsey.mckinsey (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.diamond_dead_end)⟩
@@ -5385,6 +5465,10 @@ theorem full_diamond_sigma_true_atom.transversal_choice_r : Statements.Models.fu
 theorem full_diamond_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_diamond_sigma_true_atom.distinctness_necessary_t :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.diamond_unretracted)⟩
 
+/-- `full-diamond-individuals-fixed-infinite`: Potential Infinity (type t) fails, by the argument `boundedly-many-propositions`. -/
+theorem full_diamond_individuals_fixed_infinite.potential_infinity_t : Statements.Models.full_diamond_individuals_fixed_infinite.potential_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.boundedly_many_propositions.potential_infinity_t (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _))⟩
+
 /-- `full-diamond-individuals-fixed-infinite`: McKinsey holds, by the argument `dead-end-mckinsey`. -/
 theorem full_diamond_individuals_fixed_infinite.mckinsey : Statements.Models.full_diamond_individuals_fixed_infinite.mckinsey :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.dead_end_mckinsey.mckinsey (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.diamond_dead_end)⟩
@@ -5488,6 +5572,10 @@ theorem full_diamond_individuals_fixed_infinite.distinctness_necessary_t : State
 /-- `full-diamond-individuals-fixed-infinite`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
 theorem full_diamond_individuals_fixed_infinite.independence_signature_r : Statements.Models.full_diamond_individuals_fixed_infinite.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _))⟩
+
+/-- `full-diamond-individuals-fixed-infinite-sigma-true-atom`: Potential Infinity (type t) fails, by the argument `boundedly-many-propositions`. -/
+theorem full_diamond_individuals_fixed_infinite_sigma_true_atom.potential_infinity_t : Statements.Models.full_diamond_individuals_fixed_infinite_sigma_true_atom.potential_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.boundedly_many_propositions.potential_infinity_t (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _))⟩
 
 /-- `full-diamond-individuals-fixed-infinite-sigma-true-atom`: McKinsey holds, by the argument `dead-end-mckinsey`. -/
 theorem full_diamond_individuals_fixed_infinite_sigma_true_atom.mckinsey : Statements.Models.full_diamond_individuals_fixed_infinite_sigma_true_atom.mckinsey :=
@@ -5600,6 +5688,10 @@ theorem full_folded_involution.second_order_analytic_necessitism : Statements.Mo
 /-- `full-folded-involution`: Necessity of Second-Order Analysis holds, by the argument `analysis-finite-everywhere`. -/
 theorem full_folded_involution.necessity_of_second_order_analysis : Statements.Models.full_folded_involution.necessity_of_second_order_analysis :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.analysis_finite_everywhere.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `full-folded-involution`: Potential Infinity (type t) fails, by the argument `boundedly-many-propositions`. -/
+theorem full_folded_involution.potential_infinity_t : Statements.Models.full_folded_involution.potential_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.boundedly_many_propositions.potential_infinity_t (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _))⟩
 
 /-- `full-folded-involution`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_folded_involution.modal_dot_three : Statements.Models.full_folded_involution.modal_dot_three :=
@@ -5757,6 +5849,10 @@ theorem full_folded_involution_sigma_true_atom.second_order_analytic_necessitism
 theorem full_folded_involution_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.full_folded_involution_sigma_true_atom.necessity_of_second_order_analysis :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.analysis_finite_everywhere.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
 
+/-- `full-folded-involution-sigma-true-atom`: Potential Infinity (type t) fails, by the argument `boundedly-many-propositions`. -/
+theorem full_folded_involution_sigma_true_atom.potential_infinity_t : Statements.Models.full_folded_involution_sigma_true_atom.potential_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.boundedly_many_propositions.potential_infinity_t (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _))⟩
+
 /-- `full-folded-involution-sigma-true-atom`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_folded_involution_sigma_true_atom.modal_dot_three : Statements.Models.full_folded_involution_sigma_true_atom.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.comparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.folded_comparable)⟩
@@ -5897,6 +5993,10 @@ theorem full_folded_involution_sigma_true_atom.transversal_choice_r : Statements
 theorem full_folded_involution_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_folded_involution_sigma_true_atom.distinctness_necessary_t :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.folded_unretracted)⟩
 
+/-- `full-folded-involution-individuals-fixed-infinite`: Potential Infinity (type t) fails, by the argument `boundedly-many-propositions`. -/
+theorem full_folded_involution_individuals_fixed_infinite.potential_infinity_t : Statements.Models.full_folded_involution_individuals_fixed_infinite.potential_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.boundedly_many_propositions.potential_infinity_t (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _))⟩
+
 /-- `full-folded-involution-individuals-fixed-infinite`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_folded_involution_individuals_fixed_infinite.modal_dot_three : Statements.Models.full_folded_involution_individuals_fixed_infinite.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.comparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.folded_comparable)⟩
@@ -6024,6 +6124,10 @@ theorem full_folded_involution_individuals_fixed_infinite.distinctness_necessary
 /-- `full-folded-involution-individuals-fixed-infinite`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
 theorem full_folded_involution_individuals_fixed_infinite.independence_signature_r : Statements.Models.full_folded_involution_individuals_fixed_infinite.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _))⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite-sigma-true-atom`: Potential Infinity (type t) fails, by the argument `boundedly-many-propositions`. -/
+theorem full_folded_involution_individuals_fixed_infinite_sigma_true_atom.potential_infinity_t : Statements.Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.potential_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.boundedly_many_propositions.potential_infinity_t (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _))⟩
 
 /-- `full-folded-involution-individuals-fixed-infinite-sigma-true-atom`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_folded_involution_individuals_fixed_infinite_sigma_true_atom.modal_dot_three : Statements.Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.modal_dot_three :=
@@ -6657,6 +6761,10 @@ theorem full_involution_with_exit.second_order_analytic_necessitism : Statements
 theorem full_involution_with_exit.necessity_of_second_order_analysis : Statements.Models.full_involution_with_exit.necessity_of_second_order_analysis :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.analysis_finite_everywhere.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
 
+/-- `full-involution-with-exit`: Potential Infinity (type t) fails, by the argument `boundedly-many-propositions`. -/
+theorem full_involution_with_exit.potential_infinity_t : Statements.Models.full_involution_with_exit.potential_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.boundedly_many_propositions.potential_infinity_t (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _))⟩
+
 /-- `full-involution-with-exit`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_involution_with_exit.modal_dot_three : Statements.Models.full_involution_with_exit.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.comparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.invExit_comparable)⟩
@@ -6805,6 +6913,10 @@ theorem full_involution_with_exit_sigma_true_atom.second_order_analytic_necessit
 theorem full_involution_with_exit_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.full_involution_with_exit_sigma_true_atom.necessity_of_second_order_analysis :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.analysis_finite_everywhere.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
 
+/-- `full-involution-with-exit-sigma-true-atom`: Potential Infinity (type t) fails, by the argument `boundedly-many-propositions`. -/
+theorem full_involution_with_exit_sigma_true_atom.potential_infinity_t : Statements.Models.full_involution_with_exit_sigma_true_atom.potential_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.boundedly_many_propositions.potential_infinity_t (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _))⟩
+
 /-- `full-involution-with-exit-sigma-true-atom`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_involution_with_exit_sigma_true_atom.modal_dot_three : Statements.Models.full_involution_with_exit_sigma_true_atom.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.comparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.invExit_comparable)⟩
@@ -6937,6 +7049,10 @@ theorem full_involution_with_exit_sigma_true_atom.transversal_choice_r : Stateme
 theorem full_involution_with_exit_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_involution_with_exit_sigma_true_atom.distinctness_necessary_t :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.invExit_unretracted)⟩
 
+/-- `full-involution-with-exit-individuals-fixed-infinite`: Potential Infinity (type t) fails, by the argument `boundedly-many-propositions`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite.potential_infinity_t : Statements.Models.full_involution_with_exit_individuals_fixed_infinite.potential_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.boundedly_many_propositions.potential_infinity_t (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _))⟩
+
 /-- `full-involution-with-exit-individuals-fixed-infinite`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_involution_with_exit_individuals_fixed_infinite.modal_dot_three : Statements.Models.full_involution_with_exit_individuals_fixed_infinite.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.comparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.invExit_comparable)⟩
@@ -7056,6 +7172,10 @@ theorem full_involution_with_exit_individuals_fixed_infinite.distinctness_necess
 /-- `full-involution-with-exit-individuals-fixed-infinite`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
 theorem full_involution_with_exit_individuals_fixed_infinite.independence_signature_r : Statements.Models.full_involution_with_exit_individuals_fixed_infinite.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _))⟩
+
+/-- `full-involution-with-exit-individuals-fixed-infinite-sigma-true-atom`: Potential Infinity (type t) fails, by the argument `boundedly-many-propositions`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.potential_infinity_t : Statements.Models.full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.potential_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.boundedly_many_propositions.potential_infinity_t (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _))⟩
 
 /-- `full-involution-with-exit-individuals-fixed-infinite-sigma-true-atom`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.modal_dot_three : Statements.Models.full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.modal_dot_three :=
@@ -7184,6 +7304,10 @@ theorem full_two_object_retract_at_w1.second_order_analytic_necessitism : Statem
 /-- `full-two-object-retract-at-w1`: Necessity of Second-Order Analysis holds, by the argument `analysis-finite-everywhere`. -/
 theorem full_two_object_retract_at_w1.necessity_of_second_order_analysis : Statements.Models.full_two_object_retract_at_w1.necessity_of_second_order_analysis :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.analysis_finite_everywhere.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `full-two-object-retract-at-w1`: Potential Infinity (type t) fails, by the argument `boundedly-many-propositions`. -/
+theorem full_two_object_retract_at_w1.potential_infinity_t : Statements.Models.full_two_object_retract_at_w1.potential_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.boundedly_many_propositions.potential_infinity_t (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _))⟩
 
 /-- `full-two-object-retract-at-w1`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_two_object_retract_at_w1.modal_dot_three : Statements.Models.full_two_object_retract_at_w1.modal_dot_three :=
@@ -7337,6 +7461,10 @@ theorem full_two_object_retract_at_w1_sigma_true_atom.second_order_analytic_nece
 theorem full_two_object_retract_at_w1_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.necessity_of_second_order_analysis :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.analysis_finite_everywhere.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
 
+/-- `full-two-object-retract-at-w1-sigma-true-atom`: Potential Infinity (type t) fails, by the argument `boundedly-many-propositions`. -/
+theorem full_two_object_retract_at_w1_sigma_true_atom.potential_infinity_t : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.potential_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.boundedly_many_propositions.potential_infinity_t (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _))⟩
+
 /-- `full-two-object-retract-at-w1-sigma-true-atom`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_two_object_retract_at_w1_sigma_true_atom.modal_dot_three : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.comparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.retractW1_comparable)⟩
@@ -7473,6 +7601,10 @@ theorem full_two_object_retract_at_w1_sigma_true_atom.transversal_choice_r : Sta
 theorem full_two_object_retract_at_w1_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.distinctness_necessary_t :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.retractW1_unretracted)⟩
 
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: Potential Infinity (type t) fails, by the argument `boundedly-many-propositions`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite.potential_infinity_t : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite.potential_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.boundedly_many_propositions.potential_infinity_t (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _))⟩
+
 /-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_two_object_retract_at_w1_individuals_fixed_infinite.modal_dot_three : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.comparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.retractW1_comparable)⟩
@@ -7596,6 +7728,10 @@ theorem full_two_object_retract_at_w1_individuals_fixed_infinite.distinctness_ne
 /-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
 theorem full_two_object_retract_at_w1_individuals_fixed_infinite.independence_signature_r : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _))⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: Potential Infinity (type t) fails, by the argument `boundedly-many-propositions`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.potential_infinity_t : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.potential_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.boundedly_many_propositions.potential_infinity_t (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _))⟩
 
 /-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.modal_dot_three : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.modal_dot_three :=
@@ -10229,6 +10365,14 @@ theorem symmetry_constrained_full_collapse.second_order_analytic_necessitism : S
 theorem symmetry_constrained_full_collapse.necessity_of_second_order_analysis : Statements.Models.symmetry_constrained_full_collapse.necessity_of_second_order_analysis :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.analysis_finite_everywhere.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyArrowsEverywhere _) (Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyIndividualsEverywhere _)⟩
 
+/-- `symmetry-constrained-full-collapse`: Potential Infinity (type e) fails, by the argument `boundedly-many-individuals`. -/
+theorem symmetry_constrained_full_collapse.potential_infinity_e : Statements.Models.symmetry_constrained_full_collapse.potential_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.boundedly_many_individuals.potential_infinity_e (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.R2Meets.symFull_boundedlyManyIndividuals _)⟩
+
+/-- `symmetry-constrained-full-collapse`: Potential Infinity (type t) fails, by the argument `boundedly-many-propositions`. -/
+theorem symmetry_constrained_full_collapse.potential_infinity_t : Statements.Models.symmetry_constrained_full_collapse.potential_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.boundedly_many_propositions.potential_infinity_t (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyArrowsEverywhere _))⟩
+
 /-- `symmetry-constrained-full-collapse`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem symmetry_constrained_full_collapse.modal_dot_three : Statements.Models.symmetry_constrained_full_collapse.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.comparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.permsCollapses_comparable)⟩
@@ -10301,6 +10445,14 @@ theorem symmetry_constrained_full_collapse_sigma_true_atom.second_order_analytic
 theorem symmetry_constrained_full_collapse_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.symmetry_constrained_full_collapse_sigma_true_atom.necessity_of_second_order_analysis :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.analysis_finite_everywhere.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyArrowsEverywhere _) (Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyIndividualsEverywhere _)⟩
 
+/-- `symmetry-constrained-full-collapse-sigma-true-atom`: Potential Infinity (type e) fails, by the argument `boundedly-many-individuals`. -/
+theorem symmetry_constrained_full_collapse_sigma_true_atom.potential_infinity_e : Statements.Models.symmetry_constrained_full_collapse_sigma_true_atom.potential_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.boundedly_many_individuals.potential_infinity_e (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.R2Meets.symFull_boundedlyManyIndividuals _)⟩
+
+/-- `symmetry-constrained-full-collapse-sigma-true-atom`: Potential Infinity (type t) fails, by the argument `boundedly-many-propositions`. -/
+theorem symmetry_constrained_full_collapse_sigma_true_atom.potential_infinity_t : Statements.Models.symmetry_constrained_full_collapse_sigma_true_atom.potential_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.boundedly_many_propositions.potential_infinity_t (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyArrowsEverywhere _))⟩
+
 /-- `symmetry-constrained-full-collapse-sigma-true-atom`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem symmetry_constrained_full_collapse_sigma_true_atom.modal_dot_three : Statements.Models.symmetry_constrained_full_collapse_sigma_true_atom.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.comparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.permsCollapses_comparable)⟩
@@ -10364,6 +10516,14 @@ theorem symmetry_constrained_full_all_maps.second_order_analytic_necessitism : S
 /-- `symmetry-constrained-full-all-maps`: Necessity of Second-Order Analysis holds, by the argument `analysis-finite-everywhere`. -/
 theorem symmetry_constrained_full_all_maps.necessity_of_second_order_analysis : Statements.Models.symmetry_constrained_full_all_maps.necessity_of_second_order_analysis :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.analysis_finite_everywhere.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyArrowsEverywhere _) (Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `symmetry-constrained-full-all-maps`: Potential Infinity (type e) fails, by the argument `boundedly-many-individuals`. -/
+theorem symmetry_constrained_full_all_maps.potential_infinity_e : Statements.Models.symmetry_constrained_full_all_maps.potential_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.boundedly_many_individuals.potential_infinity_e (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.R2Meets.symFull_boundedlyManyIndividuals _)⟩
+
+/-- `symmetry-constrained-full-all-maps`: Potential Infinity (type t) fails, by the argument `boundedly-many-propositions`. -/
+theorem symmetry_constrained_full_all_maps.potential_infinity_t : Statements.Models.symmetry_constrained_full_all_maps.potential_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.boundedly_many_propositions.potential_infinity_t (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyArrowsEverywhere _))⟩
 
 /-- `symmetry-constrained-full-all-maps`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem symmetry_constrained_full_all_maps.modal_dot_three : Statements.Models.symmetry_constrained_full_all_maps.modal_dot_three :=
@@ -10437,6 +10597,14 @@ theorem symmetry_constrained_full_all_maps_sigma_true_atom.second_order_analytic
 theorem symmetry_constrained_full_all_maps_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.symmetry_constrained_full_all_maps_sigma_true_atom.necessity_of_second_order_analysis :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.analysis_finite_everywhere.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyArrowsEverywhere _) (Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyIndividualsEverywhere _)⟩
 
+/-- `symmetry-constrained-full-all-maps-sigma-true-atom`: Potential Infinity (type e) fails, by the argument `boundedly-many-individuals`. -/
+theorem symmetry_constrained_full_all_maps_sigma_true_atom.potential_infinity_e : Statements.Models.symmetry_constrained_full_all_maps_sigma_true_atom.potential_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.boundedly_many_individuals.potential_infinity_e (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.R2Meets.symFull_boundedlyManyIndividuals _)⟩
+
+/-- `symmetry-constrained-full-all-maps-sigma-true-atom`: Potential Infinity (type t) fails, by the argument `boundedly-many-propositions`. -/
+theorem symmetry_constrained_full_all_maps_sigma_true_atom.potential_infinity_t : Statements.Models.symmetry_constrained_full_all_maps_sigma_true_atom.potential_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.boundedly_many_propositions.potential_infinity_t (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyArrowsEverywhere _))⟩
+
 /-- `symmetry-constrained-full-all-maps-sigma-true-atom`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem symmetry_constrained_full_all_maps_sigma_true_atom.modal_dot_three : Statements.Models.symmetry_constrained_full_all_maps_sigma_true_atom.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.allMaps_crossing)⟩
@@ -10500,6 +10668,14 @@ theorem symmetry_constrained_full_all_maps_sigma_independent_pair.second_order_a
 /-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: Necessity of Second-Order Analysis holds, by the argument `analysis-finite-everywhere`. -/
 theorem symmetry_constrained_full_all_maps_sigma_independent_pair.necessity_of_second_order_analysis : Statements.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.necessity_of_second_order_analysis :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.analysis_finite_everywhere.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyArrowsEverywhere _) (Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: Potential Infinity (type e) fails, by the argument `boundedly-many-individuals`. -/
+theorem symmetry_constrained_full_all_maps_sigma_independent_pair.potential_infinity_e : Statements.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.potential_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.boundedly_many_individuals.potential_infinity_e (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.R2Meets.symFull_boundedlyManyIndividuals _)⟩
+
+/-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: Potential Infinity (type t) fails, by the argument `boundedly-many-propositions`. -/
+theorem symmetry_constrained_full_all_maps_sigma_independent_pair.potential_infinity_t : Statements.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.potential_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.boundedly_many_propositions.potential_infinity_t (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyArrowsEverywhere _))⟩
 
 /-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem symmetry_constrained_full_all_maps_sigma_independent_pair.modal_dot_three : Statements.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.modal_dot_three :=

@@ -511,6 +511,10 @@ def Models.full_idempotent_monoid.second_order_analytic_necessitism : Prop :=
 def Models.full_idempotent_monoid.necessity_of_second_order_analysis : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
+/-- `full-idempotent-monoid`: Potential Infinity (type t) fails. -/
+def Models.full_idempotent_monoid.potential_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.PotentialInfinityT.schemaIn
+
 /-- `full-idempotent-monoid`: .3 holds. -/
 def Models.full_idempotent_monoid.modal_dot_three : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.DotThree.schemaIn
@@ -662,6 +666,10 @@ def Models.full_idempotent_monoid_sigma_true_atom.second_order_analytic_necessit
 /-- `full-idempotent-monoid-sigma-true-atom`: Necessity of Second-Order Analysis holds. -/
 def Models.full_idempotent_monoid_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
+/-- `full-idempotent-monoid-sigma-true-atom`: Potential Infinity (type t) fails. -/
+def Models.full_idempotent_monoid_sigma_true_atom.potential_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.PotentialInfinityT.schemaIn
 
 /-- `full-idempotent-monoid-sigma-true-atom`: .3 holds. -/
 def Models.full_idempotent_monoid_sigma_true_atom.modal_dot_three : Prop :=
@@ -1983,6 +1991,10 @@ def Models.full_two_object_retract.second_order_analytic_necessitism : Prop :=
 def Models.full_two_object_retract.necessity_of_second_order_analysis : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
+/-- `full-two-object-retract`: Potential Infinity (type t) fails. -/
+def Models.full_two_object_retract.potential_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.PotentialInfinityT.schemaIn
+
 /-- `full-two-object-retract`: Gallin Extensional Comprehension holds. -/
 def Models.full_two_object_retract.gallin_extensional_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.GallinExtensionalComprehension.schemaIn
@@ -2130,6 +2142,10 @@ def Models.full_two_object_retract_sigma_true_atom.second_order_analytic_necessi
 /-- `full-two-object-retract-sigma-true-atom`: Necessity of Second-Order Analysis holds. -/
 def Models.full_two_object_retract_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
+/-- `full-two-object-retract-sigma-true-atom`: Potential Infinity (type t) fails. -/
+def Models.full_two_object_retract_sigma_true_atom.potential_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.PotentialInfinityT.schemaIn
 
 /-- `full-two-object-retract-sigma-true-atom`: Gallin Extensional Comprehension holds. -/
 def Models.full_two_object_retract_sigma_true_atom.gallin_extensional_comprehension_r : Prop :=
@@ -3155,6 +3171,10 @@ def Models.full_two_object_double_retraction.second_order_analytic_necessitism :
 def Models.full_two_object_double_retraction.necessity_of_second_order_analysis : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
+/-- `full-two-object-double-retraction`: Potential Infinity (type t) fails. -/
+def Models.full_two_object_double_retraction.potential_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.PotentialInfinityT.schemaIn
+
 /-- `full-two-object-double-retraction`: .2 holds. -/
 def Models.full_two_object_double_retraction.modal_dot_two : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.DotTwo.schemaIn
@@ -3287,6 +3307,10 @@ def Models.full_two_object_double_retraction_sigma_true_atom.second_order_analyt
 def Models.full_two_object_double_retraction_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
+/-- `full-two-object-double-retraction-sigma-true-atom`: Potential Infinity (type t) fails. -/
+def Models.full_two_object_double_retraction_sigma_true_atom.potential_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.PotentialInfinityT.schemaIn
+
 /-- `full-two-object-double-retraction-sigma-true-atom`: .2 holds. -/
 def Models.full_two_object_double_retraction_sigma_true_atom.modal_dot_two : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.DotTwo.schemaIn
@@ -3414,6 +3438,10 @@ def Models.full_three_object_fork.second_order_analytic_necessitism : Prop :=
 /-- `full-three-object-fork`: Necessity of Second-Order Analysis holds. -/
 def Models.full_three_object_fork.necessity_of_second_order_analysis : Prop :=
   (Classicism.Meta.Intensional.SmallFull.forkModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.forkModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
+/-- `full-three-object-fork`: Potential Infinity (type t) fails. -/
+def Models.full_three_object_fork.potential_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.forkModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.forkModel).HoldsAx Classicism.P.PotentialInfinityT.schemaIn
 
 /-- `full-three-object-fork`: .3 holds. -/
 def Models.full_three_object_fork.modal_dot_three : Prop :=
@@ -3563,6 +3591,10 @@ def Models.full_three_object_fork_sigma_true_atom.second_order_analytic_necessit
 def Models.full_three_object_fork_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
   (Classicism.Meta.Intensional.SmallFull.forkModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.forkModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
+/-- `full-three-object-fork-sigma-true-atom`: Potential Infinity (type t) fails. -/
+def Models.full_three_object_fork_sigma_true_atom.potential_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.forkModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.forkModel).HoldsAx Classicism.P.PotentialInfinityT.schemaIn
+
 /-- `full-three-object-fork-sigma-true-atom`: .3 holds. -/
 def Models.full_three_object_fork_sigma_true_atom.modal_dot_three : Prop :=
   (Classicism.Meta.Intensional.SmallFull.forkModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.forkModel).HoldsAx Classicism.P.DotThree.schemaIn
@@ -3695,6 +3727,10 @@ def Models.full_three_object_fork_sigma_true_atom.necessary_modal_dot_two : Prop
 def Models.full_three_object_fork_sigma_true_atom.distinctness_necessary_t : Prop :=
   (Classicism.Meta.Intensional.SmallFull.forkModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.forkModel).HoldsAx Classicism.P.NecessityOfDistinctnessT.schemaIn
 
+/-- `full-three-object-fork-individuals-fixed-infinite`: Potential Infinity (type t) fails. -/
+def Models.full_three_object_fork_individuals_fixed_infinite.potential_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.forkNatModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.forkNatModel).HoldsAx Classicism.P.PotentialInfinityT.schemaIn
+
 /-- `full-three-object-fork-individuals-fixed-infinite`: .3 holds. -/
 def Models.full_three_object_fork_individuals_fixed_infinite.modal_dot_three : Prop :=
   (Classicism.Meta.Intensional.SmallFull.forkNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.forkNatModel).HoldsAx Classicism.P.DotThree.schemaIn
@@ -3814,6 +3850,10 @@ def Models.full_three_object_fork_individuals_fixed_infinite.distinctness_necess
 /-- `full-three-object-fork-individuals-fixed-infinite`: Independence (signature Σ) fails. -/
 def Models.full_three_object_fork_individuals_fixed_infinite.independence_signature_r : Prop :=
   (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)).Admitted ∧ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)).IsModel ∧ ¬ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)).HoldsAx (Classicism.Meta.AxiomSet.independence _)
+
+/-- `full-three-object-fork-individuals-fixed-infinite-sigma-true-atom`: Potential Infinity (type t) fails. -/
+def Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.potential_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.forkNatModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.forkNatModel).HoldsAx Classicism.P.PotentialInfinityT.schemaIn
 
 /-- `full-three-object-fork-individuals-fixed-infinite-sigma-true-atom`: .3 holds. -/
 def Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.modal_dot_three : Prop :=
@@ -4523,6 +4563,10 @@ def Models.full_two_object_chain_new_individual.second_order_analytic_necessitis
 def Models.full_two_object_chain_new_individual.necessity_of_second_order_analysis : Prop :=
   (Classicism.Meta.Intensional.SmallFull.chainNewModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.chainNewModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
+/-- `full-two-object-chain-new-individual`: Potential Infinity (type e) fails. -/
+def Models.full_two_object_chain_new_individual.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.chainNewModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.chainNewModel).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
+
 /-- `full-two-object-chain-new-individual`: .3 holds. -/
 def Models.full_two_object_chain_new_individual.modal_dot_three : Prop :=
   (Classicism.Meta.Intensional.SmallFull.chainNewModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.chainNewModel).HoldsAx Classicism.P.DotThree.schemaIn
@@ -4650,6 +4694,10 @@ def Models.full_two_object_chain_new_individual_sigma_true_atom.second_order_ana
 /-- `full-two-object-chain-new-individual-sigma-true-atom`: Necessity of Second-Order Analysis holds. -/
 def Models.full_two_object_chain_new_individual_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
   (Classicism.Meta.Intensional.SmallFull.chainNewModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.chainNewModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
+/-- `full-two-object-chain-new-individual-sigma-true-atom`: Potential Infinity (type e) fails. -/
+def Models.full_two_object_chain_new_individual_sigma_true_atom.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.chainNewModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.chainNewModel).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
 
 /-- `full-two-object-chain-new-individual-sigma-true-atom`: .3 holds. -/
 def Models.full_two_object_chain_new_individual_sigma_true_atom.modal_dot_three : Prop :=
@@ -4975,6 +5023,10 @@ def Models.full_omega_chain_new_individuals_sigma_true_atom.transversal_choice_r
 def Models.full_omega_chain_new_individuals_sigma_true_atom.distinctness_necessary_t : Prop :=
   (Classicism.Meta.Intensional.SmallFull.omegaModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.omegaModel).HoldsAx Classicism.P.NecessityOfDistinctnessT.schemaIn
 
+/-- `countable-terminal-fan-new-individual`: Potential Infinity (type e) fails. -/
+def Models.countable_terminal_fan_new_individual.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.fanModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.fanModel).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
+
 /-- `countable-terminal-fan-new-individual`: McKinsey holds. -/
 def Models.countable_terminal_fan_new_individual.mckinsey : Prop :=
   (Classicism.Meta.Intensional.SmallFull.fanModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.fanModel).HoldsAx Classicism.P.McKinsey.schemaIn
@@ -5047,6 +5099,10 @@ def Models.countable_terminal_fan_new_individual.modal_dot_two : Prop :=
 def Models.countable_terminal_fan_new_individual.independence_signature_r : Prop :=
   (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel)).Admitted ∧ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel)).IsModel ∧ ¬ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel)).HoldsAx (Classicism.Meta.AxiomSet.independence _)
 
+/-- `countable-terminal-fan-new-individual-sigma-true-atom`: Potential Infinity (type e) fails. -/
+def Models.countable_terminal_fan_new_individual_sigma_true_atom.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.fanModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.fanModel).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
+
 /-- `countable-terminal-fan-new-individual-sigma-true-atom`: McKinsey holds. -/
 def Models.countable_terminal_fan_new_individual_sigma_true_atom.mckinsey : Prop :=
   (Classicism.Meta.Intensional.SmallFull.fanModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.fanModel).HoldsAx Classicism.P.McKinsey.schemaIn
@@ -5114,6 +5170,10 @@ def Models.countable_terminal_fan_new_individual_sigma_true_atom.transversal_cho
 /-- `countable-terminal-fan-new-individual-sigma-true-atom`: .2 fails. -/
 def Models.countable_terminal_fan_new_individual_sigma_true_atom.modal_dot_two : Prop :=
   (Classicism.Meta.Intensional.SmallFull.fanModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.fanModel).HoldsAx Classicism.P.DotTwo.schemaIn
+
+/-- `countably-many-sections`: Potential Infinity (type e) fails. -/
+def Models.countably_many_sections.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.sectionsModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.sectionsModel).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
 
 /-- `countably-many-sections`: Gallin Extensional Comprehension holds. -/
 def Models.countably_many_sections.gallin_extensional_comprehension_r : Prop :=
@@ -5206,6 +5266,10 @@ def Models.countably_many_sections.necessary_strong_actuality : Prop :=
 /-- `countably-many-sections`: Transversal Choice holds. -/
 def Models.countably_many_sections.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.sectionsModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.sectionsModel).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
+/-- `countably-many-sections-sigma-top`: Potential Infinity (type e) fails. -/
+def Models.countably_many_sections_sigma_top.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.sectionsModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.sectionsModel).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
 
 /-- `countably-many-sections-sigma-top`: Gallin Extensional Comprehension holds. -/
 def Models.countably_many_sections_sigma_top.gallin_extensional_comprehension_r : Prop :=
@@ -5303,6 +5367,10 @@ def Models.countably_many_sections_sigma_top.transversal_choice_r : Prop :=
 def Models.countably_many_sections_sigma_top.independence_signature_r : Prop :=
   (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel)).Admitted ∧ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel)).IsModel ∧ ¬ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel)).HoldsAx (Classicism.Meta.AxiomSet.independence _)
 
+/-- `countably-many-sections-sigma-true-atom`: Potential Infinity (type e) fails. -/
+def Models.countably_many_sections_sigma_true_atom.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.sectionsModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.sectionsModel).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
+
 /-- `countably-many-sections-sigma-true-atom`: Gallin Extensional Comprehension holds. -/
 def Models.countably_many_sections_sigma_true_atom.gallin_extensional_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.sectionsModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.sectionsModel).HoldsAx Classicism.P.GallinExtensionalComprehension.schemaIn
@@ -5394,6 +5462,10 @@ def Models.countably_many_sections_sigma_true_atom.necessary_strong_actuality : 
 /-- `countably-many-sections-sigma-true-atom`: Transversal Choice holds. -/
 def Models.countably_many_sections_sigma_true_atom.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.sectionsModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.sectionsModel).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
+/-- `countably-many-sections-sigma-independent-pair`: Potential Infinity (type e) fails. -/
+def Models.countably_many_sections_sigma_independent_pair.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.sectionsModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.sectionsModel).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
 
 /-- `countably-many-sections-sigma-independent-pair`: Gallin Extensional Comprehension holds. -/
 def Models.countably_many_sections_sigma_independent_pair.gallin_extensional_comprehension_r : Prop :=
@@ -5498,6 +5570,10 @@ def Models.full_diamond.second_order_analytic_necessitism : Prop :=
 /-- `full-diamond`: Necessity of Second-Order Analysis holds. -/
 def Models.full_diamond.necessity_of_second_order_analysis : Prop :=
   (Classicism.Meta.Intensional.SmallFull.diamondModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.diamondModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
+/-- `full-diamond`: Potential Infinity (type t) fails. -/
+def Models.full_diamond.potential_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.diamondModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.diamondModel).HoldsAx Classicism.P.PotentialInfinityT.schemaIn
 
 /-- `full-diamond`: McKinsey holds. -/
 def Models.full_diamond.mckinsey : Prop :=
@@ -5631,6 +5707,10 @@ def Models.full_diamond_sigma_true_atom.second_order_analytic_necessitism : Prop
 def Models.full_diamond_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
   (Classicism.Meta.Intensional.SmallFull.diamondModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.diamondModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
+/-- `full-diamond-sigma-true-atom`: Potential Infinity (type t) fails. -/
+def Models.full_diamond_sigma_true_atom.potential_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.diamondModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.diamondModel).HoldsAx Classicism.P.PotentialInfinityT.schemaIn
+
 /-- `full-diamond-sigma-true-atom`: McKinsey holds. -/
 def Models.full_diamond_sigma_true_atom.mckinsey : Prop :=
   (Classicism.Meta.Intensional.SmallFull.diamondModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.diamondModel).HoldsAx Classicism.P.McKinsey.schemaIn
@@ -5747,6 +5827,10 @@ def Models.full_diamond_sigma_true_atom.transversal_choice_r : Prop :=
 def Models.full_diamond_sigma_true_atom.distinctness_necessary_t : Prop :=
   (Classicism.Meta.Intensional.SmallFull.diamondModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.diamondModel).HoldsAx Classicism.P.NecessityOfDistinctnessT.schemaIn
 
+/-- `full-diamond-individuals-fixed-infinite`: Potential Infinity (type t) fails. -/
+def Models.full_diamond_individuals_fixed_infinite.potential_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.diamondNatModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.diamondNatModel).HoldsAx Classicism.P.PotentialInfinityT.schemaIn
+
 /-- `full-diamond-individuals-fixed-infinite`: McKinsey holds. -/
 def Models.full_diamond_individuals_fixed_infinite.mckinsey : Prop :=
   (Classicism.Meta.Intensional.SmallFull.diamondNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.diamondNatModel).HoldsAx Classicism.P.McKinsey.schemaIn
@@ -5850,6 +5934,10 @@ def Models.full_diamond_individuals_fixed_infinite.distinctness_necessary_t : Pr
 /-- `full-diamond-individuals-fixed-infinite`: Independence (signature Σ) fails. -/
 def Models.full_diamond_individuals_fixed_infinite.independence_signature_r : Prop :=
   (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)).Admitted ∧ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)).IsModel ∧ ¬ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)).HoldsAx (Classicism.Meta.AxiomSet.independence _)
+
+/-- `full-diamond-individuals-fixed-infinite-sigma-true-atom`: Potential Infinity (type t) fails. -/
+def Models.full_diamond_individuals_fixed_infinite_sigma_true_atom.potential_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.diamondNatModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.diamondNatModel).HoldsAx Classicism.P.PotentialInfinityT.schemaIn
 
 /-- `full-diamond-individuals-fixed-infinite-sigma-true-atom`: McKinsey holds. -/
 def Models.full_diamond_individuals_fixed_infinite_sigma_true_atom.mckinsey : Prop :=
@@ -5962,6 +6050,10 @@ def Models.full_folded_involution.second_order_analytic_necessitism : Prop :=
 /-- `full-folded-involution`: Necessity of Second-Order Analysis holds. -/
 def Models.full_folded_involution.necessity_of_second_order_analysis : Prop :=
   (Classicism.Meta.Intensional.SmallFull.foldedModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.foldedModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
+/-- `full-folded-involution`: Potential Infinity (type t) fails. -/
+def Models.full_folded_involution.potential_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.foldedModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.foldedModel).HoldsAx Classicism.P.PotentialInfinityT.schemaIn
 
 /-- `full-folded-involution`: .3 holds. -/
 def Models.full_folded_involution.modal_dot_three : Prop :=
@@ -6119,6 +6211,10 @@ def Models.full_folded_involution_sigma_true_atom.second_order_analytic_necessit
 def Models.full_folded_involution_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
   (Classicism.Meta.Intensional.SmallFull.foldedModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.foldedModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
+/-- `full-folded-involution-sigma-true-atom`: Potential Infinity (type t) fails. -/
+def Models.full_folded_involution_sigma_true_atom.potential_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.foldedModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.foldedModel).HoldsAx Classicism.P.PotentialInfinityT.schemaIn
+
 /-- `full-folded-involution-sigma-true-atom`: .3 holds. -/
 def Models.full_folded_involution_sigma_true_atom.modal_dot_three : Prop :=
   (Classicism.Meta.Intensional.SmallFull.foldedModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.foldedModel).HoldsAx Classicism.P.DotThree.schemaIn
@@ -6259,6 +6355,10 @@ def Models.full_folded_involution_sigma_true_atom.transversal_choice_r : Prop :=
 def Models.full_folded_involution_sigma_true_atom.distinctness_necessary_t : Prop :=
   (Classicism.Meta.Intensional.SmallFull.foldedModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.foldedModel).HoldsAx Classicism.P.NecessityOfDistinctnessT.schemaIn
 
+/-- `full-folded-involution-individuals-fixed-infinite`: Potential Infinity (type t) fails. -/
+def Models.full_folded_involution_individuals_fixed_infinite.potential_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.foldedNatModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.foldedNatModel).HoldsAx Classicism.P.PotentialInfinityT.schemaIn
+
 /-- `full-folded-involution-individuals-fixed-infinite`: .3 holds. -/
 def Models.full_folded_involution_individuals_fixed_infinite.modal_dot_three : Prop :=
   (Classicism.Meta.Intensional.SmallFull.foldedNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.foldedNatModel).HoldsAx Classicism.P.DotThree.schemaIn
@@ -6386,6 +6486,10 @@ def Models.full_folded_involution_individuals_fixed_infinite.distinctness_necess
 /-- `full-folded-involution-individuals-fixed-infinite`: Independence (signature Σ) fails. -/
 def Models.full_folded_involution_individuals_fixed_infinite.independence_signature_r : Prop :=
   (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)).Admitted ∧ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)).IsModel ∧ ¬ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)).HoldsAx (Classicism.Meta.AxiomSet.independence _)
+
+/-- `full-folded-involution-individuals-fixed-infinite-sigma-true-atom`: Potential Infinity (type t) fails. -/
+def Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.potential_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.foldedNatModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.foldedNatModel).HoldsAx Classicism.P.PotentialInfinityT.schemaIn
 
 /-- `full-folded-involution-individuals-fixed-infinite-sigma-true-atom`: .3 holds. -/
 def Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.modal_dot_three : Prop :=
@@ -7019,6 +7123,10 @@ def Models.full_involution_with_exit.second_order_analytic_necessitism : Prop :=
 def Models.full_involution_with_exit.necessity_of_second_order_analysis : Prop :=
   (Classicism.Meta.Intensional.SmallFull.invExitModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.invExitModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
+/-- `full-involution-with-exit`: Potential Infinity (type t) fails. -/
+def Models.full_involution_with_exit.potential_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.invExitModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.invExitModel).HoldsAx Classicism.P.PotentialInfinityT.schemaIn
+
 /-- `full-involution-with-exit`: .3 holds. -/
 def Models.full_involution_with_exit.modal_dot_three : Prop :=
   (Classicism.Meta.Intensional.SmallFull.invExitModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.invExitModel).HoldsAx Classicism.P.DotThree.schemaIn
@@ -7167,6 +7275,10 @@ def Models.full_involution_with_exit_sigma_true_atom.second_order_analytic_neces
 def Models.full_involution_with_exit_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
   (Classicism.Meta.Intensional.SmallFull.invExitModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.invExitModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
+/-- `full-involution-with-exit-sigma-true-atom`: Potential Infinity (type t) fails. -/
+def Models.full_involution_with_exit_sigma_true_atom.potential_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.invExitModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.invExitModel).HoldsAx Classicism.P.PotentialInfinityT.schemaIn
+
 /-- `full-involution-with-exit-sigma-true-atom`: .3 holds. -/
 def Models.full_involution_with_exit_sigma_true_atom.modal_dot_three : Prop :=
   (Classicism.Meta.Intensional.SmallFull.invExitModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.invExitModel).HoldsAx Classicism.P.DotThree.schemaIn
@@ -7299,6 +7411,10 @@ def Models.full_involution_with_exit_sigma_true_atom.transversal_choice_r : Prop
 def Models.full_involution_with_exit_sigma_true_atom.distinctness_necessary_t : Prop :=
   (Classicism.Meta.Intensional.SmallFull.invExitModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.invExitModel).HoldsAx Classicism.P.NecessityOfDistinctnessT.schemaIn
 
+/-- `full-involution-with-exit-individuals-fixed-infinite`: Potential Infinity (type t) fails. -/
+def Models.full_involution_with_exit_individuals_fixed_infinite.potential_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.invExitNatModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.invExitNatModel).HoldsAx Classicism.P.PotentialInfinityT.schemaIn
+
 /-- `full-involution-with-exit-individuals-fixed-infinite`: .3 holds. -/
 def Models.full_involution_with_exit_individuals_fixed_infinite.modal_dot_three : Prop :=
   (Classicism.Meta.Intensional.SmallFull.invExitNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.invExitNatModel).HoldsAx Classicism.P.DotThree.schemaIn
@@ -7418,6 +7534,10 @@ def Models.full_involution_with_exit_individuals_fixed_infinite.distinctness_nec
 /-- `full-involution-with-exit-individuals-fixed-infinite`: Independence (signature Σ) fails. -/
 def Models.full_involution_with_exit_individuals_fixed_infinite.independence_signature_r : Prop :=
   (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)).Admitted ∧ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)).IsModel ∧ ¬ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)).HoldsAx (Classicism.Meta.AxiomSet.independence _)
+
+/-- `full-involution-with-exit-individuals-fixed-infinite-sigma-true-atom`: Potential Infinity (type t) fails. -/
+def Models.full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.potential_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.invExitNatModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.invExitNatModel).HoldsAx Classicism.P.PotentialInfinityT.schemaIn
 
 /-- `full-involution-with-exit-individuals-fixed-infinite-sigma-true-atom`: .3 holds. -/
 def Models.full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.modal_dot_three : Prop :=
@@ -7546,6 +7666,10 @@ def Models.full_two_object_retract_at_w1.second_order_analytic_necessitism : Pro
 /-- `full-two-object-retract-at-w1`: Necessity of Second-Order Analysis holds. -/
 def Models.full_two_object_retract_at_w1.necessity_of_second_order_analysis : Prop :=
   (Classicism.Meta.Intensional.SmallFull.retractW1Model).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.retractW1Model).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
+/-- `full-two-object-retract-at-w1`: Potential Infinity (type t) fails. -/
+def Models.full_two_object_retract_at_w1.potential_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.retractW1Model).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.retractW1Model).HoldsAx Classicism.P.PotentialInfinityT.schemaIn
 
 /-- `full-two-object-retract-at-w1`: .3 holds. -/
 def Models.full_two_object_retract_at_w1.modal_dot_three : Prop :=
@@ -7699,6 +7823,10 @@ def Models.full_two_object_retract_at_w1_sigma_true_atom.second_order_analytic_n
 def Models.full_two_object_retract_at_w1_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
   (Classicism.Meta.Intensional.SmallFull.retractW1Model).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.retractW1Model).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
+/-- `full-two-object-retract-at-w1-sigma-true-atom`: Potential Infinity (type t) fails. -/
+def Models.full_two_object_retract_at_w1_sigma_true_atom.potential_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.retractW1Model).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.retractW1Model).HoldsAx Classicism.P.PotentialInfinityT.schemaIn
+
 /-- `full-two-object-retract-at-w1-sigma-true-atom`: .3 holds. -/
 def Models.full_two_object_retract_at_w1_sigma_true_atom.modal_dot_three : Prop :=
   (Classicism.Meta.Intensional.SmallFull.retractW1Model).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.retractW1Model).HoldsAx Classicism.P.DotThree.schemaIn
@@ -7835,6 +7963,10 @@ def Models.full_two_object_retract_at_w1_sigma_true_atom.transversal_choice_r : 
 def Models.full_two_object_retract_at_w1_sigma_true_atom.distinctness_necessary_t : Prop :=
   (Classicism.Meta.Intensional.SmallFull.retractW1Model).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.retractW1Model).HoldsAx Classicism.P.NecessityOfDistinctnessT.schemaIn
 
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: Potential Infinity (type t) fails. -/
+def Models.full_two_object_retract_at_w1_individuals_fixed_infinite.potential_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.retractW1NatModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.retractW1NatModel).HoldsAx Classicism.P.PotentialInfinityT.schemaIn
+
 /-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: .3 holds. -/
 def Models.full_two_object_retract_at_w1_individuals_fixed_infinite.modal_dot_three : Prop :=
   (Classicism.Meta.Intensional.SmallFull.retractW1NatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.retractW1NatModel).HoldsAx Classicism.P.DotThree.schemaIn
@@ -7958,6 +8090,10 @@ def Models.full_two_object_retract_at_w1_individuals_fixed_infinite.distinctness
 /-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: Independence (signature Σ) fails. -/
 def Models.full_two_object_retract_at_w1_individuals_fixed_infinite.independence_signature_r : Prop :=
   (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)).Admitted ∧ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)).IsModel ∧ ¬ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)).HoldsAx (Classicism.Meta.AxiomSet.independence _)
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: Potential Infinity (type t) fails. -/
+def Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.potential_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.retractW1NatModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.retractW1NatModel).HoldsAx Classicism.P.PotentialInfinityT.schemaIn
 
 /-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: .3 holds. -/
 def Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.modal_dot_three : Prop :=
@@ -10591,6 +10727,14 @@ def Models.symmetry_constrained_full_collapse.second_order_analytic_necessitism 
 def Models.symmetry_constrained_full_collapse.necessity_of_second_order_analysis : Prop :=
   (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
+/-- `symmetry-constrained-full-collapse`: Potential Infinity (type e) fails. -/
+def Models.symmetry_constrained_full_collapse.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
+
+/-- `symmetry-constrained-full-collapse`: Potential Infinity (type t) fails. -/
+def Models.symmetry_constrained_full_collapse.potential_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx Classicism.P.PotentialInfinityT.schemaIn
+
 /-- `symmetry-constrained-full-collapse`: .3 holds. -/
 def Models.symmetry_constrained_full_collapse.modal_dot_three : Prop :=
   (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx Classicism.P.DotThree.schemaIn
@@ -10663,6 +10807,14 @@ def Models.symmetry_constrained_full_collapse_sigma_true_atom.second_order_analy
 def Models.symmetry_constrained_full_collapse_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
   (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
+/-- `symmetry-constrained-full-collapse-sigma-true-atom`: Potential Infinity (type e) fails. -/
+def Models.symmetry_constrained_full_collapse_sigma_true_atom.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
+
+/-- `symmetry-constrained-full-collapse-sigma-true-atom`: Potential Infinity (type t) fails. -/
+def Models.symmetry_constrained_full_collapse_sigma_true_atom.potential_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx Classicism.P.PotentialInfinityT.schemaIn
+
 /-- `symmetry-constrained-full-collapse-sigma-true-atom`: .3 holds. -/
 def Models.symmetry_constrained_full_collapse_sigma_true_atom.modal_dot_three : Prop :=
   (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx Classicism.P.DotThree.schemaIn
@@ -10726,6 +10878,14 @@ def Models.symmetry_constrained_full_all_maps.second_order_analytic_necessitism 
 /-- `symmetry-constrained-full-all-maps`: Necessity of Second-Order Analysis holds. -/
 def Models.symmetry_constrained_full_all_maps.necessity_of_second_order_analysis : Prop :=
   (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
+/-- `symmetry-constrained-full-all-maps`: Potential Infinity (type e) fails. -/
+def Models.symmetry_constrained_full_all_maps.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
+
+/-- `symmetry-constrained-full-all-maps`: Potential Infinity (type t) fails. -/
+def Models.symmetry_constrained_full_all_maps.potential_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.PotentialInfinityT.schemaIn
 
 /-- `symmetry-constrained-full-all-maps`: .3 fails. -/
 def Models.symmetry_constrained_full_all_maps.modal_dot_three : Prop :=
@@ -10799,6 +10959,14 @@ def Models.symmetry_constrained_full_all_maps_sigma_true_atom.second_order_analy
 def Models.symmetry_constrained_full_all_maps_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
   (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
+/-- `symmetry-constrained-full-all-maps-sigma-true-atom`: Potential Infinity (type e) fails. -/
+def Models.symmetry_constrained_full_all_maps_sigma_true_atom.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
+
+/-- `symmetry-constrained-full-all-maps-sigma-true-atom`: Potential Infinity (type t) fails. -/
+def Models.symmetry_constrained_full_all_maps_sigma_true_atom.potential_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.PotentialInfinityT.schemaIn
+
 /-- `symmetry-constrained-full-all-maps-sigma-true-atom`: .3 fails. -/
 def Models.symmetry_constrained_full_all_maps_sigma_true_atom.modal_dot_three : Prop :=
   (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.DotThree.schemaIn
@@ -10862,6 +11030,14 @@ def Models.symmetry_constrained_full_all_maps_sigma_independent_pair.second_orde
 /-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: Necessity of Second-Order Analysis holds. -/
 def Models.symmetry_constrained_full_all_maps_sigma_independent_pair.necessity_of_second_order_analysis : Prop :=
   (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
+/-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: Potential Infinity (type e) fails. -/
+def Models.symmetry_constrained_full_all_maps_sigma_independent_pair.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
+
+/-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: Potential Infinity (type t) fails. -/
+def Models.symmetry_constrained_full_all_maps_sigma_independent_pair.potential_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.PotentialInfinityT.schemaIn
 
 /-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: .3 fails. -/
 def Models.symmetry_constrained_full_all_maps_sigma_independent_pair.modal_dot_three : Prop :=
@@ -12190,6 +12366,14 @@ def Arguments.analysis_finite_everywhere.necessity_of_second_order_analysis : Pr
 /-- argument `barcan-d6`: BF holds in every model meeting its conditions. -/
 def Arguments.barcan_d6.barcan_r : Prop :=
   ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.D6Surjective A → (A).HoldsAx Classicism.P.Barcan.schemaIn
+
+/-- argument `boundedly-many-individuals`: Potential Infinity (type e) fails in every model meeting its conditions. -/
+def Arguments.boundedly_many_individuals.potential_infinity_e : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.BoundedlyManyIndividuals A → ¬ (A).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
+
+/-- argument `boundedly-many-propositions`: Potential Infinity (type t) fails in every model meeting its conditions. -/
+def Arguments.boundedly_many_propositions.potential_infinity_t : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.BoundedlyManyPropositions A → ¬ (A).HoldsAx Classicism.P.PotentialInfinityT.schemaIn
 
 /-- argument `coherent-retractions`: Gallin Extensional Comprehension holds in every model meeting its conditions. -/
 def Arguments.coherent_retractions.gallin_extensional_comprehension_r : Prop :=

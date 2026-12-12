@@ -14,3 +14,6 @@ text: >-
   individuals there. A closed sentence holds at an arrow out of the evaluation object exactly when it
   holds at the identity arrow of the arrow's target, so at no world does that numeral hold of a property.
   So Potential Infinity (type $e$) fails, at that number. No choice is used.
+lean:
+- fails: potential-infinity-e
+  ref: Classicism.Map.Arguments.boundedly_many_individuals.potential_infinity_e

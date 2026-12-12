@@ -4,6 +4,7 @@ import Classicism.Models.R2SelfAtoms
 import Classicism.MapL6Arguments
 import Classicism.Results.Arity
 import Classicism.Results.Other.R2Atoms
+import Classicism.Models.R2Bounded
 
 /-!
 # Topic arguments certified on branch `cloud/r2-finite-counting`
@@ -273,5 +274,28 @@ theorem necessary_self_atoms_are_strong_atoms_r :
   exact A.reduct.entails_holds (A.reduct_isModel M) R2Atoms.nec_saa_implies_nec_sasa_r2.entails h
 
 end full_uniquely_factored_everywhere_self_atoms_strong
+
+namespace boundedly_many_individuals
+
+/-- The numeral `Suc^{n+1} 𝟎` at `e` holds, at every world, of no property
+(`Premodel.not_holds_potInf_of_bounded`). -/
+theorem potential_infinity_e :
+    Statements.Arguments.boundedly_many_individuals.potential_infinity_e := by
+  rintro Sig C _ A M ⟨n, hb⟩ H
+  rw [holdsAx_ofPure] at H
+  exact not_holds_potInf_of_bounded (A.reduct_isModel M) .e n hb (H _ rfl)
+
+end boundedly_many_individuals
+
+namespace boundedly_many_propositions
+
+/-- The same at `t`. -/
+theorem potential_infinity_t :
+    Statements.Arguments.boundedly_many_propositions.potential_infinity_t := by
+  rintro Sig C _ A M ⟨n, hb⟩ H
+  rw [holdsAx_ofPure] at H
+  exact not_holds_potInf_of_bounded (A.reduct_isModel M) (.rel .t) n hb (H _ rfl)
+
+end boundedly_many_propositions
 
 end Classicism.Map.Arguments

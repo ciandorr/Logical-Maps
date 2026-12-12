@@ -15,7 +15,7 @@ Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 12 December 2026. Branch
 
 - New model `topics/classicism/models/reduced-power-stack-with-cantor-loops.yaml`. It has no group:
   the prose points to `reduced-power-stack`, `reduced-power-retraction-with-cantor-loops` and
-  `cantor-loops-with-reduced-returns-and-maximalist-exits`. It has six arguments: closed sentences,
+  `cantor-loops-with-reduced-returns-and-maximalist-exits`. It has seven arguments: closed sentences,
   finite inextensible relations, finite weakly rigid relations, loop-invariant extensions,
   clopen bounds, choice at zero, and truth without ND-necessity.
 - A hand-written write-up, `topics/classicism/writeups/reduced-power-stack-with-cantor-loops.md`,
@@ -66,7 +66,8 @@ all $s$.
 
 - Validation: OK. No model conflicts (0 before, 0 after).
 - Other models' verdicts are unchanged, since only new files were added.
-- Before/after lynchpin counts (`--background none`): see the final section.
+- Lynchpin counts (`python3 scripts/pmap.py lynchpins classicism --background none`), questions with up to two premises: **57,833 open before, 54,926 after, so 2,907 settled**. Of these, 2,787 come from the verdicts on finiteness and WIC, and 120 more from the failure of Truths are ND-necessary. Examples include the three core rows □FI ⊬ WIC, □FR ⊬ WIC and □FWR ⊬ WIC; AoI(e) ∧ □FWR ⊬ WIC; FI ∧ AoI(e) ⊬ WIC; Atomlessness ∧ □FI ⊬ WIC; and so on.
+- The off-limits conjecture FWI ⊬ Finitude is still open (rank #12999, 12 / 9817). Relational Choice ⊢ Transversal Choice is untouched.
 
 ## Q2: □CBC_t ∧ □FWR ⇒ WIC (unresolved)
 

@@ -93,3 +93,12 @@ arguments:
     proofs of the boxed verdicts already apply at both upper objects.
     At $E$ the fresh-transposition argument prevents a selector for pairs
     of individuals. There are at most eight propositions at every point.
+# cloud/r5-coalesced-symmetric (12 December 2026): the Lean model, a member of the group's Lean family,
+# and its proofs of the conditions it meets.
+lean:
+  param: Classicism.Meta.Intensional.R5OldNew.oneNewBase
+  meets:
+    infinitely-many-individuals: Classicism.Meta.Intensional.R5OldNew.oneNew_infinitelyManyIndividuals
+    directed-arrows-everywhere: Classicism.Meta.Intensional.R5OldNew.oneNew_directed_everywhere
+    finite-pinning: Classicism.Meta.Intensional.R5OldNew.oneNew_finitePinning
+    finite-extension-properties-everywhere: Classicism.Meta.Intensional.R5OldNew.oneNew_finiteExtensionPropertiesEverywhere

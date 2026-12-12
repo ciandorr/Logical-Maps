@@ -203,3 +203,15 @@ arguments:
   text: >-
     A marked-preimage name moves under a permutation of root individuals fixing all pure
     denotations.
+# cloud/r5-coalesced-symmetric (12 December 2026): the Lean model, a member of the group's Lean family,
+# and its proofs of the conditions it meets.
+lean:
+  param: Classicism.Meta.Intensional.R5OldNew.entrancesBase
+  meets:
+    infinitely-many-individuals: Classicism.Meta.Intensional.R5OldNew.entrances_infinitelyManyIndividuals
+    crossing-persistent-propositions: Classicism.Meta.Intensional.R5OldNew.entrances_crossing
+    crossing-persistent-propositions-somewhere: Classicism.Meta.Intensional.R5OldNew.entrances_crossing_somewhere
+    directed-arrows: Classicism.Meta.Intensional.R5OldNew.entrances_directed
+    directed-arrows-everywhere: Classicism.Meta.Intensional.R5OldNew.entrances_directed_everywhere
+    finite-pinning: Classicism.Meta.Intensional.R5OldNew.entrances_finitePinning
+    finite-extension-properties-everywhere: Classicism.Meta.Intensional.R5OldNew.entrances_finiteExtensionPropertiesEverywhere

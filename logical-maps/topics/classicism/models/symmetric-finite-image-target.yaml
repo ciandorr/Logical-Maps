@@ -145,3 +145,16 @@ notes: >-
   endomap and fails the necessary self-atom bridge. This model changes
   only that monoid. Both sites remain accessible and both satisfy the
   positive necessary claims.
+# cloud/r5-coalesced-symmetric (12 December 2026): the Lean model, a member of the group's Lean family,
+# and its proofs of the conditions it meets.
+lean:
+  param: Classicism.Meta.Intensional.R5FIT.base
+  meets:
+    infinitely-many-individuals: Classicism.Meta.Intensional.R5FIT.infinitelyManyIndividuals
+    crossing-persistent-propositions: Classicism.Meta.Intensional.R5FIT.crossing
+    crossing-persistent-propositions-somewhere: Classicism.Meta.Intensional.R5FIT.crossing_somewhere
+    directed-arrows: Classicism.Meta.Intensional.R5FIT.directed
+    directed-arrows-everywhere: Classicism.Meta.Intensional.R5FIT.directed_everywhere
+    symmetric-dead-end: Classicism.Meta.Intensional.R5FIT.symmetricDeadEnd
+    symmetric-dead-end-everywhere: Classicism.Meta.Intensional.R5FIT.symmetricDeadEnd_everywhere
+    hull-conditions: Classicism.Meta.Intensional.R5FIT.hullConditions

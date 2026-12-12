@@ -84,3 +84,14 @@ arguments:
     a symmetry and the truth is two-hat necessary. Sending the singleton
     into a fresh doublet defeats ND-necessity of the V-target proposition.
     W is accessible and has a truth failing two-hat necessity.
+# cloud/r5-coalesced-symmetric (12 December 2026): the Lean model, a member of the group's Lean family,
+# and its proofs of the conditions it meets.
+lean:
+  param: Classicism.Meta.Intensional.R5Paired.baseV
+  meets:
+    infinitely-many-individuals: Classicism.Meta.Intensional.R5Paired.infinitelyManyIndividuals_V
+    crossing-persistent-propositions: Classicism.Meta.Intensional.R5Paired.crossing_V
+    crossing-persistent-propositions-somewhere: Classicism.Meta.Intensional.R5Paired.crossing_somewhere_V
+    directed-arrows: Classicism.Meta.Intensional.R5Paired.directed true
+    directed-arrows-everywhere: Classicism.Meta.Intensional.R5Paired.directed_everywhere true
+    split-by-a-point: Classicism.Meta.Intensional.R5Paired.splitByAPoint_V

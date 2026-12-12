@@ -330,6 +330,13 @@ lean:
     - Classicism.Models.R4FreeWords
     - Classicism.Models.R4StoneRoot
     - Classicism.Models.R4Absorbing
+    # cloud/r5-coalesced-symmetric (12 December 2026)
+    - Classicism.Models.R5FiniteImageTarget
+    - Classicism.Models.R5OldNewEntrances
+    - Classicism.Models.R5PairedSites
+    - Classicism.Models.R5CoalescedAllMapsS5
+    - Classicism.Models.R5SymmetricMeets
+    - Classicism.Models.R5CoalescedAllFiniteFrames
     holds: ({model}).IsModel ∧ ({model}).HoldsAx {def}
     fails: ({model}).IsModel ∧ ¬ ({model}).HoldsAx {def}
     relative_categories: [signature]

@@ -279,3 +279,7 @@ lean:
     # cloud/r3-sigma-interpretations (12 December 2026)
     actuality-contingent: 'Classicism.Meta.Intensional.R3.contrast_actualityContingent'
     independent-pair: 'Classicism.Meta.Intensional.R3.contrast_independentPair'
+    # cloud/r5-coalesced-symmetric (12 December 2026)
+    infinitely-many-individuals-everywhere: Classicism.Meta.Intensional.R5SymMeets.Contrast.infinitelyManyIndividualsEverywhere
+    infinitely-many-propositions-everywhere: Classicism.Meta.Intensional.R5SymMeets.Contrast.infinitelyManyPropositionsEverywhere
+    finite-extension-properties-everywhere: Classicism.Meta.Intensional.R5SymMeets.Contrast.finiteExtensionPropertiesEverywhere

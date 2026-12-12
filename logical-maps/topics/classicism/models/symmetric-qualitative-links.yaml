@@ -354,3 +354,5 @@ lean:
     # cloud/r3-sigma-interpretations (12 December 2026)
     actuality-contingent: 'Classicism.Meta.Intensional.R3.links_actualityContingent'
     irreversible-arrow: 'Classicism.Meta.Intensional.R3.links_irreversibleArrow'
+    # cloud/r5-coalesced-symmetric (12 December 2026)
+    infinitely-many-propositions-everywhere: Classicism.Meta.Intensional.R5SymMeets.qualitativeLinks_infinitelyManyPropositionsEverywhere

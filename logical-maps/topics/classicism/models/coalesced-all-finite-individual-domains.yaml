@@ -279,6 +279,11 @@ lean:
     unretracted-arrow: Classicism.Meta.Coalesced.AllFinite.unretractedArrow
     fewer-propositions-after: Classicism.Meta.Coalesced.AllFinite.fewerPropositionsAfter
     actual-world-isolated: Classicism.Meta.Coalesced.AllFinite.actualWorldIsolated
+    # cloud/r5-coalesced-symmetric (12 December 2026)
+    maximal-partial-order: Classicism.Meta.Coalesced.AllFinite.R5Frames.maximalPartialOrder
+    maximal-partial-order-everywhere: Classicism.Meta.Coalesced.AllFinite.R5Frames.maximalPartialOrderEverywhere
+    dead-end-arrow: Classicism.Meta.Coalesced.AllFinite.R5Frames.deadEndArrow
+    dead-end-arrows-everywhere: Classicism.Meta.Coalesced.AllFinite.R5Frames.deadEndArrowsEverywhere
   verdicts:
   - holds: necessary-truth-implies-five-necessity
     ref: Classicism.Map.Models.coalesced_all_finite_individual_domains.necessary_truth_implies_five_necessity

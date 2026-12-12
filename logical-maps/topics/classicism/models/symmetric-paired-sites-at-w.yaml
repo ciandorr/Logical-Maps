@@ -82,3 +82,14 @@ arguments:
     Hence two-hat necessity implies ND-necessity. The proposition saying
     that the target is W is true and 5-necessary. It fails two-hat necessity
     at the inclusion into V, where every original true guard is ND-possible.
+# cloud/r5-coalesced-symmetric (12 December 2026): the Lean model, a member of the group's Lean family,
+# and its proofs of the conditions it meets.
+lean:
+  param: Classicism.Meta.Intensional.R5Paired.baseW
+  meets:
+    infinitely-many-individuals: Classicism.Meta.Intensional.R5Paired.infinitelyManyIndividuals_W
+    crossing-persistent-propositions: Classicism.Meta.Intensional.R5Paired.crossing_W
+    crossing-persistent-propositions-somewhere: Classicism.Meta.Intensional.R5Paired.crossing_somewhere_W
+    directed-arrows: Classicism.Meta.Intensional.R5Paired.directed false
+    directed-arrows-everywhere: Classicism.Meta.Intensional.R5Paired.directed_everywhere false
+    split-by-a-point: Classicism.Meta.Intensional.R5Paired.splitByAPoint_W

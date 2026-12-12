@@ -12440,6 +12440,84 @@
      "lines": [216, 223],
      "file": "Classicism/MapModels.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-axiom-of-infinity-t":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.SymBase.model_isModel",
+      "lines": [133, 133],
+      "file": "Classicism/Models/SymBase.lean"},
+     {"name":
+      "Classicism.Map.Arguments.necessary_axiom_of_infinity_propositions.necessary_axiom_of_infinity_t",
+      "lines": [53, 65],
+      "file": "Classicism/MapL6Arguments.lean"},
+     {"name":
+      "Classicism.Meta.Intensional.R5SymMeets.Two.finiteExtensionPropertiesEverywhere",
+      "lines": [93, 94],
+      "file": "Classicism/Models/R5SymmetricMeets.lean"},
+     {"name":
+      "Classicism.Meta.Intensional.R5SymMeets.Two.infinitelyManyPropositionsEverywhere",
+      "lines": [79, 91],
+      "file": "Classicism/Models/R5SymmetricMeets.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.FunCat.Ob",
+      "lines": [40, 41],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.SymBase.F",
+      "lines": [113, 113],
+      "file": "Classicism/Models/SymBase.lean"},
+     {"name": "Classicism.Meta.Intensional.SymIdeal.twoBase",
+      "lines": [882, 892],
+      "file": "Classicism/Models/SymmetricIdeal.lean"},
+     {"name": "Classicism.Meta.Intensional.FunCat.instSmallCategoryOb",
+      "lines": [43, 46],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.SymBase.model",
+      "lines": [129, 131],
+      "file": "Classicism/Models/SymBase.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.symmetric_two_object_unpinned.necessary_axiom_of_infinity_t",
+     "lines": [9708, 9710],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-axiom-of-infinity-e":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.SymBase.model_isModel",
+      "lines": [133, 133],
+      "file": "Classicism/Models/SymBase.lean"},
+     {"name":
+      "Classicism.Map.Arguments.necessary_axiom_of_infinity_individuals.necessary_axiom_of_infinity_e",
+      "lines": [33, 47],
+      "file": "Classicism/MapL6Arguments.lean"},
+     {"name":
+      "Classicism.Meta.Intensional.R5SymMeets.Two.finiteExtensionPropertiesEverywhere",
+      "lines": [93, 94],
+      "file": "Classicism/Models/R5SymmetricMeets.lean"},
+     {"name":
+      "Classicism.Meta.Intensional.R5SymMeets.Two.infinitelyManyIndividualsEverywhere",
+      "lines": [76, 77],
+      "file": "Classicism/Models/R5SymmetricMeets.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.FunCat.Ob",
+      "lines": [40, 41],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.SymBase.F",
+      "lines": [113, 113],
+      "file": "Classicism/Models/SymBase.lean"},
+     {"name": "Classicism.Meta.Intensional.SymIdeal.twoBase",
+      "lines": [882, 892],
+      "file": "Classicism/Models/SymmetricIdeal.lean"},
+     {"name": "Classicism.Meta.Intensional.FunCat.instSmallCategoryOb",
+      "lines": [43, 46],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.SymBase.model",
+      "lines": [129, 131],
+      "file": "Classicism/Models/SymBase.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.symmetric_two_object_unpinned.necessary_axiom_of_infinity_e",
+     "lines": [9704, 9706],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-two":
    {"proofs":
     [{"name": "Classicism.Meta.Intensional.SymBase.model_isModel",
@@ -17306,7 +17384,85 @@
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-qualitative-contrast-at-w1":
-  {"independence-signature-r":
+  {"necessary-axiom-of-infinity-t":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.SymBase.model_isModel",
+      "lines": [133, 133],
+      "file": "Classicism/Models/SymBase.lean"},
+     {"name":
+      "Classicism.Map.Arguments.necessary_axiom_of_infinity_propositions.necessary_axiom_of_infinity_t",
+      "lines": [53, 65],
+      "file": "Classicism/MapL6Arguments.lean"},
+     {"name":
+      "Classicism.Meta.Intensional.R5SymMeets.Contrast.finiteExtensionPropertiesEverywhere_W₁",
+      "lines": [152, 153],
+      "file": "Classicism/Models/R5SymmetricMeets.lean"},
+     {"name":
+      "Classicism.Meta.Intensional.R5SymMeets.Contrast.infinitelyManyPropositionsEverywhere_W₁",
+      "lines": [149, 150],
+      "file": "Classicism/Models/R5SymmetricMeets.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.FunCat.Ob",
+      "lines": [40, 41],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.SymBase.F",
+      "lines": [113, 113],
+      "file": "Classicism/Models/SymBase.lean"},
+     {"name": "Classicism.Meta.Intensional.SymIdeal.contrastBaseW₁",
+      "lines": [308, 309],
+      "file": "Classicism/Models/SymmetricIdealMeets.lean"},
+     {"name": "Classicism.Meta.Intensional.FunCat.instSmallCategoryOb",
+      "lines": [43, 46],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.SymBase.model",
+      "lines": [129, 131],
+      "file": "Classicism/Models/SymBase.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.symmetric_qualitative_contrast_at_w1.necessary_axiom_of_infinity_t",
+     "lines": [10224, 10226],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-axiom-of-infinity-e":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.SymBase.model_isModel",
+      "lines": [133, 133],
+      "file": "Classicism/Models/SymBase.lean"},
+     {"name":
+      "Classicism.Map.Arguments.necessary_axiom_of_infinity_individuals.necessary_axiom_of_infinity_e",
+      "lines": [33, 47],
+      "file": "Classicism/MapL6Arguments.lean"},
+     {"name":
+      "Classicism.Meta.Intensional.R5SymMeets.Contrast.finiteExtensionPropertiesEverywhere_W₁",
+      "lines": [152, 153],
+      "file": "Classicism/Models/R5SymmetricMeets.lean"},
+     {"name":
+      "Classicism.Meta.Intensional.R5SymMeets.Contrast.infinitelyManyIndividualsEverywhere_W₁",
+      "lines": [146, 147],
+      "file": "Classicism/Models/R5SymmetricMeets.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.FunCat.Ob",
+      "lines": [40, 41],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.SymBase.F",
+      "lines": [113, 113],
+      "file": "Classicism/Models/SymBase.lean"},
+     {"name": "Classicism.Meta.Intensional.SymIdeal.contrastBaseW₁",
+      "lines": [308, 309],
+      "file": "Classicism/Models/SymmetricIdealMeets.lean"},
+     {"name": "Classicism.Meta.Intensional.FunCat.instSmallCategoryOb",
+      "lines": [43, 46],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.SymBase.model",
+      "lines": [129, 131],
+      "file": "Classicism/Models/SymBase.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.symmetric_qualitative_contrast_at_w1.necessary_axiom_of_infinity_e",
+     "lines": [10220, 10222],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "independence-signature-r":
    {"proofs":
     [{"name": "Classicism.Meta.Intensional.SymBase.model_isModel",
       "lines": [133, 133],
@@ -18039,6 +18195,45 @@
      "Classicism.Map.Models.symmetric_old_new_individuals.necessary_boolean_completeness_r",
      "lines": [240, 244],
      "file": "Classicism/MapModels.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-axiom-of-infinity-e":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.SymBase.model_isModel",
+      "lines": [133, 133],
+      "file": "Classicism/Models/SymBase.lean"},
+     {"name":
+      "Classicism.Map.Arguments.necessary_axiom_of_infinity_individuals.necessary_axiom_of_infinity_e",
+      "lines": [33, 47],
+      "file": "Classicism/MapL6Arguments.lean"},
+     {"name":
+      "Classicism.Meta.Intensional.R5SymMeets.OldNewMeets.finiteExtensionPropertiesEverywhere",
+      "lines": [212, 213],
+      "file": "Classicism/Models/R5SymmetricMeets.lean"},
+     {"name":
+      "Classicism.Meta.Intensional.R5SymMeets.OldNewMeets.infinitelyManyIndividualsEverywhere",
+      "lines": [206, 210],
+      "file": "Classicism/Models/R5SymmetricMeets.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.FunCat.Ob",
+      "lines": [40, 41],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.SymBase.F",
+      "lines": [113, 113],
+      "file": "Classicism/Models/SymBase.lean"},
+     {"name": "Classicism.Meta.Intensional.OldNew.base",
+      "lines": [100, 109],
+      "file": "Classicism/Models/OldNewBase.lean"},
+     {"name": "Classicism.Meta.Intensional.FunCat.instSmallCategoryOb",
+      "lines": [43, 46],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.SymBase.model",
+      "lines": [129, 131],
+      "file": "Classicism/Models/SymBase.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.symmetric_old_new_individuals.necessary_axiom_of_infinity_e",
+     "lines": [10880, 10882],
+     "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "independence-signature-r":
    {"proofs":
@@ -19517,6 +19712,106 @@
      "lines": [280, 282],
      "file": "Classicism/MapModels.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "potential-infinity-e":
+   {"proofs":
+    [{"name":
+      "Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.isModel",
+      "lines": [45, 46],
+      "file": "Classicism/Models/FixedPointEntranceModel.lean"},
+     {"name":
+      "Classicism.Map.Arguments.potential_infinity_one_individual.potential_infinity_e",
+      "lines": [21, 27],
+      "file": "Classicism/MapL6Arguments.lean"},
+     {"name":
+      "Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.individual_singleton",
+      "lines": [48, 50],
+      "file": "Classicism/Models/FixedPointEntranceModel.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.FunCat.Ob",
+      "lines": [40, 41],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.cone",
+      "lines": [35, 37],
+      "file": "Classicism/Models/FixedPointEntranceModel.lean"},
+     {"name": "Classicism.Meta.Intensional.FunCat.instSmallCategoryOb",
+      "lines": [43, 46],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name":
+      "Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model",
+      "lines": [39, 43],
+      "file": "Classicism/Models/FixedPointEntranceModel.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.symmetric_entrance_qualitative_links.potential_infinity_e",
+     "lines": [10728, 10730],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "possible-infinity-e":
+   {"proofs":
+    [{"name":
+      "Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.isModel",
+      "lines": [45, 46],
+      "file": "Classicism/Models/FixedPointEntranceModel.lean"},
+     {"name": "Classicism.Map.Arguments.one_individual.possible_infinity_e",
+      "lines": [138, 142],
+      "file": "Classicism/MapArguments.lean"},
+     {"name":
+      "Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.individual_singleton",
+      "lines": [48, 50],
+      "file": "Classicism/Models/FixedPointEntranceModel.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.FunCat.Ob",
+      "lines": [40, 41],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.cone",
+      "lines": [35, 37],
+      "file": "Classicism/Models/FixedPointEntranceModel.lean"},
+     {"name": "Classicism.Meta.Intensional.FunCat.instSmallCategoryOb",
+      "lines": [43, 46],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name":
+      "Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model",
+      "lines": [39, 43],
+      "file": "Classicism/Models/FixedPointEntranceModel.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.symmetric_entrance_qualitative_links.possible_infinity_e",
+     "lines": [10724, 10726],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "infinity-e":
+   {"proofs":
+    [{"name":
+      "Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.isModel",
+      "lines": [45, 46],
+      "file": "Classicism/Models/FixedPointEntranceModel.lean"},
+     {"name": "Classicism.Map.Arguments.one_individual.infinity_e",
+      "lines": [122, 129],
+      "file": "Classicism/MapArguments.lean"},
+     {"name":
+      "Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.individual_singleton",
+      "lines": [48, 50],
+      "file": "Classicism/Models/FixedPointEntranceModel.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.FunCat.Ob",
+      "lines": [40, 41],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.cone",
+      "lines": [35, 37],
+      "file": "Classicism/Models/FixedPointEntranceModel.lean"},
+     {"name": "Classicism.Meta.Intensional.FunCat.instSmallCategoryOb",
+      "lines": [43, 46],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name":
+      "Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model",
+      "lines": [39, 43],
+      "file": "Classicism/Models/FixedPointEntranceModel.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.symmetric_entrance_qualitative_links.infinity_e",
+     "lines": [10716, 10718],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "independence-signature-r":
    {"proofs":
     [{"name":
@@ -19614,6 +19909,39 @@
      "Classicism.Map.Models.symmetric_entrance_qualitative_links.barcan_relational",
      "lines": [288, 291],
      "file": "Classicism/MapModels.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "axiom-of-infinity-e":
+   {"proofs":
+    [{"name":
+      "Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.isModel",
+      "lines": [45, 46],
+      "file": "Classicism/Models/FixedPointEntranceModel.lean"},
+     {"name": "Classicism.Map.Arguments.one_individual.axiom_of_infinity_e",
+      "lines": [131, 136],
+      "file": "Classicism/MapArguments.lean"},
+     {"name":
+      "Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.individual_singleton",
+      "lines": [48, 50],
+      "file": "Classicism/Models/FixedPointEntranceModel.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.FunCat.Ob",
+      "lines": [40, 41],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.cone",
+      "lines": [35, 37],
+      "file": "Classicism/Models/FixedPointEntranceModel.lean"},
+     {"name": "Classicism.Meta.Intensional.FunCat.instSmallCategoryOb",
+      "lines": [43, 46],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name":
+      "Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model",
+      "lines": [39, 43],
+      "file": "Classicism/Models/FixedPointEntranceModel.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.symmetric_entrance_qualitative_links.axiom_of_infinity_e",
+     "lines": [10720, 10722],
+     "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-collapse-pair-sigma-true-atom":
   {"truths-are-nd-necessary":
@@ -98039,6 +98367,88 @@
     "certificate":
     {"name": "Classicism.Map.Models.coalesced_constant_indexed_root.actuality",
      "lines": [10060, 10062],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
+  "coalesced-all-maps-and-countable-s5-root":
+  {"truths-are-nd-necessary":
+   {"proofs":
+    [{"name":
+      "Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary",
+      "lines": [109, 116],
+      "file": "Classicism/MapArguments.lean"},
+     {"name": "Classicism.Meta.Coalesced.R5AllMapsS5.data_isolated",
+      "lines": [61, 62],
+      "file": "Classicism/Models/R5CoalescedAllMapsS5.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Coalesced.R5AllMapsS5.data",
+      "lines": [45, 50],
+      "file": "Classicism/Models/R5CoalescedAllMapsS5.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.coalesced_all_maps_and_countable_s5_root.truths_are_nd_necessary",
+     "lines": [9032, 9034],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "relational-choice-r":
+   {"proofs":
+    [{"name":
+      "Classicism.Map.Arguments.coalesced_sums.relational_choice_free_root.relational_choice_r",
+      "lines": [533, 537],
+      "file": "Classicism/MapArguments.lean"},
+     {"name": "Classicism.Meta.Coalesced.R5AllMapsS5.data_free",
+      "lines": [55, 56],
+      "file": "Classicism/Models/R5CoalescedAllMapsS5.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Coalesced.R5AllMapsS5.data",
+      "lines": [45, 50],
+      "file": "Classicism/Models/R5CoalescedAllMapsS5.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.coalesced_all_maps_and_countable_s5_root.relational_choice_r",
+     "lines": [9024, 9026],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "independence-signature-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Signature.sigmaTop_admitted",
+      "lines": [215, 216],
+      "file": "Classicism/Semantics/Interpretations.lean"},
+     {"name": "Classicism.Meta.Intensional.Premodel.withTop_isModel",
+      "lines": [238, 239],
+      "file": "Classicism/Semantics/Interpretations.lean"},
+     {"name": "Classicism.Map.Arguments.sigma_top.independence_signature_r",
+      "lines": [384, 387],
+      "file": "Classicism/MapArguments.lean"},
+     {"name": "Classicism.Meta.Intensional.Premodel.withTop_sigmaTop",
+      "lines": [241, 246],
+      "file": "Classicism/Semantics/Interpretations.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Coalesced.R5AllMapsS5.data",
+      "lines": [45, 50],
+      "file": "Classicism/Models/R5CoalescedAllMapsS5.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.coalesced_all_maps_and_countable_s5_root.independence_signature_r",
+     "lines": [9036, 9038],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "actuality":
+   {"proofs":
+    [{"name":
+      "Classicism.Map.Arguments.coalesced_sums.actuality_singleton_root.actuality",
+      "lines": [521, 527],
+      "file": "Classicism/MapArguments.lean"},
+     {"name": "Classicism.Meta.Coalesced.R5AllMapsS5.data_isolated",
+      "lines": [61, 62],
+      "file": "Classicism/Models/R5CoalescedAllMapsS5.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Coalesced.R5AllMapsS5.data",
+      "lines": [45, 50],
+      "file": "Classicism/Models/R5CoalescedAllMapsS5.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.coalesced_all_maps_and_countable_s5_root.actuality",
+     "lines": [9028, 9030],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "coalesced-all-finite-individual-domains":

@@ -646,4 +646,86 @@ theorem ptBase_independentPair : IndependentPair ptBase.model :=
         · exact ⟨y + 6, by simp only; split_ifs <;> omega⟩, rfl⟩)))
     (show (0 : ℕ) = 0 ∧ (0 : ℕ) = 0 ∧ (0 : ℕ) ≠ 1 from ⟨rfl, rfl, by decide⟩)
 
+/-! ### The qualitative contrast -/
+
+/-- At `W₀` every arrow is a symmetry, so the symmetry group is the arrows into `W₀`, pinned
+down by the empty set. -/
+theorem contrast_symmetryGroupPinned : contrastBase.SymmetryGroupPinned := by
+  refine ⟨∅, Set.finite_empty, fun V h i _ => ?_⟩
+  have key : ∀ (h : contrastBase.W₀ ⟶ V) {U : contrastCat.Ob} (j : V ⟶ U),
+      (⟨U, PUnit.unit, h ≫ j⟩ : Tuple (SymT contrastBase.F.De contrastBase.G contrastBase.J) .t contrastBase.W₀) ∈
+        contrastBase.groupProp ↔ U = W₀ := by
+    intro h U j
+    constructor
+    · rintro ⟨g, -, he⟩
+      exact congrArg Sigma.fst he
+    · rintro rfl
+      exact ⟨h ≫ j, trivial, rfl⟩
+  ext ⟨U, ⟨⟩, j⟩
+  simp only [Intension.mem_map]
+  rw [key h j, key i j]
+
+/-- `symmetric-qualitative-contrast`: every world sees one at `W₁`, outside the symmetries. -/
+theorem contrast_actualityContingent : ActualityContingent contrast :=
+  symBase_actualityContingent contrastBase contrast_symmetryGroupPinned fun {V} h =>
+    ⟨W₁, FunCat.arr (F := contrastCat) (i := V) (j := W₁) id Function.bijective_id,
+      fun g _ e => by cases congrArg Sigma.fst e⟩
+
+/-- "The world is at `W₁` and its arrow sends `n` to `0`", in the qualitative contrast. -/
+def contrastProp (n : ℕ) : Intension (SymT contrastBase.F.De contrastBase.G contrastBase.J) .t contrastBase.W₀ :=
+  {t | t.1 = W₁ ∧ FunCat.fn t.2.2 n = (0 : ℕ)}
+
+theorem contrastProp_mem (n : ℕ) : contrastProp n ∈ Set.range (contrast.incl .t contrastBase.W₀) := by
+  refine (SymBase.mem_range_iff (S := contrastBase) .t (contrastProp n)).2 ⟨⟨{n}, Set.finite_singleton n, ?_⟩, ?_⟩
+  · intro V h i hhi
+    ext ⟨U, ⟨⟩, j⟩
+    have e : FunCat.fn h n = FunCat.fn i n := hhi n rfl
+    show (U = W₁ ∧ FunCat.fn j (FunCat.fn h n) = (0 : ℕ)) ↔ (U = W₁ ∧ FunCat.fn j (FunCat.fn i n) = (0 : ℕ))
+    rw [e]
+  · rintro V ⟨⟩ k g hg ⟨rfl, hk⟩
+    have : g = 𝟙 _ := Set.mem_singleton_iff.1 hg
+    subst this
+    exact ⟨rfl, hk⟩
+
+/-- `symmetric-qualitative-contrast`: among the arrows into `W₁`, `p := {h : h 0 = 0}` and
+`q := {h : h 1 = 0}`; `k := (0 1)`, `k' := (0 1 2)`, `l := 1`, `l' := (0 2)`, arrows `W₀ → W₀`. -/
+theorem contrast_independentPair : IndependentPair contrast := by
+  obtain ⟨p, hp⟩ := contrastProp_mem 0
+  obtain ⟨q, hq⟩ := contrastProp_mem 1
+  have hp' : contrast.incl .t contrast.W₀ p = contrastProp 0 := hp
+  have hq' : contrast.incl .t contrast.W₀ q = contrastProp 1 := hq
+  let A : ∀ {V U : contrastCat.Ob}, Equiv.Perm ℕ → (V ⟶ U) := fun e =>
+    FunCat.arr (F := contrastCat) e e.bijective
+  let toW₁ : contrastBase.W₀ ⟶ W₁ := A (Equiv.refl ℕ)
+  have alike : ∀ (n : ℕ) (k k' : contrastBase.W₀ ⟶ contrastBase.W₀), FunCat.fn k n = FunCat.fn k' n →
+      Intension.map contrast.inner k (contrastProp n) = Intension.map contrast.inner k' (contrastProp n) := by
+    intro n k k' e
+    ext ⟨U, ⟨⟩, j⟩
+    show (U = W₁ ∧ FunCat.fn j (FunCat.fn k n) = (0 : ℕ)) ↔ (U = W₁ ∧ FunCat.fn j (FunCat.fn k' n) = (0 : ℕ))
+    rw [e]
+  have unlike : ∀ (n : ℕ) (k k' : contrastBase.W₀ ⟶ contrastBase.W₀), FunCat.fn k n = (0 : ℕ) →
+      FunCat.fn k' n ≠ (0 : ℕ) →
+      Intension.map contrast.inner k (contrastProp n) ≠ Intension.map contrast.inner k' (contrastProp n) := by
+    intro n k k' hk hk' e
+    have := congrArg (fun T => (⟨W₁, PUnit.unit, toW₁⟩ : Tuple contrast.inner .t contrastBase.W₀) ∈ T) e
+    simp only [eq_iff_iff] at this
+    change (W₁ = W₁ ∧ FunCat.fn k n = (0 : ℕ)) ↔ (W₁ = W₁ ∧ FunCat.fn k' n = (0 : ℕ)) at this
+    exact hk' (this.1 ⟨rfl, hk⟩).2
+  refine ⟨p, q, ?_, ?_, ?_, ⟨contrastBase.W₀, A (Equiv.swap 0 1), A (Equiv.swap (0 : ℕ) 1 * Equiv.swap 1 2), ?_, ?_⟩,
+    ⟨contrastBase.W₀, 𝟙 _, A (Equiv.swap 0 2), ?_, ?_⟩⟩
+  · rw [hp']; exact ⟨⟨W₁, PUnit.unit, toW₁⟩, rfl, rfl⟩
+  · rw [hq']; exact ⟨⟨W₁, PUnit.unit, A (Equiv.swap 0 1)⟩, rfl, Equiv.swap_apply_right (0 : ℕ) 1⟩
+  · rw [hp', hq']
+    exact Set.disjoint_left.2 fun t h1 h2 =>
+      absurd (t.2.2.2 |> fun hb => hb.1 (h1.2.trans h2.2.symm)) (by decide)
+  · rw [hp']
+    exact alike 0 _ _ (show Equiv.swap (0 : ℕ) 1 0 = (Equiv.swap (0 : ℕ) 1 * Equiv.swap 1 2 : Equiv.Perm ℕ) 0 by decide)
+  · rw [hq']
+    exact unlike 1 _ _ (show Equiv.swap (0 : ℕ) 1 1 = 0 by decide)
+      (show (Equiv.swap (0 : ℕ) 1 * Equiv.swap 1 2 : Equiv.Perm ℕ) 1 ≠ 0 by decide)
+  · rw [hq']
+    exact alike 1 _ _ (show (1 : ℕ) = Equiv.swap (0 : ℕ) 2 1 by decide)
+  · rw [hp']
+    exact unlike 0 _ _ rfl (show Equiv.swap (0 : ℕ) 2 0 ≠ 0 by decide)
+
 end Classicism.Meta.Intensional.R3

@@ -274,3 +274,6 @@ lean:
   meets:
     transposable: Classicism.Meta.Intensional.SymIdeal.contrast_transposable
     infinitely-many-individuals: Classicism.Meta.Intensional.SymIdeal.contrast_infinitelyManyIndividuals
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    actuality-contingent: 'Classicism.Meta.Intensional.R3.contrast_actualityContingent'
+    independent-pair: 'Classicism.Meta.Intensional.R3.contrast_independentPair'

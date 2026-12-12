@@ -10785,4 +10785,124 @@ theorem uncountable_words_supported_pair_flips.mckinsey : Statements.Models.unco
 theorem uncountable_words_supported_pair_flips.necessary_mckinsey : Statements.Models.uncountable_words_supported_pair_flips.necessary_mckinsey :=
   ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair), Classicism.Map.Arguments.split_proposition_necessary_mckinsey.necessary_mckinsey (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)) (Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)) (Classicism.Meta.Intensional.R4Ext.FreeWords.splitPropositionSomewhere (α := Classicism.Meta.Intensional.R4Ext.FreeWords.Pair))⟩
 
+/-- `stone-terminal-root`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem stone_terminal_root.modal_dot_three : Statements.Models.stone_terminal_root.modal_dot_three :=
+  ⟨Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.RO, Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO) (Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.RO) (Classicism.Meta.Coalesced.StoneFan.R4Root.crossingPersistentPropositions Classicism.Meta.Coalesced.StoneFan.R4Root.RO Classicism.Meta.Coalesced.StoneFan.R4Root.ro_split)⟩
+
+/-- `stone-terminal-root`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem stone_terminal_root.necessary_modal_dot_three : Statements.Models.stone_terminal_root.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.RO, Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO) (Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.RO) (Classicism.Meta.Coalesced.StoneFan.R4Root.crossingPersistentPropositionsSomewhere Classicism.Meta.Coalesced.StoneFan.R4Root.RO Classicism.Meta.Coalesced.StoneFan.R4Root.ro_split)⟩
+
+/-- `stone-terminal-root`: McKinsey holds, by the argument `dead-end-mckinsey`. -/
+theorem stone_terminal_root.mckinsey : Statements.Models.stone_terminal_root.mckinsey :=
+  ⟨Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.RO, Classicism.Map.Arguments.dead_end_mckinsey.mckinsey (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO) (Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.RO) (Classicism.Meta.Coalesced.StoneFan.R4Root.deadEndArrow Classicism.Meta.Coalesced.StoneFan.R4Root.RO)⟩
+
+/-- `stone-terminal-root`: □McKinsey holds, by the argument `dead-end-necessary-mckinsey`. -/
+theorem stone_terminal_root.necessary_mckinsey : Statements.Models.stone_terminal_root.necessary_mckinsey :=
+  ⟨Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.RO, Classicism.Map.Arguments.dead_end_necessary_mckinsey.necessary_mckinsey (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO) (Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.RO) (Classicism.Meta.Coalesced.StoneFan.R4Root.deadEndArrowsEverywhere Classicism.Meta.Coalesced.StoneFan.R4Root.RO)⟩
+
+/-- `stone-terminal-root`: .2 fails, by the argument `disjoint-persistent-dot-two`. -/
+theorem stone_terminal_root.modal_dot_two : Statements.Models.stone_terminal_root.modal_dot_two :=
+  ⟨Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.RO, Classicism.Map.Arguments.disjoint_persistent_dot_two.modal_dot_two (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO) (Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.RO) (Classicism.Meta.Coalesced.StoneFan.R4Root.disjointPersistentPropositions Classicism.Meta.Coalesced.StoneFan.R4Root.RO Classicism.Meta.Coalesced.StoneFan.R4Root.ro_split)⟩
+
+/-- `stone-terminal-root`: □.2 fails, by the argument `disjoint-persistent-necessary-dot-two`. -/
+theorem stone_terminal_root.necessary_modal_dot_two : Statements.Models.stone_terminal_root.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.RO, Classicism.Map.Arguments.disjoint_persistent_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO) (Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.RO) (Classicism.Meta.Coalesced.StoneFan.R4Root.disjointPersistentPropositionsSomewhere Classicism.Meta.Coalesced.StoneFan.R4Root.RO Classicism.Meta.Coalesced.StoneFan.R4Root.ro_split)⟩
+
+/-- `stone-terminal-root`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem stone_terminal_root.axiom_of_infinity_t : Statements.Models.stone_terminal_root.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.RO, Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO) (Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.RO) (Classicism.Meta.Coalesced.StoneFan.R4Root.extFull Classicism.Meta.Coalesced.StoneFan.R4Root.RO) (Classicism.Meta.Coalesced.StoneFan.R4Root.infinitelyManyPropositions Classicism.Meta.Coalesced.StoneFan.R4Root.RO)⟩
+
+/-- `stone-terminal-root`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem stone_terminal_root.infinity_t : Statements.Models.stone_terminal_root.infinity_t :=
+  ⟨Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.RO, Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO) (Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.RO) (Classicism.Meta.Coalesced.StoneFan.R4Root.extFull Classicism.Meta.Coalesced.StoneFan.R4Root.RO) (Classicism.Meta.Coalesced.StoneFan.R4Root.infinitelyManyPropositions Classicism.Meta.Coalesced.StoneFan.R4Root.RO)⟩
+
+/-- `stone-terminal-root`: Grz holds, by the argument `maximal-partial-order-grz`. -/
+theorem stone_terminal_root.grz : Statements.Models.stone_terminal_root.grz :=
+  ⟨Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.RO, Classicism.Map.Arguments.maximal_partial_order_grz.grz (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO) (Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.RO) (Classicism.Meta.Coalesced.StoneFan.R4Root.maximalPartialOrder Classicism.Meta.Coalesced.StoneFan.R4Root.RO)⟩
+
+/-- `stone-terminal-root`: □Grz holds, by the argument `maximal-partial-order-necessary-grz`. -/
+theorem stone_terminal_root.necessary_grz : Statements.Models.stone_terminal_root.necessary_grz :=
+  ⟨Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.RO, Classicism.Map.Arguments.maximal_partial_order_necessary_grz.necessary_grz (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO) (Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.RO) (Classicism.Meta.Coalesced.StoneFan.R4Root.maximalPartialOrderEverywhere Classicism.Meta.Coalesced.StoneFan.R4Root.RO)⟩
+
+/-- `stone-terminal-root`: Infinity Schema (type e) fails, by the argument `one-individual`. -/
+theorem stone_terminal_root.infinity_e : Statements.Models.stone_terminal_root.infinity_e :=
+  ⟨Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.RO, Classicism.Map.Arguments.one_individual.infinity_e (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO) (Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.RO) (Classicism.Meta.Coalesced.StoneFan.R4Root.oneIndividual Classicism.Meta.Coalesced.StoneFan.R4Root.RO)⟩
+
+/-- `stone-terminal-root`: Axiom of Infinity (type e) fails, by the argument `one-individual`. -/
+theorem stone_terminal_root.axiom_of_infinity_e : Statements.Models.stone_terminal_root.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.RO, Classicism.Map.Arguments.one_individual.axiom_of_infinity_e (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO) (Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.RO) (Classicism.Meta.Coalesced.StoneFan.R4Root.oneIndividual Classicism.Meta.Coalesced.StoneFan.R4Root.RO)⟩
+
+/-- `stone-terminal-root`: Possible Infinity (type e) fails, by the argument `one-individual`. -/
+theorem stone_terminal_root.possible_infinity_e : Statements.Models.stone_terminal_root.possible_infinity_e :=
+  ⟨Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.RO, Classicism.Map.Arguments.one_individual.possible_infinity_e (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO) (Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.RO) (Classicism.Meta.Coalesced.StoneFan.R4Root.oneIndividual Classicism.Meta.Coalesced.StoneFan.R4Root.RO)⟩
+
+/-- `stone-terminal-root`: Potential Infinity (type e) fails, by the argument `potential-infinity-one-individual`. -/
+theorem stone_terminal_root.potential_infinity_e : Statements.Models.stone_terminal_root.potential_infinity_e :=
+  ⟨Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.RO, Classicism.Map.Arguments.potential_infinity_one_individual.potential_infinity_e (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO) (Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.RO) (Classicism.Meta.Coalesced.StoneFan.R4Root.oneIndividual Classicism.Meta.Coalesced.StoneFan.R4Root.RO)⟩
+
+/-- `stone-terminal-root`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem stone_terminal_root.transversal_choice_r : Statements.Models.stone_terminal_root.transversal_choice_r :=
+  ⟨Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.RO, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO) (Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.RO) (Classicism.Meta.Coalesced.StoneFan.R4Root.extFull Classicism.Meta.Coalesced.StoneFan.R4Root.RO)⟩
+
+/-- `stonean-finite-terminals`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem stonean_finite_terminals.modal_dot_three : Statements.Models.stonean_finite_terminals.modal_dot_three :=
+  ⟨Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.PRO, Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO) (Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.PRO) (Classicism.Meta.Coalesced.StoneFan.R4Root.crossingPersistentPropositions Classicism.Meta.Coalesced.StoneFan.R4Root.PRO Classicism.Meta.Coalesced.StoneFan.R4Root.pro_split)⟩
+
+/-- `stonean-finite-terminals`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem stonean_finite_terminals.necessary_modal_dot_three : Statements.Models.stonean_finite_terminals.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.PRO, Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO) (Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.PRO) (Classicism.Meta.Coalesced.StoneFan.R4Root.crossingPersistentPropositionsSomewhere Classicism.Meta.Coalesced.StoneFan.R4Root.PRO Classicism.Meta.Coalesced.StoneFan.R4Root.pro_split)⟩
+
+/-- `stonean-finite-terminals`: McKinsey holds, by the argument `dead-end-mckinsey`. -/
+theorem stonean_finite_terminals.mckinsey : Statements.Models.stonean_finite_terminals.mckinsey :=
+  ⟨Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.PRO, Classicism.Map.Arguments.dead_end_mckinsey.mckinsey (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO) (Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.PRO) (Classicism.Meta.Coalesced.StoneFan.R4Root.deadEndArrow Classicism.Meta.Coalesced.StoneFan.R4Root.PRO)⟩
+
+/-- `stonean-finite-terminals`: □McKinsey holds, by the argument `dead-end-necessary-mckinsey`. -/
+theorem stonean_finite_terminals.necessary_mckinsey : Statements.Models.stonean_finite_terminals.necessary_mckinsey :=
+  ⟨Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.PRO, Classicism.Map.Arguments.dead_end_necessary_mckinsey.necessary_mckinsey (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO) (Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.PRO) (Classicism.Meta.Coalesced.StoneFan.R4Root.deadEndArrowsEverywhere Classicism.Meta.Coalesced.StoneFan.R4Root.PRO)⟩
+
+/-- `stonean-finite-terminals`: .2 fails, by the argument `disjoint-persistent-dot-two`. -/
+theorem stonean_finite_terminals.modal_dot_two : Statements.Models.stonean_finite_terminals.modal_dot_two :=
+  ⟨Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.PRO, Classicism.Map.Arguments.disjoint_persistent_dot_two.modal_dot_two (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO) (Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.PRO) (Classicism.Meta.Coalesced.StoneFan.R4Root.disjointPersistentPropositions Classicism.Meta.Coalesced.StoneFan.R4Root.PRO Classicism.Meta.Coalesced.StoneFan.R4Root.pro_split)⟩
+
+/-- `stonean-finite-terminals`: □.2 fails, by the argument `disjoint-persistent-necessary-dot-two`. -/
+theorem stonean_finite_terminals.necessary_modal_dot_two : Statements.Models.stonean_finite_terminals.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.PRO, Classicism.Map.Arguments.disjoint_persistent_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO) (Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.PRO) (Classicism.Meta.Coalesced.StoneFan.R4Root.disjointPersistentPropositionsSomewhere Classicism.Meta.Coalesced.StoneFan.R4Root.PRO Classicism.Meta.Coalesced.StoneFan.R4Root.pro_split)⟩
+
+/-- `stonean-finite-terminals`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem stonean_finite_terminals.axiom_of_infinity_t : Statements.Models.stonean_finite_terminals.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.PRO, Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO) (Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.PRO) (Classicism.Meta.Coalesced.StoneFan.R4Root.extFull Classicism.Meta.Coalesced.StoneFan.R4Root.PRO) (Classicism.Meta.Coalesced.StoneFan.R4Root.infinitelyManyPropositions Classicism.Meta.Coalesced.StoneFan.R4Root.PRO)⟩
+
+/-- `stonean-finite-terminals`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem stonean_finite_terminals.infinity_t : Statements.Models.stonean_finite_terminals.infinity_t :=
+  ⟨Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.PRO, Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO) (Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.PRO) (Classicism.Meta.Coalesced.StoneFan.R4Root.extFull Classicism.Meta.Coalesced.StoneFan.R4Root.PRO) (Classicism.Meta.Coalesced.StoneFan.R4Root.infinitelyManyPropositions Classicism.Meta.Coalesced.StoneFan.R4Root.PRO)⟩
+
+/-- `stonean-finite-terminals`: Grz holds, by the argument `maximal-partial-order-grz`. -/
+theorem stonean_finite_terminals.grz : Statements.Models.stonean_finite_terminals.grz :=
+  ⟨Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.PRO, Classicism.Map.Arguments.maximal_partial_order_grz.grz (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO) (Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.PRO) (Classicism.Meta.Coalesced.StoneFan.R4Root.maximalPartialOrder Classicism.Meta.Coalesced.StoneFan.R4Root.PRO)⟩
+
+/-- `stonean-finite-terminals`: □Grz holds, by the argument `maximal-partial-order-necessary-grz`. -/
+theorem stonean_finite_terminals.necessary_grz : Statements.Models.stonean_finite_terminals.necessary_grz :=
+  ⟨Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.PRO, Classicism.Map.Arguments.maximal_partial_order_necessary_grz.necessary_grz (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO) (Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.PRO) (Classicism.Meta.Coalesced.StoneFan.R4Root.maximalPartialOrderEverywhere Classicism.Meta.Coalesced.StoneFan.R4Root.PRO)⟩
+
+/-- `stonean-finite-terminals`: Infinity Schema (type e) fails, by the argument `one-individual`. -/
+theorem stonean_finite_terminals.infinity_e : Statements.Models.stonean_finite_terminals.infinity_e :=
+  ⟨Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.PRO, Classicism.Map.Arguments.one_individual.infinity_e (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO) (Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.PRO) (Classicism.Meta.Coalesced.StoneFan.R4Root.oneIndividual Classicism.Meta.Coalesced.StoneFan.R4Root.PRO)⟩
+
+/-- `stonean-finite-terminals`: Axiom of Infinity (type e) fails, by the argument `one-individual`. -/
+theorem stonean_finite_terminals.axiom_of_infinity_e : Statements.Models.stonean_finite_terminals.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.PRO, Classicism.Map.Arguments.one_individual.axiom_of_infinity_e (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO) (Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.PRO) (Classicism.Meta.Coalesced.StoneFan.R4Root.oneIndividual Classicism.Meta.Coalesced.StoneFan.R4Root.PRO)⟩
+
+/-- `stonean-finite-terminals`: Possible Infinity (type e) fails, by the argument `one-individual`. -/
+theorem stonean_finite_terminals.possible_infinity_e : Statements.Models.stonean_finite_terminals.possible_infinity_e :=
+  ⟨Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.PRO, Classicism.Map.Arguments.one_individual.possible_infinity_e (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO) (Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.PRO) (Classicism.Meta.Coalesced.StoneFan.R4Root.oneIndividual Classicism.Meta.Coalesced.StoneFan.R4Root.PRO)⟩
+
+/-- `stonean-finite-terminals`: Potential Infinity (type e) fails, by the argument `potential-infinity-one-individual`. -/
+theorem stonean_finite_terminals.potential_infinity_e : Statements.Models.stonean_finite_terminals.potential_infinity_e :=
+  ⟨Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.PRO, Classicism.Map.Arguments.potential_infinity_one_individual.potential_infinity_e (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO) (Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.PRO) (Classicism.Meta.Coalesced.StoneFan.R4Root.oneIndividual Classicism.Meta.Coalesced.StoneFan.R4Root.PRO)⟩
+
+/-- `stonean-finite-terminals`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem stonean_finite_terminals.transversal_choice_r : Statements.Models.stonean_finite_terminals.transversal_choice_r :=
+  ⟨Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.PRO, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO) (Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.PRO) (Classicism.Meta.Coalesced.StoneFan.R4Root.extFull Classicism.Meta.Coalesced.StoneFan.R4Root.PRO)⟩
+
 end Classicism.Map.Models

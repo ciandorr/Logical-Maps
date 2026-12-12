@@ -312,6 +312,7 @@ lean:
     - Classicism.Models.FiniteSupportL7
     # cloud/r4-external-stone (12 December 2026)
     - Classicism.Models.R4FreeWords
+    - Classicism.Models.R4StoneRoot
     holds: ({model}).IsModel ∧ ({model}).HoldsAx {def}
     fails: ({model}).IsModel ∧ ¬ ({model}).HoldsAx {def}
     relative_categories: [signature]

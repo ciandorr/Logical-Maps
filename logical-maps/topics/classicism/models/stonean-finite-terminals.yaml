@@ -150,3 +150,20 @@ arguments:
     The only name has no pure definition. Witnessed Possibility fails on
     the condition that the argument equal top and the Fregean axiom fail,
     which can only be realized at the root.
+# cloud/r4-external-stone (12 December 2026): the Stone fan of the library with one full singleton
+# terminal labelled by the Stone space of the algebra (Models/R4StoneRoot.lean), of the pure language.
+lean:
+  model: Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO
+  is_model: Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.PRO
+  meets:
+    maximal-partial-order: Classicism.Meta.Coalesced.StoneFan.R4Root.maximalPartialOrder Classicism.Meta.Coalesced.StoneFan.R4Root.PRO
+    maximal-partial-order-everywhere: Classicism.Meta.Coalesced.StoneFan.R4Root.maximalPartialOrderEverywhere Classicism.Meta.Coalesced.StoneFan.R4Root.PRO
+    dead-end-arrow: Classicism.Meta.Coalesced.StoneFan.R4Root.deadEndArrow Classicism.Meta.Coalesced.StoneFan.R4Root.PRO
+    dead-end-arrows-everywhere: Classicism.Meta.Coalesced.StoneFan.R4Root.deadEndArrowsEverywhere Classicism.Meta.Coalesced.StoneFan.R4Root.PRO
+    disjoint-persistent-propositions: Classicism.Meta.Coalesced.StoneFan.R4Root.disjointPersistentPropositions Classicism.Meta.Coalesced.StoneFan.R4Root.PRO Classicism.Meta.Coalesced.StoneFan.R4Root.pro_split
+    disjoint-persistent-propositions-somewhere: Classicism.Meta.Coalesced.StoneFan.R4Root.disjointPersistentPropositionsSomewhere Classicism.Meta.Coalesced.StoneFan.R4Root.PRO Classicism.Meta.Coalesced.StoneFan.R4Root.pro_split
+    crossing-persistent-propositions: Classicism.Meta.Coalesced.StoneFan.R4Root.crossingPersistentPropositions Classicism.Meta.Coalesced.StoneFan.R4Root.PRO Classicism.Meta.Coalesced.StoneFan.R4Root.pro_split
+    crossing-persistent-propositions-somewhere: Classicism.Meta.Coalesced.StoneFan.R4Root.crossingPersistentPropositionsSomewhere Classicism.Meta.Coalesced.StoneFan.R4Root.PRO Classicism.Meta.Coalesced.StoneFan.R4Root.pro_split
+    one-individual: Classicism.Meta.Coalesced.StoneFan.R4Root.oneIndividual Classicism.Meta.Coalesced.StoneFan.R4Root.PRO
+    extensionally-full: Classicism.Meta.Coalesced.StoneFan.R4Root.extFull Classicism.Meta.Coalesced.StoneFan.R4Root.PRO
+    infinitely-many-propositions: Classicism.Meta.Coalesced.StoneFan.R4Root.infinitelyManyPropositions Classicism.Meta.Coalesced.StoneFan.R4Root.PRO

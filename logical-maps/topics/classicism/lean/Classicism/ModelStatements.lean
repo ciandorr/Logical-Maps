@@ -31,6 +31,7 @@ import Classicism.Models.SmallFull
 import Classicism.Models.L6Conditions
 import Classicism.Models.FiniteSupportL7
 import Classicism.Models.R4FreeWords
+import Classicism.Models.R4StoneRoot
 
 /-!
 # Generated statements: models' verdicts
@@ -11143,6 +11144,126 @@ def Models.uncountable_words_supported_pair_flips.mckinsey : Prop :=
 /-- `uncountable-words-supported-pair-flips`: □McKinsey fails. -/
 def Models.uncountable_words_supported_pair_flips.necessary_mckinsey : Prop :=
   (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)).HoldsAx Classicism.P.NecMcKinsey.schemaIn
+
+/-- `stone-terminal-root`: .3 fails. -/
+def Models.stone_terminal_root.modal_dot_three : Prop :=
+  (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO).IsModel ∧ ¬ (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `stone-terminal-root`: □.3 fails. -/
+def Models.stone_terminal_root.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO).IsModel ∧ ¬ (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `stone-terminal-root`: McKinsey holds. -/
+def Models.stone_terminal_root.mckinsey : Prop :=
+  (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO).IsModel ∧ (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `stone-terminal-root`: □McKinsey holds. -/
+def Models.stone_terminal_root.necessary_mckinsey : Prop :=
+  (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO).IsModel ∧ (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO).HoldsAx Classicism.P.NecMcKinsey.schemaIn
+
+/-- `stone-terminal-root`: .2 fails. -/
+def Models.stone_terminal_root.modal_dot_two : Prop :=
+  (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO).IsModel ∧ ¬ (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO).HoldsAx Classicism.P.DotTwo.schemaIn
+
+/-- `stone-terminal-root`: □.2 fails. -/
+def Models.stone_terminal_root.necessary_modal_dot_two : Prop :=
+  (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO).IsModel ∧ ¬ (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO).HoldsAx Classicism.P.NecDotTwo.schemaIn
+
+/-- `stone-terminal-root`: Axiom of Infinity (type t) holds. -/
+def Models.stone_terminal_root.axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO).IsModel ∧ (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO).HoldsAx Classicism.P.AxiomOfInfinityT.schemaIn
+
+/-- `stone-terminal-root`: Infinity Schema (type t) holds. -/
+def Models.stone_terminal_root.infinity_t : Prop :=
+  (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO).IsModel ∧ (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
+
+/-- `stone-terminal-root`: Grz holds. -/
+def Models.stone_terminal_root.grz : Prop :=
+  (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO).IsModel ∧ (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO).HoldsAx Classicism.P.Grz.schemaIn
+
+/-- `stone-terminal-root`: □Grz holds. -/
+def Models.stone_terminal_root.necessary_grz : Prop :=
+  (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO).IsModel ∧ (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO).HoldsAx Classicism.P.NecGrz.schemaIn
+
+/-- `stone-terminal-root`: Infinity Schema (type e) fails. -/
+def Models.stone_terminal_root.infinity_e : Prop :=
+  (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO).IsModel ∧ ¬ (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityE)
+
+/-- `stone-terminal-root`: Axiom of Infinity (type e) fails. -/
+def Models.stone_terminal_root.axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO).IsModel ∧ ¬ (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
+
+/-- `stone-terminal-root`: Possible Infinity (type e) fails. -/
+def Models.stone_terminal_root.possible_infinity_e : Prop :=
+  (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO).IsModel ∧ ¬ (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO).HoldsAx Classicism.P.PossibleInfinityE.schemaIn
+
+/-- `stone-terminal-root`: Potential Infinity (type e) fails. -/
+def Models.stone_terminal_root.potential_infinity_e : Prop :=
+  (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO).IsModel ∧ ¬ (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
+
+/-- `stone-terminal-root`: Transversal Choice holds. -/
+def Models.stone_terminal_root.transversal_choice_r : Prop :=
+  (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO).IsModel ∧ (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
+/-- `stonean-finite-terminals`: .3 fails. -/
+def Models.stonean_finite_terminals.modal_dot_three : Prop :=
+  (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO).IsModel ∧ ¬ (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `stonean-finite-terminals`: □.3 fails. -/
+def Models.stonean_finite_terminals.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO).IsModel ∧ ¬ (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `stonean-finite-terminals`: McKinsey holds. -/
+def Models.stonean_finite_terminals.mckinsey : Prop :=
+  (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO).IsModel ∧ (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `stonean-finite-terminals`: □McKinsey holds. -/
+def Models.stonean_finite_terminals.necessary_mckinsey : Prop :=
+  (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO).IsModel ∧ (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO).HoldsAx Classicism.P.NecMcKinsey.schemaIn
+
+/-- `stonean-finite-terminals`: .2 fails. -/
+def Models.stonean_finite_terminals.modal_dot_two : Prop :=
+  (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO).IsModel ∧ ¬ (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO).HoldsAx Classicism.P.DotTwo.schemaIn
+
+/-- `stonean-finite-terminals`: □.2 fails. -/
+def Models.stonean_finite_terminals.necessary_modal_dot_two : Prop :=
+  (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO).IsModel ∧ ¬ (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO).HoldsAx Classicism.P.NecDotTwo.schemaIn
+
+/-- `stonean-finite-terminals`: Axiom of Infinity (type t) holds. -/
+def Models.stonean_finite_terminals.axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO).IsModel ∧ (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO).HoldsAx Classicism.P.AxiomOfInfinityT.schemaIn
+
+/-- `stonean-finite-terminals`: Infinity Schema (type t) holds. -/
+def Models.stonean_finite_terminals.infinity_t : Prop :=
+  (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO).IsModel ∧ (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
+
+/-- `stonean-finite-terminals`: Grz holds. -/
+def Models.stonean_finite_terminals.grz : Prop :=
+  (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO).IsModel ∧ (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO).HoldsAx Classicism.P.Grz.schemaIn
+
+/-- `stonean-finite-terminals`: □Grz holds. -/
+def Models.stonean_finite_terminals.necessary_grz : Prop :=
+  (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO).IsModel ∧ (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO).HoldsAx Classicism.P.NecGrz.schemaIn
+
+/-- `stonean-finite-terminals`: Infinity Schema (type e) fails. -/
+def Models.stonean_finite_terminals.infinity_e : Prop :=
+  (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO).IsModel ∧ ¬ (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityE)
+
+/-- `stonean-finite-terminals`: Axiom of Infinity (type e) fails. -/
+def Models.stonean_finite_terminals.axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO).IsModel ∧ ¬ (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
+
+/-- `stonean-finite-terminals`: Possible Infinity (type e) fails. -/
+def Models.stonean_finite_terminals.possible_infinity_e : Prop :=
+  (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO).IsModel ∧ ¬ (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO).HoldsAx Classicism.P.PossibleInfinityE.schemaIn
+
+/-- `stonean-finite-terminals`: Potential Infinity (type e) fails. -/
+def Models.stonean_finite_terminals.potential_infinity_e : Prop :=
+  (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO).IsModel ∧ ¬ (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
+
+/-- `stonean-finite-terminals`: Transversal Choice holds. -/
+def Models.stonean_finite_terminals.transversal_choice_r : Prop :=
+  (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO).IsModel ∧ (Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.PRO).HoldsAx Classicism.P.TransversalChoice.schemaIn
 
 /-- argument `barcan-d6`: BF holds in every model meeting its conditions. -/
 def Arguments.barcan_d6.barcan_r : Prop :=

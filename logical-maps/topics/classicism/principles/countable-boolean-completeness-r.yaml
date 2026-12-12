@@ -47,6 +47,7 @@ variants:
   lean:
     ref: Classicism.P.CountableBooleanCompletenessGLB.schemaIn
     equivalence_ref: Classicism.Map.countable_boolean_completeness_r.glb
+    status: verified
   name: Greatest-lower-bound form
   statement: Every countable property of entities of a relational type has a greatest lower bound in that
     type.

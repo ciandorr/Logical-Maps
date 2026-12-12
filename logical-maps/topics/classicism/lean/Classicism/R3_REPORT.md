@@ -87,9 +87,10 @@ those verdicts were deliberately not proved separately (Cian's rule).
 The models' proofs of `actuality-contingent` and `irreversible-arrow` are stated of the model of
 the pure language and used, by definitional unfolding, of its reinterpretation (the conditions
 mention only `W₀`, `inner`, `incl`). This is the first use of member condition proofs in the
-relative phase of `MapDerived`; it needs the meets lemmas to elaborate their arguments before the
-expected type (`@[elab_without_expected_type]`), since member proofs contain `_` placeholders
-(`unitModel_full _`) that the reinterpreted model's type cannot fill.
+relative phase of `MapDerived`. Member proofs contain `_` placeholders (`unitModel_full _`) that
+the reinterpreted model's type cannot fill, so the full-model lemmas take the model of the pure
+language as an explicit argument, and the records name it: `actualityContingent_of_full
+(A := <model>) …`. The monoid lemmas use `@[elab_without_expected_type]` instead.
 
 ## Models now meeting the conditions in Lean
 
@@ -193,4 +194,26 @@ block quantifier is negated, a block De Morgan law of `C` (two new ones:
 
 ## Build and check
 
-(filled in below)
+- Full build of `Classicism` from the base (no cached oleans): 2965 s, peak memory in use about
+  13.4 GB (`free -m`, sampled every 15 s; the box has no `/usr/bin/time`). Incremental builds of the
+  final state: 213 s after the `meets` changes, 191 s after the GLB schemas (2498 jobs, success).
+  The R3 modules are new leaves: `Certified/R3Schema.lean` keeps the shared `Certified/Schemas.lean`
+  untouched, so only `Statements`, the map modules and `MapDerived` are rebuilt.
+- `python3 scripts/pmap.py lean-check classicism --update`:
+  ```
+  principle definitions: 177/177
+  generated statements: 1411/1411
+  verified proofs: 687/1411
+  variants: 89/103 stated, 83 verified
+  model verdicts: 2884 stated, 2884 verified, in 150 models; 2801 of them from arguments
+  argument verdicts: 110 stated, 110 verified, in 95 arguments
+  classicism: OK (pending proofs remain)
+  ```
+  (base: `verified proofs: 687/1411`, `model verdicts: 2728 …, 2645 of them from arguments`,
+  `argument verdicts: 105 … in 91 arguments`.) The 11 new variants are all verified; the four new
+  arguments' five verdicts (110 − 105) are all verified.
+- `python3 scripts/pmap.py validate classicism`: `177 principles, 728 results, 683 models — OK`.
+- `python3 scripts/pmap.py selftest`: OK.
+- Statement coverage: all 1468 `/-- \`id\`` headers of the base `Statements.lean` are still
+  generated (1479 now).
+- No `sorry`, no new axioms; no `native_decide`.

@@ -94728,7 +94728,7 @@
     "definitions": [],
     "certificate":
     {"name": "Classicism.Map.witnessed_possibility_r.dual",
-     "lines": [35, 37],
+     "lines": [37, 39],
      "file": "Classicism/MapR3.lean",
      "axioms": ["propext", "Quot.sound"]}}},
   "weak-rigid-comprehension-r":
@@ -94888,7 +94888,7 @@
     "definitions": [],
     "certificate":
     {"name": "Classicism.Map.signature_b_r.dual",
-     "lines": [27, 29],
+     "lines": [29, 31],
      "file": "Classicism/MapR3.lean",
      "axioms": ["propext", "Quot.sound"]}}},
   "relational-choice-r":
@@ -94921,7 +94921,7 @@
     "definitions": [],
     "certificate":
     {"name": "Classicism.Map.pure_b_r.dual",
-     "lines": [31, 33],
+     "lines": [33, 35],
      "file": "Classicism/MapR3.lean",
      "axioms": ["propext", "Quot.sound"]}}},
   "potential-infinity-t":
@@ -95058,7 +95058,7 @@
     "definitions": [],
     "certificate":
     {"name": "Classicism.Map.possibly_witnessed_possibility_r.dual",
-     "lines": [44, 47],
+     "lines": [46, 49],
      "file": "Classicism/MapR3.lean",
      "axioms": ["propext", "Quot.sound"]}}},
   "plenitude-r":
@@ -95091,7 +95091,7 @@
     "definitions": [],
     "certificate":
     {"name": "Classicism.Map.no_pure_contingency_r.dual",
-     "lines": [23, 25],
+     "lines": [25, 27],
      "file": "Classicism/MapR3.lean",
      "axioms": ["propext", "Quot.sound"]}}},
   "no-contingency-signature-r":
@@ -95106,7 +95106,7 @@
     "definitions": [],
     "certificate":
     {"name": "Classicism.Map.no_contingency_signature_r.dual",
-     "lines": [19, 21],
+     "lines": [21, 23],
      "file": "Classicism/MapR3.lean",
      "axioms": ["propext", "Quot.sound"]}}},
   "necessary-weak-rigid-comprehension-r":
@@ -95534,6 +95534,27 @@
      "lines": [1268, 1271],
      "file": "Classicism/Map.lean",
      "axioms": ["propext", "Quot.sound"]}}},
+  "necessary-countable-boolean-completeness-r":
+  {"glb":
+   {"proofs":
+    [{"name": "Classicism.P.NecCountableBooleanCompleteness.to_glb",
+      "lines": [59, 62],
+      "file": "Classicism/Principles/R3.lean"},
+     {"name": "Classicism.P.NecCountableBooleanCompleteness.of_glb",
+      "lines": [64, 67],
+      "file": "Classicism/Principles/R3.lean"}],
+    "definitions":
+    [{"name": "Classicism.P.NecCountableBooleanCompleteness",
+      "lines": [118, 120],
+      "file": "Classicism/Principles/Lattice.lean"},
+     {"name": "Classicism.P.NecCountableBooleanCompletenessGLB",
+      "lines": [22, 24],
+      "file": "Classicism/Principles/R3.lean"}],
+    "certificate":
+    {"name": "Classicism.Map.necessary_countable_boolean_completeness_r.glb",
+     "lines": [64, 68],
+     "file": "Classicism/MapR3.lean",
+     "axioms": ["propext", "Quot.sound"]}}},
   "necessary-boolean-completeness-t":
   {"lub":
    {"proofs":
@@ -95732,7 +95753,7 @@
     "definitions": [],
     "certificate":
     {"name": "Classicism.Map.modal_freedom_signature_r.dual",
-     "lines": [53, 55],
+     "lines": [55, 57],
      "file": "Classicism/MapR3.lean",
      "axioms": ["propext", "Quot.sound"]}}},
   "modal-five":
@@ -95852,7 +95873,7 @@
     "definitions": [],
     "certificate":
     {"name": "Classicism.Map.logical_necessity_r.dual",
-     "lines": [49, 51],
+     "lines": [51, 53],
      "file": "Classicism/MapR3.lean",
      "axioms": ["propext", "Quot.sound"]}}},
   "irrecoverability":
@@ -96073,6 +96094,27 @@
      "lines": [1189, 1192],
      "file": "Classicism/Map.lean",
      "axioms": ["propext", "Quot.sound"]}}},
+  "countable-boolean-completeness-r":
+  {"glb":
+   {"proofs":
+    [{"name": "Classicism.P.CountableBooleanCompleteness.to_glb",
+      "lines": [36, 47],
+      "file": "Classicism/Principles/R3.lean"},
+     {"name": "Classicism.P.CountableBooleanCompleteness.of_glb",
+      "lines": [49, 57],
+      "file": "Classicism/Principles/R3.lean"}],
+    "definitions":
+    [{"name": "Classicism.P.CountableBooleanCompleteness",
+      "lines": [113, 116],
+      "file": "Classicism/Principles/Lattice.lean"},
+     {"name": "Classicism.P.CountableBooleanCompletenessGLB",
+      "lines": [18, 20],
+      "file": "Classicism/Principles/R3.lean"}],
+    "certificate":
+    {"name": "Classicism.Map.countable_boolean_completeness_r.glb",
+     "lines": [59, 62],
+     "file": "Classicism/MapR3.lean",
+     "axioms": ["propext", "Quot.sound"]}}},
   "converse-witnessed-possibility-r":
   {"dual":
    {"proofs":
@@ -96085,7 +96127,7 @@
     "definitions": [],
     "certificate":
     {"name": "Classicism.Map.converse_witnessed_possibility_r.dual",
-     "lines": [39, 42],
+     "lines": [41, 44],
      "file": "Classicism/MapR3.lean",
      "axioms": ["propext", "Quot.sound"]}}},
   "boolean-completeness-t":
@@ -96975,6 +97017,10 @@
   {"name": "Classicism.P.NecCountableBooleanCompletenessT",
    "lines": [141, 143],
    "file": "Classicism/Principles/Instances.lean"},
+  "Classicism.P.NecCountableBooleanCompletenessGLB":
+  {"name": "Classicism.P.NecCountableBooleanCompletenessGLB",
+   "lines": [22, 24],
+   "file": "Classicism/Principles/R3.lean"},
   "Classicism.P.NecCountableBooleanCompleteness":
   {"name": "Classicism.P.NecCountableBooleanCompleteness",
    "lines": [118, 120],
@@ -97287,6 +97333,10 @@
   {"name": "Classicism.P.CountableBooleanCompletenessT",
    "lines": [138, 140],
    "file": "Classicism/Principles/Instances.lean"},
+  "Classicism.P.CountableBooleanCompletenessGLB":
+  {"name": "Classicism.P.CountableBooleanCompletenessGLB",
+   "lines": [18, 20],
+   "file": "Classicism/Principles/R3.lean"},
   "Classicism.P.CountableBooleanCompleteness":
   {"name": "Classicism.P.CountableBooleanCompleteness",
    "lines": [113, 116],

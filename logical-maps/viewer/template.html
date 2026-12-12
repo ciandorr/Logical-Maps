@@ -574,11 +574,17 @@
   .page button.growlab .gtags { display: block; font: 12px var(--mono); color: var(--ink-3); }
   .page .gcell { width: 26px; height: 22px; margin: 3px; border-radius: 4px; font: 600 13px var(--sans); border: 1.5px solid transparent; display: inline-grid; place-items: center; padding: 0; cursor: pointer; color: var(--ink); }
   .page .group-legend .gcell { cursor: default; width: 20px; height: 18px; margin: 0; font-size: 11px; }
-  .page .gcell.h.r { background: var(--rel-entailed); }
-  .page .gcell.f.r { background: var(--rel-excluded); }
-  .page .gcell.h.d { background: transparent; border-color: var(--rel-entailed); font-weight: 400; }
-  .page .gcell.f.d { background: transparent; border-color: var(--rel-excluded); font-weight: 400; }
-  .page .gcell.u { background: var(--panel-2); color: var(--ink-3); }
+  /* Holds or fails is the hue and the glyph; every settled cell is filled. Recorded or derived is
+     only a step of tint (derived paler); checked in Lean is the cell's 1px edge in a deeper shade of
+     its own hue, so a grid with no Lean or all Lean still looks deliberate. */
+  .page .gcell.h.r, .page .gcell.h.d, .page .gcell.f.r, .page .gcell.f.d { border-width: 1px; }
+  .page .gcell.h.r { background: color-mix(in srgb, var(--rel-positive) 46%, var(--node-fill)); }
+  .page .gcell.f.r { background: color-mix(in srgb, var(--rel-negative) 40%, var(--node-fill)); }
+  .page .gcell.h.d { background: color-mix(in srgb, var(--rel-positive) 20%, var(--node-fill)); }
+  .page .gcell.f.d { background: color-mix(in srgb, var(--rel-negative) 17%, var(--node-fill)); }
+  .page .gcell.h.lean { border-color: color-mix(in srgb, var(--rel-positive) 72%, var(--ink)); }
+  .page .gcell.f.lean { border-color: color-mix(in srgb, var(--rel-negative) 72%, var(--ink)); }
+  .page .gcell.u { background: transparent; color: var(--ink-3); font-weight: 400; border: 1px dashed var(--line); }
   .page .gcell.pa { background: linear-gradient(135deg, var(--rel-entailed) 50%, var(--rel-excluded) 50%); }
   .page .gcell.ph, .page .gcell.pf { background: var(--panel-2); border-style: dashed; font-size: 11px; letter-spacing: -1px; }
   .page .gcell.ph { border-color: var(--rel-entailed); } .page .gcell.pf { border-color: var(--rel-excluded); }
@@ -4816,8 +4822,26 @@ function shortName(g, m) {
   const names = groupMembers(g).map(x => x.name), cut = names.every(n => n.includes(': ')) ? 0 : -1;
   return cut === 0 ? m.name.slice(m.name.indexOf(': ') + 2) : m.name;
 }
+// What the Lean-checked evidence alone settles for a grid's rows: the Lean-verified results, and each
+// model's verdicts proved in Lean (pmap.py lean_checked does the same at build time for the counts).
+let leanGridCache = { key: '', E: null };
+function leanGridEngine(rows) {
+  const ms = rows.map(r => r.m).filter(m => m.status === 'proved' && passes(m));
+  const key = latticeEvidenceVersion + ' ' + ms.map(m => m.id).join(' ');
+  if (leanGridCache.key !== key) {
+    const rules = R.filter(r => r.status === 'proved' && r.certificate.lean === 'verified' && passes(r));
+    const models = ms.map(m => { const vs = leanVerdicts(m); return { ...m, satisfies: vs.filter(v => v.holds).map(v => v.holds), violates: vs.filter(v => v.fails).map(v => v.fails) }; })
+      .filter(m => m.satisfies.length || m.violates.length);
+    leanGridCache = { key, E: models.length ? new Engine(ids, rules, models, topicBackground) : null };
+  }
+  return leanGridCache.E;
+}
+function leanCell(E, m, c, st) {
+  if (!E || (st !== 'h' && st !== 'f') || E.modelConflicts.has(m.id)) return false;
+  return !!(st === 'h' ? E.holds : E.fails).get(m.id)?.has(c);
+}
 function groupGrid(g, view) {
-  const rows = groupRows(g, view), members = rows.filter(r => r.first);
+  const rows = groupRows(g, view), members = rows.filter(r => r.first), LE = leanGridEngine(rows);
   const varies = (rs, c) => new Set(rs.map(r => cellOf(r.m, c)[0])).size > 1;
   const qualifies = (rs, c) => varies(rs, c) && (view.derived || rs.some(r => cellOf(r.m, c)[1]));
   // Principles hidden in the sidebar (signature schemata, by default) are left out here too.
@@ -4829,7 +4853,7 @@ function groupGrid(g, view) {
   const assumptionsActive = background.size > topicBackground.length || negativeBackground.size > 0;
   const assumed = [...background].filter(p => !topicBackground.includes(p)).map(p => esc(name(p))).concat([...negativeBackground].map(p => '¬' + esc(name(p))));
   let h = `<div class="group-bar"><label><input type="checkbox" id="group-derived"${view.derived ? ' checked' : ''}> Principles derived in every row <span class="dim">(${hiddenDerived})</span></label>${hiddenInSidebar ? ` <span class="dim">${hiddenInSidebar} more differ${hiddenInSidebar === 1 ? 's' : ''} among principles hidden in the sidebar</span>` : ''}`
-    + `<span class="group-legend"><span class="gcell h r">✓</span> recorded <span class="gcell h d">✓</span> derived <span class="gcell u">?</span> unknown${rows.some(r => r.m.possible_hold || r.m.possible_fail) ? ' <span class="gcell pa">±</span> depends on the filling-in <span class="gcell ph">✓?</span> can hold <span class="gcell pf">✗?</span> can fail' : ''}</span></div>`
+    + `<span class="group-legend"><span class="gcell h r">✓</span><span class="gcell f r">✗</span> recorded <span class="gcell h d">✓</span><span class="gcell f d">✗</span> derived${LE ? ' <span class="gcell h r lean">✓</span><span class="gcell f d lean">✗</span> <span title="A darker edge: the verdict follows from results and verdicts checked in Lean">checked in Lean</span>' : ''} <span class="gcell u">?</span> unknown${rows.some(r => r.m.possible_hold || r.m.possible_fail) ? ' <span class="gcell pa">±</span> depends on the filling-in <span class="gcell ph">✓?</span> can hold <span class="gcell pf">✗?</span> can fail' : ''}</span></div>`
     + (assumptionsActive ? `<p class="note">Assumed in the theory explorer: ${assumed.join(', ')}. Rows that do not fit are dimmed; rows that might fit are marked ?.</p>` : '');
   // The header is as tall as the longest slanted label needs, up to the labels' cap.
   const head = Math.round(Math.min(260, 7.2 * Math.max(0, ...cols.map(c => name(c).length))) * 0.71) + 18;
@@ -4838,8 +4862,8 @@ function groupGrid(g, view) {
     const fit = assumptionsActive ? modelFit(r.m) : 'known';
     h += `<tr class="${r.first ? 'first' : ''}${fit === 'out' ? ' nofit' : fit === 'potential' ? ' mayfit' : ''}${view.sel && view.sel.ri === ri ? ' gsel' : ''}"><th><button class="growlab" data-grow="${ri}">${r.first || Number.isInteger(r.m.stars) ? starsHtml(r.m) : ''}${r.first ? `<span class="gname">${esc(shortName(g, r.m))}</span>` : ''}${r.tags.length ? `<span class="gtags">${r.tags.map(esc).join(' · ')}</span>` : ''}</button></th>`;
     for (const c of cols) {
-      const [st, rec] = cellOf(r.m, c), sel = view.sel && view.sel.ri === ri && view.sel.c === c;
-      h += `<td${extra.includes(c) && c === extra[0] ? ' class="xfirst"' : ''}><button class="gcell ${st} ${st === 'u' ? '' : rec ? 'r' : 'd'}" title="${esc(CELL_WORD[st])}" data-gcell="${ri}" data-gc="${c}" aria-pressed="${sel}" aria-label="${esc(shortName(g, r.member))}${r.tags.length ? ' (' + esc(r.tags.join(', ')) + ')' : ''}: ${esc(name(c))} ${CELL_WORD[st]}">${CELL_SYM[st]}</button></td>`;
+      const [st, rec] = cellOf(r.m, c), sel = view.sel && view.sel.ri === ri && view.sel.c === c, lean = leanCell(LE, r.m, c, st);
+      h += `<td${extra.includes(c) && c === extra[0] ? ' class="xfirst"' : ''}><button class="gcell ${st} ${st === 'u' ? '' : rec ? 'r' : 'd'}${lean ? ' lean' : ''}" title="${esc(CELL_WORD[st])}${lean ? ', checked in Lean' : ''}" data-gcell="${ri}" data-gc="${c}" aria-pressed="${sel}" aria-label="${esc(shortName(g, r.member))}${r.tags.length ? ' (' + esc(r.tags.join(', ')) + ')' : ''}: ${esc(name(c))} ${CELL_WORD[st]}${lean ? ', checked in Lean' : ''}">${CELL_SYM[st]}</button></td>`;
     }
     h += '</tr>';
   });
@@ -4863,7 +4887,10 @@ function groupDetail(g, view, rows) {
   else if (st.startsWith('p') && !rec) body = possibleWhy(r.m);
   else if (rec) body = `<div class="arguments">${argumentsFor(r.m, c).map(a => argumentHtml(r.m, a).replace('<details class="argument', '<details open class="argument')).join('')}</div>`;
   else { const e = modelEvidence(r.m, c); body = e ? modelWhy(r.m, c, e, true) : '<p>Derived.</p>'; }
-  return `<h3>${esc(name(c))} ${CELL_WORD[st]} in ${label}</h3>${body}`;
+  const lean = leanCell(leanGridEngine(rows), r.m, c, st);
+  const leanNote = !lean ? '' : leanVerdict(r.m, c) ? `<p class="note">Proved in Lean for this model.</p>${leanVerdictLinks(r.m, c)}`
+    : '<p class="note">Checked in Lean: it follows from this model’s verdicts proved in Lean by results proved in Lean.</p>';
+  return `<h3>${esc(name(c))} ${CELL_WORD[st]} in ${label}</h3>${leanNote}${body}`;
 }
 function groupPage(g) {
   const view = groupView(g.id), members = groupMembers(g);

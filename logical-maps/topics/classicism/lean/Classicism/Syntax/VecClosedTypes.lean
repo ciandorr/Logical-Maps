@@ -114,39 +114,39 @@ theorem Terms.closedTypes_single {Γ : Ctx} {σ : Ty} (a : Term Sig Γ σ) :
 
 namespace Term
 
-theorem closedTypes_appBlock : ∀ {Γ : Ctx} {σs : List Ty} {ρ : RTy}
+theorem closedTypes_appBlock_of : ∀ {Γ : Ctx} {σs : List Ty} {ρ : RTy}
     (f : Term Sig Γ (σs ⇒* ρ)) (as : Terms Sig Γ σs), f.closedTypes = true →
     as.ClosedTypes → (appBlock f as).closedTypes = true
   | _, [], _, f, _, hf, _ => hf
   | _, _ :: _, _, f, as, hf, ha =>
-    closedTypes_appBlock (.app f as.head) as.tail
+    closedTypes_appBlock_of (.app f as.head) as.tail
       (by simp only [closedTypes, hf, ha.1, Bool.and_self]) ha.2
 
-theorem closedTypes_lamBlock : ∀ (σs : List Ty) {Γ : Ctx} {ρ : RTy}
+theorem closedTypes_lamBlock_of : ∀ (σs : List Ty) {Γ : Ctx} {ρ : RTy}
     (b : Term Sig (Ctx.block σs Γ) ρ), Ty.AllClosed σs → b.closedTypes = true →
     (lamBlock σs b).closedTypes = true
   | [], _, _, _, _, hb => hb
   | σ :: σs, _, _, b, h, hb => by
     simp only [lamBlock, closedTypes, decide_eq_true h.head, Bool.true_and]
-    exact closedTypes_lamBlock σs b h.tail hb
+    exact closedTypes_lamBlock_of σs b h.tail hb
 
-theorem closedTypes_forallBlock : ∀ (σs : List Ty) {Γ : Ctx}
+theorem closedTypes_forallBlock_of : ∀ (σs : List Ty) {Γ : Ctx}
     (b : Formula Sig (Ctx.block σs Γ)), Ty.AllClosed σs → b.closedTypes = true →
     (forallBlock σs b).closedTypes = true
   | [], _, _, _, hb => hb
   | σ :: σs, _, b, h, hb => by
     simp only [forallBlock, closedTypes_forall', decide_eq_true h.head, Bool.true_and]
-    exact closedTypes_forallBlock σs b h.tail hb
+    exact closedTypes_forallBlock_of σs b h.tail hb
 
-theorem closedTypes_existsBlock : ∀ (σs : List Ty) {Γ : Ctx}
+theorem closedTypes_existsBlock_of : ∀ (σs : List Ty) {Γ : Ctx}
     (b : Formula Sig (Ctx.block σs Γ)), Ty.AllClosed σs → b.closedTypes = true →
     (existsBlock σs b).closedTypes = true
   | [], _, _, _, hb => hb
   | σ :: σs, _, b, h, hb => by
     simp only [existsBlock, closedTypes_exists', decide_eq_true h.head, Bool.true_and]
-    exact closedTypes_existsBlock σs b h.tail hb
+    exact closedTypes_existsBlock_of σs b h.tail hb
 
-theorem closedTypes_eqBlock : ∀ {Γ : Ctx} {σs : List Ty} (as bs : Terms Sig Γ σs),
+theorem closedTypes_eqBlock_of : ∀ {Γ : Ctx} {σs : List Ty} (as bs : Terms Sig Γ σs),
     as.ClosedTypes → bs.ClosedTypes → (eqBlock as bs).closedTypes = true
   | _, [], _, _, _, _ => rfl
   | _, [_], as, bs, ha, hb => by
@@ -154,42 +154,42 @@ theorem closedTypes_eqBlock : ∀ {Γ : Ctx} {σs : List Ty} (as bs : Terms Sig 
   | _, _ :: _ :: _, as, bs, ha, hb => by
     simp only [eqBlock, closedTypes_conj, closedTypes_eq', ha.1, hb.1, Bool.and_self,
       Bool.true_and]
-    exact closedTypes_eqBlock as.tail bs.tail ha.2 hb.2
+    exact closedTypes_eqBlock_of as.tail bs.tail ha.2 hb.2
 
-theorem closedTypes_var_rename {Γ Δ : Ctx} {σ : Ty} (v : Var Γ σ) (r : Ren Γ Δ) (h : σ.Closed) :
+theorem closedTypes_var_rename_of {Γ Δ : Ctx} {σ : Ty} (v : Var Γ σ) (r : Ren Γ Δ) (h : σ.Closed) :
     ((Term.var v : Term Sig Γ σ).rename r).closedTypes = true := by
   rw [closedTypes_rename]; exact decide_eq_true h
 
-theorem closedTypes_allC : ∀ (σs : List Ty) {Γ : Ctx}, Ty.AllClosed σs →
+theorem closedTypes_allC_of : ∀ (σs : List Ty) {Γ : Ctx}, Ty.AllClosed σs →
     (allC (Sig := Sig) σs (Γ := Γ)).closedTypes = true
   | [], _, _ => rfl
   | [σ], _, h => decide_eq_true h.head
   | σ :: τ :: σs, Γ, h => by
     have hc : (RTy.arrs (σ :: τ :: σs) RTy.t).Closed := (RTy.closed_arrs _ _).2 ⟨h, trivial⟩
     simp only [allC, closedTypes, Bool.and_eq_true, decide_eq_true_eq]
-    refine ⟨hc, closedTypes_forallBlock _ _ h ?_⟩
-    exact closedTypes_appBlock _ _ (closedTypes_var_rename _ _ hc)
+    refine ⟨hc, closedTypes_forallBlock_of _ _ h ?_⟩
+    exact closedTypes_appBlock_of _ _ (closedTypes_var_rename_of _ _ hc)
       (Terms.closedTypes_vars _ _ h)
 
-theorem closedTypes_exC : ∀ (σs : List Ty) {Γ : Ctx}, Ty.AllClosed σs →
+theorem closedTypes_exC_of : ∀ (σs : List Ty) {Γ : Ctx}, Ty.AllClosed σs →
     (exC (Sig := Sig) σs (Γ := Γ)).closedTypes = true
   | [], _, _ => rfl
   | [σ], _, h => decide_eq_true h.head
   | σ :: τ :: σs, Γ, h => by
     have hc : (RTy.arrs (σ :: τ :: σs) RTy.t).Closed := (RTy.closed_arrs _ _).2 ⟨h, trivial⟩
     simp only [exC, closedTypes, Bool.and_eq_true, decide_eq_true_eq]
-    refine ⟨hc, closedTypes_existsBlock _ _ h ?_⟩
-    exact closedTypes_appBlock _ _ (closedTypes_var_rename _ _ hc)
+    refine ⟨hc, closedTypes_existsBlock_of _ _ h ?_⟩
+    exact closedTypes_appBlock_of _ _ (closedTypes_var_rename_of _ _ hc)
       (Terms.closedTypes_vars _ _ h)
 
-theorem closedTypes_eqC : ∀ (σs : List Ty) {Γ : Ctx}, Ty.AllClosed σs →
+theorem closedTypes_eqC_of : ∀ (σs : List Ty) {Γ : Ctx}, Ty.AllClosed σs →
     (eqC (Sig := Sig) σs (Γ := Γ)).closedTypes = true
   | [], _, _ => rfl
   | [σ], _, h => decide_eq_true h.head
   | σ :: τ :: σs, Γ, h => by
     simp only [eqC]
-    refine closedTypes_lamBlock _ _ h (closedTypes_lamBlock _ _ h
-      (closedTypes_eqBlock _ _ ?_ (Terms.closedTypes_vars _ _ h)))
+    refine closedTypes_lamBlock_of _ _ h (closedTypes_lamBlock_of _ _ h
+      (closedTypes_eqBlock_of _ _ ?_ (Terms.closedTypes_vars _ _ h)))
     exact (Terms.closedTypes_rename _ _).2 (Terms.closedTypes_vars _ _ h)
 
 end Term
@@ -261,12 +261,12 @@ theorem Term.vecData_closedTypes : ∀ {Γ : Ctx} {σ : Ty} (t : Term Sig Γ σ)
       obtain ⟨h₁, h₂⟩ := hfw.2 (a.vecData θ hc) ha haw d hd
       exact ⟨⟨h₁, trivial⟩, h₂⟩
     | none =>
-      exact ⟨⟨Term.closedTypes_appBlock _ _ hf.1 ha, trivial⟩, RTy.vecOK_none θ ρ⟩
+      exact ⟨⟨Term.closedTypes_appBlock_of _ _ hf.1 ha, trivial⟩, RTy.vecOK_none θ ρ⟩
   | _, _, .lam (σ := σ) b, h => by
     simp only [Term.closedOn, Bool.and_eq_true] at h
     obtain ⟨hb, _⟩ := Term.vecData_closedTypes b h.2
     have hσ := Ty.vec_allClosed_of_closedOn Hθ h.1
-    refine ⟨⟨Term.closedTypes_lamBlock _ _ hσ hb.1, trivial⟩, ?_, fun _ _ _ _ h => nomatch h⟩
+    refine ⟨⟨Term.closedTypes_lamBlock_of _ _ hσ hb.1, trivial⟩, ?_, fun _ _ _ _ h => nomatch h⟩
     intro body hbody
     cases hbody
     exact hb.1
@@ -275,26 +275,26 @@ theorem Term.vecData_closedTypes : ∀ {Γ : Ctx} {σ : Ty} (t : Term Sig Γ σ)
   | _, _, .not, _ => ⟨⟨rfl, trivial⟩, Ty.vecOK_none θ _⟩
   | _, _, .all σ, h => by
     have hσ := Ty.vec_allClosed_of_closedOn Hθ (σ := σ) h
-    refine ⟨⟨Term.closedTypes_allC _ hσ, trivial⟩, (fun _ h => nomatch h), ?_⟩
+    refine ⟨⟨Term.closedTypes_allC_of _ hσ, trivial⟩, (fun _ h => nomatch h), ?_⟩
     intro dx _ hxw d hd
     obtain ⟨body, hbody, rfl⟩ := Option.map_eq_some_iff.1 hd
-    exact ⟨Term.closedTypes_forallBlock _ _ hσ (hxw.1 body hbody), trivial⟩
+    exact ⟨Term.closedTypes_forallBlock_of _ _ hσ (hxw.1 body hbody), trivial⟩
   | _, _, .ex σ, h => by
     have hσ := Ty.vec_allClosed_of_closedOn Hθ (σ := σ) h
-    refine ⟨⟨Term.closedTypes_exC _ hσ, trivial⟩, (fun _ h => nomatch h), ?_⟩
+    refine ⟨⟨Term.closedTypes_exC_of _ hσ, trivial⟩, (fun _ h => nomatch h), ?_⟩
     intro dx _ hxw d hd
     obtain ⟨body, hbody, rfl⟩ := Option.map_eq_some_iff.1 hd
-    exact ⟨Term.closedTypes_existsBlock _ _ hσ (hxw.1 body hbody), trivial⟩
+    exact ⟨Term.closedTypes_existsBlock_of _ _ hσ (hxw.1 body hbody), trivial⟩
   | _, _, .eq σ, h => by
     have hσ := Ty.vec_allClosed_of_closedOn Hθ (σ := σ) h
-    refine ⟨⟨Term.closedTypes_eqC _ hσ, trivial⟩, (fun _ h => nomatch h), ?_⟩
+    refine ⟨⟨Term.closedTypes_eqC_of _ hσ, trivial⟩, (fun _ h => nomatch h), ?_⟩
     intro dx hx _ d hd
     cases hd
-    refine ⟨Term.closedTypes_appBlock _ _ (Term.closedTypes_eqC _ hσ) hx,
+    refine ⟨Term.closedTypes_appBlock_of _ _ (Term.closedTypes_eqC_of _ hσ) hx,
       (fun _ h => nomatch h), ?_⟩
     intro dy hy _ d' hd'
     cases hd'
-    exact ⟨Term.closedTypes_eqBlock _ _ hx hy, trivial⟩
+    exact ⟨Term.closedTypes_eqBlock_of _ _ hx hy, trivial⟩
   | _, _, .constR ρ, h => ⟨⟨decide_eq_true (RTy.vec_closed_of_closedOn Hθ h), trivial⟩, Ty.vecOK_none θ _⟩
   | _, _, .negR ρ, h => ⟨⟨decide_eq_true (RTy.vec_closed_of_closedOn Hθ h), trivial⟩, Ty.vecOK_none θ _⟩
   | _, _, .andR ρ, h => ⟨⟨decide_eq_true (RTy.vec_closed_of_closedOn Hθ h), trivial⟩, Ty.vecOK_none θ _⟩

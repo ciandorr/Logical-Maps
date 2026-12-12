@@ -3,6 +3,7 @@ import Classicism.Certified.L5
 import Classicism.Syntax.VecClosedTypes
 import Classicism.Results.Other.L5Witnesses
 import Classicism.Results.Other.L5Forcing
+import Classicism.Results.Other.L5Infinity
 
 /-!
 # The L5 results, certified (12 December 2026)
@@ -18,6 +19,8 @@ Dorr).
   (`Results/Other/L5Witnesses.lean`).
 - Forcing Possibilism against Atomlessness (`Results/Other/L5Forcing.lean`): the schema at a
   signature includes its pure schema read there (`ofPure_revisedMP_subset`).
+- Distinctness Maximalism and the Infinity schema at `t`, by completeness
+  (`Results/Other/L5Infinity.lean`).
 - The boxed finite-rigidity records: the shallow proofs of `Results/Records/L5.lean`, certified
   in list form (`Certified/L5.lean`) and vectorized at every relational type
   (`schema_subset_args`).
@@ -154,5 +157,9 @@ theorem atomlessness_incompatible_with_forcing_possibilism : Statements.atomless
   exact AxiomSet.not_consistent_ofPure atomlessness_revisedMP_inconsistent
     (AxiomSet.Consistent.of_entails (AxiomSet.Entails.ofPure_union h₁
       (AxiomSet.Entails.trans h₂ (AxiomSet.Entails.of_subset ofPure_revisedMP_subset))) hc)
+
+/-- `pure-distinctness-implies-infinity-t`, by completeness -/
+theorem pure_distinctness_implies_infinity_t : Statements.pure_distinctness_implies_infinity_t := by
+  map_cert distinctness_entails_infinityT
 
 end Classicism.Map

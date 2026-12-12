@@ -10,6 +10,7 @@ certificate:
   checked_by: []
   date: '2026-09-19'
   lean: stated
+  lean_ref: Classicism.Map.pure_distinctness_implies_infinity_t
 sources:
 - Andrew Bacon and Cian Dorr, Classicism, draft of 16 May 2023, §2.4, pp. 35–37 (Distinctness); §3.2,
   Definition 3.6 and Proposition 3.7, pp. 47–48 (full Henkin models); §2.3, n. 47, p. 32 (Infinity).

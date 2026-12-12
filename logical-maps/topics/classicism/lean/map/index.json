@@ -1615,6 +1615,29 @@
     "lines": [2245, 2247],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "possibility-and-necessary-self-atoms-are-strong-atoms-t-incompatible":
+  {"proofs":
+   [{"name":
+     "Classicism.Meta.maximalist_necSelfAtomsAreStrongAtomsT_inconsistent",
+     "lines": [171, 179],
+     "file": "Classicism/Results/Other/L5Witnesses.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.possibility_and_necessary_self_atoms_are_strong_atoms_t_incompatible",
+    "lines": [147, 149],
+    "file": "Classicism/MapL5.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "possibility-and-necessary-self-atoms-are-atoms-t-incompatible":
+  {"proofs":
+   [{"name": "Classicism.Meta.maximalist_necSelfAtomsAreAtomsT_inconsistent",
+     "lines": [162, 169],
+     "file": "Classicism/Results/Other/L5Witnesses.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.possibility_and_necessary_self_atoms_are_atoms_t_incompatible",
+    "lines": [143, 145],
+    "file": "Classicism/MapL5.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "possibility-and-necessary-rigid-power-incompatible":
   {"proofs":
    [{"name": "Classicism.Meta.possibility_necRigidPower_inconsistent",
@@ -2232,6 +2255,38 @@
     "Classicism.Map.no_pure_contingency_and_five_implies_nd_necessity_imply_necessary_five_implies_nd_necessity",
     "lines": [1914, 1916],
     "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "no-pure-contingency-and-finite-weak-rigidity-imply-necessary-finite-weak-rigidity":
+  {"proofs": [],
+   "certificate":
+   {"name":
+    "Classicism.Map.no_pure_contingency_and_finite_weak_rigidity_imply_necessary_finite_weak_rigidity",
+    "lines": [115, 117],
+    "file": "Classicism/MapL5.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "no-pure-contingency-and-finite-weak-inextensibility-imply-necessary-finite-weak-inextensibility":
+  {"proofs": [],
+   "certificate":
+   {"name":
+    "Classicism.Map.no_pure_contingency_and_finite_weak_inextensibility_imply_necessary_finite_weak_inextensibility",
+    "lines": [123, 125],
+    "file": "Classicism/MapL5.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "no-pure-contingency-and-finite-rigidity-imply-necessary-finite-rigidity":
+  {"proofs": [],
+   "certificate":
+   {"name":
+    "Classicism.Map.no_pure_contingency_and_finite_rigidity_imply_necessary_finite_rigidity",
+    "lines": [111, 113],
+    "file": "Classicism/MapL5.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "no-pure-contingency-and-finite-inextensibility-imply-necessary-finite-inextensibility":
+  {"proofs": [],
+   "certificate":
+   {"name":
+    "Classicism.Map.no_pure_contingency_and_finite_inextensibility_imply_necessary_finite_inextensibility",
+    "lines": [119, 121],
+    "file": "Classicism/MapL5.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "no-pure-contingency-and-extensionality-imply-necessary-extensionality":
   {"proofs":
@@ -4350,6 +4405,38 @@
     "lines": [2528, 2530],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
+  "necessary-finite-weak-rigidity-implies-necessary-weakly-rigid-power":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.necessary_finite_weak_rigidity_implies_necessary_weakly_rigid_power",
+     "lines": [32, 36],
+     "file": "Classicism/Results/Records/L5.lean"},
+    {"name":
+     "Classicism.Meta.necessary_finite_weak_rigidity_implies_necessary_weakly_rigid_power",
+     "lines": [97, 101],
+     "file": "Classicism/MapL5.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.necessary_finite_weak_rigidity_implies_necessary_weakly_rigid_power",
+    "lines": [135, 137],
+    "file": "Classicism/MapL5.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "necessary-finite-weak-rigidity-implies-necessary-tame-rigidity":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.necessary_finite_weak_rigidity_implies_necessary_tame_rigidity",
+     "lines": [26, 30],
+     "file": "Classicism/Results/Records/L5.lean"},
+    {"name":
+     "Classicism.Meta.necessary_finite_weak_rigidity_implies_necessary_tame_rigidity",
+     "lines": [91, 95],
+     "file": "Classicism/MapL5.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.necessary_finite_weak_rigidity_implies_necessary_tame_rigidity",
+    "lines": [131, 133],
+    "file": "Classicism/MapL5.lean",
+    "axioms": ["propext", "Quot.sound"]}},
   "necessary-finite-weak-rigidity-implies-necessary-finite-rigidity":
   {"proofs":
    [{"name":
@@ -4409,6 +4496,22 @@
     "Classicism.Map.necessary_finite_rigidity_r_implies_finite_rigidity_r",
     "lines": [2524, 2526],
     "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "necessary-finite-rigidity-implies-necessary-rigid-power":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.necessary_finite_rigidity_implies_necessary_rigid_power",
+     "lines": [20, 24],
+     "file": "Classicism/Results/Records/L5.lean"},
+    {"name":
+     "Classicism.Meta.necessary_finite_rigidity_implies_necessary_rigid_power",
+     "lines": [85, 89],
+     "file": "Classicism/MapL5.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.necessary_finite_rigidity_implies_necessary_rigid_power",
+    "lines": [127, 129],
+    "file": "Classicism/MapL5.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-finite-inextensibility-r-implies-finite-inextensibility-r":
   {"proofs":
@@ -6060,6 +6163,17 @@
     "lines": [20, 22],
     "file": "Classicism/Results/Research/StrongPossibilityCorollaries.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "maximalism-incompatible-with-self-atoms-are-atoms-t":
+  {"proofs":
+   [{"name": "Classicism.Meta.maximalist_selfAtomsAreAtomsT_inconsistent",
+     "lines": [153, 160],
+     "file": "Classicism/Results/Other/L5Witnesses.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.maximalism_incompatible_with_self_atoms_are_atoms_t",
+    "lines": [139, 141],
+    "file": "Classicism/MapL5.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "maximalism-implies-arithmetic-necessitism":
   {"proofs":
    [{"name": "Classicism.Meta.distinctness_entails_arithmeticNecessitism",
@@ -7464,6 +7578,19 @@
     "Classicism.Map.atoms_are_self_atoms_r_and_atoms_are_strong_atoms_t_imply_atoms_are_strong_atoms_r",
     "lines": [87, 92],
     "file": "Classicism/Results/Research/MixedAtomicity.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "atomlessness-incompatible-with-forcing-possibilism":
+  {"proofs":
+   [{"name": "Classicism.Meta.atomlessness_revisedMP_inconsistent",
+     "lines": [318, 329],
+     "file": "Classicism/Results/Other/L5Forcing.lean"},
+    {"name": "Classicism.Meta.ofPure_revisedMP_subset",
+     "lines": [306, 311],
+     "file": "Classicism/Results/Other/L5Forcing.lean"}],
+   "certificate":
+   {"name": "Classicism.Map.atomlessness_incompatible_with_forcing_possibilism",
+    "lines": [151, 156],
+    "file": "Classicism/MapL5.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "atomlessness-implies-infinity-t":
   {"proofs":
@@ -33440,6 +33567,18 @@
   {"name": "Classicism.P.TotalOrderOn",
    "lines": [106, 109],
    "file": "Classicism/Principles/Choice.lean"},
+  "Classicism.P.TopAtomOne":
+  {"name": "Classicism.P.TopAtomOne",
+   "lines": [34, 35],
+   "file": "Classicism/Results/Other/L5Witnesses.lean"},
+  "Classicism.P.TopAtomMany":
+  {"name": "Classicism.P.TopAtomMany",
+   "lines": [37, 38],
+   "file": "Classicism/Results/Other/L5Witnesses.lean"},
+  "Classicism.P.TopAtom":
+  {"name": "Classicism.P.TopAtom",
+   "lines": [28, 29],
+   "file": "Classicism/Results/Other/L5Witnesses.lean"},
   "Classicism.P.TameRigidity":
   {"name": "Classicism.P.TameRigidity",
    "lines": [89, 91],
@@ -34336,6 +34475,10 @@
   {"name": "Classicism.P.Atomicity",
    "lines": [25, 28],
    "file": "Classicism/Principles/Lattice.lean"},
+  "Classicism.P.AtMostOneIndividual":
+  {"name": "Classicism.P.AtMostOneIndividual",
+   "lines": [31, 32],
+   "file": "Classicism/Results/Other/L5Witnesses.lean"},
   "Classicism.P.ArithmeticNecessitismDistinctness":
   {"name": "Classicism.P.ArithmeticNecessitismDistinctness",
    "lines": [24, 30],

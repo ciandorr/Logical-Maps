@@ -96,3 +96,23 @@ notes: >-
   In the choice metatheory the revised Mathematical Possibilism holds on the singleton variant, for any infinite set of worlds, and fails on the fixed-infinite-individual variant, including countably many worlds and individuals. See the general full-action arguments. With infinitely many fixed individuals the ordinal-threshold argument refutes the revised principle in ZF as well, including the choiceless variants. The singleton-individual socks setting remains open on that argument.
 
   With one individual and countably many worlds, the Sageev setting satisfies Mathematical Possibilism and the Cohen basic setting refutes it. Both satisfy the hypothesis of the separate ZF + ¬AC_ω(ℝ) setting.
+
+# Lean model added 11 December 2026 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+# (Classicism/Models/SmallFull/).
+lean:
+  model: Classicism.Meta.Intensional.SmallFull.s5Model
+  is_model: Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _
+  meets:
+    full-model: Classicism.Meta.Intensional.FullActionModels.unitModel_full _
+    full-action-model: Classicism.Meta.Intensional.FullActionModels.unitModel_full _
+    extensionally-full: Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)
+    identity-singletons: Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)
+    one-individual: Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _
+    invertible-arrows: Classicism.Meta.Intensional.SmallFull.s5_invertible
+    epic-arrows: Classicism.Meta.Intensional.SmallFull.s5_epic
+    retractions: Classicism.Meta.Intensional.SmallFull.s5_retractions
+    unique-retractions-everywhere: Classicism.Meta.Intensional.SmallFull.s5_unique_retractions
+    returning-arrow: Classicism.Meta.Intensional.SmallFull.s5_returning
+    coherent-retractions: Classicism.Meta.Intensional.SmallFull.s5_coherent
+    nonidentity-arrow: Classicism.Meta.Intensional.SmallFull.s5_nonidentity
+    infinitely-many-propositions: Classicism.Meta.Intensional.SmallFull.s5_infinitely_many

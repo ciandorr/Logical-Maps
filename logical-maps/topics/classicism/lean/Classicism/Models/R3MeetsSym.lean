@@ -2,6 +2,7 @@ import Classicism.Models.R3Pair
 import Classicism.Models.SymmetricIdeal
 import Classicism.Models.SymmetricIdealMeets
 import Classicism.Models.SymmetricCollapsePoint
+import Classicism.Models.SymmetricFull
 
 /-!
 # `independent-pair` in the symmetric ideally full models on one object
@@ -481,5 +482,73 @@ theorem ptBase_actualityContingent : ActualityContingent ptBase.model :=
   symBase_actualityContingent ptBase pt_symmetryGroupPinned fun {V} h =>
     ⟨true, FunCat.arr (F := ptCat) (i := V) (j := true) (fun _ => ()) (by cases V <;> trivial),
       fun g _ e => by cases congrArg Sigma.fst e⟩
+
+/-! ### The symmetry-constrained full models -/
+
+section symFull
+
+open SymFull
+
+variable {M : Maps3}
+
+/-- The permutations, as a proposition: the orbit of the identity. -/
+abbrev permsProp (M : Maps3) := orbit (M := M) (ρ := .t) {PUnit.unit}
+
+theorem permsProp_actual (a : (SymFull.model M).Dom (SymFull.model M).W₀ (.rel .t))
+    (ha : (SymFull.model M).incl .t (SymFull.model M).W₀ a = permsProp M) : IsActualProp (SymFull.model M) a := by
+  refine ⟨?_, fun p hp => ?_⟩
+  · show (⟨star M, PUnit.unit, 𝟙 (star M)⟩ : Tuple (SymFull.model M).inner .t (star M)) ∈
+      (SymFull.model M).incl .t (SymFull.model M).W₀ a
+    rw [ha]; exact (mem_orbit_id (M := M) (ρ := .t) {PUnit.unit} PUnit.unit).2 rfl
+  · rw [ha]
+    rintro _ ⟨g, hg, ⟨⟩, -, rfl⟩
+    exact Premodel.Sym.at_id (symIdeal_domSym .t (star M) p) PUnit.unit hg hp
+
+theorem not_mem_permsProp {U : M.cat.Ob} (j : star M ⟶ U) (hj : ¬ Function.Bijective (FunCat.fn j)) :
+    (⟨U, PUnit.unit, j⟩ : Tuple (SymFull.model M).inner .t (star M)) ∉ permsProp M := by
+  rintro ⟨g, hg, ⟨⟩, -, he⟩
+  obtain ⟨rfl, he⟩ := Sigma.mk.inj_iff.1 he
+  have := (Prod.mk.inj (eq_of_heq he)).2
+  subst this
+  exact hj hg
+
+/-- **`actuality-contingent`** in a symmetry-constrained full model with a constant arrow: the
+permutations are the actual-world proposition, and every world sees the constant. -/
+theorem symFull_actualityContingent (c : Fin 3) (hc : M.Arr (fun _ => c)) :
+    ActualityContingent (SymFull.model M) := by
+  obtain ⟨a, ha⟩ := orbit_mem (M := M) (ρ := .t) {PUnit.unit}
+  have hnec : ∀ {V : M.cat.Ob} (h : (SymFull.model M).W₀ ⟶ V), ∃ (U : M.cat.Ob) (k : V ⟶ U),
+      (⟨U, PUnit.unit, h ≫ k⟩ : Tuple (SymFull.model M).inner .t (SymFull.model M).W₀) ∉
+        (SymFull.model M).incl .t (SymFull.model M).W₀ a := by
+    intro V h
+    refine ⟨star M, FunCat.arr (F := M.cat) (i := V) (j := star M) (fun _ => c) hc, ?_⟩
+    rw [show (SymFull.model M).incl .t (SymFull.model M).W₀ a = permsProp M from ha]
+    exact not_mem_permsProp _ fun hb => absurd (hb.1 (a₁ := (0 : Fin 3)) (a₂ := (1 : Fin 3)) rfl) (show (0 : Fin 3) ≠ 1 by decide)
+  refine ⟨a, permsProp_actual a ha, hnec, ?_⟩
+  obtain ⟨U, k, hk⟩ := hnec (𝟙 (SymFull.model M).W₀)
+  exact ⟨U, 𝟙 _ ≫ k, fun H => hk (by simpa [Intension.True, Intension.mem_map] using H)⟩
+
+/-- **`irreversible-arrow`** there: no composite with the constant is a permutation. -/
+theorem symFull_irreversibleArrow (c : Fin 3) (hc : M.Arr (fun _ => c)) :
+    IrreversibleArrow (SymFull.model M) := by
+  obtain ⟨a, ha⟩ := orbit_mem (M := M) (ρ := .t) {PUnit.unit}
+  refine ⟨a, permsProp_actual a ha, star M, FunCat.arr (F := M.cat) (i := star M) (j := star M) (fun _ => c) hc,
+    fun U k => ?_⟩
+  rw [show (SymFull.model M).incl .t (SymFull.model M).W₀ a = permsProp M from ha]
+  exact not_mem_permsProp _ fun hb => absurd (hb.1 (a₁ := (0 : Fin 3)) (a₂ := (1 : Fin 3)) rfl) (show (0 : Fin 3) ≠ 1 by decide)
+
+theorem allMaps_actualityContingent : ActualityContingent (SymFull.model allMaps) :=
+  symFull_actualityContingent 0 trivial
+
+theorem permsCollapses_actualityContingent : ActualityContingent (SymFull.model permsCollapses) :=
+  symFull_actualityContingent 0 (Or.inr ⟨0, fun _ => rfl⟩)
+
+theorem allMaps_irreversibleArrow : IrreversibleArrow (SymFull.model allMaps) :=
+  symFull_irreversibleArrow 0 trivial
+
+theorem permsCollapses_irreversibleArrow : IrreversibleArrow (SymFull.model permsCollapses) :=
+  symFull_irreversibleArrow 0 (Or.inr ⟨0, fun _ => rfl⟩)
+
+end symFull
 
 end Classicism.Meta.Intensional.R3

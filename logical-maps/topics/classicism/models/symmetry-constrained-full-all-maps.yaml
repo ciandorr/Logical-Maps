@@ -127,3 +127,6 @@ lean:
     finitely-many-propositions: Classicism.Meta.Intensional.SymFull.finitely_many_propositions (M := Classicism.Meta.Intensional.SymFull.allMaps)
     extensionally-full: Classicism.Meta.Intensional.SymFull.extFull (M := Classicism.Meta.Intensional.SymFull.allMaps)
     actual-world-isolated: Classicism.Meta.Intensional.SymFull.actualWorldIsolated (M := Classicism.Meta.Intensional.SymFull.allMaps)
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    actuality-contingent: 'Classicism.Meta.Intensional.R3.allMaps_actualityContingent'
+    irreversible-arrow: 'Classicism.Meta.Intensional.R3.allMaps_irreversibleArrow'

@@ -132,4 +132,17 @@ theorem sections_independentPair : IndependentPair sectionsModel :=
     ⟨Sections.s, secF 2, secF 1, sec_alike 0 2 1 (by decide) (by decide), sec_unlike 1 2 (by decide)⟩
     ⟨Sections.s, secF 2, secF 0, sec_alike 1 2 0 (by decide) (by decide), sec_unlike 0 2 (by decide)⟩
 
+/-! ### The countable terminal fan -/
+
+theorem fan_root_lt_leaf : Fan.root < Fan.leaf 0 :=
+  lt_of_le_of_ne (Or.inl rfl) (by decide)
+
+/-- `countable-terminal-fan-new-individual`: `actuality-contingent`, the root seeing a leaf. -/
+theorem fan_actualityContingent : ActualityContingent fanModel :=
+  actualityContingent_of_full fan_full (order_nonidentity _ _ _ fan_root_lt_leaf)
+
+/-- And `irreversible-arrow`: no arrow leads back from a leaf. -/
+theorem fan_irreversibleArrow : IrreversibleArrow fanModel :=
+  irreversibleArrow_of_full fan_full (order_unretracted _ _ _ fan_root_lt_leaf)
+
 end Classicism.Meta.Intensional.R3

@@ -4693,6 +4693,18 @@ def Models.countable_terminal_fan_new_individual_sigma_true_atom.transversal_cho
 def Models.countable_terminal_fan_new_individual_sigma_true_atom.modal_dot_two : Prop :=
   (Classicism.Meta.Intensional.SmallFull.fanModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.fanModel).HoldsAx Classicism.P.DotTwo.schemaIn
 
+/-- `countable-terminal-fan-new-individual-sigma-true-atom`: B for sentences of Σ fails. -/
+def Models.countable_terminal_fan_new_individual_sigma_true_atom.signature_b_r : Prop :=
+  (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel)).Admitted ∧ (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel)).HoldsAx (Classicism.Meta.AxiomSet.signatureB _)
+
+/-- `countable-terminal-fan-new-individual-sigma-true-atom`: Modal Freedom (signature Σ) fails. -/
+def Models.countable_terminal_fan_new_individual_sigma_true_atom.modal_freedom_signature_r : Prop :=
+  (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel)).Admitted ∧ (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel)).HoldsAx (Classicism.Meta.AxiomSet.modalFreedom _)
+
+/-- `countable-terminal-fan-new-individual-sigma-true-atom`: Independence (signature Σ) fails. -/
+def Models.countable_terminal_fan_new_individual_sigma_true_atom.independence_signature_r : Prop :=
+  (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel)).Admitted ∧ (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel)).HoldsAx (Classicism.Meta.AxiomSet.independence _)
+
 /-- `countably-many-sections`: Gallin Extensional Comprehension holds. -/
 def Models.countably_many_sections.gallin_extensional_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.sectionsModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.sectionsModel).HoldsAx Classicism.P.GallinExtensionalComprehension.schemaIn
@@ -9989,6 +10001,18 @@ def Models.symmetry_constrained_full_collapse_sigma_true_atom.necessary_mckinsey
 def Models.symmetry_constrained_full_collapse_sigma_true_atom.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx Classicism.P.TransversalChoice.schemaIn
 
+/-- `symmetry-constrained-full-collapse-sigma-true-atom`: B for sentences of Σ fails. -/
+def Models.symmetry_constrained_full_collapse_sigma_true_atom.signature_b_r : Prop :=
+  (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses)).Admitted ∧ (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses)).HoldsAx (Classicism.Meta.AxiomSet.signatureB _)
+
+/-- `symmetry-constrained-full-collapse-sigma-true-atom`: Modal Freedom (signature Σ) fails. -/
+def Models.symmetry_constrained_full_collapse_sigma_true_atom.modal_freedom_signature_r : Prop :=
+  (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses)).Admitted ∧ (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses)).HoldsAx (Classicism.Meta.AxiomSet.modalFreedom _)
+
+/-- `symmetry-constrained-full-collapse-sigma-true-atom`: Independence (signature Σ) fails. -/
+def Models.symmetry_constrained_full_collapse_sigma_true_atom.independence_signature_r : Prop :=
+  (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses)).Admitted ∧ (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses)).HoldsAx (Classicism.Meta.AxiomSet.independence _)
+
 /-- `symmetry-constrained-full-all-maps`: .3 fails. -/
 def Models.symmetry_constrained_full_all_maps.modal_dot_three : Prop :=
   (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.DotThree.schemaIn
@@ -10084,6 +10108,18 @@ def Models.symmetry_constrained_full_all_maps_sigma_true_atom.necessary_mckinsey
 /-- `symmetry-constrained-full-all-maps-sigma-true-atom`: Transversal Choice holds. -/
 def Models.symmetry_constrained_full_all_maps_sigma_true_atom.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
+/-- `symmetry-constrained-full-all-maps-sigma-true-atom`: B for sentences of Σ fails. -/
+def Models.symmetry_constrained_full_all_maps_sigma_true_atom.signature_b_r : Prop :=
+  (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps)).Admitted ∧ (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps)).HoldsAx (Classicism.Meta.AxiomSet.signatureB _)
+
+/-- `symmetry-constrained-full-all-maps-sigma-true-atom`: Modal Freedom (signature Σ) fails. -/
+def Models.symmetry_constrained_full_all_maps_sigma_true_atom.modal_freedom_signature_r : Prop :=
+  (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps)).Admitted ∧ (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps)).HoldsAx (Classicism.Meta.AxiomSet.modalFreedom _)
+
+/-- `symmetry-constrained-full-all-maps-sigma-true-atom`: Independence (signature Σ) fails. -/
+def Models.symmetry_constrained_full_all_maps_sigma_true_atom.independence_signature_r : Prop :=
+  (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps)).Admitted ∧ (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps)).IsModel ∧ ¬ (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps)).HoldsAx (Classicism.Meta.AxiomSet.independence _)
 
 /-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: .3 fails. -/
 def Models.symmetry_constrained_full_all_maps_sigma_independent_pair.modal_dot_three : Prop :=

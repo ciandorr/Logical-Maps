@@ -1,5 +1,7 @@
 import Classicism.Models.R3Pair
 import Classicism.Models.SymmetricIdeal
+import Classicism.Models.SymmetricIdealMeets
+import Classicism.Models.SymmetricCollapsePoint
 
 /-!
 # `independent-pair` in the symmetric ideally full models on one object
@@ -274,5 +276,210 @@ theorem collapsePair_irreversibleArrow : IrreversibleArrow (model collapsePair) 
 theorem rangeGap_irreversibleArrow : IrreversibleArrow (model rangeGap) :=
   symIdeal_irreversibleArrow rangeGap rangeGap_symmetryGroupPinned (fun _ => 1)
     (Or.inr fun _ => one_ne_zero) (fun h => absurd (@h 0 1 rfl) (by decide))
+
+/-! ### Bases with several objects -/
+
+section several
+
+variable (S : SymBase)
+
+/-- The pattern `f a = f b = f c ≠ f d`, for a function between any two sets. -/
+def patX {X Y : Type} (a b c d : X) (f : X → Y) : Prop := f a = f b ∧ f b = f c ∧ f c ≠ f d
+
+/-- The proposition of the arrows out of the base with a pattern. -/
+def patPropX (a b c d : S.F.X S.W₀) : Intension (SymT S.F.De S.G S.J) .t S.W₀ :=
+  {t | patX a b c d (FunCat.fn t.2.2)}
+
+theorem symBase_injective {V : S.F.Ob} {g : V ⟶ V} (hg : g ∈ S.G V) : Function.Injective (FunCat.fn g) := by
+  obtain ⟨g', -, e, -⟩ := S.G_inv V g hg
+  intro x y hxy
+  have h := congrArg FunCat.fn e
+  have hx : FunCat.fn g' (FunCat.fn g x) = x := congrFun h x
+  have hy : FunCat.fn g' (FunCat.fn g y) = y := congrFun h y
+  rw [← hx, ← hy, hxy]
+
+theorem patPropX_mem (a b c d : S.F.X S.W₀) :
+    patPropX S a b c d ∈ Set.range (S.model.incl .t S.W₀) := by
+  refine (SymBase.mem_range_iff (S := S) .t (patPropX S a b c d)).2 ⟨⟨{a, b, c, d},
+    (((Set.finite_singleton d).insert c).insert b).insert a, ?_⟩, ?_⟩
+  · intro V h i hhi
+    ext ⟨U, ⟨⟩, j⟩
+    show patX a b c d (FunCat.fn j ∘ FunCat.fn h) ↔ patX a b c d (FunCat.fn j ∘ FunCat.fn i)
+    have ea : FunCat.fn h a = FunCat.fn i a := hhi a (by simp)
+    have eb : FunCat.fn h b = FunCat.fn i b := hhi b (by simp)
+    have ec : FunCat.fn h c = FunCat.fn i c := hhi c (by simp)
+    have ed : FunCat.fn h d = FunCat.fn i d := hhi d (by simp)
+    simp only [patX, Function.comp_apply, ea, eb, ec, ed]
+  · rintro V ⟨⟩ k g hg ⟨e1, e2, e3⟩
+    show patX a b c d (FunCat.fn g ∘ FunCat.fn k)
+    exact ⟨congrArg (FunCat.fn g) e1, congrArg (FunCat.fn g) e2,
+      fun e => e3 (symBase_injective S hg e)⟩
+
+/-- **`independent-pair` in the model of a base**, from four points of the base object, two
+arrows from it to itself acting there as the transpositions `(a b)` and `(c d)`, and arrows out
+of it with the patterns of `p` and of `q`. -/
+theorem symBase_independentPair (a b c d : S.F.X S.W₀) (σ τ : S.W₀ ⟶ S.W₀)
+    (hσa : FunCat.fn σ a = b) (hσb : FunCat.fn σ b = a) (hσc : FunCat.fn σ c = c) (hσd : FunCat.fn σ d = d)
+    (hτa : FunCat.fn τ a = a) (hτb : FunCat.fn τ b = b) (hτc : FunCat.fn τ c = d) (hτd : FunCat.fn τ d = c)
+    {V₁ : S.F.Ob} (f₁ : S.W₀ ⟶ V₁) (h₁ : patX a b c d (FunCat.fn f₁))
+    {V₂ : S.F.Ob} (f₂ : S.W₀ ⟶ V₂) (h₂ : patX a c d b (FunCat.fn f₂)) :
+    IndependentPair S.model := by
+  obtain ⟨p, hp⟩ := patPropX_mem S a b c d
+  obtain ⟨q, hq⟩ := patPropX_mem S a c d b
+  have hp' : S.model.incl .t S.model.W₀ p = patPropX S a b c d := hp
+  have hq' : S.model.incl .t S.model.W₀ q = patPropX S a c d b := hq
+  refine ⟨p, q, ?_, ?_, ?_, ⟨S.W₀, 𝟙 _, σ, ?_, ?_⟩, ⟨S.W₀, 𝟙 _, τ, ?_, ?_⟩⟩
+  · rw [hp']; exact ⟨⟨V₁, PUnit.unit, f₁⟩, h₁⟩
+  · rw [hq']; exact ⟨⟨V₂, PUnit.unit, f₂⟩, h₂⟩
+  · rw [hp', hq']
+    exact Set.disjoint_left.2 fun t h1 h2 => h1.2.2 h2.2.1
+  · rw [hp']
+    ext ⟨U, ⟨⟩, j⟩
+    show patX a b c d (FunCat.fn j ∘ id) ↔ patX a b c d (FunCat.fn j ∘ FunCat.fn σ)
+    simp only [patX, Function.comp_apply, id_eq, hσa, hσb, hσc, hσd]
+    exact ⟨fun ⟨e1, e2, e3⟩ => ⟨e1.symm, e1.trans e2, e3⟩, fun ⟨e1, e2, e3⟩ => ⟨e1.symm, e1.trans e2, e3⟩⟩
+  · rw [hq']
+    intro e
+    have := congrArg (fun T => (⟨V₂, PUnit.unit, f₂⟩ : Tuple (SymT S.F.De S.G S.J) .t S.W₀) ∈ T) e
+    simp only [eq_iff_iff] at this
+    change patX a c d b (FunCat.fn f₂ ∘ id) ↔ patX a c d b (FunCat.fn f₂ ∘ FunCat.fn σ) at this
+    obtain ⟨e1, -, -⟩ := this.1 h₂
+    simp only [Function.comp_apply, hσa, hσc] at e1
+    exact h₂.2.2 (h₂.2.1.symm.trans e1.symm)
+  · rw [hq']
+    ext ⟨U, ⟨⟩, j⟩
+    show patX a c d b (FunCat.fn j ∘ id) ↔ patX a c d b (FunCat.fn j ∘ FunCat.fn τ)
+    simp only [patX, Function.comp_apply, id_eq, hτa, hτb, hτc, hτd]
+    exact ⟨fun ⟨e1, e2, e3⟩ => ⟨e1.trans e2, e2.symm, by rwa [← e2] at e3⟩,
+      fun ⟨e1, e2, e3⟩ => ⟨e1.trans e2, e2.symm, by rw [e2]; exact e3⟩⟩
+  · rw [hp']
+    intro e
+    have := congrArg (fun T => (⟨V₁, PUnit.unit, f₁⟩ : Tuple (SymT S.F.De S.G S.J) .t S.W₀) ∈ T) e
+    simp only [eq_iff_iff] at this
+    change patX a b c d (FunCat.fn f₁ ∘ id) ↔ patX a b c d (FunCat.fn f₁ ∘ FunCat.fn τ) at this
+    obtain ⟨-, e2, -⟩ := this.1 h₁
+    simp only [Function.comp_apply, hτb, hτc] at e2
+    exact h₁.2.2 (h₁.2.1.symm.trans e2)
+
+end several
+
+/-- `symmetric-two-object-unpinned`: the points `0, 1, 2, 3` of the first object, the
+transpositions there, and functions into the second object, every function being an arrow. -/
+theorem twoBase_independentPair : IndependentPair twoBase.model :=
+  symBase_independentPair twoBase (0 : ℕ) (1 : ℕ) (2 : ℕ) (3 : ℕ)
+    (FunCat.arr (F := twoCat) (i := false) (j := false) (Equiv.swap (0 : ℕ) 1) (Equiv.swap (0 : ℕ) 1).bijective)
+    (FunCat.arr (F := twoCat) (i := false) (j := false) (Equiv.swap (2 : ℕ) 3) (Equiv.swap (2 : ℕ) 3).bijective)
+    (Equiv.swap_apply_left (0 : ℕ) 1) (Equiv.swap_apply_right (0 : ℕ) 1)
+    (Equiv.swap_apply_of_ne_of_ne (α := ℕ) (by decide) (by decide))
+    (Equiv.swap_apply_of_ne_of_ne (α := ℕ) (by decide) (by decide))
+    (Equiv.swap_apply_of_ne_of_ne (α := ℕ) (by decide) (by decide))
+    (Equiv.swap_apply_of_ne_of_ne (α := ℕ) (by decide) (by decide))
+    (Equiv.swap_apply_left (2 : ℕ) 3) (Equiv.swap_apply_right (2 : ℕ) 3)
+    (FunCat.arr (F := twoCat) (i := false) (j := true) (fun x : ℕ => (if x ≤ 2 then 0 else 1 : ℕ)) trivial)
+    (show (0 : ℕ) = 0 ∧ (0 : ℕ) = 0 ∧ (0 : ℕ) ≠ 1 from ⟨rfl, rfl, by decide⟩)
+    (FunCat.arr (F := twoCat) (i := false) (j := true) (fun x : ℕ => (if x = 1 then 1 else 0 : ℕ)) trivial)
+    (show (0 : ℕ) = 0 ∧ (0 : ℕ) = 0 ∧ (0 : ℕ) ≠ 1 from ⟨rfl, rfl, by decide⟩)
+
+/-- `symmetric-two-object-all-maps`: the points `0, 1, 2, 3`, every map being an arrow. -/
+theorem allMapsBase_independentPair : IndependentPair allMapsBase.model :=
+  symBase_independentPair allMapsBase (0 : ℕ) (1 : ℕ) (2 : ℕ) (3 : ℕ)
+    (FunCat.arr (F := allMapsCat) (i := false) (j := false) (Equiv.swap (0 : ℕ) 1) trivial)
+    (FunCat.arr (F := allMapsCat) (i := false) (j := false) (Equiv.swap (2 : ℕ) 3) trivial)
+    (Equiv.swap_apply_left (0 : ℕ) 1) (Equiv.swap_apply_right (0 : ℕ) 1)
+    (Equiv.swap_apply_of_ne_of_ne (α := ℕ) (by decide) (by decide))
+    (Equiv.swap_apply_of_ne_of_ne (α := ℕ) (by decide) (by decide))
+    (Equiv.swap_apply_of_ne_of_ne (α := ℕ) (by decide) (by decide))
+    (Equiv.swap_apply_of_ne_of_ne (α := ℕ) (by decide) (by decide))
+    (Equiv.swap_apply_left (2 : ℕ) 3) (Equiv.swap_apply_right (2 : ℕ) 3)
+    (FunCat.arr (F := allMapsCat) (i := false) (j := false) (fun x : ℕ => (if x ≤ 2 then 0 else 1 : ℕ)) trivial)
+    (show (0 : ℕ) = 0 ∧ (0 : ℕ) = 0 ∧ (0 : ℕ) ≠ 1 from ⟨rfl, rfl, by decide⟩)
+    (FunCat.arr (F := allMapsCat) (i := false) (j := false) (fun x : ℕ => (if x = 1 then 1 else 0 : ℕ)) trivial)
+    (show (0 : ℕ) = 0 ∧ (0 : ℕ) = 0 ∧ (0 : ℕ) ≠ 1 from ⟨rfl, rfl, by decide⟩)
+
+theorem colour_swap_arr {y z : ℕ} (hy : 0 < y) (hz : 0 < z) :
+    colourCat.Arr (i := (some 0 : Option ℕ)) (j := (some 0 : Option ℕ)) (Equiv.swap y z) :=
+  ⟨(Equiv.swap y z).surjective, fun x hx => by
+    have : x = 0 := Nat.le_zero.1 hx
+    subst this
+    show Equiv.swap y z 0 ≤ 0
+    rw [Equiv.swap_apply_of_ne_of_ne (by omega) (by omega)]⟩
+
+/-- `symmetric-recurrent-colours`: the uncoloured points `1, 2, 3, 4` of the base object, whose
+only coloured point is `0`. -/
+theorem colourBase_independentPair : IndependentPair colourBase.model :=
+  symBase_independentPair colourBase (1 : ℕ) (2 : ℕ) (3 : ℕ) (4 : ℕ)
+    (FunCat.arr (F := colourCat) (i := some 0) (j := some 0) (Equiv.swap (1 : ℕ) 2) (colour_swap_arr (by omega) (by omega)))
+    (FunCat.arr (F := colourCat) (i := some 0) (j := some 0) (Equiv.swap (3 : ℕ) 4) (colour_swap_arr (by omega) (by omega)))
+    (Equiv.swap_apply_left (1 : ℕ) 2) (Equiv.swap_apply_right (1 : ℕ) 2)
+    (Equiv.swap_apply_of_ne_of_ne (α := ℕ) (by decide) (by decide))
+    (Equiv.swap_apply_of_ne_of_ne (α := ℕ) (by decide) (by decide))
+    (Equiv.swap_apply_of_ne_of_ne (α := ℕ) (by decide) (by decide))
+    (Equiv.swap_apply_of_ne_of_ne (α := ℕ) (by decide) (by decide))
+    (Equiv.swap_apply_left (3 : ℕ) 4) (Equiv.swap_apply_right (3 : ℕ) 4)
+    (FunCat.arr (F := colourCat) (i := some 0) (j := some 0)
+      (fun x : ℕ => (if x = 0 then 0 else if x ≤ 3 then 1 else x - 2 : ℕ))
+      ⟨fun y => by
+        rcases y with _ | _ | y
+        · exact ⟨0, rfl⟩
+        · exact ⟨1, rfl⟩
+        · exact ⟨y + 4, by simp only; split_ifs <;> omega⟩,
+       fun x hx => by
+        have : x = 0 := Nat.le_zero.1 hx
+        subst this; show (0 : ℕ) ≤ 0; exact le_rfl⟩)
+    (show (1 : ℕ) = 1 ∧ (1 : ℕ) = 1 ∧ (1 : ℕ) ≠ 2 from ⟨rfl, rfl, by decide⟩)
+    (FunCat.arr (F := colourCat) (i := some 0) (j := some 0)
+      (fun x : ℕ => (if x = 0 then 0 else if x = 2 then 2 else if x ≤ 4 then 1 else x - 2 : ℕ))
+      ⟨fun y => by
+        rcases y with _ | _ | _ | y
+        · exact ⟨0, rfl⟩
+        · exact ⟨1, rfl⟩
+        · exact ⟨2, rfl⟩
+        · exact ⟨y + 5, by simp only; split_ifs <;> omega⟩,
+       fun x hx => by
+        have : x = 0 := Nat.le_zero.1 hx
+        subst this; show (0 : ℕ) ≤ 0; exact le_rfl⟩)
+    (show (1 : ℕ) = 1 ∧ (1 : ℕ) = 1 ∧ (1 : ℕ) ≠ 2 from ⟨rfl, rfl, by decide⟩)
+
+/-! ### `actuality-contingent` in bases with several objects -/
+
+/-- **`actuality-contingent`** in the model of a base whose symmetry group (at the base object) is
+pinned down by a finite set, where every world `h` sees a world outside the group: the group is
+the actual-world proposition. -/
+theorem symBase_actualityContingent (S : SymBase) (hpin : S.SymmetryGroupPinned)
+    (hnec : ∀ {V : S.F.Ob} (h : S.W₀ ⟶ V), ∃ (U : S.F.Ob) (k : V ⟶ U), ∀ g ∈ S.G S.W₀,
+      (⟨U, PUnit.unit, h ≫ k⟩ : Tuple (SymT S.F.De S.G S.J) .t S.W₀) ≠ ⟨S.W₀, PUnit.unit, g⟩) :
+    ActualityContingent S.model := by
+  obtain ⟨a, ha⟩ := (SymBase.mem_range_iff (S := S) .t S.groupProp).2 ⟨hpin, SymBase.groupProp_sym⟩
+  have ha' : S.model.incl .t S.model.W₀ a = S.groupProp := ha
+  have hact : IsActualProp S.model a := by
+    refine ⟨?_, fun p hp => ?_⟩
+    · show (⟨S.W₀, PUnit.unit, 𝟙 S.W₀⟩ : Tuple S.model.inner .t S.W₀) ∈ S.model.incl .t S.model.W₀ a
+      rw [ha']; exact ⟨𝟙 _, S.G_id _, rfl⟩
+    · rw [ha']
+      rintro _ ⟨g, hg, rfl⟩
+      exact Premodel.Sym.at_id (symIdeal_domSym .t S.W₀ p) PUnit.unit hg hp
+  have hnec' : ∀ {V : S.F.Ob} (h : S.model.W₀ ⟶ V), ∃ (U : S.F.Ob) (k : V ⟶ U),
+      (⟨U, PUnit.unit, h ≫ k⟩ : Tuple S.model.inner .t S.model.W₀) ∉ S.model.incl .t S.model.W₀ a := by
+    intro V h
+    obtain ⟨U, k, hk⟩ := hnec h
+    refine ⟨U, k, ?_⟩
+    rw [ha']
+    rintro ⟨g, hg, he⟩
+    exact hk g hg he
+  refine ⟨a, hact, hnec', ?_⟩
+  obtain ⟨U, k, hk⟩ := hnec' (𝟙 S.model.W₀)
+  exact ⟨U, 𝟙 _ ≫ k, fun H => hk (by simpa [Intension.True, Intension.mem_map] using H)⟩
+
+/-- `symmetric-two-object-unpinned`: every world sees one at the second object. -/
+theorem twoBase_actualityContingent : ActualityContingent twoBase.model :=
+  symBase_actualityContingent twoBase two_symmetryGroupPinned fun {V} h =>
+    ⟨true, FunCat.arr (F := twoCat) (i := V) (j := true) (fun _ => (0 : ℕ)) (by cases V <;> trivial),
+      fun g _ e => by cases congrArg Sigma.fst e⟩
+
+/-- `symmetric-collapse-pair-and-point`: every world sees the point. -/
+theorem ptBase_actualityContingent : ActualityContingent ptBase.model :=
+  symBase_actualityContingent ptBase pt_symmetryGroupPinned fun {V} h =>
+    ⟨true, FunCat.arr (F := ptCat) (i := V) (j := true) (fun _ => ()) (by cases V <;> trivial),
+      fun g _ e => by cases congrArg Sigma.fst e⟩
 
 end Classicism.Meta.Intensional.R3

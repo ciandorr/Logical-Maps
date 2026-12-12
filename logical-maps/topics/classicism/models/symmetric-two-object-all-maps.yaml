@@ -156,3 +156,5 @@ lean:
     transposable: Classicism.Meta.Intensional.SymIdeal.allMaps_transposable
     separable-collapses: Classicism.Meta.Intensional.SymIdeal.allMaps_separable
     hull-conditions: Classicism.Meta.Intensional.SymIdeal.allMaps_hullConditions
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    independent-pair: 'Classicism.Meta.Intensional.R3.allMapsBase_independentPair'

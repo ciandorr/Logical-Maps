@@ -204,3 +204,5 @@ lean:
     symmetry-group-pinned: Classicism.Meta.Intensional.SymIdeal.pt_symmetryGroupPinned
     actual-world-isolated: Classicism.Meta.Intensional.SymIdeal.pt_actualWorldIsolated
     hull-conditions: Classicism.Meta.Intensional.SymIdeal.pt_hullConditions
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    actuality-contingent: 'Classicism.Meta.Intensional.R3.ptBase_actualityContingent'

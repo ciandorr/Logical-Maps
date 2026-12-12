@@ -4,6 +4,7 @@ import Classicism.Models.Monoids
 import Classicism.Models.PairInjCollapse
 import Classicism.Semantics.IntensionalExamples
 import Classicism.Models.FullActionModels
+import Classicism.Models.Permutations
 
 /-!
 # Models meeting `actuality-contingent` and `independent-pair`
@@ -429,5 +430,19 @@ theorem truncs_independentPair : IndependentPair (model truncs) := by
     omega
 
 end dyadicTruncs
+
+/-- `finite-support-permutations`: as in the full model, `p := {h : h 0 = 0}`, `q := {h : h 1 = 0}`,
+pinned down by `{0}` and `{1}`. -/
+theorem permFS_independentPair : IndependentPair Perms.model :=
+  independentPair_singleObj (A := Perms.model) (fun g : Equiv.Perm ℕ => g 0 = 0) (fun g : Equiv.Perm ℕ => g 1 = 0)
+    (Premodel.ideal_pinned_inner Perms.natAction .t Perms.star (Perms.fix 0 0)
+      ⟨{(0 : ℕ)}, Set.finite_singleton _, Perms.fix_pinned 0 0⟩)
+    (Premodel.ideal_pinned_inner Perms.natAction .t Perms.star (Perms.fix 1 0)
+      ⟨{(1 : ℕ)}, Set.finite_singleton _, Perms.fix_pinned 1 0⟩)
+    1 (Equiv.swap 0 1) rfl (by simp)
+    (fun g (h0 : g 0 = 0) (h1 : g 1 = 0) => absurd (g.injective (h0.trans h1.symm)) (by decide))
+    (Equiv.swap 0 1) (Equiv.swap 0 1 * Equiv.swap 1 2) (fun j => by simp [Equiv.swap_apply_def])
+    1 (by simp) (by simp [Equiv.swap_apply_def])
+    1 (Equiv.swap 0 2) (fun j => by simp [Equiv.swap_apply_def]) 1 (by simp) (by simp [Equiv.swap_apply_def])
 
 end Classicism.Meta.Intensional.R3

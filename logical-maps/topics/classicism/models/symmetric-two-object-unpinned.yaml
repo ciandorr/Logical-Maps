@@ -357,6 +357,9 @@ lean:
     separable-collapses: Classicism.Meta.Intensional.SymIdeal.two_separable
     actual-world-isolated: Classicism.Meta.Intensional.SymIdeal.two_actualWorldIsolated
     hull-conditions: Classicism.Meta.Intensional.SymIdeal.two_hullConditions
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    independent-pair: 'Classicism.Meta.Intensional.R3.twoBase_independentPair'
+    actuality-contingent: 'Classicism.Meta.Intensional.R3.twoBase_actualityContingent'
   verdicts:
   - holds: necessary-boolean-completeness-r
     ref: Classicism.Map.Models.symmetric_two_object_unpinned.necessary_boolean_completeness_r

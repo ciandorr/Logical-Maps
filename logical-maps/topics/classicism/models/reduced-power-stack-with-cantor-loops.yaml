@@ -1,0 +1,149 @@
+id: reduced-power-stack-with-cantor-loops
+name: Reduced-power stack with Cantor loops
+certificate:
+  source_id: misc
+  produced_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 12 December 2026, combining the
+    reduced-power stack of Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, 11 December 2026, with
+    the Cantor loops of OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 12 December 2026
+  checked_by: []
+  date: '2026-12-12'
+sources:
+- Claude Opus 5.5 (Anthropic), original construction and proofs, prompted by Cian Dorr, 12 December
+  2026, in answer to his question whether necessary Finite Inextensibility or necessary Finite Weak
+  Rigidity with the Axiom of Infinity implies Weakly Inextensible Comprehension; see the write-up.
+- Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, the reduced-power stack, 11 December 2026.
+- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, Cantor loops at the roots of a reduced-power
+  retraction, 27 November 2026.
+source_names:
+- Opus 5.5, 12 Dec
+- Fable 5.2, 11 Dec
+- Codex via Kodsi, 27 Nov
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C; §§3.4–3.5, pp. 55–61, action models
+definition: >-
+  There is one kind of [[core-and-stages|stage]], and the individuals are the natural numbers. Let
+  $G$ be the Cantor group, the infinite sequences of zeros and ones added coordinate by coordinate
+  modulo two. An entity of relational type is a locally constant function from $G$ to the entities
+  of the reduced-power stack built over the present argument tuples: to each $g\in G$, depending on
+  only finitely many coordinates of $g$, it assigns an infinite sequence of layers, each a pair of
+  an extension (any set of argument tuples) and a forecast (a set of argument tuples for each
+  nonempty finite sequence of natural numbers, up to agreement at almost all sequences). The value
+  at $g$ describes the entity after the [[loops-and-returns|loop]] $g$: the loop $g$ translates an
+  entity, $(gx)(g')=x(g'+g)$, and an entity is applied to an argument at $g$ by applying its value
+  at $g$, as in the stack, to the translate of the argument by $g$. The
+  [[loops-and-returns|return]] and the [[roots-and-entrances|entrances]] act as in the stack, at
+  every $g$ separately: the return removes layer 0, and the entrance at index $n$ puts on top the
+  layer read from the layer-0 forecast at $n$. They commute with the loops. Loops, returns and
+  entrances fix every individual. A proposition is true when the layer-0 extension of its value
+  at the zero sequence is nonempty, and $\Box p$ is $p=\top$: a proposition is necessary when after
+  every loop every layer of it is full. Individual names denote individuals and relational names
+  top. The model is this structure for the language, evaluated as it stands.
+purpose: >-
+  Built to show that necessary Finite Inextensibility, necessary Finite Rigidity and necessary
+  Finite Weak Rigidity, with the Axiom of Infinity at $e$ and at $t$, do not imply Weakly
+  Inextensible Comprehension. It is [[reduced-power-stack]] with infinitely many individuals and
+  with a loop for each element of the Cantor group, as at the roots of
+  [[reduced-power-retraction-with-cantor-loops]]. The forecasts make every inextensible and every
+  weakly rigid relation finite, as in the stack. The loops remove the stack's actual-world
+  proposition, and with it Weakly Inextensible Comprehension: a weakly inextensible relation has
+  an extension that is invariant under an open subgroup of loops, and the set of truths is not.
+sigma_scope: "any Σ"
+arguments:
+- id: closed-sentences
+  choice: free
+  holds: [no-contingency-signature-r, necessary-axiom-of-infinity-e]
+  writeup: reduced-power-stack-with-cantor-loops
+  text: >-
+    $\Box\varphi$ is true at given parameters just when $\varphi$ is true at their images under
+    every loop followed by any number of returns, and by any number of returns followed by almost
+    any sequence of entrances (write-up, "Necessity"). The names denote constant functions whose
+    layers are all the same, and loops, returns and entrances fix them. So a closed sentence of
+    the signature denotes top or bottom, and is necessary if true.
+
+
+    A relation is finite just when the layer-0 extension of its value at the zero sequence is a
+    finite set: the numerals count such relations, and the entity whose layer-0 extensions are the
+    set of numerals shows that every finite cardinality is a numeral. There are infinitely many
+    individuals and infinitely many propositions, so the Axiom of Infinity holds at $e$ and at
+    $t$, and each is a closed sentence.
+- id: finite-inextensible-relations
+  choice: uses
+  holds: [finite-inextensibility-r]
+  writeup: reduced-power-stack-with-cantor-loops
+  text: >-
+    This is the argument of [[reduced-power-stack]], with testers that are constant in the loop
+    or translated by it. Let $F$ be inextensible, with $E$ and $G$ the layer-0 extension and
+    forecast of its value at the zero sequence. Then $F$, and $h_nF$ for all but finitely many
+    $n$, are weakly inextensible. First, $E\subseteq j[G(n)]$ for all but finitely many $n$: for
+    $\bar a\in E\setminus j[G(n)]$ the relation $T$ whose value at $g$ is full except that its
+    layer-1 extension omits $g\bar a$ necessarily holds of every instance of $h_nF$, while
+    $jh_nF=F$ holds of $\bar a$ and $jT$ does not. Second, $E$ is finite: otherwise choose distinct
+    $\bar x_n\in E$ and $\bar b_n\in G(n)$ with $j\bar b_n=\bar x_n$, and let $X$ be the same at
+    every loop, full except that its layer-0 forecast, at a sequence beginning with $n$, omits the
+    tuples that return to $\bar b_n$. For $\bar e\in E$ and any loop $g$, $h_n(g\bar e)=\bar b_n$
+    implies $g\bar e=\bar x_n$, which happens for at most one $n$; so $\bar e$ necessarily
+    satisfies $X$. But $h_nF$ holds of $\bar b_n$ and $h_nX$ does not, for all but finitely many
+    $n$, so $F\le X$ fails.
+- id: finite-weakly-rigid-relations
+  choice: uses
+  holds: [finite-weak-rigidity-r]
+  writeup: reduced-power-stack-with-cantor-loops
+  text: >-
+    Let $F$ be weakly persistent, with infinite layer-0 extension $E$ at the zero sequence and
+    layer-0 forecast $G$ there, and take distinct $\bar e_1,\bar e_2,\ldots\in E$. Each $\bar e_k$
+    necessarily satisfies $F$, so $h_n\bar e_k\in G(n)$ for all $n$ from some $N_k$ on. Let $k(n)$
+    be the largest $k\le n$ with $N_1,\ldots,N_k\le n$, and let $X$ be the same at every loop, full
+    except that its layer-0 forecast, at a sequence beginning with $n$, omits the tuples that
+    return to $h_n\bar e_{k(n)}$. For $\bar e\in E$ and a loop $g$, $h_n(g\bar e)=h_n\bar e_{k(n)}$
+    implies $g\bar e=\bar e_{k(n)}$, since the entrances are injective, and that happens for
+    finitely many $n$. So $\bar e$ necessarily satisfies $X$; but $h_nF$ holds of
+    $h_n\bar e_{k(n)}$ and $h_nX$ does not. So $F$ is not weakly inextensible: a weakly rigid
+    relation has a finite extension, and is finite.
+- id: loop-invariant-extensions
+  choice: free
+  holds: [atomlessness]
+  fails: [weakly-inextensible-comprehension-r, finite-weak-inextensibility-r]
+  writeup: reduced-power-stack-with-cantor-loops
+  text: >-
+    One proposition entails another just when its value at each loop is below the other's in the
+    stack. A possible proposition is nonzero at every loop of some nonempty clopen set on which it
+    is constant; made bottom off a smaller nonempty clopen subset, it gives a possible proposition
+    below it and distinct from it. That is Atomlessness.
+
+
+    Let $Y$ be weakly inextensible, with actual extension $E$. For $a\notin E$, the relation whose
+    value at $g$ is full except that its layer-0 extension omits $ga$ is locally constant in $g$,
+    and necessarily holds of every member of $E$, so $Y$ entails it: the layer-0 extension of
+    $Y(g)$ lies in $g[E]$ for every $g$. $Y$ is locally constant, so $Y(g)=Y(0)$ on an open
+    subgroup $H$, and then $E\subseteq g[E]$, hence $E=g[E]$, for $g\in H$. The truth predicate
+    $\lambda p\, .\,p$ has as extension the true propositions, and for $g\ne0$ a proposition that
+    is top on a clopen set containing $0$ but not $g$, and bottom elsewhere, is true while its
+    translate by $g$ is not. So no weakly inextensible relation is coextensive with
+    $\lambda p\, .\,p$.
+
+
+    Let $w$ have, at every loop, layer-0 truth value 1 and everything else 0. Then
+    $\lambda p\, .\,w$ holds of every proposition, infinitely many. A relation that necessarily holds
+    of every proposition has, at each loop $g$, a layer-0 extension containing $gp$ for every $p$,
+    which is everything; so $\lambda p\, .\,w$ entails it, and is weakly inextensible and infinite.
+- id: clopen-bounds
+  choice: free
+  fails: [countable-boolean-completeness-t]
+  writeup: reduced-power-stack-with-cantor-loops
+  text: >-
+    For $n\ge1$ let $q_n$ be top at the loops whose first one is at place $2n$ and bottom
+    elsewhere. An upper bound is top at those loops, so its value at the zero sequence, a limit of
+    them, is top, and it is top on the loops whose first $m$ places are zero, for some $m$. Made
+    bottom at the loops whose first one is at a single odd place after $m$, it is a smaller upper
+    bound. So the $q_n$ have no least upper bound. The set of them and its pairing with the
+    numerals are actual extensions of entities, so they are a countable property of propositions.
+- id: choice-at-zero
+  choice: uses
+  holds: [transversal-choice-r]
+  writeup: reduced-power-stack-with-cantor-loops
+  text: >-
+    Every set of tuples is the actual extension of an entity, for instance of a constant one, so
+    an equivalence relation has a transversal, by choice.

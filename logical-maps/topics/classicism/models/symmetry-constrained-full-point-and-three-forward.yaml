@@ -194,3 +194,4 @@ lean:
     extensionally-full: Classicism.Meta.Intensional.R6PointThreeForward.fwd_extFull
     finitely-many-propositions: Classicism.Meta.Intensional.R6PointThreeForward.fwd_finitely_many_propositions
     finitely-many-propositions-everywhere: Classicism.Meta.Intensional.R6PointThreeForward.fwd_finitely_many_propositions_everywhere
+    rigid-haecceity-disjunctions: Classicism.Meta.Intensional.R6PointThreeForward.fwd_rhd

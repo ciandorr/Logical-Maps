@@ -1391,7 +1391,7 @@
      "file": "Classicism/Results/Other/R6Infinity.lean"}],
    "certificate":
    {"name": "Classicism.Map.pure_possibility_implies_axiom_of_infinity_t",
-    "lines": [39, 42],
+    "lines": [42, 45],
     "file": "Classicism/MapR6.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "pure-distinctness-implies-infinity-t":
@@ -6207,6 +6207,17 @@
     "lines": [137, 139],
     "file": "Classicism/MapAdvancedModal.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "maximalist-distinctness-incompatible-with-necessary-irrecoverability":
+  {"proofs":
+   [{"name": "Classicism.Meta.r6_maximalist_necIrrecoverability_inconsistent",
+     "lines": [78, 83],
+     "file": "Classicism/Results/Other/R6Irrecoverability.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.maximalist_distinctness_incompatible_with_necessary_irrecoverability",
+    "lines": [47, 50],
+    "file": "Classicism/MapR6.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "maximalist-distinctness-incompatible-with-necessary-functionality-r":
   {"proofs":
    [{"name": "Classicism.Meta.maximalist_necFunctionality_inconsistent",
@@ -6377,7 +6388,7 @@
    "certificate":
    {"name":
     "Classicism.Map.maximalism_incompatible_with_modalized_relational_choice",
-    "lines": [32, 37],
+    "lines": [35, 40],
     "file": "Classicism/MapR6.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "maximalism-incompatible-with-intensional-choice":
@@ -6387,7 +6398,7 @@
      "file": "Classicism/Results/Other/R6Witnesses.lean"}],
    "certificate":
    {"name": "Classicism.Map.maximalism_incompatible_with_intensional_choice",
-    "lines": [27, 30],
+    "lines": [30, 33],
     "file": "Classicism/MapR6.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "maximalism-implies-arithmetic-necessitism":
@@ -8307,7 +8318,37 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_point_and_three_forward.transversal_choice_r",
-     "lines": [9400, 9402],
+     "lines": [9456, 9458],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "rigid-power-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R6PointThreeForward.model_isModel",
+      "lines": [84, 84],
+      "file": "Classicism/Models/R6PointThreeForward.lean"},
+     {"name": "Classicism.Map.Arguments.rigid_power_tight.rigid_power_r",
+      "lines": [134, 140],
+      "file": "Classicism/MapL6Arguments.lean"},
+     {"name": "Classicism.Meta.Intensional.R6PointThreeForward.fwd_rhd",
+      "lines": [70, 71],
+      "file": "Classicism/Models/R6SymRHD.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.FunCat.Ob",
+      "lines": [40, 41],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.R6PointThreeForward.fwdCat",
+      "lines": [37, 44],
+      "file": "Classicism/Models/R6PointThreeForward.lean"},
+     {"name": "Classicism.Meta.Intensional.FunCat.instSmallCategoryOb",
+      "lines": [43, 46],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.R6PointThreeForward.model",
+      "lines": [81, 82],
+      "file": "Classicism/Models/R6PointThreeForward.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.symmetry_constrained_full_point_and_three_forward.rigid_power_r",
+     "lines": [9440, 9442],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "possible-infinity-t":
@@ -8339,7 +8380,38 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_point_and_three_forward.possible_infinity_t",
-     "lines": [9380, 9382],
+     "lines": [9428, 9430],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-rigid-power-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R6PointThreeForward.model_isModel",
+      "lines": [84, 84],
+      "file": "Classicism/Models/R6PointThreeForward.lean"},
+     {"name":
+      "Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r",
+      "lines": [142, 151],
+      "file": "Classicism/MapL6Arguments.lean"},
+     {"name": "Classicism.Meta.Intensional.R6PointThreeForward.fwd_rhd",
+      "lines": [70, 71],
+      "file": "Classicism/Models/R6SymRHD.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.FunCat.Ob",
+      "lines": [40, 41],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.R6PointThreeForward.fwdCat",
+      "lines": [37, 44],
+      "file": "Classicism/Models/R6PointThreeForward.lean"},
+     {"name": "Classicism.Meta.Intensional.FunCat.instSmallCategoryOb",
+      "lines": [43, 46],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.R6PointThreeForward.model",
+      "lines": [81, 82],
+      "file": "Classicism/Models/R6PointThreeForward.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.symmetry_constrained_full_point_and_three_forward.necessary_rigid_power_r",
+     "lines": [9444, 9446],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-two":
@@ -8371,7 +8443,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_point_and_three_forward.necessary_modal_dot_two",
-     "lines": [9376, 9378],
+     "lines": [9424, 9426],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-three":
@@ -8403,7 +8475,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_point_and_three_forward.necessary_modal_dot_three",
-     "lines": [9368, 9370],
+     "lines": [9416, 9418],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-mckinsey":
@@ -8435,7 +8507,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_point_and_three_forward.necessary_mckinsey",
-     "lines": [9396, 9398],
+     "lines": [9452, 9454],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-grz":
@@ -8467,7 +8539,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_point_and_three_forward.necessary_grz",
-     "lines": [9388, 9390],
+     "lines": [9436, 9438],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-two":
@@ -8497,7 +8569,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_point_and_three_forward.modal_dot_two",
-     "lines": [9372, 9374],
+     "lines": [9420, 9422],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-three":
@@ -8527,7 +8599,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_point_and_three_forward.modal_dot_three",
-     "lines": [9364, 9366],
+     "lines": [9412, 9414],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "mckinsey":
@@ -8558,7 +8630,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_point_and_three_forward.mckinsey",
-     "lines": [9392, 9394],
+     "lines": [9448, 9450],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "independence-signature-r":
@@ -8594,7 +8666,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_point_and_three_forward.independence_signature_r",
-     "lines": [9404, 9406],
+     "lines": [9460, 9462],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "grz":
@@ -8626,7 +8698,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_point_and_three_forward.grz",
-     "lines": [9384, 9386],
+     "lines": [9432, 9434],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetry-constrained-full-point-and-three":
@@ -8658,7 +8730,37 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_point_and_three.transversal_choice_r",
-     "lines": [9356, 9358],
+     "lines": [9404, 9406],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "rigid-power-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R6PointThree.model_isModel",
+      "lines": [78, 78],
+      "file": "Classicism/Models/R6PointThree.lean"},
+     {"name": "Classicism.Map.Arguments.rigid_power_tight.rigid_power_r",
+      "lines": [134, 140],
+      "file": "Classicism/MapL6Arguments.lean"},
+     {"name": "Classicism.Meta.Intensional.R6PointThree.r6_rhd",
+      "lines": [63, 64],
+      "file": "Classicism/Models/R6SymRHD.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.FunCat.Ob",
+      "lines": [40, 41],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.R6PointThree.ptCat",
+      "lines": [33, 39],
+      "file": "Classicism/Models/R6PointThree.lean"},
+     {"name": "Classicism.Meta.Intensional.FunCat.instSmallCategoryOb",
+      "lines": [43, 46],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.R6PointThree.model",
+      "lines": [75, 76],
+      "file": "Classicism/Models/R6PointThree.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.symmetry_constrained_full_point_and_three.rigid_power_r",
+     "lines": [9396, 9398],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "possible-infinity-t":
@@ -8690,7 +8792,38 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_point_and_three.possible_infinity_t",
-     "lines": [9352, 9354],
+     "lines": [9392, 9394],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-rigid-power-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R6PointThree.model_isModel",
+      "lines": [78, 78],
+      "file": "Classicism/Models/R6PointThree.lean"},
+     {"name":
+      "Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r",
+      "lines": [142, 151],
+      "file": "Classicism/MapL6Arguments.lean"},
+     {"name": "Classicism.Meta.Intensional.R6PointThree.r6_rhd",
+      "lines": [63, 64],
+      "file": "Classicism/Models/R6SymRHD.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.FunCat.Ob",
+      "lines": [40, 41],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.R6PointThree.ptCat",
+      "lines": [33, 39],
+      "file": "Classicism/Models/R6PointThree.lean"},
+     {"name": "Classicism.Meta.Intensional.FunCat.instSmallCategoryOb",
+      "lines": [43, 46],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.R6PointThree.model",
+      "lines": [75, 76],
+      "file": "Classicism/Models/R6PointThree.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.symmetry_constrained_full_point_and_three.necessary_rigid_power_r",
+     "lines": [9400, 9402],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-two":
@@ -8721,7 +8854,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_point_and_three.necessary_modal_dot_two",
-     "lines": [9348, 9350],
+     "lines": [9388, 9390],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-three":
@@ -8752,7 +8885,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_point_and_three.necessary_modal_dot_three",
-     "lines": [9340, 9342],
+     "lines": [9380, 9382],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-two":
@@ -8782,7 +8915,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_point_and_three.modal_dot_two",
-     "lines": [9344, 9346],
+     "lines": [9384, 9386],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "independence-signature-r":
@@ -8818,7 +8951,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_point_and_three.independence_signature_r",
-     "lines": [9360, 9362],
+     "lines": [9408, 9410],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetry-constrained-full-collapse-sigma-true-atom":
@@ -8853,7 +8986,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_collapse_sigma_true_atom.truths_are_nd_necessary",
-     "lines": [9180, 9182],
+     "lines": [9188, 9190],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "transversal-choice-r":
@@ -8887,6 +9020,39 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_collapse_sigma_true_atom.transversal_choice_r",
+     "lines": [9212, 9214],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "rigid-power-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.SymFull.model_isModel",
+      "lines": [65, 65],
+      "file": "Classicism/Models/SymmetricFull.lean"},
+     {"name": "Classicism.Map.Arguments.rigid_power_tight.rigid_power_r",
+      "lines": [134, 140],
+      "file": "Classicism/MapL6Arguments.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.r6_rhd",
+      "lines": [77, 79],
+      "file": "Classicism/Models/R6SymRHD.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.FunCat.Ob",
+      "lines": [40, 41],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.Maps3.cat",
+      "lines": [37, 43],
+      "file": "Classicism/Models/SymmetricFull.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.permsCollapses",
+      "lines": [187, 197],
+      "file": "Classicism/Models/SymmetricFull.lean"},
+     {"name": "Classicism.Meta.Intensional.FunCat.instSmallCategoryOb",
+      "lines": [43, 46],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.model",
+      "lines": [61, 63],
+      "file": "Classicism/Models/SymmetricFull.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.symmetry_constrained_full_collapse_sigma_true_atom.rigid_power_r",
      "lines": [9196, 9198],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
@@ -8921,7 +9087,41 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_collapse_sigma_true_atom.no_pure_contingency_r",
-     "lines": [9184, 9186],
+     "lines": [9192, 9194],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-rigid-power-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.SymFull.model_isModel",
+      "lines": [65, 65],
+      "file": "Classicism/Models/SymmetricFull.lean"},
+     {"name":
+      "Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r",
+      "lines": [142, 151],
+      "file": "Classicism/MapL6Arguments.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.r6_rhd",
+      "lines": [77, 79],
+      "file": "Classicism/Models/R6SymRHD.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.FunCat.Ob",
+      "lines": [40, 41],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.Maps3.cat",
+      "lines": [37, 43],
+      "file": "Classicism/Models/SymmetricFull.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.permsCollapses",
+      "lines": [187, 197],
+      "file": "Classicism/Models/SymmetricFull.lean"},
+     {"name": "Classicism.Meta.Intensional.FunCat.instSmallCategoryOb",
+      "lines": [43, 46],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.model",
+      "lines": [61, 63],
+      "file": "Classicism/Models/SymmetricFull.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.symmetry_constrained_full_collapse_sigma_true_atom.necessary_rigid_power_r",
+     "lines": [9200, 9202],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-two":
@@ -8956,7 +9156,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_collapse_sigma_true_atom.necessary_modal_dot_two",
-     "lines": [9168, 9170],
+     "lines": [9176, 9178],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-three":
@@ -8991,7 +9191,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_collapse_sigma_true_atom.necessary_modal_dot_three",
-     "lines": [9160, 9162],
+     "lines": [9168, 9170],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-mckinsey":
@@ -9026,7 +9226,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_collapse_sigma_true_atom.necessary_mckinsey",
-     "lines": [9192, 9194],
+     "lines": [9208, 9210],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-grz":
@@ -9061,7 +9261,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_collapse_sigma_true_atom.necessary_grz",
-     "lines": [9176, 9178],
+     "lines": [9184, 9186],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-two":
@@ -9094,7 +9294,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_collapse_sigma_true_atom.modal_dot_two",
-     "lines": [9164, 9166],
+     "lines": [9172, 9174],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-three":
@@ -9127,7 +9327,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_collapse_sigma_true_atom.modal_dot_three",
-     "lines": [9156, 9158],
+     "lines": [9164, 9166],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "mckinsey":
@@ -9161,7 +9361,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_collapse_sigma_true_atom.mckinsey",
-     "lines": [9188, 9190],
+     "lines": [9204, 9206],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "grz":
@@ -9196,7 +9396,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_collapse_sigma_true_atom.grz",
-     "lines": [9172, 9174],
+     "lines": [9180, 9182],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetry-constrained-full-collapse":
@@ -9265,7 +9465,40 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_collapse.transversal_choice_r",
-     "lines": [9144, 9146],
+     "lines": [9152, 9154],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "rigid-power-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.SymFull.model_isModel",
+      "lines": [65, 65],
+      "file": "Classicism/Models/SymmetricFull.lean"},
+     {"name": "Classicism.Map.Arguments.rigid_power_tight.rigid_power_r",
+      "lines": [134, 140],
+      "file": "Classicism/MapL6Arguments.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.r6_rhd",
+      "lines": [77, 79],
+      "file": "Classicism/Models/R6SymRHD.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.FunCat.Ob",
+      "lines": [40, 41],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.Maps3.cat",
+      "lines": [37, 43],
+      "file": "Classicism/Models/SymmetricFull.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.permsCollapses",
+      "lines": [187, 197],
+      "file": "Classicism/Models/SymmetricFull.lean"},
+     {"name": "Classicism.Meta.Intensional.FunCat.instSmallCategoryOb",
+      "lines": [43, 46],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.model",
+      "lines": [61, 63],
+      "file": "Classicism/Models/SymmetricFull.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.symmetry_constrained_full_collapse.rigid_power_r",
+     "lines": [9136, 9138],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "no-pure-contingency-r":
@@ -9342,7 +9575,41 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_collapse.no_contingency_signature_r",
-     "lines": [9152, 9154],
+     "lines": [9160, 9162],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-rigid-power-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.SymFull.model_isModel",
+      "lines": [65, 65],
+      "file": "Classicism/Models/SymmetricFull.lean"},
+     {"name":
+      "Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r",
+      "lines": [142, 151],
+      "file": "Classicism/MapL6Arguments.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.r6_rhd",
+      "lines": [77, 79],
+      "file": "Classicism/Models/R6SymRHD.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.FunCat.Ob",
+      "lines": [40, 41],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.Maps3.cat",
+      "lines": [37, 43],
+      "file": "Classicism/Models/SymmetricFull.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.permsCollapses",
+      "lines": [187, 197],
+      "file": "Classicism/Models/SymmetricFull.lean"},
+     {"name": "Classicism.Meta.Intensional.FunCat.instSmallCategoryOb",
+      "lines": [43, 46],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.model",
+      "lines": [61, 63],
+      "file": "Classicism/Models/SymmetricFull.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.symmetry_constrained_full_collapse.necessary_rigid_power_r",
+     "lines": [9140, 9142],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-two":
@@ -9447,7 +9714,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_collapse.necessary_mckinsey",
-     "lines": [9140, 9142],
+     "lines": [9148, 9150],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-grz":
@@ -9582,7 +9849,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_collapse.mckinsey",
-     "lines": [9136, 9138],
+     "lines": [9144, 9146],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "independence-signature-r":
@@ -9621,7 +9888,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_collapse.independence_signature_r",
-     "lines": [9148, 9150],
+     "lines": [9156, 9158],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "grz":
@@ -9690,7 +9957,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_all_maps_sigma_true_atom.truths_are_nd_necessary",
-     "lines": [9276, 9278],
+     "lines": [9300, 9302],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "transversal-choice-r":
@@ -9724,7 +9991,40 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_all_maps_sigma_true_atom.transversal_choice_r",
-     "lines": [9292, 9294],
+     "lines": [9324, 9326],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "rigid-power-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.SymFull.model_isModel",
+      "lines": [65, 65],
+      "file": "Classicism/Models/SymmetricFull.lean"},
+     {"name": "Classicism.Map.Arguments.rigid_power_tight.rigid_power_r",
+      "lines": [134, 140],
+      "file": "Classicism/MapL6Arguments.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.r6_rhd",
+      "lines": [77, 79],
+      "file": "Classicism/Models/R6SymRHD.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.FunCat.Ob",
+      "lines": [40, 41],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.Maps3.cat",
+      "lines": [37, 43],
+      "file": "Classicism/Models/SymmetricFull.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.allMaps",
+      "lines": [180, 185],
+      "file": "Classicism/Models/SymmetricFull.lean"},
+     {"name": "Classicism.Meta.Intensional.FunCat.instSmallCategoryOb",
+      "lines": [43, 46],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.model",
+      "lines": [61, 63],
+      "file": "Classicism/Models/SymmetricFull.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.symmetry_constrained_full_all_maps_sigma_true_atom.rigid_power_r",
+     "lines": [9308, 9310],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "no-pure-contingency-r":
@@ -9758,7 +10058,41 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_all_maps_sigma_true_atom.no_pure_contingency_r",
-     "lines": [9280, 9282],
+     "lines": [9304, 9306],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-rigid-power-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.SymFull.model_isModel",
+      "lines": [65, 65],
+      "file": "Classicism/Models/SymmetricFull.lean"},
+     {"name":
+      "Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r",
+      "lines": [142, 151],
+      "file": "Classicism/MapL6Arguments.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.r6_rhd",
+      "lines": [77, 79],
+      "file": "Classicism/Models/R6SymRHD.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.FunCat.Ob",
+      "lines": [40, 41],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.Maps3.cat",
+      "lines": [37, 43],
+      "file": "Classicism/Models/SymmetricFull.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.allMaps",
+      "lines": [180, 185],
+      "file": "Classicism/Models/SymmetricFull.lean"},
+     {"name": "Classicism.Meta.Intensional.FunCat.instSmallCategoryOb",
+      "lines": [43, 46],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.model",
+      "lines": [61, 63],
+      "file": "Classicism/Models/SymmetricFull.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.symmetry_constrained_full_all_maps_sigma_true_atom.necessary_rigid_power_r",
+     "lines": [9312, 9314],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-two":
@@ -9792,7 +10126,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_all_maps_sigma_true_atom.necessary_modal_dot_two",
-     "lines": [9264, 9266],
+     "lines": [9288, 9290],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-three":
@@ -9830,7 +10164,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_all_maps_sigma_true_atom.necessary_modal_dot_three",
-     "lines": [9256, 9258],
+     "lines": [9280, 9282],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-mckinsey":
@@ -9865,7 +10199,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_all_maps_sigma_true_atom.necessary_mckinsey",
-     "lines": [9288, 9290],
+     "lines": [9320, 9322],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-grz":
@@ -9900,7 +10234,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_all_maps_sigma_true_atom.necessary_grz",
-     "lines": [9272, 9274],
+     "lines": [9296, 9298],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-two":
@@ -9933,7 +10267,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_all_maps_sigma_true_atom.modal_dot_two",
-     "lines": [9260, 9262],
+     "lines": [9284, 9286],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-three":
@@ -9967,7 +10301,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_all_maps_sigma_true_atom.modal_dot_three",
-     "lines": [9252, 9254],
+     "lines": [9276, 9278],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "mckinsey":
@@ -10000,7 +10334,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_all_maps_sigma_true_atom.mckinsey",
-     "lines": [9284, 9286],
+     "lines": [9316, 9318],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "grz":
@@ -10034,7 +10368,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_all_maps_sigma_true_atom.grz",
-     "lines": [9268, 9270],
+     "lines": [9292, 9294],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetry-constrained-full-all-maps-sigma-independent-pair":
@@ -10069,7 +10403,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.truths_are_nd_necessary",
-     "lines": [9320, 9322],
+     "lines": [9352, 9354],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "transversal-choice-r":
@@ -10103,7 +10437,40 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.transversal_choice_r",
-     "lines": [9336, 9338],
+     "lines": [9376, 9378],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "rigid-power-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.SymFull.model_isModel",
+      "lines": [65, 65],
+      "file": "Classicism/Models/SymmetricFull.lean"},
+     {"name": "Classicism.Map.Arguments.rigid_power_tight.rigid_power_r",
+      "lines": [134, 140],
+      "file": "Classicism/MapL6Arguments.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.r6_rhd",
+      "lines": [77, 79],
+      "file": "Classicism/Models/R6SymRHD.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.FunCat.Ob",
+      "lines": [40, 41],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.Maps3.cat",
+      "lines": [37, 43],
+      "file": "Classicism/Models/SymmetricFull.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.allMaps",
+      "lines": [180, 185],
+      "file": "Classicism/Models/SymmetricFull.lean"},
+     {"name": "Classicism.Meta.Intensional.FunCat.instSmallCategoryOb",
+      "lines": [43, 46],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.model",
+      "lines": [61, 63],
+      "file": "Classicism/Models/SymmetricFull.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.rigid_power_r",
+     "lines": [9360, 9362],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "no-pure-contingency-r":
@@ -10137,7 +10504,41 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.no_pure_contingency_r",
-     "lines": [9324, 9326],
+     "lines": [9356, 9358],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-rigid-power-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.SymFull.model_isModel",
+      "lines": [65, 65],
+      "file": "Classicism/Models/SymmetricFull.lean"},
+     {"name":
+      "Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r",
+      "lines": [142, 151],
+      "file": "Classicism/MapL6Arguments.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.r6_rhd",
+      "lines": [77, 79],
+      "file": "Classicism/Models/R6SymRHD.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.FunCat.Ob",
+      "lines": [40, 41],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.Maps3.cat",
+      "lines": [37, 43],
+      "file": "Classicism/Models/SymmetricFull.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.allMaps",
+      "lines": [180, 185],
+      "file": "Classicism/Models/SymmetricFull.lean"},
+     {"name": "Classicism.Meta.Intensional.FunCat.instSmallCategoryOb",
+      "lines": [43, 46],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.model",
+      "lines": [61, 63],
+      "file": "Classicism/Models/SymmetricFull.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.necessary_rigid_power_r",
+     "lines": [9364, 9366],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-two":
@@ -10171,7 +10572,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.necessary_modal_dot_two",
-     "lines": [9308, 9310],
+     "lines": [9340, 9342],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-three":
@@ -10209,7 +10610,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.necessary_modal_dot_three",
-     "lines": [9300, 9302],
+     "lines": [9332, 9334],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-mckinsey":
@@ -10244,7 +10645,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.necessary_mckinsey",
-     "lines": [9332, 9334],
+     "lines": [9372, 9374],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-grz":
@@ -10279,7 +10680,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.necessary_grz",
-     "lines": [9316, 9318],
+     "lines": [9348, 9350],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-two":
@@ -10312,7 +10713,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.modal_dot_two",
-     "lines": [9304, 9306],
+     "lines": [9336, 9338],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-three":
@@ -10346,7 +10747,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.modal_dot_three",
-     "lines": [9296, 9298],
+     "lines": [9328, 9330],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "mckinsey":
@@ -10379,7 +10780,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.mckinsey",
-     "lines": [9328, 9330],
+     "lines": [9368, 9370],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "grz":
@@ -10413,7 +10814,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.grz",
-     "lines": [9312, 9314],
+     "lines": [9344, 9346],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetry-constrained-full-all-maps":
@@ -10448,7 +10849,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_all_maps.truths_are_nd_necessary",
-     "lines": [9224, 9226],
+     "lines": [9240, 9242],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "transversal-choice-r":
@@ -10482,7 +10883,40 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_all_maps.transversal_choice_r",
-     "lines": [9240, 9242],
+     "lines": [9264, 9266],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "rigid-power-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.SymFull.model_isModel",
+      "lines": [65, 65],
+      "file": "Classicism/Models/SymmetricFull.lean"},
+     {"name": "Classicism.Map.Arguments.rigid_power_tight.rigid_power_r",
+      "lines": [134, 140],
+      "file": "Classicism/MapL6Arguments.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.r6_rhd",
+      "lines": [77, 79],
+      "file": "Classicism/Models/R6SymRHD.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.FunCat.Ob",
+      "lines": [40, 41],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.Maps3.cat",
+      "lines": [37, 43],
+      "file": "Classicism/Models/SymmetricFull.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.allMaps",
+      "lines": [180, 185],
+      "file": "Classicism/Models/SymmetricFull.lean"},
+     {"name": "Classicism.Meta.Intensional.FunCat.instSmallCategoryOb",
+      "lines": [43, 46],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.model",
+      "lines": [61, 63],
+      "file": "Classicism/Models/SymmetricFull.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.symmetry_constrained_full_all_maps.rigid_power_r",
+     "lines": [9248, 9250],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "no-pure-contingency-r":
@@ -10516,7 +10950,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_all_maps.no_pure_contingency_r",
-     "lines": [9228, 9230],
+     "lines": [9244, 9246],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "no-contingency-signature-r":
@@ -10559,7 +10993,41 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_all_maps.no_contingency_signature_r",
-     "lines": [9248, 9250],
+     "lines": [9272, 9274],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-rigid-power-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.SymFull.model_isModel",
+      "lines": [65, 65],
+      "file": "Classicism/Models/SymmetricFull.lean"},
+     {"name":
+      "Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r",
+      "lines": [142, 151],
+      "file": "Classicism/MapL6Arguments.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.r6_rhd",
+      "lines": [77, 79],
+      "file": "Classicism/Models/R6SymRHD.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.FunCat.Ob",
+      "lines": [40, 41],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.Maps3.cat",
+      "lines": [37, 43],
+      "file": "Classicism/Models/SymmetricFull.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.allMaps",
+      "lines": [180, 185],
+      "file": "Classicism/Models/SymmetricFull.lean"},
+     {"name": "Classicism.Meta.Intensional.FunCat.instSmallCategoryOb",
+      "lines": [43, 46],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.SymFull.model",
+      "lines": [61, 63],
+      "file": "Classicism/Models/SymmetricFull.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.symmetry_constrained_full_all_maps.necessary_rigid_power_r",
+     "lines": [9252, 9254],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-two":
@@ -10593,7 +11061,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_all_maps.necessary_modal_dot_two",
-     "lines": [9212, 9214],
+     "lines": [9228, 9230],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-three":
@@ -10631,7 +11099,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_all_maps.necessary_modal_dot_three",
-     "lines": [9204, 9206],
+     "lines": [9220, 9222],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-mckinsey":
@@ -10666,7 +11134,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_all_maps.necessary_mckinsey",
-     "lines": [9236, 9238],
+     "lines": [9260, 9262],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-grz":
@@ -10701,7 +11169,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_all_maps.necessary_grz",
-     "lines": [9220, 9222],
+     "lines": [9236, 9238],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-two":
@@ -10734,7 +11202,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_all_maps.modal_dot_two",
-     "lines": [9208, 9210],
+     "lines": [9224, 9226],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-three":
@@ -10768,7 +11236,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_all_maps.modal_dot_three",
-     "lines": [9200, 9202],
+     "lines": [9216, 9218],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "mckinsey":
@@ -10801,7 +11269,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_all_maps.mckinsey",
-     "lines": [9232, 9234],
+     "lines": [9256, 9258],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "independence-signature-r":
@@ -10840,7 +11308,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetry_constrained_full_all_maps.independence_signature_r",
-     "lines": [9244, 9246],
+     "lines": [9268, 9270],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "grz":
@@ -10873,7 +11341,7 @@
       "file": "Classicism/Models/SymmetricFull.lean"}],
     "certificate":
     {"name": "Classicism.Map.Models.symmetry_constrained_full_all_maps.grz",
-     "lines": [9216, 9218],
+     "lines": [9232, 9234],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-two-object-unpinned-sigma-true-atom":
@@ -10908,7 +11376,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_unpinned_sigma_true_atom.truths_are_nd_necessary",
-     "lines": [9752, 9754],
+     "lines": [9808, 9810],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "relational-choice-r":
@@ -10942,7 +11410,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_unpinned_sigma_true_atom.relational_choice_r",
-     "lines": [9720, 9722],
+     "lines": [9776, 9778],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-two":
@@ -10976,7 +11444,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_unpinned_sigma_true_atom.necessary_modal_dot_two",
-     "lines": [9748, 9750],
+     "lines": [9804, 9806],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-three":
@@ -11014,7 +11482,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_unpinned_sigma_true_atom.necessary_modal_dot_three",
-     "lines": [9740, 9742],
+     "lines": [9796, 9798],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-mckinsey":
@@ -11049,7 +11517,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_unpinned_sigma_true_atom.necessary_mckinsey",
-     "lines": [9760, 9762],
+     "lines": [9816, 9818],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-boolean-completeness-r":
@@ -11073,7 +11541,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_unpinned_sigma_true_atom.necessary_boolean_completeness_r",
-     "lines": [9716, 9718],
+     "lines": [9772, 9774],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-two":
@@ -11106,7 +11574,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_unpinned_sigma_true_atom.modal_dot_two",
-     "lines": [9744, 9746],
+     "lines": [9800, 9802],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-three":
@@ -11140,7 +11608,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_unpinned_sigma_true_atom.modal_dot_three",
-     "lines": [9736, 9738],
+     "lines": [9792, 9794],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "mckinsey":
@@ -11173,7 +11641,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_unpinned_sigma_true_atom.mckinsey",
-     "lines": [9756, 9758],
+     "lines": [9812, 9814],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "boolean-completeness-r":
@@ -11207,7 +11675,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_unpinned_sigma_true_atom.boolean_completeness_r",
-     "lines": [9732, 9734],
+     "lines": [9788, 9790],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-t":
@@ -11241,7 +11709,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_unpinned_sigma_true_atom.axiom_of_infinity_t",
-     "lines": [9728, 9730],
+     "lines": [9784, 9786],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-e":
@@ -11276,7 +11744,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_unpinned_sigma_true_atom.axiom_of_infinity_e",
-     "lines": [9724, 9726],
+     "lines": [9780, 9782],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-two-object-unpinned-sigma-independent-pair":
@@ -11311,7 +11779,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_unpinned_sigma_independent_pair.truths_are_nd_necessary",
-     "lines": [9800, 9802],
+     "lines": [9856, 9858],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "relational-choice-r":
@@ -11345,7 +11813,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_unpinned_sigma_independent_pair.relational_choice_r",
-     "lines": [9768, 9770],
+     "lines": [9824, 9826],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-two":
@@ -11379,7 +11847,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_unpinned_sigma_independent_pair.necessary_modal_dot_two",
-     "lines": [9796, 9798],
+     "lines": [9852, 9854],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-three":
@@ -11417,7 +11885,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_unpinned_sigma_independent_pair.necessary_modal_dot_three",
-     "lines": [9788, 9790],
+     "lines": [9844, 9846],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-mckinsey":
@@ -11452,7 +11920,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_unpinned_sigma_independent_pair.necessary_mckinsey",
-     "lines": [9808, 9810],
+     "lines": [9864, 9866],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-boolean-completeness-r":
@@ -11476,7 +11944,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_unpinned_sigma_independent_pair.necessary_boolean_completeness_r",
-     "lines": [9764, 9766],
+     "lines": [9820, 9822],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-two":
@@ -11509,7 +11977,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_unpinned_sigma_independent_pair.modal_dot_two",
-     "lines": [9792, 9794],
+     "lines": [9848, 9850],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-three":
@@ -11543,7 +12011,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_unpinned_sigma_independent_pair.modal_dot_three",
-     "lines": [9784, 9786],
+     "lines": [9840, 9842],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "mckinsey":
@@ -11576,7 +12044,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_unpinned_sigma_independent_pair.mckinsey",
-     "lines": [9804, 9806],
+     "lines": [9860, 9862],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "boolean-completeness-r":
@@ -11610,7 +12078,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_unpinned_sigma_independent_pair.boolean_completeness_r",
-     "lines": [9780, 9782],
+     "lines": [9836, 9838],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-t":
@@ -11644,7 +12112,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_unpinned_sigma_independent_pair.axiom_of_infinity_t",
-     "lines": [9776, 9778],
+     "lines": [9832, 9834],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-e":
@@ -11679,7 +12147,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_unpinned_sigma_independent_pair.axiom_of_infinity_e",
-     "lines": [9772, 9774],
+     "lines": [9828, 9830],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-two-object-unpinned":
@@ -11714,7 +12182,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_unpinned.truths_are_nd_necessary",
-     "lines": [9700, 9702],
+     "lines": [9756, 9758],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "relational-choice-r":
@@ -11748,7 +12216,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_unpinned.relational_choice_r",
-     "lines": [9668, 9670],
+     "lines": [9724, 9726],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-two":
@@ -11782,7 +12250,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_unpinned.necessary_modal_dot_two",
-     "lines": [9696, 9698],
+     "lines": [9752, 9754],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-three":
@@ -11820,7 +12288,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_unpinned.necessary_modal_dot_three",
-     "lines": [9688, 9690],
+     "lines": [9744, 9746],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-mckinsey":
@@ -11855,7 +12323,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_unpinned.necessary_mckinsey",
-     "lines": [9708, 9710],
+     "lines": [9764, 9766],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-boolean-completeness-r":
@@ -11924,7 +12392,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_unpinned.modal_dot_two",
-     "lines": [9692, 9694],
+     "lines": [9748, 9750],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-three":
@@ -11958,7 +12426,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_unpinned.modal_dot_three",
-     "lines": [9684, 9686],
+     "lines": [9740, 9742],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "mckinsey":
@@ -11990,7 +12458,7 @@
       "file": "Classicism/Models/SymBase.lean"}],
     "certificate":
     {"name": "Classicism.Map.Models.symmetric_two_object_unpinned.mckinsey",
-     "lines": [9704, 9706],
+     "lines": [9760, 9762],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "independence-signature-r":
@@ -12029,7 +12497,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_unpinned.independence_signature_r",
-     "lines": [9712, 9714],
+     "lines": [9768, 9770],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "boolean-completeness-r":
@@ -12063,7 +12531,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_unpinned.boolean_completeness_r",
-     "lines": [9680, 9682],
+     "lines": [9736, 9738],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-t":
@@ -12097,7 +12565,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_unpinned.axiom_of_infinity_t",
-     "lines": [9676, 9678],
+     "lines": [9732, 9734],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-e":
@@ -12132,7 +12600,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_unpinned.axiom_of_infinity_e",
-     "lines": [9672, 9674],
+     "lines": [9728, 9730],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-two-object-all-maps-sigma-independent-pair":
@@ -12167,7 +12635,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_all_maps_sigma_independent_pair.relational_choice_r",
-     "lines": [10352, 10354],
+     "lines": [10408, 10410],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-two":
@@ -12202,7 +12670,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_all_maps_sigma_independent_pair.necessary_modal_dot_two",
-     "lines": [10380, 10382],
+     "lines": [10436, 10438],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-three":
@@ -12240,7 +12708,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_all_maps_sigma_independent_pair.necessary_modal_dot_three",
-     "lines": [10372, 10374],
+     "lines": [10428, 10430],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-two":
@@ -12273,7 +12741,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_all_maps_sigma_independent_pair.modal_dot_two",
-     "lines": [10376, 10378],
+     "lines": [10432, 10434],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-three":
@@ -12307,7 +12775,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_all_maps_sigma_independent_pair.modal_dot_three",
-     "lines": [10368, 10370],
+     "lines": [10424, 10426],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "boolean-completeness-r":
@@ -12341,7 +12809,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_all_maps_sigma_independent_pair.boolean_completeness_r",
-     "lines": [10364, 10366],
+     "lines": [10420, 10422],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-t":
@@ -12375,7 +12843,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_all_maps_sigma_independent_pair.axiom_of_infinity_t",
-     "lines": [10360, 10362],
+     "lines": [10416, 10418],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-e":
@@ -12410,7 +12878,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_all_maps_sigma_independent_pair.axiom_of_infinity_e",
-     "lines": [10356, 10358],
+     "lines": [10412, 10414],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-two-object-all-maps":
@@ -12445,7 +12913,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_all_maps.relational_choice_r",
-     "lines": [10316, 10318],
+     "lines": [10372, 10374],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-two":
@@ -12480,7 +12948,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_all_maps.necessary_modal_dot_two",
-     "lines": [10344, 10346],
+     "lines": [10400, 10402],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-three":
@@ -12518,7 +12986,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_all_maps.necessary_modal_dot_three",
-     "lines": [10336, 10338],
+     "lines": [10392, 10394],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-two":
@@ -12551,7 +13019,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_all_maps.modal_dot_two",
-     "lines": [10340, 10342],
+     "lines": [10396, 10398],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-three":
@@ -12585,7 +13053,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_all_maps.modal_dot_three",
-     "lines": [10332, 10334],
+     "lines": [10388, 10390],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "independence-signature-r":
@@ -12624,7 +13092,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_all_maps.independence_signature_r",
-     "lines": [10348, 10350],
+     "lines": [10404, 10406],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "boolean-completeness-r":
@@ -12658,7 +13126,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_all_maps.boolean_completeness_r",
-     "lines": [10328, 10330],
+     "lines": [10384, 10386],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-t":
@@ -12692,7 +13160,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_all_maps.axiom_of_infinity_t",
-     "lines": [10324, 10326],
+     "lines": [10380, 10382],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-e":
@@ -12727,7 +13195,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_two_object_all_maps.axiom_of_infinity_e",
-     "lines": [10320, 10322],
+     "lines": [10376, 10378],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-recurrent-colours-sigma-independent-pair":
@@ -12762,7 +13230,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_recurrent_colours_sigma_independent_pair.relational_choice_r",
-     "lines": [10636, 10638],
+     "lines": [10692, 10694],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "boolean-completeness-r":
@@ -12796,7 +13264,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_recurrent_colours_sigma_independent_pair.boolean_completeness_r",
-     "lines": [10652, 10654],
+     "lines": [10708, 10710],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "barcan-r":
@@ -12830,7 +13298,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_recurrent_colours_sigma_independent_pair.barcan_r",
-     "lines": [10648, 10650],
+     "lines": [10704, 10706],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-t":
@@ -12864,7 +13332,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_recurrent_colours_sigma_independent_pair.axiom_of_infinity_t",
-     "lines": [10644, 10646],
+     "lines": [10700, 10702],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-e":
@@ -12899,7 +13367,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_recurrent_colours_sigma_independent_pair.axiom_of_infinity_e",
-     "lines": [10640, 10642],
+     "lines": [10696, 10698],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-recurrent-colours":
@@ -12934,7 +13402,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_recurrent_colours.relational_choice_r",
-     "lines": [10612, 10614],
+     "lines": [10668, 10670],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "independence-signature-r":
@@ -12973,7 +13441,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_recurrent_colours.independence_signature_r",
-     "lines": [10632, 10634],
+     "lines": [10688, 10690],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "boolean-completeness-r":
@@ -13007,7 +13475,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_recurrent_colours.boolean_completeness_r",
-     "lines": [10628, 10630],
+     "lines": [10684, 10686],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "barcan-r":
@@ -13040,7 +13508,7 @@
       "file": "Classicism/Models/SymBase.lean"}],
     "certificate":
     {"name": "Classicism.Map.Models.symmetric_recurrent_colours.barcan_r",
-     "lines": [10624, 10626],
+     "lines": [10680, 10682],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-t":
@@ -13074,7 +13542,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_recurrent_colours.axiom_of_infinity_t",
-     "lines": [10620, 10622],
+     "lines": [10676, 10678],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-e":
@@ -13109,7 +13577,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_recurrent_colours.axiom_of_infinity_e",
-     "lines": [10616, 10618],
+     "lines": [10672, 10674],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-range-gap-without-actuality-sigma-independent-pair":
@@ -13147,7 +13615,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_without_actuality_sigma_independent_pair.relational_choice_r",
-     "lines": [10024, 10026],
+     "lines": [10080, 10082],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "no-pure-contingency-r":
@@ -13184,7 +13652,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_without_actuality_sigma_independent_pair.no_pure_contingency_r",
-     "lines": [10056, 10058],
+     "lines": [10112, 10114],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-three":
@@ -13225,7 +13693,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_without_actuality_sigma_independent_pair.necessary_modal_dot_three",
-     "lines": [10044, 10046],
+     "lines": [10100, 10102],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-axiom-of-infinity-e":
@@ -13273,7 +13741,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_without_actuality_sigma_independent_pair.necessary_axiom_of_infinity_e",
-     "lines": [10052, 10054],
+     "lines": [10108, 10110],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-two":
@@ -13309,7 +13777,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_without_actuality_sigma_independent_pair.modal_dot_two",
-     "lines": [10048, 10050],
+     "lines": [10104, 10106],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-three":
@@ -13346,7 +13814,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_without_actuality_sigma_independent_pair.modal_dot_three",
-     "lines": [10040, 10042],
+     "lines": [10096, 10098],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "mckinsey":
@@ -13383,7 +13851,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_without_actuality_sigma_independent_pair.mckinsey",
-     "lines": [10060, 10062],
+     "lines": [10116, 10118],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "boolean-completeness-r":
@@ -13421,7 +13889,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_without_actuality_sigma_independent_pair.boolean_completeness_r",
-     "lines": [10036, 10038],
+     "lines": [10092, 10094],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "barcan-r":
@@ -13458,7 +13926,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_without_actuality_sigma_independent_pair.barcan_r",
-     "lines": [10032, 10034],
+     "lines": [10088, 10090],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-e":
@@ -13495,7 +13963,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_without_actuality_sigma_independent_pair.axiom_of_infinity_e",
-     "lines": [10028, 10030],
+     "lines": [10084, 10086],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-range-gap-without-actuality":
@@ -13533,7 +14001,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_without_actuality.relational_choice_r",
-     "lines": [9976, 9978],
+     "lines": [10032, 10034],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "no-pure-contingency-r":
@@ -13570,7 +14038,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_without_actuality.no_pure_contingency_r",
-     "lines": [10008, 10010],
+     "lines": [10064, 10066],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "no-contingency-signature-r":
@@ -13616,7 +14084,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_without_actuality.no_contingency_signature_r",
-     "lines": [10020, 10022],
+     "lines": [10076, 10078],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-three":
@@ -13657,7 +14125,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_without_actuality.necessary_modal_dot_three",
-     "lines": [9996, 9998],
+     "lines": [10052, 10054],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-axiom-of-infinity-e":
@@ -13705,7 +14173,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_without_actuality.necessary_axiom_of_infinity_e",
-     "lines": [10004, 10006],
+     "lines": [10060, 10062],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-two":
@@ -13741,7 +14209,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_without_actuality.modal_dot_two",
-     "lines": [10000, 10002],
+     "lines": [10056, 10058],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-three":
@@ -13778,7 +14246,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_without_actuality.modal_dot_three",
-     "lines": [9992, 9994],
+     "lines": [10048, 10050],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "mckinsey":
@@ -13815,7 +14283,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_without_actuality.mckinsey",
-     "lines": [10012, 10014],
+     "lines": [10068, 10070],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "independence-signature-r":
@@ -13857,7 +14325,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_without_actuality.independence_signature_r",
-     "lines": [10016, 10018],
+     "lines": [10072, 10074],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "boolean-completeness-r":
@@ -13895,7 +14363,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_without_actuality.boolean_completeness_r",
-     "lines": [9988, 9990],
+     "lines": [10044, 10046],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "barcan-r":
@@ -13932,7 +14400,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_without_actuality.barcan_r",
-     "lines": [9984, 9986],
+     "lines": [10040, 10042],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-e":
@@ -13969,7 +14437,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_without_actuality.axiom_of_infinity_e",
-     "lines": [9980, 9982],
+     "lines": [10036, 10038],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-range-gap-sigma-true-atom":
@@ -14008,7 +14476,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_sigma_true_atom.truths_are_nd_necessary",
-     "lines": [9908, 9910],
+     "lines": [9964, 9966],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "relational-choice-r":
@@ -14045,7 +14513,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_sigma_true_atom.relational_choice_r",
-     "lines": [9872, 9874],
+     "lines": [9928, 9930],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "no-pure-contingency-r":
@@ -14082,7 +14550,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_sigma_true_atom.no_pure_contingency_r",
-     "lines": [9916, 9918],
+     "lines": [9972, 9974],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-three":
@@ -14123,7 +14591,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_sigma_true_atom.necessary_modal_dot_three",
-     "lines": [9900, 9902],
+     "lines": [9956, 9958],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-axiom-of-infinity-e":
@@ -14171,7 +14639,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_sigma_true_atom.necessary_axiom_of_infinity_e",
-     "lines": [9912, 9914],
+     "lines": [9968, 9970],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-two":
@@ -14207,7 +14675,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_sigma_true_atom.modal_dot_two",
-     "lines": [9904, 9906],
+     "lines": [9960, 9962],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-three":
@@ -14244,7 +14712,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_sigma_true_atom.modal_dot_three",
-     "lines": [9896, 9898],
+     "lines": [9952, 9954],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "mckinsey":
@@ -14280,7 +14748,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_sigma_true_atom.mckinsey",
-     "lines": [9920, 9922],
+     "lines": [9976, 9978],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "boolean-completeness-r":
@@ -14317,7 +14785,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_sigma_true_atom.boolean_completeness_r",
-     "lines": [9892, 9894],
+     "lines": [9948, 9950],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "barcan-r":
@@ -14354,7 +14822,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_sigma_true_atom.barcan_r",
-     "lines": [9888, 9890],
+     "lines": [9944, 9946],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-t":
@@ -14391,7 +14859,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_sigma_true_atom.axiom_of_infinity_t",
-     "lines": [9880, 9882],
+     "lines": [9936, 9938],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-e":
@@ -14428,7 +14896,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_sigma_true_atom.axiom_of_infinity_e",
-     "lines": [9876, 9878],
+     "lines": [9932, 9934],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "actuality":
@@ -14466,7 +14934,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_sigma_true_atom.actuality",
-     "lines": [9884, 9886],
+     "lines": [9940, 9942],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-range-gap-sigma-independent-pair":
@@ -14505,7 +14973,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_sigma_independent_pair.truths_are_nd_necessary",
-     "lines": [9960, 9962],
+     "lines": [10016, 10018],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "relational-choice-r":
@@ -14542,7 +15010,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_sigma_independent_pair.relational_choice_r",
-     "lines": [9924, 9926],
+     "lines": [9980, 9982],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "no-pure-contingency-r":
@@ -14579,7 +15047,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_sigma_independent_pair.no_pure_contingency_r",
-     "lines": [9968, 9970],
+     "lines": [10024, 10026],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-three":
@@ -14620,7 +15088,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_sigma_independent_pair.necessary_modal_dot_three",
-     "lines": [9952, 9954],
+     "lines": [10008, 10010],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-axiom-of-infinity-e":
@@ -14668,7 +15136,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_sigma_independent_pair.necessary_axiom_of_infinity_e",
-     "lines": [9964, 9966],
+     "lines": [10020, 10022],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-two":
@@ -14704,7 +15172,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_sigma_independent_pair.modal_dot_two",
-     "lines": [9956, 9958],
+     "lines": [10012, 10014],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-three":
@@ -14741,7 +15209,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_sigma_independent_pair.modal_dot_three",
-     "lines": [9948, 9950],
+     "lines": [10004, 10006],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "mckinsey":
@@ -14777,7 +15245,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_sigma_independent_pair.mckinsey",
-     "lines": [9972, 9974],
+     "lines": [10028, 10030],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "boolean-completeness-r":
@@ -14814,7 +15282,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_sigma_independent_pair.boolean_completeness_r",
-     "lines": [9944, 9946],
+     "lines": [10000, 10002],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "barcan-r":
@@ -14851,7 +15319,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_sigma_independent_pair.barcan_r",
-     "lines": [9940, 9942],
+     "lines": [9996, 9998],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-t":
@@ -14888,7 +15356,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_sigma_independent_pair.axiom_of_infinity_t",
-     "lines": [9932, 9934],
+     "lines": [9988, 9990],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-e":
@@ -14925,7 +15393,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_sigma_independent_pair.axiom_of_infinity_e",
-     "lines": [9928, 9930],
+     "lines": [9984, 9986],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "actuality":
@@ -14963,7 +15431,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap_sigma_independent_pair.actuality",
-     "lines": [9936, 9938],
+     "lines": [9992, 9994],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-range-gap":
@@ -15002,7 +15470,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap.truths_are_nd_necessary",
-     "lines": [9848, 9850],
+     "lines": [9904, 9906],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "relational-choice-r":
@@ -15038,7 +15506,7 @@
       "file": "Classicism/Models/SymBase.lean"}],
     "certificate":
     {"name": "Classicism.Map.Models.symmetric_range_gap.relational_choice_r",
-     "lines": [9812, 9814],
+     "lines": [9868, 9870],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "no-pure-contingency-r":
@@ -15074,7 +15542,7 @@
       "file": "Classicism/Models/SymBase.lean"}],
     "certificate":
     {"name": "Classicism.Map.Models.symmetric_range_gap.no_pure_contingency_r",
-     "lines": [9856, 9858],
+     "lines": [9912, 9914],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "no-contingency-signature-r":
@@ -15120,7 +15588,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap.no_contingency_signature_r",
-     "lines": [9868, 9870],
+     "lines": [9924, 9926],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-three":
@@ -15161,7 +15629,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap.necessary_modal_dot_three",
-     "lines": [9840, 9842],
+     "lines": [9896, 9898],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-axiom-of-infinity-e":
@@ -15209,7 +15677,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap.necessary_axiom_of_infinity_e",
-     "lines": [9852, 9854],
+     "lines": [9908, 9910],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-two":
@@ -15244,7 +15712,7 @@
       "file": "Classicism/Models/SymBase.lean"}],
     "certificate":
     {"name": "Classicism.Map.Models.symmetric_range_gap.modal_dot_two",
-     "lines": [9844, 9846],
+     "lines": [9900, 9902],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-three":
@@ -15280,7 +15748,7 @@
       "file": "Classicism/Models/SymBase.lean"}],
     "certificate":
     {"name": "Classicism.Map.Models.symmetric_range_gap.modal_dot_three",
-     "lines": [9836, 9838],
+     "lines": [9892, 9894],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "mckinsey":
@@ -15315,7 +15783,7 @@
       "file": "Classicism/Models/SymBase.lean"}],
     "certificate":
     {"name": "Classicism.Map.Models.symmetric_range_gap.mckinsey",
-     "lines": [9860, 9862],
+     "lines": [9916, 9918],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "independence-signature-r":
@@ -15357,7 +15825,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_range_gap.independence_signature_r",
-     "lines": [9864, 9866],
+     "lines": [9920, 9922],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "boolean-completeness-r":
@@ -15393,7 +15861,7 @@
       "file": "Classicism/Models/SymBase.lean"}],
     "certificate":
     {"name": "Classicism.Map.Models.symmetric_range_gap.boolean_completeness_r",
-     "lines": [9832, 9834],
+     "lines": [9888, 9890],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "barcan-r":
@@ -15429,7 +15897,7 @@
       "file": "Classicism/Models/SymBase.lean"}],
     "certificate":
     {"name": "Classicism.Map.Models.symmetric_range_gap.barcan_r",
-     "lines": [9828, 9830],
+     "lines": [9884, 9886],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-t":
@@ -15465,7 +15933,7 @@
       "file": "Classicism/Models/SymBase.lean"}],
     "certificate":
     {"name": "Classicism.Map.Models.symmetric_range_gap.axiom_of_infinity_t",
-     "lines": [9820, 9822],
+     "lines": [9876, 9878],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-e":
@@ -15501,7 +15969,7 @@
       "file": "Classicism/Models/SymBase.lean"}],
     "certificate":
     {"name": "Classicism.Map.Models.symmetric_range_gap.axiom_of_infinity_e",
-     "lines": [9816, 9818],
+     "lines": [9872, 9874],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "actuality":
@@ -15538,7 +16006,7 @@
       "file": "Classicism/Models/SymBase.lean"}],
     "certificate":
     {"name": "Classicism.Map.Models.symmetric_range_gap.actuality",
-     "lines": [9824, 9826],
+     "lines": [9880, 9882],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-qualitative-links-sigma-true-atom":
@@ -15574,7 +16042,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_qualitative_links_sigma_true_atom.truths_are_nd_necessary",
-     "lines": [10124, 10126],
+     "lines": [10180, 10182],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "relational-choice-r":
@@ -15608,7 +16076,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_qualitative_links_sigma_true_atom.relational_choice_r",
-     "lines": [10104, 10106],
+     "lines": [10160, 10162],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "no-pure-contingency-r":
@@ -15642,7 +16110,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_qualitative_links_sigma_true_atom.no_pure_contingency_r",
-     "lines": [10132, 10134],
+     "lines": [10188, 10190],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-axiom-of-infinity-e":
@@ -15688,7 +16156,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_qualitative_links_sigma_true_atom.necessary_axiom_of_infinity_e",
-     "lines": [10128, 10130],
+     "lines": [10184, 10186],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "barcan-r":
@@ -15722,7 +16190,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_qualitative_links_sigma_true_atom.barcan_r",
-     "lines": [10116, 10118],
+     "lines": [10172, 10174],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-t":
@@ -15756,7 +16224,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_qualitative_links_sigma_true_atom.axiom_of_infinity_t",
-     "lines": [10112, 10114],
+     "lines": [10168, 10170],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-e":
@@ -15791,7 +16259,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_qualitative_links_sigma_true_atom.axiom_of_infinity_e",
-     "lines": [10108, 10110],
+     "lines": [10164, 10166],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "actuality":
@@ -15826,7 +16294,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_qualitative_links_sigma_true_atom.actuality",
-     "lines": [10120, 10122],
+     "lines": [10176, 10178],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-qualitative-links-sigma-independent-pair":
@@ -15862,7 +16330,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_qualitative_links_sigma_independent_pair.truths_are_nd_necessary",
-     "lines": [10156, 10158],
+     "lines": [10212, 10214],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "relational-choice-r":
@@ -15896,7 +16364,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_qualitative_links_sigma_independent_pair.relational_choice_r",
-     "lines": [10136, 10138],
+     "lines": [10192, 10194],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "no-pure-contingency-r":
@@ -15930,7 +16398,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_qualitative_links_sigma_independent_pair.no_pure_contingency_r",
-     "lines": [10164, 10166],
+     "lines": [10220, 10222],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-axiom-of-infinity-e":
@@ -15976,7 +16444,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_qualitative_links_sigma_independent_pair.necessary_axiom_of_infinity_e",
-     "lines": [10160, 10162],
+     "lines": [10216, 10218],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "barcan-r":
@@ -16010,7 +16478,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_qualitative_links_sigma_independent_pair.barcan_r",
-     "lines": [10148, 10150],
+     "lines": [10204, 10206],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-t":
@@ -16044,7 +16512,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_qualitative_links_sigma_independent_pair.axiom_of_infinity_t",
-     "lines": [10144, 10146],
+     "lines": [10200, 10202],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-e":
@@ -16079,7 +16547,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_qualitative_links_sigma_independent_pair.axiom_of_infinity_e",
-     "lines": [10140, 10142],
+     "lines": [10196, 10198],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "actuality":
@@ -16114,7 +16582,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_qualitative_links_sigma_independent_pair.actuality",
-     "lines": [10152, 10154],
+     "lines": [10208, 10210],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-qualitative-links":
@@ -16150,7 +16618,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_qualitative_links.truths_are_nd_necessary",
-     "lines": [10084, 10086],
+     "lines": [10140, 10142],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "relational-choice-r":
@@ -16184,7 +16652,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_qualitative_links.relational_choice_r",
-     "lines": [10064, 10066],
+     "lines": [10120, 10122],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "no-pure-contingency-r":
@@ -16218,7 +16686,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_qualitative_links.no_pure_contingency_r",
-     "lines": [10092, 10094],
+     "lines": [10148, 10150],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "no-contingency-signature-r":
@@ -16261,7 +16729,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_qualitative_links.no_contingency_signature_r",
-     "lines": [10100, 10102],
+     "lines": [10156, 10158],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-axiom-of-infinity-e":
@@ -16307,7 +16775,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_qualitative_links.necessary_axiom_of_infinity_e",
-     "lines": [10088, 10090],
+     "lines": [10144, 10146],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "independence-signature-r":
@@ -16346,7 +16814,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_qualitative_links.independence_signature_r",
-     "lines": [10096, 10098],
+     "lines": [10152, 10154],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "barcan-r":
@@ -16379,7 +16847,7 @@
       "file": "Classicism/Models/SymBase.lean"}],
     "certificate":
     {"name": "Classicism.Map.Models.symmetric_qualitative_links.barcan_r",
-     "lines": [10076, 10078],
+     "lines": [10132, 10134],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-t":
@@ -16413,7 +16881,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_qualitative_links.axiom_of_infinity_t",
-     "lines": [10072, 10074],
+     "lines": [10128, 10130],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-e":
@@ -16448,7 +16916,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_qualitative_links.axiom_of_infinity_e",
-     "lines": [10068, 10070],
+     "lines": [10124, 10126],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "actuality":
@@ -16482,7 +16950,7 @@
       "file": "Classicism/Models/SymBase.lean"}],
     "certificate":
     {"name": "Classicism.Map.Models.symmetric_qualitative_links.actuality",
-     "lines": [10080, 10082],
+     "lines": [10136, 10138],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-qualitative-contrast-sigma-true-atom":
@@ -16517,7 +16985,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_qualitative_contrast_sigma_true_atom.relational_choice_r",
-     "lines": [9420, 9422],
+     "lines": [9476, 9478],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-e":
@@ -16552,7 +17020,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_qualitative_contrast_sigma_true_atom.axiom_of_infinity_e",
-     "lines": [9424, 9426],
+     "lines": [9480, 9482],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-qualitative-contrast-sigma-independent-pair":
@@ -16587,7 +17055,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_qualitative_contrast_sigma_independent_pair.relational_choice_r",
-     "lines": [9428, 9430],
+     "lines": [9484, 9486],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-e":
@@ -16622,7 +17090,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_qualitative_contrast_sigma_independent_pair.axiom_of_infinity_e",
-     "lines": [9432, 9434],
+     "lines": [9488, 9490],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-qualitative-contrast-at-w1-sigma-independent-pair":
@@ -16658,7 +17126,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_qualitative_contrast_at_w1_sigma_independent_pair.axiom_of_infinity_e",
-     "lines": [10176, 10178],
+     "lines": [10232, 10234],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-qualitative-contrast-at-w1":
@@ -16698,7 +17166,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_qualitative_contrast_at_w1.independence_signature_r",
-     "lines": [10172, 10174],
+     "lines": [10228, 10230],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-e":
@@ -16733,7 +17201,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_qualitative_contrast_at_w1.axiom_of_infinity_e",
-     "lines": [10168, 10170],
+     "lines": [10224, 10226],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-qualitative-contrast":
@@ -16768,7 +17236,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_qualitative_contrast.relational_choice_r",
-     "lines": [9408, 9410],
+     "lines": [9464, 9466],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "independence-signature-r":
@@ -16807,7 +17275,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_qualitative_contrast.independence_signature_r",
-     "lines": [9416, 9418],
+     "lines": [9472, 9474],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-e":
@@ -16842,7 +17310,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_qualitative_contrast.axiom_of_infinity_e",
-     "lines": [9412, 9414],
+     "lines": [9468, 9470],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-permutations-infinite-classes-sigma-independent-pair":
@@ -16881,7 +17349,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_permutations_infinite_classes_sigma_independent_pair.relational_choice_r",
-     "lines": [10484, 10486],
+     "lines": [10540, 10542],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "no-pure-contingency-r":
@@ -16918,7 +17386,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_permutations_infinite_classes_sigma_independent_pair.no_pure_contingency_r",
-     "lines": [10500, 10502],
+     "lines": [10556, 10558],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-axiom-of-infinity-e":
@@ -16966,7 +17434,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_permutations_infinite_classes_sigma_independent_pair.necessary_axiom_of_infinity_e",
-     "lines": [10496, 10498],
+     "lines": [10552, 10554],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "barcan-r":
@@ -17004,7 +17472,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_permutations_infinite_classes_sigma_independent_pair.barcan_r",
-     "lines": [10492, 10494],
+     "lines": [10548, 10550],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-e":
@@ -17041,7 +17509,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_permutations_infinite_classes_sigma_independent_pair.axiom_of_infinity_e",
-     "lines": [10488, 10490],
+     "lines": [10544, 10546],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-permutations-infinite-classes":
@@ -17080,7 +17548,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_permutations_infinite_classes.relational_choice_r",
-     "lines": [10456, 10458],
+     "lines": [10512, 10514],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "no-pure-contingency-r":
@@ -17117,7 +17585,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_permutations_infinite_classes.no_pure_contingency_r",
-     "lines": [10472, 10474],
+     "lines": [10528, 10530],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "no-contingency-signature-r":
@@ -17163,7 +17631,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_permutations_infinite_classes.no_contingency_signature_r",
-     "lines": [10480, 10482],
+     "lines": [10536, 10538],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-axiom-of-infinity-e":
@@ -17211,7 +17679,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_permutations_infinite_classes.necessary_axiom_of_infinity_e",
-     "lines": [10468, 10470],
+     "lines": [10524, 10526],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "independence-signature-r":
@@ -17253,7 +17721,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_permutations_infinite_classes.independence_signature_r",
-     "lines": [10476, 10478],
+     "lines": [10532, 10534],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "barcan-r":
@@ -17291,7 +17759,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_permutations_infinite_classes.barcan_r",
-     "lines": [10464, 10466],
+     "lines": [10520, 10522],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-e":
@@ -17328,7 +17796,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_permutations_infinite_classes.axiom_of_infinity_e",
-     "lines": [10460, 10462],
+     "lines": [10516, 10518],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-old-new-individuals":
@@ -17363,7 +17831,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_old_new_individuals.relational_choice_r",
-     "lines": [10656, 10658],
+     "lines": [10712, 10714],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-boolean-completeness-r":
@@ -17432,7 +17900,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_old_new_individuals.independence_signature_r",
-     "lines": [10664, 10666],
+     "lines": [10720, 10722],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "distinctness-necessary-r":
@@ -17526,7 +17994,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_old_new_individuals.axiom_of_infinity_e",
-     "lines": [10660, 10662],
+     "lines": [10716, 10718],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-infinite-classes-sigma-independent-pair":
@@ -17564,7 +18032,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_infinite_classes_sigma_independent_pair.relational_choice_r",
-     "lines": [10424, 10426],
+     "lines": [10480, 10482],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "no-pure-contingency-r":
@@ -17601,7 +18069,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_infinite_classes_sigma_independent_pair.no_pure_contingency_r",
-     "lines": [10452, 10454],
+     "lines": [10508, 10510],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-three":
@@ -17642,7 +18110,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_infinite_classes_sigma_independent_pair.necessary_modal_dot_three",
-     "lines": [10444, 10446],
+     "lines": [10500, 10502],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-axiom-of-infinity-e":
@@ -17690,7 +18158,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_infinite_classes_sigma_independent_pair.necessary_axiom_of_infinity_e",
-     "lines": [10448, 10450],
+     "lines": [10504, 10506],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-three":
@@ -17727,7 +18195,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_infinite_classes_sigma_independent_pair.modal_dot_three",
-     "lines": [10440, 10442],
+     "lines": [10496, 10498],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "boolean-completeness-r":
@@ -17764,7 +18232,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_infinite_classes_sigma_independent_pair.boolean_completeness_r",
-     "lines": [10436, 10438],
+     "lines": [10492, 10494],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "barcan-r":
@@ -17802,7 +18270,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_infinite_classes_sigma_independent_pair.barcan_r",
-     "lines": [10432, 10434],
+     "lines": [10488, 10490],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-e":
@@ -17839,7 +18307,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_infinite_classes_sigma_independent_pair.axiom_of_infinity_e",
-     "lines": [10428, 10430],
+     "lines": [10484, 10486],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-infinite-classes":
@@ -17909,7 +18377,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_infinite_classes.relational_choice_r",
-     "lines": [10384, 10386],
+     "lines": [10440, 10442],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "no-pure-contingency-r":
@@ -17946,7 +18414,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_infinite_classes.no_pure_contingency_r",
-     "lines": [10412, 10414],
+     "lines": [10468, 10470],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "no-contingency-signature-r":
@@ -17992,7 +18460,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_infinite_classes.no_contingency_signature_r",
-     "lines": [10420, 10422],
+     "lines": [10476, 10478],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-three":
@@ -18033,7 +18501,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_infinite_classes.necessary_modal_dot_three",
-     "lines": [10404, 10406],
+     "lines": [10460, 10462],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-axiom-of-infinity-e":
@@ -18081,7 +18549,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_infinite_classes.necessary_axiom_of_infinity_e",
-     "lines": [10408, 10410],
+     "lines": [10464, 10466],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-three":
@@ -18117,7 +18585,7 @@
       "file": "Classicism/Models/SymBase.lean"}],
     "certificate":
     {"name": "Classicism.Map.Models.symmetric_infinite_classes.modal_dot_three",
-     "lines": [10400, 10402],
+     "lines": [10456, 10458],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "independence-signature-r":
@@ -18159,7 +18627,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_infinite_classes.independence_signature_r",
-     "lines": [10416, 10418],
+     "lines": [10472, 10474],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "boolean-completeness-r":
@@ -18196,7 +18664,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_infinite_classes.boolean_completeness_r",
-     "lines": [10396, 10398],
+     "lines": [10452, 10454],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "barcan-r":
@@ -18233,7 +18701,7 @@
       "file": "Classicism/Models/SymBase.lean"}],
     "certificate":
     {"name": "Classicism.Map.Models.symmetric_infinite_classes.barcan_r",
-     "lines": [10392, 10394],
+     "lines": [10448, 10450],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-e":
@@ -18270,7 +18738,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_infinite_classes.axiom_of_infinity_e",
-     "lines": [10388, 10390],
+     "lines": [10444, 10446],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-finite-compression-entrance-sigma-independent-pair":
@@ -18298,7 +18766,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_finite_compression_entrance_sigma_independent_pair.weakly_rigid_power_r",
-     "lines": [10592, 10594],
+     "lines": [10648, 10650],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "tame-rigidity-r":
@@ -18325,7 +18793,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_finite_compression_entrance_sigma_independent_pair.tame_rigidity_r",
-     "lines": [10584, 10586],
+     "lines": [10640, 10642],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "rigid-power-r":
@@ -18352,7 +18820,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_finite_compression_entrance_sigma_independent_pair.rigid_power_r",
-     "lines": [10588, 10590],
+     "lines": [10644, 10646],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "relational-choice-r":
@@ -18389,7 +18857,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_finite_compression_entrance_sigma_independent_pair.relational_choice_r",
-     "lines": [10596, 10598],
+     "lines": [10652, 10654],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "boolean-completeness-r":
@@ -18426,7 +18894,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_finite_compression_entrance_sigma_independent_pair.boolean_completeness_r",
-     "lines": [10608, 10610],
+     "lines": [10664, 10666],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-t":
@@ -18463,7 +18931,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_finite_compression_entrance_sigma_independent_pair.axiom_of_infinity_t",
-     "lines": [10604, 10606],
+     "lines": [10660, 10662],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-e":
@@ -18501,7 +18969,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_finite_compression_entrance_sigma_independent_pair.axiom_of_infinity_e",
-     "lines": [10600, 10602],
+     "lines": [10656, 10658],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-finite-compression-entrance":
@@ -18640,7 +19108,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_finite_compression_entrance.relational_choice_r",
-     "lines": [10564, 10566],
+     "lines": [10620, 10622],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "independence-signature-r":
@@ -18682,7 +19150,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_finite_compression_entrance.independence_signature_r",
-     "lines": [10580, 10582],
+     "lines": [10636, 10638],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "boolean-completeness-r":
@@ -18719,7 +19187,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_finite_compression_entrance.boolean_completeness_r",
-     "lines": [10576, 10578],
+     "lines": [10632, 10634],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-t":
@@ -18756,7 +19224,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_finite_compression_entrance.axiom_of_infinity_t",
-     "lines": [10572, 10574],
+     "lines": [10628, 10630],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-e":
@@ -18794,7 +19262,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_finite_compression_entrance.axiom_of_infinity_e",
-     "lines": [10568, 10570],
+     "lines": [10624, 10626],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-entrance-qualitative-links-sigma-true-atom":
@@ -18817,7 +19285,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_entrance_qualitative_links_sigma_true_atom.relational_choice_r",
-     "lines": [10556, 10558],
+     "lines": [10612, 10614],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "barcan-t":
@@ -18839,7 +19307,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_entrance_qualitative_links_sigma_true_atom.barcan_t",
-     "lines": [10560, 10562],
+     "lines": [10616, 10618],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-entrance-qualitative-links":
@@ -18908,7 +19376,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_entrance_qualitative_links.independence_signature_r",
-     "lines": [10552, 10554],
+     "lines": [10608, 10610],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "barcan-t":
@@ -19007,7 +19475,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_sigma_true_atom.truths_are_nd_necessary",
-     "lines": [9604, 9606],
+     "lines": [9660, 9662],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "relational-choice-r":
@@ -19044,7 +19512,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_sigma_true_atom.relational_choice_r",
-     "lines": [9572, 9574],
+     "lines": [9628, 9630],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "no-pure-contingency-r":
@@ -19081,7 +19549,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_sigma_true_atom.no_pure_contingency_r",
-     "lines": [9612, 9614],
+     "lines": [9668, 9670],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-three":
@@ -19122,7 +19590,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_sigma_true_atom.necessary_modal_dot_three",
-     "lines": [9600, 9602],
+     "lines": [9656, 9658],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-axiom-of-infinity-e":
@@ -19170,7 +19638,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_sigma_true_atom.necessary_axiom_of_infinity_e",
-     "lines": [9608, 9610],
+     "lines": [9664, 9666],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-three":
@@ -19207,7 +19675,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_sigma_true_atom.modal_dot_three",
-     "lines": [9596, 9598],
+     "lines": [9652, 9654],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "mckinsey":
@@ -19243,7 +19711,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_sigma_true_atom.mckinsey",
-     "lines": [9616, 9618],
+     "lines": [9672, 9674],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "boolean-completeness-r":
@@ -19281,7 +19749,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_sigma_true_atom.boolean_completeness_r",
-     "lines": [9592, 9594],
+     "lines": [9648, 9650],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "barcan-r":
@@ -19319,7 +19787,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_sigma_true_atom.barcan_r",
-     "lines": [9584, 9586],
+     "lines": [9640, 9642],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-t":
@@ -19356,7 +19824,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_sigma_true_atom.axiom_of_infinity_t",
-     "lines": [9580, 9582],
+     "lines": [9636, 9638],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-e":
@@ -19393,7 +19861,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_sigma_true_atom.axiom_of_infinity_e",
-     "lines": [9576, 9578],
+     "lines": [9632, 9634],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "actuality":
@@ -19431,7 +19899,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_sigma_true_atom.actuality",
-     "lines": [9588, 9590],
+     "lines": [9644, 9646],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-collapse-pair-sigma-independent-pair":
@@ -19470,7 +19938,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_sigma_independent_pair.truths_are_nd_necessary",
-     "lines": [9652, 9654],
+     "lines": [9708, 9710],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "relational-choice-r":
@@ -19507,7 +19975,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_sigma_independent_pair.relational_choice_r",
-     "lines": [9620, 9622],
+     "lines": [9676, 9678],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "no-pure-contingency-r":
@@ -19544,7 +20012,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_sigma_independent_pair.no_pure_contingency_r",
-     "lines": [9660, 9662],
+     "lines": [9716, 9718],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-three":
@@ -19585,7 +20053,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_sigma_independent_pair.necessary_modal_dot_three",
-     "lines": [9648, 9650],
+     "lines": [9704, 9706],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-axiom-of-infinity-e":
@@ -19633,7 +20101,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_sigma_independent_pair.necessary_axiom_of_infinity_e",
-     "lines": [9656, 9658],
+     "lines": [9712, 9714],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-three":
@@ -19670,7 +20138,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_sigma_independent_pair.modal_dot_three",
-     "lines": [9644, 9646],
+     "lines": [9700, 9702],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "mckinsey":
@@ -19706,7 +20174,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_sigma_independent_pair.mckinsey",
-     "lines": [9664, 9666],
+     "lines": [9720, 9722],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "boolean-completeness-r":
@@ -19744,7 +20212,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_sigma_independent_pair.boolean_completeness_r",
-     "lines": [9640, 9642],
+     "lines": [9696, 9698],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "barcan-r":
@@ -19782,7 +20250,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_sigma_independent_pair.barcan_r",
-     "lines": [9632, 9634],
+     "lines": [9688, 9690],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-t":
@@ -19819,7 +20287,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_sigma_independent_pair.axiom_of_infinity_t",
-     "lines": [9628, 9630],
+     "lines": [9684, 9686],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-e":
@@ -19856,7 +20324,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_sigma_independent_pair.axiom_of_infinity_e",
-     "lines": [9624, 9626],
+     "lines": [9680, 9682],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "actuality":
@@ -19894,7 +20362,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_sigma_independent_pair.actuality",
-     "lines": [9636, 9638],
+     "lines": [9692, 9694],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-collapse-pair-and-point-sigma-true-atom":
@@ -19929,7 +20397,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_and_point_sigma_true_atom.truths_are_nd_necessary",
-     "lines": [10264, 10266],
+     "lines": [10320, 10322],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "relational-choice-r":
@@ -19963,7 +20431,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_and_point_sigma_true_atom.relational_choice_r",
-     "lines": [10228, 10230],
+     "lines": [10284, 10286],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-two":
@@ -19997,7 +20465,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_and_point_sigma_true_atom.necessary_modal_dot_two",
-     "lines": [10260, 10262],
+     "lines": [10316, 10318],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-three":
@@ -20035,7 +20503,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_and_point_sigma_true_atom.necessary_modal_dot_three",
-     "lines": [10252, 10254],
+     "lines": [10308, 10310],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-two":
@@ -20068,7 +20536,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_and_point_sigma_true_atom.modal_dot_two",
-     "lines": [10256, 10258],
+     "lines": [10312, 10314],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-three":
@@ -20102,7 +20570,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_and_point_sigma_true_atom.modal_dot_three",
-     "lines": [10248, 10250],
+     "lines": [10304, 10306],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "mckinsey":
@@ -20135,7 +20603,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_and_point_sigma_true_atom.mckinsey",
-     "lines": [10268, 10270],
+     "lines": [10324, 10326],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "boolean-completeness-r":
@@ -20169,7 +20637,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_and_point_sigma_true_atom.boolean_completeness_r",
-     "lines": [10244, 10246],
+     "lines": [10300, 10302],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-t":
@@ -20203,7 +20671,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_and_point_sigma_true_atom.axiom_of_infinity_t",
-     "lines": [10236, 10238],
+     "lines": [10292, 10294],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-e":
@@ -20238,7 +20706,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_and_point_sigma_true_atom.axiom_of_infinity_e",
-     "lines": [10232, 10234],
+     "lines": [10288, 10290],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "actuality":
@@ -20272,7 +20740,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_and_point_sigma_true_atom.actuality",
-     "lines": [10240, 10242],
+     "lines": [10296, 10298],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-collapse-pair-and-point-sigma-independent-pair":
@@ -20307,7 +20775,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_and_point_sigma_independent_pair.truths_are_nd_necessary",
-     "lines": [10308, 10310],
+     "lines": [10364, 10366],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "relational-choice-r":
@@ -20341,7 +20809,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_and_point_sigma_independent_pair.relational_choice_r",
-     "lines": [10272, 10274],
+     "lines": [10328, 10330],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-two":
@@ -20375,7 +20843,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_and_point_sigma_independent_pair.necessary_modal_dot_two",
-     "lines": [10304, 10306],
+     "lines": [10360, 10362],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-three":
@@ -20413,7 +20881,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_and_point_sigma_independent_pair.necessary_modal_dot_three",
-     "lines": [10296, 10298],
+     "lines": [10352, 10354],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-two":
@@ -20446,7 +20914,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_and_point_sigma_independent_pair.modal_dot_two",
-     "lines": [10300, 10302],
+     "lines": [10356, 10358],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-three":
@@ -20480,7 +20948,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_and_point_sigma_independent_pair.modal_dot_three",
-     "lines": [10292, 10294],
+     "lines": [10348, 10350],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "mckinsey":
@@ -20513,7 +20981,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_and_point_sigma_independent_pair.mckinsey",
-     "lines": [10312, 10314],
+     "lines": [10368, 10370],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "boolean-completeness-r":
@@ -20547,7 +21015,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_and_point_sigma_independent_pair.boolean_completeness_r",
-     "lines": [10288, 10290],
+     "lines": [10344, 10346],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-t":
@@ -20581,7 +21049,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_and_point_sigma_independent_pair.axiom_of_infinity_t",
-     "lines": [10280, 10282],
+     "lines": [10336, 10338],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-e":
@@ -20616,7 +21084,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_and_point_sigma_independent_pair.axiom_of_infinity_e",
-     "lines": [10276, 10278],
+     "lines": [10332, 10334],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "actuality":
@@ -20650,7 +21118,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_and_point_sigma_independent_pair.actuality",
-     "lines": [10284, 10286],
+     "lines": [10340, 10342],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-collapse-pair-and-point":
@@ -20685,7 +21153,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_and_point.truths_are_nd_necessary",
-     "lines": [10216, 10218],
+     "lines": [10272, 10274],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "relational-choice-r":
@@ -20719,7 +21187,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_and_point.relational_choice_r",
-     "lines": [10180, 10182],
+     "lines": [10236, 10238],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-two":
@@ -20753,7 +21221,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_and_point.necessary_modal_dot_two",
-     "lines": [10212, 10214],
+     "lines": [10268, 10270],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-three":
@@ -20791,7 +21259,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_and_point.necessary_modal_dot_three",
-     "lines": [10204, 10206],
+     "lines": [10260, 10262],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-two":
@@ -20824,7 +21292,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_and_point.modal_dot_two",
-     "lines": [10208, 10210],
+     "lines": [10264, 10266],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-three":
@@ -20858,7 +21326,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_and_point.modal_dot_three",
-     "lines": [10200, 10202],
+     "lines": [10256, 10258],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "mckinsey":
@@ -20890,7 +21358,7 @@
       "file": "Classicism/Models/SymBase.lean"}],
     "certificate":
     {"name": "Classicism.Map.Models.symmetric_collapse_pair_and_point.mckinsey",
-     "lines": [10220, 10222],
+     "lines": [10276, 10278],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "independence-signature-r":
@@ -20929,7 +21397,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_and_point.independence_signature_r",
-     "lines": [10224, 10226],
+     "lines": [10280, 10282],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "boolean-completeness-r":
@@ -20963,7 +21431,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_and_point.boolean_completeness_r",
-     "lines": [10196, 10198],
+     "lines": [10252, 10254],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-t":
@@ -20997,7 +21465,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_and_point.axiom_of_infinity_t",
-     "lines": [10188, 10190],
+     "lines": [10244, 10246],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-e":
@@ -21032,7 +21500,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_and_point.axiom_of_infinity_e",
-     "lines": [10184, 10186],
+     "lines": [10240, 10242],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "actuality":
@@ -21066,7 +21534,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair_and_point.actuality",
-     "lines": [10192, 10194],
+     "lines": [10248, 10250],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-collapse-pair":
@@ -21105,7 +21573,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair.truths_are_nd_necessary",
-     "lines": [9548, 9550],
+     "lines": [9604, 9606],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "relational-choice-r":
@@ -21142,7 +21610,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair.relational_choice_r",
-     "lines": [9516, 9518],
+     "lines": [9572, 9574],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "no-pure-contingency-r":
@@ -21179,7 +21647,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair.no_pure_contingency_r",
-     "lines": [9556, 9558],
+     "lines": [9612, 9614],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "no-contingency-signature-r":
@@ -21225,7 +21693,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair.no_contingency_signature_r",
-     "lines": [9568, 9570],
+     "lines": [9624, 9626],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-three":
@@ -21266,7 +21734,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair.necessary_modal_dot_three",
-     "lines": [9544, 9546],
+     "lines": [9600, 9602],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-axiom-of-infinity-e":
@@ -21314,7 +21782,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair.necessary_axiom_of_infinity_e",
-     "lines": [9552, 9554],
+     "lines": [9608, 9610],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-three":
@@ -21350,7 +21818,7 @@
       "file": "Classicism/Models/SymBase.lean"}],
     "certificate":
     {"name": "Classicism.Map.Models.symmetric_collapse_pair.modal_dot_three",
-     "lines": [9540, 9542],
+     "lines": [9596, 9598],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "mckinsey":
@@ -21385,7 +21853,7 @@
       "file": "Classicism/Models/SymBase.lean"}],
     "certificate":
     {"name": "Classicism.Map.Models.symmetric_collapse_pair.mckinsey",
-     "lines": [9560, 9562],
+     "lines": [9616, 9618],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "independence-signature-r":
@@ -21427,7 +21895,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair.independence_signature_r",
-     "lines": [9564, 9566],
+     "lines": [9620, 9622],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "boolean-completeness-r":
@@ -21465,7 +21933,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair.boolean_completeness_r",
-     "lines": [9536, 9538],
+     "lines": [9592, 9594],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "barcan-r":
@@ -21502,7 +21970,7 @@
       "file": "Classicism/Models/SymBase.lean"}],
     "certificate":
     {"name": "Classicism.Map.Models.symmetric_collapse_pair.barcan_r",
-     "lines": [9528, 9530],
+     "lines": [9584, 9586],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-t":
@@ -21539,7 +22007,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair.axiom_of_infinity_t",
-     "lines": [9524, 9526],
+     "lines": [9580, 9582],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-e":
@@ -21576,7 +22044,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_collapse_pair.axiom_of_infinity_e",
-     "lines": [9520, 9522],
+     "lines": [9576, 9578],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "actuality":
@@ -21613,7 +22081,7 @@
       "file": "Classicism/Models/SymBase.lean"}],
     "certificate":
     {"name": "Classicism.Map.Models.symmetric_collapse_pair.actuality",
-     "lines": [9532, 9534],
+     "lines": [9588, 9590],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-class-reflecting-surjections-sigma-independent-pair":
@@ -21651,7 +22119,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_class_reflecting_surjections_sigma_independent_pair.relational_choice_r",
-     "lines": [10532, 10534],
+     "lines": [10588, 10590],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "no-pure-contingency-r":
@@ -21688,7 +22156,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_class_reflecting_surjections_sigma_independent_pair.no_pure_contingency_r",
-     "lines": [10548, 10550],
+     "lines": [10604, 10606],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-axiom-of-infinity-e":
@@ -21736,7 +22204,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_class_reflecting_surjections_sigma_independent_pair.necessary_axiom_of_infinity_e",
-     "lines": [10544, 10546],
+     "lines": [10600, 10602],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "barcan-r":
@@ -21774,7 +22242,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_class_reflecting_surjections_sigma_independent_pair.barcan_r",
-     "lines": [10540, 10542],
+     "lines": [10596, 10598],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-e":
@@ -21811,7 +22279,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_class_reflecting_surjections_sigma_independent_pair.axiom_of_infinity_e",
-     "lines": [10536, 10538],
+     "lines": [10592, 10594],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-class-reflecting-surjections":
@@ -21849,7 +22317,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_class_reflecting_surjections.relational_choice_r",
-     "lines": [10504, 10506],
+     "lines": [10560, 10562],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "no-pure-contingency-r":
@@ -21886,7 +22354,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_class_reflecting_surjections.no_pure_contingency_r",
-     "lines": [10520, 10522],
+     "lines": [10576, 10578],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "no-contingency-signature-r":
@@ -21932,7 +22400,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_class_reflecting_surjections.no_contingency_signature_r",
-     "lines": [10528, 10530],
+     "lines": [10584, 10586],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-axiom-of-infinity-e":
@@ -21980,7 +22448,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_class_reflecting_surjections.necessary_axiom_of_infinity_e",
-     "lines": [10516, 10518],
+     "lines": [10572, 10574],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "independence-signature-r":
@@ -22022,7 +22490,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_class_reflecting_surjections.independence_signature_r",
-     "lines": [10524, 10526],
+     "lines": [10580, 10582],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "barcan-r":
@@ -22060,7 +22528,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_class_reflecting_surjections.barcan_r",
-     "lines": [10512, 10514],
+     "lines": [10568, 10570],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-e":
@@ -22097,7 +22565,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_class_reflecting_surjections.axiom_of_infinity_e",
-     "lines": [10508, 10510],
+     "lines": [10564, 10566],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-all-surjections-sigma-independent-pair":
@@ -22135,7 +22603,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_all_surjections_sigma_independent_pair.relational_choice_r",
-     "lines": [9480, 9482],
+     "lines": [9536, 9538],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "no-pure-contingency-r":
@@ -22172,7 +22640,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_all_surjections_sigma_independent_pair.no_pure_contingency_r",
-     "lines": [9508, 9510],
+     "lines": [9564, 9566],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-three":
@@ -22213,7 +22681,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_all_surjections_sigma_independent_pair.necessary_modal_dot_three",
-     "lines": [9500, 9502],
+     "lines": [9556, 9558],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-axiom-of-infinity-e":
@@ -22261,7 +22729,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_all_surjections_sigma_independent_pair.necessary_axiom_of_infinity_e",
-     "lines": [9504, 9506],
+     "lines": [9560, 9562],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-three":
@@ -22298,7 +22766,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_all_surjections_sigma_independent_pair.modal_dot_three",
-     "lines": [9496, 9498],
+     "lines": [9552, 9554],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "mckinsey":
@@ -22334,7 +22802,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_all_surjections_sigma_independent_pair.mckinsey",
-     "lines": [9512, 9514],
+     "lines": [9568, 9570],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "boolean-completeness-r":
@@ -22371,7 +22839,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_all_surjections_sigma_independent_pair.boolean_completeness_r",
-     "lines": [9492, 9494],
+     "lines": [9548, 9550],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "barcan-r":
@@ -22408,7 +22876,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_all_surjections_sigma_independent_pair.barcan_r",
-     "lines": [9488, 9490],
+     "lines": [9544, 9546],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-e":
@@ -22445,7 +22913,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_all_surjections_sigma_independent_pair.axiom_of_infinity_e",
-     "lines": [9484, 9486],
+     "lines": [9540, 9542],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-all-surjections":
@@ -22483,7 +22951,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_all_surjections.relational_choice_r",
-     "lines": [9436, 9438],
+     "lines": [9492, 9494],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "no-pure-contingency-r":
@@ -22520,7 +22988,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_all_surjections.no_pure_contingency_r",
-     "lines": [9464, 9466],
+     "lines": [9520, 9522],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "no-contingency-signature-r":
@@ -22566,7 +23034,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_all_surjections.no_contingency_signature_r",
-     "lines": [9476, 9478],
+     "lines": [9532, 9534],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-modal-dot-three":
@@ -22607,7 +23075,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_all_surjections.necessary_modal_dot_three",
-     "lines": [9456, 9458],
+     "lines": [9512, 9514],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "necessary-axiom-of-infinity-e":
@@ -22655,7 +23123,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_all_surjections.necessary_axiom_of_infinity_e",
-     "lines": [9460, 9462],
+     "lines": [9516, 9518],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-three":
@@ -22691,7 +23159,7 @@
       "file": "Classicism/Models/SymBase.lean"}],
     "certificate":
     {"name": "Classicism.Map.Models.symmetric_all_surjections.modal_dot_three",
-     "lines": [9452, 9454],
+     "lines": [9508, 9510],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "mckinsey":
@@ -22726,7 +23194,7 @@
       "file": "Classicism/Models/SymBase.lean"}],
     "certificate":
     {"name": "Classicism.Map.Models.symmetric_all_surjections.mckinsey",
-     "lines": [9468, 9470],
+     "lines": [9524, 9526],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "intensional-choice-r":
@@ -22798,7 +23266,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_all_surjections.independence_signature_r",
-     "lines": [9472, 9474],
+     "lines": [9528, 9530],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "boolean-completeness-r":
@@ -22835,7 +23303,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_all_surjections.boolean_completeness_r",
-     "lines": [9448, 9450],
+     "lines": [9504, 9506],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "barcan-r":
@@ -22871,7 +23339,7 @@
       "file": "Classicism/Models/SymBase.lean"}],
     "certificate":
     {"name": "Classicism.Map.Models.symmetric_all_surjections.barcan_r",
-     "lines": [9444, 9446],
+     "lines": [9500, 9502],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "axiom-of-infinity-e":
@@ -22908,7 +23376,7 @@
     "certificate":
     {"name":
      "Classicism.Map.Models.symmetric_all_surjections.axiom_of_infinity_e",
-     "lines": [9440, 9442],
+     "lines": [9496, 9498],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "full-two-object-retract-sigma-true-atom":

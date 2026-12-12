@@ -107,3 +107,5 @@ lean:
     finitely-many-propositions: Classicism.Meta.Intensional.SymFull.finitely_many_propositions (M := Classicism.Meta.Intensional.SymFull.permsCollapses)
     extensionally-full: Classicism.Meta.Intensional.SymFull.extFull (M := Classicism.Meta.Intensional.SymFull.permsCollapses)
     actual-world-isolated: Classicism.Meta.Intensional.SymFull.actualWorldIsolated (M := Classicism.Meta.Intensional.SymFull.permsCollapses)
+    # cloud/r6-result-models (12 December 2026)
+    rigid-haecceity-disjunctions: Classicism.Meta.Intensional.SymFull.r6_rhd Classicism.Meta.Intensional.SymFull.permsCollapses

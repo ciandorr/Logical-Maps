@@ -12,6 +12,7 @@ certificate:
   - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, two independent reviews of the ordinary proof
   date: '2026-11-26'
   lean: stated
+  lean_ref: Classicism.Map.arithmetic_necessitism_and_necessary_potential_infinity_t_imply_necessity_of_arithmetic
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, rigidity of Frege arithmetic and cross-type Peano comparison, 26 November 2026.
 source_names:

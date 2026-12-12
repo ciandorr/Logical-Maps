@@ -10,6 +10,7 @@ certificate:
   checked_by: []
   date: '2026-09-20'
   lean: stated
+  lean_ref: Classicism.Map.countable_boolean_completeness_implies_necessity_of_arithmetic
 sources:
 - Zachary Goodsell, Arithmetic is Necessary, draft of 5 June 2024, §5, Lemmas 2–8 and Theorem 9, pp. 14–21.
 source_names:

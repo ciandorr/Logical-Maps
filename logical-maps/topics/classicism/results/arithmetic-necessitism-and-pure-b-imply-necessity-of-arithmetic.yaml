@@ -12,6 +12,7 @@ certificate:
   - Independently reviewed by two further OpenAI Codex (GPT-6) agents, 26 November 2026
   date: '2026-11-26'
   lean: stated
+  lean_ref: Classicism.Map.arithmetic_necessitism_and_pure_b_imply_necessity_of_arithmetic
 sources:
 - Zachary Goodsell, Arithmetic is Necessary, draft of 5 June 2024, Lemmas 3–7 and Theorem 9.
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026, applying pure B to the Peano guard and Arithmetic Necessitism to the restricted quantifier.

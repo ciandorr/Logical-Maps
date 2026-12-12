@@ -1,6 +1,7 @@
 import Classicism.Map
 import Classicism.Results.Other.R6Witnesses
 import Classicism.Results.Other.R6Infinity
+import Classicism.Results.Other.R6Irrecoverability
 
 /-!
 # The R6 results, certified (12 December 2026)
@@ -18,6 +19,8 @@ branch `cloud/r6-result-models` (Claude Opus 5.5 (Anthropic), prompted by Cian D
 - `pure-possibility-implies-axiom-of-infinity-t`: the write-up's `Π` holds in the full model on
   all maps between nonempty finite sets (`Models/R6FiniteSets.lean`), and `◇Π` gives the Axiom of
   Infinity at `t` in `C⁻` (`Results/Other/R6Infinity.lean`).
+- `maximalist-distinctness-incompatible-with-necessary-irrecoverability`: Irrecoverability fails in
+  the Lean model of `full-omega-chain-new-individuals` (`Results/Other/R6Irrecoverability.lean`).
 -/
 
 namespace Classicism.Map
@@ -40,5 +43,10 @@ theorem maximalism_incompatible_with_modalized_relational_choice :
 theorem pure_possibility_implies_axiom_of_infinity_t :
     Statements.pure_possibility_implies_axiom_of_infinity_t := by
   map_cert r6_possibility_entails_axiomOfInfinityT
+
+/-- `maximalist-distinctness-incompatible-with-necessary-irrecoverability` -/
+theorem maximalist_distinctness_incompatible_with_necessary_irrecoverability :
+    Statements.maximalist_distinctness_incompatible_with_necessary_irrecoverability := by
+  map_cert_incompatible r6_maximalist_necIrrecoverability_inconsistent
 
 end Classicism.Map

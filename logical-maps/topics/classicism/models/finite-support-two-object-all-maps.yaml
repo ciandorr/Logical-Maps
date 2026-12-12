@@ -413,6 +413,8 @@ history:
   - weakly-inextensible-comprehension-r
 lean:
   model: Classicism.Meta.Intensional.ContingentBarcan.model
+  # integration round 3 (12 December 2026): the model's is_model, so that arguments reach it
+  is_model: Classicism.Meta.Intensional.ContingentBarcan.model_isModel
   verdicts:
   - holds: barcan-r
     ref: Classicism.Map.Models.finite_support_two_object_all_maps.barcan_r

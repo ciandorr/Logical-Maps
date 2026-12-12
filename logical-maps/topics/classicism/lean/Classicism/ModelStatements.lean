@@ -11812,6 +11812,34 @@ def Models.finite_support_truncated_shifts_sigma_true_atom.modal_freedom_signatu
 def Models.finite_support_truncated_shifts_sigma_true_atom.independence_signature_r : Prop :=
   (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts))).Admitted ∧ (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts))).IsModel ∧ ¬ (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts))).HoldsAx (Classicism.Meta.AxiomSet.independence _)
 
+/-- `finite-support-two-object-all-maps`: Arithmetic Necessitism holds. -/
+def Models.finite_support_two_object_all_maps.arithmetic_necessitism : Prop :=
+  (Classicism.Meta.Intensional.ContingentBarcan.model).IsModel ∧ (Classicism.Meta.Intensional.ContingentBarcan.model).HoldsAx Classicism.P.ArithmeticNecessitism.schemaIn
+
+/-- `finite-support-two-object-all-maps`: □Axiom of Infinity (type e) fails. -/
+def Models.finite_support_two_object_all_maps.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.ContingentBarcan.model).IsModel ∧ ¬ (Classicism.Meta.Intensional.ContingentBarcan.model).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
+/-- `finite-support-two-object-all-maps`: Independence (signature Σ) fails. -/
+def Models.finite_support_two_object_all_maps.independence_signature_r : Prop :=
+  (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.ContingentBarcan.model) (Classicism.Meta.Intensional.ContingentBarcan.model_isModel)).Admitted ∧ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.ContingentBarcan.model) (Classicism.Meta.Intensional.ContingentBarcan.model_isModel)).IsModel ∧ ¬ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.ContingentBarcan.model) (Classicism.Meta.Intensional.ContingentBarcan.model_isModel)).HoldsAx (Classicism.Meta.AxiomSet.independence _)
+
+/-- `finite-support-two-object-all-maps-sigma-independent-pair`: BF holds. -/
+def Models.finite_support_two_object_all_maps_sigma_independent_pair.barcan_r : Prop :=
+  (Classicism.Meta.Intensional.ContingentBarcan.model).IsModel ∧ (Classicism.Meta.Intensional.ContingentBarcan.model).HoldsAx Classicism.P.Barcan.schemaIn
+
+/-- `finite-support-two-object-all-maps-sigma-independent-pair`: □BF fails. -/
+def Models.finite_support_two_object_all_maps_sigma_independent_pair.necessary_barcan_r : Prop :=
+  (Classicism.Meta.Intensional.ContingentBarcan.model).IsModel ∧ ¬ (Classicism.Meta.Intensional.ContingentBarcan.model).HoldsAx Classicism.P.NecBarcan.schemaIn
+
+/-- `finite-support-two-object-all-maps-sigma-independent-pair`: Arithmetic Necessitism holds. -/
+def Models.finite_support_two_object_all_maps_sigma_independent_pair.arithmetic_necessitism : Prop :=
+  (Classicism.Meta.Intensional.ContingentBarcan.model).IsModel ∧ (Classicism.Meta.Intensional.ContingentBarcan.model).HoldsAx Classicism.P.ArithmeticNecessitism.schemaIn
+
+/-- `finite-support-two-object-all-maps-sigma-independent-pair`: □Axiom of Infinity (type e) fails. -/
+def Models.finite_support_two_object_all_maps_sigma_independent_pair.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.ContingentBarcan.model).IsModel ∧ ¬ (Classicism.Meta.Intensional.ContingentBarcan.model).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
 /-- `finite-support-pair-injections-or-collapses`: Axiom of Infinity (type e) holds. -/
 def Models.finite_support_pair_injections_or_collapses.axiom_of_infinity_e : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn

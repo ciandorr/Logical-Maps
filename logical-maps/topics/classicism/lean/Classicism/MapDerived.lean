@@ -11421,6 +11421,34 @@ theorem finite_support_truncated_shifts_sigma_true_atom.modal_freedom_signature_
 theorem finite_support_truncated_shifts_sigma_true_atom.independence_signature_r : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.independence_signature_r :=
   ⟨Classicism.Meta.Intensional.R3.trueAtomSig_admitted, Classicism.Meta.Intensional.R3.withTrueAtom_isModel (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)), Classicism.Map.Arguments.sigma_true_atom.independence_signature_r (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts))) (Classicism.Meta.Intensional.R3.withTrueAtom_isModel (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts))) (Classicism.Meta.Intensional.R3.trueAtomSig_admitted) (Classicism.Meta.Intensional.R3.withTrueAtom_sigmaTrueAtom (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts))) (Classicism.Meta.Intensional.R3.actualityContingent_monoid (Classicism.Meta.Intensional.MonoidModel.actualWorldPinned_of_onePinned _ Classicism.Meta.Intensional.Monoids.Shifts.onePinned) Classicism.Meta.Intensional.R3.shifts_ne_one)⟩
 
+/-- `finite-support-two-object-all-maps`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-finitely-pinned`. -/
+theorem finite_support_two_object_all_maps.arithmetic_necessitism : Statements.Models.finite_support_two_object_all_maps.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.ContingentBarcan.model_isModel, Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism (Classicism.Meta.Intensional.ContingentBarcan.model) (Classicism.Meta.Intensional.ContingentBarcan.model_isModel) (Classicism.Meta.Intensional.Premodel.ideal_finitelyPinnedDomains _ _ _ _)⟩
+
+/-- `finite-support-two-object-all-maps`: □Axiom of Infinity (type e) fails, by the argument `finitely-many-individuals-somewhere`. -/
+theorem finite_support_two_object_all_maps.necessary_axiom_of_infinity_e : Statements.Models.finite_support_two_object_all_maps.necessary_axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.ContingentBarcan.model_isModel, Classicism.Map.Arguments.finitely_many_individuals_somewhere.necessary_axiom_of_infinity_e (Classicism.Meta.Intensional.ContingentBarcan.model) (Classicism.Meta.Intensional.ContingentBarcan.model_isModel) (Classicism.Meta.Intensional.IntegrationR3.contingentBarcan_finitelyManyIndividualsSomewhere)⟩
+
+/-- `finite-support-two-object-all-maps`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
+theorem finite_support_two_object_all_maps.independence_signature_r : Statements.Models.finite_support_two_object_all_maps.independence_signature_r :=
+  ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.ContingentBarcan.model_isModel), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.ContingentBarcan.model) (Classicism.Meta.Intensional.ContingentBarcan.model_isModel)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.ContingentBarcan.model_isModel)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.ContingentBarcan.model_isModel))⟩
+
+/-- `finite-support-two-object-all-maps-sigma-independent-pair`: BF holds, by its member's certificate, on the same model (`Classicism.Map.Models.finite_support_two_object_all_maps.barcan_r`). -/
+theorem finite_support_two_object_all_maps_sigma_independent_pair.barcan_r : Statements.Models.finite_support_two_object_all_maps_sigma_independent_pair.barcan_r :=
+  Classicism.Map.Models.finite_support_two_object_all_maps.barcan_r
+
+/-- `finite-support-two-object-all-maps-sigma-independent-pair`: □BF fails, by its member's certificate, on the same model (`Classicism.Map.Models.finite_support_two_object_all_maps.necessary_barcan_r`). -/
+theorem finite_support_two_object_all_maps_sigma_independent_pair.necessary_barcan_r : Statements.Models.finite_support_two_object_all_maps_sigma_independent_pair.necessary_barcan_r :=
+  Classicism.Map.Models.finite_support_two_object_all_maps.necessary_barcan_r
+
+/-- `finite-support-two-object-all-maps-sigma-independent-pair`: Arithmetic Necessitism holds, by the argument `arithmetic-necessitism-finitely-pinned`. -/
+theorem finite_support_two_object_all_maps_sigma_independent_pair.arithmetic_necessitism : Statements.Models.finite_support_two_object_all_maps_sigma_independent_pair.arithmetic_necessitism :=
+  ⟨Classicism.Meta.Intensional.ContingentBarcan.model_isModel, Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism (Classicism.Meta.Intensional.ContingentBarcan.model) (Classicism.Meta.Intensional.ContingentBarcan.model_isModel) (Classicism.Meta.Intensional.Premodel.ideal_finitelyPinnedDomains _ _ _ _)⟩
+
+/-- `finite-support-two-object-all-maps-sigma-independent-pair`: □Axiom of Infinity (type e) fails, by the argument `finitely-many-individuals-somewhere`. -/
+theorem finite_support_two_object_all_maps_sigma_independent_pair.necessary_axiom_of_infinity_e : Statements.Models.finite_support_two_object_all_maps_sigma_independent_pair.necessary_axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.ContingentBarcan.model_isModel, Classicism.Map.Arguments.finitely_many_individuals_somewhere.necessary_axiom_of_infinity_e (Classicism.Meta.Intensional.ContingentBarcan.model) (Classicism.Meta.Intensional.ContingentBarcan.model_isModel) (Classicism.Meta.Intensional.IntegrationR3.contingentBarcan_finitelyManyIndividualsSomewhere)⟩
+
 /-- `finite-support-pair-injections-or-collapses`: Axiom of Infinity (type e) holds, by `finite-support-one-object`'s argument `axiom-of-infinity`. -/
 theorem finite_support_pair_injections_or_collapses.axiom_of_infinity_e : Statements.Models.finite_support_pair_injections_or_collapses.axiom_of_infinity_e :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.finite_support_one_object.axiom_of_infinity.axiom_of_infinity_e (Classicism.Meta.Intensional.Monoids.pairInjCol) ⟩

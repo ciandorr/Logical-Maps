@@ -158,4 +158,4 @@ lean:
     codomain-intensions: Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol)
     rigid-haecceity-disjunctions: 'Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol)'
     # cloud/r3-sigma-interpretations (12 December 2026)
-    actuality-contingent: 'Classicism.Meta.Intensional.R3.actualityContingent_of_full (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.FullActionModels.mset_nonidentity Classicism.Meta.Intensional.Invol.k Classicism.Meta.Intensional.Invol.k_ne_one)'
+    actuality-contingent: 'Classicism.Meta.Intensional.R3.actualityContingent_of_full (A := Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.FullActionModels.mset_nonidentity Classicism.Meta.Intensional.Invol.k Classicism.Meta.Intensional.Invol.k_ne_one)'

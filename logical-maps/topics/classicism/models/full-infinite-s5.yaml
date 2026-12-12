@@ -122,7 +122,7 @@ lean:
     rigid-haecceity-disjunctions: 'Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)'
     finite-extension-properties-everywhere: 'Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))'
     # cloud/r3-sigma-interpretations (12 December 2026)
-    actuality-contingent: 'Classicism.Meta.Intensional.R3.actualityContingent_of_full (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.s5_nonidentity)'
+    actuality-contingent: 'Classicism.Meta.Intensional.R3.actualityContingent_of_full (A := Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.s5_nonidentity)'
   variants:
     individuals-fixed-infinite:
       model: Classicism.Meta.Intensional.SmallFull.s5NatModel
@@ -148,4 +148,4 @@ lean:
         finite-extension-properties-everywhere: 'Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))'
         infinitely-many-individuals-everywhere: 'Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals_everywhere _'
         # cloud/r3-sigma-interpretations (12 December 2026)
-        actuality-contingent: 'Classicism.Meta.Intensional.R3.actualityContingent_of_full (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.s5_nonidentity)'
+        actuality-contingent: 'Classicism.Meta.Intensional.R3.actualityContingent_of_full (A := Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.s5_nonidentity)'

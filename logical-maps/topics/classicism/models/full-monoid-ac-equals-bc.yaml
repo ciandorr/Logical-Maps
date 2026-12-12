@@ -103,8 +103,8 @@ lean:
     rigid-haecceity-disjunctions: 'Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC)'
     finite-extension-properties-everywhere: 'Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC))'
     # cloud/r3-sigma-interpretations (12 December 2026)
-    actuality-contingent: 'Classicism.Meta.Intensional.R3.actualityContingent_of_full (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.SmallFull.acbc_nonidentity)'
-    irreversible-arrow: 'Classicism.Meta.Intensional.R3.irreversibleArrow_of_full (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.SmallFull.acbc_unretracted)'
+    actuality-contingent: 'Classicism.Meta.Intensional.R3.actualityContingent_of_full (A := Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.SmallFull.acbc_nonidentity)'
+    irreversible-arrow: 'Classicism.Meta.Intensional.R3.irreversibleArrow_of_full (A := Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.SmallFull.acbc_unretracted)'
     independent-pair: 'Classicism.Meta.Intensional.R3.acbcFull_independentPair'
   variants:
     individuals-fixed-infinite:
@@ -131,6 +131,6 @@ lean:
         finite-extension-properties-everywhere: 'Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))'
         infinitely-many-individuals-everywhere: 'Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals_everywhere _'
         # cloud/r3-sigma-interpretations (12 December 2026)
-        actuality-contingent: 'Classicism.Meta.Intensional.R3.actualityContingent_of_full (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.acbc_nonidentity)'
-        irreversible-arrow: 'Classicism.Meta.Intensional.R3.irreversibleArrow_of_full (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.acbc_unretracted)'
+        actuality-contingent: 'Classicism.Meta.Intensional.R3.actualityContingent_of_full (A := Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.acbc_nonidentity)'
+        irreversible-arrow: 'Classicism.Meta.Intensional.R3.irreversibleArrow_of_full (A := Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.acbc_unretracted)'
         independent-pair: 'Classicism.Meta.Intensional.R3.acbcNat_independentPair'

@@ -143,7 +143,36 @@ values on a finite set (`exists_mem_of_pinned`, `splitByAPoint_of`, `crossingPer
 `full-two-object-retract` and `-double-retraction` also get McKinsey's failure from
 `returning-worlds-mckinsey`, whose conditions they already met in Lean.
 
-PLACEHOLDER-VERDICTS
+### New model verdicts
+
+`MapDerived.lean` gains 277 certificates: 126 verdicts of 27 records and 151 of their generated
+variants (the `sigma` variants with the member's Lean model). By principle: .2 holds 46, □.2
+holds 19, .2 fails 6, □.2 fails 5; .3 holds 15, □.3 holds 15, .3 fails 39, □.3 fails 39;
+McKinsey holds 31, □McKinsey holds 12, McKinsey fails 23, □McKinsey fails 3; Grz holds 17, □Grz
+holds 5, Grz fails 2. On the records:
+
+| model | verdicts |
+| --- | --- |
+| `full-two-object-chain`, `full-idempotent-monoid` | .2, □.2, .3, □.3, McKinsey, □McKinsey hold |
+| `full-two-object-retract` | .2, □.2, .3, □.3 hold; McKinsey fails |
+| `full-two-object-double-retraction` | .2 holds; □.2, McKinsey fail |
+| `full-surjection-monoid` | .2 fails |
+| `full-free-monoid-glued-constants`, `-singleton` | Grz, .2, □.2, .3, □.3, McKinsey, □McKinsey fail |
+| `full-double-retraction-glued-constants` | .2, □.2, .3, □.3, McKinsey, □McKinsey fail |
+| `finite-support-truncations`, `-truncated-shifts`, `-dyadic-roundings` | Grz, .2, .3, □.3, McKinsey hold |
+| `finite-support-monotone-surjections`, `-identity-or-collapse-surjections` | Grz, .2, McKinsey hold; .3, □.3 fail |
+| `finite-support-identity-or-collapse`, `-monotone-maps`, `-pair-injections-or-collapses` | .2 holds; .3, □.3, McKinsey fail |
+| `finite-support-permutations` | McKinsey fails |
+| `symmetric-all-surjections` | McKinsey holds; .3, □.3 fail |
+| `symmetric-infinite-classes` | .3, □.3 fail |
+| `symmetric-collapse-pair` | .3, □.3, McKinsey fail |
+| `symmetric-collapse-pair-and-point` | .2, □.2 hold; .3, □.3, McKinsey fail |
+| `symmetric-range-gap`, `-without-actuality` | .2, McKinsey hold; .3, □.3 fail |
+| `symmetric-two-object-all-maps` | .2, □.2 hold; .3, □.3 fail |
+| `symmetric-two-object-unpinned` | .2, □.2, McKinsey, □McKinsey hold; .3, □.3 fail |
+| `symmetry-constrained-full-all-maps` | Grz, □Grz, .2, □.2, McKinsey, □McKinsey hold; .3, □.3 fail |
+| `symmetry-constrained-full-collapse` | Grz, □Grz, .2, □.2, .3, □.3, McKinsey, □McKinsey hold |
+
 
 
 ## Skipped, and why
@@ -197,4 +226,32 @@ the reasons above; and the conditions of the `*-free-arrows` family, outside thi
 
 ## Build and check
 
-PLACEHOLDER-BUILD
+- Toolchain `leanprover/lean4:v4.33.1`, Mathlib from `lake exe cache get`.
+- Iterating: `lake build Classicism.MapModels` from a fresh checkout about 12 min; after merging
+  L1 (which changes `Statements.lean`, so every results module), `lake build Classicism.MapDerived`
+  about 35 min.
+- `python3 scripts/pmap.py lean-check classicism --update`, building the rest of the library and
+  auditing: 31 min (02:23–02:54 UTC). Peak memory used on the machine, sampled every 10 s during it:
+  10.8 GB.
+- No `sorry`, no new axioms; lean-check admits only `propext`, `Classical.choice`, `Quot.sound`.
+- lean-check summary:
+
+```
+  principle definitions: 177/177
+  generated statements: 1411/1411
+  verified proofs: 633/1411
+  variants: 78/103 stated, 66 verified
+  model verdicts: 1160 stated, 1160 verified, in 102 models; 1077 of them from arguments
+  argument verdicts: 91 stated, 91 verified, in 79 arguments
+  updated Lean certificates after successful audit
+classicism: OK (pending proofs remain)
+```
+
+  (The Grz report's figures, before L1 and L2: 883 model verdicts, 800 from arguments; 61 argument
+  verdicts in 50 arguments. The 30 argument verdicts and 277 model verdicts added here account for
+  the differences.) `--update` also wrote statuses on records of L1's new principles and results
+  (`lean: stated`), which the merge may regenerate.
+- `pmap.py validate`: all topics OK. `pmap.py selftest`: OK. `scripts/check_public.py`: PASS.
+- Statement coverage: all 972 distinct ``/-- `id` `` headers of the base commit's
+  `Statements.lean` are generated again (1468 now, with L1's).
+

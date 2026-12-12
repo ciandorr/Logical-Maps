@@ -7,6 +7,7 @@ variants:
 - id: convergence
   lean:
     ref: Classicism.P.DotTwoConvergence.schemaIn
+    status: stated
   name: Convergence form
   statement: No proposition could be settled true while also possibly settled false.
   formal: $\forall p\, .\,\neg(\Diamond\Box p\land\Diamond\Box\neg p)$

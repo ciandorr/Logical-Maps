@@ -7,6 +7,7 @@ variants:
 - id: settled
   lean:
     ref: Classicism.P.McKinseySettled.schemaIn
+    status: stated
   name: Settled form
   statement: 'Every proposition could be settled: possibly necessary or possibly impossible.'
   formal: $\forall p\, .\,\Diamond(\Box p\lor\Box\neg p)$

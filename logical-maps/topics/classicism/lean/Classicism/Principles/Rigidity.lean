@@ -45,3 +45,18 @@ def FiniteWeakInextensibility (σ : Type) [Ty σ] : Prop :=
 def NecFiniteWeakInextensibility (σ : Type) [Ty σ] : Prop := □ (FiniteWeakInextensibility σ)
 
 end Classicism.P
+
+-- cloud/l1-principles (11 December 2026)
+namespace Classicism.P
+
+/-- `finitude-r` at `σ`: the universal property of entities of type `σ` is finite,
+`Finite(λx.⊤)`. Its list form is the map's principle, every tuple of types. -/
+def Finitude (σ : Type) [Ty σ] : Prop := FiniteRel (fun _ : σ => True)
+/-- `finitude-r`, form `necessitated`: `□Finite(λx.⊤)`. -/
+def FinitudeNecessitated (σ : Type) [Ty σ] : Prop := □ (Finitude σ)
+
+/-- `finitude-r` from its necessitated form, by `T`. -/
+theorem Finitude.of_necessitated {σ : Type} [Ty σ] : FinitudeNecessitated σ → Finitude σ :=
+  box_elim
+
+end Classicism.P

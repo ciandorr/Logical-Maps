@@ -9,6 +9,8 @@ import Classicism.Principles.Choice
 import Classicism.Principles.Infinity
 import Classicism.Principles.Schematic
 import Classicism.Principles.Arithmetic
+-- cloud/l1-principles (11 December 2026)
+import Classicism.Principles.AdvancedModal
 
 /-!
 # Principle statements
@@ -30,6 +32,7 @@ One definition per principle of the map with a shallow statement, named as the m
 | `Principles/Infinity.lean` | `infinity`: the Axioms of Infinity and Possible Infinity |
 | `Principles/Schematic.lean` | `schematic`: Truths are ND-necessary |
 | `Principles/Arithmetic.lean` | `mathematical-contingency`: Arithmetic Necessitism |
+| `Principles/AdvancedModal.lean` | `advanced-modal`: McKinsey, .2, .3 (Grz and Irrecoverability are in `Coarse.lean`) |
 
 The sentence schemas, the map's other `schematic` principles and its `signature` ones, are
 not shallow statements: they are defined in the object language, in `Syntax/`.

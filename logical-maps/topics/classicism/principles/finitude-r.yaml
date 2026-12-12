@@ -6,6 +6,8 @@ statement: >-
 formal: $\operatorname{Finite}(\lambda\bar x^{\bar\sigma}\,.\,\top)$
 variants:
 - id: necessitated
+  lean:
+    ref: Classicism.P.FinitudeNecessitated.listSchemaIn
   name: Necessitated form
   statement: Necessarily, every type is finite.
   formal: $\Box\operatorname{Finite}(\lambda\bar x^{\bar\sigma}\,.\,\top)$
@@ -39,3 +41,4 @@ changes:
   summary: >-
     □Finitude retired, since Finitude implies it (Cian Dorr's argument, now the equivalence of the necessitated
     form); its results removed, and model verdicts for it recorded for Finitude.
+lean_def: Classicism.P.Finitude.listSchemaIn

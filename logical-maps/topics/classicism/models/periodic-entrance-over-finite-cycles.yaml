@@ -25,7 +25,25 @@ purpose: >-
   Second-Order Analytic Necessitism now hold.
 # Joined the group periodic-integer-entrances on 1 December 2026 (Claude Opus 5.5, prompted by
 # Cian Dorr); its definition is the group's at this setting.
+meets:
+  comparable-arrows: >-
+    Out of $r$, $m=(m-n)\circ n$ for loops, and $k\circ h=(k\circ h\circ(-n))\circ n$ for an entrance and a loop; two entrances differ by a loop at $s$.
+  comparable-arrows-everywhere: >-
+    Out of $r$ as in comparable-arrows; out of $s$ the arrows are the loops, a group.
 arguments:
+- id: two-clusters-grz-mckinsey
+  holds: [necessary-grz, necessary-mckinsey]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-11'
+  text: >-
+    A proposition at $r$ is a pair $(R,Y)$ of truth values, which translation leaves alone, so it is
+    constant on each of the two clusters of worlds: the loops $n$, which see each other and the entrances
+    $n\circ h$, and those entrances, which see only each other. At $s$ there is one cluster and so only
+    the two trivial propositions. Given $p$ true at $r$, the entrance $h$ witnesses Grz if $p$ holds at the
+    entrances; otherwise the identity does, since every $\neg p$-world is then an entrance, after which
+    only entrances come. At $h$, $\Box p$ or $\Box\neg p$ holds, so McKinsey holds. Both hold trivially
+    at $s$, so both are necessary.
 - id: periodic-extensions
   holds: [necessary-atoms-are-strong-atoms-r, necessary-self-atoms-are-strong-atoms-r, necessary-strong-atomicity-t, necessary-strong-actuality, necessary-truths-are-nd-necessary, necessary-boolean-completeness-r, necessary-rigid-comprehension-r, necessary-tame-rigidity-r, necessary-barcan-t, necessary-transversal-r]
   fails: [self-atomicity-r, atomicity-r, rigid-power-r, weakly-rigid-power-r, rigid-rigidity-r, weakly-rigid-weak-rigidity-r, barcan-relational, transversal-choice-r, relational-choice-r]

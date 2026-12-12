@@ -22,7 +22,7 @@ references:
   role: background
   locator: Appendix D, intensional action models.
 group: reduced-power-retractions
-settings: {ground: not-ch, bound: continuum, entrances: generic, return: deterministic, excursion: collapse, terminals: none, individuals: internal-naturals, names: zero-top}
+settings: {ground: not-ch, bound: continuum, loops: none, entrances: generic, return: deterministic, excursion: collapse, terminals: none, individuals: internal-naturals, names: zero-top}
 purpose: >-
   Adds to [[countable-ideal-retraction]] at the continuum bound a second excursion, a countably
   closed collapse that changes CH without adding reals: Functional Choice and Analytic Necessitism

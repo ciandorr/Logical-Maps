@@ -1,0 +1,12 @@
+id: incomparable-dot-three
+requires: [full-model, incomparable-arrows]
+choice: free
+fails: [modal-dot-three]
+by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+date: '2026-12-11'
+text: >-
+  Let $h,h^{\prime}$ be incomparable, and let $p$ and $q$ be the sets of worlds after $h$ and after
+  $h^{\prime}$, the arrows $m\circ h$ and $m\circ h^{\prime}$; the model being full, both are propositions.
+  $\Box p$ holds at $h$, and $q$ fails there since $h$ is not after $h^{\prime}$; symmetrically $\Box q\land\neg p$
+  holds at $h^{\prime}$. So $\Diamond(\Box p\land\neg q)\land\Diamond(\Box q\land\neg p)$ holds at the
+  evaluation point, against .3.

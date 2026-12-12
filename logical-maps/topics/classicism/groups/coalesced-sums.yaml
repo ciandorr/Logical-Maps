@@ -148,11 +148,45 @@ parameters:
           The component is the pure reduct of [[truncated-paired-stages]].
         label: truncated pairs
         requires: [operator-name-or-recorded-cell]
+        meets:
+          split-proposition: >-
+            The root proposition false at the root whose value at the component's point is the
+            proposition true at the arrows whose word has even length, which depends only on the word
+            and so is admitted there: the root and every world of the component see worlds of either
+            parity.
+          split-proposition-somewhere: At the root, as in split-proposition.
+          disjoint-persistent-propositions: >-
+            For distinct letters $a,b$, the root propositions false at the root whose values at the
+            component's point are true at the arrows whose word ends in $a$, and in $b$; a later word
+            keeps the last letter.
+          disjoint-persistent-propositions-somewhere: At the root, as in disjoint-persistent-propositions.
+          crossing-persistent-propositions: The two propositions of disjoint-persistent-propositions.
+          crossing-persistent-propositions-somewhere: At the root, as in crossing-persistent-propositions.
+          component-fails-grz: >-
+            Grz fails in [[truncated-paired-stages]], whose pure reduct is the component; Grz is
+            a pure sentence.
       partial-injections:
         text: >-
           The component is the pure reduct of [[bounded-partial-injections]].
         label: partial injections
         requires: [operator-name-or-recorded-cell]
+        meets:
+          split-proposition: >-
+            The root proposition false at the root whose value at the component's point is the
+            proposition true at the arrows whose word has even length, which depends only on the word
+            and so is admitted there: the root and every world of the component see worlds of either
+            parity.
+          split-proposition-somewhere: At the root, as in split-proposition.
+          disjoint-persistent-propositions: >-
+            For distinct letters $a,b$, the root propositions false at the root whose values at the
+            component's point are true at the arrows whose word ends in $a$, and in $b$; a later word
+            keeps the last letter.
+          disjoint-persistent-propositions-somewhere: At the root, as in disjoint-persistent-propositions.
+          crossing-persistent-propositions: The two propositions of disjoint-persistent-propositions.
+          crossing-persistent-propositions-somewhere: At the root, as in crossing-persistent-propositions.
+          component-fails-grz: >-
+            Grz fails in [[bounded-partial-injections]], whose pure reduct is the component; Grz
+            is a pure sentence.
       partial-class-isomorphisms:
         text: >-
           The component is the pure reduct of [[partial-class-isomorphisms-with-terminals]].
@@ -163,16 +197,28 @@ parameters:
           The component is the pure reduct of [[ultraproduct-finite-full-s5]].
         label: finite s5 ultraproduct
         requires: [operator-name-or-recorded-cell]
+        meets:
+          component-fails-grz: >-
+            Grz fails in [[ultraproduct-finite-full-s5]], whose pure reduct is the component;
+            Grz is a pure sentence.
       countable-s5-ultraproduct:
         text: >-
           The component is the pure reduct of [[ultraproduct-countable-full-s5-finite-individuals]].
         label: countable s5 ultraproduct
         requires: [operator-name-or-recorded-cell]
+        meets:
+          component-fails-grz: >-
+            Grz fails in [[ultraproduct-countable-full-s5-finite-individuals]], whose pure
+            reduct is the component; Grz is a pure sentence.
       choiceless-s5:
         text: >-
           The component is the pure reduct of [[full-infinite-s5-metatheory-no-countable-choice-reals]].
         label: choiceless s5
         requires: [operator-name-or-recorded-cell]
+        meets:
+          component-fails-grz: >-
+            Grz fails in [[full-infinite-s5-metatheory-no-countable-choice-reals]], whose pure
+            reduct is the component; Grz is a pure sentence.
       integer-pairs-catalogue:
         text: >-
           The component is the pure reduct of [[symmetric-integer-paired-stages]]. Add besides an
@@ -180,6 +226,10 @@ parameters:
           each point of the Stone space used in the proof, each with an entrance from the root.
         label: integer pairs catalogue
         requires: [operator-name-or-recorded-cell]
+        meets:
+          component-fails-grz: >-
+            Grz fails in [[symmetric-integer-paired-stages]], whose pure reduct is the
+            component; Grz is a pure sentence.
       qualitative-links-catalogue:
         text: >-
           The component is the pure reduct of [[symmetric-qualitative-links]]. Add besides an
@@ -195,16 +245,57 @@ parameters:
           the root.
         label: three point catalogue
         requires: [operator-name-or-recorded-cell]
+        meets:
+          components-grz: >-
+            Grz holds in [[symmetry-constrained-full-point-and-three-forward]], whose pure
+            reduct is the component, and at each catalogue terminal, which has a single world.
+          components-necessary-grz: >-
+            □Grz holds in [[symmetry-constrained-full-point-and-three-forward]] and at each one-
+            world terminal.
       integer-pairs:
         text: >-
           The component is the pure reduct of [[symmetric-integer-paired-stages]], at stage zero.
         label: integer pairs
         requires: [operator-name-or-recorded-cell]
+        meets:
+          split-proposition: >-
+            The root proposition false at the root whose value at the component's point is the
+            proposition true at the arrows whose word has even length, which depends only on the word
+            and so is admitted there: the root and every world of the component see worlds of either
+            parity.
+          split-proposition-somewhere: At the root, as in split-proposition.
+          disjoint-persistent-propositions: >-
+            For distinct letters $a,b$, the root propositions false at the root whose values at the
+            component's point are true at the arrows whose word ends in $a$, and in $b$; a later word
+            keeps the last letter.
+          disjoint-persistent-propositions-somewhere: At the root, as in disjoint-persistent-propositions.
+          crossing-persistent-propositions: The two propositions of disjoint-persistent-propositions.
+          crossing-persistent-propositions-somewhere: At the root, as in crossing-persistent-propositions.
+          component-fails-grz: >-
+            Grz fails in [[symmetric-integer-paired-stages]], whose pure reduct is the
+            component; Grz is a pure sentence.
       truncation-words:
         text: >-
           The component is the pure reduct of [[truncation-words]].
         label: truncation words
         requires: [operator-name-or-recorded-cell]
+        meets:
+          component-fails-grz: >-
+            Grz fails in [[truncation-words]], whose pure reduct is the component; Grz is a pure
+            sentence.
+          split-proposition: >-
+            The root proposition false at the root whose value at the component's point is the
+            proposition true at the arrows whose word has even length, which depends only on the word
+            and so is admitted there: the root and every world of the component see worlds of either
+            parity.
+          split-proposition-somewhere: At the root, as in split-proposition.
+          disjoint-persistent-propositions: >-
+            For distinct letters $a,b$, the root propositions false at the root whose values at the
+            component's point are true at the arrows whose word ends in $a$, and in $b$; a later word
+            keeps the last letter.
+          disjoint-persistent-propositions-somewhere: At the root, as in disjoint-persistent-propositions.
+          crossing-persistent-propositions: The two propositions of disjoint-persistent-propositions.
+          crossing-persistent-propositions-somewhere: At the root, as in crossing-persistent-propositions.
   root-arrows:
     text: >-
       How the root's arrows reach the components, and which loops (or, in one member, further objects)
@@ -216,6 +307,10 @@ parameters:
           the root into a component factors through it.
         label: distinguished arrows
         meets:
+          isolated-root: >-
+            Definition E.2: the root has only its identity loop, every other arrow out of it is
+            a distinguished arrow followed by a component arrow, and the components have no
+            arrows back; a root entity is its actual extension with its transports.
           distinguished-arrows: This is the construction.
           actual-world-isolated: >-
             The singleton root proposition, true at the root's identity arrow and nowhere in a
@@ -261,6 +356,11 @@ parameters:
           designated point $w$ of the one component, together with the composites of the old arrows
           with it; with a Stone catalogue, it has besides one entrance to each terminal of the
           catalogue. No arrow returns to the root.
+        meets:
+          isolated-root: >-
+            This is the construction: the identity, the entrance and its composites with old
+            arrows, and the catalogue entrances, with no arrow back; a root relation is its
+            actual extension with its transports.
       countable-entrances:
         label: countably many entrances
         text: >-
@@ -280,6 +380,9 @@ parameters:
           component entities with a root component that is an arbitrary function of the root
           arguments.
         meets:
+          separating-root-propositions: >-
+            Choose $q$ for $C$, the false proposition for every other component, and truth at
+            the root.
           fullest-domains: This is the value.
       extension-and-whole-value:
         label: actual extension and one old value
@@ -287,6 +390,10 @@ parameters:
           A root relation has an arbitrary actual extension and one freely chosen whole value at $w$, its
           transport along the entrance. With a Stone catalogue, its whole values at the catalogue's
           terminals form a locally constant section.
+        meets:
+          separating-root-propositions: >-
+            Take the actual extension true and the whole value $q$ at $w$; with a Stone
+            catalogue, the constantly false section at its terminals.
       eventually-constant:
         label: eventually constant old values
         text: >-
@@ -406,7 +513,98 @@ conditions:
     Some closed pure sentence $B$ is true at the root and false at every object of every component,
     so that $B$ holds at an arrow out of the root exactly when its target is the root.
 
+- id: isolated-root
+  text: >-
+    The root's only arrow to itself is its identity; every other arrow out of it is an entrance into a
+    component followed by an arrow of that component; no arrow returns to the root. A root proposition
+    holds at such an arrow just when its transport along the entrance, a proposition of the component,
+    holds at the component arrow.
+- id: separating-root-propositions
+  text: >-
+    For each component $C$ and proposition $q$ of $C$ at the point its entrance reaches, some root
+    proposition is true at the root, has transport $q$ into $C$, and is false throughout every other
+    component.
+- id: components-grz
+  text: >-
+    Grz holds at the point of each component that its entrance reaches.
+- id: components-necessary-grz
+  text: >-
+    □Grz holds at the point of each component that its entrance reaches.
+- id: component-fails-grz
+  text: >-
+    Grz fails at the point of some component that its entrance reaches.
+- id: component-fails-irrecoverability
+  text: >-
+    Irrecoverability fails at the point of some component that its entrance reaches.
+
 arguments:
+- id: components-grz-root
+  requires: [isolated-root, components-grz]
+  holds: [grz]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-09'
+  text: >-
+    Let $p$ be true at the root. If no $\neg p$-world after the root is followed by a $p$-world, the root
+    itself witnesses Grz. Otherwise some $p$-world $z$ follows a $\neg p$-world, and $z$ lies in a component
+    $C$, the root being after no other world. Grz holds at the point of $C$ and is necessary there *de re*
+    (the first part of barcan-t-and-grz-imply-necessary-grz uses no BF), so it holds at $z$ for the
+    transport of $p$: some world after $z$ has $p\land\Box(\neg p\to\Box\neg p)$, read in $C$, and so read
+    at the root, which sees it. Grz holds at the root whatever the components' frames.
+- id: components-necessary-grz-root
+  requires: [isolated-root, components-necessary-grz]
+  holds: [necessary-grz]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-09'
+  text: >-
+    By components-grz-root, through T at each component, Grz holds at the root; every other world lies in
+    a component, where □Grz gives it. So Grz is necessary.
+- id: component-fails-grz-root
+  requires: [isolated-root, separating-root-propositions, component-fails-grz]
+  fails: [grz]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-09'
+  text: >-
+    Let Grz fail at the point of $C$ for $q$: $q$ holds there, and after every $q$-world of $C$ some
+    $\neg q$-world is followed by a $q$-world. Let $p$ be true at the root, $q$ in $C$ and false elsewhere.
+    The $p$-worlds after the root are the root and the $q$-worlds of $C$; neither witnesses Grz, since the
+    root sees the point of $C$ and so the pattern that follows it. So Grz fails at the root.
+- id: complete-components-grz-root
+  requires: [isolated-root, separating-root-propositions, complete-components]
+  fails: [grz]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-09'
+  text: >-
+    The negation of Grz is consistent with C (it holds in full-involution-group), so it is true at the
+    root of some component, and component-fails-grz-root applies.
+- id: component-fails-irrecoverability-root
+  requires: [isolated-root, separating-root-propositions, component-fails-irrecoverability]
+  fails: [irrecoverability]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-11'
+  text: >-
+    Let Irrecoverability fail at the point $c$ of $C$ for $p_0$: $p_0$ holds at $c$, and at every
+    $p_0$-world $x$ after $c$ some proposition $q$ true at $x$ has $\Diamond(\neg p_0\land\Diamond(p_0\land
+    \Box\neg q))$ there. Let $p$ be true at the root with transport $p_0$ into $C$ and false elsewhere. The
+    $p$-worlds after the root are the root and the $p_0$-worlds of $C$. At a $p_0$-world of $C$ the
+    inner quantifier ranges over the propositions of $C$ there and every later world lies in $C$, so
+    the failure in $C$ is a failure in the sum. At the root, take $q$ for $x=c$ and a root proposition
+    $q^{\prime}$ true at the root with transport $q$ into $C$: the root sees $c$ and so the worlds $c$ sees,
+    and $\Diamond(\neg p\land\Diamond(p\land\Box\neg q^{\prime}))$ holds there. So no $p$-world witnesses
+    Irrecoverability for $p$, and it fails at the root.
+- id: complete-components-irrecoverability-root
+  requires: [isolated-root, separating-root-propositions, complete-components]
+  fails: [irrecoverability]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-11'
+  text: >-
+    The negation of Irrecoverability is consistent with C (it holds in full-omega-chain-new-individuals),
+    so it is true at the root of some component, and component-fails-irrecoverability-root applies.
 - id: tame-rigidity-component
   requires: [complete-components, free-root-component, distinguished-arrows, fullest-domains]
   fails: [tame-rigidity-r]

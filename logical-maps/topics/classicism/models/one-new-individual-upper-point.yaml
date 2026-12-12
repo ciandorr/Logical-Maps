@@ -39,6 +39,12 @@ purpose: >-
   Completeness then holds at every type at both points, with distinctness necessary and necessary
   Strong Actuality, while Inextensible Comprehension and propositional Barcan still fail.
 meets:
+  comparable-on-finite-sets-everywhere: >-
+    At either object, if one arrow is a permutation of $O$ fixing $*$, the other is a later arrow after it; otherwise follow one arrow by an injection of the same kind as the other, into $E$ or into the old part of $O$, and the two are injective on $N$ with values of the same kind, so a symmetry carries the one to the other on $N$.
+  directed-arrows-everywhere: >-
+    At each object, two arrows into $E$ have a common later world: follow one by an injection of
+    $\mathbb N$ into the even numbers and the other by the matching injection, sending the rest of
+    its range to odd numbers; every arrow leads to an arrow into $E$.
   infinite-base: The base at $E$ is $\mathbb N$.
   finite-pinning: Both objects carry the ideal of finite sets.
   finitely-pinned-domains: >-

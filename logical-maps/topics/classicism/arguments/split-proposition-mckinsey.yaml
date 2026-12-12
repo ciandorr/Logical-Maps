@@ -1,0 +1,9 @@
+id: split-proposition-mckinsey
+requires: [split-proposition]
+choice: free
+fails: [mckinsey]
+by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+date: '2026-12-11'
+text: >-
+  Every world sees a $p$-world and a $\neg p$-world, so $\Box\Diamond p\land\Box\Diamond\neg p$ holds,
+  against McKinsey. This is split-by-a-point-mckinsey for a split proposition of any kind.

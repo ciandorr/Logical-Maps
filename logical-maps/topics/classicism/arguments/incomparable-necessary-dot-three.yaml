@@ -1,0 +1,9 @@
+id: incomparable-necessary-dot-three
+requires: [full-model, incomparable-arrows-somewhere]
+choice: free
+fails: [necessary-modal-dot-three]
+by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+date: '2026-12-11'
+text: >-
+  The argument incomparable-dot-three at the identity of that object refutes .3 there; an arrow into it is a
+  world at which .3 fails.

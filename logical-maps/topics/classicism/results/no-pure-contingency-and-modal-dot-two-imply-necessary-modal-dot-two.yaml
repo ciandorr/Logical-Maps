@@ -1,0 +1,31 @@
+id: no-pure-contingency-and-modal-dot-two-imply-necessary-modal-dot-two
+premises:
+- no-pure-contingency-r
+- modal-dot-two
+conclusion: necessary-modal-dot-two
+status: proved
+certificate:
+  source_id: misc
+  produced_by: >-
+    Standard modal logic; argument written out by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 9 December
+    2026
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 9 December 2026
+  checked_by: []
+  date: '2026-12-09'
+  lean: none
+sources:
+- Cian Dorr, suggestion of 9 December 2026.
+source_names:
+- Dorr 9 Dec
+proof: >-
+  Every closed instance of .2 is a closed sentence of the pure language, since the principle is stated with
+  object-language quantifiers and contains no nonlogical constant. Given .2, each of those instances is true,
+  and No Pure Contingency makes a true closed pure sentence necessary. So every closed instance is necessary,
+  which is what the boxed principle asserts.
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §2.2, p. 27
+  note: Formulation of No Pure Contingency.
+notes: >-
+  One of the uniform family by which No Pure Contingency carries a pure principle to its boxed form.

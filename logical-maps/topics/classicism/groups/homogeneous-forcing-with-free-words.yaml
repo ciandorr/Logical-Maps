@@ -124,3 +124,20 @@ arguments:
   - date: '2026-12-01'
     by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
     note: The first part of finite-cohen-forcing-with-free-words's argument continuum-and-power.
+
+# Added 11 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): frame conditions for the advanced
+# modal principles, met by every member through its free words.
+meets:
+  disjoint-persistent-propositions: >-
+    For the two ordinary letters $a,b$, the propositions, given at each word by a name for truth or falsity, true at the arrows whose word ends in $a$, and in $b$; a later
+    arrow's word ends in the same letter.
+  disjoint-persistent-propositions-somewhere: >-
+    At the evaluation object, as in disjoint-persistent-propositions.
+  crossing-persistent-propositions: >-
+    The two propositions of disjoint-persistent-propositions.
+  crossing-persistent-propositions-somewhere: >-
+    At the evaluation object, as in crossing-persistent-propositions.
+  split-proposition: >-
+    The propositions, given at each word by a name for truth or falsity, true at the arrows whose word has even length: a later arrow can add one letter or two.
+  split-proposition-somewhere: >-
+    At the evaluation object, as in split-proposition.

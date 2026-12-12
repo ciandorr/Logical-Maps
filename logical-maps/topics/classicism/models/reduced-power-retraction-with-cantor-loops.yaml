@@ -1,0 +1,78 @@
+id: reduced-power-retraction-with-cantor-loops
+name: Reduced-power retraction with Cantor loops
+certificate:
+  source_id: misc
+  produced_by: Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, 10 December 2026, from a construction
+    of OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026, by removing its entrances
+    into an old model
+  recorded_by: Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, 10 December 2026
+  checked_by: []
+  date: '2026-12-10'
+sources:
+- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, the reduced-power retraction, 26 November 2026, and
+  its combination with Cantor loops and an entrance to a Maximalist model, 27 November 2026.
+- Cian Dorr, question of 10 December 2026 whether the Maximalist part of that combination does any
+  work for Finite Inextensibility without Actuality.
+source_names:
+- Codex via Kodsi, 26–27 Nov
+- Dorr 10 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §§3.4–3.5, pp. 55–61, typed intensional action models
+group: reduced-power-retractions
+settings:
+  ground: universe
+  bound:
+    text: >-
+      The entrance indices are the natural numbers and $J$ is the ideal of finite sets. So the
+      ultrafilters that give entrances are the free ones, and no single index gives an arrow: a
+      germ has no value at one index.
+  loops: cantor
+  entrances: all-ultrafilters
+  return: deterministic
+  excursion: none
+  terminals: none
+  individuals: one-two
+  names: zero-top
+purpose: >-
+  The plainest model found of Finite Inextensibility without Actuality. It is
+  [[reduced-power-retraction]] with a loop at each root for every element of the Cantor group,
+  which is [[cantor-loops-with-reduced-returns-and-maximalist-exits]] without its entrances into
+  an old model: those do no work for these verdicts. The loops remove the root's actual-world
+  proposition, and the entrances and returns make every relation that is not finite fail weak
+  inextensibility either at the root or at a site.
+arguments:
+- id: clopen-loop-tables
+  choice: uses
+  holds: [atomlessness, transversal-choice-r]
+  fails: [infinity-e, boolean-completeness-t, countable-boolean-completeness-r]
+  writeup: reduced-power-retraction-with-cantor-loops
+  text: >-
+    A root proposition assigns to each loop a truth value and a germ of truth values, locally
+    constantly. So it is a pair of a clopen subset of the Cantor group, its loop table, and a
+    locally constant function from the group to the sets of naturals modulo finite sets. One root
+    proposition entails another just when it is below it in both coordinates at every loop, since
+    the conditional is computed loop by loop and index by index. A possible proposition is nonzero
+    in one of its coordinates throughout a nonempty clopen set. Such a set is the union of two
+    disjoint nonempty clopen sets, and the proposition made bottom off one of them is possible,
+    entails the first and is distinct from it. That is Atomlessness. In particular no truth
+    entails every truth: the loop table of a truth is a clopen set containing the zero sequence,
+    and a smaller clopen set containing it is the loop table of another truth.
+
+
+    Every set of tuples is the actual extension of a root entity whose loop table is constant. So
+    an equivalence relation has a transversal, by choice. The standard numerals at $t$ are an
+    actual extension, so every number at $t$ is a standard numeral, and none of them counts the
+    propositions, which are infinitely many. There is one individual.
+
+
+    For $n\ge1$ let $q_n$ be the proposition with bottom germs whose loop table is the set of
+    sequences whose first one is at place $2n$. The loop table of an upper bound of the $q_n$ is
+    clopen and contains the zero sequence, so it contains every sequence whose first $m$ places
+    are zero, for some $m$. Removing from it the sequences whose first one is at some odd place
+    after $m$ leaves a strictly smaller upper bound. So the $q_n$ have no least upper bound. The
+    set of them and the pairing of each $q_n$ with the $n$th numeral at $t$ are actual
+    extensions, so they form a countable property of propositions, and Countable Boolean
+    Completeness fails at $t$. Their negations have no greatest lower bound, so Boolean
+    Completeness fails at $t$ as well.

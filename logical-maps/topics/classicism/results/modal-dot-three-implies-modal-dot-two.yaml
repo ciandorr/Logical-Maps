@@ -1,0 +1,26 @@
+id: modal-dot-three-implies-modal-dot-two
+premises:
+- modal-dot-three
+conclusion: modal-dot-two
+status: proved
+certificate:
+  source_id: misc
+  produced_by: >-
+    Standard modal logic; argument written out by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 11 December
+    2026
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 11 December 2026
+  checked_by: []
+  date: '2026-12-11'
+  lean: none
+sources:
+- Cian Dorr, suggestion of 11 December 2026.
+source_names:
+- Dorr 11 Dec
+proof: >-
+  Suppose $\Diamond\Box p$ and $\Diamond\Box\neg p$. Apply .3 to $\Box p$ and $\Box\neg p$: $\Box(\Box\Box p\to\Box\neg p)$ or $\Box(\Box\Box\neg p\to\Box p)$. In the first case, by 4, $\Box(\Box p\to\Box\neg p)$, so $\Diamond\Box p$ gives $\Diamond(\Box p\land\Box\neg p)$ and so $\Diamond\Box\bot$, against T. The second case is symmetric. So the convergence form of .2 holds.
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.5, pp. 16–17
+  note: Necessitation of theorems, K, T and 4.
+notes: S4.3 contains S4.2.

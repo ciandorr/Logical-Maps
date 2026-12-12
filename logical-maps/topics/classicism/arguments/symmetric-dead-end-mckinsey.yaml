@@ -1,0 +1,11 @@
+id: symmetric-dead-end-mckinsey
+requires: [symmetric-dead-end]
+choice: free
+holds: [mckinsey]
+by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+date: '2026-12-09'
+text: >-
+  The worlds after $h$ are its images $g\circ h$ under symmetries, and a symmetric proposition contains
+  $g\circ h$ just when it contains $h$, the symmetries forming a group. So at $h$ every proposition is
+  necessary or necessarily false, and McKinsey holds as at a dead end: the symmetry makes a cluster of
+  worlds behave as a single world.

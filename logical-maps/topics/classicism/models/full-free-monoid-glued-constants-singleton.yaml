@@ -56,6 +56,20 @@ purpose: >-
   Varies [[full-free-monoid-glued-constants]] by a single individual, to show that Logical Necessity is
   consistent with there being exactly one individual, necessarily.
 meets:
+  undirected-arrows: >-
+    The sequences $\langle0\rangle$ and $\langle1\rangle$: the worlds after each extend it, and no sequence extends both.
+  undirected-arrows-somewhere: >-
+    At the sole object, as in undirected-arrows.
+  incomparable-arrows: >-
+    The sequences $\langle0\rangle$ and $\langle1\rangle$: neither extends the other.
+  incomparable-arrows-somewhere: >-
+    At the sole object, as in incomparable-arrows.
+  split-proposition: >-
+    The set of sequences of even length, a proposition since the model is full: every sequence is extended by sequences of either parity.
+  split-proposition-somewhere: >-
+    At the sole object, as in split-proposition.
+  recurrent-proposition: >-
+    The set of sequences of even length, which contains the empty sequence: every sequence is extended by one of odd length and that by one of even length.
   countably-many-arrows: >-
     The arrows are the finite sequences of natural numbers.
   unretracted-arrow: >-

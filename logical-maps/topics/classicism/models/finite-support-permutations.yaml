@@ -33,6 +33,8 @@ settings:
   sigma: top
 
 meets:
+  split-by-a-point: >-
+    $a=0$, $E=\{0\}$: after any permutation come one fixing $0$ and one moving it.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
   # independent-pair.
   independent-pair: >-

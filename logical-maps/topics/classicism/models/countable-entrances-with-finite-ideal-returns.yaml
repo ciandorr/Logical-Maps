@@ -17,7 +17,7 @@ references:
   role: background
   locator: Appendix D, intensional action models.
 group: reduced-power-retractions
-settings: {ground: elementary, bound: countable, entrances: generic, return: finite-ideal, excursion: none, terminals: none, individuals: internal-naturals, names: zero-top}
+settings: {ground: elementary, bound: countable, loops: none, entrances: generic, return: finite-ideal, excursion: none, terminals: none, individuals: internal-naturals, names: zero-top}
 purpose: >-
   Uses two different ideals in [[countable-ideal-retraction]], returning by a generic ultrapower over
   the finite ideal, so that the universal individual property is weakly rigid at a Functional Choice

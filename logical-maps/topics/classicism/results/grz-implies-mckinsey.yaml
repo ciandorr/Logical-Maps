@@ -1,0 +1,29 @@
+id: grz-implies-mckinsey
+premises:
+- grz
+conclusion: mckinsey
+status: proved
+certificate:
+  source_id: misc
+  produced_by: >-
+    Standard modal logic; argument written out by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 9 December
+    2026
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 9 December 2026
+  checked_by: []
+  date: '2026-12-09'
+  lean: none
+sources:
+- Cian Dorr, suggestion of 9 December 2026.
+source_names:
+- Dorr 9 Dec
+proof: >-
+  We show the settled form, $\Diamond(\Box p\lor\Box\neg p)$. One of $p,\neg p$ is true; call it $q$. Grz gives
+  a world $x$ with $q\land\Box(\neg q\to\Box\neg q)$. If $\Box q$ holds at $x$, then $\Diamond\Box q$. Otherwise
+  some world $y$ after $x$ has $\neg q$, so $\Box\neg q$ holds at $y$, and $\Diamond\Box\neg q$ by 4. Either
+  way $\Diamond\Box p\lor\Diamond\Box\neg p$.
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.5, pp. 16–17
+  note: Necessitation of theorems, K and 4.
+notes: S4Grz contains S4.1.

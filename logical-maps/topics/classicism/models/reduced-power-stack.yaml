@@ -1,0 +1,150 @@
+id: reduced-power-stack
+name: Reduced-power stack
+certificate:
+  source_id: misc
+  produced_by: Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, 11 December 2026, starting from
+    the reduced-power retraction of OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026
+  recorded_by: Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, 11 December 2026
+  checked_by: []
+  date: '2026-12-11'
+sources:
+- Claude Fable 5.2 (Anthropic), original construction and proofs, prompted by Cian Dorr's question of
+  11 December 2026 how one might get necessary Finite Rigidity without Finitude; see the write-up.
+- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, the reduced-power retraction, 26 November 2026.
+source_names:
+- Fable 5.2, 11 Dec
+- Codex via Kodsi, 26 Nov
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C; §§3.4–3.5, pp. 55–61, action models
+definition: >-
+  There is one kind of [[core-and-stages|stage]] and one individual. An entity of relational type
+  is an infinite sequence of layers, numbered from 0. A layer has two coordinates. One is an
+  extension, an arbitrary set of argument tuples. The other is a forecast, which assigns a set of
+  argument tuples to each nonempty finite sequence of natural numbers, the entrance indices; two
+  forecasts are identified when they agree for almost all sequences, that is, at every nonempty
+  member of some tree of sequences in which each member has all but finitely many of its one-step
+  continuations. Layer 0 gives the entity's actual extension and, in its forecast, its extensions
+  after entrances. Layer $m$ gives the same for what the entity is after $m$ returns. The
+  [[loops-and-returns|return]] removes layer 0. An [[roots-and-entrances|entrance]] at index $n$
+  puts a new layer on top of the old ones: its extension is the value of the old layer-0 forecast
+  at $n$, and its forecast is the part of that forecast beyond $n$. This is defined for all but
+  finitely many $n$, and the return undoes it. An entity is applied to an argument layer by layer:
+  layer $m$ is consulted about what the argument is after $m$ returns, and its forecast at a
+  sequence about what the argument is after those returns and the entrances of the sequence. A
+  proposition is true when the extension of its layer 0 is nonempty. $\Box p$ is $p=\top$, so a
+  proposition is necessary when every layer of it is full: it is true after any number of returns
+  followed by almost any sequence of entrances. Individual names denote the individual and
+  relational names top. The model is this structure for the language, evaluated as it stands, and
+  not an action model; pictured as one, an entrance is an ultrapower along a free ultrafilter on
+  the indices.
+purpose: >-
+  Built to show that Finite Inextensibility, Finite Rigidity and Finite Weak Rigidity can be
+  necessary without Finitude. It is [[reduced-power-retraction]] rebuilt so that every stage has
+  both what a root has there, a forecast of its extensions at entrances, and what a site has, a
+  memory of what it returns to. A root entity of that model is a single layer with a one-step
+  forecast, and a site entity is a layer with no forecast on top of a root entity; here every layer
+  has a forecast and the layers go on for ever, so no stage is the last at which an actual
+  extension is forgotten.
+sigma_scope: "any Σ"
+arguments:
+- id: closed-sentences
+  choice: free
+  holds: [no-contingency-signature-r, necessary-axiom-of-infinity-t]
+  fails: [infinity-e, potential-infinity-e]
+  writeup: reduced-power-stack
+  text: >-
+    A formula $\Box\varphi$ is true at given parameters just when $\varphi$ is true at their images
+    under any number of returns, and under any number of returns followed by almost any sequence of
+    entrances (write-up, "Necessity"). The names denote entities with every layer the same, which
+    returns and entrances fix. So a closed sentence of the signature has the same truth value at
+    every image: it denotes top or bottom, and is necessary if true.
+
+
+    There is one individual, so the Infinity Schema fails at $e$; and that some property of
+    individuals has two instances is a false closed sentence, so it is impossible, and Potential
+    Infinity fails at $e$. A relation is finite just when the extension of its layer 0 is a finite set: the
+    numerals count such relations, and the entity whose layer-0 extension is the set of numerals
+    shows that every finite cardinality is a numeral. There are infinitely many propositions, so the
+    Axiom of Infinity holds at $t$, and it is a closed sentence.
+- id: finite-inextensible-relations
+  choice: uses
+  holds: [finite-inextensibility-r]
+  fails: [arithmetic-necessitism]
+  writeup: reduced-power-stack
+  text: >-
+    Let $F$ be inextensible with layer-0 extension $E$ and layer-0 forecast $G$; write $h_n$ for the
+    entrance at index $n$ and $j$ for the return. Then $F$ is weakly inextensible, and so is $h_nF$
+    for all but finitely many $n$. First, $E\subseteq j[G(n)]$ for all but finitely many $n$. If
+    $\bar a\in E\setminus j[G(n)]$, let $T$ be full except that the extension of its layer 1 omits
+    $\bar a$. The instances of $h_nF$ are the members of $G(n)$, and each necessarily satisfies $T$,
+    since none returns to $\bar a$; but $jh_nF=F$ holds of $\bar a$ and $jT$ does not, so $h_nF$ is
+    not weakly inextensible. Second, $E$ is finite. If not, choose distinct $\bar x_n\in E$ and
+    $\bar b_n\in G(n)$ with $j\bar b_n=\bar x_n$, for all but finitely many $n$, and let $X$ be full
+    except that its layer-0 forecast, at a sequence beginning with $n$, omits $\bar b_n$ and the
+    tuples that return to it. For $\bar e\in E$, $h_n\bar e=\bar b_n$ implies $\bar e=\bar x_n$, which
+    happens for at most one $n$, so $\bar e$ necessarily satisfies $X$. But $h_nF$ holds of
+    $\bar b_n$ and $h_nX$ does not, for all but finitely many $n$, so $F\le X$ fails, contrary to
+    weak inextensibility. So $E$ is finite and $F$ is finite.
+
+
+    The numbers at type $t$ have as extension the numerals, infinitely many, so they are not rigid.
+    $I^*_t$ is true and closed, hence necessary. So Arithmetic Necessitism fails at $t$.
+- id: finite-weakly-rigid-relations
+  choice: uses
+  holds: [finite-weak-rigidity-r]
+  writeup: reduced-power-stack
+  text: >-
+    Let $F$ be weakly persistent with infinite layer-0 extension $E$ and layer-0 forecast $G$, and
+    take distinct $\bar e_1,\bar e_2,\ldots\in E$. Each $\bar e_k$ necessarily satisfies $F$, so
+    $h_n\bar e_k\in G(n)$ for all $n$ from some $N_k$ on. Let $k(n)$ be the largest $k\le n$ with
+    $N_1,\ldots,N_k\le n$; it is unbounded and takes each value finitely often. Let $X$ be full
+    except that its layer-0 forecast, at a sequence beginning with $n$, omits $h_n\bar e_{k(n)}$
+    and the tuples that return to it. The entrances are injective, so each member of $E$ is affected at only
+    finitely many $n$ and necessarily satisfies $X$; but $h_nF$ holds of $h_n\bar e_{k(n)}$ and
+    $h_nX$ does not. So $F$ is not weakly inextensible. Hence a weakly rigid relation has a finite
+    extension, and is finite.
+- id: atoms-and-bounds
+  choice: free
+  holds: [strong-actuality]
+  fails: [atomicity-t, countable-boolean-completeness-t]
+  writeup: reduced-power-stack
+  text: >-
+    One proposition entails another just when it is below it in every layer: in truth value, and in
+    forecast at almost all sequences. So the propositions are a product of copies of the
+    two-element algebra, one for each layer's truth value, and of the algebra of forecasts of truth
+    values, one for each layer; the latter has no atoms, since a nonzero forecast is nonzero at
+    infinitely many indices, or beyond infinitely many, and can be halved. The atoms are therefore
+    the propositions with a single truth value 1 and all else 0. The one with its 1 in layer 0 is
+    true, and each of its images under returns and entrances is bottom or again an atom, so it
+    necessarily entails every proposition or its negation: Strong Actuality.
+
+
+    The proposition whose layer-0 forecast is constantly 1, all else 0, is not bottom and has no atom
+    below it. For Countable Boolean Completeness, split the positive integers into infinite sets
+    $B_k$ and let $q_k$ be 1 exactly in the layer-0 forecast at the indices in $B_k$. An upper bound
+    of the $q_k$ is 1 there at all but finitely many indices of each $B_k$; putting it to 0 at one
+    of them for each $k$ gives an upper bound that the first does not entail. So the $q_k$ have no
+    least upper bound, and they are a countable property relative to $t$, paired with the numerals.
+- id: geach-not-mckinsey
+  choice: free
+  holds: [modal-dot-two]
+  fails: [mckinsey]
+  writeup: reduced-power-stack
+  text: >-
+    If $\Diamond\Box p$, some image of $p$ under returns and entrances is top, so the layers of $p$
+    are full from some layer on; then every image of $p$ has full layers and is not bottom, so
+    $\Box\Diamond p$. For McKinsey, let every layer of $p$ have truth value 0 and the forecast that
+    is 1 at the sequences of length one. Every image of $p$ contains layers of $p$ and so is neither
+    top nor bottom: $\Box\Diamond p$ and not $\Diamond\Box p$.
+- id: choice-layer-by-layer
+  choice: uses
+  holds: [transversal-choice-r, intensional-choice-r]
+  writeup: reduced-power-stack
+  text: >-
+    Transversal Choice concerns layer-0 extensions only, and those are arbitrary sets, so a
+    transversal exists by choice. If $F$ is necessarily instantiated, every layer of $F$ has a
+    nonempty extension and a forecast whose values are nonempty at almost all sequences. Choose a
+    member of each, and let $G$ have the singletons of the chosen members as its extensions and
+    forecast values. Then $G\le F$ and $G$ necessarily has exactly one instance.

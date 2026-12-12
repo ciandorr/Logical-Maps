@@ -1,0 +1,33 @@
+id: mckinsey-and-five-imply-fregean-axiom
+premises:
+- mckinsey
+- modal-five
+conclusion: fregean-axiom
+status: proved
+certificate:
+  source_id: misc
+  produced_by: >-
+    Standard modal logic; argument written out by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 9 December
+    2026
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 9 December 2026
+  checked_by: []
+  date: '2026-12-09'
+  lean: none
+sources:
+- Cian Dorr, suggestion of 9 December 2026.
+source_names:
+- Dorr 9 Dec
+proof: >-
+  5 gives B ([[modal-five-implies-modal-b]]), whose dual form is $\Diamond\Box q\to q$. Let $p$ be true. McKinsey
+  gives $\Diamond\Box p\lor\Diamond\Box\neg p$, and the second disjunct would give $\neg p$ by B; so $\Diamond\Box
+  p$. Then 5 at $\Box p$ gives $\Box\Diamond\Box p$, and the necessitation of B at $p$ turns this into $\Box
+  p$. So every truth is necessary. If $p\leftrightarrow q$, it is a truth, so necessary, and necessarily equivalent
+  propositions are identical in C.
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.5, pp. 16–17
+  note: Necessitation of theorems, K and 4.
+notes: >-
+  S5 with McKinsey is the trivial modal logic. It sharpens Grz + 5 ⇒ the Fregean Axiom, which the map derives
+  through Truths are ND-necessary; now Grz gives McKinsey.

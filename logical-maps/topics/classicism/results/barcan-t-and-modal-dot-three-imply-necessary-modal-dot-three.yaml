@@ -1,0 +1,25 @@
+id: barcan-t-and-modal-dot-three-imply-necessary-modal-dot-three
+premises:
+- barcan-t
+- modal-dot-three
+conclusion: necessary-modal-dot-three
+status: proved
+certificate:
+  source_id: misc
+  produced_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 11 December 2026
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 11 December 2026
+  checked_by: []
+  date: '2026-12-11'
+  lean: none
+sources:
+- Cian Dorr, suggestion of 11 December 2026.
+source_names:
+- Dorr 11 Dec
+proof: >-
+  .3 is necessary *de re*: for all $p,q$, $\Box(\Box(\Box p\to q)\lor\Box(\Box q\to p))$, since each disjunct, being boxed, is necessary if true by 4. BF (type $t$), applied twice, with $X:=\lambda p\,.\,\forall q\,(\Box(\Box p\to q)\lor\Box(\Box q\to p))$ and then with the inner quantifier, moves both quantifiers inside the box.
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.5, pp. 16–17
+  note: Necessitation of theorems, K, T and 4.
+notes: The same argument as [[barcan-t-and-modal-dot-two-imply-necessary-modal-dot-two]].

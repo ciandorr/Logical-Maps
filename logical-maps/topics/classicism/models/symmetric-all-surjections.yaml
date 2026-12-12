@@ -40,6 +40,21 @@ settings:
   individuals: base
   sigma: top
 meets:
+  bounded-rank-on-finite-sets: >-
+    $r_N(h)$, the number of pairs from $N$ that $h$ identifies: a later arrow identifies at least those, and two surjections identifying the same pairs from $N$ differ on $N$ by a permutation.
+  bounded-rank-on-finite-sets-everywhere: >-
+    There is one object, as in bounded-rank-on-finite-sets.
+  crossing-persistent-propositions: >-
+    $p=\{k:k(0)=k(1)\}$ and $q=\{k:k(1)=k(2)\}$, symmetric, pinned down by finite sets, and persistent, since a later arrow keeps identified points identified; a surjection collapsing $0,1$ and nothing else is in $p\setminus q$, one collapsing $1,2$ and nothing else in $q\setminus p$.
+  crossing-persistent-propositions-somewhere: >-
+    At the sole object, as in crossing-persistent-propositions.
+  settling-arrows: >-
+    For finite $N$, an arrow constant on $N$ is settled: every later arrow is constant on $N$, and
+    any two arrows constant on $N$ differ on $N$ by a permutation.
+  common-final-types: >-
+    $R$, the arrows constant on $N$: after any arrow $h$, a surjection merging the finitely many
+    points $h[N]$ to one gives an arrow constant on $N$; every later arrow is constant on $N$, and
+    any two arrows constant on $N$ differ by a symmetry.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
   # independent-pair.
   independent-pair: >-

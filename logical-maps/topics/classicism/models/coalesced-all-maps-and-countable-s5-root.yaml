@@ -37,6 +37,8 @@ settings:
     distinguished arrows into $A$ and $B$ by arbitrary fixed maps. Evaluation point: the root.
   domains: fullest
 meets:
+  component-fails-grz: >-
+    Grz fails in [[full-infinite-s5]], the component $B$.
   boundedly-many-individuals-somewhere: >-
     The root of $A$, reached by the distinguished arrow, has three individuals, and $A$ has no other
     object.
@@ -52,6 +54,18 @@ meets:
   finitely-many-propositions-somewhere: >-
     The root of $A$, reached by the distinguished arrow, has $32$ propositions.
 arguments:
+- id: mckinsey-through-a-component
+  holds: [mckinsey]
+  fails: [necessary-mckinsey]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-09'
+  text: >-
+    A root proposition transports along the entrance into $A$ to a proposition of $A$, and McKinsey
+    holds at the root of $A$ ([[symmetry-constrained-full-all-maps]]: the collapses form a dead end
+    up to symmetry). So for each $p$ some world of $A$ has $\Box p$ or $\Box\neg p$, and McKinsey
+    holds at the root. McKinsey fails at the root of $B$ ([[full-infinite-s5]]), a world the root
+    sees, so it is not necessary.
 - id: mathematical-possibilism
   fails: [forcing-possibilism]
   by: OpenAI Codex (GPT-6), prompted by Andrew Bacon

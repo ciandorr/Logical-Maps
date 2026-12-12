@@ -1,0 +1,26 @@
+id: necessary-modal-dot-three-implies-modal-dot-three
+premises:
+- necessary-modal-dot-three
+conclusion: modal-dot-three
+status: proved
+certificate:
+  source_id: misc
+  produced_by: >-
+    Standard modal logic; argument written out by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 11 December
+    2026
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 11 December 2026
+  checked_by: []
+  date: '2026-12-11'
+  lean: none
+sources:
+- Cian Dorr, suggestion of 11 December 2026.
+source_names:
+- Dorr 11 Dec
+proof: >-
+  At each admitted closed instance $\phi$, T gives $\Box\phi\to\phi$. Apply this to every instance in the boxed premise, preserving its type and formula side conditions.
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.5, p. 16
+  note: T for the fixed background modality.
+notes: ''

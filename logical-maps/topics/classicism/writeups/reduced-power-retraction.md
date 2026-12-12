@@ -2,23 +2,58 @@
 
 At the designated point Functional Choice holds and the Barcan Formula fails at every input type. Necessarily every atom is a strong atom, at every relational type, and necessarily there is a true strong atom. The construction uses ZFC.
 
-## Actual extensions, and extensions at the entrances and returns
+## The two domains
 
-Let $E_e^r=\{0\}$ and $E_e^s=\{0,1\}$. Let $j$ collapse the latter set to the former, and let each $h_i$, for $i\in\mathbb N$, send $0$ to $0$. For a relational type $\tau=\alpha_1\ldots\alpha_d t$, write $A^b=\prod_k E_{\alpha_k}^b$, also allowing the empty tuple. Inductively set
+There are two kinds of stage, *roots* (kind $r$) and *sites* (kind $s$), and for each kind a domain at every type. The individuals are $E_e^r=\{0\}$ at a root and $E_e^s=\{0,1\}$ at a site. For a relational type $\tau=\alpha_1\ldots\alpha_d t$, write $A^b=\prod_k E_{\alpha_k}^b$ for the tuples of arguments at kind $b$, also allowing the empty tuple. Inductively set
 $$
  E_\tau^r=\mathcal P(A^r)\times
   \big(\mathcal P(A^s)^{\mathbb N}/{=^*}\big),
  \qquad E_\tau^s=\mathcal P(A^s)\times E_\tau^r.
 $$
-Two sequences agree modulo $=^*$ when their entire extensions coincide at all but finitely many indices. The first coordinate gives the actual extension. Write $j(S,x)=x$. For each $x=(R,[U])$ at $r$ choose one representative sequence $U^x$ and put
-$$
- h_i x=(U^x_i,x).
-$$
-Thus $jh_i x=x$ at every type. Each individual $h_i$ uses chosen representatives. Only the aggregate along a free ultrafilter defines an arrow. The reduced sequence factor replaces the individually observable extensions at the entrances of the [full retraction](full-two-object-retract.html).
 
-## The action model
+- A **root entity** is a pair $(R,[U])$. Its first coordinate $R$ is its actual extension, any set of root tuples. Its second is a sequence $U_0,U_1,\ldots$ of sets of site tuples, taken modulo $=^*$: two sequences agree modulo $=^*$ when their entire extensions coincide at all but finitely many indices. The class $[U]$ is the entity's *germ*. It forecasts the entity's extension at a site, but only for almost all indices: a germ has no value at any one index.
+- A **site entity** is a pair $(S,x)$. Its first coordinate $S$ is its actual extension, any set of site tuples. Its second is a root entity $x$ of the same type, its *return coordinate*. The two coordinates are independent.
 
-At the initial stage the base kind is $r$ and the index ultrafilter is principal on a singleton. The typed domains at a stage of kind $b$ with index ultrafilter $D$ on $I$ are the ultrapowers $(E_\tau^b)^I/D$. Interpret current application pointwise modulo $D$. A stage of kind $r$ has, for every family of free ultrafilters $U_l$ on $\mathbb N$ indexed by $l\in I$, a successor of kind $s$. Its indices are $(l,i)\in I\times\mathbb N$, and a set is large if its fiber at $l$ belongs to $U_l$ for $D$-almost every $l$. The arrow sends $[x_l]$ to $[h_i x_l]_{(l,i)}$. At $s$ a single step to kind $r$ retains $I,D$ and sends $[z_l]$ to $[jz_l]$. Take finite histories as objects and finite paths as arrows, with identities and concatenation. This is a set. All the maps on classes are well-defined. Changing the chosen representatives changes each $i\mapsto h_i x_l$ at only finitely many indices, so it has no effect on any entrance map.
+Two families of maps connect the domains. The *return* is $j(S,x)=x$, and on individuals $j$ collapses $\{0,1\}$ to $\{0\}$. In the other direction, for each $x=(R,[U])$ at $r$ choose one representative sequence $U^x$ and put
+$$
+ h_i x=(U^x_i,x),
+$$
+with each $h_i$ sending the individual $0$ to $0$. So $h_ix$ has the $i$th term of the forecast of $x$ as its actual extension and remembers $x$, and $jh_i x=x$ at every type. Each individual $h_i$ uses chosen representatives, so it is not an arrow of the model. Only the aggregate along a free ultrafilter defines an arrow. The reduced sequence factor replaces the individually observable extensions at the entrances of the [full retraction](full-two-object-retract.html).
+
+## How a root and a site differ
+
+A root has only what the pairs $(R,[U])$ record. A root entity settles its extension now, and its extension at a site only at almost all indices. The root propositions, for instance, form $\mathbf 2\times(\mathcal P(\mathbb N)/\mathrm{Fin})$: a truth value now, and a set of indices up to finite changes, those at which the proposition is true at a site.
+
+A site has far more. Over each root entity $x$ it has a site entity $(S,x)$ for every set $S$ of site tuples, and only one of these, $h_ix$, is the arrival of $x$ at the index $i$. The rest are new. They are why the Barcan Formula fails: a root relation can hold of every arrival and fail of a new site entity. They are also temporary. The return sends every site entity over $x$ to $x$, so site entities that differ only in their actual extensions become one, and a site relation whose return coordinate is bottom becomes empty.
+
+Two propositions show the pattern. At a root, $(1,[\varnothing])$ is true now and at no site. It says "this is a root", and it is the root's one atom and its actual-world proposition. At a site, the proposition with actual value $1$ and bottom return coordinate says "this is this site", and it is impossible from the return on.
+
+## The stages
+
+A stage is given by a kind $b$, an index set $I$ and an ultrafilter $D$ on $I$. Its typed domains are the ultrapowers $(E_\tau^b)^I/D$, and current application is interpreted pointwise modulo $D$. At the initial stage the kind is $r$ and the index ultrafilter is principal on a singleton, so the domains are the $E_\tau^r$ themselves.
+
+- **Entrances.** A stage of kind $r$ has, for every family of free ultrafilters $U_l$ on $\mathbb N$ indexed by $l\in I$, a successor of kind $s$. Its indices are $(l,i)\in I\times\mathbb N$, and a set is large if its fiber at $l$ belongs to $U_l$ for $D$-almost every $l$. The arrow sends $[x_l]$ to $[h_i x_l]_{(l,i)}$.
+- **Returns.** A stage of kind $s$ has a single successor, of kind $r$. It retains $I,D$, and the arrow sends $[z_l]$ to $[jz_l]$.
+
+Take finite histories as objects and finite paths as arrows, with identities and concatenation. This is a set. All the maps on classes are well-defined. Changing the chosen representatives changes each $i\mapsto h_i x_l$ at only finitely many indices, so it has no effect on any entrance map.
+
+The first stages, for a free ultrafilter $U$ and then a sequence $V$ of free ultrafilters $V_i$, with $U\otimes V$ the ultrafilter of the large sets just described:
+
+| Depth | Kind | Indices | Domains | Reached by |
+|---|---|---|---|---|
+| 0 | root | one | $E_\tau^r$ | |
+| 1 | site | $\mathbb N$ | $(E_\tau^s)^{\mathbb N}/U$ | the entrance for $U$, $x\mapsto[h_ix]_i$ |
+| 2 | root | $\mathbb N$ | $(E_\tau^r)^{\mathbb N}/U$ | the return, $[(S_i,x_i)]\mapsto[x_i]$ |
+| 3 | site | $\mathbb N\times\mathbb N$ | $(E_\tau^s)^{\mathbb N\times\mathbb N}/(U\otimes V)$ | the entrance for $V$, $[x_i]\mapsto[h_{i'}x_i]_{(i,i')}$ |
+| 4 | root | $\mathbb N\times\mathbb N$ | $(E_\tau^r)^{\mathbb N\times\mathbb N}/(U\otimes V)$ | the return |
+
+Three points about this structure are used throughout.
+
+1. The stages form a tree. The kinds alternate along each branch, the branching is all at roots, and no arrow leads back to an earlier stage. A return is so called for what it does to entities, not because it revisits an object.
+2. An entrance followed by its return sends $x$ to the constant sequence $[x]$. This is the diagonal embedding of a root's domains into their ultrapowers, so the fresh root satisfies the same formulas about the old entities as the root they left. It also has entities that are not constant sequences, such as the number given by the sequence of the standard numerals.
+3. Every stage is an ultrapower of one of the two base domains, and by the Łoś induction of the next section a formula holds at a stage of $[x_l]$ just when it holds in the base domain of $x_l$ for $D$-almost every $l$. So the later sections argue at $r$ and at $s$, in the base domains, and transfer their conclusions to every stage. There a continuation is called *even* or *odd* by the number of steps taken to reach it, so from a root the even continuations are roots and the odd ones are sites.
+
+## Why this is a model of C
 
 Distinct relational entities have different extensions at some continuation. At an $r$-stage, on a $D$-large set of indices either the actual extensions differ, or the entrance sequences of extensions differ on infinitely many indices. In the first case choose a distinguishing argument tuple at each good index. In the second choose $U_l$ containing the infinite set of disagreements at each good $l$, and choose a distinguishing tuple at the successor. An ultrafilter makes one orientation of the disagreement large, so the family of tuples separates the two extensions there. At an $s$-stage a difference is in either the actual extensions or the return coordinates on a large set of indices. In the latter case take the deterministic return and apply the $r$ argument. Equal entities remain coextensive by well-definedness. This proves the required intensional identity criterion, including for propositions.
 
@@ -93,3 +128,5 @@ Mathematical Possibilism fails. On four current propositions use a current predi
 Throughout, the individual sort at each stage has exactly one or two members, since finite fixed carriers retain their sizes in ultrapowers. The third standard finite count is never instantiated. Both Potential Infinity and Possible Infinity at $e$ fail.
 
 OpenAI Codex (GPT-6), prompted by Daniel Kodsi, developed this construction on 26 November 2026. Two additional GPT-6 research agents independently checked the ordinary mathematical proofs.
+
+The sections "The two domains", "How a root and a site differ" and "The stages" were rewritten for clarity by Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, on 10 December 2026. They describe the same construction; the table, the three numbered points and the comparison of roots and sites are new exposition, and the rest of the write-up is unchanged.

@@ -71,6 +71,16 @@ purpose: >-
   [[symmetric-surjections-free-words-glued]], has Well-Ordering, Rigid Comprehension, Strong Actuality and
   Mathematical Possibilism, while its successor is atomless.
 arguments:
+- id: visible-words
+  fails: [mckinsey, modal-dot-two]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-09'
+  text: >-
+    A root proposition may take as its old value any proposition of $O$ fixed by every permutation,
+    such as the arrows whose word ends in a letter $x$, or whose word has even length. The argument
+    of [[symmetric-surjections-free-words-glued]] then applies to the worlds after the entrance: .2
+    and McKinsey fail.
 - id: old-cone-necessity-and-transversal
   holds: [necessary-truths-are-nd-necessary, necessary-transversal-r]
   choice: uses

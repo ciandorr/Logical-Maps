@@ -264,6 +264,15 @@ models:
 
 # Results: from the results spreadsheet, and conjectures rated on 4 December 2026.
 
+  mathematical-possibilism-with-potential-infinity-e: 3
+  finite-weak-inextensibility-without-finitude: 2
+  full-folded-involution: 1
+  full-two-object-retract-at-w1: 1
+  full-free-loop-with-exit: 1
+  full-involution-with-exit: 1
+  reduced-power-retraction-with-cantor-loops: 1
+  stone-terminal-root: 0
+  reduced-power-stack: 1
 results:
   c5-and-atomicity-imply-no-pure-contingency: 3
   c5-implies-necessity-of-arithmetic: 2
@@ -899,3 +908,91 @@ results:
   possible-infinity-t-implies-axiom-of-infinity-t: 1
   rigid-rigidity-implies-rigid-power: 1
   tame-rigidity-and-rigid-power-imply-weakly-rigid-power: 2
+  mathematical-possibilism-and-potential-infinity-e-incompatible-with-atomicity-t: 1
+  necessary-countable-boolean-completeness-t-implies-countable-boolean-completeness-t: 0
+  necessary-finite-inextensibility-r-implies-finite-inextensibility-r: 0
+  necessary-finite-rigidity-r-implies-finite-rigidity-r: 0
+  necessary-finite-weak-inextensibility-r-implies-finite-weak-inextensibility-r: 0
+  necessary-finite-weak-rigidity-r-implies-finite-weak-rigidity-r: 0
+  necessary-grz-implies-grz: 0
+  necessary-irrecoverability-implies-irrecoverability: 0
+  necessary-vanishing-actuality-implies-vanishing-actuality: 0
+  necessary-mckinsey-implies-mckinsey: 0
+  necessary-modal-dot-two-implies-modal-dot-two: 0
+  no-pure-contingency-and-countable-boolean-completeness-t-imply-necessary-countable-boolean-completeness-t: 0
+  no-pure-contingency-and-finite-inextensibility-imply-necessary-finite-inextensibility: 0
+  no-pure-contingency-and-finite-rigidity-imply-necessary-finite-rigidity: 0
+  no-pure-contingency-and-finite-weak-inextensibility-imply-necessary-finite-weak-inextensibility: 0
+  no-pure-contingency-and-finite-weak-rigidity-imply-necessary-finite-weak-rigidity: 0
+  no-pure-contingency-and-grz-imply-necessary-grz: 0
+  no-pure-contingency-and-irrecoverability-imply-necessary-irrecoverability: 0
+  no-pure-contingency-and-vanishing-actuality-imply-necessary-vanishing-actuality: 0
+  no-pure-contingency-and-mckinsey-imply-necessary-mckinsey: 0
+  no-pure-contingency-and-modal-dot-two-imply-necessary-modal-dot-two: 0
+  c5-and-necessary-actuality-imply-necessary-rigid-comprehension: 0
+  c5-and-necessary-completeness-imply-necessary-plenitude: 0
+  necessary-actuality-and-necessary-truths-are-nd-necessary-imply-necessary-vanishing-actuality: 0
+  necessary-boolean-completeness-t-implies-necessary-countable-boolean-completeness-t: 0
+  necessary-countable-boolean-completeness-implies-necessary-countable-boolean-completeness-t: 0
+  necessary-finite-inextensibility-implies-necessary-finite-rigidity: 0
+  necessary-finite-rigidity-implies-necessary-rigid-power: 0
+  necessary-finite-weak-inextensibility-implies-necessary-finite-inextensibility: 0
+  necessary-finite-weak-inextensibility-implies-necessary-finite-weak-rigidity: 0
+  necessary-finite-weak-rigidity-implies-necessary-finite-rigidity: 0
+  necessary-finite-weak-rigidity-implies-necessary-tame-rigidity: 0
+  necessary-finite-weak-rigidity-implies-necessary-weakly-rigid-power: 0
+  necessary-grz-implies-necessary-irrecoverability: 0
+  necessary-grz-implies-necessary-truths-are-nd-necessary: 0
+  necessary-modal-b-implies-necessary-irrecoverability: 0
+  necessary-tame-rigidity-and-necessary-finite-rigidity-imply-necessary-finite-weak-rigidity: 0
+  necessary-truths-are-nd-necessary-and-necessary-irrecoverability-imply-necessary-grz: 0
+  necessary-vanishing-actuality-implies-necessary-actuality: 0
+  necessary-vanishing-actuality-implies-necessary-truths-are-nd-necessary: 0
+  necessary-grz-implies-necessary-mckinsey: 0
+  weak-rigid-comprehension-and-finite-weak-rigidity-imply-finitude: 0
+  inextensible-comprehension-and-finite-inextensibility-imply-finitude: 0
+  weakly-inextensible-comprehension-and-finite-weak-inextensibility-imply-finitude: 0
+  finitude-implies-necessary-finite-weak-inextensibility: 0
+  finitude-implies-second-order-analytic-necessitism: 0
+  finite-weak-inextensibility-implies-finite-inextensibility: 0
+  finite-weak-inextensibility-implies-finite-weak-rigidity: 0
+  finite-inextensibility-implies-finite-rigidity: 0
+  finite-weak-rigidity-implies-finite-rigidity: 0
+  fregean-axiom-implies-grz: 0
+  modal-b-implies-irrecoverability: 0
+  maximalist-distinctness-incompatible-with-necessary-finite-rigidity-r: 0
+  maximalist-distinctness-incompatible-with-necessary-irrecoverability: 0
+  maximalist-distinctness-incompatible-with-necessary-vanishing-actuality: 0
+  maximalist-distinctness-incompatible-with-necessary-mckinsey: 0
+  boolean-completeness-t-implies-countable-boolean-completeness-t: 0
+  countable-boolean-completeness-implies-countable-boolean-completeness-t: 0
+  vanishing-actuality-implies-actuality: 0
+  mckinsey-and-five-imply-fregean-axiom: 0
+  vanishing-actuality-and-finite-rigidity-imply-finitude: 2
+  finitude-and-atoms-are-self-atoms-t-imply-irrecoverability: 2
+  everything-entails-its-nd-necessity-and-irrecoverability-imply-grz: 2
+  actuality-and-truths-are-nd-necessary-imply-vanishing-actuality: 1
+  barcan-and-axiom-of-infinity-t-incompatible-with-finite-weak-rigidity: 1
+  barcan-t-and-everything-entails-its-nd-necessity-imply-necessary-truths-are-nd-necessary: 1
+  barcan-t-and-grz-imply-necessary-grz: 1
+  everything-entails-its-nd-necessity-implies-truths-are-nd-necessary: 0
+  finite-rigidity-implies-rigid-power: 1
+  finite-weak-rigidity-implies-tame-rigidity: 1
+  finite-weak-rigidity-implies-weakly-rigid-power: 1
+  grz-implies-everything-entails-its-nd-necessity: 1
+  grz-implies-irrecoverability: 1
+  necessary-barcan-and-axiom-of-infinity-t-incompatible-with-finite-rigidity: 1
+  necessary-truths-are-nd-necessary-implies-everything-entails-its-nd-necessity: 0
+  tame-rigidity-and-finite-rigidity-imply-finite-weak-rigidity: 0
+  vanishing-actuality-implies-truths-are-nd-necessary: 1
+  barcan-t-and-modal-dot-two-imply-necessary-modal-dot-two: 1
+  barcan-t-mckinsey-and-modal-dot-two-imply-necessary-mckinsey: 1
+  finitude-and-potential-infinity-e-incompatible: 1
+  finitude-and-potential-infinity-t-incompatible: 1
+  finitude-implies-necessary-atomicity: 1
+  finitude-implies-necessary-rigid-comprehension: 1
+  finitude-implies-necessary-well-ordering: 1
+  grz-implies-mckinsey: 1
+  maximalist-distinctness-implies-mckinsey: 1
+  maximalist-distinctness-incompatible-with-modal-dot-two: 1
+  necessary-barcan-and-finite-rigidity-imply-finitude: 1

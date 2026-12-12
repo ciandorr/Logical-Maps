@@ -1,0 +1,10 @@
+id: undirected-dot-two
+requires: [full-model, undirected-arrows]
+choice: free
+fails: [modal-dot-two]
+by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+date: '2026-12-09'
+text: >-
+  Let $h,h^{\prime}$ have no common later world, and let $p$ be the set of the worlds after $h$, the
+  arrows $m\circ h$; the model being full, $p$ is a proposition. $\Box p$ holds at $h$, and $\Box\neg p$ at
+  $h^{\prime}$, so $\Diamond\Box p\land\Diamond\Box\neg p$ holds at the evaluation point, against .2.

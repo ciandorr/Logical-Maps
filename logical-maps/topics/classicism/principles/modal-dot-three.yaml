@@ -1,0 +1,24 @@
+id: modal-dot-three
+name: '.3'
+category: advanced-modal
+statement: 'The axiom .3: of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.'
+formal: $\forall p\,\forall q\, .\,\Box(\Box p\to q)\lor\Box(\Box q\to p)$
+variants:
+- id: no-branching
+  name: No-branching form
+  statement: No two propositions could each be settled true while the other is false.
+  formal: $\forall p\,\forall q\, .\,\neg(\Diamond(\Box p\land\neg q)\land\Diamond(\Box q\land\neg p))$
+  equivalence: >-
+    The negation of the official form at $p,q$ is $\Diamond(\Box p\land\neg q)\land\Diamond(\Box q\land\neg p)$.
+date: '2026-12-11'
+sources:
+- Cian Dorr, suggestion of 11 December 2026.
+source_names:
+- Dorr 11 Dec
+references: []
+notes: >-
+  The axiom whose addition to S4 is S4.3 (Dummett and Lemmon). Its frame condition is connectedness: of any
+  two worlds seen from the evaluation point, one sees the other. In an action model it holds when any two
+  arrows out of the evaluation object are comparable, one a left multiple of the other, and in a full
+  action model only then. It lies between 5 ([[modal-five-implies-modal-dot-three]]) and .2
+  ([[modal-dot-three-implies-modal-dot-two]]), so Maximalism (pure), which refutes .2, refutes it too.

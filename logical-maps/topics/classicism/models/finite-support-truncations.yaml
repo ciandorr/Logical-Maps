@@ -39,6 +39,15 @@ settings:
   sigma: top
 
 meets:
+  comparable-arrows: >-
+    $g_n\circ g_m=g_{\min\{n,m\}}$, so $g_n=g_n\circ g_m$ for $n\le m$; the identity comes before every arrow.
+  comparable-arrows-everywhere: >-
+    There is one object, as in comparable-arrows.
+  non-increasing-arrows: >-
+    $g_n(x)=\min\{x,n\}\le x$.
+  eventually-fixed-on-finite-sets: >-
+    $g_0$ sends everything to $0$, $g_0\circ h=g_0$ for every arrow $h$, and every arrow sends $0$
+    to $0$.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
   # independent-pair.
   independent-pair: >-

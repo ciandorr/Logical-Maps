@@ -1,0 +1,9 @@
+id: crossing-persistent-necessary-dot-three
+requires: [crossing-persistent-propositions-somewhere]
+choice: free
+fails: [necessary-modal-dot-three]
+by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+date: '2026-12-11'
+text: >-
+  The argument crossing-persistent-dot-three at the identity of that object refutes .3 there; an arrow
+  into it is a world at which .3 fails.

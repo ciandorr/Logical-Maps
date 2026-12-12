@@ -42,6 +42,19 @@ settings:
     [[coalesced-two-extensional-arithmetics-root]], with components disagreeing about CH.
   domains: fullest
 meets:
+  maximal-partial-order: >-
+    The root has only its identity loop and each component only its identity arrow, so the arrows
+    out of the root are its identity and the two entrances each a dead end: the identity comes
+    before every entrance and nothing else is comparable. A nonempty set containing an entrance has
+    it as a maximal member; otherwise the set is the identity alone.
+  maximal-partial-order-everywhere: >-
+    At the root as stated; at the root of each component, its identity is the only arrow.
+  dead-end-arrow: >-
+    Each entrance into one of the two one-world extensional components, which has no world but its
+    root.
+  dead-end-arrows-everywhere: >-
+    At the root, each entrance; at the root of each of the two one-world extensional components, its
+    identity, its only arrow.
   two-actual-components: >-
     Both components are one-world Henkin models, where the top proposition is the true atom; the
     root domains are the fullest.

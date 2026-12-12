@@ -37,6 +37,15 @@ settings:
     [[finite-support-two-object-all-maps]].
   sigma: top
 meets:
+  crossing-persistent-propositions: >-
+    $p=\{k:k(0)=k(1)\}$ and $q=\{k:k(1)=k(2)\}$, symmetric, pinned down by finite sets, and persistent, since a later arrow keeps identified points identified; a map of $\mathbb N$ collapsing $0,1$ and nothing else is in $p\setminus q$, one collapsing $1,2$ and nothing else in $q\setminus p$.
+  crossing-persistent-propositions-somewhere: >-
+    At $W_0$, as in crossing-persistent-propositions.
+  directed-arrows: >-
+    Every arrow out of $W_0$ leads to $!$.
+  directed-arrows-everywhere: >-
+    Out of $W_0$ every arrow leads to $!$; out of $W_1$ every arrow leads back to its identity,
+    $!\circ c_n=1_{W_1}$.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 3 December 2026, checking a survey's proposal:
   # with it the group derives full-continuum-everywhere, and the general argument
   # second-order-analysis-full-continuum applies.
@@ -82,6 +91,15 @@ meets:
     there is only one arrow into $W_1$; (B2) a permutation fixing $N$ pointwise moves the finitely many points of
     $P$ outside $N$ off $Q$.'
 arguments:
+- id: point-cluster-mckinsey
+  fails: [mckinsey]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-09'
+  text: >-
+    Every world sees $!$ and a constant $k_n=c_n\circ!$. The set $\{!\}$ is a proposition, symmetric
+    because the symmetry group at $W_1$ is trivial and pinned down by the empty set; every world
+    sees it and its negation, and McKinsey fails.
 - id: barcan-at-root
   holds: [barcan-r]
   choice: free

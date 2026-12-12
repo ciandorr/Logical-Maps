@@ -1,0 +1,14 @@
+id: non-increasing-grz
+requires: [non-increasing-arrows]
+choice: free
+holds: [grz]
+by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+date: '2026-12-09'
+text: >-
+  Let $p$ be true, pinned down by the finite set $N$, and let $h$ be a $p$-world after the evaluation
+  point minimizing $\sum_{n\in N}h(n)$. Along any path the values on $N$ never increase, so a world
+  after $h$ either agrees with $h$ on $N$ or has a smaller sum. If $y$ after $h$ and $z$ after $y$ with
+  $p$ at $z$, then $z$ agrees with $h$ on $N$ by minimality, and $y$, lying between them pointwise,
+  agrees too; so $p$ holds at $y$. Hence $p\land\Box(\neg p\to\Box\neg p)$ holds at $h$, and Grz holds.
+  In particular a proposition can be destroyed while $p$ is kept, but $p$ itself cannot be lost and
+  regained after $h$, which is all that Irrecoverability's inner quantifier needs.

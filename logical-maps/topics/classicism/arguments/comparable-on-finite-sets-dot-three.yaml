@@ -1,0 +1,12 @@
+id: comparable-on-finite-sets-dot-three
+requires: [comparable-on-finite-sets]
+choice: free
+holds: [modal-dot-three]
+by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+date: '2026-12-11'
+text: >-
+  Suppose $\Box p\land\neg q$ holds at $h$ and $\Box q\land\neg p$ at $h^{\prime}$, and let $N$ pin down
+  both $p$ and $q$. If some $m\circ h$ agrees on $N$ with $g\circ h^{\prime}$, then $m\circ h$ is in $p$,
+  so by pinning $g\circ h^{\prime}$ is, and by symmetry $h^{\prime}$ is, against $\neg p$ there; the other
+  case is symmetric. So the no-branching form of .3 holds. This is comparable-dot-three up to the finitely
+  many points a pair of propositions looks at.

@@ -40,6 +40,17 @@ purpose: >-
   Found in answer to Cian Dorr's question whether [[actuality]] implies
   [[inextensible-comprehension-r]]: Actuality holds here and Inextensible Comprehension fails.
 meets:
+  comparable-arrows: >-
+    The arrows out of $W_0$ are $1$ and the $f_T$, with $f_U=e_U\circ f_T$.
+  comparable-arrows-everywhere: >-
+    Out of $W_0$ as in comparable-arrows; out of $W_1$ the arrows are $1$, $\pi$ and the $e_T=f_T\circ\pi$, with $\pi=\pi\circ e_T$ and $e_U=e_U\circ e_T$.
+  directed-arrows: >-
+    Every world sees the identity of $W_0$: $\pi\circ f_T=1$.
+  directed-arrows-everywhere: >-
+    Out of $W_0$ every world sees the identity; out of $W_1$ every arrow leads to $\pi$ ($\pi\circ
+    e_T=\pi$).
+  split-by-a-point: >-
+    $a=0$, $E=\{(0,0)\}$: after any arrow come $f_T$ with $T(0)=0$ and $f_T$ with $T(0)=1$.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
   # independent-pair.
   independent-pair: >-

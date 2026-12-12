@@ -1,0 +1,12 @@
+id: necessary-modal-dot-three
+name: □.3
+category: advanced-modal
+statement: Necessarily, of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
+formal: $\Box\forall p\,\forall q\, .\,\Box(\Box p\to q)\lor\Box(\Box q\to p)$
+date: '2026-12-11'
+sources:
+- Cian Dorr, suggestion of 11 December 2026.
+source_names:
+- Dorr 11 Dec
+references: []
+notes: The necessitated form of [[modal-dot-three]]. Given BF (type $t$) it follows from .3.

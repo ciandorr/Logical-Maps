@@ -53,6 +53,24 @@ purpose: >-
   $e$) while Actuality, Atomicity, Boolean Completeness, Rigid Comprehension and the choice
   principles witnessed at the identity hold.
 meets:
+  comparable-arrows: >-
+    A permutation $g$ comes after the identity and every arrow after it ($h=hg^{-1}\circ g$), and $c_j=c_j\circ c_i$.
+  comparable-arrows-everywhere: >-
+    There is one object, as in comparable-arrows.
+  maximal-preorder-up-to-symmetry: >-
+    Of two arrows each later than the other, both are permutations, or both collapses, and so images
+    under a symmetry; a symmetric set containing a collapse has it as the member required, and
+    otherwise contains only permutations, all images of each other.
+  maximal-preorder-up-to-symmetry-everywhere: >-
+    There is one object.
+  directed-arrows: >-
+    $c_0\circ h=c_0$ for every arrow $h$.
+  directed-arrows-everywhere: >-
+    There is one object, and every arrow leads to $c_0$.
+  symmetric-dead-end: >-
+    $c_0$: every later arrow is a collapse $c_j=g\circ c_0$ for a permutation $g$ with $g(0)=j$.
+  symmetric-dead-end-everywhere: >-
+    There is one object, with $c_0$.
   sigma-apart: The construction does not mention Σ.
   absorbed-arrow: A collapse $c_i$ is absorbed by itself, $c_i\circ c_i=c_i$, and is not a permutation.
 

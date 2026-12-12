@@ -1,0 +1,9 @@
+id: split-by-a-point-mckinsey
+requires: [split-by-a-point]
+choice: free
+fails: [mckinsey]
+by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+date: '2026-12-09'
+text: >-
+  Every world sees a $p$-world and a $\neg p$-world, so $\Box\Diamond p\land\Box\Diamond\neg p$, against
+  McKinsey.

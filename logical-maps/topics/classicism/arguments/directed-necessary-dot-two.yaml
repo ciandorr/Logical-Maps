@@ -1,0 +1,9 @@
+id: directed-necessary-dot-two
+requires: [directed-arrows-everywhere]
+choice: free
+holds: [necessary-modal-dot-two]
+by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+date: '2026-12-09'
+text: >-
+  The argument directed-dot-two at the identity of every reachable object gives .2 there, so .2 is
+  necessary.

@@ -1,6 +1,6 @@
 id: necessary-irrecoverability
 name: □Irrecoverability
-category: coarse
+category: advanced-modal
 statement: Necessarily, every truth could be true in such a way that, once it has been given up, it can
   be regained only at worlds from which everything then true is still possible.
 formal: $\Box\forall p\, .\,p\to\Diamond(p\land\forall q\, .\,q\to\Box(\neg p\to\Box(p\to\Diamond q)))$

@@ -1,0 +1,10 @@
+id: directed-dot-two
+requires: [directed-arrows]
+choice: free
+holds: [modal-dot-two]
+by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+date: '2026-12-09'
+text: >-
+  Suppose $\Box p$ holds at an arrow $h$, so $p$ holds at every $m\circ h$. Every arrow $h^{\prime}$ has a
+  later world $m^{\prime}\circ h^{\prime}=m\circ h$ in common with $h$, at which $p$ holds; so
+  $\Box\Diamond p$ holds at the evaluation point. This is .2, and no fullness is needed.

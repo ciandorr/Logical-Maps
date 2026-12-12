@@ -40,6 +40,21 @@ purpose: >-
   necessary Barcan, necessary propositional Boolean Completeness, necessary individual Infinity and Modal
   Well-Ordering. Its near sibling [[stone-words-disagreeing-arithmetic]] puts the same Zermelo
   components under free words as Stone terminals.
+meets:
+  dead-end-arrow: >-
+    The entrance at the empty word to any component, a terminal.
+  dead-end-arrows-everywhere: >-
+    At the root an entrance to a terminal; each terminal has only its identity.
+  disjoint-persistent-propositions: >-
+    The root propositions false at every word and true only at the entrance at the empty word to one component, and to another: both entrances are dead ends.
+  disjoint-persistent-propositions-somewhere: >-
+    At the root, as in disjoint-persistent-propositions.
+  crossing-persistent-propositions: >-
+    The two propositions of disjoint-persistent-propositions.
+  crossing-persistent-propositions-somewhere: >-
+    At the root, as in crossing-persistent-propositions.
+  recurrent-proposition: >-
+    The root proposition true at the words of even length and false at every entrance: after any word come words of odd and then of even length.
 arguments:
 - id: possible-witnesses
   holds: [possibly-witnessed-possibility-r]

@@ -1,0 +1,26 @@
+id: necessary-modal-dot-three-implies-necessary-modal-dot-two
+premises:
+- necessary-modal-dot-three
+conclusion: necessary-modal-dot-two
+status: proved
+certificate:
+  source_id: misc
+  produced_by: >-
+    Standard modal logic; argument written out by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 11 December
+    2026
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 11 December 2026
+  checked_by: []
+  date: '2026-12-11'
+  lean: none
+sources:
+- Cian Dorr, suggestion of 11 December 2026.
+source_names:
+- Dorr 11 Dec
+proof: >-
+  The argument of [[modal-dot-three-implies-modal-dot-two]] is a theorem of the modal logic, so it holds necessarily: necessitate it and distribute by K.
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.5, pp. 16–17
+  note: Necessitation of theorems, K, T and 4.
+notes: ''

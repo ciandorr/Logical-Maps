@@ -24,6 +24,7 @@ settings:
   bound:
     text: >-
       Partition the countable set of entrance indices into infinite $A,B$ and let $J$ be the ideal of finite subsets of $B$. In particular all principal ultrafilters on $A$ and free ultrafilters on $B$ are available.
+  loops: none
   entrances: all-ultrafilters
   return: deterministic
   excursion: none

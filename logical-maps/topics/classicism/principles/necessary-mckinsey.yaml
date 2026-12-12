@@ -1,0 +1,12 @@
+id: necessary-mckinsey
+name: □McKinsey
+category: advanced-modal
+statement: Necessarily, whatever is necessarily possible is possibly necessary.
+formal: $\Box\forall p\, .\,\Box\Diamond p\to\Diamond\Box p$
+date: '2026-12-09'
+sources:
+- Cian Dorr, suggestion of 9 December 2026.
+source_names:
+- Dorr 9 Dec
+references: []
+notes: The necessitated form of [[mckinsey]].

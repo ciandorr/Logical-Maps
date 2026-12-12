@@ -1,0 +1,27 @@
+id: necessary-modal-dot-two-implies-modal-dot-two
+premises:
+- necessary-modal-dot-two
+conclusion: modal-dot-two
+status: proved
+certificate:
+  source_id: misc
+  produced_by: >-
+    Standard modal logic; argument written out by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 9 December
+    2026
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 9 December 2026
+  checked_by: []
+  date: '2026-12-09'
+  lean: none
+sources:
+- Cian Dorr, suggestion of 9 December 2026.
+source_names:
+- Dorr 9 Dec
+proof: >-
+  At each admitted closed instance $\phi$, T gives $\Box\phi\to\phi$. Apply this to every instance in the boxed
+  premise, preserving its type and formula side conditions.
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.5, p. 16
+  note: T for the fixed background modality.
+notes: ''

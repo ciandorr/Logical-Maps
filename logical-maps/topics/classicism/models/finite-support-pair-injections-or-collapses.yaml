@@ -44,6 +44,14 @@ purpose: >-
   refutes [[rigid-power-r]] while [[tame-rigidity-r]] holds, separating the two.
 
 meets:
+  crossing-persistent-propositions: >-
+    $p=\{k:k(1)=k(2)\}$ and $q=\{k:k(2)=k(3)\}$, pinned down by finite sets, persistent since a later arrow keeps identified points identified; the collapse merging $\{0,1,2\}$ and fixing the rest is in $p\setminus q$, and the one merging $\{0,1\}$ and $\{2,3\}$ in $q\setminus p$.
+  crossing-persistent-propositions-somewhere: >-
+    At the sole object, as in crossing-persistent-propositions.
+  directed-arrows: >-
+    The constant map $c_0$ is a collapse, and $c_0\circ h=c_0$ for every $h$.
+  split-by-a-point: >-
+    $a=0$, $E=\{0\}$: after any arrow come the constants $c_0$ and $c_1$.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
   # independent-pair.
   independent-pair: >-

@@ -1,0 +1,25 @@
+id: maximalist-distinctness-implies-mckinsey
+premises:
+- distinctness-schema-r
+conclusion: mckinsey
+status: proved
+certificate:
+  source_id: misc
+  produced_by: Cian Dorr, 9 December 2026
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 9 December 2026
+  checked_by: []
+  date: '2026-12-09'
+  lean: none
+sources:
+- Cian Dorr, suggestion of 9 December 2026.
+source_names:
+- Dorr 9 Dec
+proof: >-
+  The sentence $\forall q\,.\,q\to\Box q$ is closed and pure, and consistent with C: it holds in any model
+  with a single world, such as [[full-henkin-singleton-base]]. The possibility form of Maximalism (pure) makes
+  it possible. At a world where it holds, every proposition is necessary or necessarily false, so $\Box p\lor\Box\neg
+  p$ holds there for each $p$ (instantiate inside the possibility), which is the settled form of McKinsey.
+references: []
+notes: >-
+  The sentence is Extensionalism in its Triv form (equivalent to the Fregean Axiom). Its possibility is not
+  a principle of the map; everything it gives, McKinsey gives here.

@@ -32,6 +32,16 @@ purpose: >-
   point the worlds form a two-element chain, but at the second world new propositions separate two
   worlds, swapped by the involution, that the evaluation point's propositions cannot tell apart.
 meets:
+  comparable-arrows: >-
+    The arrows out of $W_0$ are $1$ and $f=f\circ1$.
+  comparable-arrows-everywhere: >-
+    Out of $W_0$ the arrows are $1$ and $f$; out of $W_1$, $1$ and $k=k\circ1$.
+  dead-end-arrow: >-
+    $f$, since $k\circ f=f$.
+  directed-arrows: >-
+    Both arrows out of $W_0$ lead to $f$.
+  directed-arrows-everywhere: >-
+    Out of $W_0$ both arrows lead to $f$; out of $W_1$, $1$ and $k$ see each other.
   sigma-apart: The construction does not mention Σ.
   individuals-apart: The construction does not specify the individuals.
   nonidentity-arrow: The arrow $f$.
@@ -57,6 +67,15 @@ meets:
   uniquely-factored-free-arrows-everywhere: Out of $W_0$ the identity factors through itself only by the
     identity and not through $f$; out of $W_1$ the arrows form a group, so factorizations are unique.
 arguments:
+- id: cluster-at-second-object
+  fails: [necessary-mckinsey]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-09'
+  text: >-
+    At $W_1$ the worlds $1$ and $k$ see each other ($k\circ k=1$). Let $p$ be the singleton of the
+    identity of $W_1$. Both worlds see $p$ and $\neg p$, so McKinsey fails at the identity of $W_1$,
+    and $f$ is a world at which it fails.
 - holds: [grz]
   fails: [necessary-truths-are-nd-necessary]
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr

@@ -1,0 +1,77 @@
+id: full-involution-with-exit
+name: 'Full action model: an involution with an exit to a terminal'
+certificate:
+  source_id: misc
+  produced_by: Cian Dorr and Claude Opus 5.5 (Anthropic), 10 December 2026
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 10 December 2026
+  checked_by: []
+  date: '2026-12-10'
+  lean: none
+sources:
+- Cian Dorr, suggestion of 10 December 2026, of simple full models for the non-implications among the
+  advanced modal principles.
+source_names:
+- Dorr 10 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §3.5, pp. 58–61; Appendix D, pp. 73–74
+  note: Full action models.
+group: full-action-models
+settings:
+  construction: >-
+    Two objects $R$ and $T$. The arrows out of $R$ are its identity, an involution $k$ with $k\circ k=1$,
+    and one exit $f:R\to T$ with $f\circ k=f$; $T$ has only its identity. Evaluated at the identity of
+    $R$. The worlds are $1$ and $k$, which see each other, and $f$, which both see and which sees only
+    itself: a two-world cluster below a dead end.
+  individuals: singleton
+  sigma: top
+purpose: >-
+  The simplest full model of McKinsey and Irrecoverability without Grz: the cluster refutes Grz, the dead
+  end gives McKinsey, and Irrecoverability holds since a proposition regained in the cluster is regained
+  where the whole cluster is visible. It mirrors [[full-folded-involution]], with the cluster before the
+  dead end instead of after it.
+meets:
+  comparable-arrows: >-
+    Out of $R$ the arrows are $1$, $k=k\circ1$ and $f=f\circ k$.
+  comparable-arrows-everywhere: >-
+    Out of $R$ as in comparable-arrows; $T$ has only its identity.
+  sigma-apart: The construction does not mention Σ.
+  individuals-apart: The construction does not specify the individuals.
+  nonidentity-arrow: The involution $k$.
+  returning-arrow: $k$, its own retraction.
+  nonidentity-isomorphism: $k$.
+  unretracted-arrow: $f$ has no retraction, no arrow leading back to $R$.
+  irreversible-arrow: The world $f$ sees only itself, where the actual-world proposition, the singleton of the identity of $R$, is false.
+  finitely-many-propositions: The propositions at $R$ are the eight sets of its three arrows.
+  finitely-many-propositions-everywhere: $R$ has eight propositions and $T$ two.
+  boundedly-many-propositions: $R$ has eight propositions and $T$ two.
+  finitely-many-arrows-everywhere: Three arrows out of $R$ and one out of $T$.
+  identity-singletons: The model is full.
+  unique-retractions-everywhere: The identity and $k$ have unique retractions, their inverses; $f$ has none.
+  retracted-arrows-invertible-everywhere: The arrows with retractions are the identity and $k$, both invertible.
+  comparable-free-arrows: Every arrow is fixed only by the identity, and any two are comparable, $k=k\circ1$ and $f=f\circ1$.
+  comparable-free-arrows-everywhere: At $R$ as stated; $T$ has only its identity.
+  uniquely-factored-free-arrows-everywhere: >-
+    The arrows $1,k$ form a group, so factorizations among them are unique; $f=m\circ1$ or $f=m\circ k$
+    forces $m=f$, and $f=m\circ f$ forces $m=1_T$.
+  dead-end-arrow: $f$, since $T$ has only its identity.
+  dead-end-arrows-everywhere: $f$ out of $R$, and the identity of $T$.
+  directed-arrows: Every arrow out of $R$ leads to $f$.
+  directed-arrows-everywhere: Every arrow out of $R$ leads to $f$; $T$ has only its identity.
+arguments:
+- id: cluster-before-dead-end-irrecoverability
+  holds: [necessary-irrecoverability]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-10'
+  text: >-
+    Let $p$ be true at the evaluation point. If $p$ holds at $f$, then $f$, seeing only itself, has $p$
+    and the matrix of Irrecoverability vacuously. Otherwise take the identity: its quantifier ranges over the
+    propositions of $R$, and a world where $p$ is regained after being lost is $1$ or $k$, which sees
+    the identity, so every $q$ true at the identity is possible there. At $k$, whose target is $R$, the
+    same holds, and at $f$, whose target $T$ has one world, Irrecoverability is trivial; so it is
+    necessary.
+notes: >-
+  Suggested by Cian Dorr. Every arrow out of $R$ is invertible or ends at the one-world object $T$, so the
+  inner quantifiers of Irrecoverability find nothing that the order of the worlds does not show.

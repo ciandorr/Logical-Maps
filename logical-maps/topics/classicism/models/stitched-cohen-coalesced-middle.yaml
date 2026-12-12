@@ -51,6 +51,22 @@ purpose: >-
   that the premise BF at relational types cannot be weakened to □BF (type $t$), even with □Strong
   Atomicity (type $t$), □Relational Choice, □Actuality and BF at type $e$.
 meets:
+  maximal-partial-order: >-
+    The worlds are $1$, $h$, $ah$ and $bh$, ordered as written with $ah$ and $bh$ both after $h$, and no arrow leads back.
+  maximal-partial-order-everywhere: >-
+    Out of $r$ as in maximal-partial-order; out of $s$ the worlds are $1$, $a$ and $b$, likewise; $A$ and $B$ have one world each.
+  dead-end-arrow: >-
+    $ah$, since $A$ has only its identity.
+  dead-end-arrows-everywhere: >-
+    $ah$ out of $r$, $a$ out of $s$, and the identities of $A$ and $B$.
+  disjoint-persistent-propositions: >-
+    $\{ah\}$ and $\{bh\}$: every set of arrows is a proposition, and both are dead ends.
+  disjoint-persistent-propositions-somewhere: >-
+    At $r$, as in disjoint-persistent-propositions.
+  crossing-persistent-propositions: >-
+    The two propositions of disjoint-persistent-propositions.
+  crossing-persistent-propositions-somewhere: >-
+    At $r$, as in crossing-persistent-propositions.
   adds-a-real: Cohen forcing adds the Cohen real.
   boundedly-many-propositions-somewhere: >-
     $A$, reached by $ah$, is a one-world extensional hierarchy, with two propositions, and only its

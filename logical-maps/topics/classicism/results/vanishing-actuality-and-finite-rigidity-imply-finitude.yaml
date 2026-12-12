@@ -1,0 +1,52 @@
+id: vanishing-actuality-and-finite-rigidity-imply-finitude
+premises:
+- vanishing-actuality
+- finite-rigidity-r
+conclusion: finitude-r
+status: proved
+certificate:
+  source_id: misc
+  produced_by: Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, 11 December 2026
+  recorded_by: Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, 11 December 2026
+  checked_by: []
+  date: '2026-12-11'
+  lean: none
+sources:
+- Claude Fable 5.2 (Anthropic), original connecting proof, prompted by Cian Dorr's question of 11 December
+  2026 whether necessary Finite Rigidity implies Finitude; see the write-up.
+source_names:
+- Fable 5.2, 11 Dec
+proof: >-
+  Let $n$ witness Vanishing Actuality: $n$ is true, $n\le q$ for every true $q$, and $\Box(\Diamond n\to n)$.
+  Fix a tuple of types $\bar\sigma$, write $\tau:=\bar\sigma t$ and $\bot_\tau:=\lambda\bar x\, .\,\bot$,
+  and let $Y:=\lambda Z^\tau\, .\,\Box(\neg n\to\forall\bar x\, .\,\neg Z\bar x)$, the property of being
+  empty wherever $n$ fails. Then $Y$ is rigid. It is persistent by 4, $YZ$ being a boxed formula. For
+  inextensibility, two theorems of C with $n$ free. (a) $\Box\neg n\to\forall Z\, .\,YZ\to Z=\bot_\tau$:
+  from $YZ$ and $\Box\neg n$, K gives that $Z$ is necessarily empty, and [[intensionality-r|Intensionality]]
+  gives $Z=\bot_\tau$. (b) $Y\bot_\tau$. Now suppose $\forall Z\, .\,YZ\to\Box XZ$; by (b), $\Box X\bot_\tau$.
+  If $\Box\neg n$, then 4 and the necessitation of (a) give $\Box\forall Z\, .\,YZ\to Z=\bot_\tau$, so
+  $Y\le X$: under $\Box\neg n$, $Y$ is weakly inextensible. If instead $n$ is the witness, T gives the
+  truth $\forall Z\, .\,YZ\to XZ$, which $n$ entails; and $\Box(\neg n\to\Box\neg n)$ with the necessitation
+  of (a) gives $\Box(\neg n\to\forall Z\, .\,YZ\to XZ)$; so again $Y\le X$, and $Y$ is weakly inextensible.
+  That is a truth, so $n$ entails it; and $\Box(\neg n\to\Box\neg n)$ with the necessitation of the first
+  case gives $\Box(\neg n\to\operatorname{WeaklyInextensible}(Y))$. So $\operatorname{WeaklyInextensible}(Y)$
+  is necessary, which is $\operatorname{Inextensible}(Y)$.
+
+
+  For each $\bar x$ of types $\bar\sigma$ put $Z_{\bar x}:=\lambda\bar y\, .\,\bar y=\bar x\land n$. Then
+  $YZ_{\bar x}$ is a theorem, and since $n$ is true, $Z_{\bar x}\bar x$ holds, so $Z_{\bar x}=Z_{\bar x'}$
+  implies $\bar x=\bar x'$. So $\bar x\mapsto Z_{\bar x}$ is a bijection between
+  $\lambda\bar x^{\bar\sigma}\, .\,\top$ and a subrelation of $Y$. Finite Rigidity at $(\tau)t$ makes $Y$
+  [[finite-relations|finite]]; its subrelations are finite by part 1 of
+  [[finite-subrelations-and-minimal-instances]]; and a relation in bijection with a finite relation is
+  finite, by induction on the count (write-up). So $\lambda\bar x^{\bar\sigma}\, .\,\top$ is finite.
+references: []
+notes: >-
+  The inextensible analogue already follows from recorded results: Vanishing Actuality gives Inextensible
+  Comprehension ([[actuality-and-truths-are-nd-necessary-imply-inextensible-comprehension]]), which with
+  Finite Inextensibility gives Finitude. Vanishing Actuality does not give Rigid Comprehension, so the rigid
+  case needs the witness used here, one type up. The result explains why Finite Rigidity fails at the sites of
+  [[reduced-power-retraction]]: a site's actual extensions are forgotten for good by the return, so the site
+  has Vanishing Actuality, and it has infinitely many propositions. Contrapositively, where Finite Rigidity
+  is necessary, a world with an infinite type and an actual-world proposition sees a world, again with an
+  infinite type, at which that proposition is false but possible.

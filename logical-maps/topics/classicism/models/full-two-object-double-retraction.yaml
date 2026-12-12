@@ -32,6 +32,11 @@ purpose: >-
   has [[necessary-actuality]], while the two retractions of $h$ keep every true proposition from
   being a strong atom.
 meets:
+  directed-arrows: >-
+    Every world sees the identity of $W_0$: $j_1\circ h=1$.
+  undirected-arrows-somewhere: >-
+    At $W_1$, the worlds after $j_1$ are $j_1,e_1$ and those after $j_2$ are $j_2,e_2$: no common
+    later world.
   boundedly-many-propositions: >-
     $W_0$ has four propositions and $W_1$ thirty-two, and there is no other object.
   fixed-arrow: >-

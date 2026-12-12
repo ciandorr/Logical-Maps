@@ -33,6 +33,18 @@ purpose: >-
   has four propositions but sees one with infinitely many, so [[possible-infinity-t]] holds and
   [[axiom-of-infinity-t]] fails.
 meets:
+  comparable-arrows: >-
+    The arrows out of $W_0$ are $1$ and $h=h\circ1$.
+  comparable-arrows-everywhere: >-
+    Out of $W_0$ the arrows are $1$ and $h$; out of $W_1$, the powers of $s$, with $s^n=s^{n-m}\circ s^m$ for $m\le n$.
+  maximal-partial-order: >-
+    The arrows out of $W_0$ are its identity and $h$, a dead end after it ($s^n\circ h=h$).
+  dead-end-arrow: >-
+    $h$, since $s^n\circ h=h$.
+  directed-arrows: >-
+    Every arrow out of $W_0$ leads to $h$.
+  directed-arrows-everywhere: >-
+    Out of $W_0$ every arrow leads to $h$; out of $W_1$, $s^m$ and $s^n$ both lead to $s^{m+n}$.
   infinitely-many-propositions-eventually-everywhere: >-
     $W_1$ has the infinitely many arrows $s^n$ out of it and so, the model being full, infinitely many
     propositions; and $W_0$ has the arrow $h$ to $W_1$.
@@ -59,6 +71,16 @@ meets:
     inverse.
   retracted-arrows-invertible-everywhere: No arrow other than an identity has a retraction, for the same reason.
 arguments:
+- id: omega-chain-at-second-object
+  fails: [necessary-mckinsey]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-09'
+  text: >-
+    At $W_1$ the worlds are the powers $s^n$, each seeing the later powers: an $\omega$-chain. Let
+    $p$ be the even powers, a proposition as the model is full. Every $s^n$ sees $s^{n+1}$ and
+    $s^{n+2}$, so $\Box\Diamond p\land\Box\Diamond\neg p$ holds at the identity of $W_1$ and
+    McKinsey fails there; $h$ is a world at which it fails.
 - holds: [possible-infinity-t]
   choice: free
   text: >-

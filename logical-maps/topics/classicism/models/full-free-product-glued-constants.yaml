@@ -50,6 +50,18 @@ purpose: >-
   the free product with the sites of [[full-free-monoid-glued-constants]] contributes one failure (BF;
   ND-necessity against two-hat necessity; 5-necessity of every truth).
 meets:
+  undirected-arrows: >-
+    $f_1$ and $f_2$: left multiplication never changes the final $F_\infty$ letter of a reduced word ending in a free generator, so $m\circ f_1\ne m^{\prime}\circ f_2$.
+  undirected-arrows-somewhere: >-
+    At the sole object, as in undirected-arrows.
+  incomparable-arrows: >-
+    $f_1$ and $f_2$, as in undirected-arrows.
+  incomparable-arrows-somewhere: >-
+    At the sole object, as in incomparable-arrows.
+  split-proposition: >-
+    The set of arrows whose reduced word begins with $f_1$, a proposition since the model is full: after any arrow $x$ come $f_1\circ x$, in it, and $f_2\circ x$, not.
+  split-proposition-somewhere: >-
+    At the sole object, as in split-proposition.
   pure-reduct-top-recorded: >-
     Recorded as full-free-product-glued-constants-top by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.
   fixed-arrow: >-

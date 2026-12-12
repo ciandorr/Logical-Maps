@@ -201,6 +201,20 @@ meets:
   one-object-action-model: >-
     There is one object, and the semantics is that of Dorr's intensional action models: a formula holds at an
     arrow iff it holds at the identity with its parameters transported.
+  disjoint-persistent-propositions: >-
+    For distinct letters $a,b$, the profiles true at the arrows whose word ends in $a$, and in $b$, admitted
+    with the empty pin; a later word keeps the last letter.
+  disjoint-persistent-propositions-somewhere: >-
+    At the sole object, as in disjoint-persistent-propositions.
+  crossing-persistent-propositions: >-
+    The two propositions of disjoint-persistent-propositions.
+  crossing-persistent-propositions-somewhere: >-
+    At the sole object, as in crossing-persistent-propositions.
+  split-proposition: >-
+    The profile true at the arrows whose word has even length, admitted with the empty pin: a later arrow
+    can add one letter or two.
+  split-proposition-somewhere: >-
+    At the sole object, as in split-proposition.
 
 notes: >-
   Related models outside the group: [[replicated-entrances-to-graded-permutations]] takes the graded action,

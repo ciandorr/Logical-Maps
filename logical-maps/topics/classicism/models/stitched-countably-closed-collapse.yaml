@@ -36,6 +36,22 @@ settings:
       Ground model, fixed for this record: $V$ is a model of ZFC with $2^{\aleph_0}>\aleph_1$, so that
       $V[G]\models\mathrm{CH}$ while $V\models\neg\mathrm{CH}$.
 meets:
+  comparable-arrows: >-
+    The arrows out of $\hat M$ are $1$ and $h=h\circ1$.
+  comparable-arrows-everywhere: >-
+    Out of $\hat M$ the arrows are $1$ and $h$; out of $C_0$ only $1$.
+  maximal-partial-order: >-
+    The worlds are $1$ and $h$, and $h$ sees only itself.
+  maximal-partial-order-everywhere: >-
+    At $\hat M$ the worlds are $1$ and $h$; $C_0$ has one world.
+  dead-end-arrow: >-
+    $h$, since $C_0$ has only its identity.
+  dead-end-arrows-everywhere: >-
+    $h$ out of $\hat M$, and the identity of $C_0$.
+  directed-arrows: >-
+    Every arrow out of $\hat M$ leads to $h$.
+  directed-arrows-everywhere: >-
+    Out of $\hat M$ every arrow leads to $h$; $C_0$ has one arrow.
   generic-orbit-multiplicity: >-
     Countably supported range permutations of the collapse act weakly homogeneously, and a common
     fixed-point-free range permutation at every coordinate sends the generic outside its orbit. A

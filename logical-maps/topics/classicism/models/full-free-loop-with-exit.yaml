@@ -1,0 +1,77 @@
+id: full-free-loop-with-exit
+name: 'Full action model: a free loop with an exit to a terminal'
+certificate:
+  source_id: misc
+  produced_by: Cian Dorr and Claude Opus 5.5 (Anthropic), 10 December 2026
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 10 December 2026
+  checked_by: []
+  date: '2026-12-10'
+  lean: none
+sources:
+- Cian Dorr, suggestion of 10 December 2026, of simple full models for the non-implications among the
+  advanced modal principles.
+source_names:
+- Dorr 10 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §3.5, pp. 58–61; Appendix D, pp. 73–74
+  note: Full action models.
+group: full-action-models
+settings:
+  construction: >-
+    Two objects $R$ and $T$. The arrows out of $R$ are the powers $s^n$ ($n\ge0$) of a loop $s$, with
+    $s^m\circ s^n=s^{m+n}$, and one exit $f:R\to T$ with $f\circ s^n=f$; $T$ has only its identity.
+    Evaluated at the identity of $R$. The worlds are $s^0,s^1,s^2,\dots$, each seeing the later powers,
+    and $f$, which every world sees and which sees only itself: the frame $\omega+1$.
+  individuals: singleton
+  sigma: top
+purpose: >-
+  The simplest full model of McKinsey without Irrecoverability: every world sees the dead end $f$, while
+  the powers of $s$ form an ascending chain along which a proposition can be lost and regained forever.
+  McKinsey and .2 hold necessarily, and Irrecoverability fails, and with it Grz.
+meets:
+  comparable-arrows: >-
+    Out of $R$, $s^n=s^{n-m}\circ s^m$ for $m\le n$, and $f=f\circ s^n$.
+  comparable-arrows-everywhere: >-
+    Out of $R$ as in comparable-arrows; $T$ has only its identity.
+  sigma-apart: The construction does not mention Σ.
+  individuals-apart: The construction does not specify the individuals.
+  nonidentity-arrow: The loop $s$.
+  unretracted-arrow: $s$ has no retraction, since $s^m\circ s=s^{m+1}\ne1$.
+  irreversible-arrow: The world $f$ sees only itself, where the actual-world proposition, the singleton of the identity of $R$, is false.
+  actual-world-isolated: >-
+    The actual-world proposition, the singleton of the identity of $R$, is in the domain, the model being
+    full; no arrow returns to the identity.
+  countably-many-arrows: The arrows out of $R$ are the powers of $s$ and $f$.
+  infinitely-many-propositions: The propositions at $R$ are all sets of its countably many arrows.
+  finitely-many-propositions-somewhere: $T$ has two propositions.
+  identity-singletons: The model is full.
+  trivial-isomorphisms-everywhere: No arrow but an identity is invertible.
+  trivial-left-stabilisers-everywhere: $s^m\circ s^n=s^n$ only for $m=0$, and $T$ has only its identity.
+  unique-retractions-everywhere: Only the identities have retractions, themselves.
+  retracted-arrows-invertible-everywhere: Only the identities have retractions.
+  comparable-free-arrows: Every arrow is fixed only by the identity, and any two are comparable, $f=f\circ s^n$.
+  comparable-free-arrows-everywhere: At $R$ as stated; $T$ has only its identity.
+  uniquely-factored-free-arrows-everywhere: >-
+    $s^n=m\circ s^k$ forces $m=s^{n-k}$; $f=m\circ s^k$ forces $m=f$; $f=m\circ f$ forces $m=1_T$.
+  dead-end-arrow: $f$, since $T$ has only its identity.
+  dead-end-arrows-everywhere: $f$ out of $R$, and the identity of $T$.
+  directed-arrows: Every arrow out of $R$ leads to $f$.
+  directed-arrows-everywhere: Every arrow out of $R$ leads to $f$; $T$ has only its identity.
+arguments:
+- id: even-powers-irrecoverability
+  fails: [irrecoverability]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-10'
+  text: >-
+    Let $p$ be the even powers of $s$, true at the evaluation point. A world where $p$ is true is some
+    $s^{2k}$, whose target is $R$; there the quantifier over $q$ ranges over the propositions of $R$, and
+    $p$ transports along $s^{2k}$ to the even powers again. Take $q$ the singleton of the identity. After
+    the identity, $p$ is lost at $s$ and regained at $s^2$, which does not see the identity. So no
+    world has $p$ together with the matrix of Irrecoverability.
+notes: >-
+  Suggested by Cian Dorr: the frame $\omega+1$ compressed to two objects by a non-invertible loop at the
+  root. Since every world but $f$ ends at $R$, the inner quantifiers of Irrecoverability range over $R$'s
+  own propositions, and the order of the worlds settles it.

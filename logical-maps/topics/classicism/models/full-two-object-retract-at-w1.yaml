@@ -1,0 +1,125 @@
+id: full-two-object-retract-at-w1
+name: 'Full action model: the two-object retraction, at its second object'
+certificate:
+  source_id: misc
+  produced_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 9 December 2026
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 9 December 2026
+  checked_by: []
+  date: '2026-12-09'
+  lean: none
+sources:
+- Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 9 December 2026, in checking Cian Dorr's argument
+  that Finitude implies Irrecoverability.
+source_names:
+- Claude Opus 5.5, 9 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §3.5, p. 59, fifth paragraph; Appendix D, pp. 73–74
+  note: The category of the two-object retraction, and full action models.
+group: full-action-models
+settings:
+  construction: >-
+    The category of [[full-two-object-retract]]: objects $W_0$ and $W_1$, arrows $h:W_0\to W_1$ and
+    $j:W_1\to W_0$ with $j\circ h=1_{W_0}$, and the idempotent $k:=h\circ j$ of $W_1$, with $k\circ h=h$
+    and $j\circ k=j$. Evaluated at the identity of $W_1$. The worlds there are $1$, $j$ and $k$: $j$ and
+    $k$ see each other ($h\circ j=k$, $j\circ k=j$), and $1$ sees both but is not seen again. At the world
+    $k$, whose target is $W_1$ again, the propositions separate $1$ from $k$; seen from $k$, only $k$ and
+    $j$ come after it.
+  individuals: singleton
+  sigma: top
+purpose: >-
+  Shows that Finitude does not imply Irrecoverability, and that in a full action model Irrecoverability
+  is not settled by the order of the worlds the evaluation point sees: they form a root below a two-world
+  cluster, with no ascending chain, yet Irrecoverability fails, because at the world $k$ its inner
+  quantifier ranges over the propositions of $W_1$, which include the singleton of the identity, and $k$
+  cannot see the identity. The atom $\{k\}$ is not an atom at $k$, so Atoms are self-atoms (type $t$)
+  fails, as [[finitude-and-atoms-are-self-atoms-t-imply-irrecoverability]] requires.
+meets:
+  comparable-arrows: >-
+    The arrows out of $W_1$ are $1$, $j$ and $k=h\circ j$, with $j=j\circ k$.
+  comparable-arrows-everywhere: >-
+    Out of $W_1$ as in comparable-arrows; out of $W_0$, $1$ and $h$.
+  sigma-apart: The construction does not mention Σ.
+  individuals-apart: The construction does not specify the individuals.
+  nonidentity-arrow: The arrow $j$.
+  nonepic-arrow: $1\circ k=k\circ k$ with $1\ne k$.
+  fixed-arrow: $k$ is fixed by $k\ne1$.
+  unretracted-arrow: >-
+    $j$ has no retraction, since $h\circ j=k\ne1$, the one arrow from $W_0$ to $W_1$ being $h$.
+  irreversible-arrow: >-
+    The world $j$ sees only $j$ and $k$, where the actual-world proposition, the singleton of the
+    identity of $W_1$, is false.
+  actual-world-isolated: >-
+    The actual-world proposition, the singleton of the identity of $W_1$, is in the domain, the model
+    being full; no arrow $m$ has $m\circ j=1$ or $m\circ k=1$.
+  finitely-many-propositions: The propositions at $W_1$ are the eight sets of its three arrows.
+  finitely-many-propositions-everywhere: $W_1$ has eight propositions and $W_0$ four.
+  boundedly-many-propositions: $W_1$ has eight propositions and $W_0$ four, and there is no other object.
+  finitely-many-arrows-everywhere: Three arrows out of $W_1$ and two out of $W_0$.
+  identity-singletons: The model is full.
+  trivial-isomorphisms-everywhere: >-
+    Out of $W_1$, $j$ has no inverse and $k$ is a non-identity idempotent; out of $W_0$ only the
+    identity is invertible.
+  unique-retractions-everywhere: >-
+    Out of $W_1$, the identity has only itself, and $j$ and $k$ have none; out of $W_0$, the identity
+    has only itself and $h$ only $j$.
+  comparable-free-arrows: >-
+    The arrows out of $W_1$ fixed only by the identity are $1$ and $j$ ($k$ is fixed by $k$), and
+    $j=j\circ1$.
+  comparable-free-arrows-everywhere: >-
+    Out of $W_1$, $1$ and $j$, with $j=j\circ1$; out of $W_0$, only its identity ($h$ is fixed by $k$).
+  uniquely-factored-free-arrows-everywhere: >-
+    At $W_1$, $j=m\circ k$ forces $m\circ h=1$, so $m=j$, and $j=m\circ j$ or $1=m\circ x$ force $m=1$ and
+    $x=1$; at $W_0$, $1=m\circ h$ forces $m=j$ and $1=m\circ1$ forces $m=1$.
+  directed-arrows: Every arrow out of $W_1$ leads to $j$.
+  directed-arrows-everywhere: Out of $W_1$ every arrow leads to $j$; out of $W_0$ every arrow leads to its identity.
+arguments:
+- id: cluster-mckinsey
+  fails: [mckinsey]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-09'
+  text: >-
+    Let $p:=\{j\}$. Every world sees $j$ and $k$, so $\Box\Diamond p\land\Box\Diamond\neg p$ holds,
+    against McKinsey.
+- id: hidden-return-irrecoverability
+  fails: [irrecoverability]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-09'
+  text: >-
+    Let $p:=\{1,k\}$, true at the evaluation point. A witness to Irrecoverability for $p$ would be $1$ or
+    $k$, and in either case the quantifier ranges over the propositions of $W_1$, since both arrows end
+    there; its transport along $k$ is $\{m:m\circ k\in p\}=\{1,k\}$ again. Take $q:=\{1\}$, true at the
+    identity. After $1$ comes $j$, where $p$ is false, and after $j$ comes $k$, where $p$ is true; $k$
+    sees only $k$ and $j$, so $q$ is not possible there. Read at the world $k$, the same pattern follows
+    the identity of $W_1$. So neither is a witness, and Irrecoverability fails.
+- id: return-to-the-object-signature
+  when: {sigma: top}
+  holds: [signature-b-r]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-09'
+  text: >-
+    The arrow $k$ ends at $W_1$, and every world sees $k$. Each constant of Σ denotes the top element of its type at every object, and
+    its transport along $k$ is top again, so a closed sentence of Σ holds at $k$ just when it holds at the
+    evaluation point; so every closed sentence of Σ true at the evaluation point is possible at every world.
+- id: second-object-nd
+  fails: [everything-entails-its-nd-necessity]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-09'
+  text: >-
+    At the world $j$ a closed sentence holds just when it holds in [[full-two-object-retract]], at
+    $W_0$, where Truths are ND-necessary fails for some proposition $p_0$. The arrows after $j$ are $j=1\circ j$ and $k=h\circ j$, distinct, so $p_0$
+    is the transport along $j$ of a proposition $p$ at $W_1$, and $p\to\Box_{\ne}p$ fails at $j$:
+    Everything Entails Its ND-Necessity fails.
+notes: >-
+  The theory at $W_1$ is also that of a three-object presentation found first: an object $V$ with an
+  arrow $w$ into a copy of this category at $W_1$, absorbed by the idempotent ($k\circ w=w$). The slice
+  under $V$ is isomorphic to the slice under $W_1$, so the two agree on every pure sentence; the
+  re-rooted retraction is the simpler form. The world $k$ is $W_1$ again, but from the evaluation point
+  it sees only $k$ and $j$, while its own object's identity sees $1$ as well: a world that sees fewer
+  worlds than its own object does, which is why Irrecoverability's inner quantifier can find a
+  proposition there that the evaluation point's order of worlds does not reveal.

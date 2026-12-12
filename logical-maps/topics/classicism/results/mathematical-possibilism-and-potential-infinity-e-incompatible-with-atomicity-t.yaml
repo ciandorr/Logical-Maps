@@ -1,0 +1,114 @@
+id: mathematical-possibilism-and-potential-infinity-e-incompatible-with-atomicity-t
+premises:
+- forcing-possibilism
+- potential-infinity-e
+- atomicity-t
+conclusion: 'false'
+status: proved
+certificate:
+  source_id: misc
+  produced_by: Cian Dorr (the question whether Mathematical Possibilism can hold nonvacuously, 4 December 2026);
+    proof by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 11 December 2026, using the finite-power
+    smallness argument of Andrew Bacon's cardinal CH proof (formalized by OpenAI Codex, prompted by Andrew Bacon)
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 11 December 2026
+  checked_by: []
+  date: '2026-12-11'
+  lean: none
+sources:
+- Cian Dorr, 4 and 11 December 2026, that a nonvacuous form of Mathematical Possibilism should refute Atomicity
+  (type t), and that the relation between "some small complete Boolean algebra is infinite", Potential Infinity
+  (type e) and choice be recorded here.
+- Andrew Bacon, finite-power forcing proof of cardinal CH contingency, checkpoint 151 version 349 (14 November
+  2026), formalized by OpenAI Codex, prompted by Andrew Bacon (the finite-power smallness lemma, step 3).
+source_names:
+- Dorr 11 Dec
+- Bacon, finite-power CH
+proof: >-
+  Write $\rho=(e\to e\to t)\to(e\to t)\to t$ and $H$ for the inexact ordinals of the statement of
+  Mathematical Possibilism: the $\rho$-entities in every collection $Z$ that contains
+  $\mathbf z:=\lambda R\,A\, .\,\operatorname{WO}(A,R)$, contains $\operatorname{Suc}\alpha:=\lambda R\,A\, .\,
+  \operatorname{WO}(A,R)\land\exists a\, .\,Aa\land\alpha(R{\restriction}A_{<a})(A_{<a})$ whenever it
+  contains $\alpha$ (with $A_{<a}:=\lambda x\, .\,Ax\land Rxa$), and contains the limit of each rigid
+  subcollection. So $H$ contains $\mathbf z$ and is closed under $\operatorname{Suc}$. The proof shows that
+  Potential Infinity (type $e$) makes $H$ not finite, and that Mathematical Possibilism then represents an
+  atomless algebra below some proposition other than $\bot$. No form of choice is used.
+
+
+  **1. Thresholds.** For a number $n$ counted at $e$ let $n^{\ge}:=\lambda X\, .\,\exists X^\prime\subseteq
+  X\, .\,nX^\prime$ ([[at-least-numbers]]) and $w_n:=\lambda R\,A\, .\,\operatorname{WO}(A,R)\land n^{\ge}A$,
+  the well-orders with at least $n$ members. Then $w_{\mathbf 0}=\mathbf z$, every property including the
+  empty one. And $w_{\operatorname{Suc}n}=\operatorname{Suc}w_n$. Necessarily, for $R$ well-ordering $A$:
+  if $A^\prime\subseteq A$ has cardinality $\operatorname{Suc}n$, the converse of $R$ is transitive and
+  antisymmetric on $A^\prime$, so $A^\prime$ has an $R$-greatest instance $a$
+  ([[finite-subrelations-and-minimal-instances]], part 3); by removal $n(A^\prime-a)$, and
+  $A^\prime-a\subseteq A_{<a}$ by trichotomy. Conversely, if $Aa$ and $X^\prime\subseteq A_{<a}$ has
+  cardinality $n$, then $a$ is not an instance of $X^\prime$, by irreflexivity, and $X^\prime$ with $a$ added
+  is included in $A$ and has cardinality $\operatorname{Suc}n$, by addition
+  ([[finite-cardinality-arithmetic]]). These are theorems about numbers, and numbers are necessarily
+  numbers, so the two sides are necessarily coextensive, hence identical by Intensionality. By induction on
+  the numbers, $w_n$ is in $H$ for every number $n$.
+
+
+  **2. $H$ is not finite.** Every finite property $X$ has a well-order: by induction on its cardinality,
+  extend a well-order of $X-y$ by putting $y$ last. Now let $w_m=w_n$. Necessarily, if $m^{\ge}A$, take
+  $X\subseteq A$ with $mX$ and a well-order $R$ of $X$; then $w_m$, so $w_n$, holds of $R$ and $X$, so
+  $n^{\ge}X$, and $n^{\ge}A$. By symmetry $m^{\ge}$ and $n^{\ge}$ are necessarily coextensive, so identical,
+  and $m=n$ ([[at-least-numbers]]). So the relation $\lambda n\,\alpha\, .\,\mathbb N_e n\land\alpha=w_n$
+  injects the numbers into $H$. By Potential Infinity, which is $I^*_e$ ([[potential-infinity-forms]]),
+  $\operatorname{Suc}$ is injective on the numbers and misses $\mathbf 0$; every number is $\mathbf 0$ or a
+  successor, so $\operatorname{Suc}$ is a bijection from the numbers to the numbers other than
+  $\mathbf 0$, and the numbers are not finite ([[finite-subrelations-and-minimal-instances]], part 2). If
+  $H$ were finite, so would be the image of the injection (part 1 of that lemma), and so the numbers, a
+  finite cardinality transferring along a bijection ([[finite-relations]]).
+
+
+  **3. A small atomless algebra.** A *condition* is a finite relation $c^{\rho tt}$ such that $c\alpha p$
+  implies $H\alpha$ and $p=\top\lor p=\bot$, and no $\alpha$ has both $c\alpha\top$ and $c\alpha\bot$: a
+  finite partial assignment of truth values to members of $H$. Conditions are ordered by inclusion,
+  stronger conditions being larger. Let $B$ be the regular collections of conditions, those $U$ such that
+  a condition is in $U$ iff every stronger condition has a stronger one in $U$, ordered by inclusion $E$.
+  This is the Cohen algebra over $H$. As in set theory, $\operatorname{CBA}(B,E)$, with meets the
+  intersections and joins the regularized unions; every set-theoretic step is an instance of abstraction.
+  It is atomless: given nonempty $U\in B$ and $c\in U$, the domain of $c$ is finite and $H$ is not, so some
+  $\alpha\in H$ is outside it, and the regular collections generated by $c$ with $\alpha\mapsto\top$ and
+  with $\alpha\mapsto\bot$ are disjoint, nonempty and included in $U$. Its top differs from its bottom, the
+  empty condition being in the one and not the other.
+
+
+  $B$ is small. Write $\mathcal P(A):=\lambda Z\, .\,Z\subseteq A$, a carrier one type up. Suppose $Y$ is
+  power-closed and $H<Y$. Then $\mathcal P^k(H)<Y$ for each $k$. For the step, $\mathcal P^k(H)<Y$ gives
+  $A\subseteq Y$ with a bijection from $\mathcal P^k(H)$, and $A<Y$; power closure gives $C\subseteq Y$ with
+  $C<Y$ coding every subcollection of $A$, one code for each, so $\mathcal P(A)$, and with it
+  $\mathcal P^{k+1}(H)$, embeds into $C$ and is smaller than $Y$. This is the finite-power lemma of
+  Bacon's cardinal CH proof. Now $B$ embeds into $\mathcal P^3(H)$. Send $\alpha\mapsto\top$ to the
+  property of being $\alpha$ and $\alpha\mapsto\bot$ to the property of being in $H$ and not $\alpha$; these
+  are all distinct members of $\mathcal P(H)$, as $H$ has at least three members. So a condition goes to
+  the collection of its pairs' images, in $\mathcal P^2(H)$, injectively, and a member of $B$ to the
+  collection of its conditions' images, in $\mathcal P^3(H)$. If some power-closed $Y\subseteq B$ had
+  $H<Y$, then $Y$ would embed into $\mathcal P^3(H)$, which is smaller than $Y$. So no such $Y$ exists.
+
+
+  **4. Atomicity fails.** Mathematical Possibilism at the type of $B$ gives a proposition $p$ and an order
+  isomorphism $I$ from $(B,E)$ onto the propositions entailing $p$, ordered by entailment. Their least
+  member is $\bot$. As $B$ has at least two members, $p\ne\bot$, so $p$ is not bottom. An atom $q$ below $p$ would be
+  a minimal proposition other than $\bot$ in that interval, and its preimage under $I$ an atom of $B$. There
+  is none, so $p$ has no atom below it, against Atomicity (type $t$).
+notes: >-
+  **Some small complete Boolean algebra is infinite.** This result is the nonvacuous form of Mathematical
+  Possibilism. The map has no principle saying that some small complete Boolean algebra (at some carrier
+  type) is infinite, because in the cases that matter it coincides with Potential Infinity (type $e$).
+  Steps 1–3 show that Potential Infinity implies it, with no choice. In full action models in ZFC the
+  converse holds too: there, where Potential Infinity fails, the individual domains are uniformly bounded, $H$ is
+  finite, and a carrier is small exactly when it is Dedekind-finite, hence finite (write-up [Mathematical
+  Possibilism in full action models](mathematical-possibilism-in-full-action-models.html)). Without choice
+  the two come apart. In the full S5 model with one individual, built in Cohen's first symmetric universe,
+  Potential Infinity fails, yet the finite-coordinate Cohen algebra over an infinite Dedekind-finite set of
+  reals is small, infinite and atomless (that write-up, "An atomless obstruction in Cohen's first model").
+  In Sageev's universe every infinite set is Dedekind-infinite, and they agree again.
+
+
+  Mathematical Possibilism does hold nonvacuously on the map. Twenty-seven models from Daniel Kodsi's
+  November 2026 submission have it with Potential Infinity (type $e$), among them the Stone-sink models
+  ([[stone-terminal-maximalist]], [[stone-terminals-standard-arithmetic]]) and the Boolean retractions
+  ([[universal-boolean-retraction]]); their write-ups present every complete algebra of size below a strong
+  limit above $|H|$, and all of them refute Atomicity (type $t$).

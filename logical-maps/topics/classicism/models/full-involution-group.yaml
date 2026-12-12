@@ -29,6 +29,8 @@ purpose: >-
   object whose two arrows form a group, so that two worlds see each other and are swapped by a
   symmetry.
 meets:
+  retractions: >-
+    $k$ is its own retraction.
   two-element-arrow-group: The only arrows are the identity and the involution.
   returning-arrow: $k$, its own inverse.
   coherent-retractions: '$r_g:=g^{-1}$: then $r_{x\circ g}\circ x=g^{-1}\circ x^{-1}\circ x=g^{-1}$.'

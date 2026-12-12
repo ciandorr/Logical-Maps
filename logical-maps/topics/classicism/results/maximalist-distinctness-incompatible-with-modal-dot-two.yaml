@@ -1,0 +1,25 @@
+id: maximalist-distinctness-incompatible-with-modal-dot-two
+premises:
+- distinctness-schema-r
+- modal-dot-two
+conclusion: 'false'
+status: proved
+certificate:
+  source_id: misc
+  produced_by: Cian Dorr, 9 December 2026
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 9 December 2026
+  checked_by: []
+  date: '2026-12-09'
+  lean: none
+sources:
+- Cian Dorr, suggestion of 9 December 2026.
+source_names:
+- Dorr 9 Dec
+proof: >-
+  Let $s$ be the closed pure sentence $\forall x^e y^e\,.\,x=y$, that there is at most one individual. Both
+  $\Box s$ and $\Box\neg s$ are consistent with C: the first holds in full action models with one individual
+  at every object, the second in those with infinitely many individuals fixed by every arrow (the variants
+  of [[full-two-object-chain]]). The possibility form of Maximalism (pure) makes both possible: $\Diamond\Box
+  s\land\Diamond\Box\neg s$, against the convergence form of .2.
+references: []
+notes: So Maximalism (pure) refutes □.2 too, and with it 5 and B, which imply .2.

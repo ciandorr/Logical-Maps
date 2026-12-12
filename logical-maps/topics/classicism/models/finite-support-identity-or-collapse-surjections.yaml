@@ -43,6 +43,15 @@ settings:
   sigma: top
 
 meets:
+  crossing-persistent-propositions: >-
+    $p=\{k:k(1)=k(2)\}$ and $q=\{k:k(2)=k(3)\}$, pinned down by finite sets, persistent since a later arrow keeps identified points identified; the monotone surjection merging $\{0,1,2\}$ is in $p\setminus q$, and the one merging $\{0,1\}$ and $\{2,3\}$ in $q\setminus p$.
+  crossing-persistent-propositions-somewhere: >-
+    At the sole object, as in crossing-persistent-propositions.
+  non-increasing-arrows: >-
+    Every arrow is the identity or a monotone surjection, so $m(x)\le x$.
+  eventually-fixed-on-finite-sets: >-
+    Every arrow sends $0$ to $0$; after any arrow, a collapsing monotone surjection merging
+    $\{0,\dots,\max h[N]\}$ to $0$ sends $N$ to $0$, and so does every arrow after that.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
   # independent-pair.
   independent-pair: >-

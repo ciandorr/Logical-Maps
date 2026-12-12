@@ -39,6 +39,26 @@ purpose: >-
   unfolded into this group's form (see the notes) and recorded for its verdicts on Strong Atomicity and on atoms that are not self-atoms:
   [[necessary-strong-atomicity-t]] holds and [[atoms-are-self-atoms-r]] fails.
 meets:
+  comparable-arrows: >-
+    The arrows out of $W_0$ are $1$ and the $h_n$, with $h_m=g\circ h_n$ for a permutation $g$ taking $n$ to $m$.
+  comparable-arrows-everywhere: >-
+    Out of $W_0$ as in comparable-arrows; out of $X$ only the permutations, with $g^{\prime}=g^{\prime}g^{-1}\circ g$.
+  maximal-preorder-up-to-symmetry: >-
+    The arrows out of $W_0$ are its identity and the $h_n$, each later than the identity; the $h_n$
+    are later than one another only as images under permutations, and a symmetric set containing
+    some $h_n$ has it as the member required, otherwise the set is the identity alone.
+  maximal-preorder-up-to-symmetry-everywhere: >-
+    At $W_0$ as stated; at $X$ every arrow is a permutation, the image of the identity under a
+    symmetry.
+  directed-arrows: >-
+    Every world sees $h_0$: $g\circ h_n=h_0$ for a permutation $g$.
+  directed-arrows-everywhere: >-
+    Out of $W_0$ every world sees $h_0$; out of $X$ every arrow is a permutation and sees the
+    identity.
+  symmetric-dead-end: >-
+    $h_0$: every later arrow is $g\circ h_0$ for a permutation $g$.
+  symmetric-dead-end-everywhere: >-
+    $h_0$ out of $W_0$; the identity of $X$, all of whose later arrows are permutations.
   finitely-many-propositions-everywhere: >-
     Four propositions at $W_0$, two at $X$.
   symmetric-domains: >-

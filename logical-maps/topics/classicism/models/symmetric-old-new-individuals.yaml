@@ -45,6 +45,12 @@ settings:
   individuals: base
   sigma: top
 meets:
+  comparable-on-finite-sets-everywhere: >-
+    At either object, if one arrow is a permutation in $G_O$, the other is a later arrow after it; otherwise follow one arrow by an injection of the same kind as the other, into $E$ or into the old individuals of $O$, and the two are injective on $N$ with values of the same kind, so a symmetry carries the one to the other on $N$.
+  directed-arrows-everywhere: >-
+    At each object, two arrows into $E$ have a common later world: follow one by an injection of
+    $\mathbb N$ into the even numbers and the other by the matching injection, sending the rest of
+    its range to odd numbers; every arrow leads to an arrow into $E$.
   boundedly-many-propositions: >-
     $E$ has four propositions and $O$ eight, and there is no other object.
   infinitely-many-individuals-everywhere:

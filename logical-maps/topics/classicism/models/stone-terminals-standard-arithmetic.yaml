@@ -29,4 +29,21 @@ purpose: >-
   A model of [[forcing-possibilism]] in which individuals are necessarily infinite and propositional
   Boolean Completeness and the Barcan Formula are necessary, while [[arithmetic-necessitism]] and
   [[necessity-of-second-order-analysis]] hold.
+meets:
+  maximal-partial-order: >-
+    The root has only its identity loop and every other arrow out of it enters a one-world terminal or component, which sees only itself; nothing returns to the root.
+  maximal-partial-order-everywhere: >-
+    At the root as in maximal-partial-order; each terminal or component has a single world.
+  dead-end-arrow: >-
+    Any entrance, its target having only its identity.
+  dead-end-arrows-everywhere: >-
+    An entrance out of the root; the identity at each terminal or component.
+  disjoint-persistent-propositions: >-
+    For a nontrivial clopen set $U$ of terminals, the root propositions false at the root and at any component, with terminal section $U$, and $X\setminus U$: entrances are dead ends.
+  disjoint-persistent-propositions-somewhere: >-
+    At the root, as in disjoint-persistent-propositions.
+  crossing-persistent-propositions: >-
+    The two propositions of disjoint-persistent-propositions.
+  crossing-persistent-propositions-somewhere: >-
+    At the root, as in crossing-persistent-propositions.
 arguments: []

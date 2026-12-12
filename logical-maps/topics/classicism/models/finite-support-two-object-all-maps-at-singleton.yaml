@@ -36,6 +36,14 @@ purpose: >-
   Atomicity holds at every type at the singleton object, and fails at type $t$ at the worlds into
   $W_0$.
 meets:
+  crossing-persistent-propositions-somewhere: >-
+    At $W_0$, $p=\{k:k(0)=k(1)\}$ and $q=\{k:k(1)=k(2)\}$, persistent since a later arrow keeps identified points identified; the maps of $\mathbb N$ merging $0,1$ but not $1,2$, and the other way round, separate them.
+  directed-arrows: >-
+    Every world sees the identity of $W_1$: $u\circ c_n=1_{W_1}$.
+  directed-arrows-everywhere: >-
+    Out of $W_1$ every arrow leads back to its identity; out of $W_0$ every arrow leads to $u$.
+  split-by-a-point: >-
+    $a=0$, $E=\{0\}\subseteq W_0$: after any arrow come $c_0$ and $c_1$.
   infinitely-many-propositions-everywhere:
     when: {individuals: own}
     text: >-

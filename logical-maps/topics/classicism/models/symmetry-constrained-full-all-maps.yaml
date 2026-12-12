@@ -45,6 +45,25 @@ purpose: >-
   [[intensional-choice-r]] fails also for properties of propositions, and still in the variant with
   one individual.
 meets:
+  crossing-persistent-propositions: >-
+    The arrows identifying $0$ and $1$, and those identifying $1$ and $2$: symmetric sets, so propositions, and persistent; a map merging $0,1$ but not $2$ is in the first only, one merging $1,2$ but not $0$ in the second only.
+  crossing-persistent-propositions-somewhere: >-
+    At the sole object, as in crossing-persistent-propositions.
+  maximal-preorder-up-to-symmetry: >-
+    Composing with a map never enlarges the kernel partition, so two arrows each later than the
+    other have the same kernel and are images under a permutation. A symmetric set has a member with
+    the coarsest kernel among its members, and every later member has that kernel.
+  maximal-preorder-up-to-symmetry-everywhere: >-
+    There is one object.
+  directed-arrows: >-
+    $c_0\circ h=c_0$ for every arrow $h$.
+  directed-arrows-everywhere: >-
+    There is one object, and every arrow leads to $c_0$.
+  symmetric-dead-end: >-
+    $c_0$: every later arrow is $m\circ c_0=c_{m(0)}=g\circ c_0$ for a permutation $g$ with
+    $g(0)=m(0)$.
+  symmetric-dead-end-everywhere: >-
+    There is one object, with $c_0$.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
   # independent-pair.
   independent-pair: >-

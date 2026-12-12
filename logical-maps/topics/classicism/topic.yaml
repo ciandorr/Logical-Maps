@@ -87,6 +87,8 @@ principle_categories:
   name: Extensionality
 - id: coarse
   name: Modal principles
+- id: advanced-modal
+  name: Advanced modal principles
 - id: lattice
   name: Boolean structure
 - id: more-boolean-structure
@@ -150,12 +152,12 @@ model_order:
 - paired-sites-with-absorbing-exits
 # Retractions and entrances over ideals and ultrafilters.
 - reduced-power-retractions
+- reduced-power-stack
 - sequence-cover-reduced-retraction
 - principal-entrances
 - iterated-ultrafilter-fronts
 - witnessed-diagonal-ultrapowers
 - diagonal-tails-with-maximalist-exits
-- cantor-loops-with-reduced-returns-and-maximalist-exits
 # Stone terminals.
 - stone-terminal-roots
 # Generic classes and contingent arithmetic.

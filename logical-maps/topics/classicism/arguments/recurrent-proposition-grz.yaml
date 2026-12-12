@@ -1,0 +1,10 @@
+id: recurrent-proposition-grz
+requires: [recurrent-proposition]
+choice: free
+fails: [grz]
+by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+date: '2026-12-11'
+text: >-
+  $p$ is true at the evaluation point, and at every $p$-world it can be lost and then regained, so
+  $\Box(\neg p\to\Box\neg p)$ fails at every $p$-world and Grz fails for $p$. This is the self-recurrence
+  form of Grz, read off a single proposition.

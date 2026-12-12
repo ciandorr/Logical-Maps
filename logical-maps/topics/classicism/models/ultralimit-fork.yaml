@@ -51,6 +51,22 @@ purpose: >-
   [[necessary-atomicity-completeness-bf-imply-rigid-comprehension]]: □Atomicity, □Boolean
   Completeness and □BF hold, and [[rigid-comprehension-r]] fails.
 meets:
+  maximal-partial-order: >-
+    The worlds are $1$, $h_s$, $h_u=j\circ h_s$ and the $h_n$; $h_u$ and the $h_n$ see only themselves, and nothing leads back.
+  maximal-partial-order-everywhere: >-
+    At $o$ as in maximal-partial-order; at $s$ the worlds are $1$ and $j$; $u$ and each $n$ have one world.
+  dead-end-arrow: >-
+    $h_1$, the object $1$ having only its identity.
+  dead-end-arrows-everywhere: >-
+    $h_1$ out of $o$, $j$ out of $s$, and the identities of $u$ and of each $n$.
+  disjoint-persistent-propositions: >-
+    The root propositions true only at the world $h_1$, and only at $h_2$; their values at $u$ are false, the limit of values false from $3$ on, and both worlds are dead ends.
+  disjoint-persistent-propositions-somewhere: >-
+    At $o$, as in disjoint-persistent-propositions.
+  crossing-persistent-propositions: >-
+    The two propositions of disjoint-persistent-propositions.
+  crossing-persistent-propositions-somewhere: >-
+    At $o$, as in crossing-persistent-propositions.
   boundedly-many-propositions-somewhere: >-
     The terminal object $u$, reached by $h_u$, has the finite full type structure $M$ as its domains,
     and only its identity leaves it.

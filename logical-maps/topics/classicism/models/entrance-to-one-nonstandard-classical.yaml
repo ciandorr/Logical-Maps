@@ -33,4 +33,21 @@ settings:
 definition: >-
   The single-entrance counterpart of Dorr's two-component model
   [[coalesced-two-extensional-arithmetics-root]].
+meets:
+  comparable-arrows: >-
+    The arrows out of the root are its identity and the entrance.
+  comparable-arrows-everywhere: >-
+    Out of the root, the identity and the entrance; out of the component only its identity.
+  maximal-partial-order: >-
+    The worlds are the identity and the entrance, which sees only itself.
+  maximal-partial-order-everywhere: >-
+    At the root as in maximal-partial-order; the component has one world.
+  dead-end-arrow: >-
+    The entrance, the component having only its identity.
+  dead-end-arrows-everywhere: >-
+    The entrance out of the root, and the identity of the component.
+  directed-arrows: >-
+    Every arrow out of the root leads to the entrance.
+  directed-arrows-everywhere: >-
+    Out of the root every arrow leads to the entrance; the component has one arrow.
 arguments: []

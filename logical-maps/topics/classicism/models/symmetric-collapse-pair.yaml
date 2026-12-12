@@ -47,6 +47,17 @@ settings:
   individuals: base
   sigma: top
 meets:
+  crossing-persistent-propositions: >-
+    $p=\{k:k(1)=k(2)\}$ and $q=\{k:k(2)=k(3)\}$, symmetric, pinned down by finite sets, and persistent, since a later arrow keeps identified points identified; a surjection collapsing $\{0,1,2\}$ and nothing else is in $p\setminus q$, one collapsing $\{0,1\}$ and $\{2,3\}$ in $q\setminus p$.
+  crossing-persistent-propositions-somewhere: >-
+    At the sole object, as in crossing-persistent-propositions.
+  split-by-a-point: >-
+    $a$ any point, $E$ the fixed pair, which every symmetry preserves: after any arrow a collapser
+    can send its value at $a$ into the pair or out of it.
+  common-final-types: >-
+    $R$, the collapsers constant on $N$ with value in the pair together with those with value
+    outside it: from any arrow, collapsers reach both kinds, and within each kind any two differ on
+    $N$ by a symmetry.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
   # independent-pair.
   independent-pair: >-

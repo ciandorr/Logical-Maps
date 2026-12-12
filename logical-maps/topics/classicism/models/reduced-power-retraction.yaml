@@ -23,7 +23,10 @@ settings:
   ground: universe
   bound:
     text: >-
-      The entrance indices are the natural numbers and $J$ is the ideal of finite sets, so the entrance ultrafilters are the free ones.
+      The entrance indices are the natural numbers and $J$ is the ideal of finite sets. So the
+      ultrafilters that give entrances are the free ones, and no single index gives an arrow: a
+      germ has no value at one index.
+  loops: none
   entrances: all-ultrafilters
   return: deterministic
   excursion: none
@@ -35,6 +38,9 @@ purpose: >-
   necessarily every atom is strong and there is a true strong atom.
 # Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): settings rewritten for the merged
 # group reduced-power-retractions; same construction.
+# Revised 10 December 2026 (Claude Fable 5.2, prompted by Cian Dorr): setting `loops: none` for the
+# group's new parameter, and the prose of `bound` expanded; the group's template and the first
+# sections of the write-up were rewritten the same day for clarity. Same construction.
 arguments:
 - id: functional-choice
   holds: [functional-choice-r]

@@ -37,6 +37,21 @@ purpose: >-
   Necessity: from the designated object one can reach, and return from, an object at which a different
   closed pure sentence is true.
 sigma_scope: "any set-sized Σ"
+meets:
+  undirected-arrows: >-
+    Two distinct generators $g,g^{\prime}:r\to r$: in a free category $m\circ g\ne m^{\prime}\circ g^{\prime}$.
+  undirected-arrows-somewhere: >-
+    At $r$, as in undirected-arrows.
+  incomparable-arrows: >-
+    Two distinct generators $g,g^{\prime}:r\to r$, as in undirected-arrows.
+  incomparable-arrows-somewhere: >-
+    At $r$, as in incomparable-arrows.
+  split-proposition: >-
+    The paths of even length, a proposition since the model is full: every path is extended by paths of either parity, a path to $s$ through the generator back to $r$.
+  split-proposition-somewhere: >-
+    At $r$, as in split-proposition.
+  recurrent-proposition: >-
+    The paths of even length, which contain the identity, as in split-proposition.
 arguments:
 - id: named-witnesses-and-pure-return
   holds: [possibly-witnessed-possibility-r, pure-b-r]

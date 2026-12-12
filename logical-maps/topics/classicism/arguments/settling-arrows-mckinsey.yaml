@@ -1,0 +1,11 @@
+id: settling-arrows-mckinsey
+requires: [settling-arrows]
+choice: free
+holds: [mckinsey]
+by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+date: '2026-12-09'
+text: >-
+  Let $p$ be pinned down by $N$ and $h$ settled on $N$. A later world $m\circ h$ agrees on $N$ with
+  some $g\circ h$, so it is in $p$ just when $g\circ h$ is, and by symmetry just when $h$ is. So at $h$
+  either $\Box p$ or $\Box\neg p$ holds, and McKinsey holds. This generalizes the dead ends, plain and up
+  to symmetry: only the finitely many points that $p$ looks at need to be settled.

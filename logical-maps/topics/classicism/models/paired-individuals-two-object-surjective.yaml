@@ -46,6 +46,10 @@ purpose: >-
   type by Classicism, Proposition D.6, yet [[five-implies-two-hat-necessity]] still fails at the
   evaluation point.
 meets:
+  crossing-persistent-propositions: >-
+    $p=\{k:k(0)=k(2)\}$ and $q=\{k:k(2)=k(4)\}$, persistent since a later arrow keeps identified points identified; an arrow mapping the blocks $\{0,1\},\{2,3\}$ identically onto one block and the others onto distinct blocks is in $p\setminus q$, and the one doing so for the blocks of $2$ and $4$ is in $q\setminus p$. The arrows can be surjective, the later blocks being shifted down.
+  crossing-persistent-propositions-somewhere: >-
+    At $W_0$, as in crossing-persistent-propositions.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
   # independent-pair.
   independent-pair: >-

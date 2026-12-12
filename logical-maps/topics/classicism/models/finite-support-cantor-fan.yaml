@@ -39,6 +39,18 @@ purpose: >-
   Built to show that Self-Atomicity does not imply Atomicity, even with Actuality, Strong Actuality
   and BF (type $t$): every nonempty clopen set of Cantor space is a self-atom, but none is an atom.
 meets:
+  maximal-partial-order: >-
+    The arrows out of $W_0$ are its identity and the dead ends $k_u$, each after the identity: a set
+    containing some $k_u$ has it as a maximal member, and otherwise it is the identity alone.
+  maximal-partial-order-everywhere: >-
+    At $W_0$ as stated; $V$ has only its identity.
+  dead-end-arrow: >-
+    Each $k_u$, since $V$ has only its identity.
+  dead-end-arrows-everywhere: >-
+    Each $k_u$ out of $W_0$; the identity of $V$.
+  separated-by-a-point: >-
+    $a=0$, $E=\{0\}$: $k_u$ with $u(0)=0$ is a dead end inside $p$, $k_u$ with $u(0)=1$ one outside
+    it.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
   # independent-pair.
   independent-pair: >-

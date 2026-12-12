@@ -31,6 +31,18 @@ purpose: >-
   Built to separate Self-Atomicity from Strong Atomicity: every singleton is a self-atom, but $h$ is
   not epic, so [[self-atomicity-t]] holds and [[strong-atomicity-t]] fails.  □Strong Actuality and Rigid Power hold.
 meets:
+  comparable-arrows: >-
+    The arrows out of $W_0$ are $1$, $h=h\circ1$ and $d=g_1\circ h$.
+  incomparable-arrows-somewhere: >-
+    At $V$, $g_1$ and $g_2$: $U$ has only its identity.
+  dead-end-arrow: >-
+    $d=g_1\circ h$, since $U$ has only its identity.
+  dead-end-arrows-everywhere: >-
+    $d$ out of $W_0$, $g_1$ out of $V$, and the identity of $U$.
+  directed-arrows: >-
+    Every arrow out of $W_0$ leads to $d$.
+  undirected-arrows-somewhere: >-
+    At $V$, the arrows $g_1,g_2$ are distinct dead ends.
   boundedly-many-propositions: >-
     Eight propositions at $W_0$ and at $V$, two at $U$, and there is no other object.
   finitely-many-arrows-everywhere: Three arrows out of $W_0$, three out of $V$, one out of $U$.

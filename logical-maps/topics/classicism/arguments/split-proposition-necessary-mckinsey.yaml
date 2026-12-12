@@ -1,0 +1,9 @@
+id: split-proposition-necessary-mckinsey
+requires: [split-proposition-somewhere]
+choice: free
+fails: [necessary-mckinsey]
+by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+date: '2026-12-11'
+text: >-
+  The argument split-proposition-mckinsey at the identity of that object refutes McKinsey there; an
+  arrow into it is a world at which McKinsey fails.

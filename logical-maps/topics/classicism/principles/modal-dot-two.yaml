@@ -1,0 +1,26 @@
+id: modal-dot-two
+name: '.2'
+category: advanced-modal
+statement: 'The Geach axiom, or .2: whatever is possibly necessary is necessarily possible.'
+formal: $\forall p\, .\,\Diamond\Box p\to\Box\Diamond p$
+variants:
+- id: convergence
+  name: Convergence form
+  statement: No proposition could be settled true while also possibly settled false.
+  formal: $\forall p\, .\,\neg(\Diamond\Box p\land\Diamond\Box\neg p)$
+  equivalence: >-
+    $\Box\Diamond p$ is $\neg\Diamond\Box\neg p$, so the official form at $p$ is $\neg\Diamond\Box p\lor\neg\Diamond\Box\neg
+    p$.
+date: '2026-12-09'
+sources:
+- >-
+  Cian Dorr, suggestion of 9 December 2026; the principle is the axiom .2 of modal logic, also called G after
+  Geach, whose addition to S4 is S4.2.
+source_names:
+- Dorr 9 Dec
+references: []
+notes: >-
+  Its frame condition is convergence: any two worlds seen from the evaluation point see a common world. In
+  an action model it holds when any two arrows out of the evaluation object have a common later world, and
+  in a full action model only then. It follows from .3 ([[modal-dot-three-implies-modal-dot-two]]), and so from 5, and is inconsistent
+  with Maximalism (pure) ([[maximalist-distinctness-incompatible-with-modal-dot-two]]).

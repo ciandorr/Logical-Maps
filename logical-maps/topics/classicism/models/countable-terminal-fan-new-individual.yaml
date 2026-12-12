@@ -40,6 +40,16 @@ purpose: >-
 # the full-model conditions are the group's; sigma-apart and irreversible-arrow added, opening the
 # Σ-true-atom variant.
 meets:
+  maximal-partial-order: >-
+    The worlds are the identity and the entrances, which see only themselves; no entrance leads back, and a set containing an entrance has it as a maximal member.
+  maximal-partial-order-everywhere: >-
+    At the root as in maximal-partial-order; each terminal has only its identity.
+  dead-end-arrow: >-
+    Each arrow into a terminal object.
+  dead-end-arrows-everywhere: >-
+    At the root, each arrow into a terminal object; each terminal object has only its identity.
+  undirected-arrows: >-
+    Two arrows into distinct terminal objects, each a dead end.
   sigma-apart: The construction does not mention Σ.
   irreversible-arrow: A world reached by an entrance sees only itself, a terminal, at which the
     actual-world proposition is false.

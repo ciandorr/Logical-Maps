@@ -41,6 +41,14 @@ purpose: >-
 # the full-model conditions are the group's; sigma-apart and irreversible-arrow added, opening the
 # Σ-true-atom variant.
 meets:
+  comparable-arrows: >-
+    Out of $W_0$, $f_{0k}=f_{jk}\circ f_{0j}$ for $j\le k$.
+  comparable-arrows-everywhere: >-
+    Out of each $W_i$, $f_{ik}=f_{jk}\circ f_{ij}$ for $i\le j\le k$.
+  directed-arrows: >-
+    The arrows out of $W_0$ form a chain.
+  directed-arrows-everywhere: >-
+    The arrows out of each $W_j$ form a chain.
   sigma-apart: The construction does not mention Σ.
   irreversible-arrow: The world $f_{01}$ sees only worlds $f_{0k}$ with $k\ge1$, at none of which the
     actual-world proposition, the singleton of the identity of $W_0$, is true.
@@ -74,6 +82,15 @@ meets:
   finitely-many-individuals-somewhere: $W_0$, reached by its identity, has one individual.
   sigma-top: This is the interpretation the definition fixes.
 arguments:
+- id: even-stages-mckinsey
+  fails: [mckinsey]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-09'
+  text: >-
+    Let $p$ be the arrows $f_{0k}$ with $k$ even, a proposition as the model is full. Every world
+    sees later worlds of both parities, so $\Box\Diamond p\land\Box\Diamond\neg p$ holds, against
+    McKinsey.
 - id: irrecoverability-even-stages
   fails: [irrecoverability]
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr

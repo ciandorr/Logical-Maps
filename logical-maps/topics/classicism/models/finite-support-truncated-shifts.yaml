@@ -43,6 +43,15 @@ settings:
   sigma: top
 
 meets:
+  comparable-arrows: >-
+    $k_n=k_{n-m}\circ k_m$ for $m\le n$.
+  comparable-arrows-everywhere: >-
+    There is one object, as in comparable-arrows.
+  non-increasing-arrows: >-
+    $k_n(x)=\max\{x-n,0\}\le x$.
+  eventually-fixed-on-finite-sets: >-
+    For $n\ge\max N$, $k_n\circ h$ sends $N$ to $0$, since $h$ never increases a number; every arrow
+    sends $0$ to $0$.
   non-injective-arrow: >-
     $k_1$ sends $0$ and $1$ to $0$.
   arrows-finitely-determined: >-

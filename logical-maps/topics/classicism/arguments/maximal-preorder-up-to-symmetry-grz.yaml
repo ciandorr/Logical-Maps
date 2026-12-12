@@ -1,0 +1,13 @@
+id: maximal-preorder-up-to-symmetry-grz
+requires: [maximal-preorder-up-to-symmetry]
+choice: free
+holds: [grz]
+by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+date: '2026-12-09'
+text: >-
+  As maximal-partial-order-grz, with symmetric images in place of identity. Let $p$ be true at the
+  evaluation point, and $x$ a member of the set of $p$-worlds, which is closed under symmetries, as the
+  condition provides. If $y$ after $x$ had $\neg p$ and $z$ after $y$ had $p$, then $z$, later than $x$,
+  is $g\circ x$ for a symmetry $g$; so $x=g^{-1}\circ z$ is after $y$, and $y$, being both before and after
+  $x$, is the image of $x$ under a symmetry. A symmetric proposition holds at $y$ just when at $x$, against
+  $\neg p$ at $y$. So $x$ witnesses Grz.

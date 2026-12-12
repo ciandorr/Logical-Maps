@@ -33,4 +33,19 @@ purpose: >-
 notes: >-
   The word-extension ordinal bound, the lifting of rigid relations at words, and the interpretation of the
   free signature are proved together in the group's possible-witness argument.
+meets:
+  dead-end-arrow: >-
+    An entrance to a terminal, which has only its identity.
+  dead-end-arrows-everywhere: >-
+    At the root an entrance to a terminal; each terminal or one-world component has only its identity.
+  disjoint-persistent-propositions: >-
+    For distinct letters $a,b$, the root propositions true exactly at the words ending in $a$, with the full terminal section and true component values at those words and false elsewhere, and likewise for $b$: a later word keeps the last letter, and entrances are dead ends.
+  disjoint-persistent-propositions-somewhere: >-
+    At the root, as in disjoint-persistent-propositions.
+  crossing-persistent-propositions: >-
+    The two propositions of disjoint-persistent-propositions.
+  crossing-persistent-propositions-somewhere: >-
+    At the root, as in crossing-persistent-propositions.
+  recurrent-proposition: >-
+    The root proposition true at the words of even length, with empty terminal sections and false component values: after any word come words of odd and then of even length.
 arguments: []

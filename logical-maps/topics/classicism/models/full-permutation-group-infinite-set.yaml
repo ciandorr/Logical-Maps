@@ -59,6 +59,8 @@ purpose: >-
   [[necessary-distinctness-necessary-r]], [[axiom-of-infinity-t]] and
   [[necessary-relational-choice-r]], which no earlier record settled together.
 meets:
+  retractions: >-
+    Every permutation is retracted by its inverse.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
   # independent-pair.
   independent-pair: >-

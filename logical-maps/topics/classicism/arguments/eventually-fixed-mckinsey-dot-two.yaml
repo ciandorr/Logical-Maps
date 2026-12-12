@@ -1,0 +1,13 @@
+id: eventually-fixed-mckinsey-dot-two
+requires: [eventually-fixed-on-finite-sets]
+choice: free
+holds: [mckinsey, modal-dot-two]
+by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+date: '2026-12-09'
+text: >-
+  Let $p$ be pinned down by the finite set $N$, and $R$ the arrows agreeing with $v$ on $N$. $p$ is
+  constant on $R$, every world sees a world in $R$, and every world after one in $R$ is in $R$. So at a
+  world in $R$ either $\Box p$ or $\Box\neg p$ holds, and McKinsey holds. If $\Box p$ holds at some world,
+  the worlds in $R$ it sees are in $p$, so $R\subseteq p$, and every world sees a $p$-world: .2 holds. The
+  frame need not be convergent: the worlds may have no common later world while every proposition the
+  model admits behaves as if they had.

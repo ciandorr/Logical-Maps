@@ -37,6 +37,17 @@ settings:
   individuals: base
   sigma: top
 meets:
+  crossing-persistent-propositions: >-
+    $p=\{k:k(0)=k(2)\}$ and $q=\{k:k(2)=k(4)\}$, points of $W$ in different blocks, symmetric, pinned down by finite sets, and persistent, since a later arrow keeps identified points identified; an arrow mapping the blocks of $0$ and $2$ identically onto one block and the other blocks onto distinct blocks is in $p\setminus q$, one doing so for the blocks of $2$ and $4$ in $q\setminus p$.
+  crossing-persistent-propositions-somewhere: >-
+    At $W$, as in crossing-persistent-propositions.
+  directed-arrows: >-
+    Constant maps are block-respecting, and a constant map into $W$ comes after every arrow.
+  directed-arrows-everywhere: >-
+    At both objects every arrow leads to the same constant map into $W$.
+  split-by-a-point: >-
+    $a$ a point, $E=\{\star\}$, fixed by every block permutation: every world sees a constant map at
+    $\star$ and one into $W$.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
   # independent-pair.
   independent-pair: >-

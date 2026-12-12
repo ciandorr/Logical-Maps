@@ -34,8 +34,26 @@ definition: >-
   The Cantor-loop version of [[entrance-to-one-nonstandard-group]], with the loop tables of
   [[stone-terminal-cantor]].
 meets:
+  comparable-arrows: >-
+    The arrows out of the root are the loops, with $g^{\prime}=(g^{\prime}-g)\circ g$, and the composites $k\circ h=k\circ h\circ g$, with $k^{\prime}\circ h=(k^{\prime}-k)\circ(k\circ h)$.
+  comparable-arrows-everywhere: >-
+    Out of the root as in comparable-arrows; the component is a group.
   one-individual: Both individual carriers are singletons.
 arguments:
+- id: clusters-after-root
+  holds: [necessary-irrecoverability]
+  fails: [mckinsey]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-11'
+  text: >-
+    The worlds after the root are the loops $g\in C$, a cluster, and the composites $k\circ h$ with
+    $k\in K$, a second cluster after the first, which does not see it. The root proposition with any table
+    and whole value the internal proposition that bit zero of $k$ is zero splits the second cluster, and
+    every world sees both of its parts, so McKinsey fails. Irrecoverability holds at the root: if $p$
+    holds somewhere in the second cluster, such a world witnesses it, every later world seeing it back;
+    otherwise a $p$-loop does, since every later $p$-world is a loop and sees it back. In the component,
+    a group model, every world sees every other, so Irrecoverability holds there too, and it is necessary.
 - id: rigid-powers
   holds: [necessary-barcan-r, necessary-rigid-power-r, necessary-weakly-rigid-power-r, necessary-tame-rigidity-r, necessary-rigid-rigidity-r, necessary-weakly-rigid-weak-rigidity-r]
   choice: free

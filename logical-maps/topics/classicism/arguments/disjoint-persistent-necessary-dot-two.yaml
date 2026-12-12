@@ -1,0 +1,9 @@
+id: disjoint-persistent-necessary-dot-two
+requires: [disjoint-persistent-propositions-somewhere]
+choice: free
+fails: [necessary-modal-dot-two]
+by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+date: '2026-12-11'
+text: >-
+  The argument disjoint-persistent-dot-two at the identity of that object refutes .2 there; an arrow
+  into it is a world at which .2 fails.

@@ -61,4 +61,15 @@ meets:
   moving-individuals:
     when: {individuals: base}
     text: The individuals are the members of $U$, moved by the surjections.
-arguments: []
+arguments:
+- id: visible-words
+  fails: [mckinsey, modal-dot-two]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-09'
+  text: >-
+    A proposition may depend on the word $k$ of an arrow $(k,s)$ outright, since the symmetries
+    leave it fixed. Let $p$ be the arrows whose word ends in a given letter $x$; worlds after
+    $(x,s)$ all have words ending in $x$, those after $(y,s)$, $y\ne x$ another letter, none, so
+    $\Diamond\Box p\land\Diamond\Box\neg p$ and .2 fails. Let $q$ be the arrows whose word has even
+    length; every world sees words of both parities, so McKinsey fails.

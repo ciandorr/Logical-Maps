@@ -52,6 +52,18 @@ purpose: >-
   Built for Independence and Functional Choice, for every admitted set-sized signature, at a point
   where the Barcan Formula fails at individual type and distinctness is necessary at every type.
 meets:
+  comparable-arrows: >-
+    The arrows out of $r$ are $(1,g)$ and $(h,g)$; $(1,g^{\prime})=(1,g^{\prime}-g)\circ(1,g)$ and $(h,g^{\prime})=(h,g^{\prime}-g)\circ(1,g)$.
+  comparable-arrows-everywhere: >-
+    Out of $r$ as in comparable-arrows; out of $s$ the arrows are $(1,g)$, $(j,g)$ and $(hj,g)$, and $hj=h\circ j$, $j=j\circ hj$, the labels being adjusted by the group.
+  directed-arrows: >-
+    Every world sees the identity of $r$ with the neutral label, after the retraction with the
+    inverse label.
+  directed-arrows-everywhere: >-
+    Out of $r$ every world sees the identity with the neutral label; out of $s$ every arrow leads to
+    $j$ with the neutral label.
+  nonidentity-arrow: >-
+    $h$.
   retractions: Every arrow out of the designated root is a split monomorphism, including each with a group label.
   noninvertible-retracted-arrow: The entrance with the neutral group label has left inverse $j$ and its other composite is the proper idempotent $hj$.
   nonepic-arrow: The distinct target maps $1_s$ and $hj$, both with neutral group label, agree after $h$.

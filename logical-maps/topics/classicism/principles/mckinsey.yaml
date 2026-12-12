@@ -1,0 +1,28 @@
+id: mckinsey
+name: McKinsey
+category: advanced-modal
+statement: 'The McKinsey axiom: whatever is necessarily possible is possibly necessary.'
+formal: $\forall p\, .\,\Box\Diamond p\to\Diamond\Box p$
+variants:
+- id: settled
+  name: Settled form
+  statement: 'Every proposition could be settled: possibly necessary or possibly impossible.'
+  formal: $\forall p\, .\,\Diamond(\Box p\lor\Box\neg p)$
+  equivalence: >-
+    $\neg\Box\Diamond p$ is $\Diamond\Box\neg p$, so the official form at $p$ is $\Diamond\Box\neg p\lor\Diamond\Box
+    p$, and $\Diamond$ distributes over $\lor$.
+date: '2026-12-09'
+sources:
+- >-
+  Cian Dorr, suggestion of 9 December 2026; the principle is the McKinsey axiom of modal logic, whose addition
+  to S4 is S4.1.
+source_names:
+- Dorr 9 Dec
+references: []
+notes: >-
+  In a full action model it holds at the evaluation point when some arrow out of it is a dead end, a world
+  that sees only itself; when there are finitely many arrows out of it, only then. It follows from Grz ([[grz-implies-mckinsey]])
+  and from Maximalism (pure), through the possibility of Extensionalism ([[maximalist-distinctness-implies-mckinsey]]);
+  with 5 it gives the Fregean Axiom ([[mckinsey-and-five-imply-fregean-axiom]]). Unlike Grz it is not necessary
+  *de re*: a world can see a dead end and also a world that sees none, as in [[full-folded-involution]]. With
+  BF (type $t$) it gives the possibility of Extensionalism (Cian Dorr), which is not a principle of the map.

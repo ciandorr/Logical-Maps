@@ -1,0 +1,9 @@
+id: bounded-rank-necessary-grz
+requires: [bounded-rank-on-finite-sets-everywhere]
+choice: free
+holds: [necessary-grz]
+by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+date: '2026-12-11'
+text: >-
+  The argument bounded-rank-grz at the identity of every reachable object gives Grz there, so Grz is
+  necessary.

@@ -126,3 +126,25 @@ arguments:
     Comprehension by comparison with ground top values. A supported selection of a
     distinct class mate for every label code contradicts a within-class swap. The
     constructions use the same sorts and numerals as in the singleton case.
+- id: source-loops-guard
+  fails: [finite-inextensibility-r]
+  choice: uses
+  by: Claude Fable 5.2 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-10'
+  text: >-
+    Let $s$ be the source proposition with actual value top and germ bottom. The source loops fix it
+    and the entrance sends it to the bottom proposition of the ultrapower, so it is true exactly at
+    the source's loops. It is what the closed sentence saying that $\mathbb N_t$ is not weakly
+    inextensible denotes: that sentence is true at the source by the tester for the new Frege number,
+    and false in the auxiliary model, where the numerals are fixed by the permutations, hence false at
+    the ultrapower by Łoś. The property $\lambda p\, .\,s$ of propositions is coextensive with
+    $\lambda p\, .\,\top$ at the source, so it is not finite, by the Axiom of Infinity at $t$. It is
+    weakly inextensible at the source. Let $X$, with actual extension $d$, necessarily hold of every
+    source proposition $p$. Then $g(d(p))$ belongs to the generic filter for every finite permutation
+    $g$, so $d(p)$ is top, since some permutation moves any nonzero value into the filter. So $X$
+    holds of every source proposition at every loop, and after the entrance $\lambda p\, .\,s$ holds
+    of nothing. So $\lambda p\, .\,s\le X$. It is inextensible as well. The loops fix it, so it is
+    weakly inextensible at each of them. After the entrance, from which nothing returns to the
+    source, it is necessarily empty, and a necessarily empty relation is weakly inextensible. So
+    Finite Inextensibility fails, and with it Finite Weak Inextensibility. The individuals play no
+    part.

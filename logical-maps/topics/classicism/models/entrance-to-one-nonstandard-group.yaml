@@ -32,4 +32,24 @@ settings:
     text: Individuals project identically.
 definition: >-
   The one-individual, group-action version of [[entrance-to-one-nonstandard-classical]].
-arguments: []
+meets:
+  comparable-arrows: >-
+    The arrows out of the root are its identity and the composites $n\circ h$, with $m\circ h=(m-n)\circ(n\circ h)$.
+  comparable-arrows-everywhere: >-
+    Out of the root as in comparable-arrows; the component is a group.
+arguments:
+- id: cluster-after-root
+  holds: [necessary-irrecoverability]
+  fails: [mckinsey]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-11'
+  text: >-
+    The worlds after the root are the root and the composites $n\circ h$ of the entrance with the group
+    elements, which form a cluster: each sees all the others, and none sees the root. The root proposition
+    with any actual extension and whole value $\{0\}$, an internal subset of the group, is true at $h$ and
+    false at $1\circ h$, and every world sees both, so McKinsey fails. Irrecoverability holds at the root:
+    if $p$ holds somewhere in the cluster, such a world witnesses it, since every later world sees it back
+    and so sees every proposition true there; otherwise the root does, since after it a $\neg p$-world lies
+    in the cluster and is followed by no $p$-world. In the component, a group model, every world sees every
+    other, so Irrecoverability holds there too, and it is necessary.

@@ -37,6 +37,21 @@ settings:
   individuals: base
   sigma: top
 meets:
+  bounded-rank-on-finite-sets: >-
+    $r_N(h)$, the number of pairs from $N$ that $h$ identifies, plus one if $h$ leads to the second object: no arrow leads back, a later arrow identifies at least those pairs, and arrows into the same object identifying the same pairs from $N$ differ on $N$ by a permutation.
+  crossing-persistent-propositions: >-
+    $p=\{k:k(0)=k(1)\}$ and $q=\{k:k(1)=k(2)\}$, symmetric, pinned down by finite sets, and persistent, since a later arrow keeps identified points identified; an entrance collapsing $0,1$ and nothing else is in $p\setminus q$, one collapsing $1,2$ and nothing else in $q\setminus p$.
+  crossing-persistent-propositions-somewhere: >-
+    At the first object, as in crossing-persistent-propositions.
+  directed-arrows: >-
+    Every arrow leads to a constant map into the second object, constant maps having finite image.
+  directed-arrows-everywhere: >-
+    At both objects every arrow leads to a constant map into the second object.
+  symmetric-dead-end: >-
+    A constant map into the second object: every later arrow is another, its image under a
+    permutation.
+  symmetric-dead-end-everywhere: >-
+    At both objects, a constant map into the second object.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
   # independent-pair.
   independent-pair: >-
@@ -50,6 +65,20 @@ meets:
   actuality-contingent: The true scalar consisting of the permutation arrows is false at every entrance.
   hull-conditions: For an entrance arbitrary functions splice on compatible finite prescriptions. The permutation loops are separated by the empty pin. A permutation fixing any finite pin can move the remainder of any finite set away from another finite set.
 arguments:
+- id: second-object-fewest-values-grz
+  holds: [necessary-grz]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-11'
+  text: >-
+    Grz holds at the first object by bounded-rank-grz. At the second, every symmetric set of arrows is
+    a proposition, and the arrows out of it are the permutations and the functions with finite image.
+    Let $p$ be true there. If $p$ has a member of finite image, let $x$ be one with fewest values;
+    otherwise let $x$ be the identity. A world after $x$ that is followed by a $p$-world has, in the first
+    case, as many values as $x$ and so the same kernel, and in the second case is a permutation; either
+    way it is the image of $x$ under a permutation, and so in $p$. So $p\land\Box(\neg p\to\Box\neg p)$
+    holds at $x$. A closed sentence holds at an arrow just when it holds at the identity of its target,
+    so Grz is necessary.
 - id: self-atoms
   holds: [necessary-self-atoms-are-strong-atoms-r, necessary-strong-actuality, necessary-truths-are-nd-necessary]
   choice: free

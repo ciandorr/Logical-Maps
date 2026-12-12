@@ -1,0 +1,10 @@
+id: dead-end-mckinsey
+requires: [dead-end-arrow]
+choice: free
+holds: [mckinsey]
+by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+date: '2026-12-09'
+text: >-
+  At a dead end $h$ the only world seen is $h$ itself, so for every proposition $p$ at the evaluation
+  object, $\Box p$ holds at $h$ if $p$ does and $\Box\neg p$ if not. So $\Diamond(\Box p\lor\Box\neg p)$
+  holds at the evaluation point for every $p$: the settled form of McKinsey. No fullness is needed.

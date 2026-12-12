@@ -1,0 +1,12 @@
+id: necessary-modal-dot-two
+name: □.2
+category: advanced-modal
+statement: Necessarily, whatever is possibly necessary is necessarily possible.
+formal: $\Box\forall p\, .\,\Diamond\Box p\to\Box\Diamond p$
+date: '2026-12-09'
+sources:
+- Cian Dorr, suggestion of 9 December 2026.
+source_names:
+- Dorr 9 Dec
+references: []
+notes: The necessitated form of [[modal-dot-two]]. Given BF (type $t$) it follows from .2.

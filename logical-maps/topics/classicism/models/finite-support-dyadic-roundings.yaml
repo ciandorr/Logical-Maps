@@ -48,6 +48,15 @@ settings:
   sigma: top
 
 meets:
+  comparable-arrows: >-
+    $f_n\circ f_k=f_{\max\{n,k\}}$, so $f_n=f_n\circ f_k$ for $k\le n$.
+  comparable-arrows-everywhere: >-
+    There is one object, as in comparable-arrows.
+  non-increasing-arrows: >-
+    $f_n$ rounds down to a multiple of $n$, so $f_n(x)\le x$.
+  eventually-fixed-on-finite-sets: >-
+    For $n$ a power of $2$ above $\max N$, $f_n\circ h$ sends $N$ to $0$, since $h$ never increases
+    a number; every arrow sends $0$ to $0$.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
   # independent-pair.
   independent-pair: >-

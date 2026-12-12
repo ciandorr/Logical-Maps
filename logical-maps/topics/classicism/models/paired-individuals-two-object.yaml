@@ -44,6 +44,17 @@ purpose: >-
   $\Box_5$ is equivalent to $\hat{\hat\Box}$ without the rigidity axioms: it is not, here
   [[five-implies-two-hat-necessity]] failing.
 meets:
+  crossing-persistent-propositions: >-
+    $p=\{k:k(0)=k(2)\}$ and $q=\{k:k(2)=k(4)\}$, persistent since a later arrow keeps identified points identified; an arrow mapping the blocks $\{0,1\},\{2,3\}$ identically onto one block and the others onto distinct blocks is in $p\setminus q$, and the one doing so for the blocks of $2$ and $4$ is in $q\setminus p$.
+  crossing-persistent-propositions-somewhere: >-
+    At $W_0$, as in crossing-persistent-propositions.
+  directed-arrows: >-
+    The constant maps are block-respecting, and the constant $W_0$-valued map at $0$ comes after
+    every arrow.
+  directed-arrows-everywhere: >-
+    At $W_0$ and at $V$, every arrow is followed by the constant map at $0\in W_0$.
+  split-by-a-point: >-
+    $a=0$, $E=\{0\}\subseteq W_0$: after any arrow come the constant maps at $0$ and at $2$.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
   # independent-pair.
   independent-pair: >-

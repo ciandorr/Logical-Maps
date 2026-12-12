@@ -44,6 +44,18 @@ purpose: >-
   One of the examples of full action models in Classicism (§3.5, p. 59, first paragraph): one
   object with a single non-identity arrow $k$, idempotent, so that the world $k$ sees only itself.
 meets:
+  comparable-arrows: >-
+    The arrows are $1$ and $k=k\circ1$.
+  comparable-arrows-everywhere: >-
+    There is one object, with the arrows $1$ and $k=k\circ1$.
+  dead-end-arrow: >-
+    $k$, since $1\circ k=k\circ k=k$.
+  dead-end-arrows-everywhere: >-
+    There is one object, and $k$ is a dead end out of it.
+  directed-arrows: >-
+    Both arrows lead to $k$.
+  directed-arrows-everywhere: >-
+    There is one object, and both arrows out of it lead to $k$.
   boundedly-many-propositions: >-
     There is one object, with four propositions, the sets of the two arrows.
   fixed-arrow: >-

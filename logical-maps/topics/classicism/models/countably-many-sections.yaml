@@ -42,6 +42,16 @@ purpose: >-
 # full-model conditions are the group's; sigma-apart added, opening the Σ-top and Σ-true-atom
 # variants, and the argument for Independence (Σ) gated to its own interpretation of Σ.
 meets:
+  comparable-arrows: >-
+    The arrows out of $r$ are $1$ and the $f_i$, with $f_k=e_k\circ f_i$.
+  comparable-arrows-everywhere: >-
+    Out of $r$ as in comparable-arrows; out of $s$ the arrows are $1$, $j$ and the $e_i$, with $e_i=f_i\circ j$, $j=j\circ e_i$ and $e_k=e_k\circ e_i$.
+  directed-arrows: >-
+    Every world sees the identity of $r$: $j\circ f_i=1_r$.
+  directed-arrows-everywhere: >-
+    Out of $r$ every world sees the identity; out of $s$ every arrow leads to $j$ ($j\circ e_i=j$).
+  nonidentity-arrow: >-
+    Each $f_i$.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
   # independent-pair.
   independent-pair: >-

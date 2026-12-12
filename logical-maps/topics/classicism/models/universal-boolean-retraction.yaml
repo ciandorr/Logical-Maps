@@ -24,6 +24,7 @@ settings:
   bound:
     text: >-
       Fix a strong-limit $\mu>2^{2^{\aleph_0}}$ and form the product $L$ of all nontrivial complete Boolean algebras of size below $\mu$ up to isomorphism. Represent $L=\mathcal P(A)/K$ by Sikorski's theorem. The entrance indices are $A\sqcup B$ with $B$ disjoint and countably infinite, and $J=K\oplus\mathrm{Fin}(B)$.
+  loops: none
   entrances: all-ultrafilters
   return: deterministic
   excursion: none

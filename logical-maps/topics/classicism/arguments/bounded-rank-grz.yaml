@@ -1,0 +1,14 @@
+id: bounded-rank-grz
+requires: [bounded-rank-on-finite-sets]
+choice: free
+holds: [grz]
+by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+date: '2026-12-11'
+text: >-
+  Let $p$ be true, pinned down by the finite set $N$, and let $x$ be a $p$-world of greatest rank
+  $r_N$, the identity being a $p$-world and the ranks bounded. If $y=m\circ x$ comes after $x$ and a
+  $p$-world $z$ after $y$, then $r_N(z)\ge r_N(y)\ge r_N(x)\ge r_N(z)$, so $r_N(y)=r_N(x)$ and $y$ agrees
+  on $N$ with some $g\circ x$, which is in $p$ by symmetry; by pinning $y$ is in $p$. So
+  $p\land\Box(\neg p\to\Box\neg p)$ holds at $x$, and Grz holds. This generalizes non-increasing-grz:
+  the ranks need only be bounded and change only when the arrow's behaviour on $N$, up to symmetry,
+  changes.

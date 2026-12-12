@@ -35,6 +35,21 @@ settings:
   individuals: base
   sigma: top
 meets:
+  bounded-rank-on-finite-sets: >-
+    $r_N(h)$, the number of pairs from $N$ that $h$ identifies, plus one if $h$ leads to the second object: no arrow leads back, a later arrow identifies at least those pairs, and arrows into the same object identifying the same pairs from $N$ differ on $N$ by a permutation.
+  crossing-persistent-propositions: >-
+    $p=\{k:k(0)=k(1)\}$ and $q=\{k:k(1)=k(2)\}$, symmetric, pinned down by finite sets, and persistent, since a later arrow keeps identified points identified; a function into the second object collapsing $0,1$ and nothing else is in $p\setminus q$, one collapsing $1,2$ and nothing else in $q\setminus p$.
+  crossing-persistent-propositions-somewhere: >-
+    At the first object, as in crossing-persistent-propositions.
+  directed-arrows: >-
+    Every arrow leads to a constant map into the second object.
+  directed-arrows-everywhere: >-
+    At both objects every arrow leads to a constant map into the second object.
+  symmetric-dead-end: >-
+    A constant map into the second object: every later arrow is another, its image under a
+    permutation.
+  symmetric-dead-end-everywhere: >-
+    At both objects, a constant map into the second object.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
   # independent-pair.
   independent-pair: >-

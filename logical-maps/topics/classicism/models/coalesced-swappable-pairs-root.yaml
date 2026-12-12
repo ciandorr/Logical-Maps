@@ -42,6 +42,18 @@ settings:
     record: every constant of Σ is relational, and each denotes the top element of its type.
   domains: fullest
 meets:
+  comparable-arrows: >-
+    The arrows out of the root are its identity and the distinguished arrow into $H$.
+  comparable-arrows-everywhere: >-
+    Out of the root, its identity and the arrow into $H$; out of $H$ only its identity.
+  directed-arrows: >-
+    Every arrow out of the root leads to the arrow into $H$.
+  directed-arrows-everywhere: >-
+    Out of the root every arrow leads to the arrow into $H$; $H$ has one arrow.
+  components-grz: >-
+    The one component is a one-world Henkin model.
+  components-necessary-grz: >-
+    The one component is a one-world Henkin model.
   infinitely-many-individuals-everywhere: >-
     The individuals of $H$, the $L_i$ and $A_i^\epsilon$, are infinitely many, and they are the
     root's individuals too.

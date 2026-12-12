@@ -36,6 +36,18 @@ purpose: >-
 # the full-model conditions are the group's; sigma-apart and irreversible-arrow added, opening the
 # Σ-true-atom variant.
 meets:
+  comparable-arrows: >-
+    The arrows out of $W_0$ are $1$ and $f=f\circ1$.
+  comparable-arrows-everywhere: >-
+    Out of $W_0$ the arrows are $1$ and $f$; out of $W_1$ only $1$.
+  dead-end-arrow: >-
+    $f$, since $W_1$ has only its identity.
+  dead-end-arrows-everywhere: >-
+    $f$ out of $W_0$, and the identity of $W_1$, its only arrow.
+  directed-arrows: >-
+    The identity of $W_0$ leads to $f$.
+  directed-arrows-everywhere: >-
+    Out of $W_0$ every arrow leads to $f$; $W_1$ has one arrow.
   sigma-apart: The construction does not mention Σ.
   irreversible-arrow: The world $f$ sees only itself, at which the actual-world proposition is false.
   boundedly-many-individuals: >-

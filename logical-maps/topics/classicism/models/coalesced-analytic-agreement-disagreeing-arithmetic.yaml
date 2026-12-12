@@ -37,6 +37,9 @@ purpose: >-
   Necessity of Arithmetic and Arithmetic Necessitism fail through components disagreeing on
   arithmetic; Mathematical Possibilism holds through the S5 component.
 meets:
+  component-fails-grz: >-
+    $K_0$ is a one-object group model with infinitely many propositions: its worlds form a single
+    cluster, and a proposition true at its root and false somewhere refutes Grz there.
   free-root-component: The root domains are the fullest.
 # Joined the group coalesced-sums on 1 December 2026 (Claude Opus 5.5, prompted by Cian Dorr); its
 # definition is the group's at these settings.

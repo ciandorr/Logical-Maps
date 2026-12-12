@@ -1,0 +1,28 @@
+id: barcan-t-and-modal-dot-two-imply-necessary-modal-dot-two
+premises:
+- barcan-t
+- modal-dot-two
+conclusion: necessary-modal-dot-two
+status: proved
+certificate:
+  source_id: misc
+  produced_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 9 December 2026
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 9 December 2026
+  checked_by: []
+  date: '2026-12-09'
+  lean: none
+sources:
+- Cian Dorr, suggestion of 9 December 2026.
+source_names:
+- Dorr 9 Dec
+proof: >-
+  .2 is necessary *de re*: for each $p$, $\Box(\Diamond\Box p\to\Box\Diamond p)$. For if some world $w$ had
+  $\Diamond\Box p\land\Diamond\Box\neg p$, the evaluation point would have both by 4, against the convergence
+  form of .2. BF (type $t$) with $X:=\lambda p\,.\,\Diamond\Box p\to\Box\Diamond p$ moves the quantifier inside
+  the box.
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.5, pp. 16–17
+  note: Necessitation of theorems, K and 4.
+notes: ''

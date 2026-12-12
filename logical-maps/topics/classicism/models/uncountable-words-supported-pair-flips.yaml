@@ -32,5 +32,17 @@ purpose: >-
   Specializes [[free-words-supported-pair-flips]] to an uncountable alphabet, where Intensional Choice fails
   as well.
 meets:
+  disjoint-persistent-propositions: >-
+    For distinct letters $a,b$, the propositions true at the words ending in $a$, and in $b$, supported by the empty set since the flips fix every word; a later word keeps the last letter.
+  disjoint-persistent-propositions-somewhere: >-
+    At the sole object, as in disjoint-persistent-propositions.
+  crossing-persistent-propositions: >-
+    The two propositions of disjoint-persistent-propositions.
+  crossing-persistent-propositions-somewhere: >-
+    At the sole object, as in crossing-persistent-propositions.
+  split-proposition: >-
+    The proposition true at the words of even length: a later word can add one letter or two.
+  split-proposition-somewhere: >-
+    At the sole object, as in split-proposition.
   uncountable-alphabet: The alphabet is uncountable.
 arguments: []

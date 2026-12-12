@@ -38,6 +38,13 @@ purpose: >-
   [[maximalism-incompatible-with-intensional-choice]], which the one-object members cannot, No Pure
   Contingency holding there.
 meets:
+  crossing-persistent-propositions-somewhere: >-
+    At $X$: The arrows identifying $0$ and $1$, and those identifying $1$ and $2$: symmetric sets, so propositions, and persistent; a map merging $0,1$ but not $2$ is in the first only, one merging $1,2$ but not $0$ in the second only.
+  directed-arrows: >-
+    Every world sees the identity of $W_0$: the map back composes with each $h_n$ to it.
+  directed-arrows-everywhere: >-
+    Out of $W_0$ every world sees the identity; out of $X$ every arrow leads to the map back to
+    $W_0$, which every map of $X$ precedes.
   absorbed-arrow: The arrow $h_n$ is absorbed by the constant map $c_n$ of $X$ with value $n$, $c_n\circ h_n=h_n$, which is not a permutation.
   finitely-many-propositions-everywhere: >-
     Four propositions at $W_0$, sixty-four at $X$.
@@ -63,6 +70,24 @@ meets:
       $X\setminus\{n\}$ is moved by the transposition of $y$ with the third point, which fixes $n$,
       with $\sigma\circ h_n=h_n$ an arrow.
 arguments:
+- id: returning-point-grz
+  fails: [grz]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-09'
+  text: >-
+    The singleton of the identity of $W_0$ is a proposition, symmetric since the symmetry group at
+    $W_0$ is trivial. It holds at the root; its only world is the root, which sees $h_0$, outside
+    it, which sees the root again through the map back. So no world witnesses Grz for it.
+- id: returning-point-mckinsey
+  fails: [mckinsey]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-09'
+  text: >-
+    Every world sees the identity of $W_0$ and some $h_n$. The singleton of the identity is
+    symmetric, the symmetry group at $W_0$ being trivial, so it is a proposition; every world sees
+    it and its negation, and McKinsey fails.
 - holds:
   - necessary-strong-actuality
   by: Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 25 October 2026

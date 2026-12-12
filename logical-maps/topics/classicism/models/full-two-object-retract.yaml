@@ -27,6 +27,15 @@ purpose: >-
   sees a world that sees it back by a retraction, together with an idempotent loop at the second
   object.
 meets:
+  comparable-arrows: >-
+    The arrows out of $W_0$ are $1$ and $h=h\circ1$.
+  comparable-arrows-everywhere: >-
+    Out of $W_0$ the arrows are $1$ and $h$; out of $W_1$, $1$, $j$ and $k=h\circ j$, with $j=j\circ k$.
+  directed-arrows: >-
+    Every world sees the identity of $W_0$: $j\circ h=1$.
+  directed-arrows-everywhere: >-
+    Out of $W_0$ every world sees the identity; out of $W_1$ every arrow leads to $j$ ($j\circ
+    k=j$).
   boundedly-many-propositions: >-
     $W_0$ has four propositions and $W_1$ eight, and there is no other object.
   fixed-arrow: >-
@@ -56,7 +65,16 @@ meets:
   noninvertible-retracted-arrow: $h$ is retracted by $j$ but $h\circ j=k\ne 1_{W_1}$.
   trivial-isomorphisms-everywhere: Out of $W_0$ only the identity is invertible; out of $W_1$, $j$ has
     no inverse and $k$ is a non-identity idempotent.
-arguments: []
+arguments:
+- id: second-object-irrecoverability
+  fails: [necessary-irrecoverability]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-10'
+  text: >-
+    The world $h$ ends at $W_1$, where Irrecoverability fails ([[full-two-object-retract-at-w1]]); a
+    closed sentence holds at $h$ just when it holds at the identity of $W_1$. So Irrecoverability is
+    not necessary, although it holds here, B holding.
 notes: The cited construction is a model of the map’s relational-type framework. The description identifies
   its evaluation point; construction and verification are given at the PDF locations in References. Only
   the type-t ND assertion is recorded. Everything that implies these fails with them.

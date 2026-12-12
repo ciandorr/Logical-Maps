@@ -1,0 +1,12 @@
+id: disjoint-persistent-dot-two
+requires: [disjoint-persistent-propositions]
+choice: free
+fails: [modal-dot-two]
+by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+date: '2026-12-11'
+text: >-
+  At a world $h$ in $p$ every later world is in $p$, so $\Box p$ holds there; at a world $h^{\prime}$ in
+  $q$ every later world is in $q$ and so outside $p$, so $\Box\neg p$ holds there. So $\Diamond\Box
+  p\land\Diamond\Box\neg p$ holds at the evaluation point, against .2. This is undirected-dot-two without
+  fullness: in a full model the sets of worlds after two arrows with no common later world are such
+  propositions.

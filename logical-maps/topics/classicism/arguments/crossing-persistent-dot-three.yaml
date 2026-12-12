@@ -1,0 +1,13 @@
+id: crossing-persistent-dot-three
+requires: [crossing-persistent-propositions]
+choice: free
+fails: [modal-dot-three]
+by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+date: '2026-12-11'
+text: >-
+  Let $h\in p\setminus q$ and $h^{\prime}\in q\setminus p$. Since $p$ is persistent, every world after $h$ is
+  in $p$, so $\Box p\land\neg q$ holds at $h$; symmetrically $\Box q\land\neg p$ holds at $h^{\prime}$. So
+  $\Diamond(\Box p\land\neg q)\land\Diamond(\Box q\land\neg p)$ holds at the evaluation point, against .3.
+  This is incomparable-dot-three without fullness: in a full model the sets of worlds after two
+  incomparable arrows are such propositions, and in a restricted model it is enough that some
+  persistent propositions cross, such as the sets of arrows identifying two given points.

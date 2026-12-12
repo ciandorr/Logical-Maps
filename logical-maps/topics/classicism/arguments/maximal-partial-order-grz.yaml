@@ -1,0 +1,13 @@
+id: maximal-partial-order-grz
+requires: [maximal-partial-order]
+choice: free
+holds: [grz]
+by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+date: '2026-12-09'
+text: >-
+  Let $p$ be a proposition true at the evaluation point, and $x$ a maximal member of the set of worlds
+  where $p$ holds. If a world $y$ after $x$ had $\neg p$ and a world $z$ after $y$ had $p$, then $z$
+  would be after $x$ and in the set, so $z=x$ by maximality; then $x$ and $y$ are each after the other, so
+  $y=x$ by antisymmetry, against $\neg p$ at $y$. So $p\land\Box(\neg p\to\Box\neg p)$ holds at $x$, and Grz
+  holds. Grz is valid on such a frame, so no fullness is needed: it holds whatever propositions the
+  domain contains. Maximal members are taken outright, so no choice is used.

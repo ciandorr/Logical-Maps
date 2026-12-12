@@ -1,6 +1,6 @@
 id: necessary-grz
 name: □Grz
-category: coarse
+category: advanced-modal
 statement: Necessarily, every truth could be true and necessarily impossible if false.
 formal: $\Box\forall p\, .\,p\to\Diamond(p\land\Box(\neg p\to\Box\neg p))$
 date: '2026-12-07'

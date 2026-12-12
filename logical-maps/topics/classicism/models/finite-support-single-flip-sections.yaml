@@ -42,6 +42,16 @@ purpose: >-
   algebra at $W_0$ atomic while [[boolean-completeness-t]] still fails: with current ND and □Strong
   Actuality, it separates [[atomicity-t]] from Boolean Completeness at type $t$.
 meets:
+  comparable-arrows: >-
+    The arrows out of $W_0$ are $1$ and the $f_j$, with $f_i=e_i\circ f_j$.
+  comparable-arrows-everywhere: >-
+    Out of $W_0$ as in comparable-arrows; out of $W_1$ the arrows are $1$, $\pi$ and the $e_j=f_j\circ\pi$, with $\pi=\pi\circ e_j$ and $e_i=e_i\circ e_j$.
+  directed-arrows-everywhere: >-
+    Out of $W_0$ every world sees the identity; out of $W_1$ every arrow leads to $\pi$.
+  directed-arrows: >-
+    Every world sees the identity of $W_0$: $\pi\circ f_j=1$.
+  split-by-a-point: >-
+    $a=0$, $E=\{(0,0)\}$: after any arrow come $f_*$ and $f_0$, which sends $0$ to $(0,1)$.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
   # independent-pair.
   independent-pair: >-

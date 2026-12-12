@@ -42,6 +42,21 @@ purpose: >-
   the accessible components still disagree on arithmetic and CH; the larger supply of propositions makes a
   countable family of scalar atoms at the root lack a join, so Countable Boolean Completeness fails. With a
   single individual, Mathematical Possibilism holds.
+meets:
+  disjoint-persistent-propositions: >-
+    The root propositions false at every word, with component value top at the empty word and one component and bottom elsewhere, and likewise for another component: after such an entrance come only that component's shifts of it.
+  disjoint-persistent-propositions-somewhere: >-
+    At the root, as in disjoint-persistent-propositions.
+  crossing-persistent-propositions: >-
+    The two propositions of disjoint-persistent-propositions.
+  crossing-persistent-propositions-somewhere: >-
+    At the root, as in crossing-persistent-propositions.
+  recurrent-proposition: >-
+    The root proposition true at the words of even length and false at every entrance: after any word come words of odd and then of even length.
+  split-proposition: >-
+    The root proposition true at the words of even length, with component value at every word the internal set of even shifts: a word is followed by words of either parity, a component world by shifts of either parity.
+  split-proposition-somewhere: >-
+    At the root, as in split-proposition.
 arguments:
 - id: named-possibilities
   when: {individuals: arrays}

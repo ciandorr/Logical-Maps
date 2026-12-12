@@ -48,6 +48,16 @@ purpose: >-
   an internal finite count of all propositions at every accessible point.
 sigma_scope: "any set-sized Σ"
 arguments:
+- id: forking-factors-dot-two
+  fails: [modal-dot-two]
+  choice: uses
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-11'
+  text: >-
+    A factor whose tree has height at least one, as do those for nonempty lists, which contain disjoint
+    descendant subtrees, is a full action model in which two leaves, each seeing only itself, have no
+    common later world, so .2 fails there by undirected-dot-two. These factors are $U$-many, and .2 is a
+    sentence of the object language, so by Łoś's theorem it fails in the ultraproduct.
 - id: disjoint-witnesses
   holds: [possibly-witnessed-possibility-r]
   choice: uses

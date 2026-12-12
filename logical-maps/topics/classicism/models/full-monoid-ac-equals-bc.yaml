@@ -33,6 +33,9 @@ purpose: >-
   Atomicity: [[self-atomicity-t]], Atomicity, Strong Actuality and No Pure Contingency hold, all
   boxed, while [[strong-atomicity-t]] and [[barcan-t]] fail.
 meets:
+  undirected-arrows: >-
+    $a$ and $b$: a world after $a$ is a word whose normal form ends in $a$, one after $b$ a word
+    whose normal form ends in $b$, since the rewriting $ac\to bc$ never changes a final letter.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
   # independent-pair.
   independent-pair: >-
@@ -61,7 +64,16 @@ meets:
   incomparable-free-arrows: '$a$ and $b$: each is fixed only by $1$, and neither is a left multiple of
     the other, both having length $1$ and being distinct.'
   free-nonepic-composite: $ac=bc$ with $a\ne b$, and $ac$ is fixed only by $1$.
-arguments: []
+arguments:
+- id: word-length-mckinsey
+  fails: [mckinsey]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-09'
+  text: >-
+    The relation preserves length. Let $p$ be the words of even length, a proposition as the model
+    is full. Every word $w$ sees $aw$ and $aaw$, of both parities, so every world sees $p$ and $\neg
+    p$, and McKinsey fails.
 notes: 'A one-object companion to [[full-three-object-fork]]: Self-Atomicity, Atomicity, Strong Actuality
   and No Pure Contingency hold, all boxed, while Strong Atomicity (type t) and BF (type
   t) fail. The self-atom $\{a,b\}$ is not an atom.'

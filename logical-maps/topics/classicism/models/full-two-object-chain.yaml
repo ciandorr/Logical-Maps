@@ -25,6 +25,18 @@ purpose: >-
   One of the examples of full action models in Classicism (§3.5, p. 59, fourth paragraph): the
   simplest category in which a world sees a world that cannot see it back.
 meets:
+  comparable-arrows: >-
+    The arrows out of $W_0$ are $1$ and $h=h\circ1$.
+  comparable-arrows-everywhere: >-
+    Out of $W_0$ the arrows are $1$ and $h=h\circ1$; out of $W_1$ only $1$.
+  dead-end-arrow: >-
+    $h$, since $W_1$ has only its identity.
+  dead-end-arrows-everywhere: >-
+    $h$ out of $W_0$, and the identity of $W_1$, its only arrow.
+  directed-arrows: >-
+    The identity of $W_0$ leads to $h$.
+  directed-arrows-everywhere: >-
+    Out of $W_0$ every arrow leads to $h$; $W_1$ has one arrow.
   comparable-free-arrows-everywhere: >-
     Out of $W_0$ the arrows are $1$ and $h=h\circ1$; out of $W_1$ only $1$.
   uniquely-factored-free-arrows-everywhere: >-

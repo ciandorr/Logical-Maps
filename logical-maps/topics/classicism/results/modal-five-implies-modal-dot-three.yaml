@@ -1,0 +1,26 @@
+id: modal-five-implies-modal-dot-three
+premises:
+- modal-five
+conclusion: modal-dot-three
+status: proved
+certificate:
+  source_id: misc
+  produced_by: >-
+    Standard modal logic; argument written out by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 11 December
+    2026
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 11 December 2026
+  checked_by: []
+  date: '2026-12-11'
+  lean: none
+sources:
+- Cian Dorr, suggestion of 11 December 2026.
+source_names:
+- Dorr 11 Dec
+proof: >-
+  Suppose $\Diamond(\Box p\land\neg q)$ and $\Diamond(\Box q\land\neg p)$. By 5, $\Diamond\Box q$ gives $\Box q$, against $\Diamond\neg q$. So the no-branching form holds.
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.5, pp. 16–17
+  note: Necessitation of theorems, K, T and 4.
+notes: S5 contains S4.3.

@@ -55,6 +55,18 @@ purpose: >-
   adjoining the free sites of [[full-free-monoid-glued-constants]] to Cian Dorr's two-object retract with two
   retractions, [[full-two-object-double-retraction]].
 meets:
+  undirected-arrows: >-
+    $f_1$ and $f_2$: no reduction reaches the first syllable of a reduced word, so $m\circ f_1\ne m^{\prime}\circ f_2$.
+  undirected-arrows-somewhere: >-
+    At $W_0$, as in undirected-arrows.
+  incomparable-arrows: >-
+    $f_1$ and $f_2$, as in undirected-arrows.
+  incomparable-arrows-somewhere: >-
+    At $W_0$, as in incomparable-arrows.
+  split-proposition: >-
+    The set of arrows whose reduced word has a last syllable beginning with $f_1$, a proposition since the model is full: after any arrow come one into $W_0$ (via $j_1$ if needed) followed by $f_1$, in it, and followed by $f_2$, not.
+  split-proposition-somewhere: >-
+    At $W_0$, as in split-proposition.
   infinitely-many-propositions-everywhere: >-
     The model is full, and infinitely many arrows leave each object: the words $f_k$ at $W_0$, and
     $f_k\circ j_1$ at $W_1$.

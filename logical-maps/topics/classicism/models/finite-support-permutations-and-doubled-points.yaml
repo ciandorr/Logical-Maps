@@ -39,6 +39,17 @@ purpose: >-
   at $t$), replacing GPT-6 Astra's Ω-valued model with current distinctness, which witnessed the
   same separations.
 meets:
+  crossing-persistent-propositions-somewhere: >-
+    At $W_1$, $p=\{k:k(0,0)=k(0,1)\}$ and $q=\{k:k(1,0)=k(1,1)\}$, persistent since a later arrow keeps identified points identified; the maps $f$ with $\pi_0\circ f=\pi_0$ identifying $(0,0),(0,1)$ but not $(1,0),(1,1)$, and the other way round, separate them.
+  directed-arrows-everywhere: >-
+    Out of $W_0$ every world sees the identity; out of $W_1$ every arrow leads to $\pi_0$, since
+    $g^{-1}\circ(g\circ\pi_0)=\pi_0$ and an arrow into $W_1$ followed by $\pi_0$ is a permutation
+    times $\pi_0$.
+  directed-arrows: >-
+    Every world sees the identity of $W_0$: an arrow into $W_1$ followed by $\pi_0$ is a
+    permutation, which its inverse undoes.
+  split-by-a-point: >-
+    $a=0$, $E=\{0\}\subseteq W_0$: after any arrow come a permutation fixing $0$ and one moving it.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
   # independent-pair.
   independent-pair: >-

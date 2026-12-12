@@ -1,0 +1,9 @@
+id: symmetric-dead-end-necessary-mckinsey
+requires: [symmetric-dead-end-everywhere]
+choice: free
+holds: [necessary-mckinsey]
+by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+date: '2026-12-09'
+text: >-
+  The argument symmetric-dead-end-mckinsey at the identity of every reachable object gives McKinsey
+  there, so McKinsey is necessary.

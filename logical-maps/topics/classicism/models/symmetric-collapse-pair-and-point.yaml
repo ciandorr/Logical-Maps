@@ -39,6 +39,18 @@ settings:
     [[symmetric-collapse-pair]], with a point added as in [[symmetric-two-object-all-maps]].
   sigma: top
 meets:
+  crossing-persistent-propositions: >-
+    $p=\{k:k(1)=k(2)\}$ and $q=\{k:k(2)=k(3)\}$, symmetric, pinned down by finite sets, and persistent, since a later arrow keeps identified points identified; a surjection collapsing $\{0,1,2\}$ and nothing else is in $p\setminus q$, one collapsing $\{0,1\}$ and $\{2,3\}$ in $q\setminus p$.
+  crossing-persistent-propositions-somewhere: >-
+    At $W_0$, as in crossing-persistent-propositions.
+  directed-arrows: >-
+    Every arrow out of $W_0$ leads to $k_0$.
+  directed-arrows-everywhere: >-
+    Out of $W_0$ every arrow leads to $k_0$; out of $W_1$ every arrow leads back to its identity,
+    $!\circ c_n=1_{W_1}$.
+  split-by-a-point: >-
+    $a$ any point, $E$ the fixed pair: every world sees $k_0$, with value in the pair, and $k_2$,
+    with value outside it.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 3 December 2026, checking a survey's proposal:
   # with it the group derives full-continuum-everywhere, and the general argument
   # second-order-analysis-full-continuum applies.

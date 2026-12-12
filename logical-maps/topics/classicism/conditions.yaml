@@ -48,6 +48,7 @@ conditions:
     world, and some arrow does not fix it.
 - id: irreversible-arrow
   text: Some world sees no world at which the actual-world proposition is true.
+  lean: Classicism.Meta.Intensional.Premodel.IrreversibleArrow
 - id: actual-world-isolated
   text: The actual-world proposition $a$ is in the domain and entails every truth, and no world outside
     $a$ sees a world in $a$.
@@ -106,8 +107,10 @@ conditions:
   lean: Classicism.Meta.Intensional.Premodel.InfinitelyManyIndividualsEverywhere
 - id: finitely-many-individuals-somewhere
   text: Some object reachable from the evaluation point has finitely many individuals.
+  lean: Classicism.Meta.Intensional.Premodel.FinitelyManyIndividualsSomewhere
 - id: finitely-many-propositions-somewhere
   text: Some object reachable from the evaluation point has finitely many propositions.
+  lean: Classicism.Meta.Intensional.Premodel.FinitelyManyPropositionsSomewhere
 - id: finite-extension-properties-everywhere
   text: 'At every object $v$ reachable from the evaluation point, and for $\sigma=e$ and $\sigma=t$:
     identity at type $\sigma$ is literal at the identity arrow of $v$, and some entity of type $(\sigma
@@ -166,6 +169,7 @@ conditions:
 - id: numbered-returning-arrows
   text: There are pairwise distinct arrows $h_n$ out of the evaluation object, one for each natural number
     $n$, each with a retraction $r_n$, all given by the construction without choice.
+  lean: Classicism.Meta.Intensional.Premodel.NumberedReturningArrows
 - id: countable-choice-reals-fails
   text: The construction is carried out in ZF together with a countable family $(A_n)_{n\in\omega}$ of
     nonempty sets of sets of natural numbers that has no choice function ($\neg\mathrm{AC}_\omega(\mathbb
@@ -202,13 +206,17 @@ conditions:
   text: 'Every arrow out of every object reachable from the evaluation point is an epimorphism: arrows
     after it that agree after it are equal. (Unlike epic-arrows, nothing is required of its action on
     the individuals.)'
+  lean: Classicism.Meta.Intensional.Premodel.RelationallyEpicArrows
 - id: trivial-isomorphisms-everywhere
   text: Out of every object reachable from the evaluation point, the identity is the only invertible arrow.
+  lean: Classicism.Meta.Intensional.Premodel.TrivialIsomorphismsEverywhere
 - id: noninvertible-retracted-arrow
   text: Some arrow out of the evaluation object has a retraction but is not invertible.
+  lean: Classicism.Meta.Intensional.Premodel.NoninvertibleRetractedArrow
 - id: retracted-arrows-invertible-everywhere
   text: Out of every object reachable from the evaluation point, every arrow that has a retraction is
     invertible.
+  lean: Classicism.Meta.Intensional.Premodel.RetractedArrowsInvertibleEverywhere
 - id: retractable-means-actual-pattern
   text: For every finite set $N$ of individuals at the evaluation object there is a finite $N^\prime\supseteq
     N$ such that every arrow $u$ out of that object for which some arrow $x$ makes $x\circ u$ agree with
@@ -216,10 +224,13 @@ conditions:
     the model has no symmetry group).
 - id: nonidentity-isomorphism
   text: Some invertible arrow out of the evaluation object is not its identity.
+  lean: Classicism.Meta.Intensional.Premodel.NonidentityIsomorphism
 - id: finitely-many-arrows-everywhere
   text: Out of every object reachable from the evaluation point there are finitely many arrows.
+  lean: Classicism.Meta.Intensional.Premodel.FinitelyManyArrowsEverywhere
 - id: finitely-many-individuals-everywhere
   text: There are finitely many individuals at every object reachable from the evaluation point.
+  lean: Classicism.Meta.Intensional.Premodel.FinitelyManyIndividualsEverywhere
 - id: non-injective-arrow
   text: Some arrow out of the evaluation object sends two distinct points of the set the arrows act on
     to one point.
@@ -229,6 +240,7 @@ conditions:
     different from its value on $N$.
 - id: countably-many-arrows
   text: The arrows out of the evaluation object are countably many, in bijection with the natural numbers.
+  lean: Classicism.Meta.Intensional.Premodel.CountablyManyArrows
 - id: full-continuum-everywhere
   text: At every object $v$ reachable from the evaluation point, either every type has finitely many entities
     at $v$, or there is a set $D$ of continuum many entities of one type at $v$ such that, for each $k\ge1$,
@@ -236,30 +248,38 @@ conditions:
 - id: trivial-left-stabilisers-everywhere
   text: At every object reachable from the evaluation point, the only arrow $m$ with $m\circ k=k$, for
     an arrow $k$ out of that object, is the identity of $k$’s target.
+  lean: Classicism.Meta.Intensional.Premodel.TrivialLeftStabilisersEverywhere
 - id: fixed-arrow
   text: 'Some arrow $k$ out of the evaluation object is fixed by a non-identity arrow: $m\circ k=k$ with
     $m\ne1$.'
+  lean: Classicism.Meta.Intensional.Premodel.FixedArrow
 - id: incomparable-free-arrows
   text: 'Two distinct arrows $k,k^{\prime}$ out of the evaluation object are each fixed under post-composition
     only by the identity, and neither is a left multiple of the other: $k^{\prime}\ne m\circ k$ and $k\ne
     m\circ k^{\prime}$ for every $m$.'
+  lean: Classicism.Meta.Intensional.Premodel.IncomparableFreeArrows
 - id: comparable-free-arrows
   text: 'Any two arrows out of the evaluation object that are each fixed under post-composition only by
     the identity are comparable: one is a left multiple of the other.'
+  lean: Classicism.Meta.Intensional.Premodel.ComparableFreeArrows
 - id: comparable-free-arrows-everywhere
   text: 'At every object reachable from the evaluation point, any two arrows out of it that are each fixed
     under post-composition only by the identity are comparable: one is a left multiple of the other.'
+  lean: Classicism.Meta.Intensional.Premodel.ComparableFreeArrowsEverywhere
 - id: uniquely-factored-free-arrows
   text: 'Every arrow $k$ out of the evaluation object that is fixed only by the identity factors through
     each arrow $h$ out of it in at most one way: $m\circ h=m^{\prime}\circ h=k$ implies $m=m^{\prime}$.'
+  lean: Classicism.Meta.Intensional.Premodel.UniquelyFactoredFreeArrows
 - id: uniquely-factored-free-arrows-everywhere
   text: 'At every object reachable from the evaluation point, every arrow $k$ out of it that is fixed
     only by the identity factors through each arrow $h$ out of it in at most one way: $m\circ h=m^{\prime}\circ
     h=k$ implies $m=m^{\prime}$.'
+  lean: Classicism.Meta.Intensional.Premodel.UniquelyFactoredFreeArrowsEverywhere
 - id: free-nonepic-composite
   text: There are an arrow $h$ out of the evaluation object and arrows $j\ne j^{\prime}$ after it with
     $j\circ h=j^{\prime}\circ h$, where the composite $j\circ h$ is fixed under post-composition only
     by the identity.
+  lean: Classicism.Meta.Intensional.Premodel.FreeNonepicComposite
 - id: two-actual-components
   text: At least two components are action models whose roots satisfy Actuality, and the root domain contains
     every family of component propositions with a truth value at the root (the fullest root domains).
@@ -272,9 +292,11 @@ conditions:
 - id: boundedly-many-individuals
   text: There is a natural number $n$ such that every object reachable from the evaluation point has at
     most $n$ individuals.
+  lean: Classicism.Meta.Intensional.Premodel.BoundedlyManyIndividuals
 - id: boundedly-many-propositions
   text: There is a natural number $n$ such that every object reachable from the evaluation point has at
     most $n$ propositions.
+  lean: Classicism.Meta.Intensional.Premodel.BoundedlyManyPropositions
 - id: boundedly-many-individuals-somewhere
   text: There are an object $v$ reachable from the evaluation point and a natural number $n$ such that
     every object reachable from $v$ has at most $n$ individuals.
@@ -284,9 +306,11 @@ conditions:
 - id: infinitely-many-individuals-eventually-everywhere
   text: Every object reachable from the evaluation point has an arrow to an object with infinitely many
     individuals.
+  lean: Classicism.Meta.Intensional.Premodel.InfinitelyManyIndividualsEventuallyEverywhere
 - id: infinitely-many-propositions-eventually-everywhere
   text: Every object reachable from the evaluation point has an arrow to an object with infinitely many
     propositions.
+  lean: Classicism.Meta.Intensional.Premodel.InfinitelyManyPropositionsEventuallyEverywhere
 - id: integer-stages-with-countably-pinned-pair-profiles
   text: >-
     The pure action model, including its admitted profiles at every type,
@@ -312,6 +336,7 @@ conditions:
     k'\cdot q$; and (3) some arrows $l,l'$ out of the evaluation object with a common target have
     $l\cdot q=l'\cdot q$ but $l\cdot p\ne l'\cdot p$. Here $k\cdot p$ is transport, the proposition
     $\{j:j\circ k\in p\}$ at the target.
+  lean: Classicism.Meta.Intensional.Premodel.IndependentPair
 - id: sigma-independent-pair
   text: >-
     Σ consists of exactly two propositional constants $c,d$ (type $t$), denoting propositions $p,q$ that

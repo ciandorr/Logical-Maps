@@ -102,6 +102,13 @@ lean:
     codomain-intensions: 'Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)'
     rigid-haecceity-disjunctions: 'Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)'
     finite-extension-properties-everywhere: 'Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))'
+    # cloud/r2-finite-counting (12 December 2026)
+    finitely-many-individuals-everywhere: 'Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _'
+    finitely-many-propositions-somewhere: 'Classicism.Meta.Intensional.R2Meets.loopExit_finitelyManyPropositionsSomewhere'
+    trivial-left-stabilisers-everywhere: 'Classicism.Meta.Intensional.R2Meets.loopExit_trivialLeftStabilisersEverywhere'
+    comparable-free-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.loopExit_comparableFreeArrowsEverywhere'
+    uniquely-factored-free-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.loopExit_uniquelyFactoredFreeArrowsEverywhere'
+    comparable-free-arrows: 'Classicism.Meta.Intensional.Premodel.ComparableFreeArrowsEverywhere.here Classicism.Meta.Intensional.R2Meets.loopExit_comparableFreeArrowsEverywhere'
   variants:
     individuals-fixed-infinite:
       model: Classicism.Meta.Intensional.SmallFull.loopExitNatModel
@@ -128,3 +135,9 @@ lean:
         rigid-haecceity-disjunctions: 'Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)'
         finite-extension-properties-everywhere: 'Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))'
         infinitely-many-individuals-everywhere: 'Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals_everywhere _'
+        # cloud/r2-finite-counting (12 December 2026)
+        finitely-many-propositions-somewhere: 'Classicism.Meta.Intensional.R2Meets.loopExit_finitelyManyPropositionsSomewhere'
+        trivial-left-stabilisers-everywhere: 'Classicism.Meta.Intensional.R2Meets.loopExit_trivialLeftStabilisersEverywhere'
+        comparable-free-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.loopExit_comparableFreeArrowsEverywhere'
+        uniquely-factored-free-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.loopExit_uniquelyFactoredFreeArrowsEverywhere'
+        comparable-free-arrows: 'Classicism.Meta.Intensional.Premodel.ComparableFreeArrowsEverywhere.here Classicism.Meta.Intensional.R2Meets.loopExit_comparableFreeArrowsEverywhere'

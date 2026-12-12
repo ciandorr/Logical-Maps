@@ -11,3 +11,6 @@ text: >-
   argument tuples. The model being full, the domain of each type there is that finite set of intensions,
   and the numeral $\operatorname{Suc}^n\mathbf 0$ for its size $n$, a closed term, counts the universal
   relation of any tuple of types at the identity arrow. So Finitude holds at the evaluation world.
+lean:
+- holds: finitude-r
+  ref: Classicism.Map.Arguments.finitely_many_arrows_and_individuals.finitude_r

@@ -13,3 +13,8 @@ text: 'Let $m\ne1$ fix $k$: $m\circ k=k$. The singleton $\{k\}$, in the domain s
   $\{1\}$ at $k$’s target, in the domain there, separates them; so $\{k\}$ is true at $k$ without being
   an atom there, and it is not a self-atom. As $\{k\}$ is the only possible proposition below itself,
   Self-Atomicity (type t) fails too.'
+lean:
+- fails: self-atomicity-t
+  ref: Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.self_atomicity_t
+- fails: atoms-are-self-atoms-t
+  ref: Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.atoms_are_self_atoms_t

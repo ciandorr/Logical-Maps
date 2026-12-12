@@ -12,3 +12,6 @@ text: >-
   the evaluation object exactly when it holds at the identity arrow of the arrow's target (at the world
   seen, in a Kripke-style model), so the arrow
   into $v$ is a world at which the Axiom fails, and its necessitation fails at the evaluation point.
+lean:
+- fails: necessary-axiom-of-infinity-e
+  ref: Classicism.Map.Arguments.finitely_many_individuals_somewhere.necessary_axiom_of_infinity_e

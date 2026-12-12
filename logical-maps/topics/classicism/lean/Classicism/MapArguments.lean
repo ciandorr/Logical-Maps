@@ -20,6 +20,8 @@ import Classicism.MapL6Arguments
 import Classicism.MapL7Arguments
 -- cloud/r1-arithmetic-models (12 December 2026)
 import Classicism.MapR1Arguments
+-- cloud/r2-finite-counting (12 December 2026)
+import Classicism.MapR2Arguments
 
 /-!
 # The map's general arguments, certified

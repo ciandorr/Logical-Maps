@@ -54433,10 +54433,7 @@
      {"name":
       "Classicism.Meta.Intensional.FullActionModels.mset_finitely_many_everywhere",
       "lines": [456, 462],
-      "file": "Classicism/Models/FullActionModels.lean"},
-     {"name": "Classicism.Map.Meets.instFintypeInvol",
-      "lines": [582, 582],
-      "file": "Classicism/MapModels.lean"}],
+      "file": "Classicism/Models/FullActionModels.lean"}],
     "definitions": [],
     "certificate":
     {"name":
@@ -54704,9 +54701,6 @@
       "file": "Classicism/Semantics/IntensionalExamples.lean"},
      {"name": "Classicism.Map.Meets.mset_finitely_many_propositions",
       "lines": [573, 579],
-      "file": "Classicism/MapModels.lean"},
-     {"name": "Classicism.Map.Meets.instFintypeInvol",
-      "lines": [582, 582],
       "file": "Classicism/MapModels.lean"}],
     "definitions": [],
     "certificate":
@@ -54793,9 +54787,6 @@
       "file": "Classicism/Semantics/IntensionalExamples.lean"},
      {"name": "Classicism.Map.Meets.mset_finitely_many_propositions",
       "lines": [573, 579],
-      "file": "Classicism/MapModels.lean"},
-     {"name": "Classicism.Map.Meets.instFintypeInvol",
-      "lines": [582, 582],
       "file": "Classicism/MapModels.lean"}],
     "definitions": [],
     "certificate":
@@ -54964,10 +54955,7 @@
      {"name":
       "Classicism.Meta.Intensional.FullActionModels.mset_finitely_many_everywhere",
       "lines": [456, 462],
-      "file": "Classicism/Models/FullActionModels.lean"},
-     {"name": "Classicism.Map.Meets.instFintypeInvol",
-      "lines": [582, 582],
-      "file": "Classicism/MapModels.lean"}],
+      "file": "Classicism/Models/FullActionModels.lean"}],
     "definitions": [],
     "certificate":
     {"name":
@@ -55235,9 +55223,6 @@
       "file": "Classicism/Semantics/IntensionalExamples.lean"},
      {"name": "Classicism.Map.Meets.mset_finitely_many_propositions",
       "lines": [573, 579],
-      "file": "Classicism/MapModels.lean"},
-     {"name": "Classicism.Map.Meets.instFintypeInvol",
-      "lines": [582, 582],
       "file": "Classicism/MapModels.lean"}],
     "definitions": [],
     "certificate":
@@ -55324,9 +55309,6 @@
       "file": "Classicism/Semantics/IntensionalExamples.lean"},
      {"name": "Classicism.Map.Meets.mset_finitely_many_propositions",
       "lines": [573, 579],
-      "file": "Classicism/MapModels.lean"},
-     {"name": "Classicism.Map.Meets.instFintypeInvol",
-      "lines": [582, 582],
       "file": "Classicism/MapModels.lean"}],
     "definitions": [],
     "certificate":
@@ -55491,10 +55473,7 @@
      {"name":
       "Classicism.Meta.Intensional.FullActionModels.mset_finitely_many_everywhere",
       "lines": [456, 462],
-      "file": "Classicism/Models/FullActionModels.lean"},
-     {"name": "Classicism.Map.Meets.instFintypeInvol",
-      "lines": [582, 582],
-      "file": "Classicism/MapModels.lean"}],
+      "file": "Classicism/Models/FullActionModels.lean"}],
     "definitions": [],
     "certificate":
     {"name": "Classicism.Map.Models.full_involution_group.possible_infinity_t",
@@ -55787,9 +55766,6 @@
       "file": "Classicism/Semantics/IntensionalExamples.lean"},
      {"name": "Classicism.Map.Meets.mset_finitely_many_propositions",
       "lines": [573, 579],
-      "file": "Classicism/MapModels.lean"},
-     {"name": "Classicism.Map.Meets.instFintypeInvol",
-      "lines": [582, 582],
       "file": "Classicism/MapModels.lean"}],
     "definitions": [],
     "certificate":
@@ -55897,9 +55873,6 @@
       "file": "Classicism/Semantics/IntensionalExamples.lean"},
      {"name": "Classicism.Map.Meets.mset_finitely_many_propositions",
       "lines": [573, 579],
-      "file": "Classicism/MapModels.lean"},
-     {"name": "Classicism.Map.Meets.instFintypeInvol",
-      "lines": [582, 582],
       "file": "Classicism/MapModels.lean"}],
     "definitions": [],
     "certificate":
@@ -59230,10 +59203,7 @@
      {"name":
       "Classicism.Meta.Intensional.FullActionModels.mset_finitely_many_everywhere",
       "lines": [456, 462],
-      "file": "Classicism/Models/FullActionModels.lean"},
-     {"name": "Classicism.Map.Meets.instFintypeIdem",
-      "lines": [581, 581],
-      "file": "Classicism/MapModels.lean"}],
+      "file": "Classicism/Models/FullActionModels.lean"}],
     "definitions": [],
     "certificate":
     {"name":
@@ -59572,9 +59542,6 @@
       "file": "Classicism/Semantics/IntensionalExamples.lean"},
      {"name": "Classicism.Map.Meets.mset_finitely_many_propositions",
       "lines": [573, 579],
-      "file": "Classicism/MapModels.lean"},
-     {"name": "Classicism.Map.Meets.instFintypeIdem",
-      "lines": [581, 581],
       "file": "Classicism/MapModels.lean"}],
     "definitions": [],
     "certificate":
@@ -59661,9 +59628,6 @@
       "file": "Classicism/Semantics/IntensionalExamples.lean"},
      {"name": "Classicism.Map.Meets.mset_finitely_many_propositions",
       "lines": [573, 579],
-      "file": "Classicism/MapModels.lean"},
-     {"name": "Classicism.Map.Meets.instFintypeIdem",
-      "lines": [581, 581],
       "file": "Classicism/MapModels.lean"}],
     "definitions": [],
     "certificate":
@@ -59846,10 +59810,7 @@
      {"name":
       "Classicism.Meta.Intensional.FullActionModels.mset_finitely_many_everywhere",
       "lines": [456, 462],
-      "file": "Classicism/Models/FullActionModels.lean"},
-     {"name": "Classicism.Map.Meets.instFintypeIdem",
-      "lines": [581, 581],
-      "file": "Classicism/MapModels.lean"}],
+      "file": "Classicism/Models/FullActionModels.lean"}],
     "definitions": [],
     "certificate":
     {"name": "Classicism.Map.Models.full_idempotent_monoid.possible_infinity_t",
@@ -60210,9 +60171,6 @@
       "file": "Classicism/Semantics/IntensionalExamples.lean"},
      {"name": "Classicism.Map.Meets.mset_finitely_many_propositions",
       "lines": [573, 579],
-      "file": "Classicism/MapModels.lean"},
-     {"name": "Classicism.Map.Meets.instFintypeIdem",
-      "lines": [581, 581],
       "file": "Classicism/MapModels.lean"}],
     "definitions": [],
     "certificate":
@@ -60320,9 +60278,6 @@
       "file": "Classicism/Semantics/IntensionalExamples.lean"},
      {"name": "Classicism.Map.Meets.mset_finitely_many_propositions",
       "lines": [573, 579],
-      "file": "Classicism/MapModels.lean"},
-     {"name": "Classicism.Map.Meets.instFintypeIdem",
-      "lines": [581, 581],
       "file": "Classicism/MapModels.lean"}],
     "definitions": [],
     "certificate":
@@ -100467,6 +100422,54 @@
     "lines": [71, 81],
     "file": "Classicism/MapL6Arguments.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "necessary-potential-infinity-propositions/necessary-potential-infinity-t":
+  {"proofs":
+   [{"name": "Classicism.Meta.Intensional.Premodel.holds_axInf_of_finiteCards",
+     "lines": [205, 252],
+     "file": "Classicism/Semantics/Numerals.lean"},
+    {"name": "Classicism.Meta.Intensional.Premodel.exists_finCards",
+     "lines": [326, 342],
+     "file": "Classicism/Models/L6Facts.lean"},
+    {"name": "Classicism.Meta.Intensional.possibleInfinityT_eq",
+     "lines": [61, 61],
+     "file": "Classicism/Semantics/Numerals.lean"},
+    {"name": "Classicism.Meta.Intensional.Premodel.holds_at_of_entails",
+     "lines": [86, 90],
+     "file": "Classicism/Models/R2Facts.lean"},
+    {"name":
+     "Classicism.Proofs.possible_infinity_t_implies_potential_infinity_t",
+     "lines": [130, 134],
+     "file": "Classicism/Results/Records/Infinity.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.Arguments.necessary_potential_infinity_propositions.necessary_potential_infinity_t",
+    "lines": [177, 199],
+    "file": "Classicism/MapR2Arguments.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "necessary-potential-infinity-individuals/necessary-potential-infinity-e":
+  {"proofs":
+   [{"name": "Classicism.Meta.Intensional.Premodel.holds_axInf_of_finiteCards",
+     "lines": [205, 252],
+     "file": "Classicism/Semantics/Numerals.lean"},
+    {"name": "Classicism.Meta.Intensional.Premodel.exists_finCards",
+     "lines": [326, 342],
+     "file": "Classicism/Models/L6Facts.lean"},
+    {"name": "Classicism.Meta.Intensional.possibleInfinityE_eq",
+     "lines": [60, 60],
+     "file": "Classicism/Semantics/Numerals.lean"},
+    {"name": "Classicism.Meta.Intensional.Premodel.holds_at_of_entails",
+     "lines": [86, 90],
+     "file": "Classicism/Models/R2Facts.lean"},
+    {"name":
+     "Classicism.Proofs.possible_infinity_e_implies_potential_infinity_e",
+     "lines": [123, 128],
+     "file": "Classicism/Results/Records/Infinity.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.Arguments.necessary_potential_infinity_individuals.necessary_potential_infinity_e",
+    "lines": [205, 227],
+    "file": "Classicism/MapR2Arguments.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "necessary-axiom-of-infinity-propositions/necessary-axiom-of-infinity-t":
   {"proofs":
    [{"name": "Classicism.Meta.Intensional.Premodel.holds_axInf_of_finiteCards",
@@ -100715,6 +100718,44 @@
     "lines": [668, 674],
     "file": "Classicism/MapArguments.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "full-uniquely-factored-everywhere-self-atoms-strong/necessary-self-atoms-are-strong-atoms-r":
+  {"proofs":
+   [{"name":
+     "Classicism.Map.Arguments.full_comparable_free_arrows_everywhere_self_atoms.necessary_self_atoms_are_atoms_r",
+     "lines": [249, 259],
+     "file": "Classicism/MapR2Arguments.lean"},
+    {"name": "Classicism.R2Atoms.nec_saa_implies_nec_sasa_r2",
+     "lines": [30, 32],
+     "file": "Classicism/Results/Other/R2Atoms.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.Arguments.full_uniquely_factored_everywhere_self_atoms_strong.necessary_self_atoms_are_strong_atoms_r",
+    "lines": [265, 274],
+    "file": "Classicism/MapR2Arguments.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "full-self-atomicity-trivial-stabilisers/necessary-self-atomicity-r":
+  {"proofs":
+   [{"name":
+     "Classicism.Map.Arguments.intensional_choice_well_ordering.necessary_intensional_choice_r",
+     "lines": [98, 116],
+     "file": "Classicism/MapL6Arguments.lean"},
+    {"name": "Classicism.Meta.Intensional.Premodel.Full.codomainIntensions",
+     "lines": [114, 116],
+     "file": "Classicism/Models/L6Conditions.lean"},
+    {"name":
+     "Classicism.Meta.necessary_self_atomicity_t_and_necessary_intensional_choice_imply_necessary_self_atomicity_r",
+     "lines": [877, 889],
+     "file": "Classicism/Results/Arity.lean"},
+    {"name":
+     "Classicism.Meta.Intensional.Premodel.holds_box_selfAtomicityT_of_trivial",
+     "lines": [144, 150],
+     "file": "Classicism/Models/R2SelfAtoms.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.Arguments.full_self_atomicity_trivial_stabilisers.necessary_self_atomicity_r",
+    "lines": [138, 153],
+    "file": "Classicism/MapR2Arguments.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "full-rigid-comprehension/necessary-rigid-comprehension-r":
   {"proofs":
    [{"name":
@@ -100727,6 +100768,29 @@
     "lines": [236, 243],
     "file": "Classicism/MapArguments.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "full-fixed-arrow-no-self-atom/self-atomicity-t":
+  {"proofs":
+   [{"name":
+     "Classicism.Meta.Intensional.Premodel.not_holds_selfAtomicityT_of_fixed",
+     "lines": [83, 94],
+     "file": "Classicism/Models/R2SelfAtoms.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.self_atomicity_t",
+    "lines": [126, 132],
+    "file": "Classicism/MapR2Arguments.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "full-fixed-arrow-no-self-atom/atoms-are-self-atoms-t":
+  {"proofs":
+   [{"name": "Classicism.Meta.Intensional.Premodel.not_holds_aasaT_of_fixed",
+     "lines": [73, 81],
+     "file": "Classicism/Models/R2SelfAtoms.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.atoms_are_self_atoms_t",
+    "lines": [118, 124],
+    "file": "Classicism/MapR2Arguments.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "full-epic-barcan/necessary-barcan-r":
   {"proofs":
    [{"name": "Classicism.Meta.Intensional.Premodel.holds_box_bf_of_epic",
@@ -100736,6 +100800,49 @@
    {"name": "Classicism.Map.Arguments.full_epic_barcan.necessary_barcan_r",
     "lines": [249, 255],
     "file": "Classicism/MapArguments.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "full-epic-barcan-relational/necessary-barcan-relational":
+  {"proofs":
+   [{"name": "Classicism.Meta.Intensional.Premodel.full_map_surjective_of_epi",
+     "lines": [110, 124],
+     "file": "Classicism/Semantics/Arrows.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.Arguments.full_epic_barcan_relational.necessary_barcan_relational",
+    "lines": [159, 171],
+    "file": "Classicism/MapR2Arguments.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "full-comparable-free-arrows-self-atoms/self-atoms-are-atoms-r":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.self_atoms_are_atoms_t_implies_self_atoms_are_atoms_r",
+     "lines": [1003, 1021],
+     "file": "Classicism/Results/Records/Lattice.lean"},
+    {"name":
+     "Classicism.Meta.Intensional.Premodel.holds_selfAtomsAreAtomsT_of_comparable",
+     "lines": [169, 220],
+     "file": "Classicism/Models/R2SelfAtoms.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.Arguments.full_comparable_free_arrows_self_atoms.self_atoms_are_atoms_r",
+    "lines": [233, 243],
+    "file": "Classicism/MapR2Arguments.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "full-comparable-free-arrows-everywhere-self-atoms/necessary-self-atoms-are-atoms-r":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.necessary_self_atoms_are_atoms_t_implies_necessary_self_atoms_are_atoms_r",
+     "lines": [1023, 1027],
+     "file": "Classicism/Results/Records/Lattice.lean"},
+    {"name":
+     "Classicism.Meta.Intensional.Premodel.holds_box_selfAtomsAreAtomsT_of_comparable",
+     "lines": [222, 229],
+     "file": "Classicism/Models/R2SelfAtoms.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.Arguments.full_comparable_free_arrows_everywhere_self_atoms.necessary_self_atoms_are_atoms_r",
+    "lines": [249, 259],
+    "file": "Classicism/MapR2Arguments.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "full-atomicity/necessary-atomicity-r":
   {"proofs":
@@ -100768,6 +100875,17 @@
     "lines": [162, 168],
     "file": "Classicism/MapArguments.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "finitely-many-propositions-somewhere/necessary-axiom-of-infinity-t":
+  {"proofs":
+   [{"name": "Classicism.Meta.Intensional.Premodel.not_holds_axInf_of_finite",
+     "lines": [169, 203],
+     "file": "Classicism/Semantics/Numerals.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.Arguments.finitely_many_propositions_somewhere.necessary_axiom_of_infinity_t",
+    "lines": [104, 112],
+    "file": "Classicism/MapR2Arguments.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "finitely-many-propositions-everywhere/possible-infinity-t":
   {"proofs":
    [{"name":
@@ -100779,6 +100897,28 @@
     "Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t",
     "lines": [174, 181],
     "file": "Classicism/MapArguments.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "finitely-many-individuals-somewhere/necessary-axiom-of-infinity-e":
+  {"proofs":
+   [{"name": "Classicism.Meta.Intensional.Premodel.not_holds_axInf_of_finite",
+     "lines": [169, 203],
+     "file": "Classicism/Semantics/Numerals.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.Arguments.finitely_many_individuals_somewhere.necessary_axiom_of_infinity_e",
+    "lines": [89, 98],
+    "file": "Classicism/MapR2Arguments.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "finitely-many-arrows-and-individuals/finitude-r":
+  {"proofs":
+   [{"name": "Classicism.Meta.Intensional.Premodel.holdsAx_finitude",
+     "lines": [45, 54],
+     "file": "Classicism/Models/R2Facts.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.Arguments.finitely_many_arrows_and_individuals.finitude_r",
+    "lines": [24, 29],
+    "file": "Classicism/MapR2Arguments.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "finite-support-one-object/weakly-inextensible-comprehension/weakly-inextensible-comprehension-r":
   {"proofs":
@@ -100910,6 +101050,34 @@
     "Classicism.Map.Arguments.finite_support_one_object.actual_world.actuality",
     "lines": [480, 482],
     "file": "Classicism/MapArguments.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "finite-rigidity-finite-everywhere/necessary-finite-weak-inextensibility-r":
+  {"proofs":
+   [{"name": "Classicism.Meta.R2.finitude_entails_nfwi",
+     "lines": [119, 124],
+     "file": "Classicism/Models/R2Facts.lean"},
+    {"name": "Classicism.Meta.Intensional.Premodel.holdsAx_finitude",
+     "lines": [45, 54],
+     "file": "Classicism/Models/R2Facts.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.Arguments.finite_rigidity_finite_everywhere.necessary_finite_weak_inextensibility_r",
+    "lines": [75, 83],
+    "file": "Classicism/MapR2Arguments.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "finite-rigidity-finite-everywhere/finite-weak-inextensibility-r":
+  {"proofs":
+   [{"name": "Classicism.Proofs.finitude_finite_weak_inextensibility",
+     "lines": [459, 461],
+     "file": "Classicism/Results/Records/L4.lean"},
+    {"name": "Classicism.Meta.Intensional.Premodel.holdsAx_finitude",
+     "lines": [45, 54],
+     "file": "Classicism/Models/R2Facts.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.Arguments.finite_rigidity_finite_everywhere.finite_weak_inextensibility_r",
+    "lines": [66, 73],
+    "file": "Classicism/MapR2Arguments.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "fewer-propositions-after/pure-b-r":
   {"proofs":
@@ -101243,6 +101411,28 @@
     "Classicism.Map.Arguments.coalesced_sums.actuality_singleton_root.actuality",
     "lines": [523, 529],
     "file": "Classicism/MapArguments.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "boundedly-many-propositions/potential-infinity-t":
+  {"proofs":
+   [{"name": "Classicism.Meta.Intensional.Premodel.not_holds_potInf_of_bounded",
+     "lines": [34, 88],
+     "file": "Classicism/Models/R2Bounded.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.Arguments.boundedly_many_propositions.potential_infinity_t",
+    "lines": [292, 297],
+    "file": "Classicism/MapR2Arguments.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "boundedly-many-individuals/potential-infinity-e":
+  {"proofs":
+   [{"name": "Classicism.Meta.Intensional.Premodel.not_holds_potInf_of_bounded",
+     "lines": [34, 88],
+     "file": "Classicism/Models/R2Bounded.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.Arguments.boundedly_many_individuals.potential_infinity_e",
+    "lines": [280, 286],
+    "file": "Classicism/MapR2Arguments.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "barcan-d6/barcan-r":
   {"proofs":

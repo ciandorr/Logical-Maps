@@ -10,3 +10,8 @@ text: >-
   finite cardinality; C proves this for each $n$, and the model satisfies C. Every relation is
   therefore [[finite-relations|finite]] at every reachable object, rigid or not, and Finite
   Weak Inextensibility holds there with its necessitation, and with it the other finiteness principles. No choice is used.
+lean:
+- holds: finite-weak-inextensibility-r
+  ref: Classicism.Map.Arguments.finite_rigidity_finite_everywhere.finite_weak_inextensibility_r
+- holds: necessary-finite-weak-inextensibility-r
+  ref: Classicism.Map.Arguments.finite_rigidity_finite_everywhere.necessary_finite_weak_inextensibility_r

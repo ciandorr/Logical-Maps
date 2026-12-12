@@ -109,3 +109,8 @@ lean:
     actual-world-isolated: Classicism.Meta.Intensional.SymFull.actualWorldIsolated (M := Classicism.Meta.Intensional.SymFull.permsCollapses)
     # cloud/r6-result-models (12 December 2026)
     rigid-haecceity-disjunctions: Classicism.Meta.Intensional.SymFull.r6_rhd Classicism.Meta.Intensional.SymFull.permsCollapses
+    # cloud/r2-finite-counting (12 December 2026)
+    finitely-many-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyArrowsEverywhere _'
+    finitely-many-individuals-everywhere: 'Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyIndividualsEverywhere _'
+    boundedly-many-individuals: 'Classicism.Meta.Intensional.R2Meets.symFull_boundedlyManyIndividuals _'
+    boundedly-many-propositions: 'Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyArrowsEverywhere _)'

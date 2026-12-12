@@ -14,3 +14,6 @@ text: >-
   m\rangle:\langle\bar a,m\rangle\in Y\}$, since $k\circ m=k\circ m'$ only if $m=m'$. Nothing here
   concerns the individuals. So BF holds at every relational type at every object reachable from the
   evaluation point.
+lean:
+- holds: necessary-barcan-relational
+  ref: Classicism.Map.Arguments.full_epic_barcan_relational.necessary_barcan_relational

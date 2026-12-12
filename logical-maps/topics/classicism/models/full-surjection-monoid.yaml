@@ -253,3 +253,5 @@ lean:
     # cloud/l6-topic-arguments (12 December 2026)
     finite-extension-properties-everywhere: Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj))
     infinitely-many-propositions-everywhere: Classicism.Meta.Intensional.MSet.infinitelyManyPropositionsEverywhere (Classicism.Meta.Intensional.FullActionModels.surj)
+    # cloud/r2-finite-counting (12 December 2026)
+    finitely-many-individuals-everywhere: 'Classicism.Meta.Intensional.Premodel.OneIndividual.finitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.R2Meets.mset_oneIndividual _)'

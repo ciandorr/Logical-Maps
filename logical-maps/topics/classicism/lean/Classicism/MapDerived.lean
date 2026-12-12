@@ -225,6 +225,18 @@ theorem full_idempotent_monoid.modal_dot_two : Statements.Models.full_idempotent
 theorem full_idempotent_monoid.necessary_modal_dot_two : Statements.Models.full_idempotent_monoid.necessary_modal_dot_two :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.Idem.directed_everywhere)⟩
 
+/-- `full-idempotent-monoid`: Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_idempotent_monoid.finite_weak_inextensibility_r : Statements.Models.full_idempotent_monoid.finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.finite_weak_inextensibility_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.R2Meets.idem_finitelyManyArrowsEverywhere) (Classicism.Meta.Intensional.Premodel.OneIndividual.finitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.R2Meets.mset_oneIndividual _))⟩
+
+/-- `full-idempotent-monoid`: □Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_idempotent_monoid.necessary_finite_weak_inextensibility_r : Statements.Models.full_idempotent_monoid.necessary_finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.necessary_finite_weak_inextensibility_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.R2Meets.idem_finitelyManyArrowsEverywhere) (Classicism.Meta.Intensional.Premodel.OneIndividual.finitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.R2Meets.mset_oneIndividual _))⟩
+
+/-- `full-idempotent-monoid`: Finitude holds, by the argument `finitely-many-arrows-and-individuals`. -/
+theorem full_idempotent_monoid.finitude_r : Statements.Models.full_idempotent_monoid.finitude_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.finitely_many_arrows_and_individuals.finitude_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.R2Meets.idem_finitelyManyArrowsEverywhere) (Classicism.Meta.Intensional.Premodel.OneIndividual.finitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.R2Meets.mset_oneIndividual _))⟩
+
 /-- `full-idempotent-monoid`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
 theorem full_idempotent_monoid.possible_infinity_t : Statements.Models.full_idempotent_monoid.possible_infinity_t :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.FullActionModels.mset_finitely_many_everywhere Classicism.Meta.Intensional.Idem)⟩
@@ -241,9 +253,21 @@ theorem full_idempotent_monoid.axiom_of_infinity_t : Statements.Models.full_idem
 theorem full_idempotent_monoid.necessary_atomicity_r : Statements.Models.full_idempotent_monoid.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Idem)⟩
 
+/-- `full-idempotent-monoid`: □Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-everywhere-self-atoms`. -/
+theorem full_idempotent_monoid.necessary_self_atoms_are_atoms_r : Statements.Models.full_idempotent_monoid.necessary_self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.full_comparable_free_arrows_everywhere_self_atoms.necessary_self_atoms_are_atoms_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.R2Meets.idem_comparableFreeArrowsEverywhere)⟩
+
+/-- `full-idempotent-monoid`: Self-Atomicity (type t) fails, by the argument `full-fixed-arrow-no-self-atom`. -/
+theorem full_idempotent_monoid.self_atomicity_t : Statements.Models.full_idempotent_monoid.self_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.self_atomicity_t (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.R2Meets.idem_fixedArrow)⟩
+
 /-- `full-idempotent-monoid`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_idempotent_monoid.necessary_rigid_comprehension_r : Statements.Models.full_idempotent_monoid.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Idem)⟩
+
+/-- `full-idempotent-monoid`: □Self-atoms are strong atoms holds, by the argument `full-uniquely-factored-everywhere-self-atoms-strong`. -/
+theorem full_idempotent_monoid.necessary_self_atoms_are_strong_atoms_r : Statements.Models.full_idempotent_monoid.necessary_self_atoms_are_strong_atoms_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.full_uniquely_factored_everywhere_self_atoms_strong.necessary_self_atoms_are_strong_atoms_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.R2Meets.idem_comparableFreeArrowsEverywhere) (Classicism.Meta.Intensional.R2Meets.idem_uniquelyFactoredFreeArrowsEverywhere)⟩
 
 /-- `full-idempotent-monoid`: □Intensional Choice holds, by the argument `intensional-choice-well-ordering`. -/
 theorem full_idempotent_monoid.necessary_intensional_choice_r : Statements.Models.full_idempotent_monoid.necessary_intensional_choice_r :=
@@ -353,6 +377,18 @@ theorem full_idempotent_monoid_sigma_true_atom.modal_dot_two : Statements.Models
 theorem full_idempotent_monoid_sigma_true_atom.necessary_modal_dot_two : Statements.Models.full_idempotent_monoid_sigma_true_atom.necessary_modal_dot_two :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.Idem.directed_everywhere)⟩
 
+/-- `full-idempotent-monoid-sigma-true-atom`: Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_idempotent_monoid_sigma_true_atom.finite_weak_inextensibility_r : Statements.Models.full_idempotent_monoid_sigma_true_atom.finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.finite_weak_inextensibility_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.R2Meets.idem_finitelyManyArrowsEverywhere) (Classicism.Meta.Intensional.Premodel.OneIndividual.finitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.R2Meets.mset_oneIndividual _))⟩
+
+/-- `full-idempotent-monoid-sigma-true-atom`: □Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_idempotent_monoid_sigma_true_atom.necessary_finite_weak_inextensibility_r : Statements.Models.full_idempotent_monoid_sigma_true_atom.necessary_finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.necessary_finite_weak_inextensibility_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.R2Meets.idem_finitelyManyArrowsEverywhere) (Classicism.Meta.Intensional.Premodel.OneIndividual.finitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.R2Meets.mset_oneIndividual _))⟩
+
+/-- `full-idempotent-monoid-sigma-true-atom`: Finitude holds, by the argument `finitely-many-arrows-and-individuals`. -/
+theorem full_idempotent_monoid_sigma_true_atom.finitude_r : Statements.Models.full_idempotent_monoid_sigma_true_atom.finitude_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.finitely_many_arrows_and_individuals.finitude_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.R2Meets.idem_finitelyManyArrowsEverywhere) (Classicism.Meta.Intensional.Premodel.OneIndividual.finitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.R2Meets.mset_oneIndividual _))⟩
+
 /-- `full-idempotent-monoid-sigma-true-atom`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
 theorem full_idempotent_monoid_sigma_true_atom.possible_infinity_t : Statements.Models.full_idempotent_monoid_sigma_true_atom.possible_infinity_t :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.FullActionModels.mset_finitely_many_everywhere Classicism.Meta.Intensional.Idem)⟩
@@ -369,9 +405,25 @@ theorem full_idempotent_monoid_sigma_true_atom.axiom_of_infinity_t : Statements.
 theorem full_idempotent_monoid_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_idempotent_monoid_sigma_true_atom.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Idem)⟩
 
+/-- `full-idempotent-monoid-sigma-true-atom`: □Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-everywhere-self-atoms`. -/
+theorem full_idempotent_monoid_sigma_true_atom.necessary_self_atoms_are_atoms_r : Statements.Models.full_idempotent_monoid_sigma_true_atom.necessary_self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.full_comparable_free_arrows_everywhere_self_atoms.necessary_self_atoms_are_atoms_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.R2Meets.idem_comparableFreeArrowsEverywhere)⟩
+
+/-- `full-idempotent-monoid-sigma-true-atom`: Self-Atomicity (type t) fails, by the argument `full-fixed-arrow-no-self-atom`. -/
+theorem full_idempotent_monoid_sigma_true_atom.self_atomicity_t : Statements.Models.full_idempotent_monoid_sigma_true_atom.self_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.self_atomicity_t (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.R2Meets.idem_fixedArrow)⟩
+
+/-- `full-idempotent-monoid-sigma-true-atom`: Atoms are self-atoms (type t) fails, by the argument `full-fixed-arrow-no-self-atom`. -/
+theorem full_idempotent_monoid_sigma_true_atom.atoms_are_self_atoms_t : Statements.Models.full_idempotent_monoid_sigma_true_atom.atoms_are_self_atoms_t :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.atoms_are_self_atoms_t (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.R2Meets.idem_fixedArrow)⟩
+
 /-- `full-idempotent-monoid-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_idempotent_monoid_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_idempotent_monoid_sigma_true_atom.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Idem)⟩
+
+/-- `full-idempotent-monoid-sigma-true-atom`: □Self-atoms are strong atoms holds, by the argument `full-uniquely-factored-everywhere-self-atoms-strong`. -/
+theorem full_idempotent_monoid_sigma_true_atom.necessary_self_atoms_are_strong_atoms_r : Statements.Models.full_idempotent_monoid_sigma_true_atom.necessary_self_atoms_are_strong_atoms_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.full_uniquely_factored_everywhere_self_atoms_strong.necessary_self_atoms_are_strong_atoms_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.R2Meets.idem_comparableFreeArrowsEverywhere) (Classicism.Meta.Intensional.R2Meets.idem_uniquelyFactoredFreeArrowsEverywhere)⟩
 
 /-- `full-idempotent-monoid-sigma-true-atom`: □Intensional Choice holds, by the argument `intensional-choice-well-ordering`. -/
 theorem full_idempotent_monoid_sigma_true_atom.necessary_intensional_choice_r : Statements.Models.full_idempotent_monoid_sigma_true_atom.necessary_intensional_choice_r :=
@@ -452,6 +504,18 @@ theorem full_involution_group.arithmetic_necessitism : Statements.Models.full_in
 /-- `full-involution-group`: Gallin Extensional Comprehension holds, by the argument `coherent-retractions`. -/
 theorem full_involution_group.gallin_extensional_comprehension_r : Statements.Models.full_involution_group.gallin_extensional_comprehension_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.coherent_retractions.gallin_extensional_comprehension_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.FullActionModels.group_coherent Classicism.Meta.Intensional.Invol)⟩
+
+/-- `full-involution-group`: Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_involution_group.finite_weak_inextensibility_r : Statements.Models.full_involution_group.finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.finite_weak_inextensibility_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.R2Meets.invol_finitelyManyArrowsEverywhere) (Classicism.Meta.Intensional.Premodel.OneIndividual.finitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.R2Meets.mset_oneIndividual _))⟩
+
+/-- `full-involution-group`: □Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_involution_group.necessary_finite_weak_inextensibility_r : Statements.Models.full_involution_group.necessary_finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.necessary_finite_weak_inextensibility_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.R2Meets.invol_finitelyManyArrowsEverywhere) (Classicism.Meta.Intensional.Premodel.OneIndividual.finitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.R2Meets.mset_oneIndividual _))⟩
+
+/-- `full-involution-group`: Finitude holds, by the argument `finitely-many-arrows-and-individuals`. -/
+theorem full_involution_group.finitude_r : Statements.Models.full_involution_group.finitude_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.finitely_many_arrows_and_individuals.finitude_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.R2Meets.invol_finitelyManyArrowsEverywhere) (Classicism.Meta.Intensional.Premodel.OneIndividual.finitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.R2Meets.mset_oneIndividual _))⟩
 
 /-- `full-involution-group`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
 theorem full_involution_group.possible_infinity_t : Statements.Models.full_involution_group.possible_infinity_t :=
@@ -561,6 +625,18 @@ theorem full_involution_group_sigma_true_atom.arithmetic_necessitism : Statement
 theorem full_involution_group_sigma_true_atom.gallin_extensional_comprehension_r : Statements.Models.full_involution_group_sigma_true_atom.gallin_extensional_comprehension_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.coherent_retractions.gallin_extensional_comprehension_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.FullActionModels.group_coherent Classicism.Meta.Intensional.Invol)⟩
 
+/-- `full-involution-group-sigma-true-atom`: Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_involution_group_sigma_true_atom.finite_weak_inextensibility_r : Statements.Models.full_involution_group_sigma_true_atom.finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.finite_weak_inextensibility_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.R2Meets.invol_finitelyManyArrowsEverywhere) (Classicism.Meta.Intensional.Premodel.OneIndividual.finitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.R2Meets.mset_oneIndividual _))⟩
+
+/-- `full-involution-group-sigma-true-atom`: □Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_involution_group_sigma_true_atom.necessary_finite_weak_inextensibility_r : Statements.Models.full_involution_group_sigma_true_atom.necessary_finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.necessary_finite_weak_inextensibility_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.R2Meets.invol_finitelyManyArrowsEverywhere) (Classicism.Meta.Intensional.Premodel.OneIndividual.finitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.R2Meets.mset_oneIndividual _))⟩
+
+/-- `full-involution-group-sigma-true-atom`: Finitude holds, by the argument `finitely-many-arrows-and-individuals`. -/
+theorem full_involution_group_sigma_true_atom.finitude_r : Statements.Models.full_involution_group_sigma_true_atom.finitude_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.finitely_many_arrows_and_individuals.finitude_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.R2Meets.invol_finitelyManyArrowsEverywhere) (Classicism.Meta.Intensional.Premodel.OneIndividual.finitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.R2Meets.mset_oneIndividual _))⟩
+
 /-- `full-involution-group-sigma-true-atom`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
 theorem full_involution_group_sigma_true_atom.possible_infinity_t : Statements.Models.full_involution_group_sigma_true_atom.possible_infinity_t :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.FullActionModels.mset_finitely_many_everywhere Classicism.Meta.Intensional.Invol)⟩
@@ -660,6 +736,18 @@ theorem full_involution_group_sigma_opposite_singletons.arithmetic_necessitism :
 /-- `full-involution-group-sigma-opposite-singletons`: Gallin Extensional Comprehension holds, by the argument `coherent-retractions`. -/
 theorem full_involution_group_sigma_opposite_singletons.gallin_extensional_comprehension_r : Statements.Models.full_involution_group_sigma_opposite_singletons.gallin_extensional_comprehension_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.coherent_retractions.gallin_extensional_comprehension_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.FullActionModels.group_coherent Classicism.Meta.Intensional.Invol)⟩
+
+/-- `full-involution-group-sigma-opposite-singletons`: Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_involution_group_sigma_opposite_singletons.finite_weak_inextensibility_r : Statements.Models.full_involution_group_sigma_opposite_singletons.finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.finite_weak_inextensibility_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.R2Meets.invol_finitelyManyArrowsEverywhere) (Classicism.Meta.Intensional.Premodel.OneIndividual.finitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.R2Meets.mset_oneIndividual _))⟩
+
+/-- `full-involution-group-sigma-opposite-singletons`: □Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_involution_group_sigma_opposite_singletons.necessary_finite_weak_inextensibility_r : Statements.Models.full_involution_group_sigma_opposite_singletons.necessary_finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.necessary_finite_weak_inextensibility_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.R2Meets.invol_finitelyManyArrowsEverywhere) (Classicism.Meta.Intensional.Premodel.OneIndividual.finitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.R2Meets.mset_oneIndividual _))⟩
+
+/-- `full-involution-group-sigma-opposite-singletons`: Finitude holds, by the argument `finitely-many-arrows-and-individuals`. -/
+theorem full_involution_group_sigma_opposite_singletons.finitude_r : Statements.Models.full_involution_group_sigma_opposite_singletons.finitude_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.finitely_many_arrows_and_individuals.finitude_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.R2Meets.invol_finitelyManyArrowsEverywhere) (Classicism.Meta.Intensional.Premodel.OneIndividual.finitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.R2Meets.mset_oneIndividual _))⟩
 
 /-- `full-involution-group-sigma-opposite-singletons`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
 theorem full_involution_group_sigma_opposite_singletons.possible_infinity_t : Statements.Models.full_involution_group_sigma_opposite_singletons.possible_infinity_t :=
@@ -1401,6 +1489,18 @@ theorem full_two_object_chain.necessary_modal_dot_two : Statements.Models.full_t
 theorem full_two_object_chain.pure_b_r : Statements.Models.full_two_object_chain.pure_b_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.fewer_propositions_after.pure_b_r (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.chain_fewer_propositions_after)⟩
 
+/-- `full-two-object-chain`: Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_two_object_chain.finite_weak_inextensibility_r : Statements.Models.full_two_object_chain.finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.finite_weak_inextensibility_r (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.chain_finitelyManyArrowsEverywhere) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `full-two-object-chain`: □Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_two_object_chain.necessary_finite_weak_inextensibility_r : Statements.Models.full_two_object_chain.necessary_finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.necessary_finite_weak_inextensibility_r (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.chain_finitelyManyArrowsEverywhere) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `full-two-object-chain`: Finitude holds, by the argument `finitely-many-arrows-and-individuals`. -/
+theorem full_two_object_chain.finitude_r : Statements.Models.full_two_object_chain.finitude_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_arrows_and_individuals.finitude_r (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.chain_finitelyManyArrowsEverywhere) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
 /-- `full-two-object-chain`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
 theorem full_two_object_chain.possible_infinity_t : Statements.Models.full_two_object_chain.possible_infinity_t :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.chain_finitely_many_everywhere)⟩
@@ -1417,6 +1517,10 @@ theorem full_two_object_chain.axiom_of_infinity_t : Statements.Models.full_two_o
 theorem full_two_object_chain.necessary_atomicity_r : Statements.Models.full_two_object_chain.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
 
+/-- `full-two-object-chain`: □Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-everywhere-self-atoms`. -/
+theorem full_two_object_chain.necessary_self_atoms_are_atoms_r : Statements.Models.full_two_object_chain.necessary_self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_comparable_free_arrows_everywhere_self_atoms.necessary_self_atoms_are_atoms_r (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.linear_comparableFreeArrowsEverywhere _)⟩
+
 /-- `full-two-object-chain`: □BF holds, by the argument `full-epic-barcan`. -/
 theorem full_two_object_chain.necessary_barcan_r : Statements.Models.full_two_object_chain.necessary_barcan_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_epic_barcan.necessary_barcan_r (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.FullActionModels.chain_epic)⟩
@@ -1424,6 +1528,10 @@ theorem full_two_object_chain.necessary_barcan_r : Statements.Models.full_two_ob
 /-- `full-two-object-chain`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_two_object_chain.necessary_rigid_comprehension_r : Statements.Models.full_two_object_chain.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-two-object-chain`: □Self-atoms are strong atoms holds, by the argument `full-uniquely-factored-everywhere-self-atoms-strong`. -/
+theorem full_two_object_chain.necessary_self_atoms_are_strong_atoms_r : Statements.Models.full_two_object_chain.necessary_self_atoms_are_strong_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_uniquely_factored_everywhere_self_atoms_strong.necessary_self_atoms_are_strong_atoms_r (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.linear_comparableFreeArrowsEverywhere _) (Classicism.Meta.Intensional.R2Meets.preorder_uniquelyFactoredFreeArrowsEverywhere _)⟩
 
 /-- `full-two-object-chain`: □Intensional Choice holds, by the argument `intensional-choice-well-ordering`. -/
 theorem full_two_object_chain.necessary_intensional_choice_r : Statements.Models.full_two_object_chain.necessary_intensional_choice_r :=
@@ -1525,6 +1633,18 @@ theorem full_two_object_chain_sigma_true_atom.necessary_modal_dot_two : Statemen
 theorem full_two_object_chain_sigma_true_atom.pure_b_r : Statements.Models.full_two_object_chain_sigma_true_atom.pure_b_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.fewer_propositions_after.pure_b_r (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.chain_fewer_propositions_after)⟩
 
+/-- `full-two-object-chain-sigma-true-atom`: Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_two_object_chain_sigma_true_atom.finite_weak_inextensibility_r : Statements.Models.full_two_object_chain_sigma_true_atom.finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.finite_weak_inextensibility_r (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.chain_finitelyManyArrowsEverywhere) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `full-two-object-chain-sigma-true-atom`: □Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_two_object_chain_sigma_true_atom.necessary_finite_weak_inextensibility_r : Statements.Models.full_two_object_chain_sigma_true_atom.necessary_finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.necessary_finite_weak_inextensibility_r (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.chain_finitelyManyArrowsEverywhere) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `full-two-object-chain-sigma-true-atom`: Finitude holds, by the argument `finitely-many-arrows-and-individuals`. -/
+theorem full_two_object_chain_sigma_true_atom.finitude_r : Statements.Models.full_two_object_chain_sigma_true_atom.finitude_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_arrows_and_individuals.finitude_r (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.chain_finitelyManyArrowsEverywhere) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
 /-- `full-two-object-chain-sigma-true-atom`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
 theorem full_two_object_chain_sigma_true_atom.possible_infinity_t : Statements.Models.full_two_object_chain_sigma_true_atom.possible_infinity_t :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.chain_finitely_many_everywhere)⟩
@@ -1541,6 +1661,10 @@ theorem full_two_object_chain_sigma_true_atom.axiom_of_infinity_t : Statements.M
 theorem full_two_object_chain_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_two_object_chain_sigma_true_atom.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
 
+/-- `full-two-object-chain-sigma-true-atom`: □Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-everywhere-self-atoms`. -/
+theorem full_two_object_chain_sigma_true_atom.necessary_self_atoms_are_atoms_r : Statements.Models.full_two_object_chain_sigma_true_atom.necessary_self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_comparable_free_arrows_everywhere_self_atoms.necessary_self_atoms_are_atoms_r (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.linear_comparableFreeArrowsEverywhere _)⟩
+
 /-- `full-two-object-chain-sigma-true-atom`: □BF holds, by the argument `full-epic-barcan`. -/
 theorem full_two_object_chain_sigma_true_atom.necessary_barcan_r : Statements.Models.full_two_object_chain_sigma_true_atom.necessary_barcan_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_epic_barcan.necessary_barcan_r (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.FullActionModels.chain_epic)⟩
@@ -1548,6 +1672,10 @@ theorem full_two_object_chain_sigma_true_atom.necessary_barcan_r : Statements.Mo
 /-- `full-two-object-chain-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_two_object_chain_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_two_object_chain_sigma_true_atom.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-two-object-chain-sigma-true-atom`: □Self-atoms are strong atoms holds, by the argument `full-uniquely-factored-everywhere-self-atoms-strong`. -/
+theorem full_two_object_chain_sigma_true_atom.necessary_self_atoms_are_strong_atoms_r : Statements.Models.full_two_object_chain_sigma_true_atom.necessary_self_atoms_are_strong_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_uniquely_factored_everywhere_self_atoms_strong.necessary_self_atoms_are_strong_atoms_r (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.linear_comparableFreeArrowsEverywhere _) (Classicism.Meta.Intensional.R2Meets.preorder_uniquelyFactoredFreeArrowsEverywhere _)⟩
 
 /-- `full-two-object-chain-sigma-true-atom`: □Intensional Choice holds, by the argument `intensional-choice-well-ordering`. -/
 theorem full_two_object_chain_sigma_true_atom.necessary_intensional_choice_r : Statements.Models.full_two_object_chain_sigma_true_atom.necessary_intensional_choice_r :=
@@ -1637,6 +1765,18 @@ theorem full_two_object_retract.modal_dot_two : Statements.Models.full_two_objec
 theorem full_two_object_retract.necessary_modal_dot_two : Statements.Models.full_two_object_retract.necessary_modal_dot_two :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.retract_directed_everywhere)⟩
 
+/-- `full-two-object-retract`: Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_two_object_retract.finite_weak_inextensibility_r : Statements.Models.full_two_object_retract.finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.finite_weak_inextensibility_r (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.retract_finitelyManyArrowsEverywhere) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `full-two-object-retract`: □Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_two_object_retract.necessary_finite_weak_inextensibility_r : Statements.Models.full_two_object_retract.necessary_finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.necessary_finite_weak_inextensibility_r (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.retract_finitelyManyArrowsEverywhere) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `full-two-object-retract`: Finitude holds, by the argument `finitely-many-arrows-and-individuals`. -/
+theorem full_two_object_retract.finitude_r : Statements.Models.full_two_object_retract.finitude_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_arrows_and_individuals.finitude_r (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.retract_finitelyManyArrowsEverywhere) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
 /-- `full-two-object-retract`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
 theorem full_two_object_retract.possible_infinity_t : Statements.Models.full_two_object_retract.possible_infinity_t :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.retract_finitely_many_everywhere)⟩
@@ -1652,6 +1792,14 @@ theorem full_two_object_retract.axiom_of_infinity_t : Statements.Models.full_two
 /-- `full-two-object-retract`: □Atomicity holds, by the argument `full-atomicity`. -/
 theorem full_two_object_retract.necessary_atomicity_r : Statements.Models.full_two_object_retract.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-two-object-retract`: Self-Atomicity (type t) fails, by the argument `full-fixed-arrow-no-self-atom`. -/
+theorem full_two_object_retract.self_atomicity_t : Statements.Models.full_two_object_retract.self_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.self_atomicity_t (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.retract_fixedArrow)⟩
+
+/-- `full-two-object-retract`: Atoms are self-atoms (type t) fails, by the argument `full-fixed-arrow-no-self-atom`. -/
+theorem full_two_object_retract.atoms_are_self_atoms_t : Statements.Models.full_two_object_retract.atoms_are_self_atoms_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.atoms_are_self_atoms_t (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.retract_fixedArrow)⟩
 
 /-- `full-two-object-retract`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_two_object_retract.necessary_rigid_comprehension_r : Statements.Models.full_two_object_retract.necessary_rigid_comprehension_r :=
@@ -1765,6 +1913,18 @@ theorem full_two_object_retract_sigma_true_atom.modal_dot_two : Statements.Model
 theorem full_two_object_retract_sigma_true_atom.necessary_modal_dot_two : Statements.Models.full_two_object_retract_sigma_true_atom.necessary_modal_dot_two :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.retract_directed_everywhere)⟩
 
+/-- `full-two-object-retract-sigma-true-atom`: Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_two_object_retract_sigma_true_atom.finite_weak_inextensibility_r : Statements.Models.full_two_object_retract_sigma_true_atom.finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.finite_weak_inextensibility_r (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.retract_finitelyManyArrowsEverywhere) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `full-two-object-retract-sigma-true-atom`: □Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_two_object_retract_sigma_true_atom.necessary_finite_weak_inextensibility_r : Statements.Models.full_two_object_retract_sigma_true_atom.necessary_finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.necessary_finite_weak_inextensibility_r (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.retract_finitelyManyArrowsEverywhere) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `full-two-object-retract-sigma-true-atom`: Finitude holds, by the argument `finitely-many-arrows-and-individuals`. -/
+theorem full_two_object_retract_sigma_true_atom.finitude_r : Statements.Models.full_two_object_retract_sigma_true_atom.finitude_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_arrows_and_individuals.finitude_r (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.retract_finitelyManyArrowsEverywhere) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
 /-- `full-two-object-retract-sigma-true-atom`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
 theorem full_two_object_retract_sigma_true_atom.possible_infinity_t : Statements.Models.full_two_object_retract_sigma_true_atom.possible_infinity_t :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.retract_finitely_many_everywhere)⟩
@@ -1780,6 +1940,14 @@ theorem full_two_object_retract_sigma_true_atom.axiom_of_infinity_t : Statements
 /-- `full-two-object-retract-sigma-true-atom`: □Atomicity holds, by the argument `full-atomicity`. -/
 theorem full_two_object_retract_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_two_object_retract_sigma_true_atom.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-two-object-retract-sigma-true-atom`: Self-Atomicity (type t) fails, by the argument `full-fixed-arrow-no-self-atom`. -/
+theorem full_two_object_retract_sigma_true_atom.self_atomicity_t : Statements.Models.full_two_object_retract_sigma_true_atom.self_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.self_atomicity_t (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.retract_fixedArrow)⟩
+
+/-- `full-two-object-retract-sigma-true-atom`: Atoms are self-atoms (type t) fails, by the argument `full-fixed-arrow-no-self-atom`. -/
+theorem full_two_object_retract_sigma_true_atom.atoms_are_self_atoms_t : Statements.Models.full_two_object_retract_sigma_true_atom.atoms_are_self_atoms_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.atoms_are_self_atoms_t (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.retract_fixedArrow)⟩
 
 /-- `full-two-object-retract-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_two_object_retract_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_two_object_retract_sigma_true_atom.necessary_rigid_comprehension_r :=
@@ -2349,9 +2517,25 @@ theorem full_two_object_chain_free_loop.axiom_of_infinity_t : Statements.Models.
 theorem full_two_object_chain_free_loop.necessary_atomicity_r : Statements.Models.full_two_object_chain_free_loop.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
 
+/-- `full-two-object-chain-free-loop`: □Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-everywhere-self-atoms`. -/
+theorem full_two_object_chain_free_loop.necessary_self_atoms_are_atoms_r : Statements.Models.full_two_object_chain_free_loop.necessary_self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_comparable_free_arrows_everywhere_self_atoms.necessary_self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.chainLoop_comparableFreeArrowsEverywhere)⟩
+
+/-- `full-two-object-chain-free-loop`: Self-Atomicity (type t) fails, by the argument `full-fixed-arrow-no-self-atom`. -/
+theorem full_two_object_chain_free_loop.self_atomicity_t : Statements.Models.full_two_object_chain_free_loop.self_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.self_atomicity_t (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.chainLoop_fixedArrow)⟩
+
+/-- `full-two-object-chain-free-loop`: Atoms are self-atoms (type t) fails, by the argument `full-fixed-arrow-no-self-atom`. -/
+theorem full_two_object_chain_free_loop.atoms_are_self_atoms_t : Statements.Models.full_two_object_chain_free_loop.atoms_are_self_atoms_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.atoms_are_self_atoms_t (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.chainLoop_fixedArrow)⟩
+
 /-- `full-two-object-chain-free-loop`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_two_object_chain_free_loop.necessary_rigid_comprehension_r : Statements.Models.full_two_object_chain_free_loop.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-two-object-chain-free-loop`: □Self-atoms are strong atoms holds, by the argument `full-uniquely-factored-everywhere-self-atoms-strong`. -/
+theorem full_two_object_chain_free_loop.necessary_self_atoms_are_strong_atoms_r : Statements.Models.full_two_object_chain_free_loop.necessary_self_atoms_are_strong_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_uniquely_factored_everywhere_self_atoms_strong.necessary_self_atoms_are_strong_atoms_r (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.chainLoop_comparableFreeArrowsEverywhere) (Classicism.Meta.Intensional.R2Meets.chainLoop_uniquelyFactoredFreeArrowsEverywhere)⟩
 
 /-- `full-two-object-chain-free-loop`: □Intensional Choice holds, by the argument `intensional-choice-well-ordering`. -/
 theorem full_two_object_chain_free_loop.necessary_intensional_choice_r : Statements.Models.full_two_object_chain_free_loop.necessary_intensional_choice_r :=
@@ -2364,6 +2548,10 @@ theorem full_two_object_chain_free_loop.grz : Statements.Models.full_two_object_
 /-- `full-two-object-chain-free-loop`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
 theorem full_two_object_chain_free_loop.truths_are_nd_necessary : Statements.Models.full_two_object_chain_free_loop.truths_are_nd_necessary :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.chainLoop_isolated)⟩
+
+/-- `full-two-object-chain-free-loop`: □Potential Infinity (type t) holds, by the argument `necessary-potential-infinity-propositions`. -/
+theorem full_two_object_chain_free_loop.necessary_potential_infinity_t : Statements.Models.full_two_object_chain_free_loop.necessary_potential_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessary_potential_infinity_propositions.necessary_potential_infinity_t (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))) (Classicism.Meta.Intensional.R2Meets.chainLoop_infinitelyManyPropositionsEventuallyEverywhere)⟩
 
 /-- `full-two-object-chain-free-loop`: □Relational Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
 theorem full_two_object_chain_free_loop.necessary_relational_choice_r : Statements.Models.full_two_object_chain_free_loop.necessary_relational_choice_r :=
@@ -2465,9 +2653,25 @@ theorem full_two_object_chain_free_loop_sigma_true_atom.axiom_of_infinity_t : St
 theorem full_two_object_chain_free_loop_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_two_object_chain_free_loop_sigma_true_atom.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
 
+/-- `full-two-object-chain-free-loop-sigma-true-atom`: □Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-everywhere-self-atoms`. -/
+theorem full_two_object_chain_free_loop_sigma_true_atom.necessary_self_atoms_are_atoms_r : Statements.Models.full_two_object_chain_free_loop_sigma_true_atom.necessary_self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_comparable_free_arrows_everywhere_self_atoms.necessary_self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.chainLoop_comparableFreeArrowsEverywhere)⟩
+
+/-- `full-two-object-chain-free-loop-sigma-true-atom`: Self-Atomicity (type t) fails, by the argument `full-fixed-arrow-no-self-atom`. -/
+theorem full_two_object_chain_free_loop_sigma_true_atom.self_atomicity_t : Statements.Models.full_two_object_chain_free_loop_sigma_true_atom.self_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.self_atomicity_t (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.chainLoop_fixedArrow)⟩
+
+/-- `full-two-object-chain-free-loop-sigma-true-atom`: Atoms are self-atoms (type t) fails, by the argument `full-fixed-arrow-no-self-atom`. -/
+theorem full_two_object_chain_free_loop_sigma_true_atom.atoms_are_self_atoms_t : Statements.Models.full_two_object_chain_free_loop_sigma_true_atom.atoms_are_self_atoms_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.atoms_are_self_atoms_t (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.chainLoop_fixedArrow)⟩
+
 /-- `full-two-object-chain-free-loop-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_two_object_chain_free_loop_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_two_object_chain_free_loop_sigma_true_atom.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-two-object-chain-free-loop-sigma-true-atom`: □Self-atoms are strong atoms holds, by the argument `full-uniquely-factored-everywhere-self-atoms-strong`. -/
+theorem full_two_object_chain_free_loop_sigma_true_atom.necessary_self_atoms_are_strong_atoms_r : Statements.Models.full_two_object_chain_free_loop_sigma_true_atom.necessary_self_atoms_are_strong_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_uniquely_factored_everywhere_self_atoms_strong.necessary_self_atoms_are_strong_atoms_r (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.chainLoop_comparableFreeArrowsEverywhere) (Classicism.Meta.Intensional.R2Meets.chainLoop_uniquelyFactoredFreeArrowsEverywhere)⟩
 
 /-- `full-two-object-chain-free-loop-sigma-true-atom`: □Intensional Choice holds, by the argument `intensional-choice-well-ordering`. -/
 theorem full_two_object_chain_free_loop_sigma_true_atom.necessary_intensional_choice_r : Statements.Models.full_two_object_chain_free_loop_sigma_true_atom.necessary_intensional_choice_r :=
@@ -2480,6 +2684,10 @@ theorem full_two_object_chain_free_loop_sigma_true_atom.grz : Statements.Models.
 /-- `full-two-object-chain-free-loop-sigma-true-atom`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
 theorem full_two_object_chain_free_loop_sigma_true_atom.truths_are_nd_necessary : Statements.Models.full_two_object_chain_free_loop_sigma_true_atom.truths_are_nd_necessary :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.chainLoop_isolated)⟩
+
+/-- `full-two-object-chain-free-loop-sigma-true-atom`: □Potential Infinity (type t) holds, by the argument `necessary-potential-infinity-propositions`. -/
+theorem full_two_object_chain_free_loop_sigma_true_atom.necessary_potential_infinity_t : Statements.Models.full_two_object_chain_free_loop_sigma_true_atom.necessary_potential_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.necessary_potential_infinity_propositions.necessary_potential_infinity_t (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))) (Classicism.Meta.Intensional.R2Meets.chainLoop_infinitelyManyPropositionsEventuallyEverywhere)⟩
 
 /-- `full-two-object-chain-free-loop-sigma-true-atom`: □Relational Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
 theorem full_two_object_chain_free_loop_sigma_true_atom.necessary_relational_choice_r : Statements.Models.full_two_object_chain_free_loop_sigma_true_atom.necessary_relational_choice_r :=
@@ -2577,9 +2785,25 @@ theorem full_two_object_chain_free_loop_individuals_fixed_infinite.axiom_of_infi
 theorem full_two_object_chain_free_loop_individuals_fixed_infinite.necessary_atomicity_r : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
 
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite`: □Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-everywhere-self-atoms`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite.necessary_self_atoms_are_atoms_r : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite.necessary_self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_comparable_free_arrows_everywhere_self_atoms.necessary_self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.R2Meets.chainLoop_comparableFreeArrowsEverywhere)⟩
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite`: Self-Atomicity (type t) fails, by the argument `full-fixed-arrow-no-self-atom`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite.self_atomicity_t : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite.self_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.self_atomicity_t (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.R2Meets.chainLoop_fixedArrow)⟩
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite`: Atoms are self-atoms (type t) fails, by the argument `full-fixed-arrow-no-self-atom`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite.atoms_are_self_atoms_t : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite.atoms_are_self_atoms_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.atoms_are_self_atoms_t (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.R2Meets.chainLoop_fixedArrow)⟩
+
 /-- `full-two-object-chain-free-loop-individuals-fixed-infinite`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_two_object_chain_free_loop_individuals_fixed_infinite.necessary_rigid_comprehension_r : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite`: □Self-atoms are strong atoms holds, by the argument `full-uniquely-factored-everywhere-self-atoms-strong`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite.necessary_self_atoms_are_strong_atoms_r : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite.necessary_self_atoms_are_strong_atoms_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_uniquely_factored_everywhere_self_atoms_strong.necessary_self_atoms_are_strong_atoms_r (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.R2Meets.chainLoop_comparableFreeArrowsEverywhere) (Classicism.Meta.Intensional.R2Meets.chainLoop_uniquelyFactoredFreeArrowsEverywhere)⟩
 
 /-- `full-two-object-chain-free-loop-individuals-fixed-infinite`: Axiom of Infinity (type e) holds, by the argument `infinitely-many-individuals`. -/
 theorem full_two_object_chain_free_loop_individuals_fixed_infinite.axiom_of_infinity_e : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite.axiom_of_infinity_e :=
@@ -2604,6 +2828,10 @@ theorem full_two_object_chain_free_loop_individuals_fixed_infinite.truths_are_nd
 /-- `full-two-object-chain-free-loop-individuals-fixed-infinite`: □Axiom of Infinity (type e) holds, by the argument `necessary-axiom-of-infinity-individuals`. -/
 theorem full_two_object_chain_free_loop_individuals_fixed_infinite.necessary_axiom_of_infinity_e : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite.necessary_axiom_of_infinity_e :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessary_axiom_of_infinity_individuals.necessary_axiom_of_infinity_e (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals_everywhere _)⟩
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite`: □Potential Infinity (type t) holds, by the argument `necessary-potential-infinity-propositions`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite.necessary_potential_infinity_t : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite.necessary_potential_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessary_potential_infinity_propositions.necessary_potential_infinity_t (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))) (Classicism.Meta.Intensional.R2Meets.chainLoop_infinitelyManyPropositionsEventuallyEverywhere)⟩
 
 /-- `full-two-object-chain-free-loop-individuals-fixed-infinite`: □Relational Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
 theorem full_two_object_chain_free_loop_individuals_fixed_infinite.necessary_relational_choice_r : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite.necessary_relational_choice_r :=
@@ -2689,9 +2917,25 @@ theorem full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_at
 theorem full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
 
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite-sigma-true-atom`: □Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-everywhere-self-atoms`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.necessary_self_atoms_are_atoms_r : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.necessary_self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_comparable_free_arrows_everywhere_self_atoms.necessary_self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.R2Meets.chainLoop_comparableFreeArrowsEverywhere)⟩
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite-sigma-true-atom`: Self-Atomicity (type t) fails, by the argument `full-fixed-arrow-no-self-atom`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.self_atomicity_t : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.self_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.self_atomicity_t (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.R2Meets.chainLoop_fixedArrow)⟩
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite-sigma-true-atom`: Atoms are self-atoms (type t) fails, by the argument `full-fixed-arrow-no-self-atom`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.atoms_are_self_atoms_t : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.atoms_are_self_atoms_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.atoms_are_self_atoms_t (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.R2Meets.chainLoop_fixedArrow)⟩
+
 /-- `full-two-object-chain-free-loop-individuals-fixed-infinite-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite-sigma-true-atom`: □Self-atoms are strong atoms holds, by the argument `full-uniquely-factored-everywhere-self-atoms-strong`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.necessary_self_atoms_are_strong_atoms_r : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.necessary_self_atoms_are_strong_atoms_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_uniquely_factored_everywhere_self_atoms_strong.necessary_self_atoms_are_strong_atoms_r (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.R2Meets.chainLoop_comparableFreeArrowsEverywhere) (Classicism.Meta.Intensional.R2Meets.chainLoop_uniquelyFactoredFreeArrowsEverywhere)⟩
 
 /-- `full-two-object-chain-free-loop-individuals-fixed-infinite-sigma-true-atom`: Axiom of Infinity (type e) holds, by the argument `infinitely-many-individuals`. -/
 theorem full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_e : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_e :=
@@ -2716,6 +2960,10 @@ theorem full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_at
 /-- `full-two-object-chain-free-loop-individuals-fixed-infinite-sigma-true-atom`: □Axiom of Infinity (type e) holds, by the argument `necessary-axiom-of-infinity-individuals`. -/
 theorem full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.necessary_axiom_of_infinity_e : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.necessary_axiom_of_infinity_e :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessary_axiom_of_infinity_individuals.necessary_axiom_of_infinity_e (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals_everywhere _)⟩
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite-sigma-true-atom`: □Potential Infinity (type t) holds, by the argument `necessary-potential-infinity-propositions`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.necessary_potential_infinity_t : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.necessary_potential_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.necessary_potential_infinity_propositions.necessary_potential_infinity_t (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))) (Classicism.Meta.Intensional.R2Meets.chainLoop_infinitelyManyPropositionsEventuallyEverywhere)⟩
 
 /-- `full-two-object-chain-free-loop-individuals-fixed-infinite-sigma-true-atom`: □Relational Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
 theorem full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.necessary_relational_choice_r : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.necessary_relational_choice_r :=
@@ -2769,6 +3017,18 @@ theorem full_two_object_double_retraction.arithmetic_necessitism : Statements.Mo
 theorem full_two_object_double_retraction.modal_dot_two : Statements.Models.full_two_object_double_retraction.modal_dot_two :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.doubleRetraction_directed)⟩
 
+/-- `full-two-object-double-retraction`: Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_two_object_double_retraction.finite_weak_inextensibility_r : Statements.Models.full_two_object_double_retraction.finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.finite_weak_inextensibility_r (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.doubleRetraction_finitelyManyArrowsEverywhere) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `full-two-object-double-retraction`: □Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_two_object_double_retraction.necessary_finite_weak_inextensibility_r : Statements.Models.full_two_object_double_retraction.necessary_finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.necessary_finite_weak_inextensibility_r (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.doubleRetraction_finitelyManyArrowsEverywhere) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `full-two-object-double-retraction`: Finitude holds, by the argument `finitely-many-arrows-and-individuals`. -/
+theorem full_two_object_double_retraction.finitude_r : Statements.Models.full_two_object_double_retraction.finitude_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_arrows_and_individuals.finitude_r (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.doubleRetraction_finitelyManyArrowsEverywhere) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
 /-- `full-two-object-double-retraction`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
 theorem full_two_object_double_retraction.possible_infinity_t : Statements.Models.full_two_object_double_retraction.possible_infinity_t :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.doubleRetraction_finitely_many_everywhere)⟩
@@ -2784,6 +3044,14 @@ theorem full_two_object_double_retraction.axiom_of_infinity_t : Statements.Model
 /-- `full-two-object-double-retraction`: □Atomicity holds, by the argument `full-atomicity`. -/
 theorem full_two_object_double_retraction.necessary_atomicity_r : Statements.Models.full_two_object_double_retraction.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-two-object-double-retraction`: Self-Atomicity (type t) fails, by the argument `full-fixed-arrow-no-self-atom`. -/
+theorem full_two_object_double_retraction.self_atomicity_t : Statements.Models.full_two_object_double_retraction.self_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.self_atomicity_t (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.doubleRetraction_fixedArrow)⟩
+
+/-- `full-two-object-double-retraction`: Atoms are self-atoms (type t) fails, by the argument `full-fixed-arrow-no-self-atom`. -/
+theorem full_two_object_double_retraction.atoms_are_self_atoms_t : Statements.Models.full_two_object_double_retraction.atoms_are_self_atoms_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.atoms_are_self_atoms_t (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.doubleRetraction_fixedArrow)⟩
 
 /-- `full-two-object-double-retraction`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_two_object_double_retraction.necessary_rigid_comprehension_r : Statements.Models.full_two_object_double_retraction.necessary_rigid_comprehension_r :=
@@ -2881,6 +3149,18 @@ theorem full_two_object_double_retraction_sigma_true_atom.arithmetic_necessitism
 theorem full_two_object_double_retraction_sigma_true_atom.modal_dot_two : Statements.Models.full_two_object_double_retraction_sigma_true_atom.modal_dot_two :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.doubleRetraction_directed)⟩
 
+/-- `full-two-object-double-retraction-sigma-true-atom`: Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_two_object_double_retraction_sigma_true_atom.finite_weak_inextensibility_r : Statements.Models.full_two_object_double_retraction_sigma_true_atom.finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.finite_weak_inextensibility_r (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.doubleRetraction_finitelyManyArrowsEverywhere) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `full-two-object-double-retraction-sigma-true-atom`: □Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_two_object_double_retraction_sigma_true_atom.necessary_finite_weak_inextensibility_r : Statements.Models.full_two_object_double_retraction_sigma_true_atom.necessary_finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.necessary_finite_weak_inextensibility_r (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.doubleRetraction_finitelyManyArrowsEverywhere) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `full-two-object-double-retraction-sigma-true-atom`: Finitude holds, by the argument `finitely-many-arrows-and-individuals`. -/
+theorem full_two_object_double_retraction_sigma_true_atom.finitude_r : Statements.Models.full_two_object_double_retraction_sigma_true_atom.finitude_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_arrows_and_individuals.finitude_r (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.doubleRetraction_finitelyManyArrowsEverywhere) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
 /-- `full-two-object-double-retraction-sigma-true-atom`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
 theorem full_two_object_double_retraction_sigma_true_atom.possible_infinity_t : Statements.Models.full_two_object_double_retraction_sigma_true_atom.possible_infinity_t :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.doubleRetraction_finitely_many_everywhere)⟩
@@ -2896,6 +3176,14 @@ theorem full_two_object_double_retraction_sigma_true_atom.axiom_of_infinity_t : 
 /-- `full-two-object-double-retraction-sigma-true-atom`: □Atomicity holds, by the argument `full-atomicity`. -/
 theorem full_two_object_double_retraction_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_two_object_double_retraction_sigma_true_atom.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-two-object-double-retraction-sigma-true-atom`: Self-Atomicity (type t) fails, by the argument `full-fixed-arrow-no-self-atom`. -/
+theorem full_two_object_double_retraction_sigma_true_atom.self_atomicity_t : Statements.Models.full_two_object_double_retraction_sigma_true_atom.self_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.self_atomicity_t (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.doubleRetraction_fixedArrow)⟩
+
+/-- `full-two-object-double-retraction-sigma-true-atom`: Atoms are self-atoms (type t) fails, by the argument `full-fixed-arrow-no-self-atom`. -/
+theorem full_two_object_double_retraction_sigma_true_atom.atoms_are_self_atoms_t : Statements.Models.full_two_object_double_retraction_sigma_true_atom.atoms_are_self_atoms_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.atoms_are_self_atoms_t (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.doubleRetraction_fixedArrow)⟩
 
 /-- `full-two-object-double-retraction-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_two_object_double_retraction_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_two_object_double_retraction_sigma_true_atom.necessary_rigid_comprehension_r :=
@@ -3001,6 +3289,18 @@ theorem full_three_object_fork.necessary_mckinsey : Statements.Models.full_three
 theorem full_three_object_fork.modal_dot_two : Statements.Models.full_three_object_fork.modal_dot_two :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.fork_directed)⟩
 
+/-- `full-three-object-fork`: Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_three_object_fork.finite_weak_inextensibility_r : Statements.Models.full_three_object_fork.finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.finite_weak_inextensibility_r (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `full-three-object-fork`: □Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_three_object_fork.necessary_finite_weak_inextensibility_r : Statements.Models.full_three_object_fork.necessary_finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.necessary_finite_weak_inextensibility_r (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `full-three-object-fork`: Finitude holds, by the argument `finitely-many-arrows-and-individuals`. -/
+theorem full_three_object_fork.finitude_r : Statements.Models.full_three_object_fork.finitude_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_arrows_and_individuals.finitude_r (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
 /-- `full-three-object-fork`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
 theorem full_three_object_fork.possible_infinity_t : Statements.Models.full_three_object_fork.possible_infinity_t :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.fork_finitely_many_everywhere)⟩
@@ -3017,9 +3317,17 @@ theorem full_three_object_fork.axiom_of_infinity_t : Statements.Models.full_thre
 theorem full_three_object_fork.necessary_atomicity_r : Statements.Models.full_three_object_fork.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
 
+/-- `full-three-object-fork`: Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-self-atoms`. -/
+theorem full_three_object_fork.self_atoms_are_atoms_r : Statements.Models.full_three_object_fork.self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_comparable_free_arrows_self_atoms.self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.r2_fork_comparableFree)⟩
+
 /-- `full-three-object-fork`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_three_object_fork.necessary_rigid_comprehension_r : Statements.Models.full_three_object_fork.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-three-object-fork`: □Self-Atomicity holds, by the argument `full-self-atomicity-trivial-stabilisers`. -/
+theorem full_three_object_fork.necessary_self_atomicity_r : Statements.Models.full_three_object_fork.necessary_self_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_self_atomicity_trivial_stabilisers.necessary_self_atomicity_r (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.r2_fork_trivStab)⟩
 
 /-- `full-three-object-fork`: □.3 fails, by the argument `incomparable-necessary-dot-three`. -/
 theorem full_three_object_fork.necessary_modal_dot_three : Statements.Models.full_three_object_fork.necessary_modal_dot_three :=
@@ -3129,6 +3437,18 @@ theorem full_three_object_fork_sigma_true_atom.necessary_mckinsey : Statements.M
 theorem full_three_object_fork_sigma_true_atom.modal_dot_two : Statements.Models.full_three_object_fork_sigma_true_atom.modal_dot_two :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.fork_directed)⟩
 
+/-- `full-three-object-fork-sigma-true-atom`: Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_three_object_fork_sigma_true_atom.finite_weak_inextensibility_r : Statements.Models.full_three_object_fork_sigma_true_atom.finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.finite_weak_inextensibility_r (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `full-three-object-fork-sigma-true-atom`: □Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_three_object_fork_sigma_true_atom.necessary_finite_weak_inextensibility_r : Statements.Models.full_three_object_fork_sigma_true_atom.necessary_finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.necessary_finite_weak_inextensibility_r (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `full-three-object-fork-sigma-true-atom`: Finitude holds, by the argument `finitely-many-arrows-and-individuals`. -/
+theorem full_three_object_fork_sigma_true_atom.finitude_r : Statements.Models.full_three_object_fork_sigma_true_atom.finitude_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_arrows_and_individuals.finitude_r (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
 /-- `full-three-object-fork-sigma-true-atom`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
 theorem full_three_object_fork_sigma_true_atom.possible_infinity_t : Statements.Models.full_three_object_fork_sigma_true_atom.possible_infinity_t :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.fork_finitely_many_everywhere)⟩
@@ -3145,9 +3465,17 @@ theorem full_three_object_fork_sigma_true_atom.axiom_of_infinity_t : Statements.
 theorem full_three_object_fork_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_three_object_fork_sigma_true_atom.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
 
+/-- `full-three-object-fork-sigma-true-atom`: Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-self-atoms`. -/
+theorem full_three_object_fork_sigma_true_atom.self_atoms_are_atoms_r : Statements.Models.full_three_object_fork_sigma_true_atom.self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_comparable_free_arrows_self_atoms.self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.r2_fork_comparableFree)⟩
+
 /-- `full-three-object-fork-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_three_object_fork_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_three_object_fork_sigma_true_atom.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-three-object-fork-sigma-true-atom`: □Self-Atomicity holds, by the argument `full-self-atomicity-trivial-stabilisers`. -/
+theorem full_three_object_fork_sigma_true_atom.necessary_self_atomicity_r : Statements.Models.full_three_object_fork_sigma_true_atom.necessary_self_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_self_atomicity_trivial_stabilisers.necessary_self_atomicity_r (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.r2_fork_trivStab)⟩
 
 /-- `full-three-object-fork-sigma-true-atom`: □.3 fails, by the argument `incomparable-necessary-dot-three`. -/
 theorem full_three_object_fork_sigma_true_atom.necessary_modal_dot_three : Statements.Models.full_three_object_fork_sigma_true_atom.necessary_modal_dot_three :=
@@ -3269,9 +3597,17 @@ theorem full_three_object_fork_individuals_fixed_infinite.axiom_of_infinity_t : 
 theorem full_three_object_fork_individuals_fixed_infinite.necessary_atomicity_r : Statements.Models.full_three_object_fork_individuals_fixed_infinite.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
 
+/-- `full-three-object-fork-individuals-fixed-infinite`: Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-self-atoms`. -/
+theorem full_three_object_fork_individuals_fixed_infinite.self_atoms_are_atoms_r : Statements.Models.full_three_object_fork_individuals_fixed_infinite.self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_comparable_free_arrows_self_atoms.self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.r2_fork_comparableFree)⟩
+
 /-- `full-three-object-fork-individuals-fixed-infinite`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_three_object_fork_individuals_fixed_infinite.necessary_rigid_comprehension_r : Statements.Models.full_three_object_fork_individuals_fixed_infinite.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-three-object-fork-individuals-fixed-infinite`: □Self-Atomicity holds, by the argument `full-self-atomicity-trivial-stabilisers`. -/
+theorem full_three_object_fork_individuals_fixed_infinite.necessary_self_atomicity_r : Statements.Models.full_three_object_fork_individuals_fixed_infinite.necessary_self_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_self_atomicity_trivial_stabilisers.necessary_self_atomicity_r (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.r2_fork_trivStab)⟩
 
 /-- `full-three-object-fork-individuals-fixed-infinite`: □.3 fails, by the argument `incomparable-necessary-dot-three`. -/
 theorem full_three_object_fork_individuals_fixed_infinite.necessary_modal_dot_three : Statements.Models.full_three_object_fork_individuals_fixed_infinite.necessary_modal_dot_three :=
@@ -3393,9 +3729,17 @@ theorem full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.axiom_
 theorem full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
 
+/-- `full-three-object-fork-individuals-fixed-infinite-sigma-true-atom`: Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-self-atoms`. -/
+theorem full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.self_atoms_are_atoms_r : Statements.Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_comparable_free_arrows_self_atoms.self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.r2_fork_comparableFree)⟩
+
 /-- `full-three-object-fork-individuals-fixed-infinite-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-three-object-fork-individuals-fixed-infinite-sigma-true-atom`: □Self-Atomicity holds, by the argument `full-self-atomicity-trivial-stabilisers`. -/
+theorem full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.necessary_self_atomicity_r : Statements.Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.necessary_self_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_self_atomicity_trivial_stabilisers.necessary_self_atomicity_r (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.r2_fork_trivStab)⟩
 
 /-- `full-three-object-fork-individuals-fixed-infinite-sigma-true-atom`: □.3 fails, by the argument `incomparable-necessary-dot-three`. -/
 theorem full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.necessary_modal_dot_three : Statements.Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.necessary_modal_dot_three :=
@@ -4161,6 +4505,18 @@ theorem full_two_object_chain_new_individual.necessary_modal_dot_two : Statement
 theorem full_two_object_chain_new_individual.pure_b_r : Statements.Models.full_two_object_chain_new_individual.pure_b_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.fewer_propositions_after.pure_b_r (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_fewer_after)⟩
 
+/-- `full-two-object-chain-new-individual`: Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_two_object_chain_new_individual.finite_weak_inextensibility_r : Statements.Models.full_two_object_chain_new_individual.finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.finite_weak_inextensibility_r (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.R2Meets.fin_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.chainNew_finitelyManyIndividualsEverywhere)⟩
+
+/-- `full-two-object-chain-new-individual`: □Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_two_object_chain_new_individual.necessary_finite_weak_inextensibility_r : Statements.Models.full_two_object_chain_new_individual.necessary_finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.necessary_finite_weak_inextensibility_r (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.R2Meets.fin_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.chainNew_finitelyManyIndividualsEverywhere)⟩
+
+/-- `full-two-object-chain-new-individual`: Finitude holds, by the argument `finitely-many-arrows-and-individuals`. -/
+theorem full_two_object_chain_new_individual.finitude_r : Statements.Models.full_two_object_chain_new_individual.finitude_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.finitely_many_arrows_and_individuals.finitude_r (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_full) (Classicism.Meta.Intensional.R2Meets.fin_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.chainNew_finitelyManyIndividualsEverywhere)⟩
+
 /-- `full-two-object-chain-new-individual`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
 theorem full_two_object_chain_new_individual.possible_infinity_t : Statements.Models.full_two_object_chain_new_individual.possible_infinity_t :=
   ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_finitely_many_everywhere)⟩
@@ -4177,9 +4533,21 @@ theorem full_two_object_chain_new_individual.axiom_of_infinity_t : Statements.Mo
 theorem full_two_object_chain_new_individual.necessary_atomicity_r : Statements.Models.full_two_object_chain_new_individual.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_full)⟩
 
+/-- `full-two-object-chain-new-individual`: □Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-everywhere-self-atoms`. -/
+theorem full_two_object_chain_new_individual.necessary_self_atoms_are_atoms_r : Statements.Models.full_two_object_chain_new_individual.necessary_self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.full_comparable_free_arrows_everywhere_self_atoms.necessary_self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_full) (Classicism.Meta.Intensional.R2Meets.linear_comparableFreeArrowsEverywhere _)⟩
+
+/-- `full-two-object-chain-new-individual`: □BF (relational types) holds, by the argument `full-epic-barcan-relational`. -/
+theorem full_two_object_chain_new_individual.necessary_barcan_relational : Statements.Models.full_two_object_chain_new_individual.necessary_barcan_relational :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.full_epic_barcan_relational.necessary_barcan_relational (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_full) (Classicism.Meta.Intensional.R2Meets.preorder_relationallyEpicArrows _)⟩
+
 /-- `full-two-object-chain-new-individual`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_two_object_chain_new_individual.necessary_rigid_comprehension_r : Statements.Models.full_two_object_chain_new_individual.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_full)⟩
+
+/-- `full-two-object-chain-new-individual`: □Self-atoms are strong atoms holds, by the argument `full-uniquely-factored-everywhere-self-atoms-strong`. -/
+theorem full_two_object_chain_new_individual.necessary_self_atoms_are_strong_atoms_r : Statements.Models.full_two_object_chain_new_individual.necessary_self_atoms_are_strong_atoms_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.full_uniquely_factored_everywhere_self_atoms_strong.necessary_self_atoms_are_strong_atoms_r (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_full) (Classicism.Meta.Intensional.R2Meets.linear_comparableFreeArrowsEverywhere _) (Classicism.Meta.Intensional.R2Meets.preorder_uniquelyFactoredFreeArrowsEverywhere _)⟩
 
 /-- `full-two-object-chain-new-individual`: □Intensional Choice holds, by the argument `intensional-choice-well-ordering`. -/
 theorem full_two_object_chain_new_individual.necessary_intensional_choice_r : Statements.Models.full_two_object_chain_new_individual.necessary_intensional_choice_r :=
@@ -4265,6 +4633,18 @@ theorem full_two_object_chain_new_individual_sigma_true_atom.necessary_modal_dot
 theorem full_two_object_chain_new_individual_sigma_true_atom.pure_b_r : Statements.Models.full_two_object_chain_new_individual_sigma_true_atom.pure_b_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.fewer_propositions_after.pure_b_r (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_fewer_after)⟩
 
+/-- `full-two-object-chain-new-individual-sigma-true-atom`: Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_two_object_chain_new_individual_sigma_true_atom.finite_weak_inextensibility_r : Statements.Models.full_two_object_chain_new_individual_sigma_true_atom.finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.finite_weak_inextensibility_r (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.R2Meets.fin_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.chainNew_finitelyManyIndividualsEverywhere)⟩
+
+/-- `full-two-object-chain-new-individual-sigma-true-atom`: □Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_two_object_chain_new_individual_sigma_true_atom.necessary_finite_weak_inextensibility_r : Statements.Models.full_two_object_chain_new_individual_sigma_true_atom.necessary_finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.necessary_finite_weak_inextensibility_r (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.R2Meets.fin_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.chainNew_finitelyManyIndividualsEverywhere)⟩
+
+/-- `full-two-object-chain-new-individual-sigma-true-atom`: Finitude holds, by the argument `finitely-many-arrows-and-individuals`. -/
+theorem full_two_object_chain_new_individual_sigma_true_atom.finitude_r : Statements.Models.full_two_object_chain_new_individual_sigma_true_atom.finitude_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.finitely_many_arrows_and_individuals.finitude_r (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_full) (Classicism.Meta.Intensional.R2Meets.fin_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.chainNew_finitelyManyIndividualsEverywhere)⟩
+
 /-- `full-two-object-chain-new-individual-sigma-true-atom`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
 theorem full_two_object_chain_new_individual_sigma_true_atom.possible_infinity_t : Statements.Models.full_two_object_chain_new_individual_sigma_true_atom.possible_infinity_t :=
   ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_finitely_many_everywhere)⟩
@@ -4281,9 +4661,21 @@ theorem full_two_object_chain_new_individual_sigma_true_atom.axiom_of_infinity_t
 theorem full_two_object_chain_new_individual_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_two_object_chain_new_individual_sigma_true_atom.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_full)⟩
 
+/-- `full-two-object-chain-new-individual-sigma-true-atom`: □Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-everywhere-self-atoms`. -/
+theorem full_two_object_chain_new_individual_sigma_true_atom.necessary_self_atoms_are_atoms_r : Statements.Models.full_two_object_chain_new_individual_sigma_true_atom.necessary_self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.full_comparable_free_arrows_everywhere_self_atoms.necessary_self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_full) (Classicism.Meta.Intensional.R2Meets.linear_comparableFreeArrowsEverywhere _)⟩
+
+/-- `full-two-object-chain-new-individual-sigma-true-atom`: □BF (relational types) holds, by the argument `full-epic-barcan-relational`. -/
+theorem full_two_object_chain_new_individual_sigma_true_atom.necessary_barcan_relational : Statements.Models.full_two_object_chain_new_individual_sigma_true_atom.necessary_barcan_relational :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.full_epic_barcan_relational.necessary_barcan_relational (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_full) (Classicism.Meta.Intensional.R2Meets.preorder_relationallyEpicArrows _)⟩
+
 /-- `full-two-object-chain-new-individual-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_two_object_chain_new_individual_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_two_object_chain_new_individual_sigma_true_atom.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_full)⟩
+
+/-- `full-two-object-chain-new-individual-sigma-true-atom`: □Self-atoms are strong atoms holds, by the argument `full-uniquely-factored-everywhere-self-atoms-strong`. -/
+theorem full_two_object_chain_new_individual_sigma_true_atom.necessary_self_atoms_are_strong_atoms_r : Statements.Models.full_two_object_chain_new_individual_sigma_true_atom.necessary_self_atoms_are_strong_atoms_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.full_uniquely_factored_everywhere_self_atoms_strong.necessary_self_atoms_are_strong_atoms_r (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_full) (Classicism.Meta.Intensional.R2Meets.linear_comparableFreeArrowsEverywhere _) (Classicism.Meta.Intensional.R2Meets.preorder_uniquelyFactoredFreeArrowsEverywhere _)⟩
 
 /-- `full-two-object-chain-new-individual-sigma-true-atom`: □Intensional Choice holds, by the argument `intensional-choice-well-ordering`. -/
 theorem full_two_object_chain_new_individual_sigma_true_atom.necessary_intensional_choice_r : Statements.Models.full_two_object_chain_new_individual_sigma_true_atom.necessary_intensional_choice_r :=
@@ -4353,13 +4745,33 @@ theorem full_omega_chain_new_individuals.modal_dot_two : Statements.Models.full_
 theorem full_omega_chain_new_individuals.necessary_modal_dot_two : Statements.Models.full_omega_chain_new_individuals.necessary_modal_dot_two :=
   ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.SmallFull.omega_directed_everywhere)⟩
 
+/-- `full-omega-chain-new-individuals`: □Axiom of Infinity (type e) fails, by the argument `finitely-many-individuals-somewhere`. -/
+theorem full_omega_chain_new_individuals.necessary_axiom_of_infinity_e : Statements.Models.full_omega_chain_new_individuals.necessary_axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.finitely_many_individuals_somewhere.necessary_axiom_of_infinity_e (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.Premodel.FinitelyManyIndividualsEverywhere.somewhere Classicism.Meta.Intensional.R2Meets.omega_finitelyManyIndividualsEverywhere)⟩
+
 /-- `full-omega-chain-new-individuals`: □Atomicity holds, by the argument `full-atomicity`. -/
 theorem full_omega_chain_new_individuals.necessary_atomicity_r : Statements.Models.full_omega_chain_new_individuals.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.SmallFull.omega_full)⟩
 
+/-- `full-omega-chain-new-individuals`: □Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-everywhere-self-atoms`. -/
+theorem full_omega_chain_new_individuals.necessary_self_atoms_are_atoms_r : Statements.Models.full_omega_chain_new_individuals.necessary_self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.full_comparable_free_arrows_everywhere_self_atoms.necessary_self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.SmallFull.omega_full) (Classicism.Meta.Intensional.R2Meets.linear_comparableFreeArrowsEverywhere _)⟩
+
+/-- `full-omega-chain-new-individuals`: □BF (relational types) holds, by the argument `full-epic-barcan-relational`. -/
+theorem full_omega_chain_new_individuals.necessary_barcan_relational : Statements.Models.full_omega_chain_new_individuals.necessary_barcan_relational :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.full_epic_barcan_relational.necessary_barcan_relational (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.SmallFull.omega_full) (Classicism.Meta.Intensional.R2Meets.preorder_relationallyEpicArrows _)⟩
+
 /-- `full-omega-chain-new-individuals`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_omega_chain_new_individuals.necessary_rigid_comprehension_r : Statements.Models.full_omega_chain_new_individuals.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.SmallFull.omega_full)⟩
+
+/-- `full-omega-chain-new-individuals`: □Self-Atomicity holds, by the argument `full-self-atomicity-trivial-stabilisers`. -/
+theorem full_omega_chain_new_individuals.necessary_self_atomicity_r : Statements.Models.full_omega_chain_new_individuals.necessary_self_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.full_self_atomicity_trivial_stabilisers.necessary_self_atomicity_r (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.SmallFull.omega_full) (Classicism.Meta.Intensional.R2Meets.omega_trivialLeftStabilisersEverywhere)⟩
+
+/-- `full-omega-chain-new-individuals`: □Self-atoms are strong atoms holds, by the argument `full-uniquely-factored-everywhere-self-atoms-strong`. -/
+theorem full_omega_chain_new_individuals.necessary_self_atoms_are_strong_atoms_r : Statements.Models.full_omega_chain_new_individuals.necessary_self_atoms_are_strong_atoms_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.full_uniquely_factored_everywhere_self_atoms_strong.necessary_self_atoms_are_strong_atoms_r (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.SmallFull.omega_full) (Classicism.Meta.Intensional.R2Meets.linear_comparableFreeArrowsEverywhere _) (Classicism.Meta.Intensional.R2Meets.preorder_uniquelyFactoredFreeArrowsEverywhere _)⟩
 
 /-- `full-omega-chain-new-individuals`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
 theorem full_omega_chain_new_individuals.axiom_of_infinity_t : Statements.Models.full_omega_chain_new_individuals.axiom_of_infinity_t :=
@@ -4453,13 +4865,33 @@ theorem full_omega_chain_new_individuals_sigma_true_atom.modal_dot_two : Stateme
 theorem full_omega_chain_new_individuals_sigma_true_atom.necessary_modal_dot_two : Statements.Models.full_omega_chain_new_individuals_sigma_true_atom.necessary_modal_dot_two :=
   ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.SmallFull.omega_directed_everywhere)⟩
 
+/-- `full-omega-chain-new-individuals-sigma-true-atom`: □Axiom of Infinity (type e) fails, by the argument `finitely-many-individuals-somewhere`. -/
+theorem full_omega_chain_new_individuals_sigma_true_atom.necessary_axiom_of_infinity_e : Statements.Models.full_omega_chain_new_individuals_sigma_true_atom.necessary_axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.finitely_many_individuals_somewhere.necessary_axiom_of_infinity_e (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.Premodel.FinitelyManyIndividualsEverywhere.somewhere Classicism.Meta.Intensional.R2Meets.omega_finitelyManyIndividualsEverywhere)⟩
+
 /-- `full-omega-chain-new-individuals-sigma-true-atom`: □Atomicity holds, by the argument `full-atomicity`. -/
 theorem full_omega_chain_new_individuals_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_omega_chain_new_individuals_sigma_true_atom.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.SmallFull.omega_full)⟩
 
+/-- `full-omega-chain-new-individuals-sigma-true-atom`: □Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-everywhere-self-atoms`. -/
+theorem full_omega_chain_new_individuals_sigma_true_atom.necessary_self_atoms_are_atoms_r : Statements.Models.full_omega_chain_new_individuals_sigma_true_atom.necessary_self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.full_comparable_free_arrows_everywhere_self_atoms.necessary_self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.SmallFull.omega_full) (Classicism.Meta.Intensional.R2Meets.linear_comparableFreeArrowsEverywhere _)⟩
+
+/-- `full-omega-chain-new-individuals-sigma-true-atom`: □BF (relational types) holds, by the argument `full-epic-barcan-relational`. -/
+theorem full_omega_chain_new_individuals_sigma_true_atom.necessary_barcan_relational : Statements.Models.full_omega_chain_new_individuals_sigma_true_atom.necessary_barcan_relational :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.full_epic_barcan_relational.necessary_barcan_relational (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.SmallFull.omega_full) (Classicism.Meta.Intensional.R2Meets.preorder_relationallyEpicArrows _)⟩
+
 /-- `full-omega-chain-new-individuals-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_omega_chain_new_individuals_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_omega_chain_new_individuals_sigma_true_atom.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.SmallFull.omega_full)⟩
+
+/-- `full-omega-chain-new-individuals-sigma-true-atom`: □Self-Atomicity holds, by the argument `full-self-atomicity-trivial-stabilisers`. -/
+theorem full_omega_chain_new_individuals_sigma_true_atom.necessary_self_atomicity_r : Statements.Models.full_omega_chain_new_individuals_sigma_true_atom.necessary_self_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.full_self_atomicity_trivial_stabilisers.necessary_self_atomicity_r (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.SmallFull.omega_full) (Classicism.Meta.Intensional.R2Meets.omega_trivialLeftStabilisersEverywhere)⟩
+
+/-- `full-omega-chain-new-individuals-sigma-true-atom`: □Self-atoms are strong atoms holds, by the argument `full-uniquely-factored-everywhere-self-atoms-strong`. -/
+theorem full_omega_chain_new_individuals_sigma_true_atom.necessary_self_atoms_are_strong_atoms_r : Statements.Models.full_omega_chain_new_individuals_sigma_true_atom.necessary_self_atoms_are_strong_atoms_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.full_uniquely_factored_everywhere_self_atoms_strong.necessary_self_atoms_are_strong_atoms_r (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.SmallFull.omega_full) (Classicism.Meta.Intensional.R2Meets.linear_comparableFreeArrowsEverywhere _) (Classicism.Meta.Intensional.R2Meets.preorder_uniquelyFactoredFreeArrowsEverywhere _)⟩
 
 /-- `full-omega-chain-new-individuals-sigma-true-atom`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
 theorem full_omega_chain_new_individuals_sigma_true_atom.axiom_of_infinity_t : Statements.Models.full_omega_chain_new_individuals_sigma_true_atom.axiom_of_infinity_t :=
@@ -4545,6 +4977,10 @@ theorem countable_terminal_fan_new_individual.necessary_mckinsey : Statements.Mo
 theorem countable_terminal_fan_new_individual.necessary_atomicity_r : Statements.Models.countable_terminal_fan_new_individual.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fan_isModel, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel) (Classicism.Meta.Intensional.SmallFull.fan_full)⟩
 
+/-- `countable-terminal-fan-new-individual`: □BF (relational types) holds, by the argument `full-epic-barcan-relational`. -/
+theorem countable_terminal_fan_new_individual.necessary_barcan_relational : Statements.Models.countable_terminal_fan_new_individual.necessary_barcan_relational :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fan_isModel, Classicism.Map.Arguments.full_epic_barcan_relational.necessary_barcan_relational (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel) (Classicism.Meta.Intensional.SmallFull.fan_full) (Classicism.Meta.Intensional.R2Meets.preorder_relationallyEpicArrows _)⟩
+
 /-- `countable-terminal-fan-new-individual`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem countable_terminal_fan_new_individual.necessary_rigid_comprehension_r : Statements.Models.countable_terminal_fan_new_individual.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fan_isModel, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel) (Classicism.Meta.Intensional.SmallFull.fan_full)⟩
@@ -4624,6 +5060,10 @@ theorem countable_terminal_fan_new_individual_sigma_true_atom.necessary_mckinsey
 /-- `countable-terminal-fan-new-individual-sigma-true-atom`: □Atomicity holds, by the argument `full-atomicity`. -/
 theorem countable_terminal_fan_new_individual_sigma_true_atom.necessary_atomicity_r : Statements.Models.countable_terminal_fan_new_individual_sigma_true_atom.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fan_isModel, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel) (Classicism.Meta.Intensional.SmallFull.fan_full)⟩
+
+/-- `countable-terminal-fan-new-individual-sigma-true-atom`: □BF (relational types) holds, by the argument `full-epic-barcan-relational`. -/
+theorem countable_terminal_fan_new_individual_sigma_true_atom.necessary_barcan_relational : Statements.Models.countable_terminal_fan_new_individual_sigma_true_atom.necessary_barcan_relational :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fan_isModel, Classicism.Map.Arguments.full_epic_barcan_relational.necessary_barcan_relational (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel) (Classicism.Meta.Intensional.SmallFull.fan_full) (Classicism.Meta.Intensional.R2Meets.preorder_relationallyEpicArrows _)⟩
 
 /-- `countable-terminal-fan-new-individual-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem countable_terminal_fan_new_individual_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.countable_terminal_fan_new_individual_sigma_true_atom.necessary_rigid_comprehension_r :=
@@ -5125,6 +5565,18 @@ theorem full_diamond.modal_dot_two : Statements.Models.full_diamond.modal_dot_tw
 theorem full_diamond.necessary_modal_dot_two : Statements.Models.full_diamond.necessary_modal_dot_two :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.diamond_directed_everywhere)⟩
 
+/-- `full-diamond`: Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_diamond.finite_weak_inextensibility_r : Statements.Models.full_diamond.finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.finite_weak_inextensibility_r (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `full-diamond`: □Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_diamond.necessary_finite_weak_inextensibility_r : Statements.Models.full_diamond.necessary_finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.necessary_finite_weak_inextensibility_r (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `full-diamond`: Finitude holds, by the argument `finitely-many-arrows-and-individuals`. -/
+theorem full_diamond.finitude_r : Statements.Models.full_diamond.finitude_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_arrows_and_individuals.finitude_r (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
 /-- `full-diamond`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
 theorem full_diamond.possible_infinity_t : Statements.Models.full_diamond.possible_infinity_t :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.diamond_finitely_many_everywhere)⟩
@@ -5144,6 +5596,10 @@ theorem full_diamond.necessary_atomicity_r : Statements.Models.full_diamond.nece
 /-- `full-diamond`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_diamond.necessary_rigid_comprehension_r : Statements.Models.full_diamond.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-diamond`: □Self-Atomicity holds, by the argument `full-self-atomicity-trivial-stabilisers`. -/
+theorem full_diamond.necessary_self_atomicity_r : Statements.Models.full_diamond.necessary_self_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_self_atomicity_trivial_stabilisers.necessary_self_atomicity_r (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.r2_diamond_trivStab)⟩
 
 /-- `full-diamond`: .3 fails, by the argument `incomparable-dot-three`. -/
 theorem full_diamond.modal_dot_three : Statements.Models.full_diamond.modal_dot_three :=
@@ -5241,6 +5697,18 @@ theorem full_diamond_sigma_true_atom.modal_dot_two : Statements.Models.full_diam
 theorem full_diamond_sigma_true_atom.necessary_modal_dot_two : Statements.Models.full_diamond_sigma_true_atom.necessary_modal_dot_two :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.diamond_directed_everywhere)⟩
 
+/-- `full-diamond-sigma-true-atom`: Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_diamond_sigma_true_atom.finite_weak_inextensibility_r : Statements.Models.full_diamond_sigma_true_atom.finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.finite_weak_inextensibility_r (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `full-diamond-sigma-true-atom`: □Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_diamond_sigma_true_atom.necessary_finite_weak_inextensibility_r : Statements.Models.full_diamond_sigma_true_atom.necessary_finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.necessary_finite_weak_inextensibility_r (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `full-diamond-sigma-true-atom`: Finitude holds, by the argument `finitely-many-arrows-and-individuals`. -/
+theorem full_diamond_sigma_true_atom.finitude_r : Statements.Models.full_diamond_sigma_true_atom.finitude_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_arrows_and_individuals.finitude_r (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
 /-- `full-diamond-sigma-true-atom`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
 theorem full_diamond_sigma_true_atom.possible_infinity_t : Statements.Models.full_diamond_sigma_true_atom.possible_infinity_t :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.diamond_finitely_many_everywhere)⟩
@@ -5260,6 +5728,10 @@ theorem full_diamond_sigma_true_atom.necessary_atomicity_r : Statements.Models.f
 /-- `full-diamond-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_diamond_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_diamond_sigma_true_atom.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-diamond-sigma-true-atom`: □Self-Atomicity holds, by the argument `full-self-atomicity-trivial-stabilisers`. -/
+theorem full_diamond_sigma_true_atom.necessary_self_atomicity_r : Statements.Models.full_diamond_sigma_true_atom.necessary_self_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_self_atomicity_trivial_stabilisers.necessary_self_atomicity_r (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.r2_diamond_trivStab)⟩
 
 /-- `full-diamond-sigma-true-atom`: .3 fails, by the argument `incomparable-dot-three`. -/
 theorem full_diamond_sigma_true_atom.modal_dot_three : Statements.Models.full_diamond_sigma_true_atom.modal_dot_three :=
@@ -5373,6 +5845,10 @@ theorem full_diamond_individuals_fixed_infinite.necessary_atomicity_r : Statemen
 theorem full_diamond_individuals_fixed_infinite.necessary_rigid_comprehension_r : Statements.Models.full_diamond_individuals_fixed_infinite.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
 
+/-- `full-diamond-individuals-fixed-infinite`: □Self-Atomicity holds, by the argument `full-self-atomicity-trivial-stabilisers`. -/
+theorem full_diamond_individuals_fixed_infinite.necessary_self_atomicity_r : Statements.Models.full_diamond_individuals_fixed_infinite.necessary_self_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_self_atomicity_trivial_stabilisers.necessary_self_atomicity_r (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.r2_diamond_trivStab)⟩
+
 /-- `full-diamond-individuals-fixed-infinite`: .3 fails, by the argument `incomparable-dot-three`. -/
 theorem full_diamond_individuals_fixed_infinite.modal_dot_three : Statements.Models.full_diamond_individuals_fixed_infinite.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.incomparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.diamond_incomparable)⟩
@@ -5485,6 +5961,10 @@ theorem full_diamond_individuals_fixed_infinite_sigma_true_atom.necessary_atomic
 theorem full_diamond_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_diamond_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
 
+/-- `full-diamond-individuals-fixed-infinite-sigma-true-atom`: □Self-Atomicity holds, by the argument `full-self-atomicity-trivial-stabilisers`. -/
+theorem full_diamond_individuals_fixed_infinite_sigma_true_atom.necessary_self_atomicity_r : Statements.Models.full_diamond_individuals_fixed_infinite_sigma_true_atom.necessary_self_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_self_atomicity_trivial_stabilisers.necessary_self_atomicity_r (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.r2_diamond_trivStab)⟩
+
 /-- `full-diamond-individuals-fixed-infinite-sigma-true-atom`: .3 fails, by the argument `incomparable-dot-three`. -/
 theorem full_diamond_individuals_fixed_infinite_sigma_true_atom.modal_dot_three : Statements.Models.full_diamond_individuals_fixed_infinite_sigma_true_atom.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.incomparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.diamond_incomparable)⟩
@@ -5577,6 +6057,18 @@ theorem full_folded_involution.modal_dot_two : Statements.Models.full_folded_inv
 theorem full_folded_involution.necessary_modal_dot_two : Statements.Models.full_folded_involution.necessary_modal_dot_two :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.folded_directed_everywhere)⟩
 
+/-- `full-folded-involution`: Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_folded_involution.finite_weak_inextensibility_r : Statements.Models.full_folded_involution.finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.finite_weak_inextensibility_r (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `full-folded-involution`: □Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_folded_involution.necessary_finite_weak_inextensibility_r : Statements.Models.full_folded_involution.necessary_finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.necessary_finite_weak_inextensibility_r (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `full-folded-involution`: Finitude holds, by the argument `finitely-many-arrows-and-individuals`. -/
+theorem full_folded_involution.finitude_r : Statements.Models.full_folded_involution.finitude_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_arrows_and_individuals.finitude_r (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
 /-- `full-folded-involution`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
 theorem full_folded_involution.possible_infinity_t : Statements.Models.full_folded_involution.possible_infinity_t :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.folded_finitely_many_everywhere)⟩
@@ -5593,9 +6085,29 @@ theorem full_folded_involution.axiom_of_infinity_t : Statements.Models.full_fold
 theorem full_folded_involution.necessary_atomicity_r : Statements.Models.full_folded_involution.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
 
+/-- `full-folded-involution`: □Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-everywhere-self-atoms`. -/
+theorem full_folded_involution.necessary_self_atoms_are_atoms_r : Statements.Models.full_folded_involution.necessary_self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_comparable_free_arrows_everywhere_self_atoms.necessary_self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.r2_folded_comparableFreeEv)⟩
+
+/-- `full-folded-involution`: Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-self-atoms`. -/
+theorem full_folded_involution.self_atoms_are_atoms_r : Statements.Models.full_folded_involution.self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_comparable_free_arrows_self_atoms.self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.r2_folded_comparableFree)⟩
+
+/-- `full-folded-involution`: Self-Atomicity (type t) fails, by the argument `full-fixed-arrow-no-self-atom`. -/
+theorem full_folded_involution.self_atomicity_t : Statements.Models.full_folded_involution.self_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.self_atomicity_t (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.r2_folded_fixed)⟩
+
+/-- `full-folded-involution`: Atoms are self-atoms (type t) fails, by the argument `full-fixed-arrow-no-self-atom`. -/
+theorem full_folded_involution.atoms_are_self_atoms_t : Statements.Models.full_folded_involution.atoms_are_self_atoms_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.atoms_are_self_atoms_t (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.r2_folded_fixed)⟩
+
 /-- `full-folded-involution`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_folded_involution.necessary_rigid_comprehension_r : Statements.Models.full_folded_involution.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-folded-involution`: □Self-atoms are strong atoms holds, by the argument `full-uniquely-factored-everywhere-self-atoms-strong`. -/
+theorem full_folded_involution.necessary_self_atoms_are_strong_atoms_r : Statements.Models.full_folded_involution.necessary_self_atoms_are_strong_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_uniquely_factored_everywhere_self_atoms_strong.necessary_self_atoms_are_strong_atoms_r (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.r2_folded_comparableFreeEv) (Classicism.Meta.Intensional.SmallFull.r2_folded_uniqFactEv)⟩
 
 /-- `full-folded-involution`: □Intensional Choice holds, by the argument `intensional-choice-well-ordering`. -/
 theorem full_folded_involution.necessary_intensional_choice_r : Statements.Models.full_folded_involution.necessary_intensional_choice_r :=
@@ -5701,6 +6213,18 @@ theorem full_folded_involution_sigma_true_atom.modal_dot_two : Statements.Models
 theorem full_folded_involution_sigma_true_atom.necessary_modal_dot_two : Statements.Models.full_folded_involution_sigma_true_atom.necessary_modal_dot_two :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.folded_directed_everywhere)⟩
 
+/-- `full-folded-involution-sigma-true-atom`: Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_folded_involution_sigma_true_atom.finite_weak_inextensibility_r : Statements.Models.full_folded_involution_sigma_true_atom.finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.finite_weak_inextensibility_r (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `full-folded-involution-sigma-true-atom`: □Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_folded_involution_sigma_true_atom.necessary_finite_weak_inextensibility_r : Statements.Models.full_folded_involution_sigma_true_atom.necessary_finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.necessary_finite_weak_inextensibility_r (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `full-folded-involution-sigma-true-atom`: Finitude holds, by the argument `finitely-many-arrows-and-individuals`. -/
+theorem full_folded_involution_sigma_true_atom.finitude_r : Statements.Models.full_folded_involution_sigma_true_atom.finitude_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_arrows_and_individuals.finitude_r (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
 /-- `full-folded-involution-sigma-true-atom`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
 theorem full_folded_involution_sigma_true_atom.possible_infinity_t : Statements.Models.full_folded_involution_sigma_true_atom.possible_infinity_t :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.folded_finitely_many_everywhere)⟩
@@ -5717,9 +6241,29 @@ theorem full_folded_involution_sigma_true_atom.axiom_of_infinity_t : Statements.
 theorem full_folded_involution_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_folded_involution_sigma_true_atom.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
 
+/-- `full-folded-involution-sigma-true-atom`: □Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-everywhere-self-atoms`. -/
+theorem full_folded_involution_sigma_true_atom.necessary_self_atoms_are_atoms_r : Statements.Models.full_folded_involution_sigma_true_atom.necessary_self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_comparable_free_arrows_everywhere_self_atoms.necessary_self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.r2_folded_comparableFreeEv)⟩
+
+/-- `full-folded-involution-sigma-true-atom`: Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-self-atoms`. -/
+theorem full_folded_involution_sigma_true_atom.self_atoms_are_atoms_r : Statements.Models.full_folded_involution_sigma_true_atom.self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_comparable_free_arrows_self_atoms.self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.r2_folded_comparableFree)⟩
+
+/-- `full-folded-involution-sigma-true-atom`: Self-Atomicity (type t) fails, by the argument `full-fixed-arrow-no-self-atom`. -/
+theorem full_folded_involution_sigma_true_atom.self_atomicity_t : Statements.Models.full_folded_involution_sigma_true_atom.self_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.self_atomicity_t (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.r2_folded_fixed)⟩
+
+/-- `full-folded-involution-sigma-true-atom`: Atoms are self-atoms (type t) fails, by the argument `full-fixed-arrow-no-self-atom`. -/
+theorem full_folded_involution_sigma_true_atom.atoms_are_self_atoms_t : Statements.Models.full_folded_involution_sigma_true_atom.atoms_are_self_atoms_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.atoms_are_self_atoms_t (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.r2_folded_fixed)⟩
+
 /-- `full-folded-involution-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_folded_involution_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_folded_involution_sigma_true_atom.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-folded-involution-sigma-true-atom`: □Self-atoms are strong atoms holds, by the argument `full-uniquely-factored-everywhere-self-atoms-strong`. -/
+theorem full_folded_involution_sigma_true_atom.necessary_self_atoms_are_strong_atoms_r : Statements.Models.full_folded_involution_sigma_true_atom.necessary_self_atoms_are_strong_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_uniquely_factored_everywhere_self_atoms_strong.necessary_self_atoms_are_strong_atoms_r (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.r2_folded_comparableFreeEv) (Classicism.Meta.Intensional.SmallFull.r2_folded_uniqFactEv)⟩
 
 /-- `full-folded-involution-sigma-true-atom`: □Intensional Choice holds, by the argument `intensional-choice-well-ordering`. -/
 theorem full_folded_involution_sigma_true_atom.necessary_intensional_choice_r : Statements.Models.full_folded_involution_sigma_true_atom.necessary_intensional_choice_r :=
@@ -5837,9 +6381,29 @@ theorem full_folded_involution_individuals_fixed_infinite.axiom_of_infinity_t : 
 theorem full_folded_involution_individuals_fixed_infinite.necessary_atomicity_r : Statements.Models.full_folded_involution_individuals_fixed_infinite.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
 
+/-- `full-folded-involution-individuals-fixed-infinite`: □Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-everywhere-self-atoms`. -/
+theorem full_folded_involution_individuals_fixed_infinite.necessary_self_atoms_are_atoms_r : Statements.Models.full_folded_involution_individuals_fixed_infinite.necessary_self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_comparable_free_arrows_everywhere_self_atoms.necessary_self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.r2_folded_comparableFreeEv)⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite`: Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-self-atoms`. -/
+theorem full_folded_involution_individuals_fixed_infinite.self_atoms_are_atoms_r : Statements.Models.full_folded_involution_individuals_fixed_infinite.self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_comparable_free_arrows_self_atoms.self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.r2_folded_comparableFree)⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite`: Self-Atomicity (type t) fails, by the argument `full-fixed-arrow-no-self-atom`. -/
+theorem full_folded_involution_individuals_fixed_infinite.self_atomicity_t : Statements.Models.full_folded_involution_individuals_fixed_infinite.self_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.self_atomicity_t (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.r2_folded_fixed)⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite`: Atoms are self-atoms (type t) fails, by the argument `full-fixed-arrow-no-self-atom`. -/
+theorem full_folded_involution_individuals_fixed_infinite.atoms_are_self_atoms_t : Statements.Models.full_folded_involution_individuals_fixed_infinite.atoms_are_self_atoms_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.atoms_are_self_atoms_t (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.r2_folded_fixed)⟩
+
 /-- `full-folded-involution-individuals-fixed-infinite`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_folded_involution_individuals_fixed_infinite.necessary_rigid_comprehension_r : Statements.Models.full_folded_involution_individuals_fixed_infinite.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite`: □Self-atoms are strong atoms holds, by the argument `full-uniquely-factored-everywhere-self-atoms-strong`. -/
+theorem full_folded_involution_individuals_fixed_infinite.necessary_self_atoms_are_strong_atoms_r : Statements.Models.full_folded_involution_individuals_fixed_infinite.necessary_self_atoms_are_strong_atoms_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_uniquely_factored_everywhere_self_atoms_strong.necessary_self_atoms_are_strong_atoms_r (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.r2_folded_comparableFreeEv) (Classicism.Meta.Intensional.SmallFull.r2_folded_uniqFactEv)⟩
 
 /-- `full-folded-involution-individuals-fixed-infinite`: Axiom of Infinity (type e) holds, by the argument `infinitely-many-individuals`. -/
 theorem full_folded_involution_individuals_fixed_infinite.axiom_of_infinity_e : Statements.Models.full_folded_involution_individuals_fixed_infinite.axiom_of_infinity_e :=
@@ -5957,9 +6521,29 @@ theorem full_folded_involution_individuals_fixed_infinite_sigma_true_atom.axiom_
 theorem full_folded_involution_individuals_fixed_infinite_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
 
+/-- `full-folded-involution-individuals-fixed-infinite-sigma-true-atom`: □Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-everywhere-self-atoms`. -/
+theorem full_folded_involution_individuals_fixed_infinite_sigma_true_atom.necessary_self_atoms_are_atoms_r : Statements.Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.necessary_self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_comparable_free_arrows_everywhere_self_atoms.necessary_self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.r2_folded_comparableFreeEv)⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite-sigma-true-atom`: Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-self-atoms`. -/
+theorem full_folded_involution_individuals_fixed_infinite_sigma_true_atom.self_atoms_are_atoms_r : Statements.Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_comparable_free_arrows_self_atoms.self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.r2_folded_comparableFree)⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite-sigma-true-atom`: Self-Atomicity (type t) fails, by the argument `full-fixed-arrow-no-self-atom`. -/
+theorem full_folded_involution_individuals_fixed_infinite_sigma_true_atom.self_atomicity_t : Statements.Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.self_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.self_atomicity_t (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.r2_folded_fixed)⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite-sigma-true-atom`: Atoms are self-atoms (type t) fails, by the argument `full-fixed-arrow-no-self-atom`. -/
+theorem full_folded_involution_individuals_fixed_infinite_sigma_true_atom.atoms_are_self_atoms_t : Statements.Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.atoms_are_self_atoms_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.atoms_are_self_atoms_t (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.r2_folded_fixed)⟩
+
 /-- `full-folded-involution-individuals-fixed-infinite-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_folded_involution_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite-sigma-true-atom`: □Self-atoms are strong atoms holds, by the argument `full-uniquely-factored-everywhere-self-atoms-strong`. -/
+theorem full_folded_involution_individuals_fixed_infinite_sigma_true_atom.necessary_self_atoms_are_strong_atoms_r : Statements.Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.necessary_self_atoms_are_strong_atoms_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_uniquely_factored_everywhere_self_atoms_strong.necessary_self_atoms_are_strong_atoms_r (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.r2_folded_comparableFreeEv) (Classicism.Meta.Intensional.SmallFull.r2_folded_uniqFactEv)⟩
 
 /-- `full-folded-involution-individuals-fixed-infinite-sigma-true-atom`: Axiom of Infinity (type e) holds, by the argument `infinitely-many-individuals`. -/
 theorem full_folded_involution_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_e : Statements.Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_e :=
@@ -6061,13 +6645,33 @@ theorem full_free_loop_with_exit.modal_dot_two : Statements.Models.full_free_loo
 theorem full_free_loop_with_exit.necessary_modal_dot_two : Statements.Models.full_free_loop_with_exit.necessary_modal_dot_two :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.loopExit_directed_everywhere)⟩
 
+/-- `full-free-loop-with-exit`: □Axiom of Infinity (type t) fails, by the argument `finitely-many-propositions-somewhere`. -/
+theorem full_free_loop_with_exit.necessary_axiom_of_infinity_t : Statements.Models.full_free_loop_with_exit.necessary_axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions_somewhere.necessary_axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.loopExit_finitelyManyPropositionsSomewhere)⟩
+
 /-- `full-free-loop-with-exit`: □Atomicity holds, by the argument `full-atomicity`. -/
 theorem full_free_loop_with_exit.necessary_atomicity_r : Statements.Models.full_free_loop_with_exit.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
 
+/-- `full-free-loop-with-exit`: □Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-everywhere-self-atoms`. -/
+theorem full_free_loop_with_exit.necessary_self_atoms_are_atoms_r : Statements.Models.full_free_loop_with_exit.necessary_self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_comparable_free_arrows_everywhere_self_atoms.necessary_self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.loopExit_comparableFreeArrowsEverywhere)⟩
+
+/-- `full-free-loop-with-exit`: Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-self-atoms`. -/
+theorem full_free_loop_with_exit.self_atoms_are_atoms_r : Statements.Models.full_free_loop_with_exit.self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_comparable_free_arrows_self_atoms.self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.Premodel.ComparableFreeArrowsEverywhere.here Classicism.Meta.Intensional.R2Meets.loopExit_comparableFreeArrowsEverywhere)⟩
+
 /-- `full-free-loop-with-exit`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_free_loop_with_exit.necessary_rigid_comprehension_r : Statements.Models.full_free_loop_with_exit.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-free-loop-with-exit`: □Self-Atomicity holds, by the argument `full-self-atomicity-trivial-stabilisers`. -/
+theorem full_free_loop_with_exit.necessary_self_atomicity_r : Statements.Models.full_free_loop_with_exit.necessary_self_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_self_atomicity_trivial_stabilisers.necessary_self_atomicity_r (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.loopExit_trivialLeftStabilisersEverywhere)⟩
+
+/-- `full-free-loop-with-exit`: □Self-atoms are strong atoms holds, by the argument `full-uniquely-factored-everywhere-self-atoms-strong`. -/
+theorem full_free_loop_with_exit.necessary_self_atoms_are_strong_atoms_r : Statements.Models.full_free_loop_with_exit.necessary_self_atoms_are_strong_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_uniquely_factored_everywhere_self_atoms_strong.necessary_self_atoms_are_strong_atoms_r (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.loopExit_comparableFreeArrowsEverywhere) (Classicism.Meta.Intensional.R2Meets.loopExit_uniquelyFactoredFreeArrowsEverywhere)⟩
 
 /-- `full-free-loop-with-exit`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
 theorem full_free_loop_with_exit.axiom_of_infinity_t : Statements.Models.full_free_loop_with_exit.axiom_of_infinity_t :=
@@ -6181,13 +6785,33 @@ theorem full_free_loop_with_exit_sigma_true_atom.modal_dot_two : Statements.Mode
 theorem full_free_loop_with_exit_sigma_true_atom.necessary_modal_dot_two : Statements.Models.full_free_loop_with_exit_sigma_true_atom.necessary_modal_dot_two :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.loopExit_directed_everywhere)⟩
 
+/-- `full-free-loop-with-exit-sigma-true-atom`: □Axiom of Infinity (type t) fails, by the argument `finitely-many-propositions-somewhere`. -/
+theorem full_free_loop_with_exit_sigma_true_atom.necessary_axiom_of_infinity_t : Statements.Models.full_free_loop_with_exit_sigma_true_atom.necessary_axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions_somewhere.necessary_axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.loopExit_finitelyManyPropositionsSomewhere)⟩
+
 /-- `full-free-loop-with-exit-sigma-true-atom`: □Atomicity holds, by the argument `full-atomicity`. -/
 theorem full_free_loop_with_exit_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_free_loop_with_exit_sigma_true_atom.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
 
+/-- `full-free-loop-with-exit-sigma-true-atom`: □Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-everywhere-self-atoms`. -/
+theorem full_free_loop_with_exit_sigma_true_atom.necessary_self_atoms_are_atoms_r : Statements.Models.full_free_loop_with_exit_sigma_true_atom.necessary_self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_comparable_free_arrows_everywhere_self_atoms.necessary_self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.loopExit_comparableFreeArrowsEverywhere)⟩
+
+/-- `full-free-loop-with-exit-sigma-true-atom`: Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-self-atoms`. -/
+theorem full_free_loop_with_exit_sigma_true_atom.self_atoms_are_atoms_r : Statements.Models.full_free_loop_with_exit_sigma_true_atom.self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_comparable_free_arrows_self_atoms.self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.Premodel.ComparableFreeArrowsEverywhere.here Classicism.Meta.Intensional.R2Meets.loopExit_comparableFreeArrowsEverywhere)⟩
+
 /-- `full-free-loop-with-exit-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_free_loop_with_exit_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_free_loop_with_exit_sigma_true_atom.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-free-loop-with-exit-sigma-true-atom`: □Self-Atomicity holds, by the argument `full-self-atomicity-trivial-stabilisers`. -/
+theorem full_free_loop_with_exit_sigma_true_atom.necessary_self_atomicity_r : Statements.Models.full_free_loop_with_exit_sigma_true_atom.necessary_self_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_self_atomicity_trivial_stabilisers.necessary_self_atomicity_r (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.loopExit_trivialLeftStabilisersEverywhere)⟩
+
+/-- `full-free-loop-with-exit-sigma-true-atom`: □Self-atoms are strong atoms holds, by the argument `full-uniquely-factored-everywhere-self-atoms-strong`. -/
+theorem full_free_loop_with_exit_sigma_true_atom.necessary_self_atoms_are_strong_atoms_r : Statements.Models.full_free_loop_with_exit_sigma_true_atom.necessary_self_atoms_are_strong_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_uniquely_factored_everywhere_self_atoms_strong.necessary_self_atoms_are_strong_atoms_r (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.loopExit_comparableFreeArrowsEverywhere) (Classicism.Meta.Intensional.R2Meets.loopExit_uniquelyFactoredFreeArrowsEverywhere)⟩
 
 /-- `full-free-loop-with-exit-sigma-true-atom`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
 theorem full_free_loop_with_exit_sigma_true_atom.axiom_of_infinity_t : Statements.Models.full_free_loop_with_exit_sigma_true_atom.axiom_of_infinity_t :=
@@ -6297,13 +6921,33 @@ theorem full_free_loop_with_exit_individuals_fixed_infinite.modal_dot_two : Stat
 theorem full_free_loop_with_exit_individuals_fixed_infinite.necessary_modal_dot_two : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite.necessary_modal_dot_two :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.loopExit_directed_everywhere)⟩
 
+/-- `full-free-loop-with-exit-individuals-fixed-infinite`: □Axiom of Infinity (type t) fails, by the argument `finitely-many-propositions-somewhere`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite.necessary_axiom_of_infinity_t : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite.necessary_axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.finitely_many_propositions_somewhere.necessary_axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.R2Meets.loopExit_finitelyManyPropositionsSomewhere)⟩
+
 /-- `full-free-loop-with-exit-individuals-fixed-infinite`: □Atomicity holds, by the argument `full-atomicity`. -/
 theorem full_free_loop_with_exit_individuals_fixed_infinite.necessary_atomicity_r : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
 
+/-- `full-free-loop-with-exit-individuals-fixed-infinite`: □Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-everywhere-self-atoms`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite.necessary_self_atoms_are_atoms_r : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite.necessary_self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_comparable_free_arrows_everywhere_self_atoms.necessary_self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.R2Meets.loopExit_comparableFreeArrowsEverywhere)⟩
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite`: Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-self-atoms`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite.self_atoms_are_atoms_r : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite.self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_comparable_free_arrows_self_atoms.self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.Premodel.ComparableFreeArrowsEverywhere.here Classicism.Meta.Intensional.R2Meets.loopExit_comparableFreeArrowsEverywhere)⟩
+
 /-- `full-free-loop-with-exit-individuals-fixed-infinite`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_free_loop_with_exit_individuals_fixed_infinite.necessary_rigid_comprehension_r : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite`: □Self-Atomicity holds, by the argument `full-self-atomicity-trivial-stabilisers`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite.necessary_self_atomicity_r : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite.necessary_self_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_self_atomicity_trivial_stabilisers.necessary_self_atomicity_r (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.R2Meets.loopExit_trivialLeftStabilisersEverywhere)⟩
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite`: □Self-atoms are strong atoms holds, by the argument `full-uniquely-factored-everywhere-self-atoms-strong`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite.necessary_self_atoms_are_strong_atoms_r : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite.necessary_self_atoms_are_strong_atoms_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_uniquely_factored_everywhere_self_atoms_strong.necessary_self_atoms_are_strong_atoms_r (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.R2Meets.loopExit_comparableFreeArrowsEverywhere) (Classicism.Meta.Intensional.R2Meets.loopExit_uniquelyFactoredFreeArrowsEverywhere)⟩
 
 /-- `full-free-loop-with-exit-individuals-fixed-infinite`: Axiom of Infinity (type e) holds, by the argument `infinitely-many-individuals`. -/
 theorem full_free_loop_with_exit_individuals_fixed_infinite.axiom_of_infinity_e : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite.axiom_of_infinity_e :=
@@ -6413,13 +7057,33 @@ theorem full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.moda
 theorem full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_modal_dot_two : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_modal_dot_two :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.loopExit_directed_everywhere)⟩
 
+/-- `full-free-loop-with-exit-individuals-fixed-infinite-sigma-true-atom`: □Axiom of Infinity (type t) fails, by the argument `finitely-many-propositions-somewhere`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_axiom_of_infinity_t : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.finitely_many_propositions_somewhere.necessary_axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.R2Meets.loopExit_finitelyManyPropositionsSomewhere)⟩
+
 /-- `full-free-loop-with-exit-individuals-fixed-infinite-sigma-true-atom`: □Atomicity holds, by the argument `full-atomicity`. -/
 theorem full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
 
+/-- `full-free-loop-with-exit-individuals-fixed-infinite-sigma-true-atom`: □Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-everywhere-self-atoms`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_self_atoms_are_atoms_r : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_comparable_free_arrows_everywhere_self_atoms.necessary_self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.R2Meets.loopExit_comparableFreeArrowsEverywhere)⟩
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite-sigma-true-atom`: Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-self-atoms`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.self_atoms_are_atoms_r : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_comparable_free_arrows_self_atoms.self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.Premodel.ComparableFreeArrowsEverywhere.here Classicism.Meta.Intensional.R2Meets.loopExit_comparableFreeArrowsEverywhere)⟩
+
 /-- `full-free-loop-with-exit-individuals-fixed-infinite-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite-sigma-true-atom`: □Self-Atomicity holds, by the argument `full-self-atomicity-trivial-stabilisers`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_self_atomicity_r : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_self_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_self_atomicity_trivial_stabilisers.necessary_self_atomicity_r (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.R2Meets.loopExit_trivialLeftStabilisersEverywhere)⟩
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite-sigma-true-atom`: □Self-atoms are strong atoms holds, by the argument `full-uniquely-factored-everywhere-self-atoms-strong`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_self_atoms_are_strong_atoms_r : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_self_atoms_are_strong_atoms_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_uniquely_factored_everywhere_self_atoms_strong.necessary_self_atoms_are_strong_atoms_r (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.R2Meets.loopExit_comparableFreeArrowsEverywhere) (Classicism.Meta.Intensional.R2Meets.loopExit_uniquelyFactoredFreeArrowsEverywhere)⟩
 
 /-- `full-free-loop-with-exit-individuals-fixed-infinite-sigma-true-atom`: Axiom of Infinity (type e) holds, by the argument `infinitely-many-individuals`. -/
 theorem full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_e : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_e :=
@@ -6525,6 +7189,18 @@ theorem full_involution_with_exit.modal_dot_two : Statements.Models.full_involut
 theorem full_involution_with_exit.necessary_modal_dot_two : Statements.Models.full_involution_with_exit.necessary_modal_dot_two :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.invExit_directed_everywhere)⟩
 
+/-- `full-involution-with-exit`: Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_involution_with_exit.finite_weak_inextensibility_r : Statements.Models.full_involution_with_exit.finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.finite_weak_inextensibility_r (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `full-involution-with-exit`: □Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_involution_with_exit.necessary_finite_weak_inextensibility_r : Statements.Models.full_involution_with_exit.necessary_finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.necessary_finite_weak_inextensibility_r (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `full-involution-with-exit`: Finitude holds, by the argument `finitely-many-arrows-and-individuals`. -/
+theorem full_involution_with_exit.finitude_r : Statements.Models.full_involution_with_exit.finitude_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_arrows_and_individuals.finitude_r (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
 /-- `full-involution-with-exit`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
 theorem full_involution_with_exit.possible_infinity_t : Statements.Models.full_involution_with_exit.possible_infinity_t :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.invExit_finitely_many_everywhere)⟩
@@ -6541,9 +7217,21 @@ theorem full_involution_with_exit.axiom_of_infinity_t : Statements.Models.full_i
 theorem full_involution_with_exit.necessary_atomicity_r : Statements.Models.full_involution_with_exit.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
 
+/-- `full-involution-with-exit`: □Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-everywhere-self-atoms`. -/
+theorem full_involution_with_exit.necessary_self_atoms_are_atoms_r : Statements.Models.full_involution_with_exit.necessary_self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_comparable_free_arrows_everywhere_self_atoms.necessary_self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.r2_invExit_comparableFreeEv)⟩
+
+/-- `full-involution-with-exit`: Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-self-atoms`. -/
+theorem full_involution_with_exit.self_atoms_are_atoms_r : Statements.Models.full_involution_with_exit.self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_comparable_free_arrows_self_atoms.self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.r2_invExit_comparableFree)⟩
+
 /-- `full-involution-with-exit`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_involution_with_exit.necessary_rigid_comprehension_r : Statements.Models.full_involution_with_exit.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-involution-with-exit`: □Self-atoms are strong atoms holds, by the argument `full-uniquely-factored-everywhere-self-atoms-strong`. -/
+theorem full_involution_with_exit.necessary_self_atoms_are_strong_atoms_r : Statements.Models.full_involution_with_exit.necessary_self_atoms_are_strong_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_uniquely_factored_everywhere_self_atoms_strong.necessary_self_atoms_are_strong_atoms_r (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.r2_invExit_comparableFreeEv) (Classicism.Meta.Intensional.SmallFull.r2_invExit_uniqFactEv)⟩
 
 /-- `full-involution-with-exit`: □Intensional Choice holds, by the argument `intensional-choice-well-ordering`. -/
 theorem full_involution_with_exit.necessary_intensional_choice_r : Statements.Models.full_involution_with_exit.necessary_intensional_choice_r :=
@@ -6649,6 +7337,18 @@ theorem full_involution_with_exit_sigma_true_atom.modal_dot_two : Statements.Mod
 theorem full_involution_with_exit_sigma_true_atom.necessary_modal_dot_two : Statements.Models.full_involution_with_exit_sigma_true_atom.necessary_modal_dot_two :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.invExit_directed_everywhere)⟩
 
+/-- `full-involution-with-exit-sigma-true-atom`: Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_involution_with_exit_sigma_true_atom.finite_weak_inextensibility_r : Statements.Models.full_involution_with_exit_sigma_true_atom.finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.finite_weak_inextensibility_r (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `full-involution-with-exit-sigma-true-atom`: □Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_involution_with_exit_sigma_true_atom.necessary_finite_weak_inextensibility_r : Statements.Models.full_involution_with_exit_sigma_true_atom.necessary_finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.necessary_finite_weak_inextensibility_r (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `full-involution-with-exit-sigma-true-atom`: Finitude holds, by the argument `finitely-many-arrows-and-individuals`. -/
+theorem full_involution_with_exit_sigma_true_atom.finitude_r : Statements.Models.full_involution_with_exit_sigma_true_atom.finitude_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_arrows_and_individuals.finitude_r (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
 /-- `full-involution-with-exit-sigma-true-atom`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
 theorem full_involution_with_exit_sigma_true_atom.possible_infinity_t : Statements.Models.full_involution_with_exit_sigma_true_atom.possible_infinity_t :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.invExit_finitely_many_everywhere)⟩
@@ -6665,9 +7365,21 @@ theorem full_involution_with_exit_sigma_true_atom.axiom_of_infinity_t : Statemen
 theorem full_involution_with_exit_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_involution_with_exit_sigma_true_atom.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
 
+/-- `full-involution-with-exit-sigma-true-atom`: □Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-everywhere-self-atoms`. -/
+theorem full_involution_with_exit_sigma_true_atom.necessary_self_atoms_are_atoms_r : Statements.Models.full_involution_with_exit_sigma_true_atom.necessary_self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_comparable_free_arrows_everywhere_self_atoms.necessary_self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.r2_invExit_comparableFreeEv)⟩
+
+/-- `full-involution-with-exit-sigma-true-atom`: Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-self-atoms`. -/
+theorem full_involution_with_exit_sigma_true_atom.self_atoms_are_atoms_r : Statements.Models.full_involution_with_exit_sigma_true_atom.self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_comparable_free_arrows_self_atoms.self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.r2_invExit_comparableFree)⟩
+
 /-- `full-involution-with-exit-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_involution_with_exit_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_involution_with_exit_sigma_true_atom.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-involution-with-exit-sigma-true-atom`: □Self-atoms are strong atoms holds, by the argument `full-uniquely-factored-everywhere-self-atoms-strong`. -/
+theorem full_involution_with_exit_sigma_true_atom.necessary_self_atoms_are_strong_atoms_r : Statements.Models.full_involution_with_exit_sigma_true_atom.necessary_self_atoms_are_strong_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_uniquely_factored_everywhere_self_atoms_strong.necessary_self_atoms_are_strong_atoms_r (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.r2_invExit_comparableFreeEv) (Classicism.Meta.Intensional.SmallFull.r2_invExit_uniqFactEv)⟩
 
 /-- `full-involution-with-exit-sigma-true-atom`: □Intensional Choice holds, by the argument `intensional-choice-well-ordering`. -/
 theorem full_involution_with_exit_sigma_true_atom.necessary_intensional_choice_r : Statements.Models.full_involution_with_exit_sigma_true_atom.necessary_intensional_choice_r :=
@@ -6785,9 +7497,21 @@ theorem full_involution_with_exit_individuals_fixed_infinite.axiom_of_infinity_t
 theorem full_involution_with_exit_individuals_fixed_infinite.necessary_atomicity_r : Statements.Models.full_involution_with_exit_individuals_fixed_infinite.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
 
+/-- `full-involution-with-exit-individuals-fixed-infinite`: □Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-everywhere-self-atoms`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite.necessary_self_atoms_are_atoms_r : Statements.Models.full_involution_with_exit_individuals_fixed_infinite.necessary_self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_comparable_free_arrows_everywhere_self_atoms.necessary_self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.r2_invExit_comparableFreeEv)⟩
+
+/-- `full-involution-with-exit-individuals-fixed-infinite`: Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-self-atoms`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite.self_atoms_are_atoms_r : Statements.Models.full_involution_with_exit_individuals_fixed_infinite.self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_comparable_free_arrows_self_atoms.self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.r2_invExit_comparableFree)⟩
+
 /-- `full-involution-with-exit-individuals-fixed-infinite`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_involution_with_exit_individuals_fixed_infinite.necessary_rigid_comprehension_r : Statements.Models.full_involution_with_exit_individuals_fixed_infinite.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-involution-with-exit-individuals-fixed-infinite`: □Self-atoms are strong atoms holds, by the argument `full-uniquely-factored-everywhere-self-atoms-strong`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite.necessary_self_atoms_are_strong_atoms_r : Statements.Models.full_involution_with_exit_individuals_fixed_infinite.necessary_self_atoms_are_strong_atoms_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_uniquely_factored_everywhere_self_atoms_strong.necessary_self_atoms_are_strong_atoms_r (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.r2_invExit_comparableFreeEv) (Classicism.Meta.Intensional.SmallFull.r2_invExit_uniqFactEv)⟩
 
 /-- `full-involution-with-exit-individuals-fixed-infinite`: Axiom of Infinity (type e) holds, by the argument `infinitely-many-individuals`. -/
 theorem full_involution_with_exit_individuals_fixed_infinite.axiom_of_infinity_e : Statements.Models.full_involution_with_exit_individuals_fixed_infinite.axiom_of_infinity_e :=
@@ -6905,9 +7629,21 @@ theorem full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.axi
 theorem full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
 
+/-- `full-involution-with-exit-individuals-fixed-infinite-sigma-true-atom`: □Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-everywhere-self-atoms`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_self_atoms_are_atoms_r : Statements.Models.full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_comparable_free_arrows_everywhere_self_atoms.necessary_self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.r2_invExit_comparableFreeEv)⟩
+
+/-- `full-involution-with-exit-individuals-fixed-infinite-sigma-true-atom`: Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-self-atoms`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.self_atoms_are_atoms_r : Statements.Models.full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_comparable_free_arrows_self_atoms.self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.r2_invExit_comparableFree)⟩
+
 /-- `full-involution-with-exit-individuals-fixed-infinite-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-involution-with-exit-individuals-fixed-infinite-sigma-true-atom`: □Self-atoms are strong atoms holds, by the argument `full-uniquely-factored-everywhere-self-atoms-strong`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_self_atoms_are_strong_atoms_r : Statements.Models.full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_self_atoms_are_strong_atoms_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_uniquely_factored_everywhere_self_atoms_strong.necessary_self_atoms_are_strong_atoms_r (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.r2_invExit_comparableFreeEv) (Classicism.Meta.Intensional.SmallFull.r2_invExit_uniqFactEv)⟩
 
 /-- `full-involution-with-exit-individuals-fixed-infinite-sigma-true-atom`: Axiom of Infinity (type e) holds, by the argument `infinitely-many-individuals`. -/
 theorem full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_e : Statements.Models.full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_e :=
@@ -6997,6 +7733,18 @@ theorem full_two_object_retract_at_w1.modal_dot_two : Statements.Models.full_two
 theorem full_two_object_retract_at_w1.necessary_modal_dot_two : Statements.Models.full_two_object_retract_at_w1.necessary_modal_dot_two :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.retractW1_directed_everywhere)⟩
 
+/-- `full-two-object-retract-at-w1`: Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_two_object_retract_at_w1.finite_weak_inextensibility_r : Statements.Models.full_two_object_retract_at_w1.finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.finite_weak_inextensibility_r (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `full-two-object-retract-at-w1`: □Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_two_object_retract_at_w1.necessary_finite_weak_inextensibility_r : Statements.Models.full_two_object_retract_at_w1.necessary_finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.necessary_finite_weak_inextensibility_r (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `full-two-object-retract-at-w1`: Finitude holds, by the argument `finitely-many-arrows-and-individuals`. -/
+theorem full_two_object_retract_at_w1.finitude_r : Statements.Models.full_two_object_retract_at_w1.finitude_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_arrows_and_individuals.finitude_r (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
 /-- `full-two-object-retract-at-w1`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
 theorem full_two_object_retract_at_w1.possible_infinity_t : Statements.Models.full_two_object_retract_at_w1.possible_infinity_t :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.retractW1_finitely_many_everywhere)⟩
@@ -7013,9 +7761,29 @@ theorem full_two_object_retract_at_w1.axiom_of_infinity_t : Statements.Models.fu
 theorem full_two_object_retract_at_w1.necessary_atomicity_r : Statements.Models.full_two_object_retract_at_w1.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
 
+/-- `full-two-object-retract-at-w1`: □Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-everywhere-self-atoms`. -/
+theorem full_two_object_retract_at_w1.necessary_self_atoms_are_atoms_r : Statements.Models.full_two_object_retract_at_w1.necessary_self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_comparable_free_arrows_everywhere_self_atoms.necessary_self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.r2_retractT_comparableFreeEv)⟩
+
+/-- `full-two-object-retract-at-w1`: Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-self-atoms`. -/
+theorem full_two_object_retract_at_w1.self_atoms_are_atoms_r : Statements.Models.full_two_object_retract_at_w1.self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_comparable_free_arrows_self_atoms.self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.r2_retractT_comparableFree)⟩
+
+/-- `full-two-object-retract-at-w1`: Self-Atomicity (type t) fails, by the argument `full-fixed-arrow-no-self-atom`. -/
+theorem full_two_object_retract_at_w1.self_atomicity_t : Statements.Models.full_two_object_retract_at_w1.self_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.self_atomicity_t (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.r2_retractT_fixed)⟩
+
+/-- `full-two-object-retract-at-w1`: Atoms are self-atoms (type t) fails, by the argument `full-fixed-arrow-no-self-atom`. -/
+theorem full_two_object_retract_at_w1.atoms_are_self_atoms_t : Statements.Models.full_two_object_retract_at_w1.atoms_are_self_atoms_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.atoms_are_self_atoms_t (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.r2_retractT_fixed)⟩
+
 /-- `full-two-object-retract-at-w1`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_two_object_retract_at_w1.necessary_rigid_comprehension_r : Statements.Models.full_two_object_retract_at_w1.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-two-object-retract-at-w1`: □Self-atoms are strong atoms holds, by the argument `full-uniquely-factored-everywhere-self-atoms-strong`. -/
+theorem full_two_object_retract_at_w1.necessary_self_atoms_are_strong_atoms_r : Statements.Models.full_two_object_retract_at_w1.necessary_self_atoms_are_strong_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_uniquely_factored_everywhere_self_atoms_strong.necessary_self_atoms_are_strong_atoms_r (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.r2_retractT_comparableFreeEv) (Classicism.Meta.Intensional.SmallFull.r2_retractT_uniqFactEv)⟩
 
 /-- `full-two-object-retract-at-w1`: □Intensional Choice holds, by the argument `intensional-choice-well-ordering`. -/
 theorem full_two_object_retract_at_w1.necessary_intensional_choice_r : Statements.Models.full_two_object_retract_at_w1.necessary_intensional_choice_r :=
@@ -7117,6 +7885,18 @@ theorem full_two_object_retract_at_w1_sigma_true_atom.modal_dot_two : Statements
 theorem full_two_object_retract_at_w1_sigma_true_atom.necessary_modal_dot_two : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.necessary_modal_dot_two :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.retractW1_directed_everywhere)⟩
 
+/-- `full-two-object-retract-at-w1-sigma-true-atom`: Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_two_object_retract_at_w1_sigma_true_atom.finite_weak_inextensibility_r : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.finite_weak_inextensibility_r (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `full-two-object-retract-at-w1-sigma-true-atom`: □Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem full_two_object_retract_at_w1_sigma_true_atom.necessary_finite_weak_inextensibility_r : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.necessary_finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.necessary_finite_weak_inextensibility_r (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `full-two-object-retract-at-w1-sigma-true-atom`: Finitude holds, by the argument `finitely-many-arrows-and-individuals`. -/
+theorem full_two_object_retract_at_w1_sigma_true_atom.finitude_r : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.finitude_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_arrows_and_individuals.finitude_r (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _) (Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _)⟩
+
 /-- `full-two-object-retract-at-w1-sigma-true-atom`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
 theorem full_two_object_retract_at_w1_sigma_true_atom.possible_infinity_t : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.possible_infinity_t :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.retractW1_finitely_many_everywhere)⟩
@@ -7133,9 +7913,29 @@ theorem full_two_object_retract_at_w1_sigma_true_atom.axiom_of_infinity_t : Stat
 theorem full_two_object_retract_at_w1_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
 
+/-- `full-two-object-retract-at-w1-sigma-true-atom`: □Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-everywhere-self-atoms`. -/
+theorem full_two_object_retract_at_w1_sigma_true_atom.necessary_self_atoms_are_atoms_r : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.necessary_self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_comparable_free_arrows_everywhere_self_atoms.necessary_self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.r2_retractT_comparableFreeEv)⟩
+
+/-- `full-two-object-retract-at-w1-sigma-true-atom`: Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-self-atoms`. -/
+theorem full_two_object_retract_at_w1_sigma_true_atom.self_atoms_are_atoms_r : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_comparable_free_arrows_self_atoms.self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.r2_retractT_comparableFree)⟩
+
+/-- `full-two-object-retract-at-w1-sigma-true-atom`: Self-Atomicity (type t) fails, by the argument `full-fixed-arrow-no-self-atom`. -/
+theorem full_two_object_retract_at_w1_sigma_true_atom.self_atomicity_t : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.self_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.self_atomicity_t (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.r2_retractT_fixed)⟩
+
+/-- `full-two-object-retract-at-w1-sigma-true-atom`: Atoms are self-atoms (type t) fails, by the argument `full-fixed-arrow-no-self-atom`. -/
+theorem full_two_object_retract_at_w1_sigma_true_atom.atoms_are_self_atoms_t : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.atoms_are_self_atoms_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.atoms_are_self_atoms_t (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.r2_retractT_fixed)⟩
+
 /-- `full-two-object-retract-at-w1-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_two_object_retract_at_w1_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-two-object-retract-at-w1-sigma-true-atom`: □Self-atoms are strong atoms holds, by the argument `full-uniquely-factored-everywhere-self-atoms-strong`. -/
+theorem full_two_object_retract_at_w1_sigma_true_atom.necessary_self_atoms_are_strong_atoms_r : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.necessary_self_atoms_are_strong_atoms_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_uniquely_factored_everywhere_self_atoms_strong.necessary_self_atoms_are_strong_atoms_r (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.r2_retractT_comparableFreeEv) (Classicism.Meta.Intensional.SmallFull.r2_retractT_uniqFactEv)⟩
 
 /-- `full-two-object-retract-at-w1-sigma-true-atom`: □Intensional Choice holds, by the argument `intensional-choice-well-ordering`. -/
 theorem full_two_object_retract_at_w1_sigma_true_atom.necessary_intensional_choice_r : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.necessary_intensional_choice_r :=
@@ -7249,9 +8049,29 @@ theorem full_two_object_retract_at_w1_individuals_fixed_infinite.axiom_of_infini
 theorem full_two_object_retract_at_w1_individuals_fixed_infinite.necessary_atomicity_r : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
 
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: □Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-everywhere-self-atoms`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite.necessary_self_atoms_are_atoms_r : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite.necessary_self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_comparable_free_arrows_everywhere_self_atoms.necessary_self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.r2_retractT_comparableFreeEv)⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-self-atoms`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite.self_atoms_are_atoms_r : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite.self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_comparable_free_arrows_self_atoms.self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.r2_retractT_comparableFree)⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: Self-Atomicity (type t) fails, by the argument `full-fixed-arrow-no-self-atom`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite.self_atomicity_t : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite.self_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.self_atomicity_t (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.r2_retractT_fixed)⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: Atoms are self-atoms (type t) fails, by the argument `full-fixed-arrow-no-self-atom`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite.atoms_are_self_atoms_t : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite.atoms_are_self_atoms_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.atoms_are_self_atoms_t (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.r2_retractT_fixed)⟩
+
 /-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_two_object_retract_at_w1_individuals_fixed_infinite.necessary_rigid_comprehension_r : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: □Self-atoms are strong atoms holds, by the argument `full-uniquely-factored-everywhere-self-atoms-strong`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite.necessary_self_atoms_are_strong_atoms_r : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite.necessary_self_atoms_are_strong_atoms_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_uniquely_factored_everywhere_self_atoms_strong.necessary_self_atoms_are_strong_atoms_r (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.r2_retractT_comparableFreeEv) (Classicism.Meta.Intensional.SmallFull.r2_retractT_uniqFactEv)⟩
 
 /-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: Axiom of Infinity (type e) holds, by the argument `infinitely-many-individuals`. -/
 theorem full_two_object_retract_at_w1_individuals_fixed_infinite.axiom_of_infinity_e : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite.axiom_of_infinity_e :=
@@ -7365,9 +8185,29 @@ theorem full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom
 theorem full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
 
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: □Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-everywhere-self-atoms`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.necessary_self_atoms_are_atoms_r : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.necessary_self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_comparable_free_arrows_everywhere_self_atoms.necessary_self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.r2_retractT_comparableFreeEv)⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: Self-atoms are atoms holds, by the argument `full-comparable-free-arrows-self-atoms`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.self_atoms_are_atoms_r : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.self_atoms_are_atoms_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_comparable_free_arrows_self_atoms.self_atoms_are_atoms_r (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.r2_retractT_comparableFree)⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: Self-Atomicity (type t) fails, by the argument `full-fixed-arrow-no-self-atom`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.self_atomicity_t : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.self_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.self_atomicity_t (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.r2_retractT_fixed)⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: Atoms are self-atoms (type t) fails, by the argument `full-fixed-arrow-no-self-atom`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.atoms_are_self_atoms_t : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.atoms_are_self_atoms_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_fixed_arrow_no_self_atom.atoms_are_self_atoms_t (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.r2_retractT_fixed)⟩
+
 /-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: □Self-atoms are strong atoms holds, by the argument `full-uniquely-factored-everywhere-self-atoms-strong`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.necessary_self_atoms_are_strong_atoms_r : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.necessary_self_atoms_are_strong_atoms_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_uniquely_factored_everywhere_self_atoms_strong.necessary_self_atoms_are_strong_atoms_r (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.r2_retractT_comparableFreeEv) (Classicism.Meta.Intensional.SmallFull.r2_retractT_uniqFactEv)⟩
 
 /-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: Axiom of Infinity (type e) holds, by the argument `infinitely-many-individuals`. -/
 theorem full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_e : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_e :=
@@ -10285,6 +11125,14 @@ theorem symmetry_constrained_full_collapse.modal_dot_two : Statements.Models.sym
 theorem symmetry_constrained_full_collapse.necessary_modal_dot_two : Statements.Models.symmetry_constrained_full_collapse.necessary_modal_dot_two :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.permsCollapses_directed_everywhere)⟩
 
+/-- `symmetry-constrained-full-collapse`: Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem symmetry_constrained_full_collapse.finite_weak_inextensibility_r : Statements.Models.symmetry_constrained_full_collapse.finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.finite_weak_inextensibility_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyArrowsEverywhere _) (Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `symmetry-constrained-full-collapse`: □Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem symmetry_constrained_full_collapse.necessary_finite_weak_inextensibility_r : Statements.Models.symmetry_constrained_full_collapse.necessary_finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.necessary_finite_weak_inextensibility_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyArrowsEverywhere _) (Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyIndividualsEverywhere _)⟩
+
 /-- `symmetry-constrained-full-collapse`: Grz holds, by the argument `maximal-preorder-up-to-symmetry-grz`. -/
 theorem symmetry_constrained_full_collapse.grz : Statements.Models.symmetry_constrained_full_collapse.grz :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.maximal_preorder_up_to_symmetry_grz.grz (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.permsCollapses_maxPreorderSym)⟩
@@ -10353,6 +11201,14 @@ theorem symmetry_constrained_full_collapse_sigma_true_atom.modal_dot_two : State
 theorem symmetry_constrained_full_collapse_sigma_true_atom.necessary_modal_dot_two : Statements.Models.symmetry_constrained_full_collapse_sigma_true_atom.necessary_modal_dot_two :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.permsCollapses_directed_everywhere)⟩
 
+/-- `symmetry-constrained-full-collapse-sigma-true-atom`: Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem symmetry_constrained_full_collapse_sigma_true_atom.finite_weak_inextensibility_r : Statements.Models.symmetry_constrained_full_collapse_sigma_true_atom.finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.finite_weak_inextensibility_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyArrowsEverywhere _) (Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `symmetry-constrained-full-collapse-sigma-true-atom`: □Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem symmetry_constrained_full_collapse_sigma_true_atom.necessary_finite_weak_inextensibility_r : Statements.Models.symmetry_constrained_full_collapse_sigma_true_atom.necessary_finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.necessary_finite_weak_inextensibility_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyArrowsEverywhere _) (Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyIndividualsEverywhere _)⟩
+
 /-- `symmetry-constrained-full-collapse-sigma-true-atom`: Grz holds, by the argument `maximal-preorder-up-to-symmetry-grz`. -/
 theorem symmetry_constrained_full_collapse_sigma_true_atom.grz : Statements.Models.symmetry_constrained_full_collapse_sigma_true_atom.grz :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.maximal_preorder_up_to_symmetry_grz.grz (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.permsCollapses_maxPreorderSym)⟩
@@ -10412,6 +11268,14 @@ theorem symmetry_constrained_full_all_maps.modal_dot_two : Statements.Models.sym
 /-- `symmetry-constrained-full-all-maps`: □.2 holds, by the argument `directed-necessary-dot-two`. -/
 theorem symmetry_constrained_full_all_maps.necessary_modal_dot_two : Statements.Models.symmetry_constrained_full_all_maps.necessary_modal_dot_two :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.allMaps_directed_everywhere)⟩
+
+/-- `symmetry-constrained-full-all-maps`: Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem symmetry_constrained_full_all_maps.finite_weak_inextensibility_r : Statements.Models.symmetry_constrained_full_all_maps.finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.finite_weak_inextensibility_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyArrowsEverywhere _) (Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `symmetry-constrained-full-all-maps`: □Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem symmetry_constrained_full_all_maps.necessary_finite_weak_inextensibility_r : Statements.Models.symmetry_constrained_full_all_maps.necessary_finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.necessary_finite_weak_inextensibility_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyArrowsEverywhere _) (Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyIndividualsEverywhere _)⟩
 
 /-- `symmetry-constrained-full-all-maps`: Grz holds, by the argument `maximal-preorder-up-to-symmetry-grz`. -/
 theorem symmetry_constrained_full_all_maps.grz : Statements.Models.symmetry_constrained_full_all_maps.grz :=
@@ -10481,6 +11345,14 @@ theorem symmetry_constrained_full_all_maps_sigma_true_atom.modal_dot_two : State
 theorem symmetry_constrained_full_all_maps_sigma_true_atom.necessary_modal_dot_two : Statements.Models.symmetry_constrained_full_all_maps_sigma_true_atom.necessary_modal_dot_two :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.allMaps_directed_everywhere)⟩
 
+/-- `symmetry-constrained-full-all-maps-sigma-true-atom`: Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem symmetry_constrained_full_all_maps_sigma_true_atom.finite_weak_inextensibility_r : Statements.Models.symmetry_constrained_full_all_maps_sigma_true_atom.finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.finite_weak_inextensibility_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyArrowsEverywhere _) (Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `symmetry-constrained-full-all-maps-sigma-true-atom`: □Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem symmetry_constrained_full_all_maps_sigma_true_atom.necessary_finite_weak_inextensibility_r : Statements.Models.symmetry_constrained_full_all_maps_sigma_true_atom.necessary_finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.necessary_finite_weak_inextensibility_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyArrowsEverywhere _) (Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyIndividualsEverywhere _)⟩
+
 /-- `symmetry-constrained-full-all-maps-sigma-true-atom`: Grz holds, by the argument `maximal-preorder-up-to-symmetry-grz`. -/
 theorem symmetry_constrained_full_all_maps_sigma_true_atom.grz : Statements.Models.symmetry_constrained_full_all_maps_sigma_true_atom.grz :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.maximal_preorder_up_to_symmetry_grz.grz (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.allMaps_maxPreorderSym)⟩
@@ -10540,6 +11412,14 @@ theorem symmetry_constrained_full_all_maps_sigma_independent_pair.modal_dot_two 
 /-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: □.2 holds, by the argument `directed-necessary-dot-two`. -/
 theorem symmetry_constrained_full_all_maps_sigma_independent_pair.necessary_modal_dot_two : Statements.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.necessary_modal_dot_two :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.allMaps_directed_everywhere)⟩
+
+/-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem symmetry_constrained_full_all_maps_sigma_independent_pair.finite_weak_inextensibility_r : Statements.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.finite_weak_inextensibility_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyArrowsEverywhere _) (Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyIndividualsEverywhere _)⟩
+
+/-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: □Finite Weak Inextensibility holds, by the argument `finite-rigidity-finite-everywhere`. -/
+theorem symmetry_constrained_full_all_maps_sigma_independent_pair.necessary_finite_weak_inextensibility_r : Statements.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.necessary_finite_weak_inextensibility_r :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.finite_rigidity_finite_everywhere.necessary_finite_weak_inextensibility_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyArrowsEverywhere _) (Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyIndividualsEverywhere _)⟩
 
 /-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: Grz holds, by the argument `maximal-preorder-up-to-symmetry-grz`. -/
 theorem symmetry_constrained_full_all_maps_sigma_independent_pair.grz : Statements.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.grz :=

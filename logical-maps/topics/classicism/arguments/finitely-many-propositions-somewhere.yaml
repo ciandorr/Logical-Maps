@@ -9,3 +9,6 @@ text: >-
   reachable object with $n$ propositions the Infinity schema at type $t$ fails, and so does the Axiom of
   Infinity at type $t$, which implies it in C (axiom-of-infinity-t-implies-infinity-t); so its
   necessitation fails at the evaluation point.
+lean:
+- fails: necessary-axiom-of-infinity-t
+  ref: Classicism.Map.Arguments.finitely_many_propositions_somewhere.necessary_axiom_of_infinity_t

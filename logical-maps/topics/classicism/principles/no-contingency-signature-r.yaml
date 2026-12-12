@@ -23,10 +23,10 @@ notes: 'Holds in every one-world model whatever the constants denote, so it is c
   while this schema makes whichever obtains necessary.'
 variants:
 - id: dual
-  # cloud/r3-sigma-interpretations (12 December 2026)
   lean:
     ref: (Classicism.Meta.AxiomSet.R3.noContingencyDual _)
     equivalence_ref: Classicism.Map.no_contingency_signature_r.dual
+    status: verified
   name: Dual form
   statement: Each closed sentence of the signature, if possible, is true.
   formal: $\Diamond P\to P\quad(P\text{ a closed sentence of }\mathcal L(\Sigma))$

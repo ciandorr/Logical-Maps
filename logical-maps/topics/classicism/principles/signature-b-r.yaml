@@ -25,10 +25,10 @@ notes: Sits between B and B for pure sentences. Incompatible with Witnessed Poss
   counterpart, which Witnessed Possibility tolerates.
 variants:
 - id: dual
-  # cloud/r3-sigma-interpretations (12 December 2026)
   lean:
     ref: (Classicism.Meta.AxiomSet.R3.signatureBDual _)
     equivalence_ref: Classicism.Map.signature_b_r.dual
+    status: verified
   name: Dual form
   statement: Each closed sentence of the signature that is possibly necessary is true.
   formal: $\Diamond\Box P\to P\quad(P\text{ a closed sentence of }\mathcal L(\Sigma))$

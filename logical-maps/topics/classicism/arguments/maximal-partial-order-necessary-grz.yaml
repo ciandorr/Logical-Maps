@@ -7,3 +7,7 @@ date: '2026-12-09'
 text: >-
   The argument maximal-partial-order-grz at the identity of every reachable object gives Grz there, so
   Grz is necessary.
+# Proved in Lean (Classicism/MapFrameArguments.lean), for every intensional action model meeting the conditions.
+lean:
+- holds: necessary-grz
+  ref: Classicism.Map.Arguments.maximal_partial_order_necessary_grz.necessary_grz

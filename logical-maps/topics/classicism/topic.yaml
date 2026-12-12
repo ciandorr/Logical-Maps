@@ -303,6 +303,7 @@ lean:
     - Classicism.Models.Henkin
     - Classicism.Models.GluedFreeMonoid
     - Classicism.Models.GluedFreeProduct
+    - Classicism.Models.FrameConditions
     holds: ({model}).IsModel ∧ ({model}).HoldsAx {def}
     fails: ({model}).IsModel ∧ ¬ ({model}).HoldsAx {def}
     relative_categories: [signature]

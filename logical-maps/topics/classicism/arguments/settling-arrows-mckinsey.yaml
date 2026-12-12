@@ -9,3 +9,7 @@ text: >-
   some $g\circ h$, so it is in $p$ just when $g\circ h$ is, and by symmetry just when $h$ is. So at $h$
   either $\Box p$ or $\Box\neg p$ holds, and McKinsey holds. This generalizes the dead ends, plain and up
   to symmetry: only the finitely many points that $p$ looks at need to be settled.
+# Proved in Lean (Classicism/MapFrameArguments.lean), for every intensional action model meeting the conditions.
+lean:
+- holds: mckinsey
+  ref: Classicism.Map.Arguments.settling_arrows_mckinsey.mckinsey

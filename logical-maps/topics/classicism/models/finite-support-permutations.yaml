@@ -245,6 +245,7 @@ lean:
   model: Classicism.Meta.Intensional.Perms.model
   param: Equiv.Perm ℕ
   meets:
+    split-by-a-point: Classicism.Meta.Intensional.Monoids.perm_split
     one-object-action-model: Classicism.Meta.Intensional.MonoidModel.oneObject (Equiv.Perm ℕ)
   is_model: Classicism.Meta.Intensional.Perms.model_isModel
   verdicts:

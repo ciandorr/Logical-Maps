@@ -9,3 +9,7 @@ text: >-
   $g\circ h$ just when it contains $h$, the symmetries forming a group. So at $h$ every proposition is
   necessary or necessarily false, and McKinsey holds as at a dead end: the symmetry makes a cluster of
   worlds behave as a single world.
+# Proved in Lean (Classicism/MapFrameArguments.lean), for every intensional action model meeting the conditions.
+lean:
+- holds: mckinsey
+  ref: Classicism.Map.Arguments.symmetric_dead_end_mckinsey.mckinsey

@@ -11,3 +11,7 @@ text: >-
   is $g\circ x$ for a symmetry $g$; so $x=g^{-1}\circ z$ is after $y$, and $y$, being both before and after
   $x$, is the image of $x$ under a symmetry. A symmetric proposition holds at $y$ just when at $x$, against
   $\neg p$ at $y$. So $x$ witnesses Grz.
+# Proved in Lean (Classicism/MapFrameArguments.lean), for every intensional action model meeting the conditions.
+lean:
+- holds: grz
+  ref: Classicism.Map.Arguments.maximal_preorder_up_to_symmetry_grz.grz

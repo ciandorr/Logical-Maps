@@ -231,6 +231,10 @@ history:
 lean:
   param: Classicism.Meta.Intensional.Monoids.shifts
   meets:
+    eventually-fixed-on-finite-sets: Classicism.Meta.Intensional.Monoids.shifts_eventuallyFixed
+    non-increasing-arrows: Classicism.Meta.Intensional.Monoids.shifts_nonIncreasing
+    comparable-arrows: Classicism.Meta.Intensional.Monoids.shifts_comparable
+    comparable-arrows-everywhere: Classicism.Meta.Intensional.Monoids.shifts_comparable_everywhere
     one-object-action-model: Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.shifts)
     actual-world-pinned: Classicism.Meta.Intensional.MonoidModel.actualWorldPinned_of_onePinned _ Classicism.Meta.Intensional.Monoids.Shifts.onePinned
     d6-surjective: Classicism.Meta.Intensional.MonoidModel.d6Surjective_of_surjective _ Classicism.Meta.Intensional.Monoids.Shifts.surj

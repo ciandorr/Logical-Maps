@@ -7,3 +7,7 @@ date: '2026-12-11'
 text: >-
   The argument comparable-dot-three at the identity of every reachable object gives .3 there, so .3 is
   necessary.
+# Proved in Lean (Classicism/MapFrameArguments.lean), for every intensional action model meeting the conditions.
+lean:
+- holds: necessary-modal-dot-three
+  ref: Classicism.Map.Arguments.comparable_necessary_dot_three.necessary_modal_dot_three

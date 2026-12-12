@@ -8,3 +8,7 @@ text: >-
   The argument dead-end-mckinsey at the identity of every reachable object gives McKinsey there; a
   closed sentence holds at an arrow out of the evaluation object just when it holds at the identity of
   the arrow's target, so McKinsey is necessary.
+# Proved in Lean (Classicism/MapFrameArguments.lean), for every intensional action model meeting the conditions.
+lean:
+- holds: necessary-mckinsey
+  ref: Classicism.Map.Arguments.dead_end_necessary_mckinsey.necessary_mckinsey

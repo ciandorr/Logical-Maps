@@ -222,6 +222,10 @@ history:
 lean:
   param: Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct
   meets:
+    crossing-persistent-propositions: Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct_crossing
+    crossing-persistent-propositions-somewhere: Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct_crossing
+    symmetric-dead-end: Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct_symmetricDeadEnd
+    directed-arrows: Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct_directed
     hull-conditions: Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct_hullConditions
     infinitely-many-individuals: Classicism.Meta.Intensional.SymIdeal.infinitelyManyIndividuals Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct
     one-object-action-model: Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _

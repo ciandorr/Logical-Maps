@@ -11,3 +11,7 @@ text: >-
   $y=x$ by antisymmetry, against $\neg p$ at $y$. So $p\land\Box(\neg p\to\Box\neg p)$ holds at $x$, and Grz
   holds. Grz is valid on such a frame, so no fullness is needed: it holds whatever propositions the
   domain contains. Maximal members are taken outright, so no choice is used.
+# Proved in Lean (Classicism/MapFrameArguments.lean), for every intensional action model meeting the conditions.
+lean:
+- holds: grz
+  ref: Classicism.Map.Arguments.maximal_partial_order_grz.grz

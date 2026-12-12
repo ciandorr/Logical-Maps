@@ -7,3 +7,7 @@ date: '2026-12-11'
 text: >-
   The argument split-proposition-mckinsey at the identity of that object refutes McKinsey there; an
   arrow into it is a world at which McKinsey fails.
+# Proved in Lean (Classicism/MapFrameArguments.lean), for every intensional action model meeting the conditions.
+lean:
+- fails: necessary-mckinsey
+  ref: Classicism.Map.Arguments.split_proposition_necessary_mckinsey.necessary_mckinsey

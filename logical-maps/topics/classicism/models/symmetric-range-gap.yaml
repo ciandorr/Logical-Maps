@@ -297,6 +297,10 @@ history:
 lean:
   param: Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap
   meets:
+    crossing-persistent-propositions: Classicism.Meta.Intensional.SymIdeal.rangeGap_crossing
+    crossing-persistent-propositions-somewhere: Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.SymIdeal.rangeGap_crossing
+    symmetric-dead-end: Classicism.Meta.Intensional.SymIdeal.rangeGap_symmetricDeadEnd
+    directed-arrows: Classicism.Meta.Intensional.SymIdeal.rangeGap_directed
     hull-conditions: Classicism.Meta.Intensional.SymIdeal.rangeGap_hullConditions
     infinitely-many-individuals: Classicism.Meta.Intensional.SymIdeal.infinitelyManyIndividuals Classicism.Meta.Intensional.SymIdeal.rangeGap
     separable-collapses: Classicism.Meta.Intensional.SymIdeal.rangeGap_separable

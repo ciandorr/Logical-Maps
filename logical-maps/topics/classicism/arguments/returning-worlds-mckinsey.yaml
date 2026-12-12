@@ -9,3 +9,7 @@ text: >-
   a retraction, so every world sees the identity and $\Box\Diamond p$ holds. A world seeing only
   $p$-worlds would be the identity seeing only itself, but some arrow out of the evaluation object is not
   its identity; and no world sees only $\neg p$-worlds. So $\Diamond\Box p$ fails.
+# Proved in Lean (Classicism/MapFrameArguments.lean), for every intensional action model meeting the conditions.
+lean:
+- fails: mckinsey
+  ref: Classicism.Map.Arguments.returning_worlds_mckinsey.mckinsey

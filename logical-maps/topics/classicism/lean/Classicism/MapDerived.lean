@@ -125,6 +125,30 @@ theorem full_henkin_finite_base_sigma_independent.infinity_e : Statements.Models
 theorem full_henkin_finite_base_sigma_independent.transversal_choice_r : Statements.Models.full_henkin_finite_base_sigma_independent.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.Henkin.isModel (Fin 2), Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.Henkin.model (Fin 2)) (Classicism.Meta.Intensional.Henkin.isModel (Fin 2)) (Classicism.Meta.Intensional.Henkin.extFull (Fin 2))⟩
 
+/-- `full-idempotent-monoid`: .3 holds, by the argument `comparable-dot-three`. -/
+theorem full_idempotent_monoid.modal_dot_three : Statements.Models.full_idempotent_monoid.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.comparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.Idem.comparable)⟩
+
+/-- `full-idempotent-monoid`: □.3 holds, by the argument `comparable-necessary-dot-three`. -/
+theorem full_idempotent_monoid.necessary_modal_dot_three : Statements.Models.full_idempotent_monoid.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.comparable_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.Idem.comparable_everywhere)⟩
+
+/-- `full-idempotent-monoid`: McKinsey holds, by the argument `dead-end-mckinsey`. -/
+theorem full_idempotent_monoid.mckinsey : Statements.Models.full_idempotent_monoid.mckinsey :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.dead_end_mckinsey.mckinsey (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.Idem.dead_end)⟩
+
+/-- `full-idempotent-monoid`: □McKinsey holds, by the argument `dead-end-necessary-mckinsey`. -/
+theorem full_idempotent_monoid.necessary_mckinsey : Statements.Models.full_idempotent_monoid.necessary_mckinsey :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.dead_end_necessary_mckinsey.necessary_mckinsey (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.Idem.dead_end_everywhere)⟩
+
+/-- `full-idempotent-monoid`: .2 holds, by the argument `directed-dot-two`. -/
+theorem full_idempotent_monoid.modal_dot_two : Statements.Models.full_idempotent_monoid.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.Idem.directed)⟩
+
+/-- `full-idempotent-monoid`: □.2 holds, by the argument `directed-necessary-dot-two`. -/
+theorem full_idempotent_monoid.necessary_modal_dot_two : Statements.Models.full_idempotent_monoid.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.Idem.directed_everywhere)⟩
+
 /-- `full-idempotent-monoid`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
 theorem full_idempotent_monoid.possible_infinity_t : Statements.Models.full_idempotent_monoid.possible_infinity_t :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.FullActionModels.mset_finitely_many_everywhere Classicism.Meta.Intensional.Idem)⟩
@@ -196,6 +220,30 @@ theorem full_idempotent_monoid.independence_signature_r : Statements.Models.full
 /-- `full-idempotent-monoid`: No Contingency (signature Σ) holds, by the argument `sigma-top-npc`. -/
 theorem full_idempotent_monoid.no_contingency_signature_r : Statements.Models.full_idempotent_monoid.no_contingency_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem), Classicism.Map.Arguments.sigma_top_npc.no_contingency_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem)) (Classicism.Meta.Intensional.Premodel.holdsAx_interp_ofPure.2 ((Classicism.Map.Models.full_idempotent_monoid.no_pure_contingency_r).2))⟩
+
+/-- `full-idempotent-monoid-sigma-true-atom`: .3 holds, by the argument `comparable-dot-three`. -/
+theorem full_idempotent_monoid_sigma_true_atom.modal_dot_three : Statements.Models.full_idempotent_monoid_sigma_true_atom.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.comparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.Idem.comparable)⟩
+
+/-- `full-idempotent-monoid-sigma-true-atom`: □.3 holds, by the argument `comparable-necessary-dot-three`. -/
+theorem full_idempotent_monoid_sigma_true_atom.necessary_modal_dot_three : Statements.Models.full_idempotent_monoid_sigma_true_atom.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.comparable_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.Idem.comparable_everywhere)⟩
+
+/-- `full-idempotent-monoid-sigma-true-atom`: McKinsey holds, by the argument `dead-end-mckinsey`. -/
+theorem full_idempotent_monoid_sigma_true_atom.mckinsey : Statements.Models.full_idempotent_monoid_sigma_true_atom.mckinsey :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.dead_end_mckinsey.mckinsey (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.Idem.dead_end)⟩
+
+/-- `full-idempotent-monoid-sigma-true-atom`: □McKinsey holds, by the argument `dead-end-necessary-mckinsey`. -/
+theorem full_idempotent_monoid_sigma_true_atom.necessary_mckinsey : Statements.Models.full_idempotent_monoid_sigma_true_atom.necessary_mckinsey :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.dead_end_necessary_mckinsey.necessary_mckinsey (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.Idem.dead_end_everywhere)⟩
+
+/-- `full-idempotent-monoid-sigma-true-atom`: .2 holds, by the argument `directed-dot-two`. -/
+theorem full_idempotent_monoid_sigma_true_atom.modal_dot_two : Statements.Models.full_idempotent_monoid_sigma_true_atom.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.Idem.directed)⟩
+
+/-- `full-idempotent-monoid-sigma-true-atom`: □.2 holds, by the argument `directed-necessary-dot-two`. -/
+theorem full_idempotent_monoid_sigma_true_atom.necessary_modal_dot_two : Statements.Models.full_idempotent_monoid_sigma_true_atom.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.Idem.directed_everywhere)⟩
 
 /-- `full-idempotent-monoid-sigma-true-atom`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
 theorem full_idempotent_monoid_sigma_true_atom.possible_infinity_t : Statements.Models.full_idempotent_monoid_sigma_true_atom.possible_infinity_t :=
@@ -729,6 +777,10 @@ theorem full_surjection_monoid.relational_choice_r : Statements.Models.full_surj
 theorem full_surjection_monoid.transversal_choice_r : Statements.Models.full_surjection_monoid.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj))⟩
 
+/-- `full-surjection-monoid`: .2 fails, by the argument `undirected-dot-two`. -/
+theorem full_surjection_monoid.modal_dot_two : Statements.Models.full_surjection_monoid.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.undirected_dot_two.modal_dot_two (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.FullActionModels.surj_undirected)⟩
+
 /-- `full-surjection-monoid`: ND (type t) fails, by the argument `unretracted-arrow`. -/
 theorem full_surjection_monoid.distinctness_necessary_t : Statements.Models.full_surjection_monoid.distinctness_necessary_t :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.FullActionModels.surj_unretracted)⟩
@@ -797,6 +849,10 @@ theorem full_surjection_monoid_sigma_true_atom.relational_choice_r : Statements.
 theorem full_surjection_monoid_sigma_true_atom.transversal_choice_r : Statements.Models.full_surjection_monoid_sigma_true_atom.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj))⟩
 
+/-- `full-surjection-monoid-sigma-true-atom`: .2 fails, by the argument `undirected-dot-two`. -/
+theorem full_surjection_monoid_sigma_true_atom.modal_dot_two : Statements.Models.full_surjection_monoid_sigma_true_atom.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.undirected_dot_two.modal_dot_two (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.FullActionModels.surj_undirected)⟩
+
 /-- `full-surjection-monoid-sigma-true-atom`: ND (type t) fails, by the argument `unretracted-arrow`. -/
 theorem full_surjection_monoid_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_surjection_monoid_sigma_true_atom.distinctness_necessary_t :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.FullActionModels.surj_unretracted)⟩
@@ -857,9 +913,37 @@ theorem full_surjection_monoid_sigma_independent_pair.relational_choice_r : Stat
 theorem full_surjection_monoid_sigma_independent_pair.transversal_choice_r : Statements.Models.full_surjection_monoid_sigma_independent_pair.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj))⟩
 
+/-- `full-surjection-monoid-sigma-independent-pair`: .2 fails, by the argument `undirected-dot-two`. -/
+theorem full_surjection_monoid_sigma_independent_pair.modal_dot_two : Statements.Models.full_surjection_monoid_sigma_independent_pair.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.undirected_dot_two.modal_dot_two (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.FullActionModels.surj_undirected)⟩
+
 /-- `full-surjection-monoid-sigma-independent-pair`: ND (type t) fails, by the argument `unretracted-arrow`. -/
 theorem full_surjection_monoid_sigma_independent_pair.distinctness_necessary_t : Statements.Models.full_surjection_monoid_sigma_independent_pair.distinctness_necessary_t :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.FullActionModels.surj_unretracted)⟩
+
+/-- `full-two-object-chain`: .3 holds, by the argument `comparable-dot-three`. -/
+theorem full_two_object_chain.modal_dot_three : Statements.Models.full_two_object_chain.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.comparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.chain_comparable)⟩
+
+/-- `full-two-object-chain`: □.3 holds, by the argument `comparable-necessary-dot-three`. -/
+theorem full_two_object_chain.necessary_modal_dot_three : Statements.Models.full_two_object_chain.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.comparable_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.chain_comparable_everywhere)⟩
+
+/-- `full-two-object-chain`: McKinsey holds, by the argument `dead-end-mckinsey`. -/
+theorem full_two_object_chain.mckinsey : Statements.Models.full_two_object_chain.mckinsey :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.dead_end_mckinsey.mckinsey (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.chain_dead_end)⟩
+
+/-- `full-two-object-chain`: □McKinsey holds, by the argument `dead-end-necessary-mckinsey`. -/
+theorem full_two_object_chain.necessary_mckinsey : Statements.Models.full_two_object_chain.necessary_mckinsey :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.dead_end_necessary_mckinsey.necessary_mckinsey (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.chain_dead_end_everywhere)⟩
+
+/-- `full-two-object-chain`: .2 holds, by the argument `directed-dot-two`. -/
+theorem full_two_object_chain.modal_dot_two : Statements.Models.full_two_object_chain.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.chain_directed)⟩
+
+/-- `full-two-object-chain`: □.2 holds, by the argument `directed-necessary-dot-two`. -/
+theorem full_two_object_chain.necessary_modal_dot_two : Statements.Models.full_two_object_chain.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.chain_directed_everywhere)⟩
 
 /-- `full-two-object-chain`: B for pure sentences fails, by the argument `fewer-propositions-after`. -/
 theorem full_two_object_chain.pure_b_r : Statements.Models.full_two_object_chain.pure_b_r :=
@@ -929,6 +1013,30 @@ theorem full_two_object_chain.distinctness_necessary_t : Statements.Models.full_
 theorem full_two_object_chain.independence_signature_r : Statements.Models.full_two_object_chain.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _))⟩
 
+/-- `full-two-object-chain-sigma-true-atom`: .3 holds, by the argument `comparable-dot-three`. -/
+theorem full_two_object_chain_sigma_true_atom.modal_dot_three : Statements.Models.full_two_object_chain_sigma_true_atom.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.comparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.chain_comparable)⟩
+
+/-- `full-two-object-chain-sigma-true-atom`: □.3 holds, by the argument `comparable-necessary-dot-three`. -/
+theorem full_two_object_chain_sigma_true_atom.necessary_modal_dot_three : Statements.Models.full_two_object_chain_sigma_true_atom.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.comparable_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.chain_comparable_everywhere)⟩
+
+/-- `full-two-object-chain-sigma-true-atom`: McKinsey holds, by the argument `dead-end-mckinsey`. -/
+theorem full_two_object_chain_sigma_true_atom.mckinsey : Statements.Models.full_two_object_chain_sigma_true_atom.mckinsey :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.dead_end_mckinsey.mckinsey (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.chain_dead_end)⟩
+
+/-- `full-two-object-chain-sigma-true-atom`: □McKinsey holds, by the argument `dead-end-necessary-mckinsey`. -/
+theorem full_two_object_chain_sigma_true_atom.necessary_mckinsey : Statements.Models.full_two_object_chain_sigma_true_atom.necessary_mckinsey :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.dead_end_necessary_mckinsey.necessary_mckinsey (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.chain_dead_end_everywhere)⟩
+
+/-- `full-two-object-chain-sigma-true-atom`: .2 holds, by the argument `directed-dot-two`. -/
+theorem full_two_object_chain_sigma_true_atom.modal_dot_two : Statements.Models.full_two_object_chain_sigma_true_atom.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.chain_directed)⟩
+
+/-- `full-two-object-chain-sigma-true-atom`: □.2 holds, by the argument `directed-necessary-dot-two`. -/
+theorem full_two_object_chain_sigma_true_atom.necessary_modal_dot_two : Statements.Models.full_two_object_chain_sigma_true_atom.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.chain_directed_everywhere)⟩
+
 /-- `full-two-object-chain-sigma-true-atom`: B for pure sentences fails, by the argument `fewer-propositions-after`. -/
 theorem full_two_object_chain_sigma_true_atom.pure_b_r : Statements.Models.full_two_object_chain_sigma_true_atom.pure_b_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.fewer_propositions_after.pure_b_r (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.chain_fewer_propositions_after)⟩
@@ -997,6 +1105,22 @@ theorem full_two_object_chain_sigma_true_atom.distinctness_necessary_t : Stateme
 theorem full_two_object_retract.gallin_extensional_comprehension_r : Statements.Models.full_two_object_retract.gallin_extensional_comprehension_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.coherent_retractions.gallin_extensional_comprehension_r (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.FullActionModels.retract_coherent)⟩
 
+/-- `full-two-object-retract`: .3 holds, by the argument `comparable-dot-three`. -/
+theorem full_two_object_retract.modal_dot_three : Statements.Models.full_two_object_retract.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.comparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.retract_comparable)⟩
+
+/-- `full-two-object-retract`: □.3 holds, by the argument `comparable-necessary-dot-three`. -/
+theorem full_two_object_retract.necessary_modal_dot_three : Statements.Models.full_two_object_retract.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.comparable_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.retract_comparable_everywhere)⟩
+
+/-- `full-two-object-retract`: .2 holds, by the argument `directed-dot-two`. -/
+theorem full_two_object_retract.modal_dot_two : Statements.Models.full_two_object_retract.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.retract_directed)⟩
+
+/-- `full-two-object-retract`: □.2 holds, by the argument `directed-necessary-dot-two`. -/
+theorem full_two_object_retract.necessary_modal_dot_two : Statements.Models.full_two_object_retract.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.retract_directed_everywhere)⟩
+
 /-- `full-two-object-retract`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
 theorem full_two_object_retract.possible_infinity_t : Statements.Models.full_two_object_retract.possible_infinity_t :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.retract_finitely_many_everywhere)⟩
@@ -1053,6 +1177,10 @@ theorem full_two_object_retract.relational_choice_r : Statements.Models.full_two
 theorem full_two_object_retract.distinctness_necessary_r : Statements.Models.full_two_object_retract.distinctness_necessary_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.retractions.distinctness_necessary_r (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.retract_retractions)⟩
 
+/-- `full-two-object-retract`: McKinsey fails, by the argument `returning-worlds-mckinsey`. -/
+theorem full_two_object_retract.mckinsey : Statements.Models.full_two_object_retract.mckinsey :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.returning_worlds_mckinsey.mckinsey (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.FullActionModels.retract_retractions) (Classicism.Meta.Intensional.FullActionModels.retract_nonidentity)⟩
+
 /-- `full-two-object-retract`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_two_object_retract.strong_actuality : Statements.Models.full_two_object_retract.strong_actuality :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.FullActionModels.retract_unique_retractions)⟩
@@ -1072,6 +1200,22 @@ theorem full_two_object_retract.independence_signature_r : Statements.Models.ful
 /-- `full-two-object-retract-sigma-true-atom`: Gallin Extensional Comprehension holds, by the argument `coherent-retractions`. -/
 theorem full_two_object_retract_sigma_true_atom.gallin_extensional_comprehension_r : Statements.Models.full_two_object_retract_sigma_true_atom.gallin_extensional_comprehension_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.coherent_retractions.gallin_extensional_comprehension_r (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.FullActionModels.retract_coherent)⟩
+
+/-- `full-two-object-retract-sigma-true-atom`: .3 holds, by the argument `comparable-dot-three`. -/
+theorem full_two_object_retract_sigma_true_atom.modal_dot_three : Statements.Models.full_two_object_retract_sigma_true_atom.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.comparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.retract_comparable)⟩
+
+/-- `full-two-object-retract-sigma-true-atom`: □.3 holds, by the argument `comparable-necessary-dot-three`. -/
+theorem full_two_object_retract_sigma_true_atom.necessary_modal_dot_three : Statements.Models.full_two_object_retract_sigma_true_atom.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.comparable_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.retract_comparable_everywhere)⟩
+
+/-- `full-two-object-retract-sigma-true-atom`: .2 holds, by the argument `directed-dot-two`. -/
+theorem full_two_object_retract_sigma_true_atom.modal_dot_two : Statements.Models.full_two_object_retract_sigma_true_atom.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.retract_directed)⟩
+
+/-- `full-two-object-retract-sigma-true-atom`: □.2 holds, by the argument `directed-necessary-dot-two`. -/
+theorem full_two_object_retract_sigma_true_atom.necessary_modal_dot_two : Statements.Models.full_two_object_retract_sigma_true_atom.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.retract_directed_everywhere)⟩
 
 /-- `full-two-object-retract-sigma-true-atom`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
 theorem full_two_object_retract_sigma_true_atom.possible_infinity_t : Statements.Models.full_two_object_retract_sigma_true_atom.possible_infinity_t :=
@@ -1129,6 +1273,10 @@ theorem full_two_object_retract_sigma_true_atom.relational_choice_r : Statements
 theorem full_two_object_retract_sigma_true_atom.distinctness_necessary_r : Statements.Models.full_two_object_retract_sigma_true_atom.distinctness_necessary_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.retractions.distinctness_necessary_r (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.retract_retractions)⟩
 
+/-- `full-two-object-retract-sigma-true-atom`: McKinsey fails, by the argument `returning-worlds-mckinsey`. -/
+theorem full_two_object_retract_sigma_true_atom.mckinsey : Statements.Models.full_two_object_retract_sigma_true_atom.mckinsey :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.returning_worlds_mckinsey.mckinsey (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.FullActionModels.retract_retractions) (Classicism.Meta.Intensional.FullActionModels.retract_nonidentity)⟩
+
 /-- `full-two-object-retract-sigma-true-atom`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_two_object_retract_sigma_true_atom.strong_actuality : Statements.Models.full_two_object_retract_sigma_true_atom.strong_actuality :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.FullActionModels.retract_unique_retractions)⟩
@@ -1140,6 +1288,10 @@ theorem full_two_object_retract_sigma_true_atom.necessary_strong_actuality : Sta
 /-- `full-two-object-retract-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_two_object_retract_sigma_true_atom.transversal_choice_r : Statements.Models.full_two_object_retract_sigma_true_atom.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-two-object-double-retraction`: .2 holds, by the argument `directed-dot-two`. -/
+theorem full_two_object_double_retraction.modal_dot_two : Statements.Models.full_two_object_double_retraction.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.doubleRetraction_directed)⟩
 
 /-- `full-two-object-double-retraction`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
 theorem full_two_object_double_retraction.possible_infinity_t : Statements.Models.full_two_object_double_retraction.possible_infinity_t :=
@@ -1197,6 +1349,10 @@ theorem full_two_object_double_retraction.relational_choice_r : Statements.Model
 theorem full_two_object_double_retraction.distinctness_necessary_r : Statements.Models.full_two_object_double_retraction.distinctness_necessary_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.retractions.distinctness_necessary_r (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.doubleRetraction_retractions)⟩
 
+/-- `full-two-object-double-retraction`: McKinsey fails, by the argument `returning-worlds-mckinsey`. -/
+theorem full_two_object_double_retraction.mckinsey : Statements.Models.full_two_object_double_retraction.mckinsey :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.returning_worlds_mckinsey.mckinsey (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.FullActionModels.doubleRetraction_retractions) (Classicism.Meta.Intensional.FullActionModels.doubleRetraction_nonidentity)⟩
+
 /-- `full-two-object-double-retraction`: Strong Actuality fails, by the argument `separated-retractions-strong-actuality`. -/
 theorem full_two_object_double_retraction.strong_actuality : Statements.Models.full_two_object_double_retraction.strong_actuality :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.separated_retractions_strong_actuality.strong_actuality (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.doubleRetraction_separated)⟩
@@ -1205,9 +1361,17 @@ theorem full_two_object_double_retraction.strong_actuality : Statements.Models.f
 theorem full_two_object_double_retraction.transversal_choice_r : Statements.Models.full_two_object_double_retraction.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
+/-- `full-two-object-double-retraction`: □.2 fails, by the argument `undirected-necessary-dot-two`. -/
+theorem full_two_object_double_retraction.necessary_modal_dot_two : Statements.Models.full_two_object_double_retraction.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.undirected_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.FullActionModels.doubleRetraction_undirected_somewhere)⟩
+
 /-- `full-two-object-double-retraction`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
 theorem full_two_object_double_retraction.independence_signature_r : Statements.Models.full_two_object_double_retraction.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _))⟩
+
+/-- `full-two-object-double-retraction-sigma-true-atom`: .2 holds, by the argument `directed-dot-two`. -/
+theorem full_two_object_double_retraction_sigma_true_atom.modal_dot_two : Statements.Models.full_two_object_double_retraction_sigma_true_atom.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.doubleRetraction_directed)⟩
 
 /-- `full-two-object-double-retraction-sigma-true-atom`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
 theorem full_two_object_double_retraction_sigma_true_atom.possible_infinity_t : Statements.Models.full_two_object_double_retraction_sigma_true_atom.possible_infinity_t :=
@@ -1265,6 +1429,10 @@ theorem full_two_object_double_retraction_sigma_true_atom.relational_choice_r : 
 theorem full_two_object_double_retraction_sigma_true_atom.distinctness_necessary_r : Statements.Models.full_two_object_double_retraction_sigma_true_atom.distinctness_necessary_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.retractions.distinctness_necessary_r (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.doubleRetraction_retractions)⟩
 
+/-- `full-two-object-double-retraction-sigma-true-atom`: McKinsey fails, by the argument `returning-worlds-mckinsey`. -/
+theorem full_two_object_double_retraction_sigma_true_atom.mckinsey : Statements.Models.full_two_object_double_retraction_sigma_true_atom.mckinsey :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.returning_worlds_mckinsey.mckinsey (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.FullActionModels.doubleRetraction_retractions) (Classicism.Meta.Intensional.FullActionModels.doubleRetraction_nonidentity)⟩
+
 /-- `full-two-object-double-retraction-sigma-true-atom`: Strong Actuality fails, by the argument `separated-retractions-strong-actuality`. -/
 theorem full_two_object_double_retraction_sigma_true_atom.strong_actuality : Statements.Models.full_two_object_double_retraction_sigma_true_atom.strong_actuality :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.separated_retractions_strong_actuality.strong_actuality (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.doubleRetraction_separated)⟩
@@ -1273,6 +1441,10 @@ theorem full_two_object_double_retraction_sigma_true_atom.strong_actuality : Sta
 theorem full_two_object_double_retraction_sigma_true_atom.transversal_choice_r : Statements.Models.full_two_object_double_retraction_sigma_true_atom.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
+/-- `full-two-object-double-retraction-sigma-true-atom`: □.2 fails, by the argument `undirected-necessary-dot-two`. -/
+theorem full_two_object_double_retraction_sigma_true_atom.necessary_modal_dot_two : Statements.Models.full_two_object_double_retraction_sigma_true_atom.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.undirected_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.FullActionModels.doubleRetraction_undirected_somewhere)⟩
+
 /-- `full-free-monoid-glued-constants`: □Atomicity holds, by the argument `full-atomicity`. -/
 theorem full_free_monoid_glued_constants.necessary_atomicity_r : Statements.Models.full_free_monoid_glued_constants.necessary_atomicity_r :=
   ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread), Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeMonoidThread))⟩
@@ -1280,6 +1452,14 @@ theorem full_free_monoid_glued_constants.necessary_atomicity_r : Statements.Mode
 /-- `full-free-monoid-glued-constants`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_free_monoid_glued_constants.necessary_rigid_comprehension_r : Statements.Models.full_free_monoid_glued_constants.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread), Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeMonoidThread))⟩
+
+/-- `full-free-monoid-glued-constants`: .3 fails, by the argument `incomparable-dot-three`. -/
+theorem full_free_monoid_glued_constants.modal_dot_three : Statements.Models.full_free_monoid_glued_constants.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread), Classicism.Map.Arguments.incomparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.FreeMonoidMembers.thread_incomparable)⟩
+
+/-- `full-free-monoid-glued-constants`: □.3 fails, by the argument `incomparable-necessary-dot-three`. -/
+theorem full_free_monoid_glued_constants.necessary_modal_dot_three : Statements.Models.full_free_monoid_glued_constants.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread), Classicism.Map.Arguments.incomparable_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.FreeMonoidMembers.thread_incomparable_somewhere)⟩
 
 /-- `full-free-monoid-glued-constants`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
 theorem full_free_monoid_glued_constants.axiom_of_infinity_t : Statements.Models.full_free_monoid_glued_constants.axiom_of_infinity_t :=
@@ -1297,6 +1477,10 @@ theorem full_free_monoid_glued_constants.truths_are_nd_necessary : Statements.Mo
 theorem full_free_monoid_glued_constants.no_pure_contingency_r : Statements.Models.full_free_monoid_glued_constants.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.FreeMonoidMembers.thread_oneObject)⟩
 
+/-- `full-free-monoid-glued-constants`: Grz fails, by the argument `recurrent-proposition-grz`. -/
+theorem full_free_monoid_glued_constants.grz : Statements.Models.full_free_monoid_glued_constants.grz :=
+  ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread), Classicism.Map.Arguments.recurrent_proposition_grz.grz (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.FreeMonoidMembers.thread_recurrent)⟩
+
 /-- `full-free-monoid-glued-constants`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
 theorem full_free_monoid_glued_constants.necessary_relational_choice_r : Statements.Models.full_free_monoid_glued_constants.necessary_relational_choice_r :=
   ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread), Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeMonoidThread))⟩
@@ -1305,9 +1489,25 @@ theorem full_free_monoid_glued_constants.necessary_relational_choice_r : Stateme
 theorem full_free_monoid_glued_constants.relational_choice_r : Statements.Models.full_free_monoid_glued_constants.relational_choice_r :=
   ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread), Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeMonoidThread))⟩
 
+/-- `full-free-monoid-glued-constants`: McKinsey fails, by the argument `split-proposition-mckinsey`. -/
+theorem full_free_monoid_glued_constants.mckinsey : Statements.Models.full_free_monoid_glued_constants.mckinsey :=
+  ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread), Classicism.Map.Arguments.split_proposition_mckinsey.mckinsey (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.FreeMonoidMembers.thread_split)⟩
+
+/-- `full-free-monoid-glued-constants`: □McKinsey fails, by the argument `split-proposition-necessary-mckinsey`. -/
+theorem full_free_monoid_glued_constants.necessary_mckinsey : Statements.Models.full_free_monoid_glued_constants.necessary_mckinsey :=
+  ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread), Classicism.Map.Arguments.split_proposition_necessary_mckinsey.necessary_mckinsey (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.FreeMonoidMembers.thread_split_somewhere)⟩
+
 /-- `full-free-monoid-glued-constants`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_free_monoid_glued_constants.transversal_choice_r : Statements.Models.full_free_monoid_glued_constants.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread), Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeMonoidThread)))⟩
+
+/-- `full-free-monoid-glued-constants`: .2 fails, by the argument `undirected-dot-two`. -/
+theorem full_free_monoid_glued_constants.modal_dot_two : Statements.Models.full_free_monoid_glued_constants.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread), Classicism.Map.Arguments.undirected_dot_two.modal_dot_two (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.FreeMonoidMembers.thread_undirected)⟩
+
+/-- `full-free-monoid-glued-constants`: □.2 fails, by the argument `undirected-necessary-dot-two`. -/
+theorem full_free_monoid_glued_constants.necessary_modal_dot_two : Statements.Models.full_free_monoid_glued_constants.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread), Classicism.Map.Arguments.undirected_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.FreeMonoidMembers.thread_undirected_somewhere)⟩
 
 /-- `full-free-monoid-glued-constants`: ND (type t) fails, by the argument `unretracted-arrow`. -/
 theorem full_free_monoid_glued_constants.distinctness_necessary_t : Statements.Models.full_free_monoid_glued_constants.distinctness_necessary_t :=
@@ -1320,6 +1520,14 @@ theorem full_free_monoid_glued_constants_singleton.necessary_atomicity_r : State
 /-- `full-free-monoid-glued-constants-singleton`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_free_monoid_glued_constants_singleton.necessary_rigid_comprehension_r : Statements.Models.full_free_monoid_glued_constants_singleton.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton), Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeMonoidSingleton))⟩
+
+/-- `full-free-monoid-glued-constants-singleton`: .3 fails, by the argument `incomparable-dot-three`. -/
+theorem full_free_monoid_glued_constants_singleton.modal_dot_three : Statements.Models.full_free_monoid_glued_constants_singleton.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton), Classicism.Map.Arguments.incomparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.FreeMonoidMembers.singleton_incomparable)⟩
+
+/-- `full-free-monoid-glued-constants-singleton`: □.3 fails, by the argument `incomparable-necessary-dot-three`. -/
+theorem full_free_monoid_glued_constants_singleton.necessary_modal_dot_three : Statements.Models.full_free_monoid_glued_constants_singleton.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton), Classicism.Map.Arguments.incomparable_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.FreeMonoidMembers.singleton_incomparable_somewhere)⟩
 
 /-- `full-free-monoid-glued-constants-singleton`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
 theorem full_free_monoid_glued_constants_singleton.axiom_of_infinity_t : Statements.Models.full_free_monoid_glued_constants_singleton.axiom_of_infinity_t :=
@@ -1349,6 +1557,10 @@ theorem full_free_monoid_glued_constants_singleton.axiom_of_infinity_e : Stateme
 theorem full_free_monoid_glued_constants_singleton.possible_infinity_e : Statements.Models.full_free_monoid_glued_constants_singleton.possible_infinity_e :=
   ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton), Classicism.Map.Arguments.one_individual.possible_infinity_e (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.FreeMonoidMembers.singleton_one_individual)⟩
 
+/-- `full-free-monoid-glued-constants-singleton`: Grz fails, by the argument `recurrent-proposition-grz`. -/
+theorem full_free_monoid_glued_constants_singleton.grz : Statements.Models.full_free_monoid_glued_constants_singleton.grz :=
+  ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton), Classicism.Map.Arguments.recurrent_proposition_grz.grz (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.FreeMonoidMembers.singleton_recurrent)⟩
+
 /-- `full-free-monoid-glued-constants-singleton`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
 theorem full_free_monoid_glued_constants_singleton.necessary_relational_choice_r : Statements.Models.full_free_monoid_glued_constants_singleton.necessary_relational_choice_r :=
   ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton), Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeMonoidSingleton))⟩
@@ -1357,9 +1569,25 @@ theorem full_free_monoid_glued_constants_singleton.necessary_relational_choice_r
 theorem full_free_monoid_glued_constants_singleton.relational_choice_r : Statements.Models.full_free_monoid_glued_constants_singleton.relational_choice_r :=
   ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton), Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeMonoidSingleton))⟩
 
+/-- `full-free-monoid-glued-constants-singleton`: McKinsey fails, by the argument `split-proposition-mckinsey`. -/
+theorem full_free_monoid_glued_constants_singleton.mckinsey : Statements.Models.full_free_monoid_glued_constants_singleton.mckinsey :=
+  ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton), Classicism.Map.Arguments.split_proposition_mckinsey.mckinsey (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.FreeMonoidMembers.singleton_split)⟩
+
+/-- `full-free-monoid-glued-constants-singleton`: □McKinsey fails, by the argument `split-proposition-necessary-mckinsey`. -/
+theorem full_free_monoid_glued_constants_singleton.necessary_mckinsey : Statements.Models.full_free_monoid_glued_constants_singleton.necessary_mckinsey :=
+  ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton), Classicism.Map.Arguments.split_proposition_necessary_mckinsey.necessary_mckinsey (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.FreeMonoidMembers.singleton_split_somewhere)⟩
+
 /-- `full-free-monoid-glued-constants-singleton`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_free_monoid_glued_constants_singleton.transversal_choice_r : Statements.Models.full_free_monoid_glued_constants_singleton.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton), Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeMonoidSingleton)))⟩
+
+/-- `full-free-monoid-glued-constants-singleton`: .2 fails, by the argument `undirected-dot-two`. -/
+theorem full_free_monoid_glued_constants_singleton.modal_dot_two : Statements.Models.full_free_monoid_glued_constants_singleton.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton), Classicism.Map.Arguments.undirected_dot_two.modal_dot_two (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.FreeMonoidMembers.singleton_undirected)⟩
+
+/-- `full-free-monoid-glued-constants-singleton`: □.2 fails, by the argument `undirected-necessary-dot-two`. -/
+theorem full_free_monoid_glued_constants_singleton.necessary_modal_dot_two : Statements.Models.full_free_monoid_glued_constants_singleton.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton), Classicism.Map.Arguments.undirected_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.FreeMonoidMembers.singleton_undirected_somewhere)⟩
 
 /-- `full-free-monoid-glued-constants-singleton`: ND (type t) fails, by the argument `unretracted-arrow`. -/
 theorem full_free_monoid_glued_constants_singleton.distinctness_necessary_t : Statements.Models.full_free_monoid_glued_constants_singleton.distinctness_necessary_t :=
@@ -1372,6 +1600,14 @@ theorem full_double_retraction_glued_constants.necessary_atomicity_r : Statement
 /-- `full-double-retraction-glued-constants`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
 theorem full_double_retraction_glued_constants.necessary_rigid_comprehension_r : Statements.Models.full_double_retraction_glued_constants.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites), Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.doubleRetractionSites))⟩
+
+/-- `full-double-retraction-glued-constants`: .3 fails, by the argument `incomparable-dot-three`. -/
+theorem full_double_retraction_glued_constants.modal_dot_three : Statements.Models.full_double_retraction_glued_constants.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites), Classicism.Map.Arguments.incomparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.FreeMonoidMembers.dr_incomparable)⟩
+
+/-- `full-double-retraction-glued-constants`: □.3 fails, by the argument `incomparable-necessary-dot-three`. -/
+theorem full_double_retraction_glued_constants.necessary_modal_dot_three : Statements.Models.full_double_retraction_glued_constants.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites), Classicism.Map.Arguments.incomparable_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.FreeMonoidMembers.dr_incomparable_somewhere)⟩
 
 /-- `full-double-retraction-glued-constants`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
 theorem full_double_retraction_glued_constants.axiom_of_infinity_t : Statements.Models.full_double_retraction_glued_constants.axiom_of_infinity_t :=
@@ -1417,9 +1653,25 @@ theorem full_double_retraction_glued_constants.relational_choice_r : Statements.
 theorem full_double_retraction_glued_constants.strong_actuality : Statements.Models.full_double_retraction_glued_constants.strong_actuality :=
   ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites), Classicism.Map.Arguments.separated_retractions_strong_actuality.strong_actuality (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.DoubleRetractionSites.separated)⟩
 
+/-- `full-double-retraction-glued-constants`: McKinsey fails, by the argument `split-proposition-mckinsey`. -/
+theorem full_double_retraction_glued_constants.mckinsey : Statements.Models.full_double_retraction_glued_constants.mckinsey :=
+  ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites), Classicism.Map.Arguments.split_proposition_mckinsey.mckinsey (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.FreeMonoidMembers.dr_split)⟩
+
+/-- `full-double-retraction-glued-constants`: □McKinsey fails, by the argument `split-proposition-necessary-mckinsey`. -/
+theorem full_double_retraction_glued_constants.necessary_mckinsey : Statements.Models.full_double_retraction_glued_constants.necessary_mckinsey :=
+  ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites), Classicism.Map.Arguments.split_proposition_necessary_mckinsey.necessary_mckinsey (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.FreeMonoidMembers.dr_split_somewhere)⟩
+
 /-- `full-double-retraction-glued-constants`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_double_retraction_glued_constants.transversal_choice_r : Statements.Models.full_double_retraction_glued_constants.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites), Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.doubleRetractionSites)))⟩
+
+/-- `full-double-retraction-glued-constants`: .2 fails, by the argument `undirected-dot-two`. -/
+theorem full_double_retraction_glued_constants.modal_dot_two : Statements.Models.full_double_retraction_glued_constants.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites), Classicism.Map.Arguments.undirected_dot_two.modal_dot_two (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.FreeMonoidMembers.dr_undirected)⟩
+
+/-- `full-double-retraction-glued-constants`: □.2 fails, by the argument `undirected-necessary-dot-two`. -/
+theorem full_double_retraction_glued_constants.necessary_modal_dot_two : Statements.Models.full_double_retraction_glued_constants.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites), Classicism.Map.Arguments.undirected_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.FreeMonoidMembers.dr_undirected_somewhere)⟩
 
 /-- `full-double-retraction-glued-constants`: ND (type t) fails, by the argument `unretracted-arrow`. -/
 theorem full_double_retraction_glued_constants.distinctness_necessary_t : Statements.Models.full_double_retraction_glued_constants.distinctness_necessary_t :=
@@ -1489,6 +1741,10 @@ theorem full_free_product_glued_constants.distinctness_necessary_t : Statements.
 theorem finite_support_permutations.no_pure_contingency_r : Statements.Models.finite_support_permutations.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.Perms.model) (Classicism.Meta.Intensional.Perms.model_isModel) (Classicism.Meta.Intensional.MonoidModel.oneObject (Equiv.Perm ℕ))⟩
 
+/-- `finite-support-permutations`: McKinsey fails, by the argument `split-by-a-point-mckinsey`. -/
+theorem finite_support_permutations.mckinsey : Statements.Models.finite_support_permutations.mckinsey :=
+  ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.split_by_a_point_mckinsey.mckinsey (Classicism.Meta.Intensional.Perms.model) (Classicism.Meta.Intensional.Perms.model_isModel) (Classicism.Meta.Intensional.Monoids.perm_split)⟩
+
 /-- `finite-support-permutations`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem finite_support_permutations.transversal_choice_r : Statements.Models.finite_support_permutations.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.Perms.model) (Classicism.Meta.Intensional.Perms.model_isModel) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
@@ -1517,6 +1773,10 @@ theorem finite_support_permutations_sigma_independent_pair.boolean_completeness_
 theorem finite_support_permutations_sigma_independent_pair.no_pure_contingency_r : Statements.Models.finite_support_permutations_sigma_independent_pair.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.Perms.model) (Classicism.Meta.Intensional.Perms.model_isModel) (Classicism.Meta.Intensional.MonoidModel.oneObject (Equiv.Perm ℕ))⟩
 
+/-- `finite-support-permutations-sigma-independent-pair`: McKinsey fails, by the argument `split-by-a-point-mckinsey`. -/
+theorem finite_support_permutations_sigma_independent_pair.mckinsey : Statements.Models.finite_support_permutations_sigma_independent_pair.mckinsey :=
+  ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.split_by_a_point_mckinsey.mckinsey (Classicism.Meta.Intensional.Perms.model) (Classicism.Meta.Intensional.Perms.model_isModel) (Classicism.Meta.Intensional.Monoids.perm_split)⟩
+
 /-- `finite-support-permutations-sigma-independent-pair`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem finite_support_permutations_sigma_independent_pair.transversal_choice_r : Statements.Models.finite_support_permutations_sigma_independent_pair.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.Perms.model) (Classicism.Meta.Intensional.Perms.model_isModel) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
@@ -1525,9 +1785,29 @@ theorem finite_support_permutations_sigma_independent_pair.transversal_choice_r 
 theorem finite_support_monotone_surjections.barcan_r : Statements.Models.finite_support_monotone_surjections.barcan_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.barcan_d6.barcan_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.d6Surjective_of_surjective _ fun k => k.2.2)⟩
 
+/-- `finite-support-monotone-surjections`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem finite_support_monotone_surjections.modal_dot_three : Statements.Models.finite_support_monotone_surjections.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Monoids.monoSurj_crossing)⟩
+
+/-- `finite-support-monotone-surjections`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem finite_support_monotone_surjections.necessary_modal_dot_three : Statements.Models.finite_support_monotone_surjections.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.Monoids.monoSurj_crossing)⟩
+
+/-- `finite-support-monotone-surjections`: McKinsey holds, by the argument `eventually-fixed-mckinsey-dot-two`. -/
+theorem finite_support_monotone_surjections.mckinsey : Statements.Models.finite_support_monotone_surjections.mckinsey :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.eventually_fixed_mckinsey_dot_two.mckinsey (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Monoids.monoSurj_eventuallyFixed)⟩
+
+/-- `finite-support-monotone-surjections`: .2 holds, by the argument `eventually-fixed-mckinsey-dot-two`. -/
+theorem finite_support_monotone_surjections.modal_dot_two : Statements.Models.finite_support_monotone_surjections.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.eventually_fixed_mckinsey_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Monoids.monoSurj_eventuallyFixed)⟩
+
 /-- `finite-support-monotone-surjections`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_monotone_surjections.no_pure_contingency_r : Statements.Models.finite_support_monotone_surjections.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.monoSurj))⟩
+
+/-- `finite-support-monotone-surjections`: Grz holds, by the argument `non-increasing-grz`. -/
+theorem finite_support_monotone_surjections.grz : Statements.Models.finite_support_monotone_surjections.grz :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.non_increasing_grz.grz (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Monoids.monoSurj_nonIncreasing)⟩
 
 /-- `finite-support-monotone-surjections`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem finite_support_monotone_surjections.transversal_choice_r : Statements.Models.finite_support_monotone_surjections.transversal_choice_r :=
@@ -1557,9 +1837,29 @@ theorem finite_support_monotone_surjections_sigma_independent_pair.boolean_compl
 theorem finite_support_monotone_surjections_sigma_independent_pair.barcan_r : Statements.Models.finite_support_monotone_surjections_sigma_independent_pair.barcan_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.barcan_d6.barcan_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.d6Surjective_of_surjective _ fun k => k.2.2)⟩
 
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem finite_support_monotone_surjections_sigma_independent_pair.modal_dot_three : Statements.Models.finite_support_monotone_surjections_sigma_independent_pair.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Monoids.monoSurj_crossing)⟩
+
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem finite_support_monotone_surjections_sigma_independent_pair.necessary_modal_dot_three : Statements.Models.finite_support_monotone_surjections_sigma_independent_pair.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.Monoids.monoSurj_crossing)⟩
+
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: McKinsey holds, by the argument `eventually-fixed-mckinsey-dot-two`. -/
+theorem finite_support_monotone_surjections_sigma_independent_pair.mckinsey : Statements.Models.finite_support_monotone_surjections_sigma_independent_pair.mckinsey :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.eventually_fixed_mckinsey_dot_two.mckinsey (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Monoids.monoSurj_eventuallyFixed)⟩
+
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: .2 holds, by the argument `eventually-fixed-mckinsey-dot-two`. -/
+theorem finite_support_monotone_surjections_sigma_independent_pair.modal_dot_two : Statements.Models.finite_support_monotone_surjections_sigma_independent_pair.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.eventually_fixed_mckinsey_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Monoids.monoSurj_eventuallyFixed)⟩
+
 /-- `finite-support-monotone-surjections-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_monotone_surjections_sigma_independent_pair.no_pure_contingency_r : Statements.Models.finite_support_monotone_surjections_sigma_independent_pair.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.monoSurj))⟩
+
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: Grz holds, by the argument `non-increasing-grz`. -/
+theorem finite_support_monotone_surjections_sigma_independent_pair.grz : Statements.Models.finite_support_monotone_surjections_sigma_independent_pair.grz :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.non_increasing_grz.grz (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Monoids.monoSurj_nonIncreasing)⟩
 
 /-- `finite-support-monotone-surjections-sigma-independent-pair`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem finite_support_monotone_surjections_sigma_independent_pair.transversal_choice_r : Statements.Models.finite_support_monotone_surjections_sigma_independent_pair.transversal_choice_r :=
@@ -1569,9 +1869,25 @@ theorem finite_support_monotone_surjections_sigma_independent_pair.transversal_c
 theorem finite_support_monotone_maps.barcan_r : Statements.Models.finite_support_monotone_maps.barcan_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.finite_support_one_object.barcan_positive.barcan_r (Classicism.Meta.Intensional.Monoids.mono) (Classicism.Map.Meets.finite_support_monotone_maps.positive_preserving)⟩
 
+/-- `finite-support-monotone-maps`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem finite_support_monotone_maps.modal_dot_three : Statements.Models.finite_support_monotone_maps.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Monoids.mono_crossing)⟩
+
+/-- `finite-support-monotone-maps`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem finite_support_monotone_maps.necessary_modal_dot_three : Statements.Models.finite_support_monotone_maps.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.Monoids.mono_crossing)⟩
+
+/-- `finite-support-monotone-maps`: .2 holds, by the argument `directed-dot-two`. -/
+theorem finite_support_monotone_maps.modal_dot_two : Statements.Models.finite_support_monotone_maps.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Monoids.mono_directed)⟩
+
 /-- `finite-support-monotone-maps`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_monotone_maps.no_pure_contingency_r : Statements.Models.finite_support_monotone_maps.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.mono))⟩
+
+/-- `finite-support-monotone-maps`: McKinsey fails, by the argument `split-by-a-point-mckinsey`. -/
+theorem finite_support_monotone_maps.mckinsey : Statements.Models.finite_support_monotone_maps.mckinsey :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.split_by_a_point_mckinsey.mckinsey (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Monoids.mono_split)⟩
 
 /-- `finite-support-monotone-maps`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem finite_support_monotone_maps.transversal_choice_r : Statements.Models.finite_support_monotone_maps.transversal_choice_r :=
@@ -1589,9 +1905,25 @@ theorem finite_support_monotone_maps_sigma_top.boolean_completeness_r : Statemen
 theorem finite_support_monotone_maps_sigma_top.barcan_r : Statements.Models.finite_support_monotone_maps_sigma_top.barcan_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.finite_support_one_object.barcan_positive.barcan_r (Classicism.Meta.Intensional.Monoids.mono) (Classicism.Map.Meets.finite_support_monotone_maps.positive_preserving)⟩
 
+/-- `finite-support-monotone-maps-sigma-top`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem finite_support_monotone_maps_sigma_top.modal_dot_three : Statements.Models.finite_support_monotone_maps_sigma_top.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Monoids.mono_crossing)⟩
+
+/-- `finite-support-monotone-maps-sigma-top`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem finite_support_monotone_maps_sigma_top.necessary_modal_dot_three : Statements.Models.finite_support_monotone_maps_sigma_top.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.Monoids.mono_crossing)⟩
+
+/-- `finite-support-monotone-maps-sigma-top`: .2 holds, by the argument `directed-dot-two`. -/
+theorem finite_support_monotone_maps_sigma_top.modal_dot_two : Statements.Models.finite_support_monotone_maps_sigma_top.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Monoids.mono_directed)⟩
+
 /-- `finite-support-monotone-maps-sigma-top`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_monotone_maps_sigma_top.no_pure_contingency_r : Statements.Models.finite_support_monotone_maps_sigma_top.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.mono))⟩
+
+/-- `finite-support-monotone-maps-sigma-top`: McKinsey fails, by the argument `split-by-a-point-mckinsey`. -/
+theorem finite_support_monotone_maps_sigma_top.mckinsey : Statements.Models.finite_support_monotone_maps_sigma_top.mckinsey :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.split_by_a_point_mckinsey.mckinsey (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Monoids.mono_split)⟩
 
 /-- `finite-support-monotone-maps-sigma-top`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem finite_support_monotone_maps_sigma_top.transversal_choice_r : Statements.Models.finite_support_monotone_maps_sigma_top.transversal_choice_r :=
@@ -1617,9 +1949,25 @@ theorem finite_support_monotone_maps_sigma_independent_pair.boolean_completeness
 theorem finite_support_monotone_maps_sigma_independent_pair.barcan_r : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.barcan_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.finite_support_one_object.barcan_positive.barcan_r (Classicism.Meta.Intensional.Monoids.mono) (Classicism.Map.Meets.finite_support_monotone_maps.positive_preserving)⟩
 
+/-- `finite-support-monotone-maps-sigma-independent-pair`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem finite_support_monotone_maps_sigma_independent_pair.modal_dot_three : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Monoids.mono_crossing)⟩
+
+/-- `finite-support-monotone-maps-sigma-independent-pair`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem finite_support_monotone_maps_sigma_independent_pair.necessary_modal_dot_three : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.Monoids.mono_crossing)⟩
+
+/-- `finite-support-monotone-maps-sigma-independent-pair`: .2 holds, by the argument `directed-dot-two`. -/
+theorem finite_support_monotone_maps_sigma_independent_pair.modal_dot_two : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Monoids.mono_directed)⟩
+
 /-- `finite-support-monotone-maps-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_monotone_maps_sigma_independent_pair.no_pure_contingency_r : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.mono))⟩
+
+/-- `finite-support-monotone-maps-sigma-independent-pair`: McKinsey fails, by the argument `split-by-a-point-mckinsey`. -/
+theorem finite_support_monotone_maps_sigma_independent_pair.mckinsey : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.mckinsey :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.split_by_a_point_mckinsey.mckinsey (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Monoids.mono_split)⟩
 
 /-- `finite-support-monotone-maps-sigma-independent-pair`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem finite_support_monotone_maps_sigma_independent_pair.transversal_choice_r : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.transversal_choice_r :=
@@ -1641,9 +1989,25 @@ theorem finite_support_identity_or_collapse.atomicity_t : Statements.Models.fini
 theorem finite_support_identity_or_collapse.barcan_r : Statements.Models.finite_support_identity_or_collapse.barcan_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.finite_support_one_object.barcan_positive.barcan_r (Classicism.Meta.Intensional.Monoids.mono01) (Classicism.Map.Meets.finite_support_identity_or_collapse.positive_preserving)⟩
 
+/-- `finite-support-identity-or-collapse`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem finite_support_identity_or_collapse.modal_dot_three : Statements.Models.finite_support_identity_or_collapse.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Monoids.mono01_crossing)⟩
+
+/-- `finite-support-identity-or-collapse`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem finite_support_identity_or_collapse.necessary_modal_dot_three : Statements.Models.finite_support_identity_or_collapse.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.Monoids.mono01_crossing)⟩
+
+/-- `finite-support-identity-or-collapse`: .2 holds, by the argument `directed-dot-two`. -/
+theorem finite_support_identity_or_collapse.modal_dot_two : Statements.Models.finite_support_identity_or_collapse.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Monoids.mono01_directed)⟩
+
 /-- `finite-support-identity-or-collapse`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_identity_or_collapse.no_pure_contingency_r : Statements.Models.finite_support_identity_or_collapse.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.mono01))⟩
+
+/-- `finite-support-identity-or-collapse`: McKinsey fails, by the argument `split-by-a-point-mckinsey`. -/
+theorem finite_support_identity_or_collapse.mckinsey : Statements.Models.finite_support_identity_or_collapse.mckinsey :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.split_by_a_point_mckinsey.mckinsey (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Monoids.mono01_split)⟩
 
 /-- `finite-support-identity-or-collapse`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem finite_support_identity_or_collapse.transversal_choice_r : Statements.Models.finite_support_identity_or_collapse.transversal_choice_r :=
@@ -1677,9 +2041,25 @@ theorem finite_support_identity_or_collapse_sigma_true_atom.atomicity_t : Statem
 theorem finite_support_identity_or_collapse_sigma_true_atom.barcan_r : Statements.Models.finite_support_identity_or_collapse_sigma_true_atom.barcan_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.finite_support_one_object.barcan_positive.barcan_r (Classicism.Meta.Intensional.Monoids.mono01) (Classicism.Map.Meets.finite_support_identity_or_collapse.positive_preserving)⟩
 
+/-- `finite-support-identity-or-collapse-sigma-true-atom`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem finite_support_identity_or_collapse_sigma_true_atom.modal_dot_three : Statements.Models.finite_support_identity_or_collapse_sigma_true_atom.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Monoids.mono01_crossing)⟩
+
+/-- `finite-support-identity-or-collapse-sigma-true-atom`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem finite_support_identity_or_collapse_sigma_true_atom.necessary_modal_dot_three : Statements.Models.finite_support_identity_or_collapse_sigma_true_atom.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.Monoids.mono01_crossing)⟩
+
+/-- `finite-support-identity-or-collapse-sigma-true-atom`: .2 holds, by the argument `directed-dot-two`. -/
+theorem finite_support_identity_or_collapse_sigma_true_atom.modal_dot_two : Statements.Models.finite_support_identity_or_collapse_sigma_true_atom.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Monoids.mono01_directed)⟩
+
 /-- `finite-support-identity-or-collapse-sigma-true-atom`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_identity_or_collapse_sigma_true_atom.no_pure_contingency_r : Statements.Models.finite_support_identity_or_collapse_sigma_true_atom.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.mono01))⟩
+
+/-- `finite-support-identity-or-collapse-sigma-true-atom`: McKinsey fails, by the argument `split-by-a-point-mckinsey`. -/
+theorem finite_support_identity_or_collapse_sigma_true_atom.mckinsey : Statements.Models.finite_support_identity_or_collapse_sigma_true_atom.mckinsey :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.split_by_a_point_mckinsey.mckinsey (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Monoids.mono01_split)⟩
 
 /-- `finite-support-identity-or-collapse-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem finite_support_identity_or_collapse_sigma_true_atom.transversal_choice_r : Statements.Models.finite_support_identity_or_collapse_sigma_true_atom.transversal_choice_r :=
@@ -1705,9 +2085,25 @@ theorem finite_support_identity_or_collapse_sigma_independent_pair.atomicity_t :
 theorem finite_support_identity_or_collapse_sigma_independent_pair.barcan_r : Statements.Models.finite_support_identity_or_collapse_sigma_independent_pair.barcan_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.finite_support_one_object.barcan_positive.barcan_r (Classicism.Meta.Intensional.Monoids.mono01) (Classicism.Map.Meets.finite_support_identity_or_collapse.positive_preserving)⟩
 
+/-- `finite-support-identity-or-collapse-sigma-independent-pair`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem finite_support_identity_or_collapse_sigma_independent_pair.modal_dot_three : Statements.Models.finite_support_identity_or_collapse_sigma_independent_pair.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Monoids.mono01_crossing)⟩
+
+/-- `finite-support-identity-or-collapse-sigma-independent-pair`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem finite_support_identity_or_collapse_sigma_independent_pair.necessary_modal_dot_three : Statements.Models.finite_support_identity_or_collapse_sigma_independent_pair.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.Monoids.mono01_crossing)⟩
+
+/-- `finite-support-identity-or-collapse-sigma-independent-pair`: .2 holds, by the argument `directed-dot-two`. -/
+theorem finite_support_identity_or_collapse_sigma_independent_pair.modal_dot_two : Statements.Models.finite_support_identity_or_collapse_sigma_independent_pair.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Monoids.mono01_directed)⟩
+
 /-- `finite-support-identity-or-collapse-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_identity_or_collapse_sigma_independent_pair.no_pure_contingency_r : Statements.Models.finite_support_identity_or_collapse_sigma_independent_pair.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.mono01))⟩
+
+/-- `finite-support-identity-or-collapse-sigma-independent-pair`: McKinsey fails, by the argument `split-by-a-point-mckinsey`. -/
+theorem finite_support_identity_or_collapse_sigma_independent_pair.mckinsey : Statements.Models.finite_support_identity_or_collapse_sigma_independent_pair.mckinsey :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.split_by_a_point_mckinsey.mckinsey (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Monoids.mono01_split)⟩
 
 /-- `finite-support-identity-or-collapse-sigma-independent-pair`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem finite_support_identity_or_collapse_sigma_independent_pair.transversal_choice_r : Statements.Models.finite_support_identity_or_collapse_sigma_independent_pair.transversal_choice_r :=
@@ -1729,9 +2125,29 @@ theorem finite_support_identity_or_collapse_surjections.atomicity_t : Statements
 theorem finite_support_identity_or_collapse_surjections.barcan_r : Statements.Models.finite_support_identity_or_collapse_surjections.barcan_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.barcan_d6.barcan_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.d6Surjective_of_surjective _ fun k => k.2.2.1)⟩
 
+/-- `finite-support-identity-or-collapse-surjections`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem finite_support_identity_or_collapse_surjections.modal_dot_three : Statements.Models.finite_support_identity_or_collapse_surjections.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Monoids.monoSurj01_crossing)⟩
+
+/-- `finite-support-identity-or-collapse-surjections`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem finite_support_identity_or_collapse_surjections.necessary_modal_dot_three : Statements.Models.finite_support_identity_or_collapse_surjections.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.Monoids.monoSurj01_crossing)⟩
+
+/-- `finite-support-identity-or-collapse-surjections`: McKinsey holds, by the argument `eventually-fixed-mckinsey-dot-two`. -/
+theorem finite_support_identity_or_collapse_surjections.mckinsey : Statements.Models.finite_support_identity_or_collapse_surjections.mckinsey :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.eventually_fixed_mckinsey_dot_two.mckinsey (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Monoids.monoSurj01_eventuallyFixed)⟩
+
+/-- `finite-support-identity-or-collapse-surjections`: .2 holds, by the argument `eventually-fixed-mckinsey-dot-two`. -/
+theorem finite_support_identity_or_collapse_surjections.modal_dot_two : Statements.Models.finite_support_identity_or_collapse_surjections.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.eventually_fixed_mckinsey_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Monoids.monoSurj01_eventuallyFixed)⟩
+
 /-- `finite-support-identity-or-collapse-surjections`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_identity_or_collapse_surjections.no_pure_contingency_r : Statements.Models.finite_support_identity_or_collapse_surjections.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.monoSurj01))⟩
+
+/-- `finite-support-identity-or-collapse-surjections`: Grz holds, by the argument `non-increasing-grz`. -/
+theorem finite_support_identity_or_collapse_surjections.grz : Statements.Models.finite_support_identity_or_collapse_surjections.grz :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.non_increasing_grz.grz (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Monoids.monoSurj01_nonIncreasing)⟩
 
 /-- `finite-support-identity-or-collapse-surjections`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem finite_support_identity_or_collapse_surjections.transversal_choice_r : Statements.Models.finite_support_identity_or_collapse_surjections.transversal_choice_r :=
@@ -1765,9 +2181,29 @@ theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.atomicit
 theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.barcan_r : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.barcan_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.barcan_d6.barcan_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.d6Surjective_of_surjective _ fun k => k.2.2.1)⟩
 
+/-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.modal_dot_three : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Monoids.monoSurj01_crossing)⟩
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.necessary_modal_dot_three : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.Monoids.monoSurj01_crossing)⟩
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: McKinsey holds, by the argument `eventually-fixed-mckinsey-dot-two`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.mckinsey : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.mckinsey :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.eventually_fixed_mckinsey_dot_two.mckinsey (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Monoids.monoSurj01_eventuallyFixed)⟩
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: .2 holds, by the argument `eventually-fixed-mckinsey-dot-two`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.modal_dot_two : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.eventually_fixed_mckinsey_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Monoids.monoSurj01_eventuallyFixed)⟩
+
 /-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.no_pure_contingency_r : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.monoSurj01))⟩
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: Grz holds, by the argument `non-increasing-grz`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.grz : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.grz :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.non_increasing_grz.grz (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Monoids.monoSurj01_nonIncreasing)⟩
 
 /-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.transversal_choice_r : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.transversal_choice_r :=
@@ -1793,17 +2229,57 @@ theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.a
 theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.barcan_r : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.barcan_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.barcan_d6.barcan_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.d6Surjective_of_surjective _ fun k => k.2.2.1)⟩
 
+/-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.modal_dot_three : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Monoids.monoSurj01_crossing)⟩
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.necessary_modal_dot_three : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.Monoids.monoSurj01_crossing)⟩
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: McKinsey holds, by the argument `eventually-fixed-mckinsey-dot-two`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.mckinsey : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.mckinsey :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.eventually_fixed_mckinsey_dot_two.mckinsey (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Monoids.monoSurj01_eventuallyFixed)⟩
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: .2 holds, by the argument `eventually-fixed-mckinsey-dot-two`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.modal_dot_two : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.eventually_fixed_mckinsey_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Monoids.monoSurj01_eventuallyFixed)⟩
+
 /-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.no_pure_contingency_r : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.monoSurj01))⟩
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: Grz holds, by the argument `non-increasing-grz`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.grz : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.grz :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.non_increasing_grz.grz (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Monoids.monoSurj01_nonIncreasing)⟩
 
 /-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.transversal_choice_r : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
+/-- `finite-support-truncations`: .3 holds, by the argument `comparable-dot-three`. -/
+theorem finite_support_truncations.modal_dot_three : Statements.Models.finite_support_truncations.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.comparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Monoids.truncs_comparable)⟩
+
+/-- `finite-support-truncations`: □.3 holds, by the argument `comparable-necessary-dot-three`. -/
+theorem finite_support_truncations.necessary_modal_dot_three : Statements.Models.finite_support_truncations.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.comparable_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Monoids.truncs_comparable_everywhere)⟩
+
+/-- `finite-support-truncations`: McKinsey holds, by the argument `eventually-fixed-mckinsey-dot-two`. -/
+theorem finite_support_truncations.mckinsey : Statements.Models.finite_support_truncations.mckinsey :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.eventually_fixed_mckinsey_dot_two.mckinsey (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Monoids.truncs_eventuallyFixed)⟩
+
+/-- `finite-support-truncations`: .2 holds, by the argument `eventually-fixed-mckinsey-dot-two`. -/
+theorem finite_support_truncations.modal_dot_two : Statements.Models.finite_support_truncations.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.eventually_fixed_mckinsey_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Monoids.truncs_eventuallyFixed)⟩
+
 /-- `finite-support-truncations`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_truncations.no_pure_contingency_r : Statements.Models.finite_support_truncations.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.truncs))⟩
+
+/-- `finite-support-truncations`: Grz holds, by the argument `non-increasing-grz`. -/
+theorem finite_support_truncations.grz : Statements.Models.finite_support_truncations.grz :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.non_increasing_grz.grz (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Monoids.truncs_nonIncreasing)⟩
 
 /-- `finite-support-truncations`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem finite_support_truncations.transversal_choice_r : Statements.Models.finite_support_truncations.transversal_choice_r :=
@@ -1825,9 +2301,29 @@ theorem finite_support_truncations_sigma_independent_pair.actuality : Statements
 theorem finite_support_truncations_sigma_independent_pair.boolean_completeness_r : Statements.Models.finite_support_truncations_sigma_independent_pair.boolean_completeness_r :=
   Classicism.Map.Models.finite_support_truncations.boolean_completeness_r
 
+/-- `finite-support-truncations-sigma-independent-pair`: .3 holds, by the argument `comparable-dot-three`. -/
+theorem finite_support_truncations_sigma_independent_pair.modal_dot_three : Statements.Models.finite_support_truncations_sigma_independent_pair.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.comparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Monoids.truncs_comparable)⟩
+
+/-- `finite-support-truncations-sigma-independent-pair`: □.3 holds, by the argument `comparable-necessary-dot-three`. -/
+theorem finite_support_truncations_sigma_independent_pair.necessary_modal_dot_three : Statements.Models.finite_support_truncations_sigma_independent_pair.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.comparable_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Monoids.truncs_comparable_everywhere)⟩
+
+/-- `finite-support-truncations-sigma-independent-pair`: McKinsey holds, by the argument `eventually-fixed-mckinsey-dot-two`. -/
+theorem finite_support_truncations_sigma_independent_pair.mckinsey : Statements.Models.finite_support_truncations_sigma_independent_pair.mckinsey :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.eventually_fixed_mckinsey_dot_two.mckinsey (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Monoids.truncs_eventuallyFixed)⟩
+
+/-- `finite-support-truncations-sigma-independent-pair`: .2 holds, by the argument `eventually-fixed-mckinsey-dot-two`. -/
+theorem finite_support_truncations_sigma_independent_pair.modal_dot_two : Statements.Models.finite_support_truncations_sigma_independent_pair.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.eventually_fixed_mckinsey_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Monoids.truncs_eventuallyFixed)⟩
+
 /-- `finite-support-truncations-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_truncations_sigma_independent_pair.no_pure_contingency_r : Statements.Models.finite_support_truncations_sigma_independent_pair.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.truncs))⟩
+
+/-- `finite-support-truncations-sigma-independent-pair`: Grz holds, by the argument `non-increasing-grz`. -/
+theorem finite_support_truncations_sigma_independent_pair.grz : Statements.Models.finite_support_truncations_sigma_independent_pair.grz :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.non_increasing_grz.grz (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Monoids.truncs_nonIncreasing)⟩
 
 /-- `finite-support-truncations-sigma-independent-pair`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem finite_support_truncations_sigma_independent_pair.transversal_choice_r : Statements.Models.finite_support_truncations_sigma_independent_pair.transversal_choice_r :=
@@ -1837,9 +2333,29 @@ theorem finite_support_truncations_sigma_independent_pair.transversal_choice_r :
 theorem finite_support_dyadic_roundings.actuality : Statements.Models.finite_support_dyadic_roundings.actuality :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.finite_support_one_object.actual_world.actuality (Classicism.Meta.Intensional.Monoids.pow2) (Classicism.Meta.Intensional.MonoidModel.actualWorldPinned_of_onePinned _ Classicism.Meta.Intensional.Monoids.Pow2.onePinned)⟩
 
+/-- `finite-support-dyadic-roundings`: .3 holds, by the argument `comparable-dot-three`. -/
+theorem finite_support_dyadic_roundings.modal_dot_three : Statements.Models.finite_support_dyadic_roundings.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.comparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Monoids.pow2_comparable)⟩
+
+/-- `finite-support-dyadic-roundings`: □.3 holds, by the argument `comparable-necessary-dot-three`. -/
+theorem finite_support_dyadic_roundings.necessary_modal_dot_three : Statements.Models.finite_support_dyadic_roundings.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.comparable_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Monoids.pow2_comparable_everywhere)⟩
+
+/-- `finite-support-dyadic-roundings`: McKinsey holds, by the argument `eventually-fixed-mckinsey-dot-two`. -/
+theorem finite_support_dyadic_roundings.mckinsey : Statements.Models.finite_support_dyadic_roundings.mckinsey :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.eventually_fixed_mckinsey_dot_two.mckinsey (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Monoids.pow2_eventuallyFixed)⟩
+
+/-- `finite-support-dyadic-roundings`: .2 holds, by the argument `eventually-fixed-mckinsey-dot-two`. -/
+theorem finite_support_dyadic_roundings.modal_dot_two : Statements.Models.finite_support_dyadic_roundings.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.eventually_fixed_mckinsey_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Monoids.pow2_eventuallyFixed)⟩
+
 /-- `finite-support-dyadic-roundings`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_dyadic_roundings.no_pure_contingency_r : Statements.Models.finite_support_dyadic_roundings.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.pow2))⟩
+
+/-- `finite-support-dyadic-roundings`: Grz holds, by the argument `non-increasing-grz`. -/
+theorem finite_support_dyadic_roundings.grz : Statements.Models.finite_support_dyadic_roundings.grz :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.non_increasing_grz.grz (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Monoids.pow2_nonIncreasing)⟩
 
 /-- `finite-support-dyadic-roundings`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem finite_support_dyadic_roundings.transversal_choice_r : Statements.Models.finite_support_dyadic_roundings.transversal_choice_r :=
@@ -1865,9 +2381,29 @@ theorem finite_support_dyadic_roundings_sigma_true_atom.boolean_completeness_r :
 theorem finite_support_dyadic_roundings_sigma_true_atom.actuality : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.actuality :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.finite_support_one_object.actual_world.actuality (Classicism.Meta.Intensional.Monoids.pow2) (Classicism.Meta.Intensional.MonoidModel.actualWorldPinned_of_onePinned _ Classicism.Meta.Intensional.Monoids.Pow2.onePinned)⟩
 
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: .3 holds, by the argument `comparable-dot-three`. -/
+theorem finite_support_dyadic_roundings_sigma_true_atom.modal_dot_three : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.comparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Monoids.pow2_comparable)⟩
+
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: □.3 holds, by the argument `comparable-necessary-dot-three`. -/
+theorem finite_support_dyadic_roundings_sigma_true_atom.necessary_modal_dot_three : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.comparable_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Monoids.pow2_comparable_everywhere)⟩
+
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: McKinsey holds, by the argument `eventually-fixed-mckinsey-dot-two`. -/
+theorem finite_support_dyadic_roundings_sigma_true_atom.mckinsey : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.mckinsey :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.eventually_fixed_mckinsey_dot_two.mckinsey (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Monoids.pow2_eventuallyFixed)⟩
+
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: .2 holds, by the argument `eventually-fixed-mckinsey-dot-two`. -/
+theorem finite_support_dyadic_roundings_sigma_true_atom.modal_dot_two : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.eventually_fixed_mckinsey_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Monoids.pow2_eventuallyFixed)⟩
+
 /-- `finite-support-dyadic-roundings-sigma-true-atom`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_dyadic_roundings_sigma_true_atom.no_pure_contingency_r : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.pow2))⟩
+
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: Grz holds, by the argument `non-increasing-grz`. -/
+theorem finite_support_dyadic_roundings_sigma_true_atom.grz : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.grz :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.non_increasing_grz.grz (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Monoids.pow2_nonIncreasing)⟩
 
 /-- `finite-support-dyadic-roundings-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem finite_support_dyadic_roundings_sigma_true_atom.transversal_choice_r : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.transversal_choice_r :=
@@ -1885,9 +2421,29 @@ theorem finite_support_dyadic_roundings_sigma_independent_pair.boolean_completen
 theorem finite_support_dyadic_roundings_sigma_independent_pair.actuality : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.actuality :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.finite_support_one_object.actual_world.actuality (Classicism.Meta.Intensional.Monoids.pow2) (Classicism.Meta.Intensional.MonoidModel.actualWorldPinned_of_onePinned _ Classicism.Meta.Intensional.Monoids.Pow2.onePinned)⟩
 
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: .3 holds, by the argument `comparable-dot-three`. -/
+theorem finite_support_dyadic_roundings_sigma_independent_pair.modal_dot_three : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.comparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Monoids.pow2_comparable)⟩
+
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: □.3 holds, by the argument `comparable-necessary-dot-three`. -/
+theorem finite_support_dyadic_roundings_sigma_independent_pair.necessary_modal_dot_three : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.comparable_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Monoids.pow2_comparable_everywhere)⟩
+
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: McKinsey holds, by the argument `eventually-fixed-mckinsey-dot-two`. -/
+theorem finite_support_dyadic_roundings_sigma_independent_pair.mckinsey : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.mckinsey :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.eventually_fixed_mckinsey_dot_two.mckinsey (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Monoids.pow2_eventuallyFixed)⟩
+
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: .2 holds, by the argument `eventually-fixed-mckinsey-dot-two`. -/
+theorem finite_support_dyadic_roundings_sigma_independent_pair.modal_dot_two : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.eventually_fixed_mckinsey_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Monoids.pow2_eventuallyFixed)⟩
+
 /-- `finite-support-dyadic-roundings-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_dyadic_roundings_sigma_independent_pair.no_pure_contingency_r : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.pow2))⟩
+
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: Grz holds, by the argument `non-increasing-grz`. -/
+theorem finite_support_dyadic_roundings_sigma_independent_pair.grz : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.grz :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.non_increasing_grz.grz (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Monoids.pow2_nonIncreasing)⟩
 
 /-- `finite-support-dyadic-roundings-sigma-independent-pair`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem finite_support_dyadic_roundings_sigma_independent_pair.transversal_choice_r : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.transversal_choice_r :=
@@ -1901,9 +2457,29 @@ theorem finite_support_truncated_shifts.actuality : Statements.Models.finite_sup
 theorem finite_support_truncated_shifts.barcan_r : Statements.Models.finite_support_truncated_shifts.barcan_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.barcan_d6.barcan_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.d6Surjective_of_surjective _ Classicism.Meta.Intensional.Monoids.Shifts.surj)⟩
 
+/-- `finite-support-truncated-shifts`: .3 holds, by the argument `comparable-dot-three`. -/
+theorem finite_support_truncated_shifts.modal_dot_three : Statements.Models.finite_support_truncated_shifts.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.comparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Monoids.shifts_comparable)⟩
+
+/-- `finite-support-truncated-shifts`: □.3 holds, by the argument `comparable-necessary-dot-three`. -/
+theorem finite_support_truncated_shifts.necessary_modal_dot_three : Statements.Models.finite_support_truncated_shifts.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.comparable_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Monoids.shifts_comparable_everywhere)⟩
+
+/-- `finite-support-truncated-shifts`: McKinsey holds, by the argument `eventually-fixed-mckinsey-dot-two`. -/
+theorem finite_support_truncated_shifts.mckinsey : Statements.Models.finite_support_truncated_shifts.mckinsey :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.eventually_fixed_mckinsey_dot_two.mckinsey (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Monoids.shifts_eventuallyFixed)⟩
+
+/-- `finite-support-truncated-shifts`: .2 holds, by the argument `eventually-fixed-mckinsey-dot-two`. -/
+theorem finite_support_truncated_shifts.modal_dot_two : Statements.Models.finite_support_truncated_shifts.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.eventually_fixed_mckinsey_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Monoids.shifts_eventuallyFixed)⟩
+
 /-- `finite-support-truncated-shifts`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_truncated_shifts.no_pure_contingency_r : Statements.Models.finite_support_truncated_shifts.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.shifts))⟩
+
+/-- `finite-support-truncated-shifts`: Grz holds, by the argument `non-increasing-grz`. -/
+theorem finite_support_truncated_shifts.grz : Statements.Models.finite_support_truncated_shifts.grz :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.non_increasing_grz.grz (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Monoids.shifts_nonIncreasing)⟩
 
 /-- `finite-support-truncated-shifts`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem finite_support_truncated_shifts.transversal_choice_r : Statements.Models.finite_support_truncated_shifts.transversal_choice_r :=
@@ -1929,17 +2505,53 @@ theorem finite_support_truncated_shifts_sigma_true_atom.actuality : Statements.M
 theorem finite_support_truncated_shifts_sigma_true_atom.barcan_r : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.barcan_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.barcan_d6.barcan_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.d6Surjective_of_surjective _ Classicism.Meta.Intensional.Monoids.Shifts.surj)⟩
 
+/-- `finite-support-truncated-shifts-sigma-true-atom`: .3 holds, by the argument `comparable-dot-three`. -/
+theorem finite_support_truncated_shifts_sigma_true_atom.modal_dot_three : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.comparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Monoids.shifts_comparable)⟩
+
+/-- `finite-support-truncated-shifts-sigma-true-atom`: □.3 holds, by the argument `comparable-necessary-dot-three`. -/
+theorem finite_support_truncated_shifts_sigma_true_atom.necessary_modal_dot_three : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.comparable_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Monoids.shifts_comparable_everywhere)⟩
+
+/-- `finite-support-truncated-shifts-sigma-true-atom`: McKinsey holds, by the argument `eventually-fixed-mckinsey-dot-two`. -/
+theorem finite_support_truncated_shifts_sigma_true_atom.mckinsey : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.mckinsey :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.eventually_fixed_mckinsey_dot_two.mckinsey (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Monoids.shifts_eventuallyFixed)⟩
+
+/-- `finite-support-truncated-shifts-sigma-true-atom`: .2 holds, by the argument `eventually-fixed-mckinsey-dot-two`. -/
+theorem finite_support_truncated_shifts_sigma_true_atom.modal_dot_two : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.eventually_fixed_mckinsey_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Monoids.shifts_eventuallyFixed)⟩
+
 /-- `finite-support-truncated-shifts-sigma-true-atom`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_truncated_shifts_sigma_true_atom.no_pure_contingency_r : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.shifts))⟩
+
+/-- `finite-support-truncated-shifts-sigma-true-atom`: Grz holds, by the argument `non-increasing-grz`. -/
+theorem finite_support_truncated_shifts_sigma_true_atom.grz : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.grz :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.non_increasing_grz.grz (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Monoids.shifts_nonIncreasing)⟩
 
 /-- `finite-support-truncated-shifts-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem finite_support_truncated_shifts_sigma_true_atom.transversal_choice_r : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
+/-- `finite-support-pair-injections-or-collapses`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem finite_support_pair_injections_or_collapses.modal_dot_three : Statements.Models.finite_support_pair_injections_or_collapses.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Monoids.pairInjCol_crossing)⟩
+
+/-- `finite-support-pair-injections-or-collapses`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem finite_support_pair_injections_or_collapses.necessary_modal_dot_three : Statements.Models.finite_support_pair_injections_or_collapses.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.Monoids.pairInjCol_crossing)⟩
+
+/-- `finite-support-pair-injections-or-collapses`: .2 holds, by the argument `directed-dot-two`. -/
+theorem finite_support_pair_injections_or_collapses.modal_dot_two : Statements.Models.finite_support_pair_injections_or_collapses.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Monoids.pairInjCol_directed)⟩
+
 /-- `finite-support-pair-injections-or-collapses`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_pair_injections_or_collapses.no_pure_contingency_r : Statements.Models.finite_support_pair_injections_or_collapses.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.pairInjCol))⟩
+
+/-- `finite-support-pair-injections-or-collapses`: McKinsey fails, by the argument `split-by-a-point-mckinsey`. -/
+theorem finite_support_pair_injections_or_collapses.mckinsey : Statements.Models.finite_support_pair_injections_or_collapses.mckinsey :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.split_by_a_point_mckinsey.mckinsey (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Monoids.pairInjCol_split)⟩
 
 /-- `finite-support-pair-injections-or-collapses`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem finite_support_pair_injections_or_collapses.transversal_choice_r : Statements.Models.finite_support_pair_injections_or_collapses.transversal_choice_r :=
@@ -1969,9 +2581,25 @@ theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.atoml
 theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.rigid_power_r : Statements.Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.rigid_power_r :=
   Classicism.Map.Models.finite_support_pair_injections_or_collapses.rigid_power_r
 
+/-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.modal_dot_three : Statements.Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Monoids.pairInjCol_crossing)⟩
+
+/-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.necessary_modal_dot_three : Statements.Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.Monoids.pairInjCol_crossing)⟩
+
+/-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: .2 holds, by the argument `directed-dot-two`. -/
+theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.modal_dot_two : Statements.Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Monoids.pairInjCol_directed)⟩
+
 /-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.no_pure_contingency_r : Statements.Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.pairInjCol))⟩
+
+/-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: McKinsey fails, by the argument `split-by-a-point-mckinsey`. -/
+theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.mckinsey : Statements.Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.mckinsey :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.split_by_a_point_mckinsey.mckinsey (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Monoids.pairInjCol_split)⟩
 
 /-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.transversal_choice_r : Statements.Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.transversal_choice_r :=
@@ -2277,6 +2905,30 @@ theorem coalesced_definable_root.truths_are_nd_necessary : Statements.Models.coa
 theorem coalesced_definable_root.independence_signature_r : Statements.Models.coalesced_definable_root.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Coalesced.definableRoot_isModel), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Coalesced.definableRoot) (Classicism.Meta.Coalesced.definableRoot_isModel)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Coalesced.definableRoot_isModel)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Coalesced.definableRoot_isModel))⟩
 
+/-- `symmetry-constrained-full-collapse`: .3 holds, by the argument `comparable-dot-three`. -/
+theorem symmetry_constrained_full_collapse.modal_dot_three : Statements.Models.symmetry_constrained_full_collapse.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.comparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.permsCollapses_comparable)⟩
+
+/-- `symmetry-constrained-full-collapse`: □.3 holds, by the argument `comparable-necessary-dot-three`. -/
+theorem symmetry_constrained_full_collapse.necessary_modal_dot_three : Statements.Models.symmetry_constrained_full_collapse.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.comparable_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.permsCollapses_comparable_everywhere)⟩
+
+/-- `symmetry-constrained-full-collapse`: .2 holds, by the argument `directed-dot-two`. -/
+theorem symmetry_constrained_full_collapse.modal_dot_two : Statements.Models.symmetry_constrained_full_collapse.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.permsCollapses_directed)⟩
+
+/-- `symmetry-constrained-full-collapse`: □.2 holds, by the argument `directed-necessary-dot-two`. -/
+theorem symmetry_constrained_full_collapse.necessary_modal_dot_two : Statements.Models.symmetry_constrained_full_collapse.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.permsCollapses_directed_everywhere)⟩
+
+/-- `symmetry-constrained-full-collapse`: Grz holds, by the argument `maximal-preorder-up-to-symmetry-grz`. -/
+theorem symmetry_constrained_full_collapse.grz : Statements.Models.symmetry_constrained_full_collapse.grz :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.maximal_preorder_up_to_symmetry_grz.grz (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.permsCollapses_maxPreorderSym)⟩
+
+/-- `symmetry-constrained-full-collapse`: □Grz holds, by the argument `maximal-preorder-up-to-symmetry-necessary-grz`. -/
+theorem symmetry_constrained_full_collapse.necessary_grz : Statements.Models.symmetry_constrained_full_collapse.necessary_grz :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.maximal_preorder_up_to_symmetry_necessary_grz.necessary_grz (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.permsCollapses_maxPreorderSym_everywhere)⟩
+
 /-- `symmetry-constrained-full-collapse`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
 theorem symmetry_constrained_full_collapse.truths_are_nd_necessary : Statements.Models.symmetry_constrained_full_collapse.truths_are_nd_necessary :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.actualWorldIsolated (M := Classicism.Meta.Intensional.SymFull.permsCollapses))⟩
@@ -2284,6 +2936,14 @@ theorem symmetry_constrained_full_collapse.truths_are_nd_necessary : Statements.
 /-- `symmetry-constrained-full-collapse`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem symmetry_constrained_full_collapse.no_pure_contingency_r : Statements.Models.symmetry_constrained_full_collapse.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
+
+/-- `symmetry-constrained-full-collapse`: McKinsey holds, by the argument `symmetric-dead-end-mckinsey`. -/
+theorem symmetry_constrained_full_collapse.mckinsey : Statements.Models.symmetry_constrained_full_collapse.mckinsey :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.symmetric_dead_end_mckinsey.mckinsey (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.permsCollapses_symmetricDeadEnd)⟩
+
+/-- `symmetry-constrained-full-collapse`: □McKinsey holds, by the argument `symmetric-dead-end-necessary-mckinsey`. -/
+theorem symmetry_constrained_full_collapse.necessary_mckinsey : Statements.Models.symmetry_constrained_full_collapse.necessary_mckinsey :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.symmetric_dead_end_necessary_mckinsey.necessary_mckinsey (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.permsCollapses_symmetricDeadEnd_everywhere)⟩
 
 /-- `symmetry-constrained-full-collapse`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem symmetry_constrained_full_collapse.transversal_choice_r : Statements.Models.symmetry_constrained_full_collapse.transversal_choice_r :=
@@ -2297,6 +2957,30 @@ theorem symmetry_constrained_full_collapse.independence_signature_r : Statements
 theorem symmetry_constrained_full_collapse.no_contingency_signature_r : Statements.Models.symmetry_constrained_full_collapse.no_contingency_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses), Classicism.Map.Arguments.sigma_top_npc.no_contingency_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses)) (Classicism.Meta.Intensional.Premodel.holdsAx_interp_ofPure.2 ((Classicism.Map.Models.symmetry_constrained_full_collapse.no_pure_contingency_r).2))⟩
 
+/-- `symmetry-constrained-full-collapse-sigma-true-atom`: .3 holds, by the argument `comparable-dot-three`. -/
+theorem symmetry_constrained_full_collapse_sigma_true_atom.modal_dot_three : Statements.Models.symmetry_constrained_full_collapse_sigma_true_atom.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.comparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.permsCollapses_comparable)⟩
+
+/-- `symmetry-constrained-full-collapse-sigma-true-atom`: □.3 holds, by the argument `comparable-necessary-dot-three`. -/
+theorem symmetry_constrained_full_collapse_sigma_true_atom.necessary_modal_dot_three : Statements.Models.symmetry_constrained_full_collapse_sigma_true_atom.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.comparable_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.permsCollapses_comparable_everywhere)⟩
+
+/-- `symmetry-constrained-full-collapse-sigma-true-atom`: .2 holds, by the argument `directed-dot-two`. -/
+theorem symmetry_constrained_full_collapse_sigma_true_atom.modal_dot_two : Statements.Models.symmetry_constrained_full_collapse_sigma_true_atom.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.permsCollapses_directed)⟩
+
+/-- `symmetry-constrained-full-collapse-sigma-true-atom`: □.2 holds, by the argument `directed-necessary-dot-two`. -/
+theorem symmetry_constrained_full_collapse_sigma_true_atom.necessary_modal_dot_two : Statements.Models.symmetry_constrained_full_collapse_sigma_true_atom.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.permsCollapses_directed_everywhere)⟩
+
+/-- `symmetry-constrained-full-collapse-sigma-true-atom`: Grz holds, by the argument `maximal-preorder-up-to-symmetry-grz`. -/
+theorem symmetry_constrained_full_collapse_sigma_true_atom.grz : Statements.Models.symmetry_constrained_full_collapse_sigma_true_atom.grz :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.maximal_preorder_up_to_symmetry_grz.grz (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.permsCollapses_maxPreorderSym)⟩
+
+/-- `symmetry-constrained-full-collapse-sigma-true-atom`: □Grz holds, by the argument `maximal-preorder-up-to-symmetry-necessary-grz`. -/
+theorem symmetry_constrained_full_collapse_sigma_true_atom.necessary_grz : Statements.Models.symmetry_constrained_full_collapse_sigma_true_atom.necessary_grz :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.maximal_preorder_up_to_symmetry_necessary_grz.necessary_grz (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.permsCollapses_maxPreorderSym_everywhere)⟩
+
 /-- `symmetry-constrained-full-collapse-sigma-true-atom`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
 theorem symmetry_constrained_full_collapse_sigma_true_atom.truths_are_nd_necessary : Statements.Models.symmetry_constrained_full_collapse_sigma_true_atom.truths_are_nd_necessary :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.actualWorldIsolated (M := Classicism.Meta.Intensional.SymFull.permsCollapses))⟩
@@ -2305,9 +2989,41 @@ theorem symmetry_constrained_full_collapse_sigma_true_atom.truths_are_nd_necessa
 theorem symmetry_constrained_full_collapse_sigma_true_atom.no_pure_contingency_r : Statements.Models.symmetry_constrained_full_collapse_sigma_true_atom.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
 
+/-- `symmetry-constrained-full-collapse-sigma-true-atom`: McKinsey holds, by the argument `symmetric-dead-end-mckinsey`. -/
+theorem symmetry_constrained_full_collapse_sigma_true_atom.mckinsey : Statements.Models.symmetry_constrained_full_collapse_sigma_true_atom.mckinsey :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.symmetric_dead_end_mckinsey.mckinsey (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.permsCollapses_symmetricDeadEnd)⟩
+
+/-- `symmetry-constrained-full-collapse-sigma-true-atom`: □McKinsey holds, by the argument `symmetric-dead-end-necessary-mckinsey`. -/
+theorem symmetry_constrained_full_collapse_sigma_true_atom.necessary_mckinsey : Statements.Models.symmetry_constrained_full_collapse_sigma_true_atom.necessary_mckinsey :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.symmetric_dead_end_necessary_mckinsey.necessary_mckinsey (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.permsCollapses_symmetricDeadEnd_everywhere)⟩
+
 /-- `symmetry-constrained-full-collapse-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem symmetry_constrained_full_collapse_sigma_true_atom.transversal_choice_r : Statements.Models.symmetry_constrained_full_collapse_sigma_true_atom.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.extFull (M := Classicism.Meta.Intensional.SymFull.permsCollapses))⟩
+
+/-- `symmetry-constrained-full-all-maps`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem symmetry_constrained_full_all_maps.modal_dot_three : Statements.Models.symmetry_constrained_full_all_maps.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.allMaps_crossing)⟩
+
+/-- `symmetry-constrained-full-all-maps`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem symmetry_constrained_full_all_maps.necessary_modal_dot_three : Statements.Models.symmetry_constrained_full_all_maps.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.SymFull.allMaps_crossing)⟩
+
+/-- `symmetry-constrained-full-all-maps`: .2 holds, by the argument `directed-dot-two`. -/
+theorem symmetry_constrained_full_all_maps.modal_dot_two : Statements.Models.symmetry_constrained_full_all_maps.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.allMaps_directed)⟩
+
+/-- `symmetry-constrained-full-all-maps`: □.2 holds, by the argument `directed-necessary-dot-two`. -/
+theorem symmetry_constrained_full_all_maps.necessary_modal_dot_two : Statements.Models.symmetry_constrained_full_all_maps.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.allMaps_directed_everywhere)⟩
+
+/-- `symmetry-constrained-full-all-maps`: Grz holds, by the argument `maximal-preorder-up-to-symmetry-grz`. -/
+theorem symmetry_constrained_full_all_maps.grz : Statements.Models.symmetry_constrained_full_all_maps.grz :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.maximal_preorder_up_to_symmetry_grz.grz (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.allMaps_maxPreorderSym)⟩
+
+/-- `symmetry-constrained-full-all-maps`: □Grz holds, by the argument `maximal-preorder-up-to-symmetry-necessary-grz`. -/
+theorem symmetry_constrained_full_all_maps.necessary_grz : Statements.Models.symmetry_constrained_full_all_maps.necessary_grz :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.maximal_preorder_up_to_symmetry_necessary_grz.necessary_grz (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.allMaps_maxPreorderSym_everywhere)⟩
 
 /-- `symmetry-constrained-full-all-maps`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
 theorem symmetry_constrained_full_all_maps.truths_are_nd_necessary : Statements.Models.symmetry_constrained_full_all_maps.truths_are_nd_necessary :=
@@ -2316,6 +3032,14 @@ theorem symmetry_constrained_full_all_maps.truths_are_nd_necessary : Statements.
 /-- `symmetry-constrained-full-all-maps`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem symmetry_constrained_full_all_maps.no_pure_contingency_r : Statements.Models.symmetry_constrained_full_all_maps.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
+
+/-- `symmetry-constrained-full-all-maps`: McKinsey holds, by the argument `symmetric-dead-end-mckinsey`. -/
+theorem symmetry_constrained_full_all_maps.mckinsey : Statements.Models.symmetry_constrained_full_all_maps.mckinsey :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.symmetric_dead_end_mckinsey.mckinsey (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.allMaps_symmetricDeadEnd)⟩
+
+/-- `symmetry-constrained-full-all-maps`: □McKinsey holds, by the argument `symmetric-dead-end-necessary-mckinsey`. -/
+theorem symmetry_constrained_full_all_maps.necessary_mckinsey : Statements.Models.symmetry_constrained_full_all_maps.necessary_mckinsey :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.symmetric_dead_end_necessary_mckinsey.necessary_mckinsey (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.allMaps_symmetricDeadEnd_everywhere)⟩
 
 /-- `symmetry-constrained-full-all-maps`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem symmetry_constrained_full_all_maps.transversal_choice_r : Statements.Models.symmetry_constrained_full_all_maps.transversal_choice_r :=
@@ -2329,6 +3053,30 @@ theorem symmetry_constrained_full_all_maps.independence_signature_r : Statements
 theorem symmetry_constrained_full_all_maps.no_contingency_signature_r : Statements.Models.symmetry_constrained_full_all_maps.no_contingency_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps), Classicism.Map.Arguments.sigma_top_npc.no_contingency_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps)) (Classicism.Meta.Intensional.Premodel.holdsAx_interp_ofPure.2 ((Classicism.Map.Models.symmetry_constrained_full_all_maps.no_pure_contingency_r).2))⟩
 
+/-- `symmetry-constrained-full-all-maps-sigma-true-atom`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem symmetry_constrained_full_all_maps_sigma_true_atom.modal_dot_three : Statements.Models.symmetry_constrained_full_all_maps_sigma_true_atom.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.allMaps_crossing)⟩
+
+/-- `symmetry-constrained-full-all-maps-sigma-true-atom`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem symmetry_constrained_full_all_maps_sigma_true_atom.necessary_modal_dot_three : Statements.Models.symmetry_constrained_full_all_maps_sigma_true_atom.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.SymFull.allMaps_crossing)⟩
+
+/-- `symmetry-constrained-full-all-maps-sigma-true-atom`: .2 holds, by the argument `directed-dot-two`. -/
+theorem symmetry_constrained_full_all_maps_sigma_true_atom.modal_dot_two : Statements.Models.symmetry_constrained_full_all_maps_sigma_true_atom.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.allMaps_directed)⟩
+
+/-- `symmetry-constrained-full-all-maps-sigma-true-atom`: □.2 holds, by the argument `directed-necessary-dot-two`. -/
+theorem symmetry_constrained_full_all_maps_sigma_true_atom.necessary_modal_dot_two : Statements.Models.symmetry_constrained_full_all_maps_sigma_true_atom.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.allMaps_directed_everywhere)⟩
+
+/-- `symmetry-constrained-full-all-maps-sigma-true-atom`: Grz holds, by the argument `maximal-preorder-up-to-symmetry-grz`. -/
+theorem symmetry_constrained_full_all_maps_sigma_true_atom.grz : Statements.Models.symmetry_constrained_full_all_maps_sigma_true_atom.grz :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.maximal_preorder_up_to_symmetry_grz.grz (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.allMaps_maxPreorderSym)⟩
+
+/-- `symmetry-constrained-full-all-maps-sigma-true-atom`: □Grz holds, by the argument `maximal-preorder-up-to-symmetry-necessary-grz`. -/
+theorem symmetry_constrained_full_all_maps_sigma_true_atom.necessary_grz : Statements.Models.symmetry_constrained_full_all_maps_sigma_true_atom.necessary_grz :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.maximal_preorder_up_to_symmetry_necessary_grz.necessary_grz (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.allMaps_maxPreorderSym_everywhere)⟩
+
 /-- `symmetry-constrained-full-all-maps-sigma-true-atom`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
 theorem symmetry_constrained_full_all_maps_sigma_true_atom.truths_are_nd_necessary : Statements.Models.symmetry_constrained_full_all_maps_sigma_true_atom.truths_are_nd_necessary :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.actualWorldIsolated (M := Classicism.Meta.Intensional.SymFull.allMaps))⟩
@@ -2337,9 +3085,41 @@ theorem symmetry_constrained_full_all_maps_sigma_true_atom.truths_are_nd_necessa
 theorem symmetry_constrained_full_all_maps_sigma_true_atom.no_pure_contingency_r : Statements.Models.symmetry_constrained_full_all_maps_sigma_true_atom.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
 
+/-- `symmetry-constrained-full-all-maps-sigma-true-atom`: McKinsey holds, by the argument `symmetric-dead-end-mckinsey`. -/
+theorem symmetry_constrained_full_all_maps_sigma_true_atom.mckinsey : Statements.Models.symmetry_constrained_full_all_maps_sigma_true_atom.mckinsey :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.symmetric_dead_end_mckinsey.mckinsey (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.allMaps_symmetricDeadEnd)⟩
+
+/-- `symmetry-constrained-full-all-maps-sigma-true-atom`: □McKinsey holds, by the argument `symmetric-dead-end-necessary-mckinsey`. -/
+theorem symmetry_constrained_full_all_maps_sigma_true_atom.necessary_mckinsey : Statements.Models.symmetry_constrained_full_all_maps_sigma_true_atom.necessary_mckinsey :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.symmetric_dead_end_necessary_mckinsey.necessary_mckinsey (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.allMaps_symmetricDeadEnd_everywhere)⟩
+
 /-- `symmetry-constrained-full-all-maps-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem symmetry_constrained_full_all_maps_sigma_true_atom.transversal_choice_r : Statements.Models.symmetry_constrained_full_all_maps_sigma_true_atom.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.extFull (M := Classicism.Meta.Intensional.SymFull.allMaps))⟩
+
+/-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem symmetry_constrained_full_all_maps_sigma_independent_pair.modal_dot_three : Statements.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.allMaps_crossing)⟩
+
+/-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem symmetry_constrained_full_all_maps_sigma_independent_pair.necessary_modal_dot_three : Statements.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.SymFull.allMaps_crossing)⟩
+
+/-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: .2 holds, by the argument `directed-dot-two`. -/
+theorem symmetry_constrained_full_all_maps_sigma_independent_pair.modal_dot_two : Statements.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.allMaps_directed)⟩
+
+/-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: □.2 holds, by the argument `directed-necessary-dot-two`. -/
+theorem symmetry_constrained_full_all_maps_sigma_independent_pair.necessary_modal_dot_two : Statements.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.allMaps_directed_everywhere)⟩
+
+/-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: Grz holds, by the argument `maximal-preorder-up-to-symmetry-grz`. -/
+theorem symmetry_constrained_full_all_maps_sigma_independent_pair.grz : Statements.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.grz :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.maximal_preorder_up_to_symmetry_grz.grz (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.allMaps_maxPreorderSym)⟩
+
+/-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: □Grz holds, by the argument `maximal-preorder-up-to-symmetry-necessary-grz`. -/
+theorem symmetry_constrained_full_all_maps_sigma_independent_pair.necessary_grz : Statements.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.necessary_grz :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.maximal_preorder_up_to_symmetry_necessary_grz.necessary_grz (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.allMaps_maxPreorderSym_everywhere)⟩
 
 /-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
 theorem symmetry_constrained_full_all_maps_sigma_independent_pair.truths_are_nd_necessary : Statements.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.truths_are_nd_necessary :=
@@ -2348,6 +3128,14 @@ theorem symmetry_constrained_full_all_maps_sigma_independent_pair.truths_are_nd_
 /-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem symmetry_constrained_full_all_maps_sigma_independent_pair.no_pure_contingency_r : Statements.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
+
+/-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: McKinsey holds, by the argument `symmetric-dead-end-mckinsey`. -/
+theorem symmetry_constrained_full_all_maps_sigma_independent_pair.mckinsey : Statements.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.mckinsey :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.symmetric_dead_end_mckinsey.mckinsey (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.allMaps_symmetricDeadEnd)⟩
+
+/-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: □McKinsey holds, by the argument `symmetric-dead-end-necessary-mckinsey`. -/
+theorem symmetry_constrained_full_all_maps_sigma_independent_pair.necessary_mckinsey : Statements.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.necessary_mckinsey :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.symmetric_dead_end_necessary_mckinsey.necessary_mckinsey (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.allMaps_symmetricDeadEnd_everywhere)⟩
 
 /-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem symmetry_constrained_full_all_maps_sigma_independent_pair.transversal_choice_r : Statements.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.transversal_choice_r :=
@@ -2397,9 +3185,21 @@ theorem symmetric_all_surjections.barcan_r : Statements.Models.symmetric_all_sur
 theorem symmetric_all_surjections.boolean_completeness_r : Statements.Models.symmetric_all_surjections.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj) (Classicism.Meta.Intensional.SymIdeal.allSurj_hullConditions)⟩
 
+/-- `symmetric-all-surjections`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem symmetric_all_surjections.modal_dot_three : Statements.Models.symmetric_all_surjections.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)) (Classicism.Meta.Intensional.SymIdeal.allSurj_crossing)⟩
+
+/-- `symmetric-all-surjections`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem symmetric_all_surjections.necessary_modal_dot_three : Statements.Models.symmetric_all_surjections.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.SymIdeal.allSurj_crossing)⟩
+
 /-- `symmetric-all-surjections`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem symmetric_all_surjections.no_pure_contingency_r : Statements.Models.symmetric_all_surjections.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
+
+/-- `symmetric-all-surjections`: McKinsey holds, by the argument `settling-arrows-mckinsey`. -/
+theorem symmetric_all_surjections.mckinsey : Statements.Models.symmetric_all_surjections.mckinsey :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj), Classicism.Map.Arguments.settling_arrows_mckinsey.mckinsey (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)) (Classicism.Meta.Intensional.SymIdeal.allSurj_settling)⟩
 
 /-- `symmetric-all-surjections`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
 theorem symmetric_all_surjections.independence_signature_r : Statements.Models.symmetric_all_surjections.independence_signature_r :=
@@ -2425,9 +3225,21 @@ theorem symmetric_all_surjections_sigma_independent_pair.barcan_r : Statements.M
 theorem symmetric_all_surjections_sigma_independent_pair.boolean_completeness_r : Statements.Models.symmetric_all_surjections_sigma_independent_pair.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj) (Classicism.Meta.Intensional.SymIdeal.allSurj_hullConditions)⟩
 
+/-- `symmetric-all-surjections-sigma-independent-pair`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem symmetric_all_surjections_sigma_independent_pair.modal_dot_three : Statements.Models.symmetric_all_surjections_sigma_independent_pair.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)) (Classicism.Meta.Intensional.SymIdeal.allSurj_crossing)⟩
+
+/-- `symmetric-all-surjections-sigma-independent-pair`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem symmetric_all_surjections_sigma_independent_pair.necessary_modal_dot_three : Statements.Models.symmetric_all_surjections_sigma_independent_pair.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.SymIdeal.allSurj_crossing)⟩
+
 /-- `symmetric-all-surjections-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem symmetric_all_surjections_sigma_independent_pair.no_pure_contingency_r : Statements.Models.symmetric_all_surjections_sigma_independent_pair.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
+
+/-- `symmetric-all-surjections-sigma-independent-pair`: McKinsey holds, by the argument `settling-arrows-mckinsey`. -/
+theorem symmetric_all_surjections_sigma_independent_pair.mckinsey : Statements.Models.symmetric_all_surjections_sigma_independent_pair.mckinsey :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj), Classicism.Map.Arguments.settling_arrows_mckinsey.mckinsey (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)) (Classicism.Meta.Intensional.SymIdeal.allSurj_settling)⟩
 
 /-- `symmetric-collapse-pair`: Relational Choice fails, by `symmetric-ideally-full`'s argument `relational-choice`. -/
 theorem symmetric_collapse_pair.relational_choice_r : Statements.Models.symmetric_collapse_pair.relational_choice_r :=
@@ -2453,6 +3265,14 @@ theorem symmetric_collapse_pair.actuality : Statements.Models.symmetric_collapse
 theorem symmetric_collapse_pair.boolean_completeness_r : Statements.Models.symmetric_collapse_pair.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair) (Classicism.Meta.Intensional.SymIdeal.collapsePair_hullConditions)⟩
 
+/-- `symmetric-collapse-pair`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem symmetric_collapse_pair.modal_dot_three : Statements.Models.symmetric_collapse_pair.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.SymIdeal.collapsePair_crossing)⟩
+
+/-- `symmetric-collapse-pair`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem symmetric_collapse_pair.necessary_modal_dot_three : Statements.Models.symmetric_collapse_pair.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.SymIdeal.collapsePair_crossing)⟩
+
 /-- `symmetric-collapse-pair`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
 theorem symmetric_collapse_pair.truths_are_nd_necessary : Statements.Models.symmetric_collapse_pair.truths_are_nd_necessary :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair), Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.SymIdeal.collapsePair_actualWorldIsolated)⟩
@@ -2460,6 +3280,10 @@ theorem symmetric_collapse_pair.truths_are_nd_necessary : Statements.Models.symm
 /-- `symmetric-collapse-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem symmetric_collapse_pair.no_pure_contingency_r : Statements.Models.symmetric_collapse_pair.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
+
+/-- `symmetric-collapse-pair`: McKinsey fails, by the argument `split-by-a-point-mckinsey`. -/
+theorem symmetric_collapse_pair.mckinsey : Statements.Models.symmetric_collapse_pair.mckinsey :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair), Classicism.Map.Arguments.split_by_a_point_mckinsey.mckinsey (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.SymIdeal.collapsePair_split)⟩
 
 /-- `symmetric-collapse-pair`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
 theorem symmetric_collapse_pair.independence_signature_r : Statements.Models.symmetric_collapse_pair.independence_signature_r :=
@@ -2493,6 +3317,14 @@ theorem symmetric_collapse_pair_sigma_true_atom.actuality : Statements.Models.sy
 theorem symmetric_collapse_pair_sigma_true_atom.boolean_completeness_r : Statements.Models.symmetric_collapse_pair_sigma_true_atom.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair) (Classicism.Meta.Intensional.SymIdeal.collapsePair_hullConditions)⟩
 
+/-- `symmetric-collapse-pair-sigma-true-atom`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem symmetric_collapse_pair_sigma_true_atom.modal_dot_three : Statements.Models.symmetric_collapse_pair_sigma_true_atom.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.SymIdeal.collapsePair_crossing)⟩
+
+/-- `symmetric-collapse-pair-sigma-true-atom`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem symmetric_collapse_pair_sigma_true_atom.necessary_modal_dot_three : Statements.Models.symmetric_collapse_pair_sigma_true_atom.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.SymIdeal.collapsePair_crossing)⟩
+
 /-- `symmetric-collapse-pair-sigma-true-atom`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
 theorem symmetric_collapse_pair_sigma_true_atom.truths_are_nd_necessary : Statements.Models.symmetric_collapse_pair_sigma_true_atom.truths_are_nd_necessary :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair), Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.SymIdeal.collapsePair_actualWorldIsolated)⟩
@@ -2500,6 +3332,10 @@ theorem symmetric_collapse_pair_sigma_true_atom.truths_are_nd_necessary : Statem
 /-- `symmetric-collapse-pair-sigma-true-atom`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem symmetric_collapse_pair_sigma_true_atom.no_pure_contingency_r : Statements.Models.symmetric_collapse_pair_sigma_true_atom.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
+
+/-- `symmetric-collapse-pair-sigma-true-atom`: McKinsey fails, by the argument `split-by-a-point-mckinsey`. -/
+theorem symmetric_collapse_pair_sigma_true_atom.mckinsey : Statements.Models.symmetric_collapse_pair_sigma_true_atom.mckinsey :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair), Classicism.Map.Arguments.split_by_a_point_mckinsey.mckinsey (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.SymIdeal.collapsePair_split)⟩
 
 /-- `symmetric-collapse-pair-sigma-independent-pair`: Relational Choice fails, by `symmetric-ideally-full`'s argument `relational-choice`. -/
 theorem symmetric_collapse_pair_sigma_independent_pair.relational_choice_r : Statements.Models.symmetric_collapse_pair_sigma_independent_pair.relational_choice_r :=
@@ -2525,6 +3361,14 @@ theorem symmetric_collapse_pair_sigma_independent_pair.actuality : Statements.Mo
 theorem symmetric_collapse_pair_sigma_independent_pair.boolean_completeness_r : Statements.Models.symmetric_collapse_pair_sigma_independent_pair.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair) (Classicism.Meta.Intensional.SymIdeal.collapsePair_hullConditions)⟩
 
+/-- `symmetric-collapse-pair-sigma-independent-pair`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem symmetric_collapse_pair_sigma_independent_pair.modal_dot_three : Statements.Models.symmetric_collapse_pair_sigma_independent_pair.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.SymIdeal.collapsePair_crossing)⟩
+
+/-- `symmetric-collapse-pair-sigma-independent-pair`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem symmetric_collapse_pair_sigma_independent_pair.necessary_modal_dot_three : Statements.Models.symmetric_collapse_pair_sigma_independent_pair.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.SymIdeal.collapsePair_crossing)⟩
+
 /-- `symmetric-collapse-pair-sigma-independent-pair`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
 theorem symmetric_collapse_pair_sigma_independent_pair.truths_are_nd_necessary : Statements.Models.symmetric_collapse_pair_sigma_independent_pair.truths_are_nd_necessary :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair), Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.SymIdeal.collapsePair_actualWorldIsolated)⟩
@@ -2532,6 +3376,10 @@ theorem symmetric_collapse_pair_sigma_independent_pair.truths_are_nd_necessary :
 /-- `symmetric-collapse-pair-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem symmetric_collapse_pair_sigma_independent_pair.no_pure_contingency_r : Statements.Models.symmetric_collapse_pair_sigma_independent_pair.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
+
+/-- `symmetric-collapse-pair-sigma-independent-pair`: McKinsey fails, by the argument `split-by-a-point-mckinsey`. -/
+theorem symmetric_collapse_pair_sigma_independent_pair.mckinsey : Statements.Models.symmetric_collapse_pair_sigma_independent_pair.mckinsey :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair), Classicism.Map.Arguments.split_by_a_point_mckinsey.mckinsey (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)) (Classicism.Meta.Intensional.SymIdeal.collapsePair_split)⟩
 
 /-- `symmetric-two-object-unpinned`: Relational Choice fails, by `symmetric-ideally-full`'s argument `relational-choice`. -/
 theorem symmetric_two_object_unpinned.relational_choice_r : Statements.Models.symmetric_two_object_unpinned.relational_choice_r :=
@@ -2549,9 +3397,33 @@ theorem symmetric_two_object_unpinned.axiom_of_infinity_t : Statements.Models.sy
 theorem symmetric_two_object_unpinned.boolean_completeness_r : Statements.Models.symmetric_two_object_unpinned.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.twoBase) (Classicism.Meta.Intensional.SymIdeal.two_hullConditions)⟩
 
+/-- `symmetric-two-object-unpinned`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem symmetric_two_object_unpinned.modal_dot_three : Statements.Models.symmetric_two_object_unpinned.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymIdeal.two_crossing)⟩
+
+/-- `symmetric-two-object-unpinned`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem symmetric_two_object_unpinned.necessary_modal_dot_three : Statements.Models.symmetric_two_object_unpinned.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.SymIdeal.two_crossing)⟩
+
+/-- `symmetric-two-object-unpinned`: .2 holds, by the argument `directed-dot-two`. -/
+theorem symmetric_two_object_unpinned.modal_dot_two : Statements.Models.symmetric_two_object_unpinned.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymIdeal.two_directed)⟩
+
+/-- `symmetric-two-object-unpinned`: □.2 holds, by the argument `directed-necessary-dot-two`. -/
+theorem symmetric_two_object_unpinned.necessary_modal_dot_two : Statements.Models.symmetric_two_object_unpinned.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase), Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymIdeal.two_directed_everywhere)⟩
+
 /-- `symmetric-two-object-unpinned`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
 theorem symmetric_two_object_unpinned.truths_are_nd_necessary : Statements.Models.symmetric_two_object_unpinned.truths_are_nd_necessary :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase), Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymIdeal.two_actualWorldIsolated)⟩
+
+/-- `symmetric-two-object-unpinned`: McKinsey holds, by the argument `symmetric-dead-end-mckinsey`. -/
+theorem symmetric_two_object_unpinned.mckinsey : Statements.Models.symmetric_two_object_unpinned.mckinsey :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase), Classicism.Map.Arguments.symmetric_dead_end_mckinsey.mckinsey (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymIdeal.two_symmetricDeadEnd)⟩
+
+/-- `symmetric-two-object-unpinned`: □McKinsey holds, by the argument `symmetric-dead-end-necessary-mckinsey`. -/
+theorem symmetric_two_object_unpinned.necessary_mckinsey : Statements.Models.symmetric_two_object_unpinned.necessary_mckinsey :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase), Classicism.Map.Arguments.symmetric_dead_end_necessary_mckinsey.necessary_mckinsey (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymIdeal.two_symmetricDeadEnd_everywhere)⟩
 
 /-- `symmetric-two-object-unpinned`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
 theorem symmetric_two_object_unpinned.independence_signature_r : Statements.Models.symmetric_two_object_unpinned.independence_signature_r :=
@@ -2577,9 +3449,33 @@ theorem symmetric_two_object_unpinned_sigma_true_atom.axiom_of_infinity_t : Stat
 theorem symmetric_two_object_unpinned_sigma_true_atom.boolean_completeness_r : Statements.Models.symmetric_two_object_unpinned_sigma_true_atom.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.twoBase) (Classicism.Meta.Intensional.SymIdeal.two_hullConditions)⟩
 
+/-- `symmetric-two-object-unpinned-sigma-true-atom`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem symmetric_two_object_unpinned_sigma_true_atom.modal_dot_three : Statements.Models.symmetric_two_object_unpinned_sigma_true_atom.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymIdeal.two_crossing)⟩
+
+/-- `symmetric-two-object-unpinned-sigma-true-atom`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem symmetric_two_object_unpinned_sigma_true_atom.necessary_modal_dot_three : Statements.Models.symmetric_two_object_unpinned_sigma_true_atom.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.SymIdeal.two_crossing)⟩
+
+/-- `symmetric-two-object-unpinned-sigma-true-atom`: .2 holds, by the argument `directed-dot-two`. -/
+theorem symmetric_two_object_unpinned_sigma_true_atom.modal_dot_two : Statements.Models.symmetric_two_object_unpinned_sigma_true_atom.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymIdeal.two_directed)⟩
+
+/-- `symmetric-two-object-unpinned-sigma-true-atom`: □.2 holds, by the argument `directed-necessary-dot-two`. -/
+theorem symmetric_two_object_unpinned_sigma_true_atom.necessary_modal_dot_two : Statements.Models.symmetric_two_object_unpinned_sigma_true_atom.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase), Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymIdeal.two_directed_everywhere)⟩
+
 /-- `symmetric-two-object-unpinned-sigma-true-atom`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
 theorem symmetric_two_object_unpinned_sigma_true_atom.truths_are_nd_necessary : Statements.Models.symmetric_two_object_unpinned_sigma_true_atom.truths_are_nd_necessary :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase), Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymIdeal.two_actualWorldIsolated)⟩
+
+/-- `symmetric-two-object-unpinned-sigma-true-atom`: McKinsey holds, by the argument `symmetric-dead-end-mckinsey`. -/
+theorem symmetric_two_object_unpinned_sigma_true_atom.mckinsey : Statements.Models.symmetric_two_object_unpinned_sigma_true_atom.mckinsey :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase), Classicism.Map.Arguments.symmetric_dead_end_mckinsey.mckinsey (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymIdeal.two_symmetricDeadEnd)⟩
+
+/-- `symmetric-two-object-unpinned-sigma-true-atom`: □McKinsey holds, by the argument `symmetric-dead-end-necessary-mckinsey`. -/
+theorem symmetric_two_object_unpinned_sigma_true_atom.necessary_mckinsey : Statements.Models.symmetric_two_object_unpinned_sigma_true_atom.necessary_mckinsey :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase), Classicism.Map.Arguments.symmetric_dead_end_necessary_mckinsey.necessary_mckinsey (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymIdeal.two_symmetricDeadEnd_everywhere)⟩
 
 /-- `symmetric-two-object-unpinned-sigma-independent-pair`: □Boolean Completeness holds, by its member's certificate, on the same model (`Classicism.Map.Models.symmetric_two_object_unpinned.necessary_boolean_completeness_r`). -/
 theorem symmetric_two_object_unpinned_sigma_independent_pair.necessary_boolean_completeness_r : Statements.Models.symmetric_two_object_unpinned_sigma_independent_pair.necessary_boolean_completeness_r :=
@@ -2601,9 +3497,33 @@ theorem symmetric_two_object_unpinned_sigma_independent_pair.axiom_of_infinity_t
 theorem symmetric_two_object_unpinned_sigma_independent_pair.boolean_completeness_r : Statements.Models.symmetric_two_object_unpinned_sigma_independent_pair.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.twoBase) (Classicism.Meta.Intensional.SymIdeal.two_hullConditions)⟩
 
+/-- `symmetric-two-object-unpinned-sigma-independent-pair`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem symmetric_two_object_unpinned_sigma_independent_pair.modal_dot_three : Statements.Models.symmetric_two_object_unpinned_sigma_independent_pair.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymIdeal.two_crossing)⟩
+
+/-- `symmetric-two-object-unpinned-sigma-independent-pair`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem symmetric_two_object_unpinned_sigma_independent_pair.necessary_modal_dot_three : Statements.Models.symmetric_two_object_unpinned_sigma_independent_pair.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.SymIdeal.two_crossing)⟩
+
+/-- `symmetric-two-object-unpinned-sigma-independent-pair`: .2 holds, by the argument `directed-dot-two`. -/
+theorem symmetric_two_object_unpinned_sigma_independent_pair.modal_dot_two : Statements.Models.symmetric_two_object_unpinned_sigma_independent_pair.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymIdeal.two_directed)⟩
+
+/-- `symmetric-two-object-unpinned-sigma-independent-pair`: □.2 holds, by the argument `directed-necessary-dot-two`. -/
+theorem symmetric_two_object_unpinned_sigma_independent_pair.necessary_modal_dot_two : Statements.Models.symmetric_two_object_unpinned_sigma_independent_pair.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase), Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymIdeal.two_directed_everywhere)⟩
+
 /-- `symmetric-two-object-unpinned-sigma-independent-pair`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
 theorem symmetric_two_object_unpinned_sigma_independent_pair.truths_are_nd_necessary : Statements.Models.symmetric_two_object_unpinned_sigma_independent_pair.truths_are_nd_necessary :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase), Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymIdeal.two_actualWorldIsolated)⟩
+
+/-- `symmetric-two-object-unpinned-sigma-independent-pair`: McKinsey holds, by the argument `symmetric-dead-end-mckinsey`. -/
+theorem symmetric_two_object_unpinned_sigma_independent_pair.mckinsey : Statements.Models.symmetric_two_object_unpinned_sigma_independent_pair.mckinsey :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase), Classicism.Map.Arguments.symmetric_dead_end_mckinsey.mckinsey (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymIdeal.two_symmetricDeadEnd)⟩
+
+/-- `symmetric-two-object-unpinned-sigma-independent-pair`: □McKinsey holds, by the argument `symmetric-dead-end-necessary-mckinsey`. -/
+theorem symmetric_two_object_unpinned_sigma_independent_pair.necessary_mckinsey : Statements.Models.symmetric_two_object_unpinned_sigma_independent_pair.necessary_mckinsey :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase), Classicism.Map.Arguments.symmetric_dead_end_necessary_mckinsey.necessary_mckinsey (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.twoBase)) (Classicism.Meta.Intensional.SymIdeal.two_symmetricDeadEnd_everywhere)⟩
 
 /-- `symmetric-range-gap`: Relational Choice fails, by `symmetric-ideally-full`'s argument `relational-choice`. -/
 theorem symmetric_range_gap.relational_choice_r : Statements.Models.symmetric_range_gap.relational_choice_r :=
@@ -2629,6 +3549,18 @@ theorem symmetric_range_gap.barcan_r : Statements.Models.symmetric_range_gap.bar
 theorem symmetric_range_gap.boolean_completeness_r : Statements.Models.symmetric_range_gap.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap) (Classicism.Meta.Intensional.SymIdeal.rangeGap_hullConditions)⟩
 
+/-- `symmetric-range-gap`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem symmetric_range_gap.modal_dot_three : Statements.Models.symmetric_range_gap.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymIdeal.rangeGap_crossing)⟩
+
+/-- `symmetric-range-gap`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem symmetric_range_gap.necessary_modal_dot_three : Statements.Models.symmetric_range_gap.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.SymIdeal.rangeGap_crossing)⟩
+
+/-- `symmetric-range-gap`: .2 holds, by the argument `directed-dot-two`. -/
+theorem symmetric_range_gap.modal_dot_two : Statements.Models.symmetric_range_gap.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymIdeal.rangeGap_directed)⟩
+
 /-- `symmetric-range-gap`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
 theorem symmetric_range_gap.truths_are_nd_necessary : Statements.Models.symmetric_range_gap.truths_are_nd_necessary :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap), Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymIdeal.rangeGap_actualWorldIsolated)⟩
@@ -2636,6 +3568,10 @@ theorem symmetric_range_gap.truths_are_nd_necessary : Statements.Models.symmetri
 /-- `symmetric-range-gap`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem symmetric_range_gap.no_pure_contingency_r : Statements.Models.symmetric_range_gap.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
+
+/-- `symmetric-range-gap`: McKinsey holds, by the argument `symmetric-dead-end-mckinsey`. -/
+theorem symmetric_range_gap.mckinsey : Statements.Models.symmetric_range_gap.mckinsey :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap), Classicism.Map.Arguments.symmetric_dead_end_mckinsey.mckinsey (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymIdeal.rangeGap_symmetricDeadEnd)⟩
 
 /-- `symmetric-range-gap`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
 theorem symmetric_range_gap.independence_signature_r : Statements.Models.symmetric_range_gap.independence_signature_r :=
@@ -2669,6 +3605,18 @@ theorem symmetric_range_gap_sigma_true_atom.barcan_r : Statements.Models.symmetr
 theorem symmetric_range_gap_sigma_true_atom.boolean_completeness_r : Statements.Models.symmetric_range_gap_sigma_true_atom.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap) (Classicism.Meta.Intensional.SymIdeal.rangeGap_hullConditions)⟩
 
+/-- `symmetric-range-gap-sigma-true-atom`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem symmetric_range_gap_sigma_true_atom.modal_dot_three : Statements.Models.symmetric_range_gap_sigma_true_atom.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymIdeal.rangeGap_crossing)⟩
+
+/-- `symmetric-range-gap-sigma-true-atom`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem symmetric_range_gap_sigma_true_atom.necessary_modal_dot_three : Statements.Models.symmetric_range_gap_sigma_true_atom.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.SymIdeal.rangeGap_crossing)⟩
+
+/-- `symmetric-range-gap-sigma-true-atom`: .2 holds, by the argument `directed-dot-two`. -/
+theorem symmetric_range_gap_sigma_true_atom.modal_dot_two : Statements.Models.symmetric_range_gap_sigma_true_atom.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymIdeal.rangeGap_directed)⟩
+
 /-- `symmetric-range-gap-sigma-true-atom`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
 theorem symmetric_range_gap_sigma_true_atom.truths_are_nd_necessary : Statements.Models.symmetric_range_gap_sigma_true_atom.truths_are_nd_necessary :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap), Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymIdeal.rangeGap_actualWorldIsolated)⟩
@@ -2676,6 +3624,10 @@ theorem symmetric_range_gap_sigma_true_atom.truths_are_nd_necessary : Statements
 /-- `symmetric-range-gap-sigma-true-atom`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem symmetric_range_gap_sigma_true_atom.no_pure_contingency_r : Statements.Models.symmetric_range_gap_sigma_true_atom.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
+
+/-- `symmetric-range-gap-sigma-true-atom`: McKinsey holds, by the argument `symmetric-dead-end-mckinsey`. -/
+theorem symmetric_range_gap_sigma_true_atom.mckinsey : Statements.Models.symmetric_range_gap_sigma_true_atom.mckinsey :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap), Classicism.Map.Arguments.symmetric_dead_end_mckinsey.mckinsey (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymIdeal.rangeGap_symmetricDeadEnd)⟩
 
 /-- `symmetric-range-gap-sigma-independent-pair`: Relational Choice fails, by `symmetric-ideally-full`'s argument `relational-choice`. -/
 theorem symmetric_range_gap_sigma_independent_pair.relational_choice_r : Statements.Models.symmetric_range_gap_sigma_independent_pair.relational_choice_r :=
@@ -2701,6 +3653,18 @@ theorem symmetric_range_gap_sigma_independent_pair.barcan_r : Statements.Models.
 theorem symmetric_range_gap_sigma_independent_pair.boolean_completeness_r : Statements.Models.symmetric_range_gap_sigma_independent_pair.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap) (Classicism.Meta.Intensional.SymIdeal.rangeGap_hullConditions)⟩
 
+/-- `symmetric-range-gap-sigma-independent-pair`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem symmetric_range_gap_sigma_independent_pair.modal_dot_three : Statements.Models.symmetric_range_gap_sigma_independent_pair.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymIdeal.rangeGap_crossing)⟩
+
+/-- `symmetric-range-gap-sigma-independent-pair`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem symmetric_range_gap_sigma_independent_pair.necessary_modal_dot_three : Statements.Models.symmetric_range_gap_sigma_independent_pair.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.SymIdeal.rangeGap_crossing)⟩
+
+/-- `symmetric-range-gap-sigma-independent-pair`: .2 holds, by the argument `directed-dot-two`. -/
+theorem symmetric_range_gap_sigma_independent_pair.modal_dot_two : Statements.Models.symmetric_range_gap_sigma_independent_pair.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymIdeal.rangeGap_directed)⟩
+
 /-- `symmetric-range-gap-sigma-independent-pair`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
 theorem symmetric_range_gap_sigma_independent_pair.truths_are_nd_necessary : Statements.Models.symmetric_range_gap_sigma_independent_pair.truths_are_nd_necessary :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap), Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymIdeal.rangeGap_actualWorldIsolated)⟩
@@ -2708,6 +3672,10 @@ theorem symmetric_range_gap_sigma_independent_pair.truths_are_nd_necessary : Sta
 /-- `symmetric-range-gap-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem symmetric_range_gap_sigma_independent_pair.no_pure_contingency_r : Statements.Models.symmetric_range_gap_sigma_independent_pair.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
+
+/-- `symmetric-range-gap-sigma-independent-pair`: McKinsey holds, by the argument `symmetric-dead-end-mckinsey`. -/
+theorem symmetric_range_gap_sigma_independent_pair.mckinsey : Statements.Models.symmetric_range_gap_sigma_independent_pair.mckinsey :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap), Classicism.Map.Arguments.symmetric_dead_end_mckinsey.mckinsey (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)) (Classicism.Meta.Intensional.SymIdeal.rangeGap_symmetricDeadEnd)⟩
 
 /-- `symmetric-range-gap-without-actuality`: Relational Choice fails, by `symmetric-ideally-full`'s argument `relational-choice`. -/
 theorem symmetric_range_gap_without_actuality.relational_choice_r : Statements.Models.symmetric_range_gap_without_actuality.relational_choice_r :=
@@ -2725,9 +3693,25 @@ theorem symmetric_range_gap_without_actuality.barcan_r : Statements.Models.symme
 theorem symmetric_range_gap_without_actuality.boolean_completeness_r : Statements.Models.symmetric_range_gap_without_actuality.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct) (Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct_hullConditions)⟩
 
+/-- `symmetric-range-gap-without-actuality`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem symmetric_range_gap_without_actuality.modal_dot_three : Statements.Models.symmetric_range_gap_without_actuality.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)) (Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct_crossing)⟩
+
+/-- `symmetric-range-gap-without-actuality`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem symmetric_range_gap_without_actuality.necessary_modal_dot_three : Statements.Models.symmetric_range_gap_without_actuality.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct_crossing)⟩
+
+/-- `symmetric-range-gap-without-actuality`: .2 holds, by the argument `directed-dot-two`. -/
+theorem symmetric_range_gap_without_actuality.modal_dot_two : Statements.Models.symmetric_range_gap_without_actuality.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)) (Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct_directed)⟩
+
 /-- `symmetric-range-gap-without-actuality`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem symmetric_range_gap_without_actuality.no_pure_contingency_r : Statements.Models.symmetric_range_gap_without_actuality.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
+
+/-- `symmetric-range-gap-without-actuality`: McKinsey holds, by the argument `symmetric-dead-end-mckinsey`. -/
+theorem symmetric_range_gap_without_actuality.mckinsey : Statements.Models.symmetric_range_gap_without_actuality.mckinsey :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct), Classicism.Map.Arguments.symmetric_dead_end_mckinsey.mckinsey (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)) (Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct_symmetricDeadEnd)⟩
 
 /-- `symmetric-range-gap-without-actuality`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
 theorem symmetric_range_gap_without_actuality.independence_signature_r : Statements.Models.symmetric_range_gap_without_actuality.independence_signature_r :=
@@ -2753,9 +3737,25 @@ theorem symmetric_range_gap_without_actuality_sigma_independent_pair.barcan_r : 
 theorem symmetric_range_gap_without_actuality_sigma_independent_pair.boolean_completeness_r : Statements.Models.symmetric_range_gap_without_actuality_sigma_independent_pair.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct) (Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct_hullConditions)⟩
 
+/-- `symmetric-range-gap-without-actuality-sigma-independent-pair`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem symmetric_range_gap_without_actuality_sigma_independent_pair.modal_dot_three : Statements.Models.symmetric_range_gap_without_actuality_sigma_independent_pair.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)) (Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct_crossing)⟩
+
+/-- `symmetric-range-gap-without-actuality-sigma-independent-pair`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem symmetric_range_gap_without_actuality_sigma_independent_pair.necessary_modal_dot_three : Statements.Models.symmetric_range_gap_without_actuality_sigma_independent_pair.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct_crossing)⟩
+
+/-- `symmetric-range-gap-without-actuality-sigma-independent-pair`: .2 holds, by the argument `directed-dot-two`. -/
+theorem symmetric_range_gap_without_actuality_sigma_independent_pair.modal_dot_two : Statements.Models.symmetric_range_gap_without_actuality_sigma_independent_pair.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)) (Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct_directed)⟩
+
 /-- `symmetric-range-gap-without-actuality-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem symmetric_range_gap_without_actuality_sigma_independent_pair.no_pure_contingency_r : Statements.Models.symmetric_range_gap_without_actuality_sigma_independent_pair.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
+
+/-- `symmetric-range-gap-without-actuality-sigma-independent-pair`: McKinsey holds, by the argument `symmetric-dead-end-mckinsey`. -/
+theorem symmetric_range_gap_without_actuality_sigma_independent_pair.mckinsey : Statements.Models.symmetric_range_gap_without_actuality_sigma_independent_pair.mckinsey :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct), Classicism.Map.Arguments.symmetric_dead_end_mckinsey.mckinsey (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)) (Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct_symmetricDeadEnd)⟩
 
 /-- `symmetric-qualitative-links`: Relational Choice fails, by `symmetric-ideally-full`'s argument `relational-choice`. -/
 theorem symmetric_qualitative_links.relational_choice_r : Statements.Models.symmetric_qualitative_links.relational_choice_r :=
@@ -2881,9 +3881,29 @@ theorem symmetric_collapse_pair_and_point.actuality : Statements.Models.symmetri
 theorem symmetric_collapse_pair_and_point.boolean_completeness_r : Statements.Models.symmetric_collapse_pair_and_point.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.ptBase) (Classicism.Meta.Intensional.SymIdeal.pt_hullConditions)⟩
 
+/-- `symmetric-collapse-pair-and-point`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem symmetric_collapse_pair_and_point.modal_dot_three : Statements.Models.symmetric_collapse_pair_and_point.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymIdeal.pt_crossing)⟩
+
+/-- `symmetric-collapse-pair-and-point`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem symmetric_collapse_pair_and_point.necessary_modal_dot_three : Statements.Models.symmetric_collapse_pair_and_point.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.SymIdeal.pt_crossing)⟩
+
+/-- `symmetric-collapse-pair-and-point`: .2 holds, by the argument `directed-dot-two`. -/
+theorem symmetric_collapse_pair_and_point.modal_dot_two : Statements.Models.symmetric_collapse_pair_and_point.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymIdeal.pt_directed)⟩
+
+/-- `symmetric-collapse-pair-and-point`: □.2 holds, by the argument `directed-necessary-dot-two`. -/
+theorem symmetric_collapse_pair_and_point.necessary_modal_dot_two : Statements.Models.symmetric_collapse_pair_and_point.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase), Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymIdeal.pt_directed_everywhere)⟩
+
 /-- `symmetric-collapse-pair-and-point`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
 theorem symmetric_collapse_pair_and_point.truths_are_nd_necessary : Statements.Models.symmetric_collapse_pair_and_point.truths_are_nd_necessary :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase), Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymIdeal.pt_actualWorldIsolated)⟩
+
+/-- `symmetric-collapse-pair-and-point`: McKinsey fails, by the argument `split-by-a-point-mckinsey`. -/
+theorem symmetric_collapse_pair_and_point.mckinsey : Statements.Models.symmetric_collapse_pair_and_point.mckinsey :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase), Classicism.Map.Arguments.split_by_a_point_mckinsey.mckinsey (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymIdeal.pt_split)⟩
 
 /-- `symmetric-collapse-pair-and-point`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
 theorem symmetric_collapse_pair_and_point.independence_signature_r : Statements.Models.symmetric_collapse_pair_and_point.independence_signature_r :=
@@ -2909,9 +3929,29 @@ theorem symmetric_collapse_pair_and_point_sigma_true_atom.actuality : Statements
 theorem symmetric_collapse_pair_and_point_sigma_true_atom.boolean_completeness_r : Statements.Models.symmetric_collapse_pair_and_point_sigma_true_atom.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.ptBase) (Classicism.Meta.Intensional.SymIdeal.pt_hullConditions)⟩
 
+/-- `symmetric-collapse-pair-and-point-sigma-true-atom`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem symmetric_collapse_pair_and_point_sigma_true_atom.modal_dot_three : Statements.Models.symmetric_collapse_pair_and_point_sigma_true_atom.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymIdeal.pt_crossing)⟩
+
+/-- `symmetric-collapse-pair-and-point-sigma-true-atom`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem symmetric_collapse_pair_and_point_sigma_true_atom.necessary_modal_dot_three : Statements.Models.symmetric_collapse_pair_and_point_sigma_true_atom.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.SymIdeal.pt_crossing)⟩
+
+/-- `symmetric-collapse-pair-and-point-sigma-true-atom`: .2 holds, by the argument `directed-dot-two`. -/
+theorem symmetric_collapse_pair_and_point_sigma_true_atom.modal_dot_two : Statements.Models.symmetric_collapse_pair_and_point_sigma_true_atom.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymIdeal.pt_directed)⟩
+
+/-- `symmetric-collapse-pair-and-point-sigma-true-atom`: □.2 holds, by the argument `directed-necessary-dot-two`. -/
+theorem symmetric_collapse_pair_and_point_sigma_true_atom.necessary_modal_dot_two : Statements.Models.symmetric_collapse_pair_and_point_sigma_true_atom.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase), Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymIdeal.pt_directed_everywhere)⟩
+
 /-- `symmetric-collapse-pair-and-point-sigma-true-atom`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
 theorem symmetric_collapse_pair_and_point_sigma_true_atom.truths_are_nd_necessary : Statements.Models.symmetric_collapse_pair_and_point_sigma_true_atom.truths_are_nd_necessary :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase), Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymIdeal.pt_actualWorldIsolated)⟩
+
+/-- `symmetric-collapse-pair-and-point-sigma-true-atom`: McKinsey fails, by the argument `split-by-a-point-mckinsey`. -/
+theorem symmetric_collapse_pair_and_point_sigma_true_atom.mckinsey : Statements.Models.symmetric_collapse_pair_and_point_sigma_true_atom.mckinsey :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase), Classicism.Map.Arguments.split_by_a_point_mckinsey.mckinsey (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymIdeal.pt_split)⟩
 
 /-- `symmetric-collapse-pair-and-point-sigma-independent-pair`: Relational Choice fails, by `symmetric-ideally-full`'s argument `relational-choice`. -/
 theorem symmetric_collapse_pair_and_point_sigma_independent_pair.relational_choice_r : Statements.Models.symmetric_collapse_pair_and_point_sigma_independent_pair.relational_choice_r :=
@@ -2933,9 +3973,29 @@ theorem symmetric_collapse_pair_and_point_sigma_independent_pair.actuality : Sta
 theorem symmetric_collapse_pair_and_point_sigma_independent_pair.boolean_completeness_r : Statements.Models.symmetric_collapse_pair_and_point_sigma_independent_pair.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.ptBase) (Classicism.Meta.Intensional.SymIdeal.pt_hullConditions)⟩
 
+/-- `symmetric-collapse-pair-and-point-sigma-independent-pair`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem symmetric_collapse_pair_and_point_sigma_independent_pair.modal_dot_three : Statements.Models.symmetric_collapse_pair_and_point_sigma_independent_pair.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymIdeal.pt_crossing)⟩
+
+/-- `symmetric-collapse-pair-and-point-sigma-independent-pair`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem symmetric_collapse_pair_and_point_sigma_independent_pair.necessary_modal_dot_three : Statements.Models.symmetric_collapse_pair_and_point_sigma_independent_pair.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.SymIdeal.pt_crossing)⟩
+
+/-- `symmetric-collapse-pair-and-point-sigma-independent-pair`: .2 holds, by the argument `directed-dot-two`. -/
+theorem symmetric_collapse_pair_and_point_sigma_independent_pair.modal_dot_two : Statements.Models.symmetric_collapse_pair_and_point_sigma_independent_pair.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymIdeal.pt_directed)⟩
+
+/-- `symmetric-collapse-pair-and-point-sigma-independent-pair`: □.2 holds, by the argument `directed-necessary-dot-two`. -/
+theorem symmetric_collapse_pair_and_point_sigma_independent_pair.necessary_modal_dot_two : Statements.Models.symmetric_collapse_pair_and_point_sigma_independent_pair.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase), Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymIdeal.pt_directed_everywhere)⟩
+
 /-- `symmetric-collapse-pair-and-point-sigma-independent-pair`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
 theorem symmetric_collapse_pair_and_point_sigma_independent_pair.truths_are_nd_necessary : Statements.Models.symmetric_collapse_pair_and_point_sigma_independent_pair.truths_are_nd_necessary :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase), Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymIdeal.pt_actualWorldIsolated)⟩
+
+/-- `symmetric-collapse-pair-and-point-sigma-independent-pair`: McKinsey fails, by the argument `split-by-a-point-mckinsey`. -/
+theorem symmetric_collapse_pair_and_point_sigma_independent_pair.mckinsey : Statements.Models.symmetric_collapse_pair_and_point_sigma_independent_pair.mckinsey :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase), Classicism.Map.Arguments.split_by_a_point_mckinsey.mckinsey (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.ptBase)) (Classicism.Meta.Intensional.SymIdeal.pt_split)⟩
 
 /-- `symmetric-two-object-all-maps`: Relational Choice fails, by `symmetric-ideally-full`'s argument `relational-choice`. -/
 theorem symmetric_two_object_all_maps.relational_choice_r : Statements.Models.symmetric_two_object_all_maps.relational_choice_r :=
@@ -2952,6 +4012,22 @@ theorem symmetric_two_object_all_maps.axiom_of_infinity_t : Statements.Models.sy
 /-- `symmetric-two-object-all-maps`: Boolean Completeness holds, by `symmetric-ideally-full`'s argument `boolean-completeness`. -/
 theorem symmetric_two_object_all_maps.boolean_completeness_r : Statements.Models.symmetric_two_object_all_maps.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.allMapsBase), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.allMapsBase) (Classicism.Meta.Intensional.SymIdeal.allMaps_hullConditions)⟩
+
+/-- `symmetric-two-object-all-maps`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem symmetric_two_object_all_maps.modal_dot_three : Statements.Models.symmetric_two_object_all_maps.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.allMapsBase), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.allMapsBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.allMapsBase)) (Classicism.Meta.Intensional.SymIdeal.allMaps_crossing)⟩
+
+/-- `symmetric-two-object-all-maps`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem symmetric_two_object_all_maps.necessary_modal_dot_three : Statements.Models.symmetric_two_object_all_maps.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.allMapsBase), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.allMapsBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.allMapsBase)) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.SymIdeal.allMaps_crossing)⟩
+
+/-- `symmetric-two-object-all-maps`: .2 holds, by the argument `directed-dot-two`. -/
+theorem symmetric_two_object_all_maps.modal_dot_two : Statements.Models.symmetric_two_object_all_maps.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.allMapsBase), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.allMapsBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.allMapsBase)) (Classicism.Meta.Intensional.SymIdeal.allMaps_directed)⟩
+
+/-- `symmetric-two-object-all-maps`: □.2 holds, by the argument `directed-necessary-dot-two`. -/
+theorem symmetric_two_object_all_maps.necessary_modal_dot_two : Statements.Models.symmetric_two_object_all_maps.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.allMapsBase), Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.allMapsBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.allMapsBase)) (Classicism.Meta.Intensional.SymIdeal.allMaps_directed_everywhere)⟩
 
 /-- `symmetric-two-object-all-maps`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
 theorem symmetric_two_object_all_maps.independence_signature_r : Statements.Models.symmetric_two_object_all_maps.independence_signature_r :=
@@ -2973,6 +4049,22 @@ theorem symmetric_two_object_all_maps_sigma_independent_pair.axiom_of_infinity_t
 theorem symmetric_two_object_all_maps_sigma_independent_pair.boolean_completeness_r : Statements.Models.symmetric_two_object_all_maps_sigma_independent_pair.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.allMapsBase), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.allMapsBase) (Classicism.Meta.Intensional.SymIdeal.allMaps_hullConditions)⟩
 
+/-- `symmetric-two-object-all-maps-sigma-independent-pair`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem symmetric_two_object_all_maps_sigma_independent_pair.modal_dot_three : Statements.Models.symmetric_two_object_all_maps_sigma_independent_pair.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.allMapsBase), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.allMapsBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.allMapsBase)) (Classicism.Meta.Intensional.SymIdeal.allMaps_crossing)⟩
+
+/-- `symmetric-two-object-all-maps-sigma-independent-pair`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem symmetric_two_object_all_maps_sigma_independent_pair.necessary_modal_dot_three : Statements.Models.symmetric_two_object_all_maps_sigma_independent_pair.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.allMapsBase), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.allMapsBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.allMapsBase)) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.SymIdeal.allMaps_crossing)⟩
+
+/-- `symmetric-two-object-all-maps-sigma-independent-pair`: .2 holds, by the argument `directed-dot-two`. -/
+theorem symmetric_two_object_all_maps_sigma_independent_pair.modal_dot_two : Statements.Models.symmetric_two_object_all_maps_sigma_independent_pair.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.allMapsBase), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.allMapsBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.allMapsBase)) (Classicism.Meta.Intensional.SymIdeal.allMaps_directed)⟩
+
+/-- `symmetric-two-object-all-maps-sigma-independent-pair`: □.2 holds, by the argument `directed-necessary-dot-two`. -/
+theorem symmetric_two_object_all_maps_sigma_independent_pair.necessary_modal_dot_two : Statements.Models.symmetric_two_object_all_maps_sigma_independent_pair.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.allMapsBase), Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.allMapsBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.allMapsBase)) (Classicism.Meta.Intensional.SymIdeal.allMaps_directed_everywhere)⟩
+
 /-- `symmetric-infinite-classes`: Relational Choice fails, by `symmetric-ideally-full`'s argument `relational-choice`. -/
 theorem symmetric_infinite_classes.relational_choice_r : Statements.Models.symmetric_infinite_classes.relational_choice_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses), Classicism.Map.Arguments.symmetric_ideally_full.relational_choice.relational_choice_r (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses) (Classicism.Meta.Intensional.SymIdeal.infClasses_transposable)⟩
@@ -2988,6 +4080,14 @@ theorem symmetric_infinite_classes.barcan_r : Statements.Models.symmetric_infini
 /-- `symmetric-infinite-classes`: Boolean Completeness holds, by `symmetric-ideally-full`'s argument `boolean-completeness`. -/
 theorem symmetric_infinite_classes.boolean_completeness_r : Statements.Models.symmetric_infinite_classes.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses) (Classicism.Meta.Intensional.SymIdeal.infClasses_hullConditions)⟩
+
+/-- `symmetric-infinite-classes`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem symmetric_infinite_classes.modal_dot_three : Statements.Models.symmetric_infinite_classes.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)) (Classicism.Meta.Intensional.SymIdeal.infClasses_crossing)⟩
+
+/-- `symmetric-infinite-classes`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem symmetric_infinite_classes.necessary_modal_dot_three : Statements.Models.symmetric_infinite_classes.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.SymIdeal.infClasses_crossing)⟩
 
 /-- `symmetric-infinite-classes`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem symmetric_infinite_classes.no_pure_contingency_r : Statements.Models.symmetric_infinite_classes.no_pure_contingency_r :=
@@ -3016,6 +4116,14 @@ theorem symmetric_infinite_classes_sigma_independent_pair.barcan_r : Statements.
 /-- `symmetric-infinite-classes-sigma-independent-pair`: Boolean Completeness holds, by `symmetric-ideally-full`'s argument `boolean-completeness`. -/
 theorem symmetric_infinite_classes_sigma_independent_pair.boolean_completeness_r : Statements.Models.symmetric_infinite_classes_sigma_independent_pair.boolean_completeness_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses) (Classicism.Meta.Intensional.SymIdeal.infClasses_hullConditions)⟩
+
+/-- `symmetric-infinite-classes-sigma-independent-pair`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem symmetric_infinite_classes_sigma_independent_pair.modal_dot_three : Statements.Models.symmetric_infinite_classes_sigma_independent_pair.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)) (Classicism.Meta.Intensional.SymIdeal.infClasses_crossing)⟩
+
+/-- `symmetric-infinite-classes-sigma-independent-pair`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem symmetric_infinite_classes_sigma_independent_pair.necessary_modal_dot_three : Statements.Models.symmetric_infinite_classes_sigma_independent_pair.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.SymIdeal.infClasses_crossing)⟩
 
 /-- `symmetric-infinite-classes-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem symmetric_infinite_classes_sigma_independent_pair.no_pure_contingency_r : Statements.Models.symmetric_infinite_classes_sigma_independent_pair.no_pure_contingency_r :=

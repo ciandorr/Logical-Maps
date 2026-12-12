@@ -26,6 +26,7 @@ import Classicism.Models.CoalescedInterpretationSums
 import Classicism.Models.Henkin
 import Classicism.Models.GluedFreeMonoid
 import Classicism.Models.GluedFreeProduct
+import Classicism.Models.FrameConditions
 
 /-!
 # Generated statements: models' verdicts
@@ -479,6 +480,30 @@ def Models.full_henkin_finite_base_sigma_independent.infinity_e : Prop :=
 def Models.full_henkin_finite_base_sigma_independent.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.Henkin.model (Fin 2)).IsModel ∧ (Classicism.Meta.Intensional.Henkin.model (Fin 2)).HoldsAx Classicism.P.TransversalChoice.schemaIn
 
+/-- `full-idempotent-monoid`: .3 holds. -/
+def Models.full_idempotent_monoid.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `full-idempotent-monoid`: □.3 holds. -/
+def Models.full_idempotent_monoid.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `full-idempotent-monoid`: McKinsey holds. -/
+def Models.full_idempotent_monoid.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `full-idempotent-monoid`: □McKinsey holds. -/
+def Models.full_idempotent_monoid.necessary_mckinsey : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.NecMcKinsey.schemaIn
+
+/-- `full-idempotent-monoid`: .2 holds. -/
+def Models.full_idempotent_monoid.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.DotTwo.schemaIn
+
+/-- `full-idempotent-monoid`: □.2 holds. -/
+def Models.full_idempotent_monoid.necessary_modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.NecDotTwo.schemaIn
+
 /-- `full-idempotent-monoid`: Possible Infinity (type t) fails. -/
 def Models.full_idempotent_monoid.possible_infinity_t : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.PossibleInfinityT.schemaIn
@@ -550,6 +575,30 @@ def Models.full_idempotent_monoid.independence_signature_r : Prop :=
 /-- `full-idempotent-monoid`: No Contingency (signature Σ) holds. -/
 def Models.full_idempotent_monoid.no_contingency_signature_r : Prop :=
   (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem)).Admitted ∧ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem)).IsModel ∧ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem)).HoldsAx (Classicism.Meta.AxiomSet.noContingency _)
+
+/-- `full-idempotent-monoid-sigma-true-atom`: .3 holds. -/
+def Models.full_idempotent_monoid_sigma_true_atom.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `full-idempotent-monoid-sigma-true-atom`: □.3 holds. -/
+def Models.full_idempotent_monoid_sigma_true_atom.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `full-idempotent-monoid-sigma-true-atom`: McKinsey holds. -/
+def Models.full_idempotent_monoid_sigma_true_atom.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `full-idempotent-monoid-sigma-true-atom`: □McKinsey holds. -/
+def Models.full_idempotent_monoid_sigma_true_atom.necessary_mckinsey : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.NecMcKinsey.schemaIn
+
+/-- `full-idempotent-monoid-sigma-true-atom`: .2 holds. -/
+def Models.full_idempotent_monoid_sigma_true_atom.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.DotTwo.schemaIn
+
+/-- `full-idempotent-monoid-sigma-true-atom`: □.2 holds. -/
+def Models.full_idempotent_monoid_sigma_true_atom.necessary_modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.NecDotTwo.schemaIn
 
 /-- `full-idempotent-monoid-sigma-true-atom`: Possible Infinity (type t) fails. -/
 def Models.full_idempotent_monoid_sigma_true_atom.possible_infinity_t : Prop :=
@@ -1083,6 +1132,10 @@ def Models.full_surjection_monoid.relational_choice_r : Prop :=
 def Models.full_surjection_monoid.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.TransversalChoice.schemaIn
 
+/-- `full-surjection-monoid`: .2 fails. -/
+def Models.full_surjection_monoid.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.DotTwo.schemaIn
+
 /-- `full-surjection-monoid`: ND (type t) fails. -/
 def Models.full_surjection_monoid.distinctness_necessary_t : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.NecessityOfDistinctnessT.schemaIn
@@ -1151,6 +1204,10 @@ def Models.full_surjection_monoid_sigma_true_atom.relational_choice_r : Prop :=
 def Models.full_surjection_monoid_sigma_true_atom.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.TransversalChoice.schemaIn
 
+/-- `full-surjection-monoid-sigma-true-atom`: .2 fails. -/
+def Models.full_surjection_monoid_sigma_true_atom.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.DotTwo.schemaIn
+
 /-- `full-surjection-monoid-sigma-true-atom`: ND (type t) fails. -/
 def Models.full_surjection_monoid_sigma_true_atom.distinctness_necessary_t : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.NecessityOfDistinctnessT.schemaIn
@@ -1211,9 +1268,37 @@ def Models.full_surjection_monoid_sigma_independent_pair.relational_choice_r : P
 def Models.full_surjection_monoid_sigma_independent_pair.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.TransversalChoice.schemaIn
 
+/-- `full-surjection-monoid-sigma-independent-pair`: .2 fails. -/
+def Models.full_surjection_monoid_sigma_independent_pair.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.DotTwo.schemaIn
+
 /-- `full-surjection-monoid-sigma-independent-pair`: ND (type t) fails. -/
 def Models.full_surjection_monoid_sigma_independent_pair.distinctness_necessary_t : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.NecessityOfDistinctnessT.schemaIn
+
+/-- `full-two-object-chain`: .3 holds. -/
+def Models.full_two_object_chain.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.chain).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.chain).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `full-two-object-chain`: □.3 holds. -/
+def Models.full_two_object_chain.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.chain).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.chain).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `full-two-object-chain`: McKinsey holds. -/
+def Models.full_two_object_chain.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.chain).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.chain).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `full-two-object-chain`: □McKinsey holds. -/
+def Models.full_two_object_chain.necessary_mckinsey : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.chain).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.chain).HoldsAx Classicism.P.NecMcKinsey.schemaIn
+
+/-- `full-two-object-chain`: .2 holds. -/
+def Models.full_two_object_chain.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.chain).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.chain).HoldsAx Classicism.P.DotTwo.schemaIn
+
+/-- `full-two-object-chain`: □.2 holds. -/
+def Models.full_two_object_chain.necessary_modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.chain).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.chain).HoldsAx Classicism.P.NecDotTwo.schemaIn
 
 /-- `full-two-object-chain`: B for pure sentences fails. -/
 def Models.full_two_object_chain.pure_b_r : Prop :=
@@ -1283,6 +1368,30 @@ def Models.full_two_object_chain.distinctness_necessary_t : Prop :=
 def Models.full_two_object_chain.independence_signature_r : Prop :=
   (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)).Admitted ∧ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)).IsModel ∧ ¬ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)).HoldsAx (Classicism.Meta.AxiomSet.independence _)
 
+/-- `full-two-object-chain-sigma-true-atom`: .3 holds. -/
+def Models.full_two_object_chain_sigma_true_atom.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.chain).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.chain).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `full-two-object-chain-sigma-true-atom`: □.3 holds. -/
+def Models.full_two_object_chain_sigma_true_atom.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.chain).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.chain).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `full-two-object-chain-sigma-true-atom`: McKinsey holds. -/
+def Models.full_two_object_chain_sigma_true_atom.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.chain).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.chain).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `full-two-object-chain-sigma-true-atom`: □McKinsey holds. -/
+def Models.full_two_object_chain_sigma_true_atom.necessary_mckinsey : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.chain).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.chain).HoldsAx Classicism.P.NecMcKinsey.schemaIn
+
+/-- `full-two-object-chain-sigma-true-atom`: .2 holds. -/
+def Models.full_two_object_chain_sigma_true_atom.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.chain).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.chain).HoldsAx Classicism.P.DotTwo.schemaIn
+
+/-- `full-two-object-chain-sigma-true-atom`: □.2 holds. -/
+def Models.full_two_object_chain_sigma_true_atom.necessary_modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.chain).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.chain).HoldsAx Classicism.P.NecDotTwo.schemaIn
+
 /-- `full-two-object-chain-sigma-true-atom`: B for pure sentences fails. -/
 def Models.full_two_object_chain_sigma_true_atom.pure_b_r : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.chain).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.chain).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.signatureB)
@@ -1351,6 +1460,22 @@ def Models.full_two_object_chain_sigma_true_atom.distinctness_necessary_t : Prop
 def Models.full_two_object_retract.gallin_extensional_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.GallinExtensionalComprehension.schemaIn
 
+/-- `full-two-object-retract`: .3 holds. -/
+def Models.full_two_object_retract.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `full-two-object-retract`: □.3 holds. -/
+def Models.full_two_object_retract.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `full-two-object-retract`: .2 holds. -/
+def Models.full_two_object_retract.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.DotTwo.schemaIn
+
+/-- `full-two-object-retract`: □.2 holds. -/
+def Models.full_two_object_retract.necessary_modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.NecDotTwo.schemaIn
+
 /-- `full-two-object-retract`: Possible Infinity (type t) fails. -/
 def Models.full_two_object_retract.possible_infinity_t : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.PossibleInfinityT.schemaIn
@@ -1407,6 +1532,10 @@ def Models.full_two_object_retract.relational_choice_r : Prop :=
 def Models.full_two_object_retract.distinctness_necessary_r : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.NecessityOfDistinctness.schemaIn
 
+/-- `full-two-object-retract`: McKinsey fails. -/
+def Models.full_two_object_retract.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.McKinsey.schemaIn
+
 /-- `full-two-object-retract`: Strong Actuality holds. -/
 def Models.full_two_object_retract.strong_actuality : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.StrongActuality.schemaIn
@@ -1426,6 +1555,22 @@ def Models.full_two_object_retract.independence_signature_r : Prop :=
 /-- `full-two-object-retract-sigma-true-atom`: Gallin Extensional Comprehension holds. -/
 def Models.full_two_object_retract_sigma_true_atom.gallin_extensional_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.GallinExtensionalComprehension.schemaIn
+
+/-- `full-two-object-retract-sigma-true-atom`: .3 holds. -/
+def Models.full_two_object_retract_sigma_true_atom.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `full-two-object-retract-sigma-true-atom`: □.3 holds. -/
+def Models.full_two_object_retract_sigma_true_atom.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `full-two-object-retract-sigma-true-atom`: .2 holds. -/
+def Models.full_two_object_retract_sigma_true_atom.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.DotTwo.schemaIn
+
+/-- `full-two-object-retract-sigma-true-atom`: □.2 holds. -/
+def Models.full_two_object_retract_sigma_true_atom.necessary_modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.NecDotTwo.schemaIn
 
 /-- `full-two-object-retract-sigma-true-atom`: Possible Infinity (type t) fails. -/
 def Models.full_two_object_retract_sigma_true_atom.possible_infinity_t : Prop :=
@@ -1483,6 +1628,10 @@ def Models.full_two_object_retract_sigma_true_atom.relational_choice_r : Prop :=
 def Models.full_two_object_retract_sigma_true_atom.distinctness_necessary_r : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.NecessityOfDistinctness.schemaIn
 
+/-- `full-two-object-retract-sigma-true-atom`: McKinsey fails. -/
+def Models.full_two_object_retract_sigma_true_atom.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.McKinsey.schemaIn
+
 /-- `full-two-object-retract-sigma-true-atom`: Strong Actuality holds. -/
 def Models.full_two_object_retract_sigma_true_atom.strong_actuality : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.StrongActuality.schemaIn
@@ -1494,6 +1643,10 @@ def Models.full_two_object_retract_sigma_true_atom.necessary_strong_actuality : 
 /-- `full-two-object-retract-sigma-true-atom`: Transversal Choice holds. -/
 def Models.full_two_object_retract_sigma_true_atom.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
+/-- `full-two-object-double-retraction`: .2 holds. -/
+def Models.full_two_object_double_retraction.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.DotTwo.schemaIn
 
 /-- `full-two-object-double-retraction`: Possible Infinity (type t) fails. -/
 def Models.full_two_object_double_retraction.possible_infinity_t : Prop :=
@@ -1551,6 +1704,10 @@ def Models.full_two_object_double_retraction.relational_choice_r : Prop :=
 def Models.full_two_object_double_retraction.distinctness_necessary_r : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.NecessityOfDistinctness.schemaIn
 
+/-- `full-two-object-double-retraction`: McKinsey fails. -/
+def Models.full_two_object_double_retraction.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.McKinsey.schemaIn
+
 /-- `full-two-object-double-retraction`: Strong Actuality fails. -/
 def Models.full_two_object_double_retraction.strong_actuality : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.StrongActuality.schemaIn
@@ -1559,9 +1716,17 @@ def Models.full_two_object_double_retraction.strong_actuality : Prop :=
 def Models.full_two_object_double_retraction.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.TransversalChoice.schemaIn
 
+/-- `full-two-object-double-retraction`: □.2 fails. -/
+def Models.full_two_object_double_retraction.necessary_modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.NecDotTwo.schemaIn
+
 /-- `full-two-object-double-retraction`: Independence (signature Σ) fails. -/
 def Models.full_two_object_double_retraction.independence_signature_r : Prop :=
   (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)).Admitted ∧ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)).IsModel ∧ ¬ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)).HoldsAx (Classicism.Meta.AxiomSet.independence _)
+
+/-- `full-two-object-double-retraction-sigma-true-atom`: .2 holds. -/
+def Models.full_two_object_double_retraction_sigma_true_atom.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.DotTwo.schemaIn
 
 /-- `full-two-object-double-retraction-sigma-true-atom`: Possible Infinity (type t) fails. -/
 def Models.full_two_object_double_retraction_sigma_true_atom.possible_infinity_t : Prop :=
@@ -1619,6 +1784,10 @@ def Models.full_two_object_double_retraction_sigma_true_atom.relational_choice_r
 def Models.full_two_object_double_retraction_sigma_true_atom.distinctness_necessary_r : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.NecessityOfDistinctness.schemaIn
 
+/-- `full-two-object-double-retraction-sigma-true-atom`: McKinsey fails. -/
+def Models.full_two_object_double_retraction_sigma_true_atom.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.McKinsey.schemaIn
+
 /-- `full-two-object-double-retraction-sigma-true-atom`: Strong Actuality fails. -/
 def Models.full_two_object_double_retraction_sigma_true_atom.strong_actuality : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.StrongActuality.schemaIn
@@ -1627,6 +1796,10 @@ def Models.full_two_object_double_retraction_sigma_true_atom.strong_actuality : 
 def Models.full_two_object_double_retraction_sigma_true_atom.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.TransversalChoice.schemaIn
 
+/-- `full-two-object-double-retraction-sigma-true-atom`: □.2 fails. -/
+def Models.full_two_object_double_retraction_sigma_true_atom.necessary_modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.NecDotTwo.schemaIn
+
 /-- `full-free-monoid-glued-constants`: □Atomicity holds. -/
 def Models.full_free_monoid_glued_constants.necessary_atomicity_r : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.NecAtomicity.schemaIn
@@ -1634,6 +1807,14 @@ def Models.full_free_monoid_glued_constants.necessary_atomicity_r : Prop :=
 /-- `full-free-monoid-glued-constants`: □Rigid Comprehension holds. -/
 def Models.full_free_monoid_glued_constants.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
+
+/-- `full-free-monoid-glued-constants`: .3 fails. -/
+def Models.full_free_monoid_glued_constants.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `full-free-monoid-glued-constants`: □.3 fails. -/
+def Models.full_free_monoid_glued_constants.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.NecDotThree.schemaIn
 
 /-- `full-free-monoid-glued-constants`: Axiom of Infinity (type t) holds. -/
 def Models.full_free_monoid_glued_constants.axiom_of_infinity_t : Prop :=
@@ -1651,6 +1832,10 @@ def Models.full_free_monoid_glued_constants.truths_are_nd_necessary : Prop :=
 def Models.full_free_monoid_glued_constants.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
 
+/-- `full-free-monoid-glued-constants`: Grz fails. -/
+def Models.full_free_monoid_glued_constants.grz : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.Grz.schemaIn
+
 /-- `full-free-monoid-glued-constants`: □Relational Choice holds. -/
 def Models.full_free_monoid_glued_constants.necessary_relational_choice_r : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
@@ -1659,9 +1844,25 @@ def Models.full_free_monoid_glued_constants.necessary_relational_choice_r : Prop
 def Models.full_free_monoid_glued_constants.relational_choice_r : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.RelationalChoice.schemaIn
 
+/-- `full-free-monoid-glued-constants`: McKinsey fails. -/
+def Models.full_free_monoid_glued_constants.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `full-free-monoid-glued-constants`: □McKinsey fails. -/
+def Models.full_free_monoid_glued_constants.necessary_mckinsey : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.NecMcKinsey.schemaIn
+
 /-- `full-free-monoid-glued-constants`: Transversal Choice holds. -/
 def Models.full_free_monoid_glued_constants.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
+/-- `full-free-monoid-glued-constants`: .2 fails. -/
+def Models.full_free_monoid_glued_constants.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.DotTwo.schemaIn
+
+/-- `full-free-monoid-glued-constants`: □.2 fails. -/
+def Models.full_free_monoid_glued_constants.necessary_modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.NecDotTwo.schemaIn
 
 /-- `full-free-monoid-glued-constants`: ND (type t) fails. -/
 def Models.full_free_monoid_glued_constants.distinctness_necessary_t : Prop :=
@@ -1674,6 +1875,14 @@ def Models.full_free_monoid_glued_constants_singleton.necessary_atomicity_r : Pr
 /-- `full-free-monoid-glued-constants-singleton`: □Rigid Comprehension holds. -/
 def Models.full_free_monoid_glued_constants_singleton.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
+
+/-- `full-free-monoid-glued-constants-singleton`: .3 fails. -/
+def Models.full_free_monoid_glued_constants_singleton.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `full-free-monoid-glued-constants-singleton`: □.3 fails. -/
+def Models.full_free_monoid_glued_constants_singleton.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.NecDotThree.schemaIn
 
 /-- `full-free-monoid-glued-constants-singleton`: Axiom of Infinity (type t) holds. -/
 def Models.full_free_monoid_glued_constants_singleton.axiom_of_infinity_t : Prop :=
@@ -1703,6 +1912,10 @@ def Models.full_free_monoid_glued_constants_singleton.axiom_of_infinity_e : Prop
 def Models.full_free_monoid_glued_constants_singleton.possible_infinity_e : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.PossibleInfinityE.schemaIn
 
+/-- `full-free-monoid-glued-constants-singleton`: Grz fails. -/
+def Models.full_free_monoid_glued_constants_singleton.grz : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.Grz.schemaIn
+
 /-- `full-free-monoid-glued-constants-singleton`: □Relational Choice holds. -/
 def Models.full_free_monoid_glued_constants_singleton.necessary_relational_choice_r : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
@@ -1711,9 +1924,25 @@ def Models.full_free_monoid_glued_constants_singleton.necessary_relational_choic
 def Models.full_free_monoid_glued_constants_singleton.relational_choice_r : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.RelationalChoice.schemaIn
 
+/-- `full-free-monoid-glued-constants-singleton`: McKinsey fails. -/
+def Models.full_free_monoid_glued_constants_singleton.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `full-free-monoid-glued-constants-singleton`: □McKinsey fails. -/
+def Models.full_free_monoid_glued_constants_singleton.necessary_mckinsey : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.NecMcKinsey.schemaIn
+
 /-- `full-free-monoid-glued-constants-singleton`: Transversal Choice holds. -/
 def Models.full_free_monoid_glued_constants_singleton.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
+/-- `full-free-monoid-glued-constants-singleton`: .2 fails. -/
+def Models.full_free_monoid_glued_constants_singleton.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.DotTwo.schemaIn
+
+/-- `full-free-monoid-glued-constants-singleton`: □.2 fails. -/
+def Models.full_free_monoid_glued_constants_singleton.necessary_modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.NecDotTwo.schemaIn
 
 /-- `full-free-monoid-glued-constants-singleton`: ND (type t) fails. -/
 def Models.full_free_monoid_glued_constants_singleton.distinctness_necessary_t : Prop :=
@@ -1726,6 +1955,14 @@ def Models.full_double_retraction_glued_constants.necessary_atomicity_r : Prop :
 /-- `full-double-retraction-glued-constants`: □Rigid Comprehension holds. -/
 def Models.full_double_retraction_glued_constants.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
+
+/-- `full-double-retraction-glued-constants`: .3 fails. -/
+def Models.full_double_retraction_glued_constants.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `full-double-retraction-glued-constants`: □.3 fails. -/
+def Models.full_double_retraction_glued_constants.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.NecDotThree.schemaIn
 
 /-- `full-double-retraction-glued-constants`: Axiom of Infinity (type t) holds. -/
 def Models.full_double_retraction_glued_constants.axiom_of_infinity_t : Prop :=
@@ -1771,9 +2008,25 @@ def Models.full_double_retraction_glued_constants.relational_choice_r : Prop :=
 def Models.full_double_retraction_glued_constants.strong_actuality : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.StrongActuality.schemaIn
 
+/-- `full-double-retraction-glued-constants`: McKinsey fails. -/
+def Models.full_double_retraction_glued_constants.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `full-double-retraction-glued-constants`: □McKinsey fails. -/
+def Models.full_double_retraction_glued_constants.necessary_mckinsey : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.NecMcKinsey.schemaIn
+
 /-- `full-double-retraction-glued-constants`: Transversal Choice holds. -/
 def Models.full_double_retraction_glued_constants.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
+/-- `full-double-retraction-glued-constants`: .2 fails. -/
+def Models.full_double_retraction_glued_constants.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.DotTwo.schemaIn
+
+/-- `full-double-retraction-glued-constants`: □.2 fails. -/
+def Models.full_double_retraction_glued_constants.necessary_modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.NecDotTwo.schemaIn
 
 /-- `full-double-retraction-glued-constants`: ND (type t) fails. -/
 def Models.full_double_retraction_glued_constants.distinctness_necessary_t : Prop :=
@@ -1843,6 +2096,10 @@ def Models.full_free_product_glued_constants.distinctness_necessary_t : Prop :=
 def Models.finite_support_permutations.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.Perms.model).IsModel ∧ (Classicism.Meta.Intensional.Perms.model).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
 
+/-- `finite-support-permutations`: McKinsey fails. -/
+def Models.finite_support_permutations.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.Perms.model).IsModel ∧ ¬ (Classicism.Meta.Intensional.Perms.model).HoldsAx Classicism.P.McKinsey.schemaIn
+
 /-- `finite-support-permutations`: Transversal Choice holds. -/
 def Models.finite_support_permutations.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.Perms.model).IsModel ∧ (Classicism.Meta.Intensional.Perms.model).HoldsAx Classicism.P.TransversalChoice.schemaIn
@@ -1871,6 +2128,10 @@ def Models.finite_support_permutations_sigma_independent_pair.boolean_completene
 def Models.finite_support_permutations_sigma_independent_pair.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.Perms.model).IsModel ∧ (Classicism.Meta.Intensional.Perms.model).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
 
+/-- `finite-support-permutations-sigma-independent-pair`: McKinsey fails. -/
+def Models.finite_support_permutations_sigma_independent_pair.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.Perms.model).IsModel ∧ ¬ (Classicism.Meta.Intensional.Perms.model).HoldsAx Classicism.P.McKinsey.schemaIn
+
 /-- `finite-support-permutations-sigma-independent-pair`: Transversal Choice holds. -/
 def Models.finite_support_permutations_sigma_independent_pair.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.Perms.model).IsModel ∧ (Classicism.Meta.Intensional.Perms.model).HoldsAx Classicism.P.TransversalChoice.schemaIn
@@ -1879,9 +2140,29 @@ def Models.finite_support_permutations_sigma_independent_pair.transversal_choice
 def Models.finite_support_monotone_surjections.barcan_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx Classicism.P.Barcan.schemaIn
 
+/-- `finite-support-monotone-surjections`: .3 fails. -/
+def Models.finite_support_monotone_surjections.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `finite-support-monotone-surjections`: □.3 fails. -/
+def Models.finite_support_monotone_surjections.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `finite-support-monotone-surjections`: McKinsey holds. -/
+def Models.finite_support_monotone_surjections.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `finite-support-monotone-surjections`: .2 holds. -/
+def Models.finite_support_monotone_surjections.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx Classicism.P.DotTwo.schemaIn
+
 /-- `finite-support-monotone-surjections`: No Pure Contingency holds. -/
 def Models.finite_support_monotone_surjections.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `finite-support-monotone-surjections`: Grz holds. -/
+def Models.finite_support_monotone_surjections.grz : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx Classicism.P.Grz.schemaIn
 
 /-- `finite-support-monotone-surjections`: Transversal Choice holds. -/
 def Models.finite_support_monotone_surjections.transversal_choice_r : Prop :=
@@ -1911,9 +2192,29 @@ def Models.finite_support_monotone_surjections_sigma_independent_pair.boolean_co
 def Models.finite_support_monotone_surjections_sigma_independent_pair.barcan_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx Classicism.P.Barcan.schemaIn
 
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: .3 fails. -/
+def Models.finite_support_monotone_surjections_sigma_independent_pair.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: □.3 fails. -/
+def Models.finite_support_monotone_surjections_sigma_independent_pair.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: McKinsey holds. -/
+def Models.finite_support_monotone_surjections_sigma_independent_pair.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: .2 holds. -/
+def Models.finite_support_monotone_surjections_sigma_independent_pair.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx Classicism.P.DotTwo.schemaIn
+
 /-- `finite-support-monotone-surjections-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.finite_support_monotone_surjections_sigma_independent_pair.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: Grz holds. -/
+def Models.finite_support_monotone_surjections_sigma_independent_pair.grz : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx Classicism.P.Grz.schemaIn
 
 /-- `finite-support-monotone-surjections-sigma-independent-pair`: Transversal Choice holds. -/
 def Models.finite_support_monotone_surjections_sigma_independent_pair.transversal_choice_r : Prop :=
@@ -1923,9 +2224,25 @@ def Models.finite_support_monotone_surjections_sigma_independent_pair.transversa
 def Models.finite_support_monotone_maps.barcan_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.Barcan.schemaIn
 
+/-- `finite-support-monotone-maps`: .3 fails. -/
+def Models.finite_support_monotone_maps.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `finite-support-monotone-maps`: □.3 fails. -/
+def Models.finite_support_monotone_maps.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `finite-support-monotone-maps`: .2 holds. -/
+def Models.finite_support_monotone_maps.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.DotTwo.schemaIn
+
 /-- `finite-support-monotone-maps`: No Pure Contingency holds. -/
 def Models.finite_support_monotone_maps.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `finite-support-monotone-maps`: McKinsey fails. -/
+def Models.finite_support_monotone_maps.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.McKinsey.schemaIn
 
 /-- `finite-support-monotone-maps`: Transversal Choice holds. -/
 def Models.finite_support_monotone_maps.transversal_choice_r : Prop :=
@@ -1943,9 +2260,25 @@ def Models.finite_support_monotone_maps_sigma_top.boolean_completeness_r : Prop 
 def Models.finite_support_monotone_maps_sigma_top.barcan_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.Barcan.schemaIn
 
+/-- `finite-support-monotone-maps-sigma-top`: .3 fails. -/
+def Models.finite_support_monotone_maps_sigma_top.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `finite-support-monotone-maps-sigma-top`: □.3 fails. -/
+def Models.finite_support_monotone_maps_sigma_top.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `finite-support-monotone-maps-sigma-top`: .2 holds. -/
+def Models.finite_support_monotone_maps_sigma_top.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.DotTwo.schemaIn
+
 /-- `finite-support-monotone-maps-sigma-top`: No Pure Contingency holds. -/
 def Models.finite_support_monotone_maps_sigma_top.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `finite-support-monotone-maps-sigma-top`: McKinsey fails. -/
+def Models.finite_support_monotone_maps_sigma_top.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.McKinsey.schemaIn
 
 /-- `finite-support-monotone-maps-sigma-top`: Transversal Choice holds. -/
 def Models.finite_support_monotone_maps_sigma_top.transversal_choice_r : Prop :=
@@ -1971,9 +2304,25 @@ def Models.finite_support_monotone_maps_sigma_independent_pair.boolean_completen
 def Models.finite_support_monotone_maps_sigma_independent_pair.barcan_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.Barcan.schemaIn
 
+/-- `finite-support-monotone-maps-sigma-independent-pair`: .3 fails. -/
+def Models.finite_support_monotone_maps_sigma_independent_pair.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `finite-support-monotone-maps-sigma-independent-pair`: □.3 fails. -/
+def Models.finite_support_monotone_maps_sigma_independent_pair.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `finite-support-monotone-maps-sigma-independent-pair`: .2 holds. -/
+def Models.finite_support_monotone_maps_sigma_independent_pair.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.DotTwo.schemaIn
+
 /-- `finite-support-monotone-maps-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.finite_support_monotone_maps_sigma_independent_pair.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `finite-support-monotone-maps-sigma-independent-pair`: McKinsey fails. -/
+def Models.finite_support_monotone_maps_sigma_independent_pair.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.McKinsey.schemaIn
 
 /-- `finite-support-monotone-maps-sigma-independent-pair`: Transversal Choice holds. -/
 def Models.finite_support_monotone_maps_sigma_independent_pair.transversal_choice_r : Prop :=
@@ -1995,9 +2344,25 @@ def Models.finite_support_identity_or_collapse.atomicity_t : Prop :=
 def Models.finite_support_identity_or_collapse.barcan_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.Barcan.schemaIn
 
+/-- `finite-support-identity-or-collapse`: .3 fails. -/
+def Models.finite_support_identity_or_collapse.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `finite-support-identity-or-collapse`: □.3 fails. -/
+def Models.finite_support_identity_or_collapse.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `finite-support-identity-or-collapse`: .2 holds. -/
+def Models.finite_support_identity_or_collapse.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.DotTwo.schemaIn
+
 /-- `finite-support-identity-or-collapse`: No Pure Contingency holds. -/
 def Models.finite_support_identity_or_collapse.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `finite-support-identity-or-collapse`: McKinsey fails. -/
+def Models.finite_support_identity_or_collapse.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.McKinsey.schemaIn
 
 /-- `finite-support-identity-or-collapse`: Transversal Choice holds. -/
 def Models.finite_support_identity_or_collapse.transversal_choice_r : Prop :=
@@ -2031,9 +2396,25 @@ def Models.finite_support_identity_or_collapse_sigma_true_atom.atomicity_t : Pro
 def Models.finite_support_identity_or_collapse_sigma_true_atom.barcan_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.Barcan.schemaIn
 
+/-- `finite-support-identity-or-collapse-sigma-true-atom`: .3 fails. -/
+def Models.finite_support_identity_or_collapse_sigma_true_atom.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `finite-support-identity-or-collapse-sigma-true-atom`: □.3 fails. -/
+def Models.finite_support_identity_or_collapse_sigma_true_atom.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `finite-support-identity-or-collapse-sigma-true-atom`: .2 holds. -/
+def Models.finite_support_identity_or_collapse_sigma_true_atom.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.DotTwo.schemaIn
+
 /-- `finite-support-identity-or-collapse-sigma-true-atom`: No Pure Contingency holds. -/
 def Models.finite_support_identity_or_collapse_sigma_true_atom.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `finite-support-identity-or-collapse-sigma-true-atom`: McKinsey fails. -/
+def Models.finite_support_identity_or_collapse_sigma_true_atom.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.McKinsey.schemaIn
 
 /-- `finite-support-identity-or-collapse-sigma-true-atom`: Transversal Choice holds. -/
 def Models.finite_support_identity_or_collapse_sigma_true_atom.transversal_choice_r : Prop :=
@@ -2059,9 +2440,25 @@ def Models.finite_support_identity_or_collapse_sigma_independent_pair.atomicity_
 def Models.finite_support_identity_or_collapse_sigma_independent_pair.barcan_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.Barcan.schemaIn
 
+/-- `finite-support-identity-or-collapse-sigma-independent-pair`: .3 fails. -/
+def Models.finite_support_identity_or_collapse_sigma_independent_pair.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `finite-support-identity-or-collapse-sigma-independent-pair`: □.3 fails. -/
+def Models.finite_support_identity_or_collapse_sigma_independent_pair.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `finite-support-identity-or-collapse-sigma-independent-pair`: .2 holds. -/
+def Models.finite_support_identity_or_collapse_sigma_independent_pair.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.DotTwo.schemaIn
+
 /-- `finite-support-identity-or-collapse-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.finite_support_identity_or_collapse_sigma_independent_pair.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `finite-support-identity-or-collapse-sigma-independent-pair`: McKinsey fails. -/
+def Models.finite_support_identity_or_collapse_sigma_independent_pair.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.McKinsey.schemaIn
 
 /-- `finite-support-identity-or-collapse-sigma-independent-pair`: Transversal Choice holds. -/
 def Models.finite_support_identity_or_collapse_sigma_independent_pair.transversal_choice_r : Prop :=
@@ -2083,9 +2480,29 @@ def Models.finite_support_identity_or_collapse_surjections.atomicity_t : Prop :=
 def Models.finite_support_identity_or_collapse_surjections.barcan_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.Barcan.schemaIn
 
+/-- `finite-support-identity-or-collapse-surjections`: .3 fails. -/
+def Models.finite_support_identity_or_collapse_surjections.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `finite-support-identity-or-collapse-surjections`: □.3 fails. -/
+def Models.finite_support_identity_or_collapse_surjections.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `finite-support-identity-or-collapse-surjections`: McKinsey holds. -/
+def Models.finite_support_identity_or_collapse_surjections.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `finite-support-identity-or-collapse-surjections`: .2 holds. -/
+def Models.finite_support_identity_or_collapse_surjections.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.DotTwo.schemaIn
+
 /-- `finite-support-identity-or-collapse-surjections`: No Pure Contingency holds. -/
 def Models.finite_support_identity_or_collapse_surjections.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `finite-support-identity-or-collapse-surjections`: Grz holds. -/
+def Models.finite_support_identity_or_collapse_surjections.grz : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.Grz.schemaIn
 
 /-- `finite-support-identity-or-collapse-surjections`: Transversal Choice holds. -/
 def Models.finite_support_identity_or_collapse_surjections.transversal_choice_r : Prop :=
@@ -2119,9 +2536,29 @@ def Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.atomi
 def Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.barcan_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.Barcan.schemaIn
 
+/-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: .3 fails. -/
+def Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: □.3 fails. -/
+def Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: McKinsey holds. -/
+def Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: .2 holds. -/
+def Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.DotTwo.schemaIn
+
 /-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: No Pure Contingency holds. -/
 def Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: Grz holds. -/
+def Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.grz : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.Grz.schemaIn
 
 /-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: Transversal Choice holds. -/
 def Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.transversal_choice_r : Prop :=
@@ -2147,17 +2584,57 @@ def Models.finite_support_identity_or_collapse_surjections_sigma_independent_pai
 def Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.barcan_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.Barcan.schemaIn
 
+/-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: .3 fails. -/
+def Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: □.3 fails. -/
+def Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: McKinsey holds. -/
+def Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: .2 holds. -/
+def Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.DotTwo.schemaIn
+
 /-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: Grz holds. -/
+def Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.grz : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.Grz.schemaIn
 
 /-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: Transversal Choice holds. -/
 def Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.TransversalChoice.schemaIn
 
+/-- `finite-support-truncations`: .3 holds. -/
+def Models.finite_support_truncations.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `finite-support-truncations`: □.3 holds. -/
+def Models.finite_support_truncations.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `finite-support-truncations`: McKinsey holds. -/
+def Models.finite_support_truncations.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `finite-support-truncations`: .2 holds. -/
+def Models.finite_support_truncations.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx Classicism.P.DotTwo.schemaIn
+
 /-- `finite-support-truncations`: No Pure Contingency holds. -/
 def Models.finite_support_truncations.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `finite-support-truncations`: Grz holds. -/
+def Models.finite_support_truncations.grz : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx Classicism.P.Grz.schemaIn
 
 /-- `finite-support-truncations`: Transversal Choice holds. -/
 def Models.finite_support_truncations.transversal_choice_r : Prop :=
@@ -2179,9 +2656,29 @@ def Models.finite_support_truncations_sigma_independent_pair.actuality : Prop :=
 def Models.finite_support_truncations_sigma_independent_pair.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
 
+/-- `finite-support-truncations-sigma-independent-pair`: .3 holds. -/
+def Models.finite_support_truncations_sigma_independent_pair.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `finite-support-truncations-sigma-independent-pair`: □.3 holds. -/
+def Models.finite_support_truncations_sigma_independent_pair.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `finite-support-truncations-sigma-independent-pair`: McKinsey holds. -/
+def Models.finite_support_truncations_sigma_independent_pair.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `finite-support-truncations-sigma-independent-pair`: .2 holds. -/
+def Models.finite_support_truncations_sigma_independent_pair.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx Classicism.P.DotTwo.schemaIn
+
 /-- `finite-support-truncations-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.finite_support_truncations_sigma_independent_pair.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `finite-support-truncations-sigma-independent-pair`: Grz holds. -/
+def Models.finite_support_truncations_sigma_independent_pair.grz : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx Classicism.P.Grz.schemaIn
 
 /-- `finite-support-truncations-sigma-independent-pair`: Transversal Choice holds. -/
 def Models.finite_support_truncations_sigma_independent_pair.transversal_choice_r : Prop :=
@@ -2191,9 +2688,29 @@ def Models.finite_support_truncations_sigma_independent_pair.transversal_choice_
 def Models.finite_support_dyadic_roundings.actuality : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.Actuality.schemaIn
 
+/-- `finite-support-dyadic-roundings`: .3 holds. -/
+def Models.finite_support_dyadic_roundings.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `finite-support-dyadic-roundings`: □.3 holds. -/
+def Models.finite_support_dyadic_roundings.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `finite-support-dyadic-roundings`: McKinsey holds. -/
+def Models.finite_support_dyadic_roundings.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `finite-support-dyadic-roundings`: .2 holds. -/
+def Models.finite_support_dyadic_roundings.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.DotTwo.schemaIn
+
 /-- `finite-support-dyadic-roundings`: No Pure Contingency holds. -/
 def Models.finite_support_dyadic_roundings.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `finite-support-dyadic-roundings`: Grz holds. -/
+def Models.finite_support_dyadic_roundings.grz : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.Grz.schemaIn
 
 /-- `finite-support-dyadic-roundings`: Transversal Choice holds. -/
 def Models.finite_support_dyadic_roundings.transversal_choice_r : Prop :=
@@ -2219,9 +2736,29 @@ def Models.finite_support_dyadic_roundings_sigma_true_atom.boolean_completeness_
 def Models.finite_support_dyadic_roundings_sigma_true_atom.actuality : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.Actuality.schemaIn
 
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: .3 holds. -/
+def Models.finite_support_dyadic_roundings_sigma_true_atom.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: □.3 holds. -/
+def Models.finite_support_dyadic_roundings_sigma_true_atom.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: McKinsey holds. -/
+def Models.finite_support_dyadic_roundings_sigma_true_atom.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: .2 holds. -/
+def Models.finite_support_dyadic_roundings_sigma_true_atom.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.DotTwo.schemaIn
+
 /-- `finite-support-dyadic-roundings-sigma-true-atom`: No Pure Contingency holds. -/
 def Models.finite_support_dyadic_roundings_sigma_true_atom.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: Grz holds. -/
+def Models.finite_support_dyadic_roundings_sigma_true_atom.grz : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.Grz.schemaIn
 
 /-- `finite-support-dyadic-roundings-sigma-true-atom`: Transversal Choice holds. -/
 def Models.finite_support_dyadic_roundings_sigma_true_atom.transversal_choice_r : Prop :=
@@ -2239,9 +2776,29 @@ def Models.finite_support_dyadic_roundings_sigma_independent_pair.boolean_comple
 def Models.finite_support_dyadic_roundings_sigma_independent_pair.actuality : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.Actuality.schemaIn
 
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: .3 holds. -/
+def Models.finite_support_dyadic_roundings_sigma_independent_pair.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: □.3 holds. -/
+def Models.finite_support_dyadic_roundings_sigma_independent_pair.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: McKinsey holds. -/
+def Models.finite_support_dyadic_roundings_sigma_independent_pair.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: .2 holds. -/
+def Models.finite_support_dyadic_roundings_sigma_independent_pair.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.DotTwo.schemaIn
+
 /-- `finite-support-dyadic-roundings-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.finite_support_dyadic_roundings_sigma_independent_pair.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: Grz holds. -/
+def Models.finite_support_dyadic_roundings_sigma_independent_pair.grz : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.Grz.schemaIn
 
 /-- `finite-support-dyadic-roundings-sigma-independent-pair`: Transversal Choice holds. -/
 def Models.finite_support_dyadic_roundings_sigma_independent_pair.transversal_choice_r : Prop :=
@@ -2255,9 +2812,29 @@ def Models.finite_support_truncated_shifts.actuality : Prop :=
 def Models.finite_support_truncated_shifts.barcan_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.Barcan.schemaIn
 
+/-- `finite-support-truncated-shifts`: .3 holds. -/
+def Models.finite_support_truncated_shifts.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `finite-support-truncated-shifts`: □.3 holds. -/
+def Models.finite_support_truncated_shifts.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `finite-support-truncated-shifts`: McKinsey holds. -/
+def Models.finite_support_truncated_shifts.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `finite-support-truncated-shifts`: .2 holds. -/
+def Models.finite_support_truncated_shifts.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.DotTwo.schemaIn
+
 /-- `finite-support-truncated-shifts`: No Pure Contingency holds. -/
 def Models.finite_support_truncated_shifts.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `finite-support-truncated-shifts`: Grz holds. -/
+def Models.finite_support_truncated_shifts.grz : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.Grz.schemaIn
 
 /-- `finite-support-truncated-shifts`: Transversal Choice holds. -/
 def Models.finite_support_truncated_shifts.transversal_choice_r : Prop :=
@@ -2283,17 +2860,53 @@ def Models.finite_support_truncated_shifts_sigma_true_atom.actuality : Prop :=
 def Models.finite_support_truncated_shifts_sigma_true_atom.barcan_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.Barcan.schemaIn
 
+/-- `finite-support-truncated-shifts-sigma-true-atom`: .3 holds. -/
+def Models.finite_support_truncated_shifts_sigma_true_atom.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `finite-support-truncated-shifts-sigma-true-atom`: □.3 holds. -/
+def Models.finite_support_truncated_shifts_sigma_true_atom.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `finite-support-truncated-shifts-sigma-true-atom`: McKinsey holds. -/
+def Models.finite_support_truncated_shifts_sigma_true_atom.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `finite-support-truncated-shifts-sigma-true-atom`: .2 holds. -/
+def Models.finite_support_truncated_shifts_sigma_true_atom.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.DotTwo.schemaIn
+
 /-- `finite-support-truncated-shifts-sigma-true-atom`: No Pure Contingency holds. -/
 def Models.finite_support_truncated_shifts_sigma_true_atom.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `finite-support-truncated-shifts-sigma-true-atom`: Grz holds. -/
+def Models.finite_support_truncated_shifts_sigma_true_atom.grz : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.Grz.schemaIn
 
 /-- `finite-support-truncated-shifts-sigma-true-atom`: Transversal Choice holds. -/
 def Models.finite_support_truncated_shifts_sigma_true_atom.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.TransversalChoice.schemaIn
 
+/-- `finite-support-pair-injections-or-collapses`: .3 fails. -/
+def Models.finite_support_pair_injections_or_collapses.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `finite-support-pair-injections-or-collapses`: □.3 fails. -/
+def Models.finite_support_pair_injections_or_collapses.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `finite-support-pair-injections-or-collapses`: .2 holds. -/
+def Models.finite_support_pair_injections_or_collapses.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).HoldsAx Classicism.P.DotTwo.schemaIn
+
 /-- `finite-support-pair-injections-or-collapses`: No Pure Contingency holds. -/
 def Models.finite_support_pair_injections_or_collapses.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `finite-support-pair-injections-or-collapses`: McKinsey fails. -/
+def Models.finite_support_pair_injections_or_collapses.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).HoldsAx Classicism.P.McKinsey.schemaIn
 
 /-- `finite-support-pair-injections-or-collapses`: Transversal Choice holds. -/
 def Models.finite_support_pair_injections_or_collapses.transversal_choice_r : Prop :=
@@ -2323,9 +2936,25 @@ def Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.at
 def Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).HoldsAx Classicism.P.RigidPower.schemaIn
 
+/-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: .3 fails. -/
+def Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: □.3 fails. -/
+def Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: .2 holds. -/
+def Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).HoldsAx Classicism.P.DotTwo.schemaIn
+
 /-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: McKinsey fails. -/
+def Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).HoldsAx Classicism.P.McKinsey.schemaIn
 
 /-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: Transversal Choice holds. -/
 def Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.transversal_choice_r : Prop :=
@@ -2631,6 +3260,30 @@ def Models.coalesced_definable_root.truths_are_nd_necessary : Prop :=
 def Models.coalesced_definable_root.independence_signature_r : Prop :=
   (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Coalesced.definableRoot) (Classicism.Meta.Coalesced.definableRoot_isModel)).Admitted ∧ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Coalesced.definableRoot) (Classicism.Meta.Coalesced.definableRoot_isModel)).IsModel ∧ ¬ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Coalesced.definableRoot) (Classicism.Meta.Coalesced.definableRoot_isModel)).HoldsAx (Classicism.Meta.AxiomSet.independence _)
 
+/-- `symmetry-constrained-full-collapse`: .3 holds. -/
+def Models.symmetry_constrained_full_collapse.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `symmetry-constrained-full-collapse`: □.3 holds. -/
+def Models.symmetry_constrained_full_collapse.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `symmetry-constrained-full-collapse`: .2 holds. -/
+def Models.symmetry_constrained_full_collapse.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx Classicism.P.DotTwo.schemaIn
+
+/-- `symmetry-constrained-full-collapse`: □.2 holds. -/
+def Models.symmetry_constrained_full_collapse.necessary_modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx Classicism.P.NecDotTwo.schemaIn
+
+/-- `symmetry-constrained-full-collapse`: Grz holds. -/
+def Models.symmetry_constrained_full_collapse.grz : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx Classicism.P.Grz.schemaIn
+
+/-- `symmetry-constrained-full-collapse`: □Grz holds. -/
+def Models.symmetry_constrained_full_collapse.necessary_grz : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx Classicism.P.NecGrz.schemaIn
+
 /-- `symmetry-constrained-full-collapse`: Truths are ND-necessary holds. -/
 def Models.symmetry_constrained_full_collapse.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
@@ -2638,6 +3291,14 @@ def Models.symmetry_constrained_full_collapse.truths_are_nd_necessary : Prop :=
 /-- `symmetry-constrained-full-collapse`: No Pure Contingency holds. -/
 def Models.symmetry_constrained_full_collapse.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `symmetry-constrained-full-collapse`: McKinsey holds. -/
+def Models.symmetry_constrained_full_collapse.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `symmetry-constrained-full-collapse`: □McKinsey holds. -/
+def Models.symmetry_constrained_full_collapse.necessary_mckinsey : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx Classicism.P.NecMcKinsey.schemaIn
 
 /-- `symmetry-constrained-full-collapse`: Transversal Choice holds. -/
 def Models.symmetry_constrained_full_collapse.transversal_choice_r : Prop :=
@@ -2651,6 +3312,30 @@ def Models.symmetry_constrained_full_collapse.independence_signature_r : Prop :=
 def Models.symmetry_constrained_full_collapse.no_contingency_signature_r : Prop :=
   (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses)).Admitted ∧ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses)).IsModel ∧ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses)).HoldsAx (Classicism.Meta.AxiomSet.noContingency _)
 
+/-- `symmetry-constrained-full-collapse-sigma-true-atom`: .3 holds. -/
+def Models.symmetry_constrained_full_collapse_sigma_true_atom.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `symmetry-constrained-full-collapse-sigma-true-atom`: □.3 holds. -/
+def Models.symmetry_constrained_full_collapse_sigma_true_atom.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `symmetry-constrained-full-collapse-sigma-true-atom`: .2 holds. -/
+def Models.symmetry_constrained_full_collapse_sigma_true_atom.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx Classicism.P.DotTwo.schemaIn
+
+/-- `symmetry-constrained-full-collapse-sigma-true-atom`: □.2 holds. -/
+def Models.symmetry_constrained_full_collapse_sigma_true_atom.necessary_modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx Classicism.P.NecDotTwo.schemaIn
+
+/-- `symmetry-constrained-full-collapse-sigma-true-atom`: Grz holds. -/
+def Models.symmetry_constrained_full_collapse_sigma_true_atom.grz : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx Classicism.P.Grz.schemaIn
+
+/-- `symmetry-constrained-full-collapse-sigma-true-atom`: □Grz holds. -/
+def Models.symmetry_constrained_full_collapse_sigma_true_atom.necessary_grz : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx Classicism.P.NecGrz.schemaIn
+
 /-- `symmetry-constrained-full-collapse-sigma-true-atom`: Truths are ND-necessary holds. -/
 def Models.symmetry_constrained_full_collapse_sigma_true_atom.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
@@ -2659,9 +3344,41 @@ def Models.symmetry_constrained_full_collapse_sigma_true_atom.truths_are_nd_nece
 def Models.symmetry_constrained_full_collapse_sigma_true_atom.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
 
+/-- `symmetry-constrained-full-collapse-sigma-true-atom`: McKinsey holds. -/
+def Models.symmetry_constrained_full_collapse_sigma_true_atom.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `symmetry-constrained-full-collapse-sigma-true-atom`: □McKinsey holds. -/
+def Models.symmetry_constrained_full_collapse_sigma_true_atom.necessary_mckinsey : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx Classicism.P.NecMcKinsey.schemaIn
+
 /-- `symmetry-constrained-full-collapse-sigma-true-atom`: Transversal Choice holds. -/
 def Models.symmetry_constrained_full_collapse_sigma_true_atom.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
+/-- `symmetry-constrained-full-all-maps`: .3 fails. -/
+def Models.symmetry_constrained_full_all_maps.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `symmetry-constrained-full-all-maps`: □.3 fails. -/
+def Models.symmetry_constrained_full_all_maps.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `symmetry-constrained-full-all-maps`: .2 holds. -/
+def Models.symmetry_constrained_full_all_maps.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.DotTwo.schemaIn
+
+/-- `symmetry-constrained-full-all-maps`: □.2 holds. -/
+def Models.symmetry_constrained_full_all_maps.necessary_modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.NecDotTwo.schemaIn
+
+/-- `symmetry-constrained-full-all-maps`: Grz holds. -/
+def Models.symmetry_constrained_full_all_maps.grz : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.Grz.schemaIn
+
+/-- `symmetry-constrained-full-all-maps`: □Grz holds. -/
+def Models.symmetry_constrained_full_all_maps.necessary_grz : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.NecGrz.schemaIn
 
 /-- `symmetry-constrained-full-all-maps`: Truths are ND-necessary holds. -/
 def Models.symmetry_constrained_full_all_maps.truths_are_nd_necessary : Prop :=
@@ -2670,6 +3387,14 @@ def Models.symmetry_constrained_full_all_maps.truths_are_nd_necessary : Prop :=
 /-- `symmetry-constrained-full-all-maps`: No Pure Contingency holds. -/
 def Models.symmetry_constrained_full_all_maps.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `symmetry-constrained-full-all-maps`: McKinsey holds. -/
+def Models.symmetry_constrained_full_all_maps.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `symmetry-constrained-full-all-maps`: □McKinsey holds. -/
+def Models.symmetry_constrained_full_all_maps.necessary_mckinsey : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.NecMcKinsey.schemaIn
 
 /-- `symmetry-constrained-full-all-maps`: Transversal Choice holds. -/
 def Models.symmetry_constrained_full_all_maps.transversal_choice_r : Prop :=
@@ -2683,6 +3408,30 @@ def Models.symmetry_constrained_full_all_maps.independence_signature_r : Prop :=
 def Models.symmetry_constrained_full_all_maps.no_contingency_signature_r : Prop :=
   (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps)).Admitted ∧ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps)).IsModel ∧ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps)).HoldsAx (Classicism.Meta.AxiomSet.noContingency _)
 
+/-- `symmetry-constrained-full-all-maps-sigma-true-atom`: .3 fails. -/
+def Models.symmetry_constrained_full_all_maps_sigma_true_atom.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `symmetry-constrained-full-all-maps-sigma-true-atom`: □.3 fails. -/
+def Models.symmetry_constrained_full_all_maps_sigma_true_atom.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `symmetry-constrained-full-all-maps-sigma-true-atom`: .2 holds. -/
+def Models.symmetry_constrained_full_all_maps_sigma_true_atom.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.DotTwo.schemaIn
+
+/-- `symmetry-constrained-full-all-maps-sigma-true-atom`: □.2 holds. -/
+def Models.symmetry_constrained_full_all_maps_sigma_true_atom.necessary_modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.NecDotTwo.schemaIn
+
+/-- `symmetry-constrained-full-all-maps-sigma-true-atom`: Grz holds. -/
+def Models.symmetry_constrained_full_all_maps_sigma_true_atom.grz : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.Grz.schemaIn
+
+/-- `symmetry-constrained-full-all-maps-sigma-true-atom`: □Grz holds. -/
+def Models.symmetry_constrained_full_all_maps_sigma_true_atom.necessary_grz : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.NecGrz.schemaIn
+
 /-- `symmetry-constrained-full-all-maps-sigma-true-atom`: Truths are ND-necessary holds. -/
 def Models.symmetry_constrained_full_all_maps_sigma_true_atom.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
@@ -2691,9 +3440,41 @@ def Models.symmetry_constrained_full_all_maps_sigma_true_atom.truths_are_nd_nece
 def Models.symmetry_constrained_full_all_maps_sigma_true_atom.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
 
+/-- `symmetry-constrained-full-all-maps-sigma-true-atom`: McKinsey holds. -/
+def Models.symmetry_constrained_full_all_maps_sigma_true_atom.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `symmetry-constrained-full-all-maps-sigma-true-atom`: □McKinsey holds. -/
+def Models.symmetry_constrained_full_all_maps_sigma_true_atom.necessary_mckinsey : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.NecMcKinsey.schemaIn
+
 /-- `symmetry-constrained-full-all-maps-sigma-true-atom`: Transversal Choice holds. -/
 def Models.symmetry_constrained_full_all_maps_sigma_true_atom.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
+/-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: .3 fails. -/
+def Models.symmetry_constrained_full_all_maps_sigma_independent_pair.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: □.3 fails. -/
+def Models.symmetry_constrained_full_all_maps_sigma_independent_pair.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: .2 holds. -/
+def Models.symmetry_constrained_full_all_maps_sigma_independent_pair.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.DotTwo.schemaIn
+
+/-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: □.2 holds. -/
+def Models.symmetry_constrained_full_all_maps_sigma_independent_pair.necessary_modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.NecDotTwo.schemaIn
+
+/-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: Grz holds. -/
+def Models.symmetry_constrained_full_all_maps_sigma_independent_pair.grz : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.Grz.schemaIn
+
+/-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: □Grz holds. -/
+def Models.symmetry_constrained_full_all_maps_sigma_independent_pair.necessary_grz : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.NecGrz.schemaIn
 
 /-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: Truths are ND-necessary holds. -/
 def Models.symmetry_constrained_full_all_maps_sigma_independent_pair.truths_are_nd_necessary : Prop :=
@@ -2702,6 +3483,14 @@ def Models.symmetry_constrained_full_all_maps_sigma_independent_pair.truths_are_
 /-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.symmetry_constrained_full_all_maps_sigma_independent_pair.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: McKinsey holds. -/
+def Models.symmetry_constrained_full_all_maps_sigma_independent_pair.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: □McKinsey holds. -/
+def Models.symmetry_constrained_full_all_maps_sigma_independent_pair.necessary_mckinsey : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.NecMcKinsey.schemaIn
 
 /-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: Transversal Choice holds. -/
 def Models.symmetry_constrained_full_all_maps_sigma_independent_pair.transversal_choice_r : Prop :=
@@ -2751,9 +3540,21 @@ def Models.symmetric_all_surjections.barcan_r : Prop :=
 def Models.symmetric_all_surjections.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
 
+/-- `symmetric-all-surjections`: .3 fails. -/
+def Models.symmetric_all_surjections.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `symmetric-all-surjections`: □.3 fails. -/
+def Models.symmetric_all_surjections.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
 /-- `symmetric-all-surjections`: No Pure Contingency holds. -/
 def Models.symmetric_all_surjections.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `symmetric-all-surjections`: McKinsey holds. -/
+def Models.symmetric_all_surjections.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)).HoldsAx Classicism.P.McKinsey.schemaIn
 
 /-- `symmetric-all-surjections`: Independence (signature Σ) fails. -/
 def Models.symmetric_all_surjections.independence_signature_r : Prop :=
@@ -2779,9 +3580,21 @@ def Models.symmetric_all_surjections_sigma_independent_pair.barcan_r : Prop :=
 def Models.symmetric_all_surjections_sigma_independent_pair.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
 
+/-- `symmetric-all-surjections-sigma-independent-pair`: .3 fails. -/
+def Models.symmetric_all_surjections_sigma_independent_pair.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `symmetric-all-surjections-sigma-independent-pair`: □.3 fails. -/
+def Models.symmetric_all_surjections_sigma_independent_pair.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
 /-- `symmetric-all-surjections-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.symmetric_all_surjections_sigma_independent_pair.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `symmetric-all-surjections-sigma-independent-pair`: McKinsey holds. -/
+def Models.symmetric_all_surjections_sigma_independent_pair.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)).HoldsAx Classicism.P.McKinsey.schemaIn
 
 /-- `symmetric-collapse-pair`: Relational Choice fails. -/
 def Models.symmetric_collapse_pair.relational_choice_r : Prop :=
@@ -2807,6 +3620,14 @@ def Models.symmetric_collapse_pair.actuality : Prop :=
 def Models.symmetric_collapse_pair.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
 
+/-- `symmetric-collapse-pair`: .3 fails. -/
+def Models.symmetric_collapse_pair.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `symmetric-collapse-pair`: □.3 fails. -/
+def Models.symmetric_collapse_pair.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
 /-- `symmetric-collapse-pair`: Truths are ND-necessary holds. -/
 def Models.symmetric_collapse_pair.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
@@ -2814,6 +3635,10 @@ def Models.symmetric_collapse_pair.truths_are_nd_necessary : Prop :=
 /-- `symmetric-collapse-pair`: No Pure Contingency holds. -/
 def Models.symmetric_collapse_pair.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `symmetric-collapse-pair`: McKinsey fails. -/
+def Models.symmetric_collapse_pair.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).HoldsAx Classicism.P.McKinsey.schemaIn
 
 /-- `symmetric-collapse-pair`: Independence (signature Σ) fails. -/
 def Models.symmetric_collapse_pair.independence_signature_r : Prop :=
@@ -2847,6 +3672,14 @@ def Models.symmetric_collapse_pair_sigma_true_atom.actuality : Prop :=
 def Models.symmetric_collapse_pair_sigma_true_atom.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
 
+/-- `symmetric-collapse-pair-sigma-true-atom`: .3 fails. -/
+def Models.symmetric_collapse_pair_sigma_true_atom.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `symmetric-collapse-pair-sigma-true-atom`: □.3 fails. -/
+def Models.symmetric_collapse_pair_sigma_true_atom.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
 /-- `symmetric-collapse-pair-sigma-true-atom`: Truths are ND-necessary holds. -/
 def Models.symmetric_collapse_pair_sigma_true_atom.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
@@ -2854,6 +3687,10 @@ def Models.symmetric_collapse_pair_sigma_true_atom.truths_are_nd_necessary : Pro
 /-- `symmetric-collapse-pair-sigma-true-atom`: No Pure Contingency holds. -/
 def Models.symmetric_collapse_pair_sigma_true_atom.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `symmetric-collapse-pair-sigma-true-atom`: McKinsey fails. -/
+def Models.symmetric_collapse_pair_sigma_true_atom.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).HoldsAx Classicism.P.McKinsey.schemaIn
 
 /-- `symmetric-collapse-pair-sigma-independent-pair`: Relational Choice fails. -/
 def Models.symmetric_collapse_pair_sigma_independent_pair.relational_choice_r : Prop :=
@@ -2879,6 +3716,14 @@ def Models.symmetric_collapse_pair_sigma_independent_pair.actuality : Prop :=
 def Models.symmetric_collapse_pair_sigma_independent_pair.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
 
+/-- `symmetric-collapse-pair-sigma-independent-pair`: .3 fails. -/
+def Models.symmetric_collapse_pair_sigma_independent_pair.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `symmetric-collapse-pair-sigma-independent-pair`: □.3 fails. -/
+def Models.symmetric_collapse_pair_sigma_independent_pair.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
 /-- `symmetric-collapse-pair-sigma-independent-pair`: Truths are ND-necessary holds. -/
 def Models.symmetric_collapse_pair_sigma_independent_pair.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
@@ -2886,6 +3731,10 @@ def Models.symmetric_collapse_pair_sigma_independent_pair.truths_are_nd_necessar
 /-- `symmetric-collapse-pair-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.symmetric_collapse_pair_sigma_independent_pair.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `symmetric-collapse-pair-sigma-independent-pair`: McKinsey fails. -/
+def Models.symmetric_collapse_pair_sigma_independent_pair.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).HoldsAx Classicism.P.McKinsey.schemaIn
 
 /-- `symmetric-two-object-unpinned`: Relational Choice fails. -/
 def Models.symmetric_two_object_unpinned.relational_choice_r : Prop :=
@@ -2903,9 +3752,33 @@ def Models.symmetric_two_object_unpinned.axiom_of_infinity_t : Prop :=
 def Models.symmetric_two_object_unpinned.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
 
+/-- `symmetric-two-object-unpinned`: .3 fails. -/
+def Models.symmetric_two_object_unpinned.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `symmetric-two-object-unpinned`: □.3 fails. -/
+def Models.symmetric_two_object_unpinned.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `symmetric-two-object-unpinned`: .2 holds. -/
+def Models.symmetric_two_object_unpinned.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).HoldsAx Classicism.P.DotTwo.schemaIn
+
+/-- `symmetric-two-object-unpinned`: □.2 holds. -/
+def Models.symmetric_two_object_unpinned.necessary_modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).HoldsAx Classicism.P.NecDotTwo.schemaIn
+
 /-- `symmetric-two-object-unpinned`: Truths are ND-necessary holds. -/
 def Models.symmetric_two_object_unpinned.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `symmetric-two-object-unpinned`: McKinsey holds. -/
+def Models.symmetric_two_object_unpinned.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `symmetric-two-object-unpinned`: □McKinsey holds. -/
+def Models.symmetric_two_object_unpinned.necessary_mckinsey : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).HoldsAx Classicism.P.NecMcKinsey.schemaIn
 
 /-- `symmetric-two-object-unpinned`: Independence (signature Σ) fails. -/
 def Models.symmetric_two_object_unpinned.independence_signature_r : Prop :=
@@ -2931,9 +3804,33 @@ def Models.symmetric_two_object_unpinned_sigma_true_atom.axiom_of_infinity_t : P
 def Models.symmetric_two_object_unpinned_sigma_true_atom.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
 
+/-- `symmetric-two-object-unpinned-sigma-true-atom`: .3 fails. -/
+def Models.symmetric_two_object_unpinned_sigma_true_atom.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `symmetric-two-object-unpinned-sigma-true-atom`: □.3 fails. -/
+def Models.symmetric_two_object_unpinned_sigma_true_atom.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `symmetric-two-object-unpinned-sigma-true-atom`: .2 holds. -/
+def Models.symmetric_two_object_unpinned_sigma_true_atom.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).HoldsAx Classicism.P.DotTwo.schemaIn
+
+/-- `symmetric-two-object-unpinned-sigma-true-atom`: □.2 holds. -/
+def Models.symmetric_two_object_unpinned_sigma_true_atom.necessary_modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).HoldsAx Classicism.P.NecDotTwo.schemaIn
+
 /-- `symmetric-two-object-unpinned-sigma-true-atom`: Truths are ND-necessary holds. -/
 def Models.symmetric_two_object_unpinned_sigma_true_atom.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `symmetric-two-object-unpinned-sigma-true-atom`: McKinsey holds. -/
+def Models.symmetric_two_object_unpinned_sigma_true_atom.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `symmetric-two-object-unpinned-sigma-true-atom`: □McKinsey holds. -/
+def Models.symmetric_two_object_unpinned_sigma_true_atom.necessary_mckinsey : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).HoldsAx Classicism.P.NecMcKinsey.schemaIn
 
 /-- `symmetric-two-object-unpinned-sigma-independent-pair`: □Boolean Completeness holds. -/
 def Models.symmetric_two_object_unpinned_sigma_independent_pair.necessary_boolean_completeness_r : Prop :=
@@ -2955,9 +3852,33 @@ def Models.symmetric_two_object_unpinned_sigma_independent_pair.axiom_of_infinit
 def Models.symmetric_two_object_unpinned_sigma_independent_pair.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
 
+/-- `symmetric-two-object-unpinned-sigma-independent-pair`: .3 fails. -/
+def Models.symmetric_two_object_unpinned_sigma_independent_pair.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `symmetric-two-object-unpinned-sigma-independent-pair`: □.3 fails. -/
+def Models.symmetric_two_object_unpinned_sigma_independent_pair.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `symmetric-two-object-unpinned-sigma-independent-pair`: .2 holds. -/
+def Models.symmetric_two_object_unpinned_sigma_independent_pair.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).HoldsAx Classicism.P.DotTwo.schemaIn
+
+/-- `symmetric-two-object-unpinned-sigma-independent-pair`: □.2 holds. -/
+def Models.symmetric_two_object_unpinned_sigma_independent_pair.necessary_modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).HoldsAx Classicism.P.NecDotTwo.schemaIn
+
 /-- `symmetric-two-object-unpinned-sigma-independent-pair`: Truths are ND-necessary holds. -/
 def Models.symmetric_two_object_unpinned_sigma_independent_pair.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `symmetric-two-object-unpinned-sigma-independent-pair`: McKinsey holds. -/
+def Models.symmetric_two_object_unpinned_sigma_independent_pair.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `symmetric-two-object-unpinned-sigma-independent-pair`: □McKinsey holds. -/
+def Models.symmetric_two_object_unpinned_sigma_independent_pair.necessary_mckinsey : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.twoBase)).HoldsAx Classicism.P.NecMcKinsey.schemaIn
 
 /-- `symmetric-range-gap`: Relational Choice fails. -/
 def Models.symmetric_range_gap.relational_choice_r : Prop :=
@@ -2983,6 +3904,18 @@ def Models.symmetric_range_gap.barcan_r : Prop :=
 def Models.symmetric_range_gap.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
 
+/-- `symmetric-range-gap`: .3 fails. -/
+def Models.symmetric_range_gap.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `symmetric-range-gap`: □.3 fails. -/
+def Models.symmetric_range_gap.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `symmetric-range-gap`: .2 holds. -/
+def Models.symmetric_range_gap.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).HoldsAx Classicism.P.DotTwo.schemaIn
+
 /-- `symmetric-range-gap`: Truths are ND-necessary holds. -/
 def Models.symmetric_range_gap.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
@@ -2990,6 +3923,10 @@ def Models.symmetric_range_gap.truths_are_nd_necessary : Prop :=
 /-- `symmetric-range-gap`: No Pure Contingency holds. -/
 def Models.symmetric_range_gap.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `symmetric-range-gap`: McKinsey holds. -/
+def Models.symmetric_range_gap.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).HoldsAx Classicism.P.McKinsey.schemaIn
 
 /-- `symmetric-range-gap`: Independence (signature Σ) fails. -/
 def Models.symmetric_range_gap.independence_signature_r : Prop :=
@@ -3023,6 +3960,18 @@ def Models.symmetric_range_gap_sigma_true_atom.barcan_r : Prop :=
 def Models.symmetric_range_gap_sigma_true_atom.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
 
+/-- `symmetric-range-gap-sigma-true-atom`: .3 fails. -/
+def Models.symmetric_range_gap_sigma_true_atom.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `symmetric-range-gap-sigma-true-atom`: □.3 fails. -/
+def Models.symmetric_range_gap_sigma_true_atom.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `symmetric-range-gap-sigma-true-atom`: .2 holds. -/
+def Models.symmetric_range_gap_sigma_true_atom.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).HoldsAx Classicism.P.DotTwo.schemaIn
+
 /-- `symmetric-range-gap-sigma-true-atom`: Truths are ND-necessary holds. -/
 def Models.symmetric_range_gap_sigma_true_atom.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
@@ -3030,6 +3979,10 @@ def Models.symmetric_range_gap_sigma_true_atom.truths_are_nd_necessary : Prop :=
 /-- `symmetric-range-gap-sigma-true-atom`: No Pure Contingency holds. -/
 def Models.symmetric_range_gap_sigma_true_atom.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `symmetric-range-gap-sigma-true-atom`: McKinsey holds. -/
+def Models.symmetric_range_gap_sigma_true_atom.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).HoldsAx Classicism.P.McKinsey.schemaIn
 
 /-- `symmetric-range-gap-sigma-independent-pair`: Relational Choice fails. -/
 def Models.symmetric_range_gap_sigma_independent_pair.relational_choice_r : Prop :=
@@ -3055,6 +4008,18 @@ def Models.symmetric_range_gap_sigma_independent_pair.barcan_r : Prop :=
 def Models.symmetric_range_gap_sigma_independent_pair.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
 
+/-- `symmetric-range-gap-sigma-independent-pair`: .3 fails. -/
+def Models.symmetric_range_gap_sigma_independent_pair.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `symmetric-range-gap-sigma-independent-pair`: □.3 fails. -/
+def Models.symmetric_range_gap_sigma_independent_pair.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `symmetric-range-gap-sigma-independent-pair`: .2 holds. -/
+def Models.symmetric_range_gap_sigma_independent_pair.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).HoldsAx Classicism.P.DotTwo.schemaIn
+
 /-- `symmetric-range-gap-sigma-independent-pair`: Truths are ND-necessary holds. -/
 def Models.symmetric_range_gap_sigma_independent_pair.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
@@ -3062,6 +4027,10 @@ def Models.symmetric_range_gap_sigma_independent_pair.truths_are_nd_necessary : 
 /-- `symmetric-range-gap-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.symmetric_range_gap_sigma_independent_pair.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `symmetric-range-gap-sigma-independent-pair`: McKinsey holds. -/
+def Models.symmetric_range_gap_sigma_independent_pair.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).HoldsAx Classicism.P.McKinsey.schemaIn
 
 /-- `symmetric-range-gap-without-actuality`: Relational Choice fails. -/
 def Models.symmetric_range_gap_without_actuality.relational_choice_r : Prop :=
@@ -3079,9 +4048,25 @@ def Models.symmetric_range_gap_without_actuality.barcan_r : Prop :=
 def Models.symmetric_range_gap_without_actuality.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
 
+/-- `symmetric-range-gap-without-actuality`: .3 fails. -/
+def Models.symmetric_range_gap_without_actuality.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `symmetric-range-gap-without-actuality`: □.3 fails. -/
+def Models.symmetric_range_gap_without_actuality.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `symmetric-range-gap-without-actuality`: .2 holds. -/
+def Models.symmetric_range_gap_without_actuality.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)).HoldsAx Classicism.P.DotTwo.schemaIn
+
 /-- `symmetric-range-gap-without-actuality`: No Pure Contingency holds. -/
 def Models.symmetric_range_gap_without_actuality.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `symmetric-range-gap-without-actuality`: McKinsey holds. -/
+def Models.symmetric_range_gap_without_actuality.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)).HoldsAx Classicism.P.McKinsey.schemaIn
 
 /-- `symmetric-range-gap-without-actuality`: Independence (signature Σ) fails. -/
 def Models.symmetric_range_gap_without_actuality.independence_signature_r : Prop :=
@@ -3107,9 +4092,25 @@ def Models.symmetric_range_gap_without_actuality_sigma_independent_pair.barcan_r
 def Models.symmetric_range_gap_without_actuality_sigma_independent_pair.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
 
+/-- `symmetric-range-gap-without-actuality-sigma-independent-pair`: .3 fails. -/
+def Models.symmetric_range_gap_without_actuality_sigma_independent_pair.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `symmetric-range-gap-without-actuality-sigma-independent-pair`: □.3 fails. -/
+def Models.symmetric_range_gap_without_actuality_sigma_independent_pair.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `symmetric-range-gap-without-actuality-sigma-independent-pair`: .2 holds. -/
+def Models.symmetric_range_gap_without_actuality_sigma_independent_pair.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)).HoldsAx Classicism.P.DotTwo.schemaIn
+
 /-- `symmetric-range-gap-without-actuality-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.symmetric_range_gap_without_actuality_sigma_independent_pair.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `symmetric-range-gap-without-actuality-sigma-independent-pair`: McKinsey holds. -/
+def Models.symmetric_range_gap_without_actuality_sigma_independent_pair.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)).HoldsAx Classicism.P.McKinsey.schemaIn
 
 /-- `symmetric-qualitative-links`: Relational Choice fails. -/
 def Models.symmetric_qualitative_links.relational_choice_r : Prop :=
@@ -3235,9 +4236,29 @@ def Models.symmetric_collapse_pair_and_point.actuality : Prop :=
 def Models.symmetric_collapse_pair_and_point.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
 
+/-- `symmetric-collapse-pair-and-point`: .3 fails. -/
+def Models.symmetric_collapse_pair_and_point.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `symmetric-collapse-pair-and-point`: □.3 fails. -/
+def Models.symmetric_collapse_pair_and_point.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `symmetric-collapse-pair-and-point`: .2 holds. -/
+def Models.symmetric_collapse_pair_and_point.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).HoldsAx Classicism.P.DotTwo.schemaIn
+
+/-- `symmetric-collapse-pair-and-point`: □.2 holds. -/
+def Models.symmetric_collapse_pair_and_point.necessary_modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).HoldsAx Classicism.P.NecDotTwo.schemaIn
+
 /-- `symmetric-collapse-pair-and-point`: Truths are ND-necessary holds. -/
 def Models.symmetric_collapse_pair_and_point.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `symmetric-collapse-pair-and-point`: McKinsey fails. -/
+def Models.symmetric_collapse_pair_and_point.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).HoldsAx Classicism.P.McKinsey.schemaIn
 
 /-- `symmetric-collapse-pair-and-point`: Independence (signature Σ) fails. -/
 def Models.symmetric_collapse_pair_and_point.independence_signature_r : Prop :=
@@ -3263,9 +4284,29 @@ def Models.symmetric_collapse_pair_and_point_sigma_true_atom.actuality : Prop :=
 def Models.symmetric_collapse_pair_and_point_sigma_true_atom.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
 
+/-- `symmetric-collapse-pair-and-point-sigma-true-atom`: .3 fails. -/
+def Models.symmetric_collapse_pair_and_point_sigma_true_atom.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `symmetric-collapse-pair-and-point-sigma-true-atom`: □.3 fails. -/
+def Models.symmetric_collapse_pair_and_point_sigma_true_atom.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `symmetric-collapse-pair-and-point-sigma-true-atom`: .2 holds. -/
+def Models.symmetric_collapse_pair_and_point_sigma_true_atom.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).HoldsAx Classicism.P.DotTwo.schemaIn
+
+/-- `symmetric-collapse-pair-and-point-sigma-true-atom`: □.2 holds. -/
+def Models.symmetric_collapse_pair_and_point_sigma_true_atom.necessary_modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).HoldsAx Classicism.P.NecDotTwo.schemaIn
+
 /-- `symmetric-collapse-pair-and-point-sigma-true-atom`: Truths are ND-necessary holds. -/
 def Models.symmetric_collapse_pair_and_point_sigma_true_atom.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `symmetric-collapse-pair-and-point-sigma-true-atom`: McKinsey fails. -/
+def Models.symmetric_collapse_pair_and_point_sigma_true_atom.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).HoldsAx Classicism.P.McKinsey.schemaIn
 
 /-- `symmetric-collapse-pair-and-point-sigma-independent-pair`: Relational Choice fails. -/
 def Models.symmetric_collapse_pair_and_point_sigma_independent_pair.relational_choice_r : Prop :=
@@ -3287,9 +4328,29 @@ def Models.symmetric_collapse_pair_and_point_sigma_independent_pair.actuality : 
 def Models.symmetric_collapse_pair_and_point_sigma_independent_pair.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
 
+/-- `symmetric-collapse-pair-and-point-sigma-independent-pair`: .3 fails. -/
+def Models.symmetric_collapse_pair_and_point_sigma_independent_pair.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `symmetric-collapse-pair-and-point-sigma-independent-pair`: □.3 fails. -/
+def Models.symmetric_collapse_pair_and_point_sigma_independent_pair.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `symmetric-collapse-pair-and-point-sigma-independent-pair`: .2 holds. -/
+def Models.symmetric_collapse_pair_and_point_sigma_independent_pair.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).HoldsAx Classicism.P.DotTwo.schemaIn
+
+/-- `symmetric-collapse-pair-and-point-sigma-independent-pair`: □.2 holds. -/
+def Models.symmetric_collapse_pair_and_point_sigma_independent_pair.necessary_modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).HoldsAx Classicism.P.NecDotTwo.schemaIn
+
 /-- `symmetric-collapse-pair-and-point-sigma-independent-pair`: Truths are ND-necessary holds. -/
 def Models.symmetric_collapse_pair_and_point_sigma_independent_pair.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `symmetric-collapse-pair-and-point-sigma-independent-pair`: McKinsey fails. -/
+def Models.symmetric_collapse_pair_and_point_sigma_independent_pair.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.ptBase)).HoldsAx Classicism.P.McKinsey.schemaIn
 
 /-- `symmetric-two-object-all-maps`: Relational Choice fails. -/
 def Models.symmetric_two_object_all_maps.relational_choice_r : Prop :=
@@ -3306,6 +4367,22 @@ def Models.symmetric_two_object_all_maps.axiom_of_infinity_t : Prop :=
 /-- `symmetric-two-object-all-maps`: Boolean Completeness holds. -/
 def Models.symmetric_two_object_all_maps.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.allMapsBase)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.allMapsBase)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
+
+/-- `symmetric-two-object-all-maps`: .3 fails. -/
+def Models.symmetric_two_object_all_maps.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.allMapsBase)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.allMapsBase)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `symmetric-two-object-all-maps`: □.3 fails. -/
+def Models.symmetric_two_object_all_maps.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.allMapsBase)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.allMapsBase)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `symmetric-two-object-all-maps`: .2 holds. -/
+def Models.symmetric_two_object_all_maps.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.allMapsBase)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.allMapsBase)).HoldsAx Classicism.P.DotTwo.schemaIn
+
+/-- `symmetric-two-object-all-maps`: □.2 holds. -/
+def Models.symmetric_two_object_all_maps.necessary_modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.allMapsBase)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.allMapsBase)).HoldsAx Classicism.P.NecDotTwo.schemaIn
 
 /-- `symmetric-two-object-all-maps`: Independence (signature Σ) fails. -/
 def Models.symmetric_two_object_all_maps.independence_signature_r : Prop :=
@@ -3327,6 +4404,22 @@ def Models.symmetric_two_object_all_maps_sigma_independent_pair.axiom_of_infinit
 def Models.symmetric_two_object_all_maps_sigma_independent_pair.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.allMapsBase)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.allMapsBase)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
 
+/-- `symmetric-two-object-all-maps-sigma-independent-pair`: .3 fails. -/
+def Models.symmetric_two_object_all_maps_sigma_independent_pair.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.allMapsBase)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.allMapsBase)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `symmetric-two-object-all-maps-sigma-independent-pair`: □.3 fails. -/
+def Models.symmetric_two_object_all_maps_sigma_independent_pair.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.allMapsBase)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.allMapsBase)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `symmetric-two-object-all-maps-sigma-independent-pair`: .2 holds. -/
+def Models.symmetric_two_object_all_maps_sigma_independent_pair.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.allMapsBase)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.allMapsBase)).HoldsAx Classicism.P.DotTwo.schemaIn
+
+/-- `symmetric-two-object-all-maps-sigma-independent-pair`: □.2 holds. -/
+def Models.symmetric_two_object_all_maps_sigma_independent_pair.necessary_modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.allMapsBase)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.allMapsBase)).HoldsAx Classicism.P.NecDotTwo.schemaIn
+
 /-- `symmetric-infinite-classes`: Relational Choice fails. -/
 def Models.symmetric_infinite_classes.relational_choice_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)).HoldsAx Classicism.P.RelationalChoice.schemaIn
@@ -3342,6 +4435,14 @@ def Models.symmetric_infinite_classes.barcan_r : Prop :=
 /-- `symmetric-infinite-classes`: Boolean Completeness holds. -/
 def Models.symmetric_infinite_classes.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
+
+/-- `symmetric-infinite-classes`: .3 fails. -/
+def Models.symmetric_infinite_classes.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `symmetric-infinite-classes`: □.3 fails. -/
+def Models.symmetric_infinite_classes.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)).HoldsAx Classicism.P.NecDotThree.schemaIn
 
 /-- `symmetric-infinite-classes`: No Pure Contingency holds. -/
 def Models.symmetric_infinite_classes.no_pure_contingency_r : Prop :=
@@ -3370,6 +4471,14 @@ def Models.symmetric_infinite_classes_sigma_independent_pair.barcan_r : Prop :=
 /-- `symmetric-infinite-classes-sigma-independent-pair`: Boolean Completeness holds. -/
 def Models.symmetric_infinite_classes_sigma_independent_pair.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
+
+/-- `symmetric-infinite-classes-sigma-independent-pair`: .3 fails. -/
+def Models.symmetric_infinite_classes_sigma_independent_pair.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `symmetric-infinite-classes-sigma-independent-pair`: □.3 fails. -/
+def Models.symmetric_infinite_classes_sigma_independent_pair.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)).HoldsAx Classicism.P.NecDotThree.schemaIn
 
 /-- `symmetric-infinite-classes-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.symmetric_infinite_classes_sigma_independent_pair.no_pure_contingency_r : Prop :=
@@ -3579,6 +4688,54 @@ def Arguments.barcan_d6.barcan_r : Prop :=
 def Arguments.coherent_retractions.gallin_extensional_comprehension_r : Prop :=
   ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.Full A → Classicism.Meta.Intensional.Premodel.CoherentRetractions A → (A).HoldsAx Classicism.P.GallinExtensionalComprehension.schemaIn
 
+/-- argument `comparable-dot-three`: .3 holds in every model meeting its conditions. -/
+def Arguments.comparable_dot_three.modal_dot_three : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.ComparableArrows A → (A).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- argument `comparable-necessary-dot-three`: □.3 holds in every model meeting its conditions. -/
+def Arguments.comparable_necessary_dot_three.necessary_modal_dot_three : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.ComparableArrowsEverywhere A → (A).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- argument `crossing-persistent-dot-three`: .3 fails in every model meeting its conditions. -/
+def Arguments.crossing_persistent_dot_three.modal_dot_three : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions A → ¬ (A).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- argument `crossing-persistent-necessary-dot-three`: □.3 fails in every model meeting its conditions. -/
+def Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositionsSomewhere A → ¬ (A).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- argument `dead-end-mckinsey`: McKinsey holds in every model meeting its conditions. -/
+def Arguments.dead_end_mckinsey.mckinsey : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.DeadEndArrow A → (A).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- argument `dead-end-necessary-mckinsey`: □McKinsey holds in every model meeting its conditions. -/
+def Arguments.dead_end_necessary_mckinsey.necessary_mckinsey : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.DeadEndArrowsEverywhere A → (A).HoldsAx Classicism.P.NecMcKinsey.schemaIn
+
+/-- argument `directed-dot-two`: .2 holds in every model meeting its conditions. -/
+def Arguments.directed_dot_two.modal_dot_two : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.DirectedArrows A → (A).HoldsAx Classicism.P.DotTwo.schemaIn
+
+/-- argument `directed-necessary-dot-two`: □.2 holds in every model meeting its conditions. -/
+def Arguments.directed_necessary_dot_two.necessary_modal_dot_two : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.DirectedArrowsEverywhere A → (A).HoldsAx Classicism.P.NecDotTwo.schemaIn
+
+/-- argument `disjoint-persistent-dot-two`: .2 fails in every model meeting its conditions. -/
+def Arguments.disjoint_persistent_dot_two.modal_dot_two : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.DisjointPersistentPropositions A → ¬ (A).HoldsAx Classicism.P.DotTwo.schemaIn
+
+/-- argument `disjoint-persistent-necessary-dot-two`: □.2 fails in every model meeting its conditions. -/
+def Arguments.disjoint_persistent_necessary_dot_two.necessary_modal_dot_two : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.DisjointPersistentPropositionsSomewhere A → ¬ (A).HoldsAx Classicism.P.NecDotTwo.schemaIn
+
+/-- argument `eventually-fixed-mckinsey-dot-two`: McKinsey holds in every model meeting its conditions. -/
+def Arguments.eventually_fixed_mckinsey_dot_two.mckinsey : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.EventuallyFixedOnFiniteSets A → (A).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- argument `eventually-fixed-mckinsey-dot-two`: .2 holds in every model meeting its conditions. -/
+def Arguments.eventually_fixed_mckinsey_dot_two.modal_dot_two : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.EventuallyFixedOnFiniteSets A → (A).HoldsAx Classicism.P.DotTwo.schemaIn
+
 /-- argument `fewer-propositions-after`: B for pure sentences fails in every model meeting its conditions. -/
 def Arguments.fewer_propositions_after.pure_b_r : Prop :=
   ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.FewerPropositionsAfter A → ¬ (A).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.signatureB)
@@ -3607,6 +4764,14 @@ def Arguments.full_epic_barcan.necessary_barcan_r : Prop :=
 def Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r : Prop :=
   ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.Full A → (A).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
 
+/-- argument `incomparable-dot-three`: .3 fails in every model meeting its conditions. -/
+def Arguments.incomparable_dot_three.modal_dot_three : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.Full A → Classicism.Meta.Intensional.Premodel.IncomparableArrows A → ¬ (A).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- argument `incomparable-necessary-dot-three`: □.3 fails in every model meeting its conditions. -/
+def Arguments.incomparable_necessary_dot_three.necessary_modal_dot_three : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.Full A → Classicism.Meta.Intensional.Premodel.IncomparableArrowsSomewhere A → ¬ (A).HoldsAx Classicism.P.NecDotThree.schemaIn
+
 /-- argument `infinitely-many-individuals`: Axiom of Infinity (type e) holds in every model meeting its conditions. -/
 def Arguments.infinitely_many_individuals.axiom_of_infinity_e : Prop :=
   ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.ExtFull A → Classicism.Meta.Intensional.Premodel.InfinitelyManyIndividuals A → (A).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
@@ -3631,6 +4796,22 @@ def Arguments.invertible_arrows.necessary_distinctness_necessary_r : Prop :=
 def Arguments.invertible_arrows.necessary_barcan_r : Prop :=
   ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.InvertibleArrows A → (A).HoldsAx Classicism.P.NecBarcan.schemaIn
 
+/-- argument `maximal-partial-order-grz`: Grz holds in every model meeting its conditions. -/
+def Arguments.maximal_partial_order_grz.grz : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.MaximalPartialOrder A → (A).HoldsAx Classicism.P.Grz.schemaIn
+
+/-- argument `maximal-partial-order-necessary-grz`: □Grz holds in every model meeting its conditions. -/
+def Arguments.maximal_partial_order_necessary_grz.necessary_grz : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.MaximalPartialOrderEverywhere A → (A).HoldsAx Classicism.P.NecGrz.schemaIn
+
+/-- argument `maximal-preorder-up-to-symmetry-grz`: Grz holds in every model meeting its conditions. -/
+def Arguments.maximal_preorder_up_to_symmetry_grz.grz : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.MaximalPreorderUpToSymmetry A → (A).HoldsAx Classicism.P.Grz.schemaIn
+
+/-- argument `maximal-preorder-up-to-symmetry-necessary-grz`: □Grz holds in every model meeting its conditions. -/
+def Arguments.maximal_preorder_up_to_symmetry_necessary_grz.necessary_grz : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.MaximalPreorderUpToSymmetryEverywhere A → (A).HoldsAx Classicism.P.NecGrz.schemaIn
+
 /-- argument `nd-necessity-isolated-actual-world`: Truths are ND-necessary holds in every model meeting its conditions. -/
 def Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary : Prop :=
   ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.ActualWorldIsolated A → (A).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
@@ -3642,6 +4823,10 @@ def Arguments.nd_necessity_returning_arrow.truths_are_nd_necessary : Prop :=
 /-- argument `no-pure-contingency-one-object`: No Pure Contingency holds in every model meeting its conditions. -/
 def Arguments.no_pure_contingency_one_object.no_pure_contingency_r : Prop :=
   ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.OneObject A → (A).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- argument `non-increasing-grz`: Grz holds in every model meeting its conditions. -/
+def Arguments.non_increasing_grz.grz : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.NonIncreasingArrows A → (A).HoldsAx Classicism.P.Grz.schemaIn
 
 /-- argument `nonepic-strong-atomicity`: Strong Atomicity (type t) fails in every model meeting its conditions. -/
 def Arguments.nonepic_strong_atomicity.strong_atomicity_t : Prop :=
@@ -3663,6 +4848,10 @@ def Arguments.one_individual.axiom_of_infinity_e : Prop :=
 def Arguments.one_individual.possible_infinity_e : Prop :=
   ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.OneIndividual A → ¬ (A).HoldsAx Classicism.P.PossibleInfinityE.schemaIn
 
+/-- argument `recurrent-proposition-grz`: Grz fails in every model meeting its conditions. -/
+def Arguments.recurrent_proposition_grz.grz : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.RecurrentProposition A → ¬ (A).HoldsAx Classicism.P.Grz.schemaIn
+
 /-- argument `relational-choice-full-boxed`: □Relational Choice holds in every model meeting its conditions. -/
 def Arguments.relational_choice_full_boxed.necessary_relational_choice_r : Prop :=
   ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.Full A → (A).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
@@ -3675,9 +4864,21 @@ def Arguments.relational_choice_full.relational_choice_r : Prop :=
 def Arguments.retractions.distinctness_necessary_r : Prop :=
   ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.Retractions A → (A).HoldsAx Classicism.P.NecessityOfDistinctness.schemaIn
 
+/-- argument `returning-worlds-mckinsey`: McKinsey fails in every model meeting its conditions. -/
+def Arguments.returning_worlds_mckinsey.mckinsey : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.Full A → Classicism.Meta.Intensional.Premodel.Retractions A → Classicism.Meta.Intensional.Premodel.NonidentityArrow A → ¬ (A).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- argument `separated-by-a-point-dot-two`: .2 fails in every model meeting its conditions. -/
+def Arguments.separated_by_a_point_dot_two.modal_dot_two : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.SeparatedByAPoint A → ¬ (A).HoldsAx Classicism.P.DotTwo.schemaIn
+
 /-- argument `separated-retractions-strong-actuality`: Strong Actuality fails in every model meeting its conditions. -/
 def Arguments.separated_retractions_strong_actuality.strong_actuality : Prop :=
   ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.SeparatedRetractions A → ¬ (A).HoldsAx Classicism.P.StrongActuality.schemaIn
+
+/-- argument `settling-arrows-mckinsey`: McKinsey holds in every model meeting its conditions. -/
+def Arguments.settling_arrows_mckinsey.mckinsey : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.SettlingArrows A → (A).HoldsAx Classicism.P.McKinsey.schemaIn
 
 /-- argument `sigma-top-npc`: No Contingency (signature Σ) holds in every model meeting its conditions. -/
 def Arguments.sigma_top_npc.no_contingency_signature_r : Prop :=
@@ -3687,6 +4888,18 @@ def Arguments.sigma_top_npc.no_contingency_signature_r : Prop :=
 def Arguments.sigma_top.independence_signature_r : Prop :=
   ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → (A).Admitted → Classicism.Meta.Intensional.Premodel.SigmaTop A → ¬ (A).HoldsAx (Classicism.Meta.AxiomSet.independence _)
 
+/-- argument `split-by-a-point-mckinsey`: McKinsey fails in every model meeting its conditions. -/
+def Arguments.split_by_a_point_mckinsey.mckinsey : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.SplitByAPoint A → ¬ (A).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- argument `split-proposition-mckinsey`: McKinsey fails in every model meeting its conditions. -/
+def Arguments.split_proposition_mckinsey.mckinsey : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.SplitProposition A → ¬ (A).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- argument `split-proposition-necessary-mckinsey`: □McKinsey fails in every model meeting its conditions. -/
+def Arguments.split_proposition_necessary_mckinsey.necessary_mckinsey : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.SplitPropositionSomewhere A → ¬ (A).HoldsAx Classicism.P.NecMcKinsey.schemaIn
+
 /-- argument `strong-actuality-unique-retractions`: Strong Actuality holds in every model meeting its conditions. -/
 def Arguments.strong_actuality_unique_retractions.strong_actuality : Prop :=
   ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.IdentitySingletons A → Classicism.Meta.Intensional.Premodel.UniqueRetractionsEverywhere A → (A).HoldsAx Classicism.P.StrongActuality.schemaIn
@@ -3695,9 +4908,25 @@ def Arguments.strong_actuality_unique_retractions.strong_actuality : Prop :=
 def Arguments.strong_actuality_unique_retractions.necessary_strong_actuality : Prop :=
   ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.IdentitySingletons A → Classicism.Meta.Intensional.Premodel.UniqueRetractionsEverywhere A → (A).HoldsAx Classicism.P.NecStrongActuality.schemaIn
 
+/-- argument `symmetric-dead-end-mckinsey`: McKinsey holds in every model meeting its conditions. -/
+def Arguments.symmetric_dead_end_mckinsey.mckinsey : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.SymmetricDeadEnd A → (A).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- argument `symmetric-dead-end-necessary-mckinsey`: □McKinsey holds in every model meeting its conditions. -/
+def Arguments.symmetric_dead_end_necessary_mckinsey.necessary_mckinsey : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.SymmetricDeadEndEverywhere A → (A).HoldsAx Classicism.P.NecMcKinsey.schemaIn
+
 /-- argument `transversal-choice-extensionally-full`: Transversal Choice holds in every model meeting its conditions. -/
 def Arguments.transversal_choice_extensionally_full.transversal_choice_r : Prop :=
   ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.ExtFull A → (A).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
+/-- argument `undirected-dot-two`: .2 fails in every model meeting its conditions. -/
+def Arguments.undirected_dot_two.modal_dot_two : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.Full A → Classicism.Meta.Intensional.Premodel.UndirectedArrows A → ¬ (A).HoldsAx Classicism.P.DotTwo.schemaIn
+
+/-- argument `undirected-necessary-dot-two`: □.2 fails in every model meeting its conditions. -/
+def Arguments.undirected_necessary_dot_two.necessary_modal_dot_two : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.Full A → Classicism.Meta.Intensional.Premodel.UndirectedArrowsSomewhere A → ¬ (A).HoldsAx Classicism.P.NecDotTwo.schemaIn
 
 /-- argument `unretracted-arrow`: ND (type t) fails in every model meeting its conditions. -/
 def Arguments.unretracted_arrow.distinctness_necessary_t : Prop :=

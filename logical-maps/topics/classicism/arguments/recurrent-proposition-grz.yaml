@@ -8,3 +8,7 @@ text: >-
   $p$ is true at the evaluation point, and at every $p$-world it can be lost and then regained, so
   $\Box(\neg p\to\Box\neg p)$ fails at every $p$-world and Grz fails for $p$. This is the self-recurrence
   form of Grz, read off a single proposition.
+# Proved in Lean (Classicism/MapFrameArguments.lean), for every intensional action model meeting the conditions.
+lean:
+- fails: grz
+  ref: Classicism.Map.Arguments.recurrent_proposition_grz.grz

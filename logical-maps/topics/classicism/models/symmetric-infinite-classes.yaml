@@ -160,6 +160,8 @@ history:
 lean:
   param: Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses
   meets:
+    crossing-persistent-propositions: Classicism.Meta.Intensional.SymIdeal.infClasses_crossing
+    crossing-persistent-propositions-somewhere: Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.SymIdeal.infClasses_crossing
     finite-pinning: fun _ _ h => h
     hull-conditions: Classicism.Meta.Intensional.SymIdeal.infClasses_hullConditions
     surjective-arrows: Classicism.Meta.Intensional.SymIdeal.infClasses_surjectiveArrows

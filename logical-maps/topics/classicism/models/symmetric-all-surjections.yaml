@@ -257,6 +257,9 @@ history:
 lean:
   param: Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj
   meets:
+    settling-arrows: Classicism.Meta.Intensional.SymIdeal.allSurj_settling
+    crossing-persistent-propositions: Classicism.Meta.Intensional.SymIdeal.allSurj_crossing
+    crossing-persistent-propositions-somewhere: Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.SymIdeal.allSurj_crossing
     finite-pinning: fun _ _ h => h
     hull-conditions: Classicism.Meta.Intensional.SymIdeal.allSurj_hullConditions
     surjective-arrows: Classicism.Meta.Intensional.SymIdeal.allSurj_surjectiveArrows

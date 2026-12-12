@@ -8,3 +8,7 @@ text: >-
   Let $h,h^{\prime}$ have no common later world, and let $p$ be the set of the worlds after $h$, the
   arrows $m\circ h$; the model being full, $p$ is a proposition. $\Box p$ holds at $h$, and $\Box\neg p$ at
   $h^{\prime}$, so $\Diamond\Box p\land\Diamond\Box\neg p$ holds at the evaluation point, against .2.
+# Proved in Lean (Classicism/MapFrameArguments.lean), for every intensional action model meeting the conditions.
+lean:
+- fails: modal-dot-two
+  ref: Classicism.Map.Arguments.undirected_dot_two.modal_dot_two

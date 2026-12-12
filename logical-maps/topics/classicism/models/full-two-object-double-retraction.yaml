@@ -82,6 +82,8 @@ lean:
   model: Classicism.Meta.Intensional.FullActionModels.doubleRetraction
   is_model: Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _
   meets:
+    directed-arrows: Classicism.Meta.Intensional.FullActionModels.doubleRetraction_directed
+    undirected-arrows-somewhere: Classicism.Meta.Intensional.FullActionModels.doubleRetraction_undirected_somewhere
     nonepic-arrow: Classicism.Meta.Intensional.FullActionModels.doubleRetraction_nonepic
     returning-arrow: Classicism.Meta.Intensional.FullActionModels.doubleRetraction_returning
     finitely-many-propositions: Classicism.Meta.Intensional.FullActionModels.doubleRetraction_finitely_many_propositions

@@ -192,6 +192,11 @@ notes: >-
 lean:
   param: Classicism.Meta.Intensional.SymIdeal.ptBase
   meets:
+    split-by-a-point: Classicism.Meta.Intensional.SymIdeal.pt_split
+    crossing-persistent-propositions: Classicism.Meta.Intensional.SymIdeal.pt_crossing
+    crossing-persistent-propositions-somewhere: Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.SymIdeal.pt_crossing
+    directed-arrows: Classicism.Meta.Intensional.SymIdeal.pt_directed
+    directed-arrows-everywhere: Classicism.Meta.Intensional.SymIdeal.pt_directed_everywhere
     finite-pinning: fun _ _ h => h
     infinitely-many-individuals: Classicism.Meta.Intensional.SymIdeal.pt_infinitelyManyIndividuals
     transposable: Classicism.Meta.Intensional.SymIdeal.pt_transposable

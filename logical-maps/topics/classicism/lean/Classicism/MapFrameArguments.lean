@@ -311,7 +311,8 @@ theorem mckinsey : Statements.Arguments.returning_worlds_mckinsey.mckinsey := by
   refine not_mcKinseyAt_of_returning (A := A.reduct) hF (fun s => hR s.2) ?_
     ((holds_mcKinsey_iff (A.reduct_isModel M) (𝟙 _)).1 (H _ rfl))
   obtain ⟨V, k, hk⟩ := hN
-  exact ⟨⟨V, k⟩, fun e => hk (by rw [e])⟩
+  exact ⟨⟨V, k⟩, fun e => hk (congrArg (fun s : FrameWorld A.W₀ =>
+    (⟨s.1, PUnit.unit, s.2⟩ : Tuple A.inner .t A.W₀)) e)⟩
 
 end returning_worlds_mckinsey
 

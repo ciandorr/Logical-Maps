@@ -40,19 +40,160 @@ once (`Semantics/Frames.lean`); a boxed verdict applies it at every world
 
 ## Conditions given Lean predicates
 
-PLACEHOLDER-CONDITIONS
+28 conditions of `conditions.yaml` now have a `lean` field, all predicates on intensional premodels
+in `Models/FrameConditions.lean` (namespace `Classicism.Meta.Intensional.Premodel`), each the frame
+condition of `Semantics/Frames.lean` at the evaluation object, at every object reachable from it
+("everywhere"), or at some such object ("somewhere"):
+
+- on the arrows alone: `directed-arrows`(`-everywhere`), `undirected-arrows`(`-somewhere`),
+  `comparable-arrows`(`-everywhere`), `incomparable-arrows`(`-somewhere`), `dead-end-arrow`,
+  `dead-end-arrows-everywhere`, `maximal-partial-order`(`-everywhere`);
+- on the propositions too: `split-proposition`(`-somewhere`), `split-by-a-point`,
+  `separated-by-a-point`, `recurrent-proposition`,
+  `disjoint-persistent-propositions`(`-somewhere`), `crossing-persistent-propositions`(`-somewhere`);
+- with symmetries: `maximal-preorder-up-to-symmetry`(`-everywhere`), `symmetric-dead-end`(`-everywhere`),
+  `settling-arrows`;
+- with points numbered by natural numbers: `non-increasing-arrows`, `eventually-fixed-on-finite-sets`.
+
+Readings that go beyond the prose, all harmless for the models wired:
+
+- **Points.** A point is an individual; an arrow acts on points by the inner action at `e`. The
+  conditions by a point take a set `E V` of points at each object (`split-by-a-point`,
+  `separated-by-a-point`); on one object this is the prose's single set. The conditions that number
+  the points (`non-increasing-arrows`, `eventually-fixed-on-finite-sets`, `settling-arrows`) take a
+  numbering `ι V : points at V → ℕ` (the identity in the models on `ℕ`), and "pinned down by `N`"
+  compares the numbers of the images of the points of `N` under two arrows, whatever their targets;
+  on one object this is the prose's pinning.
+- **Symmetries.** "Symmetry" is read as membership of a family `G` of endo-arrows closed under
+  inverses (`SymGroup G`, `Semantics/Symmetric.lean`), existentially quantified; the propositions'
+  symmetry is stated for the propositions at the evaluation object only (or at the object in
+  question, for "everywhere"). The models supply their own symmetries.
+
+`Models/FrameConditions.lean` also has the evident implications (`SplitByAPoint.splitProposition`,
+`SeparatedByAPoint.separatedProposition`, `UndirectedArrows.incomparableArrows`, the `…Everywhere`
+to unstarred forms, and the unstarred to `…Somewhere` forms, used in `meets`).
+
 
 ## Argument certificates (new)
 
-PLACEHOLDER-ARGUMENTS
+30 verdicts of 29 topic arguments, in `MapFrameArguments.lean`, each from a frame lemma of
+`Semantics/Frames.lean` and the reading `holds_*_iff`:
+
+| argument | verdict | frame lemma |
+| --- | --- | --- |
+| `maximal-partial-order-grz`, `-necessary-grz` | Grz, □Grz hold | `holds_grz_of_maxPO` |
+| `maximal-preorder-up-to-symmetry-grz`, `-necessary-grz` | Grz, □Grz hold | `holds_grz_of_maxPreorderSym` |
+| `non-increasing-grz` | Grz holds | `holds_grz_of_nonIncreasing` (a world minimizing the sum of the numbers of the images of `N`) |
+| `recurrent-proposition-grz` | Grz fails | `not_holds_grz_of_recurrent` |
+| `directed-dot-two`, `directed-necessary-dot-two` | .2, □.2 hold | `dot2At_of_directed` |
+| `undirected-dot-two`, `undirected-necessary-dot-two` | .2, □.2 fail | `not_dot2At_of_undirected` |
+| `disjoint-persistent-dot-two`, `-necessary-dot-two` | .2, □.2 fail | `not_dot2At_of_disjointPersistent` |
+| `separated-by-a-point-dot-two` | .2 fails | `not_dot2At_of_separated` |
+| `comparable-dot-three`, `comparable-necessary-dot-three` | .3, □.3 hold | `dot3At_of_comparable` |
+| `incomparable-dot-three`, `incomparable-necessary-dot-three` | .3, □.3 fail | `not_dot3At_of_incomparable` |
+| `crossing-persistent-dot-three`, `-necessary-dot-three` | .3, □.3 fail | `not_dot3At_of_crossing` |
+| `dead-end-mckinsey`, `dead-end-necessary-mckinsey` | McKinsey, □McKinsey hold | `mcKinseyAt_of_deadEnd` |
+| `symmetric-dead-end-mckinsey`, `-necessary-mckinsey` | McKinsey, □McKinsey hold | `mcKinseyAt_of_symmetricDeadEnd` |
+| `settling-arrows-mckinsey` | McKinsey holds | `mcKinseyAt_of_settling` |
+| `eventually-fixed-mckinsey-dot-two` | McKinsey and .2 hold | `mcKinseyAt_of_eventuallyFixed`, `dot2At_of_eventuallyFixed` |
+| `split-proposition-mckinsey`, `-necessary-mckinsey` | McKinsey, □McKinsey fail | `not_mcKinseyAt_of_split` |
+| `split-by-a-point-mckinsey` | McKinsey fails | the same, through `SplitByAPoint.splitProposition` |
+| `returning-worlds-mckinsey` | McKinsey fails | `not_mcKinseyAt_of_returning` (existing conditions `full-model`, `retractions`, `nonidentity-arrow`) |
+
+Every argument file got a `lean:` block (holds/fails and `ref`); `lean-check --update` wrote the
+statuses.
+
 
 ## Model wiring
 
-PLACEHOLDER-MODELS
+27 models with a Lean model now prove conditions they meet (`lean.meets`, proofs in
+`Models/FrameMeets.lean`); `MapDerived.lean` derives their verdicts from the arguments. No new Lean
+model was built. The proofs are about each model's category (and, for the conditions on
+propositions, its domains), mostly through a few general lemmas: a world seen from every world
+(`directedAt_of_sink`), a top object (`directedAt_of_top`, `deadEndAt_of_top`), a left zero or a
+constant arrow (`directedAt_of_leftZero`, `FunCat.directedAt_of_const`), comparability by
+divisibility (`comparableAt_of_divides`), the finite-support propositions by a predicate on the
+values on a finite set (`exists_mem_of_pinned`, `splitByAPoint_of`, `crossingPersistent_of`,
+`nonIncreasing_of`, `eventuallyFixed_of`), and their symmetric counterparts through
+`mem_range_symIncl` (`symIdeal_exists_identifying`, `symIdeal_crossing`,
+`symIdeal_exists_byAPoint`, `symIdeal_splitByAPoint`, `FunCat.symmetricDeadEndAt`).
+
+| model | conditions proved |
+| --- | --- |
+| `full-two-object-chain`, `full-idempotent-monoid` | directed, comparable, dead end (each with `-everywhere`) |
+| `full-two-object-retract` | directed, comparable (each with `-everywhere`) |
+| `full-two-object-double-retraction` | directed; undirected somewhere (at `W₁`, after the two retractions) |
+| `full-surjection-monoid` | undirected (no surjection is constant on the classes of both `⌊n/2⌋` and `⌊(n+1)/2⌋`) |
+| `full-free-monoid-glued-constants`, `-singleton` | undirected, incomparable, split proposition (each with `-somewhere`), recurrent proposition (the words of even length) |
+| `full-double-retraction-glued-constants` | undirected, incomparable, split proposition (each with `-somewhere`) |
+| `finite-support-identity-or-collapse`, `-monotone-maps`, `-pair-injections-or-collapses` | directed (`c₀`), split by a point (`c₀`, `c₁`), crossing persistent (`-somewhere`) |
+| `finite-support-monotone-surjections`, `-identity-or-collapse-surjections` | crossing persistent (`-somewhere`), non-increasing, eventually fixed |
+| `finite-support-truncations`, `-truncated-shifts`, `-dyadic-roundings` | comparable (`-everywhere`), non-increasing, eventually fixed |
+| `finite-support-permutations` | split by a point |
+| `symmetric-all-surjections` | crossing persistent (`-somewhere`), settling arrows |
+| `symmetric-infinite-classes` | crossing persistent (`-somewhere`) |
+| `symmetric-collapse-pair` | crossing persistent (`-somewhere`), split by a point |
+| `symmetric-collapse-pair-and-point` | directed (`-everywhere`), crossing persistent (`-somewhere`), split by a point |
+| `symmetric-range-gap`, `-without-actuality` | directed, crossing persistent (`-somewhere`), symmetric dead end |
+| `symmetric-two-object-all-maps` | directed (`-everywhere`), crossing persistent (`-somewhere`) |
+| `symmetric-two-object-unpinned` | directed, symmetric dead end (each with `-everywhere`), crossing persistent (`-somewhere`) |
+| `symmetry-constrained-full-all-maps` | directed, maximal preorder up to symmetry, symmetric dead end (each with `-everywhere`), crossing persistent (`-somewhere`) |
+| `symmetry-constrained-full-collapse` | directed, comparable, maximal preorder up to symmetry, symmetric dead end (each with `-everywhere`) |
+
+`full-two-object-retract` and `-double-retraction` also get McKinsey's failure from
+`returning-worlds-mckinsey`, whose conditions they already met in Lean.
+
+PLACEHOLDER-VERDICTS
+
 
 ## Skipped, and why
 
-PLACEHOLDER-SKIPPED
+Arguments without certificates (their verdicts on the map are unchanged):
+
+- **`bounded-rank-grz`, `bounded-rank-necessary-grz`** (`bounded-rank-on-finite-sets`). The frame
+  argument is a variant of `holds_grz_of_nonIncreasing` (maximize the rank among the worlds of
+  the proposition, then use symmetry, `mem_after_sym_iff`), so the semantic half is routine. What is
+  missing is the models' side: a rank function for each of `symmetric-all-surjections`,
+  `-class-reflecting-surjections`, `-range-gap`(`-without-actuality`) and `-two-object-unpinned`
+  (the number of collapses on `N`), with the lemma that a later arrow of equal rank on `N` is a
+  symmetry after the earlier one: an injection of a finite set of `ℕ` extended to a permutation in
+  the base's symmetry class (for the range gaps, one fixing `0`; for the class-reflecting
+  surjections, one preserving the classes). `perm_of_rank3_eq` (`Models/FrameMeets.lean`) does this
+  for three points with `Equiv.extendSubtype`; the infinite case with side conditions is the work.
+- **`comparable-on-finite-sets-dot-three`, `-necessary-dot-three`** (`comparable-on-finite-sets`) and
+  **`common-final-types-dot-two`** (`common-final-types`). The frame arguments are short, as for
+  `settling-arrows`, but the only Lean models meeting them are `symmetric-old-new-individuals` (the
+  `OldNew` base, two objects, its arrows into `E`) and the symmetric surjection models, and their
+  meets proofs need, for every finite `N`, arrows agreeing on `N` up to a symmetry built from the
+  base's normal forms; not attempted.
+- **`separate-components-dot-two`** (`two-actual-components`, a condition of the coalesced sums with
+  no Lean predicate). It needs the frame of `SumData.model`: that root arrows into two components
+  have no common later world, and that the fullest root domains contain the two components' actual
+  worlds as a proposition. `Coalesced/SumData.lean` has the distinguished arrows but no lemma about
+  common later worlds.
+- **`symmetric-dead-end-*`, `settling-arrows-mckinsey`** are certified, but
+  `symmetric-class-reflecting-surjections` (which meets `settling-arrows`) is not wired: its
+  symmetries preserve a class structure, and the settled arrow needs a class-preserving
+  transposition.
+
+Models meeting a condition but not wired (all have Lean models):
+
+- `coalesced-all-finite-individual-domains` (`maximal-partial-order`(`-everywhere`),
+  `dead-end-arrow`(`s-everywhere`)): needs the frame of a coalesced sum built by
+  `SumData.ofAppendixE` (the arrows out of the root and of each component), not yet in Lean.
+- `full-double-retraction-glued-constants` and `full-free-product-glued-constants` (`undirected`,
+  `incomparable`, `split-proposition`, each with `-somewhere`): need the normal forms of their
+  categories' arrows (`DSObj`, the free product) to show that no reduction reaches the first
+  syllable; the glued models are full, so the conditions on propositions would then follow as for
+  the free monoid (`FreeObj.splitPropositionAt`).
+- `symmetric-old-new-individuals` (`directed-arrows-everywhere`, `comparable-on-finite-sets-everywhere`):
+  the common later world interleaves two injections into `E`; not attempted.
+- `symmetric-class-reflecting-surjections` (`bounded-rank-…`, `settling-arrows`): as above.
+
+Conditions given no Lean predicate: `bounded-rank-on-finite-sets`(`-everywhere`),
+`comparable-on-finite-sets`(`-everywhere`), `common-final-types` and `two-actual-components`, for
+the reasons above; and the conditions of the `*-free-arrows` family, outside this task.
+
 
 ## Build and check
 

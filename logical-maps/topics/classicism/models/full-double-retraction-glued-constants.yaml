@@ -154,6 +154,12 @@ notes: 'Built on 14 October 2026 to separate Witnessed Possibility from Separate
 lean:
   param: Classicism.Meta.Intensional.doubleRetractionSites
   meets:
+    undirected-arrows: Classicism.Meta.Intensional.FreeMonoidMembers.dr_undirected
+    undirected-arrows-somewhere: Classicism.Meta.Intensional.FreeMonoidMembers.dr_undirected_somewhere
+    incomparable-arrows: Classicism.Meta.Intensional.FreeMonoidMembers.dr_incomparable
+    incomparable-arrows-somewhere: Classicism.Meta.Intensional.FreeMonoidMembers.dr_incomparable_somewhere
+    split-proposition: Classicism.Meta.Intensional.FreeMonoidMembers.dr_split
+    split-proposition-somewhere: Classicism.Meta.Intensional.FreeMonoidMembers.dr_split_somewhere
     identity-singletons: Classicism.Meta.Intensional.DoubleRetractionSites.identity_singletons
     one-individual: Classicism.Meta.Intensional.DoubleRetractionSites.one_individual
     infinitely-many-propositions: Classicism.Meta.Intensional.DoubleRetractionSites.infinitely_many_propositions

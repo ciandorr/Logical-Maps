@@ -1956,6 +1956,14 @@ def Models.full_double_retraction_glued_constants.necessary_atomicity_r : Prop :
 def Models.full_double_retraction_glued_constants.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
 
+/-- `full-double-retraction-glued-constants`: .3 fails. -/
+def Models.full_double_retraction_glued_constants.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `full-double-retraction-glued-constants`: □.3 fails. -/
+def Models.full_double_retraction_glued_constants.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.NecDotThree.schemaIn
+
 /-- `full-double-retraction-glued-constants`: Axiom of Infinity (type t) holds. -/
 def Models.full_double_retraction_glued_constants.axiom_of_infinity_t : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.AxiomOfInfinityT.schemaIn
@@ -2000,9 +2008,25 @@ def Models.full_double_retraction_glued_constants.relational_choice_r : Prop :=
 def Models.full_double_retraction_glued_constants.strong_actuality : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.StrongActuality.schemaIn
 
+/-- `full-double-retraction-glued-constants`: McKinsey fails. -/
+def Models.full_double_retraction_glued_constants.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `full-double-retraction-glued-constants`: □McKinsey fails. -/
+def Models.full_double_retraction_glued_constants.necessary_mckinsey : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.NecMcKinsey.schemaIn
+
 /-- `full-double-retraction-glued-constants`: Transversal Choice holds. -/
 def Models.full_double_retraction_glued_constants.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
+/-- `full-double-retraction-glued-constants`: .2 fails. -/
+def Models.full_double_retraction_glued_constants.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.DotTwo.schemaIn
+
+/-- `full-double-retraction-glued-constants`: □.2 fails. -/
+def Models.full_double_retraction_glued_constants.necessary_modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.NecDotTwo.schemaIn
 
 /-- `full-double-retraction-glued-constants`: ND (type t) fails. -/
 def Models.full_double_retraction_glued_constants.distinctness_necessary_t : Prop :=

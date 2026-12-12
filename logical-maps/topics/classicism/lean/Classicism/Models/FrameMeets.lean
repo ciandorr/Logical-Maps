@@ -1342,4 +1342,87 @@ theorem allSurj_settling : (Base.toSym allSurj).model.SettlingArrows := by
 
 end SymIdeal
 
+/-! ### The double retraction with free sites (`full-double-retraction-glued-constants`)
+
+An arrow out of `W₀` is a word of generators, followed by `h` or not; a later arrow extends the
+word. Two generators give two worlds with no common later world, and the words of even length
+are split. -/
+
+namespace DSObj
+
+variable {G : Type}
+
+/-- The word of an arrow out of `W₀`. -/
+def word0 : ∀ {V : DSObj G}, ((DSObj.w0 : DSObj G) ⟶ V) → List G
+  | .w0, u => (u : List G)
+  | .w1, u => (u : List G)
+
+/-- A later arrow extends the word. -/
+theorem word0_comp : ∀ {V U : DSObj G} (f : (DSObj.w0 : DSObj G) ⟶ V) (m : V ⟶ U),
+    ∃ v, word0 (f ≫ m) = word0 f ++ v
+  | .w0, .w0, _, m => ⟨(m : List G), rfl⟩
+  | .w0, .w1, _, m => ⟨(m : List G), rfl⟩
+  | .w1, .w0, _, (_, v) => ⟨v, rfl⟩
+  | .w1, .w1, f, none => ⟨[], (List.append_nil (word0 f)).symm⟩
+  | .w1, .w1, _, some (_, v) => ⟨v, rfl⟩
+
+/-- After any arrow comes one extending its word by a generator. -/
+theorem exists_step : ∀ {V : DSObj G} (f : (DSObj.w0 : DSObj G) ⟶ V) (a : G),
+    ∃ m : V ⟶ DSObj.w0, word0 (f ≫ m) = word0 f ++ [a]
+  | .w0, _, a => ⟨gen a, rfl⟩
+  | .w1, _, a => ⟨((false, [a]) : Bool × List G), rfl⟩
+
+theorem word0_of_sees (s t : FrameWorld (DSObj.w0 : DSObj G)) (h : s.Sees t) :
+    ∃ v, word0 t.2 = word0 s.2 ++ v := by
+  apply h.induction
+  intro U m
+  exact word0_comp s.2 m
+
+theorem undirectedAt {a b : G} (hab : a ≠ b) : UndirectedAt (DSObj.w0 : DSObj G) := by
+  refine ⟨⟨_, gen a⟩, ⟨_, gen b⟩, fun u hsu htu => ?_⟩
+  obtain ⟨v, hv⟩ := word0_of_sees _ u hsu
+  obtain ⟨v', hv'⟩ := word0_of_sees _ u htu
+  have e : a :: v = b :: v' := hv.symm.trans hv'
+  exact hab (List.cons.inj e).1
+
+theorem splitPropositionAt {Sig : Signature} {B : Premodel Sig (DSObj G)} (hF : B.Full) (a : G) :
+    B.SplitPropositionAt DSObj.w0 := by
+  obtain ⟨x, hx⟩ := hF.exists_mem _ {s | Even (word0 s.2).length}
+  refine ⟨x, fun s => ?_⟩
+  obtain ⟨m, hm⟩ := exists_step s.2 a
+  have hs : s.Sees ⟨_, s.2 ≫ m⟩ := ⟨m, rfl⟩
+  have hlen : (word0 (s.2 ≫ m)).length = (word0 s.2).length + 1 := by simp [hm]
+  by_cases he : Even (word0 s.2).length
+  · refine ⟨⟨_, FrameWorld.Sees.refl _, (hx _).2 he⟩, ⟨_, hs, fun h => ?_⟩⟩
+    have := (hx _).1 h
+    simp only [Set.mem_setOf_eq, hlen, Nat.even_add_one] at this
+    exact this he
+  · refine ⟨⟨_, hs, (hx _).2 ?_⟩, ⟨_, FrameWorld.Sees.refl _, fun h => he ((hx _).1 h)⟩⟩
+    show Even (word0 (s.2 ≫ m)).length
+    rw [hlen, Nat.even_add_one]
+    exact he
+
+end DSObj
+
+namespace FreeMonoidMembers
+
+/-- Two distinct sites of the double-retraction member. -/
+theorem drs_ne : (⟨[], Term.top⟩ : DRS) ≠ ⟨[], Term.bot⟩ := by
+  intro h
+  cases h
+
+theorem dr_undirected : doubleRetractionSites.model.UndirectedArrows := DSObj.undirectedAt drs_ne
+theorem dr_undirected_somewhere : doubleRetractionSites.model.UndirectedArrowsSomewhere :=
+  Premodel.UndirectedArrows.somewhere dr_undirected
+theorem dr_incomparable : doubleRetractionSites.model.IncomparableArrows :=
+  Premodel.UndirectedArrows.incomparableArrows dr_undirected
+theorem dr_incomparable_somewhere : doubleRetractionSites.model.IncomparableArrowsSomewhere :=
+  Premodel.IncomparableArrows.somewhere dr_incomparable
+theorem dr_split : doubleRetractionSites.model.SplitProposition :=
+  DSObj.splitPropositionAt (GluedData.full _) ⟨[], Term.top⟩
+theorem dr_split_somewhere : doubleRetractionSites.model.SplitPropositionSomewhere :=
+  Premodel.SplitProposition.somewhere dr_split
+
+end FreeMonoidMembers
+
 end Classicism.Meta.Intensional

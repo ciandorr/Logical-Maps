@@ -130,6 +130,9 @@ lean:
     comparable-free-arrows-everywhere: 'Classicism.Meta.Intensional.SmallFull.r2_folded_comparableFreeEv'
     uniquely-factored-free-arrows-everywhere: 'Classicism.Meta.Intensional.SmallFull.r2_folded_uniqFactEv'
     retracted-arrows-invertible-everywhere: 'Classicism.Meta.Intensional.SmallFull.r2_folded_retractedInv'
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    actuality-contingent: 'Classicism.Meta.Intensional.R3.actualityContingent_of_full (A := Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.folded_nonidentity)'
+    irreversible-arrow: 'Classicism.Meta.Intensional.R3.irreversibleArrow_of_full (A := Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.folded_unretracted)'
   variants:
     individuals-fixed-infinite:
       model: Classicism.Meta.Intensional.SmallFull.foldedNatModel
@@ -165,3 +168,6 @@ lean:
         comparable-free-arrows-everywhere: 'Classicism.Meta.Intensional.SmallFull.r2_folded_comparableFreeEv'
         uniquely-factored-free-arrows-everywhere: 'Classicism.Meta.Intensional.SmallFull.r2_folded_uniqFactEv'
         retracted-arrows-invertible-everywhere: 'Classicism.Meta.Intensional.SmallFull.r2_folded_retractedInv'
+        # cloud/r3-sigma-interpretations (12 December 2026)
+        actuality-contingent: 'Classicism.Meta.Intensional.R3.actualityContingent_of_full (A := Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.folded_nonidentity)'
+        irreversible-arrow: 'Classicism.Meta.Intensional.R3.irreversibleArrow_of_full (A := Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.folded_unretracted)'

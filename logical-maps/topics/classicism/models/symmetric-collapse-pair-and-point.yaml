@@ -206,3 +206,6 @@ lean:
     hull-conditions: Classicism.Meta.Intensional.SymIdeal.pt_hullConditions
     # cloud/r1-arithmetic-models (12 December 2026)
     finitely-pinned-domains: Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.ptBase)
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    actuality-contingent: 'Classicism.Meta.Intensional.R3.ptBase_actualityContingent'
+    independent-pair: 'Classicism.Meta.Intensional.R3.ptBase_independentPair'

@@ -268,6 +268,9 @@ lean:
   - Classicism.Certified.Arithmetic
   - Classicism.Certified.Analysis
   - Classicism.Coalesced.StoneCatalogueModel
+  # cloud/r3-sigma-interpretations (12 December 2026)
+  - Classicism.Syntax.R3Duals
+  - Classicism.Certified.R3Schema
   namespace: Classicism
   definition_check: "example {Sig : Classicism.Meta.Signature} : Classicism.Meta.AxiomSet Sig :=\n  {def}"
   result:
@@ -321,6 +324,8 @@ lean:
     - Classicism.Models.R2Meets
     - Classicism.Models.R2SelfAtoms
     - Classicism.Models.R2Tables
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    - Classicism.Models.R3Pair
     holds: ({model}).IsModel ∧ ({model}).HoldsAx {def}
     fails: ({model}).IsModel ∧ ¬ ({model}).HoldsAx {def}
     relative_categories: [signature]
@@ -336,6 +341,22 @@ lean:
           relative: Classicism.Meta.Signature.sigmaTop_admitted
           meets:
             sigma-top: Classicism.Meta.Intensional.Premodel.withTop_sigmaTop ({is_model})
+          given: Classicism.Meta.Intensional.Premodel.holdsAx_interp_ofPure.2 ({proof})
+        # cloud/r3-sigma-interpretations (12 December 2026): Σ given inner values chosen from the
+        # model (Models/R3Sigma.lean, Models/R3Pair.lean).
+        true-atom:
+          model: Classicism.Meta.Intensional.R3.withTrueAtom ({model}) ({is_model})
+          is_model: Classicism.Meta.Intensional.R3.withTrueAtom_isModel ({is_model})
+          relative: Classicism.Meta.Intensional.R3.trueAtomSig_admitted
+          meets:
+            sigma-true-atom: Classicism.Meta.Intensional.R3.withTrueAtom_sigmaTrueAtom ({is_model})
+          given: Classicism.Meta.Intensional.Premodel.holdsAx_interp_ofPure.2 ({proof})
+        independent-pair:
+          model: Classicism.Meta.Intensional.R3.withPair ({model}) ({is_model})
+          is_model: Classicism.Meta.Intensional.R3.withPair_isModel ({is_model})
+          relative: Classicism.Meta.Intensional.R3.pairSig_admitted
+          meets:
+            sigma-independent-pair: Classicism.Meta.Intensional.R3.withPair_sigmaIndependentPair ({is_model})
           given: Classicism.Meta.Intensional.Premodel.holdsAx_interp_ofPure.2 ({proof})
   argument:
     binder: '∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel →'

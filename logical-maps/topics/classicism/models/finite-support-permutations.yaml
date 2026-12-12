@@ -257,6 +257,8 @@ lean:
     # cloud/l7-finite-support-group (12 December 2026)
     no-least-pinned-cover: Classicism.Meta.Intensional.Monoids.perm_noLeastPinnedCover
     evens-avoidable: Classicism.Meta.Intensional.Monoids.perm_evensAvoidable
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    independent-pair: 'Classicism.Meta.Intensional.R3.permFS_independentPair'
   is_model: Classicism.Meta.Intensional.Perms.model_isModel
   verdicts:
   - holds: distinctness-necessary-r

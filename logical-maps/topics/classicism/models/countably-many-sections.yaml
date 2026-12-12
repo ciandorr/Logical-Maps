@@ -142,3 +142,6 @@ lean:
     # cloud/r2-finite-counting (12 December 2026)
     finitely-many-individuals-everywhere: 'Classicism.Meta.Intensional.R2Meets.sections_finitelyManyIndividualsEverywhere'
     boundedly-many-individuals: 'Classicism.Meta.Intensional.R2Meets.sections_boundedlyManyIndividuals'
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    actuality-contingent: 'Classicism.Meta.Intensional.R3.actualityContingent_of_full (A := Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_nonidentity)'
+    independent-pair: 'Classicism.Meta.Intensional.R3.sections_independentPair'

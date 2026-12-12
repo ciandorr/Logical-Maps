@@ -109,6 +109,9 @@ lean:
     comparable-free-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.loopExit_comparableFreeArrowsEverywhere'
     uniquely-factored-free-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.loopExit_uniquelyFactoredFreeArrowsEverywhere'
     comparable-free-arrows: 'Classicism.Meta.Intensional.Premodel.ComparableFreeArrowsEverywhere.here Classicism.Meta.Intensional.R2Meets.loopExit_comparableFreeArrowsEverywhere'
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    actuality-contingent: 'Classicism.Meta.Intensional.R3.actualityContingent_of_full (A := Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.loopExit_nonidentity)'
+    irreversible-arrow: 'Classicism.Meta.Intensional.R3.irreversibleArrow_of_full (A := Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.loopExit_unretracted)'
   variants:
     individuals-fixed-infinite:
       model: Classicism.Meta.Intensional.SmallFull.loopExitNatModel
@@ -141,3 +144,6 @@ lean:
         comparable-free-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.loopExit_comparableFreeArrowsEverywhere'
         uniquely-factored-free-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.loopExit_uniquelyFactoredFreeArrowsEverywhere'
         comparable-free-arrows: 'Classicism.Meta.Intensional.Premodel.ComparableFreeArrowsEverywhere.here Classicism.Meta.Intensional.R2Meets.loopExit_comparableFreeArrowsEverywhere'
+        # cloud/r3-sigma-interpretations (12 December 2026)
+        actuality-contingent: 'Classicism.Meta.Intensional.R3.actualityContingent_of_full (A := Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.loopExit_nonidentity)'
+        irreversible-arrow: 'Classicism.Meta.Intensional.R3.irreversibleArrow_of_full (A := Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.loopExit_unretracted)'

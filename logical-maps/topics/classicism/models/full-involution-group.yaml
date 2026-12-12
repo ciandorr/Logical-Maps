@@ -160,3 +160,5 @@ lean:
     # cloud/r2-finite-counting (12 December 2026)
     finitely-many-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.invol_finitelyManyArrowsEverywhere'
     finitely-many-individuals-everywhere: 'Classicism.Meta.Intensional.Premodel.OneIndividual.finitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.R2Meets.mset_oneIndividual _)'
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    actuality-contingent: 'Classicism.Meta.Intensional.R3.actualityContingent_of_full (A := Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.FullActionModels.mset_nonidentity Classicism.Meta.Intensional.Invol.k Classicism.Meta.Intensional.Invol.k_ne_one)'

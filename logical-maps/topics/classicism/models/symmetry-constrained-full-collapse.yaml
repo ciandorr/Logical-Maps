@@ -114,3 +114,6 @@ lean:
     finitely-many-individuals-everywhere: 'Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyIndividualsEverywhere _'
     boundedly-many-individuals: 'Classicism.Meta.Intensional.R2Meets.symFull_boundedlyManyIndividuals _'
     boundedly-many-propositions: 'Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyArrowsEverywhere _)'
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    actuality-contingent: 'Classicism.Meta.Intensional.R3.permsCollapses_actualityContingent'
+    irreversible-arrow: 'Classicism.Meta.Intensional.R3.permsCollapses_irreversibleArrow'

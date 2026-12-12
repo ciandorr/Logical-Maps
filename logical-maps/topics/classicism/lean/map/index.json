@@ -17172,7 +17172,105 @@
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "symmetric-qualitative-contrast-at-w1-sigma-independent-pair":
-  {"axiom-of-infinity-e":
+  {"modal-freedom-signature-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.SymBase.model_isModel",
+      "lines": [133, 133],
+      "file": "Classicism/Models/SymBase.lean"},
+     {"name": "Classicism.Meta.Intensional.R3.pairSig_admitted",
+      "lines": [104, 105],
+      "file": "Classicism/Models/R3Pair.lean"},
+     {"name": "Classicism.Meta.Intensional.R3.withPair_isModel",
+      "lines": [121, 121],
+      "file": "Classicism/Models/R3Pair.lean"},
+     {"name":
+      "Classicism.Map.Arguments.independent_pair.modal_freedom_signature_r",
+      "lines": [61, 63],
+      "file": "Classicism/MapR3Arguments.lean"},
+     {"name": "Classicism.Meta.Intensional.R3.contrastW1_independentPair",
+      "lines": [748, 787],
+      "file": "Classicism/Models/R3MeetsSym.lean"},
+     {"name": "Classicism.Meta.Intensional.R3.withPair_sigmaIndependentPair",
+      "lines": [123, 130],
+      "file": "Classicism/Models/R3Pair.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R3.pairSig",
+      "lines": [101, 102],
+      "file": "Classicism/Models/R3Pair.lean"},
+     {"name": "Classicism.Meta.Intensional.FunCat.Ob",
+      "lines": [40, 41],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.SymBase.F",
+      "lines": [113, 113],
+      "file": "Classicism/Models/SymBase.lean"},
+     {"name": "Classicism.Meta.Intensional.SymIdeal.contrastBaseW₁",
+      "lines": [308, 309],
+      "file": "Classicism/Models/SymmetricIdealMeets.lean"},
+     {"name": "Classicism.Meta.Intensional.FunCat.instSmallCategoryOb",
+      "lines": [43, 46],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.R3.withPair",
+      "lines": [116, 119],
+      "file": "Classicism/Models/R3Pair.lean"},
+     {"name": "Classicism.Meta.Intensional.SymBase.model",
+      "lines": [129, 131],
+      "file": "Classicism/Models/SymBase.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.symmetric_qualitative_contrast_at_w1_sigma_independent_pair.modal_freedom_signature_r",
+     "lines": [10692, 10694],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "independence-signature-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.SymBase.model_isModel",
+      "lines": [133, 133],
+      "file": "Classicism/Models/SymBase.lean"},
+     {"name": "Classicism.Meta.Intensional.R3.pairSig_admitted",
+      "lines": [104, 105],
+      "file": "Classicism/Models/R3Pair.lean"},
+     {"name": "Classicism.Meta.Intensional.R3.withPair_isModel",
+      "lines": [121, 121],
+      "file": "Classicism/Models/R3Pair.lean"},
+     {"name":
+      "Classicism.Map.Arguments.independent_pair.independence_signature_r",
+      "lines": [57, 59],
+      "file": "Classicism/MapR3Arguments.lean"},
+     {"name": "Classicism.Meta.Intensional.R3.contrastW1_independentPair",
+      "lines": [748, 787],
+      "file": "Classicism/Models/R3MeetsSym.lean"},
+     {"name": "Classicism.Meta.Intensional.R3.withPair_sigmaIndependentPair",
+      "lines": [123, 130],
+      "file": "Classicism/Models/R3Pair.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R3.pairSig",
+      "lines": [101, 102],
+      "file": "Classicism/Models/R3Pair.lean"},
+     {"name": "Classicism.Meta.Intensional.FunCat.Ob",
+      "lines": [40, 41],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.SymBase.F",
+      "lines": [113, 113],
+      "file": "Classicism/Models/SymBase.lean"},
+     {"name": "Classicism.Meta.Intensional.SymIdeal.contrastBaseW₁",
+      "lines": [308, 309],
+      "file": "Classicism/Models/SymmetricIdealMeets.lean"},
+     {"name": "Classicism.Meta.Intensional.FunCat.instSmallCategoryOb",
+      "lines": [43, 46],
+      "file": "Classicism/Models/Functions.lean"},
+     {"name": "Classicism.Meta.Intensional.R3.withPair",
+      "lines": [116, 119],
+      "file": "Classicism/Models/R3Pair.lean"},
+     {"name": "Classicism.Meta.Intensional.SymBase.model",
+      "lines": [129, 131],
+      "file": "Classicism/Models/SymBase.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.symmetric_qualitative_contrast_at_w1_sigma_independent_pair.independence_signature_r",
+     "lines": [10688, 10690],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "axiom-of-infinity-e":
    {"proofs":
     [{"name": "Classicism.Meta.Intensional.SymBase.model_isModel",
       "lines": [133, 133],
@@ -59131,6 +59229,54 @@
      "lines": [400, 402],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "signature-b-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.MSet.model_isModel",
+      "lines": [82, 82],
+      "file": "Classicism/Semantics/IntensionalExamples.lean"},
+     {"name": "Classicism.Meta.Intensional.R3.trueAtomSig_admitted",
+      "lines": [186, 187],
+      "file": "Classicism/Models/R3Sigma.lean"},
+     {"name": "Classicism.Meta.Intensional.R3.withTrueAtom_isModel",
+      "lines": [231, 231],
+      "file": "Classicism/Models/R3Sigma.lean"},
+     {"name": "Classicism.Map.Arguments.sigma_true_atom_b.signature_b_r",
+      "lines": [48, 51],
+      "file": "Classicism/MapR3Arguments.lean"},
+     {"name": "Classicism.Meta.Intensional.R3.withTrueAtom_sigmaTrueAtom",
+      "lines": [233, 250],
+      "file": "Classicism/Models/R3Sigma.lean"},
+     {"name": "Classicism.Meta.Intensional.R3.actualityContingent_of_full",
+      "lines": [396, 416],
+      "file": "Classicism/Models/R3Sigma.lean"},
+     {"name": "Classicism.Meta.Intensional.MSet.model_full",
+      "lines": [84, 84],
+      "file": "Classicism/Semantics/IntensionalExamples.lean"},
+     {"name": "Classicism.Meta.Intensional.FullActionModels.mset_nonidentity",
+      "lines": [419, 422],
+      "file": "Classicism/Models/FullActionModels.lean"},
+     {"name": "Classicism.Meta.Intensional.Idem.k_ne_one",
+      "lines": [140, 140],
+      "file": "Classicism/Semantics/IntensionalExamples.lean"},
+     {"name": "Classicism.Meta.Intensional.R3.irreversibleArrow_of_full",
+      "lines": [418, 424],
+      "file": "Classicism/Models/R3Sigma.lean"},
+     {"name": "Classicism.Map.Meets.full_idempotent_monoid.unretracted",
+      "lines": [586, 591],
+      "file": "Classicism/MapModels.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R3.trueAtomSig",
+      "lines": [182, 184],
+      "file": "Classicism/Models/R3Sigma.lean"},
+     {"name": "Classicism.Meta.Intensional.R3.withTrueAtom",
+      "lines": [226, 229],
+      "file": "Classicism/Models/R3Sigma.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.full_idempotent_monoid_sigma_true_atom.signature_b_r",
+     "lines": [364, 366],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "rigid-power-r":
    {"proofs":
     [{"name": "Classicism.Meta.Intensional.MSet.model_isModel",
@@ -59475,6 +59621,49 @@
      "lines": [368, 370],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "modal-freedom-signature-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.MSet.model_isModel",
+      "lines": [82, 82],
+      "file": "Classicism/Semantics/IntensionalExamples.lean"},
+     {"name": "Classicism.Meta.Intensional.R3.trueAtomSig_admitted",
+      "lines": [186, 187],
+      "file": "Classicism/Models/R3Sigma.lean"},
+     {"name": "Classicism.Meta.Intensional.R3.withTrueAtom_isModel",
+      "lines": [231, 231],
+      "file": "Classicism/Models/R3Sigma.lean"},
+     {"name":
+      "Classicism.Map.Arguments.sigma_true_atom_modal_freedom.modal_freedom_signature_r",
+      "lines": [38, 42],
+      "file": "Classicism/MapR3Arguments.lean"},
+     {"name": "Classicism.Meta.Intensional.R3.withTrueAtom_sigmaTrueAtom",
+      "lines": [233, 250],
+      "file": "Classicism/Models/R3Sigma.lean"},
+     {"name": "Classicism.Meta.Intensional.R3.actualityContingent_of_full",
+      "lines": [396, 416],
+      "file": "Classicism/Models/R3Sigma.lean"},
+     {"name": "Classicism.Meta.Intensional.MSet.model_full",
+      "lines": [84, 84],
+      "file": "Classicism/Semantics/IntensionalExamples.lean"},
+     {"name": "Classicism.Meta.Intensional.FullActionModels.mset_nonidentity",
+      "lines": [419, 422],
+      "file": "Classicism/Models/FullActionModels.lean"},
+     {"name": "Classicism.Meta.Intensional.Idem.k_ne_one",
+      "lines": [140, 140],
+      "file": "Classicism/Semantics/IntensionalExamples.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R3.trueAtomSig",
+      "lines": [182, 184],
+      "file": "Classicism/Models/R3Sigma.lean"},
+     {"name": "Classicism.Meta.Intensional.R3.withTrueAtom",
+      "lines": [226, 229],
+      "file": "Classicism/Models/R3Sigma.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.full_idempotent_monoid_sigma_true_atom.modal_freedom_signature_r",
+     "lines": [368, 370],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "modal-dot-two":
    {"proofs":
     [{"name": "Classicism.Meta.Intensional.MSet.model_isModel",
@@ -59566,6 +59755,49 @@
     {"name":
      "Classicism.Map.Models.full_idempotent_monoid_sigma_true_atom.infinity_e",
      "lines": [408, 410],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "independence-signature-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.MSet.model_isModel",
+      "lines": [82, 82],
+      "file": "Classicism/Semantics/IntensionalExamples.lean"},
+     {"name": "Classicism.Meta.Intensional.R3.trueAtomSig_admitted",
+      "lines": [186, 187],
+      "file": "Classicism/Models/R3Sigma.lean"},
+     {"name": "Classicism.Meta.Intensional.R3.withTrueAtom_isModel",
+      "lines": [231, 231],
+      "file": "Classicism/Models/R3Sigma.lean"},
+     {"name":
+      "Classicism.Map.Arguments.sigma_true_atom.independence_signature_r",
+      "lines": [29, 32],
+      "file": "Classicism/MapR3Arguments.lean"},
+     {"name": "Classicism.Meta.Intensional.R3.withTrueAtom_sigmaTrueAtom",
+      "lines": [233, 250],
+      "file": "Classicism/Models/R3Sigma.lean"},
+     {"name": "Classicism.Meta.Intensional.R3.actualityContingent_of_full",
+      "lines": [396, 416],
+      "file": "Classicism/Models/R3Sigma.lean"},
+     {"name": "Classicism.Meta.Intensional.MSet.model_full",
+      "lines": [84, 84],
+      "file": "Classicism/Semantics/IntensionalExamples.lean"},
+     {"name": "Classicism.Meta.Intensional.FullActionModels.mset_nonidentity",
+      "lines": [419, 422],
+      "file": "Classicism/Models/FullActionModels.lean"},
+     {"name": "Classicism.Meta.Intensional.Idem.k_ne_one",
+      "lines": [140, 140],
+      "file": "Classicism/Semantics/IntensionalExamples.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R3.trueAtomSig",
+      "lines": [182, 184],
+      "file": "Classicism/Models/R3Sigma.lean"},
+     {"name": "Classicism.Meta.Intensional.R3.withTrueAtom",
+      "lines": [226, 229],
+      "file": "Classicism/Models/R3Sigma.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.full_idempotent_monoid_sigma_true_atom.independence_signature_r",
+     "lines": [372, 374],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "fregean-axiom":
@@ -96493,7 +96725,22 @@
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}}},
  "forms":
- {"weak-rigid-comprehension-r":
+ {"witnessed-possibility-r":
+  {"dual":
+   {"proofs":
+    [{"name": "Classicism.Meta.r3_witnessedPossibility_entails_dual",
+      "lines": [245, 250],
+      "file": "Classicism/Results/SentenceSchemas/R3Duals.lean"},
+     {"name": "Classicism.Meta.r3_witnessedPossibilityDual_entails",
+      "lines": [252, 257],
+      "file": "Classicism/Results/SentenceSchemas/R3Duals.lean"}],
+    "definitions": [],
+    "certificate":
+    {"name": "Classicism.Map.witnessed_possibility_r.dual",
+     "lines": [37, 39],
+     "file": "Classicism/MapR3.lean",
+     "axioms": ["propext", "Quot.sound"]}}},
+  "weak-rigid-comprehension-r":
   {"persistent":
    {"proofs":
     [{"name": "Classicism.P.WeakRigidComprehension.to_persistent",
@@ -96638,6 +96885,21 @@
      "lines": [1313, 1316],
      "file": "Classicism/Map.lean",
      "axioms": ["propext", "Quot.sound"]}}},
+  "signature-b-r":
+  {"dual":
+   {"proofs":
+    [{"name": "Classicism.Meta.r3_signatureB_entails_dual",
+      "lines": [167, 172],
+      "file": "Classicism/Results/SentenceSchemas/R3Duals.lean"},
+     {"name": "Classicism.Meta.r3_signatureBDual_entails",
+      "lines": [174, 179],
+      "file": "Classicism/Results/SentenceSchemas/R3Duals.lean"}],
+    "definitions": [],
+    "certificate":
+    {"name": "Classicism.Map.signature_b_r.dual",
+     "lines": [29, 31],
+     "file": "Classicism/MapR3.lean",
+     "axioms": ["propext", "Quot.sound"]}}},
   "relational-choice-r":
   {"polyadic":
    {"proofs":
@@ -96655,6 +96917,21 @@
     {"name": "Classicism.Map.relational_choice_r.polyadic",
      "lines": [1133, 1135],
      "file": "Classicism/Map.lean",
+     "axioms": ["propext", "Quot.sound"]}}},
+  "pure-b-r":
+  {"dual":
+   {"proofs":
+    [{"name": "Classicism.Meta.r3_signatureB_entails_dual",
+      "lines": [167, 172],
+      "file": "Classicism/Results/SentenceSchemas/R3Duals.lean"},
+     {"name": "Classicism.Meta.r3_signatureBDual_entails",
+      "lines": [174, 179],
+      "file": "Classicism/Results/SentenceSchemas/R3Duals.lean"}],
+    "definitions": [],
+    "certificate":
+    {"name": "Classicism.Map.pure_b_r.dual",
+     "lines": [33, 35],
+     "file": "Classicism/MapR3.lean",
      "axioms": ["propext", "Quot.sound"]}}},
   "potential-infinity-t":
   {"possible-peano":
@@ -96778,6 +97055,21 @@
      "lines": [2390, 2393],
      "file": "Classicism/Map.lean",
      "axioms": ["propext", "Quot.sound"]}}},
+  "possibly-witnessed-possibility-r":
+  {"dual":
+   {"proofs":
+    [{"name": "Classicism.Meta.r3_possiblyWitnessedPossibility_entails_dual",
+      "lines": [275, 281],
+      "file": "Classicism/Results/SentenceSchemas/R3Duals.lean"},
+     {"name": "Classicism.Meta.r3_possiblyWitnessedPossibilityDual_entails",
+      "lines": [283, 289],
+      "file": "Classicism/Results/SentenceSchemas/R3Duals.lean"}],
+    "definitions": [],
+    "certificate":
+    {"name": "Classicism.Map.possibly_witnessed_possibility_r.dual",
+     "lines": [46, 49],
+     "file": "Classicism/MapR3.lean",
+     "axioms": ["propext", "Quot.sound"]}}},
   "plenitude-r":
   {"polyadic":
    {"proofs":
@@ -96795,6 +97087,36 @@
     {"name": "Classicism.Map.plenitude_r.polyadic",
      "lines": [1141, 1143],
      "file": "Classicism/Map.lean",
+     "axioms": ["propext", "Quot.sound"]}}},
+  "no-pure-contingency-r":
+  {"dual":
+   {"proofs":
+    [{"name": "Classicism.Meta.r3_noContingency_entails_dual",
+      "lines": [153, 158],
+      "file": "Classicism/Results/SentenceSchemas/R3Duals.lean"},
+     {"name": "Classicism.Meta.r3_noContingencyDual_entails",
+      "lines": [160, 165],
+      "file": "Classicism/Results/SentenceSchemas/R3Duals.lean"}],
+    "definitions": [],
+    "certificate":
+    {"name": "Classicism.Map.no_pure_contingency_r.dual",
+     "lines": [25, 27],
+     "file": "Classicism/MapR3.lean",
+     "axioms": ["propext", "Quot.sound"]}}},
+  "no-contingency-signature-r":
+  {"dual":
+   {"proofs":
+    [{"name": "Classicism.Meta.r3_noContingency_entails_dual",
+      "lines": [153, 158],
+      "file": "Classicism/Results/SentenceSchemas/R3Duals.lean"},
+     {"name": "Classicism.Meta.r3_noContingencyDual_entails",
+      "lines": [160, 165],
+      "file": "Classicism/Results/SentenceSchemas/R3Duals.lean"}],
+    "definitions": [],
+    "certificate":
+    {"name": "Classicism.Map.no_contingency_signature_r.dual",
+     "lines": [21, 23],
+     "file": "Classicism/MapR3.lean",
      "axioms": ["propext", "Quot.sound"]}}},
   "necessary-weak-rigid-comprehension-r":
   {"persistent":
@@ -97221,6 +97543,27 @@
      "lines": [1268, 1271],
      "file": "Classicism/Map.lean",
      "axioms": ["propext", "Quot.sound"]}}},
+  "necessary-countable-boolean-completeness-r":
+  {"glb":
+   {"proofs":
+    [{"name": "Classicism.P.NecCountableBooleanCompleteness.to_glb",
+      "lines": [59, 62],
+      "file": "Classicism/Principles/R3.lean"},
+     {"name": "Classicism.P.NecCountableBooleanCompleteness.of_glb",
+      "lines": [64, 67],
+      "file": "Classicism/Principles/R3.lean"}],
+    "definitions":
+    [{"name": "Classicism.P.NecCountableBooleanCompleteness",
+      "lines": [118, 120],
+      "file": "Classicism/Principles/Lattice.lean"},
+     {"name": "Classicism.P.NecCountableBooleanCompletenessGLB",
+      "lines": [22, 24],
+      "file": "Classicism/Principles/R3.lean"}],
+    "certificate":
+    {"name": "Classicism.Map.necessary_countable_boolean_completeness_r.glb",
+     "lines": [64, 68],
+     "file": "Classicism/MapR3.lean",
+     "axioms": ["propext", "Quot.sound"]}}},
   "necessary-boolean-completeness-t":
   {"lub":
    {"proofs":
@@ -97407,6 +97750,21 @@
      "lines": [1219, 1222],
      "file": "Classicism/Map.lean",
      "axioms": ["propext", "Quot.sound"]}}},
+  "modal-freedom-signature-r":
+  {"dual":
+   {"proofs":
+    [{"name": "Classicism.Meta.r3_modalFreedom_entails_dual",
+      "lines": [307, 311],
+      "file": "Classicism/Results/SentenceSchemas/R3Duals.lean"},
+     {"name": "Classicism.Meta.r3_modalFreedomDual_entails",
+      "lines": [313, 317],
+      "file": "Classicism/Results/SentenceSchemas/R3Duals.lean"}],
+    "definitions": [],
+    "certificate":
+    {"name": "Classicism.Map.modal_freedom_signature_r.dual",
+     "lines": [55, 57],
+     "file": "Classicism/MapR3.lean",
+     "axioms": ["propext", "Quot.sound"]}}},
   "modal-five":
   {"dual":
    {"proofs":
@@ -97511,6 +97869,21 @@
     {"name": "Classicism.Map.mckinsey.settled",
      "lines": [23, 26],
      "file": "Classicism/MapAdvancedModal.lean",
+     "axioms": ["propext", "Quot.sound"]}}},
+  "logical-necessity-r":
+  {"dual":
+   {"proofs":
+    [{"name": "Classicism.Meta.r3_logicalNecessity_entails_dual",
+      "lines": [291, 297],
+      "file": "Classicism/Results/SentenceSchemas/R3Duals.lean"},
+     {"name": "Classicism.Meta.r3_logicalNecessityDual_entails",
+      "lines": [299, 305],
+      "file": "Classicism/Results/SentenceSchemas/R3Duals.lean"}],
+    "definitions": [],
+    "certificate":
+    {"name": "Classicism.Map.logical_necessity_r.dual",
+     "lines": [51, 53],
+     "file": "Classicism/MapR3.lean",
      "axioms": ["propext", "Quot.sound"]}}},
   "irrecoverability":
   {"neighbourhood":
@@ -97729,6 +98102,42 @@
     {"name": "Classicism.Map.distinctness_necessary_r.dual",
      "lines": [1189, 1192],
      "file": "Classicism/Map.lean",
+     "axioms": ["propext", "Quot.sound"]}}},
+  "countable-boolean-completeness-r":
+  {"glb":
+   {"proofs":
+    [{"name": "Classicism.P.CountableBooleanCompleteness.to_glb",
+      "lines": [36, 47],
+      "file": "Classicism/Principles/R3.lean"},
+     {"name": "Classicism.P.CountableBooleanCompleteness.of_glb",
+      "lines": [49, 57],
+      "file": "Classicism/Principles/R3.lean"}],
+    "definitions":
+    [{"name": "Classicism.P.CountableBooleanCompleteness",
+      "lines": [113, 116],
+      "file": "Classicism/Principles/Lattice.lean"},
+     {"name": "Classicism.P.CountableBooleanCompletenessGLB",
+      "lines": [18, 20],
+      "file": "Classicism/Principles/R3.lean"}],
+    "certificate":
+    {"name": "Classicism.Map.countable_boolean_completeness_r.glb",
+     "lines": [59, 62],
+     "file": "Classicism/MapR3.lean",
+     "axioms": ["propext", "Quot.sound"]}}},
+  "converse-witnessed-possibility-r":
+  {"dual":
+   {"proofs":
+    [{"name": "Classicism.Meta.r3_converseWitnessedPossibility_entails_dual",
+      "lines": [259, 265],
+      "file": "Classicism/Results/SentenceSchemas/R3Duals.lean"},
+     {"name": "Classicism.Meta.r3_converseWitnessedPossibilityDual_entails",
+      "lines": [267, 273],
+      "file": "Classicism/Results/SentenceSchemas/R3Duals.lean"}],
+    "definitions": [],
+    "certificate":
+    {"name": "Classicism.Map.converse_witnessed_possibility_r.dual",
+     "lines": [41, 44],
+     "file": "Classicism/MapR3.lean",
      "axioms": ["propext", "Quot.sound"]}}},
   "boolean-completeness-t":
   {"lub":
@@ -98625,6 +99034,10 @@
   {"name": "Classicism.P.NecCountableBooleanCompletenessT",
    "lines": [141, 143],
    "file": "Classicism/Principles/Instances.lean"},
+  "Classicism.P.NecCountableBooleanCompletenessGLB":
+  {"name": "Classicism.P.NecCountableBooleanCompletenessGLB",
+   "lines": [22, 24],
+   "file": "Classicism/Principles/R3.lean"},
   "Classicism.P.NecCountableBooleanCompleteness":
   {"name": "Classicism.P.NecCountableBooleanCompleteness",
    "lines": [118, 120],
@@ -98937,6 +99350,10 @@
   {"name": "Classicism.P.CountableBooleanCompletenessT",
    "lines": [138, 140],
    "file": "Classicism/Principles/Instances.lean"},
+  "Classicism.P.CountableBooleanCompletenessGLB":
+  {"name": "Classicism.P.CountableBooleanCompletenessGLB",
+   "lines": [18, 20],
+   "file": "Classicism/Principles/R3.lean"},
   "Classicism.P.CountableBooleanCompleteness":
   {"name": "Classicism.P.CountableBooleanCompleteness",
    "lines": [113, 116],
@@ -100118,6 +100535,40 @@
     "lines": [273, 277],
     "file": "Classicism/MapFrameArguments.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "sigma-true-atom/independence-signature-r":
+  {"proofs":
+   [{"name":
+     "Classicism.Meta.Intensional.R3.not_holdsAx_independence_of_sigmaTrueAtom",
+     "lines": [305, 329],
+     "file": "Classicism/Models/R3Sigma.lean"}],
+   "certificate":
+   {"name": "Classicism.Map.Arguments.sigma_true_atom.independence_signature_r",
+    "lines": [29, 32],
+    "file": "Classicism/MapR3Arguments.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "sigma-true-atom-modal-freedom/modal-freedom-signature-r":
+  {"proofs":
+   [{"name":
+     "Classicism.Meta.Intensional.R3.not_holdsAx_modalFreedom_of_sigmaTrueAtom",
+     "lines": [331, 352],
+     "file": "Classicism/Models/R3Sigma.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.Arguments.sigma_true_atom_modal_freedom.modal_freedom_signature_r",
+    "lines": [38, 42],
+    "file": "Classicism/MapR3Arguments.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "sigma-true-atom-b/signature-b-r":
+  {"proofs":
+   [{"name":
+     "Classicism.Meta.Intensional.R3.not_holdsAx_signatureB_of_sigmaTrueAtom",
+     "lines": [354, 371],
+     "file": "Classicism/Models/R3Sigma.lean"}],
+   "certificate":
+   {"name": "Classicism.Map.Arguments.sigma_true_atom_b.signature_b_r",
+    "lines": [48, 51],
+    "file": "Classicism/MapR3Arguments.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "sigma-top/independence-signature-r":
   {"proofs":
    [{"name":
@@ -100642,6 +101093,28 @@
     "Classicism.Map.Arguments.infinitely_many_individuals.axiom_of_infinity_e",
     "lines": [187, 194],
     "file": "Classicism/MapArguments.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "independent-pair/modal-freedom-signature-r":
+  {"proofs":
+   [{"name": "Classicism.Meta.Intensional.R3.not_holdsAx_modalFreedom_of_pair",
+     "lines": [223, 241],
+     "file": "Classicism/Models/R3Pair.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.Arguments.independent_pair.modal_freedom_signature_r",
+    "lines": [61, 63],
+    "file": "Classicism/MapR3Arguments.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "independent-pair/independence-signature-r":
+  {"proofs":
+   [{"name": "Classicism.Meta.Intensional.R3.holdsAx_independence_of_pair",
+     "lines": [190, 201],
+     "file": "Classicism/Models/R3Pair.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.Arguments.independent_pair.independence_signature_r",
+    "lines": [57, 59],
+    "file": "Classicism/MapR3Arguments.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "incomparable-necessary-dot-three/necessary-modal-dot-three":
   {"proofs":

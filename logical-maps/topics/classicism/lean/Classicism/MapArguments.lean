@@ -22,6 +22,8 @@ import Classicism.MapL7Arguments
 import Classicism.MapR1Arguments
 -- cloud/r2-finite-counting (12 December 2026)
 import Classicism.MapR2Arguments
+-- cloud/r3-sigma-interpretations (12 December 2026)
+import Classicism.MapR3Arguments
 
 /-!
 # The map's general arguments, certified

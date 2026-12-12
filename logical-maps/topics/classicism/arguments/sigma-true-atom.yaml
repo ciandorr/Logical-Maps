@@ -21,3 +21,8 @@ revisions:
   by: Claude Opus 5.5 (Anthropic), at Cian Dorr's direction
   note: >-
     The verbatim copies in ten records (finite-support, symmetric and full action models) stated once for the topic. Its B clause is now sigma-true-atom-b, which needs an arrow from which the actual world is out of reach. "$a$ is fixed by no arrow but the identity" became "some arrow does not fix $a$": in a symmetric model the actual-world proposition is the symmetry group, which its members fix, and the conclusion needs only the weaker claim.
+# cloud/r3-sigma-interpretations (12 December 2026): proved in Lean (Classicism/MapR3Arguments.lean),
+# for every intensional action model meeting the conditions. The other failures follow on the map.
+lean:
+- fails: independence-signature-r
+  ref: Classicism.Map.Arguments.sigma_true_atom.independence_signature_r

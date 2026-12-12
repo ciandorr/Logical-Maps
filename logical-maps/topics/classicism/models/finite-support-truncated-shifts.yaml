@@ -249,6 +249,8 @@ lean:
     no-least-pinned-cover: Classicism.Meta.Intensional.Monoids.shifts_noLeastPinnedCover
     pinned-atoms: Classicism.Meta.Intensional.MonoidModel.pinnedAtoms_of_singletons Classicism.Meta.Intensional.Monoids.Shifts.singletons
     arrows-finitely-determined: Classicism.Meta.Intensional.Monoids.shifts_arrowsFinitelyDetermined
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    actuality-contingent: 'Classicism.Meta.Intensional.R3.actualityContingent_monoid (Classicism.Meta.Intensional.MonoidModel.actualWorldPinned_of_onePinned _ Classicism.Meta.Intensional.Monoids.Shifts.onePinned) Classicism.Meta.Intensional.R3.shifts_ne_one'
   verdicts:
   - fails: boolean-completeness-r
     ref: Classicism.Map.Models.finite_support_truncated_shifts.boolean_completeness_r

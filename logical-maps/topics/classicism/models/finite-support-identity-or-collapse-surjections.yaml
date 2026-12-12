@@ -263,6 +263,9 @@ lean:
     infinitely-many-propositions: 'Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.monoSurj01)'
     # cloud/l7-finite-support-group (12 December 2026)
     no-least-pinned-cover: Classicism.Meta.Intensional.Monoids.monoSurj01_noLeastPinnedCover
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    actuality-contingent: 'Classicism.Meta.Intensional.R3.actualityContingent_monoid (Classicism.Meta.Intensional.MonoidModel.actualWorldPinned_of_onePinned _ Classicism.Meta.Intensional.Monoids.MonoSurj01.onePinned) (Classicism.Map.Meets.finite_support_identity_or_collapse_surjections.collapse_unpinned).2.1'
+    independent-pair: 'Classicism.Meta.Intensional.R3.monoSurj01_independentPair'
   verdicts:
   - fails: boolean-completeness-r
     ref: Classicism.Map.Models.finite_support_identity_or_collapse_surjections.boolean_completeness_r

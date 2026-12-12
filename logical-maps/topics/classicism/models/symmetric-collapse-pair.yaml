@@ -347,3 +347,7 @@ lean:
     infinitely-many-individuals-everywhere: Classicism.Meta.Intensional.Premodel.InfinitelyManyIndividuals.everywhere (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _) (Classicism.Meta.Intensional.SymIdeal.infinitelyManyIndividuals Classicism.Meta.Intensional.SymIdeal.collapsePair)
     # cloud/r1-arithmetic-models (12 December 2026)
     finitely-pinned-domains: Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    independent-pair: 'Classicism.Meta.Intensional.R3.collapsePair_independentPair'
+    actuality-contingent: 'Classicism.Meta.Intensional.R3.collapsePair_actualityContingent'
+    irreversible-arrow: 'Classicism.Meta.Intensional.R3.collapsePair_irreversibleArrow'

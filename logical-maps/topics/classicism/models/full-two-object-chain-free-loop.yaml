@@ -186,6 +186,8 @@ lean:
     infinitely-many-propositions-eventually-everywhere: 'Classicism.Meta.Intensional.R2Meets.chainLoop_infinitelyManyPropositionsEventuallyEverywhere'
     comparable-free-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.chainLoop_comparableFreeArrowsEverywhere'
     uniquely-factored-free-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.chainLoop_uniquelyFactoredFreeArrowsEverywhere'
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    actuality-contingent: 'Classicism.Meta.Intensional.R3.actualityContingent_of_full (A := Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.chainLoop_nonidentity)'
   variants:
     individuals-fixed-infinite:
       model: Classicism.Meta.Intensional.SmallFull.chainLoopNatModel
@@ -217,3 +219,5 @@ lean:
         infinitely-many-propositions-eventually-everywhere: 'Classicism.Meta.Intensional.R2Meets.chainLoop_infinitelyManyPropositionsEventuallyEverywhere'
         comparable-free-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.chainLoop_comparableFreeArrowsEverywhere'
         uniquely-factored-free-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.chainLoop_uniquelyFactoredFreeArrowsEverywhere'
+        # cloud/r3-sigma-interpretations (12 December 2026)
+        actuality-contingent: 'Classicism.Meta.Intensional.R3.actualityContingent_of_full (A := Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.chainLoop_nonidentity)'

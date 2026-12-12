@@ -124,3 +124,5 @@ import Classicism.MapL5
 import Classicism.MapR7
 -- cloud/r6-result-models (12 December 2026)
 import Classicism.MapR6
+-- cloud/r3-sigma-interpretations (12 December 2026)
+import Classicism.MapR3

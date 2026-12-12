@@ -246,6 +246,8 @@ lean:
     # cloud/l7-finite-support-group (12 December 2026)
     no-least-pinned-cover: Classicism.Meta.Intensional.Monoids.monoSurj_noLeastPinnedCover
     evens-avoidable: Classicism.Meta.Intensional.Monoids.monoSurj_evensAvoidable
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    independent-pair: 'Classicism.Meta.Intensional.R3.monoSurj_independentPair'
   verdicts:
   - holds: atomlessness
     ref: Classicism.Map.Models.finite_support_monotone_surjections.atomlessness

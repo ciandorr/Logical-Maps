@@ -8,6 +8,7 @@ variants:
 - id: necessitated
   lean:
     ref: Classicism.P.FinitudeNecessitated.listSchemaIn
+    status: stated
   name: Necessitated form
   statement: Necessarily, every type is finite.
   formal: $\Box\operatorname{Finite}(\lambda\bar x^{\bar\sigma}\,.\,\top)$

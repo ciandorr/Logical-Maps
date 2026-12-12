@@ -11,7 +11,7 @@ certificate:
   recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 9 December 2026
   checked_by: []
   date: '2026-12-09'
-  lean: none
+  lean: verified
   lean_ref: Classicism.Map.grz_implies_mckinsey
 sources:
 - Cian Dorr, suggestion of 9 December 2026.

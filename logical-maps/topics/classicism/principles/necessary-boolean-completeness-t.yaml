@@ -26,6 +26,7 @@ variants:
   lean:
     ref: Classicism.P.NecBooleanCompletenessTLUB.schemaIn
     equivalence_ref: Classicism.Map.necessary_boolean_completeness_t.lub
+    status: verified
   name: Least-upper-bound form
   statement: Necessarily, every property of propositions has a least upper bound.
   formal: $\Box\forall X^{tt}\, .\,\exists p\, .\,\operatorname{LUB}_t(p,X)$

@@ -2046,6 +2046,39 @@
     "lines": [1778, 1780],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
+  "no-pure-contingency-and-modal-dot-two-imply-necessary-modal-dot-two":
+  {"proofs":
+   [{"name": "Classicism.Meta.npc_union_entails_box_pure",
+     "lines": [73, 77],
+     "file": "Classicism/Results/SentenceSchemas/Contingency.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.no_pure_contingency_and_modal_dot_two_imply_necessary_modal_dot_two",
+    "lines": [121, 123],
+    "file": "Classicism/MapAdvancedModal.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "no-pure-contingency-and-modal-dot-three-imply-necessary-modal-dot-three":
+  {"proofs":
+   [{"name": "Classicism.Meta.npc_union_entails_box_pure",
+     "lines": [73, 77],
+     "file": "Classicism/Results/SentenceSchemas/Contingency.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.no_pure_contingency_and_modal_dot_three_imply_necessary_modal_dot_three",
+    "lines": [125, 127],
+    "file": "Classicism/MapAdvancedModal.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "no-pure-contingency-and-mckinsey-imply-necessary-mckinsey":
+  {"proofs":
+   [{"name": "Classicism.Meta.npc_union_entails_box_pure",
+     "lines": [73, 77],
+     "file": "Classicism/Results/SentenceSchemas/Contingency.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.no_pure_contingency_and_mckinsey_imply_necessary_mckinsey",
+    "lines": [117, 119],
+    "file": "Classicism/MapAdvancedModal.lean",
+    "axioms": ["propext", "Quot.sound"]}},
   "no-pure-contingency-and-irrecoverability-imply-necessary-irrecoverability":
   {"proofs":
    [{"name": "Classicism.Meta.npc_union_entails_box_pure",
@@ -3966,6 +3999,51 @@
     "lines": [647, 649],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
+  "necessary-modal-dot-two-implies-modal-dot-two":
+  {"proofs":
+   [{"name": "Classicism.Proofs.necessary_modal_dot_two_implies_modal_dot_two",
+     "lines": [23, 24],
+     "file": "Classicism/Results/Records/AdvancedModal.lean"}],
+   "certificate":
+   {"name": "Classicism.Map.necessary_modal_dot_two_implies_modal_dot_two",
+    "lines": [59, 61],
+    "file": "Classicism/MapAdvancedModal.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "necessary-modal-dot-three-implies-necessary-modal-dot-two":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.necessary_modal_dot_three_implies_necessary_modal_dot_two",
+     "lines": [73, 76],
+     "file": "Classicism/Results/Records/AdvancedModal.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.necessary_modal_dot_three_implies_necessary_modal_dot_two",
+    "lines": [83, 85],
+    "file": "Classicism/MapAdvancedModal.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "necessary-modal-dot-three-implies-modal-dot-three":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.necessary_modal_dot_three_implies_modal_dot_three",
+     "lines": [25, 26],
+     "file": "Classicism/Results/Records/AdvancedModal.lean"}],
+   "certificate":
+   {"name": "Classicism.Map.necessary_modal_dot_three_implies_modal_dot_three",
+    "lines": [63, 65],
+    "file": "Classicism/MapAdvancedModal.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "necessary-modal-b-implies-necessary-irrecoverability":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.necessary_modal_b_implies_necessary_irrecoverability",
+     "lines": [95, 99],
+     "file": "Classicism/Results/Records/AdvancedModal.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.necessary_modal_b_implies_necessary_irrecoverability",
+    "lines": [95, 97],
+    "file": "Classicism/MapAdvancedModal.lean",
+    "axioms": ["propext", "Quot.sound"]}},
   "necessary-modal-b-implies-necessary-distinctness-necessary-r":
   {"proofs":
    [{"name":
@@ -3987,6 +4065,16 @@
    {"name": "Classicism.Map.necessary_modal_b_implies_modal_b",
     "lines": [639, 641],
     "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "necessary-mckinsey-implies-mckinsey":
+  {"proofs":
+   [{"name": "Classicism.Proofs.necessary_mckinsey_implies_mckinsey",
+     "lines": [21, 22],
+     "file": "Classicism/Results/Records/AdvancedModal.lean"}],
+   "certificate":
+   {"name": "Classicism.Map.necessary_mckinsey_implies_mckinsey",
+    "lines": [55, 57],
+    "file": "Classicism/MapAdvancedModal.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-irrecoverability-implies-irrecoverability":
   {"proofs":
@@ -4047,6 +4135,16 @@
     "Classicism.Map.necessary_grz_implies_necessary_truths_are_nd_necessary",
     "lines": [2614, 2616],
     "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "necessary-grz-implies-necessary-mckinsey":
+  {"proofs":
+   [{"name": "Classicism.Proofs.necessary_grz_implies_necessary_mckinsey",
+     "lines": [69, 71],
+     "file": "Classicism/Results/Records/AdvancedModal.lean"}],
+   "certificate":
+   {"name": "Classicism.Map.necessary_grz_implies_necessary_mckinsey",
+    "lines": [79, 81],
+    "file": "Classicism/MapAdvancedModal.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-grz-implies-necessary-irrecoverability":
   {"proofs":
@@ -5661,6 +5759,16 @@
     "lines": [221, 223],
     "file": "Classicism/MapAtoms.lean",
     "axioms": ["propext", "Quot.sound"]}},
+  "modal-five-implies-modal-dot-three":
+  {"proofs":
+   [{"name": "Classicism.Proofs.modal_five_implies_modal_dot_three",
+     "lines": [42, 49],
+     "file": "Classicism/Results/Records/AdvancedModal.lean"}],
+   "certificate":
+   {"name": "Classicism.Map.modal_five_implies_modal_dot_three",
+    "lines": [71, 73],
+    "file": "Classicism/MapAdvancedModal.lean",
+    "axioms": ["propext", "Quot.sound"]}},
   "modal-five-implies-modal-b":
   {"proofs":
    [{"name": "Classicism.Proofs.modal_five_implies_modal_b",
@@ -5670,6 +5778,16 @@
    {"name": "Classicism.Map.modal_five_implies_modal_b",
     "lines": [503, 505],
     "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "modal-dot-three-implies-modal-dot-two":
+  {"proofs":
+   [{"name": "Classicism.Proofs.modal_dot_three_implies_modal_dot_two",
+     "lines": [30, 40],
+     "file": "Classicism/Results/Records/AdvancedModal.lean"}],
+   "certificate":
+   {"name": "Classicism.Map.modal_dot_three_implies_modal_dot_two",
+    "lines": [67, 69],
+    "file": "Classicism/MapAdvancedModal.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "modal-b-implies-signature-b-r":
   {"proofs":
@@ -5691,6 +5809,16 @@
     "lines": [495, 497],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
+  "modal-b-implies-irrecoverability":
+  {"proofs":
+   [{"name": "Classicism.Proofs.modal_b_implies_irrecoverability",
+     "lines": [88, 93],
+     "file": "Classicism/Results/Records/AdvancedModal.lean"}],
+   "certificate":
+   {"name": "Classicism.Map.modal_b_implies_irrecoverability",
+    "lines": [91, 93],
+    "file": "Classicism/MapAdvancedModal.lean",
+    "axioms": ["propext", "Quot.sound"]}},
   "modal-b-implies-distinctness-necessary-r":
   {"proofs":
    [{"name": "Classicism.Proofs.modal_b_implies_distinctness_necessary_r",
@@ -5710,6 +5838,16 @@
    {"name": "Classicism.Map.modal_b_and_five_implies_nd_imply_barcan",
     "lines": [487, 489],
     "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "mckinsey-and-five-imply-fregean-axiom":
+  {"proofs":
+   [{"name": "Classicism.Proofs.mckinsey_and_five_imply_fregean_axiom",
+     "lines": [78, 86],
+     "file": "Classicism/Results/Records/AdvancedModal.lean"}],
+   "certificate":
+   {"name": "Classicism.Map.mckinsey_and_five_imply_fregean_axiom",
+    "lines": [87, 89],
+    "file": "Classicism/MapAdvancedModal.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "maximalist-distinctness-incompatible-with-necessary-weakly-inextensible-comprehension-r":
   {"proofs":
@@ -5823,6 +5961,17 @@
     "lines": [476, 478],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "maximalist-distinctness-incompatible-with-necessary-mckinsey":
+  {"proofs":
+   [{"name": "Classicism.Meta.maximalist_necMcKinsey_inconsistent",
+     "lines": [86, 91],
+     "file": "Classicism/Results/Other/AdvancedModalWitnesses.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.maximalist_distinctness_incompatible_with_necessary_mckinsey",
+    "lines": [137, 139],
+    "file": "Classicism/MapAdvancedModal.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "maximalist-distinctness-incompatible-with-necessary-functionality-r":
   {"proofs":
    [{"name": "Classicism.Meta.maximalist_necFunctionality_inconsistent",
@@ -5932,6 +6081,31 @@
     "lines": [442, 444],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "maximalist-distinctness-incompatible-with-modal-dot-two":
+  {"proofs":
+   [{"name": "Classicism.Meta.maximalist_dotTwo_inconsistent",
+     "lines": [93, 106],
+     "file": "Classicism/Results/Other/AdvancedModalWitnesses.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.maximalist_distinctness_incompatible_with_modal_dot_two",
+    "lines": [141, 143],
+    "file": "Classicism/MapAdvancedModal.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "maximalist-distinctness-implies-mckinsey":
+  {"proofs":
+   [{"name":
+     "Classicism.Meta.distinctness_schema_r_implies_possibility_schema_r",
+     "lines": [65, 68],
+     "file": "Classicism/Results/SentenceSchemas/PossibilityDistinctness.lean"},
+    {"name": "Classicism.Meta.possibility_entails_mcKinsey",
+     "lines": [46, 51],
+     "file": "Classicism/Results/Other/AdvancedModalWitnesses.lean"}],
+   "certificate":
+   {"name": "Classicism.Map.maximalist_distinctness_implies_mckinsey",
+    "lines": [133, 135],
+    "file": "Classicism/MapAdvancedModal.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "maximalism-signature-incompatible-with-strong-possibility-pure":
   {"proofs":
    [{"name":
@@ -6007,6 +6181,16 @@
     "Classicism.Map.inextensible_comprehension_r_implies_weakly_inextensible_comprehension_r",
     "lines": [426, 428],
     "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "grz-implies-mckinsey":
+  {"proofs":
+   [{"name": "Classicism.Proofs.grz_implies_mckinsey",
+     "lines": [62, 67],
+     "file": "Classicism/Results/Records/AdvancedModal.lean"}],
+   "certificate":
+   {"name": "Classicism.Map.grz_implies_mckinsey",
+    "lines": [75, 77],
+    "file": "Classicism/MapAdvancedModal.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "grz-implies-irrecoverability":
   {"proofs":
@@ -6165,6 +6349,16 @@
     "Classicism.Map.fregean_axiom_implies_necessary_distinctness_necessary_r",
     "lines": [382, 384],
     "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "fregean-axiom-implies-grz":
+  {"proofs":
+   [{"name": "Classicism.Proofs.fregean_axiom_implies_grz",
+     "lines": [101, 105],
+     "file": "Classicism/Results/Records/AdvancedModal.lean"}],
+   "certificate":
+   {"name": "Classicism.Map.fregean_axiom_implies_grz",
+    "lines": [99, 101],
+    "file": "Classicism/MapAdvancedModal.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "fregean-axiom-implies-extensionality-r":
   {"proofs":
@@ -6853,6 +7047,18 @@
     "lines": [1722, 1724],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
+  "barcan-t-mckinsey-and-modal-dot-two-imply-necessary-mckinsey":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.barcan_t_mckinsey_and_modal_dot_two_imply_necessary_mckinsey",
+     "lines": [149, 152],
+     "file": "Classicism/Results/Records/AdvancedModal.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.barcan_t_mckinsey_and_modal_dot_two_imply_necessary_mckinsey",
+    "lines": [111, 113],
+    "file": "Classicism/MapAdvancedModal.lean",
+    "axioms": ["propext", "Quot.sound"]}},
   "barcan-t-implies-atoms-are-strong-atoms-t":
   {"proofs":
    [{"name": "Classicism.Proofs.barcan_t_implies_atoms_are_strong_atoms_t",
@@ -6874,6 +7080,30 @@
     "Classicism.Map.barcan_t_and_necessary_actuality_imply_self_atomicity_t",
     "lines": [209, 211],
     "file": "Classicism/MapAtoms.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "barcan-t-and-modal-dot-two-imply-necessary-modal-dot-two":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.barcan_t_and_modal_dot_two_imply_necessary_modal_dot_two",
+     "lines": [120, 123],
+     "file": "Classicism/Results/Records/AdvancedModal.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.barcan_t_and_modal_dot_two_imply_necessary_modal_dot_two",
+    "lines": [103, 105],
+    "file": "Classicism/MapAdvancedModal.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "barcan-t-and-modal-dot-three-imply-necessary-modal-dot-three":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.barcan_t_and_modal_dot_three_imply_necessary_modal_dot_three",
+     "lines": [134, 138],
+     "file": "Classicism/Results/Records/AdvancedModal.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.barcan_t_and_modal_dot_three_imply_necessary_modal_dot_three",
+    "lines": [107, 109],
+    "file": "Classicism/MapAdvancedModal.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "barcan-t-and-grz-imply-necessary-grz":
   {"proofs":
@@ -31980,6 +32210,27 @@
      "lines": [1248, 1251],
      "file": "Classicism/Map.lean",
      "axioms": ["propext", "Quot.sound"]}}},
+  "necessary-truths-are-nd-necessary":
+  {"dual":
+   {"proofs":
+    [{"name": "Classicism.P.NecTruthsAreNDNecessary.to_dual",
+      "lines": [131, 133],
+      "file": "Classicism/Principles/AdvancedModal.lean"},
+     {"name": "Classicism.P.NecTruthsAreNDNecessary.of_dual",
+      "lines": [134, 136],
+      "file": "Classicism/Principles/AdvancedModal.lean"}],
+    "definitions":
+    [{"name": "Classicism.P.NecTruthsAreNDNecessary",
+      "lines": [71, 72],
+      "file": "Classicism/Principles/Schematic.lean"},
+     {"name": "Classicism.P.NecTruthsAreNDNecessaryDual",
+      "lines": [129, 130],
+      "file": "Classicism/Principles/AdvancedModal.lean"}],
+    "certificate":
+    {"name": "Classicism.Map.necessary_truths_are_nd_necessary.dual",
+     "lines": [48, 51],
+     "file": "Classicism/MapAdvancedModal.lean",
+     "axioms": ["propext", "Quot.sound"]}}},
   "necessary-tractarianism-r":
   {"polyadic":
    {"proofs":
@@ -32363,6 +32614,27 @@
      "lines": [1268, 1271],
      "file": "Classicism/Map.lean",
      "axioms": ["propext", "Quot.sound"]}}},
+  "necessary-boolean-completeness-t":
+  {"lub":
+   {"proofs":
+    [{"name": "Classicism.P.NecBooleanCompletenessT.to_lub",
+      "lines": [122, 124],
+      "file": "Classicism/Principles/AdvancedModal.lean"},
+     {"name": "Classicism.P.NecBooleanCompletenessT.of_lub",
+      "lines": [125, 127],
+      "file": "Classicism/Principles/AdvancedModal.lean"}],
+    "definitions":
+    [{"name": "Classicism.P.NecBooleanCompletenessT",
+      "lines": [135, 136],
+      "file": "Classicism/Principles/Instances.lean"},
+     {"name": "Classicism.P.NecBooleanCompletenessTLUB",
+      "lines": [120, 121],
+      "file": "Classicism/Principles/AdvancedModal.lean"}],
+    "certificate":
+    {"name": "Classicism.Map.necessary_boolean_completeness_t.lub",
+     "lines": [43, 46],
+     "file": "Classicism/MapAdvancedModal.lean",
+     "axioms": ["propext", "Quot.sound"]}}},
   "necessary-boolean-completeness-r":
   {"lub":
    {"proofs":
@@ -32486,6 +32758,27 @@
      "lines": [1224, 1227],
      "file": "Classicism/Map.lean",
      "axioms": ["propext", "Quot.sound"]}}},
+  "necessary-atomicity-t":
+  {"dual":
+   {"proofs":
+    [{"name": "Classicism.P.NecAtomicityT.to_dual",
+      "lines": [113, 115],
+      "file": "Classicism/Principles/AdvancedModal.lean"},
+     {"name": "Classicism.P.NecAtomicityT.of_dual",
+      "lines": [116, 118],
+      "file": "Classicism/Principles/AdvancedModal.lean"}],
+    "definitions":
+    [{"name": "Classicism.P.NecAtomicityT",
+      "lines": [133, 134],
+      "file": "Classicism/Principles/Instances.lean"},
+     {"name": "Classicism.P.NecAtomicityTDual",
+      "lines": [111, 112],
+      "file": "Classicism/Principles/AdvancedModal.lean"}],
+    "certificate":
+    {"name": "Classicism.Map.necessary_atomicity_t.dual",
+     "lines": [38, 41],
+     "file": "Classicism/MapAdvancedModal.lean",
+     "axioms": ["propext", "Quot.sound"]}}},
   "necessary-atomicity-r":
   {"dual":
    {"proofs":
@@ -32528,6 +32821,48 @@
      "lines": [1214, 1217],
      "file": "Classicism/Map.lean",
      "axioms": ["propext", "Quot.sound"]}}},
+  "modal-dot-two":
+  {"convergence":
+   {"proofs":
+    [{"name": "Classicism.P.DotTwo.to_convergence",
+      "lines": [62, 64],
+      "file": "Classicism/Principles/AdvancedModal.lean"},
+     {"name": "Classicism.P.DotTwo.of_convergence",
+      "lines": [66, 69],
+      "file": "Classicism/Principles/AdvancedModal.lean"}],
+    "definitions":
+    [{"name": "Classicism.P.DotTwo",
+      "lines": [55, 56],
+      "file": "Classicism/Principles/AdvancedModal.lean"},
+     {"name": "Classicism.P.DotTwoConvergence",
+      "lines": [57, 58],
+      "file": "Classicism/Principles/AdvancedModal.lean"}],
+    "certificate":
+    {"name": "Classicism.Map.modal_dot_two.convergence",
+     "lines": [28, 31],
+     "file": "Classicism/MapAdvancedModal.lean",
+     "axioms": ["propext", "Quot.sound"]}}},
+  "modal-dot-three":
+  {"no-branching":
+   {"proofs":
+    [{"name": "Classicism.P.DotThree.to_no_branching",
+      "lines": [93, 96],
+      "file": "Classicism/Principles/AdvancedModal.lean"},
+     {"name": "Classicism.P.DotThree.of_no_branching",
+      "lines": [98, 103],
+      "file": "Classicism/Principles/AdvancedModal.lean"}],
+    "definitions":
+    [{"name": "Classicism.P.DotThree",
+      "lines": [73, 74],
+      "file": "Classicism/Principles/AdvancedModal.lean"},
+     {"name": "Classicism.P.DotThreeNoBranching",
+      "lines": [75, 76],
+      "file": "Classicism/Principles/AdvancedModal.lean"}],
+    "certificate":
+    {"name": "Classicism.Map.modal_dot_three.no_branching",
+     "lines": [33, 36],
+     "file": "Classicism/MapAdvancedModal.lean",
+     "axioms": ["propext", "Quot.sound"]}}},
   "modal-b":
   {"dual":
    {"proofs":
@@ -32548,6 +32883,27 @@
     {"name": "Classicism.Map.modal_b.dual",
      "lines": [1209, 1212],
      "file": "Classicism/Map.lean",
+     "axioms": ["propext", "Quot.sound"]}}},
+  "mckinsey":
+  {"settled":
+   {"proofs":
+    [{"name": "Classicism.P.McKinsey.to_settled",
+      "lines": [41, 46],
+      "file": "Classicism/Principles/AdvancedModal.lean"},
+     {"name": "Classicism.P.McKinsey.of_settled",
+      "lines": [48, 51],
+      "file": "Classicism/Principles/AdvancedModal.lean"}],
+    "definitions":
+    [{"name": "Classicism.P.McKinsey",
+      "lines": [24, 25],
+      "file": "Classicism/Principles/AdvancedModal.lean"},
+     {"name": "Classicism.P.McKinseySettled",
+      "lines": [26, 27],
+      "file": "Classicism/Principles/AdvancedModal.lean"}],
+    "certificate":
+    {"name": "Classicism.Map.mckinsey.settled",
+     "lines": [23, 26],
+     "file": "Classicism/MapAdvancedModal.lean",
      "axioms": ["propext", "Quot.sound"]}}},
   "irrecoverability":
   {"neighbourhood":
@@ -33374,6 +33730,10 @@
   {"name": "Classicism.P.NecTwoHatImpliesNdNecessity",
    "lines": [81, 82],
    "file": "Classicism/Principles/Schematic.lean"},
+  "Classicism.P.NecTruthsAreNDNecessaryDual":
+  {"name": "Classicism.P.NecTruthsAreNDNecessaryDual",
+   "lines": [129, 130],
+   "file": "Classicism/Principles/AdvancedModal.lean"},
   "Classicism.P.NecTruthsAreNDNecessary":
   {"name": "Classicism.P.NecTruthsAreNDNecessary",
    "lines": [71, 72],
@@ -33554,6 +33914,10 @@
   {"name": "Classicism.P.NecModalB",
    "lines": [51, 52],
    "file": "Classicism/Principles/Coarse.lean"},
+  "Classicism.P.NecMcKinsey":
+  {"name": "Classicism.P.NecMcKinsey",
+   "lines": [28, 29],
+   "file": "Classicism/Principles/AdvancedModal.lean"},
   "Classicism.P.NecIrrecoverability":
   {"name": "Classicism.P.NecIrrecoverability",
    "lines": [384, 385],
@@ -33622,6 +33986,14 @@
   {"name": "Classicism.P.NecExtensionality",
    "lines": [22, 23],
    "file": "Classicism/Principles/Extensionality.lean"},
+  "Classicism.P.NecDotTwo":
+  {"name": "Classicism.P.NecDotTwo",
+   "lines": [59, 60],
+   "file": "Classicism/Principles/AdvancedModal.lean"},
+  "Classicism.P.NecDotThree":
+  {"name": "Classicism.P.NecDotThree",
+   "lines": [77, 78],
+   "file": "Classicism/Principles/AdvancedModal.lean"},
   "Classicism.P.NecCountableBooleanCompletenessT":
   {"name": "Classicism.P.NecCountableBooleanCompletenessT",
    "lines": [141, 143],
@@ -33630,6 +34002,10 @@
   {"name": "Classicism.P.NecCountableBooleanCompleteness",
    "lines": [118, 120],
    "file": "Classicism/Principles/Lattice.lean"},
+  "Classicism.P.NecBooleanCompletenessTLUB":
+  {"name": "Classicism.P.NecBooleanCompletenessTLUB",
+   "lines": [120, 121],
+   "file": "Classicism/Principles/AdvancedModal.lean"},
   "Classicism.P.NecBooleanCompletenessT":
   {"name": "Classicism.P.NecBooleanCompletenessT",
    "lines": [135, 136],
@@ -33698,6 +34074,10 @@
   {"name": "Classicism.P.NecAtomlessness",
    "lines": [89, 90],
    "file": "Classicism/Principles/Instances.lean"},
+  "Classicism.P.NecAtomicityTDual":
+  {"name": "Classicism.P.NecAtomicityTDual",
+   "lines": [111, 112],
+   "file": "Classicism/Principles/AdvancedModal.lean"},
   "Classicism.P.NecAtomicityT":
   {"name": "Classicism.P.NecAtomicityT",
    "lines": [133, 134],
@@ -33778,6 +34158,14 @@
   {"name": "Classicism.P.ModalB",
    "lines": [28, 29],
    "file": "Classicism/Principles/Coarse.lean"},
+  "Classicism.P.McKinseySettled":
+  {"name": "Classicism.P.McKinseySettled",
+   "lines": [26, 27],
+   "file": "Classicism/Principles/AdvancedModal.lean"},
+  "Classicism.P.McKinsey":
+  {"name": "Classicism.P.McKinsey",
+   "lines": [24, 25],
+   "file": "Classicism/Principles/AdvancedModal.lean"},
   "Classicism.P.IrrecoverabilityNeighbourhood":
   {"name": "Classicism.P.IrrecoverabilityNeighbourhood",
    "lines": [340, 343],
@@ -33854,6 +34242,14 @@
   {"name": "Classicism.P.FiveImpliesNdNecessity",
    "lines": [66, 67],
    "file": "Classicism/Principles/Schematic.lean"},
+  "Classicism.P.FinitudeNecessitated":
+  {"name": "Classicism.P.FinitudeNecessitated",
+   "lines": [55, 56],
+   "file": "Classicism/Principles/Rigidity.lean"},
+  "Classicism.P.Finitude":
+  {"name": "Classicism.P.Finitude",
+   "lines": [52, 54],
+   "file": "Classicism/Principles/Rigidity.lean"},
   "Classicism.P.FiniteWeakRigidity":
   {"name": "Classicism.P.FiniteWeakRigidity",
    "lines": [30, 31],
@@ -33890,6 +34286,22 @@
   {"name": "Classicism.P.EquivRel",
    "lines": [70, 72],
    "file": "Classicism/Principles/Choice.lean"},
+  "Classicism.P.DotTwoConvergence":
+  {"name": "Classicism.P.DotTwoConvergence",
+   "lines": [57, 58],
+   "file": "Classicism/Principles/AdvancedModal.lean"},
+  "Classicism.P.DotTwo":
+  {"name": "Classicism.P.DotTwo",
+   "lines": [55, 56],
+   "file": "Classicism/Principles/AdvancedModal.lean"},
+  "Classicism.P.DotThreeNoBranching":
+  {"name": "Classicism.P.DotThreeNoBranching",
+   "lines": [75, 76],
+   "file": "Classicism/Principles/AdvancedModal.lean"},
+  "Classicism.P.DotThree":
+  {"name": "Classicism.P.DotThree",
+   "lines": [73, 74],
+   "file": "Classicism/Principles/AdvancedModal.lean"},
   "Classicism.P.DiaNe":
   {"name": "Classicism.P.DiaNe",
    "lines": [19, 20],

@@ -10,3 +10,7 @@ text: >-
   p\land\Diamond\Box\neg p$ holds at the evaluation point, against .2. This is undirected-dot-two without
   fullness: in a full model the sets of worlds after two arrows with no common later world are such
   propositions.
+# Proved in Lean (Classicism/MapFrameArguments.lean), for every intensional action model meeting the conditions.
+lean:
+- fails: modal-dot-two
+  ref: Classicism.Map.Arguments.disjoint_persistent_dot_two.modal_dot_two

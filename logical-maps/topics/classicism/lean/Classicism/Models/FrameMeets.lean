@@ -508,11 +508,145 @@ transposition of `g 0` and `0`, and one moving it, through that of `g 0` and `1`
 theorem perm_split : (model (Equiv.Perm ℕ)).SplitByAPoint :=
   splitByAPoint_of 0 {0} fun g => ⟨⟨Equiv.swap (g 0) 0, by
       show Equiv.swap (g 0) 0 (g 0) = 0
-      exact Equiv.swap_apply_left _ _⟩,
+      exact Equiv.swap_apply_left (α := ℕ) _ _⟩,
     ⟨Equiv.swap (g 0) 1, by
       show Equiv.swap (g 0) 1 (g 0) ≠ 0
       rw [Equiv.swap_apply_left]
       decide⟩⟩
+
+/-! #### Non-increasing arrows -/
+
+/-- A finite-support model whose arrows lower every number has non-increasing arrows, numbering
+the points by themselves; its propositions are pinned down by finite sets. -/
+theorem nonIncreasing_of {M : Type} [Monoid M] [MulAction M ℕ] (h : ∀ (g : M) (y : ℕ), g • y ≤ y) :
+    (model M).NonIncreasingArrows := by
+  classical
+  refine ⟨fun _ y => y, fun _ _ m y => h _ y, fun x => ?_⟩
+  obtain ⟨N, hN, hp⟩ := finPinned'_Incl x
+  refine ⟨hN.toFinset, fun s t hst => ?_⟩
+  obtain ⟨g, rfl⟩ := eq_monoidWorld s
+  obtain ⟨g', rfl⟩ := eq_monoidWorld t
+  exact mem_iff_of_pinned hp fun n hn => hst n (hN.mem_toFinset.2 hn)
+
+/-- A monotone surjection of `ℕ` lowers every number: it fixes `0` and climbs by at most one. -/
+theorem le_self_of_mono_surj {f : ℕ → ℕ} (hm : Monotone f) (hs : Function.Surjective f) :
+    ∀ y, f y ≤ y := by
+  intro y
+  induction y with
+  | zero =>
+    obtain ⟨x, hx⟩ := hs 0
+    have := hm (Nat.zero_le x)
+    omega
+  | succ y ih =>
+    have h1 : f (y + 1) ≤ f y + 1 := by
+      by_contra H
+      push Not at H
+      obtain ⟨x, hx⟩ := hs (f y + 1)
+      rcases le_or_gt x y with hxy | hxy
+      · have := hm hxy
+        omega
+      · have := hm (show y + 1 ≤ x from hxy)
+        omega
+    omega
+
+theorem truncs_nonIncreasing : (model truncs).NonIncreasingArrows :=
+  nonIncreasing_of fun g y => by
+    obtain ⟨f, rfl | ⟨n, rfl⟩⟩ := g
+    · exact le_refl y
+    · exact min_le_left y n
+
+theorem shifts_nonIncreasing : (model shifts).NonIncreasingArrows :=
+  nonIncreasing_of fun g y => by
+    obtain ⟨f, ⟨n, rfl⟩⟩ := g
+    exact Nat.sub_le y n
+
+theorem pow2_nonIncreasing : (model pow2).NonIncreasingArrows :=
+  nonIncreasing_of fun g y => by
+    obtain ⟨f, ⟨j, rfl⟩⟩ := g
+    exact Nat.mul_div_le y (2 ^ j)
+
+theorem monoSurj_nonIncreasing : (model monoSurj).NonIncreasingArrows :=
+  nonIncreasing_of fun g y => le_self_of_mono_surj g.2.1 g.2.2 y
+
+theorem monoSurj01_nonIncreasing : (model monoSurj01).NonIncreasingArrows :=
+  nonIncreasing_of fun g y => le_self_of_mono_surj g.2.1 g.2.2.1 y
+
+/-- The propositions of a finite-support model are pinned down by finite sets, numbering the
+points by themselves. -/
+theorem pinnedByNumbers (M : Type) [Monoid M] [MulAction M ℕ] :
+    (model M).PinnedByNumbers (SingleObj.star M) (fun _ y => y) := by
+  classical
+  intro x
+  obtain ⟨N, hN, hp⟩ := finPinned'_Incl x
+  refine ⟨hN.toFinset, fun s t hst => ?_⟩
+  obtain ⟨g, rfl⟩ := eq_monoidWorld s
+  obtain ⟨g', rfl⟩ := eq_monoidWorld t
+  exact mem_iff_of_pinned hp fun n hn => hst n (hN.mem_toFinset.2 hn)
+
+/-- A finite-support model whose arrows lower every number and which, for every bound `K`, has
+an arrow sending every number up to `K` to `0`, is eventually fixed at `0` on every finite set. -/
+theorem eventuallyFixed_of {M : Type} [Monoid M] [MulAction M ℕ]
+    (hle : ∀ (g : M) (y : ℕ), g • y ≤ y) (hK : ∀ K : ℕ, ∃ m : M, ∀ y ≤ K, m • y = 0) :
+    (model M).EventuallyFixedOnFiniteSets := by
+  refine ⟨fun _ y => y, pinnedByNumbers M, fun N => ?_⟩
+  change Finset ℕ at N
+  refine ⟨fun _ => 0, fun s => ?_, fun s t hs hst => ?_⟩
+  · obtain ⟨g, rfl⟩ := eq_monoidWorld s
+    obtain ⟨K, hK'⟩ : ∃ K : ℕ, ∀ n ∈ N, n ≤ K :=
+      ⟨N.sup id, fun n hn => Finset.le_sup (f := id) hn⟩
+    obtain ⟨m, hm⟩ := hK K
+    refine ⟨monoidWorld (m * g), (monoidWorld_sees_iff _ _).2 ⟨m, rfl⟩, fun n hn => ?_⟩
+    show (m * g) • (@id ℕ n) = (0 : ℕ)
+    rw [mul_smul]
+    exact hm _ ((hle g n).trans (hK' n hn))
+  · obtain ⟨g, rfl⟩ := eq_monoidWorld s
+    obtain ⟨g', rfl⟩ := eq_monoidWorld t
+    obtain ⟨m, rfl⟩ := (monoidWorld_sees_iff _ _).1 hst
+    intro n hn
+    show (m * g) • (@id ℕ n) = (0 : ℕ)
+    rw [mul_smul, show g • (@id ℕ n) = (0 : ℕ) from hs n hn]
+    exact Nat.le_zero.1 (hle m 0)
+
+theorem truncs_eventuallyFixed : (model truncs).EventuallyFixedOnFiniteSets :=
+  eventuallyFixed_of (fun g y => by
+      obtain ⟨f, rfl | ⟨n, rfl⟩⟩ := g
+      · exact le_refl y
+      · exact min_le_left y n)
+    fun _ => ⟨⟨trunc 0, Or.inr ⟨0, rfl⟩⟩, fun y _ => Nat.min_zero y⟩
+
+theorem shifts_eventuallyFixed : (model shifts).EventuallyFixedOnFiniteSets :=
+  eventuallyFixed_of (fun g y => by
+      obtain ⟨f, ⟨n, rfl⟩⟩ := g
+      exact Nat.sub_le y n)
+    fun K => ⟨⟨shift K, ⟨K, rfl⟩⟩, fun y hy => Nat.sub_eq_zero_of_le hy⟩
+
+theorem pow2_eventuallyFixed : (model pow2).EventuallyFixedOnFiniteSets :=
+  eventuallyFixed_of (fun g y => by
+      obtain ⟨f, ⟨j, rfl⟩⟩ := g
+      exact Nat.mul_div_le y (2 ^ j))
+    fun K => ⟨⟨round K, ⟨K, rfl⟩⟩, fun y hy => by
+      show 2 ^ K * (y / 2 ^ K) = 0
+      rw [Nat.div_eq_of_lt (lt_of_le_of_lt hy (Nat.lt_two_pow_self)), mul_zero]⟩
+
+/-- `n ↦ n - (K + 1)`, a monotone surjection collapsing `0` and `1`. -/
+def dropBy (K : ℕ) : F := fun n => n - (K + 1)
+
+theorem dropBy_mono (K : ℕ) : Monotone (dropBy K) := fun _ _ h => Nat.sub_le_sub_right h _
+
+theorem dropBy_surj (K : ℕ) : Function.Surjective (dropBy K) :=
+  fun y => ⟨y + (K + 1), by simp [dropBy]⟩
+
+theorem monoSurj_eventuallyFixed : (model monoSurj).EventuallyFixedOnFiniteSets :=
+  eventuallyFixed_of (fun g y => le_self_of_mono_surj g.2.1 g.2.2 y)
+    fun K => ⟨⟨dropBy K, dropBy_mono K, dropBy_surj K⟩, fun y hy => by
+      show y - (K + 1) = 0
+      omega⟩
+
+theorem monoSurj01_eventuallyFixed : (model monoSurj01).EventuallyFixedOnFiniteSets :=
+  eventuallyFixed_of (fun g y => le_self_of_mono_surj g.2.1 g.2.2.1 y)
+    fun K => ⟨⟨dropBy K, dropBy_mono K, dropBy_surj K, Or.inl (by simp [dropBy])⟩, fun y hy => by
+      show y - (K + 1) = 0
+      omega⟩
 
 end Monoids
 
@@ -774,5 +908,438 @@ theorem allMaps_maxPreorderSym : (model allMaps).MaximalPreorderUpToSymmetry :=
   allMaps_maxPreorderSym_everywhere (𝟙 _)
 
 end SymFull
+
+/-! ### Dead ends up to symmetry
+
+In a category of functions, a constant arrow `c` with value `v` at an object `T` out of which
+every arrow returns to `T` is a dead end up to symmetry when, for every arrow `m` out of `T`, a
+symmetry agrees with `m` at `v`: then `m ∘ c = g ∘ c`. -/
+
+theorem FunCat.symImage_const {F : FunCat} {G : ∀ V : F.Ob, Set (V ⟶ V)} {W T : F.Ob}
+    (c : W ⟶ T) (v : F.X T) (hc : ∀ x, FunCat.fn c x = v)
+    (hT : ∀ (U : F.Ob) (_ : T ⟶ U), U = T)
+    (hg : ∀ m : T ⟶ T, ∃ g ∈ G T, FunCat.fn g v = FunCat.fn m v) (t : FrameWorld W)
+    (hst : FrameWorld.Sees ⟨T, c⟩ t) : Premodel.SymImage G ⟨T, c⟩ t := by
+  obtain ⟨U, t⟩ := t
+  obtain ⟨m, hm⟩ := hst
+  have hU := hT U m
+  subst U
+  revert m
+  dsimp only
+  intro m hm
+  subst hm
+  obtain ⟨g, hgG, e⟩ := hg m
+  refine ⟨g, hgG, Sigma.ext rfl (heq_of_eq (FunCat.hom_ext (funext fun x => ?_)))⟩
+  show FunCat.fn m (FunCat.fn c x) = FunCat.fn g (FunCat.fn c x)
+  rw [hc x, e]
+
+/-- Its symmetric dead end, given symmetric propositions. -/
+theorem FunCat.symmetricDeadEndAt {F : FunCat} {Sig : Signature} {B : Premodel Sig F.Ob}
+    {G : ∀ V : F.Ob, Set (V ⟶ V)} (hG : SymGroup G) (hD : B.DomSym G) {W T : F.Ob}
+    (c : W ⟶ T) (v : F.X T) (hc : ∀ x, FunCat.fn c x = v)
+    (hT : ∀ (U : F.Ob) (_ : T ⟶ U), U = T)
+    (hg : ∀ m : T ⟶ T, ∃ g ∈ G T, FunCat.fn g v = FunCat.fn m v) : B.SymmetricDeadEndAt W :=
+  ⟨G, hG, fun x s hs g hgG => hD .t W x s.1 PUnit.unit s.2 g hgG hs, ⟨T, c⟩,
+    FunCat.symImage_const c v hc hT hg⟩
+
+namespace SymFull
+
+/-- `symmetry-constrained-full-all-maps`: `c₀`, with `m ∘ c₀ = g ∘ c₀` for the transposition
+`g` of `0` and `m 0`. -/
+theorem allMaps_symmetricDeadEnd_everywhere : (model allMaps).SymmetricDeadEndEverywhere :=
+  fun {V} _ => FunCat.symmetricDeadEndAt (F := allMaps.cat) (perms_symGroup _) symIdeal_domSym
+    (W := V) (T := ()) (FunCat.arr (F := allMaps.cat) (i := V) (j := ()) (fun _ => (0 : Fin 3)) trivial)
+    (0 : Fin 3) (fun _ => rfl) (fun _ _ => rfl) fun m =>
+      ⟨FunCat.arr (F := allMaps.cat) (i := ()) (j := ()) (Equiv.swap (α := Fin 3) 0 (FunCat.fn m (0 : Fin 3))) trivial,
+        (Equiv.swap (α := Fin 3) 0 (FunCat.fn m (0 : Fin 3))).bijective,
+        Equiv.swap_apply_left (α := Fin 3) _ _⟩
+
+theorem allMaps_symmetricDeadEnd : (model allMaps).SymmetricDeadEnd :=
+  allMaps_symmetricDeadEnd_everywhere (𝟙 _)
+
+/-- `symmetry-constrained-full-collapse`: likewise. -/
+theorem permsCollapses_symmetricDeadEnd_everywhere :
+    (model permsCollapses).SymmetricDeadEndEverywhere :=
+  fun {V} _ => FunCat.symmetricDeadEndAt (F := permsCollapses.cat) (perms_symGroup _)
+    symIdeal_domSym (W := V) (T := ())
+    (FunCat.arr (F := permsCollapses.cat) (i := V) (j := ()) (fun _ => (0 : Fin 3))
+      (Or.inr ⟨0, fun _ => rfl⟩))
+    (0 : Fin 3) (fun _ => rfl) (fun _ _ => rfl) fun m =>
+      ⟨FunCat.arr (F := permsCollapses.cat) (i := ()) (j := ())
+          (Equiv.swap (α := Fin 3) 0 (FunCat.fn m (0 : Fin 3))) (Or.inl (Equiv.swap _ _).bijective),
+        (Equiv.swap (α := Fin 3) 0 (FunCat.fn m (0 : Fin 3))).bijective,
+        Equiv.swap_apply_left (α := Fin 3) _ _⟩
+
+theorem permsCollapses_symmetricDeadEnd : (model permsCollapses).SymmetricDeadEnd :=
+  permsCollapses_symmetricDeadEnd_everywhere (𝟙 _)
+
+end SymFull
+
+namespace SymIdeal
+
+/-- A transposition of `1` and `v ≠ 0` fixes `0`. -/
+theorem swap_one_fix {v : ℕ} (hv : v ≠ 0) : Equiv.swap 1 v 0 = 0 :=
+  Equiv.swap_apply_of_ne_of_ne (by decide) (Ne.symm hv)
+
+/-- `symmetric-range-gap`: the constant `c₁`; every later arrow is a constant `c_{m 1}` with
+`m 1 ≠ 0`, its image under the transposition of `1` and `m 1`, which fixes `0`. -/
+theorem rangeGap_symmetricDeadEnd : (Base.toSym rangeGap).model.SymmetricDeadEnd := by
+  refine FunCat.symmetricDeadEndAt (F := rangeGap.cat) (syms_symGroup rangeGap)
+    (SymBase.model_domSym (S := Base.toSym _)) (W := ()) (T := ())
+    (FunCat.arr (F := rangeGap.cat) (i := ()) (j := ()) (fun _ => (1 : ℕ)) (Or.inr fun _ => (one_ne_zero : (1 : ℕ) ≠ 0)))
+    (1 : ℕ) (fun _ => rfl) (fun _ _ => rfl) fun m => ?_
+  have hm : Ne (α := ℕ) (FunCat.fn m (1 : ℕ)) 0 := by
+    rcases m.2 with ⟨hb, h0⟩ | h
+    · exact fun e => absurd (hb.1 (e.trans h0.symm)) (by decide)
+    · exact h 1
+  have hg : rangeGap.Sym (Equiv.swap (1 : ℕ) (FunCat.fn m (1 : ℕ))) :=
+    ⟨(Equiv.swap _ _).bijective, swap_one_fix hm⟩
+  exact ⟨FunCat.arr (F := rangeGap.cat) (i := ()) (j := ()) _ (rangeGap.sym_arr hg), hg,
+    Equiv.swap_apply_left (α := ℕ) _ _⟩
+
+/-- `symmetric-range-gap-without-actuality`: likewise. -/
+theorem rangeGapNoAct_symmetricDeadEnd : (Base.toSym rangeGapNoAct).model.SymmetricDeadEnd := by
+  refine FunCat.symmetricDeadEndAt (F := rangeGapNoAct.cat) (syms_symGroup rangeGapNoAct)
+    (SymBase.model_domSym (S := Base.toSym _)) (W := ()) (T := ())
+    (FunCat.arr (F := rangeGapNoAct.cat) (i := ()) (j := ()) (fun _ => (1 : ℕ))
+      (Or.inr fun _ => (one_ne_zero : (1 : ℕ) ≠ 0)))
+    (1 : ℕ) (fun _ => rfl) (fun _ _ => rfl) fun m => ?_
+  have hm : Ne (α := ℕ) (FunCat.fn m (1 : ℕ)) 0 := by
+    rcases m.2 with ⟨-, h0⟩ | h
+    · exact fun e => absurd ((h0 1).1 e) (by decide)
+    · exact h 1
+  have hg : rangeGapNoAct.Sym (Equiv.swap (1 : ℕ) (FunCat.fn m (1 : ℕ))) :=
+    ⟨(Equiv.swap _ _).bijective, swap_one_fix hm⟩
+  exact ⟨FunCat.arr (F := rangeGapNoAct.cat) (i := ()) (j := ()) _ (rangeGapNoAct.sym_arr hg), hg,
+    Equiv.swap_apply_left (α := ℕ) _ _⟩
+
+/-- `symmetric-two-object-unpinned`: a constant map into the second object, out of which every
+arrow returns to it; a later arrow is another constant, its image under a transposition. -/
+theorem two_symmetricDeadEnd_everywhere : twoBase.model.SymmetricDeadEndEverywhere := by
+  intro V _
+  refine FunCat.symmetricDeadEndAt (F := twoCat) twoSyms_symGroup (SymBase.model_domSym (S := twoBase))
+    (W := V) (T := true)
+    (FunCat.arr (F := twoCat) (i := V) (j := true) (fun _ => (0 : ℕ)) (by cases V <;> trivial))
+    (0 : ℕ) (fun _ => rfl) (fun U m => ?_) fun m => ?_
+  · cases U
+    · exact m.2.elim
+    · rfl
+  · exact ⟨FunCat.arr (F := twoCat) (i := true) (j := true) (Equiv.swap (α := ℕ) 0 (FunCat.fn m (0 : ℕ)))
+      trivial, (Equiv.swap (α := ℕ) _ _).bijective, Equiv.swap_apply_left (α := ℕ) _ _⟩
+
+theorem two_symmetricDeadEnd : twoBase.model.SymmetricDeadEnd :=
+  two_symmetricDeadEnd_everywhere (𝟙 _)
+
+end SymIdeal
+
+/-! ### Crossing persistent propositions in symmetric ideally full models
+
+The arrows identifying two points form a proposition pinned down by the two points and symmetric
+(indeed closed under every later arrow), so persistent. -/
+
+section SymCrossing
+
+variable {C : Type} [SmallCategory C] {De : C ⥤ Type} {G : ∀ V : C, Set (V ⟶ V)}
+  {J : PinIdeal De} {Sig : Signature} {W₀ : C} {ne : ∀ W : C, Nonempty (De.obj W)}
+  {I : ∀ c : Sig.Const, (SymT De G J (Sig.typeOf c)).obj W₀}
+
+/-- The arrows identifying `a` and `b`, a persistent proposition. -/
+theorem symIdeal_exists_identifying (a b : De.obj W₀) :
+    ∃ x : (Premodel.symIdeal De G J W₀ ne I).Dom W₀ (.rel .t),
+      (∀ s : FrameWorld W₀, (Premodel.symIdeal De G J W₀ ne I).Mem x s ↔
+        De.map s.2 a = De.map s.2 b) ∧ (Premodel.symIdeal De G J W₀ ne I).PersistentProp x := by
+  let F : Intension (SymT De G J) .t W₀ := {p | De.map p.2.2 a = De.map p.2.2 b}
+  obtain ⟨x, hx⟩ := (mem_range_symIncl De G J .t W₀ F).2
+    ⟨⟨{a, b}, J.finite ((Set.finite_singleton b).insert a), fun V h i ha => by
+      ext ⟨U, u, m⟩
+      show De.map (h ≫ m) a = De.map (h ≫ m) b ↔ De.map (i ≫ m) a = De.map (i ≫ m) b
+      rw [Functor.map_comp_apply, Functor.map_comp_apply,
+        Functor.map_comp_apply, Functor.map_comp_apply,
+        ha a (Set.mem_insert _ _), ha b (Set.mem_insert_of_mem _ rfl)]⟩,
+    fun V u k g _ hk => by
+      show De.map (k ≫ g) a = De.map (k ≫ g) b
+      rw [Functor.map_comp_apply, Functor.map_comp_apply]
+      exact congrArg (De.map g) hk⟩
+  have hmem : ∀ s : FrameWorld W₀, (Premodel.symIdeal De G J W₀ ne I).Mem x s ↔
+      De.map s.2 a = De.map s.2 b := fun s => by
+    change (⟨s.1, PUnit.unit, s.2⟩ : Tuple (SymT De G J) .t W₀) ∈ symIncl De G J .t W₀ x ↔ _
+    rw [hx]
+    exact Iff.rfl
+  refine ⟨x, hmem, fun s t hst hs => ?_⟩
+  rw [hmem] at hs ⊢
+  revert hs
+  apply hst.induction
+  intro U m hs
+  show De.map (s.2 ≫ m) a = De.map (s.2 ≫ m) b
+  rw [Functor.map_comp_apply, Functor.map_comp_apply, hs]
+
+/-- **Crossing persistent propositions**: the arrows identifying `a` and `b` and those
+identifying `b` and `c`, given an arrow in each but not the other. -/
+theorem symIdeal_crossing (a b c : De.obj W₀) (s t : FrameWorld W₀)
+    (hs : De.map s.2 a = De.map s.2 b ∧ De.map s.2 b ≠ De.map s.2 c)
+    (ht : De.map t.2 b = De.map t.2 c ∧ De.map t.2 a ≠ De.map t.2 b) :
+    (Premodel.symIdeal De G J W₀ ne I).CrossingPersistentPropositions := by
+  obtain ⟨x, hx, px⟩ := symIdeal_exists_identifying (G := G) (J := J) (ne := ne) (I := I) a b
+  obtain ⟨y, hy, py⟩ := symIdeal_exists_identifying (G := G) (J := J) (ne := ne) (I := I) b c
+  exact ⟨x, y, px, py, ⟨s, (hx s).2 hs.1, fun h => hs.2 ((hy s).1 h)⟩,
+    ⟨t, (hy t).2 ht.1, fun h => ht.2 ((hx t).1 h)⟩⟩
+
+/-- The arrows sending `a` into `E`, a proposition when every symmetry maps `E` into itself. -/
+theorem symIdeal_exists_byAPoint (a : De.obj W₀) (E : ∀ V : C, Set (De.obj V))
+    (hE : ∀ (V : C) (g : V ⟶ V), g ∈ G V → ∀ y ∈ E V, De.map g y ∈ E V) :
+    ∃ x : (Premodel.symIdeal De G J W₀ ne I).Dom W₀ (.rel .t),
+      (Premodel.symIdeal De G J W₀ ne I).ByAPoint x a E := by
+  let F : Intension (SymT De G J) .t W₀ := {p | De.map p.2.2 a ∈ E p.1}
+  obtain ⟨x, hx⟩ := (mem_range_symIncl De G J .t W₀ F).2
+    ⟨⟨{a}, J.finite (Set.finite_singleton a), fun V h i ha => by
+      ext ⟨U, u, m⟩
+      show De.map (h ≫ m) a ∈ E U ↔ De.map (i ≫ m) a ∈ E U
+      rw [Functor.map_comp_apply, Functor.map_comp_apply, ha a rfl]⟩,
+    fun V u k g hg hk => by
+      show De.map (k ≫ g) a ∈ E V
+      rw [Functor.map_comp_apply]
+      exact hE V g hg _ hk⟩
+  refine ⟨x, fun s => ?_⟩
+  change (⟨s.1, PUnit.unit, s.2⟩ : Tuple (SymT De G J) .t W₀) ∈ symIncl De G J .t W₀ x ↔ _
+  rw [hx]
+  exact Iff.rfl
+
+/-- **Split by a point**, in a symmetric ideally full model: after every world come a world
+sending `a` into `E` and one sending it outside. -/
+theorem symIdeal_splitByAPoint (a : De.obj W₀) (E : ∀ V : C, Set (De.obj V))
+    (hE : ∀ (V : C) (g : V ⟶ V), g ∈ G V → ∀ y ∈ E V, De.map g y ∈ E V)
+    (h : ∀ s : FrameWorld W₀, (∃ t, s.Sees t ∧ De.map t.2 a ∈ E t.1) ∧
+      ∃ t, s.Sees t ∧ De.map t.2 a ∉ E t.1) :
+    (Premodel.symIdeal De G J W₀ ne I).SplitByAPoint := by
+  obtain ⟨x, hx⟩ := symIdeal_exists_byAPoint (G := G) (J := J) (ne := ne) (I := I) a E hE
+  refine ⟨x, a, E, hx, fun s => ?_⟩
+  obtain ⟨⟨t, hst, ht⟩, ⟨t', hst', ht'⟩⟩ := h s
+  exact ⟨⟨t, hst, (hx t).2 ht⟩, ⟨t', hst', fun h => ht' ((hx t').1 h)⟩⟩
+
+end SymCrossing
+
+/-- A map of `ℕ` merging `0` and `1`, and one merging `1` and `2`. -/
+def mergeLow : ℕ → ℕ := fun n => n - 1
+
+def mergeMid : ℕ → ℕ := fun n => if n ≤ 1 then n else n - 1
+
+theorem mergeLow_surj : Function.Surjective mergeLow := fun y => ⟨y + 1, by simp [mergeLow]⟩
+
+theorem mergeMid_surj : Function.Surjective mergeMid := fun y => by
+  rcases y with _ | y
+  · exact ⟨0, rfl⟩
+  · exact ⟨y + 2, by simp only [mergeMid]; split_ifs <;> omega⟩
+
+/-- The same two, shifted to omit `0` from their ranges. -/
+def mergeLow' : ℕ → ℕ := fun n => n - 1 + 1
+
+def mergeMid' : ℕ → ℕ := fun n => if n ≤ 1 then n + 1 else n
+
+namespace SymIdeal
+
+theorem allSurj_crossing : (Base.toSym allSurj).model.CrossingPersistentPropositions :=
+  symIdeal_crossing (De := allSurj.cat.De) (0 : ℕ) (1 : ℕ) (2 : ℕ)
+    ⟨(), FunCat.arr (F := allSurj.cat) (i := ()) (j := ()) mergeLow mergeLow_surj⟩
+    ⟨(), FunCat.arr (F := allSurj.cat) (i := ()) (j := ()) mergeMid mergeMid_surj⟩
+    ⟨rfl, by show ¬ (mergeLow 1 = mergeLow 2); decide⟩
+    ⟨rfl, by show ¬ (mergeMid 0 = mergeMid 1); decide⟩
+
+end SymIdeal
+
+namespace SymIdeal
+
+/-- A symmetry of the collapse pair maps the pair into itself. -/
+theorem pairPres_mem {f : ℕ → ℕ} (hf : PairPres f) {y : ℕ} (hy : y ∈ ({0, 1} : Set ℕ)) :
+    f y ∈ ({0, 1} : Set ℕ) := by
+  rcases hy with rfl | rfl <;> rcases hf with ⟨h0, h1⟩ | ⟨h0, h1⟩ <;> simp [h0, h1]
+
+/-- `symmetric-collapse-pair-and-point`: `a = 0`, `E` the pair; after every world come the
+constants `0` and `2` into the first object. -/
+theorem pt_split : ptBase.model.SplitByAPoint := by
+  let c : ∀ (U : ptCat.Ob) (v : ℕ), U ⟶ (false : Bool) := fun U v =>
+    FunCat.arr (F := ptCat) (i := U) (j := false) (fun _ => v)
+      (by cases U; exact Or.inr ⟨v, fun _ => rfl⟩; trivial)
+  refine symIdeal_splitByAPoint (De := ptCat.De) (G := ptSyms) (W₀ := (false : Bool))
+    (0 : ℕ) (fun V => match V with | false => ({0, 1} : Set ℕ) | true => ∅) ?_ fun s => ?_
+  · intro V g hg y hy
+    cases V
+    · exact pairPres_mem hg.2 hy
+    · exact hy.elim
+  · exact ⟨⟨⟨false, s.2 ≫ c s.1 0⟩, s.sees_after _, Or.inl rfl⟩,
+      ⟨⟨false, s.2 ≫ c s.1 2⟩, s.sees_after _, by
+        show ¬ ((2 : ℕ) = 0 ∨ (2 : ℕ) = 1)
+        decide⟩⟩
+
+/-- Collapsing `0` and `1` and sending `v` to `0`. -/
+def collIn (v : ℕ) : ℕ → ℕ := fun n => n - max v 1
+
+/-- Collapsing `0` and `1` to `2`. -/
+def collOut : ℕ → ℕ := fun n => if n ≤ 1 then 2 else if n ≤ 3 then n - 2 else n - 1
+
+theorem collIn_arr (v : ℕ) : collapsePair.Arr (collIn v) :=
+  Or.inr ⟨fun y => ⟨y + max v 1, by simp [collIn]⟩, by simp only [collIn]; omega⟩
+
+theorem collOut_arr : collapsePair.Arr collOut := by
+  refine Or.inr ⟨fun y => ?_, rfl⟩
+  rcases y with _ | _ | _ | y
+  · exact ⟨2, rfl⟩
+  · exact ⟨3, rfl⟩
+  · exact ⟨0, rfl⟩
+  · exact ⟨y + 4, by simp only [collOut]; split_ifs <;> omega⟩
+
+/-- `symmetric-collapse-pair`: `a = 0`, `E` the pair, which every symmetry preserves; after an
+arrow with value `v` at `0`, a collapser sends `v` to `0`, and one after it to `2`. -/
+theorem collapsePair_split : (Base.toSym collapsePair).model.SplitByAPoint := by
+  refine symIdeal_splitByAPoint (De := collapsePair.cat.De) (G := syms collapsePair) (W₀ := ())
+    (0 : ℕ) (fun _ => ({0, 1} : Set ℕ)) (fun V g hg y hy => pairPres_mem hg.2 hy) fun s => ?_
+  obtain ⟨⟨⟩, h⟩ := s
+  let v : ℕ := FunCat.fn h (0 : ℕ)
+  let o : collapsePair.cat.Ob := ()
+  let mIn : o ⟶ o := FunCat.arr (F := collapsePair.cat) (i := o) (j := o) (collIn v) (collIn_arr v)
+  let mOut : o ⟶ o := FunCat.arr (F := collapsePair.cat) (i := o) (j := o) collOut collOut_arr
+  refine ⟨⟨⟨(), h ≫ mIn⟩, ⟨mIn, rfl⟩, Or.inl ?_⟩, ⟨⟨(), h ≫ mIn ≫ mOut⟩, ⟨mIn ≫ mOut, rfl⟩, ?_⟩⟩
+  · show collIn v v = 0
+    simp only [collIn]
+    omega
+  · show ¬ (collOut (collIn v v) = 0 ∨ collOut (collIn v v) = 1)
+    have : collIn v v = 0 := by simp only [collIn]; omega
+    rw [this]
+    decide
+
+end SymIdeal
+
+namespace SymIdeal
+
+open Monoids in
+/-- `symmetric-infinite-classes`: as for all surjections. -/
+theorem infClasses_crossing : (Base.toSym infClasses).model.CrossingPersistentPropositions :=
+  symIdeal_crossing (De := infClasses.cat.De) (0 : ℕ) (1 : ℕ) (2 : ℕ)
+    ⟨(), FunCat.arr (F := infClasses.cat) (i := ()) (j := ()) mergeLow mergeLow_surj⟩
+    ⟨(), FunCat.arr (F := infClasses.cat) (i := ()) (j := ()) mergeMid mergeMid_surj⟩
+    ⟨rfl, by show ¬ (mergeLow 1 = mergeLow 2); decide⟩
+    ⟨rfl, by show ¬ (mergeMid 0 = mergeMid 1); decide⟩
+
+open Monoids in
+/-- `symmetric-collapse-pair`: the surjections merging `{0, 1, 2}`, and `{0, 1}` and `{2, 3}`. -/
+theorem collapsePair_crossing : (Base.toSym collapsePair).model.CrossingPersistentPropositions :=
+  symIdeal_crossing (De := collapsePair.cat.De) (1 : ℕ) (2 : ℕ) (3 : ℕ)
+    ⟨(), FunCat.arr (F := collapsePair.cat) (i := ()) (j := ()) merge3 (Or.inr ⟨merge3_surj, rfl⟩)⟩
+    ⟨(), FunCat.arr (F := collapsePair.cat) (i := ()) (j := ()) merge22
+      (Or.inr ⟨merge22_surj, rfl⟩)⟩
+    ⟨rfl, by show ¬ (merge3 2 = merge3 3); decide⟩
+    ⟨rfl, by show ¬ (merge22 1 = merge22 2); decide⟩
+
+open Monoids in
+/-- `symmetric-collapse-pair-and-point`: likewise, at the first object. -/
+theorem pt_crossing : ptBase.model.CrossingPersistentPropositions :=
+  symIdeal_crossing (De := ptCat.De) (W₀ := (false : Bool)) (1 : ℕ) (2 : ℕ) (3 : ℕ)
+    ⟨false, FunCat.arr (F := ptCat) (i := false) (j := false) merge3
+      (Or.inl (Or.inr ⟨merge3_surj, rfl⟩))⟩
+    ⟨false, FunCat.arr (F := ptCat) (i := false) (j := false) merge22
+      (Or.inl (Or.inr ⟨merge22_surj, rfl⟩))⟩
+    ⟨rfl, by show ¬ (merge3 2 = merge3 3); decide⟩
+    ⟨rfl, by show ¬ (merge22 1 = merge22 2); decide⟩
+
+/-- `symmetric-range-gap`: maps omitting `0`, merging `0, 1` and `1, 2`. -/
+theorem rangeGap_crossing : (Base.toSym rangeGap).model.CrossingPersistentPropositions :=
+  symIdeal_crossing (De := rangeGap.cat.De) (0 : ℕ) (1 : ℕ) (2 : ℕ)
+    ⟨(), FunCat.arr (F := rangeGap.cat) (i := ()) (j := ()) mergeLow'
+      (Or.inr fun _ => Nat.succ_ne_zero _)⟩
+    ⟨(), FunCat.arr (F := rangeGap.cat) (i := ()) (j := ()) mergeMid'
+      (Or.inr fun x => by simp only [mergeMid']; split_ifs <;> omega)⟩
+    ⟨rfl, by show ¬ (mergeLow' 1 = mergeLow' 2); decide⟩
+    ⟨rfl, by show ¬ (mergeMid' 0 = mergeMid' 1); decide⟩
+
+theorem rangeGapNoAct_crossing :
+    (Base.toSym rangeGapNoAct).model.CrossingPersistentPropositions :=
+  symIdeal_crossing (De := rangeGapNoAct.cat.De) (0 : ℕ) (1 : ℕ) (2 : ℕ)
+    ⟨(), FunCat.arr (F := rangeGapNoAct.cat) (i := ()) (j := ()) mergeLow'
+      (Or.inr fun _ => Nat.succ_ne_zero _)⟩
+    ⟨(), FunCat.arr (F := rangeGapNoAct.cat) (i := ()) (j := ()) mergeMid'
+      (Or.inr fun x => by simp only [mergeMid']; split_ifs <;> omega)⟩
+    ⟨rfl, by show ¬ (mergeLow' 1 = mergeLow' 2); decide⟩
+    ⟨rfl, by show ¬ (mergeMid' 0 = mergeMid' 1); decide⟩
+
+/-- `symmetric-two-object-all-maps`: maps of `ℕ` merging `0, 1` and `1, 2`. -/
+theorem allMaps_crossing : allMapsBase.model.CrossingPersistentPropositions :=
+  symIdeal_crossing (De := allMapsCat.De) (W₀ := (false : Bool)) (0 : ℕ) (1 : ℕ) (2 : ℕ)
+    ⟨false, FunCat.arr (F := allMapsCat) (i := false) (j := false) mergeLow trivial⟩
+    ⟨false, FunCat.arr (F := allMapsCat) (i := false) (j := false) mergeMid trivial⟩
+    ⟨rfl, by show ¬ (mergeLow 1 = mergeLow 2); decide⟩
+    ⟨rfl, by show ¬ (mergeMid 0 = mergeMid 1); decide⟩
+
+/-- `symmetric-two-object-unpinned`: maps into the second object merging `0, 1` and `1, 2`. -/
+theorem two_crossing : twoBase.model.CrossingPersistentPropositions :=
+  symIdeal_crossing (De := twoCat.De) (W₀ := (false : Bool)) (0 : ℕ) (1 : ℕ) (2 : ℕ)
+    ⟨true, FunCat.arr (F := twoCat) (i := false) (j := true) mergeLow trivial⟩
+    ⟨true, FunCat.arr (F := twoCat) (i := false) (j := true) mergeMid trivial⟩
+    ⟨rfl, by show ¬ (mergeLow 1 = mergeLow 2); decide⟩
+    ⟨rfl, by show ¬ (mergeMid 0 = mergeMid 1); decide⟩
+
+end SymIdeal
+
+namespace SymFull
+
+/-- The map of three points merging `0` and `1`. -/
+def mergeLow3 : Fin 3 → Fin 3 := fun i => if i.val ≤ 1 then 0 else 1
+
+/-- The map of three points merging `1` and `2`. -/
+def mergeMid3 : Fin 3 → Fin 3 := fun i => if i.val = 0 then 0 else 1
+
+/-- `symmetry-constrained-full-all-maps`: maps of three points merging `0, 1` and `1, 2`. -/
+theorem allMaps_crossing : (model allMaps).CrossingPersistentPropositions :=
+  symIdeal_crossing (De := allMaps.cat.De) (W₀ := ()) (0 : Fin 3) (1 : Fin 3) (2 : Fin 3)
+    ⟨(), FunCat.arr (F := allMaps.cat) (i := ()) (j := ()) mergeLow3 trivial⟩
+    ⟨(), FunCat.arr (F := allMaps.cat) (i := ()) (j := ()) mergeMid3 trivial⟩
+    ⟨rfl, by show ¬ (mergeLow3 1 = mergeLow3 2); decide⟩
+    ⟨rfl, by show ¬ (mergeMid3 0 = mergeMid3 1); decide⟩
+
+end SymFull
+
+namespace SymIdeal
+
+/-- The propositions of a symmetric ideally full model on one object, with the points the
+natural numbers, are pinned down by finite sets. -/
+theorem pinnedByNumbers_of_base (B : Base) :
+    (Base.toSym B).model.PinnedByNumbers () (fun _ y => y) := by
+  classical
+  intro x
+  obtain ⟨N, hN, hp⟩ := SymBase.finPinned (S := Base.toSym B) (.rel .t) x
+  refine ⟨hN.toFinset, fun s t hst => ?_⟩
+  obtain ⟨⟨⟩, s⟩ := s
+  obtain ⟨⟨⟩, t⟩ := t
+  have e := hp () s t fun n hn => hst n (hN.mem_toFinset.2 hn)
+  have := congrArg (fun S : Intension (Base.toSym B).model.inner .t () =>
+    (⟨(), PUnit.unit, 𝟙 (show (Base.toSym B).F.Ob from ())⟩ :
+      Tuple (Base.toSym B).model.inner .t ()) ∈ S) e
+  simp only [eq_iff_iff] at this
+  exact this
+
+/-- `symmetric-all-surjections`: for a finite set `N`, a surjection sending `N` to `0` is
+settled on it: a later arrow sends `N` to `m 0`, as does the transposition of `0` and `m 0`
+after it. -/
+theorem allSurj_settling : (Base.toSym allSurj).model.SettlingArrows := by
+  classical
+  refine ⟨fun _ y => y, syms allSurj, syms_symGroup allSurj,
+    fun x s hs g hg => SymBase.model_domSym (S := Base.toSym allSurj) .t () x s.1 PUnit.unit s.2 g hg hs,
+    pinnedByNumbers_of_base allSurj, fun N => ?_⟩
+  change Finset ℕ at N
+  let K : ℕ := N.sup id
+  let o : allSurj.cat.Ob := ()
+  let h : o ⟶ o := FunCat.arr (F := allSurj.cat) (i := o) (j := o)
+    (fun n : ℕ => n - K) fun y => ⟨y + K, by simp⟩
+  refine ⟨⟨o, h⟩, fun t ht => ?_⟩
+  revert ht
+  apply FrameWorld.Sees.induction
+  intro U m
+  have hb : Function.Bijective (Equiv.swap (α := ℕ) 0 (FunCat.fn m (0 : ℕ))) :=
+    (Equiv.swap (α := ℕ) _ _).bijective
+  refine ⟨FunCat.arr (F := allSurj.cat) (i := o) (j := o) _ hb.2, hb, fun n hn => ?_⟩
+  have hnK : (@id ℕ n) - K = 0 := Nat.sub_eq_zero_of_le (Finset.le_sup (f := id) hn)
+  show FunCat.fn m ((@id ℕ n) - K) = Equiv.swap (α := ℕ) 0 (FunCat.fn m (0 : ℕ)) ((@id ℕ n) - K)
+  rw [hnK]
+  exact (Equiv.swap_apply_left (α := ℕ) _ _).symm
+
+end SymIdeal
 
 end Classicism.Meta.Intensional

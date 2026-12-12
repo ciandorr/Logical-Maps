@@ -330,6 +330,9 @@ history:
 lean:
   param: Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair
   meets:
+    split-by-a-point: Classicism.Meta.Intensional.SymIdeal.collapsePair_split
+    crossing-persistent-propositions: Classicism.Meta.Intensional.SymIdeal.collapsePair_crossing
+    crossing-persistent-propositions-somewhere: Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.SymIdeal.collapsePair_crossing
     finite-pinning: fun _ _ h => h
     hull-conditions: Classicism.Meta.Intensional.SymIdeal.collapsePair_hullConditions
     surjective-arrows: Classicism.Meta.Intensional.SymIdeal.collapsePair_surjectiveArrows

@@ -338,6 +338,7 @@ conditions:
     finite set $N$ of points there is an assignment $v$ of points to $N$ such that every arrow out of the
     evaluation object has a later arrow agreeing with $v$ on $N$, and every arrow later than one agreeing
     with $v$ on $N$ agrees with $v$ on $N$.
+  lean: Classicism.Meta.Intensional.Premodel.EventuallyFixedOnFiniteSets
 - id: split-by-a-point
   text: >-
     For some point $a$ and set $E$ of points, the set $p$ of arrows $h$ out of the evaluation object with
@@ -355,16 +356,19 @@ conditions:
     The propositions at the evaluation object are symmetric, $h\in p$ implying $g\circ h\in p$ for each
     symmetry $g$ at the target of $h$; and some arrow $h$ out of the evaluation object is a dead end up to
     symmetry: for every arrow $m$ out of its target, $m\circ h=g\circ h$ for some symmetry $g$ there.
+  lean: Classicism.Meta.Intensional.Premodel.SymmetricDeadEnd
 - id: symmetric-dead-end-everywhere
   text: >-
     At every object reachable from the evaluation point the propositions are symmetric and some arrow out
     of it is a dead end up to symmetry, as in symmetric-dead-end.
+  lean: Classicism.Meta.Intensional.Premodel.SymmetricDeadEndEverywhere
 - id: settling-arrows
   text: >-
     Every proposition at the evaluation object is symmetric and pinned down by a finite set of points,
     and for every finite set $N$ of points some arrow $h$ out of the evaluation object is settled on $N$:
     every later arrow $m\circ h$ agrees on $N$ with $g\circ h$ for some symmetry $g$ (in a model without
     symmetries, with $h$ itself).
+  lean: Classicism.Meta.Intensional.Premodel.SettlingArrows
 - id: common-final-types
   text: >-
     Every proposition at the evaluation object is symmetric and pinned down by a finite set of points,
@@ -401,6 +405,7 @@ conditions:
     Every proposition at the evaluation object is pinned down by a finite set of points, the points are
     natural numbers, and every arrow $m$ out of the evaluation object, and every later arrow, sends each
     point $x$ to a point $m(x)\le x$.
+  lean: Classicism.Meta.Intensional.Premodel.NonIncreasingArrows
 - id: comparable-arrows
   text: >-
     Any two arrows $h,h^{\prime}$ out of the evaluation object are comparable: $h^{\prime}=m\circ h$ or $h=m\circ h^{\prime}$ for some arrow $m$.

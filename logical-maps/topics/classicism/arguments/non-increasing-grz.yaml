@@ -12,3 +12,7 @@ text: >-
   agrees too; so $p$ holds at $y$. Hence $p\land\Box(\neg p\to\Box\neg p)$ holds at $h$, and Grz holds.
   In particular a proposition can be destroyed while $p$ is kept, but $p$ itself cannot be lost and
   regained after $h$, which is all that Irrecoverability's inner quantifier needs.
+# Proved in Lean (Classicism/MapFrameArguments.lean), for every intensional action model meeting the conditions.
+lean:
+- holds: grz
+  ref: Classicism.Map.Arguments.non_increasing_grz.grz

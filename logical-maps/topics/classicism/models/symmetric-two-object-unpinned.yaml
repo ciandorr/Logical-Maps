@@ -346,6 +346,10 @@ history:
 lean:
   param: Classicism.Meta.Intensional.SymIdeal.twoBase
   meets:
+    crossing-persistent-propositions: Classicism.Meta.Intensional.SymIdeal.two_crossing
+    crossing-persistent-propositions-somewhere: Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.SymIdeal.two_crossing
+    symmetric-dead-end: Classicism.Meta.Intensional.SymIdeal.two_symmetricDeadEnd
+    symmetric-dead-end-everywhere: Classicism.Meta.Intensional.SymIdeal.two_symmetricDeadEnd_everywhere
     directed-arrows: Classicism.Meta.Intensional.SymIdeal.two_directed
     directed-arrows-everywhere: Classicism.Meta.Intensional.SymIdeal.two_directed_everywhere
     transposable: Classicism.Meta.Intensional.SymIdeal.two_transposable

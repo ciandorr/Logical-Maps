@@ -237,6 +237,8 @@ history:
 lean:
   param: Classicism.Meta.Intensional.Monoids.truncs
   meets:
+    eventually-fixed-on-finite-sets: Classicism.Meta.Intensional.Monoids.truncs_eventuallyFixed
+    non-increasing-arrows: Classicism.Meta.Intensional.Monoids.truncs_nonIncreasing
     comparable-arrows: Classicism.Meta.Intensional.Monoids.truncs_comparable
     comparable-arrows-everywhere: Classicism.Meta.Intensional.Monoids.truncs_comparable_everywhere
     one-object-action-model: Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.truncs)

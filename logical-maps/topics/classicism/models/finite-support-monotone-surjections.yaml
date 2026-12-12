@@ -230,6 +230,8 @@ history:
 lean:
   param: Classicism.Meta.Intensional.Monoids.monoSurj
   meets:
+    eventually-fixed-on-finite-sets: Classicism.Meta.Intensional.Monoids.monoSurj_eventuallyFixed
+    non-increasing-arrows: Classicism.Meta.Intensional.Monoids.monoSurj_nonIncreasing
     crossing-persistent-propositions: Classicism.Meta.Intensional.Monoids.monoSurj_crossing
     crossing-persistent-propositions-somewhere: Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.Monoids.monoSurj_crossing
     one-object-action-model: Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.monoSurj)

@@ -9,3 +9,7 @@ text: >-
   comparable; if $h^{\prime}=m\circ h$, then $\Box p$ at $h$ gives $p$ at $h^{\prime}$, and if
   $h=m\circ h^{\prime}$, then $\Box q$ at $h^{\prime}$ gives $q$ at $h$. Either way a contradiction, so the
   no-branching form of .3 holds. No fullness is needed.
+# Proved in Lean (Classicism/MapFrameArguments.lean), for every intensional action model meeting the conditions.
+lean:
+- holds: modal-dot-three
+  ref: Classicism.Map.Arguments.comparable_dot_three.modal_dot_three

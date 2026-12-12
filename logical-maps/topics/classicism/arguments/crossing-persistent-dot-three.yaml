@@ -11,3 +11,7 @@ text: >-
   This is incomparable-dot-three without fullness: in a full model the sets of worlds after two
   incomparable arrows are such propositions, and in a restricted model it is enough that some
   persistent propositions cross, such as the sets of arrows identifying two given points.
+# Proved in Lean (Classicism/MapFrameArguments.lean), for every intensional action model meeting the conditions.
+lean:
+- fails: modal-dot-three
+  ref: Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three

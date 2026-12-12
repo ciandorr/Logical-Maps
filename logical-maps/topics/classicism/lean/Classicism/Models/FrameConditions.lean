@@ -131,6 +131,45 @@ evaluation point. -/
 def MaximalPreorderUpToSymmetryEverywhere : Prop :=
   ∀ {V : C} (_ : A.W₀ ⟶ V), A.MaximalPreorderUpToSymmetryAt V
 
+/-- `symmetric-dead-end`: the propositions at the evaluation object are symmetric and some arrow
+out of it is a dead end up to symmetry (`SymmetricDeadEndAt`, with the symmetries a family closed
+under inverses). -/
+def SymmetricDeadEnd : Prop := A.SymmetricDeadEndAt A.W₀
+
+/-- `symmetric-dead-end-everywhere`: so at every object reachable from the evaluation point. -/
+def SymmetricDeadEndEverywhere : Prop := ∀ {V : C} (_ : A.W₀ ⟶ V), A.SymmetricDeadEndAt V
+
+/-- `non-increasing-arrows`: the points are natural numbers, numbered by `ι` (in the
+finite-support models on `ℕ`, the identity); every arrow out of the evaluation object, and every
+later arrow, sends each point to one with no greater number; and every proposition at the
+evaluation object is pinned down by a finite set `N` of points: two arrows sending the points of
+`N` to points with the same numbers are in it together. -/
+def NonIncreasingArrows : Prop :=
+  ∃ ι : ∀ V : C, A.Dom V .e → ℕ,
+    (∀ (s : FrameWorld A.W₀) {U : C} (m : s.1 ⟶ U) (y : A.Dom s.1 .e),
+      ι U ((A.inner .e).map m y) ≤ ι s.1 y) ∧
+    ∀ x : A.Dom A.W₀ (.rel .t), ∃ N : Finset (A.Dom A.W₀ .e), ∀ s t : FrameWorld A.W₀,
+      (∀ n ∈ N, ι s.1 ((A.inner .e).map s.2 n) = ι t.1 ((A.inner .e).map t.2 n)) →
+        (A.Mem x s ↔ A.Mem x t)
+
+/-- `eventually-fixed-on-finite-sets`: with the points numbered by `ι` (in the finite-support
+models on `ℕ`, the identity), every proposition at the evaluation object is pinned down by a finite
+set of points, and for every finite set `N` of points there is an assignment `v` of numbers to `N`
+such that every arrow out of the evaluation object has a later arrow agreeing with `v` on `N`, and
+every arrow later than one agreeing with `v` on `N` agrees with `v` on `N`. -/
+def EventuallyFixedOnFiniteSets : Prop :=
+  ∃ ι : ∀ V : C, A.Dom V .e → ℕ, A.PinnedByNumbers A.W₀ ι ∧ A.EventuallyFixedAt A.W₀ ι
+
+/-- `settling-arrows`: with the points numbered by `ι` and symmetries `G` closed under inverses,
+every proposition at the evaluation object is symmetric and pinned down by a finite set of points,
+and for every finite set `N` of points some arrow `h` out of the evaluation object is settled on
+`N`: every later arrow agrees on `N` with `g ∘ h` for some symmetry `g` (`SettledAt`). -/
+def SettlingArrows : Prop :=
+  ∃ (ι : ∀ V : C, A.Dom V .e → ℕ) (G : ∀ V : C, Set (V ⟶ V)), SymGroup G ∧
+    (∀ (x : A.Dom A.W₀ (.rel .t)) (s : FrameWorld A.W₀), A.Mem x s → ∀ g ∈ G s.1,
+      A.Mem x (s.after g)) ∧
+    A.PinnedByNumbers A.W₀ ι ∧ A.SettledAt A.W₀ ι G
+
 /-! ### Relations between the conditions -/
 
 variable {A}

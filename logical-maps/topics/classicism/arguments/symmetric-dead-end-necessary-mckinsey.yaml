@@ -7,3 +7,7 @@ date: '2026-12-09'
 text: >-
   The argument symmetric-dead-end-mckinsey at the identity of every reachable object gives McKinsey
   there, so McKinsey is necessary.
+# Proved in Lean (Classicism/MapFrameArguments.lean), for every intensional action model meeting the conditions.
+lean:
+- holds: necessary-mckinsey
+  ref: Classicism.Map.Arguments.symmetric_dead_end_necessary_mckinsey.necessary_mckinsey

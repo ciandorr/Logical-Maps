@@ -2,6 +2,7 @@ import Classicism.Semantics.Arrows
 import Classicism.Semantics.Symmetric
 import Mathlib.CategoryTheory.Category.Preorder
 import Mathlib.CategoryTheory.SingleObj
+import Mathlib.Algebra.Order.BigOperators.Group.Finset
 
 /-!
 # The frame of worlds after an object
@@ -55,6 +56,17 @@ theorem here_sees (s : FrameWorld W) : (here W).Sees s := ⟨s.2, Category.id_co
 theorem Sees.eq_after {s t : FrameWorld W} (h : s.Sees t) : ∃ m : s.1 ⟶ t.1, t = s.after m := by
   obtain ⟨m, hm⟩ := h
   exact ⟨m, by rcases t with ⟨T, t⟩; simp only [after] at hm ⊢; rw [hm]⟩
+
+/-- Induction on seeing: a property of every world after `s` holds of every world `s` sees. -/
+theorem Sees.induction {s : FrameWorld W} {P : FrameWorld W → Prop}
+    (H : ∀ {U : C} (m : s.1 ⟶ U), P (s.after m)) {t : FrameWorld W} (h : s.Sees t) : P t := by
+  obtain ⟨T, t⟩ := t
+  obtain ⟨S, s⟩ := s
+  obtain ⟨m, hm⟩ := h
+  change S ⟶ T at m
+  change s ≫ m = t at hm
+  subst hm
+  exact H m
 
 end FrameWorld
 
@@ -220,6 +232,37 @@ def MaximalPreorderUpToSymmetryAt (W : C) : Prop :=
     ∀ S : Set (FrameWorld W), S.Nonempty → (∀ s ∈ S, ∀ g ∈ G s.1, s.after g ∈ S) →
       ∃ s ∈ S, ∀ t ∈ S, s.Sees t → SymImage G s t
 
+/-- Some world after `W` is a dead end up to symmetry, for a family `G` of symmetries closed
+under inverses under which the propositions at `W` are symmetric: every world it sees is its
+image under a symmetry. -/
+def SymmetricDeadEndAt (W : C) : Prop :=
+  ∃ G : ∀ V : C, Set (V ⟶ V), SymGroup G ∧
+    (∀ (x : A.Dom W (.rel .t)) (s : FrameWorld W), A.Mem x s → ∀ g ∈ G s.1, A.Mem x (s.after g)) ∧
+    ∃ s : FrameWorld W, ∀ t, s.Sees t → SymImage G s t
+
+/-- The propositions at `W` are pinned down by finite sets of points, numbered by `ι`: for each
+there is a finite set `N` such that two worlds sending the points of `N` to points with the same
+numbers are in it together. -/
+def PinnedByNumbers (W : C) (ι : ∀ V : C, A.Dom V .e → ℕ) : Prop :=
+  ∀ x : A.Dom W (.rel .t), ∃ N : Finset (A.Dom W .e), ∀ s t : FrameWorld W,
+    (∀ n ∈ N, ι s.1 ((A.inner .e).map s.2 n) = ι t.1 ((A.inner .e).map t.2 n)) →
+      (A.Mem x s ↔ A.Mem x t)
+
+/-- For every finite set `N` of points there is an assignment `v` of numbers to it that every
+world sees a world agreeing with, and every world after one agreeing with it agrees with. -/
+def EventuallyFixedAt (W : C) (ι : ∀ V : C, A.Dom V .e → ℕ) : Prop :=
+  ∀ N : Finset (A.Dom W .e), ∃ v : A.Dom W .e → ℕ,
+    (∀ s : FrameWorld W, ∃ t, s.Sees t ∧ ∀ n ∈ N, ι t.1 ((A.inner .e).map t.2 n) = v n) ∧
+    ∀ s t : FrameWorld W, (∀ n ∈ N, ι s.1 ((A.inner .e).map s.2 n) = v n) → s.Sees t →
+      ∀ n ∈ N, ι t.1 ((A.inner .e).map t.2 n) = v n
+
+/-- For every finite set `N` of points some world `h` after `W` is settled on `N` up to the
+symmetries `G`: every world it sees sends the points of `N` to points with the numbers of their
+images under `h` followed by a symmetry. -/
+def SettledAt (W : C) (ι : ∀ V : C, A.Dom V .e → ℕ) (G : ∀ V : C, Set (V ⟶ V)) : Prop :=
+  ∀ N : Finset (A.Dom W .e), ∃ h : FrameWorld W, ∀ t, h.Sees t → ∃ g ∈ G h.1, ∀ n ∈ N,
+    ι t.1 ((A.inner .e).map t.2 n) = ι h.1 ((A.inner .e).map (h.after g).2 n)
+
 /-! ### Reading a proposition after an arrow -/
 
 /-- A proposition variable pushed along arrows: its membership at the identity is membership of
@@ -301,6 +344,91 @@ theorem mcKinseyAt_of_deadEnd {W : C} (hD : DeadEndAt W) : A.McKinseyAt W := by
   obtain ⟨u, hdu, hu⟩ := hx d
   rw [hd u hdu] at hu
   exact ⟨d, fun t hdt => hd t hdt ▸ hu⟩
+
+/-- `symmetric-dead-end-mckinsey`: at a dead end up to symmetry, a proposition possible from
+there holds at an image of it, so there, and at every image, so necessarily there. -/
+theorem mcKinseyAt_of_symmetricDeadEnd {W : C} (hD : A.SymmetricDeadEndAt W) : A.McKinseyAt W := by
+  obtain ⟨G, hG, hsym, d, hd⟩ := hD
+  intro x hx
+  obtain ⟨u, hdu, hu⟩ := hx d
+  obtain ⟨g, hg, rfl⟩ := hd u hdu
+  obtain ⟨g', hg', hgg', -⟩ := hG _ g hg
+  have hdx : A.Mem x d := by
+    have := hsym x _ hu g' hg'
+    obtain ⟨D, d⟩ := d
+    simp only [FrameWorld.after, Category.assoc, hgg', Category.comp_id] at this
+    exact this
+  refine ⟨d, fun t hdt => ?_⟩
+  obtain ⟨g₂, hg₂, rfl⟩ := hd t hdt
+  exact hsym x d hdx g₂ hg₂
+
+/-- `returning-worlds-mckinsey`: in a full model in which every arrow out of `W` has a retraction
+and some arrow is not the identity, the singleton of the identity is possible from every world,
+since every world returns to `W`, and necessary at none, since every world sees itself and the
+evaluation point sees the other arrow. -/
+theorem not_mcKinseyAt_of_returning {W : C} (hF : A.Full)
+    (hR : ∀ s : FrameWorld W, ∃ r : s.1 ⟶ W, s.2 ≫ r = 𝟙 W)
+    (hN : ∃ s : FrameWorld W, s ≠ FrameWorld.here W) : ¬ A.McKinseyAt W := by
+  obtain ⟨x, hx⟩ := hF.exists_mem W {FrameWorld.here W}
+  intro H
+  obtain ⟨s, hs⟩ := H x fun s => by
+    obtain ⟨r, hr⟩ := hR s
+    exact ⟨FrameWorld.here W, ⟨r, hr⟩, (hx _).2 rfl⟩
+  obtain ⟨k, hk⟩ := hN
+  have hs1 : s = FrameWorld.here W := (hx s).1 (hs s (FrameWorld.Sees.refl s))
+  subst hs1
+  exact hk ((hx k).1 (hs k (FrameWorld.here_sees k)))
+
+/-- `eventually-fixed-mckinsey-dot-two`, McKinsey: a proposition pinned down by `N` is
+constant on the worlds agreeing with `v` on `N`, which every world sees and which are closed
+under later worlds; so at one of them it is necessary or impossible. -/
+theorem mcKinseyAt_of_eventuallyFixed {W : C} {ι : ∀ V : C, A.Dom V .e → ℕ}
+    (hP : A.PinnedByNumbers W ι) (hE : A.EventuallyFixedAt W ι) : A.McKinseyAt W := by
+  intro x hx
+  obtain ⟨N, hN⟩ := hP x
+  obtain ⟨v, hsee, hclosed⟩ := hE N
+  obtain ⟨s, -, hs⟩ := hsee (FrameWorld.here W)
+  obtain ⟨t, hst, ht⟩ := hx s
+  have hvt := hclosed s t hs hst
+  exact ⟨s, fun u hsu => (hN u t fun n hn => (hclosed s u hs hsu n hn).trans (hvt n hn).symm).2 ht⟩
+
+/-- `eventually-fixed-mckinsey-dot-two`, .2: if `p` is necessary at a world, it holds at a world
+agreeing with `v`, so at all of them, and every world sees one. -/
+theorem dot2At_of_eventuallyFixed {W : C} {ι : ∀ V : C, A.Dom V .e → ℕ}
+    (hP : A.PinnedByNumbers W ι) (hE : A.EventuallyFixedAt W ι) : A.Dot2At W := by
+  rintro x ⟨s, hs⟩ s'
+  obtain ⟨N, hN⟩ := hP x
+  obtain ⟨v, hsee, -⟩ := hE N
+  obtain ⟨t, hst, ht⟩ := hsee s
+  obtain ⟨t', hst', ht'⟩ := hsee s'
+  exact ⟨t', hst', (hN t' t fun n hn => (ht' n hn).trans (ht n hn).symm).2 (hs t hst)⟩
+
+/-- Under a family of symmetries closed under inverses, a symmetric proposition holds at the
+image of a world under a symmetry iff it holds at the world. -/
+theorem mem_after_sym_iff {G : ∀ V : C, Set (V ⟶ V)} (hG : SymGroup G) {W : C}
+    {x : A.Dom W (.rel .t)} (hsym : ∀ s : FrameWorld W, A.Mem x s → ∀ g ∈ G s.1, A.Mem x (s.after g))
+    (s : FrameWorld W) {g : s.1 ⟶ s.1} (hg : g ∈ G s.1) : A.Mem x (s.after g) ↔ A.Mem x s := by
+  refine ⟨fun h => ?_, fun h => hsym s h g hg⟩
+  obtain ⟨g', hg', hgg', -⟩ := hG _ g hg
+  have := hsym _ h g' hg'
+  obtain ⟨S, s⟩ := s
+  simp only [FrameWorld.after, Category.assoc, hgg', Category.comp_id] at this
+  exact this
+
+/-- `settling-arrows-mckinsey`: a proposition pinned down by `N` holds at every world after an
+arrow settled on `N` iff at that arrow, so it is necessary or impossible there. -/
+theorem mcKinseyAt_of_settling {W : C} {ι : ∀ V : C, A.Dom V .e → ℕ} {G : ∀ V : C, Set (V ⟶ V)}
+    (hG : SymGroup G)
+    (hsym : ∀ (x : A.Dom W (.rel .t)) (s : FrameWorld W), A.Mem x s → ∀ g ∈ G s.1, A.Mem x (s.after g))
+    (hP : A.PinnedByNumbers W ι) (hS : A.SettledAt W ι G) : A.McKinseyAt W := by
+  intro x hx
+  obtain ⟨N, hN⟩ := hP x
+  obtain ⟨h, hh⟩ := hS N
+  have key : ∀ t, h.Sees t → (A.Mem x t ↔ A.Mem x h) := fun t ht => by
+    obtain ⟨g, hg, hag⟩ := hh t ht
+    exact (hN t (h.after g) hag).trans (mem_after_sym_iff hG (hsym x) h hg)
+  obtain ⟨t, hht, ht⟩ := hx h
+  exact ⟨h, fun u hu => (key u hu).2 ((key t hht).1 ht)⟩
 
 /-- `split-proposition-mckinsey`: a split proposition is necessarily possible and nowhere
 necessary. -/
@@ -430,7 +558,106 @@ theorem holds_grz_of_maxPreorderSym {W : C} (h : B.W₀ ⟶ W)
     simp only [FrameWorld.after, Category.assoc, hg₂g₂', Category.comp_id] at this
     exact this
 
+/-- **Grz holds where the points never increase** (`non-increasing-grz`): with the points
+numbered by `ι`, every arrow after `W` lowering their numbers, and a true proposition pinned down
+by the numbers of the images of a finite set `N` of points, a world of the proposition minimizing
+the sum of those numbers sees no world where it is lost and then regained: every world between it
+and a later world of the proposition agrees with it on `N`. -/
+theorem holds_grz_of_nonIncreasing {W : C} (h : B.W₀ ⟶ W) (ι : ∀ V : C, B.Dom V .e → ℕ)
+    (hle : ∀ (s : FrameWorld W) {U : C} (m : s.1 ⟶ U) (y : B.Dom s.1 .e),
+      ι U ((B.inner .e).map m y) ≤ ι s.1 y)
+    (hpin : ∀ x : B.Dom W (.rel .t), ∃ N : Finset (B.Dom W .e), ∀ s t : FrameWorld W,
+      (∀ n ∈ N, ι s.1 ((B.inner .e).map s.2 n) = ι t.1 ((B.inner .e).map t.2 n)) →
+        (B.Mem x s ↔ B.Mem x t)) :
+    B.Holds h P.Grz.quoted .nil := by
+  classical
+  rw [holds_grz_iff M]
+  intro x hx
+  obtain ⟨N, hN⟩ := hpin x
+  let σ : FrameWorld W → ℕ := fun s => ∑ n ∈ N, ι s.1 ((B.inner .e).map s.2 n)
+  have hex : ∃ k, ∃ s, B.Mem x s ∧ σ s = k := ⟨_, _, hx, rfl⟩
+  obtain ⟨s, hs, hsk⟩ := Nat.find_spec hex
+  have step : ∀ a b : FrameWorld W, a.Sees b → ∀ n,
+      ι b.1 ((B.inner .e).map b.2 n) ≤ ι a.1 ((B.inner .e).map a.2 n) := by
+    intro a b hab n
+    apply hab.induction
+    intro U m
+    show ι U ((B.inner .e).map (a.2 ≫ m) n) ≤ _
+    rw [Functor.map_comp_apply]
+    exact hle a m _
+  refine ⟨s, hs, fun t hst ht u htu hu => ht ?_⟩
+  have hmin : σ s ≤ σ u := by
+    rw [hsk]
+    exact Nat.find_min' hex ⟨u, hu, rfl⟩
+  have hut : σ u ≤ σ t := Finset.sum_le_sum fun n _ => step t u htu n
+  have hts : ∀ n ∈ N, ι t.1 ((B.inner .e).map t.2 n) ≤ ι s.1 ((B.inner .e).map s.2 n) :=
+    fun n _ => step s t hst n
+  have heq : σ t = σ s := le_antisymm (Finset.sum_le_sum hts) (hmin.trans hut)
+  exact (hN t s ((Finset.sum_eq_sum_iff_of_le hts).1 heq)).2 hs
+
 end Grz
+
+/-! ### McKinsey, .2 and .3, read on the frame -/
+
+section Readings
+
+variable {B : Premodel Signature.pure C} (M : B.IsModel)
+include M
+
+/-- **McKinsey at a world**, read on the frame after its object. -/
+theorem holds_mcKinsey_iff {W : C} (h : B.W₀ ⟶ W) :
+    B.Holds h P.McKinsey.quoted .nil ↔ B.McKinseyAt W := by
+  simp only [P.McKinsey.quoted, B.holds_forall M, B.holds_imp M, B.holds_dia M, B.holds_box M,
+    holds_var, IEnv.get, IEnv.get_map, B.incl_map, Intension.mem_map, Category.comp_id,
+    Category.assoc]
+  constructor
+  · intro H x hx
+    obtain ⟨V, k, hk⟩ := H x fun {V} k => by
+      obtain ⟨t, hst, ht⟩ := hx ⟨V, k⟩
+      revert ht
+      apply hst.induction
+      intro U m ht
+      exact ⟨U, m, ht⟩
+    exact ⟨⟨V, k⟩, fun t hst => hst.induction fun m => hk m⟩
+  · intro H x hx
+    obtain ⟨s, hs⟩ := H x fun s => by
+      obtain ⟨U, m, hm⟩ := hx s.2
+      exact ⟨s.after m, s.sees_after m, hm⟩
+    exact ⟨s.1, s.2, fun m => hs _ (s.sees_after m)⟩
+
+/-- **.2 at a world**, read on the frame after its object. -/
+theorem holds_dotTwo_iff {W : C} (h : B.W₀ ⟶ W) :
+    B.Holds h P.DotTwo.quoted .nil ↔ B.Dot2At W := by
+  simp only [P.DotTwo.quoted, B.holds_forall M, B.holds_imp M, B.holds_dia M, B.holds_box M,
+    holds_var, IEnv.get, IEnv.get_map, B.incl_map, Intension.mem_map, Category.comp_id,
+    Category.assoc]
+  constructor
+  · intro H x ⟨s, hs⟩ t
+    obtain ⟨U, m, hm⟩ := H x ⟨s.1, s.2, fun m => hs _ (s.sees_after m)⟩ t.2
+    exact ⟨t.after m, t.sees_after m, hm⟩
+  · rintro H x ⟨V, k, hk⟩ V' k'
+    obtain ⟨u, htu, hu⟩ := H x ⟨⟨V, k⟩, fun t hst => hst.induction fun m => hk m⟩ ⟨V', k'⟩
+    revert hu
+    apply htu.induction
+    intro U m hu
+    exact ⟨U, m, hu⟩
+
+/-- **.3 at a world**, read on the frame after its object. -/
+theorem holds_dotThree_iff {W : C} (h : B.W₀ ⟶ W) :
+    B.Holds h P.DotThree.quoted .nil ↔ B.Dot3At W := by
+  simp only [P.DotThree.quoted, B.holds_forall M, B.holds_imp M, B.holds_box M,
+    B.holds_disj M, holds_var, IEnv.get, IEnv.get_map, B.incl_map, Intension.mem_map,
+    Category.comp_id, Category.assoc]
+  have key : ∀ (x y : B.Dom W (.rel .t)),
+      (∀ {V : C} (k : W ⟶ V), (∀ {U : C} (m : V ⟶ U),
+        (⟨U, PUnit.unit, k ≫ m⟩ : Tuple B.inner .t W) ∈ B.incl .t W x) →
+          (⟨V, PUnit.unit, k⟩ : Tuple B.inner .t W) ∈ B.incl .t W y) ↔
+      ∀ s : FrameWorld W, (∀ t, s.Sees t → B.Mem x t) → B.Mem y s := fun x y =>
+    ⟨fun H s hs => H s.2 fun m => hs _ (s.sees_after m),
+      fun H V k hk => H ⟨V, k⟩ fun t hst => hst.induction fun m => hk m⟩
+  exact forall₂_congr fun x y => or_congr (key x y) (key y x)
+
+end Readings
 
 /-! ### Necessitation on the frame -/
 

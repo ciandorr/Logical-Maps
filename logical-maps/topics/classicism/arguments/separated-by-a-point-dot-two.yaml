@@ -6,3 +6,7 @@ by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
 date: '2026-12-09'
 text: >-
   $\Diamond\Box p\land\Diamond\Box\neg p$ holds at the evaluation point, against .2.
+# Proved in Lean (Classicism/MapFrameArguments.lean), for every intensional action model meeting the conditions.
+lean:
+- fails: modal-dot-two
+  ref: Classicism.Map.Arguments.separated_by_a_point_dot_two.modal_dot_two

@@ -8,3 +8,7 @@ text: >-
   Suppose $\Box p$ holds at an arrow $h$, so $p$ holds at every $m\circ h$. Every arrow $h^{\prime}$ has a
   later world $m^{\prime}\circ h^{\prime}=m\circ h$ in common with $h$, at which $p$ holds; so
   $\Box\Diamond p$ holds at the evaluation point. This is .2, and no fullness is needed.
+# Proved in Lean (Classicism/MapFrameArguments.lean), for every intensional action model meeting the conditions.
+lean:
+- holds: modal-dot-two
+  ref: Classicism.Map.Arguments.directed_dot_two.modal_dot_two

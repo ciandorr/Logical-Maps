@@ -11,3 +11,9 @@ text: >-
   the worlds in $R$ it sees are in $p$, so $R\subseteq p$, and every world sees a $p$-world: .2 holds. The
   frame need not be convergent: the worlds may have no common later world while every proposition the
   model admits behaves as if they had.
+# Proved in Lean (Classicism/MapFrameArguments.lean), for every intensional action model meeting the conditions.
+lean:
+- holds: mckinsey
+  ref: Classicism.Map.Arguments.eventually_fixed_mckinsey_dot_two.mckinsey
+- holds: modal-dot-two
+  ref: Classicism.Map.Arguments.eventually_fixed_mckinsey_dot_two.modal_dot_two

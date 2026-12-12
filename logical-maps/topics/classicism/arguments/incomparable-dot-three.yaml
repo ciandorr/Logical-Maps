@@ -10,3 +10,7 @@ text: >-
   $\Box p$ holds at $h$, and $q$ fails there since $h$ is not after $h^{\prime}$; symmetrically $\Box q\land\neg p$
   holds at $h^{\prime}$. So $\Diamond(\Box p\land\neg q)\land\Diamond(\Box q\land\neg p)$ holds at the
   evaluation point, against .3.
+# Proved in Lean (Classicism/MapFrameArguments.lean), for every intensional action model meeting the conditions.
+lean:
+- fails: modal-dot-three
+  ref: Classicism.Map.Arguments.incomparable_dot_three.modal_dot_three

@@ -1,0 +1,77 @@
+id: baire-property-reduced-power-stack
+name: 'Reduced-power stack: ZF + DC + Baire property'
+certificate:
+  source_id: misc
+  produced_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 12 December 2026 (idea suggested
+    by Cian Dorr), from the reduced-power stack of Claude Fable 5.2 (Anthropic), prompted by Cian
+    Dorr, 11 December 2026
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 12 December 2026
+  checked_by: []
+  date: '2026-12-12'
+sources:
+- Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 12 December 2026, on Cian Dorr's suggestion
+  that a model of the finiteness principles built without the axiom of choice should refute the choice
+  principles; see the write-up.
+- Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, the reduced-power stack, 11 December 2026.
+- Saharon Shelah, Can you take Solovay's inaccessible away?, Israel Journal of Mathematics 48 (1984),
+  1–47.
+source_names:
+- Opus 5.5, 12 Dec
+- Fable 5.2, 11 Dec
+- Shelah 1984
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C; §2.3, pp. 31–33, choice
+definition: >-
+  The structure of [[reduced-power-stack]], built in the same way but in a different metatheory: ZF
+  with the axiom of dependent choices and the hypothesis that every set of reals has the property of
+  Baire. Shelah (1984) showed this theory consistent if ZF is, so the verdicts of this record are
+  relative-consistency claims of the same standing as those of a record in ZFC. There is one
+  individual; an entity of relational type is an infinite sequence of layers, each a pair of an
+  arbitrary set of argument tuples and a forecast of such sets indexed by the nonempty finite
+  sequences of natural numbers, counted only up to agreement for almost all sequences; a return
+  removes the top layer, and an entrance at index $n$ puts on top the layer read from the old top
+  layer's forecast at $n$. Necessity is truth after any number of returns followed by almost any
+  sequence of entrances. Individual names denote the individual and relational names top. The model
+  is this structure, evaluated as it stands.
+purpose: >-
+  Shows that Finite Weak Rigidity does not imply Relational Choice, and that necessary Finite
+  Inextensibility does not imply Transversal Choice: the reduced-power stack needs only dependent
+  choice, and without a Vitali set its full actual extensions refute Relational Choice.
+sigma_scope: "any Σ"
+arguments:
+- id: stack-verdicts-under-dependent-choice
+  choice: uses
+  holds: [no-contingency-signature-r, necessary-axiom-of-infinity-t, finite-inextensibility-r,
+    finite-weak-rigidity-r, strong-actuality, modal-dot-two]
+  fails: [infinity-e, potential-infinity-e, arithmetic-necessitism, atomicity-t,
+    countable-boolean-completeness-t, mckinsey]
+  writeup: baire-property-reduced-power-stack
+  text: >-
+    The arguments of [[reduced-power-stack]] for these verdicts (its closed-sentences,
+    finite-inextensible-relations, finite-weakly-rigid-relations, atoms-and-bounds and
+    geach-not-mckinsey) go through in ZF + DC. The model of C is defined, and its necessity lemma
+    and finiteness lemma proved, without choice: a forecast is an equivalence class of functions,
+    and application and the entrances are defined on classes because any two representatives give
+    the same class. The only choices in the finiteness arguments are countable: a sequence of
+    distinct members of an infinite extension, and for each index a member of a nonempty set; DC
+    supplies both (write-up).
+- id: no-vitali-set
+  choice: free
+  fails: [relational-choice-r]
+  writeup: baire-property-reduced-power-stack
+  text: >-
+    Send each $a\in2^\omega$ to the proposition $c(a)$ whose layer $m$ has truth value $a(m)$ and
+    forecast constantly false; $c$ is injective. For an $E_0$-class $C$ (sequences agreeing from some
+    point on) let $A_C$ be the uniform property of propositions with every layer $(c[C],[s\mapsto
+    c[C]])$. Let $U$ be the binary relation between properties of propositions and propositions whose
+    layer-0 extension contains $(A,p)$ just when the layer-0 extension of $A$ is not of the form
+    $c[C]$, or it is and $p$ belongs to it. $U$ is serial. A functional subrelation $S$ would give,
+    for each class $C$, exactly one $p$ with $(A_C,p)$ in the layer-0 extension of $S$, and
+    $p=c(a)$ for some $a\in C$; so $\{a:(A_{[a]},c(a))\in E^S_0\}$ would be a transversal of $E_0$.
+    Under DC every set with the Baire property admits no such transversal (write-up). So Relational
+    Choice fails at the types $(tt)$ and $t$, and with it Transversal Choice.
+notes: >-
+  Intensional Choice, which [[reduced-power-stack]] verifies by choosing a member of each layer, is
+  not settled here.

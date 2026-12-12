@@ -11,6 +11,7 @@ certificate:
   checked_by: []
   date: '2026-09-20'
   lean: stated
+  lean_ref: Classicism.Map.pure_possibility_implies_axiom_of_infinity_t
 sources:
 - Cian Dorr, argument sketch of 20 September 2026.
 - Andrew Bacon and Cian Dorr, Classicism, draft of 16 May 2023, §2.4, pp. 35–36 (Possibility); §2.3, n. 47,

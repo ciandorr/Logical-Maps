@@ -1,5 +1,6 @@
 import Classicism.Map
 import Classicism.Results.Other.R6Witnesses
+import Classicism.Results.Other.R6Infinity
 
 /-!
 # The R6 results, certified (12 December 2026)
@@ -14,6 +15,9 @@ branch `cloud/r6-result-models` (Claude Opus 5.5 (Anthropic), prompted by Cian D
   `modalized-relational-choice-implies-intensional-choice`, as the first record's notes say. The
   record's own route, evaluating its `P` in `symmetric-class-reflecting-surjections`, is not
   needed.
+- `pure-possibility-implies-axiom-of-infinity-t`: the write-up's `Π` holds in the full model on
+  all maps between nonempty finite sets (`Models/R6FiniteSets.lean`), and `◇Π` gives the Axiom of
+  Infinity at `t` in `C⁻` (`Results/Other/R6Infinity.lean`).
 -/
 
 namespace Classicism.Map
@@ -31,5 +35,10 @@ theorem maximalism_incompatible_with_modalized_relational_choice :
   fun hSig Ax hMax hMRC =>
     maximalism_incompatible_with_intensional_choice hSig Ax hMax
       (modalized_relational_choice_implies_intensional_choice hSig Ax hMRC)
+
+/-- `pure-possibility-implies-axiom-of-infinity-t` -/
+theorem pure_possibility_implies_axiom_of_infinity_t :
+    Statements.pure_possibility_implies_axiom_of_infinity_t := by
+  map_cert r6_possibility_entails_axiomOfInfinityT
 
 end Classicism.Map

@@ -1,0 +1,88 @@
+id: index-symmetric-stack-base
+name: 'Reduced-power stack over an index-symmetric base'
+certificate:
+  source_id: misc
+  produced_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 12 December 2026, from the
+    reduced-power stack of Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, 11 December 2026
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 12 December 2026
+  checked_by: []
+  date: '2026-12-12'
+sources:
+- Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 12 December 2026, original construction and
+  proofs, in answer to Cian Dorr's question whether necessary Finite Rigidity implies Finite Weak
+  Rigidity; see the write-up.
+- Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, the reduced-power stack, 11 December 2026.
+source_names:
+- Opus 5.5, 12 Dec
+- Fable 5.2, 11 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C; §§3.4–3.5, pp. 55–61, action models
+definition: >-
+  Start from the structure of [[reduced-power-stack]]: one individual; an entity of relational type
+  is an infinite sequence of layers, each a pair of an extension and a forecast, a function from the
+  nonempty finite sequences of natural numbers (entrance indices) to sets of argument tuples, counted
+  up to agreement for almost all sequences; a return removes the top layer and an entrance at index
+  $n$ puts on top the layer read from the old top layer's forecast at $n$. The finitary permutations
+  of the natural numbers act on the indices, coordinatewise on sequences, and so on entities, by
+  recursion on the type. A *symmetric* entity is one whose forecasts have representatives that the
+  permutations carry into each other exactly. There are now two kinds of stage. At a *base* stage
+  the entities of each type are the symmetric ones, and their extensions and forecast values are
+  arbitrary sets of tuples of entities of the stages they speak of. A stage reached from a base
+  stage by $d\ge1$ more entrances than returns is a stage of *depth* $d$, whose entities are those
+  whose top $d$ layers are arbitrary and whose remaining layers make up a symmetric entity. A return
+  from depth 1 leads to a base stage, and a return from a base stage to another base stage. The
+  evaluation point is a base stage. Individual names denote the individual and relational names top.
+purpose: >-
+  Shows that necessary Finite Rigidity, and even necessary Finite Inextensibility, does not imply
+  Finite Weak Rigidity, and that Boolean Completeness and Weak Rigid Comprehension are compatible with
+  necessary Finite Inextensibility and infinitely many propositions. The base stage has too few
+  entities to test an infinite relation one entrance at a time, since a symmetric tester treats all
+  indices alike; the stages of positive depth have all the testers of [[reduced-power-stack]], and
+  every entrance leads to one.
+sigma_scope: "any Σ"
+arguments:
+- id: finiteness-at-every-stage
+  choice: uses
+  holds: [necessary-finite-inextensibility-r, necessary-axiom-of-infinity-t]
+  fails: [infinity-e, potential-infinity-e]
+  writeup: index-symmetric-stack-base
+  text: >-
+    At a stage of positive depth the arguments of [[reduced-power-stack]] for Finite Inextensibility
+    and Finite Weak Rigidity go through, since their testers differ from top only in the top layer
+    or the one below it, both arbitrary there. At a base stage an inextensible relation has, at the
+    stage of depth one reached by almost every entrance $n$, an inextensible image whose actual
+    extension $G(n)$ is therefore finite; and a tester differing from top only in its symmetric
+    layer below the top shows, as in case 1 of the stack, that the actual extension is contained in
+    the return of $G(n)$. So every inextensible relation is finite at every stage. There are
+    infinitely many propositions at every stage, by the finiteness lemma of the stack, and one
+    individual, which no stage multiplies (write-up).
+- id: symmetric-testers
+  choice: uses
+  holds: [weak-rigid-comprehension-r]
+  writeup: index-symmetric-stack-base
+  text: >-
+    A set of index sequences that the finitary permutations preserve and that contains every nonempty
+    member of a broad tree contains every sequence without repeated terms. If $\bar e$ is a tuple of
+    symmetric entities and $Z$ is symmetric, the set of sequences $s$ at which $Z$'s forecast holds of
+    the $s$-image of $\bar e$ is preserved by the permutations. So if every member of a set $S$ of
+    tuples necessarily satisfies $Z$, all of them do so at every sequence without repeats, and the
+    relation whose layer $m$ has extension the $m$-fold returns of $S$ and forecast at $s$ their
+    $s$-images is below $Z$. It is symmetric and weakly persistent, so weakly rigid, and it is
+    coextensive with any relation with actual extension $S$; and every set of tuples of symmetric
+    entities is the actual extension of a symmetric relation.
+- id: complete-symmetric-algebras
+  choice: free
+  holds: [atomicity-t]
+  fails: [necessary-countable-boolean-completeness-t]
+  writeup: index-symmetric-stack-base
+  text: >-
+    At a base stage one symmetric entity is below another just when it is so layer by layer, in
+    extension and in forecast at every sequence without repeats, since by symmetry the set of
+    sequences at which the forecasts are ordered is preserved by the permutations. (The pointwise union
+    of any set of symmetric entities is symmetric and is their least upper bound, so Boolean
+    Completeness holds, as it also follows from Weak Rigid Comprehension.) At type $t$ a symmetric forecast depends only on the length of the sequence, so the
+    propositions are the power-set algebra of the pairs of a layer and either the truth value or a
+    length, which is atomic. At a stage of depth one the top layer is arbitrary, and the stack's
+    argument refutes Countable Boolean Completeness at $t$ there.

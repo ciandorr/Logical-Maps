@@ -6368,6 +6368,13 @@
     "lines": [217, 219],
     "file": "Classicism/MapAtoms.lean",
     "axioms": ["propext", "Quot.sound"]}},
+  "finitude-implies-second-order-analytic-necessitism":
+  {"proofs": [],
+   "certificate":
+   {"name": "Classicism.Map.finitude_implies_second_order_analytic_necessitism",
+    "lines": [42, 44],
+    "file": "Classicism/MapL4Analysis.lean",
+    "axioms": ["propext", "Quot.sound"]}},
   "finitude-implies-necessary-well-ordering":
   {"proofs":
    [{"name": "Classicism.Proofs.finitude_implies_necessary_well_ordering",

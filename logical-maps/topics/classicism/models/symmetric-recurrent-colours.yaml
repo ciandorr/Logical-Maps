@@ -201,3 +201,5 @@ lean:
     transposable: Classicism.Meta.Intensional.SymIdeal.colour_transposable
     separable-collapses: Classicism.Meta.Intensional.SymIdeal.colour_separable
     hull-conditions: Classicism.Meta.Intensional.SymIdeal.colour_hullConditions
+    # cloud/r1-arithmetic-models (12 December 2026)
+    finitely-pinned-domains: Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.colourBase)

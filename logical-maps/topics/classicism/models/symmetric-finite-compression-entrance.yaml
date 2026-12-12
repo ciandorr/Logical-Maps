@@ -205,6 +205,8 @@ lean:
     infinitely-many-individuals: Classicism.Meta.Intensional.FiniteCompression.infinitelyManyIndividuals
     separable-collapses: Classicism.Meta.Intensional.FiniteCompression.separable
     hull-conditions: Classicism.Meta.Intensional.FiniteCompression.hullConditions
+    # cloud/r1-arithmetic-models (12 December 2026)
+    finitely-pinned-domains: Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.FiniteCompression.base Classicism.Meta.Intensional.FiniteCompression.A)
   verdicts:
   - holds: tame-rigidity-r
     ref: Classicism.Map.Models.symmetric_finite_compression_entrance.tame_rigidity_r

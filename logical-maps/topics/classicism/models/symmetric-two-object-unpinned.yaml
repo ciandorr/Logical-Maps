@@ -357,6 +357,8 @@ lean:
     separable-collapses: Classicism.Meta.Intensional.SymIdeal.two_separable
     actual-world-isolated: Classicism.Meta.Intensional.SymIdeal.two_actualWorldIsolated
     hull-conditions: Classicism.Meta.Intensional.SymIdeal.two_hullConditions
+    # cloud/r1-arithmetic-models (12 December 2026)
+    finitely-pinned-domains: Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.twoBase)
   verdicts:
   - holds: necessary-boolean-completeness-r
     ref: Classicism.Map.Models.symmetric_two_object_unpinned.necessary_boolean_completeness_r

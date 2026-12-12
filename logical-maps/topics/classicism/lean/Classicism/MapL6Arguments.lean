@@ -126,4 +126,27 @@ theorem signature_b_r : Statements.Arguments.sigma_top_pure_b.signature_b_r := b
 
 end sigma_top_pure_b
 
+namespace rigid_power_tight
+
+/-- Where the rigid relations at every world are the disjunctions of haecceities, the power property
+of a rigid relation is rigid (`Premodel.holds_rigidPower_of_hInt`). -/
+theorem rigid_power_r : Statements.Arguments.rigid_power_tight.rigid_power_r := by
+  intro Sig C _ A M hC
+  rw [holdsAx_ofPure]
+  rintro _ ⟨ρ, -, rfl⟩
+  exact holds_rigidPower_of_hInt (A.reduct_isModel M) (𝟙 _) ρ (fun {V} k => hC (𝟙 _ ≫ k) ρ)
+
+/-- And at every world. -/
+theorem necessary_rigid_power_r : Statements.Arguments.rigid_power_tight.necessary_rigid_power_r := by
+  intro Sig C _ A M hC
+  rw [holdsAx_ofPure]
+  rintro _ ⟨ρ, -, rfl⟩
+  show A.reduct.Holds (𝟙 _) (Term.box (P.RigidPower.quoted ρ)) .nil
+  rw [A.reduct.holds_box (A.reduct_isModel M)]
+  intro V k
+  exact holds_rigidPower_of_hInt (A.reduct_isModel M) (𝟙 _ ≫ k) ρ
+    (fun {U} l => hC ((𝟙 _ ≫ k) ≫ l) ρ)
+
+end rigid_power_tight
+
 end Classicism.Map.Arguments

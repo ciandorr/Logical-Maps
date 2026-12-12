@@ -166,3 +166,4 @@ lean:
     actual-world-isolated: Classicism.Meta.Intensional.FullActionModels.chain_actual_world_isolated
     # cloud/l6-topic-arguments (12 December 2026)
     codomain-intensions: Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)
+    rigid-haecceity-disjunctions: 'Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)'

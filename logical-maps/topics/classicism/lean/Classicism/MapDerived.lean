@@ -205,6 +205,14 @@ theorem full_idempotent_monoid.potential_infinity_e : Statements.Models.full_ide
 theorem full_idempotent_monoid.relational_choice_r : Statements.Models.full_idempotent_monoid.relational_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Idem)⟩
 
+/-- `full-idempotent-monoid`: Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_idempotent_monoid.rigid_power_r : Statements.Models.full_idempotent_monoid.rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.rigid_power_tight.rigid_power_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Idem))⟩
+
+/-- `full-idempotent-monoid`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_idempotent_monoid.necessary_rigid_power_r : Statements.Models.full_idempotent_monoid.necessary_rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Idem))⟩
+
 /-- `full-idempotent-monoid`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_idempotent_monoid.transversal_choice_r : Statements.Models.full_idempotent_monoid.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Idem))⟩
@@ -289,6 +297,14 @@ theorem full_idempotent_monoid_sigma_true_atom.potential_infinity_e : Statements
 theorem full_idempotent_monoid_sigma_true_atom.relational_choice_r : Statements.Models.full_idempotent_monoid_sigma_true_atom.relational_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Idem)⟩
 
+/-- `full-idempotent-monoid-sigma-true-atom`: Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_idempotent_monoid_sigma_true_atom.rigid_power_r : Statements.Models.full_idempotent_monoid_sigma_true_atom.rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.rigid_power_tight.rigid_power_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Idem))⟩
+
+/-- `full-idempotent-monoid-sigma-true-atom`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_idempotent_monoid_sigma_true_atom.necessary_rigid_power_r : Statements.Models.full_idempotent_monoid_sigma_true_atom.necessary_rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Idem))⟩
+
 /-- `full-idempotent-monoid-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_idempotent_monoid_sigma_true_atom.transversal_choice_r : Statements.Models.full_idempotent_monoid_sigma_true_atom.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Idem))⟩
@@ -372,6 +388,14 @@ theorem full_involution_group.potential_infinity_e : Statements.Models.full_invo
 /-- `full-involution-group`: Relational Choice holds, by the argument `relational-choice-full`. -/
 theorem full_involution_group.relational_choice_r : Statements.Models.full_involution_group.relational_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol)⟩
+
+/-- `full-involution-group`: Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_involution_group.rigid_power_r : Statements.Models.full_involution_group.rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.rigid_power_tight.rigid_power_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol))⟩
+
+/-- `full-involution-group`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_involution_group.necessary_rigid_power_r : Statements.Models.full_involution_group.necessary_rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol))⟩
 
 /-- `full-involution-group`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_involution_group.transversal_choice_r : Statements.Models.full_involution_group.transversal_choice_r :=
@@ -461,6 +485,14 @@ theorem full_involution_group_sigma_true_atom.potential_infinity_e : Statements.
 theorem full_involution_group_sigma_true_atom.relational_choice_r : Statements.Models.full_involution_group_sigma_true_atom.relational_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol)⟩
 
+/-- `full-involution-group-sigma-true-atom`: Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_involution_group_sigma_true_atom.rigid_power_r : Statements.Models.full_involution_group_sigma_true_atom.rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.rigid_power_tight.rigid_power_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol))⟩
+
+/-- `full-involution-group-sigma-true-atom`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_involution_group_sigma_true_atom.necessary_rigid_power_r : Statements.Models.full_involution_group_sigma_true_atom.necessary_rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol))⟩
+
 /-- `full-involution-group-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_involution_group_sigma_true_atom.transversal_choice_r : Statements.Models.full_involution_group_sigma_true_atom.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol))⟩
@@ -541,6 +573,14 @@ theorem full_involution_group_sigma_opposite_singletons.potential_infinity_e : S
 theorem full_involution_group_sigma_opposite_singletons.relational_choice_r : Statements.Models.full_involution_group_sigma_opposite_singletons.relational_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol)⟩
 
+/-- `full-involution-group-sigma-opposite-singletons`: Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_involution_group_sigma_opposite_singletons.rigid_power_r : Statements.Models.full_involution_group_sigma_opposite_singletons.rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.rigid_power_tight.rigid_power_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol))⟩
+
+/-- `full-involution-group-sigma-opposite-singletons`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_involution_group_sigma_opposite_singletons.necessary_rigid_power_r : Statements.Models.full_involution_group_sigma_opposite_singletons.necessary_rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol))⟩
+
 /-- `full-involution-group-sigma-opposite-singletons`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_involution_group_sigma_opposite_singletons.transversal_choice_r : Statements.Models.full_involution_group_sigma_opposite_singletons.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol))⟩
@@ -616,6 +656,14 @@ theorem full_permutation_group_infinite_set.potential_infinity_e : Statements.Mo
 /-- `full-permutation-group-infinite-set`: Relational Choice holds, by the argument `relational-choice-full`. -/
 theorem full_permutation_group_infinite_set.relational_choice_r : Statements.Models.full_permutation_group_infinite_set.relational_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ), Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_full (Equiv.Perm ℕ))⟩
+
+/-- `full-permutation-group-infinite-set`: Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_permutation_group_infinite_set.rigid_power_r : Statements.Models.full_permutation_group_infinite_set.rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ), Classicism.Map.Arguments.rigid_power_tight.rigid_power_r (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full (Equiv.Perm ℕ)))⟩
+
+/-- `full-permutation-group-infinite-set`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_permutation_group_infinite_set.necessary_rigid_power_r : Statements.Models.full_permutation_group_infinite_set.necessary_rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ), Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full (Equiv.Perm ℕ)))⟩
 
 /-- `full-permutation-group-infinite-set`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_permutation_group_infinite_set.transversal_choice_r : Statements.Models.full_permutation_group_infinite_set.transversal_choice_r :=
@@ -701,6 +749,14 @@ theorem full_permutation_group_infinite_set_sigma_true_atom.potential_infinity_e
 theorem full_permutation_group_infinite_set_sigma_true_atom.relational_choice_r : Statements.Models.full_permutation_group_infinite_set_sigma_true_atom.relational_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ), Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_full (Equiv.Perm ℕ))⟩
 
+/-- `full-permutation-group-infinite-set-sigma-true-atom`: Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_permutation_group_infinite_set_sigma_true_atom.rigid_power_r : Statements.Models.full_permutation_group_infinite_set_sigma_true_atom.rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ), Classicism.Map.Arguments.rigid_power_tight.rigid_power_r (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full (Equiv.Perm ℕ)))⟩
+
+/-- `full-permutation-group-infinite-set-sigma-true-atom`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_permutation_group_infinite_set_sigma_true_atom.necessary_rigid_power_r : Statements.Models.full_permutation_group_infinite_set_sigma_true_atom.necessary_rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ), Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full (Equiv.Perm ℕ)))⟩
+
 /-- `full-permutation-group-infinite-set-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_permutation_group_infinite_set_sigma_true_atom.transversal_choice_r : Statements.Models.full_permutation_group_infinite_set_sigma_true_atom.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ), Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full (Equiv.Perm ℕ)))⟩
@@ -777,6 +833,14 @@ theorem full_permutation_group_infinite_set_sigma_independent_pair.potential_inf
 theorem full_permutation_group_infinite_set_sigma_independent_pair.relational_choice_r : Statements.Models.full_permutation_group_infinite_set_sigma_independent_pair.relational_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ), Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_full (Equiv.Perm ℕ))⟩
 
+/-- `full-permutation-group-infinite-set-sigma-independent-pair`: Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_permutation_group_infinite_set_sigma_independent_pair.rigid_power_r : Statements.Models.full_permutation_group_infinite_set_sigma_independent_pair.rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ), Classicism.Map.Arguments.rigid_power_tight.rigid_power_r (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full (Equiv.Perm ℕ)))⟩
+
+/-- `full-permutation-group-infinite-set-sigma-independent-pair`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_permutation_group_infinite_set_sigma_independent_pair.necessary_rigid_power_r : Statements.Models.full_permutation_group_infinite_set_sigma_independent_pair.necessary_rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ), Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full (Equiv.Perm ℕ)))⟩
+
 /-- `full-permutation-group-infinite-set-sigma-independent-pair`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_permutation_group_infinite_set_sigma_independent_pair.transversal_choice_r : Statements.Models.full_permutation_group_infinite_set_sigma_independent_pair.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ), Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full (Equiv.Perm ℕ)))⟩
@@ -844,6 +908,14 @@ theorem full_surjection_monoid.potential_infinity_e : Statements.Models.full_sur
 /-- `full-surjection-monoid`: Relational Choice holds, by the argument `relational-choice-full`. -/
 theorem full_surjection_monoid.relational_choice_r : Statements.Models.full_surjection_monoid.relational_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj)⟩
+
+/-- `full-surjection-monoid`: Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_surjection_monoid.rigid_power_r : Statements.Models.full_surjection_monoid.rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.rigid_power_tight.rigid_power_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj))⟩
+
+/-- `full-surjection-monoid`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_surjection_monoid.necessary_rigid_power_r : Statements.Models.full_surjection_monoid.necessary_rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj))⟩
 
 /-- `full-surjection-monoid`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_surjection_monoid.transversal_choice_r : Statements.Models.full_surjection_monoid.transversal_choice_r :=
@@ -925,6 +997,14 @@ theorem full_surjection_monoid_sigma_true_atom.potential_infinity_e : Statements
 theorem full_surjection_monoid_sigma_true_atom.relational_choice_r : Statements.Models.full_surjection_monoid_sigma_true_atom.relational_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj)⟩
 
+/-- `full-surjection-monoid-sigma-true-atom`: Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_surjection_monoid_sigma_true_atom.rigid_power_r : Statements.Models.full_surjection_monoid_sigma_true_atom.rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.rigid_power_tight.rigid_power_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj))⟩
+
+/-- `full-surjection-monoid-sigma-true-atom`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_surjection_monoid_sigma_true_atom.necessary_rigid_power_r : Statements.Models.full_surjection_monoid_sigma_true_atom.necessary_rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj))⟩
+
 /-- `full-surjection-monoid-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_surjection_monoid_sigma_true_atom.transversal_choice_r : Statements.Models.full_surjection_monoid_sigma_true_atom.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj))⟩
@@ -996,6 +1076,14 @@ theorem full_surjection_monoid_sigma_independent_pair.potential_infinity_e : Sta
 /-- `full-surjection-monoid-sigma-independent-pair`: Relational Choice holds, by the argument `relational-choice-full`. -/
 theorem full_surjection_monoid_sigma_independent_pair.relational_choice_r : Statements.Models.full_surjection_monoid_sigma_independent_pair.relational_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj)⟩
+
+/-- `full-surjection-monoid-sigma-independent-pair`: Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_surjection_monoid_sigma_independent_pair.rigid_power_r : Statements.Models.full_surjection_monoid_sigma_independent_pair.rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.rigid_power_tight.rigid_power_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj))⟩
+
+/-- `full-surjection-monoid-sigma-independent-pair`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_surjection_monoid_sigma_independent_pair.necessary_rigid_power_r : Statements.Models.full_surjection_monoid_sigma_independent_pair.necessary_rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj))⟩
 
 /-- `full-surjection-monoid-sigma-independent-pair`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_surjection_monoid_sigma_independent_pair.transversal_choice_r : Statements.Models.full_surjection_monoid_sigma_independent_pair.transversal_choice_r :=
@@ -1072,6 +1160,14 @@ theorem full_two_object_chain.potential_infinity_e : Statements.Models.full_two_
 /-- `full-two-object-chain`: Relational Choice holds, by the argument `relational-choice-full`. -/
 theorem full_two_object_chain.relational_choice_r : Statements.Models.full_two_object_chain.relational_choice_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-two-object-chain`: Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_two_object_chain.rigid_power_r : Statements.Models.full_two_object_chain.rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.rigid_power_r (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-two-object-chain`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_two_object_chain.necessary_rigid_power_r : Statements.Models.full_two_object_chain.necessary_rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
 /-- `full-two-object-chain`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_two_object_chain.transversal_choice_r : Statements.Models.full_two_object_chain.transversal_choice_r :=
@@ -1153,6 +1249,14 @@ theorem full_two_object_chain_sigma_true_atom.potential_infinity_e : Statements.
 theorem full_two_object_chain_sigma_true_atom.relational_choice_r : Statements.Models.full_two_object_chain_sigma_true_atom.relational_choice_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
 
+/-- `full-two-object-chain-sigma-true-atom`: Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_two_object_chain_sigma_true_atom.rigid_power_r : Statements.Models.full_two_object_chain_sigma_true_atom.rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.rigid_power_r (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-two-object-chain-sigma-true-atom`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_two_object_chain_sigma_true_atom.necessary_rigid_power_r : Statements.Models.full_two_object_chain_sigma_true_atom.necessary_rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-two-object-chain-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_two_object_chain_sigma_true_atom.transversal_choice_r : Statements.Models.full_two_object_chain_sigma_true_atom.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
@@ -1232,6 +1336,14 @@ theorem full_two_object_retract.relational_choice_r : Statements.Models.full_two
 /-- `full-two-object-retract`: ND holds, by the argument `retractions`. -/
 theorem full_two_object_retract.distinctness_necessary_r : Statements.Models.full_two_object_retract.distinctness_necessary_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.retractions.distinctness_necessary_r (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.retract_retractions)⟩
+
+/-- `full-two-object-retract`: Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_two_object_retract.rigid_power_r : Statements.Models.full_two_object_retract.rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.rigid_power_r (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-two-object-retract`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_two_object_retract.necessary_rigid_power_r : Statements.Models.full_two_object_retract.necessary_rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
 /-- `full-two-object-retract`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_two_object_retract.strong_actuality : Statements.Models.full_two_object_retract.strong_actuality :=
@@ -1321,6 +1433,14 @@ theorem full_two_object_retract_sigma_true_atom.relational_choice_r : Statements
 theorem full_two_object_retract_sigma_true_atom.distinctness_necessary_r : Statements.Models.full_two_object_retract_sigma_true_atom.distinctness_necessary_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.retractions.distinctness_necessary_r (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.retract_retractions)⟩
 
+/-- `full-two-object-retract-sigma-true-atom`: Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_two_object_retract_sigma_true_atom.rigid_power_r : Statements.Models.full_two_object_retract_sigma_true_atom.rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.rigid_power_r (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-two-object-retract-sigma-true-atom`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_two_object_retract_sigma_true_atom.necessary_rigid_power_r : Statements.Models.full_two_object_retract_sigma_true_atom.necessary_rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-two-object-retract-sigma-true-atom`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_two_object_retract_sigma_true_atom.strong_actuality : Statements.Models.full_two_object_retract_sigma_true_atom.strong_actuality :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.FullActionModels.retract_unique_retractions)⟩
@@ -1401,6 +1521,14 @@ theorem full_two_object_double_retraction.relational_choice_r : Statements.Model
 theorem full_two_object_double_retraction.distinctness_necessary_r : Statements.Models.full_two_object_double_retraction.distinctness_necessary_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.retractions.distinctness_necessary_r (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.doubleRetraction_retractions)⟩
 
+/-- `full-two-object-double-retraction`: Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_two_object_double_retraction.rigid_power_r : Statements.Models.full_two_object_double_retraction.rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.rigid_power_r (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-two-object-double-retraction`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_two_object_double_retraction.necessary_rigid_power_r : Statements.Models.full_two_object_double_retraction.necessary_rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-two-object-double-retraction`: Strong Actuality fails, by the argument `separated-retractions-strong-actuality`. -/
 theorem full_two_object_double_retraction.strong_actuality : Statements.Models.full_two_object_double_retraction.strong_actuality :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.separated_retractions_strong_actuality.strong_actuality (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.doubleRetraction_separated)⟩
@@ -1480,6 +1608,14 @@ theorem full_two_object_double_retraction_sigma_true_atom.relational_choice_r : 
 /-- `full-two-object-double-retraction-sigma-true-atom`: ND holds, by the argument `retractions`. -/
 theorem full_two_object_double_retraction_sigma_true_atom.distinctness_necessary_r : Statements.Models.full_two_object_double_retraction_sigma_true_atom.distinctness_necessary_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.retractions.distinctness_necessary_r (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.doubleRetraction_retractions)⟩
+
+/-- `full-two-object-double-retraction-sigma-true-atom`: Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_two_object_double_retraction_sigma_true_atom.rigid_power_r : Statements.Models.full_two_object_double_retraction_sigma_true_atom.rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.rigid_power_r (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-two-object-double-retraction-sigma-true-atom`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_two_object_double_retraction_sigma_true_atom.necessary_rigid_power_r : Statements.Models.full_two_object_double_retraction_sigma_true_atom.necessary_rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
 /-- `full-two-object-double-retraction-sigma-true-atom`: Strong Actuality fails, by the argument `separated-retractions-strong-actuality`. -/
 theorem full_two_object_double_retraction_sigma_true_atom.strong_actuality : Statements.Models.full_two_object_double_retraction_sigma_true_atom.strong_actuality :=
@@ -1673,6 +1809,14 @@ theorem full_double_retraction_glued_constants.potential_infinity_e : Statements
 theorem full_double_retraction_glued_constants.relational_choice_r : Statements.Models.full_double_retraction_glued_constants.relational_choice_r :=
   ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites), Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.doubleRetractionSites))⟩
 
+/-- `full-double-retraction-glued-constants`: Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_double_retraction_glued_constants.rigid_power_r : Statements.Models.full_double_retraction_glued_constants.rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites), Classicism.Map.Arguments.rigid_power_tight.rigid_power_r (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.doubleRetractionSites)))⟩
+
+/-- `full-double-retraction-glued-constants`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_double_retraction_glued_constants.necessary_rigid_power_r : Statements.Models.full_double_retraction_glued_constants.necessary_rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites), Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.doubleRetractionSites)))⟩
+
 /-- `full-double-retraction-glued-constants`: Strong Actuality fails, by the argument `separated-retractions-strong-actuality`. -/
 theorem full_double_retraction_glued_constants.strong_actuality : Statements.Models.full_double_retraction_glued_constants.strong_actuality :=
   ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites), Classicism.Map.Arguments.separated_retractions_strong_actuality.strong_actuality (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.DoubleRetractionSites.separated)⟩
@@ -1748,6 +1892,14 @@ theorem full_free_product_glued_constants.potential_infinity_e : Statements.Mode
 /-- `full-free-product-glued-constants`: Relational Choice holds, by the argument `relational-choice-full`. -/
 theorem full_free_product_glued_constants.relational_choice_r : Statements.Models.full_free_product_glued_constants.relational_choice_r :=
   ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeProductSites), Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeProductSites)) (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeProductSites))⟩
+
+/-- `full-free-product-glued-constants`: Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_free_product_glued_constants.rigid_power_r : Statements.Models.full_free_product_glued_constants.rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeProductSites), Classicism.Map.Arguments.rigid_power_tight.rigid_power_r (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeProductSites)) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeProductSites)))⟩
+
+/-- `full-free-product-glued-constants`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_free_product_glued_constants.necessary_rigid_power_r : Statements.Models.full_free_product_glued_constants.necessary_rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeProductSites), Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeProductSites)) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeProductSites)))⟩
 
 /-- `full-free-product-glued-constants`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_free_product_glued_constants.transversal_choice_r : Statements.Models.full_free_product_glued_constants.transversal_choice_r :=

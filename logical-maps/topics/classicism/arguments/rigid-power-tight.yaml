@@ -22,3 +22,9 @@ revisions:
     The argument deferred in extraction.md on 3 October for the full action models, where every
     intension is present, stated under the condition it actually uses, which the symmetry-constrained
     full models also meet.
+# Proved in Lean (Classicism/MapL6Arguments.lean), for every intensional action model meeting the conditions.
+lean:
+- holds: rigid-power-r
+  ref: Classicism.Map.Arguments.rigid_power_tight.rigid_power_r
+- holds: necessary-rigid-power-r
+  ref: Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r

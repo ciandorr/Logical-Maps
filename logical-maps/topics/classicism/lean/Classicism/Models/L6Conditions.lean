@@ -1,4 +1,5 @@
 import Classicism.Models.Conditions
+import Classicism.Semantics.RigidityGeneric
 
 /-!
 # Conditions of the topic arguments of L6, as predicates
@@ -20,6 +21,11 @@ condition's `lean` field (12 December 2026, branch `cloud/l6-topic-arguments`):
   extension at the identity is finite. The prose's first clause, that identity at `σ` is
   literal at the identity arrow, holds in every intensional premodel (`eqRead` is equality),
   so it is not repeated.
+- `rigid-haecceity-disjunctions` (`RigidHaecceityDisjunctions`): at every reachable object `W` and
+  relational type, every intension `k ↦ k · E` (`hInt E`, the tuples `⟨k · e, k⟩` for `e ∈ E`) is in
+  the domain, and every rigid element of the domain (`GenRigid.RigidData`, the semantic reading of the
+  quoted `Rigid`) is one of them. (Each `hInt E` in the domain is rigid, `rigidData_of_hInt`, so these
+  are exactly the rigid relations, as the prose says.)
 
 A reachable object is the target of an arrow out of the evaluation object `W₀`.
 -/
@@ -59,6 +65,19 @@ def FiniteExtensionPropertiesEverywhere (A : Premodel Sig C) : Prop :=
     ∃ X : A.Dom V (.rel (.arr (tC σ) .t)),
       (A.incl _ V X).ext' A.inner =
         {a | ∀ P : A.Dom V (tP σ), holdsOf (B := A.reduct) a.1 P → (pext (B := A.reduct) P).Finite}
+
+
+/-- `k ↦ k · E`: the disjunction of the haecceities of the members of `E`, as an intension. -/
+def hInt {A : Premodel Sig C} {ρ : RTy} {W : C} (E : Set (Args A.inner ρ W)) : Intension A.inner ρ W :=
+  {p | ∃ e ∈ E, p.2.1 = Args.map A.inner ρ p.2.2 e}
+
+/-- `rigid-haecceity-disjunctions`: at every object `W` reachable from the evaluation point and every
+relational type, every `hInt E` is in the domain, and the rigid elements of the domain are among them. -/
+def RigidHaecceityDisjunctions (A : Premodel Sig C) : Prop :=
+  ∀ {W : C} (_ : A.W₀ ⟶ W) (ρ : RTy),
+    (∀ E : Set (Args A.inner ρ W), hInt E ∈ Set.range (A.incl ρ W)) ∧
+    ∀ Y : A.Dom W (.rel ρ), GenRigid.RigidData A.reduct Y →
+      ∃ E : Set (Args A.inner ρ W), A.incl ρ W Y = hInt E
 
 /-- An extensionally full model meets `finite-extension-properties-everywhere`. -/
 theorem ExtFull.finiteExtensionPropertiesEverywhere {A : Premodel Sig C} (hE : A.ExtFull) :

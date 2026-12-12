@@ -80,6 +80,7 @@ conditions:
     are exactly the intensions $k\mapsto k\cdot E$, the disjunctions of the haecceities of the members
     of $E$, for $E$ any set of tuples from the domains there; in particular every such intension is in
     the domain.
+  lean: Classicism.Meta.Intensional.Premodel.RigidHaecceityDisjunctions
 - id: epic-arrows
   text: Every arrow out of every object reachable from the evaluation point is an epimorphism (arrows
     after it that agree after it are equal) and acts surjectively on the individuals.

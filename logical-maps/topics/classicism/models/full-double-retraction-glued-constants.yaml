@@ -162,6 +162,8 @@ lean:
     returning-arrow: Classicism.Meta.Intensional.DoubleRetractionSites.returning
     separated-retractions: Classicism.Meta.Intensional.DoubleRetractionSites.separated
     unretracted-arrow: Classicism.Meta.Intensional.DoubleRetractionSites.unretracted
+    # cloud/l6-topic-arguments (12 December 2026)
+    rigid-haecceity-disjunctions: Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.doubleRetractionSites))
   verdicts:
   - holds: witnessed-possibility-r
     ref: Classicism.Map.Models.full_double_retraction_glued_constants.witnessed_possibility_r

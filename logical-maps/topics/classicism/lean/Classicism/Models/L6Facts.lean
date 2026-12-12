@@ -170,6 +170,145 @@ theorem holdsAx_b_of_definitions {C : Type} [SmallCategory C] {B : Premodel Sign
   rw [holdsSentence_substConsts hD]
   exact hB _ ⟨Term.closedTypes_substConsts f hf _ hc, _, rfl⟩
 
+
+/-! ### Rigid Power where the rigid relations are the disjunctions of haecceities -/
+
+section RigidPower
+
+open GenRigid
+
+variable {C : Type} [SmallCategory C] {B : Premodel Signature.pure C}
+
+theorem mem_hInt {ρ : RTy} {W : C} (E : Set (Args B.inner ρ W)) {U : C} (a : Args B.inner ρ U)
+    (k : W ⟶ U) : (⟨U, a, k⟩ : Tuple B.inner ρ W) ∈ hInt (A := B) E ↔ ∃ e ∈ E, a = Args.map B.inner ρ k e :=
+  Iff.rfl
+
+theorem mem_hInt_id {ρ : RTy} {W : C} (E : Set (Args B.inner ρ W)) (a : Args B.inner ρ W) :
+    (⟨W, a, 𝟙 W⟩ : Tuple B.inner ρ W) ∈ hInt (A := B) E ↔ a ∈ E := by
+  rw [mem_hInt]
+  constructor
+  · rintro ⟨e, he, rfl⟩; rwa [Args.map_id]
+  · intro ha; exact ⟨a, ha, (Args.map_id _ ρ W a).symm⟩
+
+/-- Transporting `k ↦ k · E` along `l` gives `k ↦ k · (l · E)`. -/
+theorem map_hInt {ρ : RTy} {W V : C} (E : Set (Args B.inner ρ W)) (l : W ⟶ V) :
+    Intension.map B.inner l (hInt (A := B) E) = hInt (A := B) (Args.map B.inner ρ l '' E) := by
+  ext ⟨U, a, m⟩
+  simp only [Intension.mem_map, mem_hInt, Set.mem_image]
+  constructor
+  · rintro ⟨e, he, rfl⟩
+    exact ⟨_, ⟨e, he, rfl⟩, Args.map_comp _ ρ l m e⟩
+  · rintro ⟨_, ⟨e, he, rfl⟩, rfl⟩
+    exact ⟨e, he, (Args.map_comp _ ρ l m e).symm⟩
+
+theorem weakData_of_hInt {ρ : RTy} {V : C} (Y : B.Dom V (.rel ρ)) (E : Set (Args B.inner ρ V))
+    (hY : B.incl ρ V Y = hInt (A := B) E) : WeakData B Y := by
+  refine ⟨fun a ha U l => ?_, fun Z hZ => ?_⟩
+  · unfold prof at ha ⊢
+    rw [hY, mem_hInt_id] at ha
+    rw [hY]; exact (mem_hInt _ _ _).2 ⟨a, ha, rfl⟩
+  · rintro ⟨U, a, l⟩ hp
+    rw [hY, mem_hInt] at hp
+    obtain ⟨e, he, rfl⟩ := hp
+    exact hZ e (by unfold prof; rw [hY, mem_hInt_id]; exact he) l
+
+/-- **`k ↦ k · E` in the domain is rigid**: so is its transport along every arrow, again of that
+form (`map_hInt`). -/
+theorem rigidData_of_hInt {ρ : RTy} {V : C} (Y : B.Dom V (.rel ρ)) (E : Set (Args B.inner ρ V))
+    (hY : B.incl ρ V Y = hInt (A := B) E) : RigidData B Y := fun {U} l =>
+  weakData_of_hInt _ _ (by rw [B.incl_map, hY, map_hInt])
+
+/-- Where every `k ↦ k · E` is in the domain at an object, every rigid relation there is one of
+them: persistence gives `k · E ⊆ Y_k` for `E` its extension, and inextensibility, tested against
+`k ↦ k · E` itself, the converse. -/
+theorem eq_hInt_of_rigid {ρ : RTy} {V : C}
+    (hmem : ∀ E : Set (Args B.inner ρ V), hInt (A := B) E ∈ Set.range (B.incl ρ V))
+    (Y : B.Dom V (.rel ρ)) (hR : WeakData B Y) :
+    B.incl ρ V Y = hInt (A := B) {a | prof B Y (𝟙 V) a} := by
+  obtain ⟨Z, hZ⟩ := hmem {a | prof B Y (𝟙 V) a}
+  apply Set.Subset.antisymm
+  · rw [← hZ]
+    refine hR.2 Z fun a ha U l => ?_
+    unfold prof; rw [hZ]; exact (mem_hInt _ _ _).2 ⟨a, ha, rfl⟩
+  · rintro ⟨U, a, l⟩ hp
+    rw [mem_hInt] at hp
+    obtain ⟨e, he, rfl⟩ := hp
+    exact hR.1 e he l
+
+variable (M : B.IsModel)
+include M
+
+/-- **Rigid Power at an arrow into `W`**, where at `W` and every object after it the rigid relations
+are the disjunctions of haecceities: the power property of a rigid `F` holds at `k` of the rigid
+`X ≤ k · F`, persistently (transport preserves inclusion), and inextensibly (a rigid `X' ≤ (j ≫ l) · F`
+at `l` after `j` is the transport along `l` of the rigid `X ≤ j · F` whose members are those of `j · F`
+that `l` carries into `X'`). -/
+theorem holds_rigidPower_of_hInt {W : C} (h : B.W₀ ⟶ W) (ρ : RTy)
+    (hC : ∀ {V : C} (_ : W ⟶ V),
+      (∀ E : Set (Args B.inner ρ V), hInt (A := B) E ∈ Set.range (B.incl ρ V)) ∧
+      ∀ Y : B.Dom V (.rel ρ), RigidData B Y → ∃ E, B.incl ρ V Y = hInt (A := B) E) :
+    B.Holds h (P.RigidPower.quoted ρ) .nil := by
+  rw [holds_rigidPower_iff M h ρ]
+  intro F hF V j
+  refine ⟨fun a ha U l => ?_, fun Z hZ => ?_⟩
+  · obtain ⟨X, ⟨⟩⟩ := a
+    rw [prof_map M, Category.comp_id, prof_rigidPowerEntity M] at ha
+    rw [prof_map M, prof_rigidPowerEntity M]
+    refine ⟨rigid_map M ha.1 l, ?_⟩
+    have h2 := ha.2
+    show B.incl ρ U ((B.inner _).map l X) ⊆ B.incl ρ U ((B.inner (.rel ρ)).map (j ≫ l) F)
+    rw [B.incl_map, Functor.map_comp_apply, B.incl_map]
+    rintro ⟨U', a, m⟩ ht
+    exact h2 ht
+  · rintro ⟨U, ⟨X', ⟨⟩⟩, l⟩ hX'
+    change prof B ((B.inner _).map j (rigidPowerEntity M h F)) l (X', PUnit.unit) at hX'
+    rw [prof_map M, prof_rigidPowerEntity M] at hX'
+    obtain ⟨hX'R, hX'le⟩ := hX'
+    -- the transported `F` at `V` is `k ↦ k · S`; `X'` at `U` is `k ↦ k · T'`
+    obtain ⟨S, hS⟩ := (hC j).2 _ (rigid_map M hF j)
+    obtain ⟨T', hT'⟩ := (hC (j ≫ l)).2 X' hX'R
+    have hFl : B.incl ρ U ((B.inner (.rel ρ)).map (j ≫ l) F) = hInt (A := B) (Args.map B.inner ρ l '' S) := by
+      rw [Functor.map_comp_apply, B.incl_map, hS, map_hInt]
+    have hT'S : T' ⊆ Args.map B.inner ρ l '' S := fun a ha => by
+      have := hX'le (show (⟨U, a, 𝟙 U⟩ : Tuple B.inner ρ U) ∈ B.incl ρ U X' by rw [hT', mem_hInt_id]; exact ha)
+      rwa [hFl, mem_hInt_id] at this
+    let T : Set (Args B.inner ρ V) := {s | s ∈ S ∧ Args.map B.inner ρ l s ∈ T'}
+    have hTT : Args.map B.inner ρ l '' T = T' := by
+      ext a
+      constructor
+      · rintro ⟨s, ⟨-, hs⟩, rfl⟩; exact hs
+      · intro ha
+        obtain ⟨s, hs, rfl⟩ := hT'S ha
+        exact ⟨s, ⟨hs, ha⟩, rfl⟩
+    obtain ⟨X, hX⟩ := (hC j).1 T
+    have hXR : RigidData B X := rigidData_of_hInt X T hX
+    have hXle : B.incl ρ V X ⊆ B.incl ρ V ((B.inner (.rel ρ)).map j F) := by
+      rw [hX, hS]
+      rintro ⟨U', a, m⟩ hp
+      rw [mem_hInt] at hp
+      obtain ⟨e, he, rfl⟩ := hp
+      exact (mem_hInt _ _ _).2 ⟨e, he.1, rfl⟩
+    have hXl : (B.inner (.rel ρ)).map l X = X' := by
+      apply B.incl_injective ρ U
+      rw [B.incl_map, hX, map_hInt, hTT, hT']
+    have := hZ (X, PUnit.unit) (by
+      rw [prof_map M, Category.comp_id, prof_rigidPowerEntity M]; exact ⟨hXR, hXle⟩) l
+    change prof B Z l ((B.inner _).map l X, PUnit.unit) at this
+    rw [hXl] at this
+    exact this
+
+omit M in
+/-- **A full model meets `rigid-haecceity-disjunctions`**: every `k ↦ k · E` is in the domain, so
+every rigid relation is one of them (`eq_hInt_of_rigid`). -/
+theorem Full.rigidHaecceityDisjunctions {Sig : Signature} {A : Premodel Sig C} (hF : A.Full) :
+    A.RigidHaecceityDisjunctions := fun {W} _ ρ =>
+  ⟨fun E => hF ρ W _, fun Y hY => ⟨_, eq_hInt_of_rigid (B := A.reduct) (fun E => hF ρ W _) Y (by
+    have e : (A.inner (.rel ρ)).map (𝟙 W) Y = Y := FunctorToTypes.map_id_apply (A.inner (.rel ρ)) Y
+    have := hY (𝟙 W)
+    exact e ▸ this)⟩⟩
+
+end RigidPower
+
 end Premodel
 
 end Classicism.Meta.Intensional

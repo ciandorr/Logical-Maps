@@ -139,6 +139,8 @@ lean:
     unretracted-arrow: Classicism.Meta.Intensional.FreeProductSites.unretracted
     returning-arrow: Classicism.Meta.Intensional.FreeProductSites.returning
     identity-singletons: Classicism.Meta.Intensional.FreeProductSites.identity_singletons
+    # cloud/l6-topic-arguments (12 December 2026)
+    rigid-haecceity-disjunctions: Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeProductSites))
   verdicts:
   - holds: logical-necessity-r
     ref: Classicism.Map.Models.full_free_product_glued_constants.logical_necessity_r

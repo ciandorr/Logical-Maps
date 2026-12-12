@@ -778,3 +778,15 @@ arguments:
     the actual extensions are unrestricted, and arbitrarily many scalar
     atoms give finite principal intervals. Thus every small algebra has
     a representation there. The expansion preserves each pure instance.
+- id: reduct-finite-weak-rigidity
+  when:
+    source: [absorbing-entrance-hyperfinite-group, iterated-ultrafilter-fronts]
+  fails: [finite-weak-rigidity-r]
+  choice: uses
+  writeup: independent-numeral-predicates
+  text: >-
+    Finite Weak Rigidity is a pure schema, and it fails at the designated point of each of these two sources:
+    there the map derives its failure from the source's own verdicts. The construction preserves the source's
+    complete pure theory, and a failing schema has a failing pure instance, so it fails here too.
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-12'

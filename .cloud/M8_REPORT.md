@@ -79,7 +79,11 @@ Comprehension and Vanishing Actuality fail there.
 
 ## Open questions settled
 
-LYNCHPIN_PLACEHOLDER
+`python3 scripts/pmap.py lynchpins classicism --background none`: open questions with up to two
+premises went from **57,833** (branch start) to **56,387** (final), so **1,446 settled**. The first two
+models settled 1,412, and Transversal Choice at the index-symmetric base settled 34 more. The two
+recorded conjectures that were off limits (FWI ⊬ Finitude, RC ⊢ TC) are still open: neither new model
+has FWI, and the stack without a Vitali set fails both RC and TC, while the symmetric base has both.
 
 ## Problems found in existing records
 

@@ -248,6 +248,8 @@ lean:
     no-least-pinned-cover: Classicism.Meta.Intensional.Monoids.pairInjCol_noLeastPinnedCover
     # cloud/r3-sigma-interpretations (12 December 2026)
     independent-pair: 'Classicism.Meta.Intensional.R3.pairInjCol_independentPair'
+    # integration round 3 (12 December 2026)
+    finitely-pinned-domains: Classicism.Meta.Intensional.Premodel.ideal_finitelyPinnedDomains _ _ _ _
   verdicts:
   - holds: vicinity
     ref: Classicism.Map.Models.finite_support_pair_injections_or_collapses.vicinity

@@ -217,3 +217,5 @@ lean:
     directed-arrows-everywhere: Classicism.Meta.Intensional.R5OldNew.entrances_directed_everywhere
     finite-pinning: Classicism.Meta.Intensional.R5OldNew.entrances_finitePinning
     finite-extension-properties-everywhere: Classicism.Meta.Intensional.R5OldNew.entrances_finiteExtensionPropertiesEverywhere
+    # integration round 3 (12 December 2026)
+    finitely-pinned-domains: Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains Classicism.Meta.Intensional.R5OldNew.entrancesBase

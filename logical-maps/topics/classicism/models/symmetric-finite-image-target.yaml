@@ -158,3 +158,6 @@ lean:
     symmetric-dead-end: Classicism.Meta.Intensional.R5FIT.symmetricDeadEnd
     symmetric-dead-end-everywhere: Classicism.Meta.Intensional.R5FIT.symmetricDeadEnd_everywhere
     hull-conditions: Classicism.Meta.Intensional.R5FIT.hullConditions
+    # integration round 3 (12 December 2026)
+    actuality-contingent: Classicism.Meta.Intensional.IntegrationR3.fit_actualityContingent
+    independent-pair: Classicism.Meta.Intensional.IntegrationR3.fit_independentPair

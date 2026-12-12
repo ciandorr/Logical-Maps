@@ -251,6 +251,9 @@ lean:
     arrows-finitely-determined: Classicism.Meta.Intensional.Monoids.shifts_arrowsFinitelyDetermined
     # cloud/r3-sigma-interpretations (12 December 2026)
     actuality-contingent: 'Classicism.Meta.Intensional.R3.actualityContingent_monoid (Classicism.Meta.Intensional.MonoidModel.actualWorldPinned_of_onePinned _ Classicism.Meta.Intensional.Monoids.Shifts.onePinned) Classicism.Meta.Intensional.R3.shifts_ne_one'
+    # integration round 3 (12 December 2026)
+    finitely-pinned-domains: Classicism.Meta.Intensional.Premodel.ideal_finitelyPinnedDomains _ _ _ _
+    irreversible-arrow: Classicism.Meta.Intensional.IntegrationR3.shifts_irreversibleArrow
   verdicts:
   - fails: boolean-completeness-r
     ref: Classicism.Map.Models.finite_support_truncated_shifts.boolean_completeness_r

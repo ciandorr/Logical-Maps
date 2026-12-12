@@ -337,6 +337,8 @@ lean:
     - Classicism.Models.R5CoalescedAllMapsS5
     - Classicism.Models.R5SymmetricMeets
     - Classicism.Models.R5CoalescedAllFiniteFrames
+    # integration round 3 (12 December 2026)
+    - Classicism.Models.IntegrationR3Meets
     holds: ({model}).IsModel ∧ ({model}).HoldsAx {def}
     fails: ({model}).IsModel ∧ ¬ ({model}).HoldsAx {def}
     relative_categories: [signature]

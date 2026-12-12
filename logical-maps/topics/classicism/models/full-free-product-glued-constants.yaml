@@ -141,6 +141,8 @@ lean:
     identity-singletons: Classicism.Meta.Intensional.FreeProductSites.identity_singletons
     # cloud/l6-topic-arguments (12 December 2026)
     rigid-haecceity-disjunctions: Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeProductSites))
+    # integration round 3 (12 December 2026)
+    fixed-arrow: Classicism.Meta.Intensional.IntegrationR3.freeProduct_fixedArrow
   verdicts:
   - holds: logical-necessity-r
     ref: Classicism.Map.Models.full_free_product_glued_constants.logical_necessity_r

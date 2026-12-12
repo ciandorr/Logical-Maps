@@ -298,6 +298,9 @@ lean:
     # cloud/r3-sigma-interpretations (12 December 2026)
     actuality-contingent: 'Classicism.Meta.Intensional.R3.actualityContingent_monoid (Classicism.Meta.Intensional.MonoidModel.actualWorldPinned_of_onePinned _ Classicism.Meta.Intensional.Monoids.Pow2.onePinned) Classicism.Meta.Intensional.R3.pow2_ne_one'
     independent-pair: 'Classicism.Meta.Intensional.R3.pow2_independentPair'
+    # integration round 3 (12 December 2026)
+    finitely-pinned-domains: Classicism.Meta.Intensional.Premodel.ideal_finitelyPinnedDomains _ _ _ _
+    irreversible-arrow: Classicism.Meta.Intensional.IntegrationR3.pow2_irreversibleArrow
   verdicts:
   - fails: barcan-r
     ref: Classicism.Map.Models.finite_support_dyadic_roundings.barcan_r

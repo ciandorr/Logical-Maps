@@ -366,6 +366,8 @@ lean:
     infinitely-many-individuals-everywhere: Classicism.Meta.Intensional.R5SymMeets.Two.infinitelyManyIndividualsEverywhere
     infinitely-many-propositions-everywhere: Classicism.Meta.Intensional.R5SymMeets.Two.infinitelyManyPropositionsEverywhere
     finite-extension-properties-everywhere: Classicism.Meta.Intensional.R5SymMeets.Two.finiteExtensionPropertiesEverywhere
+    # integration round 3 (12 December 2026)
+    irreversible-arrow: Classicism.Meta.Intensional.IntegrationR3.twoBase_irreversibleArrow
   verdicts:
   - holds: necessary-boolean-completeness-r
     ref: Classicism.Map.Models.symmetric_two_object_unpinned.necessary_boolean_completeness_r

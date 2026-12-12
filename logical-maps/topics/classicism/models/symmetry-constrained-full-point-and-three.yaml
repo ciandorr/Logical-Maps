@@ -182,3 +182,8 @@ lean:
     finitely-many-propositions: Classicism.Meta.Intensional.R6PointThree.r6_finitely_many_propositions
     finitely-many-propositions-everywhere: Classicism.Meta.Intensional.R6PointThree.r6_finitely_many_propositions_everywhere
     rigid-haecceity-disjunctions: Classicism.Meta.Intensional.R6PointThree.r6_rhd
+    # integration round 3 (12 December 2026)
+    finitely-many-arrows-everywhere: Classicism.Meta.Intensional.IntegrationR3.pointThree_finitelyManyArrowsEverywhere
+    finitely-many-individuals-everywhere: Classicism.Meta.Intensional.IntegrationR3.pointThree_finitelyManyIndividualsEverywhere
+    boundedly-many-individuals: Classicism.Meta.Intensional.IntegrationR3.pointThree_boundedlyManyIndividuals
+    boundedly-many-propositions: Classicism.Meta.Intensional.IntegrationR3.pointThree_boundedlyManyPropositions

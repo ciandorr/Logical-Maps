@@ -183,3 +183,5 @@ lean:
     one-individual: Classicism.Meta.Coalesced.StoneFan.R4Root.oneIndividual Classicism.Meta.Coalesced.StoneFan.R4Root.RO
     extensionally-full: Classicism.Meta.Coalesced.StoneFan.R4Root.extFull Classicism.Meta.Coalesced.StoneFan.R4Root.RO
     infinitely-many-propositions: Classicism.Meta.Coalesced.StoneFan.R4Root.infinitelyManyPropositions Classicism.Meta.Coalesced.StoneFan.R4Root.RO
+    # integration round 3 (12 December 2026)
+    boundedly-many-individuals: Classicism.Meta.Intensional.Premodel.OneIndividual.boundedlyManyIndividuals (Classicism.Meta.Coalesced.StoneFan.R4Root.oneIndividual Classicism.Meta.Coalesced.StoneFan.R4Root.RO)

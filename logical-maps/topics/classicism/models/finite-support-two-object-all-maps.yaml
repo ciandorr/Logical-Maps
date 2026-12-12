@@ -420,3 +420,7 @@ lean:
   - fails: necessary-barcan-r
     ref: Classicism.Map.Models.finite_support_two_object_all_maps.necessary_barcan_r
     status: verified
+  meets:
+    # integration round 3 (12 December 2026)
+    finitely-pinned-domains: Classicism.Meta.Intensional.Premodel.ideal_finitelyPinnedDomains _ _ _ _
+    finitely-many-individuals-somewhere: Classicism.Meta.Intensional.IntegrationR3.contingentBarcan_finitelyManyIndividualsSomewhere

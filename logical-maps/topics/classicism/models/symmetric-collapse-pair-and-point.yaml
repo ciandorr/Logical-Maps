@@ -209,3 +209,9 @@ lean:
     # cloud/r3-sigma-interpretations (12 December 2026)
     actuality-contingent: 'Classicism.Meta.Intensional.R3.ptBase_actualityContingent'
     independent-pair: 'Classicism.Meta.Intensional.R3.ptBase_independentPair'
+    # integration round 3 (12 December 2026)
+    irreversible-arrow: Classicism.Meta.Intensional.IntegrationR3.ptBase_irreversibleArrow
+    finitely-many-individuals-somewhere: Classicism.Meta.Intensional.IntegrationR3.ptBase_finitelyManyIndividualsSomewhere
+    infinitely-many-individuals-eventually-everywhere: Classicism.Meta.Intensional.IntegrationR3.pt_individualsEventuallyEverywhere
+    infinitely-many-propositions-eventually-everywhere: Classicism.Meta.Intensional.IntegrationR3.pt_propositionsEventuallyEverywhere
+    finite-extension-properties-everywhere: Classicism.Meta.Intensional.SymBase.finiteExtensionPropertiesEverywhere Classicism.Meta.Intensional.SymIdeal.ptBase

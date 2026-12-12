@@ -95,3 +95,5 @@ lean:
     directed-arrows: Classicism.Meta.Intensional.R5Paired.directed true
     directed-arrows-everywhere: Classicism.Meta.Intensional.R5Paired.directed_everywhere true
     split-by-a-point: Classicism.Meta.Intensional.R5Paired.splitByAPoint_V
+    # integration round 3 (12 December 2026)
+    independent-pair: Classicism.Meta.Intensional.IntegrationR3.pairedV_independentPair

@@ -368,6 +368,18 @@ def Models.symmetric_old_new_individuals.boolean_completeness_r : Prop :=
 def Models.symmetric_old_new_individuals.necessary_boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.OldNew.base)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.OldNew.base)).HoldsAx Classicism.P.NecBooleanCompleteness.schemaIn
 
+/-- `absorbing-entrance-swappable-pairs`: □Boolean Completeness holds. -/
+def Models.absorbing_entrance_swappable_pairs.necessary_boolean_completeness_r : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.Absorbing.model).IsModel ∧ (Classicism.Meta.Intensional.R4Ext.Absorbing.model).HoldsAx Classicism.P.NecBooleanCompleteness.schemaIn
+
+/-- `absorbing-entrance-swappable-pairs`: □Rigid Comprehension holds. -/
+def Models.absorbing_entrance_swappable_pairs.necessary_rigid_comprehension_r : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.Absorbing.model).IsModel ∧ (Classicism.Meta.Intensional.R4Ext.Absorbing.model).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
+
+/-- `absorbing-entrance-swappable-pairs`: Transversal Choice fails. -/
+def Models.absorbing_entrance_swappable_pairs.transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.Absorbing.model).IsModel ∧ ¬ (Classicism.Meta.Intensional.R4Ext.Absorbing.model).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
 /-- `stone-terminal-bounded-catalogue`: Maximalism (pure) holds. -/
 def Models.stone_terminal_bounded_catalogue.distinctness_schema_r : Prop :=
   (Classicism.Meta.Coalesced.StoneFan.CatalogueModel.model).IsModel ∧ (Classicism.Meta.Coalesced.StoneFan.CatalogueModel.model).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.distinctnessC)
@@ -13971,6 +13983,58 @@ def Arguments.coalesced_sums.self_atomicity_component.self_atomicity_t : Prop :=
 /-- `coalesced-sums`, argument `self-atomicity-component`: Atoms are self-atoms (type t) fails in every model meeting its conditions. -/
 def Arguments.coalesced_sums.self_atomicity_component.atoms_are_self_atoms_t : Prop :=
   ∀ (D : Classicism.Meta.Coalesced.SumData), Classicism.Meta.Coalesced.SumData.CompleteComponents D → Classicism.Meta.Coalesced.SumData.DistinguishedArrows D → Classicism.Meta.Coalesced.SumData.FullestDomains D → ¬ ((Classicism.Meta.Coalesced.SumData.model D)).HoldsAx Classicism.P.AtomsAreSelfAtomsT.schemaIn
+
+/-- `externally-supported-action-models`, argument `rigid-comprehension`: □Rigid Comprehension holds in every model meeting its conditions. -/
+def Arguments.externally_supported_action_models.rigid_comprehension.necessary_rigid_comprehension_r : Prop :=
+  ∀ (α : Type) [Infinite α], ((Classicism.Meta.Intensional.R4Ext.FreeWords.model α)).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
+
+/-- `externally-supported-action-models`, argument `rigid-power`: □Rigid Power holds in every model meeting its conditions. -/
+def Arguments.externally_supported_action_models.rigid_power.necessary_rigid_power_r : Prop :=
+  ∀ (α : Type) [Infinite α], ((Classicism.Meta.Intensional.R4Ext.FreeWords.model α)).HoldsAx Classicism.P.NecRigidPower.schemaIn
+
+/-- `externally-supported-action-models`, argument `suffix-lift-barcan`: □BF holds in every model meeting its conditions. -/
+def Arguments.externally_supported_action_models.suffix_lift_barcan.necessary_barcan_r : Prop :=
+  ∀ (α : Type) [Infinite α], ((Classicism.Meta.Intensional.R4Ext.FreeWords.model α)).HoldsAx Classicism.P.NecBarcan.schemaIn
+
+/-- `externally-supported-action-models`, argument `strong-atoms`: □Strong Atomicity holds in every model meeting its conditions. -/
+def Arguments.externally_supported_action_models.strong_atoms.necessary_strong_atomicity_r : Prop :=
+  ∀ (α : Type) [Infinite α], ((Classicism.Meta.Intensional.R4Ext.FreeWords.model α)).HoldsAx Classicism.P.NecStrongAtomicity.schemaIn
+
+/-- `externally-supported-action-models`, argument `strong-atoms`: □Strong Actuality holds in every model meeting its conditions. -/
+def Arguments.externally_supported_action_models.strong_atoms.necessary_strong_actuality : Prop :=
+  ∀ (α : Type) [Infinite α], ((Classicism.Meta.Intensional.R4Ext.FreeWords.model α)).HoldsAx Classicism.P.NecStrongActuality.schemaIn
+
+/-- `externally-supported-action-models`, argument `infinity`: □Axiom of Infinity (type e) holds in every model meeting its conditions. -/
+def Arguments.externally_supported_action_models.infinity.necessary_axiom_of_infinity_e : Prop :=
+  ∀ (α : Type) [Infinite α], ((Classicism.Meta.Intensional.R4Ext.FreeWords.model α)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
+/-- `externally-supported-action-models`, argument `infinity`: □Axiom of Infinity (type t) holds in every model meeting its conditions. -/
+def Arguments.externally_supported_action_models.infinity.necessary_axiom_of_infinity_t : Prop :=
+  ∀ (α : Type) [Infinite α], ((Classicism.Meta.Intensional.R4Ext.FreeWords.model α)).HoldsAx Classicism.P.NecAxiomOfInfinityT.schemaIn
+
+/-- `externally-supported-action-models`, argument `unsupported-pair`: Relational Choice fails in every model meeting its conditions. -/
+def Arguments.externally_supported_action_models.unsupported_pair.relational_choice_r : Prop :=
+  ∀ (α : Type) [Infinite α], ¬ ((Classicism.Meta.Intensional.R4Ext.FreeWords.model α)).HoldsAx Classicism.P.RelationalChoice.schemaIn
+
+/-- `externally-supported-action-models`, argument `unsupported-pair`: Transversal Choice fails in every model meeting its conditions. -/
+def Arguments.externally_supported_action_models.unsupported_pair.transversal_choice_r : Prop :=
+  ∀ (α : Type) [Infinite α], ¬ ((Classicism.Meta.Intensional.R4Ext.FreeWords.model α)).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
+/-- `externally-supported-action-models`, argument `unsupported-pair`: Well-Ordering fails in every model meeting its conditions. -/
+def Arguments.externally_supported_action_models.unsupported_pair.well_ordering_r : Prop :=
+  ∀ (α : Type) [Infinite α], ¬ ((Classicism.Meta.Intensional.R4Ext.FreeWords.model α)).HoldsAx Classicism.P.WellOrdering.schemaIn
+
+/-- `externally-supported-action-models`, argument `countable-word-choice`: □Intensional Choice holds in every model meeting its conditions. -/
+def Arguments.externally_supported_action_models.countable_word_choice.necessary_intensional_choice_r : Prop :=
+  ∀ (α : Type) [Infinite α], Classicism.Meta.Intensional.R4Ext.FreeWords.CountableAlphabet α → ((Classicism.Meta.Intensional.R4Ext.FreeWords.model α)).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
+/-- `externally-supported-action-models`, argument `uncountable-word-choice`: Intensional Choice fails in every model meeting its conditions. -/
+def Arguments.externally_supported_action_models.uncountable_word_choice.intensional_choice_r : Prop :=
+  ∀ (α : Type) [Infinite α], Classicism.Meta.Intensional.R4Ext.FreeWords.UncountableAlphabet α → ¬ ((Classicism.Meta.Intensional.R4Ext.FreeWords.model α)).HoldsAx Classicism.P.IntensionalChoice.schemaIn
+
+/-- `externally-supported-action-models`, argument `unions-at-each-arrow`: □Boolean Completeness holds in every model meeting its conditions. -/
+def Arguments.externally_supported_action_models.unions_at_each_arrow.necessary_boolean_completeness_r : Prop :=
+  ∀ (α : Type) [Infinite α], ((Classicism.Meta.Intensional.R4Ext.FreeWords.model α)).HoldsAx Classicism.P.NecBooleanCompleteness.schemaIn
 
 /-- `finite-support-one-object`, argument `tame-rigidity`: Tame Rigidity holds in every model meeting its conditions. -/
 def Arguments.finite_support_one_object.tame_rigidity.tame_rigidity_r : Prop :=

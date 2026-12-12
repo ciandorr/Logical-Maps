@@ -166,3 +166,20 @@ arguments:
     is atomless, so the only atom is the root-only truth $(1,0_A)$. Unlike
     [[stonean-finite-terminals]], which gets its finite algebras from the isolated points of its
     $\mathcal P(\omega)$ factor, this model cannot represent even the four-element algebra.
+# cloud/r4-external-stone (12 December 2026): the Stone fan of the library with one full singleton
+# terminal labelled by the Stone space of the algebra (Models/R4StoneRoot.lean), of the pure language.
+lean:
+  model: Classicism.Meta.Coalesced.StoneFan.R4Root.model Classicism.Meta.Coalesced.StoneFan.R4Root.RO
+  is_model: Classicism.Meta.Coalesced.StoneFan.R4Root.isModel Classicism.Meta.Coalesced.StoneFan.R4Root.RO
+  meets:
+    maximal-partial-order: Classicism.Meta.Coalesced.StoneFan.R4Root.maximalPartialOrder Classicism.Meta.Coalesced.StoneFan.R4Root.RO
+    maximal-partial-order-everywhere: Classicism.Meta.Coalesced.StoneFan.R4Root.maximalPartialOrderEverywhere Classicism.Meta.Coalesced.StoneFan.R4Root.RO
+    dead-end-arrow: Classicism.Meta.Coalesced.StoneFan.R4Root.deadEndArrow Classicism.Meta.Coalesced.StoneFan.R4Root.RO
+    dead-end-arrows-everywhere: Classicism.Meta.Coalesced.StoneFan.R4Root.deadEndArrowsEverywhere Classicism.Meta.Coalesced.StoneFan.R4Root.RO
+    disjoint-persistent-propositions: Classicism.Meta.Coalesced.StoneFan.R4Root.disjointPersistentPropositions Classicism.Meta.Coalesced.StoneFan.R4Root.RO Classicism.Meta.Coalesced.StoneFan.R4Root.ro_split
+    disjoint-persistent-propositions-somewhere: Classicism.Meta.Coalesced.StoneFan.R4Root.disjointPersistentPropositionsSomewhere Classicism.Meta.Coalesced.StoneFan.R4Root.RO Classicism.Meta.Coalesced.StoneFan.R4Root.ro_split
+    crossing-persistent-propositions: Classicism.Meta.Coalesced.StoneFan.R4Root.crossingPersistentPropositions Classicism.Meta.Coalesced.StoneFan.R4Root.RO Classicism.Meta.Coalesced.StoneFan.R4Root.ro_split
+    crossing-persistent-propositions-somewhere: Classicism.Meta.Coalesced.StoneFan.R4Root.crossingPersistentPropositionsSomewhere Classicism.Meta.Coalesced.StoneFan.R4Root.RO Classicism.Meta.Coalesced.StoneFan.R4Root.ro_split
+    one-individual: Classicism.Meta.Coalesced.StoneFan.R4Root.oneIndividual Classicism.Meta.Coalesced.StoneFan.R4Root.RO
+    extensionally-full: Classicism.Meta.Coalesced.StoneFan.R4Root.extFull Classicism.Meta.Coalesced.StoneFan.R4Root.RO
+    infinitely-many-propositions: Classicism.Meta.Coalesced.StoneFan.R4Root.infinitelyManyPropositions Classicism.Meta.Coalesced.StoneFan.R4Root.RO

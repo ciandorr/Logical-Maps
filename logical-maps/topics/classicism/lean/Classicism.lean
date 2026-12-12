@@ -126,3 +126,5 @@ import Classicism.MapR7
 import Classicism.MapR6
 -- cloud/r3-sigma-interpretations (12 December 2026)
 import Classicism.MapR3
+-- cloud/r4-external-stone (12 December 2026)
+import Classicism.MapR4Models

@@ -23555,6 +23555,960 @@
      "lines": [9496, 9498],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
+  "stonean-finite-terminals":
+  {"transversal-choice-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.isModel",
+      "lines": [49, 49],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name":
+      "Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r",
+      "lines": [99, 105],
+      "file": "Classicism/MapArguments.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.extFull",
+      "lines": [269, 285],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Comp",
+      "lines": [34, 35],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.comps",
+      "lines": [37, 38],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Lab",
+      "lines": [40, 41],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.model",
+      "lines": [45, 47],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.stonean_finite_terminals.transversal_choice_r",
+     "lines": [10932, 10934],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "potential-infinity-e":
+   {"proofs":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.isModel",
+      "lines": [49, 49],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name":
+      "Classicism.Map.Arguments.potential_infinity_one_individual.potential_infinity_e",
+      "lines": [21, 27],
+      "file": "Classicism/MapL6Arguments.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.oneIndividual",
+      "lines": [255, 259],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Comp",
+      "lines": [34, 35],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.comps",
+      "lines": [37, 38],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Lab",
+      "lines": [40, 41],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.model",
+      "lines": [45, 47],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.stonean_finite_terminals.potential_infinity_e",
+     "lines": [10928, 10930],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "possible-infinity-e":
+   {"proofs":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.isModel",
+      "lines": [49, 49],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Map.Arguments.one_individual.possible_infinity_e",
+      "lines": [140, 144],
+      "file": "Classicism/MapArguments.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.oneIndividual",
+      "lines": [255, 259],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Comp",
+      "lines": [34, 35],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.comps",
+      "lines": [37, 38],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Lab",
+      "lines": [40, 41],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.model",
+      "lines": [45, 47],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.stonean_finite_terminals.possible_infinity_e",
+     "lines": [10924, 10926],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-modal-dot-two":
+   {"proofs":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.isModel",
+      "lines": [49, 49],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name":
+      "Classicism.Map.Arguments.disjoint_persistent_necessary_dot_two.necessary_modal_dot_two",
+      "lines": [139, 145],
+      "file": "Classicism/MapFrameArguments.lean"},
+     {"name":
+      "Classicism.Meta.Coalesced.StoneFan.R4Root.disjointPersistentPropositionsSomewhere",
+      "lines": [244, 245],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.pro_split",
+      "lines": [364, 366],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Comp",
+      "lines": [34, 35],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.comps",
+      "lines": [37, 38],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Lab",
+      "lines": [40, 41],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.model",
+      "lines": [45, 47],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.stonean_finite_terminals.necessary_modal_dot_two",
+     "lines": [10896, 10898],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-modal-dot-three":
+   {"proofs":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.isModel",
+      "lines": [49, 49],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name":
+      "Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three",
+      "lines": [216, 222],
+      "file": "Classicism/MapFrameArguments.lean"},
+     {"name":
+      "Classicism.Meta.Coalesced.StoneFan.R4Root.crossingPersistentPropositionsSomewhere",
+      "lines": [250, 251],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.pro_split",
+      "lines": [364, 366],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Comp",
+      "lines": [34, 35],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.comps",
+      "lines": [37, 38],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Lab",
+      "lines": [40, 41],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.model",
+      "lines": [45, 47],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.stonean_finite_terminals.necessary_modal_dot_three",
+     "lines": [10880, 10882],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-mckinsey":
+   {"proofs":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.isModel",
+      "lines": [49, 49],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name":
+      "Classicism.Map.Arguments.dead_end_necessary_mckinsey.necessary_mckinsey",
+      "lines": [239, 245],
+      "file": "Classicism/MapFrameArguments.lean"},
+     {"name":
+      "Classicism.Meta.Coalesced.StoneFan.R4Root.deadEndArrowsEverywhere",
+      "lines": [197, 198],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Comp",
+      "lines": [34, 35],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.comps",
+      "lines": [37, 38],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Lab",
+      "lines": [40, 41],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.model",
+      "lines": [45, 47],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.stonean_finite_terminals.necessary_mckinsey",
+     "lines": [10888, 10890],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-grz":
+   {"proofs":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.isModel",
+      "lines": [49, 49],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name":
+      "Classicism.Map.Arguments.maximal_partial_order_necessary_grz.necessary_grz",
+      "lines": [36, 42],
+      "file": "Classicism/MapFrameArguments.lean"},
+     {"name":
+      "Classicism.Meta.Coalesced.StoneFan.R4Root.maximalPartialOrderEverywhere",
+      "lines": [170, 171],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Comp",
+      "lines": [34, 35],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.comps",
+      "lines": [37, 38],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Lab",
+      "lines": [40, 41],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.model",
+      "lines": [45, 47],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "certificate":
+    {"name": "Classicism.Map.Models.stonean_finite_terminals.necessary_grz",
+     "lines": [10912, 10914],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "modal-dot-two":
+   {"proofs":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.isModel",
+      "lines": [49, 49],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name":
+      "Classicism.Map.Arguments.disjoint_persistent_dot_two.modal_dot_two",
+      "lines": [129, 133],
+      "file": "Classicism/MapFrameArguments.lean"},
+     {"name":
+      "Classicism.Meta.Coalesced.StoneFan.R4Root.disjointPersistentPropositions",
+      "lines": [241, 242],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.pro_split",
+      "lines": [364, 366],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Comp",
+      "lines": [34, 35],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.comps",
+      "lines": [37, 38],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Lab",
+      "lines": [40, 41],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.model",
+      "lines": [45, 47],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "certificate":
+    {"name": "Classicism.Map.Models.stonean_finite_terminals.modal_dot_two",
+     "lines": [10892, 10894],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "modal-dot-three":
+   {"proofs":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.isModel",
+      "lines": [49, 49],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name":
+      "Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three",
+      "lines": [206, 210],
+      "file": "Classicism/MapFrameArguments.lean"},
+     {"name":
+      "Classicism.Meta.Coalesced.StoneFan.R4Root.crossingPersistentPropositions",
+      "lines": [247, 248],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.pro_split",
+      "lines": [364, 366],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Comp",
+      "lines": [34, 35],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.comps",
+      "lines": [37, 38],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Lab",
+      "lines": [40, 41],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.model",
+      "lines": [45, 47],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "certificate":
+    {"name": "Classicism.Map.Models.stonean_finite_terminals.modal_dot_three",
+     "lines": [10876, 10878],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "mckinsey":
+   {"proofs":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.isModel",
+      "lines": [49, 49],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Map.Arguments.dead_end_mckinsey.mckinsey",
+      "lines": [228, 233],
+      "file": "Classicism/MapFrameArguments.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.deadEndArrow",
+      "lines": [195, 195],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Comp",
+      "lines": [34, 35],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.comps",
+      "lines": [37, 38],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Lab",
+      "lines": [40, 41],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.model",
+      "lines": [45, 47],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "certificate":
+    {"name": "Classicism.Map.Models.stonean_finite_terminals.mckinsey",
+     "lines": [10884, 10886],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "infinity-t":
+   {"proofs":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.isModel",
+      "lines": [49, 49],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name":
+      "Classicism.Map.Arguments.infinitely_many_propositions.infinity_t",
+      "lines": [214, 219],
+      "file": "Classicism/MapArguments.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.extFull",
+      "lines": [269, 285],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name":
+      "Classicism.Meta.Coalesced.StoneFan.R4Root.infinitelyManyPropositions",
+      "lines": [261, 267],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Comp",
+      "lines": [34, 35],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.comps",
+      "lines": [37, 38],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Lab",
+      "lines": [40, 41],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.model",
+      "lines": [45, 47],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "certificate":
+    {"name": "Classicism.Map.Models.stonean_finite_terminals.infinity_t",
+     "lines": [10904, 10906],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "infinity-e":
+   {"proofs":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.isModel",
+      "lines": [49, 49],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Map.Arguments.one_individual.infinity_e",
+      "lines": [124, 131],
+      "file": "Classicism/MapArguments.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.oneIndividual",
+      "lines": [255, 259],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Comp",
+      "lines": [34, 35],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.comps",
+      "lines": [37, 38],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Lab",
+      "lines": [40, 41],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.model",
+      "lines": [45, 47],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "certificate":
+    {"name": "Classicism.Map.Models.stonean_finite_terminals.infinity_e",
+     "lines": [10916, 10918],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "grz":
+   {"proofs":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.isModel",
+      "lines": [49, 49],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Map.Arguments.maximal_partial_order_grz.grz",
+      "lines": [24, 30],
+      "file": "Classicism/MapFrameArguments.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.maximalPartialOrder",
+      "lines": [168, 168],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Comp",
+      "lines": [34, 35],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.comps",
+      "lines": [37, 38],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Lab",
+      "lines": [40, 41],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.model",
+      "lines": [45, 47],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "certificate":
+    {"name": "Classicism.Map.Models.stonean_finite_terminals.grz",
+     "lines": [10908, 10910],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "axiom-of-infinity-t":
+   {"proofs":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.isModel",
+      "lines": [49, 49],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name":
+      "Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t",
+      "lines": [207, 212],
+      "file": "Classicism/MapArguments.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.extFull",
+      "lines": [269, 285],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name":
+      "Classicism.Meta.Coalesced.StoneFan.R4Root.infinitelyManyPropositions",
+      "lines": [261, 267],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Comp",
+      "lines": [34, 35],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.comps",
+      "lines": [37, 38],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Lab",
+      "lines": [40, 41],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.model",
+      "lines": [45, 47],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.stonean_finite_terminals.axiom_of_infinity_t",
+     "lines": [10900, 10902],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "axiom-of-infinity-e":
+   {"proofs":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.isModel",
+      "lines": [49, 49],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Map.Arguments.one_individual.axiom_of_infinity_e",
+      "lines": [133, 138],
+      "file": "Classicism/MapArguments.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.oneIndividual",
+      "lines": [255, 259],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Comp",
+      "lines": [34, 35],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.comps",
+      "lines": [37, 38],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Lab",
+      "lines": [40, 41],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.model",
+      "lines": [45, 47],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.stonean_finite_terminals.axiom_of_infinity_e",
+     "lines": [10920, 10922],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
+  "stone-terminal-root":
+  {"transversal-choice-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.isModel",
+      "lines": [49, 49],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name":
+      "Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r",
+      "lines": [99, 105],
+      "file": "Classicism/MapArguments.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.extFull",
+      "lines": [269, 285],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Comp",
+      "lines": [34, 35],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.comps",
+      "lines": [37, 38],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Lab",
+      "lines": [40, 41],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.model",
+      "lines": [45, 47],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "certificate":
+    {"name": "Classicism.Map.Models.stone_terminal_root.transversal_choice_r",
+     "lines": [10872, 10874],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "potential-infinity-e":
+   {"proofs":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.isModel",
+      "lines": [49, 49],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name":
+      "Classicism.Map.Arguments.potential_infinity_one_individual.potential_infinity_e",
+      "lines": [21, 27],
+      "file": "Classicism/MapL6Arguments.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.oneIndividual",
+      "lines": [255, 259],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Comp",
+      "lines": [34, 35],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.comps",
+      "lines": [37, 38],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Lab",
+      "lines": [40, 41],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.model",
+      "lines": [45, 47],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "certificate":
+    {"name": "Classicism.Map.Models.stone_terminal_root.potential_infinity_e",
+     "lines": [10868, 10870],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "possible-infinity-e":
+   {"proofs":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.isModel",
+      "lines": [49, 49],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Map.Arguments.one_individual.possible_infinity_e",
+      "lines": [140, 144],
+      "file": "Classicism/MapArguments.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.oneIndividual",
+      "lines": [255, 259],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Comp",
+      "lines": [34, 35],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.comps",
+      "lines": [37, 38],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Lab",
+      "lines": [40, 41],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.model",
+      "lines": [45, 47],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "certificate":
+    {"name": "Classicism.Map.Models.stone_terminal_root.possible_infinity_e",
+     "lines": [10864, 10866],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-modal-dot-two":
+   {"proofs":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.isModel",
+      "lines": [49, 49],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name":
+      "Classicism.Map.Arguments.disjoint_persistent_necessary_dot_two.necessary_modal_dot_two",
+      "lines": [139, 145],
+      "file": "Classicism/MapFrameArguments.lean"},
+     {"name":
+      "Classicism.Meta.Coalesced.StoneFan.R4Root.disjointPersistentPropositionsSomewhere",
+      "lines": [244, 245],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.ro_split",
+      "lines": [358, 358],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Comp",
+      "lines": [34, 35],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.comps",
+      "lines": [37, 38],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Lab",
+      "lines": [40, 41],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.model",
+      "lines": [45, 47],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.stone_terminal_root.necessary_modal_dot_two",
+     "lines": [10836, 10838],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-modal-dot-three":
+   {"proofs":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.isModel",
+      "lines": [49, 49],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name":
+      "Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three",
+      "lines": [216, 222],
+      "file": "Classicism/MapFrameArguments.lean"},
+     {"name":
+      "Classicism.Meta.Coalesced.StoneFan.R4Root.crossingPersistentPropositionsSomewhere",
+      "lines": [250, 251],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.ro_split",
+      "lines": [358, 358],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Comp",
+      "lines": [34, 35],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.comps",
+      "lines": [37, 38],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Lab",
+      "lines": [40, 41],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.model",
+      "lines": [45, 47],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.stone_terminal_root.necessary_modal_dot_three",
+     "lines": [10820, 10822],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-mckinsey":
+   {"proofs":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.isModel",
+      "lines": [49, 49],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name":
+      "Classicism.Map.Arguments.dead_end_necessary_mckinsey.necessary_mckinsey",
+      "lines": [239, 245],
+      "file": "Classicism/MapFrameArguments.lean"},
+     {"name":
+      "Classicism.Meta.Coalesced.StoneFan.R4Root.deadEndArrowsEverywhere",
+      "lines": [197, 198],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Comp",
+      "lines": [34, 35],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.comps",
+      "lines": [37, 38],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Lab",
+      "lines": [40, 41],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.model",
+      "lines": [45, 47],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "certificate":
+    {"name": "Classicism.Map.Models.stone_terminal_root.necessary_mckinsey",
+     "lines": [10828, 10830],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-grz":
+   {"proofs":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.isModel",
+      "lines": [49, 49],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name":
+      "Classicism.Map.Arguments.maximal_partial_order_necessary_grz.necessary_grz",
+      "lines": [36, 42],
+      "file": "Classicism/MapFrameArguments.lean"},
+     {"name":
+      "Classicism.Meta.Coalesced.StoneFan.R4Root.maximalPartialOrderEverywhere",
+      "lines": [170, 171],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Comp",
+      "lines": [34, 35],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.comps",
+      "lines": [37, 38],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Lab",
+      "lines": [40, 41],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.model",
+      "lines": [45, 47],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "certificate":
+    {"name": "Classicism.Map.Models.stone_terminal_root.necessary_grz",
+     "lines": [10852, 10854],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "modal-dot-two":
+   {"proofs":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.isModel",
+      "lines": [49, 49],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name":
+      "Classicism.Map.Arguments.disjoint_persistent_dot_two.modal_dot_two",
+      "lines": [129, 133],
+      "file": "Classicism/MapFrameArguments.lean"},
+     {"name":
+      "Classicism.Meta.Coalesced.StoneFan.R4Root.disjointPersistentPropositions",
+      "lines": [241, 242],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.ro_split",
+      "lines": [358, 358],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Comp",
+      "lines": [34, 35],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.comps",
+      "lines": [37, 38],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Lab",
+      "lines": [40, 41],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.model",
+      "lines": [45, 47],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "certificate":
+    {"name": "Classicism.Map.Models.stone_terminal_root.modal_dot_two",
+     "lines": [10832, 10834],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "modal-dot-three":
+   {"proofs":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.isModel",
+      "lines": [49, 49],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name":
+      "Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three",
+      "lines": [206, 210],
+      "file": "Classicism/MapFrameArguments.lean"},
+     {"name":
+      "Classicism.Meta.Coalesced.StoneFan.R4Root.crossingPersistentPropositions",
+      "lines": [247, 248],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.ro_split",
+      "lines": [358, 358],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Comp",
+      "lines": [34, 35],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.comps",
+      "lines": [37, 38],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Lab",
+      "lines": [40, 41],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.model",
+      "lines": [45, 47],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "certificate":
+    {"name": "Classicism.Map.Models.stone_terminal_root.modal_dot_three",
+     "lines": [10816, 10818],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "mckinsey":
+   {"proofs":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.isModel",
+      "lines": [49, 49],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Map.Arguments.dead_end_mckinsey.mckinsey",
+      "lines": [228, 233],
+      "file": "Classicism/MapFrameArguments.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.deadEndArrow",
+      "lines": [195, 195],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Comp",
+      "lines": [34, 35],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.comps",
+      "lines": [37, 38],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Lab",
+      "lines": [40, 41],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.model",
+      "lines": [45, 47],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "certificate":
+    {"name": "Classicism.Map.Models.stone_terminal_root.mckinsey",
+     "lines": [10824, 10826],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "infinity-t":
+   {"proofs":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.isModel",
+      "lines": [49, 49],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name":
+      "Classicism.Map.Arguments.infinitely_many_propositions.infinity_t",
+      "lines": [214, 219],
+      "file": "Classicism/MapArguments.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.extFull",
+      "lines": [269, 285],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name":
+      "Classicism.Meta.Coalesced.StoneFan.R4Root.infinitelyManyPropositions",
+      "lines": [261, 267],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Comp",
+      "lines": [34, 35],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.comps",
+      "lines": [37, 38],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Lab",
+      "lines": [40, 41],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.model",
+      "lines": [45, 47],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "certificate":
+    {"name": "Classicism.Map.Models.stone_terminal_root.infinity_t",
+     "lines": [10844, 10846],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "infinity-e":
+   {"proofs":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.isModel",
+      "lines": [49, 49],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Map.Arguments.one_individual.infinity_e",
+      "lines": [124, 131],
+      "file": "Classicism/MapArguments.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.oneIndividual",
+      "lines": [255, 259],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Comp",
+      "lines": [34, 35],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.comps",
+      "lines": [37, 38],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Lab",
+      "lines": [40, 41],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.model",
+      "lines": [45, 47],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "certificate":
+    {"name": "Classicism.Map.Models.stone_terminal_root.infinity_e",
+     "lines": [10856, 10858],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "grz":
+   {"proofs":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.isModel",
+      "lines": [49, 49],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Map.Arguments.maximal_partial_order_grz.grz",
+      "lines": [24, 30],
+      "file": "Classicism/MapFrameArguments.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.maximalPartialOrder",
+      "lines": [168, 168],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Comp",
+      "lines": [34, 35],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.comps",
+      "lines": [37, 38],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Lab",
+      "lines": [40, 41],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.model",
+      "lines": [45, 47],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "certificate":
+    {"name": "Classicism.Map.Models.stone_terminal_root.grz",
+     "lines": [10848, 10850],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "axiom-of-infinity-t":
+   {"proofs":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.isModel",
+      "lines": [49, 49],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name":
+      "Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t",
+      "lines": [207, 212],
+      "file": "Classicism/MapArguments.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.extFull",
+      "lines": [269, 285],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name":
+      "Classicism.Meta.Coalesced.StoneFan.R4Root.infinitelyManyPropositions",
+      "lines": [261, 267],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Comp",
+      "lines": [34, 35],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.comps",
+      "lines": [37, 38],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Lab",
+      "lines": [40, 41],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.model",
+      "lines": [45, 47],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "certificate":
+    {"name": "Classicism.Map.Models.stone_terminal_root.axiom_of_infinity_t",
+     "lines": [10840, 10842],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "axiom-of-infinity-e":
+   {"proofs":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.isModel",
+      "lines": [49, 49],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Map.Arguments.one_individual.axiom_of_infinity_e",
+      "lines": [133, 138],
+      "file": "Classicism/MapArguments.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.oneIndividual",
+      "lines": [255, 259],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Comp",
+      "lines": [34, 35],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.comps",
+      "lines": [37, 38],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.Lab",
+      "lines": [40, 41],
+      "file": "Classicism/Models/R4StoneRoot.lean"},
+     {"name": "Classicism.Meta.Coalesced.StoneFan.R4Root.model",
+      "lines": [45, 47],
+      "file": "Classicism/Models/R4StoneRoot.lean"}],
+    "certificate":
+    {"name": "Classicism.Map.Models.stone_terminal_root.axiom_of_infinity_e",
+     "lines": [10860, 10862],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "full-two-object-retract-sigma-true-atom":
   {"truths-are-nd-necessary":
    {"proofs":
@@ -76681,6 +77635,402 @@
      "lines": [5108, 5110],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
+  "free-words-supported-pair-flips":
+  {"well-ordering-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+      "lines": [107, 108],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name":
+      "Classicism.Map.Arguments.externally_supported_action_models.unsupported_pair.well_ordering_r",
+      "lines": [64, 66],
+      "file": "Classicism/MapR4Arguments.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.Obj",
+      "lines": [53, 54],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model",
+      "lines": [103, 105],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.free_words_supported_pair_flips.well_ordering_r",
+     "lines": [10640, 10642],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "transversal-choice-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+      "lines": [107, 108],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name":
+      "Classicism.Map.Arguments.externally_supported_action_models.unsupported_pair.transversal_choice_r",
+      "lines": [60, 62],
+      "file": "Classicism/MapR4Arguments.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.Obj",
+      "lines": [53, 54],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model",
+      "lines": [103, 105],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.free_words_supported_pair_flips.transversal_choice_r",
+     "lines": [10636, 10638],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "relational-choice-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+      "lines": [107, 108],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name":
+      "Classicism.Map.Arguments.externally_supported_action_models.unsupported_pair.relational_choice_r",
+      "lines": [55, 58],
+      "file": "Classicism/MapR4Arguments.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.Obj",
+      "lines": [53, 54],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model",
+      "lines": [103, 105],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.free_words_supported_pair_flips.relational_choice_r",
+     "lines": [10632, 10634],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-strong-atomicity-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+      "lines": [107, 108],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name":
+      "Classicism.Map.Arguments.externally_supported_action_models.strong_atoms.necessary_strong_atomicity_r",
+      "lines": [95, 100],
+      "file": "Classicism/MapR4Arguments.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.Obj",
+      "lines": [53, 54],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model",
+      "lines": [103, 105],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.free_words_supported_pair_flips.necessary_strong_atomicity_r",
+     "lines": [10616, 10618],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-strong-actuality":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+      "lines": [107, 108],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name":
+      "Classicism.Map.Arguments.externally_supported_action_models.strong_atoms.necessary_strong_actuality",
+      "lines": [87, 93],
+      "file": "Classicism/MapR4Arguments.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.Obj",
+      "lines": [53, 54],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model",
+      "lines": [103, 105],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.free_words_supported_pair_flips.necessary_strong_actuality",
+     "lines": [10620, 10622],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-rigid-power-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+      "lines": [107, 108],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name":
+      "Classicism.Map.Arguments.externally_supported_action_models.rigid_power.necessary_rigid_power_r",
+      "lines": [140, 146],
+      "file": "Classicism/MapR4Arguments.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.Obj",
+      "lines": [53, 54],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model",
+      "lines": [103, 105],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.free_words_supported_pair_flips.necessary_rigid_power_r",
+     "lines": [10608, 10610],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-rigid-comprehension-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+      "lines": [107, 108],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name":
+      "Classicism.Map.Arguments.externally_supported_action_models.rigid_comprehension.necessary_rigid_comprehension_r",
+      "lines": [106, 112],
+      "file": "Classicism/MapR4Arguments.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.Obj",
+      "lines": [53, 54],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model",
+      "lines": [103, 105],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.free_words_supported_pair_flips.necessary_rigid_comprehension_r",
+     "lines": [10604, 10606],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-modal-dot-two":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+      "lines": [107, 108],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name":
+      "Classicism.Map.Arguments.disjoint_persistent_necessary_dot_two.necessary_modal_dot_two",
+      "lines": [139, 145],
+      "file": "Classicism/MapFrameArguments.lean"},
+     {"name":
+      "Classicism.Meta.Intensional.R4Ext.FreeWords.disjointPersistentPropositionsSomewhere",
+      "lines": [214, 215],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.Obj",
+      "lines": [53, 54],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model",
+      "lines": [103, 105],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.free_words_supported_pair_flips.necessary_modal_dot_two",
+     "lines": [10660, 10662],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-modal-dot-three":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+      "lines": [107, 108],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name":
+      "Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three",
+      "lines": [216, 222],
+      "file": "Classicism/MapFrameArguments.lean"},
+     {"name":
+      "Classicism.Meta.Intensional.R4Ext.FreeWords.crossingPersistentPropositionsSomewhere",
+      "lines": [216, 217],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.Obj",
+      "lines": [53, 54],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model",
+      "lines": [103, 105],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.free_words_supported_pair_flips.necessary_modal_dot_three",
+     "lines": [10652, 10654],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-mckinsey":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+      "lines": [107, 108],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name":
+      "Classicism.Map.Arguments.split_proposition_necessary_mckinsey.necessary_mckinsey",
+      "lines": [261, 267],
+      "file": "Classicism/MapFrameArguments.lean"},
+     {"name":
+      "Classicism.Meta.Intensional.R4Ext.FreeWords.splitPropositionSomewhere",
+      "lines": [218, 219],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.Obj",
+      "lines": [53, 54],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model",
+      "lines": [103, 105],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.free_words_supported_pair_flips.necessary_mckinsey",
+     "lines": [10668, 10670],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-boolean-completeness-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+      "lines": [107, 108],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name":
+      "Classicism.Map.Arguments.externally_supported_action_models.unions_at_each_arrow.necessary_boolean_completeness_r",
+      "lines": [38, 46],
+      "file": "Classicism/MapR4Arguments.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.Obj",
+      "lines": [53, 54],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model",
+      "lines": [103, 105],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.free_words_supported_pair_flips.necessary_boolean_completeness_r",
+     "lines": [10644, 10646],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-barcan-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+      "lines": [107, 108],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name":
+      "Classicism.Map.Arguments.externally_supported_action_models.suffix_lift_barcan.necessary_barcan_r",
+      "lines": [25, 32],
+      "file": "Classicism/MapR4Arguments.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.Obj",
+      "lines": [53, 54],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model",
+      "lines": [103, 105],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.free_words_supported_pair_flips.necessary_barcan_r",
+     "lines": [10612, 10614],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-axiom-of-infinity-t":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+      "lines": [107, 108],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name":
+      "Classicism.Map.Arguments.externally_supported_action_models.infinity.necessary_axiom_of_infinity_t",
+      "lines": [78, 81],
+      "file": "Classicism/MapR4Arguments.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.Obj",
+      "lines": [53, 54],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model",
+      "lines": [103, 105],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.free_words_supported_pair_flips.necessary_axiom_of_infinity_t",
+     "lines": [10628, 10630],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-axiom-of-infinity-e":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+      "lines": [107, 108],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name":
+      "Classicism.Map.Arguments.externally_supported_action_models.infinity.necessary_axiom_of_infinity_e",
+      "lines": [72, 76],
+      "file": "Classicism/MapR4Arguments.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.Obj",
+      "lines": [53, 54],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model",
+      "lines": [103, 105],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.free_words_supported_pair_flips.necessary_axiom_of_infinity_e",
+     "lines": [10624, 10626],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "modal-dot-two":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+      "lines": [107, 108],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name":
+      "Classicism.Map.Arguments.disjoint_persistent_dot_two.modal_dot_two",
+      "lines": [129, 133],
+      "file": "Classicism/MapFrameArguments.lean"},
+     {"name":
+      "Classicism.Meta.Intensional.R4Ext.FreeWords.disjointPersistentPropositions",
+      "lines": [211, 211],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.Obj",
+      "lines": [53, 54],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model",
+      "lines": [103, 105],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.free_words_supported_pair_flips.modal_dot_two",
+     "lines": [10656, 10658],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "modal-dot-three":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+      "lines": [107, 108],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name":
+      "Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three",
+      "lines": [206, 210],
+      "file": "Classicism/MapFrameArguments.lean"},
+     {"name":
+      "Classicism.Meta.Intensional.R4Ext.FreeWords.crossingPersistentPropositions",
+      "lines": [212, 212],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.Obj",
+      "lines": [53, 54],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model",
+      "lines": [103, 105],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.free_words_supported_pair_flips.modal_dot_three",
+     "lines": [10648, 10650],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "mckinsey":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+      "lines": [107, 108],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name": "Classicism.Map.Arguments.split_proposition_mckinsey.mckinsey",
+      "lines": [251, 255],
+      "file": "Classicism/MapFrameArguments.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.splitProposition",
+      "lines": [213, 213],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.Obj",
+      "lines": [53, 54],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model",
+      "lines": [103, 105],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "certificate":
+    {"name": "Classicism.Map.Models.free_words_supported_pair_flips.mckinsey",
+     "lines": [10664, 10666],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "finite-support-two-object-all-maps":
   {"necessary-barcan-r":
    {"proofs":
@@ -93588,6 +94938,429 @@
      "lines": [4688, 4690],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
+  "countable-words-supported-pair-flips":
+  {"well-ordering-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+      "lines": [107, 108],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name":
+      "Classicism.Map.Arguments.externally_supported_action_models.unsupported_pair.well_ordering_r",
+      "lines": [64, 66],
+      "file": "Classicism/MapR4Arguments.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.Obj",
+      "lines": [53, 54],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model",
+      "lines": [103, 105],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.countable_words_supported_pair_flips.well_ordering_r",
+     "lines": [10708, 10710],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "transversal-choice-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+      "lines": [107, 108],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name":
+      "Classicism.Map.Arguments.externally_supported_action_models.unsupported_pair.transversal_choice_r",
+      "lines": [60, 62],
+      "file": "Classicism/MapR4Arguments.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.Obj",
+      "lines": [53, 54],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model",
+      "lines": [103, 105],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.countable_words_supported_pair_flips.transversal_choice_r",
+     "lines": [10704, 10706],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "relational-choice-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+      "lines": [107, 108],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name":
+      "Classicism.Map.Arguments.externally_supported_action_models.unsupported_pair.relational_choice_r",
+      "lines": [55, 58],
+      "file": "Classicism/MapR4Arguments.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.Obj",
+      "lines": [53, 54],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model",
+      "lines": [103, 105],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.countable_words_supported_pair_flips.relational_choice_r",
+     "lines": [10700, 10702],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-strong-atomicity-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+      "lines": [107, 108],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name":
+      "Classicism.Map.Arguments.externally_supported_action_models.strong_atoms.necessary_strong_atomicity_r",
+      "lines": [95, 100],
+      "file": "Classicism/MapR4Arguments.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.Obj",
+      "lines": [53, 54],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model",
+      "lines": [103, 105],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.countable_words_supported_pair_flips.necessary_strong_atomicity_r",
+     "lines": [10684, 10686],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-strong-actuality":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+      "lines": [107, 108],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name":
+      "Classicism.Map.Arguments.externally_supported_action_models.strong_atoms.necessary_strong_actuality",
+      "lines": [87, 93],
+      "file": "Classicism/MapR4Arguments.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.Obj",
+      "lines": [53, 54],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model",
+      "lines": [103, 105],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.countable_words_supported_pair_flips.necessary_strong_actuality",
+     "lines": [10688, 10690],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-rigid-power-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+      "lines": [107, 108],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name":
+      "Classicism.Map.Arguments.externally_supported_action_models.rigid_power.necessary_rigid_power_r",
+      "lines": [140, 146],
+      "file": "Classicism/MapR4Arguments.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.Obj",
+      "lines": [53, 54],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model",
+      "lines": [103, 105],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.countable_words_supported_pair_flips.necessary_rigid_power_r",
+     "lines": [10676, 10678],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-rigid-comprehension-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+      "lines": [107, 108],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name":
+      "Classicism.Map.Arguments.externally_supported_action_models.rigid_comprehension.necessary_rigid_comprehension_r",
+      "lines": [106, 112],
+      "file": "Classicism/MapR4Arguments.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.Obj",
+      "lines": [53, 54],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model",
+      "lines": [103, 105],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.countable_words_supported_pair_flips.necessary_rigid_comprehension_r",
+     "lines": [10672, 10674],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-modal-dot-two":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+      "lines": [107, 108],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name":
+      "Classicism.Map.Arguments.disjoint_persistent_necessary_dot_two.necessary_modal_dot_two",
+      "lines": [139, 145],
+      "file": "Classicism/MapFrameArguments.lean"},
+     {"name":
+      "Classicism.Meta.Intensional.R4Ext.FreeWords.disjointPersistentPropositionsSomewhere",
+      "lines": [214, 215],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.Obj",
+      "lines": [53, 54],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model",
+      "lines": [103, 105],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.countable_words_supported_pair_flips.necessary_modal_dot_two",
+     "lines": [10732, 10734],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-modal-dot-three":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+      "lines": [107, 108],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name":
+      "Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three",
+      "lines": [216, 222],
+      "file": "Classicism/MapFrameArguments.lean"},
+     {"name":
+      "Classicism.Meta.Intensional.R4Ext.FreeWords.crossingPersistentPropositionsSomewhere",
+      "lines": [216, 217],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.Obj",
+      "lines": [53, 54],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model",
+      "lines": [103, 105],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.countable_words_supported_pair_flips.necessary_modal_dot_three",
+     "lines": [10724, 10726],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-mckinsey":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+      "lines": [107, 108],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name":
+      "Classicism.Map.Arguments.split_proposition_necessary_mckinsey.necessary_mckinsey",
+      "lines": [261, 267],
+      "file": "Classicism/MapFrameArguments.lean"},
+     {"name":
+      "Classicism.Meta.Intensional.R4Ext.FreeWords.splitPropositionSomewhere",
+      "lines": [218, 219],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.Obj",
+      "lines": [53, 54],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model",
+      "lines": [103, 105],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.countable_words_supported_pair_flips.necessary_mckinsey",
+     "lines": [10740, 10742],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-intensional-choice-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+      "lines": [107, 108],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name":
+      "Classicism.Map.Arguments.externally_supported_action_models.countable_word_choice.necessary_intensional_choice_r",
+      "lines": [129, 134],
+      "file": "Classicism/MapR4Arguments.lean"},
+     {"name":
+      "Classicism.Meta.Intensional.R4Ext.FreeWords.nat_countableAlphabet",
+      "lines": [223, 223],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.Obj",
+      "lines": [53, 54],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model",
+      "lines": [103, 105],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.countable_words_supported_pair_flips.necessary_intensional_choice_r",
+     "lines": [10712, 10714],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-boolean-completeness-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+      "lines": [107, 108],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name":
+      "Classicism.Map.Arguments.externally_supported_action_models.unions_at_each_arrow.necessary_boolean_completeness_r",
+      "lines": [38, 46],
+      "file": "Classicism/MapR4Arguments.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.Obj",
+      "lines": [53, 54],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model",
+      "lines": [103, 105],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.countable_words_supported_pair_flips.necessary_boolean_completeness_r",
+     "lines": [10716, 10718],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-barcan-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+      "lines": [107, 108],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name":
+      "Classicism.Map.Arguments.externally_supported_action_models.suffix_lift_barcan.necessary_barcan_r",
+      "lines": [25, 32],
+      "file": "Classicism/MapR4Arguments.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.Obj",
+      "lines": [53, 54],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model",
+      "lines": [103, 105],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.countable_words_supported_pair_flips.necessary_barcan_r",
+     "lines": [10680, 10682],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-axiom-of-infinity-t":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+      "lines": [107, 108],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name":
+      "Classicism.Map.Arguments.externally_supported_action_models.infinity.necessary_axiom_of_infinity_t",
+      "lines": [78, 81],
+      "file": "Classicism/MapR4Arguments.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.Obj",
+      "lines": [53, 54],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model",
+      "lines": [103, 105],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.countable_words_supported_pair_flips.necessary_axiom_of_infinity_t",
+     "lines": [10696, 10698],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-axiom-of-infinity-e":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+      "lines": [107, 108],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name":
+      "Classicism.Map.Arguments.externally_supported_action_models.infinity.necessary_axiom_of_infinity_e",
+      "lines": [72, 76],
+      "file": "Classicism/MapR4Arguments.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.Obj",
+      "lines": [53, 54],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model",
+      "lines": [103, 105],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.countable_words_supported_pair_flips.necessary_axiom_of_infinity_e",
+     "lines": [10692, 10694],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "modal-dot-two":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+      "lines": [107, 108],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name":
+      "Classicism.Map.Arguments.disjoint_persistent_dot_two.modal_dot_two",
+      "lines": [129, 133],
+      "file": "Classicism/MapFrameArguments.lean"},
+     {"name":
+      "Classicism.Meta.Intensional.R4Ext.FreeWords.disjointPersistentPropositions",
+      "lines": [211, 211],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.Obj",
+      "lines": [53, 54],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model",
+      "lines": [103, 105],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.countable_words_supported_pair_flips.modal_dot_two",
+     "lines": [10728, 10730],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "modal-dot-three":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+      "lines": [107, 108],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name":
+      "Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three",
+      "lines": [206, 210],
+      "file": "Classicism/MapFrameArguments.lean"},
+     {"name":
+      "Classicism.Meta.Intensional.R4Ext.FreeWords.crossingPersistentPropositions",
+      "lines": [212, 212],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.Obj",
+      "lines": [53, 54],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model",
+      "lines": [103, 105],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.countable_words_supported_pair_flips.modal_dot_three",
+     "lines": [10720, 10722],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "mckinsey":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+      "lines": [107, 108],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name": "Classicism.Map.Arguments.split_proposition_mckinsey.mckinsey",
+      "lines": [251, 255],
+      "file": "Classicism/MapFrameArguments.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.splitProposition",
+      "lines": [213, 213],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.Obj",
+      "lines": [53, 54],
+      "file": "Classicism/Models/R4FreeWords.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model",
+      "lines": [103, 105],
+      "file": "Classicism/Models/R4FreeWords.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.countable_words_supported_pair_flips.mckinsey",
+     "lines": [10736, 10738],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "countable-terminal-fan-new-individual-sigma-true-atom":
   {"transversal-choice-r":
    {"proofs":
@@ -96722,6 +98495,108 @@
     {"name":
      "Classicism.Map.Models.coalesced_all_finite_individual_domains.actuality",
      "lines": [10104, 10106],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
+  "absorbing-entrance-swappable-pairs":
+  {"transversal-choice-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.Absorbing.model_isModel",
+      "lines": [139, 140],
+      "file": "Classicism/Models/R4Absorbing.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.Absorbing.not_tc",
+      "lines": [206, 238],
+      "file": "Classicism/Models/R4Absorbing.lean"}],
+    "definitions":
+    [{"name":
+      "Classicism.Meta.Intensional.R4Ext.Absorbing.instSmallCategoryObj",
+      "lines": [59, 85],
+      "file": "Classicism/Models/R4Absorbing.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.Absorbing.model",
+      "lines": [135, 137],
+      "file": "Classicism/Models/R4Absorbing.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.absorbing_entrance_swappable_pairs.transversal_choice_r",
+     "lines": [28, 32],
+     "file": "Classicism/MapR4Models.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-rigid-comprehension-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.Absorbing.model_isModel",
+      "lines": [139, 140],
+      "file": "Classicism/Models/R4Absorbing.lean"},
+     {"name":
+      "Classicism.Meta.Intensional.R4Ext.Absorbing.holds_box_rigidComprehension",
+      "lines": [158, 160],
+      "file": "Classicism/Models/R4Absorbing.lean"}],
+    "definitions":
+    [{"name":
+      "Classicism.Meta.Intensional.R4Ext.Absorbing.instSmallCategoryObj",
+      "lines": [59, 85],
+      "file": "Classicism/Models/R4Absorbing.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.Absorbing.model",
+      "lines": [135, 137],
+      "file": "Classicism/Models/R4Absorbing.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.absorbing_entrance_swappable_pairs.necessary_rigid_comprehension_r",
+     "lines": [22, 26],
+     "file": "Classicism/MapR4Models.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-boolean-completeness-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.Absorbing.model_isModel",
+      "lines": [139, 140],
+      "file": "Classicism/Models/R4Absorbing.lean"},
+     {"name": "Classicism.P.NecBooleanCompleteness.of_lub",
+      "lines": [107, 109],
+      "file": "Classicism/Principles/Lattice.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.Absorbing.holds_box_bcLUB",
+      "lines": [155, 156],
+      "file": "Classicism/Models/R4Absorbing.lean"}],
+    "definitions":
+    [{"name":
+      "Classicism.Meta.Intensional.R4Ext.Absorbing.instSmallCategoryObj",
+      "lines": [59, 85],
+      "file": "Classicism/Models/R4Absorbing.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.Absorbing.model",
+      "lines": [135, 137],
+      "file": "Classicism/Models/R4Absorbing.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.absorbing_entrance_swappable_pairs.necessary_boolean_completeness_r",
+     "lines": [16, 20],
+     "file": "Classicism/MapR4Models.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "necessary-axiom-of-infinity-e":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.R4Ext.Absorbing.model_isModel",
+      "lines": [139, 140],
+      "file": "Classicism/Models/R4Absorbing.lean"},
+     {"name":
+      "Classicism.Map.Arguments.necessary_axiom_of_infinity_individuals.necessary_axiom_of_infinity_e",
+      "lines": [33, 47],
+      "file": "Classicism/MapL6Arguments.lean"},
+     {"name":
+      "Classicism.Meta.Intensional.R4Ext.Absorbing.finiteExtensionPropertiesEverywhere",
+      "lines": [150, 151],
+      "file": "Classicism/Models/R4Absorbing.lean"},
+     {"name":
+      "Classicism.Meta.Intensional.R4Ext.Absorbing.infinitelyManyIndividualsEverywhere",
+      "lines": [144, 145],
+      "file": "Classicism/Models/R4Absorbing.lean"}],
+    "definitions":
+    [{"name":
+      "Classicism.Meta.Intensional.R4Ext.Absorbing.instSmallCategoryObj",
+      "lines": [59, 85],
+      "file": "Classicism/Models/R4Absorbing.lean"},
+     {"name": "Classicism.Meta.Intensional.R4Ext.Absorbing.model",
+      "lines": [135, 137],
+      "file": "Classicism/Models/R4Absorbing.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.absorbing_entrance_swappable_pairs.necessary_axiom_of_infinity_e",
+     "lines": [10600, 10602],
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}}},
  "forms":
@@ -101564,6 +103439,213 @@
    {"name": "Classicism.Map.Arguments.fewer_propositions_after.pure_b_r",
     "lines": [375, 380],
     "file": "Classicism/MapArguments.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "externally-supported-action-models/unsupported-pair/well-ordering-r":
+  {"proofs":
+   [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+     "lines": [107, 108],
+     "file": "Classicism/Models/R4FreeWords.lean"},
+    {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.not_wo",
+     "lines": [134, 156],
+     "file": "Classicism/Models/R4FreeWordsChoice.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.Arguments.externally_supported_action_models.unsupported_pair.well_ordering_r",
+    "lines": [64, 66],
+    "file": "Classicism/MapR4Arguments.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "externally-supported-action-models/unsupported-pair/transversal-choice-r":
+  {"proofs":
+   [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+     "lines": [107, 108],
+     "file": "Classicism/Models/R4FreeWords.lean"},
+    {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.not_tc",
+     "lines": [102, 130],
+     "file": "Classicism/Models/R4FreeWordsChoice.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.Arguments.externally_supported_action_models.unsupported_pair.transversal_choice_r",
+    "lines": [60, 62],
+    "file": "Classicism/MapR4Arguments.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "externally-supported-action-models/unsupported-pair/relational-choice-r":
+  {"proofs":
+   [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+     "lines": [107, 108],
+     "file": "Classicism/Models/R4FreeWords.lean"},
+    {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.not_rc",
+     "lines": [160, 224],
+     "file": "Classicism/Models/R4FreeWordsChoice.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.Arguments.externally_supported_action_models.unsupported_pair.relational_choice_r",
+    "lines": [55, 58],
+    "file": "Classicism/MapR4Arguments.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "externally-supported-action-models/unions-at-each-arrow/necessary-boolean-completeness-r":
+  {"proofs":
+   [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+     "lines": [107, 108],
+     "file": "Classicism/Models/R4FreeWords.lean"},
+    {"name": "Classicism.P.NecBooleanCompleteness.of_lub",
+     "lines": [107, 109],
+     "file": "Classicism/Principles/Lattice.lean"},
+    {"name": "Classicism.Meta.Intensional.R4Ext.extSup_holds_box_bcLUB",
+     "lines": [109, 121],
+     "file": "Classicism/Models/R4ExtSupportFacts.lean"},
+    {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.indivs_supported",
+     "lines": [97, 101],
+     "file": "Classicism/Models/R4FreeWords.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.Arguments.externally_supported_action_models.unions_at_each_arrow.necessary_boolean_completeness_r",
+    "lines": [38, 46],
+    "file": "Classicism/MapR4Arguments.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "externally-supported-action-models/uncountable-word-choice/intensional-choice-r":
+  {"proofs":
+   [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+     "lines": [107, 108],
+     "file": "Classicism/Models/R4FreeWords.lean"},
+    {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.not_ic",
+     "lines": [136, 173],
+     "file": "Classicism/Models/R4FreeWordsInfinity.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.Arguments.externally_supported_action_models.uncountable_word_choice.intensional_choice_r",
+    "lines": [118, 123],
+    "file": "Classicism/MapR4Arguments.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "externally-supported-action-models/suffix-lift-barcan/necessary-barcan-r":
+  {"proofs":
+   [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+     "lines": [107, 108],
+     "file": "Classicism/Models/R4FreeWords.lean"},
+    {"name": "Classicism.Meta.Intensional.R4Ext.extSup_holds_box_bf",
+     "lines": [152, 162],
+     "file": "Classicism/Models/R4ExtSupportFacts.lean"},
+    {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.indivs_supported",
+     "lines": [97, 101],
+     "file": "Classicism/Models/R4FreeWords.lean"},
+    {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.arrows_epi",
+     "lines": [120, 123],
+     "file": "Classicism/Models/R4FreeWords.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.Arguments.externally_supported_action_models.suffix_lift_barcan.necessary_barcan_r",
+    "lines": [25, 32],
+    "file": "Classicism/MapR4Arguments.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "externally-supported-action-models/strong-atoms/necessary-strong-atomicity-r":
+  {"proofs":
+   [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+     "lines": [107, 108],
+     "file": "Classicism/Models/R4FreeWords.lean"},
+    {"name":
+     "Classicism.Meta.Intensional.R4Ext.FreeWords.holds_box_strongAtomicity",
+     "lines": [69, 102],
+     "file": "Classicism/Models/R4FreeWordsAtoms.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.Arguments.externally_supported_action_models.strong_atoms.necessary_strong_atomicity_r",
+    "lines": [95, 100],
+    "file": "Classicism/MapR4Arguments.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "externally-supported-action-models/strong-atoms/necessary-strong-actuality":
+  {"proofs":
+   [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+     "lines": [107, 108],
+     "file": "Classicism/Models/R4FreeWords.lean"},
+    {"name":
+     "Classicism.Meta.Intensional.Premodel.holds_box_strongActuality_of_unique",
+     "lines": [308, 318],
+     "file": "Classicism/Semantics/Arrows.lean"},
+    {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.identitySingletons",
+     "lines": [106, 118],
+     "file": "Classicism/Models/R4FreeWordsInfinity.lean"},
+    {"name":
+     "Classicism.Meta.Intensional.R4Ext.FreeWords.uniqueRetractionsEverywhere",
+     "lines": [101, 104],
+     "file": "Classicism/Models/R4FreeWordsInfinity.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.Arguments.externally_supported_action_models.strong_atoms.necessary_strong_actuality",
+    "lines": [87, 93],
+    "file": "Classicism/MapR4Arguments.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "externally-supported-action-models/rigid-power/necessary-rigid-power-r":
+  {"proofs":
+   [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+     "lines": [107, 108],
+     "file": "Classicism/Models/R4FreeWords.lean"},
+    {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.holds_box_rigidPower",
+     "lines": [151, 168],
+     "file": "Classicism/Models/R4FreeWordsPower.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.Arguments.externally_supported_action_models.rigid_power.necessary_rigid_power_r",
+    "lines": [140, 146],
+    "file": "Classicism/MapR4Arguments.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "externally-supported-action-models/rigid-comprehension/necessary-rigid-comprehension-r":
+  {"proofs":
+   [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+     "lines": [107, 108],
+     "file": "Classicism/Models/R4FreeWords.lean"},
+    {"name":
+     "Classicism.Meta.Intensional.R4Ext.extSup_holds_box_rigidComprehension",
+     "lines": [94, 100],
+     "file": "Classicism/Models/R4ExtSupportRigid.lean"},
+    {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.indivs_supported",
+     "lines": [97, 101],
+     "file": "Classicism/Models/R4FreeWords.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.Arguments.externally_supported_action_models.rigid_comprehension.necessary_rigid_comprehension_r",
+    "lines": [106, 112],
+    "file": "Classicism/MapR4Arguments.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "externally-supported-action-models/infinity/necessary-axiom-of-infinity-t":
+  {"proofs":
+   [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+     "lines": [107, 108],
+     "file": "Classicism/Models/R4FreeWords.lean"},
+    {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.holds_box_axInf",
+     "lines": [80, 92],
+     "file": "Classicism/Models/R4FreeWordsInfinity.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.Arguments.externally_supported_action_models.infinity.necessary_axiom_of_infinity_t",
+    "lines": [78, 81],
+    "file": "Classicism/MapR4Arguments.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "externally-supported-action-models/infinity/necessary-axiom-of-infinity-e":
+  {"proofs":
+   [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+     "lines": [107, 108],
+     "file": "Classicism/Models/R4FreeWords.lean"},
+    {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.holds_box_axInf",
+     "lines": [80, 92],
+     "file": "Classicism/Models/R4FreeWordsInfinity.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.Arguments.externally_supported_action_models.infinity.necessary_axiom_of_infinity_e",
+    "lines": [72, 76],
+    "file": "Classicism/MapR4Arguments.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "externally-supported-action-models/countable-word-choice/necessary-intensional-choice-r":
+  {"proofs":
+   [{"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel",
+     "lines": [107, 108],
+     "file": "Classicism/Models/R4FreeWords.lean"},
+    {"name": "Classicism.Meta.Intensional.R4Ext.FreeWords.holds_box_ic",
+     "lines": [179, 235],
+     "file": "Classicism/Models/R4FreeWordsInfinity.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.Arguments.externally_supported_action_models.countable_word_choice.necessary_intensional_choice_r",
+    "lines": [129, 134],
+    "file": "Classicism/MapR4Arguments.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "eventually-fixed-mckinsey-dot-two/modal-dot-two":
   {"proofs":

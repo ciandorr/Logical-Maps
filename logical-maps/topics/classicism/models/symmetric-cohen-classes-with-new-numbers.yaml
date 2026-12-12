@@ -176,3 +176,41 @@ arguments:
     inextensible, since a source tester whose germ is that of $C$ minus one $Y_{A_n}$ at the $n$th
     coordinate, for distinct $A_n$, holds necessarily of each current member but not of the new member
     $[Y_{A_n}]$ at the sink.
+- id: class-bit-orbit
+  fails: [finite-rigidity-r]
+  choice: uses
+  by: Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, 12 December 2026
+  date: '2026-12-12'
+  writeup: symmetric-cohen-classes-with-new-numbers
+  text: >-
+    Finite Rigidity fails at the source itself, at type $tt$. For a label $l$ let $b_l\in B$ be the value
+    of "the real of the class of $l$ has first bit one", and $u_l$ the source proposition with actual
+    value $b_l$ and the germ of the constant sequence $b_l$; the $b_l$ are pairwise distinct, a finite
+    permutation $g$ sends $b_l$ to $b_{gl}$, and $\pi u_l=[b_l]_V$. Let $F$ be the source property of
+    propositions with actual extension $1$ at each $u_l$ and $0$ elsewhere, and germ the constant
+    sequence of the auxiliary property $O$ that is $1$ at each $b_l$ and $0$ elsewhere. Both are fixed
+    by every permutation, so $F$ is a source entity, fixed by the source loops, and $\pi F=[O]_V$ is
+    fixed by the sink loops. Its actual instances are the $u_l$, infinitely many, and no numeral counts
+    them (argument new-frege-number), so $F$ is not [[finite-relations|finite]]. *Persistent:* at a
+    loop $g$ the instances of $F$ are again the $u_l$, and $gu_l=u_{gl}$; after an arrow $h\pi g$ the
+    value of $F$ at the image of $u_l$ is $1$. At the sink, an instance of $[O]_V$ is a class
+    $[b_{l(n)}]_V$, and every sink loop sends it to another such class. *Testers at the source:* let
+    $Z$, with actual extension $z$ and germ the ground sequence $(w_n)$ supported as a sequence by the
+    finite set $S$, necessarily hold of every $u_l$. At the loops $g(z(u_l))$ is in the generic filter
+    for every $g$, so $z(u_l)=1$, some permutation moving any nonzero value into the filter. At the
+    sink, $h_n(w_n(b_l))$ is in the filter for $V$-most $n$, for every sequence of permutations
+    $(h_n)$, so $A_l:=\{n:w_n(b_l)=1\}\in V$ (the set is in the ground, and off it the $h_n$ can move
+    the complement into the filter). A permutation fixing $S$ fixes each $w_n$ and carries $b_l$ to
+    $b_{l'}$ for any two labels $l,l'$ outside $S$, so $A_l$ is the same set for all $l\notin S$. With
+    the finitely many $A_l$, $l\in S$, this gives one set $A\in V$ on which $w_n(b_l)=1$ for every
+    label $l$ at once. So $Z$ holds, with value $1$, of every instance of $F$ at every loop, and of
+    every class $[b_{l(n)}]_V$ after every arrow to the sink, whatever the labels $l(n)$: $F\le Z$.
+    The diagonal classes $[b_{l(n)}]_V$ are new instances at the sink, but a supported sequence cannot
+    leave them out one index at a time, as the tester of new-frege-number does for the numerals, which
+    every permutation fixes. *Testers at the sink:* a tester there is a class $[w_n]_V$ of auxiliary
+    entities with any supports; it necessarily holds of every $[b_{l(n)}]_V$, so for $V$-most $n$,
+    $w_n(b_l)=1$ for every $l$ (otherwise choose $l(n)$ where this fails, and permutations moving the
+    complements into the filter), and then $[O]_V\le[w_n]_V$. So $F$ is weakly inextensible at the
+    source, at each of its loops and at every point of the sink: $F$ is rigid and not finite. The
+    individuals play no part, so this holds in both variants. The same $F$ refutes Finite Weak
+    Rigidity (derived). Contrast argument sink-finite-rigidity, which left the source open.

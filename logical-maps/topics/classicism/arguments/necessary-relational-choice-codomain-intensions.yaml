@@ -14,3 +14,9 @@ text: At any reachable object $W$, let $U$ be a serial relation in the domain th
   and at the identity it is a functional subrelation of $U$. Likewise a set of representatives of an equivalence
   relation at $W$, made into such an intension, is a transversal. Since $W$ was any reachable object,
   both principles hold at every world.
+# Proved in Lean (Classicism/MapL6Arguments.lean), for every intensional action model meeting the conditions.
+lean:
+- holds: necessary-relational-choice-r
+  ref: Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_relational_choice_r
+- holds: necessary-transversal-choice-r
+  ref: Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r

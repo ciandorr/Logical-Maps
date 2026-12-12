@@ -246,3 +246,5 @@ lean:
     extensionally-full: Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj)
     one-individual: Classicism.Map.Meets.mset_one_individual Classicism.Meta.Intensional.FullActionModels.surj
     one-object-action-model: Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _
+    # cloud/l6-topic-arguments (12 December 2026)
+    codomain-intensions: Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj)

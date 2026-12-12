@@ -251,6 +251,10 @@ lean:
   meets:
     one-object-action-model: Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.mono)
     positive-preserving: Classicism.Map.Meets.finite_support_monotone_maps.positive_preserving
+    # cloud/l6-topic-arguments (12 December 2026)
+    codomain-intensions: Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _
+    finite-extension-properties-everywhere: Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)
+    infinitely-many-individuals-everywhere: Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.Monoids.mono)
   verdicts:
   - holds: atomlessness
     ref: Classicism.Map.Models.finite_support_monotone_maps.atomlessness

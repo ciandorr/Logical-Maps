@@ -9,3 +9,7 @@ text: >-
   at any world: a property it holds of has two distinct instances, and no two individuals are distinct. So
   Potential Infinity (type $e$) fails, at that number. This is the strongest of the failures of infinity at
   type $e$ in such a model, the Axiom of Infinity and Possible Infinity each implying Potential Infinity.
+# Proved in Lean (Classicism/MapL6Arguments.lean), for every intensional action model meeting the conditions.
+lean:
+- fails: potential-infinity-e
+  ref: Classicism.Map.Arguments.potential_infinity_one_individual.potential_infinity_e

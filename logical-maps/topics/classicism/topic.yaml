@@ -303,6 +303,8 @@ lean:
     - Classicism.Models.Henkin
     - Classicism.Models.GluedFreeMonoid
     - Classicism.Models.GluedFreeProduct
+    # cloud/l6-topic-arguments (12 December 2026)
+    - Classicism.Models.L6Conditions
     holds: ({model}).IsModel ∧ ({model}).HoldsAx {def}
     fails: ({model}).IsModel ∧ ¬ ({model}).HoldsAx {def}
     relative_categories: [signature]

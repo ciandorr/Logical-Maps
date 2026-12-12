@@ -26,6 +26,7 @@ import Classicism.Models.CoalescedInterpretationSums
 import Classicism.Models.Henkin
 import Classicism.Models.GluedFreeMonoid
 import Classicism.Models.GluedFreeProduct
+import Classicism.Models.L6Conditions
 
 /-!
 # Generated statements: models' verdicts
@@ -391,6 +392,10 @@ def Models.full_henkin_singleton_base.axiom_of_infinity_e : Prop :=
 def Models.full_henkin_singleton_base.possible_infinity_e : Prop :=
   (Classicism.Meta.Intensional.Henkin.model (Unit)).IsModel ∧ ¬ (Classicism.Meta.Intensional.Henkin.model (Unit)).HoldsAx Classicism.P.PossibleInfinityE.schemaIn
 
+/-- `full-henkin-singleton-base`: Potential Infinity (type e) fails. -/
+def Models.full_henkin_singleton_base.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.Henkin.model (Unit)).IsModel ∧ ¬ (Classicism.Meta.Intensional.Henkin.model (Unit)).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
+
 /-- `full-henkin-singleton-base`: Transversal Choice holds. -/
 def Models.full_henkin_singleton_base.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.Henkin.model (Unit)).IsModel ∧ (Classicism.Meta.Intensional.Henkin.model (Unit)).HoldsAx Classicism.P.TransversalChoice.schemaIn
@@ -415,6 +420,10 @@ def Models.full_henkin_infinite_base.axiom_of_infinity_e : Prop :=
 def Models.full_henkin_infinite_base.infinity_e : Prop :=
   (Classicism.Meta.Intensional.Henkin.model (ℕ)).IsModel ∧ (Classicism.Meta.Intensional.Henkin.model (ℕ)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityE)
 
+/-- `full-henkin-infinite-base`: □Axiom of Infinity (type e) holds. -/
+def Models.full_henkin_infinite_base.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.Henkin.model (ℕ)).IsModel ∧ (Classicism.Meta.Intensional.Henkin.model (ℕ)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
 /-- `full-henkin-infinite-base`: Transversal Choice holds. -/
 def Models.full_henkin_infinite_base.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.Henkin.model (ℕ)).IsModel ∧ (Classicism.Meta.Intensional.Henkin.model (ℕ)).HoldsAx Classicism.P.TransversalChoice.schemaIn
@@ -438,6 +447,10 @@ def Models.full_henkin_infinite_base_sigma_independent.axiom_of_infinity_e : Pro
 /-- `full-henkin-infinite-base-sigma-independent`: Infinity Schema (type e) holds. -/
 def Models.full_henkin_infinite_base_sigma_independent.infinity_e : Prop :=
   (Classicism.Meta.Intensional.Henkin.model (ℕ)).IsModel ∧ (Classicism.Meta.Intensional.Henkin.model (ℕ)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityE)
+
+/-- `full-henkin-infinite-base-sigma-independent`: □Axiom of Infinity (type e) holds. -/
+def Models.full_henkin_infinite_base_sigma_independent.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.Henkin.model (ℕ)).IsModel ∧ (Classicism.Meta.Intensional.Henkin.model (ℕ)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
 
 /-- `full-henkin-infinite-base-sigma-independent`: Transversal Choice holds. -/
 def Models.full_henkin_infinite_base_sigma_independent.transversal_choice_r : Prop :=
@@ -499,9 +512,21 @@ def Models.full_idempotent_monoid.necessary_atomicity_r : Prop :=
 def Models.full_idempotent_monoid.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
 
+/-- `full-idempotent-monoid`: □Intensional Choice holds. -/
+def Models.full_idempotent_monoid.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
 /-- `full-idempotent-monoid`: Truths are ND-necessary holds. -/
 def Models.full_idempotent_monoid.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `full-idempotent-monoid`: □Relational Choice holds. -/
+def Models.full_idempotent_monoid.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `full-idempotent-monoid`: □Transversal Choice holds. -/
+def Models.full_idempotent_monoid.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
 
 /-- `full-idempotent-monoid`: No Pure Contingency holds. -/
 def Models.full_idempotent_monoid.no_pure_contingency_r : Prop :=
@@ -527,9 +552,9 @@ def Models.full_idempotent_monoid.axiom_of_infinity_e : Prop :=
 def Models.full_idempotent_monoid.possible_infinity_e : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.PossibleInfinityE.schemaIn
 
-/-- `full-idempotent-monoid`: □Relational Choice holds. -/
-def Models.full_idempotent_monoid.necessary_relational_choice_r : Prop :=
-  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+/-- `full-idempotent-monoid`: Potential Infinity (type e) fails. -/
+def Models.full_idempotent_monoid.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
 
 /-- `full-idempotent-monoid`: Relational Choice holds. -/
 def Models.full_idempotent_monoid.relational_choice_r : Prop :=
@@ -571,9 +596,21 @@ def Models.full_idempotent_monoid_sigma_true_atom.necessary_atomicity_r : Prop :
 def Models.full_idempotent_monoid_sigma_true_atom.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
 
+/-- `full-idempotent-monoid-sigma-true-atom`: □Intensional Choice holds. -/
+def Models.full_idempotent_monoid_sigma_true_atom.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
 /-- `full-idempotent-monoid-sigma-true-atom`: Truths are ND-necessary holds. -/
 def Models.full_idempotent_monoid_sigma_true_atom.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `full-idempotent-monoid-sigma-true-atom`: □Relational Choice holds. -/
+def Models.full_idempotent_monoid_sigma_true_atom.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `full-idempotent-monoid-sigma-true-atom`: □Transversal Choice holds. -/
+def Models.full_idempotent_monoid_sigma_true_atom.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
 
 /-- `full-idempotent-monoid-sigma-true-atom`: No Pure Contingency holds. -/
 def Models.full_idempotent_monoid_sigma_true_atom.no_pure_contingency_r : Prop :=
@@ -599,9 +636,9 @@ def Models.full_idempotent_monoid_sigma_true_atom.axiom_of_infinity_e : Prop :=
 def Models.full_idempotent_monoid_sigma_true_atom.possible_infinity_e : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.PossibleInfinityE.schemaIn
 
-/-- `full-idempotent-monoid-sigma-true-atom`: □Relational Choice holds. -/
-def Models.full_idempotent_monoid_sigma_true_atom.necessary_relational_choice_r : Prop :=
-  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+/-- `full-idempotent-monoid-sigma-true-atom`: Potential Infinity (type e) fails. -/
+def Models.full_idempotent_monoid_sigma_true_atom.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
 
 /-- `full-idempotent-monoid-sigma-true-atom`: Relational Choice holds. -/
 def Models.full_idempotent_monoid_sigma_true_atom.relational_choice_r : Prop :=
@@ -643,6 +680,10 @@ def Models.full_involution_group.necessary_barcan_r : Prop :=
 def Models.full_involution_group.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
 
+/-- `full-involution-group`: □Intensional Choice holds. -/
+def Models.full_involution_group.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
 /-- `full-involution-group`: □ND holds. -/
 def Models.full_involution_group.necessary_distinctness_necessary_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.NecNecessityOfDistinctness.schemaIn
@@ -650,6 +691,14 @@ def Models.full_involution_group.necessary_distinctness_necessary_r : Prop :=
 /-- `full-involution-group`: Truths are ND-necessary fails. -/
 def Models.full_involution_group.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `full-involution-group`: □Relational Choice holds. -/
+def Models.full_involution_group.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `full-involution-group`: □Transversal Choice holds. -/
+def Models.full_involution_group.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
 
 /-- `full-involution-group`: No Pure Contingency holds. -/
 def Models.full_involution_group.no_pure_contingency_r : Prop :=
@@ -671,9 +720,9 @@ def Models.full_involution_group.axiom_of_infinity_e : Prop :=
 def Models.full_involution_group.possible_infinity_e : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.PossibleInfinityE.schemaIn
 
-/-- `full-involution-group`: □Relational Choice holds. -/
-def Models.full_involution_group.necessary_relational_choice_r : Prop :=
-  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+/-- `full-involution-group`: Potential Infinity (type e) fails. -/
+def Models.full_involution_group.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
 
 /-- `full-involution-group`: Relational Choice holds. -/
 def Models.full_involution_group.relational_choice_r : Prop :=
@@ -719,6 +768,10 @@ def Models.full_involution_group_sigma_true_atom.necessary_barcan_r : Prop :=
 def Models.full_involution_group_sigma_true_atom.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
 
+/-- `full-involution-group-sigma-true-atom`: □Intensional Choice holds. -/
+def Models.full_involution_group_sigma_true_atom.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
 /-- `full-involution-group-sigma-true-atom`: □ND holds. -/
 def Models.full_involution_group_sigma_true_atom.necessary_distinctness_necessary_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.NecNecessityOfDistinctness.schemaIn
@@ -726,6 +779,14 @@ def Models.full_involution_group_sigma_true_atom.necessary_distinctness_necessar
 /-- `full-involution-group-sigma-true-atom`: Truths are ND-necessary fails. -/
 def Models.full_involution_group_sigma_true_atom.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `full-involution-group-sigma-true-atom`: □Relational Choice holds. -/
+def Models.full_involution_group_sigma_true_atom.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `full-involution-group-sigma-true-atom`: □Transversal Choice holds. -/
+def Models.full_involution_group_sigma_true_atom.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
 
 /-- `full-involution-group-sigma-true-atom`: No Pure Contingency holds. -/
 def Models.full_involution_group_sigma_true_atom.no_pure_contingency_r : Prop :=
@@ -747,9 +808,9 @@ def Models.full_involution_group_sigma_true_atom.axiom_of_infinity_e : Prop :=
 def Models.full_involution_group_sigma_true_atom.possible_infinity_e : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.PossibleInfinityE.schemaIn
 
-/-- `full-involution-group-sigma-true-atom`: □Relational Choice holds. -/
-def Models.full_involution_group_sigma_true_atom.necessary_relational_choice_r : Prop :=
-  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+/-- `full-involution-group-sigma-true-atom`: Potential Infinity (type e) fails. -/
+def Models.full_involution_group_sigma_true_atom.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
 
 /-- `full-involution-group-sigma-true-atom`: Relational Choice holds. -/
 def Models.full_involution_group_sigma_true_atom.relational_choice_r : Prop :=
@@ -787,6 +848,10 @@ def Models.full_involution_group_sigma_opposite_singletons.necessary_barcan_r : 
 def Models.full_involution_group_sigma_opposite_singletons.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
 
+/-- `full-involution-group-sigma-opposite-singletons`: □Intensional Choice holds. -/
+def Models.full_involution_group_sigma_opposite_singletons.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
 /-- `full-involution-group-sigma-opposite-singletons`: □ND holds. -/
 def Models.full_involution_group_sigma_opposite_singletons.necessary_distinctness_necessary_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.NecNecessityOfDistinctness.schemaIn
@@ -794,6 +859,14 @@ def Models.full_involution_group_sigma_opposite_singletons.necessary_distinctnes
 /-- `full-involution-group-sigma-opposite-singletons`: Truths are ND-necessary fails. -/
 def Models.full_involution_group_sigma_opposite_singletons.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `full-involution-group-sigma-opposite-singletons`: □Relational Choice holds. -/
+def Models.full_involution_group_sigma_opposite_singletons.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `full-involution-group-sigma-opposite-singletons`: □Transversal Choice holds. -/
+def Models.full_involution_group_sigma_opposite_singletons.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
 
 /-- `full-involution-group-sigma-opposite-singletons`: No Pure Contingency holds. -/
 def Models.full_involution_group_sigma_opposite_singletons.no_pure_contingency_r : Prop :=
@@ -815,9 +888,9 @@ def Models.full_involution_group_sigma_opposite_singletons.axiom_of_infinity_e :
 def Models.full_involution_group_sigma_opposite_singletons.possible_infinity_e : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.PossibleInfinityE.schemaIn
 
-/-- `full-involution-group-sigma-opposite-singletons`: □Relational Choice holds. -/
-def Models.full_involution_group_sigma_opposite_singletons.necessary_relational_choice_r : Prop :=
-  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+/-- `full-involution-group-sigma-opposite-singletons`: Potential Infinity (type e) fails. -/
+def Models.full_involution_group_sigma_opposite_singletons.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
 
 /-- `full-involution-group-sigma-opposite-singletons`: Relational Choice holds. -/
 def Models.full_involution_group_sigma_opposite_singletons.relational_choice_r : Prop :=
@@ -851,6 +924,10 @@ def Models.full_permutation_group_infinite_set.axiom_of_infinity_t : Prop :=
 def Models.full_permutation_group_infinite_set.infinity_t : Prop :=
   (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
 
+/-- `full-permutation-group-infinite-set`: □Intensional Choice holds. -/
+def Models.full_permutation_group_infinite_set.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
 /-- `full-permutation-group-infinite-set`: □ND holds. -/
 def Models.full_permutation_group_infinite_set.necessary_distinctness_necessary_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx Classicism.P.NecNecessityOfDistinctness.schemaIn
@@ -858,6 +935,14 @@ def Models.full_permutation_group_infinite_set.necessary_distinctness_necessary_
 /-- `full-permutation-group-infinite-set`: Truths are ND-necessary fails. -/
 def Models.full_permutation_group_infinite_set.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `full-permutation-group-infinite-set`: □Relational Choice holds. -/
+def Models.full_permutation_group_infinite_set.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `full-permutation-group-infinite-set`: □Transversal Choice holds. -/
+def Models.full_permutation_group_infinite_set.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
 
 /-- `full-permutation-group-infinite-set`: No Pure Contingency holds. -/
 def Models.full_permutation_group_infinite_set.no_pure_contingency_r : Prop :=
@@ -879,9 +964,9 @@ def Models.full_permutation_group_infinite_set.axiom_of_infinity_e : Prop :=
 def Models.full_permutation_group_infinite_set.possible_infinity_e : Prop :=
   (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx Classicism.P.PossibleInfinityE.schemaIn
 
-/-- `full-permutation-group-infinite-set`: □Relational Choice holds. -/
-def Models.full_permutation_group_infinite_set.necessary_relational_choice_r : Prop :=
-  (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+/-- `full-permutation-group-infinite-set`: Potential Infinity (type e) fails. -/
+def Models.full_permutation_group_infinite_set.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
 
 /-- `full-permutation-group-infinite-set`: Relational Choice holds. -/
 def Models.full_permutation_group_infinite_set.relational_choice_r : Prop :=
@@ -923,6 +1008,10 @@ def Models.full_permutation_group_infinite_set_sigma_true_atom.axiom_of_infinity
 def Models.full_permutation_group_infinite_set_sigma_true_atom.infinity_t : Prop :=
   (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
 
+/-- `full-permutation-group-infinite-set-sigma-true-atom`: □Intensional Choice holds. -/
+def Models.full_permutation_group_infinite_set_sigma_true_atom.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
 /-- `full-permutation-group-infinite-set-sigma-true-atom`: □ND holds. -/
 def Models.full_permutation_group_infinite_set_sigma_true_atom.necessary_distinctness_necessary_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx Classicism.P.NecNecessityOfDistinctness.schemaIn
@@ -930,6 +1019,14 @@ def Models.full_permutation_group_infinite_set_sigma_true_atom.necessary_distinc
 /-- `full-permutation-group-infinite-set-sigma-true-atom`: Truths are ND-necessary fails. -/
 def Models.full_permutation_group_infinite_set_sigma_true_atom.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `full-permutation-group-infinite-set-sigma-true-atom`: □Relational Choice holds. -/
+def Models.full_permutation_group_infinite_set_sigma_true_atom.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `full-permutation-group-infinite-set-sigma-true-atom`: □Transversal Choice holds. -/
+def Models.full_permutation_group_infinite_set_sigma_true_atom.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
 
 /-- `full-permutation-group-infinite-set-sigma-true-atom`: No Pure Contingency holds. -/
 def Models.full_permutation_group_infinite_set_sigma_true_atom.no_pure_contingency_r : Prop :=
@@ -951,9 +1048,9 @@ def Models.full_permutation_group_infinite_set_sigma_true_atom.axiom_of_infinity
 def Models.full_permutation_group_infinite_set_sigma_true_atom.possible_infinity_e : Prop :=
   (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx Classicism.P.PossibleInfinityE.schemaIn
 
-/-- `full-permutation-group-infinite-set-sigma-true-atom`: □Relational Choice holds. -/
-def Models.full_permutation_group_infinite_set_sigma_true_atom.necessary_relational_choice_r : Prop :=
-  (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+/-- `full-permutation-group-infinite-set-sigma-true-atom`: Potential Infinity (type e) fails. -/
+def Models.full_permutation_group_infinite_set_sigma_true_atom.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
 
 /-- `full-permutation-group-infinite-set-sigma-true-atom`: Relational Choice holds. -/
 def Models.full_permutation_group_infinite_set_sigma_true_atom.relational_choice_r : Prop :=
@@ -987,6 +1084,10 @@ def Models.full_permutation_group_infinite_set_sigma_independent_pair.axiom_of_i
 def Models.full_permutation_group_infinite_set_sigma_independent_pair.infinity_t : Prop :=
   (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
 
+/-- `full-permutation-group-infinite-set-sigma-independent-pair`: □Intensional Choice holds. -/
+def Models.full_permutation_group_infinite_set_sigma_independent_pair.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
 /-- `full-permutation-group-infinite-set-sigma-independent-pair`: □ND holds. -/
 def Models.full_permutation_group_infinite_set_sigma_independent_pair.necessary_distinctness_necessary_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx Classicism.P.NecNecessityOfDistinctness.schemaIn
@@ -994,6 +1095,14 @@ def Models.full_permutation_group_infinite_set_sigma_independent_pair.necessary_
 /-- `full-permutation-group-infinite-set-sigma-independent-pair`: Truths are ND-necessary fails. -/
 def Models.full_permutation_group_infinite_set_sigma_independent_pair.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `full-permutation-group-infinite-set-sigma-independent-pair`: □Relational Choice holds. -/
+def Models.full_permutation_group_infinite_set_sigma_independent_pair.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `full-permutation-group-infinite-set-sigma-independent-pair`: □Transversal Choice holds. -/
+def Models.full_permutation_group_infinite_set_sigma_independent_pair.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
 
 /-- `full-permutation-group-infinite-set-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.full_permutation_group_infinite_set_sigma_independent_pair.no_pure_contingency_r : Prop :=
@@ -1015,9 +1124,9 @@ def Models.full_permutation_group_infinite_set_sigma_independent_pair.axiom_of_i
 def Models.full_permutation_group_infinite_set_sigma_independent_pair.possible_infinity_e : Prop :=
   (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx Classicism.P.PossibleInfinityE.schemaIn
 
-/-- `full-permutation-group-infinite-set-sigma-independent-pair`: □Relational Choice holds. -/
-def Models.full_permutation_group_infinite_set_sigma_independent_pair.necessary_relational_choice_r : Prop :=
-  (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+/-- `full-permutation-group-infinite-set-sigma-independent-pair`: Potential Infinity (type e) fails. -/
+def Models.full_permutation_group_infinite_set_sigma_independent_pair.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
 
 /-- `full-permutation-group-infinite-set-sigma-independent-pair`: Relational Choice holds. -/
 def Models.full_permutation_group_infinite_set_sigma_independent_pair.relational_choice_r : Prop :=
@@ -1047,9 +1156,21 @@ def Models.full_surjection_monoid.axiom_of_infinity_t : Prop :=
 def Models.full_surjection_monoid.infinity_t : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
 
+/-- `full-surjection-monoid`: □Intensional Choice holds. -/
+def Models.full_surjection_monoid.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
 /-- `full-surjection-monoid`: Truths are ND-necessary fails. -/
 def Models.full_surjection_monoid.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `full-surjection-monoid`: □Relational Choice holds. -/
+def Models.full_surjection_monoid.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `full-surjection-monoid`: □Transversal Choice holds. -/
+def Models.full_surjection_monoid.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
 
 /-- `full-surjection-monoid`: No Pure Contingency holds. -/
 def Models.full_surjection_monoid.no_pure_contingency_r : Prop :=
@@ -1071,9 +1192,9 @@ def Models.full_surjection_monoid.axiom_of_infinity_e : Prop :=
 def Models.full_surjection_monoid.possible_infinity_e : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.PossibleInfinityE.schemaIn
 
-/-- `full-surjection-monoid`: □Relational Choice holds. -/
-def Models.full_surjection_monoid.necessary_relational_choice_r : Prop :=
-  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+/-- `full-surjection-monoid`: Potential Infinity (type e) fails. -/
+def Models.full_surjection_monoid.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
 
 /-- `full-surjection-monoid`: Relational Choice holds. -/
 def Models.full_surjection_monoid.relational_choice_r : Prop :=
@@ -1115,9 +1236,21 @@ def Models.full_surjection_monoid_sigma_true_atom.axiom_of_infinity_t : Prop :=
 def Models.full_surjection_monoid_sigma_true_atom.infinity_t : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
 
+/-- `full-surjection-monoid-sigma-true-atom`: □Intensional Choice holds. -/
+def Models.full_surjection_monoid_sigma_true_atom.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
 /-- `full-surjection-monoid-sigma-true-atom`: Truths are ND-necessary fails. -/
 def Models.full_surjection_monoid_sigma_true_atom.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `full-surjection-monoid-sigma-true-atom`: □Relational Choice holds. -/
+def Models.full_surjection_monoid_sigma_true_atom.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `full-surjection-monoid-sigma-true-atom`: □Transversal Choice holds. -/
+def Models.full_surjection_monoid_sigma_true_atom.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
 
 /-- `full-surjection-monoid-sigma-true-atom`: No Pure Contingency holds. -/
 def Models.full_surjection_monoid_sigma_true_atom.no_pure_contingency_r : Prop :=
@@ -1139,9 +1272,9 @@ def Models.full_surjection_monoid_sigma_true_atom.axiom_of_infinity_e : Prop :=
 def Models.full_surjection_monoid_sigma_true_atom.possible_infinity_e : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.PossibleInfinityE.schemaIn
 
-/-- `full-surjection-monoid-sigma-true-atom`: □Relational Choice holds. -/
-def Models.full_surjection_monoid_sigma_true_atom.necessary_relational_choice_r : Prop :=
-  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+/-- `full-surjection-monoid-sigma-true-atom`: Potential Infinity (type e) fails. -/
+def Models.full_surjection_monoid_sigma_true_atom.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
 
 /-- `full-surjection-monoid-sigma-true-atom`: Relational Choice holds. -/
 def Models.full_surjection_monoid_sigma_true_atom.relational_choice_r : Prop :=
@@ -1175,9 +1308,21 @@ def Models.full_surjection_monoid_sigma_independent_pair.axiom_of_infinity_t : P
 def Models.full_surjection_monoid_sigma_independent_pair.infinity_t : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
 
+/-- `full-surjection-monoid-sigma-independent-pair`: □Intensional Choice holds. -/
+def Models.full_surjection_monoid_sigma_independent_pair.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
 /-- `full-surjection-monoid-sigma-independent-pair`: Truths are ND-necessary fails. -/
 def Models.full_surjection_monoid_sigma_independent_pair.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `full-surjection-monoid-sigma-independent-pair`: □Relational Choice holds. -/
+def Models.full_surjection_monoid_sigma_independent_pair.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `full-surjection-monoid-sigma-independent-pair`: □Transversal Choice holds. -/
+def Models.full_surjection_monoid_sigma_independent_pair.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
 
 /-- `full-surjection-monoid-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.full_surjection_monoid_sigma_independent_pair.no_pure_contingency_r : Prop :=
@@ -1199,9 +1344,9 @@ def Models.full_surjection_monoid_sigma_independent_pair.axiom_of_infinity_e : P
 def Models.full_surjection_monoid_sigma_independent_pair.possible_infinity_e : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.PossibleInfinityE.schemaIn
 
-/-- `full-surjection-monoid-sigma-independent-pair`: □Relational Choice holds. -/
-def Models.full_surjection_monoid_sigma_independent_pair.necessary_relational_choice_r : Prop :=
-  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+/-- `full-surjection-monoid-sigma-independent-pair`: Potential Infinity (type e) fails. -/
+def Models.full_surjection_monoid_sigma_independent_pair.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
 
 /-- `full-surjection-monoid-sigma-independent-pair`: Relational Choice holds. -/
 def Models.full_surjection_monoid_sigma_independent_pair.relational_choice_r : Prop :=
@@ -1243,9 +1388,21 @@ def Models.full_two_object_chain.necessary_barcan_r : Prop :=
 def Models.full_two_object_chain.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.chain).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.chain).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
 
+/-- `full-two-object-chain`: □Intensional Choice holds. -/
+def Models.full_two_object_chain.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.chain).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.chain).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
 /-- `full-two-object-chain`: Truths are ND-necessary holds. -/
 def Models.full_two_object_chain.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.chain).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.chain).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `full-two-object-chain`: □Relational Choice holds. -/
+def Models.full_two_object_chain.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.chain).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.chain).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `full-two-object-chain`: □Transversal Choice holds. -/
+def Models.full_two_object_chain.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.chain).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.chain).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
 
 /-- `full-two-object-chain`: Fregean Axiom fails. -/
 def Models.full_two_object_chain.fregean_axiom : Prop :=
@@ -1263,9 +1420,9 @@ def Models.full_two_object_chain.axiom_of_infinity_e : Prop :=
 def Models.full_two_object_chain.possible_infinity_e : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.chain).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.chain).HoldsAx Classicism.P.PossibleInfinityE.schemaIn
 
-/-- `full-two-object-chain`: □Relational Choice holds. -/
-def Models.full_two_object_chain.necessary_relational_choice_r : Prop :=
-  (Classicism.Meta.Intensional.FullActionModels.chain).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.chain).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+/-- `full-two-object-chain`: Potential Infinity (type e) fails. -/
+def Models.full_two_object_chain.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.chain).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.chain).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
 
 /-- `full-two-object-chain`: Relational Choice holds. -/
 def Models.full_two_object_chain.relational_choice_r : Prop :=
@@ -1311,9 +1468,21 @@ def Models.full_two_object_chain_sigma_true_atom.necessary_barcan_r : Prop :=
 def Models.full_two_object_chain_sigma_true_atom.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.chain).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.chain).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
 
+/-- `full-two-object-chain-sigma-true-atom`: □Intensional Choice holds. -/
+def Models.full_two_object_chain_sigma_true_atom.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.chain).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.chain).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
 /-- `full-two-object-chain-sigma-true-atom`: Truths are ND-necessary holds. -/
 def Models.full_two_object_chain_sigma_true_atom.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.chain).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.chain).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `full-two-object-chain-sigma-true-atom`: □Relational Choice holds. -/
+def Models.full_two_object_chain_sigma_true_atom.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.chain).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.chain).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `full-two-object-chain-sigma-true-atom`: □Transversal Choice holds. -/
+def Models.full_two_object_chain_sigma_true_atom.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.chain).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.chain).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
 
 /-- `full-two-object-chain-sigma-true-atom`: Fregean Axiom fails. -/
 def Models.full_two_object_chain_sigma_true_atom.fregean_axiom : Prop :=
@@ -1331,9 +1500,9 @@ def Models.full_two_object_chain_sigma_true_atom.axiom_of_infinity_e : Prop :=
 def Models.full_two_object_chain_sigma_true_atom.possible_infinity_e : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.chain).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.chain).HoldsAx Classicism.P.PossibleInfinityE.schemaIn
 
-/-- `full-two-object-chain-sigma-true-atom`: □Relational Choice holds. -/
-def Models.full_two_object_chain_sigma_true_atom.necessary_relational_choice_r : Prop :=
-  (Classicism.Meta.Intensional.FullActionModels.chain).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.chain).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+/-- `full-two-object-chain-sigma-true-atom`: Potential Infinity (type e) fails. -/
+def Models.full_two_object_chain_sigma_true_atom.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.chain).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.chain).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
 
 /-- `full-two-object-chain-sigma-true-atom`: Relational Choice holds. -/
 def Models.full_two_object_chain_sigma_true_atom.relational_choice_r : Prop :=
@@ -1371,9 +1540,21 @@ def Models.full_two_object_retract.necessary_atomicity_r : Prop :=
 def Models.full_two_object_retract.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
 
+/-- `full-two-object-retract`: □Intensional Choice holds. -/
+def Models.full_two_object_retract.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
 /-- `full-two-object-retract`: Truths are ND-necessary fails. -/
 def Models.full_two_object_retract.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `full-two-object-retract`: □Relational Choice holds. -/
+def Models.full_two_object_retract.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `full-two-object-retract`: □Transversal Choice holds. -/
+def Models.full_two_object_retract.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
 
 /-- `full-two-object-retract`: Strong Atomicity (type t) fails. -/
 def Models.full_two_object_retract.strong_atomicity_t : Prop :=
@@ -1395,9 +1576,9 @@ def Models.full_two_object_retract.axiom_of_infinity_e : Prop :=
 def Models.full_two_object_retract.possible_infinity_e : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.PossibleInfinityE.schemaIn
 
-/-- `full-two-object-retract`: □Relational Choice holds. -/
-def Models.full_two_object_retract.necessary_relational_choice_r : Prop :=
-  (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+/-- `full-two-object-retract`: Potential Infinity (type e) fails. -/
+def Models.full_two_object_retract.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
 
 /-- `full-two-object-retract`: Relational Choice holds. -/
 def Models.full_two_object_retract.relational_choice_r : Prop :=
@@ -1447,9 +1628,21 @@ def Models.full_two_object_retract_sigma_true_atom.necessary_atomicity_r : Prop 
 def Models.full_two_object_retract_sigma_true_atom.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
 
+/-- `full-two-object-retract-sigma-true-atom`: □Intensional Choice holds. -/
+def Models.full_two_object_retract_sigma_true_atom.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
 /-- `full-two-object-retract-sigma-true-atom`: Truths are ND-necessary fails. -/
 def Models.full_two_object_retract_sigma_true_atom.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `full-two-object-retract-sigma-true-atom`: □Relational Choice holds. -/
+def Models.full_two_object_retract_sigma_true_atom.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `full-two-object-retract-sigma-true-atom`: □Transversal Choice holds. -/
+def Models.full_two_object_retract_sigma_true_atom.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
 
 /-- `full-two-object-retract-sigma-true-atom`: Strong Atomicity (type t) fails. -/
 def Models.full_two_object_retract_sigma_true_atom.strong_atomicity_t : Prop :=
@@ -1471,9 +1664,9 @@ def Models.full_two_object_retract_sigma_true_atom.axiom_of_infinity_e : Prop :=
 def Models.full_two_object_retract_sigma_true_atom.possible_infinity_e : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.PossibleInfinityE.schemaIn
 
-/-- `full-two-object-retract-sigma-true-atom`: □Relational Choice holds. -/
-def Models.full_two_object_retract_sigma_true_atom.necessary_relational_choice_r : Prop :=
-  (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+/-- `full-two-object-retract-sigma-true-atom`: Potential Infinity (type e) fails. -/
+def Models.full_two_object_retract_sigma_true_atom.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
 
 /-- `full-two-object-retract-sigma-true-atom`: Relational Choice holds. -/
 def Models.full_two_object_retract_sigma_true_atom.relational_choice_r : Prop :=
@@ -1515,9 +1708,21 @@ def Models.full_two_object_double_retraction.necessary_atomicity_r : Prop :=
 def Models.full_two_object_double_retraction.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
 
+/-- `full-two-object-double-retraction`: □Intensional Choice holds. -/
+def Models.full_two_object_double_retraction.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
 /-- `full-two-object-double-retraction`: Truths are ND-necessary fails. -/
 def Models.full_two_object_double_retraction.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `full-two-object-double-retraction`: □Relational Choice holds. -/
+def Models.full_two_object_double_retraction.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `full-two-object-double-retraction`: □Transversal Choice holds. -/
+def Models.full_two_object_double_retraction.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
 
 /-- `full-two-object-double-retraction`: Strong Atomicity (type t) fails. -/
 def Models.full_two_object_double_retraction.strong_atomicity_t : Prop :=
@@ -1539,9 +1744,9 @@ def Models.full_two_object_double_retraction.axiom_of_infinity_e : Prop :=
 def Models.full_two_object_double_retraction.possible_infinity_e : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.PossibleInfinityE.schemaIn
 
-/-- `full-two-object-double-retraction`: □Relational Choice holds. -/
-def Models.full_two_object_double_retraction.necessary_relational_choice_r : Prop :=
-  (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+/-- `full-two-object-double-retraction`: Potential Infinity (type e) fails. -/
+def Models.full_two_object_double_retraction.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
 
 /-- `full-two-object-double-retraction`: Relational Choice holds. -/
 def Models.full_two_object_double_retraction.relational_choice_r : Prop :=
@@ -1583,9 +1788,21 @@ def Models.full_two_object_double_retraction_sigma_true_atom.necessary_atomicity
 def Models.full_two_object_double_retraction_sigma_true_atom.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
 
+/-- `full-two-object-double-retraction-sigma-true-atom`: □Intensional Choice holds. -/
+def Models.full_two_object_double_retraction_sigma_true_atom.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
 /-- `full-two-object-double-retraction-sigma-true-atom`: Truths are ND-necessary fails. -/
 def Models.full_two_object_double_retraction_sigma_true_atom.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `full-two-object-double-retraction-sigma-true-atom`: □Relational Choice holds. -/
+def Models.full_two_object_double_retraction_sigma_true_atom.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `full-two-object-double-retraction-sigma-true-atom`: □Transversal Choice holds. -/
+def Models.full_two_object_double_retraction_sigma_true_atom.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
 
 /-- `full-two-object-double-retraction-sigma-true-atom`: Strong Atomicity (type t) fails. -/
 def Models.full_two_object_double_retraction_sigma_true_atom.strong_atomicity_t : Prop :=
@@ -1607,9 +1824,9 @@ def Models.full_two_object_double_retraction_sigma_true_atom.axiom_of_infinity_e
 def Models.full_two_object_double_retraction_sigma_true_atom.possible_infinity_e : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.PossibleInfinityE.schemaIn
 
-/-- `full-two-object-double-retraction-sigma-true-atom`: □Relational Choice holds. -/
-def Models.full_two_object_double_retraction_sigma_true_atom.necessary_relational_choice_r : Prop :=
-  (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+/-- `full-two-object-double-retraction-sigma-true-atom`: Potential Infinity (type e) fails. -/
+def Models.full_two_object_double_retraction_sigma_true_atom.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
 
 /-- `full-two-object-double-retraction-sigma-true-atom`: Relational Choice holds. -/
 def Models.full_two_object_double_retraction_sigma_true_atom.relational_choice_r : Prop :=
@@ -1643,17 +1860,33 @@ def Models.full_free_monoid_glued_constants.axiom_of_infinity_t : Prop :=
 def Models.full_free_monoid_glued_constants.infinity_t : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
 
+/-- `full-free-monoid-glued-constants`: □Intensional Choice holds. -/
+def Models.full_free_monoid_glued_constants.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
 /-- `full-free-monoid-glued-constants`: Truths are ND-necessary holds. -/
 def Models.full_free_monoid_glued_constants.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
 
-/-- `full-free-monoid-glued-constants`: No Pure Contingency holds. -/
-def Models.full_free_monoid_glued_constants.no_pure_contingency_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+/-- `full-free-monoid-glued-constants`: □Axiom of Infinity (type e) holds. -/
+def Models.full_free_monoid_glued_constants.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
+/-- `full-free-monoid-glued-constants`: □Axiom of Infinity (type t) holds. -/
+def Models.full_free_monoid_glued_constants.necessary_axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.NecAxiomOfInfinityT.schemaIn
 
 /-- `full-free-monoid-glued-constants`: □Relational Choice holds. -/
 def Models.full_free_monoid_glued_constants.necessary_relational_choice_r : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `full-free-monoid-glued-constants`: □Transversal Choice holds. -/
+def Models.full_free_monoid_glued_constants.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
+
+/-- `full-free-monoid-glued-constants`: No Pure Contingency holds. -/
+def Models.full_free_monoid_glued_constants.no_pure_contingency_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
 
 /-- `full-free-monoid-glued-constants`: Relational Choice holds. -/
 def Models.full_free_monoid_glued_constants.relational_choice_r : Prop :=
@@ -1683,9 +1916,25 @@ def Models.full_free_monoid_glued_constants_singleton.axiom_of_infinity_t : Prop
 def Models.full_free_monoid_glued_constants_singleton.infinity_t : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
 
+/-- `full-free-monoid-glued-constants-singleton`: □Intensional Choice holds. -/
+def Models.full_free_monoid_glued_constants_singleton.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
 /-- `full-free-monoid-glued-constants-singleton`: Truths are ND-necessary holds. -/
 def Models.full_free_monoid_glued_constants_singleton.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `full-free-monoid-glued-constants-singleton`: □Axiom of Infinity (type t) holds. -/
+def Models.full_free_monoid_glued_constants_singleton.necessary_axiom_of_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.NecAxiomOfInfinityT.schemaIn
+
+/-- `full-free-monoid-glued-constants-singleton`: □Relational Choice holds. -/
+def Models.full_free_monoid_glued_constants_singleton.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `full-free-monoid-glued-constants-singleton`: □Transversal Choice holds. -/
+def Models.full_free_monoid_glued_constants_singleton.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
 
 /-- `full-free-monoid-glued-constants-singleton`: No Pure Contingency holds. -/
 def Models.full_free_monoid_glued_constants_singleton.no_pure_contingency_r : Prop :=
@@ -1703,9 +1952,9 @@ def Models.full_free_monoid_glued_constants_singleton.axiom_of_infinity_e : Prop
 def Models.full_free_monoid_glued_constants_singleton.possible_infinity_e : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.PossibleInfinityE.schemaIn
 
-/-- `full-free-monoid-glued-constants-singleton`: □Relational Choice holds. -/
-def Models.full_free_monoid_glued_constants_singleton.necessary_relational_choice_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+/-- `full-free-monoid-glued-constants-singleton`: Potential Infinity (type e) fails. -/
+def Models.full_free_monoid_glued_constants_singleton.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
 
 /-- `full-free-monoid-glued-constants-singleton`: Relational Choice holds. -/
 def Models.full_free_monoid_glued_constants_singleton.relational_choice_r : Prop :=
@@ -1735,9 +1984,21 @@ def Models.full_double_retraction_glued_constants.axiom_of_infinity_t : Prop :=
 def Models.full_double_retraction_glued_constants.infinity_t : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
 
+/-- `full-double-retraction-glued-constants`: □Intensional Choice holds. -/
+def Models.full_double_retraction_glued_constants.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
 /-- `full-double-retraction-glued-constants`: Truths are ND-necessary fails. -/
 def Models.full_double_retraction_glued_constants.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `full-double-retraction-glued-constants`: □Relational Choice holds. -/
+def Models.full_double_retraction_glued_constants.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `full-double-retraction-glued-constants`: □Transversal Choice holds. -/
+def Models.full_double_retraction_glued_constants.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
 
 /-- `full-double-retraction-glued-constants`: Strong Atomicity (type t) fails. -/
 def Models.full_double_retraction_glued_constants.strong_atomicity_t : Prop :=
@@ -1759,9 +2020,9 @@ def Models.full_double_retraction_glued_constants.axiom_of_infinity_e : Prop :=
 def Models.full_double_retraction_glued_constants.possible_infinity_e : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.PossibleInfinityE.schemaIn
 
-/-- `full-double-retraction-glued-constants`: □Relational Choice holds. -/
-def Models.full_double_retraction_glued_constants.necessary_relational_choice_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+/-- `full-double-retraction-glued-constants`: Potential Infinity (type e) fails. -/
+def Models.full_double_retraction_glued_constants.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
 
 /-- `full-double-retraction-glued-constants`: Relational Choice holds. -/
 def Models.full_double_retraction_glued_constants.relational_choice_r : Prop :=
@@ -1795,9 +2056,21 @@ def Models.full_free_product_glued_constants.axiom_of_infinity_t : Prop :=
 def Models.full_free_product_glued_constants.infinity_t : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
 
+/-- `full-free-product-glued-constants`: □Intensional Choice holds. -/
+def Models.full_free_product_glued_constants.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
 /-- `full-free-product-glued-constants`: Truths are ND-necessary fails. -/
 def Models.full_free_product_glued_constants.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `full-free-product-glued-constants`: □Relational Choice holds. -/
+def Models.full_free_product_glued_constants.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `full-free-product-glued-constants`: □Transversal Choice holds. -/
+def Models.full_free_product_glued_constants.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
 
 /-- `full-free-product-glued-constants`: No Pure Contingency holds. -/
 def Models.full_free_product_glued_constants.no_pure_contingency_r : Prop :=
@@ -1823,9 +2096,9 @@ def Models.full_free_product_glued_constants.axiom_of_infinity_e : Prop :=
 def Models.full_free_product_glued_constants.possible_infinity_e : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.PossibleInfinityE.schemaIn
 
-/-- `full-free-product-glued-constants`: □Relational Choice holds. -/
-def Models.full_free_product_glued_constants.necessary_relational_choice_r : Prop :=
-  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+/-- `full-free-product-glued-constants`: Potential Infinity (type e) fails. -/
+def Models.full_free_product_glued_constants.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
 
 /-- `full-free-product-glued-constants`: Relational Choice holds. -/
 def Models.full_free_product_glued_constants.relational_choice_r : Prop :=
@@ -1838,6 +2111,22 @@ def Models.full_free_product_glued_constants.transversal_choice_r : Prop :=
 /-- `full-free-product-glued-constants`: ND (type t) fails. -/
 def Models.full_free_product_glued_constants.distinctness_necessary_t : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.NecessityOfDistinctnessT.schemaIn
+
+/-- `finite-support-permutations`: □Intensional Choice holds. -/
+def Models.finite_support_permutations.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.Perms.model).IsModel ∧ (Classicism.Meta.Intensional.Perms.model).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
+/-- `finite-support-permutations`: □Axiom of Infinity (type e) holds. -/
+def Models.finite_support_permutations.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.Perms.model).IsModel ∧ (Classicism.Meta.Intensional.Perms.model).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
+/-- `finite-support-permutations`: □Relational Choice holds. -/
+def Models.finite_support_permutations.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.Perms.model).IsModel ∧ (Classicism.Meta.Intensional.Perms.model).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `finite-support-permutations`: □Transversal Choice holds. -/
+def Models.finite_support_permutations.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.Perms.model).IsModel ∧ (Classicism.Meta.Intensional.Perms.model).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
 
 /-- `finite-support-permutations`: No Pure Contingency holds. -/
 def Models.finite_support_permutations.no_pure_contingency_r : Prop :=
@@ -1867,6 +2156,22 @@ def Models.finite_support_permutations_sigma_independent_pair.atomlessness : Pro
 def Models.finite_support_permutations_sigma_independent_pair.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.Perms.model).IsModel ∧ ¬ (Classicism.Meta.Intensional.Perms.model).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
 
+/-- `finite-support-permutations-sigma-independent-pair`: □Intensional Choice holds. -/
+def Models.finite_support_permutations_sigma_independent_pair.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.Perms.model).IsModel ∧ (Classicism.Meta.Intensional.Perms.model).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
+/-- `finite-support-permutations-sigma-independent-pair`: □Axiom of Infinity (type e) holds. -/
+def Models.finite_support_permutations_sigma_independent_pair.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.Perms.model).IsModel ∧ (Classicism.Meta.Intensional.Perms.model).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
+/-- `finite-support-permutations-sigma-independent-pair`: □Relational Choice holds. -/
+def Models.finite_support_permutations_sigma_independent_pair.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.Perms.model).IsModel ∧ (Classicism.Meta.Intensional.Perms.model).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `finite-support-permutations-sigma-independent-pair`: □Transversal Choice holds. -/
+def Models.finite_support_permutations_sigma_independent_pair.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.Perms.model).IsModel ∧ (Classicism.Meta.Intensional.Perms.model).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
+
 /-- `finite-support-permutations-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.finite_support_permutations_sigma_independent_pair.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.Perms.model).IsModel ∧ (Classicism.Meta.Intensional.Perms.model).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
@@ -1878,6 +2183,22 @@ def Models.finite_support_permutations_sigma_independent_pair.transversal_choice
 /-- `finite-support-monotone-surjections`: BF holds. -/
 def Models.finite_support_monotone_surjections.barcan_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx Classicism.P.Barcan.schemaIn
+
+/-- `finite-support-monotone-surjections`: □Intensional Choice holds. -/
+def Models.finite_support_monotone_surjections.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
+/-- `finite-support-monotone-surjections`: □Axiom of Infinity (type e) holds. -/
+def Models.finite_support_monotone_surjections.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
+/-- `finite-support-monotone-surjections`: □Relational Choice holds. -/
+def Models.finite_support_monotone_surjections.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `finite-support-monotone-surjections`: □Transversal Choice holds. -/
+def Models.finite_support_monotone_surjections.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
 
 /-- `finite-support-monotone-surjections`: No Pure Contingency holds. -/
 def Models.finite_support_monotone_surjections.no_pure_contingency_r : Prop :=
@@ -1911,6 +2232,22 @@ def Models.finite_support_monotone_surjections_sigma_independent_pair.boolean_co
 def Models.finite_support_monotone_surjections_sigma_independent_pair.barcan_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx Classicism.P.Barcan.schemaIn
 
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: □Intensional Choice holds. -/
+def Models.finite_support_monotone_surjections_sigma_independent_pair.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: □Axiom of Infinity (type e) holds. -/
+def Models.finite_support_monotone_surjections_sigma_independent_pair.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: □Relational Choice holds. -/
+def Models.finite_support_monotone_surjections_sigma_independent_pair.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: □Transversal Choice holds. -/
+def Models.finite_support_monotone_surjections_sigma_independent_pair.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
+
 /-- `finite-support-monotone-surjections-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.finite_support_monotone_surjections_sigma_independent_pair.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
@@ -1922,6 +2259,22 @@ def Models.finite_support_monotone_surjections_sigma_independent_pair.transversa
 /-- `finite-support-monotone-maps`: BF fails. -/
 def Models.finite_support_monotone_maps.barcan_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.Barcan.schemaIn
+
+/-- `finite-support-monotone-maps`: □Intensional Choice holds. -/
+def Models.finite_support_monotone_maps.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
+/-- `finite-support-monotone-maps`: □Axiom of Infinity (type e) holds. -/
+def Models.finite_support_monotone_maps.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
+/-- `finite-support-monotone-maps`: □Relational Choice holds. -/
+def Models.finite_support_monotone_maps.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `finite-support-monotone-maps`: □Transversal Choice holds. -/
+def Models.finite_support_monotone_maps.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
 
 /-- `finite-support-monotone-maps`: No Pure Contingency holds. -/
 def Models.finite_support_monotone_maps.no_pure_contingency_r : Prop :=
@@ -1942,6 +2295,22 @@ def Models.finite_support_monotone_maps_sigma_top.boolean_completeness_r : Prop 
 /-- `finite-support-monotone-maps-sigma-top`: BF fails. -/
 def Models.finite_support_monotone_maps_sigma_top.barcan_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.Barcan.schemaIn
+
+/-- `finite-support-monotone-maps-sigma-top`: □Intensional Choice holds. -/
+def Models.finite_support_monotone_maps_sigma_top.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
+/-- `finite-support-monotone-maps-sigma-top`: □Axiom of Infinity (type e) holds. -/
+def Models.finite_support_monotone_maps_sigma_top.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
+/-- `finite-support-monotone-maps-sigma-top`: □Relational Choice holds. -/
+def Models.finite_support_monotone_maps_sigma_top.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `finite-support-monotone-maps-sigma-top`: □Transversal Choice holds. -/
+def Models.finite_support_monotone_maps_sigma_top.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
 
 /-- `finite-support-monotone-maps-sigma-top`: No Pure Contingency holds. -/
 def Models.finite_support_monotone_maps_sigma_top.no_pure_contingency_r : Prop :=
@@ -1971,6 +2340,22 @@ def Models.finite_support_monotone_maps_sigma_independent_pair.boolean_completen
 def Models.finite_support_monotone_maps_sigma_independent_pair.barcan_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.Barcan.schemaIn
 
+/-- `finite-support-monotone-maps-sigma-independent-pair`: □Intensional Choice holds. -/
+def Models.finite_support_monotone_maps_sigma_independent_pair.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
+/-- `finite-support-monotone-maps-sigma-independent-pair`: □Axiom of Infinity (type e) holds. -/
+def Models.finite_support_monotone_maps_sigma_independent_pair.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
+/-- `finite-support-monotone-maps-sigma-independent-pair`: □Relational Choice holds. -/
+def Models.finite_support_monotone_maps_sigma_independent_pair.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `finite-support-monotone-maps-sigma-independent-pair`: □Transversal Choice holds. -/
+def Models.finite_support_monotone_maps_sigma_independent_pair.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
+
 /-- `finite-support-monotone-maps-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.finite_support_monotone_maps_sigma_independent_pair.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
@@ -1994,6 +2379,22 @@ def Models.finite_support_identity_or_collapse.atomicity_t : Prop :=
 /-- `finite-support-identity-or-collapse`: BF fails. -/
 def Models.finite_support_identity_or_collapse.barcan_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.Barcan.schemaIn
+
+/-- `finite-support-identity-or-collapse`: □Intensional Choice holds. -/
+def Models.finite_support_identity_or_collapse.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
+/-- `finite-support-identity-or-collapse`: □Axiom of Infinity (type e) holds. -/
+def Models.finite_support_identity_or_collapse.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
+/-- `finite-support-identity-or-collapse`: □Relational Choice holds. -/
+def Models.finite_support_identity_or_collapse.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `finite-support-identity-or-collapse`: □Transversal Choice holds. -/
+def Models.finite_support_identity_or_collapse.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
 
 /-- `finite-support-identity-or-collapse`: No Pure Contingency holds. -/
 def Models.finite_support_identity_or_collapse.no_pure_contingency_r : Prop :=
@@ -2031,6 +2432,22 @@ def Models.finite_support_identity_or_collapse_sigma_true_atom.atomicity_t : Pro
 def Models.finite_support_identity_or_collapse_sigma_true_atom.barcan_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.Barcan.schemaIn
 
+/-- `finite-support-identity-or-collapse-sigma-true-atom`: □Intensional Choice holds. -/
+def Models.finite_support_identity_or_collapse_sigma_true_atom.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
+/-- `finite-support-identity-or-collapse-sigma-true-atom`: □Axiom of Infinity (type e) holds. -/
+def Models.finite_support_identity_or_collapse_sigma_true_atom.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
+/-- `finite-support-identity-or-collapse-sigma-true-atom`: □Relational Choice holds. -/
+def Models.finite_support_identity_or_collapse_sigma_true_atom.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `finite-support-identity-or-collapse-sigma-true-atom`: □Transversal Choice holds. -/
+def Models.finite_support_identity_or_collapse_sigma_true_atom.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
+
 /-- `finite-support-identity-or-collapse-sigma-true-atom`: No Pure Contingency holds. -/
 def Models.finite_support_identity_or_collapse_sigma_true_atom.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
@@ -2059,6 +2476,22 @@ def Models.finite_support_identity_or_collapse_sigma_independent_pair.atomicity_
 def Models.finite_support_identity_or_collapse_sigma_independent_pair.barcan_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.Barcan.schemaIn
 
+/-- `finite-support-identity-or-collapse-sigma-independent-pair`: □Intensional Choice holds. -/
+def Models.finite_support_identity_or_collapse_sigma_independent_pair.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
+/-- `finite-support-identity-or-collapse-sigma-independent-pair`: □Axiom of Infinity (type e) holds. -/
+def Models.finite_support_identity_or_collapse_sigma_independent_pair.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
+/-- `finite-support-identity-or-collapse-sigma-independent-pair`: □Relational Choice holds. -/
+def Models.finite_support_identity_or_collapse_sigma_independent_pair.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `finite-support-identity-or-collapse-sigma-independent-pair`: □Transversal Choice holds. -/
+def Models.finite_support_identity_or_collapse_sigma_independent_pair.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
+
 /-- `finite-support-identity-or-collapse-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.finite_support_identity_or_collapse_sigma_independent_pair.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
@@ -2082,6 +2515,22 @@ def Models.finite_support_identity_or_collapse_surjections.atomicity_t : Prop :=
 /-- `finite-support-identity-or-collapse-surjections`: BF holds. -/
 def Models.finite_support_identity_or_collapse_surjections.barcan_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.Barcan.schemaIn
+
+/-- `finite-support-identity-or-collapse-surjections`: □Intensional Choice holds. -/
+def Models.finite_support_identity_or_collapse_surjections.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
+/-- `finite-support-identity-or-collapse-surjections`: □Axiom of Infinity (type e) holds. -/
+def Models.finite_support_identity_or_collapse_surjections.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
+/-- `finite-support-identity-or-collapse-surjections`: □Relational Choice holds. -/
+def Models.finite_support_identity_or_collapse_surjections.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `finite-support-identity-or-collapse-surjections`: □Transversal Choice holds. -/
+def Models.finite_support_identity_or_collapse_surjections.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
 
 /-- `finite-support-identity-or-collapse-surjections`: No Pure Contingency holds. -/
 def Models.finite_support_identity_or_collapse_surjections.no_pure_contingency_r : Prop :=
@@ -2119,6 +2568,22 @@ def Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.atomi
 def Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.barcan_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.Barcan.schemaIn
 
+/-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: □Intensional Choice holds. -/
+def Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: □Axiom of Infinity (type e) holds. -/
+def Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: □Relational Choice holds. -/
+def Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: □Transversal Choice holds. -/
+def Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
+
 /-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: No Pure Contingency holds. -/
 def Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
@@ -2147,6 +2612,22 @@ def Models.finite_support_identity_or_collapse_surjections_sigma_independent_pai
 def Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.barcan_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.Barcan.schemaIn
 
+/-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: □Intensional Choice holds. -/
+def Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: □Axiom of Infinity (type e) holds. -/
+def Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: □Relational Choice holds. -/
+def Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: □Transversal Choice holds. -/
+def Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
+
 /-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
@@ -2154,6 +2635,22 @@ def Models.finite_support_identity_or_collapse_surjections_sigma_independent_pai
 /-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: Transversal Choice holds. -/
 def Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
+/-- `finite-support-truncations`: □Intensional Choice holds. -/
+def Models.finite_support_truncations.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
+/-- `finite-support-truncations`: □Axiom of Infinity (type e) holds. -/
+def Models.finite_support_truncations.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
+/-- `finite-support-truncations`: □Relational Choice holds. -/
+def Models.finite_support_truncations.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `finite-support-truncations`: □Transversal Choice holds. -/
+def Models.finite_support_truncations.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
 
 /-- `finite-support-truncations`: No Pure Contingency holds. -/
 def Models.finite_support_truncations.no_pure_contingency_r : Prop :=
@@ -2179,6 +2676,22 @@ def Models.finite_support_truncations_sigma_independent_pair.actuality : Prop :=
 def Models.finite_support_truncations_sigma_independent_pair.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
 
+/-- `finite-support-truncations-sigma-independent-pair`: □Intensional Choice holds. -/
+def Models.finite_support_truncations_sigma_independent_pair.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
+/-- `finite-support-truncations-sigma-independent-pair`: □Axiom of Infinity (type e) holds. -/
+def Models.finite_support_truncations_sigma_independent_pair.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
+/-- `finite-support-truncations-sigma-independent-pair`: □Relational Choice holds. -/
+def Models.finite_support_truncations_sigma_independent_pair.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `finite-support-truncations-sigma-independent-pair`: □Transversal Choice holds. -/
+def Models.finite_support_truncations_sigma_independent_pair.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
+
 /-- `finite-support-truncations-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.finite_support_truncations_sigma_independent_pair.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
@@ -2190,6 +2703,22 @@ def Models.finite_support_truncations_sigma_independent_pair.transversal_choice_
 /-- `finite-support-dyadic-roundings`: Actuality holds. -/
 def Models.finite_support_dyadic_roundings.actuality : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.Actuality.schemaIn
+
+/-- `finite-support-dyadic-roundings`: □Intensional Choice holds. -/
+def Models.finite_support_dyadic_roundings.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
+/-- `finite-support-dyadic-roundings`: □Axiom of Infinity (type e) holds. -/
+def Models.finite_support_dyadic_roundings.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
+/-- `finite-support-dyadic-roundings`: □Relational Choice holds. -/
+def Models.finite_support_dyadic_roundings.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `finite-support-dyadic-roundings`: □Transversal Choice holds. -/
+def Models.finite_support_dyadic_roundings.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
 
 /-- `finite-support-dyadic-roundings`: No Pure Contingency holds. -/
 def Models.finite_support_dyadic_roundings.no_pure_contingency_r : Prop :=
@@ -2219,6 +2748,22 @@ def Models.finite_support_dyadic_roundings_sigma_true_atom.boolean_completeness_
 def Models.finite_support_dyadic_roundings_sigma_true_atom.actuality : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.Actuality.schemaIn
 
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: □Intensional Choice holds. -/
+def Models.finite_support_dyadic_roundings_sigma_true_atom.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: □Axiom of Infinity (type e) holds. -/
+def Models.finite_support_dyadic_roundings_sigma_true_atom.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: □Relational Choice holds. -/
+def Models.finite_support_dyadic_roundings_sigma_true_atom.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: □Transversal Choice holds. -/
+def Models.finite_support_dyadic_roundings_sigma_true_atom.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
+
 /-- `finite-support-dyadic-roundings-sigma-true-atom`: No Pure Contingency holds. -/
 def Models.finite_support_dyadic_roundings_sigma_true_atom.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
@@ -2239,6 +2784,22 @@ def Models.finite_support_dyadic_roundings_sigma_independent_pair.boolean_comple
 def Models.finite_support_dyadic_roundings_sigma_independent_pair.actuality : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.Actuality.schemaIn
 
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: □Intensional Choice holds. -/
+def Models.finite_support_dyadic_roundings_sigma_independent_pair.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: □Axiom of Infinity (type e) holds. -/
+def Models.finite_support_dyadic_roundings_sigma_independent_pair.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: □Relational Choice holds. -/
+def Models.finite_support_dyadic_roundings_sigma_independent_pair.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: □Transversal Choice holds. -/
+def Models.finite_support_dyadic_roundings_sigma_independent_pair.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
+
 /-- `finite-support-dyadic-roundings-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.finite_support_dyadic_roundings_sigma_independent_pair.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
@@ -2254,6 +2815,22 @@ def Models.finite_support_truncated_shifts.actuality : Prop :=
 /-- `finite-support-truncated-shifts`: BF holds. -/
 def Models.finite_support_truncated_shifts.barcan_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.Barcan.schemaIn
+
+/-- `finite-support-truncated-shifts`: □Intensional Choice holds. -/
+def Models.finite_support_truncated_shifts.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
+/-- `finite-support-truncated-shifts`: □Axiom of Infinity (type e) holds. -/
+def Models.finite_support_truncated_shifts.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
+/-- `finite-support-truncated-shifts`: □Relational Choice holds. -/
+def Models.finite_support_truncated_shifts.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `finite-support-truncated-shifts`: □Transversal Choice holds. -/
+def Models.finite_support_truncated_shifts.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
 
 /-- `finite-support-truncated-shifts`: No Pure Contingency holds. -/
 def Models.finite_support_truncated_shifts.no_pure_contingency_r : Prop :=
@@ -2283,6 +2860,22 @@ def Models.finite_support_truncated_shifts_sigma_true_atom.actuality : Prop :=
 def Models.finite_support_truncated_shifts_sigma_true_atom.barcan_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.Barcan.schemaIn
 
+/-- `finite-support-truncated-shifts-sigma-true-atom`: □Intensional Choice holds. -/
+def Models.finite_support_truncated_shifts_sigma_true_atom.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
+/-- `finite-support-truncated-shifts-sigma-true-atom`: □Axiom of Infinity (type e) holds. -/
+def Models.finite_support_truncated_shifts_sigma_true_atom.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
+/-- `finite-support-truncated-shifts-sigma-true-atom`: □Relational Choice holds. -/
+def Models.finite_support_truncated_shifts_sigma_true_atom.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `finite-support-truncated-shifts-sigma-true-atom`: □Transversal Choice holds. -/
+def Models.finite_support_truncated_shifts_sigma_true_atom.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
+
 /-- `finite-support-truncated-shifts-sigma-true-atom`: No Pure Contingency holds. -/
 def Models.finite_support_truncated_shifts_sigma_true_atom.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
@@ -2290,6 +2883,22 @@ def Models.finite_support_truncated_shifts_sigma_true_atom.no_pure_contingency_r
 /-- `finite-support-truncated-shifts-sigma-true-atom`: Transversal Choice holds. -/
 def Models.finite_support_truncated_shifts_sigma_true_atom.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
+/-- `finite-support-pair-injections-or-collapses`: □Intensional Choice holds. -/
+def Models.finite_support_pair_injections_or_collapses.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
+/-- `finite-support-pair-injections-or-collapses`: □Axiom of Infinity (type e) holds. -/
+def Models.finite_support_pair_injections_or_collapses.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
+/-- `finite-support-pair-injections-or-collapses`: □Relational Choice holds. -/
+def Models.finite_support_pair_injections_or_collapses.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `finite-support-pair-injections-or-collapses`: □Transversal Choice holds. -/
+def Models.finite_support_pair_injections_or_collapses.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
 
 /-- `finite-support-pair-injections-or-collapses`: No Pure Contingency holds. -/
 def Models.finite_support_pair_injections_or_collapses.no_pure_contingency_r : Prop :=
@@ -2322,6 +2931,22 @@ def Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.at
 /-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: Rigid Power fails. -/
 def Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).HoldsAx Classicism.P.RigidPower.schemaIn
+
+/-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: □Intensional Choice holds. -/
+def Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.necessary_intensional_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
+/-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: □Axiom of Infinity (type e) holds. -/
+def Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
+/-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: □Relational Choice holds. -/
+def Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.necessary_relational_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: □Transversal Choice holds. -/
+def Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.necessary_transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
 
 /-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.no_pure_contingency_r : Prop :=
@@ -3623,6 +4248,10 @@ def Arguments.infinitely_many_propositions.axiom_of_infinity_t : Prop :=
 def Arguments.infinitely_many_propositions.infinity_t : Prop :=
   ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.ExtFull A → Classicism.Meta.Intensional.Premodel.InfinitelyManyPropositions A → (A).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
 
+/-- argument `intensional-choice-well-ordering`: □Intensional Choice holds in every model meeting its conditions. -/
+def Arguments.intensional_choice_well_ordering.necessary_intensional_choice_r : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.CodomainIntensions A → (A).HoldsAx Classicism.P.NecIntensionalChoice.schemaIn
+
 /-- argument `invertible-arrows`: □ND holds in every model meeting its conditions. -/
 def Arguments.invertible_arrows.necessary_distinctness_necessary_r : Prop :=
   ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.InvertibleArrows A → (A).HoldsAx Classicism.P.NecNecessityOfDistinctness.schemaIn
@@ -3638,6 +4267,22 @@ def Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary : Prop 
 /-- argument `nd-necessity-returning-arrow`: Truths are ND-necessary fails in every model meeting its conditions. -/
 def Arguments.nd_necessity_returning_arrow.truths_are_nd_necessary : Prop :=
   ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.Full A → Classicism.Meta.Intensional.Premodel.ReturningArrow A → ¬ (A).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- argument `necessary-axiom-of-infinity-individuals`: □Axiom of Infinity (type e) holds in every model meeting its conditions. -/
+def Arguments.necessary_axiom_of_infinity_individuals.necessary_axiom_of_infinity_e : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.FiniteExtensionPropertiesEverywhere A → Classicism.Meta.Intensional.Premodel.InfinitelyManyIndividualsEverywhere A → (A).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
+/-- argument `necessary-axiom-of-infinity-propositions`: □Axiom of Infinity (type t) holds in every model meeting its conditions. -/
+def Arguments.necessary_axiom_of_infinity_propositions.necessary_axiom_of_infinity_t : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.FiniteExtensionPropertiesEverywhere A → Classicism.Meta.Intensional.Premodel.InfinitelyManyPropositionsEverywhere A → (A).HoldsAx Classicism.P.NecAxiomOfInfinityT.schemaIn
+
+/-- argument `necessary-relational-choice-codomain-intensions`: □Relational Choice holds in every model meeting its conditions. -/
+def Arguments.necessary_relational_choice_codomain_intensions.necessary_relational_choice_r : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.CodomainIntensions A → (A).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
+
+/-- argument `necessary-relational-choice-codomain-intensions`: □Transversal Choice holds in every model meeting its conditions. -/
+def Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.CodomainIntensions A → (A).HoldsAx Classicism.P.NecTransversalChoice.schemaIn
 
 /-- argument `no-pure-contingency-one-object`: No Pure Contingency holds in every model meeting its conditions. -/
 def Arguments.no_pure_contingency_one_object.no_pure_contingency_r : Prop :=
@@ -3663,6 +4308,10 @@ def Arguments.one_individual.axiom_of_infinity_e : Prop :=
 def Arguments.one_individual.possible_infinity_e : Prop :=
   ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.OneIndividual A → ¬ (A).HoldsAx Classicism.P.PossibleInfinityE.schemaIn
 
+/-- argument `potential-infinity-one-individual`: Potential Infinity (type e) fails in every model meeting its conditions. -/
+def Arguments.potential_infinity_one_individual.potential_infinity_e : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.OneIndividual A → ¬ (A).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
+
 /-- argument `relational-choice-full-boxed`: □Relational Choice holds in every model meeting its conditions. -/
 def Arguments.relational_choice_full_boxed.necessary_relational_choice_r : Prop :=
   ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.Full A → (A).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
@@ -3682,6 +4331,10 @@ def Arguments.separated_retractions_strong_actuality.strong_actuality : Prop :=
 /-- argument `sigma-top-npc`: No Contingency (signature Σ) holds in every model meeting its conditions. -/
 def Arguments.sigma_top_npc.no_contingency_signature_r : Prop :=
   ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → (A).Admitted → Classicism.Meta.Intensional.Premodel.SigmaTop A → (A).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency) → (A).HoldsAx (Classicism.Meta.AxiomSet.noContingency _)
+
+/-- argument `sigma-top-pure-b`: B for sentences of Σ holds in every model meeting its conditions. -/
+def Arguments.sigma_top_pure_b.signature_b_r : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → (A).Admitted → Classicism.Meta.Intensional.Premodel.SigmaTop A → (A).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.signatureB) → (A).HoldsAx (Classicism.Meta.AxiomSet.signatureB _)
 
 /-- argument `sigma-top`: Independence (signature Σ) fails in every model meeting its conditions. -/
 def Arguments.sigma_top.independence_signature_r : Prop :=

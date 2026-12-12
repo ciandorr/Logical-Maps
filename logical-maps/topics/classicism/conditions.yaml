@@ -29,6 +29,7 @@ conditions:
 - id: codomain-intensions
   text: At every object reachable from the evaluation point, the domain contains every intension whose
     value at an arrow depends only on the arrow's codomain.
+  lean: Classicism.Meta.Intensional.Premodel.CodomainIntensions
 - id: fixed-infinite-individuals
   text: At every object the individuals are the same infinite set, and every arrow acts on them as the
     identity.
@@ -97,8 +98,10 @@ conditions:
   lean: Classicism.Meta.Intensional.Premodel.FinitelyManyPropositionsEverywhere
 - id: infinitely-many-propositions-everywhere
   text: There are infinitely many propositions at every object reachable from the evaluation point.
+  lean: Classicism.Meta.Intensional.Premodel.InfinitelyManyPropositionsEverywhere
 - id: infinitely-many-individuals-everywhere
   text: There are infinitely many individuals at every object reachable from the evaluation point.
+  lean: Classicism.Meta.Intensional.Premodel.InfinitelyManyIndividualsEverywhere
 - id: finitely-many-individuals-somewhere
   text: Some object reachable from the evaluation point has finitely many individuals.
 - id: finitely-many-propositions-somewhere
@@ -110,6 +113,7 @@ conditions:
     $\sigma t$ in the domain there whose extension at that arrow is finite. Extensional fullness at every
     object gives this, and so does codomain-intensions, the intension with value $S_U$ at every arrow
     into $U$ being in the domain for any sets $S_U$.'
+  lean: Classicism.Meta.Intensional.Premodel.FiniteExtensionPropertiesEverywhere
 - id: finite-types-stay-finite
   text: At every object reachable from the evaluation point at which a type has finitely many entities,
     that type has finitely many entities at every object reachable from there.

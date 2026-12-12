@@ -40,6 +40,8 @@ lean:
   meets:
     infinitely-many-individuals: Classicism.Meta.Intensional.Henkin.infinitelyManyIndividuals ℕ
     several-individuals: Classicism.Meta.Intensional.Henkin.nat_several
+    # cloud/l6-topic-arguments (12 December 2026)
+    infinitely-many-individuals-everywhere: Classicism.Meta.Intensional.Henkin.nat_infinitelyManyIndividualsEverywhere
 
 # 29 October 2026: the definition, the Σ interpretation and the two arguments (the Axiom of Infinity at
 # type e; the Fregean Axiom and Functional Choice) are now the henkin group's and the topic's

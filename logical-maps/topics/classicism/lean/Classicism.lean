@@ -113,3 +113,5 @@ import Classicism.Background.RigidityClosure
 -- Completeness of intensional action models, and coalesced sums
 import Classicism.Completeness.Completeness
 import Classicism.Coalesced
+-- cloud/l4-older-results (11 December 2026)
+import Classicism.MapL4

@@ -31,6 +31,7 @@ import Classicism.Models.SmallFull
 import Classicism.Models.L6Conditions
 import Classicism.Models.FiniteSupportL7
 import Classicism.Models.R6PointThree
+import Classicism.Models.R6PointThreeForward
 
 /-!
 # Generated statements: models' verdicts
@@ -9719,6 +9720,50 @@ def Models.symmetry_constrained_full_point_and_three.transversal_choice_r : Prop
 /-- `symmetry-constrained-full-point-and-three`: Independence (signature Σ) fails. -/
 def Models.symmetry_constrained_full_point_and_three.independence_signature_r : Prop :=
   (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.R6PointThree.model) (Classicism.Meta.Intensional.R6PointThree.model_isModel)).Admitted ∧ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.R6PointThree.model) (Classicism.Meta.Intensional.R6PointThree.model_isModel)).IsModel ∧ ¬ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.R6PointThree.model) (Classicism.Meta.Intensional.R6PointThree.model_isModel)).HoldsAx (Classicism.Meta.AxiomSet.independence _)
+
+/-- `symmetry-constrained-full-point-and-three-forward`: .3 holds. -/
+def Models.symmetry_constrained_full_point_and_three_forward.modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.R6PointThreeForward.model).IsModel ∧ (Classicism.Meta.Intensional.R6PointThreeForward.model).HoldsAx Classicism.P.DotThree.schemaIn
+
+/-- `symmetry-constrained-full-point-and-three-forward`: □.3 holds. -/
+def Models.symmetry_constrained_full_point_and_three_forward.necessary_modal_dot_three : Prop :=
+  (Classicism.Meta.Intensional.R6PointThreeForward.model).IsModel ∧ (Classicism.Meta.Intensional.R6PointThreeForward.model).HoldsAx Classicism.P.NecDotThree.schemaIn
+
+/-- `symmetry-constrained-full-point-and-three-forward`: .2 holds. -/
+def Models.symmetry_constrained_full_point_and_three_forward.modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.R6PointThreeForward.model).IsModel ∧ (Classicism.Meta.Intensional.R6PointThreeForward.model).HoldsAx Classicism.P.DotTwo.schemaIn
+
+/-- `symmetry-constrained-full-point-and-three-forward`: □.2 holds. -/
+def Models.symmetry_constrained_full_point_and_three_forward.necessary_modal_dot_two : Prop :=
+  (Classicism.Meta.Intensional.R6PointThreeForward.model).IsModel ∧ (Classicism.Meta.Intensional.R6PointThreeForward.model).HoldsAx Classicism.P.NecDotTwo.schemaIn
+
+/-- `symmetry-constrained-full-point-and-three-forward`: Possible Infinity (type t) fails. -/
+def Models.symmetry_constrained_full_point_and_three_forward.possible_infinity_t : Prop :=
+  (Classicism.Meta.Intensional.R6PointThreeForward.model).IsModel ∧ ¬ (Classicism.Meta.Intensional.R6PointThreeForward.model).HoldsAx Classicism.P.PossibleInfinityT.schemaIn
+
+/-- `symmetry-constrained-full-point-and-three-forward`: Grz holds. -/
+def Models.symmetry_constrained_full_point_and_three_forward.grz : Prop :=
+  (Classicism.Meta.Intensional.R6PointThreeForward.model).IsModel ∧ (Classicism.Meta.Intensional.R6PointThreeForward.model).HoldsAx Classicism.P.Grz.schemaIn
+
+/-- `symmetry-constrained-full-point-and-three-forward`: □Grz holds. -/
+def Models.symmetry_constrained_full_point_and_three_forward.necessary_grz : Prop :=
+  (Classicism.Meta.Intensional.R6PointThreeForward.model).IsModel ∧ (Classicism.Meta.Intensional.R6PointThreeForward.model).HoldsAx Classicism.P.NecGrz.schemaIn
+
+/-- `symmetry-constrained-full-point-and-three-forward`: McKinsey holds. -/
+def Models.symmetry_constrained_full_point_and_three_forward.mckinsey : Prop :=
+  (Classicism.Meta.Intensional.R6PointThreeForward.model).IsModel ∧ (Classicism.Meta.Intensional.R6PointThreeForward.model).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `symmetry-constrained-full-point-and-three-forward`: □McKinsey holds. -/
+def Models.symmetry_constrained_full_point_and_three_forward.necessary_mckinsey : Prop :=
+  (Classicism.Meta.Intensional.R6PointThreeForward.model).IsModel ∧ (Classicism.Meta.Intensional.R6PointThreeForward.model).HoldsAx Classicism.P.NecMcKinsey.schemaIn
+
+/-- `symmetry-constrained-full-point-and-three-forward`: Transversal Choice holds. -/
+def Models.symmetry_constrained_full_point_and_three_forward.transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.R6PointThreeForward.model).IsModel ∧ (Classicism.Meta.Intensional.R6PointThreeForward.model).HoldsAx Classicism.P.TransversalChoice.schemaIn
+
+/-- `symmetry-constrained-full-point-and-three-forward`: Independence (signature Σ) fails. -/
+def Models.symmetry_constrained_full_point_and_three_forward.independence_signature_r : Prop :=
+  (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.R6PointThreeForward.model) (Classicism.Meta.Intensional.R6PointThreeForward.model_isModel)).Admitted ∧ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.R6PointThreeForward.model) (Classicism.Meta.Intensional.R6PointThreeForward.model_isModel)).IsModel ∧ ¬ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.R6PointThreeForward.model) (Classicism.Meta.Intensional.R6PointThreeForward.model_isModel)).HoldsAx (Classicism.Meta.AxiomSet.independence _)
 
 /-- `symmetric-qualitative-contrast`: Relational Choice fails. -/
 def Models.symmetric_qualitative_contrast.relational_choice_r : Prop :=

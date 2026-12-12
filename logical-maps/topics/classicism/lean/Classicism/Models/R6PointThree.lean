@@ -110,54 +110,39 @@ theorem r6_no_unique_below (G : model.Dom ptBase.W₀ (.rel (.arr .e .t)))
   revert hy0 e
   fin_cases y <;> decide
 
-/-! ### The conditions it meets -/
+/-! ### Finite symmetric bases: extensional fullness and finitely many propositions
 
-local notation "SymTP" => SymT ptCat.De ptSyms (PinIdeal.fin ptCat.De)
+For any base with finitely many objects and finitely many individuals at each, every intension
+is pinned down by the finite set of all individuals, so the domains hold exactly the symmetric
+intensions; the orbit of a set of argument tuples under the symmetries is one, with that set
+as its extension at the identity. -/
 
-instance r6_finite_X (i : ptCat.Ob) : Finite (ptCat.X i) := by
-  cases i
-  · exact inferInstanceAs (Finite Unit)
-  · exact inferInstanceAs (Finite (Fin 3))
+section FiniteBase
 
-instance r6_finite_Ob : Finite ptCat.Ob := inferInstanceAs (Finite Bool)
+variable (S : SymBase)
 
-theorem r6_homs_finite (V U : ptCat.Ob) : Finite (V ⟶ U) := by
-  have : Finite (ptCat.X V → ptCat.X U) := inferInstance
-  exact Subtype.finite
-
-/-- `finitely-many-propositions-everywhere`: a proposition is a set of tuples, one for each of
-the finitely many arrows. -/
-theorem r6_finitely_many_propositions_everywhere : model.FinitelyManyPropositionsEverywhere :=
-  fun {V} _ => by
-    have := r6_homs_finite V
-    have : Finite (Set (Σ U : ptCat.Ob, PUnit × (V ⟶ U))) := inferInstance
-    show Finite {A : Set (Σ U : ptCat.Ob, PUnit × (V ⟶ U)) // _}
-    exact Subtype.finite
-
-/-- `finitely-many-propositions`. -/
-theorem r6_finitely_many_propositions : model.FinitelyManyPropositions :=
-  r6_finitely_many_propositions_everywhere (𝟙 _)
+local notation "SymTS" => SymT S.F.De S.G S.J
 
 /-- The orbit of a set of argument tuples at `W`: `g ȳ` at each symmetry `g`. -/
-def r6Orbit {ρ : RTy} {W : ptCat.Ob} (E : Set (Args SymTP ρ W)) : Intension SymTP ρ W :=
-  {p | ∃ g : W ⟶ W, g ∈ ptSyms W ∧ ∃ b ∈ E,
-    p = (⟨W, Args.map SymTP ρ g b, g⟩ : Tuple SymTP ρ W)}
+def r6Orbit {ρ : RTy} {W : S.F.Ob} (E : Set (Args SymTS ρ W)) : Intension SymTS ρ W :=
+  {p | ∃ g : W ⟶ W, g ∈ S.G W ∧ ∃ b ∈ E, p = (⟨W, Args.map SymTS ρ g b, g⟩ : Tuple SymTS ρ W)}
 
-theorem r6Orbit_sym {ρ : RTy} {W : ptCat.Ob} (E : Set (Args SymTP ρ W)) :
-    SymCond ptCat.De ptSyms (PinIdeal.fin ptCat.De) (r6Orbit E) := by
+theorem r6Orbit_sym {ρ : RTy} {W : S.F.Ob} (E : Set (Args SymTS ρ W)) :
+    SymCond S.F.De S.G S.J (r6Orbit S E) := by
   rintro V a k s hs ⟨g, hg, b, hb, he⟩
   cases he
-  exact ⟨g ≫ s, ptBase.G_comp hg hs, b, hb, by rw [Args.map_comp]⟩
+  exact ⟨g ≫ s, S.G_comp hg hs, b, hb, by rw [Args.map_comp]⟩
 
-theorem r6Orbit_mem {ρ : RTy} {W : ptCat.Ob} (E : Set (Args SymTP ρ W)) :
-    r6Orbit E ∈ Set.range (model.incl ρ W) :=
-  (mem_range_symIncl ptCat.De ptSyms (PinIdeal.fin ptCat.De) ρ W _).2
-    ⟨⟨Set.univ, Set.toFinite _, fun _ h i ha => by
+theorem r6Orbit_mem (hX : ∀ i, Finite (S.F.X i)) {ρ : RTy} {W : S.F.Ob} (E : Set (Args SymTS ρ W)) :
+    r6Orbit S E ∈ Set.range (S.model.incl ρ W) :=
+  haveI : Finite (S.F.De.obj W) := hX W
+  (mem_range_symIncl S.F.De S.G S.J ρ W _).2
+    ⟨⟨Set.univ, S.J.finite (Set.toFinite _), fun _ h i ha => by
       rw [(FunCat.hom_ext (funext fun x => (ha x (Set.mem_univ x) : FunCat.fn h x = FunCat.fn i x)) :
-        h = i)]⟩, r6Orbit_sym E⟩
+        h = i)]⟩, r6Orbit_sym S E⟩
 
-theorem r6_mem_orbit_id {ρ : RTy} {W : ptCat.Ob} (E : Set (Args SymTP ρ W)) (a : Args SymTP ρ W) :
-    (⟨W, a, 𝟙 W⟩ : Tuple SymTP ρ W) ∈ r6Orbit E ↔ a ∈ E := by
+theorem r6_mem_orbit_id {ρ : RTy} {W : S.F.Ob} (E : Set (Args SymTS ρ W)) (a : Args SymTS ρ W) :
+    (⟨W, a, 𝟙 W⟩ : Tuple SymTS ρ W) ∈ r6Orbit S E ↔ a ∈ E := by
   constructor
   · rintro ⟨g, -, b, hb, he⟩
     obtain ⟨-, he⟩ := Sigma.mk.inj_iff.1 he
@@ -166,18 +151,50 @@ theorem r6_mem_orbit_id {ρ : RTy} {W : ptCat.Ob} (E : Set (Args SymTP ρ W)) (a
     subst hg
     rw [ha, Args.map_id]; exact hb
   · intro ha
-    exact ⟨𝟙 W, ptBase.G_id W, a, ha, by rw [Args.map_id]⟩
+    exact ⟨𝟙 W, S.G_id W, a, ha, by rw [Args.map_id]⟩
 
 /-- `extensionally-full`: any set of tuples at an identity is the extension there of its
-orbit, which is symmetric. -/
-theorem r6_extFull : model.ExtFull := by
+orbit. -/
+theorem r6_extFull_of (hX : ∀ i, Finite (S.F.X i)) : S.model.ExtFull := by
   intro ρ W E
-  obtain ⟨x, hx⟩ := r6Orbit_mem E
+  obtain ⟨x, hx⟩ := r6Orbit_mem S hX E
   refine ⟨x, ?_⟩
   ext a
-  show (⟨W, a, 𝟙 W⟩ : Tuple SymTP ρ W) ∈ model.incl ρ W x ↔ a ∈ E
+  show (⟨W, a, 𝟙 W⟩ : Tuple SymTS ρ W) ∈ S.model.incl ρ W x ↔ a ∈ E
   rw [hx]
-  exact r6_mem_orbit_id E a
+  exact r6_mem_orbit_id S E a
+
+/-- `finitely-many-propositions-everywhere`: a proposition is a set of tuples, one for each of
+the finitely many arrows. -/
+theorem r6_finitely_many_propositions_everywhere_of (hX : ∀ i, Finite (S.F.X i)) [Finite S.F.Ob] :
+    S.model.FinitelyManyPropositionsEverywhere := fun {V} _ => by
+  have : ∀ U : S.F.Ob, Finite (V ⟶ U) := fun U => by
+    have := hX V
+    have := hX U
+    have : Finite (S.F.X V → S.F.X U) := inferInstance
+    exact Subtype.finite
+  have : Finite (Set (Σ U : S.F.Ob, PUnit × (V ⟶ U))) := inferInstance
+  show Finite {A : Set (Σ U : S.F.Ob, PUnit × (V ⟶ U)) // _}
+  exact Subtype.finite
+
+end FiniteBase
+
+/-! ### The conditions the point and three meets -/
+
+instance r6_finite_X (i : ptCat.Ob) : Finite (ptCat.X i) := by
+  cases i
+  · exact inferInstanceAs (Finite Unit)
+  · exact inferInstanceAs (Finite (Fin 3))
+
+instance r6_finite_Ob : Finite ptBase.F.Ob := inferInstanceAs (Finite Bool)
+
+theorem r6_finitely_many_propositions_everywhere : model.FinitelyManyPropositionsEverywhere :=
+  r6_finitely_many_propositions_everywhere_of ptBase r6_finite_X
+
+theorem r6_finitely_many_propositions : model.FinitelyManyPropositions :=
+  r6_finitely_many_propositions_everywhere (𝟙 _)
+
+theorem r6_extFull : model.ExtFull := r6_extFull_of ptBase r6_finite_X
 
 /-- `directed-arrows-everywhere`: every arrow leads to the map onto the point. -/
 theorem r6_directed_everywhere : model.DirectedArrowsEverywhere := fun _ =>

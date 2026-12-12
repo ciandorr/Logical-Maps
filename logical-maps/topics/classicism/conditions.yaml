@@ -47,12 +47,16 @@ conditions:
   lean: Classicism.Meta.Intensional.R3.SigmaTrueAtom
 - id: actuality-contingent
   text: The actual-world proposition $a$, the strongest truth, is in the domain; it is necessary at no
-    world, and some arrow does not fix it.
+    world, and some arrow $k$ out of the evaluation object takes it to a proposition false at $k$'s
+    target ($1\notin k\cdot a$).
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 12 December 2026: "some arrow does not fix it"
+  # read literally needs a non-identity arrow from the evaluation object to itself, which the full
+  # two-object chain lacks though it claims the condition; the records' justifications show this
+  # reading, the one the Lean predicate encodes (R3_REPORT.md). No argument uses the clause.
   # cloud/r3-sigma-interpretations (12 December 2026)
   lean: Classicism.Meta.Intensional.R3.ActualityContingent
 - id: irreversible-arrow
   text: Some world sees no world at which the actual-world proposition is true.
-  lean: Classicism.Meta.Intensional.Premodel.IrreversibleArrow
   # cloud/r3-sigma-interpretations (12 December 2026)
   lean: Classicism.Meta.Intensional.R3.IrreversibleArrow
 - id: actual-world-isolated
@@ -342,7 +346,6 @@ conditions:
     k'\cdot q$; and (3) some arrows $l,l'$ out of the evaluation object with a common target have
     $l\cdot q=l'\cdot q$ but $l\cdot p\ne l'\cdot p$. Here $k\cdot p$ is transport, the proposition
     $\{j:j\circ k\in p\}$ at the target.
-  lean: Classicism.Meta.Intensional.Premodel.IndependentPair
   # cloud/r3-sigma-interpretations (12 December 2026)
   lean: Classicism.Meta.Intensional.R3.IndependentPair
 - id: sigma-independent-pair

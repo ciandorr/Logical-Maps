@@ -13,14 +13,19 @@ text: >-
   Possibility; Independence (signature Σ) and Distinctness Maximalism (signature Σ) fail through
   the other relational constants: such a constant $c'$ of type $\tau'$ denotes what the closed pure
   term $\top_{\tau'}$ denotes, and $c'=\top_{\tau'}$ is a true identity that C(Σ) does not prove.
-  The designated constant refutes neither: closed pure terms denote entities fixed by every arrow
-  (Classicism, §3.5, p. 58), whereas some arrow does not fix $a$, so no closed pure term denotes
-  $\lambda\bar x\, .\,a$.
+  These two failures need only the other constants, not the designated ones.
 revisions:
 - date: '2026-10-02'
   by: Claude Opus 5.5 (Anthropic), at Cian Dorr's direction
   note: >-
     The verbatim copies in ten records (finite-support, symmetric and full action models) stated once for the topic. Its B clause is now sigma-true-atom-b, which needs an arrow from which the actual world is out of reach. "$a$ is fixed by no arrow but the identity" became "some arrow does not fix $a$": in a symmetric model the actual-world proposition is the symmetry group, which its members fix, and the conclusion needs only the weaker claim.
+- date: '2026-12-12'
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  note: >-
+    Dropped the closing remark that no closed pure term denotes $\lambda\bar x\, .\,a$. It is false in
+    some models meeting the conditions: in the full two-object chain $W_0\to W_1$ the closed pure
+    sentence $\exists p\,(\Diamond p\wedge\Diamond\neg p)$ denotes the actual-world proposition. No
+    verdict depended on it (found by the Lean work of 12 December 2026, R3_REPORT.md).
 # cloud/r3-sigma-interpretations (12 December 2026): proved in Lean (Classicism/MapR3Arguments.lean),
 # for every intensional action model meeting the conditions. The other failures follow on the map.
 lean:

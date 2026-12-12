@@ -44,7 +44,9 @@ purpose: >-
   local BF do not give necessary Inextensible Comprehension.
 meets:
   crossing-persistent-propositions: >-
-    $p=\{k:k(y)\ne*\}$ and $q=\{k:k(x)\ne*\}$ for distinct individuals $x,y$ of $R$: symmetric, pinned down by $\{y\}$ and $\{x\}$, and persistent, since no arrow out of $E$ or $O$ sends a point other than $*$ to $*$; an injection into $O$ sending $x$ to $*$ is in $p\setminus q$, one sending $y$ to $*$ in $q\setminus p$.
+    $p=\{k:\operatorname{cod}k\ne R,\ k(y)\ne*\}$ and $q=\{k:\operatorname{cod}k\ne R,\ k(x)\ne*\}$ for distinct individuals $x,y$ of $R$: symmetric, pinned down by $\{y\}$ and $\{x\}$, and persistent, since no arrow out of $E$ or $O$ sends a point other than $*$ to $*$ (the root's identity is left out, since some injection into $O$ after it sends $y$ to $*$); an injection into $O$ sending $x$ to $*$ is in $p\setminus q$, one sending $y$ to $*$ in $q\setminus p$.
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 12 December 2026: the root's identity left out of
+  # p and q, which were not persistent with it (found by the Lean proof R5OldNew.entrances_crossing).
   crossing-persistent-propositions-somewhere: >-
     At $R$, as in crossing-persistent-propositions.
   directed-arrows: >-

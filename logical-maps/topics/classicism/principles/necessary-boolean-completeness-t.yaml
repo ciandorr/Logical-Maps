@@ -23,6 +23,8 @@ changes:
     forms added.'
 variants:
 - id: lub
+  lean:
+    ref: Classicism.P.NecBooleanCompletenessTLUB.schemaIn
   name: Least-upper-bound form
   statement: Necessarily, every property of propositions has a least upper bound.
   formal: $\Box\forall X^{tt}\, .\,\exists p\, .\,\operatorname{LUB}_t(p,X)$

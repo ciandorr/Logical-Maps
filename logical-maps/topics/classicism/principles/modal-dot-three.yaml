@@ -5,6 +5,8 @@ statement: 'The axiom .3: of any two propositions, necessarily the first is fals
 formal: $\forall p\,\forall q\, .\,\Box(\Box p\to q)\lor\Box(\Box q\to p)$
 variants:
 - id: no-branching
+  lean:
+    ref: Classicism.P.DotThreeNoBranching.schemaIn
   name: No-branching form
   statement: No two propositions could each be settled true while the other is false.
   formal: $\forall p\,\forall q\, .\,\neg(\Diamond(\Box p\land\neg q)\land\Diamond(\Box q\land\neg p))$
@@ -22,3 +24,4 @@ notes: >-
   arrows out of the evaluation object are comparable, one a left multiple of the other, and in a full
   action model only then. It lies between 5 ([[modal-five-implies-modal-dot-three]]) and .2
   ([[modal-dot-three-implies-modal-dot-two]]), so Maximalism (pure), which refutes .2, refutes it too.
+lean_def: Classicism.P.DotThree.schemaIn

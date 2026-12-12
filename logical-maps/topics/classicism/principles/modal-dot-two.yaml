@@ -5,6 +5,8 @@ statement: 'The Geach axiom, or .2: whatever is possibly necessary is necessaril
 formal: $\forall p\, .\,\Diamond\Box p\to\Box\Diamond p$
 variants:
 - id: convergence
+  lean:
+    ref: Classicism.P.DotTwoConvergence.schemaIn
   name: Convergence form
   statement: No proposition could be settled true while also possibly settled false.
   formal: $\forall p\, .\,\neg(\Diamond\Box p\land\Diamond\Box\neg p)$
@@ -24,3 +26,4 @@ notes: >-
   an action model it holds when any two arrows out of the evaluation object have a common later world, and
   in a full action model only then. It follows from .3 ([[modal-dot-three-implies-modal-dot-two]]), and so from 5, and is inconsistent
   with Maximalism (pure) ([[maximalist-distinctness-incompatible-with-modal-dot-two]]).
+lean_def: Classicism.P.DotTwo.schemaIn

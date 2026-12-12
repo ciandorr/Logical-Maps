@@ -70,8 +70,8 @@ theorem r7_lift {Δ : List (Sentence Signature.pure)} {p : Sentence Signature.pu
   Derivable.weaken (Derivable.rename Ren.ofEmpty h) (List.subset_append_of_subset_right _
     (fun _ h => h))
 
-/-- `□(I_σ → I*_σ)`, from the guard step. -/
 set_option linter.defProp false in
+/-- `□(I_σ → I*_σ)`, from the guard step. -/
 def r7_guard_thm (σ : Ty) :=
   Derivable.impE (Derivable.impE (Derivable.impE
     (Derivable.allEβ (Derivable.allEβ (Derivable.allEβ
@@ -251,3 +251,11 @@ theorem r7_cbc_entails_necessityOfArithmetic :
 end Classicism.Meta
 
 end
+
+-- The shallow steps stay inside Classicism (the gate and the type system); their derivations
+-- above are kernel-checked in any case. (The module also holds their `.derivable`s, which are
+-- metalogical, so the steps are checked by name.)
+#classicism_check Classicism.r7_guard_rel Classicism.r7_ncg_N_rel Classicism.r7_ncg_eq_rel
+  Classicism.r7_ncg_sum_rel Classicism.r7_ncg_prod_rel Classicism.r7_ncg_neg Classicism.r7_ncg_conj
+  Classicism.r7_ncg_disj Classicism.r7_ncg_all_rel Classicism.r7_ncg_final Classicism.r7_wig_cbc_rel
+  Classicism.r7_wig_an_b_rel Classicism.r7_wig_an_potInfE_rel Classicism.r7_wig_an_potInfT_rel

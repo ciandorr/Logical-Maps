@@ -7097,6 +7097,17 @@
     "lines": [318, 320],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
+  "countable-boolean-completeness-implies-necessity-of-arithmetic":
+  {"proofs":
+   [{"name": "Classicism.Meta.r7_cbc_entails_necessityOfArithmetic",
+     "lines": [238, 249],
+     "file": "Classicism/Results/SentenceSchemas/R7ArithmeticHyp.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.countable_boolean_completeness_implies_necessity_of_arithmetic",
+    "lines": [33, 35],
+    "file": "Classicism/MapR7.lean",
+    "axioms": ["propext", "Quot.sound"]}},
   "countable-boolean-completeness-implies-countable-boolean-completeness-t":
   {"proofs":
    [{"name":
@@ -8059,6 +8070,17 @@
     "lines": [214, 216],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
+  "arithmetic-necessitism-and-pure-b-imply-necessity-of-arithmetic":
+  {"proofs":
+   [{"name": "Classicism.Meta.r7_an_pureB_entails_necessityOfArithmetic",
+     "lines": [204, 214],
+     "file": "Classicism/Results/SentenceSchemas/R7ArithmeticHyp.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.arithmetic_necessitism_and_pure_b_imply_necessity_of_arithmetic",
+    "lines": [21, 23],
+    "file": "Classicism/MapR7.lean",
+    "axioms": ["propext", "Quot.sound"]}},
   "arithmetic-necessitism-and-necessary-potential-infinity-t-imply-possible-infinity-t":
   {"proofs":
    [{"name":
@@ -8070,6 +8092,28 @@
     "Classicism.Map.arithmetic_necessitism_and_necessary_potential_infinity_t_imply_possible_infinity_t",
     "lines": [2376, 2378],
     "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "arithmetic-necessitism-and-necessary-potential-infinity-t-imply-necessity-of-arithmetic":
+  {"proofs":
+   [{"name": "Classicism.Meta.r7_an_necPotInfT_entails_necessityOfArithmetic",
+     "lines": [227, 236],
+     "file": "Classicism/Results/SentenceSchemas/R7ArithmeticHyp.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.arithmetic_necessitism_and_necessary_potential_infinity_t_imply_necessity_of_arithmetic",
+    "lines": [29, 31],
+    "file": "Classicism/MapR7.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "arithmetic-necessitism-and-necessary-potential-infinity-e-imply-necessity-of-arithmetic":
+  {"proofs":
+   [{"name": "Classicism.Meta.r7_an_necPotInfE_entails_necessityOfArithmetic",
+     "lines": [216, 225],
+     "file": "Classicism/Results/SentenceSchemas/R7ArithmeticHyp.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.arithmetic_necessitism_and_necessary_potential_infinity_e_imply_necessity_of_arithmetic",
+    "lines": [25, 27],
+    "file": "Classicism/MapR7.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "actuality-incompatible-with-atomlessness":
   {"proofs":

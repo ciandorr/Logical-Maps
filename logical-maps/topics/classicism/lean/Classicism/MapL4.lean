@@ -101,6 +101,26 @@ theorem maximalist_necFiniteRigidity_inconsistent :
     (Consistent.mono (fun a ha => ha.elim Or.inl fun h => Or.inr
       ⟨[Ty.e], by decide, by rw [P.NecFiniteRigidity.listQuoted_single]; exact h⟩) hc)
 
+/-! ### Finite (Weak) Rigidity: the records at `σt`, vectorized, at every relational type -/
+
+/-- `finite-weak-rigidity-implies-tame-rigidity`, at every relational type. -/
+theorem finite_weak_rigidity_implies_tame_rigidity :
+    P.FiniteWeakRigidity.listSchema ⟹ P.TameRigidity.schema :=
+  Entails.mono_right (schema_subset_args _)
+    Proofs.finite_weak_rigidity_implies_tame_rigidity.listEntails
+
+/-- `finite-rigidity-implies-rigid-power`, at every relational type. -/
+theorem finite_rigidity_implies_rigid_power :
+    P.FiniteRigidity.listSchema ⟹ P.RigidPower.schema :=
+  Entails.mono_right (schema_subset_args _)
+    Proofs.finite_rigidity_implies_rigid_power.listEntails
+
+/-- `finite-weak-rigidity-implies-weakly-rigid-power`, at every relational type. -/
+theorem finite_weak_rigidity_implies_weakly_rigid_power :
+    P.FiniteWeakRigidity.listSchema ⟹ P.WeaklyRigidPower.schema :=
+  Entails.mono_right (schema_subset_args _)
+    Proofs.finite_weak_rigidity_implies_weakly_rigid_power.listEntails
+
 end Classicism.Meta
 
 namespace Classicism.Map
@@ -132,5 +152,17 @@ theorem necessary_self_atomicity_necessary_transversal_choice_and_necessary_weak
 /-- `maximalist-distinctness-incompatible-with-necessary-finite-rigidity-r` -/
 theorem maximalist_distinctness_incompatible_with_necessary_finite_rigidity_r : Statements.maximalist_distinctness_incompatible_with_necessary_finite_rigidity_r := by
   map_cert_incompatible maximalist_necFiniteRigidity_inconsistent
+
+/-- `finite-weak-rigidity-implies-tame-rigidity` -/
+theorem finite_weak_rigidity_implies_tame_rigidity : Statements.finite_weak_rigidity_implies_tame_rigidity := by
+  map_cert Meta.finite_weak_rigidity_implies_tame_rigidity
+
+/-- `finite-rigidity-implies-rigid-power` -/
+theorem finite_rigidity_implies_rigid_power : Statements.finite_rigidity_implies_rigid_power := by
+  map_cert Meta.finite_rigidity_implies_rigid_power
+
+/-- `finite-weak-rigidity-implies-weakly-rigid-power` -/
+theorem finite_weak_rigidity_implies_weakly_rigid_power : Statements.finite_weak_rigidity_implies_weakly_rigid_power := by
+  map_cert Meta.finite_weak_rigidity_implies_weakly_rigid_power
 
 end Classicism.Map

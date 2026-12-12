@@ -11,8 +11,8 @@ derived in the object language by the translator and read as an entailment betwe
 the records about self-atoms (kept apart so that the other audits need not rerun).
 -/
 
-#classicism_audit Classicism.Results.Records.L4
-#classicism_types_audit Classicism.Results.Records.L4
+#classicism_audit Classicism.Background.FiniteRelations Classicism.Background.FinitePower Classicism.Results.Records.L4
+#classicism_types_audit Classicism.Background.FiniteRelations Classicism.Background.FinitePower Classicism.Results.Records.L4
 
 set_option maxHeartbeats 0 in
 #classicism_entails_audit Classicism.Results.Records.L4

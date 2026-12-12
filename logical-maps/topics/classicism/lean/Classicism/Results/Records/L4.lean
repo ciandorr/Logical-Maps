@@ -3,6 +3,7 @@ import Classicism.Results.Records.Choice
 import Classicism.Results.Records.Comprehension
 import Classicism.Principles.Rigidity
 import Classicism.Principles.Infinity
+import Classicism.Background.FinitePower
 
 /-!
 # Proofs of map records: rigidity, choice and finiteness (L4, 11–12 December 2026)
@@ -378,5 +379,33 @@ theorem fregean_and_axiom_of_infinity_e_exclude_finite_rigidity :
     FregeanAxiom → AxiomOfInfinityE → FiniteRigidity e → False := fun hF ai fr =>
   ai (fr _ (P.NecBarcan.to_universalRigid (modal_K _ _ (nec% (fregean_barcan (σ := e)))
     (hF FregeanAxiom True ⟨fun _ => trivial, fun _ => hF⟩))))
+
+/-! ## Finite (Weak) Rigidity, Tame Rigidity and the powers
+
+By the Background's `internally-finite-rigid-power` (`Background/FinitePower.lean`): a weakly
+rigid finite relation is rigid, and its two canonical powers are rigid. -/
+
+section finitePowers
+variable {σ : Type} [Ty σ]
+
+/-- `finite-weak-rigidity-implies-tame-rigidity`: a weakly rigid relation is finite, and a weakly
+rigid finite relation is rigid, being its rigid representative. -/
+theorem finite_weak_rigidity_implies_tame_rigidity :
+    FiniteWeakRigidity σ → TameRigidity (σ → Prop) := fun h F hF =>
+  rigid_of_weaklyRigid_finite F hF (h F hF)
+
+/-- `finite-rigidity-implies-rigid-power`: a rigid `F` is finite, and the rigid power of a
+weakly rigid finite relation is rigid. -/
+theorem finite_rigidity_implies_rigid_power :
+    FiniteRigidity σ → RigidPower (σ → Prop) := fun h F hF =>
+  (finite_rigid_power F (weaklyRigid_of_rigid hF) (h F hF)).2
+
+/-- `finite-weak-rigidity-implies-weakly-rigid-power`: a weakly rigid `F` is finite, and its
+weakly rigid power is its rigid power, which is rigid, so weakly rigid. -/
+theorem finite_weak_rigidity_implies_weakly_rigid_power :
+    FiniteWeakRigidity σ → WeaklyRigidPower (σ → Prop) := fun h F hF =>
+  weaklyRigid_of_rigid (finite_weakly_rigid_power F hF (h F hF))
+
+end finitePowers
 
 end Classicism.Proofs

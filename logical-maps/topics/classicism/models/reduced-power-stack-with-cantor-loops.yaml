@@ -147,3 +147,13 @@ arguments:
   text: >-
     Every set of tuples is the actual extension of an entity, for instance of a constant one, so
     an equivalence relation has a transversal, by choice.
+- id: truth-without-nd-necessity
+  choice: free
+  fails: [truths-are-nd-necessary]
+  writeup: reduced-power-stack-with-cantor-loops
+  text: >-
+    Let $w$ have, at every loop, layer-0 truth value 1 and everything else 0; it is true. Let $q$
+    be any truth. After the entrance at $n$, the image of $q$ has as layer 1 at the zero sequence
+    the layer 0 of $q(0)$, whose truth value is 1, so it is not bottom and $q$ is possible there;
+    but the image of $w$ is false there, its layer-0 forecast being 0. This holds at every $n$, so
+    $\Box(\Diamond q\to w)$ fails, by the lemma on necessity. So the truth $w$ is not ND-necessary.

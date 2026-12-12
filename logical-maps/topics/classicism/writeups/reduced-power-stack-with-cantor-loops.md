@@ -265,3 +265,13 @@ constant one, so a transversal of an equivalence relation exists by the axiom of
 Weakly Inextensible Comprehension is a closed sentence, so it is necessarily false here. The Barcan formulas beyond what the map derives, the
 modal logic of $\Box$ (.2 and McKinsey, which the stack settles), Intensional Choice and the
 signature principles other than No Contingency are not examined.
+
+## Truths that are not ND-necessary
+
+Let $w$ be as above: at every loop, layer-0 truth value 1 and everything else 0. It is true. For any
+true $q$ and any $n$ at which $h_nq$ is defined, $(h_nq)(0)=h_n(q(0))$ has as layer 1 the layer 0 of
+$q(0)$, with truth value 1, so $h_nq\ne\bot$ and $\Diamond q$ is true under the entrance $h_n$. But
+$(h_nw)(0)$ has layer-0 truth value the forecast of $w(0)$ at $n$, which is 0, so $w$ is false
+there. By the lemma on necessity $\Box(\Diamond q\to w)$ is false, for every true $q$. So $w$ is not
+ND-necessary ($\Box_{\ne}w:=\exists q\, .\,q\land\Box(\Diamond q\to w)$), and Truths are ND-necessary
+fails; so does Everything Entails Its ND-Necessity, which implies it.

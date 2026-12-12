@@ -205,6 +205,10 @@ lean:
     infinitely-many-individuals: Classicism.Meta.Intensional.FiniteCompression.infinitelyManyIndividuals
     separable-collapses: Classicism.Meta.Intensional.FiniteCompression.separable
     hull-conditions: Classicism.Meta.Intensional.FiniteCompression.hullConditions
+    # cloud/r5-coalesced-symmetric (12 December 2026)
+    infinitely-many-individuals-everywhere: Classicism.Meta.Intensional.R5SymMeets.compression_infinitelyManyIndividualsEverywhere
+    finite-pinning: Classicism.Meta.Intensional.R5SymMeets.compression_finitePinning
+    finite-extension-properties-everywhere: Classicism.Meta.Intensional.R5SymMeets.compression_finiteExtensionPropertiesEverywhere
   verdicts:
   - holds: tame-rigidity-r
     ref: Classicism.Map.Models.symmetric_finite_compression_entrance.tame_rigidity_r

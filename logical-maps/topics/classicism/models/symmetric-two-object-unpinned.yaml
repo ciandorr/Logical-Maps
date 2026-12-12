@@ -357,6 +357,10 @@ lean:
     separable-collapses: Classicism.Meta.Intensional.SymIdeal.two_separable
     actual-world-isolated: Classicism.Meta.Intensional.SymIdeal.two_actualWorldIsolated
     hull-conditions: Classicism.Meta.Intensional.SymIdeal.two_hullConditions
+    # cloud/r5-coalesced-symmetric (12 December 2026)
+    infinitely-many-individuals-everywhere: Classicism.Meta.Intensional.R5SymMeets.Two.infinitelyManyIndividualsEverywhere
+    infinitely-many-propositions-everywhere: Classicism.Meta.Intensional.R5SymMeets.Two.infinitelyManyPropositionsEverywhere
+    finite-extension-properties-everywhere: Classicism.Meta.Intensional.R5SymMeets.Two.finiteExtensionPropertiesEverywhere
   verdicts:
   - holds: necessary-boolean-completeness-r
     ref: Classicism.Map.Models.symmetric_two_object_unpinned.necessary_boolean_completeness_r

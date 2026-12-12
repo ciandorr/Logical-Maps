@@ -315,6 +315,7 @@ lean:
     - Classicism.Models.R5OldNewEntrances
     - Classicism.Models.R5PairedSites
     - Classicism.Models.R5CoalescedAllMapsS5
+    - Classicism.Models.R5SymmetricMeets
     holds: ({model}).IsModel ∧ ({model}).HoldsAx {def}
     fails: ({model}).IsModel ∧ ¬ ({model}).HoldsAx {def}
     relative_categories: [signature]

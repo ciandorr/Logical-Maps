@@ -1380,6 +1380,16 @@
     "lines": [1948, 1950],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
+  "pure-distinctness-implies-infinity-t":
+  {"proofs":
+   [{"name": "Classicism.Meta.distinctness_entails_infinityT",
+     "lines": [74, 91],
+     "file": "Classicism/Results/Other/L5Infinity.lean"}],
+   "certificate":
+   {"name": "Classicism.Map.pure_distinctness_implies_infinity_t",
+    "lines": [161, 163],
+    "file": "Classicism/MapL5.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "pure-distinctness-and-separated-structure-imply-signature-distinctness":
   {"proofs":
    [{"name":
@@ -1624,7 +1634,7 @@
    "certificate":
    {"name":
     "Classicism.Map.possibility_and_necessary_self_atoms_are_strong_atoms_t_incompatible",
-    "lines": [147, 149],
+    "lines": [150, 152],
     "file": "Classicism/MapL5.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "possibility-and-necessary-self-atoms-are-atoms-t-incompatible":
@@ -1635,7 +1645,7 @@
    "certificate":
    {"name":
     "Classicism.Map.possibility_and_necessary_self_atoms_are_atoms_t_incompatible",
-    "lines": [143, 145],
+    "lines": [146, 148],
     "file": "Classicism/MapL5.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "possibility-and-necessary-rigid-power-incompatible":
@@ -2261,7 +2271,7 @@
    "certificate":
    {"name":
     "Classicism.Map.no_pure_contingency_and_finite_weak_rigidity_imply_necessary_finite_weak_rigidity",
-    "lines": [115, 117],
+    "lines": [118, 120],
     "file": "Classicism/MapL5.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "no-pure-contingency-and-finite-weak-inextensibility-imply-necessary-finite-weak-inextensibility":
@@ -2269,7 +2279,7 @@
    "certificate":
    {"name":
     "Classicism.Map.no_pure_contingency_and_finite_weak_inextensibility_imply_necessary_finite_weak_inextensibility",
-    "lines": [123, 125],
+    "lines": [126, 128],
     "file": "Classicism/MapL5.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "no-pure-contingency-and-finite-rigidity-imply-necessary-finite-rigidity":
@@ -2277,7 +2287,7 @@
    "certificate":
    {"name":
     "Classicism.Map.no_pure_contingency_and_finite_rigidity_imply_necessary_finite_rigidity",
-    "lines": [111, 113],
+    "lines": [114, 116],
     "file": "Classicism/MapL5.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "no-pure-contingency-and-finite-inextensibility-imply-necessary-finite-inextensibility":
@@ -2285,7 +2295,7 @@
    "certificate":
    {"name":
     "Classicism.Map.no_pure_contingency_and_finite_inextensibility_imply_necessary_finite_inextensibility",
-    "lines": [119, 121],
+    "lines": [122, 124],
     "file": "Classicism/MapL5.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "no-pure-contingency-and-extensionality-imply-necessary-extensionality":
@@ -4413,12 +4423,12 @@
      "file": "Classicism/Results/Records/L5.lean"},
     {"name":
      "Classicism.Meta.necessary_finite_weak_rigidity_implies_necessary_weakly_rigid_power",
-     "lines": [97, 101],
+     "lines": [100, 104],
      "file": "Classicism/MapL5.lean"}],
    "certificate":
    {"name":
     "Classicism.Map.necessary_finite_weak_rigidity_implies_necessary_weakly_rigid_power",
-    "lines": [135, 137],
+    "lines": [138, 140],
     "file": "Classicism/MapL5.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-finite-weak-rigidity-implies-necessary-tame-rigidity":
@@ -4429,12 +4439,12 @@
      "file": "Classicism/Results/Records/L5.lean"},
     {"name":
      "Classicism.Meta.necessary_finite_weak_rigidity_implies_necessary_tame_rigidity",
-     "lines": [91, 95],
+     "lines": [94, 98],
      "file": "Classicism/MapL5.lean"}],
    "certificate":
    {"name":
     "Classicism.Map.necessary_finite_weak_rigidity_implies_necessary_tame_rigidity",
-    "lines": [131, 133],
+    "lines": [134, 136],
     "file": "Classicism/MapL5.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-finite-weak-rigidity-implies-necessary-finite-rigidity":
@@ -4505,12 +4515,12 @@
      "file": "Classicism/Results/Records/L5.lean"},
     {"name":
      "Classicism.Meta.necessary_finite_rigidity_implies_necessary_rigid_power",
-     "lines": [85, 89],
+     "lines": [88, 92],
      "file": "Classicism/MapL5.lean"}],
    "certificate":
    {"name":
     "Classicism.Map.necessary_finite_rigidity_implies_necessary_rigid_power",
-    "lines": [127, 129],
+    "lines": [130, 132],
     "file": "Classicism/MapL5.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-finite-inextensibility-r-implies-finite-inextensibility-r":
@@ -6171,7 +6181,7 @@
    "certificate":
    {"name":
     "Classicism.Map.maximalism_incompatible_with_self_atoms_are_atoms_t",
-    "lines": [139, 141],
+    "lines": [142, 144],
     "file": "Classicism/MapL5.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "maximalism-implies-arithmetic-necessitism":
@@ -7589,7 +7599,7 @@
      "file": "Classicism/Results/Other/L5Forcing.lean"}],
    "certificate":
    {"name": "Classicism.Map.atomlessness_incompatible_with_forcing_possibilism",
-    "lines": [151, 156],
+    "lines": [154, 159],
     "file": "Classicism/MapL5.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "atomlessness-implies-infinity-t":

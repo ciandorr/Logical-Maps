@@ -76,6 +76,8 @@ Ty-parameter, also its list form: `P.listQuoted`, the instance at a list of type
   Classicism.P.FiniteWeakRigidity Classicism.P.NecFiniteWeakRigidity
   Classicism.P.FiniteInextensibility Classicism.P.NecFiniteInextensibility
   Classicism.P.FiniteWeakInextensibility Classicism.P.NecFiniteWeakInextensibility
+  Classicism.P.Grz Classicism.P.NecGrz Classicism.P.Irrecoverability
+  Classicism.P.NecIrrecoverability Classicism.P.EverythingEntailsItsNDNecessity
   -- the equivalent forms (`Principles/`)
   Classicism.P.ModalKDual Classicism.P.ModalTDual Classicism.P.ModalFourDual
   Classicism.P.ConverseBarcanDual Classicism.P.ModalBDual Classicism.P.NecModalBDual
@@ -90,6 +92,8 @@ Ty-parameter, also its list form: `P.listQuoted`, the instance at a list of type
   Classicism.P.NecBarcanTDual Classicism.P.AtomicityTDual
   Classicism.P.BooleanCompletenessTLUB Classicism.P.StrongAtomicityTDual
   Classicism.P.NecStrongAtomicityTDual Classicism.P.TruthsAreNDNecessaryDual
+  Classicism.P.GrzStandard Classicism.P.GrzSelfRecurrence
+  Classicism.P.IrrecoverabilityNeighbourhood
   -- the form of Arithmetic Necessitism (`Principles/Arithmetic.lean`)
   Classicism.P.ArithmeticNecessitismDistinctness
   -- the forms of Potential Infinity (`Principles/Infinity.lean`)

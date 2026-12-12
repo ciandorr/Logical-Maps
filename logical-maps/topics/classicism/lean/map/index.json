@@ -2046,6 +2046,17 @@
     "lines": [1778, 1780],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
+  "no-pure-contingency-and-irrecoverability-imply-necessary-irrecoverability":
+  {"proofs":
+   [{"name": "Classicism.Meta.npc_union_entails_box_pure",
+     "lines": [73, 77],
+     "file": "Classicism/Results/SentenceSchemas/Contingency.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.no_pure_contingency_and_irrecoverability_imply_necessary_irrecoverability",
+    "lines": [2626, 2628],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
   "no-pure-contingency-and-intensional-choice-imply-necessary-intensional-choice":
   {"proofs":
    [{"name": "Classicism.Meta.npc_union_entails_box_pure",
@@ -2066,6 +2077,16 @@
    {"name":
     "Classicism.Map.no_pure_contingency_and_inextensible_comprehension_imply_necessary_inextensible_comprehension",
     "lines": [1434, 1436],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "no-pure-contingency-and-grz-imply-necessary-grz":
+  {"proofs":
+   [{"name": "Classicism.Meta.npc_union_entails_box_pure",
+     "lines": [73, 77],
+     "file": "Classicism/Results/SentenceSchemas/Contingency.lean"}],
+   "certificate":
+   {"name": "Classicism.Map.no_pure_contingency_and_grz_imply_necessary_grz",
+    "lines": [2622, 2624],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "no-pure-contingency-and-gallin-comprehension-imply-necessary-gallin-comprehension":
@@ -2724,6 +2745,30 @@
    {"name":
     "Classicism.Map.necessary_truths_are_nd_necessary_implies_truths_are_nd_necessary",
     "lines": [2000, 2002],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "necessary-truths-are-nd-necessary-implies-everything-entails-its-nd-necessity":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.necessary_truths_are_nd_necessary_implies_everything_entails_its_nd_necessity",
+     "lines": [378, 382],
+     "file": "Classicism/Results/Records/Necessity.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.necessary_truths_are_nd_necessary_implies_everything_entails_its_nd_necessity",
+    "lines": [2578, 2580],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "necessary-truths-are-nd-necessary-and-necessary-irrecoverability-imply-necessary-grz":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.necessary_truths_are_nd_necessary_and_necessary_irrecoverability_imply_necessary_grz",
+     "lines": [464, 471],
+     "file": "Classicism/Results/Records/Necessity.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.necessary_truths_are_nd_necessary_and_necessary_irrecoverability_imply_necessary_grz",
+    "lines": [2618, 2620],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-truth-implies-two-hat-necessity-implies-truth-implies-two-hat-necessity":
@@ -3943,6 +3988,18 @@
     "lines": [639, 641],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
+  "necessary-irrecoverability-implies-irrecoverability":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.necessary_irrecoverability_implies_irrecoverability",
+     "lines": [403, 405],
+     "file": "Classicism/Results/Records/Necessity.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.necessary_irrecoverability_implies_irrecoverability",
+    "lines": [2594, 2596],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
   "necessary-intensional-choice-r-implies-intensional-choice-r":
   {"proofs":
    [{"name":
@@ -3977,6 +4034,39 @@
    {"name":
     "Classicism.Map.necessary_inextensible_comprehension_implies_necessary_wic",
     "lines": [1382, 1384],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "necessary-grz-implies-necessary-truths-are-nd-necessary":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.necessary_grz_implies_necessary_truths_are_nd_necessary",
+     "lines": [456, 462],
+     "file": "Classicism/Results/Records/Necessity.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.necessary_grz_implies_necessary_truths_are_nd_necessary",
+    "lines": [2614, 2616],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "necessary-grz-implies-necessary-irrecoverability":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.necessary_grz_implies_necessary_irrecoverability",
+     "lines": [406, 408],
+     "file": "Classicism/Results/Records/Necessity.lean"}],
+   "certificate":
+   {"name": "Classicism.Map.necessary_grz_implies_necessary_irrecoverability",
+    "lines": [2598, 2600],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "necessary-grz-implies-grz":
+  {"proofs":
+   [{"name": "Classicism.Proofs.necessary_grz_implies_grz",
+     "lines": [401, 402],
+     "file": "Classicism/Results/Records/Necessity.lean"}],
+   "certificate":
+   {"name": "Classicism.Map.necessary_grz_implies_grz",
+    "lines": [2590, 2592],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "necessary-gallin-comprehension-implies-necessary-strong-actuality":
@@ -5918,6 +6008,27 @@
     "lines": [426, 428],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
+  "grz-implies-irrecoverability":
+  {"proofs":
+   [{"name": "Classicism.Proofs.grz_implies_irrecoverability",
+     "lines": [397, 399],
+     "file": "Classicism/Results/Records/Necessity.lean"}],
+   "certificate":
+   {"name": "Classicism.Map.grz_implies_irrecoverability",
+    "lines": [2586, 2588],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "grz-implies-everything-entails-its-nd-necessity":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.grz_implies_everything_entails_its_nd_necessity",
+     "lines": [425, 429],
+     "file": "Classicism/Results/Records/Necessity.lean"}],
+   "certificate":
+   {"name": "Classicism.Map.grz_implies_everything_entails_its_nd_necessity",
+    "lines": [2602, 2604],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
   "gallin-comprehension-implies-strong-actuality":
   {"proofs":
    [{"name": "Classicism.Proofs.gallin_comprehension_implies_strong_actuality",
@@ -6267,6 +6378,30 @@
    "certificate":
    {"name": "Classicism.Map.extensionality_r_implies_actuality",
     "lines": [338, 340],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "everything-entails-its-nd-necessity-implies-truths-are-nd-necessary":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.everything_entails_its_nd_necessity_implies_truths_are_nd_necessary",
+     "lines": [374, 376],
+     "file": "Classicism/Results/Records/Necessity.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.everything_entails_its_nd_necessity_implies_truths_are_nd_necessary",
+    "lines": [2574, 2576],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "everything-entails-its-nd-necessity-and-irrecoverability-imply-grz":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.everything_entails_its_nd_necessity_and_irrecoverability_imply_grz",
+     "lines": [445, 448],
+     "file": "Classicism/Results/Records/Necessity.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.everything_entails_its_nd_necessity_and_irrecoverability_imply_grz",
+    "lines": [2606, 2608],
     "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "distinctness-signature-r-implies-witnessed-possibility-r":
@@ -6739,6 +6874,28 @@
     "Classicism.Map.barcan_t_and_necessary_actuality_imply_self_atomicity_t",
     "lines": [209, 211],
     "file": "Classicism/MapAtoms.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "barcan-t-and-grz-imply-necessary-grz":
+  {"proofs":
+   [{"name": "Classicism.Proofs.barcan_t_and_grz_imply_necessary_grz",
+     "lines": [450, 454],
+     "file": "Classicism/Results/Records/Necessity.lean"}],
+   "certificate":
+   {"name": "Classicism.Map.barcan_t_and_grz_imply_necessary_grz",
+    "lines": [2610, 2612],
+    "file": "Classicism/Map.lean",
+    "axioms": ["propext", "Quot.sound"]}},
+  "barcan-t-and-everything-entails-its-nd-necessity-imply-necessary-truths-are-nd-necessary":
+  {"proofs":
+   [{"name":
+     "Classicism.Proofs.barcan_t_and_everything_entails_its_nd_necessity_imply_necessary_truths_are_nd_necessary",
+     "lines": [384, 388],
+     "file": "Classicism/Results/Records/Necessity.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.barcan_t_and_everything_entails_its_nd_necessity_imply_necessary_truths_are_nd_necessary",
+    "lines": [2582, 2584],
+    "file": "Classicism/Map.lean",
     "axioms": ["propext", "Quot.sound"]}},
   "barcan-relational-implies-barcan-t":
   {"proofs":
@@ -31575,7 +31732,7 @@
       "lines": [205, 207],
       "file": "Classicism/Principles/Coarse.lean"},
      {"name": "Classicism.P.TractarianismDual.listQuoted",
-      "lines": [85, 85],
+      "lines": [87, 87],
       "file": "Classicism/Certified/Schemas.lean"}],
     "certificate":
     {"name": "Classicism.Map.tractarianism_r.dual_polyadic",
@@ -31857,7 +32014,7 @@
       "lines": [226, 227],
       "file": "Classicism/Principles/Coarse.lean"},
      {"name": "Classicism.P.NecTractarianismDual.listQuoted",
-      "lines": [86, 86],
+      "lines": [88, 88],
       "file": "Classicism/Certified/Schemas.lean"}],
     "certificate":
     {"name": "Classicism.Map.necessary_tractarianism_r.dual_polyadic",
@@ -32179,7 +32336,7 @@
       "lines": [117, 118],
       "file": "Classicism/Principles/Coarse.lean"},
      {"name": "Classicism.P.NecNecessityOfDistinctnessDual.listQuoted",
-      "lines": [83, 83],
+      "lines": [85, 85],
       "file": "Classicism/Certified/Schemas.lean"}],
     "certificate":
     {"name": "Classicism.Map.necessary_distinctness_necessary_r.dual_polyadic",
@@ -32302,7 +32459,7 @@
       "lines": [155, 156],
       "file": "Classicism/Principles/Coarse.lean"},
      {"name": "Classicism.P.NecBarcanDual.listQuoted",
-      "lines": [84, 84],
+      "lines": [86, 86],
       "file": "Classicism/Certified/Schemas.lean"}],
     "certificate":
     {"name": "Classicism.Map.necessary_barcan_r.dual_polyadic",
@@ -32390,6 +32547,68 @@
     "certificate":
     {"name": "Classicism.Map.modal_b.dual",
      "lines": [1209, 1212],
+     "file": "Classicism/Map.lean",
+     "axioms": ["propext", "Quot.sound"]}}},
+  "irrecoverability":
+  {"neighbourhood":
+   {"proofs":
+    [{"name": "Classicism.P.Irrecoverability.to_neighbourhood",
+      "lines": [376, 379],
+      "file": "Classicism/Principles/Coarse.lean"},
+     {"name": "Classicism.P.Irrecoverability.of_neighbourhood",
+      "lines": [380, 382],
+      "file": "Classicism/Principles/Coarse.lean"}],
+    "definitions":
+    [{"name": "Classicism.P.Irrecoverability",
+      "lines": [337, 339],
+      "file": "Classicism/Principles/Coarse.lean"},
+     {"name": "Classicism.P.IrrecoverabilityNeighbourhood",
+      "lines": [340, 343],
+      "file": "Classicism/Principles/Coarse.lean"}],
+    "certificate":
+    {"name": "Classicism.Map.irrecoverability.neighbourhood",
+     "lines": [2640, 2643],
+     "file": "Classicism/Map.lean",
+     "axioms": ["propext", "Quot.sound"]}}},
+  "grz":
+  {"standard":
+   {"proofs":
+    [{"name": "Classicism.P.Grz.to_standard",
+      "lines": [259, 262],
+      "file": "Classicism/Principles/Coarse.lean"},
+     {"name": "Classicism.P.Grz.of_standard",
+      "lines": [270, 273],
+      "file": "Classicism/Principles/Coarse.lean"}],
+    "definitions":
+    [{"name": "Classicism.P.Grz",
+      "lines": [246, 247],
+      "file": "Classicism/Principles/Coarse.lean"},
+     {"name": "Classicism.P.GrzStandard",
+      "lines": [248, 249],
+      "file": "Classicism/Principles/Coarse.lean"}],
+    "certificate":
+    {"name": "Classicism.Map.grz.standard",
+     "lines": [2630, 2633],
+     "file": "Classicism/Map.lean",
+     "axioms": ["propext", "Quot.sound"]}},
+   "self-recurrence":
+   {"proofs":
+    [{"name": "Classicism.P.Grz.to_self_recurrence",
+      "lines": [296, 303],
+      "file": "Classicism/Principles/Coarse.lean"},
+     {"name": "Classicism.P.Grz.of_self_recurrence",
+      "lines": [330, 332],
+      "file": "Classicism/Principles/Coarse.lean"}],
+    "definitions":
+    [{"name": "Classicism.P.Grz",
+      "lines": [246, 247],
+      "file": "Classicism/Principles/Coarse.lean"},
+     {"name": "Classicism.P.GrzSelfRecurrence",
+      "lines": [250, 251],
+      "file": "Classicism/Principles/Coarse.lean"}],
+    "certificate":
+    {"name": "Classicism.Map.grz.self_recurrence",
+     "lines": [2635, 2638],
      "file": "Classicism/Map.lean",
      "axioms": ["propext", "Quot.sound"]}}},
   "functionality-r":
@@ -32521,7 +32740,7 @@
       "lines": [100, 101],
       "file": "Classicism/Principles/Coarse.lean"},
      {"name": "Classicism.P.NecessityOfDistinctnessDual.listQuoted",
-      "lines": [83, 83],
+      "lines": [85, 85],
       "file": "Classicism/Certified/Schemas.lean"}],
     "certificate":
     {"name": "Classicism.Map.distinctness_necessary_r.dual_polyadic",
@@ -32665,7 +32884,7 @@
       "lines": [134, 135],
       "file": "Classicism/Principles/Coarse.lean"},
      {"name": "Classicism.P.BarcanDual.listQuoted",
-      "lines": [84, 84],
+      "lines": [86, 86],
       "file": "Classicism/Certified/Schemas.lean"}],
     "certificate":
     {"name": "Classicism.Map.barcan_r.dual_polyadic",
@@ -32917,7 +33136,7 @@
    "file": "Classicism/Principles/Lattice.lean"},
   "Classicism.P.TwoHatImpliesNdNecessity":
   {"name": "Classicism.P.TwoHatImpliesNdNecessity",
-   "lines": [64, 65],
+   "lines": [68, 69],
    "file": "Classicism/Principles/Schematic.lean"},
   "Classicism.P.TruthsAreNDNecessaryDual":
   {"name": "Classicism.P.TruthsAreNDNecessaryDual",
@@ -32929,11 +33148,11 @@
    "file": "Classicism/Principles/Schematic.lean"},
   "Classicism.P.TruthImpliesTwoHatNecessity":
   {"name": "Classicism.P.TruthImpliesTwoHatNecessity",
-   "lines": [58, 59],
+   "lines": [62, 63],
    "file": "Classicism/Principles/Schematic.lean"},
   "Classicism.P.TruthImpliesFiveNecessity":
   {"name": "Classicism.P.TruthImpliesFiveNecessity",
-   "lines": [56, 57],
+   "lines": [60, 61],
    "file": "Classicism/Principles/Schematic.lean"},
   "Classicism.P.TransversalChoice":
   {"name": "Classicism.P.TransversalChoice",
@@ -33021,7 +33240,7 @@
    "file": "Classicism/Principles/Lattice.lean"},
   "Classicism.P.S5Op":
   {"name": "Classicism.P.S5Op",
-   "lines": [49, 52],
+   "lines": [53, 56],
    "file": "Classicism/Principles/Schematic.lean"},
   "Classicism.P.RigidRigidity":
   {"name": "Classicism.P.RigidRigidity",
@@ -33153,19 +33372,19 @@
    "file": "Classicism/Principles/Lattice.lean"},
   "Classicism.P.NecTwoHatImpliesNdNecessity":
   {"name": "Classicism.P.NecTwoHatImpliesNdNecessity",
-   "lines": [77, 78],
+   "lines": [81, 82],
    "file": "Classicism/Principles/Schematic.lean"},
   "Classicism.P.NecTruthsAreNDNecessary":
   {"name": "Classicism.P.NecTruthsAreNDNecessary",
-   "lines": [67, 68],
+   "lines": [71, 72],
    "file": "Classicism/Principles/Schematic.lean"},
   "Classicism.P.NecTruthImpliesTwoHatNecessity":
   {"name": "Classicism.P.NecTruthImpliesTwoHatNecessity",
-   "lines": [71, 72],
+   "lines": [75, 76],
    "file": "Classicism/Principles/Schematic.lean"},
   "Classicism.P.NecTruthImpliesFiveNecessity":
   {"name": "Classicism.P.NecTruthImpliesFiveNecessity",
-   "lines": [69, 70],
+   "lines": [73, 74],
    "file": "Classicism/Principles/Schematic.lean"},
   "Classicism.P.NecTransversalChoice":
   {"name": "Classicism.P.NecTransversalChoice",
@@ -33335,6 +33554,10 @@
   {"name": "Classicism.P.NecModalB",
    "lines": [51, 52],
    "file": "Classicism/Principles/Coarse.lean"},
+  "Classicism.P.NecIrrecoverability":
+  {"name": "Classicism.P.NecIrrecoverability",
+   "lines": [384, 385],
+   "file": "Classicism/Principles/Coarse.lean"},
   "Classicism.P.NecIntensionalChoice":
   {"name": "Classicism.P.NecIntensionalChoice",
    "lines": [95, 96],
@@ -33343,6 +33566,10 @@
   {"name": "Classicism.P.NecInextensibleComprehension",
    "lines": [86, 87],
    "file": "Classicism/Principles/Comprehension.lean"},
+  "Classicism.P.NecGrz":
+  {"name": "Classicism.P.NecGrz",
+   "lines": [334, 335],
+   "file": "Classicism/Principles/Coarse.lean"},
   "Classicism.P.NecGallinExtensionalComprehension":
   {"name": "Classicism.P.NecGallinExtensionalComprehension",
    "lines": [49, 51],
@@ -33369,11 +33596,11 @@
    "file": "Classicism/Principles/Extensionality.lean"},
   "Classicism.P.NecFiveImpliesTwoHatNecessity":
   {"name": "Classicism.P.NecFiveImpliesTwoHatNecessity",
-   "lines": [73, 74],
+   "lines": [77, 78],
    "file": "Classicism/Principles/Schematic.lean"},
   "Classicism.P.NecFiveImpliesNdNecessity":
   {"name": "Classicism.P.NecFiveImpliesNdNecessity",
-   "lines": [75, 76],
+   "lines": [79, 80],
    "file": "Classicism/Principles/Schematic.lean"},
   "Classicism.P.NecFiniteWeakRigidity":
   {"name": "Classicism.P.NecFiniteWeakRigidity",
@@ -33551,6 +33778,14 @@
   {"name": "Classicism.P.ModalB",
    "lines": [28, 29],
    "file": "Classicism/Principles/Coarse.lean"},
+  "Classicism.P.IrrecoverabilityNeighbourhood":
+  {"name": "Classicism.P.IrrecoverabilityNeighbourhood",
+   "lines": [340, 343],
+   "file": "Classicism/Principles/Coarse.lean"},
+  "Classicism.P.Irrecoverability":
+  {"name": "Classicism.P.Irrecoverability",
+   "lines": [337, 339],
+   "file": "Classicism/Principles/Coarse.lean"},
   "Classicism.P.Intensionality":
   {"name": "Classicism.P.Intensionality",
    "lines": [58, 59],
@@ -33569,8 +33804,20 @@
    "file": "Classicism/Principles/Comprehension.lean"},
   "Classicism.P.Hat":
   {"name": "Classicism.P.Hat",
-   "lines": [45, 46],
+   "lines": [49, 50],
    "file": "Classicism/Principles/Schematic.lean"},
+  "Classicism.P.GrzStandard":
+  {"name": "Classicism.P.GrzStandard",
+   "lines": [248, 249],
+   "file": "Classicism/Principles/Coarse.lean"},
+  "Classicism.P.GrzSelfRecurrence":
+  {"name": "Classicism.P.GrzSelfRecurrence",
+   "lines": [250, 251],
+   "file": "Classicism/Principles/Coarse.lean"},
+  "Classicism.P.Grz":
+  {"name": "Classicism.P.Grz",
+   "lines": [246, 247],
+   "file": "Classicism/Principles/Coarse.lean"},
   "Classicism.P.GallinExtensionalComprehension":
   {"name": "Classicism.P.GallinExtensionalComprehension",
    "lines": [45, 48],
@@ -33601,11 +33848,11 @@
    "file": "Classicism/Principles/Extensionality.lean"},
   "Classicism.P.FiveImpliesTwoHatNecessity":
   {"name": "Classicism.P.FiveImpliesTwoHatNecessity",
-   "lines": [60, 61],
+   "lines": [64, 65],
    "file": "Classicism/Principles/Schematic.lean"},
   "Classicism.P.FiveImpliesNdNecessity":
   {"name": "Classicism.P.FiveImpliesNdNecessity",
-   "lines": [62, 63],
+   "lines": [66, 67],
    "file": "Classicism/Principles/Schematic.lean"},
   "Classicism.P.FiniteWeakRigidity":
   {"name": "Classicism.P.FiniteWeakRigidity",
@@ -33635,6 +33882,10 @@
   {"name": "Classicism.P.Existence",
    "lines": [91, 94],
    "file": "Classicism/Principles/Base.lean"},
+  "Classicism.P.EverythingEntailsItsNDNecessity":
+  {"name": "Classicism.P.EverythingEntailsItsNDNecessity",
+   "lines": [39, 41],
+   "file": "Classicism/Principles/Schematic.lean"},
   "Classicism.P.EquivRel":
   {"name": "Classicism.P.EquivRel",
    "lines": [70, 72],
@@ -33669,11 +33920,11 @@
    "file": "Classicism/Principles/Schematic.lean"},
   "Classicism.P.BoxHH":
   {"name": "Classicism.P.BoxHH",
-   "lines": [47, 48],
+   "lines": [51, 52],
    "file": "Classicism/Principles/Schematic.lean"},
   "Classicism.P.Box5":
   {"name": "Classicism.P.Box5",
-   "lines": [53, 54],
+   "lines": [57, 58],
    "file": "Classicism/Principles/Schematic.lean"},
   "Classicism.P.BooleanCompletenessTLUB":
   {"name": "Classicism.P.BooleanCompletenessTLUB",

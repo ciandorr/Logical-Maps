@@ -32,6 +32,10 @@ notes: >-
   along the chain.
 variants:
 - id: neighbourhood
+  lean:
+    ref: Classicism.P.IrrecoverabilityNeighbourhood.schemaIn
+    equivalence_ref: Classicism.Map.irrecoverability.neighbourhood
+    status: verified
   name: Neighbourhood form
   statement: >-
     Every truth could be true in such a way that, once it has been given up, it is lost for good at every world
@@ -43,3 +47,4 @@ variants:
     p$, the official matrix gives $\Box(\neg\Diamond q\to\neg p)$, and since $\neg\Diamond q\to\Box\neg\Diamond
     q$ by 4, it gives $\Box(\neg\Diamond q\to\Box\neg p)$. Form to official: $\Box(\neg\Diamond q\to\Box\neg
     p)$ gives $\Box(\neg\Diamond q\to\neg p)$ by T, which is $\Box(p\to\Diamond q)$.
+lean_def: Classicism.P.Irrecoverability.schemaIn

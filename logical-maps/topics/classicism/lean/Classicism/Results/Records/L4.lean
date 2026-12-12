@@ -4,6 +4,7 @@ import Classicism.Results.Records.Comprehension
 import Classicism.Principles.Rigidity
 import Classicism.Principles.Infinity
 import Classicism.Background.FinitePower
+import Classicism.Certified.Analysis
 
 /-!
 # Proofs of map records: rigidity, choice and finiteness (L4, 11–12 December 2026)
@@ -407,5 +408,285 @@ theorem finite_weak_rigidity_implies_weakly_rigid_power :
   weaklyRigid_of_rigid (finite_weakly_rigid_power F hF (h F hF))
 
 end finitePowers
+
+/-! ## Finitude (December 2026)
+
+`finitude-r` (`Principles/Rigidity.lean`, from `cloud/l1-principles`): `Finite(λx̄. ⊤)`, its
+list form the map's principle. The records below are stated at `σ` (or at a relational `τ`)
+and certified in list form. The key lemma is `finitude_not_istar`: Finitude at the type
+`(σt)t` of the numbers counted at `σ` makes them finitely many, and then, by Dedekind
+finiteness (`dedekind_finite`), successor is not injective on them or zero is a successor:
+`I*_σ` fails. By `potential-infinity-forms` it follows that Finitude there excludes Potential
+Infinity at `σ`, and that Finitude at `σ` is necessary (`finitude_box`): were `λx. ⊤` possibly
+infinite, Potential Infinity would hold at `σ`. -/
+
+section finitude
+variable {σ : Type} [Ty σ]
+
+/-- **Finitude at the type of the numbers excludes `I*_σ`**: the numbers counted at `σ` are a
+finite property, which `Suc` maps injectively into itself, missing `𝟎`. -/
+theorem finitude_not_istar : Finitude ((σ → Prop) → Prop) → IStar σ → False := fun h hI =>
+  (dedekind_finite (λ n : (σ → Prop) → Prop ↦ FiniteCardinality n) SucCard
+    (finiteRel_subset _ _ h fun _ _ => trivial)
+    (fun x hx => finiteCardinality_suc x hx)
+    (fun x y hx hy e => (hI x y hx hy).2 e) (ZeroCard σ) finiteCardinality_zero).elim
+    fun x hx => (hI x x hx.1 hx.1).1 hx.2.symm
+
+/-- Finitude at the type of the numbers counted at `σ` excludes Potential Infinity at `σ`. -/
+theorem finitude_not_potInf : Finitude ((σ → Prop) → Prop) → PotInf σ → False := fun h p =>
+  finitude_not_istar h (iStar_of_potentialInfinity p)
+
+/-- **Finitude is necessary**: from Finitude at the type of the numbers counted at `σ`,
+`□Finitude(σ)` (Cian Dorr's argument, the necessitated form of `finitude-r`). Were `λx. ⊤`
+possibly infinite, Potential Infinity at `σ` would be possible, so true. -/
+theorem finitude_box : Finitude ((σ → Prop) → Prop) → □ (Finitude σ) := fun h =>
+  (em (□ (Finitude σ))).elim id fun hn => (finitude_not_potInf h (potentialInfinity_of_dia
+    (dia_mono _ _ (nec% (potentialInfinity_of_axiomOfInfinity (σ := σ)))
+      (dia_not_of_not_box _ hn)))).elim
+
+/-- `finitude-and-potential-infinity-e-incompatible`. -/
+theorem finitude_and_potential_infinity_e_incompatible :
+    Finitude ((e → Prop) → Prop) → PotentialInfinityE → False := finitude_not_potInf
+
+/-- `finitude-and-potential-infinity-t-incompatible`. -/
+theorem finitude_and_potential_infinity_t_incompatible :
+    Finitude ((Prop → Prop) → Prop) → PotentialInfinityT → False := finitude_not_potInf
+
+/-- Under Finitude every property is finite. -/
+theorem finitude_finiteRel (h : Finitude σ) (X : σ → Prop) : FiniteRel X :=
+  finiteRel_subset _ X h fun _ _ => trivial
+
+/-- Under Finitude every weakly inextensible property is finite. -/
+theorem finitude_finite_weak_inextensibility : Finitude σ → FiniteWeakInextensibility σ :=
+  fun h F _ => finitude_finiteRel h F
+
+/-- `finitude-implies-necessary-finite-weak-inextensibility`: necessarily every property is
+finite. -/
+theorem finitude_implies_necessary_finite_weak_inextensibility :
+    Finitude ((σ → Prop) → Prop) → NecFiniteWeakInextensibility σ := fun h =>
+  modal_K _ _ (nec% (finitude_finite_weak_inextensibility (σ := σ))) (finitude_box h)
+
+/-- Under Finitude every property has a rigid representative. -/
+theorem finitude_rigid_comprehension : Finitude σ → RigidComprehension (σ → Prop) :=
+  fun h X => finite_rigid_rep X (finitude_finiteRel h X)
+
+/-- `finitude-implies-necessary-rigid-comprehension`. -/
+theorem finitude_implies_necessary_rigid_comprehension :
+    Finitude ((σ → Prop) → Prop) → NecRigidComprehension (σ → Prop) := fun h =>
+  modal_K _ _ (nec% (finitude_rigid_comprehension (σ := σ))) (finitude_box h)
+
+/-- The empty relation. -/
+def NoRel : σ → σ → Prop := λ _ _ ↦ False
+
+/-- `R` with `a` put last. -/
+def LastRel (R : σ → σ → Prop) (a : σ) : σ → σ → Prop := λ u v ↦ (R u v ∧ u ≠ a ∧ v ≠ a) ∨ v = a
+
+/-- *Finite total orders*, by induction on the cardinality: a property counted by a finite
+cardinality is totally ordered by some relation, the removed entity put last. -/
+theorem finite_total_order_aux (Z : (σ → Prop) → Prop) (hZ : FiniteCardinality Z) :
+    ∀ X : σ → Prop, Z X → ∃ R : σ → σ → Prop, TotalOrderOn R X :=
+  (hZ (λ Z ↦ FiniteCardinality Z ∧ ∀ X : σ → Prop, Z X → ∃ R : σ → σ → Prop, TotalOrderOn R X)
+    ⟨⟨finiteCardinality_zero, fun X hX => ⟨NoRel,
+        fun x _ _ hx => (hX x hx).elim, fun x _ hx => (hX x hx).elim,
+        fun x _ hx => (hX x hx).elim⟩⟩,
+     fun V hV => ⟨finiteCardinality_suc V hV.1, fun X hX => hX.elim fun a hXa =>
+       (hV.2 _ hXa.2).elim fun R hR =>
+         ⟨LastRel R a,
+          fun x y z hx hy hz hxy hyz => hyz.elim
+            (fun h₂ => hxy.elim
+              (fun h₁ => Or.inl ⟨hR.1 x y z ⟨hx, h₁.2.1⟩ ⟨hy, h₁.2.2⟩ ⟨hz, h₂.2.2⟩ h₁.1 h₂.1,
+                h₁.2.1, h₂.2.2⟩)
+              (fun e => (h₂.2.1 e).elim))
+            Or.inr,
+          fun x y hx hy hxy hyx => hxy.elim
+            (fun h₁ => hyx.elim
+              (fun h₂ => hR.2.1 x y ⟨hx, h₁.2.1⟩ ⟨hy, h₁.2.2⟩ h₁.1 h₂.1)
+              (fun e => (h₁.2.1 e).elim))
+            (fun e => hyx.elim (fun h₂ => (h₂.2.1 e).elim) (fun e' => e'.trans e.symm)),
+          fun x y hx hy => (em (y = a)).elim (fun e => Or.inl (Or.inr e)) fun ny =>
+            (em (x = a)).elim (fun e => Or.inr (Or.inr e)) fun nx =>
+              (hR.2.2 x y ⟨hx, nx⟩ ⟨hy, ny⟩).elim
+                (fun h => Or.inl (Or.inl ⟨h, nx, ny⟩)) (fun h => Or.inr (Or.inl ⟨h, ny, nx⟩))⟩⟩⟩).2
+
+/-- Under Finitude some relation well-orders the type: a total order of `λx. ⊤`, whose
+nonempty subproperties, finite, have minimal instances. -/
+theorem finitude_well_ordering : Finitude σ → WellOrdering σ := fun h =>
+  h.elim fun Z hZ => (finite_total_order_aux Z hZ.1 _ hZ.2).elim fun R hR =>
+    ⟨R, fun x y z => hR.1 x y z trivial trivial trivial,
+      fun x y => hR.2.1 x y trivial trivial, fun x y => hR.2.2 x y trivial trivial,
+      fun Y hY => finite_minimal_instance Y R (finitude_finiteRel h Y)
+        (fun x y z _ _ _ => hR.1 x y z trivial trivial trivial)
+        (fun x y _ _ => hR.2.1 x y trivial trivial) hY⟩
+
+/-- `finitude-implies-necessary-well-ordering`. -/
+theorem finitude_implies_necessary_well_ordering :
+    Finitude ((σ → Prop) → Prop) → NecWellOrdering σ := fun h =>
+  modal_K _ _ (nec% (finitude_well_ordering (σ := σ))) (finitude_box h)
+
+/-- `inextensible-comprehension-and-finite-inextensibility-imply-finitude`. -/
+theorem inextensible_comprehension_and_finite_inextensibility_imply_finitude :
+    InextensibleComprehension (σ → Prop) → FiniteInextensibility σ → Finitude σ :=
+  fun ic fi => (ic (λ _ ↦ True)).elim fun Y hY =>
+    finiteRel_coext Y _ (fi Y hY.1) fun u => (hY.2 u).symm
+
+/-- `weak-rigid-comprehension-and-finite-weak-rigidity-imply-finitude`. -/
+theorem weak_rigid_comprehension_and_finite_weak_rigidity_imply_finitude :
+    WeakRigidComprehension (σ → Prop) → FiniteWeakRigidity σ → Finitude σ :=
+  fun wrc fwr => (wrc (λ _ ↦ True)).elim fun Y hY =>
+    finiteRel_coext Y _ (fwr Y hY.1) fun u => (hY.2 u).symm
+
+/-- `weakly-inextensible-comprehension-and-finite-weak-inextensibility-imply-finitude`. -/
+theorem weakly_inextensible_comprehension_and_finite_weak_inextensibility_imply_finitude :
+    WeaklyInextensibleComprehension (σ → Prop) → FiniteWeakInextensibility σ → Finitude σ :=
+  fun wic fwi => (wic (λ _ ↦ True)).elim fun Y hY =>
+    finiteRel_coext Y _ (fwi Y hY.1) fun u => (hY.2 u).symm
+
+/-- `necessary-barcan-and-finite-rigidity-imply-finitude`: `□`BF makes `λx. ⊤` rigid. -/
+theorem necessary_barcan_and_finite_rigidity_imply_finitude :
+    NecBarcan σ → FiniteRigidity σ → Finitude σ := fun nbf fr =>
+  fr _ (P.NecBarcan.to_universalRigid nbf)
+
+end finitude
+
+section finitudeAtoms
+variable {τ : Type} [Rel τ] [Order τ] [Pointwise τ]
+
+/-- Under Finitude at `τ`, Atomicity at `τ`: the non-bottom entities below a non-bottom `x` are
+finitely many, and a `≤`-minimal one is an atom. -/
+theorem finitude_atomicity : Finitude τ → Atomicity τ := fun h x =>
+  (em (x ≤ ¬ x)).elim Or.inl fun hx => Or.inr
+    ((finite_minimal_instance (λ z ↦ z ≤ x ∧ ¬ z ≤ ¬ z) (λ a b ↦ a ≤ b)
+        (finitude_finiteRel h _) (fun a b c _ _ _ h₁ h₂ => le_trans_rel a b c h₁ h₂)
+        (fun a b _ _ h₁ h₂ => le_antisymm_rel a b h₁ h₂) ⟨x, le_refl_rel x, hx⟩).elim
+      fun y hy => ⟨y, fun z =>
+        ⟨fun hz => (em (z ≤ ¬ z)).elim id fun hzz =>
+            (hz.2 (hy.2 z ⟨le_trans_rel z y x hz.1 hy.1.1, hzz⟩ hz.1)).elim,
+         fun hz => ⟨(eq_bot_of_le_neg_rel z hz).symm ▸ bot_le_rel y,
+           fun e => hy.1.2 (e ▸ hz)⟩⟩, hy.1.1⟩)
+
+/-- `finitude-implies-necessary-atomicity`. -/
+theorem finitude_implies_necessary_atomicity :
+    Finitude ((τ → Prop) → Prop) → NecAtomicity τ := fun h =>
+  modal_K _ _ (nec% (finitude_atomicity (τ := τ))) (finitude_box h)
+
+end finitudeAtoms
+
+/-! ## Vanishing Actuality, Finite Rigidity and Finitude
+
+The write-up of `vanishing-actuality-and-finite-rigidity-imply-finitude` (Claude Fable 5.2,
+prompted by Cian Dorr): with `n` the witness of Vanishing Actuality, the property
+`Y := λZ. □(¬n → ∀x. ¬Zx)` of relations empty wherever `n` fails is rigid, and
+`x ↦ λy. y = x ∧ n` maps the type injectively into it. -/
+
+section vanishing
+variable {σ : Type} [Ty σ]
+
+/-- `Y := λZ. □(¬n → ∀x. ¬Zx)`. -/
+def VanishY (n : Prop) : (σ → Prop) → Prop := λ Z ↦ □ (¬ n → ∀ x, ¬ Z x)
+
+/-- (a) Where `n` is impossible, `Y` holds only of `⊥`. -/
+theorem vanishY_bot_only (n : Prop) : □ (¬ n) → ∀ Z : σ → Prop, VanishY n Z → Z = Rel.bot (σ → Prop) :=
+  fun hb Z hZ => intensionality _ _ (modal_K _ _ (modal_K _ _
+    (nec% (fun (h₁ : ¬ n → ∀ x, ¬ Z x) (h₂ : ¬ n) (x : σ) =>
+      (⟨fun h => h₁ h₂ x h, fun h => h.elim⟩ : Z x ↔ False))) hZ) hb)
+
+/-- (b) `Y` holds of `⊥`. -/
+theorem vanishY_bot (n : Prop) : VanishY n (Rel.bot (σ → Prop)) :=
+  nec% (fun (_ : ¬ n) (x : σ) (h : False) => h)
+
+/-- What holds of `⊥` holds of whatever `Y` holds of, where `Y` holds only of `⊥`. -/
+theorem of_bot_only (n : Prop) (X : (σ → Prop) → Prop) :
+    (∀ Z : σ → Prop, VanishY n Z → Z = Rel.bot (σ → Prop)) → X (Rel.bot (σ → Prop)) →
+      ∀ Z, VanishY n Z → X Z :=
+  fun h hx Z hZ => (h Z hZ).symm ▸ hx
+
+/-- (2) Where `n` is impossible, `Y` is weakly inextensible. -/
+theorem vanishY_wi_of_box_not (n : Prop) : □ (¬ n) → WeaklyInextensible (VanishY (σ := σ) n) :=
+  fun hb X hX => modal_K _ _ (modal_K _ _ (nec% (of_bot_only n X))
+    (modal_K _ _ (nec% (vanishY_bot_only (σ := σ) n)) (modal_four _ hb)))
+    (hX _ (vanishY_bot n))
+
+/-- From `¬n → □¬n` and (2), `¬n` gives the weak inextensibility of `Y`. -/
+theorem vanishY_wi_of_not (n : Prop) : (¬ n → □ (¬ n)) →
+    (□ (¬ n) → WeaklyInextensible (VanishY (σ := σ) n)) → ¬ n →
+      WeaklyInextensible (VanishY (σ := σ) n) :=
+  fun h₁ h₂ hn => h₂ (h₁ hn)
+
+/-- From `¬n → □¬n`, (a) and `X ⊥`, `¬n` gives `∀Z. YZ → XZ`. -/
+theorem vanishY_incl_of_not (n : Prop) (X : (σ → Prop) → Prop) : (¬ n → □ (¬ n)) →
+    (□ (¬ n) → ∀ Z : σ → Prop, VanishY n Z → Z = Rel.bot (σ → Prop)) →
+      X (Rel.bot (σ → Prop)) → ¬ n → ∀ Z, VanishY n Z → X Z :=
+  fun h₁ h₂ hx hn => of_bot_only n X (h₂ (h₁ hn)) hx
+
+/-- Case division on `n`. -/
+theorem by_cases_imp (n q : Prop) : (n → q) → (¬ n → q) → q := fun h₁ h₂ => (em n).elim h₁ h₂
+
+/-- **`Y` is rigid**, given the witness `n` of Vanishing Actuality. -/
+theorem vanishY_rigid (n : Prop) (hle : ∀ q : Prop, q → n ≤ q) (hv : □ (◇ n → n)) :
+    Rigid (VanishY (σ := σ) n) :=
+  have h₁ : □ (¬ n → □ (¬ n)) := modal_K _ _
+    (nec% (fun (h : ◇ n → n) (hn : ¬ n) => box_not_of_not_dia n (fun hd => hn (h hd)))) hv
+  have wi : WeaklyInextensible (VanishY (σ := σ) n) := fun X hX =>
+    have hT : ∀ Z, VanishY n Z → X Z := fun Z hZ => box_elim (hX Z hZ)
+    modal_K _ _ (modal_K _ _ (nec% (by_cases_imp n (∀ Z, VanishY n Z → X Z)))
+      ((le_iff_prop _ _).1 (hle _ hT)))
+      (modal_K _ _ (modal_K _ _ (modal_K _ _ (nec% (vanishY_incl_of_not n X)) h₁)
+        (nec% (vanishY_bot_only (σ := σ) n))) (hX _ (vanishY_bot n)))
+  ⟨nec% (fun (Z : σ → Prop) (h : VanishY n Z) => modal_four _ h),
+   modal_K _ _ (modal_K _ _ (nec% (by_cases_imp n (WeaklyInextensible (VanishY (σ := σ) n))))
+      ((le_iff_prop _ _).1 (hle _ wi)))
+     (modal_K _ _ (modal_K _ _ (nec% (vanishY_wi_of_not (σ := σ) n)) h₁)
+       (nec% (vanishY_wi_of_box_not (σ := σ) n)))⟩
+
+/-- `x ↦ λy. y = x ∧ n`. -/
+def PinN (n : Prop) : σ → (σ → Prop) := λ x ↦ (λ y ↦ y = x ∧ n)
+
+/-- `vanishing-actuality-and-finite-rigidity-imply-finitude`: `Y` is rigid, so finite by Finite
+Rigidity at `σt`; the image of the type along `x ↦ λy. y = x ∧ n`, injective since `n` is true,
+is a subproperty of `Y`; so the type is finite. -/
+theorem vanishing_actuality_and_finite_rigidity_imply_finitude :
+    VanishingActuality → FiniteRigidity (σ → Prop) → Finitude σ := fun va fr =>
+  va.elim fun n hn =>
+    finiteRel_of_image (PinN n) _
+      (finiteRel_subset _ _ (fr _ (vanishY_rigid n hn.2.1 hn.2.2)) fun Z hZ =>
+        hZ.elim fun x hx => hx.2 ▸
+          nec% (fun (h : ¬ n) (y : σ) (k : y = x ∧ n) => h k.2))
+      (fun x y _ _ e => ((congrFun e x).mp ⟨rfl, hn.1⟩).1)
+
+end vanishing
+
+/-! ## Finitude and Second-Order Analytic Necessitism
+
+A real number structure at `σ` has numbers on which successor is functional and injective and
+misses zero, so by Dedekind finiteness (`dedekind_finite_rel`) its numbers are not finite; under
+Finitude every property is finite, so there is no such structure, and, Finitude being necessary,
+there could be none: the antecedent of every instance of Second-Order Analytic Necessitism at
+`σ` is refuted. -/
+
+section finitudeAnalysis
+variable {σ : Type} [Ty σ]
+
+/-- The numbers of a real number structure are not finite. -/
+theorem real_not_finite (N : σ → Prop) (z : σ) (S : σ → σ → Prop) (X : σ → Prop)
+    (E : σ → σ → Prop) : Anal.Real σ N z S X E → ¬ FiniteRel N := fun h hfin =>
+  (dedekind_finite_rel N S hfin (fun m n _ hs => (h.2.1 m n hs).2) h.2.2.1
+    (fun m m' n _ _ h₁ h₂ => h.2.2.2.2.1 m m' n h₁ h₂) z h.1).elim
+    fun m hm => h.2.2.2.1 m hm.2
+
+/-- Under Finitude at `σ` there is no real number structure at `σ`. -/
+theorem finitude_no_real : Finitude σ →
+    ¬ ∃ (N : σ → Prop) (z : σ) (S : σ → σ → Prop) (X : σ → Prop) (E : σ → σ → Prop),
+      Anal.Real σ N z S X E := fun hf h =>
+  h.elim fun N h => h.elim fun z h => h.elim fun S h => h.elim fun X h => h.elim fun E h =>
+    real_not_finite N z S X E h (finitude_finiteRel hf N)
+
+/-- Under Finitude at the type of the numbers counted at `σ`, there could be no real number
+structure at `σ`. -/
+theorem finitude_no_possible_real : Finitude ((σ → Prop) → Prop) →
+    ¬ ◇ (∃ (N : σ → Prop) (z : σ) (S : σ → σ → Prop) (X : σ → Prop) (E : σ → σ → Prop),
+      Anal.Real σ N z S X E) := fun h =>
+  not_dia_of_box_not _ (modal_K _ _ (nec% (finitude_no_real (σ := σ))) (finitude_box h))
+
+end finitudeAnalysis
 
 end Classicism.Proofs

@@ -17,7 +17,9 @@ the records about self-atoms (kept apart so that the other audits need not rerun
 set_option maxHeartbeats 0 in
 #classicism_entails_audit Classicism.Results.Records.L4
 
--- The two incompatibilities, derived in the object language for `MapL4.lean`.
+-- The incompatibilities, derived in the object language for `MapL4.lean`.
 #classicism_derive Classicism.Proofs.barcan_and_axiom_of_infinity_t_incompatible_with_finite_weak_rigidity
   Classicism.Proofs.necessary_barcan_and_axiom_of_infinity_t_incompatible_with_finite_rigidity
   Classicism.Proofs.fregean_and_axiom_of_infinity_e_exclude_finite_rigidity
+  Classicism.Proofs.finitude_and_potential_infinity_e_incompatible
+  Classicism.Proofs.finitude_and_potential_infinity_t_incompatible

@@ -7,6 +7,7 @@ variants:
 - id: no-branching
   lean:
     ref: Classicism.P.DotThreeNoBranching.schemaIn
+    status: stated
   name: No-branching form
   statement: No two propositions could each be settled true while the other is false.
   formal: $\forall p\,\forall q\, .\,\neg(\Diamond(\Box p\land\neg q)\land\Diamond(\Box q\land\neg p))$

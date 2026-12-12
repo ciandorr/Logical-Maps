@@ -185,4 +185,76 @@ theorem rigid_of_weaklyRigid_finite (F : σ → Prop) (hF : WeaklyRigid F) (hfin
 
 end rigidRep
 
+section imageAlong
+variable {σ τ : Type} [Ty σ] [Rel τ]
+
+/-- The image of `X` along `g : σ → τ`. -/
+def ImageAlong (g : σ → τ) (X : σ → Prop) : τ → Prop := λ y ↦ ∃ x, X x ∧ y = g x
+
+/-- **A property whose image along a map injective on it is finite is finite**, by induction
+on the cardinality of the image: the image of `X` less `a` is the image of `X` less `g a`. -/
+theorem finiteRel_of_image_aux (g : σ → τ) (Z : (τ → Prop) → Prop) (hZ : FiniteCardinality Z) :
+    ∀ X : σ → Prop, Z (ImageAlong g X) → (∀ x y, X x → X y → g x = g y → x = y) →
+      FiniteRel X :=
+  (hZ (λ Z ↦ FiniteCardinality Z ∧ ∀ X : σ → Prop, Z (ImageAlong g X) →
+      (∀ x y, X x → X y → g x = g y → x = y) → FiniteRel X)
+    ⟨⟨finiteCardinality_zero, fun X hX _ =>
+        ⟨ZeroCard σ, finiteCardinality_zero, fun u hu => hX (g u) ⟨u, hu, rfl⟩⟩⟩,
+     fun V hV => ⟨finiteCardinality_suc V hV.1, fun X hX hinj => hX.elim fun b hb =>
+       hb.1.elim fun a ha =>
+         have hrest : FiniteRel (λ u ↦ X u ∧ u ≠ a) :=
+           hV.2 _ (finiteCardinality_coext V hV.1 _ _ hb.2 fun u =>
+             ⟨fun h => h.1.elim fun x hx =>
+                ⟨x, ⟨hx.1, fun e => h.2 (hx.2.trans ((congrArg g e).trans ha.2.symm))⟩, hx.2⟩,
+              fun h => h.elim fun x hx => ⟨⟨x, hx.1.1, hx.2⟩, fun e =>
+                hx.1.2 (hinj x a hx.1.1 ha.1 (hx.2.symm.trans (e.trans ha.2)))⟩⟩)
+             (fun x y hx hy e => hinj x y hx.1 hy.1 e)
+         hrest.elim fun W hW => ⟨SucCard W, finiteCardinality_suc W hW.1, ⟨a, ha.1, hW.2⟩⟩⟩⟩).2
+
+/-- The same, from the finiteness of the image. -/
+theorem finiteRel_of_image (g : σ → τ) (X : σ → Prop) (hfin : FiniteRel (ImageAlong g X))
+    (hinj : ∀ x y, X x → X y → g x = g y → x = y) : FiniteRel X :=
+  hfin.elim fun Z hZ => finiteRel_of_image_aux g Z hZ.1 X hZ.2 hinj
+
+end imageAlong
+
+section relImage
+variable {σ : Type} [Ty σ]
+
+/-- The image of `X` under a relation `R`. -/
+def RelImage (R : σ → σ → Prop) (X : σ → Prop) : σ → Prop := λ n ↦ ∃ m, X m ∧ R m n
+
+/-- **A finite cardinality holding of `X` holds of its image under a relation functional and
+injective on `X`**, by induction on the cardinality (`finiteCardinality_image` for a relation,
+at any type). -/
+theorem finiteCardinality_relImage (Z : (σ → Prop) → Prop) (hZ : FiniteCardinality Z) :
+    ∀ (X : σ → Prop) (R : σ → σ → Prop), Z X →
+      (∀ m, X m → ∃ n, R m n ∧ ∀ n', R m n' → n' = n) →
+      (∀ m m' n, X m → X m' → R m n → R m' n → m = m') → Z (RelImage R X) :=
+  (hZ (λ Z ↦ FiniteCardinality Z ∧ ∀ (X : σ → Prop) (R : σ → σ → Prop), Z X →
+      (∀ m, X m → ∃ n, R m n ∧ ∀ n', R m n' → n' = n) →
+      (∀ m m' n, X m → X m' → R m n → R m' n → m = m') → Z (RelImage R X))
+    ⟨⟨finiteCardinality_zero, fun _ _ hX _ _ u hu => hu.elim fun m hm => hX m hm.1⟩,
+     fun V hV => ⟨finiteCardinality_suc V hV.1, fun X R hX hfun hinj => hX.elim fun a hXa =>
+       (hfun a hXa.1).elim fun b hb =>
+         ⟨b, ⟨a, hXa.1, hb.1⟩, finiteCardinality_coext V hV.1 _ _
+           (hV.2 (λ u ↦ X u ∧ u ≠ a) R hXa.2 (fun m hm => hfun m hm.1)
+             (fun m m' n hm hm' => hinj m m' n hm.1 hm'.1))
+           (fun n => ⟨fun h => h.elim fun m hm =>
+               ⟨⟨m, hm.1.1, hm.2⟩, fun e => hm.1.2 (hinj m a n hm.1.1 hXa.1 hm.2 (e ▸ hb.1))⟩,
+             fun h => h.1.elim fun m hm => ⟨m, ⟨hm.1, fun e => h.2 (hb.2 n (e ▸ hm.2))⟩, hm.2⟩⟩)⟩⟩⟩).2
+
+/-- **Dedekind finiteness for a relation**: a relation functional and injective on a finite `X`,
+sending `X` into itself, reaches every instance of `X`. -/
+theorem dedekind_finite_rel (X : σ → Prop) (R : σ → σ → Prop) (hX : FiniteRel X)
+    (hmap : ∀ m n, X m → R m n → X n) (hfun : ∀ m, X m → ∃ n, R m n ∧ ∀ n', R m n' → n' = n)
+    (hinj : ∀ m m' n, X m → X m' → R m n → R m' n → m = m') (a : σ) (ha : X a) :
+    ∃ m, X m ∧ R m a :=
+  hX.elim fun Z hZ =>
+    finiteCardinality_subset Z hZ.1 X (RelImage R X) hZ.2
+      (finiteCardinality_relImage Z hZ.1 X R hZ.2 hfun hinj)
+      (fun u hu => hu.elim fun m hm => hmap m u hm.1 hm.2) a ha
+
+end relImage
+
 end Classicism

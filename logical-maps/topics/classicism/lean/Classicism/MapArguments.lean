@@ -14,6 +14,8 @@ import Classicism.Coalesced.PureSentencesPossible
 import Mathlib.SetTheory.Cardinal.NatCard
 -- cloud/l2-frame-arguments (11 December 2026)
 import Classicism.MapFrameArguments
+-- cloud/l6-topic-arguments (12 December 2026)
+import Classicism.MapL6Arguments
 
 /-!
 # The map's general arguments, certified

@@ -236,6 +236,13 @@ lean:
     crossing-persistent-propositions-somewhere: Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.Monoids.monoSurj_crossing
     one-object-action-model: Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.monoSurj)
     d6-surjective: Classicism.Meta.Intensional.MonoidModel.d6Surjective_of_surjective _ fun k => k.2.2
+    # cloud/l6-topic-arguments (12 December 2026)
+    codomain-intensions: Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _
+    finite-extension-properties-everywhere: Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)
+    infinitely-many-individuals-everywhere: Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.Monoids.monoSurj)
+    infinitely-many-propositions-everywhere: 'Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositionsEverywhere (Classicism.Meta.Intensional.Monoids.monoSurj)'
+    infinitely-many-individuals: 'Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.monoSurj)'
+    infinitely-many-propositions: 'Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.monoSurj)'
   verdicts:
   - holds: atomlessness
     ref: Classicism.Map.Models.finite_support_monotone_surjections.atomlessness

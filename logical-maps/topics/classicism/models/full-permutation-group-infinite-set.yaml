@@ -163,3 +163,9 @@ lean:
     extensionally-full: Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full (Equiv.Perm ℕ))
     one-individual: Classicism.Map.Meets.mset_one_individual (Equiv.Perm ℕ)
     one-object-action-model: Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _
+    # cloud/l6-topic-arguments (12 December 2026)
+    codomain-intensions: Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.MSet.model_full (Equiv.Perm ℕ))
+    rigid-haecceity-disjunctions: 'Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full (Equiv.Perm ℕ))'
+    # cloud/l6-topic-arguments (12 December 2026)
+    finite-extension-properties-everywhere: Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full (Equiv.Perm ℕ)))
+    infinitely-many-propositions-everywhere: Classicism.Meta.Intensional.MSet.infinitelyManyPropositionsEverywhere (Equiv.Perm ℕ)

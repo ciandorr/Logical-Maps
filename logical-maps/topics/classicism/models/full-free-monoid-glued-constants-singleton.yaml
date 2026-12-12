@@ -152,6 +152,8 @@ lean:
     infinitely-many-propositions: Classicism.Meta.Intensional.FreeMonoidMembers.singleton_infinitely_many_propositions
     actual-world-isolated: Classicism.Meta.Intensional.FreeMonoidMembers.singleton_actual_world_isolated
     one-individual: Classicism.Meta.Intensional.FreeMonoidMembers.singleton_one_individual
+    # cloud/l6-topic-arguments (12 December 2026)
+    infinitely-many-propositions-everywhere: Classicism.Meta.Intensional.FreeMonoidMembers.singleton_infinitely_many_propositions_everywhere
   verdicts:
   - holds: logical-necessity-r
     ref: Classicism.Map.Models.full_free_monoid_glued_constants_singleton.logical_necessity_r

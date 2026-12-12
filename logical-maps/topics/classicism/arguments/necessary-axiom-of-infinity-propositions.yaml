@@ -13,3 +13,7 @@ text: >-
   universal property of propositions, whose extension is the infinite set of propositions at $v$. So the
   Axiom of Infinity at type $t$ holds at every reachable object, and its necessitation at the evaluation
   point.
+# Proved in Lean (Classicism/MapL6Arguments.lean), for every intensional action model meeting the conditions.
+lean:
+- holds: necessary-axiom-of-infinity-t
+  ref: Classicism.Map.Arguments.necessary_axiom_of_infinity_propositions.necessary_axiom_of_infinity_t

@@ -195,6 +195,9 @@ lean:
     unretracted-arrow: Classicism.Meta.Intensional.FreeMonoidMembers.thread_unretracted
     infinitely-many-propositions: Classicism.Meta.Intensional.FreeMonoidMembers.thread_infinitely_many_propositions
     actual-world-isolated: Classicism.Meta.Intensional.FreeMonoidMembers.thread_actual_world_isolated
+    # cloud/l6-topic-arguments (12 December 2026)
+    infinitely-many-individuals-everywhere: Classicism.Meta.Intensional.FreeMonoidMembers.thread_infinitely_many_individuals_everywhere
+    infinitely-many-propositions-everywhere: Classicism.Meta.Intensional.FreeMonoidMembers.thread_infinitely_many_propositions_everywhere
   verdicts:
   - holds: logical-necessity-r
     ref: Classicism.Map.Models.full_free_monoid_glued_constants.logical_necessity_r

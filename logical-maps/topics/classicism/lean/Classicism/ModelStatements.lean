@@ -408,6 +408,10 @@ def Models.full_henkin_singleton_base.possible_infinity_e : Prop :=
 def Models.full_henkin_singleton_base.potential_infinity_e : Prop :=
   (Classicism.Meta.Intensional.Henkin.model (Unit)).IsModel ∧ ¬ (Classicism.Meta.Intensional.Henkin.model (Unit)).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
 
+/-- `full-henkin-singleton-base`: Necessity of Second-Order Analysis holds. -/
+def Models.full_henkin_singleton_base.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.Henkin.model (Unit)).IsModel ∧ (Classicism.Meta.Intensional.Henkin.model (Unit)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `full-henkin-singleton-base`: Transversal Choice holds. -/
 def Models.full_henkin_singleton_base.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.Henkin.model (Unit)).IsModel ∧ (Classicism.Meta.Intensional.Henkin.model (Unit)).HoldsAx Classicism.P.TransversalChoice.schemaIn
@@ -443,6 +447,10 @@ def Models.full_henkin_infinite_base.necessary_axiom_of_infinity_e : Prop :=
 /-- `full-henkin-infinite-base`: Necessity of Arithmetic holds. -/
 def Models.full_henkin_infinite_base.necessity_of_arithmetic : Prop :=
   (Classicism.Meta.Intensional.Henkin.model (ℕ)).IsModel ∧ (Classicism.Meta.Intensional.Henkin.model (ℕ)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfArithmetic)
+
+/-- `full-henkin-infinite-base`: Necessity of Second-Order Analysis holds. -/
+def Models.full_henkin_infinite_base.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.Henkin.model (ℕ)).IsModel ∧ (Classicism.Meta.Intensional.Henkin.model (ℕ)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `full-henkin-infinite-base`: Transversal Choice holds. -/
 def Models.full_henkin_infinite_base.transversal_choice_r : Prop :=
@@ -480,6 +488,10 @@ def Models.full_henkin_infinite_base_sigma_independent.necessary_axiom_of_infini
 def Models.full_henkin_infinite_base_sigma_independent.necessity_of_arithmetic : Prop :=
   (Classicism.Meta.Intensional.Henkin.model (ℕ)).IsModel ∧ (Classicism.Meta.Intensional.Henkin.model (ℕ)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfArithmetic)
 
+/-- `full-henkin-infinite-base-sigma-independent`: Necessity of Second-Order Analysis holds. -/
+def Models.full_henkin_infinite_base_sigma_independent.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.Henkin.model (ℕ)).IsModel ∧ (Classicism.Meta.Intensional.Henkin.model (ℕ)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `full-henkin-infinite-base-sigma-independent`: Transversal Choice holds. -/
 def Models.full_henkin_infinite_base_sigma_independent.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.Henkin.model (ℕ)).IsModel ∧ (Classicism.Meta.Intensional.Henkin.model (ℕ)).HoldsAx Classicism.P.TransversalChoice.schemaIn
@@ -503,6 +515,10 @@ def Models.full_henkin_finite_base.arithmetic_necessitism : Prop :=
 /-- `full-henkin-finite-base`: Necessity of Arithmetic holds. -/
 def Models.full_henkin_finite_base.necessity_of_arithmetic : Prop :=
   (Classicism.Meta.Intensional.Henkin.model (Fin 2)).IsModel ∧ (Classicism.Meta.Intensional.Henkin.model (Fin 2)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfArithmetic)
+
+/-- `full-henkin-finite-base`: Necessity of Second-Order Analysis holds. -/
+def Models.full_henkin_finite_base.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.Henkin.model (Fin 2)).IsModel ∧ (Classicism.Meta.Intensional.Henkin.model (Fin 2)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `full-henkin-finite-base`: Transversal Choice holds. -/
 def Models.full_henkin_finite_base.transversal_choice_r : Prop :=
@@ -531,6 +547,10 @@ def Models.full_henkin_finite_base_sigma_independent.arithmetic_necessitism : Pr
 /-- `full-henkin-finite-base-sigma-independent`: Necessity of Arithmetic holds. -/
 def Models.full_henkin_finite_base_sigma_independent.necessity_of_arithmetic : Prop :=
   (Classicism.Meta.Intensional.Henkin.model (Fin 2)).IsModel ∧ (Classicism.Meta.Intensional.Henkin.model (Fin 2)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfArithmetic)
+
+/-- `full-henkin-finite-base-sigma-independent`: Necessity of Second-Order Analysis holds. -/
+def Models.full_henkin_finite_base_sigma_independent.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.Henkin.model (Fin 2)).IsModel ∧ (Classicism.Meta.Intensional.Henkin.model (Fin 2)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `full-henkin-finite-base-sigma-independent`: Transversal Choice holds. -/
 def Models.full_henkin_finite_base_sigma_independent.transversal_choice_r : Prop :=
@@ -643,6 +663,10 @@ def Models.full_idempotent_monoid.rigid_power_r : Prop :=
 /-- `full-idempotent-monoid`: □Rigid Power holds. -/
 def Models.full_idempotent_monoid.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.NecRigidPower.schemaIn
+
+/-- `full-idempotent-monoid`: Necessity of Second-Order Analysis holds. -/
+def Models.full_idempotent_monoid.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `full-idempotent-monoid`: Transversal Choice holds. -/
 def Models.full_idempotent_monoid.transversal_choice_r : Prop :=
@@ -768,6 +792,10 @@ def Models.full_idempotent_monoid_sigma_true_atom.rigid_power_r : Prop :=
 def Models.full_idempotent_monoid_sigma_true_atom.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.NecRigidPower.schemaIn
 
+/-- `full-idempotent-monoid-sigma-true-atom`: Necessity of Second-Order Analysis holds. -/
+def Models.full_idempotent_monoid_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `full-idempotent-monoid-sigma-true-atom`: Transversal Choice holds. -/
 def Models.full_idempotent_monoid_sigma_true_atom.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.TransversalChoice.schemaIn
@@ -867,6 +895,10 @@ def Models.full_involution_group.rigid_power_r : Prop :=
 /-- `full-involution-group`: □Rigid Power holds. -/
 def Models.full_involution_group.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.NecRigidPower.schemaIn
+
+/-- `full-involution-group`: Necessity of Second-Order Analysis holds. -/
+def Models.full_involution_group.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `full-involution-group`: Transversal Choice holds. -/
 def Models.full_involution_group.transversal_choice_r : Prop :=
@@ -972,6 +1004,10 @@ def Models.full_involution_group_sigma_true_atom.rigid_power_r : Prop :=
 def Models.full_involution_group_sigma_true_atom.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.NecRigidPower.schemaIn
 
+/-- `full-involution-group-sigma-true-atom`: Necessity of Second-Order Analysis holds. -/
+def Models.full_involution_group_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `full-involution-group-sigma-true-atom`: Transversal Choice holds. -/
 def Models.full_involution_group_sigma_true_atom.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.TransversalChoice.schemaIn
@@ -1068,6 +1104,10 @@ def Models.full_involution_group_sigma_opposite_singletons.rigid_power_r : Prop 
 def Models.full_involution_group_sigma_opposite_singletons.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.NecRigidPower.schemaIn
 
+/-- `full-involution-group-sigma-opposite-singletons`: Necessity of Second-Order Analysis holds. -/
+def Models.full_involution_group_sigma_opposite_singletons.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `full-involution-group-sigma-opposite-singletons`: Transversal Choice holds. -/
 def Models.full_involution_group_sigma_opposite_singletons.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol).HoldsAx Classicism.P.TransversalChoice.schemaIn
@@ -1163,6 +1203,10 @@ def Models.full_permutation_group_infinite_set.rigid_power_r : Prop :=
 /-- `full-permutation-group-infinite-set`: □Rigid Power holds. -/
 def Models.full_permutation_group_infinite_set.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx Classicism.P.NecRigidPower.schemaIn
+
+/-- `full-permutation-group-infinite-set`: Necessity of Second-Order Analysis holds. -/
+def Models.full_permutation_group_infinite_set.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `full-permutation-group-infinite-set`: Transversal Choice holds. -/
 def Models.full_permutation_group_infinite_set.transversal_choice_r : Prop :=
@@ -1268,6 +1312,10 @@ def Models.full_permutation_group_infinite_set_sigma_true_atom.rigid_power_r : P
 def Models.full_permutation_group_infinite_set_sigma_true_atom.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx Classicism.P.NecRigidPower.schemaIn
 
+/-- `full-permutation-group-infinite-set-sigma-true-atom`: Necessity of Second-Order Analysis holds. -/
+def Models.full_permutation_group_infinite_set_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `full-permutation-group-infinite-set-sigma-true-atom`: Transversal Choice holds. -/
 def Models.full_permutation_group_infinite_set_sigma_true_atom.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx Classicism.P.TransversalChoice.schemaIn
@@ -1364,6 +1412,10 @@ def Models.full_permutation_group_infinite_set_sigma_independent_pair.rigid_powe
 def Models.full_permutation_group_infinite_set_sigma_independent_pair.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx Classicism.P.NecRigidPower.schemaIn
 
+/-- `full-permutation-group-infinite-set-sigma-independent-pair`: Necessity of Second-Order Analysis holds. -/
+def Models.full_permutation_group_infinite_set_sigma_independent_pair.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `full-permutation-group-infinite-set-sigma-independent-pair`: Transversal Choice holds. -/
 def Models.full_permutation_group_infinite_set_sigma_independent_pair.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).IsModel ∧ (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)).HoldsAx Classicism.P.TransversalChoice.schemaIn
@@ -1451,6 +1503,10 @@ def Models.full_surjection_monoid.rigid_power_r : Prop :=
 /-- `full-surjection-monoid`: □Rigid Power holds. -/
 def Models.full_surjection_monoid.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.NecRigidPower.schemaIn
+
+/-- `full-surjection-monoid`: Necessity of Second-Order Analysis holds. -/
+def Models.full_surjection_monoid.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `full-surjection-monoid`: Transversal Choice holds. -/
 def Models.full_surjection_monoid.transversal_choice_r : Prop :=
@@ -1556,6 +1612,10 @@ def Models.full_surjection_monoid_sigma_true_atom.rigid_power_r : Prop :=
 def Models.full_surjection_monoid_sigma_true_atom.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.NecRigidPower.schemaIn
 
+/-- `full-surjection-monoid-sigma-true-atom`: Necessity of Second-Order Analysis holds. -/
+def Models.full_surjection_monoid_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `full-surjection-monoid-sigma-true-atom`: Transversal Choice holds. -/
 def Models.full_surjection_monoid_sigma_true_atom.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.TransversalChoice.schemaIn
@@ -1651,6 +1711,10 @@ def Models.full_surjection_monoid_sigma_independent_pair.rigid_power_r : Prop :=
 /-- `full-surjection-monoid-sigma-independent-pair`: □Rigid Power holds. -/
 def Models.full_surjection_monoid_sigma_independent_pair.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx Classicism.P.NecRigidPower.schemaIn
+
+/-- `full-surjection-monoid-sigma-independent-pair`: Necessity of Second-Order Analysis holds. -/
+def Models.full_surjection_monoid_sigma_independent_pair.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `full-surjection-monoid-sigma-independent-pair`: Transversal Choice holds. -/
 def Models.full_surjection_monoid_sigma_independent_pair.transversal_choice_r : Prop :=
@@ -1772,6 +1836,10 @@ def Models.full_two_object_chain.rigid_power_r : Prop :=
 def Models.full_two_object_chain.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.chain).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.chain).HoldsAx Classicism.P.NecRigidPower.schemaIn
 
+/-- `full-two-object-chain`: Necessity of Second-Order Analysis holds. -/
+def Models.full_two_object_chain.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.chain).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.chain).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `full-two-object-chain`: Transversal Choice holds. -/
 def Models.full_two_object_chain.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.chain).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.chain).HoldsAx Classicism.P.TransversalChoice.schemaIn
@@ -1892,6 +1960,10 @@ def Models.full_two_object_chain_sigma_true_atom.rigid_power_r : Prop :=
 def Models.full_two_object_chain_sigma_true_atom.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.chain).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.chain).HoldsAx Classicism.P.NecRigidPower.schemaIn
 
+/-- `full-two-object-chain-sigma-true-atom`: Necessity of Second-Order Analysis holds. -/
+def Models.full_two_object_chain_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.chain).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.chain).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `full-two-object-chain-sigma-true-atom`: Transversal Choice holds. -/
 def Models.full_two_object_chain_sigma_true_atom.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.chain).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.chain).HoldsAx Classicism.P.TransversalChoice.schemaIn
@@ -2007,6 +2079,10 @@ def Models.full_two_object_retract.rigid_power_r : Prop :=
 /-- `full-two-object-retract`: □Rigid Power holds. -/
 def Models.full_two_object_retract.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.NecRigidPower.schemaIn
+
+/-- `full-two-object-retract`: Necessity of Second-Order Analysis holds. -/
+def Models.full_two_object_retract.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `full-two-object-retract`: Strong Actuality holds. -/
 def Models.full_two_object_retract.strong_actuality : Prop :=
@@ -2132,6 +2208,10 @@ def Models.full_two_object_retract_sigma_true_atom.rigid_power_r : Prop :=
 def Models.full_two_object_retract_sigma_true_atom.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.NecRigidPower.schemaIn
 
+/-- `full-two-object-retract-sigma-true-atom`: Necessity of Second-Order Analysis holds. -/
+def Models.full_two_object_retract_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `full-two-object-retract-sigma-true-atom`: Strong Actuality holds. -/
 def Models.full_two_object_retract_sigma_true_atom.strong_actuality : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.StrongActuality.schemaIn
@@ -2239,6 +2319,10 @@ def Models.full_infinite_s5.rigid_power_r : Prop :=
 /-- `full-infinite-s5`: □Rigid Power holds. -/
 def Models.full_infinite_s5.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.s5Model).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.s5Model).HoldsAx Classicism.P.NecRigidPower.schemaIn
+
+/-- `full-infinite-s5`: Necessity of Second-Order Analysis holds. -/
+def Models.full_infinite_s5.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.s5Model).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.s5Model).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `full-infinite-s5`: Strong Actuality holds. -/
 def Models.full_infinite_s5.strong_actuality : Prop :=
@@ -2352,6 +2436,10 @@ def Models.full_infinite_s5_sigma_true_atom.rigid_power_r : Prop :=
 def Models.full_infinite_s5_sigma_true_atom.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.s5Model).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.s5Model).HoldsAx Classicism.P.NecRigidPower.schemaIn
 
+/-- `full-infinite-s5-sigma-true-atom`: Necessity of Second-Order Analysis holds. -/
+def Models.full_infinite_s5_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.s5Model).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.s5Model).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `full-infinite-s5-sigma-true-atom`: Strong Actuality holds. -/
 def Models.full_infinite_s5_sigma_true_atom.strong_actuality : Prop :=
   (Classicism.Meta.Intensional.SmallFull.s5Model).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.s5Model).HoldsAx Classicism.P.StrongActuality.schemaIn
@@ -2455,6 +2543,10 @@ def Models.full_infinite_s5_individuals_fixed_infinite.rigid_power_r : Prop :=
 /-- `full-infinite-s5-individuals-fixed-infinite`: □Rigid Power holds. -/
 def Models.full_infinite_s5_individuals_fixed_infinite.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.s5NatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.s5NatModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
+
+/-- `full-infinite-s5-individuals-fixed-infinite`: Necessity of Second-Order Analysis holds. -/
+def Models.full_infinite_s5_individuals_fixed_infinite.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.s5NatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.s5NatModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `full-infinite-s5-individuals-fixed-infinite`: Strong Actuality holds. -/
 def Models.full_infinite_s5_individuals_fixed_infinite.strong_actuality : Prop :=
@@ -2563,6 +2655,10 @@ def Models.full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.rigid_pow
 /-- `full-infinite-s5-individuals-fixed-infinite-sigma-true-atom`: □Rigid Power holds. -/
 def Models.full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.s5NatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.s5NatModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
+
+/-- `full-infinite-s5-individuals-fixed-infinite-sigma-true-atom`: Necessity of Second-Order Analysis holds. -/
+def Models.full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.s5NatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.s5NatModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `full-infinite-s5-individuals-fixed-infinite-sigma-true-atom`: Strong Actuality holds. -/
 def Models.full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.strong_actuality : Prop :=
@@ -2676,6 +2772,10 @@ def Models.full_two_object_chain_free_loop.rigid_power_r : Prop :=
 def Models.full_two_object_chain_free_loop.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.chainLoopModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.chainLoopModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
 
+/-- `full-two-object-chain-free-loop`: Necessity of Second-Order Analysis holds. -/
+def Models.full_two_object_chain_free_loop.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.chainLoopModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.chainLoopModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `full-two-object-chain-free-loop`: Transversal Choice holds. -/
 def Models.full_two_object_chain_free_loop.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.chainLoopModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.chainLoopModel).HoldsAx Classicism.P.TransversalChoice.schemaIn
@@ -2788,6 +2888,10 @@ def Models.full_two_object_chain_free_loop_sigma_true_atom.rigid_power_r : Prop 
 def Models.full_two_object_chain_free_loop_sigma_true_atom.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.chainLoopModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.chainLoopModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
 
+/-- `full-two-object-chain-free-loop-sigma-true-atom`: Necessity of Second-Order Analysis holds. -/
+def Models.full_two_object_chain_free_loop_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.chainLoopModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.chainLoopModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `full-two-object-chain-free-loop-sigma-true-atom`: Transversal Choice holds. -/
 def Models.full_two_object_chain_free_loop_sigma_true_atom.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.chainLoopModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.chainLoopModel).HoldsAx Classicism.P.TransversalChoice.schemaIn
@@ -2891,6 +2995,10 @@ def Models.full_two_object_chain_free_loop_individuals_fixed_infinite.rigid_powe
 /-- `full-two-object-chain-free-loop-individuals-fixed-infinite`: □Rigid Power holds. -/
 def Models.full_two_object_chain_free_loop_individuals_fixed_infinite.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite`: Necessity of Second-Order Analysis holds. -/
+def Models.full_two_object_chain_free_loop_individuals_fixed_infinite.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `full-two-object-chain-free-loop-individuals-fixed-infinite`: Transversal Choice holds. -/
 def Models.full_two_object_chain_free_loop_individuals_fixed_infinite.transversal_choice_r : Prop :=
@@ -3000,6 +3108,10 @@ def Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true
 def Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
 
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite-sigma-true-atom`: Necessity of Second-Order Analysis holds. -/
+def Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `full-two-object-chain-free-loop-individuals-fixed-infinite-sigma-true-atom`: Transversal Choice holds. -/
 def Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel).HoldsAx Classicism.P.TransversalChoice.schemaIn
@@ -3099,6 +3211,10 @@ def Models.full_two_object_double_retraction.rigid_power_r : Prop :=
 /-- `full-two-object-double-retraction`: □Rigid Power holds. -/
 def Models.full_two_object_double_retraction.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.NecRigidPower.schemaIn
+
+/-- `full-two-object-double-retraction`: Necessity of Second-Order Analysis holds. -/
+def Models.full_two_object_double_retraction.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `full-two-object-double-retraction`: Strong Actuality fails. -/
 def Models.full_two_object_double_retraction.strong_actuality : Prop :=
@@ -3207,6 +3323,10 @@ def Models.full_two_object_double_retraction_sigma_true_atom.rigid_power_r : Pro
 /-- `full-two-object-double-retraction-sigma-true-atom`: □Rigid Power holds. -/
 def Models.full_two_object_double_retraction_sigma_true_atom.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.NecRigidPower.schemaIn
+
+/-- `full-two-object-double-retraction-sigma-true-atom`: Necessity of Second-Order Analysis holds. -/
+def Models.full_two_object_double_retraction_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `full-two-object-double-retraction-sigma-true-atom`: Strong Actuality fails. -/
 def Models.full_two_object_double_retraction_sigma_true_atom.strong_actuality : Prop :=
@@ -3319,6 +3439,10 @@ def Models.full_three_object_fork.rigid_power_r : Prop :=
 /-- `full-three-object-fork`: □Rigid Power holds. -/
 def Models.full_three_object_fork.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.forkModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.forkModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
+
+/-- `full-three-object-fork`: Necessity of Second-Order Analysis holds. -/
+def Models.full_three_object_fork.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.forkModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.forkModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `full-three-object-fork`: Strong Actuality holds. -/
 def Models.full_three_object_fork.strong_actuality : Prop :=
@@ -3444,6 +3568,10 @@ def Models.full_three_object_fork_sigma_true_atom.rigid_power_r : Prop :=
 def Models.full_three_object_fork_sigma_true_atom.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.forkModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.forkModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
 
+/-- `full-three-object-fork-sigma-true-atom`: Necessity of Second-Order Analysis holds. -/
+def Models.full_three_object_fork_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.forkModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.forkModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `full-three-object-fork-sigma-true-atom`: Strong Actuality holds. -/
 def Models.full_three_object_fork_sigma_true_atom.strong_actuality : Prop :=
   (Classicism.Meta.Intensional.SmallFull.forkModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.forkModel).HoldsAx Classicism.P.StrongActuality.schemaIn
@@ -3559,6 +3687,10 @@ def Models.full_three_object_fork_individuals_fixed_infinite.rigid_power_r : Pro
 /-- `full-three-object-fork-individuals-fixed-infinite`: □Rigid Power holds. -/
 def Models.full_three_object_fork_individuals_fixed_infinite.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.forkNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.forkNatModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
+
+/-- `full-three-object-fork-individuals-fixed-infinite`: Necessity of Second-Order Analysis holds. -/
+def Models.full_three_object_fork_individuals_fixed_infinite.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.forkNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.forkNatModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `full-three-object-fork-individuals-fixed-infinite`: Strong Actuality holds. -/
 def Models.full_three_object_fork_individuals_fixed_infinite.strong_actuality : Prop :=
@@ -3680,6 +3812,10 @@ def Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.rig
 def Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.forkNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.forkNatModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
 
+/-- `full-three-object-fork-individuals-fixed-infinite-sigma-true-atom`: Necessity of Second-Order Analysis holds. -/
+def Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.forkNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.forkNatModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `full-three-object-fork-individuals-fixed-infinite-sigma-true-atom`: Strong Actuality holds. -/
 def Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.strong_actuality : Prop :=
   (Classicism.Meta.Intensional.SmallFull.forkNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.forkNatModel).HoldsAx Classicism.P.StrongActuality.schemaIn
@@ -3783,6 +3919,10 @@ def Models.full_monoid_ac_equals_bc.rigid_power_r : Prop :=
 /-- `full-monoid-ac-equals-bc`: □Rigid Power holds. -/
 def Models.full_monoid_ac_equals_bc.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC).HoldsAx Classicism.P.NecRigidPower.schemaIn
+
+/-- `full-monoid-ac-equals-bc`: Necessity of Second-Order Analysis holds. -/
+def Models.full_monoid_ac_equals_bc.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `full-monoid-ac-equals-bc`: Strong Actuality holds. -/
 def Models.full_monoid_ac_equals_bc.strong_actuality : Prop :=
@@ -3896,6 +4036,10 @@ def Models.full_monoid_ac_equals_bc_sigma_true_atom.rigid_power_r : Prop :=
 def Models.full_monoid_ac_equals_bc_sigma_true_atom.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC).HoldsAx Classicism.P.NecRigidPower.schemaIn
 
+/-- `full-monoid-ac-equals-bc-sigma-true-atom`: Necessity of Second-Order Analysis holds. -/
+def Models.full_monoid_ac_equals_bc_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `full-monoid-ac-equals-bc-sigma-true-atom`: Strong Actuality holds. -/
 def Models.full_monoid_ac_equals_bc_sigma_true_atom.strong_actuality : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC).HoldsAx Classicism.P.StrongActuality.schemaIn
@@ -4000,6 +4144,10 @@ def Models.full_monoid_ac_equals_bc_sigma_independent_pair.rigid_power_r : Prop 
 def Models.full_monoid_ac_equals_bc_sigma_independent_pair.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC).HoldsAx Classicism.P.NecRigidPower.schemaIn
 
+/-- `full-monoid-ac-equals-bc-sigma-independent-pair`: Necessity of Second-Order Analysis holds. -/
+def Models.full_monoid_ac_equals_bc_sigma_independent_pair.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `full-monoid-ac-equals-bc-sigma-independent-pair`: Strong Actuality holds. -/
 def Models.full_monoid_ac_equals_bc_sigma_independent_pair.strong_actuality : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC).HoldsAx Classicism.P.StrongActuality.schemaIn
@@ -4099,6 +4247,10 @@ def Models.full_monoid_ac_equals_bc_individuals_fixed_infinite.rigid_power_r : P
 /-- `full-monoid-ac-equals-bc-individuals-fixed-infinite`: □Rigid Power holds. -/
 def Models.full_monoid_ac_equals_bc_individuals_fixed_infinite.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.acbcNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.acbcNatModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite`: Necessity of Second-Order Analysis holds. -/
+def Models.full_monoid_ac_equals_bc_individuals_fixed_infinite.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.acbcNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.acbcNatModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `full-monoid-ac-equals-bc-individuals-fixed-infinite`: Strong Actuality holds. -/
 def Models.full_monoid_ac_equals_bc_individuals_fixed_infinite.strong_actuality : Prop :=
@@ -4208,6 +4360,10 @@ def Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.r
 def Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.acbcNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.acbcNatModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
 
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-true-atom`: Necessity of Second-Order Analysis holds. -/
+def Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.acbcNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.acbcNatModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-true-atom`: Strong Actuality holds. -/
 def Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.strong_actuality : Prop :=
   (Classicism.Meta.Intensional.SmallFull.acbcNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.acbcNatModel).HoldsAx Classicism.P.StrongActuality.schemaIn
@@ -4307,6 +4463,10 @@ def Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent
 /-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-independent-pair`: □Rigid Power holds. -/
 def Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.acbcNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.acbcNatModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-independent-pair`: Necessity of Second-Order Analysis holds. -/
+def Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.acbcNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.acbcNatModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-independent-pair`: Strong Actuality holds. -/
 def Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.strong_actuality : Prop :=
@@ -4416,6 +4576,10 @@ def Models.full_two_object_chain_new_individual.rigid_power_r : Prop :=
 def Models.full_two_object_chain_new_individual.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.chainNewModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.chainNewModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
 
+/-- `full-two-object-chain-new-individual`: Necessity of Second-Order Analysis holds. -/
+def Models.full_two_object_chain_new_individual.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.chainNewModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.chainNewModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `full-two-object-chain-new-individual`: Transversal Choice holds. -/
 def Models.full_two_object_chain_new_individual.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.chainNewModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.chainNewModel).HoldsAx Classicism.P.TransversalChoice.schemaIn
@@ -4516,6 +4680,10 @@ def Models.full_two_object_chain_new_individual_sigma_true_atom.rigid_power_r : 
 def Models.full_two_object_chain_new_individual_sigma_true_atom.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.chainNewModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.chainNewModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
 
+/-- `full-two-object-chain-new-individual-sigma-true-atom`: Necessity of Second-Order Analysis holds. -/
+def Models.full_two_object_chain_new_individual_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.chainNewModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.chainNewModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `full-two-object-chain-new-individual-sigma-true-atom`: Transversal Choice holds. -/
 def Models.full_two_object_chain_new_individual_sigma_true_atom.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.chainNewModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.chainNewModel).HoldsAx Classicism.P.TransversalChoice.schemaIn
@@ -4599,6 +4767,10 @@ def Models.full_omega_chain_new_individuals.rigid_power_r : Prop :=
 /-- `full-omega-chain-new-individuals`: □Rigid Power holds. -/
 def Models.full_omega_chain_new_individuals.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.omegaModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.omegaModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
+
+/-- `full-omega-chain-new-individuals`: Necessity of Second-Order Analysis holds. -/
+def Models.full_omega_chain_new_individuals.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.omegaModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.omegaModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `full-omega-chain-new-individuals`: Strong Actuality holds. -/
 def Models.full_omega_chain_new_individuals.strong_actuality : Prop :=
@@ -4696,6 +4868,10 @@ def Models.full_omega_chain_new_individuals_sigma_true_atom.rigid_power_r : Prop
 def Models.full_omega_chain_new_individuals_sigma_true_atom.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.omegaModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.omegaModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
 
+/-- `full-omega-chain-new-individuals-sigma-true-atom`: Necessity of Second-Order Analysis holds. -/
+def Models.full_omega_chain_new_individuals_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.omegaModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.omegaModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `full-omega-chain-new-individuals-sigma-true-atom`: Strong Actuality holds. -/
 def Models.full_omega_chain_new_individuals_sigma_true_atom.strong_actuality : Prop :=
   (Classicism.Meta.Intensional.SmallFull.omegaModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.omegaModel).HoldsAx Classicism.P.StrongActuality.schemaIn
@@ -4776,6 +4952,10 @@ def Models.countable_terminal_fan_new_individual.rigid_power_r : Prop :=
 def Models.countable_terminal_fan_new_individual.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.fanModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.fanModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
 
+/-- `countable-terminal-fan-new-individual`: Necessity of Second-Order Analysis holds. -/
+def Models.countable_terminal_fan_new_individual.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.fanModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.fanModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `countable-terminal-fan-new-individual`: Transversal Choice holds. -/
 def Models.countable_terminal_fan_new_individual.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.fanModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.fanModel).HoldsAx Classicism.P.TransversalChoice.schemaIn
@@ -4851,6 +5031,10 @@ def Models.countable_terminal_fan_new_individual_sigma_true_atom.rigid_power_r :
 /-- `countable-terminal-fan-new-individual-sigma-true-atom`: □Rigid Power holds. -/
 def Models.countable_terminal_fan_new_individual_sigma_true_atom.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.fanModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.fanModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
+
+/-- `countable-terminal-fan-new-individual-sigma-true-atom`: Necessity of Second-Order Analysis holds. -/
+def Models.countable_terminal_fan_new_individual_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.fanModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.fanModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `countable-terminal-fan-new-individual-sigma-true-atom`: Transversal Choice holds. -/
 def Models.countable_terminal_fan_new_individual_sigma_true_atom.transversal_choice_r : Prop :=
@@ -4947,6 +5131,10 @@ def Models.countably_many_sections.rigid_power_r : Prop :=
 /-- `countably-many-sections`: □Rigid Power holds. -/
 def Models.countably_many_sections.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.sectionsModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.sectionsModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
+
+/-- `countably-many-sections`: Necessity of Second-Order Analysis holds. -/
+def Models.countably_many_sections.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.sectionsModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.sectionsModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `countably-many-sections`: Strong Actuality holds. -/
 def Models.countably_many_sections.strong_actuality : Prop :=
@@ -5047,6 +5235,10 @@ def Models.countably_many_sections_sigma_top.rigid_power_r : Prop :=
 /-- `countably-many-sections-sigma-top`: □Rigid Power holds. -/
 def Models.countably_many_sections_sigma_top.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.sectionsModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.sectionsModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
+
+/-- `countably-many-sections-sigma-top`: Necessity of Second-Order Analysis holds. -/
+def Models.countably_many_sections_sigma_top.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.sectionsModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.sectionsModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `countably-many-sections-sigma-top`: Strong Actuality holds. -/
 def Models.countably_many_sections_sigma_top.strong_actuality : Prop :=
@@ -5152,6 +5344,10 @@ def Models.countably_many_sections_sigma_true_atom.rigid_power_r : Prop :=
 def Models.countably_many_sections_sigma_true_atom.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.sectionsModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.sectionsModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
 
+/-- `countably-many-sections-sigma-true-atom`: Necessity of Second-Order Analysis holds. -/
+def Models.countably_many_sections_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.sectionsModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.sectionsModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `countably-many-sections-sigma-true-atom`: Strong Actuality holds. -/
 def Models.countably_many_sections_sigma_true_atom.strong_actuality : Prop :=
   (Classicism.Meta.Intensional.SmallFull.sectionsModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.sectionsModel).HoldsAx Classicism.P.StrongActuality.schemaIn
@@ -5251,6 +5447,10 @@ def Models.countably_many_sections_sigma_independent_pair.rigid_power_r : Prop :
 /-- `countably-many-sections-sigma-independent-pair`: □Rigid Power holds. -/
 def Models.countably_many_sections_sigma_independent_pair.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.sectionsModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.sectionsModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
+
+/-- `countably-many-sections-sigma-independent-pair`: Necessity of Second-Order Analysis holds. -/
+def Models.countably_many_sections_sigma_independent_pair.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.sectionsModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.sectionsModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `countably-many-sections-sigma-independent-pair`: Strong Actuality holds. -/
 def Models.countably_many_sections_sigma_independent_pair.strong_actuality : Prop :=
@@ -5364,6 +5564,10 @@ def Models.full_diamond.rigid_power_r : Prop :=
 def Models.full_diamond.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.diamondModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.diamondModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
 
+/-- `full-diamond`: Necessity of Second-Order Analysis holds. -/
+def Models.full_diamond.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.diamondModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.diamondModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `full-diamond`: Transversal Choice holds. -/
 def Models.full_diamond.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.diamondModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.diamondModel).HoldsAx Classicism.P.TransversalChoice.schemaIn
@@ -5476,6 +5680,10 @@ def Models.full_diamond_sigma_true_atom.rigid_power_r : Prop :=
 def Models.full_diamond_sigma_true_atom.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.diamondModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.diamondModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
 
+/-- `full-diamond-sigma-true-atom`: Necessity of Second-Order Analysis holds. -/
+def Models.full_diamond_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.diamondModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.diamondModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `full-diamond-sigma-true-atom`: Transversal Choice holds. -/
 def Models.full_diamond_sigma_true_atom.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.diamondModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.diamondModel).HoldsAx Classicism.P.TransversalChoice.schemaIn
@@ -5579,6 +5787,10 @@ def Models.full_diamond_individuals_fixed_infinite.rigid_power_r : Prop :=
 /-- `full-diamond-individuals-fixed-infinite`: □Rigid Power holds. -/
 def Models.full_diamond_individuals_fixed_infinite.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.diamondNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.diamondNatModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
+
+/-- `full-diamond-individuals-fixed-infinite`: Necessity of Second-Order Analysis holds. -/
+def Models.full_diamond_individuals_fixed_infinite.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.diamondNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.diamondNatModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `full-diamond-individuals-fixed-infinite`: Transversal Choice holds. -/
 def Models.full_diamond_individuals_fixed_infinite.transversal_choice_r : Prop :=
@@ -5688,6 +5900,10 @@ def Models.full_diamond_individuals_fixed_infinite_sigma_true_atom.rigid_power_r
 def Models.full_diamond_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.diamondNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.diamondNatModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
 
+/-- `full-diamond-individuals-fixed-infinite-sigma-true-atom`: Necessity of Second-Order Analysis holds. -/
+def Models.full_diamond_individuals_fixed_infinite_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.diamondNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.diamondNatModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `full-diamond-individuals-fixed-infinite-sigma-true-atom`: Transversal Choice holds. -/
 def Models.full_diamond_individuals_fixed_infinite_sigma_true_atom.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.diamondNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.diamondNatModel).HoldsAx Classicism.P.TransversalChoice.schemaIn
@@ -5795,6 +6011,10 @@ def Models.full_folded_involution.rigid_power_r : Prop :=
 /-- `full-folded-involution`: □Rigid Power holds. -/
 def Models.full_folded_involution.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.foldedModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.foldedModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
+
+/-- `full-folded-involution`: Necessity of Second-Order Analysis holds. -/
+def Models.full_folded_involution.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.foldedModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.foldedModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `full-folded-involution`: Strong Actuality holds. -/
 def Models.full_folded_involution.strong_actuality : Prop :=
@@ -5916,6 +6136,10 @@ def Models.full_folded_involution_sigma_true_atom.rigid_power_r : Prop :=
 def Models.full_folded_involution_sigma_true_atom.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.foldedModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.foldedModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
 
+/-- `full-folded-involution-sigma-true-atom`: Necessity of Second-Order Analysis holds. -/
+def Models.full_folded_involution_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.foldedModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.foldedModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `full-folded-involution-sigma-true-atom`: Strong Actuality holds. -/
 def Models.full_folded_involution_sigma_true_atom.strong_actuality : Prop :=
   (Classicism.Meta.Intensional.SmallFull.foldedModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.foldedModel).HoldsAx Classicism.P.StrongActuality.schemaIn
@@ -6027,6 +6251,10 @@ def Models.full_folded_involution_individuals_fixed_infinite.rigid_power_r : Pro
 /-- `full-folded-involution-individuals-fixed-infinite`: □Rigid Power holds. -/
 def Models.full_folded_involution_individuals_fixed_infinite.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.foldedNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.foldedNatModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
+
+/-- `full-folded-involution-individuals-fixed-infinite`: Necessity of Second-Order Analysis holds. -/
+def Models.full_folded_involution_individuals_fixed_infinite.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.foldedNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.foldedNatModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `full-folded-involution-individuals-fixed-infinite`: Strong Actuality holds. -/
 def Models.full_folded_involution_individuals_fixed_infinite.strong_actuality : Prop :=
@@ -6144,6 +6372,10 @@ def Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.rig
 def Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.foldedNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.foldedNatModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
 
+/-- `full-folded-involution-individuals-fixed-infinite-sigma-true-atom`: Necessity of Second-Order Analysis holds. -/
+def Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.foldedNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.foldedNatModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `full-folded-involution-individuals-fixed-infinite-sigma-true-atom`: Strong Actuality holds. -/
 def Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.strong_actuality : Prop :=
   (Classicism.Meta.Intensional.SmallFull.foldedNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.foldedNatModel).HoldsAx Classicism.P.StrongActuality.schemaIn
@@ -6255,6 +6487,10 @@ def Models.full_free_loop_with_exit.rigid_power_r : Prop :=
 /-- `full-free-loop-with-exit`: □Rigid Power holds. -/
 def Models.full_free_loop_with_exit.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.loopExitModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.loopExitModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
+
+/-- `full-free-loop-with-exit`: Necessity of Second-Order Analysis holds. -/
+def Models.full_free_loop_with_exit.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.loopExitModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.loopExitModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `full-free-loop-with-exit`: Strong Actuality holds. -/
 def Models.full_free_loop_with_exit.strong_actuality : Prop :=
@@ -6372,6 +6608,10 @@ def Models.full_free_loop_with_exit_sigma_true_atom.rigid_power_r : Prop :=
 def Models.full_free_loop_with_exit_sigma_true_atom.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.loopExitModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.loopExitModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
 
+/-- `full-free-loop-with-exit-sigma-true-atom`: Necessity of Second-Order Analysis holds. -/
+def Models.full_free_loop_with_exit_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.loopExitModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.loopExitModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `full-free-loop-with-exit-sigma-true-atom`: Strong Actuality holds. -/
 def Models.full_free_loop_with_exit_sigma_true_atom.strong_actuality : Prop :=
   (Classicism.Meta.Intensional.SmallFull.loopExitModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.loopExitModel).HoldsAx Classicism.P.StrongActuality.schemaIn
@@ -6479,6 +6719,10 @@ def Models.full_free_loop_with_exit_individuals_fixed_infinite.rigid_power_r : P
 /-- `full-free-loop-with-exit-individuals-fixed-infinite`: □Rigid Power holds. -/
 def Models.full_free_loop_with_exit_individuals_fixed_infinite.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.loopExitNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.loopExitNatModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite`: Necessity of Second-Order Analysis holds. -/
+def Models.full_free_loop_with_exit_individuals_fixed_infinite.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.loopExitNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.loopExitNatModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `full-free-loop-with-exit-individuals-fixed-infinite`: Strong Actuality holds. -/
 def Models.full_free_loop_with_exit_individuals_fixed_infinite.strong_actuality : Prop :=
@@ -6591,6 +6835,10 @@ def Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.r
 /-- `full-free-loop-with-exit-individuals-fixed-infinite-sigma-true-atom`: □Rigid Power holds. -/
 def Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.loopExitNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.loopExitNatModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite-sigma-true-atom`: Necessity of Second-Order Analysis holds. -/
+def Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.loopExitNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.loopExitNatModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `full-free-loop-with-exit-individuals-fixed-infinite-sigma-true-atom`: Strong Actuality holds. -/
 def Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.strong_actuality : Prop :=
@@ -6707,6 +6955,10 @@ def Models.full_involution_with_exit.rigid_power_r : Prop :=
 /-- `full-involution-with-exit`: □Rigid Power holds. -/
 def Models.full_involution_with_exit.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.invExitModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.invExitModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
+
+/-- `full-involution-with-exit`: Necessity of Second-Order Analysis holds. -/
+def Models.full_involution_with_exit.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.invExitModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.invExitModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `full-involution-with-exit`: Strong Actuality holds. -/
 def Models.full_involution_with_exit.strong_actuality : Prop :=
@@ -6828,6 +7080,10 @@ def Models.full_involution_with_exit_sigma_true_atom.rigid_power_r : Prop :=
 def Models.full_involution_with_exit_sigma_true_atom.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.invExitModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.invExitModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
 
+/-- `full-involution-with-exit-sigma-true-atom`: Necessity of Second-Order Analysis holds. -/
+def Models.full_involution_with_exit_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.invExitModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.invExitModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `full-involution-with-exit-sigma-true-atom`: Strong Actuality holds. -/
 def Models.full_involution_with_exit_sigma_true_atom.strong_actuality : Prop :=
   (Classicism.Meta.Intensional.SmallFull.invExitModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.invExitModel).HoldsAx Classicism.P.StrongActuality.schemaIn
@@ -6939,6 +7195,10 @@ def Models.full_involution_with_exit_individuals_fixed_infinite.rigid_power_r : 
 /-- `full-involution-with-exit-individuals-fixed-infinite`: □Rigid Power holds. -/
 def Models.full_involution_with_exit_individuals_fixed_infinite.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.invExitNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.invExitNatModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
+
+/-- `full-involution-with-exit-individuals-fixed-infinite`: Necessity of Second-Order Analysis holds. -/
+def Models.full_involution_with_exit_individuals_fixed_infinite.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.invExitNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.invExitNatModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `full-involution-with-exit-individuals-fixed-infinite`: Strong Actuality holds. -/
 def Models.full_involution_with_exit_individuals_fixed_infinite.strong_actuality : Prop :=
@@ -7056,6 +7316,10 @@ def Models.full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.
 def Models.full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.invExitNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.invExitNatModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
 
+/-- `full-involution-with-exit-individuals-fixed-infinite-sigma-true-atom`: Necessity of Second-Order Analysis holds. -/
+def Models.full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.invExitNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.invExitNatModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `full-involution-with-exit-individuals-fixed-infinite-sigma-true-atom`: Strong Actuality holds. -/
 def Models.full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.strong_actuality : Prop :=
   (Classicism.Meta.Intensional.SmallFull.invExitNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.invExitNatModel).HoldsAx Classicism.P.StrongActuality.schemaIn
@@ -7167,6 +7431,10 @@ def Models.full_two_object_retract_at_w1.rigid_power_r : Prop :=
 /-- `full-two-object-retract-at-w1`: □Rigid Power holds. -/
 def Models.full_two_object_retract_at_w1.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.retractW1Model).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.retractW1Model).HoldsAx Classicism.P.NecRigidPower.schemaIn
+
+/-- `full-two-object-retract-at-w1`: Necessity of Second-Order Analysis holds. -/
+def Models.full_two_object_retract_at_w1.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.retractW1Model).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.retractW1Model).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `full-two-object-retract-at-w1`: Strong Actuality holds. -/
 def Models.full_two_object_retract_at_w1.strong_actuality : Prop :=
@@ -7284,6 +7552,10 @@ def Models.full_two_object_retract_at_w1_sigma_true_atom.rigid_power_r : Prop :=
 def Models.full_two_object_retract_at_w1_sigma_true_atom.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.retractW1Model).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.retractW1Model).HoldsAx Classicism.P.NecRigidPower.schemaIn
 
+/-- `full-two-object-retract-at-w1-sigma-true-atom`: Necessity of Second-Order Analysis holds. -/
+def Models.full_two_object_retract_at_w1_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.retractW1Model).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.retractW1Model).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `full-two-object-retract-at-w1-sigma-true-atom`: Strong Actuality holds. -/
 def Models.full_two_object_retract_at_w1_sigma_true_atom.strong_actuality : Prop :=
   (Classicism.Meta.Intensional.SmallFull.retractW1Model).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.retractW1Model).HoldsAx Classicism.P.StrongActuality.schemaIn
@@ -7391,6 +7663,10 @@ def Models.full_two_object_retract_at_w1_individuals_fixed_infinite.rigid_power_
 /-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: □Rigid Power holds. -/
 def Models.full_two_object_retract_at_w1_individuals_fixed_infinite.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.retractW1NatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.retractW1NatModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: Necessity of Second-Order Analysis holds. -/
+def Models.full_two_object_retract_at_w1_individuals_fixed_infinite.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.retractW1NatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.retractW1NatModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: Strong Actuality holds. -/
 def Models.full_two_object_retract_at_w1_individuals_fixed_infinite.strong_actuality : Prop :=
@@ -7504,6 +7780,10 @@ def Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_a
 def Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.retractW1NatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.retractW1NatModel).HoldsAx Classicism.P.NecRigidPower.schemaIn
 
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: Necessity of Second-Order Analysis holds. -/
+def Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.retractW1NatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.retractW1NatModel).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: Strong Actuality holds. -/
 def Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.strong_actuality : Prop :=
   (Classicism.Meta.Intensional.SmallFull.retractW1NatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.retractW1NatModel).HoldsAx Classicism.P.StrongActuality.schemaIn
@@ -7587,6 +7867,10 @@ def Models.full_free_monoid_glued_constants.grz : Prop :=
 /-- `full-free-monoid-glued-constants`: Relational Choice holds. -/
 def Models.full_free_monoid_glued_constants.relational_choice_r : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx Classicism.P.RelationalChoice.schemaIn
+
+/-- `full-free-monoid-glued-constants`: Necessity of Second-Order Analysis holds. -/
+def Models.full_free_monoid_glued_constants.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `full-free-monoid-glued-constants`: McKinsey fails. -/
 def Models.full_free_monoid_glued_constants.mckinsey : Prop :=
@@ -7691,6 +7975,10 @@ def Models.full_free_monoid_glued_constants_singleton.grz : Prop :=
 /-- `full-free-monoid-glued-constants-singleton`: Relational Choice holds. -/
 def Models.full_free_monoid_glued_constants_singleton.relational_choice_r : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx Classicism.P.RelationalChoice.schemaIn
+
+/-- `full-free-monoid-glued-constants-singleton`: Necessity of Second-Order Analysis holds. -/
+def Models.full_free_monoid_glued_constants_singleton.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `full-free-monoid-glued-constants-singleton`: McKinsey fails. -/
 def Models.full_free_monoid_glued_constants_singleton.mckinsey : Prop :=
@@ -7800,6 +8088,10 @@ def Models.full_double_retraction_glued_constants.rigid_power_r : Prop :=
 def Models.full_double_retraction_glued_constants.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.NecRigidPower.schemaIn
 
+/-- `full-double-retraction-glued-constants`: Necessity of Second-Order Analysis holds. -/
+def Models.full_double_retraction_glued_constants.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `full-double-retraction-glued-constants`: Strong Actuality fails. -/
 def Models.full_double_retraction_glued_constants.strong_actuality : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).IsModel ∧ ¬ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)).HoldsAx Classicism.P.StrongActuality.schemaIn
@@ -7908,6 +8200,10 @@ def Models.full_free_product_glued_constants.rigid_power_r : Prop :=
 def Models.full_free_product_glued_constants.necessary_rigid_power_r : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.NecRigidPower.schemaIn
 
+/-- `full-free-product-glued-constants`: Necessity of Second-Order Analysis holds. -/
+def Models.full_free_product_glued_constants.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `full-free-product-glued-constants`: Transversal Choice holds. -/
 def Models.full_free_product_glued_constants.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).IsModel ∧ (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)).HoldsAx Classicism.P.TransversalChoice.schemaIn
@@ -7971,6 +8267,10 @@ def Models.finite_support_permutations.necessity_of_arithmetic : Prop :=
 /-- `finite-support-permutations`: No Pure Contingency holds. -/
 def Models.finite_support_permutations.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.Perms.model).IsModel ∧ (Classicism.Meta.Intensional.Perms.model).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `finite-support-permutations`: Necessity of Second-Order Analysis holds. -/
+def Models.finite_support_permutations.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.Perms.model).IsModel ∧ (Classicism.Meta.Intensional.Perms.model).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `finite-support-permutations`: McKinsey fails. -/
 def Models.finite_support_permutations.mckinsey : Prop :=
@@ -8055,6 +8355,10 @@ def Models.finite_support_permutations_sigma_independent_pair.necessity_of_arith
 /-- `finite-support-permutations-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.finite_support_permutations_sigma_independent_pair.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.Perms.model).IsModel ∧ (Classicism.Meta.Intensional.Perms.model).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `finite-support-permutations-sigma-independent-pair`: Necessity of Second-Order Analysis holds. -/
+def Models.finite_support_permutations_sigma_independent_pair.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.Perms.model).IsModel ∧ (Classicism.Meta.Intensional.Perms.model).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `finite-support-permutations-sigma-independent-pair`: McKinsey fails. -/
 def Models.finite_support_permutations_sigma_independent_pair.mckinsey : Prop :=
@@ -8143,6 +8447,10 @@ def Models.finite_support_monotone_surjections.no_pure_contingency_r : Prop :=
 /-- `finite-support-monotone-surjections`: Grz holds. -/
 def Models.finite_support_monotone_surjections.grz : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx Classicism.P.Grz.schemaIn
+
+/-- `finite-support-monotone-surjections`: Necessity of Second-Order Analysis holds. -/
+def Models.finite_support_monotone_surjections.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `finite-support-monotone-surjections`: Transversal Choice holds. -/
 def Models.finite_support_monotone_surjections.transversal_choice_r : Prop :=
@@ -8248,6 +8556,10 @@ def Models.finite_support_monotone_surjections_sigma_independent_pair.no_pure_co
 def Models.finite_support_monotone_surjections_sigma_independent_pair.grz : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx Classicism.P.Grz.schemaIn
 
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: Necessity of Second-Order Analysis holds. -/
+def Models.finite_support_monotone_surjections_sigma_independent_pair.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `finite-support-monotone-surjections-sigma-independent-pair`: Transversal Choice holds. -/
 def Models.finite_support_monotone_surjections_sigma_independent_pair.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)).HoldsAx Classicism.P.TransversalChoice.schemaIn
@@ -8323,6 +8635,10 @@ def Models.finite_support_monotone_maps.necessity_of_arithmetic : Prop :=
 /-- `finite-support-monotone-maps`: No Pure Contingency holds. -/
 def Models.finite_support_monotone_maps.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `finite-support-monotone-maps`: Necessity of Second-Order Analysis holds. -/
+def Models.finite_support_monotone_maps.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `finite-support-monotone-maps`: McKinsey fails. -/
 def Models.finite_support_monotone_maps.mckinsey : Prop :=
@@ -8411,6 +8727,10 @@ def Models.finite_support_monotone_maps_sigma_top.necessity_of_arithmetic : Prop
 /-- `finite-support-monotone-maps-sigma-top`: No Pure Contingency holds. -/
 def Models.finite_support_monotone_maps_sigma_top.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `finite-support-monotone-maps-sigma-top`: Necessity of Second-Order Analysis holds. -/
+def Models.finite_support_monotone_maps_sigma_top.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `finite-support-monotone-maps-sigma-top`: McKinsey fails. -/
 def Models.finite_support_monotone_maps_sigma_top.mckinsey : Prop :=
@@ -8508,6 +8828,10 @@ def Models.finite_support_monotone_maps_sigma_independent_pair.necessity_of_arit
 def Models.finite_support_monotone_maps_sigma_independent_pair.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
 
+/-- `finite-support-monotone-maps-sigma-independent-pair`: Necessity of Second-Order Analysis holds. -/
+def Models.finite_support_monotone_maps_sigma_independent_pair.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `finite-support-monotone-maps-sigma-independent-pair`: McKinsey fails. -/
 def Models.finite_support_monotone_maps_sigma_independent_pair.mckinsey : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)).HoldsAx Classicism.P.McKinsey.schemaIn
@@ -8595,6 +8919,10 @@ def Models.finite_support_identity_or_collapse.necessity_of_arithmetic : Prop :=
 /-- `finite-support-identity-or-collapse`: No Pure Contingency holds. -/
 def Models.finite_support_identity_or_collapse.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `finite-support-identity-or-collapse`: Necessity of Second-Order Analysis holds. -/
+def Models.finite_support_identity_or_collapse.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `finite-support-identity-or-collapse`: McKinsey fails. -/
 def Models.finite_support_identity_or_collapse.mckinsey : Prop :=
@@ -8696,6 +9024,10 @@ def Models.finite_support_identity_or_collapse_sigma_true_atom.necessity_of_arit
 def Models.finite_support_identity_or_collapse_sigma_true_atom.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
 
+/-- `finite-support-identity-or-collapse-sigma-true-atom`: Necessity of Second-Order Analysis holds. -/
+def Models.finite_support_identity_or_collapse_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `finite-support-identity-or-collapse-sigma-true-atom`: McKinsey fails. -/
 def Models.finite_support_identity_or_collapse_sigma_true_atom.mckinsey : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ ¬ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx Classicism.P.McKinsey.schemaIn
@@ -8787,6 +9119,10 @@ def Models.finite_support_identity_or_collapse_sigma_independent_pair.necessity_
 /-- `finite-support-identity-or-collapse-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.finite_support_identity_or_collapse_sigma_independent_pair.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `finite-support-identity-or-collapse-sigma-independent-pair`: Necessity of Second-Order Analysis holds. -/
+def Models.finite_support_identity_or_collapse_sigma_independent_pair.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `finite-support-identity-or-collapse-sigma-independent-pair`: McKinsey fails. -/
 def Models.finite_support_identity_or_collapse_sigma_independent_pair.mckinsey : Prop :=
@@ -8883,6 +9219,10 @@ def Models.finite_support_identity_or_collapse_surjections.no_pure_contingency_r
 /-- `finite-support-identity-or-collapse-surjections`: Grz holds. -/
 def Models.finite_support_identity_or_collapse_surjections.grz : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.Grz.schemaIn
+
+/-- `finite-support-identity-or-collapse-surjections`: Necessity of Second-Order Analysis holds. -/
+def Models.finite_support_identity_or_collapse_surjections.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `finite-support-identity-or-collapse-surjections`: Transversal Choice holds. -/
 def Models.finite_support_identity_or_collapse_surjections.transversal_choice_r : Prop :=
@@ -8988,6 +9328,10 @@ def Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.no_pu
 def Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.grz : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.Grz.schemaIn
 
+/-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: Necessity of Second-Order Analysis holds. -/
+def Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: Transversal Choice holds. -/
 def Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.TransversalChoice.schemaIn
@@ -9084,6 +9428,10 @@ def Models.finite_support_identity_or_collapse_surjections_sigma_independent_pai
 def Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.grz : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.Grz.schemaIn
 
+/-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: Necessity of Second-Order Analysis holds. -/
+def Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: Transversal Choice holds. -/
 def Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)).HoldsAx Classicism.P.TransversalChoice.schemaIn
@@ -9167,6 +9515,10 @@ def Models.finite_support_truncations.no_pure_contingency_r : Prop :=
 /-- `finite-support-truncations`: Grz holds. -/
 def Models.finite_support_truncations.grz : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx Classicism.P.Grz.schemaIn
+
+/-- `finite-support-truncations`: Necessity of Second-Order Analysis holds. -/
+def Models.finite_support_truncations.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `finite-support-truncations`: Transversal Choice holds. -/
 def Models.finite_support_truncations.transversal_choice_r : Prop :=
@@ -9272,6 +9624,10 @@ def Models.finite_support_truncations_sigma_independent_pair.no_pure_contingency
 def Models.finite_support_truncations_sigma_independent_pair.grz : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx Classicism.P.Grz.schemaIn
 
+/-- `finite-support-truncations-sigma-independent-pair`: Necessity of Second-Order Analysis holds. -/
+def Models.finite_support_truncations_sigma_independent_pair.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `finite-support-truncations-sigma-independent-pair`: Transversal Choice holds. -/
 def Models.finite_support_truncations_sigma_independent_pair.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)).HoldsAx Classicism.P.TransversalChoice.schemaIn
@@ -9359,6 +9715,10 @@ def Models.finite_support_dyadic_roundings.no_pure_contingency_r : Prop :=
 /-- `finite-support-dyadic-roundings`: Grz holds. -/
 def Models.finite_support_dyadic_roundings.grz : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.Grz.schemaIn
+
+/-- `finite-support-dyadic-roundings`: Necessity of Second-Order Analysis holds. -/
+def Models.finite_support_dyadic_roundings.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `finite-support-dyadic-roundings`: Transversal Choice holds. -/
 def Models.finite_support_dyadic_roundings.transversal_choice_r : Prop :=
@@ -9464,6 +9824,10 @@ def Models.finite_support_dyadic_roundings_sigma_true_atom.no_pure_contingency_r
 def Models.finite_support_dyadic_roundings_sigma_true_atom.grz : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.Grz.schemaIn
 
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: Necessity of Second-Order Analysis holds. -/
+def Models.finite_support_dyadic_roundings_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `finite-support-dyadic-roundings-sigma-true-atom`: Transversal Choice holds. -/
 def Models.finite_support_dyadic_roundings_sigma_true_atom.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.TransversalChoice.schemaIn
@@ -9560,6 +9924,10 @@ def Models.finite_support_dyadic_roundings_sigma_independent_pair.no_pure_contin
 def Models.finite_support_dyadic_roundings_sigma_independent_pair.grz : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.Grz.schemaIn
 
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: Necessity of Second-Order Analysis holds. -/
+def Models.finite_support_dyadic_roundings_sigma_independent_pair.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `finite-support-dyadic-roundings-sigma-independent-pair`: Transversal Choice holds. -/
 def Models.finite_support_dyadic_roundings_sigma_independent_pair.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)).HoldsAx Classicism.P.TransversalChoice.schemaIn
@@ -9651,6 +10019,10 @@ def Models.finite_support_truncated_shifts.no_pure_contingency_r : Prop :=
 /-- `finite-support-truncated-shifts`: Grz holds. -/
 def Models.finite_support_truncated_shifts.grz : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.Grz.schemaIn
+
+/-- `finite-support-truncated-shifts`: Necessity of Second-Order Analysis holds. -/
+def Models.finite_support_truncated_shifts.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `finite-support-truncated-shifts`: Transversal Choice holds. -/
 def Models.finite_support_truncated_shifts.transversal_choice_r : Prop :=
@@ -9756,6 +10128,10 @@ def Models.finite_support_truncated_shifts_sigma_true_atom.no_pure_contingency_r
 def Models.finite_support_truncated_shifts_sigma_true_atom.grz : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.Grz.schemaIn
 
+/-- `finite-support-truncated-shifts-sigma-true-atom`: Necessity of Second-Order Analysis holds. -/
+def Models.finite_support_truncated_shifts_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `finite-support-truncated-shifts-sigma-true-atom`: Transversal Choice holds. -/
 def Models.finite_support_truncated_shifts_sigma_true_atom.transversal_choice_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)).HoldsAx Classicism.P.TransversalChoice.schemaIn
@@ -9823,6 +10199,10 @@ def Models.finite_support_pair_injections_or_collapses.necessity_of_arithmetic :
 /-- `finite-support-pair-injections-or-collapses`: No Pure Contingency holds. -/
 def Models.finite_support_pair_injections_or_collapses.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `finite-support-pair-injections-or-collapses`: Necessity of Second-Order Analysis holds. -/
+def Models.finite_support_pair_injections_or_collapses.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `finite-support-pair-injections-or-collapses`: McKinsey fails. -/
 def Models.finite_support_pair_injections_or_collapses.mckinsey : Prop :=
@@ -9919,6 +10299,10 @@ def Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.ne
 /-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: Necessity of Second-Order Analysis holds. -/
+def Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).IsModel ∧ (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: McKinsey fails. -/
 def Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.mckinsey : Prop :=
@@ -10128,6 +10512,10 @@ def Models.coalesced_all_finite_individual_domains.necessity_of_arithmetic : Pro
 def Models.coalesced_all_finite_individual_domains.necessary_relational_choice_r : Prop :=
   (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx Classicism.P.NecRelationalChoice.schemaIn
 
+/-- `coalesced-all-finite-individual-domains`: Necessity of Second-Order Analysis holds. -/
+def Models.coalesced_all_finite_individual_domains.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `coalesced-all-finite-individual-domains`: Transversal Choice holds. -/
 def Models.coalesced_all_finite_individual_domains.transversal_choice_r : Prop :=
   (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx Classicism.P.TransversalChoice.schemaIn
@@ -10276,6 +10664,10 @@ def Models.symmetry_constrained_full_collapse.necessity_of_arithmetic : Prop :=
 def Models.symmetry_constrained_full_collapse.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
 
+/-- `symmetry-constrained-full-collapse`: Necessity of Second-Order Analysis holds. -/
+def Models.symmetry_constrained_full_collapse.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `symmetry-constrained-full-collapse`: McKinsey holds. -/
 def Models.symmetry_constrained_full_collapse.mckinsey : Prop :=
   (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx Classicism.P.McKinsey.schemaIn
@@ -10336,6 +10728,10 @@ def Models.symmetry_constrained_full_collapse_sigma_true_atom.necessity_of_arith
 def Models.symmetry_constrained_full_collapse_sigma_true_atom.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
 
+/-- `symmetry-constrained-full-collapse-sigma-true-atom`: Necessity of Second-Order Analysis holds. -/
+def Models.symmetry_constrained_full_collapse_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `symmetry-constrained-full-collapse-sigma-true-atom`: McKinsey holds. -/
 def Models.symmetry_constrained_full_collapse_sigma_true_atom.mckinsey : Prop :=
   (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses).HoldsAx Classicism.P.McKinsey.schemaIn
@@ -10387,6 +10783,10 @@ def Models.symmetry_constrained_full_all_maps.necessity_of_arithmetic : Prop :=
 /-- `symmetry-constrained-full-all-maps`: No Pure Contingency holds. -/
 def Models.symmetry_constrained_full_all_maps.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `symmetry-constrained-full-all-maps`: Necessity of Second-Order Analysis holds. -/
+def Models.symmetry_constrained_full_all_maps.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `symmetry-constrained-full-all-maps`: McKinsey holds. -/
 def Models.symmetry_constrained_full_all_maps.mckinsey : Prop :=
@@ -10448,6 +10848,10 @@ def Models.symmetry_constrained_full_all_maps_sigma_true_atom.necessity_of_arith
 def Models.symmetry_constrained_full_all_maps_sigma_true_atom.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
 
+/-- `symmetry-constrained-full-all-maps-sigma-true-atom`: Necessity of Second-Order Analysis holds. -/
+def Models.symmetry_constrained_full_all_maps_sigma_true_atom.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
+
 /-- `symmetry-constrained-full-all-maps-sigma-true-atom`: McKinsey holds. -/
 def Models.symmetry_constrained_full_all_maps_sigma_true_atom.mckinsey : Prop :=
   (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx Classicism.P.McKinsey.schemaIn
@@ -10499,6 +10903,10 @@ def Models.symmetry_constrained_full_all_maps_sigma_independent_pair.necessity_o
 /-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.symmetry_constrained_full_all_maps_sigma_independent_pair.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
+
+/-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: Necessity of Second-Order Analysis holds. -/
+def Models.symmetry_constrained_full_all_maps_sigma_independent_pair.necessity_of_second_order_analysis : Prop :=
+  (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).IsModel ∧ (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: McKinsey holds. -/
 def Models.symmetry_constrained_full_all_maps_sigma_independent_pair.mckinsey : Prop :=
@@ -12151,6 +12559,10 @@ def Arguments.rigid_power_tight.rigid_power_r : Prop :=
 /-- argument `rigid-power-tight`: □Rigid Power holds in every model meeting its conditions. -/
 def Arguments.rigid_power_tight.necessary_rigid_power_r : Prop :=
   ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.RigidHaecceityDisjunctions A → (A).HoldsAx Classicism.P.NecRigidPower.schemaIn
+
+/-- argument `second-order-analysis-extensionally-full`: Necessity of Second-Order Analysis holds in every model meeting its conditions. -/
+def Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.ExtFull A → (A).HoldsAx (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.necessityOfSecondOrderAnalysis)
 
 /-- argument `separated-by-a-point-dot-two`: .2 fails in every model meeting its conditions. -/
 def Arguments.separated_by_a_point_dot_two.modal_dot_two : Prop :=

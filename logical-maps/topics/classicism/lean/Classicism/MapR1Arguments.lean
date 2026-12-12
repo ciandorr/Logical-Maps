@@ -1,6 +1,7 @@
 import Classicism.MapModels
 import Classicism.Semantics.RArithmetic
 import Classicism.Models.R1Meets
+import Classicism.Semantics.RAnalysis
 
 /-!
 # Topic arguments certified on branch `cloud/r1-arithmetic-models`
@@ -8,7 +9,7 @@ import Classicism.Models.R1Meets
 Each verdict is one theorem, `Classicism.Map.Arguments.<argument>.<principle>`, whose type is the
 statement the map generates (`ModelStatements.lean`): for every intensional action model meeting
 the argument's conditions, the verdict. The semantic facts are in `Semantics/RArithmetic.lean`
-(arithmetic inside a model). Claude Opus 5.5 (Anthropic), prompted by Cian Dorr,
+(arithmetic inside a model) and `Semantics/RAnalysis.lean` (real number structures). Claude Opus 5.5 (Anthropic), prompted by Cian Dorr,
 12 December 2026.
 -/
 
@@ -53,5 +54,18 @@ theorem arithmetic_necessitism :
   exact RArith.Sem.holds_arithmeticNecessitism_of_finitelyPinned (A.reduct_isModel M) hP
 
 end arithmetic_necessitism_finitely_pinned
+
+namespace second_order_analysis_extensionally_full
+
+/-- At every reachable world a real number structure is standard, so an analytical sentence holds
+of it iff it holds in the standard model of second-order arithmetic
+(`RAnal.Sem.holds_necessityOfSecondOrderAnalysis_of_extFull`). -/
+theorem necessity_of_second_order_analysis :
+    Statements.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis := by
+  intro Sig C _ A M hE
+  rw [holdsAx_ofPure]
+  exact RAnal.Sem.holds_necessityOfSecondOrderAnalysis_of_extFull (A.reduct_isModel M) hE
+
+end second_order_analysis_extensionally_full
 
 end Classicism.Map.Arguments

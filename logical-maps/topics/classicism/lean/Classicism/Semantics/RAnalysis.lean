@@ -349,6 +349,282 @@ theorem prod_num (hR : RealS n z s x e) (hE : ExtFullAt (B := B) W) (a b : ℕ) 
 
 end RealS
 
+
+/-! ### Analytical formulas read at a world -/
+
+namespace RealS
+
+variable {W : C} {σ : Ty} {n : B.Dom W (tP σ)} {z : B.Dom W σ}
+  {s : B.Dom W (.rel (.arr σ (.arr σ .t)))} {x : B.Dom W (tP σ)}
+  {e : B.Dom W (.rel (.arr σ (.arr σ .t)))}
+
+/-- The structure's entity standing for a standard value. -/
+noncomputable def embed (hR : RealS n z s x e) (hE : ExtFullAt (B := B) W) :
+    ∀ {so : ASort}, SortVal so → B.Dom W σ
+  | .num, k => hR.num k
+  | .real, T => hR.realOf hE T
+
+/-- The structure's tuple standing for a standard tuple. -/
+noncomputable def embArgs (hR : RealS n z s x e) (hE : ExtFullAt (B := B) W) :
+    ∀ (l : List ASort), SArgs l → Args B.inner (naryR σ l.length) W
+  | [], _ => PUnit.unit
+  | _ :: l, v => (hR.embed hE v.1, hR.embArgs hE l v.2)
+
+theorem embed_injective (hR : RealS n z s x e) (hE : ExtFullAt (B := B) W) :
+    ∀ {so : ASort} (a b : SortVal so), hR.embed hE a = hR.embed hE b → a = b
+  | .num, a, b, h => hR.num_injective h
+  | .real, a, b, h => by
+    have := congrArg hR.reals h
+    rwa [embed, embed, hR.reals_realOf hE, hR.reals_realOf hE] at this
+
+theorem embArgs_injective (hR : RealS n z s x e) (hE : ExtFullAt (B := B) W) :
+    ∀ (l : List ASort) (a b : SArgs l), hR.embArgs hE l a = hR.embArgs hE l b → a = b
+  | [], _, _, _ => rfl
+  | _ :: l, ⟨a, as⟩, ⟨b, bs⟩, h => by
+    have h' : ((hR.embed hE a, hR.embArgs hE l as) : B.Dom W σ × Args B.inner (naryR σ l.length) W) =
+        (hR.embed hE b, hR.embArgs hE l bs) := h
+    obtain ⟨h1, h2⟩ := Prod.mk.inj h'
+    rw [hR.embed_injective hE a b h1, hR.embArgs_injective hE l as bs h2]
+
+/-- The model's assignment corresponds to the standard one: structure variables to the structure,
+number variables to `num k`, real variables to reals with the given members, relation variables
+to relations whose extension on the structure's tuples is the given relation. -/
+def Corr (hR : RealS n z s x e) (hE : ExtFullAt (B := B) W) :
+    ∀ {K : List AKind}, IEnv (B.Dom W) (actx σ K) → SEnv K → Prop
+  | [], g, .nil => g = strEnv n z s x e
+  | .ind .num :: _, .cons y g, .cons v ε => y = hR.num v ∧ Corr hR hE g ε
+  | .ind .real :: _, .cons y g, .cons v ε => y ∈ pext x ∧ hR.reals y = v ∧ Corr hR hE g ε
+  | .rel so l :: _, .cons y g, .cons P ε =>
+    (∀ a, P a ↔ hR.embArgs hE (so :: l) a ∈
+      (B.incl (naryR σ (l.length + 1)) W y).ext' B.inner) ∧ Corr hR hE g ε
+
+theorem corr_str (hR : RealS n z s x e) (hE : ExtFullAt (B := B) W) :
+    ∀ {K : List AKind} (g : IEnv (B.Dom W) (actx σ K)) (ε : SEnv K), Corr hR hE g ε →
+      ∀ {τ : Ty} (v : Var (strCtx σ) τ), g.get (AVar.str K v) = (strEnv n z s x e).get v
+  | [], g, .nil, hc, _, v => by rw [show g = _ from hc]; rfl
+  | .ind .num :: K, .cons _ g, .cons _ ε, hc, _, v => corr_str hR hE g ε hc.2 v
+  | .ind .real :: K, .cons _ g, .cons _ ε, hc, _, v => corr_str hR hE g ε hc.2.2 v
+  | .rel _ _ :: K, .cons _ g, .cons _ ε, hc, _, v => corr_str hR hE g ε hc.2 v
+
+theorem corr_num (hR : RealS n z s x e) (hE : ExtFullAt (B := B) W) :
+    ∀ {K : List AKind} (g : IEnv (B.Dom W) (actx σ K)) (ε : SEnv K), Corr hR hE g ε →
+      ∀ v : AVar K (.ind .num), g.get (v.read σ) = hR.num (ε.get v)
+  | .ind .num :: _, .cons _ _, .cons _ _, hc, .zero => hc.1
+  | .ind .num :: _, .cons _ g, .cons _ ε, hc, .succ v => corr_num hR hE g ε hc.2 v
+  | .ind .real :: _, .cons _ g, .cons _ ε, hc, .succ v => corr_num hR hE g ε hc.2.2 v
+  | .rel _ _ :: _, .cons _ g, .cons _ ε, hc, .succ v => corr_num hR hE g ε hc.2 v
+
+theorem corr_real (hR : RealS n z s x e) (hE : ExtFullAt (B := B) W) :
+    ∀ {K : List AKind} (g : IEnv (B.Dom W) (actx σ K)) (ε : SEnv K), Corr hR hE g ε →
+      ∀ v : AVar K (.ind .real), g.get (v.read σ) ∈ pext x ∧ hR.reals (g.get (v.read σ)) = ε.get v
+  | .ind .real :: _, .cons _ _, .cons _ _, hc, .zero => ⟨hc.1, hc.2.1⟩
+  | .ind .num :: _, .cons _ g, .cons _ ε, hc, .succ v => corr_real hR hE g ε hc.2 v
+  | .ind .real :: _, .cons _ g, .cons _ ε, hc, .succ v => corr_real hR hE g ε hc.2.2 v
+  | .rel _ _ :: _, .cons _ g, .cons _ ε, hc, .succ v => corr_real hR hE g ε hc.2 v
+
+theorem corr_rel (hR : RealS n z s x e) (hE : ExtFullAt (B := B) W) {so : ASort} {l : List ASort} :
+    ∀ {K : List AKind} (g : IEnv (B.Dom W) (actx σ K)) (ε : SEnv K), Corr hR hE g ε →
+      ∀ v : AVar K (.rel so l), ∀ a, (ε.get v : SArgs (so :: l) → Prop) a ↔
+        hR.embArgs hE (so :: l) a ∈ (B.incl (naryR σ (l.length + 1)) W (g.get (v.read σ))).ext' B.inner
+  | .rel _ _ :: _, .cons _ _, .cons _ _, hc, .zero => hc.1
+  | .ind .num :: _, .cons _ g, .cons _ ε, hc, .succ v => corr_rel hR hE g ε hc.2 v
+  | .ind .real :: _, .cons _ g, .cons _ ε, hc, .succ v => corr_rel hR hE g ε hc.2.2 v
+  | .rel _ _ :: _, .cons _ g, .cons _ ε, hc, .succ v => corr_rel hR hE g ε hc.2 v
+
+end RealS
+
+
+theorem mem_sem_app_term {Γ : Ctx} {W : C} (h : B.W₀ ⟶ W) (g : IEnv (B.Dom W) Γ) {σ : Ty} {ρ : RTy}
+    (F : Term Signature.pure Γ (.rel (.arr σ ρ))) (t : Term Signature.pure Γ σ) {y : B.Dom W σ}
+    (hy : B.Incl σ W y = B.sem h t g) (a : Args B.inner ρ W) :
+    (⟨W, a, 𝟙 W⟩ : Tuple B.inner ρ W) ∈ B.sem h (.app F t) g ↔
+      (⟨W, (y, a), 𝟙 W⟩ : Tuple B.inner (.arr σ ρ) W) ∈ B.sem h F g := by
+  show _ ∈ B.apply (B.sem h F g) (B.sem h t g) ↔ _
+  rw [← hy, B.apply_Incl, Intension.mem_app, Functor.map_id_apply]
+
+namespace RealS
+
+variable {W : C} {σ : Ty} {n : B.Dom W (tP σ)} {z : B.Dom W σ}
+  {s : B.Dom W (.rel (.arr σ (.arr σ .t)))} {x : B.Dom W (tP σ)}
+  {e : B.Dom W (.rel (.arr σ (.arr σ .t)))}
+
+theorem sem_str (hR : RealS n z s x e) (hE : ExtFullAt (B := B) W) {K : List AKind}
+    {g : IEnv (B.Dom W) (actx σ K)} {ε : SEnv K} (hc : Corr hR hE g ε) (h : B.W₀ ⟶ W) {τ : Ty}
+    (v : Var (strCtx σ) τ) :
+    B.sem h (.var (AVar.str K v)) g = B.Incl τ W ((strEnv n z s x e).get v) := by
+  show B.Incl τ W (g.get (AVar.str K v)) = _
+  rw [corr_str hR hE g ε hc v]
+
+/-- The value of a term is the entity standing for its standard value. -/
+theorem incl_term (hR : RealS n z s x e) (hE : ExtFullAt (B := B) W) {K : List AKind}
+    {g : IEnv (B.Dom W) (actx σ K)} {ε : SEnv K} (hc : Corr hR hE g ε) (h : B.W₀ ⟶ W) :
+    ∀ {so : ASort} (t : ATerm' K so), B.Incl σ W (hR.embed hE (tsval ε t)) = B.sem h (t.read σ) g
+  | _, .zero => (sem_str hR hE hc h Str.vZ).symm
+  | _, .num v => congrArg (B.Incl σ W) (corr_num hR hE g ε hc v).symm
+  | _, .real v => by
+    obtain ⟨hm, hr⟩ := corr_real hR hE g ε hc v
+    have e2 : hR.realOf hE (ε.get v) = g.get (v.read σ) := by
+      rw [← hr]; exact hR.realOf_reals hE hm
+    exact congrArg (B.Incl σ W) e2
+
+/-- A relation applied to a tuple of terms holds iff the relation's value holds of the tuple
+standing for the terms' standard values. -/
+theorem holds_apply (hR : RealS n z s x e) (hE : ExtFullAt (B := B) W) {K : List AKind}
+    {g : IEnv (B.Dom W) (actx σ K)} {ε : SEnv K} (hc : Corr hR hE g ε) (h : B.W₀ ⟶ W) :
+    ∀ {l : List ASort} (F : Term Signature.pure (actx σ K) (naryR σ l.length)) (as : AArgs K l),
+      B.Holds h (AArgs.apply σ F as) g ↔
+        (⟨W, hR.embArgs hE l (asval ε as), 𝟙 W⟩ : Tuple B.inner (naryR σ l.length) W) ∈ B.sem h F g
+  | _, _, .nil => Iff.rfl
+  | _ :: l, F, .cons a as =>
+    (holds_apply hR hE hc h (l := l) (.app F (a.read σ)) as).trans
+      (mem_sem_app_term h g (ρ := naryR σ l.length) F (a.read σ) (incl_term hR hE hc h a) _)
+
+theorem holds_succ (hR : RealS n z s x e) (a b : ℕ) :
+    (hR.num a, hR.num b) ∈ rext s ↔ b = a + 1 := by
+  constructor
+  · intro H
+    exact hR.num_injective (hR.succ_eq H)
+  · rintro rfl
+    exact hR.num_succ a
+
+include M in
+/-- **An analytical formula holds of a real number structure at a world where the model is
+extensionally full, under corresponding assignments, iff it holds in the standard model.** -/
+theorem holds_read (hR : RealS n z s x e) (hE : ExtFullAt (B := B) W) (h : B.W₀ ⟶ W) :
+    ∀ {K : List AKind} (φ : SForm K) (g : IEnv (B.Dom W) (actx σ K)) (ε : SEnv K),
+      Corr hR hE g ε → (B.Holds h (φ.read σ) g ↔ Std φ ε)
+  | K, .succ m n', g, ε, hc => by
+    rw [SForm.read, RArith.Sem.holds_app2 h g _ _ _ (incl_term hR hE hc h m)
+      (incl_term hR hE hc h n'), corr_str hR hE g ε hc]
+    exact hR.holds_succ _ _
+  | K, .sum m n' k, g, ε, hc => by
+    rw [SForm.read, holds_sum_app M h σ g _ _ _ _ _ (sem_str hR hE hc h Str.vZ).symm
+      (sem_str hR hE hc h Str.vS).symm (incl_term hR hE hc h m) (incl_term hR hE hc h n')
+      (incl_term hR hE hc h k)]
+    show SumS z s (hR.num _) (hR.num _) (hR.num _) ↔ _
+    rw [hR.sum_num hE]
+    exact ⟨fun H => (hR.num_injective H).symm, fun H => by rw [Std] at H; rw [H]⟩
+  | K, .prod m n' k, g, ε, hc => by
+    rw [SForm.read, holds_prod_app M h σ g _ _ _ _ _ (sem_str hR hE hc h Str.vZ).symm
+      (sem_str hR hE hc h Str.vS).symm (incl_term hR hE hc h m) (incl_term hR hE hc h n')
+      (incl_term hR hE hc h k)]
+    show ProdS z s (hR.num _) (hR.num _) (hR.num _) ↔ _
+    rw [hR.prod_num hE]
+    exact ⟨fun H => (hR.num_injective H).symm, fun H => by rw [Std] at H; rw [H]⟩
+  | K, .mem n' y, g, ε, hc => by
+    rw [SForm.read, RArith.Sem.holds_app2 h g _ _ _ (incl_term hR hE hc h n')
+      (incl_term hR hE hc h y), corr_str hR hE g ε hc]
+    show (hR.num _, hR.realOf hE _) ∈ rext e ↔ _
+    exact Set.ext_iff.mp (hR.reals_realOf hE (tsval ε y)) _
+  | K, .eqN m n', g, ε, hc => by
+    rw [SForm.read, B.holds_eq M, ← incl_term hR hE hc h m, ← incl_term hR hE hc h n']
+    exact ⟨fun H => hR.num_injective (B.Incl_injective σ W H), fun H => by
+      rw [Std] at H; show B.Incl σ W (hR.num _) = B.Incl σ W (hR.num _); rw [H]⟩
+  | K, .eqR y y', g, ε, hc => by
+    rw [SForm.read, B.holds_eq M, ← incl_term hR hE hc h y, ← incl_term hR hE hc h y']
+    exact ⟨fun H => hR.embed_injective hE _ _ (B.Incl_injective σ W H), fun H => by
+      rw [Std] at H; rw [H]⟩
+  | K, .app (s := so) (l := l) R as, g, ε, hc => by
+    rw [SForm.read, holds_apply hR hE hc h (l := so :: l) (.var (R.read σ)) as]
+    exact (corr_rel hR hE g ε hc R _).symm
+  | K, .neg φ, g, ε, hc => by
+    rw [SForm.read, B.holds_neg M, holds_read hR hE h φ g ε hc]; rfl
+  | K, .disj φ ψ, g, ε, hc => by
+    rw [SForm.read, B.holds_disj M, holds_read hR hE h φ g ε hc, holds_read hR hE h ψ g ε hc]; rfl
+  | K, .conj φ ψ, g, ε, hc => by
+    rw [SForm.read, B.holds_conj M, holds_read hR hE h φ g ε hc, holds_read hR hE h ψ g ε hc]; rfl
+  | K, .allN φ, g, ε, hc => by
+    have mem_iff : ∀ y : B.Dom W σ, (⟨W, (y, PUnit.unit), 𝟙 W⟩ : Tuple B.inner (.arr σ .t) W) ∈
+        B.incl _ W (g.get (AVar.str K Str.vN)) ↔ y ∈ pext n := by
+      intro y; rw [corr_str hR hE g ε hc]; rfl
+    rw [SForm.read, B.holds_forall M]
+    show _ ↔ ∀ k : ℕ, Std φ (.cons (k := .ind .num) k ε)
+    constructor
+    · intro H k
+      have := (B.holds_imp M _ _ _ _).1 (H (hR.num k))
+        ((B.holds_app h _ _ _ (a' := hR.num k) rfl).2 ((mem_iff _).2 (hR.num_mem k)))
+      exact (holds_read hR hE h φ (.cons (hR.num k) g) (.cons k ε) ⟨rfl, hc⟩).1 this
+    · intro H y
+      refine (B.holds_imp M _ _ _ _).2 fun hy => ?_
+      have hn : y ∈ pext n := (mem_iff y).1 ((B.holds_app h _ _ _ (a' := y) rfl).1 hy)
+      obtain ⟨k, rfl⟩ := hR.eq_num hE hn
+      exact (holds_read hR hE h φ (.cons (hR.num k) g) (.cons k ε) ⟨rfl, hc⟩).2 (H k)
+  | K, .allR φ, g, ε, hc => by
+    have mem_iff : ∀ y : B.Dom W σ, (⟨W, (y, PUnit.unit), 𝟙 W⟩ : Tuple B.inner (.arr σ .t) W) ∈
+        B.incl _ W (g.get (AVar.str K Str.vX)) ↔ y ∈ pext x := by
+      intro y; rw [corr_str hR hE g ε hc]; rfl
+    rw [SForm.read, B.holds_forall M]
+    show _ ↔ ∀ T : Set ℕ, Std φ (.cons (k := .ind .real) T ε)
+    constructor
+    · intro H T
+      have hm := hR.realOf_mem hE T
+      have := (B.holds_imp M _ _ _ _).1 (H (hR.realOf hE T))
+        ((B.holds_app h _ _ _ (a' := hR.realOf hE T) rfl).2 ((mem_iff _).2 hm))
+      have := (holds_read hR hE h φ (.cons (hR.realOf hE T) g)
+        (.cons (hR.reals (hR.realOf hE T)) ε) ⟨hm, rfl, hc⟩).1 this
+      rwa [hR.reals_realOf hE] at this
+    · intro H y
+      refine (B.holds_imp M _ _ _ _).2 fun hy => ?_
+      have hx : y ∈ pext x := (mem_iff y).1 ((B.holds_app h _ _ _ (a' := y) rfl).1 hy)
+      exact (holds_read hR hE h φ (.cons y g) (.cons (hR.reals y) ε) ⟨hx, rfl, hc⟩).2 (H _)
+  | K, .allRel so l φ, g, ε, hc => by
+    rw [SForm.read]
+    refine (B.holds_forall M h g (σ := AKind.ty σ (.rel so l)) (Γ := actx σ K) (φ.read σ)).trans ?_
+    show _ ↔ ∀ P : SArgs (so :: l) → Prop, Std φ (.cons (k := .rel so l) P ε)
+    constructor
+    · intro H P
+      obtain ⟨Rel, hRel⟩ := hE (naryR σ (l.length + 1))
+        {a | ∃ a', hR.embArgs hE (so :: l) a' = a ∧ P a'}
+      refine (holds_read hR hE h φ (.cons Rel g) (.cons P ε) ⟨fun a => ?_, hc⟩).1 (H Rel)
+      rw [hRel]
+      exact ⟨fun hp => ⟨a, rfl, hp⟩, fun ⟨a', e', hp⟩ =>
+        hR.embArgs_injective hE _ _ _ e' ▸ hp⟩
+    · intro H Rel
+      exact (holds_read hR hE h φ (.cons Rel g)
+        (.cons (k := .rel so l) (fun a => hR.embArgs hE (so :: l) a ∈
+          (B.incl (naryR σ (l.length + 1)) W Rel).ext' B.inner) ε)
+        ⟨fun _ => Iff.rfl, hc⟩).2 (H _)
+
+end RealS
+
+include M in
+/-- **The Necessity of Second-Order Analysis holds where every reachable world is extensionally
+full**: at each such world, any real number structure is standard, so an analytical sentence
+holds of it iff it holds in the standard model, which depends neither on the world nor on the
+structure. -/
+theorem holds_necessityOfSecondOrderAnalysis
+    (hE : ∀ {V : C} (_ : B.W₀ ⟶ V), ExtFullAt (B := B) V) :
+    B.HoldsAx AxiomSet.necessityOfSecondOrderAnalysis := by
+  rintro _ ⟨σ, -, A, rfl⟩
+  show B.Holds (𝟙 _) (analysisInstance σ A) .nil
+  have key : ∀ {V : C} (k : B.W₀ ⟶ V) (n : B.Dom V (tP σ)) (z : B.Dom V σ)
+      (s : B.Dom V (.rel (.arr σ (.arr σ .t)))) (x : B.Dom V (tP σ))
+      (e : B.Dom V (.rel (.arr σ (.arr σ .t)))),
+      B.Holds k (realF σ) (strEnv n z s x e) →
+        (B.Holds k (A.read σ) (strEnv n z s x e) ↔ Std A .nil) := fun k n z s x e hr =>
+    RealS.holds_read M (holds_realF M k σ n z s x e hr) (hE k) k A _ .nil rfl
+  rw [analysisInstance, B.holds_disj M]
+  by_cases hA : Std A .nil
+  · left
+    rw [B.holds_box M]
+    intro V k
+    simp only [Term.forallBlock, B.holds_forall M]
+    intro n z s x e
+    exact (B.holds_imp M _ _ _ _).2 fun hr => (key _ n z s x e hr).2 hA
+  · right
+    rw [B.holds_box M]
+    intro V k
+    simp only [Term.forallBlock, B.holds_forall M]
+    intro n z s x e
+    exact (B.holds_imp M _ _ _ _).2 fun hr =>
+      (B.holds_neg M _ _ _).2 fun hA' => hA ((key _ n z s x e hr).1 hA')
+
+include M in
+/-- In an extensionally full model. -/
+theorem holds_necessityOfSecondOrderAnalysis_of_extFull (hE : B.ExtFull) :
+    B.HoldsAx AxiomSet.necessityOfSecondOrderAnalysis :=
+  holds_necessityOfSecondOrderAnalysis M fun {V} _ => fun ρ E => hE ρ V E
+
 end Sem
 
 end Classicism.Meta.Intensional.RAnal

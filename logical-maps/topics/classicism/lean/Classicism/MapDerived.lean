@@ -49,6 +49,10 @@ theorem full_henkin_singleton_base.possible_infinity_e : Statements.Models.full_
 theorem full_henkin_singleton_base.potential_infinity_e : Statements.Models.full_henkin_singleton_base.potential_infinity_e :=
   ⟨Classicism.Meta.Intensional.Henkin.isModel (Unit), Classicism.Map.Arguments.potential_infinity_one_individual.potential_infinity_e (Classicism.Meta.Intensional.Henkin.model (Unit)) (Classicism.Meta.Intensional.Henkin.isModel (Unit)) (Classicism.Meta.Intensional.Henkin.oneIndividual Unit)⟩
 
+/-- `full-henkin-singleton-base`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_henkin_singleton_base.necessity_of_second_order_analysis : Statements.Models.full_henkin_singleton_base.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.Henkin.isModel (Unit), Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.Henkin.model (Unit)) (Classicism.Meta.Intensional.Henkin.isModel (Unit)) (Classicism.Meta.Intensional.Henkin.extFull (Unit))⟩
+
 /-- `full-henkin-singleton-base`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_henkin_singleton_base.transversal_choice_r : Statements.Models.full_henkin_singleton_base.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.Henkin.isModel (Unit), Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.Henkin.model (Unit)) (Classicism.Meta.Intensional.Henkin.isModel (Unit)) (Classicism.Meta.Intensional.Henkin.extFull (Unit))⟩
@@ -84,6 +88,10 @@ theorem full_henkin_infinite_base.necessary_axiom_of_infinity_e : Statements.Mod
 /-- `full-henkin-infinite-base`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
 theorem full_henkin_infinite_base.necessity_of_arithmetic : Statements.Models.full_henkin_infinite_base.necessity_of_arithmetic :=
   ⟨Classicism.Meta.Intensional.Henkin.isModel (ℕ), Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.Henkin.model (ℕ)) (Classicism.Meta.Intensional.Henkin.isModel (ℕ)) (Classicism.Meta.Intensional.Henkin.extFull (ℕ))⟩
+
+/-- `full-henkin-infinite-base`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_henkin_infinite_base.necessity_of_second_order_analysis : Statements.Models.full_henkin_infinite_base.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.Henkin.isModel (ℕ), Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.Henkin.model (ℕ)) (Classicism.Meta.Intensional.Henkin.isModel (ℕ)) (Classicism.Meta.Intensional.Henkin.extFull (ℕ))⟩
 
 /-- `full-henkin-infinite-base`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_henkin_infinite_base.transversal_choice_r : Statements.Models.full_henkin_infinite_base.transversal_choice_r :=
@@ -121,6 +129,10 @@ theorem full_henkin_infinite_base_sigma_independent.necessary_axiom_of_infinity_
 theorem full_henkin_infinite_base_sigma_independent.necessity_of_arithmetic : Statements.Models.full_henkin_infinite_base_sigma_independent.necessity_of_arithmetic :=
   ⟨Classicism.Meta.Intensional.Henkin.isModel (ℕ), Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.Henkin.model (ℕ)) (Classicism.Meta.Intensional.Henkin.isModel (ℕ)) (Classicism.Meta.Intensional.Henkin.extFull (ℕ))⟩
 
+/-- `full-henkin-infinite-base-sigma-independent`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_henkin_infinite_base_sigma_independent.necessity_of_second_order_analysis : Statements.Models.full_henkin_infinite_base_sigma_independent.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.Henkin.isModel (ℕ), Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.Henkin.model (ℕ)) (Classicism.Meta.Intensional.Henkin.isModel (ℕ)) (Classicism.Meta.Intensional.Henkin.extFull (ℕ))⟩
+
 /-- `full-henkin-infinite-base-sigma-independent`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_henkin_infinite_base_sigma_independent.transversal_choice_r : Statements.Models.full_henkin_infinite_base_sigma_independent.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.Henkin.isModel (ℕ), Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.Henkin.model (ℕ)) (Classicism.Meta.Intensional.Henkin.isModel (ℕ)) (Classicism.Meta.Intensional.Henkin.extFull (ℕ))⟩
@@ -144,6 +156,10 @@ theorem full_henkin_finite_base.arithmetic_necessitism : Statements.Models.full_
 /-- `full-henkin-finite-base`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
 theorem full_henkin_finite_base.necessity_of_arithmetic : Statements.Models.full_henkin_finite_base.necessity_of_arithmetic :=
   ⟨Classicism.Meta.Intensional.Henkin.isModel (Fin 2), Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.Henkin.model (Fin 2)) (Classicism.Meta.Intensional.Henkin.isModel (Fin 2)) (Classicism.Meta.Intensional.Henkin.extFull (Fin 2))⟩
+
+/-- `full-henkin-finite-base`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_henkin_finite_base.necessity_of_second_order_analysis : Statements.Models.full_henkin_finite_base.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.Henkin.isModel (Fin 2), Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.Henkin.model (Fin 2)) (Classicism.Meta.Intensional.Henkin.isModel (Fin 2)) (Classicism.Meta.Intensional.Henkin.extFull (Fin 2))⟩
 
 /-- `full-henkin-finite-base`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_henkin_finite_base.transversal_choice_r : Statements.Models.full_henkin_finite_base.transversal_choice_r :=
@@ -172,6 +188,10 @@ theorem full_henkin_finite_base_sigma_independent.arithmetic_necessitism : State
 /-- `full-henkin-finite-base-sigma-independent`: Necessity of Arithmetic holds, by the argument `necessity-of-arithmetic-extensionally-full`. -/
 theorem full_henkin_finite_base_sigma_independent.necessity_of_arithmetic : Statements.Models.full_henkin_finite_base_sigma_independent.necessity_of_arithmetic :=
   ⟨Classicism.Meta.Intensional.Henkin.isModel (Fin 2), Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic (Classicism.Meta.Intensional.Henkin.model (Fin 2)) (Classicism.Meta.Intensional.Henkin.isModel (Fin 2)) (Classicism.Meta.Intensional.Henkin.extFull (Fin 2))⟩
+
+/-- `full-henkin-finite-base-sigma-independent`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_henkin_finite_base_sigma_independent.necessity_of_second_order_analysis : Statements.Models.full_henkin_finite_base_sigma_independent.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.Henkin.isModel (Fin 2), Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.Henkin.model (Fin 2)) (Classicism.Meta.Intensional.Henkin.isModel (Fin 2)) (Classicism.Meta.Intensional.Henkin.extFull (Fin 2))⟩
 
 /-- `full-henkin-finite-base-sigma-independent`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_henkin_finite_base_sigma_independent.transversal_choice_r : Statements.Models.full_henkin_finite_base_sigma_independent.transversal_choice_r :=
@@ -284,6 +304,10 @@ theorem full_idempotent_monoid.rigid_power_r : Statements.Models.full_idempotent
 /-- `full-idempotent-monoid`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
 theorem full_idempotent_monoid.necessary_rigid_power_r : Statements.Models.full_idempotent_monoid.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Idem))⟩
+
+/-- `full-idempotent-monoid`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_idempotent_monoid.necessity_of_second_order_analysis : Statements.Models.full_idempotent_monoid.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Idem))⟩
 
 /-- `full-idempotent-monoid`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_idempotent_monoid.transversal_choice_r : Statements.Models.full_idempotent_monoid.transversal_choice_r :=
@@ -409,6 +433,10 @@ theorem full_idempotent_monoid_sigma_true_atom.rigid_power_r : Statements.Models
 theorem full_idempotent_monoid_sigma_true_atom.necessary_rigid_power_r : Statements.Models.full_idempotent_monoid_sigma_true_atom.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Idem))⟩
 
+/-- `full-idempotent-monoid-sigma-true-atom`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_idempotent_monoid_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.full_idempotent_monoid_sigma_true_atom.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Idem))⟩
+
 /-- `full-idempotent-monoid-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_idempotent_monoid_sigma_true_atom.transversal_choice_r : Statements.Models.full_idempotent_monoid_sigma_true_atom.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Idem))⟩
@@ -508,6 +536,10 @@ theorem full_involution_group.rigid_power_r : Statements.Models.full_involution_
 /-- `full-involution-group`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
 theorem full_involution_group.necessary_rigid_power_r : Statements.Models.full_involution_group.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol))⟩
+
+/-- `full-involution-group`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_involution_group.necessity_of_second_order_analysis : Statements.Models.full_involution_group.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol))⟩
 
 /-- `full-involution-group`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_involution_group.transversal_choice_r : Statements.Models.full_involution_group.transversal_choice_r :=
@@ -613,6 +645,10 @@ theorem full_involution_group_sigma_true_atom.rigid_power_r : Statements.Models.
 theorem full_involution_group_sigma_true_atom.necessary_rigid_power_r : Statements.Models.full_involution_group_sigma_true_atom.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol))⟩
 
+/-- `full-involution-group-sigma-true-atom`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_involution_group_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.full_involution_group_sigma_true_atom.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol))⟩
+
 /-- `full-involution-group-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_involution_group_sigma_true_atom.transversal_choice_r : Statements.Models.full_involution_group_sigma_true_atom.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol))⟩
@@ -709,6 +745,10 @@ theorem full_involution_group_sigma_opposite_singletons.rigid_power_r : Statemen
 theorem full_involution_group_sigma_opposite_singletons.necessary_rigid_power_r : Statements.Models.full_involution_group_sigma_opposite_singletons.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol))⟩
 
+/-- `full-involution-group-sigma-opposite-singletons`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_involution_group_sigma_opposite_singletons.necessity_of_second_order_analysis : Statements.Models.full_involution_group_sigma_opposite_singletons.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol))⟩
+
 /-- `full-involution-group-sigma-opposite-singletons`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_involution_group_sigma_opposite_singletons.transversal_choice_r : Statements.Models.full_involution_group_sigma_opposite_singletons.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Invol) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Invol))⟩
@@ -804,6 +844,10 @@ theorem full_permutation_group_infinite_set.rigid_power_r : Statements.Models.fu
 /-- `full-permutation-group-infinite-set`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
 theorem full_permutation_group_infinite_set.necessary_rigid_power_r : Statements.Models.full_permutation_group_infinite_set.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ), Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full (Equiv.Perm ℕ)))⟩
+
+/-- `full-permutation-group-infinite-set`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_permutation_group_infinite_set.necessity_of_second_order_analysis : Statements.Models.full_permutation_group_infinite_set.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ), Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full (Equiv.Perm ℕ)))⟩
 
 /-- `full-permutation-group-infinite-set`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_permutation_group_infinite_set.transversal_choice_r : Statements.Models.full_permutation_group_infinite_set.transversal_choice_r :=
@@ -909,6 +953,10 @@ theorem full_permutation_group_infinite_set_sigma_true_atom.rigid_power_r : Stat
 theorem full_permutation_group_infinite_set_sigma_true_atom.necessary_rigid_power_r : Statements.Models.full_permutation_group_infinite_set_sigma_true_atom.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ), Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full (Equiv.Perm ℕ)))⟩
 
+/-- `full-permutation-group-infinite-set-sigma-true-atom`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_permutation_group_infinite_set_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.full_permutation_group_infinite_set_sigma_true_atom.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ), Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full (Equiv.Perm ℕ)))⟩
+
 /-- `full-permutation-group-infinite-set-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_permutation_group_infinite_set_sigma_true_atom.transversal_choice_r : Statements.Models.full_permutation_group_infinite_set_sigma_true_atom.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ), Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full (Equiv.Perm ℕ)))⟩
@@ -1005,6 +1053,10 @@ theorem full_permutation_group_infinite_set_sigma_independent_pair.rigid_power_r
 theorem full_permutation_group_infinite_set_sigma_independent_pair.necessary_rigid_power_r : Statements.Models.full_permutation_group_infinite_set_sigma_independent_pair.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ), Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full (Equiv.Perm ℕ)))⟩
 
+/-- `full-permutation-group-infinite-set-sigma-independent-pair`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_permutation_group_infinite_set_sigma_independent_pair.necessity_of_second_order_analysis : Statements.Models.full_permutation_group_infinite_set_sigma_independent_pair.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ), Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full (Equiv.Perm ℕ)))⟩
+
 /-- `full-permutation-group-infinite-set-sigma-independent-pair`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_permutation_group_infinite_set_sigma_independent_pair.transversal_choice_r : Statements.Models.full_permutation_group_infinite_set_sigma_independent_pair.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ), Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_isModel (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full (Equiv.Perm ℕ)))⟩
@@ -1092,6 +1144,10 @@ theorem full_surjection_monoid.rigid_power_r : Statements.Models.full_surjection
 /-- `full-surjection-monoid`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
 theorem full_surjection_monoid.necessary_rigid_power_r : Statements.Models.full_surjection_monoid.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj))⟩
+
+/-- `full-surjection-monoid`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_surjection_monoid.necessity_of_second_order_analysis : Statements.Models.full_surjection_monoid.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj))⟩
 
 /-- `full-surjection-monoid`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_surjection_monoid.transversal_choice_r : Statements.Models.full_surjection_monoid.transversal_choice_r :=
@@ -1197,6 +1253,10 @@ theorem full_surjection_monoid_sigma_true_atom.rigid_power_r : Statements.Models
 theorem full_surjection_monoid_sigma_true_atom.necessary_rigid_power_r : Statements.Models.full_surjection_monoid_sigma_true_atom.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj))⟩
 
+/-- `full-surjection-monoid-sigma-true-atom`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_surjection_monoid_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.full_surjection_monoid_sigma_true_atom.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj))⟩
+
 /-- `full-surjection-monoid-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_surjection_monoid_sigma_true_atom.transversal_choice_r : Statements.Models.full_surjection_monoid_sigma_true_atom.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj))⟩
@@ -1292,6 +1352,10 @@ theorem full_surjection_monoid_sigma_independent_pair.rigid_power_r : Statements
 /-- `full-surjection-monoid-sigma-independent-pair`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
 theorem full_surjection_monoid_sigma_independent_pair.necessary_rigid_power_r : Statements.Models.full_surjection_monoid_sigma_independent_pair.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj))⟩
+
+/-- `full-surjection-monoid-sigma-independent-pair`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_surjection_monoid_sigma_independent_pair.necessity_of_second_order_analysis : Statements.Models.full_surjection_monoid_sigma_independent_pair.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.FullActionModels.surj) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.FullActionModels.surj))⟩
 
 /-- `full-surjection-monoid-sigma-independent-pair`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_surjection_monoid_sigma_independent_pair.transversal_choice_r : Statements.Models.full_surjection_monoid_sigma_independent_pair.transversal_choice_r :=
@@ -1413,6 +1477,10 @@ theorem full_two_object_chain.rigid_power_r : Statements.Models.full_two_object_
 theorem full_two_object_chain.necessary_rigid_power_r : Statements.Models.full_two_object_chain.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
+/-- `full-two-object-chain`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_two_object_chain.necessity_of_second_order_analysis : Statements.Models.full_two_object_chain.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-two-object-chain`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_two_object_chain.transversal_choice_r : Statements.Models.full_two_object_chain.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
@@ -1533,6 +1601,10 @@ theorem full_two_object_chain_sigma_true_atom.rigid_power_r : Statements.Models.
 theorem full_two_object_chain_sigma_true_atom.necessary_rigid_power_r : Statements.Models.full_two_object_chain_sigma_true_atom.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
+/-- `full-two-object-chain-sigma-true-atom`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_two_object_chain_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.full_two_object_chain_sigma_true_atom.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-two-object-chain-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_two_object_chain_sigma_true_atom.transversal_choice_r : Statements.Models.full_two_object_chain_sigma_true_atom.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
@@ -1648,6 +1720,10 @@ theorem full_two_object_retract.rigid_power_r : Statements.Models.full_two_objec
 /-- `full-two-object-retract`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
 theorem full_two_object_retract.necessary_rigid_power_r : Statements.Models.full_two_object_retract.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-two-object-retract`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_two_object_retract.necessity_of_second_order_analysis : Statements.Models.full_two_object_retract.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
 /-- `full-two-object-retract`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_two_object_retract.strong_actuality : Statements.Models.full_two_object_retract.strong_actuality :=
@@ -1773,6 +1849,10 @@ theorem full_two_object_retract_sigma_true_atom.rigid_power_r : Statements.Model
 theorem full_two_object_retract_sigma_true_atom.necessary_rigid_power_r : Statements.Models.full_two_object_retract_sigma_true_atom.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
+/-- `full-two-object-retract-sigma-true-atom`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_two_object_retract_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.full_two_object_retract_sigma_true_atom.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-two-object-retract-sigma-true-atom`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_two_object_retract_sigma_true_atom.strong_actuality : Statements.Models.full_two_object_retract_sigma_true_atom.strong_actuality :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.FullActionModels.retract_unique_retractions)⟩
@@ -1880,6 +1960,10 @@ theorem full_infinite_s5.rigid_power_r : Statements.Models.full_infinite_s5.rigi
 /-- `full-infinite-s5`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
 theorem full_infinite_s5.necessary_rigid_power_r : Statements.Models.full_infinite_s5.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-infinite-s5`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_infinite_s5.necessity_of_second_order_analysis : Statements.Models.full_infinite_s5.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
 /-- `full-infinite-s5`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_infinite_s5.strong_actuality : Statements.Models.full_infinite_s5.strong_actuality :=
@@ -1993,6 +2077,10 @@ theorem full_infinite_s5_sigma_true_atom.rigid_power_r : Statements.Models.full_
 theorem full_infinite_s5_sigma_true_atom.necessary_rigid_power_r : Statements.Models.full_infinite_s5_sigma_true_atom.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
+/-- `full-infinite-s5-sigma-true-atom`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_infinite_s5_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.full_infinite_s5_sigma_true_atom.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-infinite-s5-sigma-true-atom`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_infinite_s5_sigma_true_atom.strong_actuality : Statements.Models.full_infinite_s5_sigma_true_atom.strong_actuality :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.SmallFull.s5_unique_retractions)⟩
@@ -2096,6 +2184,10 @@ theorem full_infinite_s5_individuals_fixed_infinite.rigid_power_r : Statements.M
 /-- `full-infinite-s5-individuals-fixed-infinite`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
 theorem full_infinite_s5_individuals_fixed_infinite.necessary_rigid_power_r : Statements.Models.full_infinite_s5_individuals_fixed_infinite.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_infinite_s5_individuals_fixed_infinite.necessity_of_second_order_analysis : Statements.Models.full_infinite_s5_individuals_fixed_infinite.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
 /-- `full-infinite-s5-individuals-fixed-infinite`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_infinite_s5_individuals_fixed_infinite.strong_actuality : Statements.Models.full_infinite_s5_individuals_fixed_infinite.strong_actuality :=
@@ -2204,6 +2296,10 @@ theorem full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.rigid_power_
 /-- `full-infinite-s5-individuals-fixed-infinite-sigma-true-atom`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
 theorem full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_power_r : Statements.Models.full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite-sigma-true-atom`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
 /-- `full-infinite-s5-individuals-fixed-infinite-sigma-true-atom`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.strong_actuality : Statements.Models.full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.strong_actuality :=
@@ -2317,6 +2413,10 @@ theorem full_two_object_chain_free_loop.rigid_power_r : Statements.Models.full_t
 theorem full_two_object_chain_free_loop.necessary_rigid_power_r : Statements.Models.full_two_object_chain_free_loop.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
+/-- `full-two-object-chain-free-loop`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_two_object_chain_free_loop.necessity_of_second_order_analysis : Statements.Models.full_two_object_chain_free_loop.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-two-object-chain-free-loop`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_two_object_chain_free_loop.transversal_choice_r : Statements.Models.full_two_object_chain_free_loop.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
@@ -2429,6 +2529,10 @@ theorem full_two_object_chain_free_loop_sigma_true_atom.rigid_power_r : Statemen
 theorem full_two_object_chain_free_loop_sigma_true_atom.necessary_rigid_power_r : Statements.Models.full_two_object_chain_free_loop_sigma_true_atom.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
+/-- `full-two-object-chain-free-loop-sigma-true-atom`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_two_object_chain_free_loop_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.full_two_object_chain_free_loop_sigma_true_atom.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-two-object-chain-free-loop-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_two_object_chain_free_loop_sigma_true_atom.transversal_choice_r : Statements.Models.full_two_object_chain_free_loop_sigma_true_atom.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
@@ -2532,6 +2636,10 @@ theorem full_two_object_chain_free_loop_individuals_fixed_infinite.rigid_power_r
 /-- `full-two-object-chain-free-loop-individuals-fixed-infinite`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
 theorem full_two_object_chain_free_loop_individuals_fixed_infinite.necessary_rigid_power_r : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite.necessity_of_second_order_analysis : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
 /-- `full-two-object-chain-free-loop-individuals-fixed-infinite`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_two_object_chain_free_loop_individuals_fixed_infinite.transversal_choice_r : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite.transversal_choice_r :=
@@ -2641,6 +2749,10 @@ theorem full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_at
 theorem full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_power_r : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite-sigma-true-atom`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
 /-- `full-two-object-chain-free-loop-individuals-fixed-infinite-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.transversal_choice_r : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
@@ -2740,6 +2852,10 @@ theorem full_two_object_double_retraction.rigid_power_r : Statements.Models.full
 /-- `full-two-object-double-retraction`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
 theorem full_two_object_double_retraction.necessary_rigid_power_r : Statements.Models.full_two_object_double_retraction.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-two-object-double-retraction`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_two_object_double_retraction.necessity_of_second_order_analysis : Statements.Models.full_two_object_double_retraction.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
 /-- `full-two-object-double-retraction`: Strong Actuality fails, by the argument `separated-retractions-strong-actuality`. -/
 theorem full_two_object_double_retraction.strong_actuality : Statements.Models.full_two_object_double_retraction.strong_actuality :=
@@ -2848,6 +2964,10 @@ theorem full_two_object_double_retraction_sigma_true_atom.rigid_power_r : Statem
 /-- `full-two-object-double-retraction-sigma-true-atom`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
 theorem full_two_object_double_retraction_sigma_true_atom.necessary_rigid_power_r : Statements.Models.full_two_object_double_retraction_sigma_true_atom.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-two-object-double-retraction-sigma-true-atom`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_two_object_double_retraction_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.full_two_object_double_retraction_sigma_true_atom.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
 /-- `full-two-object-double-retraction-sigma-true-atom`: Strong Actuality fails, by the argument `separated-retractions-strong-actuality`. -/
 theorem full_two_object_double_retraction_sigma_true_atom.strong_actuality : Statements.Models.full_two_object_double_retraction_sigma_true_atom.strong_actuality :=
@@ -2960,6 +3080,10 @@ theorem full_three_object_fork.rigid_power_r : Statements.Models.full_three_obje
 /-- `full-three-object-fork`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
 theorem full_three_object_fork.necessary_rigid_power_r : Statements.Models.full_three_object_fork.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-three-object-fork`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_three_object_fork.necessity_of_second_order_analysis : Statements.Models.full_three_object_fork.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
 /-- `full-three-object-fork`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_three_object_fork.strong_actuality : Statements.Models.full_three_object_fork.strong_actuality :=
@@ -3085,6 +3209,10 @@ theorem full_three_object_fork_sigma_true_atom.rigid_power_r : Statements.Models
 theorem full_three_object_fork_sigma_true_atom.necessary_rigid_power_r : Statements.Models.full_three_object_fork_sigma_true_atom.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
+/-- `full-three-object-fork-sigma-true-atom`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_three_object_fork_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.full_three_object_fork_sigma_true_atom.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-three-object-fork-sigma-true-atom`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_three_object_fork_sigma_true_atom.strong_actuality : Statements.Models.full_three_object_fork_sigma_true_atom.strong_actuality :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.SmallFull.fork_unique_retractions)⟩
@@ -3200,6 +3328,10 @@ theorem full_three_object_fork_individuals_fixed_infinite.rigid_power_r : Statem
 /-- `full-three-object-fork-individuals-fixed-infinite`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
 theorem full_three_object_fork_individuals_fixed_infinite.necessary_rigid_power_r : Statements.Models.full_three_object_fork_individuals_fixed_infinite.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
+/-- `full-three-object-fork-individuals-fixed-infinite`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_three_object_fork_individuals_fixed_infinite.necessity_of_second_order_analysis : Statements.Models.full_three_object_fork_individuals_fixed_infinite.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
 /-- `full-three-object-fork-individuals-fixed-infinite`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_three_object_fork_individuals_fixed_infinite.strong_actuality : Statements.Models.full_three_object_fork_individuals_fixed_infinite.strong_actuality :=
@@ -3321,6 +3453,10 @@ theorem full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.rigid_
 theorem full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_power_r : Statements.Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
+/-- `full-three-object-fork-individuals-fixed-infinite-sigma-true-atom`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
 /-- `full-three-object-fork-individuals-fixed-infinite-sigma-true-atom`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.strong_actuality : Statements.Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.strong_actuality :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.fork_unique_retractions)⟩
@@ -3424,6 +3560,10 @@ theorem full_monoid_ac_equals_bc.rigid_power_r : Statements.Models.full_monoid_a
 /-- `full-monoid-ac-equals-bc`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
 theorem full_monoid_ac_equals_bc.necessary_rigid_power_r : Statements.Models.full_monoid_ac_equals_bc.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC))⟩
+
+/-- `full-monoid-ac-equals-bc`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_monoid_ac_equals_bc.necessity_of_second_order_analysis : Statements.Models.full_monoid_ac_equals_bc.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC))⟩
 
 /-- `full-monoid-ac-equals-bc`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_monoid_ac_equals_bc.strong_actuality : Statements.Models.full_monoid_ac_equals_bc.strong_actuality :=
@@ -3537,6 +3677,10 @@ theorem full_monoid_ac_equals_bc_sigma_true_atom.rigid_power_r : Statements.Mode
 theorem full_monoid_ac_equals_bc_sigma_true_atom.necessary_rigid_power_r : Statements.Models.full_monoid_ac_equals_bc_sigma_true_atom.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC))⟩
 
+/-- `full-monoid-ac-equals-bc-sigma-true-atom`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_monoid_ac_equals_bc_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.full_monoid_ac_equals_bc_sigma_true_atom.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC))⟩
+
 /-- `full-monoid-ac-equals-bc-sigma-true-atom`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_monoid_ac_equals_bc_sigma_true_atom.strong_actuality : Statements.Models.full_monoid_ac_equals_bc_sigma_true_atom.strong_actuality :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC)) (Classicism.Meta.Intensional.SmallFull.acbc_unique_retractions)⟩
@@ -3641,6 +3785,10 @@ theorem full_monoid_ac_equals_bc_sigma_independent_pair.rigid_power_r : Statemen
 theorem full_monoid_ac_equals_bc_sigma_independent_pair.necessary_rigid_power_r : Statements.Models.full_monoid_ac_equals_bc_sigma_independent_pair.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC))⟩
 
+/-- `full-monoid-ac-equals-bc-sigma-independent-pair`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_monoid_ac_equals_bc_sigma_independent_pair.necessity_of_second_order_analysis : Statements.Models.full_monoid_ac_equals_bc_sigma_independent_pair.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC))⟩
+
 /-- `full-monoid-ac-equals-bc-sigma-independent-pair`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_monoid_ac_equals_bc_sigma_independent_pair.strong_actuality : Statements.Models.full_monoid_ac_equals_bc_sigma_independent_pair.strong_actuality :=
   ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC)) (Classicism.Meta.Intensional.SmallFull.acbc_unique_retractions)⟩
@@ -3740,6 +3888,10 @@ theorem full_monoid_ac_equals_bc_individuals_fixed_infinite.rigid_power_r : Stat
 /-- `full-monoid-ac-equals-bc-individuals-fixed-infinite`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
 theorem full_monoid_ac_equals_bc_individuals_fixed_infinite.necessary_rigid_power_r : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite.necessity_of_second_order_analysis : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
 /-- `full-monoid-ac-equals-bc-individuals-fixed-infinite`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_monoid_ac_equals_bc_individuals_fixed_infinite.strong_actuality : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite.strong_actuality :=
@@ -3849,6 +4001,10 @@ theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.rigi
 theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_power_r : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-true-atom`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
 /-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-true-atom`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.strong_actuality : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.strong_actuality :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.acbc_unique_retractions)⟩
@@ -3948,6 +4104,10 @@ theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pa
 /-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-independent-pair`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
 theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.necessary_rigid_power_r : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-independent-pair`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.necessity_of_second_order_analysis : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
 /-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-independent-pair`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.strong_actuality : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.strong_actuality :=
@@ -4057,6 +4217,10 @@ theorem full_two_object_chain_new_individual.rigid_power_r : Statements.Models.f
 theorem full_two_object_chain_new_individual.necessary_rigid_power_r : Statements.Models.full_two_object_chain_new_individual.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.chainNew_full))⟩
 
+/-- `full-two-object-chain-new-individual`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_two_object_chain_new_individual.necessity_of_second_order_analysis : Statements.Models.full_two_object_chain_new_individual.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.chainNew_full)⟩
+
 /-- `full-two-object-chain-new-individual`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_two_object_chain_new_individual.transversal_choice_r : Statements.Models.full_two_object_chain_new_individual.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.chainNew_full)⟩
@@ -4157,6 +4321,10 @@ theorem full_two_object_chain_new_individual_sigma_true_atom.rigid_power_r : Sta
 theorem full_two_object_chain_new_individual_sigma_true_atom.necessary_rigid_power_r : Statements.Models.full_two_object_chain_new_individual_sigma_true_atom.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.chainNew_full))⟩
 
+/-- `full-two-object-chain-new-individual-sigma-true-atom`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_two_object_chain_new_individual_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.full_two_object_chain_new_individual_sigma_true_atom.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.chainNew_full)⟩
+
 /-- `full-two-object-chain-new-individual-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_two_object_chain_new_individual_sigma_true_atom.transversal_choice_r : Statements.Models.full_two_object_chain_new_individual_sigma_true_atom.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.chainNew_full)⟩
@@ -4240,6 +4408,10 @@ theorem full_omega_chain_new_individuals.rigid_power_r : Statements.Models.full_
 /-- `full-omega-chain-new-individuals`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
 theorem full_omega_chain_new_individuals.necessary_rigid_power_r : Statements.Models.full_omega_chain_new_individuals.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.omega_full))⟩
+
+/-- `full-omega-chain-new-individuals`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_omega_chain_new_individuals.necessity_of_second_order_analysis : Statements.Models.full_omega_chain_new_individuals.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.omega_full)⟩
 
 /-- `full-omega-chain-new-individuals`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_omega_chain_new_individuals.strong_actuality : Statements.Models.full_omega_chain_new_individuals.strong_actuality :=
@@ -4337,6 +4509,10 @@ theorem full_omega_chain_new_individuals_sigma_true_atom.rigid_power_r : Stateme
 theorem full_omega_chain_new_individuals_sigma_true_atom.necessary_rigid_power_r : Statements.Models.full_omega_chain_new_individuals_sigma_true_atom.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.omega_full))⟩
 
+/-- `full-omega-chain-new-individuals-sigma-true-atom`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_omega_chain_new_individuals_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.full_omega_chain_new_individuals_sigma_true_atom.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.omega_full)⟩
+
 /-- `full-omega-chain-new-individuals-sigma-true-atom`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_omega_chain_new_individuals_sigma_true_atom.strong_actuality : Statements.Models.full_omega_chain_new_individuals_sigma_true_atom.strong_actuality :=
   ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ Classicism.Meta.Intensional.SmallFull.omega_full) (Classicism.Meta.Intensional.SmallFull.omega_unique_retractions)⟩
@@ -4417,6 +4593,10 @@ theorem countable_terminal_fan_new_individual.rigid_power_r : Statements.Models.
 theorem countable_terminal_fan_new_individual.necessary_rigid_power_r : Statements.Models.countable_terminal_fan_new_individual.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fan_isModel, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.fan_full))⟩
 
+/-- `countable-terminal-fan-new-individual`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem countable_terminal_fan_new_individual.necessity_of_second_order_analysis : Statements.Models.countable_terminal_fan_new_individual.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fan_isModel, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.fan_full)⟩
+
 /-- `countable-terminal-fan-new-individual`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem countable_terminal_fan_new_individual.transversal_choice_r : Statements.Models.countable_terminal_fan_new_individual.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fan_isModel, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.fan_full)⟩
@@ -4492,6 +4672,10 @@ theorem countable_terminal_fan_new_individual_sigma_true_atom.rigid_power_r : St
 /-- `countable-terminal-fan-new-individual-sigma-true-atom`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
 theorem countable_terminal_fan_new_individual_sigma_true_atom.necessary_rigid_power_r : Statements.Models.countable_terminal_fan_new_individual_sigma_true_atom.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fan_isModel, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.fan_full))⟩
+
+/-- `countable-terminal-fan-new-individual-sigma-true-atom`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem countable_terminal_fan_new_individual_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.countable_terminal_fan_new_individual_sigma_true_atom.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fan_isModel, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.fan_full)⟩
 
 /-- `countable-terminal-fan-new-individual-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem countable_terminal_fan_new_individual_sigma_true_atom.transversal_choice_r : Statements.Models.countable_terminal_fan_new_individual_sigma_true_atom.transversal_choice_r :=
@@ -4588,6 +4772,10 @@ theorem countably_many_sections.rigid_power_r : Statements.Models.countably_many
 /-- `countably-many-sections`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
 theorem countably_many_sections.necessary_rigid_power_r : Statements.Models.countably_many_sections.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.sections_full))⟩
+
+/-- `countably-many-sections`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem countably_many_sections.necessity_of_second_order_analysis : Statements.Models.countably_many_sections.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.sections_full)⟩
 
 /-- `countably-many-sections`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem countably_many_sections.strong_actuality : Statements.Models.countably_many_sections.strong_actuality :=
@@ -4688,6 +4876,10 @@ theorem countably_many_sections_sigma_top.rigid_power_r : Statements.Models.coun
 /-- `countably-many-sections-sigma-top`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
 theorem countably_many_sections_sigma_top.necessary_rigid_power_r : Statements.Models.countably_many_sections_sigma_top.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.sections_full))⟩
+
+/-- `countably-many-sections-sigma-top`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem countably_many_sections_sigma_top.necessity_of_second_order_analysis : Statements.Models.countably_many_sections_sigma_top.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.sections_full)⟩
 
 /-- `countably-many-sections-sigma-top`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem countably_many_sections_sigma_top.strong_actuality : Statements.Models.countably_many_sections_sigma_top.strong_actuality :=
@@ -4793,6 +4985,10 @@ theorem countably_many_sections_sigma_true_atom.rigid_power_r : Statements.Model
 theorem countably_many_sections_sigma_true_atom.necessary_rigid_power_r : Statements.Models.countably_many_sections_sigma_true_atom.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.sections_full))⟩
 
+/-- `countably-many-sections-sigma-true-atom`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem countably_many_sections_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.countably_many_sections_sigma_true_atom.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.sections_full)⟩
+
 /-- `countably-many-sections-sigma-true-atom`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem countably_many_sections_sigma_true_atom.strong_actuality : Statements.Models.countably_many_sections_sigma_true_atom.strong_actuality :=
   ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_unique_retractions)⟩
@@ -4892,6 +5088,10 @@ theorem countably_many_sections_sigma_independent_pair.rigid_power_r : Statement
 /-- `countably-many-sections-sigma-independent-pair`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
 theorem countably_many_sections_sigma_independent_pair.necessary_rigid_power_r : Statements.Models.countably_many_sections_sigma_independent_pair.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.sections_full))⟩
+
+/-- `countably-many-sections-sigma-independent-pair`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem countably_many_sections_sigma_independent_pair.necessity_of_second_order_analysis : Statements.Models.countably_many_sections_sigma_independent_pair.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.sections_full)⟩
 
 /-- `countably-many-sections-sigma-independent-pair`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem countably_many_sections_sigma_independent_pair.strong_actuality : Statements.Models.countably_many_sections_sigma_independent_pair.strong_actuality :=
@@ -5005,6 +5205,10 @@ theorem full_diamond.rigid_power_r : Statements.Models.full_diamond.rigid_power_
 theorem full_diamond.necessary_rigid_power_r : Statements.Models.full_diamond.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
+/-- `full-diamond`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_diamond.necessity_of_second_order_analysis : Statements.Models.full_diamond.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-diamond`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_diamond.transversal_choice_r : Statements.Models.full_diamond.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
@@ -5117,6 +5321,10 @@ theorem full_diamond_sigma_true_atom.rigid_power_r : Statements.Models.full_diam
 theorem full_diamond_sigma_true_atom.necessary_rigid_power_r : Statements.Models.full_diamond_sigma_true_atom.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
+/-- `full-diamond-sigma-true-atom`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_diamond_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.full_diamond_sigma_true_atom.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-diamond-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_diamond_sigma_true_atom.transversal_choice_r : Statements.Models.full_diamond_sigma_true_atom.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
@@ -5220,6 +5428,10 @@ theorem full_diamond_individuals_fixed_infinite.rigid_power_r : Statements.Model
 /-- `full-diamond-individuals-fixed-infinite`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
 theorem full_diamond_individuals_fixed_infinite.necessary_rigid_power_r : Statements.Models.full_diamond_individuals_fixed_infinite.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
+/-- `full-diamond-individuals-fixed-infinite`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_diamond_individuals_fixed_infinite.necessity_of_second_order_analysis : Statements.Models.full_diamond_individuals_fixed_infinite.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
 /-- `full-diamond-individuals-fixed-infinite`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_diamond_individuals_fixed_infinite.transversal_choice_r : Statements.Models.full_diamond_individuals_fixed_infinite.transversal_choice_r :=
@@ -5329,6 +5541,10 @@ theorem full_diamond_individuals_fixed_infinite_sigma_true_atom.rigid_power_r : 
 theorem full_diamond_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_power_r : Statements.Models.full_diamond_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
+/-- `full-diamond-individuals-fixed-infinite-sigma-true-atom`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_diamond_individuals_fixed_infinite_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.full_diamond_individuals_fixed_infinite_sigma_true_atom.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
 /-- `full-diamond-individuals-fixed-infinite-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_diamond_individuals_fixed_infinite_sigma_true_atom.transversal_choice_r : Statements.Models.full_diamond_individuals_fixed_infinite_sigma_true_atom.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
@@ -5436,6 +5652,10 @@ theorem full_folded_involution.rigid_power_r : Statements.Models.full_folded_inv
 /-- `full-folded-involution`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
 theorem full_folded_involution.necessary_rigid_power_r : Statements.Models.full_folded_involution.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-folded-involution`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_folded_involution.necessity_of_second_order_analysis : Statements.Models.full_folded_involution.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
 /-- `full-folded-involution`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_folded_involution.strong_actuality : Statements.Models.full_folded_involution.strong_actuality :=
@@ -5557,6 +5777,10 @@ theorem full_folded_involution_sigma_true_atom.rigid_power_r : Statements.Models
 theorem full_folded_involution_sigma_true_atom.necessary_rigid_power_r : Statements.Models.full_folded_involution_sigma_true_atom.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
+/-- `full-folded-involution-sigma-true-atom`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_folded_involution_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.full_folded_involution_sigma_true_atom.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-folded-involution-sigma-true-atom`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_folded_involution_sigma_true_atom.strong_actuality : Statements.Models.full_folded_involution_sigma_true_atom.strong_actuality :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.SmallFull.folded_unique_retractions)⟩
@@ -5668,6 +5892,10 @@ theorem full_folded_involution_individuals_fixed_infinite.rigid_power_r : Statem
 /-- `full-folded-involution-individuals-fixed-infinite`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
 theorem full_folded_involution_individuals_fixed_infinite.necessary_rigid_power_r : Statements.Models.full_folded_involution_individuals_fixed_infinite.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_folded_involution_individuals_fixed_infinite.necessity_of_second_order_analysis : Statements.Models.full_folded_involution_individuals_fixed_infinite.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
 /-- `full-folded-involution-individuals-fixed-infinite`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_folded_involution_individuals_fixed_infinite.strong_actuality : Statements.Models.full_folded_involution_individuals_fixed_infinite.strong_actuality :=
@@ -5785,6 +6013,10 @@ theorem full_folded_involution_individuals_fixed_infinite_sigma_true_atom.rigid_
 theorem full_folded_involution_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_power_r : Statements.Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
+/-- `full-folded-involution-individuals-fixed-infinite-sigma-true-atom`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_folded_involution_individuals_fixed_infinite_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
 /-- `full-folded-involution-individuals-fixed-infinite-sigma-true-atom`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_folded_involution_individuals_fixed_infinite_sigma_true_atom.strong_actuality : Statements.Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.strong_actuality :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.folded_unique_retractions)⟩
@@ -5896,6 +6128,10 @@ theorem full_free_loop_with_exit.rigid_power_r : Statements.Models.full_free_loo
 /-- `full-free-loop-with-exit`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
 theorem full_free_loop_with_exit.necessary_rigid_power_r : Statements.Models.full_free_loop_with_exit.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-free-loop-with-exit`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_free_loop_with_exit.necessity_of_second_order_analysis : Statements.Models.full_free_loop_with_exit.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
 /-- `full-free-loop-with-exit`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_free_loop_with_exit.strong_actuality : Statements.Models.full_free_loop_with_exit.strong_actuality :=
@@ -6013,6 +6249,10 @@ theorem full_free_loop_with_exit_sigma_true_atom.rigid_power_r : Statements.Mode
 theorem full_free_loop_with_exit_sigma_true_atom.necessary_rigid_power_r : Statements.Models.full_free_loop_with_exit_sigma_true_atom.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
+/-- `full-free-loop-with-exit-sigma-true-atom`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_free_loop_with_exit_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.full_free_loop_with_exit_sigma_true_atom.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-free-loop-with-exit-sigma-true-atom`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_free_loop_with_exit_sigma_true_atom.strong_actuality : Statements.Models.full_free_loop_with_exit_sigma_true_atom.strong_actuality :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.SmallFull.loopExit_unique_retractions)⟩
@@ -6120,6 +6360,10 @@ theorem full_free_loop_with_exit_individuals_fixed_infinite.rigid_power_r : Stat
 /-- `full-free-loop-with-exit-individuals-fixed-infinite`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
 theorem full_free_loop_with_exit_individuals_fixed_infinite.necessary_rigid_power_r : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite.necessity_of_second_order_analysis : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
 /-- `full-free-loop-with-exit-individuals-fixed-infinite`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_free_loop_with_exit_individuals_fixed_infinite.strong_actuality : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite.strong_actuality :=
@@ -6232,6 +6476,10 @@ theorem full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.rigi
 /-- `full-free-loop-with-exit-individuals-fixed-infinite-sigma-true-atom`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
 theorem full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_power_r : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite-sigma-true-atom`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
 /-- `full-free-loop-with-exit-individuals-fixed-infinite-sigma-true-atom`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.strong_actuality : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.strong_actuality :=
@@ -6348,6 +6596,10 @@ theorem full_involution_with_exit.rigid_power_r : Statements.Models.full_involut
 /-- `full-involution-with-exit`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
 theorem full_involution_with_exit.necessary_rigid_power_r : Statements.Models.full_involution_with_exit.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-involution-with-exit`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_involution_with_exit.necessity_of_second_order_analysis : Statements.Models.full_involution_with_exit.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
 /-- `full-involution-with-exit`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_involution_with_exit.strong_actuality : Statements.Models.full_involution_with_exit.strong_actuality :=
@@ -6469,6 +6721,10 @@ theorem full_involution_with_exit_sigma_true_atom.rigid_power_r : Statements.Mod
 theorem full_involution_with_exit_sigma_true_atom.necessary_rigid_power_r : Statements.Models.full_involution_with_exit_sigma_true_atom.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
+/-- `full-involution-with-exit-sigma-true-atom`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_involution_with_exit_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.full_involution_with_exit_sigma_true_atom.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-involution-with-exit-sigma-true-atom`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_involution_with_exit_sigma_true_atom.strong_actuality : Statements.Models.full_involution_with_exit_sigma_true_atom.strong_actuality :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.SmallFull.invExit_unique_retractions)⟩
@@ -6580,6 +6836,10 @@ theorem full_involution_with_exit_individuals_fixed_infinite.rigid_power_r : Sta
 /-- `full-involution-with-exit-individuals-fixed-infinite`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
 theorem full_involution_with_exit_individuals_fixed_infinite.necessary_rigid_power_r : Statements.Models.full_involution_with_exit_individuals_fixed_infinite.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
+/-- `full-involution-with-exit-individuals-fixed-infinite`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite.necessity_of_second_order_analysis : Statements.Models.full_involution_with_exit_individuals_fixed_infinite.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
 /-- `full-involution-with-exit-individuals-fixed-infinite`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_involution_with_exit_individuals_fixed_infinite.strong_actuality : Statements.Models.full_involution_with_exit_individuals_fixed_infinite.strong_actuality :=
@@ -6697,6 +6957,10 @@ theorem full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.rig
 theorem full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_power_r : Statements.Models.full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
+/-- `full-involution-with-exit-individuals-fixed-infinite-sigma-true-atom`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
 /-- `full-involution-with-exit-individuals-fixed-infinite-sigma-true-atom`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.strong_actuality : Statements.Models.full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.strong_actuality :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.invExit_unique_retractions)⟩
@@ -6808,6 +7072,10 @@ theorem full_two_object_retract_at_w1.rigid_power_r : Statements.Models.full_two
 /-- `full-two-object-retract-at-w1`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
 theorem full_two_object_retract_at_w1.necessary_rigid_power_r : Statements.Models.full_two_object_retract_at_w1.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-two-object-retract-at-w1`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_two_object_retract_at_w1.necessity_of_second_order_analysis : Statements.Models.full_two_object_retract_at_w1.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
 /-- `full-two-object-retract-at-w1`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_two_object_retract_at_w1.strong_actuality : Statements.Models.full_two_object_retract_at_w1.strong_actuality :=
@@ -6925,6 +7193,10 @@ theorem full_two_object_retract_at_w1_sigma_true_atom.rigid_power_r : Statements
 theorem full_two_object_retract_at_w1_sigma_true_atom.necessary_rigid_power_r : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
+/-- `full-two-object-retract-at-w1-sigma-true-atom`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_two_object_retract_at_w1_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-two-object-retract-at-w1-sigma-true-atom`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_two_object_retract_at_w1_sigma_true_atom.strong_actuality : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.strong_actuality :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.SmallFull.retractW1_unique_retractions)⟩
@@ -7032,6 +7304,10 @@ theorem full_two_object_retract_at_w1_individuals_fixed_infinite.rigid_power_r :
 /-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
 theorem full_two_object_retract_at_w1_individuals_fixed_infinite.necessary_rigid_power_r : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite.necessity_of_second_order_analysis : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
 /-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_two_object_retract_at_w1_individuals_fixed_infinite.strong_actuality : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite.strong_actuality :=
@@ -7145,6 +7421,10 @@ theorem full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom
 theorem full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_power_r : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
 
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
 /-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.strong_actuality : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.strong_actuality :=
   ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.retractW1_unique_retractions)⟩
@@ -7228,6 +7508,10 @@ theorem full_free_monoid_glued_constants.grz : Statements.Models.full_free_monoi
 /-- `full-free-monoid-glued-constants`: Relational Choice holds, by the argument `relational-choice-full`. -/
 theorem full_free_monoid_glued_constants.relational_choice_r : Statements.Models.full_free_monoid_glued_constants.relational_choice_r :=
   ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread), Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeMonoidThread))⟩
+
+/-- `full-free-monoid-glued-constants`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_free_monoid_glued_constants.necessity_of_second_order_analysis : Statements.Models.full_free_monoid_glued_constants.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread), Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeMonoidThread)))⟩
 
 /-- `full-free-monoid-glued-constants`: McKinsey fails, by the argument `split-proposition-mckinsey`. -/
 theorem full_free_monoid_glued_constants.mckinsey : Statements.Models.full_free_monoid_glued_constants.mckinsey :=
@@ -7332,6 +7616,10 @@ theorem full_free_monoid_glued_constants_singleton.grz : Statements.Models.full_
 /-- `full-free-monoid-glued-constants-singleton`: Relational Choice holds, by the argument `relational-choice-full`. -/
 theorem full_free_monoid_glued_constants_singleton.relational_choice_r : Statements.Models.full_free_monoid_glued_constants_singleton.relational_choice_r :=
   ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton), Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeMonoidSingleton))⟩
+
+/-- `full-free-monoid-glued-constants-singleton`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_free_monoid_glued_constants_singleton.necessity_of_second_order_analysis : Statements.Models.full_free_monoid_glued_constants_singleton.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton), Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeMonoidSingleton)))⟩
 
 /-- `full-free-monoid-glued-constants-singleton`: McKinsey fails, by the argument `split-proposition-mckinsey`. -/
 theorem full_free_monoid_glued_constants_singleton.mckinsey : Statements.Models.full_free_monoid_glued_constants_singleton.mckinsey :=
@@ -7441,6 +7729,10 @@ theorem full_double_retraction_glued_constants.rigid_power_r : Statements.Models
 theorem full_double_retraction_glued_constants.necessary_rigid_power_r : Statements.Models.full_double_retraction_glued_constants.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites), Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.doubleRetractionSites)))⟩
 
+/-- `full-double-retraction-glued-constants`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_double_retraction_glued_constants.necessity_of_second_order_analysis : Statements.Models.full_double_retraction_glued_constants.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites), Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.doubleRetractionSites)))⟩
+
 /-- `full-double-retraction-glued-constants`: Strong Actuality fails, by the argument `separated-retractions-strong-actuality`. -/
 theorem full_double_retraction_glued_constants.strong_actuality : Statements.Models.full_double_retraction_glued_constants.strong_actuality :=
   ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites), Classicism.Map.Arguments.separated_retractions_strong_actuality.strong_actuality (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.doubleRetractionSites)) (Classicism.Meta.Intensional.DoubleRetractionSites.separated)⟩
@@ -7549,6 +7841,10 @@ theorem full_free_product_glued_constants.rigid_power_r : Statements.Models.full
 theorem full_free_product_glued_constants.necessary_rigid_power_r : Statements.Models.full_free_product_glued_constants.necessary_rigid_power_r :=
   ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeProductSites), Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeProductSites)) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeProductSites)))⟩
 
+/-- `full-free-product-glued-constants`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem full_free_product_glued_constants.necessity_of_second_order_analysis : Statements.Models.full_free_product_glued_constants.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeProductSites), Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeProductSites)) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeProductSites)))⟩
+
 /-- `full-free-product-glued-constants`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_free_product_glued_constants.transversal_choice_r : Statements.Models.full_free_product_glued_constants.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeProductSites), Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeProductSites)) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeProductSites)))⟩
@@ -7612,6 +7908,10 @@ theorem finite_support_permutations.necessity_of_arithmetic : Statements.Models.
 /-- `finite-support-permutations`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_permutations.no_pure_contingency_r : Statements.Models.finite_support_permutations.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.Perms.model) (Classicism.Meta.Intensional.Perms.model_isModel) (Classicism.Meta.Intensional.MonoidModel.oneObject (Equiv.Perm ℕ))⟩
+
+/-- `finite-support-permutations`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem finite_support_permutations.necessity_of_second_order_analysis : Statements.Models.finite_support_permutations.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.Perms.model) (Classicism.Meta.Intensional.Perms.model_isModel) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
 /-- `finite-support-permutations`: McKinsey fails, by the argument `split-by-a-point-mckinsey`. -/
 theorem finite_support_permutations.mckinsey : Statements.Models.finite_support_permutations.mckinsey :=
@@ -7696,6 +7996,10 @@ theorem finite_support_permutations_sigma_independent_pair.necessity_of_arithmet
 /-- `finite-support-permutations-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_permutations_sigma_independent_pair.no_pure_contingency_r : Statements.Models.finite_support_permutations_sigma_independent_pair.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.Perms.model) (Classicism.Meta.Intensional.Perms.model_isModel) (Classicism.Meta.Intensional.MonoidModel.oneObject (Equiv.Perm ℕ))⟩
+
+/-- `finite-support-permutations-sigma-independent-pair`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem finite_support_permutations_sigma_independent_pair.necessity_of_second_order_analysis : Statements.Models.finite_support_permutations_sigma_independent_pair.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.Perms.model) (Classicism.Meta.Intensional.Perms.model_isModel) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
 /-- `finite-support-permutations-sigma-independent-pair`: McKinsey fails, by the argument `split-by-a-point-mckinsey`. -/
 theorem finite_support_permutations_sigma_independent_pair.mckinsey : Statements.Models.finite_support_permutations_sigma_independent_pair.mckinsey :=
@@ -7784,6 +8088,10 @@ theorem finite_support_monotone_surjections.no_pure_contingency_r : Statements.M
 /-- `finite-support-monotone-surjections`: Grz holds, by the argument `non-increasing-grz`. -/
 theorem finite_support_monotone_surjections.grz : Statements.Models.finite_support_monotone_surjections.grz :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.non_increasing_grz.grz (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Monoids.monoSurj_nonIncreasing)⟩
+
+/-- `finite-support-monotone-surjections`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem finite_support_monotone_surjections.necessity_of_second_order_analysis : Statements.Models.finite_support_monotone_surjections.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
 /-- `finite-support-monotone-surjections`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem finite_support_monotone_surjections.transversal_choice_r : Statements.Models.finite_support_monotone_surjections.transversal_choice_r :=
@@ -7889,6 +8197,10 @@ theorem finite_support_monotone_surjections_sigma_independent_pair.no_pure_conti
 theorem finite_support_monotone_surjections_sigma_independent_pair.grz : Statements.Models.finite_support_monotone_surjections_sigma_independent_pair.grz :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.non_increasing_grz.grz (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Monoids.monoSurj_nonIncreasing)⟩
 
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem finite_support_monotone_surjections_sigma_independent_pair.necessity_of_second_order_analysis : Statements.Models.finite_support_monotone_surjections_sigma_independent_pair.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
+
 /-- `finite-support-monotone-surjections-sigma-independent-pair`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem finite_support_monotone_surjections_sigma_independent_pair.transversal_choice_r : Statements.Models.finite_support_monotone_surjections_sigma_independent_pair.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
@@ -7964,6 +8276,10 @@ theorem finite_support_monotone_maps.necessity_of_arithmetic : Statements.Models
 /-- `finite-support-monotone-maps`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_monotone_maps.no_pure_contingency_r : Statements.Models.finite_support_monotone_maps.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.mono))⟩
+
+/-- `finite-support-monotone-maps`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem finite_support_monotone_maps.necessity_of_second_order_analysis : Statements.Models.finite_support_monotone_maps.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
 /-- `finite-support-monotone-maps`: McKinsey fails, by the argument `split-by-a-point-mckinsey`. -/
 theorem finite_support_monotone_maps.mckinsey : Statements.Models.finite_support_monotone_maps.mckinsey :=
@@ -8052,6 +8368,10 @@ theorem finite_support_monotone_maps_sigma_top.necessity_of_arithmetic : Stateme
 /-- `finite-support-monotone-maps-sigma-top`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_monotone_maps_sigma_top.no_pure_contingency_r : Statements.Models.finite_support_monotone_maps_sigma_top.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.mono))⟩
+
+/-- `finite-support-monotone-maps-sigma-top`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem finite_support_monotone_maps_sigma_top.necessity_of_second_order_analysis : Statements.Models.finite_support_monotone_maps_sigma_top.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
 /-- `finite-support-monotone-maps-sigma-top`: McKinsey fails, by the argument `split-by-a-point-mckinsey`. -/
 theorem finite_support_monotone_maps_sigma_top.mckinsey : Statements.Models.finite_support_monotone_maps_sigma_top.mckinsey :=
@@ -8149,6 +8469,10 @@ theorem finite_support_monotone_maps_sigma_independent_pair.necessity_of_arithme
 theorem finite_support_monotone_maps_sigma_independent_pair.no_pure_contingency_r : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.mono))⟩
 
+/-- `finite-support-monotone-maps-sigma-independent-pair`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem finite_support_monotone_maps_sigma_independent_pair.necessity_of_second_order_analysis : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
+
 /-- `finite-support-monotone-maps-sigma-independent-pair`: McKinsey fails, by the argument `split-by-a-point-mckinsey`. -/
 theorem finite_support_monotone_maps_sigma_independent_pair.mckinsey : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.mckinsey :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.split_by_a_point_mckinsey.mckinsey (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Monoids.mono_split)⟩
@@ -8236,6 +8560,10 @@ theorem finite_support_identity_or_collapse.necessity_of_arithmetic : Statements
 /-- `finite-support-identity-or-collapse`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_identity_or_collapse.no_pure_contingency_r : Statements.Models.finite_support_identity_or_collapse.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.mono01))⟩
+
+/-- `finite-support-identity-or-collapse`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem finite_support_identity_or_collapse.necessity_of_second_order_analysis : Statements.Models.finite_support_identity_or_collapse.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
 /-- `finite-support-identity-or-collapse`: McKinsey fails, by the argument `split-by-a-point-mckinsey`. -/
 theorem finite_support_identity_or_collapse.mckinsey : Statements.Models.finite_support_identity_or_collapse.mckinsey :=
@@ -8337,6 +8665,10 @@ theorem finite_support_identity_or_collapse_sigma_true_atom.necessity_of_arithme
 theorem finite_support_identity_or_collapse_sigma_true_atom.no_pure_contingency_r : Statements.Models.finite_support_identity_or_collapse_sigma_true_atom.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.mono01))⟩
 
+/-- `finite-support-identity-or-collapse-sigma-true-atom`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem finite_support_identity_or_collapse_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.finite_support_identity_or_collapse_sigma_true_atom.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
+
 /-- `finite-support-identity-or-collapse-sigma-true-atom`: McKinsey fails, by the argument `split-by-a-point-mckinsey`. -/
 theorem finite_support_identity_or_collapse_sigma_true_atom.mckinsey : Statements.Models.finite_support_identity_or_collapse_sigma_true_atom.mckinsey :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.split_by_a_point_mckinsey.mckinsey (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Monoids.mono01_split)⟩
@@ -8428,6 +8760,10 @@ theorem finite_support_identity_or_collapse_sigma_independent_pair.necessity_of_
 /-- `finite-support-identity-or-collapse-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_identity_or_collapse_sigma_independent_pair.no_pure_contingency_r : Statements.Models.finite_support_identity_or_collapse_sigma_independent_pair.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.mono01))⟩
+
+/-- `finite-support-identity-or-collapse-sigma-independent-pair`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem finite_support_identity_or_collapse_sigma_independent_pair.necessity_of_second_order_analysis : Statements.Models.finite_support_identity_or_collapse_sigma_independent_pair.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
 /-- `finite-support-identity-or-collapse-sigma-independent-pair`: McKinsey fails, by the argument `split-by-a-point-mckinsey`. -/
 theorem finite_support_identity_or_collapse_sigma_independent_pair.mckinsey : Statements.Models.finite_support_identity_or_collapse_sigma_independent_pair.mckinsey :=
@@ -8524,6 +8860,10 @@ theorem finite_support_identity_or_collapse_surjections.no_pure_contingency_r : 
 /-- `finite-support-identity-or-collapse-surjections`: Grz holds, by the argument `non-increasing-grz`. -/
 theorem finite_support_identity_or_collapse_surjections.grz : Statements.Models.finite_support_identity_or_collapse_surjections.grz :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.non_increasing_grz.grz (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Monoids.monoSurj01_nonIncreasing)⟩
+
+/-- `finite-support-identity-or-collapse-surjections`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem finite_support_identity_or_collapse_surjections.necessity_of_second_order_analysis : Statements.Models.finite_support_identity_or_collapse_surjections.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
 /-- `finite-support-identity-or-collapse-surjections`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem finite_support_identity_or_collapse_surjections.transversal_choice_r : Statements.Models.finite_support_identity_or_collapse_surjections.transversal_choice_r :=
@@ -8629,6 +8969,10 @@ theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.no_pure_
 theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.grz : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.grz :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.non_increasing_grz.grz (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Monoids.monoSurj01_nonIncreasing)⟩
 
+/-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
+
 /-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.transversal_choice_r : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
@@ -8725,6 +9069,10 @@ theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.n
 theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.grz : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.grz :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.non_increasing_grz.grz (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Monoids.monoSurj01_nonIncreasing)⟩
 
+/-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.necessity_of_second_order_analysis : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
+
 /-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.transversal_choice_r : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
@@ -8808,6 +9156,10 @@ theorem finite_support_truncations.no_pure_contingency_r : Statements.Models.fin
 /-- `finite-support-truncations`: Grz holds, by the argument `non-increasing-grz`. -/
 theorem finite_support_truncations.grz : Statements.Models.finite_support_truncations.grz :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.non_increasing_grz.grz (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Monoids.truncs_nonIncreasing)⟩
+
+/-- `finite-support-truncations`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem finite_support_truncations.necessity_of_second_order_analysis : Statements.Models.finite_support_truncations.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
 /-- `finite-support-truncations`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem finite_support_truncations.transversal_choice_r : Statements.Models.finite_support_truncations.transversal_choice_r :=
@@ -8913,6 +9265,10 @@ theorem finite_support_truncations_sigma_independent_pair.no_pure_contingency_r 
 theorem finite_support_truncations_sigma_independent_pair.grz : Statements.Models.finite_support_truncations_sigma_independent_pair.grz :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.non_increasing_grz.grz (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Monoids.truncs_nonIncreasing)⟩
 
+/-- `finite-support-truncations-sigma-independent-pair`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem finite_support_truncations_sigma_independent_pair.necessity_of_second_order_analysis : Statements.Models.finite_support_truncations_sigma_independent_pair.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
+
 /-- `finite-support-truncations-sigma-independent-pair`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem finite_support_truncations_sigma_independent_pair.transversal_choice_r : Statements.Models.finite_support_truncations_sigma_independent_pair.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
@@ -9000,6 +9356,10 @@ theorem finite_support_dyadic_roundings.no_pure_contingency_r : Statements.Model
 /-- `finite-support-dyadic-roundings`: Grz holds, by the argument `non-increasing-grz`. -/
 theorem finite_support_dyadic_roundings.grz : Statements.Models.finite_support_dyadic_roundings.grz :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.non_increasing_grz.grz (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Monoids.pow2_nonIncreasing)⟩
+
+/-- `finite-support-dyadic-roundings`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem finite_support_dyadic_roundings.necessity_of_second_order_analysis : Statements.Models.finite_support_dyadic_roundings.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
 /-- `finite-support-dyadic-roundings`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem finite_support_dyadic_roundings.transversal_choice_r : Statements.Models.finite_support_dyadic_roundings.transversal_choice_r :=
@@ -9105,6 +9465,10 @@ theorem finite_support_dyadic_roundings_sigma_true_atom.no_pure_contingency_r : 
 theorem finite_support_dyadic_roundings_sigma_true_atom.grz : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.grz :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.non_increasing_grz.grz (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Monoids.pow2_nonIncreasing)⟩
 
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem finite_support_dyadic_roundings_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
+
 /-- `finite-support-dyadic-roundings-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem finite_support_dyadic_roundings_sigma_true_atom.transversal_choice_r : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
@@ -9201,6 +9565,10 @@ theorem finite_support_dyadic_roundings_sigma_independent_pair.no_pure_contingen
 theorem finite_support_dyadic_roundings_sigma_independent_pair.grz : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.grz :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.non_increasing_grz.grz (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Monoids.pow2_nonIncreasing)⟩
 
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem finite_support_dyadic_roundings_sigma_independent_pair.necessity_of_second_order_analysis : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
+
 /-- `finite-support-dyadic-roundings-sigma-independent-pair`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem finite_support_dyadic_roundings_sigma_independent_pair.transversal_choice_r : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
@@ -9292,6 +9660,10 @@ theorem finite_support_truncated_shifts.no_pure_contingency_r : Statements.Model
 /-- `finite-support-truncated-shifts`: Grz holds, by the argument `non-increasing-grz`. -/
 theorem finite_support_truncated_shifts.grz : Statements.Models.finite_support_truncated_shifts.grz :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.non_increasing_grz.grz (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Monoids.shifts_nonIncreasing)⟩
+
+/-- `finite-support-truncated-shifts`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem finite_support_truncated_shifts.necessity_of_second_order_analysis : Statements.Models.finite_support_truncated_shifts.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
 /-- `finite-support-truncated-shifts`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem finite_support_truncated_shifts.transversal_choice_r : Statements.Models.finite_support_truncated_shifts.transversal_choice_r :=
@@ -9397,6 +9769,10 @@ theorem finite_support_truncated_shifts_sigma_true_atom.no_pure_contingency_r : 
 theorem finite_support_truncated_shifts_sigma_true_atom.grz : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.grz :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.non_increasing_grz.grz (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Monoids.shifts_nonIncreasing)⟩
 
+/-- `finite-support-truncated-shifts-sigma-true-atom`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem finite_support_truncated_shifts_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
+
 /-- `finite-support-truncated-shifts-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem finite_support_truncated_shifts_sigma_true_atom.transversal_choice_r : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
@@ -9464,6 +9840,10 @@ theorem finite_support_pair_injections_or_collapses.necessity_of_arithmetic : St
 /-- `finite-support-pair-injections-or-collapses`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_pair_injections_or_collapses.no_pure_contingency_r : Statements.Models.finite_support_pair_injections_or_collapses.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.pairInjCol))⟩
+
+/-- `finite-support-pair-injections-or-collapses`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem finite_support_pair_injections_or_collapses.necessity_of_second_order_analysis : Statements.Models.finite_support_pair_injections_or_collapses.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
 /-- `finite-support-pair-injections-or-collapses`: McKinsey fails, by the argument `split-by-a-point-mckinsey`. -/
 theorem finite_support_pair_injections_or_collapses.mckinsey : Statements.Models.finite_support_pair_injections_or_collapses.mckinsey :=
@@ -9560,6 +9940,10 @@ theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.neces
 /-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.no_pure_contingency_r : Statements.Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.pairInjCol))⟩
+
+/-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.necessity_of_second_order_analysis : Statements.Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
 /-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: McKinsey fails, by the argument `split-by-a-point-mckinsey`. -/
 theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.mckinsey : Statements.Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.mckinsey :=
@@ -9769,6 +10153,10 @@ theorem coalesced_all_finite_individual_domains.necessity_of_arithmetic : Statem
 theorem coalesced_all_finite_individual_domains.necessary_relational_choice_r : Statements.Models.coalesced_all_finite_individual_domains.necessary_relational_choice_r :=
   ⟨Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel), Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)) (Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)) (Classicism.Meta.Coalesced.AllFinite.full)⟩
 
+/-- `coalesced-all-finite-individual-domains`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem coalesced_all_finite_individual_domains.necessity_of_second_order_analysis : Statements.Models.coalesced_all_finite_individual_domains.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel), Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)) (Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Coalesced.AllFinite.full)⟩
+
 /-- `coalesced-all-finite-individual-domains`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem coalesced_all_finite_individual_domains.transversal_choice_r : Statements.Models.coalesced_all_finite_individual_domains.transversal_choice_r :=
   ⟨Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel), Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)) (Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Coalesced.AllFinite.full)⟩
@@ -9917,6 +10305,10 @@ theorem symmetry_constrained_full_collapse.necessity_of_arithmetic : Statements.
 theorem symmetry_constrained_full_collapse.no_pure_contingency_r : Statements.Models.symmetry_constrained_full_collapse.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
 
+/-- `symmetry-constrained-full-collapse`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem symmetry_constrained_full_collapse.necessity_of_second_order_analysis : Statements.Models.symmetry_constrained_full_collapse.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.extFull (M := Classicism.Meta.Intensional.SymFull.permsCollapses))⟩
+
 /-- `symmetry-constrained-full-collapse`: McKinsey holds, by the argument `symmetric-dead-end-mckinsey`. -/
 theorem symmetry_constrained_full_collapse.mckinsey : Statements.Models.symmetry_constrained_full_collapse.mckinsey :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.symmetric_dead_end_mckinsey.mckinsey (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.permsCollapses_symmetricDeadEnd)⟩
@@ -9977,6 +10369,10 @@ theorem symmetry_constrained_full_collapse_sigma_true_atom.necessity_of_arithmet
 theorem symmetry_constrained_full_collapse_sigma_true_atom.no_pure_contingency_r : Statements.Models.symmetry_constrained_full_collapse_sigma_true_atom.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
 
+/-- `symmetry-constrained-full-collapse-sigma-true-atom`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem symmetry_constrained_full_collapse_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.symmetry_constrained_full_collapse_sigma_true_atom.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.extFull (M := Classicism.Meta.Intensional.SymFull.permsCollapses))⟩
+
 /-- `symmetry-constrained-full-collapse-sigma-true-atom`: McKinsey holds, by the argument `symmetric-dead-end-mckinsey`. -/
 theorem symmetry_constrained_full_collapse_sigma_true_atom.mckinsey : Statements.Models.symmetry_constrained_full_collapse_sigma_true_atom.mckinsey :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses, Classicism.Map.Arguments.symmetric_dead_end_mckinsey.mckinsey (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses) (Classicism.Meta.Intensional.SymFull.permsCollapses_symmetricDeadEnd)⟩
@@ -10028,6 +10424,10 @@ theorem symmetry_constrained_full_all_maps.necessity_of_arithmetic : Statements.
 /-- `symmetry-constrained-full-all-maps`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem symmetry_constrained_full_all_maps.no_pure_contingency_r : Statements.Models.symmetry_constrained_full_all_maps.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
+
+/-- `symmetry-constrained-full-all-maps`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem symmetry_constrained_full_all_maps.necessity_of_second_order_analysis : Statements.Models.symmetry_constrained_full_all_maps.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.extFull (M := Classicism.Meta.Intensional.SymFull.allMaps))⟩
 
 /-- `symmetry-constrained-full-all-maps`: McKinsey holds, by the argument `symmetric-dead-end-mckinsey`. -/
 theorem symmetry_constrained_full_all_maps.mckinsey : Statements.Models.symmetry_constrained_full_all_maps.mckinsey :=
@@ -10089,6 +10489,10 @@ theorem symmetry_constrained_full_all_maps_sigma_true_atom.necessity_of_arithmet
 theorem symmetry_constrained_full_all_maps_sigma_true_atom.no_pure_contingency_r : Statements.Models.symmetry_constrained_full_all_maps_sigma_true_atom.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
 
+/-- `symmetry-constrained-full-all-maps-sigma-true-atom`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem symmetry_constrained_full_all_maps_sigma_true_atom.necessity_of_second_order_analysis : Statements.Models.symmetry_constrained_full_all_maps_sigma_true_atom.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.extFull (M := Classicism.Meta.Intensional.SymFull.allMaps))⟩
+
 /-- `symmetry-constrained-full-all-maps-sigma-true-atom`: McKinsey holds, by the argument `symmetric-dead-end-mckinsey`. -/
 theorem symmetry_constrained_full_all_maps_sigma_true_atom.mckinsey : Statements.Models.symmetry_constrained_full_all_maps_sigma_true_atom.mckinsey :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.symmetric_dead_end_mckinsey.mckinsey (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.allMaps_symmetricDeadEnd)⟩
@@ -10140,6 +10544,10 @@ theorem symmetry_constrained_full_all_maps_sigma_independent_pair.necessity_of_a
 /-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem symmetry_constrained_full_all_maps_sigma_independent_pair.no_pure_contingency_r : Statements.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
+
+/-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: Necessity of Second-Order Analysis holds, by the argument `second-order-analysis-extensionally-full`. -/
+theorem symmetry_constrained_full_all_maps_sigma_independent_pair.necessity_of_second_order_analysis : Statements.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.necessity_of_second_order_analysis :=
+  ⟨Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps, Classicism.Map.Arguments.second_order_analysis_extensionally_full.necessity_of_second_order_analysis (Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.allMaps) (Classicism.Meta.Intensional.SymFull.extFull (M := Classicism.Meta.Intensional.SymFull.allMaps))⟩
 
 /-- `symmetry-constrained-full-all-maps-sigma-independent-pair`: McKinsey holds, by the argument `symmetric-dead-end-mckinsey`. -/
 theorem symmetry_constrained_full_all_maps_sigma_independent_pair.mckinsey : Statements.Models.symmetry_constrained_full_all_maps_sigma_independent_pair.mckinsey :=

@@ -92,6 +92,16 @@ lean:
     actual-world-isolated: Classicism.Meta.Intensional.SmallFull.loopExit_isolated
     infinitely-many-propositions: Classicism.Meta.Intensional.SmallFull.loopExit_infinitely_many
     unique-retractions-everywhere: Classicism.Meta.Intensional.SmallFull.loopExit_unique_retractions
+    # integration 12 December 2026: frame conditions (L2) and L6 conditions
+    comparable-arrows: 'Classicism.Meta.Intensional.SmallFull.loopExit_comparable'
+    comparable-arrows-everywhere: 'Classicism.Meta.Intensional.SmallFull.loopExit_comparable_everywhere'
+    dead-end-arrow: 'Classicism.Meta.Intensional.SmallFull.loopExit_dead_end'
+    dead-end-arrows-everywhere: 'Classicism.Meta.Intensional.SmallFull.loopExit_dead_end_everywhere'
+    directed-arrows: 'Classicism.Meta.Intensional.SmallFull.loopExit_directed'
+    directed-arrows-everywhere: 'Classicism.Meta.Intensional.SmallFull.loopExit_directed_everywhere'
+    codomain-intensions: 'Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)'
+    rigid-haecceity-disjunctions: 'Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)'
+    finite-extension-properties-everywhere: 'Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))'
   variants:
     individuals-fixed-infinite:
       model: Classicism.Meta.Intensional.SmallFull.loopExitNatModel
@@ -107,3 +117,14 @@ lean:
         infinitely-many-propositions: Classicism.Meta.Intensional.SmallFull.loopExit_infinitely_many
         unique-retractions-everywhere: Classicism.Meta.Intensional.SmallFull.loopExit_unique_retractions
         infinitely-many-individuals: Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _
+        # integration 12 December 2026: frame conditions (L2) and L6 conditions
+        comparable-arrows: 'Classicism.Meta.Intensional.SmallFull.loopExit_comparable'
+        comparable-arrows-everywhere: 'Classicism.Meta.Intensional.SmallFull.loopExit_comparable_everywhere'
+        dead-end-arrow: 'Classicism.Meta.Intensional.SmallFull.loopExit_dead_end'
+        dead-end-arrows-everywhere: 'Classicism.Meta.Intensional.SmallFull.loopExit_dead_end_everywhere'
+        directed-arrows: 'Classicism.Meta.Intensional.SmallFull.loopExit_directed'
+        directed-arrows-everywhere: 'Classicism.Meta.Intensional.SmallFull.loopExit_directed_everywhere'
+        codomain-intensions: 'Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)'
+        rigid-haecceity-disjunctions: 'Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)'
+        finite-extension-properties-everywhere: 'Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))'
+        infinitely-many-individuals-everywhere: 'Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals_everywhere _'

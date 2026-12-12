@@ -173,3 +173,12 @@ lean:
     actual-world-isolated: Classicism.Meta.Intensional.SmallFull.omega_isolated
     unique-retractions-everywhere: Classicism.Meta.Intensional.SmallFull.omega_unique_retractions
     infinitely-many-propositions: Classicism.Meta.Intensional.SmallFull.omega_infinitely_many
+    # integration 12 December 2026: frame conditions (L2) and L6 conditions
+    comparable-arrows: 'Classicism.Meta.Intensional.SmallFull.omega_comparable'
+    comparable-arrows-everywhere: 'Classicism.Meta.Intensional.SmallFull.omega_comparable_everywhere'
+    directed-arrows: 'Classicism.Meta.Intensional.SmallFull.omega_directed'
+    directed-arrows-everywhere: 'Classicism.Meta.Intensional.SmallFull.omega_directed_everywhere'
+    infinitely-many-propositions-everywhere: 'Classicism.Meta.Intensional.SmallFull.omega_infinitely_many_everywhere'
+    codomain-intensions: 'Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.omega_full)'
+    rigid-haecceity-disjunctions: 'Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.omega_full)'
+    finite-extension-properties-everywhere: 'Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.omega_full))'

@@ -99,3 +99,12 @@ lean:
     extensionally-full: Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.fan_full
     identity-singletons: Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ Classicism.Meta.Intensional.SmallFull.fan_full
     infinitely-many-propositions: Classicism.Meta.Intensional.SmallFull.fan_infinitely_many
+    # integration 12 December 2026: frame conditions (L2) and L6 conditions
+    dead-end-arrow: 'Classicism.Meta.Intensional.SmallFull.fan_dead_end'
+    dead-end-arrows-everywhere: 'Classicism.Meta.Intensional.SmallFull.fan_dead_end_everywhere'
+    maximal-partial-order: 'Classicism.Meta.Intensional.SmallFull.fan_maximal_partial_order'
+    maximal-partial-order-everywhere: 'Classicism.Meta.Intensional.SmallFull.fan_maximal_partial_order_everywhere'
+    undirected-arrows: 'Classicism.Meta.Intensional.SmallFull.fan_undirected'
+    codomain-intensions: 'Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.fan_full)'
+    rigid-haecceity-disjunctions: 'Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.fan_full)'
+    finite-extension-properties-everywhere: 'Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fan_full))'

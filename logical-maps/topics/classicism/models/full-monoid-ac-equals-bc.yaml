@@ -96,6 +96,12 @@ lean:
     actual-world-isolated: Classicism.Meta.Intensional.SmallFull.acbc_isolated
     unique-retractions-everywhere: Classicism.Meta.Intensional.SmallFull.acbc_unique_retractions
     infinitely-many-propositions: Classicism.Meta.Intensional.SmallFull.acbc_infinitely_many
+    # integration 12 December 2026: frame conditions (L2) and L6 conditions
+    undirected-arrows: 'Classicism.Meta.Intensional.SmallFull.acbc_undirected'
+    infinitely-many-propositions-everywhere: 'Classicism.Meta.Intensional.SmallFull.acbc_infinitely_many_everywhere'
+    codomain-intensions: 'Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC)'
+    rigid-haecceity-disjunctions: 'Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC)'
+    finite-extension-properties-everywhere: 'Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC))'
   variants:
     individuals-fixed-infinite:
       model: Classicism.Meta.Intensional.SmallFull.acbcNatModel
@@ -113,3 +119,10 @@ lean:
         unique-retractions-everywhere: Classicism.Meta.Intensional.SmallFull.acbc_unique_retractions
         infinitely-many-propositions: Classicism.Meta.Intensional.SmallFull.acbc_infinitely_many
         infinitely-many-individuals: Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _
+        # integration 12 December 2026: frame conditions (L2) and L6 conditions
+        undirected-arrows: 'Classicism.Meta.Intensional.SmallFull.acbc_undirected'
+        infinitely-many-propositions-everywhere: 'Classicism.Meta.Intensional.SmallFull.acbc_infinitely_many_everywhere'
+        codomain-intensions: 'Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)'
+        rigid-haecceity-disjunctions: 'Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)'
+        finite-extension-properties-everywhere: 'Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))'
+        infinitely-many-individuals-everywhere: 'Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals_everywhere _'

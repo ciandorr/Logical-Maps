@@ -125,3 +125,13 @@ lean:
     fewer-propositions-after: Classicism.Meta.Intensional.SmallFull.chainNew_fewer_after
     finitely-many-propositions-everywhere: Classicism.Meta.Intensional.SmallFull.chainNew_finitely_many_everywhere
     finitely-many-propositions: Classicism.Meta.Intensional.SmallFull.chainNew_finitely_many
+    # integration 12 December 2026: frame conditions (L2) and L6 conditions
+    comparable-arrows: 'Classicism.Meta.Intensional.SmallFull.chainNew_comparable'
+    comparable-arrows-everywhere: 'Classicism.Meta.Intensional.SmallFull.chainNew_comparable_everywhere'
+    dead-end-arrow: 'Classicism.Meta.Intensional.SmallFull.chainNew_dead_end'
+    dead-end-arrows-everywhere: 'Classicism.Meta.Intensional.SmallFull.chainNew_dead_end_everywhere'
+    directed-arrows: 'Classicism.Meta.Intensional.SmallFull.chainNew_directed'
+    directed-arrows-everywhere: 'Classicism.Meta.Intensional.SmallFull.chainNew_directed_everywhere'
+    codomain-intensions: 'Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.chainNew_full)'
+    rigid-haecceity-disjunctions: 'Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.chainNew_full)'
+    finite-extension-properties-everywhere: 'Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.chainNew_full))'

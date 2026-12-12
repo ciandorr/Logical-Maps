@@ -131,3 +131,11 @@ lean:
     infinitely-many-propositions: Classicism.Meta.Intensional.SmallFull.sections_infinitely_many
     returning-arrow: Classicism.Meta.Intensional.SmallFull.sections_returning
     nonepic-arrow: Classicism.Meta.Intensional.SmallFull.sections_nonepic
+    # integration 12 December 2026: frame conditions (L2) and L6 conditions
+    comparable-arrows: 'Classicism.Meta.Intensional.SmallFull.sections_comparable'
+    comparable-arrows-everywhere: 'Classicism.Meta.Intensional.SmallFull.sections_comparable_everywhere'
+    directed-arrows: 'Classicism.Meta.Intensional.SmallFull.sections_directed'
+    directed-arrows-everywhere: 'Classicism.Meta.Intensional.SmallFull.sections_directed_everywhere'
+    codomain-intensions: 'Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.sections_full)'
+    rigid-haecceity-disjunctions: 'Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.sections_full)'
+    finite-extension-properties-everywhere: 'Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.sections_full))'

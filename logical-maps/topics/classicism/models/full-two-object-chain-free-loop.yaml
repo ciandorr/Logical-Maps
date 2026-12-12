@@ -170,6 +170,16 @@ lean:
     nonepic-arrow: Classicism.Meta.Intensional.SmallFull.chainLoop_nonepic
     actual-world-isolated: Classicism.Meta.Intensional.SmallFull.chainLoop_isolated
     finitely-many-propositions: Classicism.Meta.Intensional.SmallFull.chainLoop_finitely_many
+    # integration 12 December 2026: frame conditions (L2) and L6 conditions
+    comparable-arrows: 'Classicism.Meta.Intensional.SmallFull.chainLoop_comparable'
+    comparable-arrows-everywhere: 'Classicism.Meta.Intensional.SmallFull.chainLoop_comparable_everywhere'
+    dead-end-arrow: 'Classicism.Meta.Intensional.SmallFull.chainLoop_dead_end'
+    directed-arrows: 'Classicism.Meta.Intensional.SmallFull.chainLoop_directed'
+    directed-arrows-everywhere: 'Classicism.Meta.Intensional.SmallFull.chainLoop_directed_everywhere'
+    maximal-partial-order: 'Classicism.Meta.Intensional.SmallFull.chainLoop_maximal_partial_order'
+    codomain-intensions: 'Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)'
+    rigid-haecceity-disjunctions: 'Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)'
+    finite-extension-properties-everywhere: 'Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))'
   variants:
     individuals-fixed-infinite:
       model: Classicism.Meta.Intensional.SmallFull.chainLoopNatModel
@@ -185,3 +195,14 @@ lean:
         actual-world-isolated: Classicism.Meta.Intensional.SmallFull.chainLoop_isolated
         finitely-many-propositions: Classicism.Meta.Intensional.SmallFull.chainLoop_finitely_many
         infinitely-many-individuals: Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _
+        # integration 12 December 2026: frame conditions (L2) and L6 conditions
+        comparable-arrows: 'Classicism.Meta.Intensional.SmallFull.chainLoop_comparable'
+        comparable-arrows-everywhere: 'Classicism.Meta.Intensional.SmallFull.chainLoop_comparable_everywhere'
+        dead-end-arrow: 'Classicism.Meta.Intensional.SmallFull.chainLoop_dead_end'
+        directed-arrows: 'Classicism.Meta.Intensional.SmallFull.chainLoop_directed'
+        directed-arrows-everywhere: 'Classicism.Meta.Intensional.SmallFull.chainLoop_directed_everywhere'
+        maximal-partial-order: 'Classicism.Meta.Intensional.SmallFull.chainLoop_maximal_partial_order'
+        codomain-intensions: 'Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)'
+        rigid-haecceity-disjunctions: 'Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)'
+        finite-extension-properties-everywhere: 'Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))'
+        infinitely-many-individuals-everywhere: 'Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals_everywhere _'

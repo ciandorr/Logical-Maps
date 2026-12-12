@@ -1,4 +1,5 @@
 import Classicism.Models.SmallFull.Base
+import Classicism.Semantics.Frames
 
 /-!
 # Finite categories given by a composition table
@@ -154,6 +155,113 @@ theorem unique_retractions (h : T.UniqueRetractions) :
     (fullModel De b ne).UniqueRetractionsEverywhere := by
   rintro _ _ _ ⟨k, rfl, rfl⟩ ⟨r, hr, hr'⟩ ⟨r', hs, hs'⟩ e e'
   exact Subtype.ext (h k r r' hr hr' hs hs' (congrArg Subtype.val e) (congrArg Subtype.val e'))
+
+end VTable
+
+/-! ### The frame of a table
+
+The frame conditions of `Models/FrameConditions.lean` (`directed-arrows`, `comparable-arrows`,
+`dead-end-arrow`, `undirected-arrows`, `incomparable-arrows` and their `-everywhere` and
+`-somewhere` forms) are decidable on a table too. A world after `b` is an arrow out of `b`, and
+`f` sees `g` when `g = f ; m` for some `m` (`Table.SeesA`). Each comes with a transfer lemma to
+the frame of the table's category (`VTable.directedAt`, …), which is the frame of every model on
+it.
+
+Added 12 December 2026 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr (integration of the
+L2 and L3 branches).
+-/
+
+namespace Table
+
+variable (T : Table)
+
+/-- The world `g` is after the world `f`: `g = f ; m` for some arrow `m`. -/
+abbrev SeesA (f g : Fin T.nArr) : Prop :=
+  ∃ m, T.src m = T.tgt f ∧ T.tgt m = T.tgt g ∧ T.comp f m = g
+
+/-- `directed-arrows` at `b`: any two arrows out of `b` have a common later arrow. -/
+abbrev Directed (b : Fin T.nObj) : Prop :=
+  ∀ f g, T.src f = b → T.src g = b → ∃ m m', T.src m = T.tgt f ∧ T.src m' = T.tgt g ∧
+    T.tgt m' = T.tgt m ∧ T.comp g m' = T.comp f m
+
+/-- `undirected-arrows` at `b`: two arrows out of `b` have no common later arrow. -/
+abbrev Undirected (b : Fin T.nObj) : Prop :=
+  ∃ f g, T.src f = b ∧ T.src g = b ∧ ∀ m m', T.src m = T.tgt f → T.src m' = T.tgt g →
+    T.tgt m' = T.tgt m → T.comp g m' ≠ T.comp f m
+
+/-- `comparable-arrows` at `b`: any two arrows out of `b` are comparable. -/
+abbrev Comparable (b : Fin T.nObj) : Prop :=
+  ∀ f g, T.src f = b → T.src g = b → T.SeesA f g ∨ T.SeesA g f
+
+/-- `incomparable-arrows` at `b`: two arrows out of `b` are incomparable. -/
+abbrev Incomparable (b : Fin T.nObj) : Prop :=
+  ∃ f g, T.src f = b ∧ T.src g = b ∧ ¬ T.SeesA f g ∧ ¬ T.SeesA g f
+
+/-- `dead-end-arrow` at `b`: an arrow out of `b` after which there is only itself. -/
+abbrev DeadEnd (b : Fin T.nObj) : Prop :=
+  ∃ f, T.src f = b ∧ ∀ m, T.src m = T.tgt f → T.comp f m = f
+
+/-- A condition at every object reachable from `b`. -/
+abbrev Everywhere (P : Fin T.nObj → Prop) (b : Fin T.nObj) : Prop :=
+  ∀ g, T.src g = b → P (T.tgt g)
+
+/-- A condition at some object reachable from `b`. -/
+abbrev Somewhere (P : Fin T.nObj → Prop) (b : Fin T.nObj) : Prop :=
+  ∃ g, T.src g = b ∧ P (T.tgt g)
+
+end Table
+
+namespace VTable
+
+variable (T : VTable)
+
+/-- Seeing, in the frame of a table's category, is `Table.SeesA` on the arrows' numbers. -/
+theorem sees_iff {b : T.Ob} (s t : FrameWorld b) : s.Sees t ↔ T.SeesA s.2.1 t.2.1 := by
+  obtain ⟨_, f, hf, rfl⟩ := s
+  obtain ⟨_, g, hg, rfl⟩ := t
+  constructor
+  · rintro ⟨⟨m, hm, hm'⟩, e⟩
+    exact ⟨m, hm, hm', congrArg Subtype.val e⟩
+  · rintro ⟨m, hm, hm', e⟩
+    exact ⟨⟨m, hm, hm'⟩, Subtype.ext e⟩
+
+/-- The world after `b` along the arrow numbered `f`. -/
+abbrev fw {b : T.Ob} (f : Fin T.nArr) (hf : T.src f = b) : FrameWorld b := ⟨T.tgt f, ⟨f, hf, rfl⟩⟩
+
+theorem directedAt {b : T.Ob} (h : T.Directed b) : DirectedAt b := by
+  rintro ⟨_, f, hf, rfl⟩ ⟨_, g, hg, rfl⟩
+  obtain ⟨m, m', hm, hm', ht, e⟩ := h f g hf hg
+  exact ⟨FrameWorld.after (U := T.tgt m) (T.fw f hf) ⟨m, hm, rfl⟩,
+    FrameWorld.sees_after _ _, ⟨⟨m', hm', ht⟩, Subtype.ext e⟩⟩
+
+theorem undirectedAt {b : T.Ob} (h : T.Undirected b) : UndirectedAt b := by
+  obtain ⟨f, g, hf, hg, hn⟩ := h
+  refine ⟨T.fw f hf, T.fw g hg, ?_⟩
+  rintro ⟨U, u⟩ ⟨⟨m, hm, hmU⟩, e⟩ ⟨⟨m', hm', hm'U⟩, e'⟩
+  exact hn m m' hm hm' (hm'U.trans hmU.symm) (congrArg Subtype.val (e'.trans e.symm))
+
+theorem comparableAt {b : T.Ob} (h : T.Comparable b) : ComparableAt b := fun s t =>
+  (h s.2.1 t.2.1 s.2.2.1 t.2.2.1).imp (T.sees_iff s t).2 (T.sees_iff t s).2
+
+theorem incomparableAt {b : T.Ob} (h : T.Incomparable b) : IncomparableAt b := by
+  obtain ⟨f, g, hf, hg, h₁, h₂⟩ := h
+  exact ⟨T.fw f hf, T.fw g hg, fun e => h₁ ((T.sees_iff _ _).1 e),
+    fun e => h₂ ((T.sees_iff _ _).1 e)⟩
+
+theorem deadEndAt {b : T.Ob} (h : T.DeadEnd b) : DeadEndAt b := by
+  obtain ⟨f, hf, hd⟩ := h
+  exact ⟨T.fw f hf, fun _ ht =>
+    ht.induction (P := fun t => t = T.fw f hf) fun m => T.sigma_ext _ _ (hd m.1 m.2.1)⟩
+
+theorem everywhere {P : T.Ob → Prop} {Q : Fin T.nObj → Prop} (hQ : ∀ c, Q c → P c) {b : T.Ob}
+    (h : T.Everywhere Q b) : ∀ {V : T.Ob} (_ : b ⟶ V), P V := by
+  rintro _ ⟨g, hg, rfl⟩
+  exact hQ _ (h g hg)
+
+theorem somewhere {P : T.Ob → Prop} {Q : Fin T.nObj → Prop} (hQ : ∀ c, Q c → P c) {b : T.Ob}
+    (h : T.Somewhere Q b) : ∃ (V : T.Ob) (_ : b ⟶ V), P V := by
+  obtain ⟨g, hg, hq⟩ := h
+  exact ⟨_, ⟨g, hg, rfl⟩, hQ _ hq⟩
 
 end VTable
 

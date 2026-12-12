@@ -4,6 +4,7 @@ import Classicism.Models.GluedFreeMonoid
 import Classicism.Models.Monoids
 import Classicism.Models.PairInjCollapse
 import Classicism.Models.Permutations
+import Classicism.Models.SymBase
 
 /-!
 # Models meeting the conditions of L6
@@ -139,5 +140,41 @@ theorem singleton_infinitely_many_propositions_everywhere :
     singleton_infinitely_many_propositions
 
 end FreeMonoidMembers
+
+
+namespace SymBase
+
+/-- **A symmetric ideally full model meets `finite-extension-properties-everywhere`**: being finite is
+a property of properties blind to the arrow, so pinned down by `∅`, and symmetric, a symmetry `g`
+having an inverse `g'` that carries the extension of `g · P` injectively into that of `P`. -/
+theorem finiteExtensionPropertiesEverywhere (S : SymBase) :
+    S.model.FiniteExtensionPropertiesEverywhere := by
+  intro V _ σ _
+  let Φ : Intension S.model.inner (.arr (tP σ) .t) V :=
+    {p | (Premodel.pext (B := S.model) p.2.1.1).Finite}
+  obtain ⟨X, hX⟩ := (mem_range_symIncl S.F.De S.G S.J (.arr (tP σ) .t) V Φ).2
+    ⟨⟨∅, S.J.finite Set.finite_empty, fun U h i _ => Set.ext fun _ => Iff.rfl⟩, by
+      rintro U ⟨P, ⟨⟩⟩ k g hg hP
+      obtain ⟨g', hg', e₁, e₂⟩ := S.G_inv U g hg
+      have hsub : Premodel.pext (B := S.model) ((S.model.inner (tP σ)).map g P) ⊆
+          (S.model.inner σ).map g' ⁻¹' Premodel.pext (B := S.model) P := fun u hu => by
+        have hu' : (⟨U, (u, PUnit.unit), g⟩ : Tuple S.model.inner (.arr σ .t) U) ∈
+            S.model.incl (.arr σ .t) U P := by
+          have := hu
+          change (⟨U, (u, PUnit.unit), 𝟙 U⟩ : Tuple S.model.inner (.arr σ .t) U) ∈
+            S.model.incl (.arr σ .t) U ((S.model.inner (tP σ)).map g P) at this
+          rw [S.model.incl_map (.arr σ .t) g P, Intension.mem_map, Category.comp_id] at this
+          exact this
+        have := (S.model_domSym (.arr σ .t) U P) U (u, PUnit.unit) g g' hg' hu'
+        rw [e₁] at this
+        exact this
+      have hinj : Function.Injective ((S.model.inner σ).map g') := fun x y e => by
+        have := congrArg ((S.model.inner σ).map g) e
+        rwa [Premodel.map_map_inv e₂, Premodel.map_map_inv e₂] at this
+      exact (hP.preimage hinj.injOn).subset hsub⟩
+  have hX' : S.model.incl (.arr (tP σ) .t) V X = Φ := hX
+  exact ⟨X, by ext a; show _ ∈ S.model.incl (.arr (tP σ) .t) V X ↔ _; rw [hX']; rfl⟩
+
+end SymBase
 
 end Classicism.Meta.Intensional

@@ -42,7 +42,9 @@ theorem necessary_axiom_of_infinity_e :
   rw [A.reduct.holds_box (A.reduct_isModel M)]
   intro V k
   have : Infinite (A.reduct.Dom V .e) := hInf (𝟙 _ ≫ k)
-  exact holds_axInf_of_finiteCards (A.reduct_isModel M) (𝟙 _ ≫ k) .e (hFin (𝟙 _ ≫ k) .e (Or.inl rfl))
+  obtain ⟨Φ, hΦ⟩ := hFin (𝟙 _ ≫ k) .e (Or.inl rfl)
+  exact holds_axInf_of_finiteCards (A.reduct_isModel M) (𝟙 _ ≫ k) .e
+    (exists_finCards (A.reduct_isModel M) (𝟙 _ ≫ k) .e Φ hΦ)
 
 end necessary_axiom_of_infinity_individuals
 
@@ -58,8 +60,9 @@ theorem necessary_axiom_of_infinity_t :
   rw [A.reduct.holds_box (A.reduct_isModel M)]
   intro V k
   have : Infinite (A.reduct.Dom V (.rel .t)) := hInf (𝟙 _ ≫ k)
+  obtain ⟨Φ, hΦ⟩ := hFin (𝟙 _ ≫ k) (.rel .t) (Or.inr rfl)
   exact holds_axInf_of_finiteCards (A.reduct_isModel M) (𝟙 _ ≫ k) (.rel .t)
-    (hFin (𝟙 _ ≫ k) (.rel .t) (Or.inr rfl))
+    (exists_finCards (A.reduct_isModel M) (𝟙 _ ≫ k) (.rel .t) Φ hΦ)
 
 end necessary_axiom_of_infinity_propositions
 

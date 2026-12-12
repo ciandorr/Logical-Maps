@@ -309,6 +309,40 @@ theorem Full.rigidHaecceityDisjunctions {Sig : Signature} {A : Premodel Sig C} (
 
 end RigidPower
 
+
+/-! ### From the finite-extension properties to the property of finite cardinalities -/
+
+section FinCards
+
+variable {C : Type} [SmallCategory C] {B : Premodel Signature.pure C} (M : B.IsModel)
+include M
+
+omit M [SmallCategory C] in
+/-- `λZ. ∀P. Z P → Φ P`, with `Φ` free: holding only of properties with `Φ`. -/
+def finCardsT (σ : Ty) : Term Signature.pure [tC σ] (.rel (.arr (tC σ) .t)) :=
+  .lam (Term.forall' (σ := tP σ) (Term.imp (Term.app (Term.var Var.zero.succ) (Term.var .zero))
+    (Term.app (Term.var Var.zero.succ.succ) (Term.var .zero))))
+
+/-- **The property of holding only of finite properties is definable** from the property of being
+finite, so in the domain where that is. -/
+theorem exists_finCards {W : C} (h : B.W₀ ⟶ W) (σ : Ty) (Φ : B.Dom W (tC σ))
+    (hΦ : (B.incl _ W Φ).ext' B.inner = {a | (pext a.1).Finite}) :
+    ∃ X : B.Dom W (.rel (.arr (tC σ) .t)),
+      (B.incl _ W X).ext' B.inner = {a | ∀ P, holdsOf a.1 P → (pext P).Finite} := by
+  obtain ⟨X, hX⟩ := M h (finCardsT σ) (.cons Φ .nil)
+  refine ⟨X, ?_⟩
+  ext ⟨Z, ⟨⟩⟩
+  have hX' : B.incl _ W X = B.sem h (finCardsT σ) (.cons Φ .nil) := hX
+  show (⟨W, (Z, PUnit.unit), 𝟙 W⟩ : Tuple B.inner (.arr (tC σ) .t) W) ∈ B.incl _ W X ↔ _
+  rw [hX', finCardsT, mem_sem_lam, Category.comp_id, B.push_id]
+  show B.Holds _ _ _ ↔ _
+  simp only [B.holds_forall M, B.holds_imp M, holds_app_var1, IEnv.get]
+  refine forall_congr' fun P => imp_congr Iff.rfl ?_
+  rw [hΦ]
+  rfl
+
+end FinCards
+
 end Premodel
 
 end Classicism.Meta.Intensional

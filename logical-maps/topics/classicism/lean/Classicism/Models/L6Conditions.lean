@@ -57,15 +57,13 @@ def InfinitelyManyPropositionsEverywhere (A : Premodel Sig C) : Prop :=
   ∀ {V : C} (_ : A.W₀ ⟶ V), Infinite (A.Dom V (.rel .t))
 
 /-- `finite-extension-properties-everywhere`: at every object `V` reachable from the evaluation
-point, and for `σ = e` and `σ = t`, some entity of type `(σ t) t` in the domain at `V` holds, at
-the identity of `V`, of exactly the properties of type `σ t` there with a finite extension. (Its
-`holdsOf` and `pext` are read in the pure reduct, which has the same domains.) -/
+point, and for `σ = e` and `σ = t`, some entity of type `(σ t) t` in the domain at `V` holds, at the
+identity of `V`, of exactly the properties of type `σ t` there whose extension at the identity is
+finite. (`pext` is read in the pure reduct, which has the same domains.) -/
 def FiniteExtensionPropertiesEverywhere (A : Premodel Sig C) : Prop :=
   ∀ {V : C} (_ : A.W₀ ⟶ V) (σ : Ty), (σ = .e ∨ σ = .rel .t) →
-    ∃ X : A.Dom V (.rel (.arr (tC σ) .t)),
-      (A.incl _ V X).ext' A.inner =
-        {a | ∀ P : A.Dom V (tP σ), holdsOf (B := A.reduct) a.1 P → (pext (B := A.reduct) P).Finite}
-
+    ∃ Φ : A.Dom V (tC σ),
+      (A.incl _ V Φ).ext' A.inner = {a | (pext (B := A.reduct) a.1).Finite}
 
 /-- `k ↦ k · E`: the disjunction of the haecceities of the members of `E`, as an intension. -/
 def hInt {A : Premodel Sig C} {ρ : RTy} {W : C} (E : Set (Args A.inner ρ W)) : Intension A.inner ρ W :=
@@ -82,7 +80,7 @@ def RigidHaecceityDisjunctions (A : Premodel Sig C) : Prop :=
 /-- An extensionally full model meets `finite-extension-properties-everywhere`. -/
 theorem ExtFull.finiteExtensionPropertiesEverywhere {A : Premodel Sig C} (hE : A.ExtFull) :
     A.FiniteExtensionPropertiesEverywhere :=
-  fun {V} _ σ _ => hE (.arr (tC σ) .t) V _
+  fun {V} _ σ _ => hE (.arr (tP σ) .t) V _
 
 /-- With a single object, `infinitely-many-individuals` is everywhere. -/
 theorem InfinitelyManyIndividuals.everywhere {A : Premodel Sig C} (hO : A.OneObject)

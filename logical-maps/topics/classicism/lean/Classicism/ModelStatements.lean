@@ -3968,6 +3968,10 @@ def Models.symmetric_all_surjections.barcan_r : Prop :=
 def Models.symmetric_all_surjections.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
 
+/-- `symmetric-all-surjections`: □Axiom of Infinity (type e) holds. -/
+def Models.symmetric_all_surjections.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
 /-- `symmetric-all-surjections`: No Pure Contingency holds. -/
 def Models.symmetric_all_surjections.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
@@ -3995,6 +3999,10 @@ def Models.symmetric_all_surjections_sigma_independent_pair.barcan_r : Prop :=
 /-- `symmetric-all-surjections-sigma-independent-pair`: Boolean Completeness holds. -/
 def Models.symmetric_all_surjections_sigma_independent_pair.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
+
+/-- `symmetric-all-surjections-sigma-independent-pair`: □Axiom of Infinity (type e) holds. -/
+def Models.symmetric_all_surjections_sigma_independent_pair.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
 
 /-- `symmetric-all-surjections-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.symmetric_all_surjections_sigma_independent_pair.no_pure_contingency_r : Prop :=
@@ -4027,6 +4035,10 @@ def Models.symmetric_collapse_pair.boolean_completeness_r : Prop :=
 /-- `symmetric-collapse-pair`: Truths are ND-necessary holds. -/
 def Models.symmetric_collapse_pair.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `symmetric-collapse-pair`: □Axiom of Infinity (type e) holds. -/
+def Models.symmetric_collapse_pair.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
 
 /-- `symmetric-collapse-pair`: No Pure Contingency holds. -/
 def Models.symmetric_collapse_pair.no_pure_contingency_r : Prop :=
@@ -4068,6 +4080,10 @@ def Models.symmetric_collapse_pair_sigma_true_atom.boolean_completeness_r : Prop
 def Models.symmetric_collapse_pair_sigma_true_atom.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
 
+/-- `symmetric-collapse-pair-sigma-true-atom`: □Axiom of Infinity (type e) holds. -/
+def Models.symmetric_collapse_pair_sigma_true_atom.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
 /-- `symmetric-collapse-pair-sigma-true-atom`: No Pure Contingency holds. -/
 def Models.symmetric_collapse_pair_sigma_true_atom.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
@@ -4099,6 +4115,10 @@ def Models.symmetric_collapse_pair_sigma_independent_pair.boolean_completeness_r
 /-- `symmetric-collapse-pair-sigma-independent-pair`: Truths are ND-necessary holds. -/
 def Models.symmetric_collapse_pair_sigma_independent_pair.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `symmetric-collapse-pair-sigma-independent-pair`: □Axiom of Infinity (type e) holds. -/
+def Models.symmetric_collapse_pair_sigma_independent_pair.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.collapsePair)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
 
 /-- `symmetric-collapse-pair-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.symmetric_collapse_pair_sigma_independent_pair.no_pure_contingency_r : Prop :=
@@ -4204,6 +4224,10 @@ def Models.symmetric_range_gap.boolean_completeness_r : Prop :=
 def Models.symmetric_range_gap.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
 
+/-- `symmetric-range-gap`: □Axiom of Infinity (type e) holds. -/
+def Models.symmetric_range_gap.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
 /-- `symmetric-range-gap`: No Pure Contingency holds. -/
 def Models.symmetric_range_gap.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
@@ -4244,6 +4268,10 @@ def Models.symmetric_range_gap_sigma_true_atom.boolean_completeness_r : Prop :=
 def Models.symmetric_range_gap_sigma_true_atom.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
 
+/-- `symmetric-range-gap-sigma-true-atom`: □Axiom of Infinity (type e) holds. -/
+def Models.symmetric_range_gap_sigma_true_atom.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
 /-- `symmetric-range-gap-sigma-true-atom`: No Pure Contingency holds. -/
 def Models.symmetric_range_gap_sigma_true_atom.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
@@ -4276,6 +4304,10 @@ def Models.symmetric_range_gap_sigma_independent_pair.boolean_completeness_r : P
 def Models.symmetric_range_gap_sigma_independent_pair.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
 
+/-- `symmetric-range-gap-sigma-independent-pair`: □Axiom of Infinity (type e) holds. -/
+def Models.symmetric_range_gap_sigma_independent_pair.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
 /-- `symmetric-range-gap-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.symmetric_range_gap_sigma_independent_pair.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
@@ -4295,6 +4327,10 @@ def Models.symmetric_range_gap_without_actuality.barcan_r : Prop :=
 /-- `symmetric-range-gap-without-actuality`: Boolean Completeness holds. -/
 def Models.symmetric_range_gap_without_actuality.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
+
+/-- `symmetric-range-gap-without-actuality`: □Axiom of Infinity (type e) holds. -/
+def Models.symmetric_range_gap_without_actuality.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
 
 /-- `symmetric-range-gap-without-actuality`: No Pure Contingency holds. -/
 def Models.symmetric_range_gap_without_actuality.no_pure_contingency_r : Prop :=
@@ -4324,6 +4360,10 @@ def Models.symmetric_range_gap_without_actuality_sigma_independent_pair.barcan_r
 def Models.symmetric_range_gap_without_actuality_sigma_independent_pair.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
 
+/-- `symmetric-range-gap-without-actuality-sigma-independent-pair`: □Axiom of Infinity (type e) holds. -/
+def Models.symmetric_range_gap_without_actuality_sigma_independent_pair.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
 /-- `symmetric-range-gap-without-actuality-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.symmetric_range_gap_without_actuality_sigma_independent_pair.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
@@ -4351,6 +4391,10 @@ def Models.symmetric_qualitative_links.actuality : Prop :=
 /-- `symmetric-qualitative-links`: Truths are ND-necessary holds. -/
 def Models.symmetric_qualitative_links.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.QualitativeLinks.base)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.QualitativeLinks.base)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `symmetric-qualitative-links`: □Axiom of Infinity (type e) holds. -/
+def Models.symmetric_qualitative_links.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.QualitativeLinks.base)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.QualitativeLinks.base)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
 
 /-- `symmetric-qualitative-links`: No Pure Contingency holds. -/
 def Models.symmetric_qualitative_links.no_pure_contingency_r : Prop :=
@@ -4388,6 +4432,10 @@ def Models.symmetric_qualitative_links_sigma_true_atom.actuality : Prop :=
 def Models.symmetric_qualitative_links_sigma_true_atom.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.QualitativeLinks.base)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.QualitativeLinks.base)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
 
+/-- `symmetric-qualitative-links-sigma-true-atom`: □Axiom of Infinity (type e) holds. -/
+def Models.symmetric_qualitative_links_sigma_true_atom.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.QualitativeLinks.base)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.QualitativeLinks.base)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
 /-- `symmetric-qualitative-links-sigma-true-atom`: No Pure Contingency holds. -/
 def Models.symmetric_qualitative_links_sigma_true_atom.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.QualitativeLinks.base)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.QualitativeLinks.base)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
@@ -4415,6 +4463,10 @@ def Models.symmetric_qualitative_links_sigma_independent_pair.actuality : Prop :
 /-- `symmetric-qualitative-links-sigma-independent-pair`: Truths are ND-necessary holds. -/
 def Models.symmetric_qualitative_links_sigma_independent_pair.truths_are_nd_necessary : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.QualitativeLinks.base)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.QualitativeLinks.base)).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
+
+/-- `symmetric-qualitative-links-sigma-independent-pair`: □Axiom of Infinity (type e) holds. -/
+def Models.symmetric_qualitative_links_sigma_independent_pair.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.QualitativeLinks.base)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.QualitativeLinks.base)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
 
 /-- `symmetric-qualitative-links-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.symmetric_qualitative_links_sigma_independent_pair.no_pure_contingency_r : Prop :=
@@ -4560,6 +4612,10 @@ def Models.symmetric_infinite_classes.barcan_r : Prop :=
 def Models.symmetric_infinite_classes.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
 
+/-- `symmetric-infinite-classes`: □Axiom of Infinity (type e) holds. -/
+def Models.symmetric_infinite_classes.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
 /-- `symmetric-infinite-classes`: No Pure Contingency holds. -/
 def Models.symmetric_infinite_classes.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
@@ -4588,6 +4644,10 @@ def Models.symmetric_infinite_classes_sigma_independent_pair.barcan_r : Prop :=
 def Models.symmetric_infinite_classes_sigma_independent_pair.boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)).HoldsAx Classicism.P.BooleanCompleteness.schemaIn
 
+/-- `symmetric-infinite-classes-sigma-independent-pair`: □Axiom of Infinity (type e) holds. -/
+def Models.symmetric_infinite_classes_sigma_independent_pair.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
 /-- `symmetric-infinite-classes-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.symmetric_infinite_classes_sigma_independent_pair.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
@@ -4603,6 +4663,10 @@ def Models.symmetric_permutations_infinite_classes.axiom_of_infinity_e : Prop :=
 /-- `symmetric-permutations-infinite-classes`: BF holds. -/
 def Models.symmetric_permutations_infinite_classes.barcan_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.permInfClasses)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.permInfClasses)).HoldsAx Classicism.P.Barcan.schemaIn
+
+/-- `symmetric-permutations-infinite-classes`: □Axiom of Infinity (type e) holds. -/
+def Models.symmetric_permutations_infinite_classes.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.permInfClasses)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.permInfClasses)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
 
 /-- `symmetric-permutations-infinite-classes`: No Pure Contingency holds. -/
 def Models.symmetric_permutations_infinite_classes.no_pure_contingency_r : Prop :=
@@ -4628,6 +4692,10 @@ def Models.symmetric_permutations_infinite_classes_sigma_independent_pair.axiom_
 def Models.symmetric_permutations_infinite_classes_sigma_independent_pair.barcan_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.permInfClasses)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.permInfClasses)).HoldsAx Classicism.P.Barcan.schemaIn
 
+/-- `symmetric-permutations-infinite-classes-sigma-independent-pair`: □Axiom of Infinity (type e) holds. -/
+def Models.symmetric_permutations_infinite_classes_sigma_independent_pair.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.permInfClasses)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.permInfClasses)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
+
 /-- `symmetric-permutations-infinite-classes-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.symmetric_permutations_infinite_classes_sigma_independent_pair.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.permInfClasses)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.permInfClasses)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
@@ -4643,6 +4711,10 @@ def Models.symmetric_class_reflecting_surjections.axiom_of_infinity_e : Prop :=
 /-- `symmetric-class-reflecting-surjections`: BF holds. -/
 def Models.symmetric_class_reflecting_surjections.barcan_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.classReflect)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.classReflect)).HoldsAx Classicism.P.Barcan.schemaIn
+
+/-- `symmetric-class-reflecting-surjections`: □Axiom of Infinity (type e) holds. -/
+def Models.symmetric_class_reflecting_surjections.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.classReflect)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.classReflect)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
 
 /-- `symmetric-class-reflecting-surjections`: No Pure Contingency holds. -/
 def Models.symmetric_class_reflecting_surjections.no_pure_contingency_r : Prop :=
@@ -4667,6 +4739,10 @@ def Models.symmetric_class_reflecting_surjections_sigma_independent_pair.axiom_o
 /-- `symmetric-class-reflecting-surjections-sigma-independent-pair`: BF holds. -/
 def Models.symmetric_class_reflecting_surjections_sigma_independent_pair.barcan_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.classReflect)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.classReflect)).HoldsAx Classicism.P.Barcan.schemaIn
+
+/-- `symmetric-class-reflecting-surjections-sigma-independent-pair`: □Axiom of Infinity (type e) holds. -/
+def Models.symmetric_class_reflecting_surjections_sigma_independent_pair.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.classReflect)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.classReflect)).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
 
 /-- `symmetric-class-reflecting-surjections-sigma-independent-pair`: No Pure Contingency holds. -/
 def Models.symmetric_class_reflecting_surjections_sigma_independent_pair.no_pure_contingency_r : Prop :=

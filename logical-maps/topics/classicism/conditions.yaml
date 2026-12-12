@@ -311,21 +311,27 @@ conditions:
 - id: dead-end-arrow
   text: >-
     Some arrow $h$ out of the evaluation object is a dead end, a world that sees only itself: $m\circ h=h$ for every arrow $m$ out of its target.
+  lean: Classicism.Meta.Intensional.Premodel.DeadEndArrow
 - id: dead-end-arrows-everywhere
   text: >-
     Out of every object reachable from the evaluation point there is a dead-end arrow $h$, with $m\circ h=h$ for every arrow $m$ out of its target.
+  lean: Classicism.Meta.Intensional.Premodel.DeadEndArrowsEverywhere
 - id: directed-arrows
   text: >-
     Any two arrows $h,h^{\prime}$ out of the evaluation object have a common later world: $m\circ h=m^{\prime}\circ h^{\prime}$ for some arrows $m,m^{\prime}$.
+  lean: Classicism.Meta.Intensional.Premodel.DirectedArrows
 - id: directed-arrows-everywhere
   text: >-
     At every object reachable from the evaluation point, any two arrows $h,h^{\prime}$ out of it have a common later world, $m\circ h=m^{\prime}\circ h^{\prime}$ for some arrows $m,m^{\prime}$.
+  lean: Classicism.Meta.Intensional.Premodel.DirectedArrowsEverywhere
 - id: undirected-arrows
   text: >-
     Two arrows $h,h^{\prime}$ out of the evaluation object have no common later world: $m\circ h\ne m^{\prime}\circ h^{\prime}$ for all arrows $m,m^{\prime}$.
+  lean: Classicism.Meta.Intensional.Premodel.UndirectedArrows
 - id: undirected-arrows-somewhere
   text: >-
     At some object reachable from the evaluation point, two arrows $h,h^{\prime}$ out of it have no common later world.
+  lean: Classicism.Meta.Intensional.Premodel.UndirectedArrowsSomewhere
 - id: eventually-fixed-on-finite-sets
   text: >-
     Every proposition at the evaluation object is pinned down by a finite set of points, and for every
@@ -337,11 +343,13 @@ conditions:
     For some point $a$ and set $E$ of points, the set $p$ of arrows $h$ out of the evaluation object with
     $h(a)\in E$ is in the domain, and after every arrow there are a later arrow in $p$ and a later arrow
     outside it.
+  lean: Classicism.Meta.Intensional.Premodel.SplitByAPoint
 - id: separated-by-a-point
   text: >-
     For some point $a$ and set $E$ of points, the set $p$ of arrows $h$ out of the evaluation object with
     $h(a)\in E$ is in the domain, some arrow has all its later arrows in $p$, and some arrow has all its
     later arrows outside $p$.
+  lean: Classicism.Meta.Intensional.Premodel.SeparatedByAPoint
 - id: symmetric-dead-end
   text: >-
     The propositions at the evaluation object are symmetric, $h\in p$ implying $g\circ h\in p$ for each
@@ -369,10 +377,12 @@ conditions:
     order in which every nonempty set of arrows has a maximal member: no two distinct arrows are each
     later than the other, and every nonempty set contains an arrow after which no other member of the set
     comes.
+  lean: Classicism.Meta.Intensional.Premodel.MaximalPartialOrder
 - id: maximal-partial-order-everywhere
   text: >-
     At every object reachable from the evaluation point, the arrows out of it form a partial order in
     which every nonempty set has a maximal member, as in maximal-partial-order.
+  lean: Classicism.Meta.Intensional.Premodel.MaximalPartialOrderEverywhere
 - id: maximal-preorder-up-to-symmetry
   text: >-
     The propositions at the evaluation object are symmetric, $h\in p$ implying $g\circ h\in p$ for each
@@ -392,21 +402,27 @@ conditions:
 - id: comparable-arrows
   text: >-
     Any two arrows $h,h^{\prime}$ out of the evaluation object are comparable: $h^{\prime}=m\circ h$ or $h=m\circ h^{\prime}$ for some arrow $m$.
+  lean: Classicism.Meta.Intensional.Premodel.ComparableArrows
 - id: comparable-arrows-everywhere
   text: >-
     At every object reachable from the evaluation point, any two arrows out of it are comparable, one a left multiple of the other.
+  lean: Classicism.Meta.Intensional.Premodel.ComparableArrowsEverywhere
 - id: incomparable-arrows
   text: >-
     Two arrows $h,h^{\prime}$ out of the evaluation object are incomparable: $h^{\prime}\ne m\circ h$ and $h\ne m\circ h^{\prime}$ for every arrow $m$.
+  lean: Classicism.Meta.Intensional.Premodel.IncomparableArrows
 - id: incomparable-arrows-somewhere
   text: >-
     At some object reachable from the evaluation point, two arrows out of it are incomparable.
+  lean: Classicism.Meta.Intensional.Premodel.IncomparableArrowsSomewhere
 - id: crossing-persistent-propositions
   text: >-
     Two propositions $p,q$ at the evaluation object are persistent, $h\in p$ implying $m\circ h\in p$ for every arrow $m$ out of the target of $h$ (and likewise for $q$), and neither includes the other.
+  lean: Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions
 - id: crossing-persistent-propositions-somewhere
   text: >-
     At some object reachable from the evaluation point, two persistent propositions neither of which includes the other, as in crossing-persistent-propositions.
+  lean: Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositionsSomewhere
 - id: bounded-rank-on-finite-sets
   text: >-
     Every proposition at the evaluation object is symmetric and pinned down by a finite set of points, and for every finite set $N$ of points the arrows $h$ out of the evaluation object have ranks $r_N(h)$ in some finite set of natural numbers, with $r_N(m\circ h)\ge r_N(h)$ for every arrow $m$ out of the target of $h$, and equality only if $m\circ h$ agrees on $N$ with $g\circ h$ for some symmetry $g$ at the target of $h$ (in a model without symmetries, with $h$ itself).
@@ -422,15 +438,20 @@ conditions:
 - id: disjoint-persistent-propositions
   text: >-
     Two nonempty propositions $p,q$ at the evaluation object are disjoint and persistent: $h\in p$ implies $m\circ h\in p$ for every arrow $m$ out of the target of $h$, and likewise for $q$.
+  lean: Classicism.Meta.Intensional.Premodel.DisjointPersistentPropositions
 - id: disjoint-persistent-propositions-somewhere
   text: >-
     At some object reachable from the evaluation point, two nonempty disjoint persistent propositions, as in disjoint-persistent-propositions.
+  lean: Classicism.Meta.Intensional.Premodel.DisjointPersistentPropositionsSomewhere
 - id: split-proposition
   text: >-
     Some proposition $p$ at the evaluation object is split: after every arrow out of the evaluation object there are a later arrow in $p$ and a later arrow outside it.
+  lean: Classicism.Meta.Intensional.Premodel.SplitProposition
 - id: split-proposition-somewhere
   text: >-
     At some object reachable from the evaluation point, some proposition is split, as in split-proposition.
+  lean: Classicism.Meta.Intensional.Premodel.SplitPropositionSomewhere
 - id: recurrent-proposition
   text: >-
     Some proposition $p$ at the evaluation object contains the identity and recurs: after every arrow in $p$ there are a later arrow outside $p$ and a later arrow in $p$ after that.
+  lean: Classicism.Meta.Intensional.Premodel.RecurrentProposition

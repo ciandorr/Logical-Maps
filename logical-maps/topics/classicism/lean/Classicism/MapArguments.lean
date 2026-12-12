@@ -12,6 +12,8 @@ import Classicism.Coalesced.TransferChoice
 import Classicism.Coalesced.TransferSelfAtoms
 import Classicism.Coalesced.PureSentencesPossible
 import Mathlib.SetTheory.Cardinal.NatCard
+-- cloud/l2-frame-arguments (11 December 2026)
+import Classicism.MapFrameArguments
 
 /-!
 # The map's general arguments, certified

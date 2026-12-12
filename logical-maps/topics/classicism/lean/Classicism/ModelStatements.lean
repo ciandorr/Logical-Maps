@@ -26,6 +26,7 @@ import Classicism.Models.CoalescedInterpretationSums
 import Classicism.Models.Henkin
 import Classicism.Models.GluedFreeMonoid
 import Classicism.Models.GluedFreeProduct
+import Classicism.Models.FrameConditions
 
 /-!
 # Generated statements: models' verdicts
@@ -3631,6 +3632,14 @@ def Arguments.invertible_arrows.necessary_distinctness_necessary_r : Prop :=
 def Arguments.invertible_arrows.necessary_barcan_r : Prop :=
   ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.InvertibleArrows A → (A).HoldsAx Classicism.P.NecBarcan.schemaIn
 
+/-- argument `maximal-partial-order-grz`: Grz holds in every model meeting its conditions. -/
+def Arguments.maximal_partial_order_grz.grz : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.MaximalPartialOrder A → (A).HoldsAx Classicism.P.Grz.schemaIn
+
+/-- argument `maximal-partial-order-necessary-grz`: □Grz holds in every model meeting its conditions. -/
+def Arguments.maximal_partial_order_necessary_grz.necessary_grz : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.MaximalPartialOrderEverywhere A → (A).HoldsAx Classicism.P.NecGrz.schemaIn
+
 /-- argument `nd-necessity-isolated-actual-world`: Truths are ND-necessary holds in every model meeting its conditions. -/
 def Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary : Prop :=
   ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.ActualWorldIsolated A → (A).HoldsAx Classicism.P.TruthsAreNDNecessary.schemaIn
@@ -3662,6 +3671,10 @@ def Arguments.one_individual.axiom_of_infinity_e : Prop :=
 /-- argument `one-individual`: Possible Infinity (type e) fails in every model meeting its conditions. -/
 def Arguments.one_individual.possible_infinity_e : Prop :=
   ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.OneIndividual A → ¬ (A).HoldsAx Classicism.P.PossibleInfinityE.schemaIn
+
+/-- argument `recurrent-proposition-grz`: Grz fails in every model meeting its conditions. -/
+def Arguments.recurrent_proposition_grz.grz : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.RecurrentProposition A → ¬ (A).HoldsAx Classicism.P.Grz.schemaIn
 
 /-- argument `relational-choice-full-boxed`: □Relational Choice holds in every model meeting its conditions. -/
 def Arguments.relational_choice_full_boxed.necessary_relational_choice_r : Prop :=

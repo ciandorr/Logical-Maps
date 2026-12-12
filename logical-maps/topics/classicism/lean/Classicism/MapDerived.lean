@@ -8953,6 +8953,14 @@ theorem coalesced_all_finite_individual_domains.relational_choice_r : Statements
 theorem coalesced_all_finite_individual_domains.actuality : Statements.Models.coalesced_all_finite_individual_domains.actuality :=
   ⟨Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel), Classicism.Map.Arguments.coalesced_sums.actuality_singleton_root.actuality (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel) (Classicism.Meta.Coalesced.AllFinite.actualWorldIsolated)⟩
 
+/-- `coalesced-all-finite-individual-domains`: McKinsey holds, by the argument `dead-end-mckinsey`. -/
+theorem coalesced_all_finite_individual_domains.mckinsey : Statements.Models.coalesced_all_finite_individual_domains.mckinsey :=
+  ⟨Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel), Classicism.Map.Arguments.dead_end_mckinsey.mckinsey (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)) (Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)) (Classicism.Meta.Coalesced.AllFinite.R5Frames.deadEndArrow)⟩
+
+/-- `coalesced-all-finite-individual-domains`: □McKinsey holds, by the argument `dead-end-necessary-mckinsey`. -/
+theorem coalesced_all_finite_individual_domains.necessary_mckinsey : Statements.Models.coalesced_all_finite_individual_domains.necessary_mckinsey :=
+  ⟨Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel), Classicism.Map.Arguments.dead_end_necessary_mckinsey.necessary_mckinsey (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)) (Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)) (Classicism.Meta.Coalesced.AllFinite.R5Frames.deadEndArrowsEverywhere)⟩
+
 /-- `coalesced-all-finite-individual-domains`: B for pure sentences fails, by the argument `fewer-propositions-after`. -/
 theorem coalesced_all_finite_individual_domains.pure_b_r : Statements.Models.coalesced_all_finite_individual_domains.pure_b_r :=
   ⟨Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel), Classicism.Map.Arguments.fewer_propositions_after.pure_b_r (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)) (Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)) (Classicism.Meta.Coalesced.AllFinite.fewerPropositionsAfter)⟩
@@ -8984,6 +8992,14 @@ theorem coalesced_all_finite_individual_domains.axiom_of_infinity_t : Statements
 /-- `coalesced-all-finite-individual-domains`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
 theorem coalesced_all_finite_individual_domains.infinity_t : Statements.Models.coalesced_all_finite_individual_domains.infinity_t :=
   ⟨Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)) (Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Coalesced.AllFinite.full) (Classicism.Meta.Coalesced.AllFinite.infinitelyManyPropositions)⟩
+
+/-- `coalesced-all-finite-individual-domains`: Grz holds, by the argument `maximal-partial-order-grz`. -/
+theorem coalesced_all_finite_individual_domains.grz : Statements.Models.coalesced_all_finite_individual_domains.grz :=
+  ⟨Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel), Classicism.Map.Arguments.maximal_partial_order_grz.grz (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)) (Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)) (Classicism.Meta.Coalesced.AllFinite.R5Frames.maximalPartialOrder)⟩
+
+/-- `coalesced-all-finite-individual-domains`: □Grz holds, by the argument `maximal-partial-order-necessary-grz`. -/
+theorem coalesced_all_finite_individual_domains.necessary_grz : Statements.Models.coalesced_all_finite_individual_domains.necessary_grz :=
+  ⟨Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel), Classicism.Map.Arguments.maximal_partial_order_necessary_grz.necessary_grz (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)) (Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)) (Classicism.Meta.Coalesced.AllFinite.R5Frames.maximalPartialOrderEverywhere)⟩
 
 /-- `coalesced-all-finite-individual-domains`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
 theorem coalesced_all_finite_individual_domains.truths_are_nd_necessary : Statements.Models.coalesced_all_finite_individual_domains.truths_are_nd_necessary :=
@@ -10697,6 +10713,22 @@ theorem symmetric_class_reflecting_surjections_sigma_independent_pair.necessary_
 theorem symmetric_class_reflecting_surjections_sigma_independent_pair.no_pure_contingency_r : Statements.Models.symmetric_class_reflecting_surjections_sigma_independent_pair.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.classReflect), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.classReflect)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.classReflect)) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
 
+/-- `symmetric-entrance-qualitative-links`: Infinity Schema (type e) fails, by the argument `one-individual`. -/
+theorem symmetric_entrance_qualitative_links.infinity_e : Statements.Models.symmetric_entrance_qualitative_links.infinity_e :=
+  ⟨Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.isModel, Classicism.Map.Arguments.one_individual.infinity_e (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model) (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.isModel) (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.individual_singleton)⟩
+
+/-- `symmetric-entrance-qualitative-links`: Axiom of Infinity (type e) fails, by the argument `one-individual`. -/
+theorem symmetric_entrance_qualitative_links.axiom_of_infinity_e : Statements.Models.symmetric_entrance_qualitative_links.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.isModel, Classicism.Map.Arguments.one_individual.axiom_of_infinity_e (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model) (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.isModel) (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.individual_singleton)⟩
+
+/-- `symmetric-entrance-qualitative-links`: Possible Infinity (type e) fails, by the argument `one-individual`. -/
+theorem symmetric_entrance_qualitative_links.possible_infinity_e : Statements.Models.symmetric_entrance_qualitative_links.possible_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.isModel, Classicism.Map.Arguments.one_individual.possible_infinity_e (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model) (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.isModel) (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.individual_singleton)⟩
+
+/-- `symmetric-entrance-qualitative-links`: Potential Infinity (type e) fails, by the argument `potential-infinity-one-individual`. -/
+theorem symmetric_entrance_qualitative_links.potential_infinity_e : Statements.Models.symmetric_entrance_qualitative_links.potential_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.isModel, Classicism.Map.Arguments.potential_infinity_one_individual.potential_infinity_e (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model) (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.isModel) (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.individual_singleton)⟩
+
 /-- `symmetric-entrance-qualitative-links`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
 theorem symmetric_entrance_qualitative_links.independence_signature_r : Statements.Models.symmetric_entrance_qualitative_links.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.isModel), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model) (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.isModel)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.isModel)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.isModel))⟩
@@ -10708,6 +10740,22 @@ theorem symmetric_entrance_qualitative_links_sigma_true_atom.relational_choice_r
 /-- `symmetric-entrance-qualitative-links-sigma-true-atom`: BF (type t) fails, by its member's certificate, on the same model (`Classicism.Map.Models.symmetric_entrance_qualitative_links.barcan_t`). -/
 theorem symmetric_entrance_qualitative_links_sigma_true_atom.barcan_t : Statements.Models.symmetric_entrance_qualitative_links_sigma_true_atom.barcan_t :=
   Classicism.Map.Models.symmetric_entrance_qualitative_links.barcan_t
+
+/-- `symmetric-entrance-qualitative-links-sigma-true-atom`: Infinity Schema (type e) fails, by the argument `one-individual`. -/
+theorem symmetric_entrance_qualitative_links_sigma_true_atom.infinity_e : Statements.Models.symmetric_entrance_qualitative_links_sigma_true_atom.infinity_e :=
+  ⟨Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.isModel, Classicism.Map.Arguments.one_individual.infinity_e (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model) (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.isModel) (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.individual_singleton)⟩
+
+/-- `symmetric-entrance-qualitative-links-sigma-true-atom`: Axiom of Infinity (type e) fails, by the argument `one-individual`. -/
+theorem symmetric_entrance_qualitative_links_sigma_true_atom.axiom_of_infinity_e : Statements.Models.symmetric_entrance_qualitative_links_sigma_true_atom.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.isModel, Classicism.Map.Arguments.one_individual.axiom_of_infinity_e (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model) (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.isModel) (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.individual_singleton)⟩
+
+/-- `symmetric-entrance-qualitative-links-sigma-true-atom`: Possible Infinity (type e) fails, by the argument `one-individual`. -/
+theorem symmetric_entrance_qualitative_links_sigma_true_atom.possible_infinity_e : Statements.Models.symmetric_entrance_qualitative_links_sigma_true_atom.possible_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.isModel, Classicism.Map.Arguments.one_individual.possible_infinity_e (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model) (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.isModel) (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.individual_singleton)⟩
+
+/-- `symmetric-entrance-qualitative-links-sigma-true-atom`: Potential Infinity (type e) fails, by the argument `potential-infinity-one-individual`. -/
+theorem symmetric_entrance_qualitative_links_sigma_true_atom.potential_infinity_e : Statements.Models.symmetric_entrance_qualitative_links_sigma_true_atom.potential_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.isModel, Classicism.Map.Arguments.potential_infinity_one_individual.potential_infinity_e (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model) (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.isModel) (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.individual_singleton)⟩
 
 /-- `symmetric-finite-compression-entrance`: Relational Choice fails, by `symmetric-ideally-full`'s argument `relational-choice`. -/
 theorem symmetric_finite_compression_entrance.relational_choice_r : Statements.Models.symmetric_finite_compression_entrance.relational_choice_r :=

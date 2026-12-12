@@ -35,6 +35,7 @@ import Classicism.Models.R5OldNewEntrances
 import Classicism.Models.R5PairedSites
 import Classicism.Models.R5CoalescedAllMapsS5
 import Classicism.Models.R5SymmetricMeets
+import Classicism.Models.R5CoalescedAllFiniteFrames
 
 /-!
 # Generated statements: models' verdicts
@@ -9316,6 +9317,14 @@ def Models.coalesced_all_finite_individual_domains.relational_choice_r : Prop :=
 def Models.coalesced_all_finite_individual_domains.actuality : Prop :=
   (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx Classicism.P.Actuality.schemaIn
 
+/-- `coalesced-all-finite-individual-domains`: McKinsey holds. -/
+def Models.coalesced_all_finite_individual_domains.mckinsey : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx Classicism.P.McKinsey.schemaIn
+
+/-- `coalesced-all-finite-individual-domains`: □McKinsey holds. -/
+def Models.coalesced_all_finite_individual_domains.necessary_mckinsey : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx Classicism.P.NecMcKinsey.schemaIn
+
 /-- `coalesced-all-finite-individual-domains`: B for pure sentences fails. -/
 def Models.coalesced_all_finite_individual_domains.pure_b_r : Prop :=
   (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ ¬ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.signatureB)
@@ -9347,6 +9356,14 @@ def Models.coalesced_all_finite_individual_domains.axiom_of_infinity_t : Prop :=
 /-- `coalesced-all-finite-individual-domains`: Infinity Schema (type t) holds. -/
 def Models.coalesced_all_finite_individual_domains.infinity_t : Prop :=
   (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityT)
+
+/-- `coalesced-all-finite-individual-domains`: Grz holds. -/
+def Models.coalesced_all_finite_individual_domains.grz : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx Classicism.P.Grz.schemaIn
+
+/-- `coalesced-all-finite-individual-domains`: □Grz holds. -/
+def Models.coalesced_all_finite_individual_domains.necessary_grz : Prop :=
+  (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).IsModel ∧ (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)).HoldsAx Classicism.P.NecGrz.schemaIn
 
 /-- `coalesced-all-finite-individual-domains`: Truths are ND-necessary holds. -/
 def Models.coalesced_all_finite_individual_domains.truths_are_nd_necessary : Prop :=
@@ -11060,6 +11077,22 @@ def Models.symmetric_class_reflecting_surjections_sigma_independent_pair.necessa
 def Models.symmetric_class_reflecting_surjections_sigma_independent_pair.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.classReflect)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.classReflect)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
 
+/-- `symmetric-entrance-qualitative-links`: Infinity Schema (type e) fails. -/
+def Models.symmetric_entrance_qualitative_links.infinity_e : Prop :=
+  (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model).IsModel ∧ ¬ (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityE)
+
+/-- `symmetric-entrance-qualitative-links`: Axiom of Infinity (type e) fails. -/
+def Models.symmetric_entrance_qualitative_links.axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model).IsModel ∧ ¬ (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
+
+/-- `symmetric-entrance-qualitative-links`: Possible Infinity (type e) fails. -/
+def Models.symmetric_entrance_qualitative_links.possible_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model).IsModel ∧ ¬ (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model).HoldsAx Classicism.P.PossibleInfinityE.schemaIn
+
+/-- `symmetric-entrance-qualitative-links`: Potential Infinity (type e) fails. -/
+def Models.symmetric_entrance_qualitative_links.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model).IsModel ∧ ¬ (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
+
 /-- `symmetric-entrance-qualitative-links`: Independence (signature Σ) fails. -/
 def Models.symmetric_entrance_qualitative_links.independence_signature_r : Prop :=
   (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model) (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.isModel)).Admitted ∧ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model) (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.isModel)).IsModel ∧ ¬ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model) (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.isModel)).HoldsAx (Classicism.Meta.AxiomSet.independence _)
@@ -11071,6 +11104,22 @@ def Models.symmetric_entrance_qualitative_links_sigma_true_atom.relational_choic
 /-- `symmetric-entrance-qualitative-links-sigma-true-atom`: BF (type t) fails. -/
 def Models.symmetric_entrance_qualitative_links_sigma_true_atom.barcan_t : Prop :=
   (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model).IsModel ∧ ¬ (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model).HoldsAx Classicism.P.BarcanT.schemaIn
+
+/-- `symmetric-entrance-qualitative-links-sigma-true-atom`: Infinity Schema (type e) fails. -/
+def Models.symmetric_entrance_qualitative_links_sigma_true_atom.infinity_e : Prop :=
+  (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model).IsModel ∧ ¬ (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.infinityE)
+
+/-- `symmetric-entrance-qualitative-links-sigma-true-atom`: Axiom of Infinity (type e) fails. -/
+def Models.symmetric_entrance_qualitative_links_sigma_true_atom.axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model).IsModel ∧ ¬ (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
+
+/-- `symmetric-entrance-qualitative-links-sigma-true-atom`: Possible Infinity (type e) fails. -/
+def Models.symmetric_entrance_qualitative_links_sigma_true_atom.possible_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model).IsModel ∧ ¬ (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model).HoldsAx Classicism.P.PossibleInfinityE.schemaIn
+
+/-- `symmetric-entrance-qualitative-links-sigma-true-atom`: Potential Infinity (type e) fails. -/
+def Models.symmetric_entrance_qualitative_links_sigma_true_atom.potential_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model).IsModel ∧ ¬ (Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.model).HoldsAx Classicism.P.PotentialInfinityE.schemaIn
 
 /-- `symmetric-finite-compression-entrance`: Relational Choice fails. -/
 def Models.symmetric_finite_compression_entrance.relational_choice_r : Prop :=

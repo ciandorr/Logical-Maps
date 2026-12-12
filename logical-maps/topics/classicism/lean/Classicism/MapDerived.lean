@@ -10601,6 +10601,10 @@ theorem symmetric_old_new_individuals.independence_signature_r : Statements.Mode
 theorem free_words_supported_pair_flips.necessary_rigid_comprehension_r : Statements.Models.free_words_supported_pair_flips.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ), Classicism.Map.Arguments.externally_supported_action_models.rigid_comprehension.necessary_rigid_comprehension_r (ℕ) ⟩
 
+/-- `free-words-supported-pair-flips`: □Rigid Power holds, by `externally-supported-action-models`'s argument `rigid-power`. -/
+theorem free_words_supported_pair_flips.necessary_rigid_power_r : Statements.Models.free_words_supported_pair_flips.necessary_rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ), Classicism.Map.Arguments.externally_supported_action_models.rigid_power.necessary_rigid_power_r (ℕ) ⟩
+
 /-- `free-words-supported-pair-flips`: □BF holds, by `externally-supported-action-models`'s argument `suffix-lift-barcan`. -/
 theorem free_words_supported_pair_flips.necessary_barcan_r : Statements.Models.free_words_supported_pair_flips.necessary_barcan_r :=
   ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ), Classicism.Map.Arguments.externally_supported_action_models.suffix_lift_barcan.necessary_barcan_r (ℕ) ⟩
@@ -10664,6 +10668,10 @@ theorem free_words_supported_pair_flips.necessary_mckinsey : Statements.Models.f
 /-- `countable-words-supported-pair-flips`: □Rigid Comprehension holds, by `externally-supported-action-models`'s argument `rigid-comprehension`. -/
 theorem countable_words_supported_pair_flips.necessary_rigid_comprehension_r : Statements.Models.countable_words_supported_pair_flips.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ), Classicism.Map.Arguments.externally_supported_action_models.rigid_comprehension.necessary_rigid_comprehension_r (ℕ) ⟩
+
+/-- `countable-words-supported-pair-flips`: □Rigid Power holds, by `externally-supported-action-models`'s argument `rigid-power`. -/
+theorem countable_words_supported_pair_flips.necessary_rigid_power_r : Statements.Models.countable_words_supported_pair_flips.necessary_rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (ℕ), Classicism.Map.Arguments.externally_supported_action_models.rigid_power.necessary_rigid_power_r (ℕ) ⟩
 
 /-- `countable-words-supported-pair-flips`: □BF holds, by `externally-supported-action-models`'s argument `suffix-lift-barcan`. -/
 theorem countable_words_supported_pair_flips.necessary_barcan_r : Statements.Models.countable_words_supported_pair_flips.necessary_barcan_r :=
@@ -10732,6 +10740,10 @@ theorem countable_words_supported_pair_flips.necessary_mckinsey : Statements.Mod
 /-- `uncountable-words-supported-pair-flips`: □Rigid Comprehension holds, by `externally-supported-action-models`'s argument `rigid-comprehension`. -/
 theorem uncountable_words_supported_pair_flips.necessary_rigid_comprehension_r : Statements.Models.uncountable_words_supported_pair_flips.necessary_rigid_comprehension_r :=
   ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair), Classicism.Map.Arguments.externally_supported_action_models.rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair) ⟩
+
+/-- `uncountable-words-supported-pair-flips`: □Rigid Power holds, by `externally-supported-action-models`'s argument `rigid-power`. -/
+theorem uncountable_words_supported_pair_flips.necessary_rigid_power_r : Statements.Models.uncountable_words_supported_pair_flips.necessary_rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.R4Ext.FreeWords.model_isModel (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair), Classicism.Map.Arguments.externally_supported_action_models.rigid_power.necessary_rigid_power_r (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair) ⟩
 
 /-- `uncountable-words-supported-pair-flips`: □BF holds, by `externally-supported-action-models`'s argument `suffix-lift-barcan`. -/
 theorem uncountable_words_supported_pair_flips.necessary_barcan_r : Statements.Models.uncountable_words_supported_pair_flips.necessary_barcan_r :=

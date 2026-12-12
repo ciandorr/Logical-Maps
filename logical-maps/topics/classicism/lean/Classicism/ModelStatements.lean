@@ -10961,6 +10961,10 @@ def Models.symmetric_old_new_individuals.independence_signature_r : Prop :=
 def Models.free_words_supported_pair_flips.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).IsModel ∧ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
 
+/-- `free-words-supported-pair-flips`: □Rigid Power holds. -/
+def Models.free_words_supported_pair_flips.necessary_rigid_power_r : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).IsModel ∧ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).HoldsAx Classicism.P.NecRigidPower.schemaIn
+
 /-- `free-words-supported-pair-flips`: □BF holds. -/
 def Models.free_words_supported_pair_flips.necessary_barcan_r : Prop :=
   (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).IsModel ∧ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).HoldsAx Classicism.P.NecBarcan.schemaIn
@@ -11024,6 +11028,10 @@ def Models.free_words_supported_pair_flips.necessary_mckinsey : Prop :=
 /-- `countable-words-supported-pair-flips`: □Rigid Comprehension holds. -/
 def Models.countable_words_supported_pair_flips.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).IsModel ∧ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
+
+/-- `countable-words-supported-pair-flips`: □Rigid Power holds. -/
+def Models.countable_words_supported_pair_flips.necessary_rigid_power_r : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).IsModel ∧ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (ℕ)).HoldsAx Classicism.P.NecRigidPower.schemaIn
 
 /-- `countable-words-supported-pair-flips`: □BF holds. -/
 def Models.countable_words_supported_pair_flips.necessary_barcan_r : Prop :=
@@ -11092,6 +11100,10 @@ def Models.countable_words_supported_pair_flips.necessary_mckinsey : Prop :=
 /-- `uncountable-words-supported-pair-flips`: □Rigid Comprehension holds. -/
 def Models.uncountable_words_supported_pair_flips.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)).IsModel ∧ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
+
+/-- `uncountable-words-supported-pair-flips`: □Rigid Power holds. -/
+def Models.uncountable_words_supported_pair_flips.necessary_rigid_power_r : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)).IsModel ∧ (Classicism.Meta.Intensional.R4Ext.FreeWords.model (Classicism.Meta.Intensional.R4Ext.FreeWords.Pair)).HoldsAx Classicism.P.NecRigidPower.schemaIn
 
 /-- `uncountable-words-supported-pair-flips`: □BF holds. -/
 def Models.uncountable_words_supported_pair_flips.necessary_barcan_r : Prop :=
@@ -11624,6 +11636,10 @@ def Arguments.coalesced_sums.self_atomicity_component.atoms_are_self_atoms_t : P
 /-- `externally-supported-action-models`, argument `rigid-comprehension`: □Rigid Comprehension holds in every model meeting its conditions. -/
 def Arguments.externally_supported_action_models.rigid_comprehension.necessary_rigid_comprehension_r : Prop :=
   ∀ (α : Type) [Infinite α], ((Classicism.Meta.Intensional.R4Ext.FreeWords.model α)).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
+
+/-- `externally-supported-action-models`, argument `rigid-power`: □Rigid Power holds in every model meeting its conditions. -/
+def Arguments.externally_supported_action_models.rigid_power.necessary_rigid_power_r : Prop :=
+  ∀ (α : Type) [Infinite α], ((Classicism.Meta.Intensional.R4Ext.FreeWords.model α)).HoldsAx Classicism.P.NecRigidPower.schemaIn
 
 /-- `externally-supported-action-models`, argument `suffix-lift-barcan`: □BF holds in every model meeting its conditions. -/
 def Arguments.externally_supported_action_models.suffix_lift_barcan.necessary_barcan_r : Prop :=

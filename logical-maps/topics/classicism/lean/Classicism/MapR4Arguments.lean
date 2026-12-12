@@ -2,6 +2,7 @@ import Classicism.MapModels
 import Classicism.Models.R4FreeWordsInfinity
 import Classicism.Models.R4ExtSupportRigid
 import Classicism.Models.R4FreeWordsAtoms
+import Classicism.Models.R4FreeWordsPower
 
 /-!
 # Group arguments of `externally-supported-action-models`, certified (R4, 12 December 2026)
@@ -133,5 +134,17 @@ theorem necessary_intensional_choice_r :
     (holdsAx_indexed.2 fun σ _ => FreeWords.holds_box_ic h σ) |>.2
 
 end countable_word_choice
+
+namespace rigid_power
+
+/-- Every rigid relation is the transport profile of its countably supported actual extension, and
+a rigid subrelation of a transport is the transport of the rigid relation on the supported
+`E ∩ l⁻¹[U]` (`FreeWords.holds_box_rigidPower`). -/
+theorem necessary_rigid_power_r :
+    Statements.Arguments.externally_supported_action_models.rigid_power.necessary_rigid_power_r :=
+  fun α _ => verdict_holds (FreeWords.model_isModel α)
+    (holdsAx_indexed.2 fun ρ _ => FreeWords.holds_box_rigidPower ρ) |>.2
+
+end rigid_power
 
 end Classicism.Map.Arguments.externally_supported_action_models

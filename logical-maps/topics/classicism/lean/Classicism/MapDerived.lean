@@ -1489,6 +1489,14 @@ theorem full_two_object_retract.distinctness_necessary_r : Statements.Models.ful
 theorem full_two_object_retract.mckinsey : Statements.Models.full_two_object_retract.mckinsey :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.returning_worlds_mckinsey.mckinsey (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.FullActionModels.retract_retractions) (Classicism.Meta.Intensional.FullActionModels.retract_nonidentity)⟩
 
+/-- `full-two-object-retract`: Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_two_object_retract.rigid_power_r : Statements.Models.full_two_object_retract.rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.rigid_power_r (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-two-object-retract`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_two_object_retract.necessary_rigid_power_r : Statements.Models.full_two_object_retract.necessary_rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-two-object-retract`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_two_object_retract.strong_actuality : Statements.Models.full_two_object_retract.strong_actuality :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.FullActionModels.retract_unique_retractions)⟩
@@ -1597,6 +1605,14 @@ theorem full_two_object_retract_sigma_true_atom.distinctness_necessary_r : State
 theorem full_two_object_retract_sigma_true_atom.mckinsey : Statements.Models.full_two_object_retract_sigma_true_atom.mckinsey :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.returning_worlds_mckinsey.mckinsey (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.FullActionModels.retract_retractions) (Classicism.Meta.Intensional.FullActionModels.retract_nonidentity)⟩
 
+/-- `full-two-object-retract-sigma-true-atom`: Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_two_object_retract_sigma_true_atom.rigid_power_r : Statements.Models.full_two_object_retract_sigma_true_atom.rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.rigid_power_r (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-two-object-retract-sigma-true-atom`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_two_object_retract_sigma_true_atom.necessary_rigid_power_r : Statements.Models.full_two_object_retract_sigma_true_atom.necessary_rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-two-object-retract-sigma-true-atom`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
 theorem full_two_object_retract_sigma_true_atom.strong_actuality : Statements.Models.full_two_object_retract_sigma_true_atom.strong_actuality :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.FullActionModels.retract_unique_retractions)⟩
@@ -1608,6 +1624,550 @@ theorem full_two_object_retract_sigma_true_atom.necessary_strong_actuality : Sta
 /-- `full-two-object-retract-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem full_two_object_retract_sigma_true_atom.transversal_choice_r : Statements.Models.full_two_object_retract_sigma_true_atom.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-infinite-s5`: Gallin Extensional Comprehension holds, by the argument `coherent-retractions`. -/
+theorem full_infinite_s5.gallin_extensional_comprehension_r : Statements.Models.full_infinite_s5.gallin_extensional_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.coherent_retractions.gallin_extensional_comprehension_r (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.s5_coherent)⟩
+
+/-- `full-infinite-s5`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_infinite_s5.necessary_atomicity_r : Statements.Models.full_infinite_s5.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-infinite-s5`: □BF holds, by the argument `full-epic-barcan`. -/
+theorem full_infinite_s5.necessary_barcan_r : Statements.Models.full_infinite_s5.necessary_barcan_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_epic_barcan.necessary_barcan_r (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.s5_epic)⟩
+
+/-- `full-infinite-s5`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_infinite_s5.necessary_rigid_comprehension_r : Statements.Models.full_infinite_s5.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-infinite-s5`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem full_infinite_s5.axiom_of_infinity_t : Statements.Models.full_infinite_s5.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.SmallFull.s5_infinitely_many)⟩
+
+/-- `full-infinite-s5`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem full_infinite_s5.infinity_t : Statements.Models.full_infinite_s5.infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.SmallFull.s5_infinitely_many)⟩
+
+/-- `full-infinite-s5`: □ND holds, by the argument `invertible-arrows`. -/
+theorem full_infinite_s5.necessary_distinctness_necessary_r : Statements.Models.full_infinite_s5.necessary_distinctness_necessary_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.invertible_arrows.necessary_distinctness_necessary_r (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.s5_invertible)⟩
+
+/-- `full-infinite-s5`: Truths are ND-necessary fails, by the argument `nd-necessity-returning-arrow`. -/
+theorem full_infinite_s5.truths_are_nd_necessary : Statements.Models.full_infinite_s5.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nd_necessity_returning_arrow.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.s5_returning)⟩
+
+/-- `full-infinite-s5`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_infinite_s5.fregean_axiom : Statements.Models.full_infinite_s5.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.s5_nonidentity)⟩
+
+/-- `full-infinite-s5`: Infinity Schema (type e) fails, by the argument `one-individual`. -/
+theorem full_infinite_s5.infinity_e : Statements.Models.full_infinite_s5.infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.infinity_e (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-infinite-s5`: Axiom of Infinity (type e) fails, by the argument `one-individual`. -/
+theorem full_infinite_s5.axiom_of_infinity_e : Statements.Models.full_infinite_s5.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.axiom_of_infinity_e (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-infinite-s5`: Possible Infinity (type e) fails, by the argument `one-individual`. -/
+theorem full_infinite_s5.possible_infinity_e : Statements.Models.full_infinite_s5.possible_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.possible_infinity_e (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-infinite-s5`: Potential Infinity (type e) fails, by the argument `potential-infinity-one-individual`. -/
+theorem full_infinite_s5.potential_infinity_e : Statements.Models.full_infinite_s5.potential_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.potential_infinity_one_individual.potential_infinity_e (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-infinite-s5`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_infinite_s5.necessary_relational_choice_r : Statements.Models.full_infinite_s5.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-infinite-s5`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_infinite_s5.relational_choice_r : Statements.Models.full_infinite_s5.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-infinite-s5`: ND holds, by the argument `retractions`. -/
+theorem full_infinite_s5.distinctness_necessary_r : Statements.Models.full_infinite_s5.distinctness_necessary_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.retractions.distinctness_necessary_r (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.s5_retractions)⟩
+
+/-- `full-infinite-s5`: McKinsey fails, by the argument `returning-worlds-mckinsey`. -/
+theorem full_infinite_s5.mckinsey : Statements.Models.full_infinite_s5.mckinsey :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.returning_worlds_mckinsey.mckinsey (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.s5_retractions) (Classicism.Meta.Intensional.SmallFull.s5_nonidentity)⟩
+
+/-- `full-infinite-s5`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_infinite_s5.strong_actuality : Statements.Models.full_infinite_s5.strong_actuality :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.SmallFull.s5_unique_retractions)⟩
+
+/-- `full-infinite-s5`: □Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_infinite_s5.necessary_strong_actuality : Statements.Models.full_infinite_s5.necessary_strong_actuality :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.strong_actuality_unique_retractions.necessary_strong_actuality (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.SmallFull.s5_unique_retractions)⟩
+
+/-- `full-infinite-s5`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_infinite_s5.transversal_choice_r : Statements.Models.full_infinite_s5.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-infinite-s5`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
+theorem full_infinite_s5.independence_signature_r : Statements.Models.full_infinite_s5.independence_signature_r :=
+  ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _))⟩
+
+/-- `full-infinite-s5-sigma-true-atom`: Gallin Extensional Comprehension holds, by the argument `coherent-retractions`. -/
+theorem full_infinite_s5_sigma_true_atom.gallin_extensional_comprehension_r : Statements.Models.full_infinite_s5_sigma_true_atom.gallin_extensional_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.coherent_retractions.gallin_extensional_comprehension_r (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.s5_coherent)⟩
+
+/-- `full-infinite-s5-sigma-true-atom`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_infinite_s5_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_infinite_s5_sigma_true_atom.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-infinite-s5-sigma-true-atom`: □BF holds, by the argument `full-epic-barcan`. -/
+theorem full_infinite_s5_sigma_true_atom.necessary_barcan_r : Statements.Models.full_infinite_s5_sigma_true_atom.necessary_barcan_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_epic_barcan.necessary_barcan_r (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.s5_epic)⟩
+
+/-- `full-infinite-s5-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_infinite_s5_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_infinite_s5_sigma_true_atom.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-infinite-s5-sigma-true-atom`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem full_infinite_s5_sigma_true_atom.axiom_of_infinity_t : Statements.Models.full_infinite_s5_sigma_true_atom.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.SmallFull.s5_infinitely_many)⟩
+
+/-- `full-infinite-s5-sigma-true-atom`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem full_infinite_s5_sigma_true_atom.infinity_t : Statements.Models.full_infinite_s5_sigma_true_atom.infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.SmallFull.s5_infinitely_many)⟩
+
+/-- `full-infinite-s5-sigma-true-atom`: □ND holds, by the argument `invertible-arrows`. -/
+theorem full_infinite_s5_sigma_true_atom.necessary_distinctness_necessary_r : Statements.Models.full_infinite_s5_sigma_true_atom.necessary_distinctness_necessary_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.invertible_arrows.necessary_distinctness_necessary_r (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.s5_invertible)⟩
+
+/-- `full-infinite-s5-sigma-true-atom`: Truths are ND-necessary fails, by the argument `nd-necessity-returning-arrow`. -/
+theorem full_infinite_s5_sigma_true_atom.truths_are_nd_necessary : Statements.Models.full_infinite_s5_sigma_true_atom.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nd_necessity_returning_arrow.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.s5_returning)⟩
+
+/-- `full-infinite-s5-sigma-true-atom`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_infinite_s5_sigma_true_atom.fregean_axiom : Statements.Models.full_infinite_s5_sigma_true_atom.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.s5_nonidentity)⟩
+
+/-- `full-infinite-s5-sigma-true-atom`: Infinity Schema (type e) fails, by the argument `one-individual`. -/
+theorem full_infinite_s5_sigma_true_atom.infinity_e : Statements.Models.full_infinite_s5_sigma_true_atom.infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.infinity_e (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-infinite-s5-sigma-true-atom`: Axiom of Infinity (type e) fails, by the argument `one-individual`. -/
+theorem full_infinite_s5_sigma_true_atom.axiom_of_infinity_e : Statements.Models.full_infinite_s5_sigma_true_atom.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.axiom_of_infinity_e (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-infinite-s5-sigma-true-atom`: Possible Infinity (type e) fails, by the argument `one-individual`. -/
+theorem full_infinite_s5_sigma_true_atom.possible_infinity_e : Statements.Models.full_infinite_s5_sigma_true_atom.possible_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.possible_infinity_e (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-infinite-s5-sigma-true-atom`: Potential Infinity (type e) fails, by the argument `potential-infinity-one-individual`. -/
+theorem full_infinite_s5_sigma_true_atom.potential_infinity_e : Statements.Models.full_infinite_s5_sigma_true_atom.potential_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.potential_infinity_one_individual.potential_infinity_e (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-infinite-s5-sigma-true-atom`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_infinite_s5_sigma_true_atom.necessary_relational_choice_r : Statements.Models.full_infinite_s5_sigma_true_atom.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-infinite-s5-sigma-true-atom`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_infinite_s5_sigma_true_atom.relational_choice_r : Statements.Models.full_infinite_s5_sigma_true_atom.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-infinite-s5-sigma-true-atom`: ND holds, by the argument `retractions`. -/
+theorem full_infinite_s5_sigma_true_atom.distinctness_necessary_r : Statements.Models.full_infinite_s5_sigma_true_atom.distinctness_necessary_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.retractions.distinctness_necessary_r (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.s5_retractions)⟩
+
+/-- `full-infinite-s5-sigma-true-atom`: McKinsey fails, by the argument `returning-worlds-mckinsey`. -/
+theorem full_infinite_s5_sigma_true_atom.mckinsey : Statements.Models.full_infinite_s5_sigma_true_atom.mckinsey :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.returning_worlds_mckinsey.mckinsey (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.s5_retractions) (Classicism.Meta.Intensional.SmallFull.s5_nonidentity)⟩
+
+/-- `full-infinite-s5-sigma-true-atom`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_infinite_s5_sigma_true_atom.strong_actuality : Statements.Models.full_infinite_s5_sigma_true_atom.strong_actuality :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.SmallFull.s5_unique_retractions)⟩
+
+/-- `full-infinite-s5-sigma-true-atom`: □Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_infinite_s5_sigma_true_atom.necessary_strong_actuality : Statements.Models.full_infinite_s5_sigma_true_atom.necessary_strong_actuality :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.strong_actuality_unique_retractions.necessary_strong_actuality (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.SmallFull.s5_unique_retractions)⟩
+
+/-- `full-infinite-s5-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_infinite_s5_sigma_true_atom.transversal_choice_r : Statements.Models.full_infinite_s5_sigma_true_atom.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.s5Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite`: Gallin Extensional Comprehension holds, by the argument `coherent-retractions`. -/
+theorem full_infinite_s5_individuals_fixed_infinite.gallin_extensional_comprehension_r : Statements.Models.full_infinite_s5_individuals_fixed_infinite.gallin_extensional_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.coherent_retractions.gallin_extensional_comprehension_r (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.s5_coherent)⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_infinite_s5_individuals_fixed_infinite.necessary_atomicity_r : Statements.Models.full_infinite_s5_individuals_fixed_infinite.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite`: □BF holds, by the argument `full-epic-barcan`. -/
+theorem full_infinite_s5_individuals_fixed_infinite.necessary_barcan_r : Statements.Models.full_infinite_s5_individuals_fixed_infinite.necessary_barcan_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_epic_barcan.necessary_barcan_r (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.s5Nat_epic)⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_infinite_s5_individuals_fixed_infinite.necessary_rigid_comprehension_r : Statements.Models.full_infinite_s5_individuals_fixed_infinite.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite`: Axiom of Infinity (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem full_infinite_s5_individuals_fixed_infinite.axiom_of_infinity_e : Statements.Models.full_infinite_s5_individuals_fixed_infinite.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_individuals.axiom_of_infinity_e (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _)⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem full_infinite_s5_individuals_fixed_infinite.infinity_e : Statements.Models.full_infinite_s5_individuals_fixed_infinite.infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _)⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem full_infinite_s5_individuals_fixed_infinite.axiom_of_infinity_t : Statements.Models.full_infinite_s5_individuals_fixed_infinite.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.s5_infinitely_many)⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem full_infinite_s5_individuals_fixed_infinite.infinity_t : Statements.Models.full_infinite_s5_individuals_fixed_infinite.infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.s5_infinitely_many)⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite`: □ND holds, by the argument `invertible-arrows`. -/
+theorem full_infinite_s5_individuals_fixed_infinite.necessary_distinctness_necessary_r : Statements.Models.full_infinite_s5_individuals_fixed_infinite.necessary_distinctness_necessary_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.invertible_arrows.necessary_distinctness_necessary_r (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.s5_invertible)⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite`: Truths are ND-necessary fails, by the argument `nd-necessity-returning-arrow`. -/
+theorem full_infinite_s5_individuals_fixed_infinite.truths_are_nd_necessary : Statements.Models.full_infinite_s5_individuals_fixed_infinite.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nd_necessity_returning_arrow.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.s5_returning)⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_infinite_s5_individuals_fixed_infinite.fregean_axiom : Statements.Models.full_infinite_s5_individuals_fixed_infinite.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.s5_nonidentity)⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_infinite_s5_individuals_fixed_infinite.necessary_relational_choice_r : Statements.Models.full_infinite_s5_individuals_fixed_infinite.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_infinite_s5_individuals_fixed_infinite.relational_choice_r : Statements.Models.full_infinite_s5_individuals_fixed_infinite.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite`: ND holds, by the argument `retractions`. -/
+theorem full_infinite_s5_individuals_fixed_infinite.distinctness_necessary_r : Statements.Models.full_infinite_s5_individuals_fixed_infinite.distinctness_necessary_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.retractions.distinctness_necessary_r (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.s5_retractions)⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite`: McKinsey fails, by the argument `returning-worlds-mckinsey`. -/
+theorem full_infinite_s5_individuals_fixed_infinite.mckinsey : Statements.Models.full_infinite_s5_individuals_fixed_infinite.mckinsey :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.returning_worlds_mckinsey.mckinsey (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.s5_retractions) (Classicism.Meta.Intensional.SmallFull.s5_nonidentity)⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_infinite_s5_individuals_fixed_infinite.strong_actuality : Statements.Models.full_infinite_s5_individuals_fixed_infinite.strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.s5_unique_retractions)⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite`: □Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_infinite_s5_individuals_fixed_infinite.necessary_strong_actuality : Statements.Models.full_infinite_s5_individuals_fixed_infinite.necessary_strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.strong_actuality_unique_retractions.necessary_strong_actuality (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.s5_unique_retractions)⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_infinite_s5_individuals_fixed_infinite.transversal_choice_r : Statements.Models.full_infinite_s5_individuals_fixed_infinite.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
+theorem full_infinite_s5_individuals_fixed_infinite.independence_signature_r : Statements.Models.full_infinite_s5_individuals_fixed_infinite.independence_signature_r :=
+  ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _))⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite-sigma-true-atom`: Gallin Extensional Comprehension holds, by the argument `coherent-retractions`. -/
+theorem full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.gallin_extensional_comprehension_r : Statements.Models.full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.gallin_extensional_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.coherent_retractions.gallin_extensional_comprehension_r (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.s5_coherent)⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite-sigma-true-atom`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite-sigma-true-atom`: □BF holds, by the argument `full-epic-barcan`. -/
+theorem full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.necessary_barcan_r : Statements.Models.full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.necessary_barcan_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_epic_barcan.necessary_barcan_r (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.s5Nat_epic)⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite-sigma-true-atom`: Axiom of Infinity (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_e : Statements.Models.full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_individuals.axiom_of_infinity_e (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _)⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite-sigma-true-atom`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.infinity_e : Statements.Models.full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _)⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite-sigma-true-atom`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_t : Statements.Models.full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.s5_infinitely_many)⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite-sigma-true-atom`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.infinity_t : Statements.Models.full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.s5_infinitely_many)⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite-sigma-true-atom`: □ND holds, by the argument `invertible-arrows`. -/
+theorem full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.necessary_distinctness_necessary_r : Statements.Models.full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.necessary_distinctness_necessary_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.invertible_arrows.necessary_distinctness_necessary_r (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.s5_invertible)⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite-sigma-true-atom`: Truths are ND-necessary fails, by the argument `nd-necessity-returning-arrow`. -/
+theorem full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.truths_are_nd_necessary : Statements.Models.full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nd_necessity_returning_arrow.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.s5_returning)⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite-sigma-true-atom`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.fregean_axiom : Statements.Models.full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.s5_nonidentity)⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite-sigma-true-atom`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.necessary_relational_choice_r : Statements.Models.full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite-sigma-true-atom`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.relational_choice_r : Statements.Models.full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite-sigma-true-atom`: ND holds, by the argument `retractions`. -/
+theorem full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.distinctness_necessary_r : Statements.Models.full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.distinctness_necessary_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.retractions.distinctness_necessary_r (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.s5_retractions)⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite-sigma-true-atom`: McKinsey fails, by the argument `returning-worlds-mckinsey`. -/
+theorem full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.mckinsey : Statements.Models.full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.mckinsey :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.returning_worlds_mckinsey.mckinsey (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.s5_retractions) (Classicism.Meta.Intensional.SmallFull.s5_nonidentity)⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite-sigma-true-atom`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.strong_actuality : Statements.Models.full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.s5_unique_retractions)⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite-sigma-true-atom`: □Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.necessary_strong_actuality : Statements.Models.full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.necessary_strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.strong_actuality_unique_retractions.necessary_strong_actuality (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.s5_unique_retractions)⟩
+
+/-- `full-infinite-s5-individuals-fixed-infinite-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.transversal_choice_r : Statements.Models.full_infinite_s5_individuals_fixed_infinite_sigma_true_atom.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.s5NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
+/-- `full-two-object-chain-free-loop`: Infinity Schema (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_two_object_chain_free_loop.infinity_t : Statements.Models.full_two_object_chain_free_loop.infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.chainLoop_finitely_many)⟩
+
+/-- `full-two-object-chain-free-loop`: Axiom of Infinity (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_two_object_chain_free_loop.axiom_of_infinity_t : Statements.Models.full_two_object_chain_free_loop.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.chainLoop_finitely_many)⟩
+
+/-- `full-two-object-chain-free-loop`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_two_object_chain_free_loop.necessary_atomicity_r : Statements.Models.full_two_object_chain_free_loop.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-two-object-chain-free-loop`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_two_object_chain_free_loop.necessary_rigid_comprehension_r : Statements.Models.full_two_object_chain_free_loop.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-two-object-chain-free-loop`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
+theorem full_two_object_chain_free_loop.truths_are_nd_necessary : Statements.Models.full_two_object_chain_free_loop.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.chainLoop_isolated)⟩
+
+/-- `full-two-object-chain-free-loop`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
+theorem full_two_object_chain_free_loop.strong_atomicity_t : Statements.Models.full_two_object_chain_free_loop.strong_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.chainLoop_nonepic)⟩
+
+/-- `full-two-object-chain-free-loop`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_two_object_chain_free_loop.fregean_axiom : Statements.Models.full_two_object_chain_free_loop.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.chainLoop_nonidentity)⟩
+
+/-- `full-two-object-chain-free-loop`: Infinity Schema (type e) fails, by the argument `one-individual`. -/
+theorem full_two_object_chain_free_loop.infinity_e : Statements.Models.full_two_object_chain_free_loop.infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.infinity_e (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-two-object-chain-free-loop`: Axiom of Infinity (type e) fails, by the argument `one-individual`. -/
+theorem full_two_object_chain_free_loop.axiom_of_infinity_e : Statements.Models.full_two_object_chain_free_loop.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.axiom_of_infinity_e (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-two-object-chain-free-loop`: Possible Infinity (type e) fails, by the argument `one-individual`. -/
+theorem full_two_object_chain_free_loop.possible_infinity_e : Statements.Models.full_two_object_chain_free_loop.possible_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.possible_infinity_e (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-two-object-chain-free-loop`: Potential Infinity (type e) fails, by the argument `potential-infinity-one-individual`. -/
+theorem full_two_object_chain_free_loop.potential_infinity_e : Statements.Models.full_two_object_chain_free_loop.potential_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.potential_infinity_one_individual.potential_infinity_e (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-two-object-chain-free-loop`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_two_object_chain_free_loop.necessary_relational_choice_r : Statements.Models.full_two_object_chain_free_loop.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-two-object-chain-free-loop`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_two_object_chain_free_loop.relational_choice_r : Statements.Models.full_two_object_chain_free_loop.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-two-object-chain-free-loop`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_two_object_chain_free_loop.transversal_choice_r : Statements.Models.full_two_object_chain_free_loop.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-two-object-chain-free-loop`: ND (type t) fails, by the argument `unretracted-arrow`. -/
+theorem full_two_object_chain_free_loop.distinctness_necessary_t : Statements.Models.full_two_object_chain_free_loop.distinctness_necessary_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.chainLoop_unretracted)⟩
+
+/-- `full-two-object-chain-free-loop`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
+theorem full_two_object_chain_free_loop.independence_signature_r : Statements.Models.full_two_object_chain_free_loop.independence_signature_r :=
+  ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _))⟩
+
+/-- `full-two-object-chain-free-loop-sigma-true-atom`: Infinity Schema (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_two_object_chain_free_loop_sigma_true_atom.infinity_t : Statements.Models.full_two_object_chain_free_loop_sigma_true_atom.infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.chainLoop_finitely_many)⟩
+
+/-- `full-two-object-chain-free-loop-sigma-true-atom`: Axiom of Infinity (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_two_object_chain_free_loop_sigma_true_atom.axiom_of_infinity_t : Statements.Models.full_two_object_chain_free_loop_sigma_true_atom.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.chainLoop_finitely_many)⟩
+
+/-- `full-two-object-chain-free-loop-sigma-true-atom`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_two_object_chain_free_loop_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_two_object_chain_free_loop_sigma_true_atom.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-two-object-chain-free-loop-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_two_object_chain_free_loop_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_two_object_chain_free_loop_sigma_true_atom.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-two-object-chain-free-loop-sigma-true-atom`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
+theorem full_two_object_chain_free_loop_sigma_true_atom.truths_are_nd_necessary : Statements.Models.full_two_object_chain_free_loop_sigma_true_atom.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.chainLoop_isolated)⟩
+
+/-- `full-two-object-chain-free-loop-sigma-true-atom`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
+theorem full_two_object_chain_free_loop_sigma_true_atom.strong_atomicity_t : Statements.Models.full_two_object_chain_free_loop_sigma_true_atom.strong_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.chainLoop_nonepic)⟩
+
+/-- `full-two-object-chain-free-loop-sigma-true-atom`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_two_object_chain_free_loop_sigma_true_atom.fregean_axiom : Statements.Models.full_two_object_chain_free_loop_sigma_true_atom.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.chainLoop_nonidentity)⟩
+
+/-- `full-two-object-chain-free-loop-sigma-true-atom`: Infinity Schema (type e) fails, by the argument `one-individual`. -/
+theorem full_two_object_chain_free_loop_sigma_true_atom.infinity_e : Statements.Models.full_two_object_chain_free_loop_sigma_true_atom.infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.infinity_e (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-two-object-chain-free-loop-sigma-true-atom`: Axiom of Infinity (type e) fails, by the argument `one-individual`. -/
+theorem full_two_object_chain_free_loop_sigma_true_atom.axiom_of_infinity_e : Statements.Models.full_two_object_chain_free_loop_sigma_true_atom.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.axiom_of_infinity_e (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-two-object-chain-free-loop-sigma-true-atom`: Possible Infinity (type e) fails, by the argument `one-individual`. -/
+theorem full_two_object_chain_free_loop_sigma_true_atom.possible_infinity_e : Statements.Models.full_two_object_chain_free_loop_sigma_true_atom.possible_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.possible_infinity_e (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-two-object-chain-free-loop-sigma-true-atom`: Potential Infinity (type e) fails, by the argument `potential-infinity-one-individual`. -/
+theorem full_two_object_chain_free_loop_sigma_true_atom.potential_infinity_e : Statements.Models.full_two_object_chain_free_loop_sigma_true_atom.potential_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.potential_infinity_one_individual.potential_infinity_e (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-two-object-chain-free-loop-sigma-true-atom`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_two_object_chain_free_loop_sigma_true_atom.necessary_relational_choice_r : Statements.Models.full_two_object_chain_free_loop_sigma_true_atom.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-two-object-chain-free-loop-sigma-true-atom`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_two_object_chain_free_loop_sigma_true_atom.relational_choice_r : Statements.Models.full_two_object_chain_free_loop_sigma_true_atom.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-two-object-chain-free-loop-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_two_object_chain_free_loop_sigma_true_atom.transversal_choice_r : Statements.Models.full_two_object_chain_free_loop_sigma_true_atom.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-two-object-chain-free-loop-sigma-true-atom`: ND (type t) fails, by the argument `unretracted-arrow`. -/
+theorem full_two_object_chain_free_loop_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_two_object_chain_free_loop_sigma_true_atom.distinctness_necessary_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.chainLoopModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.chainLoop_unretracted)⟩
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite`: Infinity Schema (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite.infinity_t : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite.infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.finitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.chainLoop_finitely_many)⟩
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite`: Axiom of Infinity (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite.axiom_of_infinity_t : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.finitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.chainLoop_finitely_many)⟩
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite.necessary_atomicity_r : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite.necessary_rigid_comprehension_r : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite`: Axiom of Infinity (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite.axiom_of_infinity_e : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_individuals.axiom_of_infinity_e (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _)⟩
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite.infinity_e : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite.infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _)⟩
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite.truths_are_nd_necessary : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.chainLoop_isolated)⟩
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite.strong_atomicity_t : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite.strong_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.chainLoop_nonepic)⟩
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite.fregean_axiom : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.chainLoop_nonidentity)⟩
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite.necessary_relational_choice_r : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite.relational_choice_r : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite.transversal_choice_r : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite`: ND (type t) fails, by the argument `unretracted-arrow`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite.distinctness_necessary_t : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite.distinctness_necessary_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.chainLoop_unretracted)⟩
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite.independence_signature_r : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite.independence_signature_r :=
+  ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _))⟩
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite-sigma-true-atom`: Infinity Schema (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.infinity_t : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.finitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.chainLoop_finitely_many)⟩
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite-sigma-true-atom`: Axiom of Infinity (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_t : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.finitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.chainLoop_finitely_many)⟩
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite-sigma-true-atom`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite-sigma-true-atom`: Axiom of Infinity (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_e : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_individuals.axiom_of_infinity_e (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _)⟩
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite-sigma-true-atom`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.infinity_e : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _)⟩
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite-sigma-true-atom`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.truths_are_nd_necessary : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.chainLoop_isolated)⟩
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite-sigma-true-atom`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.strong_atomicity_t : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.strong_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.chainLoop_nonepic)⟩
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite-sigma-true-atom`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.fregean_axiom : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.chainLoop_nonidentity)⟩
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite-sigma-true-atom`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.necessary_relational_choice_r : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite-sigma-true-atom`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.relational_choice_r : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.transversal_choice_r : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite-sigma-true-atom`: ND (type t) fails, by the argument `unretracted-arrow`. -/
+theorem full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.distinctness_necessary_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.chainLoop_unretracted)⟩
 
 /-- `full-two-object-double-retraction`: .2 holds, by the argument `directed-dot-two`. -/
 theorem full_two_object_double_retraction.modal_dot_two : Statements.Models.full_two_object_double_retraction.modal_dot_two :=
@@ -1684,6 +2244,14 @@ theorem full_two_object_double_retraction.distinctness_necessary_r : Statements.
 /-- `full-two-object-double-retraction`: McKinsey fails, by the argument `returning-worlds-mckinsey`. -/
 theorem full_two_object_double_retraction.mckinsey : Statements.Models.full_two_object_double_retraction.mckinsey :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.returning_worlds_mckinsey.mckinsey (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.FullActionModels.doubleRetraction_retractions) (Classicism.Meta.Intensional.FullActionModels.doubleRetraction_nonidentity)⟩
+
+/-- `full-two-object-double-retraction`: Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_two_object_double_retraction.rigid_power_r : Statements.Models.full_two_object_double_retraction.rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.rigid_power_r (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-two-object-double-retraction`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_two_object_double_retraction.necessary_rigid_power_r : Statements.Models.full_two_object_double_retraction.necessary_rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
 
 /-- `full-two-object-double-retraction`: Strong Actuality fails, by the argument `separated-retractions-strong-actuality`. -/
 theorem full_two_object_double_retraction.strong_actuality : Statements.Models.full_two_object_double_retraction.strong_actuality :=
@@ -1777,6 +2345,14 @@ theorem full_two_object_double_retraction_sigma_true_atom.distinctness_necessary
 theorem full_two_object_double_retraction_sigma_true_atom.mckinsey : Statements.Models.full_two_object_double_retraction_sigma_true_atom.mckinsey :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.returning_worlds_mckinsey.mckinsey (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.FullActionModels.doubleRetraction_retractions) (Classicism.Meta.Intensional.FullActionModels.doubleRetraction_nonidentity)⟩
 
+/-- `full-two-object-double-retraction-sigma-true-atom`: Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_two_object_double_retraction_sigma_true_atom.rigid_power_r : Statements.Models.full_two_object_double_retraction_sigma_true_atom.rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.rigid_power_r (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-two-object-double-retraction-sigma-true-atom`: □Rigid Power holds, by the argument `rigid-power-tight`. -/
+theorem full_two_object_double_retraction_sigma_true_atom.necessary_rigid_power_r : Statements.Models.full_two_object_double_retraction_sigma_true_atom.necessary_rigid_power_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.rigid_power_tight.necessary_rigid_power_r (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
 /-- `full-two-object-double-retraction-sigma-true-atom`: Strong Actuality fails, by the argument `separated-retractions-strong-actuality`. -/
 theorem full_two_object_double_retraction_sigma_true_atom.strong_actuality : Statements.Models.full_two_object_double_retraction_sigma_true_atom.strong_actuality :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.separated_retractions_strong_actuality.strong_actuality (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.doubleRetraction_separated)⟩
@@ -1788,6 +2364,2518 @@ theorem full_two_object_double_retraction_sigma_true_atom.transversal_choice_r :
 /-- `full-two-object-double-retraction-sigma-true-atom`: □.2 fails, by the argument `undirected-necessary-dot-two`. -/
 theorem full_two_object_double_retraction_sigma_true_atom.necessary_modal_dot_two : Statements.Models.full_two_object_double_retraction_sigma_true_atom.necessary_modal_dot_two :=
   ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.undirected_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.FullActionModels.doubleRetraction_undirected_somewhere)⟩
+
+/-- `full-three-object-fork`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
+theorem full_three_object_fork.possible_infinity_t : Statements.Models.full_three_object_fork.possible_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.fork_finitely_many_everywhere)⟩
+
+/-- `full-three-object-fork`: Infinity Schema (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_three_object_fork.infinity_t : Statements.Models.full_three_object_fork.infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.fork_finitely_many)⟩
+
+/-- `full-three-object-fork`: Axiom of Infinity (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_three_object_fork.axiom_of_infinity_t : Statements.Models.full_three_object_fork.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.fork_finitely_many)⟩
+
+/-- `full-three-object-fork`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_three_object_fork.necessary_atomicity_r : Statements.Models.full_three_object_fork.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-three-object-fork`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_three_object_fork.necessary_rigid_comprehension_r : Statements.Models.full_three_object_fork.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-three-object-fork`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
+theorem full_three_object_fork.truths_are_nd_necessary : Statements.Models.full_three_object_fork.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.fork_isolated)⟩
+
+/-- `full-three-object-fork`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
+theorem full_three_object_fork.strong_atomicity_t : Statements.Models.full_three_object_fork.strong_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.fork_nonepic)⟩
+
+/-- `full-three-object-fork`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_three_object_fork.fregean_axiom : Statements.Models.full_three_object_fork.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.fork_nonidentity)⟩
+
+/-- `full-three-object-fork`: Infinity Schema (type e) fails, by the argument `one-individual`. -/
+theorem full_three_object_fork.infinity_e : Statements.Models.full_three_object_fork.infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.infinity_e (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-three-object-fork`: Axiom of Infinity (type e) fails, by the argument `one-individual`. -/
+theorem full_three_object_fork.axiom_of_infinity_e : Statements.Models.full_three_object_fork.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.axiom_of_infinity_e (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-three-object-fork`: Possible Infinity (type e) fails, by the argument `one-individual`. -/
+theorem full_three_object_fork.possible_infinity_e : Statements.Models.full_three_object_fork.possible_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.possible_infinity_e (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-three-object-fork`: Potential Infinity (type e) fails, by the argument `potential-infinity-one-individual`. -/
+theorem full_three_object_fork.potential_infinity_e : Statements.Models.full_three_object_fork.potential_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.potential_infinity_one_individual.potential_infinity_e (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-three-object-fork`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_three_object_fork.necessary_relational_choice_r : Statements.Models.full_three_object_fork.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-three-object-fork`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_three_object_fork.relational_choice_r : Statements.Models.full_three_object_fork.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-three-object-fork`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_three_object_fork.strong_actuality : Statements.Models.full_three_object_fork.strong_actuality :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.SmallFull.fork_unique_retractions)⟩
+
+/-- `full-three-object-fork`: □Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_three_object_fork.necessary_strong_actuality : Statements.Models.full_three_object_fork.necessary_strong_actuality :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.strong_actuality_unique_retractions.necessary_strong_actuality (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.SmallFull.fork_unique_retractions)⟩
+
+/-- `full-three-object-fork`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_three_object_fork.transversal_choice_r : Statements.Models.full_three_object_fork.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-three-object-fork`: ND (type t) fails, by the argument `unretracted-arrow`. -/
+theorem full_three_object_fork.distinctness_necessary_t : Statements.Models.full_three_object_fork.distinctness_necessary_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.fork_unretracted)⟩
+
+/-- `full-three-object-fork`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
+theorem full_three_object_fork.independence_signature_r : Statements.Models.full_three_object_fork.independence_signature_r :=
+  ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _))⟩
+
+/-- `full-three-object-fork-sigma-true-atom`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
+theorem full_three_object_fork_sigma_true_atom.possible_infinity_t : Statements.Models.full_three_object_fork_sigma_true_atom.possible_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.fork_finitely_many_everywhere)⟩
+
+/-- `full-three-object-fork-sigma-true-atom`: Infinity Schema (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_three_object_fork_sigma_true_atom.infinity_t : Statements.Models.full_three_object_fork_sigma_true_atom.infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.fork_finitely_many)⟩
+
+/-- `full-three-object-fork-sigma-true-atom`: Axiom of Infinity (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_three_object_fork_sigma_true_atom.axiom_of_infinity_t : Statements.Models.full_three_object_fork_sigma_true_atom.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.fork_finitely_many)⟩
+
+/-- `full-three-object-fork-sigma-true-atom`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_three_object_fork_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_three_object_fork_sigma_true_atom.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-three-object-fork-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_three_object_fork_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_three_object_fork_sigma_true_atom.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-three-object-fork-sigma-true-atom`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
+theorem full_three_object_fork_sigma_true_atom.truths_are_nd_necessary : Statements.Models.full_three_object_fork_sigma_true_atom.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.fork_isolated)⟩
+
+/-- `full-three-object-fork-sigma-true-atom`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
+theorem full_three_object_fork_sigma_true_atom.strong_atomicity_t : Statements.Models.full_three_object_fork_sigma_true_atom.strong_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.fork_nonepic)⟩
+
+/-- `full-three-object-fork-sigma-true-atom`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_three_object_fork_sigma_true_atom.fregean_axiom : Statements.Models.full_three_object_fork_sigma_true_atom.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.fork_nonidentity)⟩
+
+/-- `full-three-object-fork-sigma-true-atom`: Infinity Schema (type e) fails, by the argument `one-individual`. -/
+theorem full_three_object_fork_sigma_true_atom.infinity_e : Statements.Models.full_three_object_fork_sigma_true_atom.infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.infinity_e (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-three-object-fork-sigma-true-atom`: Axiom of Infinity (type e) fails, by the argument `one-individual`. -/
+theorem full_three_object_fork_sigma_true_atom.axiom_of_infinity_e : Statements.Models.full_three_object_fork_sigma_true_atom.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.axiom_of_infinity_e (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-three-object-fork-sigma-true-atom`: Possible Infinity (type e) fails, by the argument `one-individual`. -/
+theorem full_three_object_fork_sigma_true_atom.possible_infinity_e : Statements.Models.full_three_object_fork_sigma_true_atom.possible_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.possible_infinity_e (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-three-object-fork-sigma-true-atom`: Potential Infinity (type e) fails, by the argument `potential-infinity-one-individual`. -/
+theorem full_three_object_fork_sigma_true_atom.potential_infinity_e : Statements.Models.full_three_object_fork_sigma_true_atom.potential_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.potential_infinity_one_individual.potential_infinity_e (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-three-object-fork-sigma-true-atom`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_three_object_fork_sigma_true_atom.necessary_relational_choice_r : Statements.Models.full_three_object_fork_sigma_true_atom.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-three-object-fork-sigma-true-atom`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_three_object_fork_sigma_true_atom.relational_choice_r : Statements.Models.full_three_object_fork_sigma_true_atom.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-three-object-fork-sigma-true-atom`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_three_object_fork_sigma_true_atom.strong_actuality : Statements.Models.full_three_object_fork_sigma_true_atom.strong_actuality :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.SmallFull.fork_unique_retractions)⟩
+
+/-- `full-three-object-fork-sigma-true-atom`: □Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_three_object_fork_sigma_true_atom.necessary_strong_actuality : Statements.Models.full_three_object_fork_sigma_true_atom.necessary_strong_actuality :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.strong_actuality_unique_retractions.necessary_strong_actuality (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.SmallFull.fork_unique_retractions)⟩
+
+/-- `full-three-object-fork-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_three_object_fork_sigma_true_atom.transversal_choice_r : Statements.Models.full_three_object_fork_sigma_true_atom.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-three-object-fork-sigma-true-atom`: ND (type t) fails, by the argument `unretracted-arrow`. -/
+theorem full_three_object_fork_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_three_object_fork_sigma_true_atom.distinctness_necessary_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.fork_unretracted)⟩
+
+/-- `full-three-object-fork-individuals-fixed-infinite`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
+theorem full_three_object_fork_individuals_fixed_infinite.possible_infinity_t : Statements.Models.full_three_object_fork_individuals_fixed_infinite.possible_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fork_finitely_many_everywhere)⟩
+
+/-- `full-three-object-fork-individuals-fixed-infinite`: Infinity Schema (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_three_object_fork_individuals_fixed_infinite.infinity_t : Statements.Models.full_three_object_fork_individuals_fixed_infinite.infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.finitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.fork_finitely_many)⟩
+
+/-- `full-three-object-fork-individuals-fixed-infinite`: Axiom of Infinity (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_three_object_fork_individuals_fixed_infinite.axiom_of_infinity_t : Statements.Models.full_three_object_fork_individuals_fixed_infinite.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.finitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.fork_finitely_many)⟩
+
+/-- `full-three-object-fork-individuals-fixed-infinite`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_three_object_fork_individuals_fixed_infinite.necessary_atomicity_r : Statements.Models.full_three_object_fork_individuals_fixed_infinite.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-three-object-fork-individuals-fixed-infinite`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_three_object_fork_individuals_fixed_infinite.necessary_rigid_comprehension_r : Statements.Models.full_three_object_fork_individuals_fixed_infinite.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-three-object-fork-individuals-fixed-infinite`: Axiom of Infinity (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem full_three_object_fork_individuals_fixed_infinite.axiom_of_infinity_e : Statements.Models.full_three_object_fork_individuals_fixed_infinite.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_individuals.axiom_of_infinity_e (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _)⟩
+
+/-- `full-three-object-fork-individuals-fixed-infinite`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem full_three_object_fork_individuals_fixed_infinite.infinity_e : Statements.Models.full_three_object_fork_individuals_fixed_infinite.infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _)⟩
+
+/-- `full-three-object-fork-individuals-fixed-infinite`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
+theorem full_three_object_fork_individuals_fixed_infinite.truths_are_nd_necessary : Statements.Models.full_three_object_fork_individuals_fixed_infinite.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fork_isolated)⟩
+
+/-- `full-three-object-fork-individuals-fixed-infinite`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
+theorem full_three_object_fork_individuals_fixed_infinite.strong_atomicity_t : Statements.Models.full_three_object_fork_individuals_fixed_infinite.strong_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.fork_nonepic)⟩
+
+/-- `full-three-object-fork-individuals-fixed-infinite`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_three_object_fork_individuals_fixed_infinite.fregean_axiom : Statements.Models.full_three_object_fork_individuals_fixed_infinite.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.fork_nonidentity)⟩
+
+/-- `full-three-object-fork-individuals-fixed-infinite`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_three_object_fork_individuals_fixed_infinite.necessary_relational_choice_r : Statements.Models.full_three_object_fork_individuals_fixed_infinite.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-three-object-fork-individuals-fixed-infinite`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_three_object_fork_individuals_fixed_infinite.relational_choice_r : Statements.Models.full_three_object_fork_individuals_fixed_infinite.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-three-object-fork-individuals-fixed-infinite`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_three_object_fork_individuals_fixed_infinite.strong_actuality : Statements.Models.full_three_object_fork_individuals_fixed_infinite.strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.fork_unique_retractions)⟩
+
+/-- `full-three-object-fork-individuals-fixed-infinite`: □Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_three_object_fork_individuals_fixed_infinite.necessary_strong_actuality : Statements.Models.full_three_object_fork_individuals_fixed_infinite.necessary_strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.strong_actuality_unique_retractions.necessary_strong_actuality (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.fork_unique_retractions)⟩
+
+/-- `full-three-object-fork-individuals-fixed-infinite`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_three_object_fork_individuals_fixed_infinite.transversal_choice_r : Statements.Models.full_three_object_fork_individuals_fixed_infinite.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
+/-- `full-three-object-fork-individuals-fixed-infinite`: ND (type t) fails, by the argument `unretracted-arrow`. -/
+theorem full_three_object_fork_individuals_fixed_infinite.distinctness_necessary_t : Statements.Models.full_three_object_fork_individuals_fixed_infinite.distinctness_necessary_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.fork_unretracted)⟩
+
+/-- `full-three-object-fork-individuals-fixed-infinite`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
+theorem full_three_object_fork_individuals_fixed_infinite.independence_signature_r : Statements.Models.full_three_object_fork_individuals_fixed_infinite.independence_signature_r :=
+  ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _))⟩
+
+/-- `full-three-object-fork-individuals-fixed-infinite-sigma-true-atom`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
+theorem full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.possible_infinity_t : Statements.Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.possible_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fork_finitely_many_everywhere)⟩
+
+/-- `full-three-object-fork-individuals-fixed-infinite-sigma-true-atom`: Infinity Schema (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.infinity_t : Statements.Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.finitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.fork_finitely_many)⟩
+
+/-- `full-three-object-fork-individuals-fixed-infinite-sigma-true-atom`: Axiom of Infinity (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_t : Statements.Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.finitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.fork_finitely_many)⟩
+
+/-- `full-three-object-fork-individuals-fixed-infinite-sigma-true-atom`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-three-object-fork-individuals-fixed-infinite-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-three-object-fork-individuals-fixed-infinite-sigma-true-atom`: Axiom of Infinity (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_e : Statements.Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_individuals.axiom_of_infinity_e (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _)⟩
+
+/-- `full-three-object-fork-individuals-fixed-infinite-sigma-true-atom`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.infinity_e : Statements.Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _)⟩
+
+/-- `full-three-object-fork-individuals-fixed-infinite-sigma-true-atom`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
+theorem full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.truths_are_nd_necessary : Statements.Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fork_isolated)⟩
+
+/-- `full-three-object-fork-individuals-fixed-infinite-sigma-true-atom`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
+theorem full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.strong_atomicity_t : Statements.Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.strong_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.fork_nonepic)⟩
+
+/-- `full-three-object-fork-individuals-fixed-infinite-sigma-true-atom`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.fregean_axiom : Statements.Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.fork_nonidentity)⟩
+
+/-- `full-three-object-fork-individuals-fixed-infinite-sigma-true-atom`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.necessary_relational_choice_r : Statements.Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-three-object-fork-individuals-fixed-infinite-sigma-true-atom`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.relational_choice_r : Statements.Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-three-object-fork-individuals-fixed-infinite-sigma-true-atom`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.strong_actuality : Statements.Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.fork_unique_retractions)⟩
+
+/-- `full-three-object-fork-individuals-fixed-infinite-sigma-true-atom`: □Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.necessary_strong_actuality : Statements.Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.necessary_strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.strong_actuality_unique_retractions.necessary_strong_actuality (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.fork_unique_retractions)⟩
+
+/-- `full-three-object-fork-individuals-fixed-infinite-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.transversal_choice_r : Statements.Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
+/-- `full-three-object-fork-individuals-fixed-infinite-sigma-true-atom`: ND (type t) fails, by the argument `unretracted-arrow`. -/
+theorem full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.distinctness_necessary_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.fork_unretracted)⟩
+
+/-- `full-monoid-ac-equals-bc`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_monoid_ac_equals_bc.necessary_atomicity_r : Statements.Models.full_monoid_ac_equals_bc.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC)⟩
+
+/-- `full-monoid-ac-equals-bc`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_monoid_ac_equals_bc.necessary_rigid_comprehension_r : Statements.Models.full_monoid_ac_equals_bc.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC)⟩
+
+/-- `full-monoid-ac-equals-bc`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem full_monoid_ac_equals_bc.axiom_of_infinity_t : Statements.Models.full_monoid_ac_equals_bc.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC)) (Classicism.Meta.Intensional.SmallFull.acbc_infinitely_many)⟩
+
+/-- `full-monoid-ac-equals-bc`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem full_monoid_ac_equals_bc.infinity_t : Statements.Models.full_monoid_ac_equals_bc.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC)) (Classicism.Meta.Intensional.SmallFull.acbc_infinitely_many)⟩
+
+/-- `full-monoid-ac-equals-bc`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
+theorem full_monoid_ac_equals_bc.truths_are_nd_necessary : Statements.Models.full_monoid_ac_equals_bc.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.SmallFull.acbc_isolated)⟩
+
+/-- `full-monoid-ac-equals-bc`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
+theorem full_monoid_ac_equals_bc.no_pure_contingency_r : Statements.Models.full_monoid_ac_equals_bc.no_pure_contingency_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
+
+/-- `full-monoid-ac-equals-bc`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
+theorem full_monoid_ac_equals_bc.strong_atomicity_t : Statements.Models.full_monoid_ac_equals_bc.strong_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.SmallFull.acbc_nonepic)⟩
+
+/-- `full-monoid-ac-equals-bc`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_monoid_ac_equals_bc.fregean_axiom : Statements.Models.full_monoid_ac_equals_bc.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.SmallFull.acbc_nonidentity)⟩
+
+/-- `full-monoid-ac-equals-bc`: Infinity Schema (type e) fails, by the argument `one-individual`. -/
+theorem full_monoid_ac_equals_bc.infinity_e : Statements.Models.full_monoid_ac_equals_bc.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.one_individual.infinity_e (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Map.Meets.mset_one_individual Classicism.Meta.Intensional.SmallFull.ACBC)⟩
+
+/-- `full-monoid-ac-equals-bc`: Axiom of Infinity (type e) fails, by the argument `one-individual`. -/
+theorem full_monoid_ac_equals_bc.axiom_of_infinity_e : Statements.Models.full_monoid_ac_equals_bc.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.one_individual.axiom_of_infinity_e (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Map.Meets.mset_one_individual Classicism.Meta.Intensional.SmallFull.ACBC)⟩
+
+/-- `full-monoid-ac-equals-bc`: Possible Infinity (type e) fails, by the argument `one-individual`. -/
+theorem full_monoid_ac_equals_bc.possible_infinity_e : Statements.Models.full_monoid_ac_equals_bc.possible_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.one_individual.possible_infinity_e (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Map.Meets.mset_one_individual Classicism.Meta.Intensional.SmallFull.ACBC)⟩
+
+/-- `full-monoid-ac-equals-bc`: Potential Infinity (type e) fails, by the argument `potential-infinity-one-individual`. -/
+theorem full_monoid_ac_equals_bc.potential_infinity_e : Statements.Models.full_monoid_ac_equals_bc.potential_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.potential_infinity_one_individual.potential_infinity_e (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Map.Meets.mset_one_individual Classicism.Meta.Intensional.SmallFull.ACBC)⟩
+
+/-- `full-monoid-ac-equals-bc`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_monoid_ac_equals_bc.necessary_relational_choice_r : Statements.Models.full_monoid_ac_equals_bc.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC)⟩
+
+/-- `full-monoid-ac-equals-bc`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_monoid_ac_equals_bc.relational_choice_r : Statements.Models.full_monoid_ac_equals_bc.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC)⟩
+
+/-- `full-monoid-ac-equals-bc`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_monoid_ac_equals_bc.strong_actuality : Statements.Models.full_monoid_ac_equals_bc.strong_actuality :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC)) (Classicism.Meta.Intensional.SmallFull.acbc_unique_retractions)⟩
+
+/-- `full-monoid-ac-equals-bc`: □Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_monoid_ac_equals_bc.necessary_strong_actuality : Statements.Models.full_monoid_ac_equals_bc.necessary_strong_actuality :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.strong_actuality_unique_retractions.necessary_strong_actuality (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC)) (Classicism.Meta.Intensional.SmallFull.acbc_unique_retractions)⟩
+
+/-- `full-monoid-ac-equals-bc`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_monoid_ac_equals_bc.transversal_choice_r : Statements.Models.full_monoid_ac_equals_bc.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC))⟩
+
+/-- `full-monoid-ac-equals-bc`: ND (type t) fails, by the argument `unretracted-arrow`. -/
+theorem full_monoid_ac_equals_bc.distinctness_necessary_t : Statements.Models.full_monoid_ac_equals_bc.distinctness_necessary_t :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.SmallFull.acbc_unretracted)⟩
+
+/-- `full-monoid-ac-equals-bc`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
+theorem full_monoid_ac_equals_bc.independence_signature_r : Statements.Models.full_monoid_ac_equals_bc.independence_signature_r :=
+  ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC))⟩
+
+/-- `full-monoid-ac-equals-bc`: No Contingency (signature Σ) holds, by the argument `sigma-top-npc`. -/
+theorem full_monoid_ac_equals_bc.no_contingency_signature_r : Statements.Models.full_monoid_ac_equals_bc.no_contingency_signature_r :=
+  ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC), Classicism.Map.Arguments.sigma_top_npc.no_contingency_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC)) (Classicism.Meta.Intensional.Premodel.holdsAx_interp_ofPure.2 ((Classicism.Map.Models.full_monoid_ac_equals_bc.no_pure_contingency_r).2))⟩
+
+/-- `full-monoid-ac-equals-bc-sigma-true-atom`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_monoid_ac_equals_bc_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_monoid_ac_equals_bc_sigma_true_atom.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC)⟩
+
+/-- `full-monoid-ac-equals-bc-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_monoid_ac_equals_bc_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_monoid_ac_equals_bc_sigma_true_atom.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC)⟩
+
+/-- `full-monoid-ac-equals-bc-sigma-true-atom`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem full_monoid_ac_equals_bc_sigma_true_atom.axiom_of_infinity_t : Statements.Models.full_monoid_ac_equals_bc_sigma_true_atom.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC)) (Classicism.Meta.Intensional.SmallFull.acbc_infinitely_many)⟩
+
+/-- `full-monoid-ac-equals-bc-sigma-true-atom`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem full_monoid_ac_equals_bc_sigma_true_atom.infinity_t : Statements.Models.full_monoid_ac_equals_bc_sigma_true_atom.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC)) (Classicism.Meta.Intensional.SmallFull.acbc_infinitely_many)⟩
+
+/-- `full-monoid-ac-equals-bc-sigma-true-atom`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
+theorem full_monoid_ac_equals_bc_sigma_true_atom.truths_are_nd_necessary : Statements.Models.full_monoid_ac_equals_bc_sigma_true_atom.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.SmallFull.acbc_isolated)⟩
+
+/-- `full-monoid-ac-equals-bc-sigma-true-atom`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
+theorem full_monoid_ac_equals_bc_sigma_true_atom.no_pure_contingency_r : Statements.Models.full_monoid_ac_equals_bc_sigma_true_atom.no_pure_contingency_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
+
+/-- `full-monoid-ac-equals-bc-sigma-true-atom`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
+theorem full_monoid_ac_equals_bc_sigma_true_atom.strong_atomicity_t : Statements.Models.full_monoid_ac_equals_bc_sigma_true_atom.strong_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.SmallFull.acbc_nonepic)⟩
+
+/-- `full-monoid-ac-equals-bc-sigma-true-atom`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_monoid_ac_equals_bc_sigma_true_atom.fregean_axiom : Statements.Models.full_monoid_ac_equals_bc_sigma_true_atom.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.SmallFull.acbc_nonidentity)⟩
+
+/-- `full-monoid-ac-equals-bc-sigma-true-atom`: Infinity Schema (type e) fails, by the argument `one-individual`. -/
+theorem full_monoid_ac_equals_bc_sigma_true_atom.infinity_e : Statements.Models.full_monoid_ac_equals_bc_sigma_true_atom.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.one_individual.infinity_e (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Map.Meets.mset_one_individual Classicism.Meta.Intensional.SmallFull.ACBC)⟩
+
+/-- `full-monoid-ac-equals-bc-sigma-true-atom`: Axiom of Infinity (type e) fails, by the argument `one-individual`. -/
+theorem full_monoid_ac_equals_bc_sigma_true_atom.axiom_of_infinity_e : Statements.Models.full_monoid_ac_equals_bc_sigma_true_atom.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.one_individual.axiom_of_infinity_e (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Map.Meets.mset_one_individual Classicism.Meta.Intensional.SmallFull.ACBC)⟩
+
+/-- `full-monoid-ac-equals-bc-sigma-true-atom`: Possible Infinity (type e) fails, by the argument `one-individual`. -/
+theorem full_monoid_ac_equals_bc_sigma_true_atom.possible_infinity_e : Statements.Models.full_monoid_ac_equals_bc_sigma_true_atom.possible_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.one_individual.possible_infinity_e (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Map.Meets.mset_one_individual Classicism.Meta.Intensional.SmallFull.ACBC)⟩
+
+/-- `full-monoid-ac-equals-bc-sigma-true-atom`: Potential Infinity (type e) fails, by the argument `potential-infinity-one-individual`. -/
+theorem full_monoid_ac_equals_bc_sigma_true_atom.potential_infinity_e : Statements.Models.full_monoid_ac_equals_bc_sigma_true_atom.potential_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.potential_infinity_one_individual.potential_infinity_e (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Map.Meets.mset_one_individual Classicism.Meta.Intensional.SmallFull.ACBC)⟩
+
+/-- `full-monoid-ac-equals-bc-sigma-true-atom`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_monoid_ac_equals_bc_sigma_true_atom.necessary_relational_choice_r : Statements.Models.full_monoid_ac_equals_bc_sigma_true_atom.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC)⟩
+
+/-- `full-monoid-ac-equals-bc-sigma-true-atom`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_monoid_ac_equals_bc_sigma_true_atom.relational_choice_r : Statements.Models.full_monoid_ac_equals_bc_sigma_true_atom.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC)⟩
+
+/-- `full-monoid-ac-equals-bc-sigma-true-atom`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_monoid_ac_equals_bc_sigma_true_atom.strong_actuality : Statements.Models.full_monoid_ac_equals_bc_sigma_true_atom.strong_actuality :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC)) (Classicism.Meta.Intensional.SmallFull.acbc_unique_retractions)⟩
+
+/-- `full-monoid-ac-equals-bc-sigma-true-atom`: □Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_monoid_ac_equals_bc_sigma_true_atom.necessary_strong_actuality : Statements.Models.full_monoid_ac_equals_bc_sigma_true_atom.necessary_strong_actuality :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.strong_actuality_unique_retractions.necessary_strong_actuality (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC)) (Classicism.Meta.Intensional.SmallFull.acbc_unique_retractions)⟩
+
+/-- `full-monoid-ac-equals-bc-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_monoid_ac_equals_bc_sigma_true_atom.transversal_choice_r : Statements.Models.full_monoid_ac_equals_bc_sigma_true_atom.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC))⟩
+
+/-- `full-monoid-ac-equals-bc-sigma-true-atom`: ND (type t) fails, by the argument `unretracted-arrow`. -/
+theorem full_monoid_ac_equals_bc_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_monoid_ac_equals_bc_sigma_true_atom.distinctness_necessary_t :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.SmallFull.acbc_unretracted)⟩
+
+/-- `full-monoid-ac-equals-bc-sigma-independent-pair`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_monoid_ac_equals_bc_sigma_independent_pair.necessary_atomicity_r : Statements.Models.full_monoid_ac_equals_bc_sigma_independent_pair.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC)⟩
+
+/-- `full-monoid-ac-equals-bc-sigma-independent-pair`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_monoid_ac_equals_bc_sigma_independent_pair.necessary_rigid_comprehension_r : Statements.Models.full_monoid_ac_equals_bc_sigma_independent_pair.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC)⟩
+
+/-- `full-monoid-ac-equals-bc-sigma-independent-pair`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem full_monoid_ac_equals_bc_sigma_independent_pair.axiom_of_infinity_t : Statements.Models.full_monoid_ac_equals_bc_sigma_independent_pair.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC)) (Classicism.Meta.Intensional.SmallFull.acbc_infinitely_many)⟩
+
+/-- `full-monoid-ac-equals-bc-sigma-independent-pair`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem full_monoid_ac_equals_bc_sigma_independent_pair.infinity_t : Statements.Models.full_monoid_ac_equals_bc_sigma_independent_pair.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC)) (Classicism.Meta.Intensional.SmallFull.acbc_infinitely_many)⟩
+
+/-- `full-monoid-ac-equals-bc-sigma-independent-pair`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
+theorem full_monoid_ac_equals_bc_sigma_independent_pair.truths_are_nd_necessary : Statements.Models.full_monoid_ac_equals_bc_sigma_independent_pair.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.SmallFull.acbc_isolated)⟩
+
+/-- `full-monoid-ac-equals-bc-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
+theorem full_monoid_ac_equals_bc_sigma_independent_pair.no_pure_contingency_r : Statements.Models.full_monoid_ac_equals_bc_sigma_independent_pair.no_pure_contingency_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
+
+/-- `full-monoid-ac-equals-bc-sigma-independent-pair`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
+theorem full_monoid_ac_equals_bc_sigma_independent_pair.strong_atomicity_t : Statements.Models.full_monoid_ac_equals_bc_sigma_independent_pair.strong_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.SmallFull.acbc_nonepic)⟩
+
+/-- `full-monoid-ac-equals-bc-sigma-independent-pair`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_monoid_ac_equals_bc_sigma_independent_pair.fregean_axiom : Statements.Models.full_monoid_ac_equals_bc_sigma_independent_pair.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.SmallFull.acbc_nonidentity)⟩
+
+/-- `full-monoid-ac-equals-bc-sigma-independent-pair`: Infinity Schema (type e) fails, by the argument `one-individual`. -/
+theorem full_monoid_ac_equals_bc_sigma_independent_pair.infinity_e : Statements.Models.full_monoid_ac_equals_bc_sigma_independent_pair.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.one_individual.infinity_e (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Map.Meets.mset_one_individual Classicism.Meta.Intensional.SmallFull.ACBC)⟩
+
+/-- `full-monoid-ac-equals-bc-sigma-independent-pair`: Axiom of Infinity (type e) fails, by the argument `one-individual`. -/
+theorem full_monoid_ac_equals_bc_sigma_independent_pair.axiom_of_infinity_e : Statements.Models.full_monoid_ac_equals_bc_sigma_independent_pair.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.one_individual.axiom_of_infinity_e (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Map.Meets.mset_one_individual Classicism.Meta.Intensional.SmallFull.ACBC)⟩
+
+/-- `full-monoid-ac-equals-bc-sigma-independent-pair`: Possible Infinity (type e) fails, by the argument `one-individual`. -/
+theorem full_monoid_ac_equals_bc_sigma_independent_pair.possible_infinity_e : Statements.Models.full_monoid_ac_equals_bc_sigma_independent_pair.possible_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.one_individual.possible_infinity_e (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Map.Meets.mset_one_individual Classicism.Meta.Intensional.SmallFull.ACBC)⟩
+
+/-- `full-monoid-ac-equals-bc-sigma-independent-pair`: Potential Infinity (type e) fails, by the argument `potential-infinity-one-individual`. -/
+theorem full_monoid_ac_equals_bc_sigma_independent_pair.potential_infinity_e : Statements.Models.full_monoid_ac_equals_bc_sigma_independent_pair.potential_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.potential_infinity_one_individual.potential_infinity_e (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Map.Meets.mset_one_individual Classicism.Meta.Intensional.SmallFull.ACBC)⟩
+
+/-- `full-monoid-ac-equals-bc-sigma-independent-pair`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_monoid_ac_equals_bc_sigma_independent_pair.necessary_relational_choice_r : Statements.Models.full_monoid_ac_equals_bc_sigma_independent_pair.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC)⟩
+
+/-- `full-monoid-ac-equals-bc-sigma-independent-pair`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_monoid_ac_equals_bc_sigma_independent_pair.relational_choice_r : Statements.Models.full_monoid_ac_equals_bc_sigma_independent_pair.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC)⟩
+
+/-- `full-monoid-ac-equals-bc-sigma-independent-pair`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_monoid_ac_equals_bc_sigma_independent_pair.strong_actuality : Statements.Models.full_monoid_ac_equals_bc_sigma_independent_pair.strong_actuality :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC)) (Classicism.Meta.Intensional.SmallFull.acbc_unique_retractions)⟩
+
+/-- `full-monoid-ac-equals-bc-sigma-independent-pair`: □Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_monoid_ac_equals_bc_sigma_independent_pair.necessary_strong_actuality : Statements.Models.full_monoid_ac_equals_bc_sigma_independent_pair.necessary_strong_actuality :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.strong_actuality_unique_retractions.necessary_strong_actuality (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC)) (Classicism.Meta.Intensional.SmallFull.acbc_unique_retractions)⟩
+
+/-- `full-monoid-ac-equals-bc-sigma-independent-pair`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_monoid_ac_equals_bc_sigma_independent_pair.transversal_choice_r : Statements.Models.full_monoid_ac_equals_bc_sigma_independent_pair.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC))⟩
+
+/-- `full-monoid-ac-equals-bc-sigma-independent-pair`: ND (type t) fails, by the argument `unretracted-arrow`. -/
+theorem full_monoid_ac_equals_bc_sigma_independent_pair.distinctness_necessary_t : Statements.Models.full_monoid_ac_equals_bc_sigma_independent_pair.distinctness_necessary_t :=
+  ⟨Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.SmallFull.acbc_unretracted)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite.necessary_atomicity_r : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite.necessary_rigid_comprehension_r : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite`: Axiom of Infinity (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite.axiom_of_infinity_e : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_individuals.axiom_of_infinity_e (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite.infinity_e : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite.infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite.axiom_of_infinity_t : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.acbc_infinitely_many)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite.infinity_t : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite.infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.acbc_infinitely_many)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite.truths_are_nd_necessary : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.acbc_isolated)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite.no_pure_contingency_r : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite.no_pure_contingency_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite.strong_atomicity_t : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite.strong_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.acbc_nonepic)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite.fregean_axiom : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.acbc_nonidentity)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite.necessary_relational_choice_r : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite.relational_choice_r : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite.strong_actuality : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite.strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.acbc_unique_retractions)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite`: □Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite.necessary_strong_actuality : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite.necessary_strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.strong_actuality_unique_retractions.necessary_strong_actuality (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.acbc_unique_retractions)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite.transversal_choice_r : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite`: ND (type t) fails, by the argument `unretracted-arrow`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite.distinctness_necessary_t : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite.distinctness_necessary_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.acbc_unretracted)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite.independence_signature_r : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite.independence_signature_r :=
+  ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _))⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite`: No Contingency (signature Σ) holds, by the argument `sigma-top-npc`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite.no_contingency_signature_r : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite.no_contingency_signature_r :=
+  ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _), Classicism.Map.Arguments.sigma_top_npc.no_contingency_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Intensional.Premodel.holdsAx_interp_ofPure.2 ((Classicism.Map.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite.no_pure_contingency_r).2))⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-true-atom`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-true-atom`: Axiom of Infinity (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_e : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_individuals.axiom_of_infinity_e (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-true-atom`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.infinity_e : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-true-atom`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_t : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.acbc_infinitely_many)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-true-atom`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.infinity_t : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.acbc_infinitely_many)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-true-atom`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.truths_are_nd_necessary : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.acbc_isolated)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-true-atom`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.no_pure_contingency_r : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.no_pure_contingency_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-true-atom`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.strong_atomicity_t : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.strong_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.acbc_nonepic)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-true-atom`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.fregean_axiom : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.acbc_nonidentity)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-true-atom`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.necessary_relational_choice_r : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-true-atom`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.relational_choice_r : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-true-atom`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.strong_actuality : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.acbc_unique_retractions)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-true-atom`: □Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.necessary_strong_actuality : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.necessary_strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.strong_actuality_unique_retractions.necessary_strong_actuality (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.acbc_unique_retractions)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.transversal_choice_r : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-true-atom`: ND (type t) fails, by the argument `unretracted-arrow`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_true_atom.distinctness_necessary_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.acbc_unretracted)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-independent-pair`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.necessary_atomicity_r : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-independent-pair`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.necessary_rigid_comprehension_r : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-independent-pair`: Axiom of Infinity (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.axiom_of_infinity_e : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_individuals.axiom_of_infinity_e (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-independent-pair`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.infinity_e : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-independent-pair`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.axiom_of_infinity_t : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.acbc_infinitely_many)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-independent-pair`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.infinity_t : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.acbc_infinitely_many)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-independent-pair`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.truths_are_nd_necessary : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.acbc_isolated)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.no_pure_contingency_r : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.no_pure_contingency_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-independent-pair`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.strong_atomicity_t : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.strong_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.acbc_nonepic)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-independent-pair`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.fregean_axiom : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.acbc_nonidentity)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-independent-pair`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.necessary_relational_choice_r : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-independent-pair`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.relational_choice_r : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-independent-pair`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.strong_actuality : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.acbc_unique_retractions)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-independent-pair`: □Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.necessary_strong_actuality : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.necessary_strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.strong_actuality_unique_retractions.necessary_strong_actuality (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.acbc_unique_retractions)⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-independent-pair`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.transversal_choice_r : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
+/-- `full-monoid-ac-equals-bc-individuals-fixed-infinite-sigma-independent-pair`: ND (type t) fails, by the argument `unretracted-arrow`. -/
+theorem full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.distinctness_necessary_t : Statements.Models.full_monoid_ac_equals_bc_individuals_fixed_infinite_sigma_independent_pair.distinctness_necessary_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.acbcNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.acbc_unretracted)⟩
+
+/-- `full-two-object-chain-new-individual`: B for pure sentences fails, by the argument `fewer-propositions-after`. -/
+theorem full_two_object_chain_new_individual.pure_b_r : Statements.Models.full_two_object_chain_new_individual.pure_b_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.fewer_propositions_after.pure_b_r (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_fewer_after)⟩
+
+/-- `full-two-object-chain-new-individual`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
+theorem full_two_object_chain_new_individual.possible_infinity_t : Statements.Models.full_two_object_chain_new_individual.possible_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_finitely_many_everywhere)⟩
+
+/-- `full-two-object-chain-new-individual`: Infinity Schema (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_two_object_chain_new_individual.infinity_t : Statements.Models.full_two_object_chain_new_individual.infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.finitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_full) (Classicism.Meta.Intensional.SmallFull.chainNew_finitely_many)⟩
+
+/-- `full-two-object-chain-new-individual`: Axiom of Infinity (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_two_object_chain_new_individual.axiom_of_infinity_t : Statements.Models.full_two_object_chain_new_individual.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.finitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_full) (Classicism.Meta.Intensional.SmallFull.chainNew_finitely_many)⟩
+
+/-- `full-two-object-chain-new-individual`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_two_object_chain_new_individual.necessary_atomicity_r : Statements.Models.full_two_object_chain_new_individual.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_full)⟩
+
+/-- `full-two-object-chain-new-individual`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_two_object_chain_new_individual.necessary_rigid_comprehension_r : Statements.Models.full_two_object_chain_new_individual.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_full)⟩
+
+/-- `full-two-object-chain-new-individual`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
+theorem full_two_object_chain_new_individual.truths_are_nd_necessary : Statements.Models.full_two_object_chain_new_individual.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isolated)⟩
+
+/-- `full-two-object-chain-new-individual`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_two_object_chain_new_individual.fregean_axiom : Statements.Models.full_two_object_chain_new_individual.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_full) (Classicism.Meta.Intensional.SmallFull.chainNew_nonidentity)⟩
+
+/-- `full-two-object-chain-new-individual`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_two_object_chain_new_individual.necessary_relational_choice_r : Statements.Models.full_two_object_chain_new_individual.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_full)⟩
+
+/-- `full-two-object-chain-new-individual`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_two_object_chain_new_individual.relational_choice_r : Statements.Models.full_two_object_chain_new_individual.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_full)⟩
+
+/-- `full-two-object-chain-new-individual`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_two_object_chain_new_individual.transversal_choice_r : Statements.Models.full_two_object_chain_new_individual.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.chainNew_full)⟩
+
+/-- `full-two-object-chain-new-individual`: ND (type t) fails, by the argument `unretracted-arrow`. -/
+theorem full_two_object_chain_new_individual.distinctness_necessary_t : Statements.Models.full_two_object_chain_new_individual.distinctness_necessary_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_full) (Classicism.Meta.Intensional.SmallFull.chainNew_unretracted)⟩
+
+/-- `full-two-object-chain-new-individual`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
+theorem full_two_object_chain_new_individual.independence_signature_r : Statements.Models.full_two_object_chain_new_individual.independence_signature_r :=
+  ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.chainNew_isModel), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.chainNew_isModel)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SmallFull.chainNew_isModel))⟩
+
+/-- `full-two-object-chain-new-individual-sigma-true-atom`: B for pure sentences fails, by the argument `fewer-propositions-after`. -/
+theorem full_two_object_chain_new_individual_sigma_true_atom.pure_b_r : Statements.Models.full_two_object_chain_new_individual_sigma_true_atom.pure_b_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.fewer_propositions_after.pure_b_r (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_fewer_after)⟩
+
+/-- `full-two-object-chain-new-individual-sigma-true-atom`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
+theorem full_two_object_chain_new_individual_sigma_true_atom.possible_infinity_t : Statements.Models.full_two_object_chain_new_individual_sigma_true_atom.possible_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_finitely_many_everywhere)⟩
+
+/-- `full-two-object-chain-new-individual-sigma-true-atom`: Infinity Schema (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_two_object_chain_new_individual_sigma_true_atom.infinity_t : Statements.Models.full_two_object_chain_new_individual_sigma_true_atom.infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.finitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_full) (Classicism.Meta.Intensional.SmallFull.chainNew_finitely_many)⟩
+
+/-- `full-two-object-chain-new-individual-sigma-true-atom`: Axiom of Infinity (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_two_object_chain_new_individual_sigma_true_atom.axiom_of_infinity_t : Statements.Models.full_two_object_chain_new_individual_sigma_true_atom.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.finitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_full) (Classicism.Meta.Intensional.SmallFull.chainNew_finitely_many)⟩
+
+/-- `full-two-object-chain-new-individual-sigma-true-atom`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_two_object_chain_new_individual_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_two_object_chain_new_individual_sigma_true_atom.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_full)⟩
+
+/-- `full-two-object-chain-new-individual-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_two_object_chain_new_individual_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_two_object_chain_new_individual_sigma_true_atom.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_full)⟩
+
+/-- `full-two-object-chain-new-individual-sigma-true-atom`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
+theorem full_two_object_chain_new_individual_sigma_true_atom.truths_are_nd_necessary : Statements.Models.full_two_object_chain_new_individual_sigma_true_atom.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isolated)⟩
+
+/-- `full-two-object-chain-new-individual-sigma-true-atom`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_two_object_chain_new_individual_sigma_true_atom.fregean_axiom : Statements.Models.full_two_object_chain_new_individual_sigma_true_atom.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_full) (Classicism.Meta.Intensional.SmallFull.chainNew_nonidentity)⟩
+
+/-- `full-two-object-chain-new-individual-sigma-true-atom`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_two_object_chain_new_individual_sigma_true_atom.necessary_relational_choice_r : Statements.Models.full_two_object_chain_new_individual_sigma_true_atom.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_full)⟩
+
+/-- `full-two-object-chain-new-individual-sigma-true-atom`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_two_object_chain_new_individual_sigma_true_atom.relational_choice_r : Statements.Models.full_two_object_chain_new_individual_sigma_true_atom.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_full)⟩
+
+/-- `full-two-object-chain-new-individual-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_two_object_chain_new_individual_sigma_true_atom.transversal_choice_r : Statements.Models.full_two_object_chain_new_individual_sigma_true_atom.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.chainNew_full)⟩
+
+/-- `full-two-object-chain-new-individual-sigma-true-atom`: ND (type t) fails, by the argument `unretracted-arrow`. -/
+theorem full_two_object_chain_new_individual_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_two_object_chain_new_individual_sigma_true_atom.distinctness_necessary_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.chainNew_isModel, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_isModel) (Classicism.Meta.Intensional.SmallFull.chainNew_full) (Classicism.Meta.Intensional.SmallFull.chainNew_unretracted)⟩
+
+/-- `full-omega-chain-new-individuals`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_omega_chain_new_individuals.necessary_atomicity_r : Statements.Models.full_omega_chain_new_individuals.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.SmallFull.omega_full)⟩
+
+/-- `full-omega-chain-new-individuals`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_omega_chain_new_individuals.necessary_rigid_comprehension_r : Statements.Models.full_omega_chain_new_individuals.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.SmallFull.omega_full)⟩
+
+/-- `full-omega-chain-new-individuals`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem full_omega_chain_new_individuals.axiom_of_infinity_t : Statements.Models.full_omega_chain_new_individuals.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.omega_full) (Classicism.Meta.Intensional.SmallFull.omega_infinitely_many)⟩
+
+/-- `full-omega-chain-new-individuals`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem full_omega_chain_new_individuals.infinity_t : Statements.Models.full_omega_chain_new_individuals.infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.omega_full) (Classicism.Meta.Intensional.SmallFull.omega_infinitely_many)⟩
+
+/-- `full-omega-chain-new-individuals`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
+theorem full_omega_chain_new_individuals.truths_are_nd_necessary : Statements.Models.full_omega_chain_new_individuals.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.SmallFull.omega_isolated)⟩
+
+/-- `full-omega-chain-new-individuals`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_omega_chain_new_individuals.fregean_axiom : Statements.Models.full_omega_chain_new_individuals.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.SmallFull.omega_full) (Classicism.Meta.Intensional.SmallFull.omega_nonidentity)⟩
+
+/-- `full-omega-chain-new-individuals`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_omega_chain_new_individuals.necessary_relational_choice_r : Statements.Models.full_omega_chain_new_individuals.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.SmallFull.omega_full)⟩
+
+/-- `full-omega-chain-new-individuals`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_omega_chain_new_individuals.relational_choice_r : Statements.Models.full_omega_chain_new_individuals.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.SmallFull.omega_full)⟩
+
+/-- `full-omega-chain-new-individuals`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_omega_chain_new_individuals.strong_actuality : Statements.Models.full_omega_chain_new_individuals.strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ Classicism.Meta.Intensional.SmallFull.omega_full) (Classicism.Meta.Intensional.SmallFull.omega_unique_retractions)⟩
+
+/-- `full-omega-chain-new-individuals`: □Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_omega_chain_new_individuals.necessary_strong_actuality : Statements.Models.full_omega_chain_new_individuals.necessary_strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.strong_actuality_unique_retractions.necessary_strong_actuality (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ Classicism.Meta.Intensional.SmallFull.omega_full) (Classicism.Meta.Intensional.SmallFull.omega_unique_retractions)⟩
+
+/-- `full-omega-chain-new-individuals`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_omega_chain_new_individuals.transversal_choice_r : Statements.Models.full_omega_chain_new_individuals.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.omega_full)⟩
+
+/-- `full-omega-chain-new-individuals`: ND (type t) fails, by the argument `unretracted-arrow`. -/
+theorem full_omega_chain_new_individuals.distinctness_necessary_t : Statements.Models.full_omega_chain_new_individuals.distinctness_necessary_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.SmallFull.omega_full) (Classicism.Meta.Intensional.SmallFull.omega_unretracted)⟩
+
+/-- `full-omega-chain-new-individuals`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
+theorem full_omega_chain_new_individuals.independence_signature_r : Statements.Models.full_omega_chain_new_individuals.independence_signature_r :=
+  ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.omega_isModel), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.omega_isModel)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SmallFull.omega_isModel))⟩
+
+/-- `full-omega-chain-new-individuals-sigma-true-atom`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_omega_chain_new_individuals_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_omega_chain_new_individuals_sigma_true_atom.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.SmallFull.omega_full)⟩
+
+/-- `full-omega-chain-new-individuals-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_omega_chain_new_individuals_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_omega_chain_new_individuals_sigma_true_atom.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.SmallFull.omega_full)⟩
+
+/-- `full-omega-chain-new-individuals-sigma-true-atom`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem full_omega_chain_new_individuals_sigma_true_atom.axiom_of_infinity_t : Statements.Models.full_omega_chain_new_individuals_sigma_true_atom.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.omega_full) (Classicism.Meta.Intensional.SmallFull.omega_infinitely_many)⟩
+
+/-- `full-omega-chain-new-individuals-sigma-true-atom`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem full_omega_chain_new_individuals_sigma_true_atom.infinity_t : Statements.Models.full_omega_chain_new_individuals_sigma_true_atom.infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.omega_full) (Classicism.Meta.Intensional.SmallFull.omega_infinitely_many)⟩
+
+/-- `full-omega-chain-new-individuals-sigma-true-atom`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
+theorem full_omega_chain_new_individuals_sigma_true_atom.truths_are_nd_necessary : Statements.Models.full_omega_chain_new_individuals_sigma_true_atom.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.SmallFull.omega_isolated)⟩
+
+/-- `full-omega-chain-new-individuals-sigma-true-atom`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_omega_chain_new_individuals_sigma_true_atom.fregean_axiom : Statements.Models.full_omega_chain_new_individuals_sigma_true_atom.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.SmallFull.omega_full) (Classicism.Meta.Intensional.SmallFull.omega_nonidentity)⟩
+
+/-- `full-omega-chain-new-individuals-sigma-true-atom`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_omega_chain_new_individuals_sigma_true_atom.necessary_relational_choice_r : Statements.Models.full_omega_chain_new_individuals_sigma_true_atom.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.SmallFull.omega_full)⟩
+
+/-- `full-omega-chain-new-individuals-sigma-true-atom`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_omega_chain_new_individuals_sigma_true_atom.relational_choice_r : Statements.Models.full_omega_chain_new_individuals_sigma_true_atom.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.SmallFull.omega_full)⟩
+
+/-- `full-omega-chain-new-individuals-sigma-true-atom`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_omega_chain_new_individuals_sigma_true_atom.strong_actuality : Statements.Models.full_omega_chain_new_individuals_sigma_true_atom.strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ Classicism.Meta.Intensional.SmallFull.omega_full) (Classicism.Meta.Intensional.SmallFull.omega_unique_retractions)⟩
+
+/-- `full-omega-chain-new-individuals-sigma-true-atom`: □Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_omega_chain_new_individuals_sigma_true_atom.necessary_strong_actuality : Statements.Models.full_omega_chain_new_individuals_sigma_true_atom.necessary_strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.strong_actuality_unique_retractions.necessary_strong_actuality (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ Classicism.Meta.Intensional.SmallFull.omega_full) (Classicism.Meta.Intensional.SmallFull.omega_unique_retractions)⟩
+
+/-- `full-omega-chain-new-individuals-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_omega_chain_new_individuals_sigma_true_atom.transversal_choice_r : Statements.Models.full_omega_chain_new_individuals_sigma_true_atom.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.omega_full)⟩
+
+/-- `full-omega-chain-new-individuals-sigma-true-atom`: ND (type t) fails, by the argument `unretracted-arrow`. -/
+theorem full_omega_chain_new_individuals_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_omega_chain_new_individuals_sigma_true_atom.distinctness_necessary_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.omega_isModel, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_isModel) (Classicism.Meta.Intensional.SmallFull.omega_full) (Classicism.Meta.Intensional.SmallFull.omega_unretracted)⟩
+
+/-- `countable-terminal-fan-new-individual`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem countable_terminal_fan_new_individual.necessary_atomicity_r : Statements.Models.countable_terminal_fan_new_individual.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fan_isModel, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel) (Classicism.Meta.Intensional.SmallFull.fan_full)⟩
+
+/-- `countable-terminal-fan-new-individual`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem countable_terminal_fan_new_individual.necessary_rigid_comprehension_r : Statements.Models.countable_terminal_fan_new_individual.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fan_isModel, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel) (Classicism.Meta.Intensional.SmallFull.fan_full)⟩
+
+/-- `countable-terminal-fan-new-individual`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem countable_terminal_fan_new_individual.axiom_of_infinity_t : Statements.Models.countable_terminal_fan_new_individual.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fan_isModel, Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.fan_full) (Classicism.Meta.Intensional.SmallFull.fan_infinitely_many)⟩
+
+/-- `countable-terminal-fan-new-individual`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem countable_terminal_fan_new_individual.infinity_t : Statements.Models.countable_terminal_fan_new_individual.infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fan_isModel, Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.fan_full) (Classicism.Meta.Intensional.SmallFull.fan_infinitely_many)⟩
+
+/-- `countable-terminal-fan-new-individual`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem countable_terminal_fan_new_individual.necessary_relational_choice_r : Statements.Models.countable_terminal_fan_new_individual.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fan_isModel, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel) (Classicism.Meta.Intensional.SmallFull.fan_full)⟩
+
+/-- `countable-terminal-fan-new-individual`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem countable_terminal_fan_new_individual.relational_choice_r : Statements.Models.countable_terminal_fan_new_individual.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fan_isModel, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel) (Classicism.Meta.Intensional.SmallFull.fan_full)⟩
+
+/-- `countable-terminal-fan-new-individual`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem countable_terminal_fan_new_individual.transversal_choice_r : Statements.Models.countable_terminal_fan_new_individual.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fan_isModel, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.fan_full)⟩
+
+/-- `countable-terminal-fan-new-individual`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
+theorem countable_terminal_fan_new_individual.independence_signature_r : Statements.Models.countable_terminal_fan_new_individual.independence_signature_r :=
+  ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fan_isModel), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fan_isModel)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SmallFull.fan_isModel))⟩
+
+/-- `countable-terminal-fan-new-individual-sigma-true-atom`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem countable_terminal_fan_new_individual_sigma_true_atom.necessary_atomicity_r : Statements.Models.countable_terminal_fan_new_individual_sigma_true_atom.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fan_isModel, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel) (Classicism.Meta.Intensional.SmallFull.fan_full)⟩
+
+/-- `countable-terminal-fan-new-individual-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem countable_terminal_fan_new_individual_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.countable_terminal_fan_new_individual_sigma_true_atom.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fan_isModel, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel) (Classicism.Meta.Intensional.SmallFull.fan_full)⟩
+
+/-- `countable-terminal-fan-new-individual-sigma-true-atom`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem countable_terminal_fan_new_individual_sigma_true_atom.axiom_of_infinity_t : Statements.Models.countable_terminal_fan_new_individual_sigma_true_atom.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fan_isModel, Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.fan_full) (Classicism.Meta.Intensional.SmallFull.fan_infinitely_many)⟩
+
+/-- `countable-terminal-fan-new-individual-sigma-true-atom`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem countable_terminal_fan_new_individual_sigma_true_atom.infinity_t : Statements.Models.countable_terminal_fan_new_individual_sigma_true_atom.infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fan_isModel, Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.fan_full) (Classicism.Meta.Intensional.SmallFull.fan_infinitely_many)⟩
+
+/-- `countable-terminal-fan-new-individual-sigma-true-atom`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem countable_terminal_fan_new_individual_sigma_true_atom.necessary_relational_choice_r : Statements.Models.countable_terminal_fan_new_individual_sigma_true_atom.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fan_isModel, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel) (Classicism.Meta.Intensional.SmallFull.fan_full)⟩
+
+/-- `countable-terminal-fan-new-individual-sigma-true-atom`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem countable_terminal_fan_new_individual_sigma_true_atom.relational_choice_r : Statements.Models.countable_terminal_fan_new_individual_sigma_true_atom.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fan_isModel, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel) (Classicism.Meta.Intensional.SmallFull.fan_full)⟩
+
+/-- `countable-terminal-fan-new-individual-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem countable_terminal_fan_new_individual_sigma_true_atom.transversal_choice_r : Statements.Models.countable_terminal_fan_new_individual_sigma_true_atom.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fan_isModel, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.fanModel) (Classicism.Meta.Intensional.SmallFull.fan_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.fan_full)⟩
+
+/-- `countably-many-sections`: Gallin Extensional Comprehension holds, by the argument `coherent-retractions`. -/
+theorem countably_many_sections.gallin_extensional_comprehension_r : Statements.Models.countably_many_sections.gallin_extensional_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.coherent_retractions.gallin_extensional_comprehension_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_coherent)⟩
+
+/-- `countably-many-sections`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem countably_many_sections.necessary_atomicity_r : Statements.Models.countably_many_sections.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full)⟩
+
+/-- `countably-many-sections`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem countably_many_sections.necessary_rigid_comprehension_r : Statements.Models.countably_many_sections.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full)⟩
+
+/-- `countably-many-sections`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem countably_many_sections.axiom_of_infinity_t : Statements.Models.countably_many_sections.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_infinitely_many)⟩
+
+/-- `countably-many-sections`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem countably_many_sections.infinity_t : Statements.Models.countably_many_sections.infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_infinitely_many)⟩
+
+/-- `countably-many-sections`: Truths are ND-necessary fails, by the argument `nd-necessity-returning-arrow`. -/
+theorem countably_many_sections.truths_are_nd_necessary : Statements.Models.countably_many_sections.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.nd_necessity_returning_arrow.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_returning)⟩
+
+/-- `countably-many-sections`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
+theorem countably_many_sections.strong_atomicity_t : Statements.Models.countably_many_sections.strong_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_nonepic)⟩
+
+/-- `countably-many-sections`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem countably_many_sections.fregean_axiom : Statements.Models.countably_many_sections.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_nonidentity)⟩
+
+/-- `countably-many-sections`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem countably_many_sections.necessary_relational_choice_r : Statements.Models.countably_many_sections.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full)⟩
+
+/-- `countably-many-sections`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem countably_many_sections.relational_choice_r : Statements.Models.countably_many_sections.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full)⟩
+
+/-- `countably-many-sections`: ND holds, by the argument `retractions`. -/
+theorem countably_many_sections.distinctness_necessary_r : Statements.Models.countably_many_sections.distinctness_necessary_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.retractions.distinctness_necessary_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_retractions)⟩
+
+/-- `countably-many-sections`: McKinsey fails, by the argument `returning-worlds-mckinsey`. -/
+theorem countably_many_sections.mckinsey : Statements.Models.countably_many_sections.mckinsey :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.returning_worlds_mckinsey.mckinsey (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_retractions) (Classicism.Meta.Intensional.SmallFull.sections_nonidentity)⟩
+
+/-- `countably-many-sections`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem countably_many_sections.strong_actuality : Statements.Models.countably_many_sections.strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_unique_retractions)⟩
+
+/-- `countably-many-sections`: □Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem countably_many_sections.necessary_strong_actuality : Statements.Models.countably_many_sections.necessary_strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.strong_actuality_unique_retractions.necessary_strong_actuality (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_unique_retractions)⟩
+
+/-- `countably-many-sections`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem countably_many_sections.transversal_choice_r : Statements.Models.countably_many_sections.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.sections_full)⟩
+
+/-- `countably-many-sections-sigma-top`: Gallin Extensional Comprehension holds, by the argument `coherent-retractions`. -/
+theorem countably_many_sections_sigma_top.gallin_extensional_comprehension_r : Statements.Models.countably_many_sections_sigma_top.gallin_extensional_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.coherent_retractions.gallin_extensional_comprehension_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_coherent)⟩
+
+/-- `countably-many-sections-sigma-top`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem countably_many_sections_sigma_top.necessary_atomicity_r : Statements.Models.countably_many_sections_sigma_top.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full)⟩
+
+/-- `countably-many-sections-sigma-top`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem countably_many_sections_sigma_top.necessary_rigid_comprehension_r : Statements.Models.countably_many_sections_sigma_top.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full)⟩
+
+/-- `countably-many-sections-sigma-top`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem countably_many_sections_sigma_top.axiom_of_infinity_t : Statements.Models.countably_many_sections_sigma_top.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_infinitely_many)⟩
+
+/-- `countably-many-sections-sigma-top`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem countably_many_sections_sigma_top.infinity_t : Statements.Models.countably_many_sections_sigma_top.infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_infinitely_many)⟩
+
+/-- `countably-many-sections-sigma-top`: Truths are ND-necessary fails, by the argument `nd-necessity-returning-arrow`. -/
+theorem countably_many_sections_sigma_top.truths_are_nd_necessary : Statements.Models.countably_many_sections_sigma_top.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.nd_necessity_returning_arrow.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_returning)⟩
+
+/-- `countably-many-sections-sigma-top`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
+theorem countably_many_sections_sigma_top.strong_atomicity_t : Statements.Models.countably_many_sections_sigma_top.strong_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_nonepic)⟩
+
+/-- `countably-many-sections-sigma-top`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem countably_many_sections_sigma_top.fregean_axiom : Statements.Models.countably_many_sections_sigma_top.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_nonidentity)⟩
+
+/-- `countably-many-sections-sigma-top`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem countably_many_sections_sigma_top.necessary_relational_choice_r : Statements.Models.countably_many_sections_sigma_top.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full)⟩
+
+/-- `countably-many-sections-sigma-top`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem countably_many_sections_sigma_top.relational_choice_r : Statements.Models.countably_many_sections_sigma_top.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full)⟩
+
+/-- `countably-many-sections-sigma-top`: ND holds, by the argument `retractions`. -/
+theorem countably_many_sections_sigma_top.distinctness_necessary_r : Statements.Models.countably_many_sections_sigma_top.distinctness_necessary_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.retractions.distinctness_necessary_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_retractions)⟩
+
+/-- `countably-many-sections-sigma-top`: McKinsey fails, by the argument `returning-worlds-mckinsey`. -/
+theorem countably_many_sections_sigma_top.mckinsey : Statements.Models.countably_many_sections_sigma_top.mckinsey :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.returning_worlds_mckinsey.mckinsey (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_retractions) (Classicism.Meta.Intensional.SmallFull.sections_nonidentity)⟩
+
+/-- `countably-many-sections-sigma-top`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem countably_many_sections_sigma_top.strong_actuality : Statements.Models.countably_many_sections_sigma_top.strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_unique_retractions)⟩
+
+/-- `countably-many-sections-sigma-top`: □Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem countably_many_sections_sigma_top.necessary_strong_actuality : Statements.Models.countably_many_sections_sigma_top.necessary_strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.strong_actuality_unique_retractions.necessary_strong_actuality (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_unique_retractions)⟩
+
+/-- `countably-many-sections-sigma-top`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem countably_many_sections_sigma_top.transversal_choice_r : Statements.Models.countably_many_sections_sigma_top.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.sections_full)⟩
+
+/-- `countably-many-sections-sigma-top`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
+theorem countably_many_sections_sigma_top.independence_signature_r : Statements.Models.countably_many_sections_sigma_top.independence_signature_r :=
+  ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.sections_isModel), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.sections_isModel)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SmallFull.sections_isModel))⟩
+
+/-- `countably-many-sections-sigma-true-atom`: Gallin Extensional Comprehension holds, by the argument `coherent-retractions`. -/
+theorem countably_many_sections_sigma_true_atom.gallin_extensional_comprehension_r : Statements.Models.countably_many_sections_sigma_true_atom.gallin_extensional_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.coherent_retractions.gallin_extensional_comprehension_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_coherent)⟩
+
+/-- `countably-many-sections-sigma-true-atom`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem countably_many_sections_sigma_true_atom.necessary_atomicity_r : Statements.Models.countably_many_sections_sigma_true_atom.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full)⟩
+
+/-- `countably-many-sections-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem countably_many_sections_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.countably_many_sections_sigma_true_atom.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full)⟩
+
+/-- `countably-many-sections-sigma-true-atom`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem countably_many_sections_sigma_true_atom.axiom_of_infinity_t : Statements.Models.countably_many_sections_sigma_true_atom.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_infinitely_many)⟩
+
+/-- `countably-many-sections-sigma-true-atom`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem countably_many_sections_sigma_true_atom.infinity_t : Statements.Models.countably_many_sections_sigma_true_atom.infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_infinitely_many)⟩
+
+/-- `countably-many-sections-sigma-true-atom`: Truths are ND-necessary fails, by the argument `nd-necessity-returning-arrow`. -/
+theorem countably_many_sections_sigma_true_atom.truths_are_nd_necessary : Statements.Models.countably_many_sections_sigma_true_atom.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.nd_necessity_returning_arrow.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_returning)⟩
+
+/-- `countably-many-sections-sigma-true-atom`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
+theorem countably_many_sections_sigma_true_atom.strong_atomicity_t : Statements.Models.countably_many_sections_sigma_true_atom.strong_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_nonepic)⟩
+
+/-- `countably-many-sections-sigma-true-atom`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem countably_many_sections_sigma_true_atom.fregean_axiom : Statements.Models.countably_many_sections_sigma_true_atom.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_nonidentity)⟩
+
+/-- `countably-many-sections-sigma-true-atom`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem countably_many_sections_sigma_true_atom.necessary_relational_choice_r : Statements.Models.countably_many_sections_sigma_true_atom.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full)⟩
+
+/-- `countably-many-sections-sigma-true-atom`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem countably_many_sections_sigma_true_atom.relational_choice_r : Statements.Models.countably_many_sections_sigma_true_atom.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full)⟩
+
+/-- `countably-many-sections-sigma-true-atom`: ND holds, by the argument `retractions`. -/
+theorem countably_many_sections_sigma_true_atom.distinctness_necessary_r : Statements.Models.countably_many_sections_sigma_true_atom.distinctness_necessary_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.retractions.distinctness_necessary_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_retractions)⟩
+
+/-- `countably-many-sections-sigma-true-atom`: McKinsey fails, by the argument `returning-worlds-mckinsey`. -/
+theorem countably_many_sections_sigma_true_atom.mckinsey : Statements.Models.countably_many_sections_sigma_true_atom.mckinsey :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.returning_worlds_mckinsey.mckinsey (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_retractions) (Classicism.Meta.Intensional.SmallFull.sections_nonidentity)⟩
+
+/-- `countably-many-sections-sigma-true-atom`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem countably_many_sections_sigma_true_atom.strong_actuality : Statements.Models.countably_many_sections_sigma_true_atom.strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_unique_retractions)⟩
+
+/-- `countably-many-sections-sigma-true-atom`: □Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem countably_many_sections_sigma_true_atom.necessary_strong_actuality : Statements.Models.countably_many_sections_sigma_true_atom.necessary_strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.strong_actuality_unique_retractions.necessary_strong_actuality (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_unique_retractions)⟩
+
+/-- `countably-many-sections-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem countably_many_sections_sigma_true_atom.transversal_choice_r : Statements.Models.countably_many_sections_sigma_true_atom.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.sections_full)⟩
+
+/-- `countably-many-sections-sigma-independent-pair`: Gallin Extensional Comprehension holds, by the argument `coherent-retractions`. -/
+theorem countably_many_sections_sigma_independent_pair.gallin_extensional_comprehension_r : Statements.Models.countably_many_sections_sigma_independent_pair.gallin_extensional_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.coherent_retractions.gallin_extensional_comprehension_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_coherent)⟩
+
+/-- `countably-many-sections-sigma-independent-pair`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem countably_many_sections_sigma_independent_pair.necessary_atomicity_r : Statements.Models.countably_many_sections_sigma_independent_pair.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full)⟩
+
+/-- `countably-many-sections-sigma-independent-pair`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem countably_many_sections_sigma_independent_pair.necessary_rigid_comprehension_r : Statements.Models.countably_many_sections_sigma_independent_pair.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full)⟩
+
+/-- `countably-many-sections-sigma-independent-pair`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem countably_many_sections_sigma_independent_pair.axiom_of_infinity_t : Statements.Models.countably_many_sections_sigma_independent_pair.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_infinitely_many)⟩
+
+/-- `countably-many-sections-sigma-independent-pair`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem countably_many_sections_sigma_independent_pair.infinity_t : Statements.Models.countably_many_sections_sigma_independent_pair.infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_infinitely_many)⟩
+
+/-- `countably-many-sections-sigma-independent-pair`: Truths are ND-necessary fails, by the argument `nd-necessity-returning-arrow`. -/
+theorem countably_many_sections_sigma_independent_pair.truths_are_nd_necessary : Statements.Models.countably_many_sections_sigma_independent_pair.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.nd_necessity_returning_arrow.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_returning)⟩
+
+/-- `countably-many-sections-sigma-independent-pair`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
+theorem countably_many_sections_sigma_independent_pair.strong_atomicity_t : Statements.Models.countably_many_sections_sigma_independent_pair.strong_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_nonepic)⟩
+
+/-- `countably-many-sections-sigma-independent-pair`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem countably_many_sections_sigma_independent_pair.fregean_axiom : Statements.Models.countably_many_sections_sigma_independent_pair.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_nonidentity)⟩
+
+/-- `countably-many-sections-sigma-independent-pair`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem countably_many_sections_sigma_independent_pair.necessary_relational_choice_r : Statements.Models.countably_many_sections_sigma_independent_pair.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full)⟩
+
+/-- `countably-many-sections-sigma-independent-pair`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem countably_many_sections_sigma_independent_pair.relational_choice_r : Statements.Models.countably_many_sections_sigma_independent_pair.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full)⟩
+
+/-- `countably-many-sections-sigma-independent-pair`: ND holds, by the argument `retractions`. -/
+theorem countably_many_sections_sigma_independent_pair.distinctness_necessary_r : Statements.Models.countably_many_sections_sigma_independent_pair.distinctness_necessary_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.retractions.distinctness_necessary_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_retractions)⟩
+
+/-- `countably-many-sections-sigma-independent-pair`: McKinsey fails, by the argument `returning-worlds-mckinsey`. -/
+theorem countably_many_sections_sigma_independent_pair.mckinsey : Statements.Models.countably_many_sections_sigma_independent_pair.mckinsey :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.returning_worlds_mckinsey.mckinsey (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_retractions) (Classicism.Meta.Intensional.SmallFull.sections_nonidentity)⟩
+
+/-- `countably-many-sections-sigma-independent-pair`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem countably_many_sections_sigma_independent_pair.strong_actuality : Statements.Models.countably_many_sections_sigma_independent_pair.strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_unique_retractions)⟩
+
+/-- `countably-many-sections-sigma-independent-pair`: □Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem countably_many_sections_sigma_independent_pair.necessary_strong_actuality : Statements.Models.countably_many_sections_sigma_independent_pair.necessary_strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.strong_actuality_unique_retractions.necessary_strong_actuality (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ Classicism.Meta.Intensional.SmallFull.sections_full) (Classicism.Meta.Intensional.SmallFull.sections_unique_retractions)⟩
+
+/-- `countably-many-sections-sigma-independent-pair`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem countably_many_sections_sigma_independent_pair.transversal_choice_r : Statements.Models.countably_many_sections_sigma_independent_pair.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.sections_isModel, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.sectionsModel) (Classicism.Meta.Intensional.SmallFull.sections_isModel) (Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.sections_full)⟩
+
+/-- `full-diamond`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
+theorem full_diamond.possible_infinity_t : Statements.Models.full_diamond.possible_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.diamond_finitely_many_everywhere)⟩
+
+/-- `full-diamond`: Infinity Schema (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_diamond.infinity_t : Statements.Models.full_diamond.infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.diamond_finitely_many)⟩
+
+/-- `full-diamond`: Axiom of Infinity (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_diamond.axiom_of_infinity_t : Statements.Models.full_diamond.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.diamond_finitely_many)⟩
+
+/-- `full-diamond`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_diamond.necessary_atomicity_r : Statements.Models.full_diamond.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-diamond`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_diamond.necessary_rigid_comprehension_r : Statements.Models.full_diamond.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-diamond`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
+theorem full_diamond.truths_are_nd_necessary : Statements.Models.full_diamond.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.diamond_isolated)⟩
+
+/-- `full-diamond`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_diamond.fregean_axiom : Statements.Models.full_diamond.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.diamond_nonidentity)⟩
+
+/-- `full-diamond`: Infinity Schema (type e) fails, by the argument `one-individual`. -/
+theorem full_diamond.infinity_e : Statements.Models.full_diamond.infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.infinity_e (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-diamond`: Axiom of Infinity (type e) fails, by the argument `one-individual`. -/
+theorem full_diamond.axiom_of_infinity_e : Statements.Models.full_diamond.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.axiom_of_infinity_e (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-diamond`: Possible Infinity (type e) fails, by the argument `one-individual`. -/
+theorem full_diamond.possible_infinity_e : Statements.Models.full_diamond.possible_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.possible_infinity_e (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-diamond`: Potential Infinity (type e) fails, by the argument `potential-infinity-one-individual`. -/
+theorem full_diamond.potential_infinity_e : Statements.Models.full_diamond.potential_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.potential_infinity_one_individual.potential_infinity_e (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-diamond`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_diamond.necessary_relational_choice_r : Statements.Models.full_diamond.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-diamond`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_diamond.relational_choice_r : Statements.Models.full_diamond.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-diamond`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_diamond.transversal_choice_r : Statements.Models.full_diamond.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-diamond`: ND (type t) fails, by the argument `unretracted-arrow`. -/
+theorem full_diamond.distinctness_necessary_t : Statements.Models.full_diamond.distinctness_necessary_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.diamond_unretracted)⟩
+
+/-- `full-diamond`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
+theorem full_diamond.independence_signature_r : Statements.Models.full_diamond.independence_signature_r :=
+  ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _))⟩
+
+/-- `full-diamond-sigma-true-atom`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
+theorem full_diamond_sigma_true_atom.possible_infinity_t : Statements.Models.full_diamond_sigma_true_atom.possible_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.diamond_finitely_many_everywhere)⟩
+
+/-- `full-diamond-sigma-true-atom`: Infinity Schema (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_diamond_sigma_true_atom.infinity_t : Statements.Models.full_diamond_sigma_true_atom.infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.diamond_finitely_many)⟩
+
+/-- `full-diamond-sigma-true-atom`: Axiom of Infinity (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_diamond_sigma_true_atom.axiom_of_infinity_t : Statements.Models.full_diamond_sigma_true_atom.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.diamond_finitely_many)⟩
+
+/-- `full-diamond-sigma-true-atom`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_diamond_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_diamond_sigma_true_atom.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-diamond-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_diamond_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_diamond_sigma_true_atom.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-diamond-sigma-true-atom`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
+theorem full_diamond_sigma_true_atom.truths_are_nd_necessary : Statements.Models.full_diamond_sigma_true_atom.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.diamond_isolated)⟩
+
+/-- `full-diamond-sigma-true-atom`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_diamond_sigma_true_atom.fregean_axiom : Statements.Models.full_diamond_sigma_true_atom.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.diamond_nonidentity)⟩
+
+/-- `full-diamond-sigma-true-atom`: Infinity Schema (type e) fails, by the argument `one-individual`. -/
+theorem full_diamond_sigma_true_atom.infinity_e : Statements.Models.full_diamond_sigma_true_atom.infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.infinity_e (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-diamond-sigma-true-atom`: Axiom of Infinity (type e) fails, by the argument `one-individual`. -/
+theorem full_diamond_sigma_true_atom.axiom_of_infinity_e : Statements.Models.full_diamond_sigma_true_atom.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.axiom_of_infinity_e (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-diamond-sigma-true-atom`: Possible Infinity (type e) fails, by the argument `one-individual`. -/
+theorem full_diamond_sigma_true_atom.possible_infinity_e : Statements.Models.full_diamond_sigma_true_atom.possible_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.possible_infinity_e (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-diamond-sigma-true-atom`: Potential Infinity (type e) fails, by the argument `potential-infinity-one-individual`. -/
+theorem full_diamond_sigma_true_atom.potential_infinity_e : Statements.Models.full_diamond_sigma_true_atom.potential_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.potential_infinity_one_individual.potential_infinity_e (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-diamond-sigma-true-atom`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_diamond_sigma_true_atom.necessary_relational_choice_r : Statements.Models.full_diamond_sigma_true_atom.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-diamond-sigma-true-atom`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_diamond_sigma_true_atom.relational_choice_r : Statements.Models.full_diamond_sigma_true_atom.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-diamond-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_diamond_sigma_true_atom.transversal_choice_r : Statements.Models.full_diamond_sigma_true_atom.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-diamond-sigma-true-atom`: ND (type t) fails, by the argument `unretracted-arrow`. -/
+theorem full_diamond_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_diamond_sigma_true_atom.distinctness_necessary_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.diamondModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.diamond_unretracted)⟩
+
+/-- `full-diamond-individuals-fixed-infinite`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
+theorem full_diamond_individuals_fixed_infinite.possible_infinity_t : Statements.Models.full_diamond_individuals_fixed_infinite.possible_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.diamond_finitely_many_everywhere)⟩
+
+/-- `full-diamond-individuals-fixed-infinite`: Infinity Schema (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_diamond_individuals_fixed_infinite.infinity_t : Statements.Models.full_diamond_individuals_fixed_infinite.infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.finitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.diamond_finitely_many)⟩
+
+/-- `full-diamond-individuals-fixed-infinite`: Axiom of Infinity (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_diamond_individuals_fixed_infinite.axiom_of_infinity_t : Statements.Models.full_diamond_individuals_fixed_infinite.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.finitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.diamond_finitely_many)⟩
+
+/-- `full-diamond-individuals-fixed-infinite`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_diamond_individuals_fixed_infinite.necessary_atomicity_r : Statements.Models.full_diamond_individuals_fixed_infinite.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-diamond-individuals-fixed-infinite`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_diamond_individuals_fixed_infinite.necessary_rigid_comprehension_r : Statements.Models.full_diamond_individuals_fixed_infinite.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-diamond-individuals-fixed-infinite`: Axiom of Infinity (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem full_diamond_individuals_fixed_infinite.axiom_of_infinity_e : Statements.Models.full_diamond_individuals_fixed_infinite.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_individuals.axiom_of_infinity_e (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _)⟩
+
+/-- `full-diamond-individuals-fixed-infinite`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem full_diamond_individuals_fixed_infinite.infinity_e : Statements.Models.full_diamond_individuals_fixed_infinite.infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _)⟩
+
+/-- `full-diamond-individuals-fixed-infinite`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
+theorem full_diamond_individuals_fixed_infinite.truths_are_nd_necessary : Statements.Models.full_diamond_individuals_fixed_infinite.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.diamond_isolated)⟩
+
+/-- `full-diamond-individuals-fixed-infinite`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_diamond_individuals_fixed_infinite.fregean_axiom : Statements.Models.full_diamond_individuals_fixed_infinite.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.diamond_nonidentity)⟩
+
+/-- `full-diamond-individuals-fixed-infinite`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_diamond_individuals_fixed_infinite.necessary_relational_choice_r : Statements.Models.full_diamond_individuals_fixed_infinite.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-diamond-individuals-fixed-infinite`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_diamond_individuals_fixed_infinite.relational_choice_r : Statements.Models.full_diamond_individuals_fixed_infinite.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-diamond-individuals-fixed-infinite`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_diamond_individuals_fixed_infinite.transversal_choice_r : Statements.Models.full_diamond_individuals_fixed_infinite.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
+/-- `full-diamond-individuals-fixed-infinite`: ND (type t) fails, by the argument `unretracted-arrow`. -/
+theorem full_diamond_individuals_fixed_infinite.distinctness_necessary_t : Statements.Models.full_diamond_individuals_fixed_infinite.distinctness_necessary_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.diamond_unretracted)⟩
+
+/-- `full-diamond-individuals-fixed-infinite`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
+theorem full_diamond_individuals_fixed_infinite.independence_signature_r : Statements.Models.full_diamond_individuals_fixed_infinite.independence_signature_r :=
+  ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _))⟩
+
+/-- `full-diamond-individuals-fixed-infinite-sigma-true-atom`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
+theorem full_diamond_individuals_fixed_infinite_sigma_true_atom.possible_infinity_t : Statements.Models.full_diamond_individuals_fixed_infinite_sigma_true_atom.possible_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.diamond_finitely_many_everywhere)⟩
+
+/-- `full-diamond-individuals-fixed-infinite-sigma-true-atom`: Infinity Schema (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_diamond_individuals_fixed_infinite_sigma_true_atom.infinity_t : Statements.Models.full_diamond_individuals_fixed_infinite_sigma_true_atom.infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.finitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.diamond_finitely_many)⟩
+
+/-- `full-diamond-individuals-fixed-infinite-sigma-true-atom`: Axiom of Infinity (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_diamond_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_t : Statements.Models.full_diamond_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.finitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.diamond_finitely_many)⟩
+
+/-- `full-diamond-individuals-fixed-infinite-sigma-true-atom`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_diamond_individuals_fixed_infinite_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_diamond_individuals_fixed_infinite_sigma_true_atom.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-diamond-individuals-fixed-infinite-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_diamond_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_diamond_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-diamond-individuals-fixed-infinite-sigma-true-atom`: Axiom of Infinity (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem full_diamond_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_e : Statements.Models.full_diamond_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_individuals.axiom_of_infinity_e (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _)⟩
+
+/-- `full-diamond-individuals-fixed-infinite-sigma-true-atom`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem full_diamond_individuals_fixed_infinite_sigma_true_atom.infinity_e : Statements.Models.full_diamond_individuals_fixed_infinite_sigma_true_atom.infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _)⟩
+
+/-- `full-diamond-individuals-fixed-infinite-sigma-true-atom`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
+theorem full_diamond_individuals_fixed_infinite_sigma_true_atom.truths_are_nd_necessary : Statements.Models.full_diamond_individuals_fixed_infinite_sigma_true_atom.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.diamond_isolated)⟩
+
+/-- `full-diamond-individuals-fixed-infinite-sigma-true-atom`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_diamond_individuals_fixed_infinite_sigma_true_atom.fregean_axiom : Statements.Models.full_diamond_individuals_fixed_infinite_sigma_true_atom.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.diamond_nonidentity)⟩
+
+/-- `full-diamond-individuals-fixed-infinite-sigma-true-atom`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_diamond_individuals_fixed_infinite_sigma_true_atom.necessary_relational_choice_r : Statements.Models.full_diamond_individuals_fixed_infinite_sigma_true_atom.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-diamond-individuals-fixed-infinite-sigma-true-atom`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_diamond_individuals_fixed_infinite_sigma_true_atom.relational_choice_r : Statements.Models.full_diamond_individuals_fixed_infinite_sigma_true_atom.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-diamond-individuals-fixed-infinite-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_diamond_individuals_fixed_infinite_sigma_true_atom.transversal_choice_r : Statements.Models.full_diamond_individuals_fixed_infinite_sigma_true_atom.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
+/-- `full-diamond-individuals-fixed-infinite-sigma-true-atom`: ND (type t) fails, by the argument `unretracted-arrow`. -/
+theorem full_diamond_individuals_fixed_infinite_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_diamond_individuals_fixed_infinite_sigma_true_atom.distinctness_necessary_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.diamondNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.diamond_unretracted)⟩
+
+/-- `full-folded-involution`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
+theorem full_folded_involution.possible_infinity_t : Statements.Models.full_folded_involution.possible_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.folded_finitely_many_everywhere)⟩
+
+/-- `full-folded-involution`: Infinity Schema (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_folded_involution.infinity_t : Statements.Models.full_folded_involution.infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.folded_finitely_many)⟩
+
+/-- `full-folded-involution`: Axiom of Infinity (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_folded_involution.axiom_of_infinity_t : Statements.Models.full_folded_involution.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.folded_finitely_many)⟩
+
+/-- `full-folded-involution`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_folded_involution.necessary_atomicity_r : Statements.Models.full_folded_involution.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-folded-involution`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_folded_involution.necessary_rigid_comprehension_r : Statements.Models.full_folded_involution.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-folded-involution`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
+theorem full_folded_involution.truths_are_nd_necessary : Statements.Models.full_folded_involution.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.folded_isolated)⟩
+
+/-- `full-folded-involution`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
+theorem full_folded_involution.strong_atomicity_t : Statements.Models.full_folded_involution.strong_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.folded_nonepic)⟩
+
+/-- `full-folded-involution`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_folded_involution.fregean_axiom : Statements.Models.full_folded_involution.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.folded_nonidentity)⟩
+
+/-- `full-folded-involution`: Infinity Schema (type e) fails, by the argument `one-individual`. -/
+theorem full_folded_involution.infinity_e : Statements.Models.full_folded_involution.infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.infinity_e (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-folded-involution`: Axiom of Infinity (type e) fails, by the argument `one-individual`. -/
+theorem full_folded_involution.axiom_of_infinity_e : Statements.Models.full_folded_involution.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.axiom_of_infinity_e (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-folded-involution`: Possible Infinity (type e) fails, by the argument `one-individual`. -/
+theorem full_folded_involution.possible_infinity_e : Statements.Models.full_folded_involution.possible_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.possible_infinity_e (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-folded-involution`: Potential Infinity (type e) fails, by the argument `potential-infinity-one-individual`. -/
+theorem full_folded_involution.potential_infinity_e : Statements.Models.full_folded_involution.potential_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.potential_infinity_one_individual.potential_infinity_e (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-folded-involution`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_folded_involution.necessary_relational_choice_r : Statements.Models.full_folded_involution.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-folded-involution`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_folded_involution.relational_choice_r : Statements.Models.full_folded_involution.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-folded-involution`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_folded_involution.strong_actuality : Statements.Models.full_folded_involution.strong_actuality :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.SmallFull.folded_unique_retractions)⟩
+
+/-- `full-folded-involution`: □Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_folded_involution.necessary_strong_actuality : Statements.Models.full_folded_involution.necessary_strong_actuality :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.strong_actuality_unique_retractions.necessary_strong_actuality (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.SmallFull.folded_unique_retractions)⟩
+
+/-- `full-folded-involution`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_folded_involution.transversal_choice_r : Statements.Models.full_folded_involution.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-folded-involution`: ND (type t) fails, by the argument `unretracted-arrow`. -/
+theorem full_folded_involution.distinctness_necessary_t : Statements.Models.full_folded_involution.distinctness_necessary_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.folded_unretracted)⟩
+
+/-- `full-folded-involution`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
+theorem full_folded_involution.independence_signature_r : Statements.Models.full_folded_involution.independence_signature_r :=
+  ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _))⟩
+
+/-- `full-folded-involution-sigma-true-atom`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
+theorem full_folded_involution_sigma_true_atom.possible_infinity_t : Statements.Models.full_folded_involution_sigma_true_atom.possible_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.folded_finitely_many_everywhere)⟩
+
+/-- `full-folded-involution-sigma-true-atom`: Infinity Schema (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_folded_involution_sigma_true_atom.infinity_t : Statements.Models.full_folded_involution_sigma_true_atom.infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.folded_finitely_many)⟩
+
+/-- `full-folded-involution-sigma-true-atom`: Axiom of Infinity (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_folded_involution_sigma_true_atom.axiom_of_infinity_t : Statements.Models.full_folded_involution_sigma_true_atom.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.folded_finitely_many)⟩
+
+/-- `full-folded-involution-sigma-true-atom`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_folded_involution_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_folded_involution_sigma_true_atom.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-folded-involution-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_folded_involution_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_folded_involution_sigma_true_atom.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-folded-involution-sigma-true-atom`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
+theorem full_folded_involution_sigma_true_atom.truths_are_nd_necessary : Statements.Models.full_folded_involution_sigma_true_atom.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.folded_isolated)⟩
+
+/-- `full-folded-involution-sigma-true-atom`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
+theorem full_folded_involution_sigma_true_atom.strong_atomicity_t : Statements.Models.full_folded_involution_sigma_true_atom.strong_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.folded_nonepic)⟩
+
+/-- `full-folded-involution-sigma-true-atom`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_folded_involution_sigma_true_atom.fregean_axiom : Statements.Models.full_folded_involution_sigma_true_atom.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.folded_nonidentity)⟩
+
+/-- `full-folded-involution-sigma-true-atom`: Infinity Schema (type e) fails, by the argument `one-individual`. -/
+theorem full_folded_involution_sigma_true_atom.infinity_e : Statements.Models.full_folded_involution_sigma_true_atom.infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.infinity_e (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-folded-involution-sigma-true-atom`: Axiom of Infinity (type e) fails, by the argument `one-individual`. -/
+theorem full_folded_involution_sigma_true_atom.axiom_of_infinity_e : Statements.Models.full_folded_involution_sigma_true_atom.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.axiom_of_infinity_e (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-folded-involution-sigma-true-atom`: Possible Infinity (type e) fails, by the argument `one-individual`. -/
+theorem full_folded_involution_sigma_true_atom.possible_infinity_e : Statements.Models.full_folded_involution_sigma_true_atom.possible_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.possible_infinity_e (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-folded-involution-sigma-true-atom`: Potential Infinity (type e) fails, by the argument `potential-infinity-one-individual`. -/
+theorem full_folded_involution_sigma_true_atom.potential_infinity_e : Statements.Models.full_folded_involution_sigma_true_atom.potential_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.potential_infinity_one_individual.potential_infinity_e (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-folded-involution-sigma-true-atom`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_folded_involution_sigma_true_atom.necessary_relational_choice_r : Statements.Models.full_folded_involution_sigma_true_atom.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-folded-involution-sigma-true-atom`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_folded_involution_sigma_true_atom.relational_choice_r : Statements.Models.full_folded_involution_sigma_true_atom.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-folded-involution-sigma-true-atom`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_folded_involution_sigma_true_atom.strong_actuality : Statements.Models.full_folded_involution_sigma_true_atom.strong_actuality :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.SmallFull.folded_unique_retractions)⟩
+
+/-- `full-folded-involution-sigma-true-atom`: □Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_folded_involution_sigma_true_atom.necessary_strong_actuality : Statements.Models.full_folded_involution_sigma_true_atom.necessary_strong_actuality :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.strong_actuality_unique_retractions.necessary_strong_actuality (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.SmallFull.folded_unique_retractions)⟩
+
+/-- `full-folded-involution-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_folded_involution_sigma_true_atom.transversal_choice_r : Statements.Models.full_folded_involution_sigma_true_atom.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-folded-involution-sigma-true-atom`: ND (type t) fails, by the argument `unretracted-arrow`. -/
+theorem full_folded_involution_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_folded_involution_sigma_true_atom.distinctness_necessary_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.foldedModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.folded_unretracted)⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
+theorem full_folded_involution_individuals_fixed_infinite.possible_infinity_t : Statements.Models.full_folded_involution_individuals_fixed_infinite.possible_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.folded_finitely_many_everywhere)⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite`: Infinity Schema (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_folded_involution_individuals_fixed_infinite.infinity_t : Statements.Models.full_folded_involution_individuals_fixed_infinite.infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.finitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.folded_finitely_many)⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite`: Axiom of Infinity (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_folded_involution_individuals_fixed_infinite.axiom_of_infinity_t : Statements.Models.full_folded_involution_individuals_fixed_infinite.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.finitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.folded_finitely_many)⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_folded_involution_individuals_fixed_infinite.necessary_atomicity_r : Statements.Models.full_folded_involution_individuals_fixed_infinite.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_folded_involution_individuals_fixed_infinite.necessary_rigid_comprehension_r : Statements.Models.full_folded_involution_individuals_fixed_infinite.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite`: Axiom of Infinity (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem full_folded_involution_individuals_fixed_infinite.axiom_of_infinity_e : Statements.Models.full_folded_involution_individuals_fixed_infinite.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_individuals.axiom_of_infinity_e (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _)⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem full_folded_involution_individuals_fixed_infinite.infinity_e : Statements.Models.full_folded_involution_individuals_fixed_infinite.infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _)⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
+theorem full_folded_involution_individuals_fixed_infinite.truths_are_nd_necessary : Statements.Models.full_folded_involution_individuals_fixed_infinite.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.folded_isolated)⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
+theorem full_folded_involution_individuals_fixed_infinite.strong_atomicity_t : Statements.Models.full_folded_involution_individuals_fixed_infinite.strong_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.folded_nonepic)⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_folded_involution_individuals_fixed_infinite.fregean_axiom : Statements.Models.full_folded_involution_individuals_fixed_infinite.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.folded_nonidentity)⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_folded_involution_individuals_fixed_infinite.necessary_relational_choice_r : Statements.Models.full_folded_involution_individuals_fixed_infinite.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_folded_involution_individuals_fixed_infinite.relational_choice_r : Statements.Models.full_folded_involution_individuals_fixed_infinite.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_folded_involution_individuals_fixed_infinite.strong_actuality : Statements.Models.full_folded_involution_individuals_fixed_infinite.strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.folded_unique_retractions)⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite`: □Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_folded_involution_individuals_fixed_infinite.necessary_strong_actuality : Statements.Models.full_folded_involution_individuals_fixed_infinite.necessary_strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.strong_actuality_unique_retractions.necessary_strong_actuality (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.folded_unique_retractions)⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_folded_involution_individuals_fixed_infinite.transversal_choice_r : Statements.Models.full_folded_involution_individuals_fixed_infinite.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite`: ND (type t) fails, by the argument `unretracted-arrow`. -/
+theorem full_folded_involution_individuals_fixed_infinite.distinctness_necessary_t : Statements.Models.full_folded_involution_individuals_fixed_infinite.distinctness_necessary_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.folded_unretracted)⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
+theorem full_folded_involution_individuals_fixed_infinite.independence_signature_r : Statements.Models.full_folded_involution_individuals_fixed_infinite.independence_signature_r :=
+  ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _))⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite-sigma-true-atom`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
+theorem full_folded_involution_individuals_fixed_infinite_sigma_true_atom.possible_infinity_t : Statements.Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.possible_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.folded_finitely_many_everywhere)⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite-sigma-true-atom`: Infinity Schema (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_folded_involution_individuals_fixed_infinite_sigma_true_atom.infinity_t : Statements.Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.finitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.folded_finitely_many)⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite-sigma-true-atom`: Axiom of Infinity (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_folded_involution_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_t : Statements.Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.finitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.folded_finitely_many)⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite-sigma-true-atom`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_folded_involution_individuals_fixed_infinite_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_folded_involution_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite-sigma-true-atom`: Axiom of Infinity (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem full_folded_involution_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_e : Statements.Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_individuals.axiom_of_infinity_e (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _)⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite-sigma-true-atom`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem full_folded_involution_individuals_fixed_infinite_sigma_true_atom.infinity_e : Statements.Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _)⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite-sigma-true-atom`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
+theorem full_folded_involution_individuals_fixed_infinite_sigma_true_atom.truths_are_nd_necessary : Statements.Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.folded_isolated)⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite-sigma-true-atom`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
+theorem full_folded_involution_individuals_fixed_infinite_sigma_true_atom.strong_atomicity_t : Statements.Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.strong_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.folded_nonepic)⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite-sigma-true-atom`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_folded_involution_individuals_fixed_infinite_sigma_true_atom.fregean_axiom : Statements.Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.folded_nonidentity)⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite-sigma-true-atom`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_folded_involution_individuals_fixed_infinite_sigma_true_atom.necessary_relational_choice_r : Statements.Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite-sigma-true-atom`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_folded_involution_individuals_fixed_infinite_sigma_true_atom.relational_choice_r : Statements.Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite-sigma-true-atom`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_folded_involution_individuals_fixed_infinite_sigma_true_atom.strong_actuality : Statements.Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.folded_unique_retractions)⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite-sigma-true-atom`: □Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_folded_involution_individuals_fixed_infinite_sigma_true_atom.necessary_strong_actuality : Statements.Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.necessary_strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.strong_actuality_unique_retractions.necessary_strong_actuality (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.folded_unique_retractions)⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_folded_involution_individuals_fixed_infinite_sigma_true_atom.transversal_choice_r : Statements.Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
+/-- `full-folded-involution-individuals-fixed-infinite-sigma-true-atom`: ND (type t) fails, by the argument `unretracted-arrow`. -/
+theorem full_folded_involution_individuals_fixed_infinite_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.distinctness_necessary_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.foldedNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.folded_unretracted)⟩
+
+/-- `full-free-loop-with-exit`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_free_loop_with_exit.necessary_atomicity_r : Statements.Models.full_free_loop_with_exit.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-free-loop-with-exit`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_free_loop_with_exit.necessary_rigid_comprehension_r : Statements.Models.full_free_loop_with_exit.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-free-loop-with-exit`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem full_free_loop_with_exit.axiom_of_infinity_t : Statements.Models.full_free_loop_with_exit.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.SmallFull.loopExit_infinitely_many)⟩
+
+/-- `full-free-loop-with-exit`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem full_free_loop_with_exit.infinity_t : Statements.Models.full_free_loop_with_exit.infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.SmallFull.loopExit_infinitely_many)⟩
+
+/-- `full-free-loop-with-exit`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
+theorem full_free_loop_with_exit.truths_are_nd_necessary : Statements.Models.full_free_loop_with_exit.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.loopExit_isolated)⟩
+
+/-- `full-free-loop-with-exit`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_free_loop_with_exit.fregean_axiom : Statements.Models.full_free_loop_with_exit.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.loopExit_nonidentity)⟩
+
+/-- `full-free-loop-with-exit`: Infinity Schema (type e) fails, by the argument `one-individual`. -/
+theorem full_free_loop_with_exit.infinity_e : Statements.Models.full_free_loop_with_exit.infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.infinity_e (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-free-loop-with-exit`: Axiom of Infinity (type e) fails, by the argument `one-individual`. -/
+theorem full_free_loop_with_exit.axiom_of_infinity_e : Statements.Models.full_free_loop_with_exit.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.axiom_of_infinity_e (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-free-loop-with-exit`: Possible Infinity (type e) fails, by the argument `one-individual`. -/
+theorem full_free_loop_with_exit.possible_infinity_e : Statements.Models.full_free_loop_with_exit.possible_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.possible_infinity_e (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-free-loop-with-exit`: Potential Infinity (type e) fails, by the argument `potential-infinity-one-individual`. -/
+theorem full_free_loop_with_exit.potential_infinity_e : Statements.Models.full_free_loop_with_exit.potential_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.potential_infinity_one_individual.potential_infinity_e (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-free-loop-with-exit`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_free_loop_with_exit.necessary_relational_choice_r : Statements.Models.full_free_loop_with_exit.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-free-loop-with-exit`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_free_loop_with_exit.relational_choice_r : Statements.Models.full_free_loop_with_exit.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-free-loop-with-exit`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_free_loop_with_exit.strong_actuality : Statements.Models.full_free_loop_with_exit.strong_actuality :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.SmallFull.loopExit_unique_retractions)⟩
+
+/-- `full-free-loop-with-exit`: □Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_free_loop_with_exit.necessary_strong_actuality : Statements.Models.full_free_loop_with_exit.necessary_strong_actuality :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.strong_actuality_unique_retractions.necessary_strong_actuality (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.SmallFull.loopExit_unique_retractions)⟩
+
+/-- `full-free-loop-with-exit`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_free_loop_with_exit.transversal_choice_r : Statements.Models.full_free_loop_with_exit.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-free-loop-with-exit`: ND (type t) fails, by the argument `unretracted-arrow`. -/
+theorem full_free_loop_with_exit.distinctness_necessary_t : Statements.Models.full_free_loop_with_exit.distinctness_necessary_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.loopExit_unretracted)⟩
+
+/-- `full-free-loop-with-exit`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
+theorem full_free_loop_with_exit.independence_signature_r : Statements.Models.full_free_loop_with_exit.independence_signature_r :=
+  ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _))⟩
+
+/-- `full-free-loop-with-exit-sigma-true-atom`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_free_loop_with_exit_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_free_loop_with_exit_sigma_true_atom.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-free-loop-with-exit-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_free_loop_with_exit_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_free_loop_with_exit_sigma_true_atom.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-free-loop-with-exit-sigma-true-atom`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem full_free_loop_with_exit_sigma_true_atom.axiom_of_infinity_t : Statements.Models.full_free_loop_with_exit_sigma_true_atom.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.SmallFull.loopExit_infinitely_many)⟩
+
+/-- `full-free-loop-with-exit-sigma-true-atom`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem full_free_loop_with_exit_sigma_true_atom.infinity_t : Statements.Models.full_free_loop_with_exit_sigma_true_atom.infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.SmallFull.loopExit_infinitely_many)⟩
+
+/-- `full-free-loop-with-exit-sigma-true-atom`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
+theorem full_free_loop_with_exit_sigma_true_atom.truths_are_nd_necessary : Statements.Models.full_free_loop_with_exit_sigma_true_atom.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.loopExit_isolated)⟩
+
+/-- `full-free-loop-with-exit-sigma-true-atom`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_free_loop_with_exit_sigma_true_atom.fregean_axiom : Statements.Models.full_free_loop_with_exit_sigma_true_atom.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.loopExit_nonidentity)⟩
+
+/-- `full-free-loop-with-exit-sigma-true-atom`: Infinity Schema (type e) fails, by the argument `one-individual`. -/
+theorem full_free_loop_with_exit_sigma_true_atom.infinity_e : Statements.Models.full_free_loop_with_exit_sigma_true_atom.infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.infinity_e (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-free-loop-with-exit-sigma-true-atom`: Axiom of Infinity (type e) fails, by the argument `one-individual`. -/
+theorem full_free_loop_with_exit_sigma_true_atom.axiom_of_infinity_e : Statements.Models.full_free_loop_with_exit_sigma_true_atom.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.axiom_of_infinity_e (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-free-loop-with-exit-sigma-true-atom`: Possible Infinity (type e) fails, by the argument `one-individual`. -/
+theorem full_free_loop_with_exit_sigma_true_atom.possible_infinity_e : Statements.Models.full_free_loop_with_exit_sigma_true_atom.possible_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.possible_infinity_e (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-free-loop-with-exit-sigma-true-atom`: Potential Infinity (type e) fails, by the argument `potential-infinity-one-individual`. -/
+theorem full_free_loop_with_exit_sigma_true_atom.potential_infinity_e : Statements.Models.full_free_loop_with_exit_sigma_true_atom.potential_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.potential_infinity_one_individual.potential_infinity_e (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-free-loop-with-exit-sigma-true-atom`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_free_loop_with_exit_sigma_true_atom.necessary_relational_choice_r : Statements.Models.full_free_loop_with_exit_sigma_true_atom.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-free-loop-with-exit-sigma-true-atom`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_free_loop_with_exit_sigma_true_atom.relational_choice_r : Statements.Models.full_free_loop_with_exit_sigma_true_atom.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-free-loop-with-exit-sigma-true-atom`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_free_loop_with_exit_sigma_true_atom.strong_actuality : Statements.Models.full_free_loop_with_exit_sigma_true_atom.strong_actuality :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.SmallFull.loopExit_unique_retractions)⟩
+
+/-- `full-free-loop-with-exit-sigma-true-atom`: □Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_free_loop_with_exit_sigma_true_atom.necessary_strong_actuality : Statements.Models.full_free_loop_with_exit_sigma_true_atom.necessary_strong_actuality :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.strong_actuality_unique_retractions.necessary_strong_actuality (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.SmallFull.loopExit_unique_retractions)⟩
+
+/-- `full-free-loop-with-exit-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_free_loop_with_exit_sigma_true_atom.transversal_choice_r : Statements.Models.full_free_loop_with_exit_sigma_true_atom.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-free-loop-with-exit-sigma-true-atom`: ND (type t) fails, by the argument `unretracted-arrow`. -/
+theorem full_free_loop_with_exit_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_free_loop_with_exit_sigma_true_atom.distinctness_necessary_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.loopExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.loopExit_unretracted)⟩
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite.necessary_atomicity_r : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite.necessary_rigid_comprehension_r : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite`: Axiom of Infinity (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite.axiom_of_infinity_e : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_individuals.axiom_of_infinity_e (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _)⟩
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite.infinity_e : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite.infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _)⟩
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite.axiom_of_infinity_t : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.loopExit_infinitely_many)⟩
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite.infinity_t : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite.infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.loopExit_infinitely_many)⟩
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite.truths_are_nd_necessary : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.loopExit_isolated)⟩
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite.fregean_axiom : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.loopExit_nonidentity)⟩
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite.necessary_relational_choice_r : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite.relational_choice_r : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite.strong_actuality : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite.strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.loopExit_unique_retractions)⟩
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite`: □Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite.necessary_strong_actuality : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite.necessary_strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.strong_actuality_unique_retractions.necessary_strong_actuality (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.loopExit_unique_retractions)⟩
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite.transversal_choice_r : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite`: ND (type t) fails, by the argument `unretracted-arrow`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite.distinctness_necessary_t : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite.distinctness_necessary_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.loopExit_unretracted)⟩
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite.independence_signature_r : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite.independence_signature_r :=
+  ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _))⟩
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite-sigma-true-atom`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite-sigma-true-atom`: Axiom of Infinity (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_e : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_individuals.axiom_of_infinity_e (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _)⟩
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite-sigma-true-atom`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.infinity_e : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _)⟩
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite-sigma-true-atom`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_t : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.loopExit_infinitely_many)⟩
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite-sigma-true-atom`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.infinity_t : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.loopExit_infinitely_many)⟩
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite-sigma-true-atom`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.truths_are_nd_necessary : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.loopExit_isolated)⟩
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite-sigma-true-atom`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.fregean_axiom : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.loopExit_nonidentity)⟩
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite-sigma-true-atom`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_relational_choice_r : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite-sigma-true-atom`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.relational_choice_r : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite-sigma-true-atom`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.strong_actuality : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.loopExit_unique_retractions)⟩
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite-sigma-true-atom`: □Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_strong_actuality : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.strong_actuality_unique_retractions.necessary_strong_actuality (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.loopExit_unique_retractions)⟩
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.transversal_choice_r : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite-sigma-true-atom`: ND (type t) fails, by the argument `unretracted-arrow`. -/
+theorem full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.distinctness_necessary_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.loopExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.loopExit_unretracted)⟩
+
+/-- `full-involution-with-exit`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
+theorem full_involution_with_exit.possible_infinity_t : Statements.Models.full_involution_with_exit.possible_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.invExit_finitely_many_everywhere)⟩
+
+/-- `full-involution-with-exit`: Infinity Schema (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_involution_with_exit.infinity_t : Statements.Models.full_involution_with_exit.infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.invExit_finitely_many)⟩
+
+/-- `full-involution-with-exit`: Axiom of Infinity (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_involution_with_exit.axiom_of_infinity_t : Statements.Models.full_involution_with_exit.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.invExit_finitely_many)⟩
+
+/-- `full-involution-with-exit`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_involution_with_exit.necessary_atomicity_r : Statements.Models.full_involution_with_exit.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-involution-with-exit`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_involution_with_exit.necessary_rigid_comprehension_r : Statements.Models.full_involution_with_exit.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-involution-with-exit`: Truths are ND-necessary fails, by the argument `nd-necessity-returning-arrow`. -/
+theorem full_involution_with_exit.truths_are_nd_necessary : Statements.Models.full_involution_with_exit.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nd_necessity_returning_arrow.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.invExit_returning)⟩
+
+/-- `full-involution-with-exit`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_involution_with_exit.fregean_axiom : Statements.Models.full_involution_with_exit.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.invExit_nonidentity)⟩
+
+/-- `full-involution-with-exit`: Infinity Schema (type e) fails, by the argument `one-individual`. -/
+theorem full_involution_with_exit.infinity_e : Statements.Models.full_involution_with_exit.infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.infinity_e (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-involution-with-exit`: Axiom of Infinity (type e) fails, by the argument `one-individual`. -/
+theorem full_involution_with_exit.axiom_of_infinity_e : Statements.Models.full_involution_with_exit.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.axiom_of_infinity_e (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-involution-with-exit`: Possible Infinity (type e) fails, by the argument `one-individual`. -/
+theorem full_involution_with_exit.possible_infinity_e : Statements.Models.full_involution_with_exit.possible_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.possible_infinity_e (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-involution-with-exit`: Potential Infinity (type e) fails, by the argument `potential-infinity-one-individual`. -/
+theorem full_involution_with_exit.potential_infinity_e : Statements.Models.full_involution_with_exit.potential_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.potential_infinity_one_individual.potential_infinity_e (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-involution-with-exit`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_involution_with_exit.necessary_relational_choice_r : Statements.Models.full_involution_with_exit.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-involution-with-exit`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_involution_with_exit.relational_choice_r : Statements.Models.full_involution_with_exit.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-involution-with-exit`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_involution_with_exit.strong_actuality : Statements.Models.full_involution_with_exit.strong_actuality :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.SmallFull.invExit_unique_retractions)⟩
+
+/-- `full-involution-with-exit`: □Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_involution_with_exit.necessary_strong_actuality : Statements.Models.full_involution_with_exit.necessary_strong_actuality :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.strong_actuality_unique_retractions.necessary_strong_actuality (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.SmallFull.invExit_unique_retractions)⟩
+
+/-- `full-involution-with-exit`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_involution_with_exit.transversal_choice_r : Statements.Models.full_involution_with_exit.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-involution-with-exit`: ND (type t) fails, by the argument `unretracted-arrow`. -/
+theorem full_involution_with_exit.distinctness_necessary_t : Statements.Models.full_involution_with_exit.distinctness_necessary_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.invExit_unretracted)⟩
+
+/-- `full-involution-with-exit`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
+theorem full_involution_with_exit.independence_signature_r : Statements.Models.full_involution_with_exit.independence_signature_r :=
+  ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _))⟩
+
+/-- `full-involution-with-exit-sigma-true-atom`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
+theorem full_involution_with_exit_sigma_true_atom.possible_infinity_t : Statements.Models.full_involution_with_exit_sigma_true_atom.possible_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.invExit_finitely_many_everywhere)⟩
+
+/-- `full-involution-with-exit-sigma-true-atom`: Infinity Schema (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_involution_with_exit_sigma_true_atom.infinity_t : Statements.Models.full_involution_with_exit_sigma_true_atom.infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.invExit_finitely_many)⟩
+
+/-- `full-involution-with-exit-sigma-true-atom`: Axiom of Infinity (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_involution_with_exit_sigma_true_atom.axiom_of_infinity_t : Statements.Models.full_involution_with_exit_sigma_true_atom.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.invExit_finitely_many)⟩
+
+/-- `full-involution-with-exit-sigma-true-atom`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_involution_with_exit_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_involution_with_exit_sigma_true_atom.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-involution-with-exit-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_involution_with_exit_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_involution_with_exit_sigma_true_atom.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-involution-with-exit-sigma-true-atom`: Truths are ND-necessary fails, by the argument `nd-necessity-returning-arrow`. -/
+theorem full_involution_with_exit_sigma_true_atom.truths_are_nd_necessary : Statements.Models.full_involution_with_exit_sigma_true_atom.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nd_necessity_returning_arrow.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.invExit_returning)⟩
+
+/-- `full-involution-with-exit-sigma-true-atom`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_involution_with_exit_sigma_true_atom.fregean_axiom : Statements.Models.full_involution_with_exit_sigma_true_atom.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.invExit_nonidentity)⟩
+
+/-- `full-involution-with-exit-sigma-true-atom`: Infinity Schema (type e) fails, by the argument `one-individual`. -/
+theorem full_involution_with_exit_sigma_true_atom.infinity_e : Statements.Models.full_involution_with_exit_sigma_true_atom.infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.infinity_e (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-involution-with-exit-sigma-true-atom`: Axiom of Infinity (type e) fails, by the argument `one-individual`. -/
+theorem full_involution_with_exit_sigma_true_atom.axiom_of_infinity_e : Statements.Models.full_involution_with_exit_sigma_true_atom.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.axiom_of_infinity_e (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-involution-with-exit-sigma-true-atom`: Possible Infinity (type e) fails, by the argument `one-individual`. -/
+theorem full_involution_with_exit_sigma_true_atom.possible_infinity_e : Statements.Models.full_involution_with_exit_sigma_true_atom.possible_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.possible_infinity_e (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-involution-with-exit-sigma-true-atom`: Potential Infinity (type e) fails, by the argument `potential-infinity-one-individual`. -/
+theorem full_involution_with_exit_sigma_true_atom.potential_infinity_e : Statements.Models.full_involution_with_exit_sigma_true_atom.potential_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.potential_infinity_one_individual.potential_infinity_e (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-involution-with-exit-sigma-true-atom`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_involution_with_exit_sigma_true_atom.necessary_relational_choice_r : Statements.Models.full_involution_with_exit_sigma_true_atom.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-involution-with-exit-sigma-true-atom`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_involution_with_exit_sigma_true_atom.relational_choice_r : Statements.Models.full_involution_with_exit_sigma_true_atom.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-involution-with-exit-sigma-true-atom`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_involution_with_exit_sigma_true_atom.strong_actuality : Statements.Models.full_involution_with_exit_sigma_true_atom.strong_actuality :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.SmallFull.invExit_unique_retractions)⟩
+
+/-- `full-involution-with-exit-sigma-true-atom`: □Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_involution_with_exit_sigma_true_atom.necessary_strong_actuality : Statements.Models.full_involution_with_exit_sigma_true_atom.necessary_strong_actuality :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.strong_actuality_unique_retractions.necessary_strong_actuality (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.SmallFull.invExit_unique_retractions)⟩
+
+/-- `full-involution-with-exit-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_involution_with_exit_sigma_true_atom.transversal_choice_r : Statements.Models.full_involution_with_exit_sigma_true_atom.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-involution-with-exit-sigma-true-atom`: ND (type t) fails, by the argument `unretracted-arrow`. -/
+theorem full_involution_with_exit_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_involution_with_exit_sigma_true_atom.distinctness_necessary_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.invExitModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.invExit_unretracted)⟩
+
+/-- `full-involution-with-exit-individuals-fixed-infinite`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite.possible_infinity_t : Statements.Models.full_involution_with_exit_individuals_fixed_infinite.possible_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.invExit_finitely_many_everywhere)⟩
+
+/-- `full-involution-with-exit-individuals-fixed-infinite`: Infinity Schema (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite.infinity_t : Statements.Models.full_involution_with_exit_individuals_fixed_infinite.infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.finitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.invExit_finitely_many)⟩
+
+/-- `full-involution-with-exit-individuals-fixed-infinite`: Axiom of Infinity (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite.axiom_of_infinity_t : Statements.Models.full_involution_with_exit_individuals_fixed_infinite.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.finitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.invExit_finitely_many)⟩
+
+/-- `full-involution-with-exit-individuals-fixed-infinite`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite.necessary_atomicity_r : Statements.Models.full_involution_with_exit_individuals_fixed_infinite.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-involution-with-exit-individuals-fixed-infinite`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite.necessary_rigid_comprehension_r : Statements.Models.full_involution_with_exit_individuals_fixed_infinite.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-involution-with-exit-individuals-fixed-infinite`: Axiom of Infinity (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite.axiom_of_infinity_e : Statements.Models.full_involution_with_exit_individuals_fixed_infinite.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_individuals.axiom_of_infinity_e (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _)⟩
+
+/-- `full-involution-with-exit-individuals-fixed-infinite`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite.infinity_e : Statements.Models.full_involution_with_exit_individuals_fixed_infinite.infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _)⟩
+
+/-- `full-involution-with-exit-individuals-fixed-infinite`: Truths are ND-necessary fails, by the argument `nd-necessity-returning-arrow`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite.truths_are_nd_necessary : Statements.Models.full_involution_with_exit_individuals_fixed_infinite.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nd_necessity_returning_arrow.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.invExit_returning)⟩
+
+/-- `full-involution-with-exit-individuals-fixed-infinite`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite.fregean_axiom : Statements.Models.full_involution_with_exit_individuals_fixed_infinite.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.invExit_nonidentity)⟩
+
+/-- `full-involution-with-exit-individuals-fixed-infinite`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite.necessary_relational_choice_r : Statements.Models.full_involution_with_exit_individuals_fixed_infinite.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-involution-with-exit-individuals-fixed-infinite`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite.relational_choice_r : Statements.Models.full_involution_with_exit_individuals_fixed_infinite.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-involution-with-exit-individuals-fixed-infinite`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite.strong_actuality : Statements.Models.full_involution_with_exit_individuals_fixed_infinite.strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.invExit_unique_retractions)⟩
+
+/-- `full-involution-with-exit-individuals-fixed-infinite`: □Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite.necessary_strong_actuality : Statements.Models.full_involution_with_exit_individuals_fixed_infinite.necessary_strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.strong_actuality_unique_retractions.necessary_strong_actuality (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.invExit_unique_retractions)⟩
+
+/-- `full-involution-with-exit-individuals-fixed-infinite`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite.transversal_choice_r : Statements.Models.full_involution_with_exit_individuals_fixed_infinite.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
+/-- `full-involution-with-exit-individuals-fixed-infinite`: ND (type t) fails, by the argument `unretracted-arrow`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite.distinctness_necessary_t : Statements.Models.full_involution_with_exit_individuals_fixed_infinite.distinctness_necessary_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.invExit_unretracted)⟩
+
+/-- `full-involution-with-exit-individuals-fixed-infinite`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite.independence_signature_r : Statements.Models.full_involution_with_exit_individuals_fixed_infinite.independence_signature_r :=
+  ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _))⟩
+
+/-- `full-involution-with-exit-individuals-fixed-infinite-sigma-true-atom`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.possible_infinity_t : Statements.Models.full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.possible_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.invExit_finitely_many_everywhere)⟩
+
+/-- `full-involution-with-exit-individuals-fixed-infinite-sigma-true-atom`: Infinity Schema (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.infinity_t : Statements.Models.full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.finitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.invExit_finitely_many)⟩
+
+/-- `full-involution-with-exit-individuals-fixed-infinite-sigma-true-atom`: Axiom of Infinity (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_t : Statements.Models.full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.finitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.invExit_finitely_many)⟩
+
+/-- `full-involution-with-exit-individuals-fixed-infinite-sigma-true-atom`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-involution-with-exit-individuals-fixed-infinite-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-involution-with-exit-individuals-fixed-infinite-sigma-true-atom`: Axiom of Infinity (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_e : Statements.Models.full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_individuals.axiom_of_infinity_e (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _)⟩
+
+/-- `full-involution-with-exit-individuals-fixed-infinite-sigma-true-atom`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.infinity_e : Statements.Models.full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _)⟩
+
+/-- `full-involution-with-exit-individuals-fixed-infinite-sigma-true-atom`: Truths are ND-necessary fails, by the argument `nd-necessity-returning-arrow`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.truths_are_nd_necessary : Statements.Models.full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nd_necessity_returning_arrow.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.invExit_returning)⟩
+
+/-- `full-involution-with-exit-individuals-fixed-infinite-sigma-true-atom`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.fregean_axiom : Statements.Models.full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.invExit_nonidentity)⟩
+
+/-- `full-involution-with-exit-individuals-fixed-infinite-sigma-true-atom`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_relational_choice_r : Statements.Models.full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-involution-with-exit-individuals-fixed-infinite-sigma-true-atom`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.relational_choice_r : Statements.Models.full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-involution-with-exit-individuals-fixed-infinite-sigma-true-atom`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.strong_actuality : Statements.Models.full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.invExit_unique_retractions)⟩
+
+/-- `full-involution-with-exit-individuals-fixed-infinite-sigma-true-atom`: □Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_strong_actuality : Statements.Models.full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.strong_actuality_unique_retractions.necessary_strong_actuality (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.invExit_unique_retractions)⟩
+
+/-- `full-involution-with-exit-individuals-fixed-infinite-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.transversal_choice_r : Statements.Models.full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
+/-- `full-involution-with-exit-individuals-fixed-infinite-sigma-true-atom`: ND (type t) fails, by the argument `unretracted-arrow`. -/
+theorem full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_involution_with_exit_individuals_fixed_infinite_sigma_true_atom.distinctness_necessary_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.invExitNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.invExit_unretracted)⟩
+
+/-- `full-two-object-retract-at-w1`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
+theorem full_two_object_retract_at_w1.possible_infinity_t : Statements.Models.full_two_object_retract_at_w1.possible_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.retractW1_finitely_many_everywhere)⟩
+
+/-- `full-two-object-retract-at-w1`: Infinity Schema (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_two_object_retract_at_w1.infinity_t : Statements.Models.full_two_object_retract_at_w1.infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.retractW1_finitely_many)⟩
+
+/-- `full-two-object-retract-at-w1`: Axiom of Infinity (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_two_object_retract_at_w1.axiom_of_infinity_t : Statements.Models.full_two_object_retract_at_w1.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.retractW1_finitely_many)⟩
+
+/-- `full-two-object-retract-at-w1`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_two_object_retract_at_w1.necessary_atomicity_r : Statements.Models.full_two_object_retract_at_w1.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-two-object-retract-at-w1`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_two_object_retract_at_w1.necessary_rigid_comprehension_r : Statements.Models.full_two_object_retract_at_w1.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-two-object-retract-at-w1`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
+theorem full_two_object_retract_at_w1.truths_are_nd_necessary : Statements.Models.full_two_object_retract_at_w1.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.retractW1_isolated)⟩
+
+/-- `full-two-object-retract-at-w1`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
+theorem full_two_object_retract_at_w1.strong_atomicity_t : Statements.Models.full_two_object_retract_at_w1.strong_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.retractW1_nonepic)⟩
+
+/-- `full-two-object-retract-at-w1`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_two_object_retract_at_w1.fregean_axiom : Statements.Models.full_two_object_retract_at_w1.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.retractW1_nonidentity)⟩
+
+/-- `full-two-object-retract-at-w1`: Infinity Schema (type e) fails, by the argument `one-individual`. -/
+theorem full_two_object_retract_at_w1.infinity_e : Statements.Models.full_two_object_retract_at_w1.infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.infinity_e (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-two-object-retract-at-w1`: Axiom of Infinity (type e) fails, by the argument `one-individual`. -/
+theorem full_two_object_retract_at_w1.axiom_of_infinity_e : Statements.Models.full_two_object_retract_at_w1.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.axiom_of_infinity_e (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-two-object-retract-at-w1`: Possible Infinity (type e) fails, by the argument `one-individual`. -/
+theorem full_two_object_retract_at_w1.possible_infinity_e : Statements.Models.full_two_object_retract_at_w1.possible_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.possible_infinity_e (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-two-object-retract-at-w1`: Potential Infinity (type e) fails, by the argument `potential-infinity-one-individual`. -/
+theorem full_two_object_retract_at_w1.potential_infinity_e : Statements.Models.full_two_object_retract_at_w1.potential_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.potential_infinity_one_individual.potential_infinity_e (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-two-object-retract-at-w1`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_two_object_retract_at_w1.necessary_relational_choice_r : Statements.Models.full_two_object_retract_at_w1.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-two-object-retract-at-w1`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_two_object_retract_at_w1.relational_choice_r : Statements.Models.full_two_object_retract_at_w1.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-two-object-retract-at-w1`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_two_object_retract_at_w1.strong_actuality : Statements.Models.full_two_object_retract_at_w1.strong_actuality :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.SmallFull.retractW1_unique_retractions)⟩
+
+/-- `full-two-object-retract-at-w1`: □Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_two_object_retract_at_w1.necessary_strong_actuality : Statements.Models.full_two_object_retract_at_w1.necessary_strong_actuality :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.strong_actuality_unique_retractions.necessary_strong_actuality (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.SmallFull.retractW1_unique_retractions)⟩
+
+/-- `full-two-object-retract-at-w1`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_two_object_retract_at_w1.transversal_choice_r : Statements.Models.full_two_object_retract_at_w1.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-two-object-retract-at-w1`: ND (type t) fails, by the argument `unretracted-arrow`. -/
+theorem full_two_object_retract_at_w1.distinctness_necessary_t : Statements.Models.full_two_object_retract_at_w1.distinctness_necessary_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.retractW1_unretracted)⟩
+
+/-- `full-two-object-retract-at-w1`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
+theorem full_two_object_retract_at_w1.independence_signature_r : Statements.Models.full_two_object_retract_at_w1.independence_signature_r :=
+  ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _))⟩
+
+/-- `full-two-object-retract-at-w1-sigma-true-atom`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
+theorem full_two_object_retract_at_w1_sigma_true_atom.possible_infinity_t : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.possible_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.retractW1_finitely_many_everywhere)⟩
+
+/-- `full-two-object-retract-at-w1-sigma-true-atom`: Infinity Schema (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_two_object_retract_at_w1_sigma_true_atom.infinity_t : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.retractW1_finitely_many)⟩
+
+/-- `full-two-object-retract-at-w1-sigma-true-atom`: Axiom of Infinity (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_two_object_retract_at_w1_sigma_true_atom.axiom_of_infinity_t : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.finitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.retractW1_finitely_many)⟩
+
+/-- `full-two-object-retract-at-w1-sigma-true-atom`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_two_object_retract_at_w1_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-two-object-retract-at-w1-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_two_object_retract_at_w1_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-two-object-retract-at-w1-sigma-true-atom`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
+theorem full_two_object_retract_at_w1_sigma_true_atom.truths_are_nd_necessary : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.SmallFull.retractW1_isolated)⟩
+
+/-- `full-two-object-retract-at-w1-sigma-true-atom`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
+theorem full_two_object_retract_at_w1_sigma_true_atom.strong_atomicity_t : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.strong_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.retractW1_nonepic)⟩
+
+/-- `full-two-object-retract-at-w1-sigma-true-atom`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_two_object_retract_at_w1_sigma_true_atom.fregean_axiom : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.retractW1_nonidentity)⟩
+
+/-- `full-two-object-retract-at-w1-sigma-true-atom`: Infinity Schema (type e) fails, by the argument `one-individual`. -/
+theorem full_two_object_retract_at_w1_sigma_true_atom.infinity_e : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.infinity_e (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-two-object-retract-at-w1-sigma-true-atom`: Axiom of Infinity (type e) fails, by the argument `one-individual`. -/
+theorem full_two_object_retract_at_w1_sigma_true_atom.axiom_of_infinity_e : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.axiom_of_infinity_e (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-two-object-retract-at-w1-sigma-true-atom`: Possible Infinity (type e) fails, by the argument `one-individual`. -/
+theorem full_two_object_retract_at_w1_sigma_true_atom.possible_infinity_e : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.possible_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.one_individual.possible_infinity_e (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-two-object-retract-at-w1-sigma-true-atom`: Potential Infinity (type e) fails, by the argument `potential-infinity-one-individual`. -/
+theorem full_two_object_retract_at_w1_sigma_true_atom.potential_infinity_e : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.potential_infinity_e :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.potential_infinity_one_individual.potential_infinity_e (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _)⟩
+
+/-- `full-two-object-retract-at-w1-sigma-true-atom`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_two_object_retract_at_w1_sigma_true_atom.necessary_relational_choice_r : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-two-object-retract-at-w1-sigma-true-atom`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_two_object_retract_at_w1_sigma_true_atom.relational_choice_r : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)⟩
+
+/-- `full-two-object-retract-at-w1-sigma-true-atom`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_two_object_retract_at_w1_sigma_true_atom.strong_actuality : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.strong_actuality :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.SmallFull.retractW1_unique_retractions)⟩
+
+/-- `full-two-object-retract-at-w1-sigma-true-atom`: □Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_two_object_retract_at_w1_sigma_true_atom.necessary_strong_actuality : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.necessary_strong_actuality :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.strong_actuality_unique_retractions.necessary_strong_actuality (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)) (Classicism.Meta.Intensional.SmallFull.retractW1_unique_retractions)⟩
+
+/-- `full-two-object-retract-at-w1-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_two_object_retract_at_w1_sigma_true_atom.transversal_choice_r : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))⟩
+
+/-- `full-two-object-retract-at-w1-sigma-true-atom`: ND (type t) fails, by the argument `unretracted-arrow`. -/
+theorem full_two_object_retract_at_w1_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_two_object_retract_at_w1_sigma_true_atom.distinctness_necessary_t :=
+  ⟨Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.retractW1Model) (Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.retractW1_unretracted)⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite.possible_infinity_t : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite.possible_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.retractW1_finitely_many_everywhere)⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: Infinity Schema (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite.infinity_t : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite.infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.finitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.retractW1_finitely_many)⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: Axiom of Infinity (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite.axiom_of_infinity_t : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.finitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.retractW1_finitely_many)⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite.necessary_atomicity_r : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite.necessary_rigid_comprehension_r : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: Axiom of Infinity (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite.axiom_of_infinity_e : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_individuals.axiom_of_infinity_e (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _)⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite.infinity_e : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite.infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _)⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite.truths_are_nd_necessary : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.retractW1_isolated)⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite.strong_atomicity_t : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite.strong_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.retractW1_nonepic)⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite.fregean_axiom : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.retractW1_nonidentity)⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite.necessary_relational_choice_r : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite.relational_choice_r : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite.strong_actuality : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite.strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.retractW1_unique_retractions)⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: □Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite.necessary_strong_actuality : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite.necessary_strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.strong_actuality_unique_retractions.necessary_strong_actuality (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.retractW1_unique_retractions)⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite.transversal_choice_r : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: ND (type t) fails, by the argument `unretracted-arrow`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite.distinctness_necessary_t : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite.distinctness_necessary_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.retractW1_unretracted)⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite.independence_signature_r : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite.independence_signature_r :=
+  ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _)) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _))⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: Possible Infinity (type t) fails, by the argument `finitely-many-propositions-everywhere`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.possible_infinity_t : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.possible_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.finitely_many_propositions_everywhere.possible_infinity_t (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.retractW1_finitely_many_everywhere)⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: Infinity Schema (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.infinity_t : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.finitely_many_propositions.infinity_t (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.retractW1_finitely_many)⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: Axiom of Infinity (type t) fails, by the argument `finitely-many-propositions`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_t : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.finitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.retractW1_finitely_many)⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: □Atomicity holds, by the argument `full-atomicity`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.necessary_atomicity_r : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.necessary_atomicity_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: □Rigid Comprehension holds, by the argument `full-rigid-comprehension`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_comprehension_r : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: Axiom of Infinity (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_e : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_individuals.axiom_of_infinity_e (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _)⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.infinity_e : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.infinity_e :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _)⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.truths_are_nd_necessary : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.retractW1_isolated)⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: Strong Atomicity (type t) fails, by the argument `nonepic-strong-atomicity`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.strong_atomicity_t : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.strong_atomicity_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonepic_strong_atomicity.strong_atomicity_t (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.retractW1_nonepic)⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: Fregean Axiom fails, by the argument `nonidentity-arrow`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.fregean_axiom : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.fregean_axiom :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.retractW1_nonidentity)⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.necessary_relational_choice_r : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: Relational Choice holds, by the argument `relational-choice-full`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.relational_choice_r : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.relational_choice_full.relational_choice_r (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.strong_actuality : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.strong_actuality_unique_retractions.strong_actuality (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.retractW1_unique_retractions)⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: □Strong Actuality holds, by the argument `strong-actuality-unique-retractions`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.necessary_strong_actuality : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.necessary_strong_actuality :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.strong_actuality_unique_retractions.necessary_strong_actuality (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)) (Classicism.Meta.Intensional.SmallFull.retractW1_unique_retractions)⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.transversal_choice_r : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))⟩
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: ND (type t) fails, by the argument `unretracted-arrow`. -/
+theorem full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.distinctness_necessary_t : Statements.Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.distinctness_necessary_t :=
+  ⟨Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _, Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.SmallFull.retractW1NatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.retractW1_unretracted)⟩
 
 /-- `full-free-monoid-glued-constants`: □Atomicity holds, by the argument `full-atomicity`. -/
 theorem full_free_monoid_glued_constants.necessary_atomicity_r : Statements.Models.full_free_monoid_glued_constants.necessary_atomicity_r :=
@@ -1844,10 +4932,6 @@ theorem full_free_monoid_glued_constants.no_pure_contingency_r : Statements.Mode
 /-- `full-free-monoid-glued-constants`: Grz fails, by the argument `recurrent-proposition-grz`. -/
 theorem full_free_monoid_glued_constants.grz : Statements.Models.full_free_monoid_glued_constants.grz :=
   ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread), Classicism.Map.Arguments.recurrent_proposition_grz.grz (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.FreeMonoidMembers.thread_recurrent)⟩
-
-/-- `full-free-monoid-glued-constants`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
-theorem full_free_monoid_glued_constants.necessary_relational_choice_r : Statements.Models.full_free_monoid_glued_constants.necessary_relational_choice_r :=
-  ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread), Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidThread)) (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeMonoidThread))⟩
 
 /-- `full-free-monoid-glued-constants`: Relational Choice holds, by the argument `relational-choice-full`. -/
 theorem full_free_monoid_glued_constants.relational_choice_r : Statements.Models.full_free_monoid_glued_constants.relational_choice_r :=
@@ -1937,13 +5021,13 @@ theorem full_free_monoid_glued_constants_singleton.axiom_of_infinity_e : Stateme
 theorem full_free_monoid_glued_constants_singleton.possible_infinity_e : Statements.Models.full_free_monoid_glued_constants_singleton.possible_infinity_e :=
   ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton), Classicism.Map.Arguments.one_individual.possible_infinity_e (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.FreeMonoidMembers.singleton_one_individual)⟩
 
+/-- `full-free-monoid-glued-constants-singleton`: Potential Infinity (type e) fails, by the argument `potential-infinity-one-individual`. -/
+theorem full_free_monoid_glued_constants_singleton.potential_infinity_e : Statements.Models.full_free_monoid_glued_constants_singleton.potential_infinity_e :=
+  ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton), Classicism.Map.Arguments.potential_infinity_one_individual.potential_infinity_e (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.FreeMonoidMembers.singleton_one_individual)⟩
+
 /-- `full-free-monoid-glued-constants-singleton`: Grz fails, by the argument `recurrent-proposition-grz`. -/
 theorem full_free_monoid_glued_constants_singleton.grz : Statements.Models.full_free_monoid_glued_constants_singleton.grz :=
   ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton), Classicism.Map.Arguments.recurrent_proposition_grz.grz (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.FreeMonoidMembers.singleton_recurrent)⟩
-
-/-- `full-free-monoid-glued-constants-singleton`: □Relational Choice holds, by the argument `relational-choice-full-boxed`. -/
-theorem full_free_monoid_glued_constants_singleton.necessary_relational_choice_r : Statements.Models.full_free_monoid_glued_constants_singleton.necessary_relational_choice_r :=
-  ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton), Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeMonoidSingleton)) (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeMonoidSingleton))⟩
 
 /-- `full-free-monoid-glued-constants-singleton`: Relational Choice holds, by the argument `relational-choice-full`. -/
 theorem full_free_monoid_glued_constants_singleton.relational_choice_r : Statements.Models.full_free_monoid_glued_constants_singleton.relational_choice_r :=
@@ -2157,9 +5241,17 @@ theorem full_free_product_glued_constants.transversal_choice_r : Statements.Mode
 theorem full_free_product_glued_constants.distinctness_necessary_t : Statements.Models.full_free_product_glued_constants.distinctness_necessary_t :=
   ⟨Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeProductSites), Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t (Classicism.Meta.Intensional.GluedData.model (Classicism.Meta.Intensional.freeProductSites)) (Classicism.Meta.Intensional.GluedData.isModel (Classicism.Meta.Intensional.freeProductSites)) (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeProductSites)) (Classicism.Meta.Intensional.FreeProductSites.unretracted)⟩
 
-/-- `finite-support-permutations`: Axiom of Infinity (type e) holds, by the argument `infinitely-many-individuals`. -/
+/-- `finite-support-permutations`: Axiom of Infinity (type e) holds, by `finite-support-one-object`'s argument `axiom-of-infinity`. -/
 theorem finite_support_permutations.axiom_of_infinity_e : Statements.Models.finite_support_permutations.axiom_of_infinity_e :=
-  ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.infinitely_many_individuals.axiom_of_infinity_e (Classicism.Meta.Intensional.Perms.model) (Classicism.Meta.Intensional.Perms.model_isModel) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Equiv.Perm ℕ))⟩
+  ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.finite_support_one_object.axiom_of_infinity.axiom_of_infinity_e (Equiv.Perm ℕ) ⟩
+
+/-- `finite-support-permutations`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
+theorem finite_support_permutations.boolean_completeness_t : Statements.Models.finite_support_permutations.boolean_completeness_t :=
+  ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Equiv.Perm ℕ) (Classicism.Meta.Intensional.Monoids.perm_noLeastPinnedCover)⟩
+
+/-- `finite-support-permutations`: Weakly Inextensible Comprehension fails, by `finite-support-one-object`'s argument `weakly-inextensible-comprehension`. -/
+theorem finite_support_permutations.weakly_inextensible_comprehension_r : Statements.Models.finite_support_permutations.weakly_inextensible_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.finite_support_one_object.weakly_inextensible_comprehension.weakly_inextensible_comprehension_r (Equiv.Perm ℕ) (Classicism.Meta.Intensional.Monoids.perm_evensAvoidable)⟩
 
 /-- `finite-support-permutations`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
 theorem finite_support_permutations.infinity_e : Statements.Models.finite_support_permutations.infinity_e :=
@@ -2225,9 +5317,17 @@ theorem finite_support_permutations_sigma_independent_pair.atomlessness : Statem
 theorem finite_support_permutations_sigma_independent_pair.boolean_completeness_r : Statements.Models.finite_support_permutations_sigma_independent_pair.boolean_completeness_r :=
   Classicism.Map.Models.finite_support_permutations.boolean_completeness_r
 
-/-- `finite-support-permutations-sigma-independent-pair`: Axiom of Infinity (type e) holds, by the argument `infinitely-many-individuals`. -/
+/-- `finite-support-permutations-sigma-independent-pair`: Axiom of Infinity (type e) holds, by `finite-support-one-object`'s argument `axiom-of-infinity`. -/
 theorem finite_support_permutations_sigma_independent_pair.axiom_of_infinity_e : Statements.Models.finite_support_permutations_sigma_independent_pair.axiom_of_infinity_e :=
-  ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.infinitely_many_individuals.axiom_of_infinity_e (Classicism.Meta.Intensional.Perms.model) (Classicism.Meta.Intensional.Perms.model_isModel) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Equiv.Perm ℕ))⟩
+  ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.finite_support_one_object.axiom_of_infinity.axiom_of_infinity_e (Equiv.Perm ℕ) ⟩
+
+/-- `finite-support-permutations-sigma-independent-pair`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
+theorem finite_support_permutations_sigma_independent_pair.boolean_completeness_t : Statements.Models.finite_support_permutations_sigma_independent_pair.boolean_completeness_t :=
+  ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Equiv.Perm ℕ) (Classicism.Meta.Intensional.Monoids.perm_noLeastPinnedCover)⟩
+
+/-- `finite-support-permutations-sigma-independent-pair`: Weakly Inextensible Comprehension fails, by `finite-support-one-object`'s argument `weakly-inextensible-comprehension`. -/
+theorem finite_support_permutations_sigma_independent_pair.weakly_inextensible_comprehension_r : Statements.Models.finite_support_permutations_sigma_independent_pair.weakly_inextensible_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.Perms.model_isModel, Classicism.Map.Arguments.finite_support_one_object.weakly_inextensible_comprehension.weakly_inextensible_comprehension_r (Equiv.Perm ℕ) (Classicism.Meta.Intensional.Monoids.perm_evensAvoidable)⟩
 
 /-- `finite-support-permutations-sigma-independent-pair`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
 theorem finite_support_permutations_sigma_independent_pair.infinity_e : Statements.Models.finite_support_permutations_sigma_independent_pair.infinity_e :=
@@ -2305,6 +5405,38 @@ theorem finite_support_monotone_surjections.mckinsey : Statements.Models.finite_
 theorem finite_support_monotone_surjections.modal_dot_two : Statements.Models.finite_support_monotone_surjections.modal_dot_two :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.eventually_fixed_mckinsey_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Monoids.monoSurj_eventuallyFixed)⟩
 
+/-- `finite-support-monotone-surjections`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_monotone_surjections.infinity_e : Statements.Models.finite_support_monotone_surjections.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.monoSurj))⟩
+
+/-- `finite-support-monotone-surjections`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_monotone_surjections.axiom_of_infinity_t : Statements.Models.finite_support_monotone_surjections.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.monoSurj))⟩
+
+/-- `finite-support-monotone-surjections`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_monotone_surjections.infinity_t : Statements.Models.finite_support_monotone_surjections.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.monoSurj))⟩
+
+/-- `finite-support-monotone-surjections`: □Intensional Choice holds, by the argument `intensional-choice-well-ordering`. -/
+theorem finite_support_monotone_surjections.necessary_intensional_choice_r : Statements.Models.finite_support_monotone_surjections.necessary_intensional_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.intensional_choice_well_ordering.necessary_intensional_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-monotone-surjections`: □Axiom of Infinity (type e) holds, by the argument `necessary-axiom-of-infinity-individuals`. -/
+theorem finite_support_monotone_surjections.necessary_axiom_of_infinity_e : Statements.Models.finite_support_monotone_surjections.necessary_axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.necessary_axiom_of_infinity_individuals.necessary_axiom_of_infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.Monoids.monoSurj))⟩
+
+/-- `finite-support-monotone-surjections`: □Axiom of Infinity (type t) holds, by the argument `necessary-axiom-of-infinity-propositions`. -/
+theorem finite_support_monotone_surjections.necessary_axiom_of_infinity_t : Statements.Models.finite_support_monotone_surjections.necessary_axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.necessary_axiom_of_infinity_propositions.necessary_axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositionsEverywhere (Classicism.Meta.Intensional.Monoids.monoSurj))⟩
+
+/-- `finite-support-monotone-surjections`: □Relational Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_monotone_surjections.necessary_relational_choice_r : Statements.Models.finite_support_monotone_surjections.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_relational_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-monotone-surjections`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_monotone_surjections.necessary_transversal_choice_r : Statements.Models.finite_support_monotone_surjections.necessary_transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
 /-- `finite-support-monotone-surjections`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_monotone_surjections.no_pure_contingency_r : Statements.Models.finite_support_monotone_surjections.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.monoSurj))⟩
@@ -2369,6 +5501,38 @@ theorem finite_support_monotone_surjections_sigma_independent_pair.mckinsey : St
 theorem finite_support_monotone_surjections_sigma_independent_pair.modal_dot_two : Statements.Models.finite_support_monotone_surjections_sigma_independent_pair.modal_dot_two :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.eventually_fixed_mckinsey_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Monoids.monoSurj_eventuallyFixed)⟩
 
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_monotone_surjections_sigma_independent_pair.infinity_e : Statements.Models.finite_support_monotone_surjections_sigma_independent_pair.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.monoSurj))⟩
+
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_monotone_surjections_sigma_independent_pair.axiom_of_infinity_t : Statements.Models.finite_support_monotone_surjections_sigma_independent_pair.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.monoSurj))⟩
+
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_monotone_surjections_sigma_independent_pair.infinity_t : Statements.Models.finite_support_monotone_surjections_sigma_independent_pair.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.monoSurj))⟩
+
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: □Intensional Choice holds, by the argument `intensional-choice-well-ordering`. -/
+theorem finite_support_monotone_surjections_sigma_independent_pair.necessary_intensional_choice_r : Statements.Models.finite_support_monotone_surjections_sigma_independent_pair.necessary_intensional_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.intensional_choice_well_ordering.necessary_intensional_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: □Axiom of Infinity (type e) holds, by the argument `necessary-axiom-of-infinity-individuals`. -/
+theorem finite_support_monotone_surjections_sigma_independent_pair.necessary_axiom_of_infinity_e : Statements.Models.finite_support_monotone_surjections_sigma_independent_pair.necessary_axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.necessary_axiom_of_infinity_individuals.necessary_axiom_of_infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.Monoids.monoSurj))⟩
+
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: □Axiom of Infinity (type t) holds, by the argument `necessary-axiom-of-infinity-propositions`. -/
+theorem finite_support_monotone_surjections_sigma_independent_pair.necessary_axiom_of_infinity_t : Statements.Models.finite_support_monotone_surjections_sigma_independent_pair.necessary_axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.necessary_axiom_of_infinity_propositions.necessary_axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositionsEverywhere (Classicism.Meta.Intensional.Monoids.monoSurj))⟩
+
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: □Relational Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_monotone_surjections_sigma_independent_pair.necessary_relational_choice_r : Statements.Models.finite_support_monotone_surjections_sigma_independent_pair.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_relational_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-monotone-surjections-sigma-independent-pair`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_monotone_surjections_sigma_independent_pair.necessary_transversal_choice_r : Statements.Models.finite_support_monotone_surjections_sigma_independent_pair.necessary_transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
 /-- `finite-support-monotone-surjections-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_monotone_surjections_sigma_independent_pair.no_pure_contingency_r : Statements.Models.finite_support_monotone_surjections_sigma_independent_pair.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.monoSurj))⟩
@@ -2389,6 +5553,14 @@ theorem finite_support_monotone_maps.axiom_of_infinity_e : Statements.Models.fin
 theorem finite_support_monotone_maps.barcan_r : Statements.Models.finite_support_monotone_maps.barcan_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.finite_support_one_object.barcan_positive.barcan_r (Classicism.Meta.Intensional.Monoids.mono) (Classicism.Map.Meets.finite_support_monotone_maps.positive_preserving)⟩
 
+/-- `finite-support-monotone-maps`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
+theorem finite_support_monotone_maps.boolean_completeness_t : Statements.Models.finite_support_monotone_maps.boolean_completeness_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.mono) (Classicism.Meta.Intensional.Monoids.mono_noLeastPinnedCover)⟩
+
+/-- `finite-support-monotone-maps`: Weakly Inextensible Comprehension fails, by `finite-support-one-object`'s argument `weakly-inextensible-comprehension`. -/
+theorem finite_support_monotone_maps.weakly_inextensible_comprehension_r : Statements.Models.finite_support_monotone_maps.weakly_inextensible_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.finite_support_one_object.weakly_inextensible_comprehension.weakly_inextensible_comprehension_r (Classicism.Meta.Intensional.Monoids.mono) (Classicism.Meta.Intensional.Monoids.mono_evensAvoidable)⟩
+
 /-- `finite-support-monotone-maps`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem finite_support_monotone_maps.modal_dot_three : Statements.Models.finite_support_monotone_maps.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Monoids.mono_crossing)⟩
@@ -2400,6 +5572,38 @@ theorem finite_support_monotone_maps.necessary_modal_dot_three : Statements.Mode
 /-- `finite-support-monotone-maps`: .2 holds, by the argument `directed-dot-two`. -/
 theorem finite_support_monotone_maps.modal_dot_two : Statements.Models.finite_support_monotone_maps.modal_dot_two :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Monoids.mono_directed)⟩
+
+/-- `finite-support-monotone-maps`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_monotone_maps.infinity_e : Statements.Models.finite_support_monotone_maps.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.mono))⟩
+
+/-- `finite-support-monotone-maps`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_monotone_maps.axiom_of_infinity_t : Statements.Models.finite_support_monotone_maps.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.mono))⟩
+
+/-- `finite-support-monotone-maps`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_monotone_maps.infinity_t : Statements.Models.finite_support_monotone_maps.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.mono))⟩
+
+/-- `finite-support-monotone-maps`: □Intensional Choice holds, by the argument `intensional-choice-well-ordering`. -/
+theorem finite_support_monotone_maps.necessary_intensional_choice_r : Statements.Models.finite_support_monotone_maps.necessary_intensional_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.intensional_choice_well_ordering.necessary_intensional_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-monotone-maps`: □Axiom of Infinity (type e) holds, by the argument `necessary-axiom-of-infinity-individuals`. -/
+theorem finite_support_monotone_maps.necessary_axiom_of_infinity_e : Statements.Models.finite_support_monotone_maps.necessary_axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.necessary_axiom_of_infinity_individuals.necessary_axiom_of_infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.Monoids.mono))⟩
+
+/-- `finite-support-monotone-maps`: □Axiom of Infinity (type t) holds, by the argument `necessary-axiom-of-infinity-propositions`. -/
+theorem finite_support_monotone_maps.necessary_axiom_of_infinity_t : Statements.Models.finite_support_monotone_maps.necessary_axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.necessary_axiom_of_infinity_propositions.necessary_axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositionsEverywhere (Classicism.Meta.Intensional.Monoids.mono))⟩
+
+/-- `finite-support-monotone-maps`: □Relational Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_monotone_maps.necessary_relational_choice_r : Statements.Models.finite_support_monotone_maps.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_relational_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-monotone-maps`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_monotone_maps.necessary_transversal_choice_r : Statements.Models.finite_support_monotone_maps.necessary_transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
 
 /-- `finite-support-monotone-maps`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_monotone_maps.no_pure_contingency_r : Statements.Models.finite_support_monotone_maps.no_pure_contingency_r :=
@@ -2429,6 +5633,14 @@ theorem finite_support_monotone_maps_sigma_top.axiom_of_infinity_e : Statements.
 theorem finite_support_monotone_maps_sigma_top.barcan_r : Statements.Models.finite_support_monotone_maps_sigma_top.barcan_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.finite_support_one_object.barcan_positive.barcan_r (Classicism.Meta.Intensional.Monoids.mono) (Classicism.Map.Meets.finite_support_monotone_maps.positive_preserving)⟩
 
+/-- `finite-support-monotone-maps-sigma-top`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
+theorem finite_support_monotone_maps_sigma_top.boolean_completeness_t : Statements.Models.finite_support_monotone_maps_sigma_top.boolean_completeness_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.mono) (Classicism.Meta.Intensional.Monoids.mono_noLeastPinnedCover)⟩
+
+/-- `finite-support-monotone-maps-sigma-top`: Weakly Inextensible Comprehension fails, by `finite-support-one-object`'s argument `weakly-inextensible-comprehension`. -/
+theorem finite_support_monotone_maps_sigma_top.weakly_inextensible_comprehension_r : Statements.Models.finite_support_monotone_maps_sigma_top.weakly_inextensible_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.finite_support_one_object.weakly_inextensible_comprehension.weakly_inextensible_comprehension_r (Classicism.Meta.Intensional.Monoids.mono) (Classicism.Meta.Intensional.Monoids.mono_evensAvoidable)⟩
+
 /-- `finite-support-monotone-maps-sigma-top`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem finite_support_monotone_maps_sigma_top.modal_dot_three : Statements.Models.finite_support_monotone_maps_sigma_top.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Monoids.mono_crossing)⟩
@@ -2440,6 +5652,38 @@ theorem finite_support_monotone_maps_sigma_top.necessary_modal_dot_three : State
 /-- `finite-support-monotone-maps-sigma-top`: .2 holds, by the argument `directed-dot-two`. -/
 theorem finite_support_monotone_maps_sigma_top.modal_dot_two : Statements.Models.finite_support_monotone_maps_sigma_top.modal_dot_two :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Monoids.mono_directed)⟩
+
+/-- `finite-support-monotone-maps-sigma-top`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_monotone_maps_sigma_top.infinity_e : Statements.Models.finite_support_monotone_maps_sigma_top.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.mono))⟩
+
+/-- `finite-support-monotone-maps-sigma-top`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_monotone_maps_sigma_top.axiom_of_infinity_t : Statements.Models.finite_support_monotone_maps_sigma_top.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.mono))⟩
+
+/-- `finite-support-monotone-maps-sigma-top`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_monotone_maps_sigma_top.infinity_t : Statements.Models.finite_support_monotone_maps_sigma_top.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.mono))⟩
+
+/-- `finite-support-monotone-maps-sigma-top`: □Intensional Choice holds, by the argument `intensional-choice-well-ordering`. -/
+theorem finite_support_monotone_maps_sigma_top.necessary_intensional_choice_r : Statements.Models.finite_support_monotone_maps_sigma_top.necessary_intensional_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.intensional_choice_well_ordering.necessary_intensional_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-monotone-maps-sigma-top`: □Axiom of Infinity (type e) holds, by the argument `necessary-axiom-of-infinity-individuals`. -/
+theorem finite_support_monotone_maps_sigma_top.necessary_axiom_of_infinity_e : Statements.Models.finite_support_monotone_maps_sigma_top.necessary_axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.necessary_axiom_of_infinity_individuals.necessary_axiom_of_infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.Monoids.mono))⟩
+
+/-- `finite-support-monotone-maps-sigma-top`: □Axiom of Infinity (type t) holds, by the argument `necessary-axiom-of-infinity-propositions`. -/
+theorem finite_support_monotone_maps_sigma_top.necessary_axiom_of_infinity_t : Statements.Models.finite_support_monotone_maps_sigma_top.necessary_axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.necessary_axiom_of_infinity_propositions.necessary_axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositionsEverywhere (Classicism.Meta.Intensional.Monoids.mono))⟩
+
+/-- `finite-support-monotone-maps-sigma-top`: □Relational Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_monotone_maps_sigma_top.necessary_relational_choice_r : Statements.Models.finite_support_monotone_maps_sigma_top.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_relational_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-monotone-maps-sigma-top`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_monotone_maps_sigma_top.necessary_transversal_choice_r : Statements.Models.finite_support_monotone_maps_sigma_top.necessary_transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
 
 /-- `finite-support-monotone-maps-sigma-top`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_monotone_maps_sigma_top.no_pure_contingency_r : Statements.Models.finite_support_monotone_maps_sigma_top.no_pure_contingency_r :=
@@ -2477,6 +5721,14 @@ theorem finite_support_monotone_maps_sigma_independent_pair.axiom_of_infinity_e 
 theorem finite_support_monotone_maps_sigma_independent_pair.barcan_r : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.barcan_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.finite_support_one_object.barcan_positive.barcan_r (Classicism.Meta.Intensional.Monoids.mono) (Classicism.Map.Meets.finite_support_monotone_maps.positive_preserving)⟩
 
+/-- `finite-support-monotone-maps-sigma-independent-pair`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
+theorem finite_support_monotone_maps_sigma_independent_pair.boolean_completeness_t : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.boolean_completeness_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.mono) (Classicism.Meta.Intensional.Monoids.mono_noLeastPinnedCover)⟩
+
+/-- `finite-support-monotone-maps-sigma-independent-pair`: Weakly Inextensible Comprehension fails, by `finite-support-one-object`'s argument `weakly-inextensible-comprehension`. -/
+theorem finite_support_monotone_maps_sigma_independent_pair.weakly_inextensible_comprehension_r : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.weakly_inextensible_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.finite_support_one_object.weakly_inextensible_comprehension.weakly_inextensible_comprehension_r (Classicism.Meta.Intensional.Monoids.mono) (Classicism.Meta.Intensional.Monoids.mono_evensAvoidable)⟩
+
 /-- `finite-support-monotone-maps-sigma-independent-pair`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem finite_support_monotone_maps_sigma_independent_pair.modal_dot_three : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Monoids.mono_crossing)⟩
@@ -2488,6 +5740,38 @@ theorem finite_support_monotone_maps_sigma_independent_pair.necessary_modal_dot_
 /-- `finite-support-monotone-maps-sigma-independent-pair`: .2 holds, by the argument `directed-dot-two`. -/
 theorem finite_support_monotone_maps_sigma_independent_pair.modal_dot_two : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.modal_dot_two :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Monoids.mono_directed)⟩
+
+/-- `finite-support-monotone-maps-sigma-independent-pair`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_monotone_maps_sigma_independent_pair.infinity_e : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.mono))⟩
+
+/-- `finite-support-monotone-maps-sigma-independent-pair`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_monotone_maps_sigma_independent_pair.axiom_of_infinity_t : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.mono))⟩
+
+/-- `finite-support-monotone-maps-sigma-independent-pair`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_monotone_maps_sigma_independent_pair.infinity_t : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.mono))⟩
+
+/-- `finite-support-monotone-maps-sigma-independent-pair`: □Intensional Choice holds, by the argument `intensional-choice-well-ordering`. -/
+theorem finite_support_monotone_maps_sigma_independent_pair.necessary_intensional_choice_r : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.necessary_intensional_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.intensional_choice_well_ordering.necessary_intensional_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-monotone-maps-sigma-independent-pair`: □Axiom of Infinity (type e) holds, by the argument `necessary-axiom-of-infinity-individuals`. -/
+theorem finite_support_monotone_maps_sigma_independent_pair.necessary_axiom_of_infinity_e : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.necessary_axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.necessary_axiom_of_infinity_individuals.necessary_axiom_of_infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.Monoids.mono))⟩
+
+/-- `finite-support-monotone-maps-sigma-independent-pair`: □Axiom of Infinity (type t) holds, by the argument `necessary-axiom-of-infinity-propositions`. -/
+theorem finite_support_monotone_maps_sigma_independent_pair.necessary_axiom_of_infinity_t : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.necessary_axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.necessary_axiom_of_infinity_propositions.necessary_axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositionsEverywhere (Classicism.Meta.Intensional.Monoids.mono))⟩
+
+/-- `finite-support-monotone-maps-sigma-independent-pair`: □Relational Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_monotone_maps_sigma_independent_pair.necessary_relational_choice_r : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_relational_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-monotone-maps-sigma-independent-pair`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_monotone_maps_sigma_independent_pair.necessary_transversal_choice_r : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.necessary_transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
 
 /-- `finite-support-monotone-maps-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_monotone_maps_sigma_independent_pair.no_pure_contingency_r : Statements.Models.finite_support_monotone_maps_sigma_independent_pair.no_pure_contingency_r :=
@@ -2521,6 +5805,10 @@ theorem finite_support_identity_or_collapse.atomicity_t : Statements.Models.fini
 theorem finite_support_identity_or_collapse.barcan_r : Statements.Models.finite_support_identity_or_collapse.barcan_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.finite_support_one_object.barcan_positive.barcan_r (Classicism.Meta.Intensional.Monoids.mono01) (Classicism.Map.Meets.finite_support_identity_or_collapse.positive_preserving)⟩
 
+/-- `finite-support-identity-or-collapse`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
+theorem finite_support_identity_or_collapse.boolean_completeness_t : Statements.Models.finite_support_identity_or_collapse.boolean_completeness_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.mono01) (Classicism.Meta.Intensional.Monoids.mono01_noLeastPinnedCover)⟩
+
 /-- `finite-support-identity-or-collapse`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem finite_support_identity_or_collapse.modal_dot_three : Statements.Models.finite_support_identity_or_collapse.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Monoids.mono01_crossing)⟩
@@ -2532,6 +5820,38 @@ theorem finite_support_identity_or_collapse.necessary_modal_dot_three : Statemen
 /-- `finite-support-identity-or-collapse`: .2 holds, by the argument `directed-dot-two`. -/
 theorem finite_support_identity_or_collapse.modal_dot_two : Statements.Models.finite_support_identity_or_collapse.modal_dot_two :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Monoids.mono01_directed)⟩
+
+/-- `finite-support-identity-or-collapse`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_identity_or_collapse.infinity_e : Statements.Models.finite_support_identity_or_collapse.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.mono01))⟩
+
+/-- `finite-support-identity-or-collapse`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_identity_or_collapse.axiom_of_infinity_t : Statements.Models.finite_support_identity_or_collapse.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.mono01))⟩
+
+/-- `finite-support-identity-or-collapse`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_identity_or_collapse.infinity_t : Statements.Models.finite_support_identity_or_collapse.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.mono01))⟩
+
+/-- `finite-support-identity-or-collapse`: □Intensional Choice holds, by the argument `intensional-choice-well-ordering`. -/
+theorem finite_support_identity_or_collapse.necessary_intensional_choice_r : Statements.Models.finite_support_identity_or_collapse.necessary_intensional_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.intensional_choice_well_ordering.necessary_intensional_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-identity-or-collapse`: □Axiom of Infinity (type e) holds, by the argument `necessary-axiom-of-infinity-individuals`. -/
+theorem finite_support_identity_or_collapse.necessary_axiom_of_infinity_e : Statements.Models.finite_support_identity_or_collapse.necessary_axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.necessary_axiom_of_infinity_individuals.necessary_axiom_of_infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.Monoids.mono01))⟩
+
+/-- `finite-support-identity-or-collapse`: □Axiom of Infinity (type t) holds, by the argument `necessary-axiom-of-infinity-propositions`. -/
+theorem finite_support_identity_or_collapse.necessary_axiom_of_infinity_t : Statements.Models.finite_support_identity_or_collapse.necessary_axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.necessary_axiom_of_infinity_propositions.necessary_axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositionsEverywhere (Classicism.Meta.Intensional.Monoids.mono01))⟩
+
+/-- `finite-support-identity-or-collapse`: □Relational Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_identity_or_collapse.necessary_relational_choice_r : Statements.Models.finite_support_identity_or_collapse.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_relational_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-identity-or-collapse`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_identity_or_collapse.necessary_transversal_choice_r : Statements.Models.finite_support_identity_or_collapse.necessary_transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
 
 /-- `finite-support-identity-or-collapse`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_identity_or_collapse.no_pure_contingency_r : Statements.Models.finite_support_identity_or_collapse.no_pure_contingency_r :=
@@ -2577,6 +5897,10 @@ theorem finite_support_identity_or_collapse_sigma_true_atom.atomicity_t : Statem
 theorem finite_support_identity_or_collapse_sigma_true_atom.barcan_r : Statements.Models.finite_support_identity_or_collapse_sigma_true_atom.barcan_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.finite_support_one_object.barcan_positive.barcan_r (Classicism.Meta.Intensional.Monoids.mono01) (Classicism.Map.Meets.finite_support_identity_or_collapse.positive_preserving)⟩
 
+/-- `finite-support-identity-or-collapse-sigma-true-atom`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
+theorem finite_support_identity_or_collapse_sigma_true_atom.boolean_completeness_t : Statements.Models.finite_support_identity_or_collapse_sigma_true_atom.boolean_completeness_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.mono01) (Classicism.Meta.Intensional.Monoids.mono01_noLeastPinnedCover)⟩
+
 /-- `finite-support-identity-or-collapse-sigma-true-atom`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem finite_support_identity_or_collapse_sigma_true_atom.modal_dot_three : Statements.Models.finite_support_identity_or_collapse_sigma_true_atom.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Monoids.mono01_crossing)⟩
@@ -2588,6 +5912,38 @@ theorem finite_support_identity_or_collapse_sigma_true_atom.necessary_modal_dot_
 /-- `finite-support-identity-or-collapse-sigma-true-atom`: .2 holds, by the argument `directed-dot-two`. -/
 theorem finite_support_identity_or_collapse_sigma_true_atom.modal_dot_two : Statements.Models.finite_support_identity_or_collapse_sigma_true_atom.modal_dot_two :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Monoids.mono01_directed)⟩
+
+/-- `finite-support-identity-or-collapse-sigma-true-atom`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_identity_or_collapse_sigma_true_atom.infinity_e : Statements.Models.finite_support_identity_or_collapse_sigma_true_atom.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.mono01))⟩
+
+/-- `finite-support-identity-or-collapse-sigma-true-atom`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_identity_or_collapse_sigma_true_atom.axiom_of_infinity_t : Statements.Models.finite_support_identity_or_collapse_sigma_true_atom.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.mono01))⟩
+
+/-- `finite-support-identity-or-collapse-sigma-true-atom`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_identity_or_collapse_sigma_true_atom.infinity_t : Statements.Models.finite_support_identity_or_collapse_sigma_true_atom.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.mono01))⟩
+
+/-- `finite-support-identity-or-collapse-sigma-true-atom`: □Intensional Choice holds, by the argument `intensional-choice-well-ordering`. -/
+theorem finite_support_identity_or_collapse_sigma_true_atom.necessary_intensional_choice_r : Statements.Models.finite_support_identity_or_collapse_sigma_true_atom.necessary_intensional_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.intensional_choice_well_ordering.necessary_intensional_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-identity-or-collapse-sigma-true-atom`: □Axiom of Infinity (type e) holds, by the argument `necessary-axiom-of-infinity-individuals`. -/
+theorem finite_support_identity_or_collapse_sigma_true_atom.necessary_axiom_of_infinity_e : Statements.Models.finite_support_identity_or_collapse_sigma_true_atom.necessary_axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.necessary_axiom_of_infinity_individuals.necessary_axiom_of_infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.Monoids.mono01))⟩
+
+/-- `finite-support-identity-or-collapse-sigma-true-atom`: □Axiom of Infinity (type t) holds, by the argument `necessary-axiom-of-infinity-propositions`. -/
+theorem finite_support_identity_or_collapse_sigma_true_atom.necessary_axiom_of_infinity_t : Statements.Models.finite_support_identity_or_collapse_sigma_true_atom.necessary_axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.necessary_axiom_of_infinity_propositions.necessary_axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositionsEverywhere (Classicism.Meta.Intensional.Monoids.mono01))⟩
+
+/-- `finite-support-identity-or-collapse-sigma-true-atom`: □Relational Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_identity_or_collapse_sigma_true_atom.necessary_relational_choice_r : Statements.Models.finite_support_identity_or_collapse_sigma_true_atom.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_relational_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-identity-or-collapse-sigma-true-atom`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_identity_or_collapse_sigma_true_atom.necessary_transversal_choice_r : Statements.Models.finite_support_identity_or_collapse_sigma_true_atom.necessary_transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
 
 /-- `finite-support-identity-or-collapse-sigma-true-atom`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_identity_or_collapse_sigma_true_atom.no_pure_contingency_r : Statements.Models.finite_support_identity_or_collapse_sigma_true_atom.no_pure_contingency_r :=
@@ -2625,6 +5981,10 @@ theorem finite_support_identity_or_collapse_sigma_independent_pair.atomicity_t :
 theorem finite_support_identity_or_collapse_sigma_independent_pair.barcan_r : Statements.Models.finite_support_identity_or_collapse_sigma_independent_pair.barcan_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.finite_support_one_object.barcan_positive.barcan_r (Classicism.Meta.Intensional.Monoids.mono01) (Classicism.Map.Meets.finite_support_identity_or_collapse.positive_preserving)⟩
 
+/-- `finite-support-identity-or-collapse-sigma-independent-pair`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
+theorem finite_support_identity_or_collapse_sigma_independent_pair.boolean_completeness_t : Statements.Models.finite_support_identity_or_collapse_sigma_independent_pair.boolean_completeness_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.mono01) (Classicism.Meta.Intensional.Monoids.mono01_noLeastPinnedCover)⟩
+
 /-- `finite-support-identity-or-collapse-sigma-independent-pair`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem finite_support_identity_or_collapse_sigma_independent_pair.modal_dot_three : Statements.Models.finite_support_identity_or_collapse_sigma_independent_pair.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Monoids.mono01_crossing)⟩
@@ -2636,6 +5996,38 @@ theorem finite_support_identity_or_collapse_sigma_independent_pair.necessary_mod
 /-- `finite-support-identity-or-collapse-sigma-independent-pair`: .2 holds, by the argument `directed-dot-two`. -/
 theorem finite_support_identity_or_collapse_sigma_independent_pair.modal_dot_two : Statements.Models.finite_support_identity_or_collapse_sigma_independent_pair.modal_dot_two :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Monoids.mono01_directed)⟩
+
+/-- `finite-support-identity-or-collapse-sigma-independent-pair`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_identity_or_collapse_sigma_independent_pair.infinity_e : Statements.Models.finite_support_identity_or_collapse_sigma_independent_pair.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.mono01))⟩
+
+/-- `finite-support-identity-or-collapse-sigma-independent-pair`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_identity_or_collapse_sigma_independent_pair.axiom_of_infinity_t : Statements.Models.finite_support_identity_or_collapse_sigma_independent_pair.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.mono01))⟩
+
+/-- `finite-support-identity-or-collapse-sigma-independent-pair`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_identity_or_collapse_sigma_independent_pair.infinity_t : Statements.Models.finite_support_identity_or_collapse_sigma_independent_pair.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.mono01))⟩
+
+/-- `finite-support-identity-or-collapse-sigma-independent-pair`: □Intensional Choice holds, by the argument `intensional-choice-well-ordering`. -/
+theorem finite_support_identity_or_collapse_sigma_independent_pair.necessary_intensional_choice_r : Statements.Models.finite_support_identity_or_collapse_sigma_independent_pair.necessary_intensional_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.intensional_choice_well_ordering.necessary_intensional_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-identity-or-collapse-sigma-independent-pair`: □Axiom of Infinity (type e) holds, by the argument `necessary-axiom-of-infinity-individuals`. -/
+theorem finite_support_identity_or_collapse_sigma_independent_pair.necessary_axiom_of_infinity_e : Statements.Models.finite_support_identity_or_collapse_sigma_independent_pair.necessary_axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.necessary_axiom_of_infinity_individuals.necessary_axiom_of_infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.Monoids.mono01))⟩
+
+/-- `finite-support-identity-or-collapse-sigma-independent-pair`: □Axiom of Infinity (type t) holds, by the argument `necessary-axiom-of-infinity-propositions`. -/
+theorem finite_support_identity_or_collapse_sigma_independent_pair.necessary_axiom_of_infinity_t : Statements.Models.finite_support_identity_or_collapse_sigma_independent_pair.necessary_axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.necessary_axiom_of_infinity_propositions.necessary_axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositionsEverywhere (Classicism.Meta.Intensional.Monoids.mono01))⟩
+
+/-- `finite-support-identity-or-collapse-sigma-independent-pair`: □Relational Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_identity_or_collapse_sigma_independent_pair.necessary_relational_choice_r : Statements.Models.finite_support_identity_or_collapse_sigma_independent_pair.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_relational_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-identity-or-collapse-sigma-independent-pair`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_identity_or_collapse_sigma_independent_pair.necessary_transversal_choice_r : Statements.Models.finite_support_identity_or_collapse_sigma_independent_pair.necessary_transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.mono01)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
 
 /-- `finite-support-identity-or-collapse-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_identity_or_collapse_sigma_independent_pair.no_pure_contingency_r : Statements.Models.finite_support_identity_or_collapse_sigma_independent_pair.no_pure_contingency_r :=
@@ -2688,6 +6080,38 @@ theorem finite_support_identity_or_collapse_surjections.mckinsey : Statements.Mo
 /-- `finite-support-identity-or-collapse-surjections`: .2 holds, by the argument `eventually-fixed-mckinsey-dot-two`. -/
 theorem finite_support_identity_or_collapse_surjections.modal_dot_two : Statements.Models.finite_support_identity_or_collapse_surjections.modal_dot_two :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.eventually_fixed_mckinsey_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Monoids.monoSurj01_eventuallyFixed)⟩
+
+/-- `finite-support-identity-or-collapse-surjections`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_identity_or_collapse_surjections.infinity_e : Statements.Models.finite_support_identity_or_collapse_surjections.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.monoSurj01))⟩
+
+/-- `finite-support-identity-or-collapse-surjections`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_identity_or_collapse_surjections.axiom_of_infinity_t : Statements.Models.finite_support_identity_or_collapse_surjections.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.monoSurj01))⟩
+
+/-- `finite-support-identity-or-collapse-surjections`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_identity_or_collapse_surjections.infinity_t : Statements.Models.finite_support_identity_or_collapse_surjections.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.monoSurj01))⟩
+
+/-- `finite-support-identity-or-collapse-surjections`: □Intensional Choice holds, by the argument `intensional-choice-well-ordering`. -/
+theorem finite_support_identity_or_collapse_surjections.necessary_intensional_choice_r : Statements.Models.finite_support_identity_or_collapse_surjections.necessary_intensional_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.intensional_choice_well_ordering.necessary_intensional_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-identity-or-collapse-surjections`: □Axiom of Infinity (type e) holds, by the argument `necessary-axiom-of-infinity-individuals`. -/
+theorem finite_support_identity_or_collapse_surjections.necessary_axiom_of_infinity_e : Statements.Models.finite_support_identity_or_collapse_surjections.necessary_axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.necessary_axiom_of_infinity_individuals.necessary_axiom_of_infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.Monoids.monoSurj01))⟩
+
+/-- `finite-support-identity-or-collapse-surjections`: □Axiom of Infinity (type t) holds, by the argument `necessary-axiom-of-infinity-propositions`. -/
+theorem finite_support_identity_or_collapse_surjections.necessary_axiom_of_infinity_t : Statements.Models.finite_support_identity_or_collapse_surjections.necessary_axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.necessary_axiom_of_infinity_propositions.necessary_axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositionsEverywhere (Classicism.Meta.Intensional.Monoids.monoSurj01))⟩
+
+/-- `finite-support-identity-or-collapse-surjections`: □Relational Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_identity_or_collapse_surjections.necessary_relational_choice_r : Statements.Models.finite_support_identity_or_collapse_surjections.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_relational_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-identity-or-collapse-surjections`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_identity_or_collapse_surjections.necessary_transversal_choice_r : Statements.Models.finite_support_identity_or_collapse_surjections.necessary_transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
 
 /-- `finite-support-identity-or-collapse-surjections`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_identity_or_collapse_surjections.no_pure_contingency_r : Statements.Models.finite_support_identity_or_collapse_surjections.no_pure_contingency_r :=
@@ -2753,6 +6177,38 @@ theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.mckinsey
 theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.modal_dot_two : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.modal_dot_two :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.eventually_fixed_mckinsey_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Monoids.monoSurj01_eventuallyFixed)⟩
 
+/-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.infinity_e : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.monoSurj01))⟩
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.axiom_of_infinity_t : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.monoSurj01))⟩
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.infinity_t : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.monoSurj01))⟩
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: □Intensional Choice holds, by the argument `intensional-choice-well-ordering`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.necessary_intensional_choice_r : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.necessary_intensional_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.intensional_choice_well_ordering.necessary_intensional_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: □Axiom of Infinity (type e) holds, by the argument `necessary-axiom-of-infinity-individuals`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.necessary_axiom_of_infinity_e : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.necessary_axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.necessary_axiom_of_infinity_individuals.necessary_axiom_of_infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.Monoids.monoSurj01))⟩
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: □Axiom of Infinity (type t) holds, by the argument `necessary-axiom-of-infinity-propositions`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.necessary_axiom_of_infinity_t : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.necessary_axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.necessary_axiom_of_infinity_propositions.necessary_axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositionsEverywhere (Classicism.Meta.Intensional.Monoids.monoSurj01))⟩
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: □Relational Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.necessary_relational_choice_r : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_relational_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.necessary_transversal_choice_r : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.necessary_transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
 /-- `finite-support-identity-or-collapse-surjections-sigma-true-atom`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_identity_or_collapse_surjections_sigma_true_atom.no_pure_contingency_r : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_true_atom.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.monoSurj01))⟩
@@ -2809,6 +6265,38 @@ theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.m
 theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.modal_dot_two : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.modal_dot_two :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.eventually_fixed_mckinsey_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Monoids.monoSurj01_eventuallyFixed)⟩
 
+/-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.infinity_e : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.monoSurj01))⟩
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.axiom_of_infinity_t : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.monoSurj01))⟩
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.infinity_t : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.monoSurj01))⟩
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: □Intensional Choice holds, by the argument `intensional-choice-well-ordering`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.necessary_intensional_choice_r : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.necessary_intensional_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.intensional_choice_well_ordering.necessary_intensional_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: □Axiom of Infinity (type e) holds, by the argument `necessary-axiom-of-infinity-individuals`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.necessary_axiom_of_infinity_e : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.necessary_axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.necessary_axiom_of_infinity_individuals.necessary_axiom_of_infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.Monoids.monoSurj01))⟩
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: □Axiom of Infinity (type t) holds, by the argument `necessary-axiom-of-infinity-propositions`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.necessary_axiom_of_infinity_t : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.necessary_axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.necessary_axiom_of_infinity_propositions.necessary_axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositionsEverywhere (Classicism.Meta.Intensional.Monoids.monoSurj01))⟩
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: □Relational Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.necessary_relational_choice_r : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_relational_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.necessary_transversal_choice_r : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.necessary_transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
 /-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.no_pure_contingency_r : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.monoSurj01))⟩
@@ -2820,6 +6308,22 @@ theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.g
 /-- `finite-support-identity-or-collapse-surjections-sigma-independent-pair`: Transversal Choice holds, by the argument `transversal-choice-extensionally-full`. -/
 theorem finite_support_identity_or_collapse_surjections_sigma_independent_pair.transversal_choice_r : Statements.Models.finite_support_identity_or_collapse_surjections_sigma_independent_pair.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01), Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.monoSurj01)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
+
+/-- `finite-support-truncations`: Tame Rigidity holds, by `finite-support-one-object`'s argument `tame-rigidity`. -/
+theorem finite_support_truncations.tame_rigidity_r : Statements.Models.finite_support_truncations.tame_rigidity_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.finite_support_one_object.tame_rigidity.tame_rigidity_r (Classicism.Meta.Intensional.Monoids.truncs) (Classicism.Meta.Intensional.Monoids.truncs_arrowsFinitelyDetermined)⟩
+
+/-- `finite-support-truncations`: Axiom of Infinity (type e) holds, by `finite-support-one-object`'s argument `axiom-of-infinity`. -/
+theorem finite_support_truncations.axiom_of_infinity_e : Statements.Models.finite_support_truncations.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.finite_support_one_object.axiom_of_infinity.axiom_of_infinity_e (Classicism.Meta.Intensional.Monoids.truncs) ⟩
+
+/-- `finite-support-truncations`: Atomicity holds, by `finite-support-one-object`'s argument `atomicity`. -/
+theorem finite_support_truncations.atomicity_r : Statements.Models.finite_support_truncations.atomicity_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.finite_support_one_object.atomicity.atomicity_r (Classicism.Meta.Intensional.Monoids.truncs) (Classicism.Meta.Intensional.MonoidModel.pinnedAtoms_of_singletons Classicism.Meta.Intensional.Monoids.Truncs.singletons)⟩
+
+/-- `finite-support-truncations`: Weakly Inextensible Comprehension fails, by `finite-support-one-object`'s argument `weakly-inextensible-comprehension`. -/
+theorem finite_support_truncations.weakly_inextensible_comprehension_r : Statements.Models.finite_support_truncations.weakly_inextensible_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.finite_support_one_object.weakly_inextensible_comprehension.weakly_inextensible_comprehension_r (Classicism.Meta.Intensional.Monoids.truncs) (Classicism.Meta.Intensional.Monoids.truncs_evensAvoidable)⟩
 
 /-- `finite-support-truncations`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem finite_support_truncations.modal_dot_three : Statements.Models.finite_support_truncations.modal_dot_three :=
@@ -2836,6 +6340,38 @@ theorem finite_support_truncations.mckinsey : Statements.Models.finite_support_t
 /-- `finite-support-truncations`: .2 holds, by the argument `eventually-fixed-mckinsey-dot-two`. -/
 theorem finite_support_truncations.modal_dot_two : Statements.Models.finite_support_truncations.modal_dot_two :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.eventually_fixed_mckinsey_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Monoids.truncs_eventuallyFixed)⟩
+
+/-- `finite-support-truncations`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_truncations.infinity_e : Statements.Models.finite_support_truncations.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.truncs))⟩
+
+/-- `finite-support-truncations`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_truncations.axiom_of_infinity_t : Statements.Models.finite_support_truncations.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.truncs))⟩
+
+/-- `finite-support-truncations`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_truncations.infinity_t : Statements.Models.finite_support_truncations.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.truncs))⟩
+
+/-- `finite-support-truncations`: □Intensional Choice holds, by the argument `intensional-choice-well-ordering`. -/
+theorem finite_support_truncations.necessary_intensional_choice_r : Statements.Models.finite_support_truncations.necessary_intensional_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.intensional_choice_well_ordering.necessary_intensional_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-truncations`: □Axiom of Infinity (type e) holds, by the argument `necessary-axiom-of-infinity-individuals`. -/
+theorem finite_support_truncations.necessary_axiom_of_infinity_e : Statements.Models.finite_support_truncations.necessary_axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.necessary_axiom_of_infinity_individuals.necessary_axiom_of_infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.Monoids.truncs))⟩
+
+/-- `finite-support-truncations`: □Axiom of Infinity (type t) holds, by the argument `necessary-axiom-of-infinity-propositions`. -/
+theorem finite_support_truncations.necessary_axiom_of_infinity_t : Statements.Models.finite_support_truncations.necessary_axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.necessary_axiom_of_infinity_propositions.necessary_axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositionsEverywhere (Classicism.Meta.Intensional.Monoids.truncs))⟩
+
+/-- `finite-support-truncations`: □Relational Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_truncations.necessary_relational_choice_r : Statements.Models.finite_support_truncations.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_relational_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-truncations`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_truncations.necessary_transversal_choice_r : Statements.Models.finite_support_truncations.necessary_transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
 
 /-- `finite-support-truncations`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_truncations.no_pure_contingency_r : Statements.Models.finite_support_truncations.no_pure_contingency_r :=
@@ -2865,6 +6401,26 @@ theorem finite_support_truncations_sigma_independent_pair.actuality : Statements
 theorem finite_support_truncations_sigma_independent_pair.boolean_completeness_r : Statements.Models.finite_support_truncations_sigma_independent_pair.boolean_completeness_r :=
   Classicism.Map.Models.finite_support_truncations.boolean_completeness_r
 
+/-- `finite-support-truncations-sigma-independent-pair`: Tame Rigidity holds, by `finite-support-one-object`'s argument `tame-rigidity`. -/
+theorem finite_support_truncations_sigma_independent_pair.tame_rigidity_r : Statements.Models.finite_support_truncations_sigma_independent_pair.tame_rigidity_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.finite_support_one_object.tame_rigidity.tame_rigidity_r (Classicism.Meta.Intensional.Monoids.truncs) (Classicism.Meta.Intensional.Monoids.truncs_arrowsFinitelyDetermined)⟩
+
+/-- `finite-support-truncations-sigma-independent-pair`: Axiom of Infinity (type e) holds, by `finite-support-one-object`'s argument `axiom-of-infinity`. -/
+theorem finite_support_truncations_sigma_independent_pair.axiom_of_infinity_e : Statements.Models.finite_support_truncations_sigma_independent_pair.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.finite_support_one_object.axiom_of_infinity.axiom_of_infinity_e (Classicism.Meta.Intensional.Monoids.truncs) ⟩
+
+/-- `finite-support-truncations-sigma-independent-pair`: Atomicity holds, by `finite-support-one-object`'s argument `atomicity`. -/
+theorem finite_support_truncations_sigma_independent_pair.atomicity_r : Statements.Models.finite_support_truncations_sigma_independent_pair.atomicity_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.finite_support_one_object.atomicity.atomicity_r (Classicism.Meta.Intensional.Monoids.truncs) (Classicism.Meta.Intensional.MonoidModel.pinnedAtoms_of_singletons Classicism.Meta.Intensional.Monoids.Truncs.singletons)⟩
+
+/-- `finite-support-truncations-sigma-independent-pair`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
+theorem finite_support_truncations_sigma_independent_pair.boolean_completeness_t : Statements.Models.finite_support_truncations_sigma_independent_pair.boolean_completeness_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.truncs) (Classicism.Meta.Intensional.Monoids.truncs_noLeastPinnedCover)⟩
+
+/-- `finite-support-truncations-sigma-independent-pair`: Weakly Inextensible Comprehension fails, by `finite-support-one-object`'s argument `weakly-inextensible-comprehension`. -/
+theorem finite_support_truncations_sigma_independent_pair.weakly_inextensible_comprehension_r : Statements.Models.finite_support_truncations_sigma_independent_pair.weakly_inextensible_comprehension_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.finite_support_one_object.weakly_inextensible_comprehension.weakly_inextensible_comprehension_r (Classicism.Meta.Intensional.Monoids.truncs) (Classicism.Meta.Intensional.Monoids.truncs_evensAvoidable)⟩
+
 /-- `finite-support-truncations-sigma-independent-pair`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem finite_support_truncations_sigma_independent_pair.modal_dot_three : Statements.Models.finite_support_truncations_sigma_independent_pair.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.comparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Monoids.truncs_comparable)⟩
@@ -2880,6 +6436,38 @@ theorem finite_support_truncations_sigma_independent_pair.mckinsey : Statements.
 /-- `finite-support-truncations-sigma-independent-pair`: .2 holds, by the argument `eventually-fixed-mckinsey-dot-two`. -/
 theorem finite_support_truncations_sigma_independent_pair.modal_dot_two : Statements.Models.finite_support_truncations_sigma_independent_pair.modal_dot_two :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.eventually_fixed_mckinsey_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Monoids.truncs_eventuallyFixed)⟩
+
+/-- `finite-support-truncations-sigma-independent-pair`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_truncations_sigma_independent_pair.infinity_e : Statements.Models.finite_support_truncations_sigma_independent_pair.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.truncs))⟩
+
+/-- `finite-support-truncations-sigma-independent-pair`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_truncations_sigma_independent_pair.axiom_of_infinity_t : Statements.Models.finite_support_truncations_sigma_independent_pair.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.truncs))⟩
+
+/-- `finite-support-truncations-sigma-independent-pair`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_truncations_sigma_independent_pair.infinity_t : Statements.Models.finite_support_truncations_sigma_independent_pair.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.truncs))⟩
+
+/-- `finite-support-truncations-sigma-independent-pair`: □Intensional Choice holds, by the argument `intensional-choice-well-ordering`. -/
+theorem finite_support_truncations_sigma_independent_pair.necessary_intensional_choice_r : Statements.Models.finite_support_truncations_sigma_independent_pair.necessary_intensional_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.intensional_choice_well_ordering.necessary_intensional_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-truncations-sigma-independent-pair`: □Axiom of Infinity (type e) holds, by the argument `necessary-axiom-of-infinity-individuals`. -/
+theorem finite_support_truncations_sigma_independent_pair.necessary_axiom_of_infinity_e : Statements.Models.finite_support_truncations_sigma_independent_pair.necessary_axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.necessary_axiom_of_infinity_individuals.necessary_axiom_of_infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.Monoids.truncs))⟩
+
+/-- `finite-support-truncations-sigma-independent-pair`: □Axiom of Infinity (type t) holds, by the argument `necessary-axiom-of-infinity-propositions`. -/
+theorem finite_support_truncations_sigma_independent_pair.necessary_axiom_of_infinity_t : Statements.Models.finite_support_truncations_sigma_independent_pair.necessary_axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.necessary_axiom_of_infinity_propositions.necessary_axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositionsEverywhere (Classicism.Meta.Intensional.Monoids.truncs))⟩
+
+/-- `finite-support-truncations-sigma-independent-pair`: □Relational Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_truncations_sigma_independent_pair.necessary_relational_choice_r : Statements.Models.finite_support_truncations_sigma_independent_pair.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_relational_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-truncations-sigma-independent-pair`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_truncations_sigma_independent_pair.necessary_transversal_choice_r : Statements.Models.finite_support_truncations_sigma_independent_pair.necessary_transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.truncs)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
 
 /-- `finite-support-truncations-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_truncations_sigma_independent_pair.no_pure_contingency_r : Statements.Models.finite_support_truncations_sigma_independent_pair.no_pure_contingency_r :=
@@ -2905,6 +6493,14 @@ theorem finite_support_dyadic_roundings.axiom_of_infinity_e : Statements.Models.
 theorem finite_support_dyadic_roundings.actuality : Statements.Models.finite_support_dyadic_roundings.actuality :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.finite_support_one_object.actual_world.actuality (Classicism.Meta.Intensional.Monoids.pow2) (Classicism.Meta.Intensional.MonoidModel.actualWorldPinned_of_onePinned _ Classicism.Meta.Intensional.Monoids.Pow2.onePinned)⟩
 
+/-- `finite-support-dyadic-roundings`: Atomicity holds, by `finite-support-one-object`'s argument `atomicity`. -/
+theorem finite_support_dyadic_roundings.atomicity_r : Statements.Models.finite_support_dyadic_roundings.atomicity_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.finite_support_one_object.atomicity.atomicity_r (Classicism.Meta.Intensional.Monoids.pow2) (Classicism.Meta.Intensional.MonoidModel.pinnedAtoms_of_singletons Classicism.Meta.Intensional.Monoids.Pow2.singletons)⟩
+
+/-- `finite-support-dyadic-roundings`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
+theorem finite_support_dyadic_roundings.boolean_completeness_t : Statements.Models.finite_support_dyadic_roundings.boolean_completeness_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.pow2) (Classicism.Meta.Intensional.Monoids.pow2_noLeastPinnedCover)⟩
+
 /-- `finite-support-dyadic-roundings`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem finite_support_dyadic_roundings.modal_dot_three : Statements.Models.finite_support_dyadic_roundings.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.comparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Monoids.pow2_comparable)⟩
@@ -2920,6 +6516,38 @@ theorem finite_support_dyadic_roundings.mckinsey : Statements.Models.finite_supp
 /-- `finite-support-dyadic-roundings`: .2 holds, by the argument `eventually-fixed-mckinsey-dot-two`. -/
 theorem finite_support_dyadic_roundings.modal_dot_two : Statements.Models.finite_support_dyadic_roundings.modal_dot_two :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.eventually_fixed_mckinsey_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Monoids.pow2_eventuallyFixed)⟩
+
+/-- `finite-support-dyadic-roundings`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_dyadic_roundings.infinity_e : Statements.Models.finite_support_dyadic_roundings.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.pow2))⟩
+
+/-- `finite-support-dyadic-roundings`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_dyadic_roundings.axiom_of_infinity_t : Statements.Models.finite_support_dyadic_roundings.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.pow2))⟩
+
+/-- `finite-support-dyadic-roundings`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_dyadic_roundings.infinity_t : Statements.Models.finite_support_dyadic_roundings.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.pow2))⟩
+
+/-- `finite-support-dyadic-roundings`: □Intensional Choice holds, by the argument `intensional-choice-well-ordering`. -/
+theorem finite_support_dyadic_roundings.necessary_intensional_choice_r : Statements.Models.finite_support_dyadic_roundings.necessary_intensional_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.intensional_choice_well_ordering.necessary_intensional_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-dyadic-roundings`: □Axiom of Infinity (type e) holds, by the argument `necessary-axiom-of-infinity-individuals`. -/
+theorem finite_support_dyadic_roundings.necessary_axiom_of_infinity_e : Statements.Models.finite_support_dyadic_roundings.necessary_axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.necessary_axiom_of_infinity_individuals.necessary_axiom_of_infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.Monoids.pow2))⟩
+
+/-- `finite-support-dyadic-roundings`: □Axiom of Infinity (type t) holds, by the argument `necessary-axiom-of-infinity-propositions`. -/
+theorem finite_support_dyadic_roundings.necessary_axiom_of_infinity_t : Statements.Models.finite_support_dyadic_roundings.necessary_axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.necessary_axiom_of_infinity_propositions.necessary_axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositionsEverywhere (Classicism.Meta.Intensional.Monoids.pow2))⟩
+
+/-- `finite-support-dyadic-roundings`: □Relational Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_dyadic_roundings.necessary_relational_choice_r : Statements.Models.finite_support_dyadic_roundings.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_relational_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-dyadic-roundings`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_dyadic_roundings.necessary_transversal_choice_r : Statements.Models.finite_support_dyadic_roundings.necessary_transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
 
 /-- `finite-support-dyadic-roundings`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_dyadic_roundings.no_pure_contingency_r : Statements.Models.finite_support_dyadic_roundings.no_pure_contingency_r :=
@@ -2961,6 +6589,14 @@ theorem finite_support_dyadic_roundings_sigma_true_atom.axiom_of_infinity_e : St
 theorem finite_support_dyadic_roundings_sigma_true_atom.actuality : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.actuality :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.finite_support_one_object.actual_world.actuality (Classicism.Meta.Intensional.Monoids.pow2) (Classicism.Meta.Intensional.MonoidModel.actualWorldPinned_of_onePinned _ Classicism.Meta.Intensional.Monoids.Pow2.onePinned)⟩
 
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: Atomicity holds, by `finite-support-one-object`'s argument `atomicity`. -/
+theorem finite_support_dyadic_roundings_sigma_true_atom.atomicity_r : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.atomicity_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.finite_support_one_object.atomicity.atomicity_r (Classicism.Meta.Intensional.Monoids.pow2) (Classicism.Meta.Intensional.MonoidModel.pinnedAtoms_of_singletons Classicism.Meta.Intensional.Monoids.Pow2.singletons)⟩
+
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
+theorem finite_support_dyadic_roundings_sigma_true_atom.boolean_completeness_t : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.boolean_completeness_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.pow2) (Classicism.Meta.Intensional.Monoids.pow2_noLeastPinnedCover)⟩
+
 /-- `finite-support-dyadic-roundings-sigma-true-atom`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem finite_support_dyadic_roundings_sigma_true_atom.modal_dot_three : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.comparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Monoids.pow2_comparable)⟩
@@ -2976,6 +6612,38 @@ theorem finite_support_dyadic_roundings_sigma_true_atom.mckinsey : Statements.Mo
 /-- `finite-support-dyadic-roundings-sigma-true-atom`: .2 holds, by the argument `eventually-fixed-mckinsey-dot-two`. -/
 theorem finite_support_dyadic_roundings_sigma_true_atom.modal_dot_two : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.modal_dot_two :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.eventually_fixed_mckinsey_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Monoids.pow2_eventuallyFixed)⟩
+
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_dyadic_roundings_sigma_true_atom.infinity_e : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.pow2))⟩
+
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_dyadic_roundings_sigma_true_atom.axiom_of_infinity_t : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.pow2))⟩
+
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_dyadic_roundings_sigma_true_atom.infinity_t : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.pow2))⟩
+
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: □Intensional Choice holds, by the argument `intensional-choice-well-ordering`. -/
+theorem finite_support_dyadic_roundings_sigma_true_atom.necessary_intensional_choice_r : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.necessary_intensional_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.intensional_choice_well_ordering.necessary_intensional_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: □Axiom of Infinity (type e) holds, by the argument `necessary-axiom-of-infinity-individuals`. -/
+theorem finite_support_dyadic_roundings_sigma_true_atom.necessary_axiom_of_infinity_e : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.necessary_axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.necessary_axiom_of_infinity_individuals.necessary_axiom_of_infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.Monoids.pow2))⟩
+
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: □Axiom of Infinity (type t) holds, by the argument `necessary-axiom-of-infinity-propositions`. -/
+theorem finite_support_dyadic_roundings_sigma_true_atom.necessary_axiom_of_infinity_t : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.necessary_axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.necessary_axiom_of_infinity_propositions.necessary_axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositionsEverywhere (Classicism.Meta.Intensional.Monoids.pow2))⟩
+
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: □Relational Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_dyadic_roundings_sigma_true_atom.necessary_relational_choice_r : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_relational_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-dyadic-roundings-sigma-true-atom`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_dyadic_roundings_sigma_true_atom.necessary_transversal_choice_r : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.necessary_transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
 
 /-- `finite-support-dyadic-roundings-sigma-true-atom`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_dyadic_roundings_sigma_true_atom.no_pure_contingency_r : Statements.Models.finite_support_dyadic_roundings_sigma_true_atom.no_pure_contingency_r :=
@@ -3009,6 +6677,14 @@ theorem finite_support_dyadic_roundings_sigma_independent_pair.axiom_of_infinity
 theorem finite_support_dyadic_roundings_sigma_independent_pair.actuality : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.actuality :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.finite_support_one_object.actual_world.actuality (Classicism.Meta.Intensional.Monoids.pow2) (Classicism.Meta.Intensional.MonoidModel.actualWorldPinned_of_onePinned _ Classicism.Meta.Intensional.Monoids.Pow2.onePinned)⟩
 
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: Atomicity holds, by `finite-support-one-object`'s argument `atomicity`. -/
+theorem finite_support_dyadic_roundings_sigma_independent_pair.atomicity_r : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.atomicity_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.finite_support_one_object.atomicity.atomicity_r (Classicism.Meta.Intensional.Monoids.pow2) (Classicism.Meta.Intensional.MonoidModel.pinnedAtoms_of_singletons Classicism.Meta.Intensional.Monoids.Pow2.singletons)⟩
+
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
+theorem finite_support_dyadic_roundings_sigma_independent_pair.boolean_completeness_t : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.boolean_completeness_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.pow2) (Classicism.Meta.Intensional.Monoids.pow2_noLeastPinnedCover)⟩
+
 /-- `finite-support-dyadic-roundings-sigma-independent-pair`: .3 holds, by the argument `comparable-dot-three`. -/
 theorem finite_support_dyadic_roundings_sigma_independent_pair.modal_dot_three : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.comparable_dot_three.modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Monoids.pow2_comparable)⟩
@@ -3024,6 +6700,38 @@ theorem finite_support_dyadic_roundings_sigma_independent_pair.mckinsey : Statem
 /-- `finite-support-dyadic-roundings-sigma-independent-pair`: .2 holds, by the argument `eventually-fixed-mckinsey-dot-two`. -/
 theorem finite_support_dyadic_roundings_sigma_independent_pair.modal_dot_two : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.modal_dot_two :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.eventually_fixed_mckinsey_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Monoids.pow2_eventuallyFixed)⟩
+
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_dyadic_roundings_sigma_independent_pair.infinity_e : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.pow2))⟩
+
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_dyadic_roundings_sigma_independent_pair.axiom_of_infinity_t : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.pow2))⟩
+
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_dyadic_roundings_sigma_independent_pair.infinity_t : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.pow2))⟩
+
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: □Intensional Choice holds, by the argument `intensional-choice-well-ordering`. -/
+theorem finite_support_dyadic_roundings_sigma_independent_pair.necessary_intensional_choice_r : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.necessary_intensional_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.intensional_choice_well_ordering.necessary_intensional_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: □Axiom of Infinity (type e) holds, by the argument `necessary-axiom-of-infinity-individuals`. -/
+theorem finite_support_dyadic_roundings_sigma_independent_pair.necessary_axiom_of_infinity_e : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.necessary_axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.necessary_axiom_of_infinity_individuals.necessary_axiom_of_infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.Monoids.pow2))⟩
+
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: □Axiom of Infinity (type t) holds, by the argument `necessary-axiom-of-infinity-propositions`. -/
+theorem finite_support_dyadic_roundings_sigma_independent_pair.necessary_axiom_of_infinity_t : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.necessary_axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.necessary_axiom_of_infinity_propositions.necessary_axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositionsEverywhere (Classicism.Meta.Intensional.Monoids.pow2))⟩
+
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: □Relational Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_dyadic_roundings_sigma_independent_pair.necessary_relational_choice_r : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_relational_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-dyadic-roundings-sigma-independent-pair`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_dyadic_roundings_sigma_independent_pair.necessary_transversal_choice_r : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.necessary_transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pow2)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
 
 /-- `finite-support-dyadic-roundings-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_dyadic_roundings_sigma_independent_pair.no_pure_contingency_r : Statements.Models.finite_support_dyadic_roundings_sigma_independent_pair.no_pure_contingency_r :=
@@ -3076,6 +6784,38 @@ theorem finite_support_truncated_shifts.mckinsey : Statements.Models.finite_supp
 /-- `finite-support-truncated-shifts`: .2 holds, by the argument `eventually-fixed-mckinsey-dot-two`. -/
 theorem finite_support_truncated_shifts.modal_dot_two : Statements.Models.finite_support_truncated_shifts.modal_dot_two :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.eventually_fixed_mckinsey_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Monoids.shifts_eventuallyFixed)⟩
+
+/-- `finite-support-truncated-shifts`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_truncated_shifts.infinity_e : Statements.Models.finite_support_truncated_shifts.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.shifts))⟩
+
+/-- `finite-support-truncated-shifts`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_truncated_shifts.axiom_of_infinity_t : Statements.Models.finite_support_truncated_shifts.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.shifts))⟩
+
+/-- `finite-support-truncated-shifts`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_truncated_shifts.infinity_t : Statements.Models.finite_support_truncated_shifts.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.shifts))⟩
+
+/-- `finite-support-truncated-shifts`: □Intensional Choice holds, by the argument `intensional-choice-well-ordering`. -/
+theorem finite_support_truncated_shifts.necessary_intensional_choice_r : Statements.Models.finite_support_truncated_shifts.necessary_intensional_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.intensional_choice_well_ordering.necessary_intensional_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-truncated-shifts`: □Axiom of Infinity (type e) holds, by the argument `necessary-axiom-of-infinity-individuals`. -/
+theorem finite_support_truncated_shifts.necessary_axiom_of_infinity_e : Statements.Models.finite_support_truncated_shifts.necessary_axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.necessary_axiom_of_infinity_individuals.necessary_axiom_of_infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.Monoids.shifts))⟩
+
+/-- `finite-support-truncated-shifts`: □Axiom of Infinity (type t) holds, by the argument `necessary-axiom-of-infinity-propositions`. -/
+theorem finite_support_truncated_shifts.necessary_axiom_of_infinity_t : Statements.Models.finite_support_truncated_shifts.necessary_axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.necessary_axiom_of_infinity_propositions.necessary_axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositionsEverywhere (Classicism.Meta.Intensional.Monoids.shifts))⟩
+
+/-- `finite-support-truncated-shifts`: □Relational Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_truncated_shifts.necessary_relational_choice_r : Statements.Models.finite_support_truncated_shifts.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_relational_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-truncated-shifts`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_truncated_shifts.necessary_transversal_choice_r : Statements.Models.finite_support_truncated_shifts.necessary_transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
 
 /-- `finite-support-truncated-shifts`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_truncated_shifts.no_pure_contingency_r : Statements.Models.finite_support_truncated_shifts.no_pure_contingency_r :=
@@ -3141,6 +6881,38 @@ theorem finite_support_truncated_shifts_sigma_true_atom.mckinsey : Statements.Mo
 theorem finite_support_truncated_shifts_sigma_true_atom.modal_dot_two : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.modal_dot_two :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.eventually_fixed_mckinsey_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Monoids.shifts_eventuallyFixed)⟩
 
+/-- `finite-support-truncated-shifts-sigma-true-atom`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_truncated_shifts_sigma_true_atom.infinity_e : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.shifts))⟩
+
+/-- `finite-support-truncated-shifts-sigma-true-atom`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_truncated_shifts_sigma_true_atom.axiom_of_infinity_t : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.shifts))⟩
+
+/-- `finite-support-truncated-shifts-sigma-true-atom`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_truncated_shifts_sigma_true_atom.infinity_t : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.shifts))⟩
+
+/-- `finite-support-truncated-shifts-sigma-true-atom`: □Intensional Choice holds, by the argument `intensional-choice-well-ordering`. -/
+theorem finite_support_truncated_shifts_sigma_true_atom.necessary_intensional_choice_r : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.necessary_intensional_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.intensional_choice_well_ordering.necessary_intensional_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-truncated-shifts-sigma-true-atom`: □Axiom of Infinity (type e) holds, by the argument `necessary-axiom-of-infinity-individuals`. -/
+theorem finite_support_truncated_shifts_sigma_true_atom.necessary_axiom_of_infinity_e : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.necessary_axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.necessary_axiom_of_infinity_individuals.necessary_axiom_of_infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.Monoids.shifts))⟩
+
+/-- `finite-support-truncated-shifts-sigma-true-atom`: □Axiom of Infinity (type t) holds, by the argument `necessary-axiom-of-infinity-propositions`. -/
+theorem finite_support_truncated_shifts_sigma_true_atom.necessary_axiom_of_infinity_t : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.necessary_axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.necessary_axiom_of_infinity_propositions.necessary_axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositionsEverywhere (Classicism.Meta.Intensional.Monoids.shifts))⟩
+
+/-- `finite-support-truncated-shifts-sigma-true-atom`: □Relational Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_truncated_shifts_sigma_true_atom.necessary_relational_choice_r : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_relational_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-truncated-shifts-sigma-true-atom`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_truncated_shifts_sigma_true_atom.necessary_transversal_choice_r : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.necessary_transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
 /-- `finite-support-truncated-shifts-sigma-true-atom`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_truncated_shifts_sigma_true_atom.no_pure_contingency_r : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.shifts))⟩
@@ -3153,6 +6925,14 @@ theorem finite_support_truncated_shifts_sigma_true_atom.grz : Statements.Models.
 theorem finite_support_truncated_shifts_sigma_true_atom.transversal_choice_r : Statements.Models.finite_support_truncated_shifts_sigma_true_atom.transversal_choice_r :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts), Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.shifts)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)⟩
 
+/-- `finite-support-pair-injections-or-collapses`: Axiom of Infinity (type e) holds, by `finite-support-one-object`'s argument `axiom-of-infinity`. -/
+theorem finite_support_pair_injections_or_collapses.axiom_of_infinity_e : Statements.Models.finite_support_pair_injections_or_collapses.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.finite_support_one_object.axiom_of_infinity.axiom_of_infinity_e (Classicism.Meta.Intensional.Monoids.pairInjCol) ⟩
+
+/-- `finite-support-pair-injections-or-collapses`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
+theorem finite_support_pair_injections_or_collapses.boolean_completeness_t : Statements.Models.finite_support_pair_injections_or_collapses.boolean_completeness_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.pairInjCol) (Classicism.Meta.Intensional.Monoids.pairInjCol_noLeastPinnedCover)⟩
+
 /-- `finite-support-pair-injections-or-collapses`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem finite_support_pair_injections_or_collapses.modal_dot_three : Statements.Models.finite_support_pair_injections_or_collapses.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Monoids.pairInjCol_crossing)⟩
@@ -3164,6 +6944,38 @@ theorem finite_support_pair_injections_or_collapses.necessary_modal_dot_three : 
 /-- `finite-support-pair-injections-or-collapses`: .2 holds, by the argument `directed-dot-two`. -/
 theorem finite_support_pair_injections_or_collapses.modal_dot_two : Statements.Models.finite_support_pair_injections_or_collapses.modal_dot_two :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Monoids.pairInjCol_directed)⟩
+
+/-- `finite-support-pair-injections-or-collapses`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_pair_injections_or_collapses.infinity_e : Statements.Models.finite_support_pair_injections_or_collapses.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.pairInjCol))⟩
+
+/-- `finite-support-pair-injections-or-collapses`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_pair_injections_or_collapses.axiom_of_infinity_t : Statements.Models.finite_support_pair_injections_or_collapses.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.pairInjCol))⟩
+
+/-- `finite-support-pair-injections-or-collapses`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_pair_injections_or_collapses.infinity_t : Statements.Models.finite_support_pair_injections_or_collapses.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.pairInjCol))⟩
+
+/-- `finite-support-pair-injections-or-collapses`: □Intensional Choice holds, by the argument `intensional-choice-well-ordering`. -/
+theorem finite_support_pair_injections_or_collapses.necessary_intensional_choice_r : Statements.Models.finite_support_pair_injections_or_collapses.necessary_intensional_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.intensional_choice_well_ordering.necessary_intensional_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-pair-injections-or-collapses`: □Axiom of Infinity (type e) holds, by the argument `necessary-axiom-of-infinity-individuals`. -/
+theorem finite_support_pair_injections_or_collapses.necessary_axiom_of_infinity_e : Statements.Models.finite_support_pair_injections_or_collapses.necessary_axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.necessary_axiom_of_infinity_individuals.necessary_axiom_of_infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.Monoids.pairInjCol))⟩
+
+/-- `finite-support-pair-injections-or-collapses`: □Axiom of Infinity (type t) holds, by the argument `necessary-axiom-of-infinity-propositions`. -/
+theorem finite_support_pair_injections_or_collapses.necessary_axiom_of_infinity_t : Statements.Models.finite_support_pair_injections_or_collapses.necessary_axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.necessary_axiom_of_infinity_propositions.necessary_axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositionsEverywhere (Classicism.Meta.Intensional.Monoids.pairInjCol))⟩
+
+/-- `finite-support-pair-injections-or-collapses`: □Relational Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_pair_injections_or_collapses.necessary_relational_choice_r : Statements.Models.finite_support_pair_injections_or_collapses.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_relational_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-pair-injections-or-collapses`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_pair_injections_or_collapses.necessary_transversal_choice_r : Statements.Models.finite_support_pair_injections_or_collapses.necessary_transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
 
 /-- `finite-support-pair-injections-or-collapses`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_pair_injections_or_collapses.no_pure_contingency_r : Statements.Models.finite_support_pair_injections_or_collapses.no_pure_contingency_r :=
@@ -3201,6 +7013,14 @@ theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.atoml
 theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.rigid_power_r : Statements.Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.rigid_power_r :=
   Classicism.Map.Models.finite_support_pair_injections_or_collapses.rigid_power_r
 
+/-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: Axiom of Infinity (type e) holds, by `finite-support-one-object`'s argument `axiom-of-infinity`. -/
+theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.axiom_of_infinity_e : Statements.Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.finite_support_one_object.axiom_of_infinity.axiom_of_infinity_e (Classicism.Meta.Intensional.Monoids.pairInjCol) ⟩
+
+/-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: Boolean Completeness (type t) fails, by `finite-support-one-object`'s argument `boolean-completeness-t`. -/
+theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.boolean_completeness_t : Statements.Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.boolean_completeness_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t (Classicism.Meta.Intensional.Monoids.pairInjCol) (Classicism.Meta.Intensional.Monoids.pairInjCol_noLeastPinnedCover)⟩
+
 /-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
 theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.modal_dot_three : Statements.Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.modal_dot_three :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Monoids.pairInjCol_crossing)⟩
@@ -3212,6 +7032,38 @@ theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.neces
 /-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: .2 holds, by the argument `directed-dot-two`. -/
 theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.modal_dot_two : Statements.Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.modal_dot_two :=
   ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Monoids.pairInjCol_directed)⟩
+
+/-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: Infinity Schema (type e) holds, by the argument `infinitely-many-individuals`. -/
+theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.infinity_e : Statements.Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.infinitely_many_individuals.infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.pairInjCol))⟩
+
+/-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: Axiom of Infinity (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.axiom_of_infinity_t : Statements.Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.infinitely_many_propositions.axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.pairInjCol))⟩
+
+/-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: Infinity Schema (type t) holds, by the argument `infinitely-many-propositions`. -/
+theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.infinity_t : Statements.Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.infinitely_many_propositions.infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.pairInjCol))⟩
+
+/-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: □Intensional Choice holds, by the argument `intensional-choice-well-ordering`. -/
+theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.necessary_intensional_choice_r : Statements.Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.necessary_intensional_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.intensional_choice_well_ordering.necessary_intensional_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: □Axiom of Infinity (type e) holds, by the argument `necessary-axiom-of-infinity-individuals`. -/
+theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.necessary_axiom_of_infinity_e : Statements.Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.necessary_axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.necessary_axiom_of_infinity_individuals.necessary_axiom_of_infinity_e (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.Monoids.pairInjCol))⟩
+
+/-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: □Axiom of Infinity (type t) holds, by the argument `necessary-axiom-of-infinity-propositions`. -/
+theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.necessary_axiom_of_infinity_t : Statements.Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.necessary_axiom_of_infinity_t :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.necessary_axiom_of_infinity_propositions.necessary_axiom_of_infinity_t (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)) (Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositionsEverywhere (Classicism.Meta.Intensional.Monoids.pairInjCol))⟩
+
+/-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: □Relational Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.necessary_relational_choice_r : Statements.Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.necessary_relational_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_relational_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
+
+/-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: □Transversal Choice holds, by the argument `necessary-relational-choice-codomain-intensions`. -/
+theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.necessary_transversal_choice_r : Statements.Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.necessary_transversal_choice_r :=
+  ⟨Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol), Classicism.Map.Arguments.necessary_relational_choice_codomain_intensions.necessary_transversal_choice_r (Classicism.Meta.Intensional.MonoidModel.model (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.MonoidModel.model_isModel (Classicism.Meta.Intensional.Monoids.pairInjCol)) (Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _)⟩
 
 /-- `finite-support-pair-injections-or-collapses-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem finite_support_pair_injections_or_collapses_sigma_independent_pair.no_pure_contingency_r : Statements.Models.finite_support_pair_injections_or_collapses_sigma_independent_pair.no_pure_contingency_r :=
@@ -3813,6 +7665,10 @@ theorem symmetric_all_surjections.modal_dot_three : Statements.Models.symmetric_
 theorem symmetric_all_surjections.necessary_modal_dot_three : Statements.Models.symmetric_all_surjections.necessary_modal_dot_three :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.SymIdeal.allSurj_crossing)⟩
 
+/-- `symmetric-all-surjections`: □Axiom of Infinity (type e) holds, by the argument `necessary-axiom-of-infinity-individuals`. -/
+theorem symmetric_all_surjections.necessary_axiom_of_infinity_e : Statements.Models.symmetric_all_surjections.necessary_axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj), Classicism.Map.Arguments.necessary_axiom_of_infinity_individuals.necessary_axiom_of_infinity_e (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)) (Classicism.Meta.Intensional.SymBase.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)) (Classicism.Meta.Intensional.Premodel.InfinitelyManyIndividuals.everywhere (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _) (Classicism.Meta.Intensional.SymIdeal.infinitelyManyIndividuals Classicism.Meta.Intensional.SymIdeal.allSurj))⟩
+
 /-- `symmetric-all-surjections`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem symmetric_all_surjections.no_pure_contingency_r : Statements.Models.symmetric_all_surjections.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
@@ -3852,6 +7708,10 @@ theorem symmetric_all_surjections_sigma_independent_pair.modal_dot_three : State
 /-- `symmetric-all-surjections-sigma-independent-pair`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
 theorem symmetric_all_surjections_sigma_independent_pair.necessary_modal_dot_three : Statements.Models.symmetric_all_surjections_sigma_independent_pair.necessary_modal_dot_three :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.SymIdeal.allSurj_crossing)⟩
+
+/-- `symmetric-all-surjections-sigma-independent-pair`: □Axiom of Infinity (type e) holds, by the argument `necessary-axiom-of-infinity-individuals`. -/
+theorem symmetric_all_surjections_sigma_independent_pair.necessary_axiom_of_infinity_e : Statements.Models.symmetric_all_surjections_sigma_independent_pair.necessary_axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj), Classicism.Map.Arguments.necessary_axiom_of_infinity_individuals.necessary_axiom_of_infinity_e (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)) (Classicism.Meta.Intensional.SymBase.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)) (Classicism.Meta.Intensional.Premodel.InfinitelyManyIndividuals.everywhere (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _) (Classicism.Meta.Intensional.SymIdeal.infinitelyManyIndividuals Classicism.Meta.Intensional.SymIdeal.allSurj))⟩
 
 /-- `symmetric-all-surjections-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem symmetric_all_surjections_sigma_independent_pair.no_pure_contingency_r : Statements.Models.symmetric_all_surjections_sigma_independent_pair.no_pure_contingency_r :=
@@ -4349,6 +8209,10 @@ theorem symmetric_range_gap_without_actuality.necessary_modal_dot_three : Statem
 theorem symmetric_range_gap_without_actuality.modal_dot_two : Statements.Models.symmetric_range_gap_without_actuality.modal_dot_two :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)) (Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct_directed)⟩
 
+/-- `symmetric-range-gap-without-actuality`: □Axiom of Infinity (type e) holds, by the argument `necessary-axiom-of-infinity-individuals`. -/
+theorem symmetric_range_gap_without_actuality.necessary_axiom_of_infinity_e : Statements.Models.symmetric_range_gap_without_actuality.necessary_axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct), Classicism.Map.Arguments.necessary_axiom_of_infinity_individuals.necessary_axiom_of_infinity_e (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)) (Classicism.Meta.Intensional.SymBase.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)) (Classicism.Meta.Intensional.Premodel.InfinitelyManyIndividuals.everywhere (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _) (Classicism.Meta.Intensional.SymIdeal.infinitelyManyIndividuals Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct))⟩
+
 /-- `symmetric-range-gap-without-actuality`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem symmetric_range_gap_without_actuality.no_pure_contingency_r : Statements.Models.symmetric_range_gap_without_actuality.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
@@ -4392,6 +8256,10 @@ theorem symmetric_range_gap_without_actuality_sigma_independent_pair.necessary_m
 /-- `symmetric-range-gap-without-actuality-sigma-independent-pair`: .2 holds, by the argument `directed-dot-two`. -/
 theorem symmetric_range_gap_without_actuality_sigma_independent_pair.modal_dot_two : Statements.Models.symmetric_range_gap_without_actuality_sigma_independent_pair.modal_dot_two :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)) (Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct_directed)⟩
+
+/-- `symmetric-range-gap-without-actuality-sigma-independent-pair`: □Axiom of Infinity (type e) holds, by the argument `necessary-axiom-of-infinity-individuals`. -/
+theorem symmetric_range_gap_without_actuality_sigma_independent_pair.necessary_axiom_of_infinity_e : Statements.Models.symmetric_range_gap_without_actuality_sigma_independent_pair.necessary_axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct), Classicism.Map.Arguments.necessary_axiom_of_infinity_individuals.necessary_axiom_of_infinity_e (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)) (Classicism.Meta.Intensional.SymBase.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct)) (Classicism.Meta.Intensional.Premodel.InfinitelyManyIndividuals.everywhere (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _) (Classicism.Meta.Intensional.SymIdeal.infinitelyManyIndividuals Classicism.Meta.Intensional.SymIdeal.rangeGapNoAct))⟩
 
 /-- `symmetric-range-gap-without-actuality-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem symmetric_range_gap_without_actuality_sigma_independent_pair.no_pure_contingency_r : Statements.Models.symmetric_range_gap_without_actuality_sigma_independent_pair.no_pure_contingency_r :=
@@ -4745,6 +8613,10 @@ theorem symmetric_infinite_classes.modal_dot_three : Statements.Models.symmetric
 theorem symmetric_infinite_classes.necessary_modal_dot_three : Statements.Models.symmetric_infinite_classes.necessary_modal_dot_three :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.SymIdeal.infClasses_crossing)⟩
 
+/-- `symmetric-infinite-classes`: □Axiom of Infinity (type e) holds, by the argument `necessary-axiom-of-infinity-individuals`. -/
+theorem symmetric_infinite_classes.necessary_axiom_of_infinity_e : Statements.Models.symmetric_infinite_classes.necessary_axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses), Classicism.Map.Arguments.necessary_axiom_of_infinity_individuals.necessary_axiom_of_infinity_e (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)) (Classicism.Meta.Intensional.SymBase.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)) (Classicism.Meta.Intensional.Premodel.InfinitelyManyIndividuals.everywhere (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _) (Classicism.Meta.Intensional.SymIdeal.infinitelyManyIndividuals Classicism.Meta.Intensional.SymIdeal.infClasses))⟩
+
 /-- `symmetric-infinite-classes`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem symmetric_infinite_classes.no_pure_contingency_r : Statements.Models.symmetric_infinite_classes.no_pure_contingency_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses), Classicism.Map.Arguments.no_pure_contingency_one_object.no_pure_contingency_r (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)) (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _)⟩
@@ -4780,6 +8652,10 @@ theorem symmetric_infinite_classes_sigma_independent_pair.modal_dot_three : Stat
 /-- `symmetric-infinite-classes-sigma-independent-pair`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
 theorem symmetric_infinite_classes_sigma_independent_pair.necessary_modal_dot_three : Statements.Models.symmetric_infinite_classes_sigma_independent_pair.necessary_modal_dot_three :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)) (Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.SymIdeal.infClasses_crossing)⟩
+
+/-- `symmetric-infinite-classes-sigma-independent-pair`: □Axiom of Infinity (type e) holds, by the argument `necessary-axiom-of-infinity-individuals`. -/
+theorem symmetric_infinite_classes_sigma_independent_pair.necessary_axiom_of_infinity_e : Statements.Models.symmetric_infinite_classes_sigma_independent_pair.necessary_axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses), Classicism.Map.Arguments.necessary_axiom_of_infinity_individuals.necessary_axiom_of_infinity_e (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)) (Classicism.Meta.Intensional.SymBase.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses)) (Classicism.Meta.Intensional.Premodel.InfinitelyManyIndividuals.everywhere (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _) (Classicism.Meta.Intensional.SymIdeal.infinitelyManyIndividuals Classicism.Meta.Intensional.SymIdeal.infClasses))⟩
 
 /-- `symmetric-infinite-classes-sigma-independent-pair`: No Pure Contingency holds, by the argument `no-pure-contingency-one-object`. -/
 theorem symmetric_infinite_classes_sigma_independent_pair.no_pure_contingency_r : Statements.Models.symmetric_infinite_classes_sigma_independent_pair.no_pure_contingency_r :=

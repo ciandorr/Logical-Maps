@@ -185,3 +185,5 @@ lean:
     # cloud/r2-finite-counting (12 December 2026)
     finitely-many-individuals-everywhere: 'Classicism.Meta.Intensional.R2Meets.omega_finitelyManyIndividualsEverywhere'
     finitely-many-individuals-somewhere: 'Classicism.Meta.Intensional.Premodel.FinitelyManyIndividualsEverywhere.somewhere Classicism.Meta.Intensional.R2Meets.omega_finitelyManyIndividualsEverywhere'
+    trivial-left-stabilisers-everywhere: 'Classicism.Meta.Intensional.R2Meets.omega_trivialLeftStabilisersEverywhere'
+    relationally-epic-arrows: 'Classicism.Meta.Intensional.R2Meets.preorder_relationallyEpicArrows _'

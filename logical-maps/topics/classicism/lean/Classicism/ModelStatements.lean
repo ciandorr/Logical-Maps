@@ -32,6 +32,8 @@ import Classicism.Models.L6Conditions
 import Classicism.Models.FiniteSupportL7
 import Classicism.Models.R2Conditions
 import Classicism.Models.R2Meets
+import Classicism.Models.R2SelfAtoms
+import Classicism.Models.R2Tables
 
 /-!
 # Generated statements: models' verdicts
@@ -561,6 +563,10 @@ def Models.full_idempotent_monoid.axiom_of_infinity_t : Prop :=
 def Models.full_idempotent_monoid.necessary_atomicity_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.NecAtomicity.schemaIn
 
+/-- `full-idempotent-monoid`: Self-Atomicity (type t) fails. -/
+def Models.full_idempotent_monoid.self_atomicity_t : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.SelfAtomicityT.schemaIn
+
 /-- `full-idempotent-monoid`: □Rigid Comprehension holds. -/
 def Models.full_idempotent_monoid.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
@@ -700,6 +706,14 @@ def Models.full_idempotent_monoid_sigma_true_atom.axiom_of_infinity_t : Prop :=
 /-- `full-idempotent-monoid-sigma-true-atom`: □Atomicity holds. -/
 def Models.full_idempotent_monoid_sigma_true_atom.necessary_atomicity_r : Prop :=
   (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.NecAtomicity.schemaIn
+
+/-- `full-idempotent-monoid-sigma-true-atom`: Self-Atomicity (type t) fails. -/
+def Models.full_idempotent_monoid_sigma_true_atom.self_atomicity_t : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.SelfAtomicityT.schemaIn
+
+/-- `full-idempotent-monoid-sigma-true-atom`: Atoms are self-atoms (type t) fails. -/
+def Models.full_idempotent_monoid_sigma_true_atom.atoms_are_self_atoms_t : Prop :=
+  (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).IsModel ∧ ¬ (Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem).HoldsAx Classicism.P.AtomsAreSelfAtomsT.schemaIn
 
 /-- `full-idempotent-monoid-sigma-true-atom`: □Rigid Comprehension holds. -/
 def Models.full_idempotent_monoid_sigma_true_atom.necessary_rigid_comprehension_r : Prop :=
@@ -1985,6 +1999,14 @@ def Models.full_two_object_retract.axiom_of_infinity_t : Prop :=
 def Models.full_two_object_retract.necessary_atomicity_r : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.NecAtomicity.schemaIn
 
+/-- `full-two-object-retract`: Self-Atomicity (type t) fails. -/
+def Models.full_two_object_retract.self_atomicity_t : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.SelfAtomicityT.schemaIn
+
+/-- `full-two-object-retract`: Atoms are self-atoms (type t) fails. -/
+def Models.full_two_object_retract.atoms_are_self_atoms_t : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.AtomsAreSelfAtomsT.schemaIn
+
 /-- `full-two-object-retract`: □Rigid Comprehension holds. -/
 def Models.full_two_object_retract.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
@@ -2124,6 +2146,14 @@ def Models.full_two_object_retract_sigma_true_atom.axiom_of_infinity_t : Prop :=
 /-- `full-two-object-retract-sigma-true-atom`: □Atomicity holds. -/
 def Models.full_two_object_retract_sigma_true_atom.necessary_atomicity_r : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.NecAtomicity.schemaIn
+
+/-- `full-two-object-retract-sigma-true-atom`: Self-Atomicity (type t) fails. -/
+def Models.full_two_object_retract_sigma_true_atom.self_atomicity_t : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.SelfAtomicityT.schemaIn
+
+/-- `full-two-object-retract-sigma-true-atom`: Atoms are self-atoms (type t) fails. -/
+def Models.full_two_object_retract_sigma_true_atom.atoms_are_self_atoms_t : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.retract).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.retract).HoldsAx Classicism.P.AtomsAreSelfAtomsT.schemaIn
 
 /-- `full-two-object-retract-sigma-true-atom`: □Rigid Comprehension holds. -/
 def Models.full_two_object_retract_sigma_true_atom.necessary_rigid_comprehension_r : Prop :=
@@ -2633,6 +2663,14 @@ def Models.full_two_object_chain_free_loop.axiom_of_infinity_t : Prop :=
 def Models.full_two_object_chain_free_loop.necessary_atomicity_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.chainLoopModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.chainLoopModel).HoldsAx Classicism.P.NecAtomicity.schemaIn
 
+/-- `full-two-object-chain-free-loop`: Self-Atomicity (type t) fails. -/
+def Models.full_two_object_chain_free_loop.self_atomicity_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.chainLoopModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.chainLoopModel).HoldsAx Classicism.P.SelfAtomicityT.schemaIn
+
+/-- `full-two-object-chain-free-loop`: Atoms are self-atoms (type t) fails. -/
+def Models.full_two_object_chain_free_loop.atoms_are_self_atoms_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.chainLoopModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.chainLoopModel).HoldsAx Classicism.P.AtomsAreSelfAtomsT.schemaIn
+
 /-- `full-two-object-chain-free-loop`: □Rigid Comprehension holds. -/
 def Models.full_two_object_chain_free_loop.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.chainLoopModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.chainLoopModel).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
@@ -2737,6 +2775,14 @@ def Models.full_two_object_chain_free_loop_sigma_true_atom.axiom_of_infinity_t :
 def Models.full_two_object_chain_free_loop_sigma_true_atom.necessary_atomicity_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.chainLoopModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.chainLoopModel).HoldsAx Classicism.P.NecAtomicity.schemaIn
 
+/-- `full-two-object-chain-free-loop-sigma-true-atom`: Self-Atomicity (type t) fails. -/
+def Models.full_two_object_chain_free_loop_sigma_true_atom.self_atomicity_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.chainLoopModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.chainLoopModel).HoldsAx Classicism.P.SelfAtomicityT.schemaIn
+
+/-- `full-two-object-chain-free-loop-sigma-true-atom`: Atoms are self-atoms (type t) fails. -/
+def Models.full_two_object_chain_free_loop_sigma_true_atom.atoms_are_self_atoms_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.chainLoopModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.chainLoopModel).HoldsAx Classicism.P.AtomsAreSelfAtomsT.schemaIn
+
 /-- `full-two-object-chain-free-loop-sigma-true-atom`: □Rigid Comprehension holds. -/
 def Models.full_two_object_chain_free_loop_sigma_true_atom.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.chainLoopModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.chainLoopModel).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
@@ -2837,6 +2883,14 @@ def Models.full_two_object_chain_free_loop_individuals_fixed_infinite.axiom_of_i
 def Models.full_two_object_chain_free_loop_individuals_fixed_infinite.necessary_atomicity_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel).HoldsAx Classicism.P.NecAtomicity.schemaIn
 
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite`: Self-Atomicity (type t) fails. -/
+def Models.full_two_object_chain_free_loop_individuals_fixed_infinite.self_atomicity_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel).HoldsAx Classicism.P.SelfAtomicityT.schemaIn
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite`: Atoms are self-atoms (type t) fails. -/
+def Models.full_two_object_chain_free_loop_individuals_fixed_infinite.atoms_are_self_atoms_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel).HoldsAx Classicism.P.AtomsAreSelfAtomsT.schemaIn
+
 /-- `full-two-object-chain-free-loop-individuals-fixed-infinite`: □Rigid Comprehension holds. -/
 def Models.full_two_object_chain_free_loop_individuals_fixed_infinite.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
@@ -2936,6 +2990,14 @@ def Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true
 /-- `full-two-object-chain-free-loop-individuals-fixed-infinite-sigma-true-atom`: □Atomicity holds. -/
 def Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.necessary_atomicity_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel).HoldsAx Classicism.P.NecAtomicity.schemaIn
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite-sigma-true-atom`: Self-Atomicity (type t) fails. -/
+def Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.self_atomicity_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel).HoldsAx Classicism.P.SelfAtomicityT.schemaIn
+
+/-- `full-two-object-chain-free-loop-individuals-fixed-infinite-sigma-true-atom`: Atoms are self-atoms (type t) fails. -/
+def Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.atoms_are_self_atoms_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.chainLoopNatModel).HoldsAx Classicism.P.AtomsAreSelfAtomsT.schemaIn
 
 /-- `full-two-object-chain-free-loop-individuals-fixed-infinite-sigma-true-atom`: □Rigid Comprehension holds. -/
 def Models.full_two_object_chain_free_loop_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_comprehension_r : Prop :=
@@ -3044,6 +3106,14 @@ def Models.full_two_object_double_retraction.axiom_of_infinity_t : Prop :=
 /-- `full-two-object-double-retraction`: □Atomicity holds. -/
 def Models.full_two_object_double_retraction.necessary_atomicity_r : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.NecAtomicity.schemaIn
+
+/-- `full-two-object-double-retraction`: Self-Atomicity (type t) fails. -/
+def Models.full_two_object_double_retraction.self_atomicity_t : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.SelfAtomicityT.schemaIn
+
+/-- `full-two-object-double-retraction`: Atoms are self-atoms (type t) fails. -/
+def Models.full_two_object_double_retraction.atoms_are_self_atoms_t : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.AtomsAreSelfAtomsT.schemaIn
 
 /-- `full-two-object-double-retraction`: □Rigid Comprehension holds. -/
 def Models.full_two_object_double_retraction.necessary_rigid_comprehension_r : Prop :=
@@ -3168,6 +3238,14 @@ def Models.full_two_object_double_retraction_sigma_true_atom.axiom_of_infinity_t
 /-- `full-two-object-double-retraction-sigma-true-atom`: □Atomicity holds. -/
 def Models.full_two_object_double_retraction_sigma_true_atom.necessary_atomicity_r : Prop :=
   (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.NecAtomicity.schemaIn
+
+/-- `full-two-object-double-retraction-sigma-true-atom`: Self-Atomicity (type t) fails. -/
+def Models.full_two_object_double_retraction_sigma_true_atom.self_atomicity_t : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.SelfAtomicityT.schemaIn
+
+/-- `full-two-object-double-retraction-sigma-true-atom`: Atoms are self-atoms (type t) fails. -/
+def Models.full_two_object_double_retraction_sigma_true_atom.atoms_are_self_atoms_t : Prop :=
+  (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).IsModel ∧ ¬ (Classicism.Meta.Intensional.FullActionModels.doubleRetraction).HoldsAx Classicism.P.AtomsAreSelfAtomsT.schemaIn
 
 /-- `full-two-object-double-retraction-sigma-true-atom`: □Rigid Comprehension holds. -/
 def Models.full_two_object_double_retraction_sigma_true_atom.necessary_rigid_comprehension_r : Prop :=
@@ -3304,6 +3382,10 @@ def Models.full_three_object_fork.necessary_atomicity_r : Prop :=
 /-- `full-three-object-fork`: □Rigid Comprehension holds. -/
 def Models.full_three_object_fork.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.forkModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.forkModel).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
+
+/-- `full-three-object-fork`: □Self-Atomicity holds. -/
+def Models.full_three_object_fork.necessary_self_atomicity_r : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.forkModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.forkModel).HoldsAx Classicism.P.NecSelfAtomicity.schemaIn
 
 /-- `full-three-object-fork`: □.3 fails. -/
 def Models.full_three_object_fork.necessary_modal_dot_three : Prop :=
@@ -3445,6 +3527,10 @@ def Models.full_three_object_fork_sigma_true_atom.necessary_atomicity_r : Prop :
 def Models.full_three_object_fork_sigma_true_atom.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.forkModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.forkModel).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
 
+/-- `full-three-object-fork-sigma-true-atom`: □Self-Atomicity holds. -/
+def Models.full_three_object_fork_sigma_true_atom.necessary_self_atomicity_r : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.forkModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.forkModel).HoldsAx Classicism.P.NecSelfAtomicity.schemaIn
+
 /-- `full-three-object-fork-sigma-true-atom`: □.3 fails. -/
 def Models.full_three_object_fork_sigma_true_atom.necessary_modal_dot_three : Prop :=
   (Classicism.Meta.Intensional.SmallFull.forkModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.forkModel).HoldsAx Classicism.P.NecDotThree.schemaIn
@@ -3557,6 +3643,10 @@ def Models.full_three_object_fork_individuals_fixed_infinite.necessary_atomicity
 def Models.full_three_object_fork_individuals_fixed_infinite.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.forkNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.forkNatModel).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
 
+/-- `full-three-object-fork-individuals-fixed-infinite`: □Self-Atomicity holds. -/
+def Models.full_three_object_fork_individuals_fixed_infinite.necessary_self_atomicity_r : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.forkNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.forkNatModel).HoldsAx Classicism.P.NecSelfAtomicity.schemaIn
+
 /-- `full-three-object-fork-individuals-fixed-infinite`: □.3 fails. -/
 def Models.full_three_object_fork_individuals_fixed_infinite.necessary_modal_dot_three : Prop :=
   (Classicism.Meta.Intensional.SmallFull.forkNatModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.forkNatModel).HoldsAx Classicism.P.NecDotThree.schemaIn
@@ -3668,6 +3758,10 @@ def Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.nec
 /-- `full-three-object-fork-individuals-fixed-infinite-sigma-true-atom`: □Rigid Comprehension holds. -/
 def Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.forkNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.forkNatModel).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
+
+/-- `full-three-object-fork-individuals-fixed-infinite-sigma-true-atom`: □Self-Atomicity holds. -/
+def Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.necessary_self_atomicity_r : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.forkNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.forkNatModel).HoldsAx Classicism.P.NecSelfAtomicity.schemaIn
 
 /-- `full-three-object-fork-individuals-fixed-infinite-sigma-true-atom`: □.3 fails. -/
 def Models.full_three_object_fork_individuals_fixed_infinite_sigma_true_atom.necessary_modal_dot_three : Prop :=
@@ -4389,6 +4483,10 @@ def Models.full_two_object_chain_new_individual.axiom_of_infinity_t : Prop :=
 def Models.full_two_object_chain_new_individual.necessary_atomicity_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.chainNewModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.chainNewModel).HoldsAx Classicism.P.NecAtomicity.schemaIn
 
+/-- `full-two-object-chain-new-individual`: □BF (relational types) holds. -/
+def Models.full_two_object_chain_new_individual.necessary_barcan_relational : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.chainNewModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.chainNewModel).HoldsAx Classicism.P.NecBarcanRelational.schemaIn
+
 /-- `full-two-object-chain-new-individual`: □Rigid Comprehension holds. -/
 def Models.full_two_object_chain_new_individual.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.chainNewModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.chainNewModel).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
@@ -4505,6 +4603,10 @@ def Models.full_two_object_chain_new_individual_sigma_true_atom.axiom_of_infinit
 def Models.full_two_object_chain_new_individual_sigma_true_atom.necessary_atomicity_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.chainNewModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.chainNewModel).HoldsAx Classicism.P.NecAtomicity.schemaIn
 
+/-- `full-two-object-chain-new-individual-sigma-true-atom`: □BF (relational types) holds. -/
+def Models.full_two_object_chain_new_individual_sigma_true_atom.necessary_barcan_relational : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.chainNewModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.chainNewModel).HoldsAx Classicism.P.NecBarcanRelational.schemaIn
+
 /-- `full-two-object-chain-new-individual-sigma-true-atom`: □Rigid Comprehension holds. -/
 def Models.full_two_object_chain_new_individual_sigma_true_atom.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.chainNewModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.chainNewModel).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
@@ -4573,9 +4675,17 @@ def Models.full_omega_chain_new_individuals.necessary_axiom_of_infinity_e : Prop
 def Models.full_omega_chain_new_individuals.necessary_atomicity_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.omegaModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.omegaModel).HoldsAx Classicism.P.NecAtomicity.schemaIn
 
+/-- `full-omega-chain-new-individuals`: □BF (relational types) holds. -/
+def Models.full_omega_chain_new_individuals.necessary_barcan_relational : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.omegaModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.omegaModel).HoldsAx Classicism.P.NecBarcanRelational.schemaIn
+
 /-- `full-omega-chain-new-individuals`: □Rigid Comprehension holds. -/
 def Models.full_omega_chain_new_individuals.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.omegaModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.omegaModel).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
+
+/-- `full-omega-chain-new-individuals`: □Self-Atomicity holds. -/
+def Models.full_omega_chain_new_individuals.necessary_self_atomicity_r : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.omegaModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.omegaModel).HoldsAx Classicism.P.NecSelfAtomicity.schemaIn
 
 /-- `full-omega-chain-new-individuals`: Axiom of Infinity (type t) holds. -/
 def Models.full_omega_chain_new_individuals.axiom_of_infinity_t : Prop :=
@@ -4665,9 +4775,17 @@ def Models.full_omega_chain_new_individuals_sigma_true_atom.necessary_axiom_of_i
 def Models.full_omega_chain_new_individuals_sigma_true_atom.necessary_atomicity_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.omegaModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.omegaModel).HoldsAx Classicism.P.NecAtomicity.schemaIn
 
+/-- `full-omega-chain-new-individuals-sigma-true-atom`: □BF (relational types) holds. -/
+def Models.full_omega_chain_new_individuals_sigma_true_atom.necessary_barcan_relational : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.omegaModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.omegaModel).HoldsAx Classicism.P.NecBarcanRelational.schemaIn
+
 /-- `full-omega-chain-new-individuals-sigma-true-atom`: □Rigid Comprehension holds. -/
 def Models.full_omega_chain_new_individuals_sigma_true_atom.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.omegaModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.omegaModel).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
+
+/-- `full-omega-chain-new-individuals-sigma-true-atom`: □Self-Atomicity holds. -/
+def Models.full_omega_chain_new_individuals_sigma_true_atom.necessary_self_atomicity_r : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.omegaModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.omegaModel).HoldsAx Classicism.P.NecSelfAtomicity.schemaIn
 
 /-- `full-omega-chain-new-individuals-sigma-true-atom`: Axiom of Infinity (type t) holds. -/
 def Models.full_omega_chain_new_individuals_sigma_true_atom.axiom_of_infinity_t : Prop :=
@@ -4741,6 +4859,10 @@ def Models.countable_terminal_fan_new_individual.necessary_mckinsey : Prop :=
 def Models.countable_terminal_fan_new_individual.necessary_atomicity_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.fanModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.fanModel).HoldsAx Classicism.P.NecAtomicity.schemaIn
 
+/-- `countable-terminal-fan-new-individual`: □BF (relational types) holds. -/
+def Models.countable_terminal_fan_new_individual.necessary_barcan_relational : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.fanModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.fanModel).HoldsAx Classicism.P.NecBarcanRelational.schemaIn
+
 /-- `countable-terminal-fan-new-individual`: □Rigid Comprehension holds. -/
 def Models.countable_terminal_fan_new_individual.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.fanModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.fanModel).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
@@ -4808,6 +4930,10 @@ def Models.countable_terminal_fan_new_individual_sigma_true_atom.necessary_mckin
 /-- `countable-terminal-fan-new-individual-sigma-true-atom`: □Atomicity holds. -/
 def Models.countable_terminal_fan_new_individual_sigma_true_atom.necessary_atomicity_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.fanModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.fanModel).HoldsAx Classicism.P.NecAtomicity.schemaIn
+
+/-- `countable-terminal-fan-new-individual-sigma-true-atom`: □BF (relational types) holds. -/
+def Models.countable_terminal_fan_new_individual_sigma_true_atom.necessary_barcan_relational : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.fanModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.fanModel).HoldsAx Classicism.P.NecBarcanRelational.schemaIn
 
 /-- `countable-terminal-fan-new-individual-sigma-true-atom`: □Rigid Comprehension holds. -/
 def Models.countable_terminal_fan_new_individual_sigma_true_atom.necessary_rigid_comprehension_r : Prop :=
@@ -5293,6 +5419,10 @@ def Models.full_diamond.necessary_atomicity_r : Prop :=
 def Models.full_diamond.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.diamondModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.diamondModel).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
 
+/-- `full-diamond`: □Self-Atomicity holds. -/
+def Models.full_diamond.necessary_self_atomicity_r : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.diamondModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.diamondModel).HoldsAx Classicism.P.NecSelfAtomicity.schemaIn
+
 /-- `full-diamond`: .3 fails. -/
 def Models.full_diamond.modal_dot_three : Prop :=
   (Classicism.Meta.Intensional.SmallFull.diamondModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.diamondModel).HoldsAx Classicism.P.DotThree.schemaIn
@@ -5421,6 +5551,10 @@ def Models.full_diamond_sigma_true_atom.necessary_atomicity_r : Prop :=
 def Models.full_diamond_sigma_true_atom.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.diamondModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.diamondModel).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
 
+/-- `full-diamond-sigma-true-atom`: □Self-Atomicity holds. -/
+def Models.full_diamond_sigma_true_atom.necessary_self_atomicity_r : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.diamondModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.diamondModel).HoldsAx Classicism.P.NecSelfAtomicity.schemaIn
+
 /-- `full-diamond-sigma-true-atom`: .3 fails. -/
 def Models.full_diamond_sigma_true_atom.modal_dot_three : Prop :=
   (Classicism.Meta.Intensional.SmallFull.diamondModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.diamondModel).HoldsAx Classicism.P.DotThree.schemaIn
@@ -5521,6 +5655,10 @@ def Models.full_diamond_individuals_fixed_infinite.necessary_atomicity_r : Prop 
 def Models.full_diamond_individuals_fixed_infinite.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.diamondNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.diamondNatModel).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
 
+/-- `full-diamond-individuals-fixed-infinite`: □Self-Atomicity holds. -/
+def Models.full_diamond_individuals_fixed_infinite.necessary_self_atomicity_r : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.diamondNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.diamondNatModel).HoldsAx Classicism.P.NecSelfAtomicity.schemaIn
+
 /-- `full-diamond-individuals-fixed-infinite`: .3 fails. -/
 def Models.full_diamond_individuals_fixed_infinite.modal_dot_three : Prop :=
   (Classicism.Meta.Intensional.SmallFull.diamondNatModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.diamondNatModel).HoldsAx Classicism.P.DotThree.schemaIn
@@ -5620,6 +5758,10 @@ def Models.full_diamond_individuals_fixed_infinite_sigma_true_atom.necessary_ato
 /-- `full-diamond-individuals-fixed-infinite-sigma-true-atom`: □Rigid Comprehension holds. -/
 def Models.full_diamond_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.diamondNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.diamondNatModel).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
+
+/-- `full-diamond-individuals-fixed-infinite-sigma-true-atom`: □Self-Atomicity holds. -/
+def Models.full_diamond_individuals_fixed_infinite_sigma_true_atom.necessary_self_atomicity_r : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.diamondNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.diamondNatModel).HoldsAx Classicism.P.NecSelfAtomicity.schemaIn
 
 /-- `full-diamond-individuals-fixed-infinite-sigma-true-atom`: .3 fails. -/
 def Models.full_diamond_individuals_fixed_infinite_sigma_true_atom.modal_dot_three : Prop :=
@@ -5740,6 +5882,14 @@ def Models.full_folded_involution.axiom_of_infinity_t : Prop :=
 /-- `full-folded-involution`: □Atomicity holds. -/
 def Models.full_folded_involution.necessary_atomicity_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.foldedModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.foldedModel).HoldsAx Classicism.P.NecAtomicity.schemaIn
+
+/-- `full-folded-involution`: Self-Atomicity (type t) fails. -/
+def Models.full_folded_involution.self_atomicity_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.foldedModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.foldedModel).HoldsAx Classicism.P.SelfAtomicityT.schemaIn
+
+/-- `full-folded-involution`: Atoms are self-atoms (type t) fails. -/
+def Models.full_folded_involution.atoms_are_self_atoms_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.foldedModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.foldedModel).HoldsAx Classicism.P.AtomsAreSelfAtomsT.schemaIn
 
 /-- `full-folded-involution`: □Rigid Comprehension holds. -/
 def Models.full_folded_involution.necessary_rigid_comprehension_r : Prop :=
@@ -5877,6 +6027,14 @@ def Models.full_folded_involution_sigma_true_atom.axiom_of_infinity_t : Prop :=
 def Models.full_folded_involution_sigma_true_atom.necessary_atomicity_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.foldedModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.foldedModel).HoldsAx Classicism.P.NecAtomicity.schemaIn
 
+/-- `full-folded-involution-sigma-true-atom`: Self-Atomicity (type t) fails. -/
+def Models.full_folded_involution_sigma_true_atom.self_atomicity_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.foldedModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.foldedModel).HoldsAx Classicism.P.SelfAtomicityT.schemaIn
+
+/-- `full-folded-involution-sigma-true-atom`: Atoms are self-atoms (type t) fails. -/
+def Models.full_folded_involution_sigma_true_atom.atoms_are_self_atoms_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.foldedModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.foldedModel).HoldsAx Classicism.P.AtomsAreSelfAtomsT.schemaIn
+
 /-- `full-folded-involution-sigma-true-atom`: □Rigid Comprehension holds. -/
 def Models.full_folded_involution_sigma_true_atom.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.foldedModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.foldedModel).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
@@ -5984,6 +6142,14 @@ def Models.full_folded_involution_individuals_fixed_infinite.axiom_of_infinity_t
 /-- `full-folded-involution-individuals-fixed-infinite`: □Atomicity holds. -/
 def Models.full_folded_involution_individuals_fixed_infinite.necessary_atomicity_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.foldedNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.foldedNatModel).HoldsAx Classicism.P.NecAtomicity.schemaIn
+
+/-- `full-folded-involution-individuals-fixed-infinite`: Self-Atomicity (type t) fails. -/
+def Models.full_folded_involution_individuals_fixed_infinite.self_atomicity_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.foldedNatModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.foldedNatModel).HoldsAx Classicism.P.SelfAtomicityT.schemaIn
+
+/-- `full-folded-involution-individuals-fixed-infinite`: Atoms are self-atoms (type t) fails. -/
+def Models.full_folded_involution_individuals_fixed_infinite.atoms_are_self_atoms_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.foldedNatModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.foldedNatModel).HoldsAx Classicism.P.AtomsAreSelfAtomsT.schemaIn
 
 /-- `full-folded-involution-individuals-fixed-infinite`: □Rigid Comprehension holds. -/
 def Models.full_folded_involution_individuals_fixed_infinite.necessary_rigid_comprehension_r : Prop :=
@@ -6093,6 +6259,14 @@ def Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.axi
 def Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.necessary_atomicity_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.foldedNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.foldedNatModel).HoldsAx Classicism.P.NecAtomicity.schemaIn
 
+/-- `full-folded-involution-individuals-fixed-infinite-sigma-true-atom`: Self-Atomicity (type t) fails. -/
+def Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.self_atomicity_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.foldedNatModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.foldedNatModel).HoldsAx Classicism.P.SelfAtomicityT.schemaIn
+
+/-- `full-folded-involution-individuals-fixed-infinite-sigma-true-atom`: Atoms are self-atoms (type t) fails. -/
+def Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.atoms_are_self_atoms_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.foldedNatModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.foldedNatModel).HoldsAx Classicism.P.AtomsAreSelfAtomsT.schemaIn
+
 /-- `full-folded-involution-individuals-fixed-infinite-sigma-true-atom`: □Rigid Comprehension holds. -/
 def Models.full_folded_involution_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.foldedNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.foldedNatModel).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
@@ -6196,6 +6370,10 @@ def Models.full_free_loop_with_exit.necessary_atomicity_r : Prop :=
 /-- `full-free-loop-with-exit`: □Rigid Comprehension holds. -/
 def Models.full_free_loop_with_exit.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.loopExitModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.loopExitModel).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
+
+/-- `full-free-loop-with-exit`: □Self-Atomicity holds. -/
+def Models.full_free_loop_with_exit.necessary_self_atomicity_r : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.loopExitModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.loopExitModel).HoldsAx Classicism.P.NecSelfAtomicity.schemaIn
 
 /-- `full-free-loop-with-exit`: Axiom of Infinity (type t) holds. -/
 def Models.full_free_loop_with_exit.axiom_of_infinity_t : Prop :=
@@ -6309,6 +6487,10 @@ def Models.full_free_loop_with_exit_sigma_true_atom.necessary_atomicity_r : Prop
 def Models.full_free_loop_with_exit_sigma_true_atom.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.loopExitModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.loopExitModel).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
 
+/-- `full-free-loop-with-exit-sigma-true-atom`: □Self-Atomicity holds. -/
+def Models.full_free_loop_with_exit_sigma_true_atom.necessary_self_atomicity_r : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.loopExitModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.loopExitModel).HoldsAx Classicism.P.NecSelfAtomicity.schemaIn
+
 /-- `full-free-loop-with-exit-sigma-true-atom`: Axiom of Infinity (type t) holds. -/
 def Models.full_free_loop_with_exit_sigma_true_atom.axiom_of_infinity_t : Prop :=
   (Classicism.Meta.Intensional.SmallFull.loopExitModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.loopExitModel).HoldsAx Classicism.P.AxiomOfInfinityT.schemaIn
@@ -6417,6 +6599,10 @@ def Models.full_free_loop_with_exit_individuals_fixed_infinite.necessary_atomici
 def Models.full_free_loop_with_exit_individuals_fixed_infinite.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.loopExitNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.loopExitNatModel).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
 
+/-- `full-free-loop-with-exit-individuals-fixed-infinite`: □Self-Atomicity holds. -/
+def Models.full_free_loop_with_exit_individuals_fixed_infinite.necessary_self_atomicity_r : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.loopExitNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.loopExitNatModel).HoldsAx Classicism.P.NecSelfAtomicity.schemaIn
+
 /-- `full-free-loop-with-exit-individuals-fixed-infinite`: Axiom of Infinity (type e) holds. -/
 def Models.full_free_loop_with_exit_individuals_fixed_infinite.axiom_of_infinity_e : Prop :=
   (Classicism.Meta.Intensional.SmallFull.loopExitNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.loopExitNatModel).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
@@ -6524,6 +6710,10 @@ def Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.n
 /-- `full-free-loop-with-exit-individuals-fixed-infinite-sigma-true-atom`: □Rigid Comprehension holds. -/
 def Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.loopExitNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.loopExitNatModel).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
+
+/-- `full-free-loop-with-exit-individuals-fixed-infinite-sigma-true-atom`: □Self-Atomicity holds. -/
+def Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.necessary_self_atomicity_r : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.loopExitNatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.loopExitNatModel).HoldsAx Classicism.P.NecSelfAtomicity.schemaIn
 
 /-- `full-free-loop-with-exit-individuals-fixed-infinite-sigma-true-atom`: Axiom of Infinity (type e) holds. -/
 def Models.full_free_loop_with_exit_individuals_fixed_infinite_sigma_true_atom.axiom_of_infinity_e : Prop :=
@@ -7129,6 +7319,14 @@ def Models.full_two_object_retract_at_w1.axiom_of_infinity_t : Prop :=
 def Models.full_two_object_retract_at_w1.necessary_atomicity_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.retractW1Model).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.retractW1Model).HoldsAx Classicism.P.NecAtomicity.schemaIn
 
+/-- `full-two-object-retract-at-w1`: Self-Atomicity (type t) fails. -/
+def Models.full_two_object_retract_at_w1.self_atomicity_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.retractW1Model).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.retractW1Model).HoldsAx Classicism.P.SelfAtomicityT.schemaIn
+
+/-- `full-two-object-retract-at-w1`: Atoms are self-atoms (type t) fails. -/
+def Models.full_two_object_retract_at_w1.atoms_are_self_atoms_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.retractW1Model).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.retractW1Model).HoldsAx Classicism.P.AtomsAreSelfAtomsT.schemaIn
+
 /-- `full-two-object-retract-at-w1`: □Rigid Comprehension holds. -/
 def Models.full_two_object_retract_at_w1.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.retractW1Model).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.retractW1Model).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
@@ -7261,6 +7459,14 @@ def Models.full_two_object_retract_at_w1_sigma_true_atom.axiom_of_infinity_t : P
 def Models.full_two_object_retract_at_w1_sigma_true_atom.necessary_atomicity_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.retractW1Model).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.retractW1Model).HoldsAx Classicism.P.NecAtomicity.schemaIn
 
+/-- `full-two-object-retract-at-w1-sigma-true-atom`: Self-Atomicity (type t) fails. -/
+def Models.full_two_object_retract_at_w1_sigma_true_atom.self_atomicity_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.retractW1Model).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.retractW1Model).HoldsAx Classicism.P.SelfAtomicityT.schemaIn
+
+/-- `full-two-object-retract-at-w1-sigma-true-atom`: Atoms are self-atoms (type t) fails. -/
+def Models.full_two_object_retract_at_w1_sigma_true_atom.atoms_are_self_atoms_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.retractW1Model).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.retractW1Model).HoldsAx Classicism.P.AtomsAreSelfAtomsT.schemaIn
+
 /-- `full-two-object-retract-at-w1-sigma-true-atom`: □Rigid Comprehension holds. -/
 def Models.full_two_object_retract_at_w1_sigma_true_atom.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.retractW1Model).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.retractW1Model).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
@@ -7365,6 +7571,14 @@ def Models.full_two_object_retract_at_w1_individuals_fixed_infinite.axiom_of_inf
 def Models.full_two_object_retract_at_w1_individuals_fixed_infinite.necessary_atomicity_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.retractW1NatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.retractW1NatModel).HoldsAx Classicism.P.NecAtomicity.schemaIn
 
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: Self-Atomicity (type t) fails. -/
+def Models.full_two_object_retract_at_w1_individuals_fixed_infinite.self_atomicity_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.retractW1NatModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.retractW1NatModel).HoldsAx Classicism.P.SelfAtomicityT.schemaIn
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: Atoms are self-atoms (type t) fails. -/
+def Models.full_two_object_retract_at_w1_individuals_fixed_infinite.atoms_are_self_atoms_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.retractW1NatModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.retractW1NatModel).HoldsAx Classicism.P.AtomsAreSelfAtomsT.schemaIn
+
 /-- `full-two-object-retract-at-w1-individuals-fixed-infinite`: □Rigid Comprehension holds. -/
 def Models.full_two_object_retract_at_w1_individuals_fixed_infinite.necessary_rigid_comprehension_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.retractW1NatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.retractW1NatModel).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
@@ -7468,6 +7682,14 @@ def Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_a
 /-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: □Atomicity holds. -/
 def Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.necessary_atomicity_r : Prop :=
   (Classicism.Meta.Intensional.SmallFull.retractW1NatModel).IsModel ∧ (Classicism.Meta.Intensional.SmallFull.retractW1NatModel).HoldsAx Classicism.P.NecAtomicity.schemaIn
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: Self-Atomicity (type t) fails. -/
+def Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.self_atomicity_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.retractW1NatModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.retractW1NatModel).HoldsAx Classicism.P.SelfAtomicityT.schemaIn
+
+/-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: Atoms are self-atoms (type t) fails. -/
+def Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.atoms_are_self_atoms_t : Prop :=
+  (Classicism.Meta.Intensional.SmallFull.retractW1NatModel).IsModel ∧ ¬ (Classicism.Meta.Intensional.SmallFull.retractW1NatModel).HoldsAx Classicism.P.AtomsAreSelfAtomsT.schemaIn
 
 /-- `full-two-object-retract-at-w1-individuals-fixed-infinite-sigma-true-atom`: □Rigid Comprehension holds. -/
 def Models.full_two_object_retract_at_w1_individuals_fixed_infinite_sigma_true_atom.necessary_rigid_comprehension_r : Prop :=
@@ -11741,13 +11963,29 @@ def Arguments.finitely_many_propositions.axiom_of_infinity_t : Prop :=
 def Arguments.full_atomicity.necessary_atomicity_r : Prop :=
   ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.Full A → (A).HoldsAx Classicism.P.NecAtomicity.schemaIn
 
+/-- argument `full-epic-barcan-relational`: □BF (relational types) holds in every model meeting its conditions. -/
+def Arguments.full_epic_barcan_relational.necessary_barcan_relational : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.Full A → Classicism.Meta.Intensional.Premodel.RelationallyEpicArrows A → (A).HoldsAx Classicism.P.NecBarcanRelational.schemaIn
+
 /-- argument `full-epic-barcan`: □BF holds in every model meeting its conditions. -/
 def Arguments.full_epic_barcan.necessary_barcan_r : Prop :=
   ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.Full A → Classicism.Meta.Intensional.Premodel.EpicArrows A → (A).HoldsAx Classicism.P.NecBarcan.schemaIn
 
+/-- argument `full-fixed-arrow-no-self-atom`: Self-Atomicity (type t) fails in every model meeting its conditions. -/
+def Arguments.full_fixed_arrow_no_self_atom.self_atomicity_t : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.Full A → Classicism.Meta.Intensional.Premodel.FixedArrow A → ¬ (A).HoldsAx Classicism.P.SelfAtomicityT.schemaIn
+
+/-- argument `full-fixed-arrow-no-self-atom`: Atoms are self-atoms (type t) fails in every model meeting its conditions. -/
+def Arguments.full_fixed_arrow_no_self_atom.atoms_are_self_atoms_t : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.Full A → Classicism.Meta.Intensional.Premodel.FixedArrow A → ¬ (A).HoldsAx Classicism.P.AtomsAreSelfAtomsT.schemaIn
+
 /-- argument `full-rigid-comprehension`: □Rigid Comprehension holds in every model meeting its conditions. -/
 def Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r : Prop :=
   ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.Full A → (A).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
+
+/-- argument `full-self-atomicity-trivial-stabilisers`: □Self-Atomicity holds in every model meeting its conditions. -/
+def Arguments.full_self_atomicity_trivial_stabilisers.necessary_self_atomicity_r : Prop :=
+  ∀ {Sig : Classicism.Meta.Signature} {C : Type} [CategoryTheory.SmallCategory C] (A : Classicism.Meta.Intensional.Premodel Sig C), A.IsModel → Classicism.Meta.Intensional.Premodel.Full A → Classicism.Meta.Intensional.Premodel.TrivialLeftStabilisersEverywhere A → (A).HoldsAx Classicism.P.NecSelfAtomicity.schemaIn
 
 /-- argument `incomparable-dot-three`: .3 fails in every model meeting its conditions. -/
 def Arguments.incomparable_dot_three.modal_dot_three : Prop :=

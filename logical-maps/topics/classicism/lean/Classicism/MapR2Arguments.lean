@@ -1,5 +1,8 @@
 import Classicism.MapModels
 import Classicism.Models.R2Facts
+import Classicism.Models.R2SelfAtoms
+import Classicism.MapL6Arguments
+import Classicism.Results.Arity
 
 /-!
 # Topic arguments certified on branch `cloud/r2-finite-counting`
@@ -107,5 +110,64 @@ theorem necessary_axiom_of_infinity_t :
   exact not_holds_axInf_of_finite (A.reduct_isModel M) (𝟙 _ ≫ k) (.rel .t) (H1 k)
 
 end finitely_many_propositions_somewhere
+
+namespace full_fixed_arrow_no_self_atom
+
+/-- The atom `{k}`, `k` fixed by `m ≠ 1`, becomes along `k` a proposition with `{1}` strictly below
+it (`Premodel.not_holds_aasaT_of_fixed`). -/
+theorem atoms_are_self_atoms_t :
+    Statements.Arguments.full_fixed_arrow_no_self_atom.atoms_are_self_atoms_t := by
+  intro Sig C _ A M hF hX H
+  rw [holdsAx_ofPure] at H
+  exact A.reduct.not_holds_aasaT_of_fixed (A.reduct_isModel M) hF hX (H _ rfl)
+
+/-- The only possible proposition below `{k}` is `{k}`, no self-atom
+(`Premodel.not_holds_selfAtomicityT_of_fixed`). -/
+theorem self_atomicity_t :
+    Statements.Arguments.full_fixed_arrow_no_self_atom.self_atomicity_t := by
+  intro Sig C _ A M hF hX H
+  rw [holdsAx_ofPure] at H
+  exact A.reduct.not_holds_selfAtomicityT_of_fixed (A.reduct_isModel M) hF hX (H _ rfl)
+
+end full_fixed_arrow_no_self_atom
+
+namespace full_self_atomicity_trivial_stabilisers
+
+/-- Self-Atomicity at `t` holds at every reachable world, every singleton being a self-atom
+(`Premodel.holds_box_selfAtomicityT_of_trivial`); a full model has □Intensional Choice
+(`intensional-choice-well-ordering`, as it meets `codomain-intensions`), and the two give
+□Self-Atomicity at every relational type
+(`necessary-self-atomicity-t-and-necessary-intensional-choice-imply-necessary-self-atomicity-r`). -/
+theorem necessary_self_atomicity_r :
+    Statements.Arguments.full_self_atomicity_trivial_stabilisers.necessary_self_atomicity_r := by
+  intro Sig C _ A M hF hT
+  have hIC := intensional_choice_well_ordering.necessary_intensional_choice_r A M
+    (Full.codomainIntensions hF)
+  rw [holdsAx_ofPure] at hIC ⊢
+  refine A.reduct.entails_holds (A.reduct_isModel M)
+    Meta.necessary_self_atomicity_t_and_necessary_intensional_choice_imply_necessary_self_atomicity_r
+    fun a ha => ha.elim (fun e => ?_) (hIC a)
+  rw [show a = _ from e]
+  exact A.reduct.holds_box_selfAtomicityT_of_trivial (A.reduct_isModel M) hF hT
+
+end full_self_atomicity_trivial_stabilisers
+
+namespace full_epic_barcan_relational
+
+/-- In a full model transport along an epimorphism is onto at every relational type
+(`Premodel.full_map_surjective_of_epi`), so BF holds at every relational type at every world. -/
+theorem necessary_barcan_relational :
+    Statements.Arguments.full_epic_barcan_relational.necessary_barcan_relational := by
+  intro Sig C _ A M hF hE
+  rw [holdsAx_ofPure]
+  rintro _ ⟨ρ, -, rfl⟩
+  show A.reduct.Holds (𝟙 _) (Term.box (Sentence.bf (.rel ρ))) .nil
+  rw [A.reduct.holds_box (A.reduct_isModel M)]
+  intro V k
+  exact A.reduct.holds_bf_of_surjective (A.reduct_isModel M) (.rel ρ) (𝟙 _ ≫ k) fun {U} l => by
+    have := hE (𝟙 _ ≫ k) l
+    exact full_map_surjective_of_epi hF l ρ
+
+end full_epic_barcan_relational
 
 end Classicism.Map.Arguments

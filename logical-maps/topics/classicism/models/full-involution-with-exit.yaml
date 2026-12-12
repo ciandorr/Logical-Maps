@@ -107,6 +107,11 @@ lean:
     finitely-many-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _'
     finitely-many-individuals-everywhere: 'Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _'
     boundedly-many-propositions: 'Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _)'
+    comparable-free-arrows: 'Classicism.Meta.Intensional.SmallFull.r2_invExit_comparableFree'
+    comparable-free-arrows-everywhere: 'Classicism.Meta.Intensional.SmallFull.r2_invExit_comparableFreeEv'
+    uniquely-factored-free-arrows-everywhere: 'Classicism.Meta.Intensional.SmallFull.r2_invExit_uniqFactEv'
+    retracted-arrows-invertible-everywhere: 'Classicism.Meta.Intensional.SmallFull.r2_invExit_retractedInv'
+    nonidentity-isomorphism: 'Classicism.Meta.Intensional.SmallFull.r2_invExit_nonidIso'
   variants:
     individuals-fixed-infinite:
       model: Classicism.Meta.Intensional.SmallFull.invExitNatModel
@@ -137,3 +142,8 @@ lean:
         # cloud/r2-finite-counting (12 December 2026)
         finitely-many-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _'
         boundedly-many-propositions: 'Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _)'
+        comparable-free-arrows: 'Classicism.Meta.Intensional.SmallFull.r2_invExit_comparableFree'
+        comparable-free-arrows-everywhere: 'Classicism.Meta.Intensional.SmallFull.r2_invExit_comparableFreeEv'
+        uniquely-factored-free-arrows-everywhere: 'Classicism.Meta.Intensional.SmallFull.r2_invExit_uniqFactEv'
+        retracted-arrows-invertible-everywhere: 'Classicism.Meta.Intensional.SmallFull.r2_invExit_retractedInv'
+        nonidentity-isomorphism: 'Classicism.Meta.Intensional.SmallFull.r2_invExit_nonidIso'

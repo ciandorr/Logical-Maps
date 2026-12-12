@@ -139,3 +139,4 @@ lean:
     finitely-many-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.fin_finitelyManyArrowsEverywhere _ _'
     finitely-many-individuals-everywhere: 'Classicism.Meta.Intensional.R2Meets.chainNew_finitelyManyIndividualsEverywhere'
     boundedly-many-individuals: 'Classicism.Meta.Intensional.R2Meets.chainNew_boundedlyManyIndividuals'
+    relationally-epic-arrows: 'Classicism.Meta.Intensional.R2Meets.preorder_relationallyEpicArrows _'

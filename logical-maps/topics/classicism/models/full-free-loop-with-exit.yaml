@@ -105,6 +105,7 @@ lean:
     # cloud/r2-finite-counting (12 December 2026)
     finitely-many-individuals-everywhere: 'Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _'
     finitely-many-propositions-somewhere: 'Classicism.Meta.Intensional.R2Meets.loopExit_finitelyManyPropositionsSomewhere'
+    trivial-left-stabilisers-everywhere: 'Classicism.Meta.Intensional.R2Meets.loopExit_trivialLeftStabilisersEverywhere'
   variants:
     individuals-fixed-infinite:
       model: Classicism.Meta.Intensional.SmallFull.loopExitNatModel
@@ -133,3 +134,4 @@ lean:
         infinitely-many-individuals-everywhere: 'Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals_everywhere _'
         # cloud/r2-finite-counting (12 December 2026)
         finitely-many-propositions-somewhere: 'Classicism.Meta.Intensional.R2Meets.loopExit_finitelyManyPropositionsSomewhere'
+        trivial-left-stabilisers-everywhere: 'Classicism.Meta.Intensional.R2Meets.loopExit_trivialLeftStabilisersEverywhere'

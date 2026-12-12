@@ -1,4 +1,5 @@
 import Classicism.Models.R2Conditions
+import Classicism.Models.R2Arrows
 import Classicism.Models.FullActionModels
 import Classicism.Models.SymmetricFull
 import Classicism.Models.SmallFull
@@ -183,6 +184,58 @@ theorem loopExit_finitelyManyPropositionsSomewhere {D : SmallFull.LoopExit ⥤ T
       · exact ⟨true, rfl⟩
       · exact ⟨false, rfl⟩)
   exact Premodel.finite_prop_at _ inferInstance
+
+/-! ### Fixed arrows and trivial left stabilisers -/
+
+/-- In the idempotent monoid `k ∘ k = k` with `k ≠ 1`. -/
+theorem idem_fixedArrow : (MSet.model Idem).FixedArrow :=
+  ⟨SingleObj.star Idem, (Idem.k : SingleObj.star Idem ⟶ SingleObj.star Idem), Idem.k,
+    Idem.mul_k Idem.k, fun e => Idem.k_ne_one e⟩
+
+/-- In the retract `k ∘ h = h` with `k ≠ 1`. -/
+theorem retract_fixedArrow : FullActionModels.retract.FixedArrow :=
+  ⟨_, FullActionModels.rh, FullActionModels.rk, FullActionModels.rh_rk, FullActionModels.rk_ne_id⟩
+
+/-- In the retract with two retractions `e_b ∘ h = h` with `e_b ≠ 1`. -/
+theorem doubleRetraction_fixedArrow : FullActionModels.doubleRetraction.FixedArrow :=
+  ⟨_, FullActionModels.drh, (some false : FullActionModels.DRHom .w1 .w1), rfl, fun e => by cases e⟩
+
+/-- In the chain with a free loop `s ∘ h = h` with `s ≠ 1`, whatever the individuals. -/
+theorem chainLoop_fixedArrow {D : SmallFull.ChainLoop ⥤ Type}
+    {nD : ∀ W : SmallFull.ChainLoop, Nonempty (D.obj W)} :
+    (SmallFull.fullModel D (SmallFull.ChainLoop.w0 : SmallFull.ChainLoop) nD).FixedArrow :=
+  ⟨SmallFull.ChainLoop.w1, (() : SmallFull.ChainLoopHom .w0 .w1), (1 : ℕ), rfl, fun e => by cases e⟩
+
+/-- In a preorder every endo-arrow is the identity, so every arrow is free. -/
+theorem preorder_trivialLeftStabilisersEverywhere {P : Type} [Preorder P] {Sig : Signature}
+    (A : Premodel Sig P) : A.TrivialLeftStabilisersEverywhere :=
+  fun _ _ _ _ => Subsingleton.elim _ _
+
+theorem omega_trivialLeftStabilisersEverywhere :
+    SmallFull.omegaModel.TrivialLeftStabilisersEverywhere :=
+  preorder_trivialLeftStabilisersEverywhere _
+
+/-- In the free loop with an exit, `sᵐ ∘ sⁿ = sⁿ` only for `m = 0`, and the other objects have
+only identities after them. -/
+theorem loopExit_trivialLeftStabilisersEverywhere {D : SmallFull.LoopExit ⥤ Type}
+    {nD : ∀ W : SmallFull.LoopExit, Nonempty (D.obj W)} :
+    (SmallFull.fullModel D (SmallFull.LoopExit.r : SmallFull.LoopExit) nD).TrivialLeftStabilisersEverywhere := by
+  intro V U _ k m e
+  cases V <;> cases U
+  · revert k m e
+    show ∀ (m k : ℕ), Nat.add k m = k → m = Nat.zero
+    intro m k e
+    simp only [Nat.add_eq] at e
+    show m = 0
+    omega
+  · rfl
+  · exact Empty.elim k
+  · rfl
+
+/-- In a preorder every arrow is an epimorphism. -/
+theorem preorder_relationallyEpicArrows {P : Type} [Preorder P] {Sig : Signature}
+    (A : Premodel Sig P) : A.RelationallyEpicArrows :=
+  fun _ _ => ⟨fun _ _ _ => Subsingleton.elim _ _⟩
 
 end R2Meets
 

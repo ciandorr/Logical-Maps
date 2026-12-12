@@ -313,6 +313,8 @@ lean:
     # cloud/r2-finite-counting (12 December 2026)
     - Classicism.Models.R2Conditions
     - Classicism.Models.R2Meets
+    - Classicism.Models.R2SelfAtoms
+    - Classicism.Models.R2Tables
     holds: ({model}).IsModel ∧ ({model}).HoldsAx {def}
     fails: ({model}).IsModel ∧ ¬ ({model}).HoldsAx {def}
     relative_categories: [signature]

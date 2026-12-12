@@ -14,3 +14,6 @@ text: 'In a full model the atoms of a relational type at an object are the singl
   a\rangle\}$ at $k$’s target when only the identity fixes $k$. So every atom is a self-atom, and the
   atom below a non-bottom entity, which the full model supplies, is a self-atom below it. The same holds
   at every reachable object, so both principles are necessary.'
+lean:
+- holds: necessary-self-atomicity-r
+  ref: Classicism.Map.Arguments.full_self_atomicity_trivial_stabilisers.necessary_self_atomicity_r

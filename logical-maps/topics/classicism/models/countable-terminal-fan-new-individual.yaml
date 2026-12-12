@@ -111,3 +111,4 @@ lean:
     # cloud/r2-finite-counting (12 December 2026)
     finitely-many-individuals-everywhere: 'Classicism.Meta.Intensional.R2Meets.fan_finitelyManyIndividualsEverywhere'
     boundedly-many-individuals: 'Classicism.Meta.Intensional.R2Meets.fan_boundedlyManyIndividuals'
+    relationally-epic-arrows: 'Classicism.Meta.Intensional.R2Meets.preorder_relationallyEpicArrows _'

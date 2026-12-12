@@ -98,6 +98,8 @@ lean:
     finitely-many-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _'
     finitely-many-individuals-everywhere: 'Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _'
     boundedly-many-propositions: 'Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _)'
+    trivial-left-stabilisers-everywhere: 'Classicism.Meta.Intensional.SmallFull.r2_diamond_trivStab'
+    retracted-arrows-invertible-everywhere: 'Classicism.Meta.Intensional.SmallFull.r2_diamond_retractedInv'
   variants:
     individuals-fixed-infinite:
       model: Classicism.Meta.Intensional.SmallFull.diamondNatModel
@@ -127,3 +129,5 @@ lean:
         # cloud/r2-finite-counting (12 December 2026)
         finitely-many-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _'
         boundedly-many-propositions: 'Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _)'
+        trivial-left-stabilisers-everywhere: 'Classicism.Meta.Intensional.SmallFull.r2_diamond_trivStab'
+        retracted-arrows-invertible-everywhere: 'Classicism.Meta.Intensional.SmallFull.r2_diamond_retractedInv'

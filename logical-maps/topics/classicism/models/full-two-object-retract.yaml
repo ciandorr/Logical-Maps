@@ -172,3 +172,4 @@ lean:
     finitely-many-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.retract_finitelyManyArrowsEverywhere'
     finitely-many-individuals-everywhere: 'Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _'
     boundedly-many-propositions: 'Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.retract_finitelyManyArrowsEverywhere)'
+    fixed-arrow: 'Classicism.Meta.Intensional.R2Meets.retract_fixedArrow'

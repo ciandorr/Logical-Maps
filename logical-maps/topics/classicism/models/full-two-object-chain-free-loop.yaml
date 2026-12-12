@@ -182,6 +182,7 @@ lean:
     finite-extension-properties-everywhere: 'Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))'
     # cloud/r2-finite-counting (12 December 2026)
     finitely-many-individuals-everywhere: 'Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _'
+    fixed-arrow: 'Classicism.Meta.Intensional.R2Meets.chainLoop_fixedArrow'
   variants:
     individuals-fixed-infinite:
       model: Classicism.Meta.Intensional.SmallFull.chainLoopNatModel
@@ -208,3 +209,5 @@ lean:
         rigid-haecceity-disjunctions: 'Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)'
         finite-extension-properties-everywhere: 'Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))'
         infinitely-many-individuals-everywhere: 'Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals_everywhere _'
+        # cloud/r2-finite-counting (12 December 2026)
+        fixed-arrow: 'Classicism.Meta.Intensional.R2Meets.chainLoop_fixedArrow'

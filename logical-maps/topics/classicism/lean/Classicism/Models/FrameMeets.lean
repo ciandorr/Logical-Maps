@@ -388,6 +388,132 @@ theorem pow2_comparable : (model pow2).ComparableArrows := by
 theorem pow2_comparable_everywhere : (model pow2).ComparableArrowsEverywhere :=
   SingleObj.everywhere (P := ComparableAt) pow2_comparable
 
+/-! #### Propositions of the finite-support models -/
+
+/-- A predicate on the arrows depending only on their values on a finite set is a proposition. -/
+theorem exists_mem_of_pinned {M : Type} [Monoid M] [MulAction M ℕ] (P : M → Prop) (N : Set ℕ)
+    (hN : N.Finite) (h : ∀ g g' : M, (∀ x ∈ N, g • x = g' • x) → (P g ↔ P g')) :
+    ∃ x : (model M).Dom (SingleObj.star M) (.rel .t),
+      ∀ g : M, (model M).Mem x (monoidWorld g) ↔ P g := by
+  obtain ⟨q, hq⟩ := exists_inner ⟨N, hN, ofPred_pinned P N h⟩
+  refine ⟨q, fun g => ?_⟩
+  change tup g ∈ (model M).Incl _ (SingleObj.star M) q ↔ _
+  rw [hq]
+  exact mem_ofPred
+
+/-- **Split by a point**, in a finite-support model: after every arrow `g` come an arrow sending
+`a` into `E` and one sending it outside. -/
+theorem splitByAPoint_of {M : Type} [Monoid M] [MulAction M ℕ] (a : ℕ) (E : Set ℕ)
+    (h : ∀ g : M, (∃ m : M, (m * g) • a ∈ E) ∧ ∃ m : M, (m * g) • a ∉ E) :
+    (model M).SplitByAPoint := by
+  obtain ⟨x, hx⟩ := exists_mem_of_pinned (M := M) (fun g => g • a ∈ E) {a} (Set.finite_singleton a)
+    fun g g' hg => by rw [hg a rfl]
+  refine ⟨x, a, fun _ => E, fun s => ?_, fun s => ?_⟩
+  · obtain ⟨g, rfl⟩ := eq_monoidWorld s
+    exact hx g
+  · obtain ⟨g, rfl⟩ := eq_monoidWorld s
+    obtain ⟨⟨m, hm⟩, ⟨m', hm'⟩⟩ := h g
+    exact ⟨⟨_, (monoidWorld_sees_iff g (m * g)).2 ⟨m, rfl⟩, (hx _).2 hm⟩,
+      ⟨_, (monoidWorld_sees_iff g (m' * g)).2 ⟨m', rfl⟩, fun h => hm' ((hx _).1 h)⟩⟩
+
+/-- The arrows identifying `i` and `j`: a persistent proposition, since a later arrow keeps
+identified points identified. -/
+theorem exists_identifying {M : Type} [Monoid M] [MulAction M ℕ] (i j : ℕ) :
+    ∃ x : (model M).Dom (SingleObj.star M) (.rel .t),
+      (∀ g : M, (model M).Mem x (monoidWorld g) ↔ g • i = g • j) ∧ (model M).PersistentProp x := by
+  obtain ⟨x, hx⟩ := exists_mem_of_pinned (M := M) (fun g => g • i = g • j) {i, j}
+    ((Set.finite_singleton j).insert i) fun g g' hg => by
+      rw [hg i (Set.mem_insert _ _), hg j (Set.mem_insert_of_mem _ rfl)]
+  refine ⟨x, hx, fun s t hst hs => ?_⟩
+  obtain ⟨g, rfl⟩ := eq_monoidWorld s
+  obtain ⟨g', rfl⟩ := eq_monoidWorld t
+  obtain ⟨m, rfl⟩ := (monoidWorld_sees_iff _ _).1 hst
+  rw [hx] at hs ⊢
+  rw [mul_smul, mul_smul, hs]
+
+/-- **Crossing persistent propositions**, in a finite-support model: the arrows identifying `1`
+and `2`, and those identifying `2` and `3`, given an arrow in each but not the other. -/
+theorem crossingPersistent_of {M : Type} [Monoid M] [MulAction M ℕ] (k k' : M)
+    (hk : k • 1 = k • 2 ∧ k • 2 ≠ k • 3) (hk' : k' • 2 = k' • 3 ∧ k' • 1 ≠ k' • 2) :
+    (model M).CrossingPersistentPropositions := by
+  obtain ⟨x, hx, px⟩ := exists_identifying (M := M) 1 2
+  obtain ⟨y, hy, py⟩ := exists_identifying (M := M) 2 3
+  exact ⟨x, y, px, py, ⟨monoidWorld k, (hx k).2 hk.1, fun h => hk.2 ((hy k).1 h)⟩,
+    ⟨monoidWorld k', (hy k').2 hk'.1, fun h => hk'.2 ((hx k').1 h)⟩⟩
+
+/-- The monotone surjection merging `{0, 1, 2}`. -/
+def merge3 : F := fun n => n - 2
+
+/-- The monotone surjection merging `{0, 1}` and `{2, 3}`. -/
+def merge22 : F := fun n => if n ≤ 1 then 0 else if n ≤ 3 then 1 else n - 2
+
+theorem merge3_mono : Monotone merge3 := fun _ _ h => Nat.sub_le_sub_right h 2
+
+theorem merge3_surj : Function.Surjective merge3 := fun y => ⟨y + 2, by show y + 2 - 2 = y; omega⟩
+
+theorem merge22_mono : Monotone merge22 := fun a b h => by
+  simp only [merge22]
+  split_ifs <;> omega
+
+theorem merge22_surj : Function.Surjective merge22 := fun y => by
+  rcases y with _ | _ | y
+  · exact ⟨0, rfl⟩
+  · exact ⟨2, rfl⟩
+  · exact ⟨y + 4, by simp only [merge22]; split_ifs <;> omega⟩
+
+theorem merge3_spec {S : Submonoid F} (h : merge3 ∈ S) :
+    (⟨merge3, h⟩ : S) • 1 = (⟨merge3, h⟩ : S) • 2 ∧ (⟨merge3, h⟩ : S) • 2 ≠ (⟨merge3, h⟩ : S) • 3 :=
+  ⟨rfl, by show ¬ (merge3 2 = merge3 3); decide⟩
+
+theorem merge22_spec {S : Submonoid F} (h : merge22 ∈ S) :
+    (⟨merge22, h⟩ : S) • 2 = (⟨merge22, h⟩ : S) • 3 ∧ (⟨merge22, h⟩ : S) • 1 ≠ (⟨merge22, h⟩ : S) • 2 :=
+  ⟨rfl, by show ¬ (merge22 1 = merge22 2); decide⟩
+
+theorem crossing_of_merges {S : Submonoid F} (h3 : merge3 ∈ S) (h22 : merge22 ∈ S) :
+    (model S).CrossingPersistentPropositions :=
+  crossingPersistent_of _ _ (merge3_spec h3) (merge22_spec h22)
+
+theorem mono01_crossing : (model mono01).CrossingPersistentPropositions :=
+  crossing_of_merges ⟨merge3_mono, Or.inl rfl⟩ ⟨merge22_mono, Or.inl rfl⟩
+
+theorem mono_crossing : (model mono).CrossingPersistentPropositions :=
+  crossing_of_merges merge3_mono merge22_mono
+
+theorem monoSurj_crossing : (model monoSurj).CrossingPersistentPropositions :=
+  crossing_of_merges ⟨merge3_mono, merge3_surj⟩ ⟨merge22_mono, merge22_surj⟩
+
+theorem monoSurj01_crossing : (model monoSurj01).CrossingPersistentPropositions :=
+  crossing_of_merges ⟨merge3_mono, merge3_surj, Or.inl rfl⟩ ⟨merge22_mono, merge22_surj, Or.inl rfl⟩
+
+theorem pairInjCol_crossing : (model pairInjCol).CrossingPersistentPropositions :=
+  crossing_of_merges (S := pairInjCol) (Or.inr rfl) (Or.inr rfl)
+
+/-- The constant maps `c₀` and `c₁`, in a monoid of maps of `ℕ` containing them, split the
+arrows by where they send `0`. -/
+theorem splitByAPoint_of_consts {S : Submonoid F} (h0 : (fun _ => 0 : F) ∈ S)
+    (h1 : (fun _ => 1 : F) ∈ S) : (model S).SplitByAPoint :=
+  splitByAPoint_of 0 {0} fun _ => ⟨⟨⟨_, h0⟩, rfl⟩, ⟨⟨_, h1⟩, by show ¬ ((1 : ℕ) = 0); decide⟩⟩
+
+theorem mono01_split : (model mono01).SplitByAPoint :=
+  splitByAPoint_of_consts ⟨monotone_const, Or.inl rfl⟩ ⟨monotone_const, Or.inl rfl⟩
+
+theorem mono_split : (model mono).SplitByAPoint :=
+  splitByAPoint_of_consts monotone_const monotone_const
+
+theorem pairInjCol_split : (model pairInjCol).SplitByAPoint :=
+  splitByAPoint_of_consts (S := pairInjCol) (Or.inr rfl) (Or.inr rfl)
+
+/-- `finite-support-permutations`: after a permutation `g` come one fixing `0`, through the
+transposition of `g 0` and `0`, and one moving it, through that of `g 0` and `1`. -/
+theorem perm_split : (model (Equiv.Perm ℕ)).SplitByAPoint :=
+  splitByAPoint_of 0 {0} fun g => ⟨⟨Equiv.swap (g 0) 0, by
+      show Equiv.swap (g 0) 0 (g 0) = 0
+      exact Equiv.swap_apply_left _ _⟩,
+    ⟨Equiv.swap (g 0) 1, by
+      show Equiv.swap (g 0) 1 (g 0) ≠ 0
+      rw [Equiv.swap_apply_left]
+      decide⟩⟩
+
 end Monoids
 
 /-! ### Categories of functions: constant arrows

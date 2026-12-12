@@ -156,6 +156,25 @@ theorem DeadEndArrowsEverywhere.deadEndArrow (h : A.DeadEndArrowsEverywhere) :
 theorem MaximalPartialOrderEverywhere.maximalPartialOrder (h : A.MaximalPartialOrderEverywhere) :
     A.MaximalPartialOrder := h (𝟙 _)
 
+/-- A condition at the evaluation object holds somewhere. -/
+theorem CrossingPersistentPropositions.somewhere (h : A.CrossingPersistentPropositions) :
+    A.CrossingPersistentPropositionsSomewhere := ⟨_, 𝟙 _, h⟩
+
+theorem DisjointPersistentPropositions.somewhere (h : A.DisjointPersistentPropositions) :
+    A.DisjointPersistentPropositionsSomewhere := ⟨_, 𝟙 _, h⟩
+
+theorem SplitProposition.somewhere (h : A.SplitProposition) : A.SplitPropositionSomewhere :=
+  ⟨_, 𝟙 _, h⟩
+
+theorem UndirectedArrows.somewhere (h : A.UndirectedArrows) : A.UndirectedArrowsSomewhere :=
+  ⟨_, 𝟙 _, h⟩
+
+theorem IncomparableArrows.somewhere (h : A.IncomparableArrows) : A.IncomparableArrowsSomewhere :=
+  ⟨_, 𝟙 _, h⟩
+
+theorem UndirectedArrows.incomparableArrows (h : A.UndirectedArrows) : A.IncomparableArrows :=
+  UndirectedAt.incomparableAt h
+
 end Premodel
 
 end Classicism.Meta.Intensional

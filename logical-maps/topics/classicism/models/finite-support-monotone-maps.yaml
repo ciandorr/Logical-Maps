@@ -249,6 +249,9 @@ history:
 lean:
   param: Classicism.Meta.Intensional.Monoids.mono
   meets:
+    split-by-a-point: Classicism.Meta.Intensional.Monoids.mono_split
+    crossing-persistent-propositions: Classicism.Meta.Intensional.Monoids.mono_crossing
+    crossing-persistent-propositions-somewhere: Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.Monoids.mono_crossing
     directed-arrows: Classicism.Meta.Intensional.Monoids.mono_directed
     one-object-action-model: Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.mono)
     positive-preserving: Classicism.Map.Meets.finite_support_monotone_maps.positive_preserving

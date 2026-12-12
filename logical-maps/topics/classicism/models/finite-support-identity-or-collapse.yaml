@@ -253,6 +253,9 @@ history:
 lean:
   param: Classicism.Meta.Intensional.Monoids.mono01
   meets:
+    split-by-a-point: Classicism.Meta.Intensional.Monoids.mono01_split
+    crossing-persistent-propositions: Classicism.Meta.Intensional.Monoids.mono01_crossing
+    crossing-persistent-propositions-somewhere: Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.Monoids.mono01_crossing
     directed-arrows: Classicism.Meta.Intensional.Monoids.mono01_directed
     one-object-action-model: Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.mono01)
     actual-world-pinned: Classicism.Meta.Intensional.MonoidModel.actualWorldPinned_of_onePinned _ Classicism.Meta.Intensional.Monoids.Mono01.onePinned

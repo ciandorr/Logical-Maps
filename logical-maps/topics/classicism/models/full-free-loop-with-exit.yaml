@@ -59,6 +59,13 @@ meets:
   dead-end-arrows-everywhere: $f$ out of $R$, and the identity of $T$.
   directed-arrows: Every arrow out of $R$ leads to $f$.
   directed-arrows-everywhere: Every arrow out of $R$ leads to $f$; $T$ has only its identity.
+  finitely-many-propositions-after-an-arrow: >-
+    The exit $f$ is followed only by itself, $i\circ f=f$ for the one arrow $i$ out of $T$; and $T$ has
+    two propositions.
+  real-number-structure-of-propositions-possible: >-
+    At $R$ the model is full and the propositions are the sets of the arrows $s^n$ and $f$; the sets of
+    natural numbers inject into them by $A\mapsto\{s^n:n\in A\}$, so the full domains at $R$ carry a
+    real number structure at type $t$ (write-up analytic-necessitism-instance-by-instance, Lemma 3).
 arguments:
 - id: even-powers-irrecoverability
   fails: [irrecoverability]

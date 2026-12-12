@@ -86,6 +86,15 @@ meets:
     when: {individuals: own}
     text: The model is ideally full, hence extensionally full at every object (Appendix D,
       the remark after Definition D.3).
+  recurrent-arrow-colouring: >-
+    Colour an arrow $k:W_0\to W_0$ by $k(0)$ and the arrow into $W_1$ by $0$. After $h:W_0\to W_0$ comes
+    $i\circ h$ for $i$ the constant map with value $n$; after the arrow into $W_1$ comes its composite
+    with $c_n$, the constant map with value $n$. The colour depends only on the arrow's target and its
+    value at the point $0$, so the entities carried by the colouring are pinned down by $\{0\}$ and are
+    in the ideally full domain.
+  individuals-settled-for-analysis: >-
+    (a): the model is ideally full and holds every intension depending only on the codomain, so it is
+    extensionally full at every object, and the individuals at each object are countable (one, in the variant with one individual).
 arguments:
 - when: {individuals: own}
   holds:

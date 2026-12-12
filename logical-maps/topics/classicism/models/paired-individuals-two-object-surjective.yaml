@@ -104,6 +104,17 @@ meets:
   extensionally-full:
     when: {individuals: own}
     text: Ideally full action models are extensionally full (Classicism, p. 74).
+  recurrent-arrow-colouring: >-
+    Colour an arrow $k$ out of the evaluation object by $k(0)$ when that is a natural number, and by $0$
+    when it is $\star$. After $h$ comes $i\circ h$ for a surjective block-respecting $i$ from the target
+    of $h$ into $W_0$ with $i(h(0))=n$: when $h(0)$ is a natural number, a permutation of the blocks
+    carrying the block of $h(0)$ onto that of $n$ with $h(0)$ going to $n$ (and $\star$, if present,
+    going anywhere); when $h(0)=\star$, the identity on $\mathbb N$ with $\star$ going to $n$. The
+    colour depends only on the arrow's value at the point $0$, so the entities carried by the colouring
+    are pinned down by $\{0\}$ and are in the ideally full domain.
+  individuals-settled-for-analysis: >-
+    (a): the model is ideally full and holds every intension depending only on the codomain, so it is
+    extensionally full at every object, and the individuals at each object are countable (one, in the variant with one individual).
 arguments:
 - when: {individuals: own}
   id: necessary-barcan

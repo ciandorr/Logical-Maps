@@ -98,6 +98,13 @@ meets:
     that intension over its extension there, that being the smallest intension whose transports contain
     the extension, and with persistence a weakly rigid relation equals it; so the rigid relations, the
     necessarily weakly rigid ones, are exactly these, as in the group of full action models.
+  recurrent-arrow-colouring: >-
+    Colour an element of $M$ by $n$ if the letter of its reduced word applied last is the free generator
+    $f_{n+1}$, and by $0$ otherwise. After $h$ comes $f_{n+1}\circ h$, in whose reduced word $f_{n+1}$
+    is applied last: the factor $F_\infty$ is free, so it does not cancel. The model is full, so the
+    entities carried by the colouring are in the domain. The pure reduct has the same domains.
+  individuals-settled-for-analysis: >-
+    (a): there is one individual at every object.
 arguments:
 - id: logical-necessity
   when: {sigma: glued}

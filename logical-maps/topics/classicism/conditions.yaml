@@ -518,3 +518,62 @@ conditions:
     value at an arrow depends only on the arrow's codomain $U$ and is a set of tuples of entities at $U$
     closed under transport by $G_U$; and identity at every type is literal at the identity arrow of the
     evaluation object.
+# Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, 12 December 2026 (agent A1), for the general
+# arguments that settle Analytic Necessitism instance by instance (writeups/analytic-necessitism-instance-by-instance.md).
+- id: recurrent-arrow-colouring
+  text: >-
+    There is a function $c$ from the arrows out of the evaluation object to the natural numbers such
+    that every arrow is followed by arrows of every colour: for every arrow $h$ out of the evaluation
+    object and every $n$, some arrow $i$ out of the target of $h$ has $c(i\circ h)=n$. And the domains
+    at the evaluation object hold the entities carried by $c$: writing $d_A$ for the set of arrows with
+    colour in $A$, the propositions $d_A$ for $A\subseteq\mathbb N$; for each $k$ and each set $T$ of
+    $k$-tuples of sets of natural numbers, the relation whose extension at an arrow $h$ is the set of
+    tuples $(h\cdot d_{A_1},\dots,h\cdot d_{A_k})$ with $(A_1,\dots,A_k)\in T$; and for each $k$ the
+    property whose extension at $h$ is the set of transports along $h$ of those relations. (In a full
+    model they are in the domain; in an ideally full model with finite pins they are when $c(k)$
+    depends only on the values of $k$ on a fixed finite set of points.)
+- id: individuals-settled-for-analysis
+  text: >-
+    One of the following holds. (a) No object reachable from the evaluation point has a real number
+    structure at type $e$: as when every reachable object has finitely many individuals, or when the
+    model is extensionally full at every reachable object and at none of them do the sets of natural
+    numbers inject into the individuals (for instance, the individuals are countable). (b) There are
+    individuals $a_A$ at the evaluation object, one for each set $A$ of natural numbers, that every
+    arrow out of the evaluation object sends to pairwise distinct individuals, and the domains at the
+    evaluation object hold the relations carried by them, with extension at an arrow $h$ a set of
+    tuples $(h\cdot a_{A_1},\dots,h\cdot a_{A_k})$, and the properties whose extension at $h$ is the set
+    of transports along $h$ of those relations: as when the individuals are the same set at every
+    reachable object, fixed by every arrow, the sets of natural numbers inject into it, and the domains
+    hold every intension whose value at an arrow depends only on the arrow's codomain.
+- id: countably-many-propositions-everywhere
+  text: >-
+    At every object reachable from the evaluation point the propositions are countably infinite, an
+    enumeration without repetition being given for each object.
+- id: countably-many-individuals-everywhere
+  text: >-
+    At every object reachable from the evaluation point the individuals are countably infinite, an
+    enumeration without repetition being given for each object.
+- id: finitely-many-propositions-after-an-arrow
+  text: >-
+    Some arrow $h$ out of the evaluation object sends the propositions at the evaluation object to only
+    finitely many propositions: as when only finitely many arrows $i\circ h$ come after $h$ (a
+    proposition's transport along $h$ being determined by which of them it contains), or when the
+    target of $h$ has finitely many propositions.
+- id: real-number-structure-of-propositions-possible
+  text: >-
+    At some object reachable from the evaluation point there is a real number structure at type $t$
+    (Background, Analysis): as when the model is extensionally full there and the sets of natural
+    numbers inject into the propositions at that object.
+- id: few-fixed-entities
+  text: >-
+    The model has one object, with a symmetry group $G$ of arrows; identity is literal; every entity is
+    fixed by transport along every symmetry that fixes some finite set of points pointwise, and a
+    relation has the same extension at such a symmetry, for its set, as at the identity. And there is a
+    finite set $F_0$ of points such that for every finite set $F\supseteq F_0$ of points only finitely
+    many individuals, only finitely many propositions and, for each $m\ge1$, only finitely many entities
+    of type $e^mt$ are fixed by transport along every symmetry that fixes $F$ pointwise.
+- id: orbit-sequence-of-propositions
+  text: >-
+    The model has one object, with a symmetry group $G$ of arrows, and there is a sequence
+    $p_1,p_2,\dots$ of propositions in the domain no two of which are carried to one another by
+    transport along a symmetry.

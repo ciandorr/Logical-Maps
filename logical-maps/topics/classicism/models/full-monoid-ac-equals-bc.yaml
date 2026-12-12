@@ -64,6 +64,15 @@ meets:
   incomparable-free-arrows: '$a$ and $b$: each is fixed only by $1$, and neither is a left multiple of
     the other, both having length $1$ and being distinct.'
   free-nonepic-composite: $ac=bc$ with $a\ne b$, and $ac$ is fixed only by $1$.
+  recurrent-arrow-colouring: >-
+    Colour an element by the number of consecutive letters $c$ at the end of its word where later arrows
+    are written; this is well defined, the relation $ac=bc$ exchanging only letters $a$ and $b$. After
+    $h$ comes the arrow got by applying $b$ and then $c$ $n$ times, of colour $n$. The model is full, so
+    the entities carried by the colouring are in the domain.
+  individuals-settled-for-analysis: >-
+    With one individual, (a): every object has one individual. With the fixed infinite set $D$ of
+    individuals: if the sets of natural numbers inject into $D$, (b), the model being full and the
+    individuals fixed by every arrow; if they do not, (a), a full model being extensionally full.
 arguments:
 - id: word-length-mckinsey
   fails: [mckinsey]

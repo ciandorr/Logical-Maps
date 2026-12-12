@@ -92,6 +92,17 @@ meets:
     $2m$. The least superset of $\bigcup F$ pinned down by $\{0,\ldots,N\}$ consists of the arrows
     whose first step is at an even position or beyond $N$, and it strictly shrinks as $N$ grows.
 
+  countably-many-propositions-everywhere: >-
+    Every arrow $h$ has $hm\le m$, so the arrows have finitely many restrictions to each finite set of
+    points. A proposition is given by a finite set of points and a set of restrictions of arrows to it,
+    so the propositions are countable, and an enumeration of these finite data gives one of the
+    propositions without repetition. They are infinitely many: the propositions that the arrow sends $m$
+    to $0$ are pairwise distinct, the monotone surjection $x\mapsto\max(0,x-m)$ sending $m$ to $0$ and
+    $m+1$ to $1$.
+  countably-many-individuals-everywhere:
+    when: {individuals: naturals}
+    text: >-
+      The individuals at the sole object are the natural numbers.
 arguments:
 
 # Rewritten at Cian Dorr's direction on 2 October 2026 (Claude Opus 5.5): every argument this

@@ -78,6 +78,14 @@ meets:
     that the arrow is constant on $\{0,\ldots,2m-1\}$ and first changes value at $2m$. The least superset
     of $\bigcup F$ pinned down by $\{0,\ldots,N\}$ consists of the arrows whose first change of value
     is at an even position or beyond $N$, and it strictly shrinks as $N$ grows.
+  recurrent-arrow-colouring: >-
+    Colour an arrow $k$ by $k(0)$. After $h$ comes $i\circ h$ for $i$ the constant map with value $n$,
+    which is monotone, so arrows of every colour. The colour depends only on the arrow's value at the
+    point $0$, so the entities carried by the colouring are pinned down by $\{0\}$ and are in the
+    ideally full domain.
+  individuals-settled-for-analysis: >-
+    (a): with the individuals $\mathbb N$, the model is ideally full, hence extensionally full, and the
+    individuals are countable; with one individual, every object has finitely many individuals.
 arguments:
 - holds:
   - atomlessness

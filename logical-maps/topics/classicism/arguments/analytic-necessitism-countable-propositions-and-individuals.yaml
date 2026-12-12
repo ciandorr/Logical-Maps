@@ -1,0 +1,22 @@
+id: analytic-necessitism-countable-propositions-and-individuals
+requires: [codomain-intensions, countably-many-propositions-everywhere, countably-many-individuals-everywhere]
+choice: free
+holds: [analytic-necessitism, second-order-analytic-necessitism]
+by: Claude Fable 5.2 (Anthropic), prompted by Cian Dorr; the constant-intension construction at every relational type with infinitely many argument tuples, and the vacuity of the instance at $e$, were suggested by Cian Dorr
+date: '2026-12-12'
+writeup: analytic-necessitism-instance-by-instance
+text: >-
+  As analytic-necessitism-countable-propositions-one-individual (write-up, §§1 and 4). The model is
+  extensionally full at every reachable object, so a real number structure at a type at an object makes
+  the sets of natural numbers inject into the entities of that type there. Types $e$ and $t$: the
+  individuals and the propositions at each reachable object are countable, so by Cantor's theorem the
+  instances are vacuous; a countable infinity of individuals does not carry a real number structure
+  here. Every other type is $\bar\sigma t$ with $\bar\sigma$ nonempty, and each of its argument types
+  has at each reachable object a sequence of pairwise distinct entities: the enumerated individuals,
+  the enumerated propositions $p_n$, or the entities $\lambda\bar x\,.\,p_n$. The codomain-only
+  intensions $d_A$ whose extension at an arrow into $U$ is the set of tuples whose first entry is the
+  $n$th term of the sequence at $U$ for some $n\in A$ are sent by every arrow to the like intensions
+  at its target, pairwise distinct, and the relations carried by them and the properties of those
+  relations depend only on the codomain; so they carry a rigid structure that is necessarily a real
+  number structure, with represented powers of every arity. So Analytic Necessitism and its
+  second-order form hold. No choice is used.

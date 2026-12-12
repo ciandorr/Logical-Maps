@@ -103,6 +103,16 @@ meets:
       A permutation $\sigma$ has the left inverse $\sigma^{-1}$, and an arrow $h:W_0\to W_1$ with $\pi_0\circ h=\sigma$
       the left inverse $\sigma^{-1}\circ\pi_0$; on a finite set $P$ of points it depends only on $\sigma^{-1}$ on the
       finitely many first coordinates of $P$, so only on $u$ on their $\sigma$-preimages.
+  recurrent-arrow-colouring: >-
+    Colour an arrow $k$ out of $W_0$ by the natural-number coordinate of $k(0)$: $k(0)$ itself when the
+    target is $W_0$, its first coordinate when the target is $W_1$. After $h$ comes $i\circ h$ for $i$
+    an arrow from the target of $h$ into $W_0$ given by a permutation $g$ ($g$ itself, or $g\circ\pi_0$)
+    that sends the natural-number coordinate of $h(0)$ to $n$. The colour depends only on the arrow's
+    value at the point $0$, so the entities carried by the colouring are pinned down by $\{0\}$ and are
+    in the ideally full domain.
+  individuals-settled-for-analysis: >-
+    (a): the model is ideally full and holds every intension depending only on the codomain, so it is
+    extensionally full at every object, and the individuals at each object are countable (one, in the variant with one individual).
 arguments:
 - when: {individuals: own}
   id: distinctness-at-root

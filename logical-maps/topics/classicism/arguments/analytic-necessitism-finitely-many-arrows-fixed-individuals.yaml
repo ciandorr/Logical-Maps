@@ -1,0 +1,28 @@
+id: analytic-necessitism-finitely-many-arrows-fixed-individuals
+requires: [full-action-model, finitely-many-arrows-everywhere, fixed-infinite-individuals]
+choice: free
+holds: [analytic-necessitism, second-order-analytic-necessitism]
+by: Claude Fable 5.2 (Anthropic), prompted by Cian Dorr; the codomain-intension construction at every relational type, and the treatment of type $e$ with fixed individuals, were suggested by Cian Dorr
+date: '2026-12-12'
+writeup: analytic-necessitism-instance-by-instance
+text: >-
+  Every instance (write-up, §5). The reachable objects are finitely many, the individuals are one set
+  $D$ at each, and the model is full, so a real number structure at a type at an object exists just
+  when the sets of natural numbers inject into the entities of that type there. Type $e$: if they
+  inject into $D$, by $A\mapsto a_A$, the relations among the $a_A$ with the same extension at every
+  arrow carry a rigid structure that is necessarily a real number structure, with its represented
+  powers; if not, the instance is vacuous. A relational type $\sigma=\bar\sigma t$ ($\bar\sigma$
+  possibly empty): its entities at $U$ are the sets of tagged tuples, a tuple of entities at the target
+  of an arrow out of $U$ tagged by the arrow. By induction on types, whether a type has finitely many
+  entities at an object does not depend on the object, a relational type maps onto $\omega$ iff it is
+  infinite, and so whether the $\bar\sigma$-tuples at an object map onto $\omega$ does not depend on
+  the object (if no relational argument type is infinite they are $D^m\times F$ with $F$ finite, which
+  maps onto $\omega$ iff $D^m$ does). If some reachable object has a real number structure at $\sigma$,
+  the sets of natural numbers inject into the sets of its tagged tuples, so the tagged tuples map onto
+  $\omega$ (Kuratowski), so the $\bar\sigma$-tuples at the target of one of its finitely many arrows
+  do, and so those at every reachable object $U$ do, by maps $f_U$. The intensions $d_A$ with
+  extension $f_U^{-1}[A]$ at every arrow into $U$ are sent by each arrow to the like intensions at its
+  target, pairwise distinct; the relations carried by them are in the full domain, and give a rigid
+  structure that is at every arrow a real number structure, with represented powers. Otherwise the
+  instance is vacuous. So Analytic Necessitism and its second-order form hold. No choice is used: the
+  maps $f_U$ are finitely many, and $D$ may be any set.

@@ -81,6 +81,11 @@ meets:
   finitely-many-individuals-everywhere: There are $k+1$ individuals at $W_k$.
   finitely-many-individuals-somewhere: $W_0$, reached by its identity, has one individual.
   sigma-top: This is the interpretation the definition fixes.
+  recurrent-arrow-colouring: >-
+    Colour $f_{0k}$ by the exponent of $2$ in $k+1$. After $f_{0j}$ come the arrows $f_{0k}$ with $k\ge
+    j$, of every colour. The model is full, so the entities carried by the colouring are in the domain.
+  individuals-settled-for-analysis: >-
+    (a): the individuals at $W_k$ are $0,\dots,k$, finitely many.
 arguments:
 - id: even-stages-mckinsey
   fails: [mckinsey]

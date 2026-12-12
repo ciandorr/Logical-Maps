@@ -116,6 +116,17 @@ meets:
   actual-world-pinned: >-
     The identity is the only arrow from $W_0$ to itself, so its singleton is pinned down by
     $\varnothing$: pinning compares only arrows with the same codomain.
+  countably-many-propositions-everywhere: >-
+    At $W_0$ the arrows are the identity and the sections $f_T$, and at $W_1$ the identity, the $e_T$
+    and $\pi$; in both cases a finite set of points sees only finitely many restrictions of them. A
+    proposition is given by a finite set of points and a set of restrictions of arrows to it, so the
+    propositions at each object are countable, and an enumeration of these finite data gives one of the
+    propositions without repetition. They are infinitely many: the propositions $\{f_T:T(n)=1\}$ at
+    $W_0$ and $\{e_T:T(n)=1\}$ at $W_1$ are pairwise distinct.
+  countably-many-individuals-everywhere:
+    when: {individuals: own}
+    text: >-
+      The individuals are $\mathbb N$ at $W_0$ and $\mathbb N\times\{0,1\}$ at $W_1$.
 arguments:
 - when: {individuals: own}
   holds:

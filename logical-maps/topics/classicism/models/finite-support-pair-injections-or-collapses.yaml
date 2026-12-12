@@ -92,6 +92,14 @@ meets:
     $(2\ N{+}1\ N{+}2)$, which fixes $0$ and $1$, satisfies the second clause for $S$ but neither
     for $\{0,\ldots,N+1\}$, so these supersets strictly shrink.
 
+  recurrent-arrow-colouring: >-
+    Colour an arrow $k$ by $k(0)$. After $h$ comes $i\circ h$ for $i$ the constant map with value $n$, a
+    collapse, so arrows of every colour. The colour depends only on the arrow's value at the point $0$,
+    so the entities carried by the colouring are pinned down by $\{0\}$ and are in the ideally full
+    domain.
+  individuals-settled-for-analysis: >-
+    (a): with the individuals $\mathbb N$, the model is ideally full, hence extensionally full, and the
+    individuals are countable; with one individual, every object has finitely many individuals.
 arguments:
 
 - holds: [vicinity]

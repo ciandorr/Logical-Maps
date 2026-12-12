@@ -1,0 +1,28 @@
+id: analytic-necessitism-countable-propositions-one-individual
+requires: [codomain-intensions, countably-many-propositions-everywhere, one-individual]
+choice: free
+holds: [analytic-necessitism, second-order-analytic-necessitism]
+by: Claude Fable 5.2 (Anthropic), prompted by Cian Dorr; the constant-intension construction at every relational type with infinitely many argument tuples was suggested by Cian Dorr
+date: '2026-12-12'
+writeup: analytic-necessitism-instance-by-instance
+text: >-
+  Every instance, type by type (write-up, §§1 and 4). The model holds every intension depending only on
+  the codomain, so every set of tuples at a reachable object is the extension there of a relation in the
+  domain; hence a real number structure at a type at an object makes the sets of natural numbers inject
+  into the entities of that type there (its numbers $0$, its successor, and so on are pairwise distinct,
+  and each set of them is the set of members among them of exactly one real). Type $e$: one individual, so no real number
+  structure, and the instance is vacuous. Type $t$: the propositions at each reachable object are
+  countable, so by Cantor's theorem the instance is vacuous. Type $e^kt$: with one individual $a$,
+  $Y\mapsto Y(a,\dots,a)$ injects the entities of this type at an object into its propositions, so the
+  instance is vacuous again. Every other type is $\bar\sigma t$ with an argument type $\sigma_i$ that
+  is $t$ or relational, and so has at each reachable object $U$ a sequence of pairwise distinct
+  entities, $\lambda\bar x\,.\,p^U_n$ for the enumerated propositions $p^U_n$. For $A\subseteq\mathbb
+  N$ let $d_A$ be the intension whose extension at an arrow into $U$ is the set of
+  $\bar\sigma$-tuples whose $i$th entry is the $n$th term of that sequence for some $n\in A$. It
+  depends only on the codomain; its transport along an arrow into $U'$ is the like intension at $U'$,
+  and these are pairwise distinct at every object; the relations among the $d_A$ whose extension at an
+  arrow is a set of tuples of their transports, and the properties of those relations, depend only on
+  the codomain too. So the $d_A$ carry a structure that is at every arrow an isomorphic copy of the
+  numbers and their sets, a real number structure there, rigid, with necessarily distinct numbers and
+  reals and with represented powers of every arity. So Analytic Necessitism and its second-order form
+  hold. No choice is used.

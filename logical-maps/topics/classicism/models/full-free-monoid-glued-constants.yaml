@@ -96,6 +96,16 @@ meets:
     back to the root.
   irreversible-arrow: Any non-identity arrow, since no arrow leads back to the root.
 
+  recurrent-arrow-colouring: >-
+    Colour a nonempty sequence by its last term, the generator applied last, and the empty sequence by
+    $0$. After a sequence $h$ come its extensions by one term, of every colour. The model is full, so
+    the entities carried by the colouring are in the domain.
+  individuals-settled-for-analysis: >-
+    (b): for a set $A$ of natural numbers let $a_A$ be the function sending an infinite branch to $1$ if
+    it is eventually constant with a value in $A$, and to $0$ otherwise. An arrow restricts such a
+    function to the branches through a node $w$, and for $n$ in just one of $A$ and $B$ the branch that
+    continues $w$ by $n,n,n,\dots$ tells $a_A$ from $a_B$ there. The model is full, so the relations
+    carried by the $a_A$ are in the domain.
 arguments:
 
 # Restructured on 2 October 2026 (Claude Opus 5.5, at Cian Dorr's direction): every argument this

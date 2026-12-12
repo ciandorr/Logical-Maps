@@ -98,6 +98,17 @@ meets:
 # Only the verdicts the engine needs to derive the rest are recorded, the source's first. Lead-ins
 # naming the verdict, and attribution sentences, are dropped from the texts, their content being in
 # holds, fails, by and date.
+  countably-many-propositions-everywhere: >-
+    Every arrow $h$ has $hm\le m$, so the arrows have finitely many restrictions to each finite set of
+    points. A proposition is given by a finite set of points and a set of restrictions of arrows to it,
+    so the propositions are countable, and an enumeration of these finite data gives one of the
+    propositions without repetition. They are infinitely many: the propositions that the arrow sends $m$
+    to $0$, for $m\ge1$, are pairwise distinct, the arrow $x\mapsto\max(0,x-m)$ sending $m$ to $0$ and
+    $m+1$ to $1$.
+  countably-many-individuals-everywhere:
+    when: {individuals: naturals}
+    text: >-
+      The individuals at the sole object are the natural numbers.
 arguments:
 - holds:
   - necessary-self-atomicity-r

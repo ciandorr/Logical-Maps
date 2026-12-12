@@ -60,6 +60,14 @@ meets:
   actual-world-pinned: >-
     The identity is the only arrow from $W_1$ to itself, so its singleton is pinned down by
     $\varnothing$: pinning compares only arrows with the same codomain.
+  recurrent-arrow-colouring: >-
+    Colour the arrow $c_n$ by $n$ and the identity by $0$. After $c_m$ comes $k\circ c_m=c_{k(m)}$ for
+    every map $k$ of $\mathbb N$, and after the identity come the $c_n$: arrows of every colour. An
+    arrow out of $W_1$ is determined by its value at the one point $0$, so the entities carried by the
+    colouring are pinned down by $\{0\}$ and are in the ideally full domain.
+  individuals-settled-for-analysis: >-
+    (a): the model is ideally full and holds every intension depending only on the codomain, so it is
+    extensionally full at every object, and the individuals at each object are countable (one, in the variant with one individual).
 arguments:
 - when: {individuals: own}
   holds:

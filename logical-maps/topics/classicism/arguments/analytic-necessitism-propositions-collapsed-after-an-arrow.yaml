@@ -1,0 +1,18 @@
+id: analytic-necessitism-propositions-collapsed-after-an-arrow
+requires: [finitely-many-propositions-after-an-arrow, real-number-structure-of-propositions-possible]
+choice: free
+fails: [analytic-necessitism]
+by: Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, who asked for a correct failure argument at type $t$ in place of the withdrawn analytic-necessitism-unretracted-arrow
+date: '2026-12-12'
+writeup: analytic-necessitism-instance-by-instance
+text: >-
+  The instance at type $t$ fails. Its antecedent holds by the second condition. Suppose $\mathfrak R$
+  were a rigid real number structure of propositions at the evaluation object. Its zero and iterated
+  successors are infinitely many pairwise distinct numbers, and a rigid structure's numbers are
+  necessarily distinct, so the arrow $h$ of the first condition would send them to pairwise distinct
+  propositions; but it sends the propositions at the evaluation object to finitely many. So no rigid
+  real number structure of propositions exists there, and the consequent fails. Only persistence of
+  distinctness is used, not inextensibility: this is the correct form of the withdrawn
+  analytic-necessitism-unretracted-arrow, whose hypothesis, an arrow without a retraction, is not
+  enough (the monoid of surjections of an infinite set and the chain $\omega$ have such arrows and
+  satisfy Analytic Necessitism). No choice is used.

@@ -1,5 +1,6 @@
 import Classicism.Principles.R3
 import Classicism.Certified.Schemas
+import Classicism.Syntax.Pure
 
 /-!
 # The GLB forms of Countable Boolean Completeness, quoted

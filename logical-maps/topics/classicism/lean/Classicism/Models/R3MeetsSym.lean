@@ -551,4 +551,99 @@ theorem permsCollapses_irreversibleArrow : IrreversibleArrow (SymFull.model perm
 
 end symFull
 
+section symFullPair
+
+open SymFull
+
+/-- The kernel pattern `f x = f y ≠ f z`. -/
+abbrev ker3 (x y z : Fin 3) (f : Fin 3 → Fin 3) : Prop := f x = f y ∧ f y ≠ f z
+
+/-- The arrows with a kernel pattern, as a proposition of a symmetry-constrained full model. -/
+def kerProp (M : Maps3) (x y z : Fin 3) : Intension (SymT M.cat.De (perms M) (PinIdeal.fin _)) .t (star M) :=
+  {t | ker3 x y z (FunCat.fn t.2.2)}
+
+theorem kerProp_mem (M : Maps3) (x y z : Fin 3) : kerProp M x y z ∈ Set.range ((SymFull.model M).incl .t (star M)) :=
+  (mem_range_symIncl M.cat.De (perms M) (PinIdeal.fin _) .t (star M) _).2 ⟨pinned_univ _, by
+    rintro V ⟨⟩ k g hg ⟨e1, e2⟩
+    exact ⟨congrArg (FunCat.fn g) e1, fun e => e2 (hg.1 e)⟩⟩
+
+theorem ker3_swap01 (f : Fin 3 → Fin 3) : ker3 0 1 2 f ↔ ker3 0 1 2 (f ∘ Equiv.swap 0 1) := by
+  unfold ker3
+  simp only [Function.comp_apply, Equiv.swap_apply_left, Equiv.swap_apply_right,
+    Equiv.swap_apply_of_ne_of_ne (show (2 : Fin 3) ≠ 0 by decide) (show (2 : Fin 3) ≠ 1 by decide)]
+  exact ⟨fun ⟨e1, e2⟩ => ⟨e1.symm, e1 ▸ e2⟩, fun ⟨e1, e2⟩ => ⟨e1.symm, e1 ▸ e2⟩⟩
+
+theorem ker3_swap02 (f : Fin 3 → Fin 3) : ker3 0 2 1 f ↔ ker3 0 2 1 (f ∘ Equiv.swap 0 2) := by
+  unfold ker3
+  simp only [Function.comp_apply, Equiv.swap_apply_left, Equiv.swap_apply_right,
+    Equiv.swap_apply_of_ne_of_ne (show (1 : Fin 3) ≠ 0 by decide) (show (1 : Fin 3) ≠ 2 by decide)]
+  exact ⟨fun ⟨e1, e2⟩ => ⟨e1.symm, e1 ▸ e2⟩, fun ⟨e1, e2⟩ => ⟨e1.symm, e1 ▸ e2⟩⟩
+
+/-- `symmetry-constrained-full-all-maps`: `p` the maps with kernel `{{0, 1}, {2}}`, `q` those with
+kernel `{{0, 2}, {1}}`; `k, l := 1`, `k' := (0 1)`, `l' := (0 2)`. -/
+theorem allMaps_independentPair : IndependentPair (SymFull.model allMaps) := by
+  obtain ⟨p, hp⟩ := kerProp_mem allMaps 0 1 2
+  obtain ⟨q, hq⟩ := kerProp_mem allMaps 0 2 1
+  have hp' : (SymFull.model allMaps).incl .t (SymFull.model allMaps).W₀ p = kerProp allMaps 0 1 2 := hp
+  have hq' : (SymFull.model allMaps).incl .t (SymFull.model allMaps).W₀ q = kerProp allMaps 0 2 1 := hq
+  let A : (Fin 3 → Fin 3) → (star allMaps ⟶ star allMaps) := fun f => FunCat.arr (F := allMaps.cat) f trivial
+  let g₁ : Fin 3 → Fin 3 := fun i => if i = 2 then 1 else 0
+  let g₂ : Fin 3 → Fin 3 := fun i => if i = 1 then 1 else 0
+  refine ⟨p, q, ?_, ?_, ?_, ⟨star allMaps, 𝟙 _, A (Equiv.swap 0 1), ?_, ?_⟩,
+    ⟨star allMaps, 𝟙 _, A (Equiv.swap 0 2), ?_, ?_⟩⟩
+  · rw [hp']; exact ⟨⟨star allMaps, PUnit.unit, A g₁⟩, show ker3 0 1 2 g₁ by decide⟩
+  · rw [hq']; exact ⟨⟨star allMaps, PUnit.unit, A g₂⟩, show ker3 0 2 1 g₂ by decide⟩
+  · rw [hp', hq']
+    exact Set.disjoint_left.2 fun t h1 h2 => h1.2 (h1.1.symm.trans h2.1)
+  · rw [hp']
+    ext ⟨U, ⟨⟩, j⟩
+    exact ker3_swap01 (FunCat.fn j)
+  · rw [hq']
+    intro e
+    have := congrArg (fun T => (⟨star allMaps, PUnit.unit, A g₂⟩ :
+      Tuple (SymT allMaps.cat.De (perms allMaps) (PinIdeal.fin _)) .t (star allMaps)) ∈ T) e
+    simp only [eq_iff_iff] at this
+    change ker3 0 2 1 g₂ ↔ ker3 0 2 1 (g₂ ∘ Equiv.swap 0 1) at this
+    exact absurd (this.1 (by decide)) (by decide)
+  · rw [hq']
+    ext ⟨U, ⟨⟩, j⟩
+    exact ker3_swap02 (FunCat.fn j)
+  · rw [hp']
+    intro e
+    have := congrArg (fun T => (⟨star allMaps, PUnit.unit, A g₁⟩ :
+      Tuple (SymT allMaps.cat.De (perms allMaps) (PinIdeal.fin _)) .t (star allMaps)) ∈ T) e
+    simp only [eq_iff_iff] at this
+    change ker3 0 1 2 g₁ ↔ ker3 0 1 2 (g₁ ∘ Equiv.swap 0 2) at this
+    exact absurd (this.1 (by decide)) (by decide)
+
+end symFullPair
+
+/-- `symmetric-collapse-pair-and-point`: as for the collapse pair, at `W₀`: the points
+`2, 3, 4, 5`, the pair-preserving transpositions and collapsers, arrows `W₀ → W₀`. -/
+theorem ptBase_independentPair : IndependentPair ptBase.model :=
+  symBase_independentPair ptBase (2 : ℕ) (3 : ℕ) (4 : ℕ) (5 : ℕ)
+    (FunCat.arr (F := ptCat) (i := false) (j := false) (Equiv.swap (2 : ℕ) 3)
+      (Or.inl (Or.inl ⟨swap_bij 2 3, Or.inl ⟨Equiv.swap_apply_of_ne_of_ne (by decide) (by decide),
+        Equiv.swap_apply_of_ne_of_ne (by decide) (by decide)⟩⟩)))
+    (FunCat.arr (F := ptCat) (i := false) (j := false) (Equiv.swap (4 : ℕ) 5)
+      (Or.inl (Or.inl ⟨swap_bij 4 5, Or.inl ⟨Equiv.swap_apply_of_ne_of_ne (by decide) (by decide),
+        Equiv.swap_apply_of_ne_of_ne (by decide) (by decide)⟩⟩)))
+    (Equiv.swap_apply_left (2 : ℕ) 3) (Equiv.swap_apply_right (2 : ℕ) 3)
+    (Equiv.swap_apply_of_ne_of_ne (α := ℕ) (by decide) (by decide))
+    (Equiv.swap_apply_of_ne_of_ne (α := ℕ) (by decide) (by decide))
+    (Equiv.swap_apply_of_ne_of_ne (α := ℕ) (by decide) (by decide))
+    (Equiv.swap_apply_of_ne_of_ne (α := ℕ) (by decide) (by decide))
+    (Equiv.swap_apply_left (4 : ℕ) 5) (Equiv.swap_apply_right (4 : ℕ) 5)
+    (FunCat.arr (F := ptCat) (i := false) (j := false) (fun x : ℕ => (if x ≤ 4 then 0 else x - 4 : ℕ))
+      (Or.inl (Or.inr ⟨fun y => ⟨y + 4, by simp only; split_ifs <;> omega⟩, rfl⟩)))
+    (show (0 : ℕ) = 0 ∧ (0 : ℕ) = 0 ∧ (0 : ℕ) ≠ 1 from ⟨rfl, rfl, by decide⟩)
+    (FunCat.arr (F := ptCat) (i := false) (j := false)
+      (fun x : ℕ => (if x = 3 then 1 else if x ≤ 5 then 0 else x - 4 : ℕ))
+      (Or.inl (Or.inr ⟨fun y => by
+        rcases y with _ | _ | y
+        · exact ⟨0, rfl⟩
+        · exact ⟨3, rfl⟩
+        · exact ⟨y + 6, by simp only; split_ifs <;> omega⟩, rfl⟩)))
+    (show (0 : ℕ) = 0 ∧ (0 : ℕ) = 0 ∧ (0 : ℕ) ≠ 1 from ⟨rfl, rfl, by decide⟩)
+
 end Classicism.Meta.Intensional.R3

@@ -130,3 +130,4 @@ lean:
     # cloud/r3-sigma-interpretations (12 December 2026)
     actuality-contingent: 'Classicism.Meta.Intensional.R3.allMaps_actualityContingent'
     irreversible-arrow: 'Classicism.Meta.Intensional.R3.allMaps_irreversibleArrow'
+    independent-pair: 'Classicism.Meta.Intensional.R3.allMaps_independentPair'

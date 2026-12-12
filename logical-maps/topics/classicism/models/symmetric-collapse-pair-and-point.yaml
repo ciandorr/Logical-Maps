@@ -206,3 +206,4 @@ lean:
     hull-conditions: Classicism.Meta.Intensional.SymIdeal.pt_hullConditions
     # cloud/r3-sigma-interpretations (12 December 2026)
     actuality-contingent: 'Classicism.Meta.Intensional.R3.ptBase_actualityContingent'
+    independent-pair: 'Classicism.Meta.Intensional.R3.ptBase_independentPair'

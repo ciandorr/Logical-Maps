@@ -257,6 +257,8 @@ lean:
     actual-world-pinned: Classicism.Meta.Intensional.MonoidModel.actualWorldPinned_of_onePinned _ Classicism.Meta.Intensional.Monoids.Mono01.onePinned
     collapse-unpinned: Classicism.Map.Meets.finite_support_identity_or_collapse.collapse_unpinned
     positive-preserving: Classicism.Map.Meets.finite_support_identity_or_collapse.positive_preserving
+    # cloud/l7-finite-support-group (12 December 2026)
+    no-least-pinned-cover: Classicism.Meta.Intensional.Monoids.mono01_noLeastPinnedCover
   verdicts:
   - fails: boolean-completeness-r
     ref: Classicism.Map.Models.finite_support_identity_or_collapse.boolean_completeness_r

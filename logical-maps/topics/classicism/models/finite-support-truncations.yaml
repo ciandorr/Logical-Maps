@@ -238,6 +238,10 @@ lean:
   param: Classicism.Meta.Intensional.Monoids.truncs
   meets:
     one-object-action-model: Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.truncs)
+    # cloud/l7-finite-support-group (12 December 2026)
+    no-least-pinned-cover: Classicism.Meta.Intensional.Monoids.truncs_noLeastPinnedCover
+    pinned-atoms: Classicism.Meta.Intensional.MonoidModel.pinnedAtoms_of_singletons Classicism.Meta.Intensional.Monoids.Truncs.singletons
+    arrows-finitely-determined: Classicism.Meta.Intensional.Monoids.truncs_arrowsFinitelyDetermined
   verdicts:
   - fails: actuality
     ref: Classicism.Map.Models.finite_support_truncations.actuality

@@ -246,6 +246,8 @@ lean:
   param: Equiv.Perm ℕ
   meets:
     one-object-action-model: Classicism.Meta.Intensional.MonoidModel.oneObject (Equiv.Perm ℕ)
+    # cloud/l7-finite-support-group (12 December 2026)
+    no-least-pinned-cover: Classicism.Meta.Intensional.Monoids.perm_noLeastPinnedCover
   is_model: Classicism.Meta.Intensional.Perms.model_isModel
   verdicts:
   - holds: distinctness-necessary-r

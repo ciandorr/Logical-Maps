@@ -234,6 +234,10 @@ lean:
     one-object-action-model: Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.shifts)
     actual-world-pinned: Classicism.Meta.Intensional.MonoidModel.actualWorldPinned_of_onePinned _ Classicism.Meta.Intensional.Monoids.Shifts.onePinned
     d6-surjective: Classicism.Meta.Intensional.MonoidModel.d6Surjective_of_surjective _ Classicism.Meta.Intensional.Monoids.Shifts.surj
+    # cloud/l7-finite-support-group (12 December 2026)
+    no-least-pinned-cover: Classicism.Meta.Intensional.Monoids.shifts_noLeastPinnedCover
+    pinned-atoms: Classicism.Meta.Intensional.MonoidModel.pinnedAtoms_of_singletons Classicism.Meta.Intensional.Monoids.Shifts.singletons
+    arrows-finitely-determined: Classicism.Meta.Intensional.Monoids.shifts_arrowsFinitelyDetermined
   verdicts:
   - fails: boolean-completeness-r
     ref: Classicism.Map.Models.finite_support_truncated_shifts.boolean_completeness_r

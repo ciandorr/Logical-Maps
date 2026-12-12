@@ -280,6 +280,10 @@ lean:
   meets:
     one-object-action-model: Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.pow2)
     actual-world-pinned: Classicism.Meta.Intensional.MonoidModel.actualWorldPinned_of_onePinned _ Classicism.Meta.Intensional.Monoids.Pow2.onePinned
+    # cloud/l7-finite-support-group (12 December 2026)
+    no-least-pinned-cover: Classicism.Meta.Intensional.Monoids.pow2_noLeastPinnedCover
+    pinned-atoms: Classicism.Meta.Intensional.MonoidModel.pinnedAtoms_of_singletons Classicism.Meta.Intensional.Monoids.Pow2.singletons
+    arrows-finitely-determined: Classicism.Meta.Intensional.Monoids.pow2_arrowsFinitelyDetermined
   verdicts:
   - fails: barcan-r
     ref: Classicism.Map.Models.finite_support_dyadic_roundings.barcan_r

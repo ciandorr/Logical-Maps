@@ -250,6 +250,8 @@ lean:
     actual-world-pinned: Classicism.Meta.Intensional.MonoidModel.actualWorldPinned_of_onePinned _ Classicism.Meta.Intensional.Monoids.MonoSurj01.onePinned
     collapse-unpinned: Classicism.Map.Meets.finite_support_identity_or_collapse_surjections.collapse_unpinned
     d6-surjective: Classicism.Meta.Intensional.MonoidModel.d6Surjective_of_surjective _ fun k => k.2.2.1
+    # cloud/l7-finite-support-group (12 December 2026)
+    no-least-pinned-cover: Classicism.Meta.Intensional.Monoids.monoSurj01_noLeastPinnedCover
   verdicts:
   - fails: boolean-completeness-r
     ref: Classicism.Map.Models.finite_support_identity_or_collapse_surjections.boolean_completeness_r

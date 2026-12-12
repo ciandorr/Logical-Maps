@@ -12,6 +12,8 @@ import Classicism.Coalesced.TransferChoice
 import Classicism.Coalesced.TransferSelfAtoms
 import Classicism.Coalesced.PureSentencesPossible
 import Mathlib.SetTheory.Cardinal.NatCard
+-- cloud/l7-finite-support-group (12 December 2026)
+import Classicism.MapL7Arguments
 
 /-!
 # The map's general arguments, certified

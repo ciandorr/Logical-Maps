@@ -337,6 +337,7 @@ conditions:
 - id: pinned-atoms
   text: >-
     Every nonempty proposition contains an arrow whose singleton is pinned down by a finite set.
+  lean: Classicism.Meta.Intensional.MonoidModel.PinnedAtoms
 
 - id: collapse-unpinned
   text: >-
@@ -370,12 +371,14 @@ conditions:
   text: >-
     Some family $F$ of propositions has no least finitely pinned superset of its union
     $\bigcup F$.
+  lean: Classicism.Meta.Intensional.MonoidModel.NoLeastPinnedCover
 
 - id: arrows-finitely-determined
   # Claude Opus 5.5, 2 October 2026: the hypothesis of the Tame Rigidity argument.
   text: >-
     Every arrow other than the identity is finitely determined: its singleton is a proposition
     pinned down by a finite set.
+  lean: Classicism.Meta.Intensional.MonoidModel.ArrowsFinitelyDetermined
 
 # From finite-support-two-object (Claude Opus 5.5, prompted by Cian Dorr, 29 October 2026).
 - id: finitely-determined-left-inverses
@@ -446,6 +449,9 @@ arguments:
       Recorded from the argument deferred in extraction.md on 2 October until the model records'
       new format landed (not yet checked by a human). Lemma 2's remark that $B_{N^{\prime}}(S)$ is
       symmetric whenever the model is, which these models do not need, is left out.
+  lean:
+  - holds: tame-rigidity-r
+    ref: Classicism.Map.Arguments.finite_support_one_object.tame_rigidity.tame_rigidity_r
 
 
 - id: axiom-of-infinity
@@ -463,6 +469,9 @@ arguments:
   - date: '2026-10-02'
     by: Claude Opus 5.5 (Anthropic), at Cian Dorr's direction
     note: Split from the argument for both types; the type-$t$ half, which does not need infinitely many individuals, is axiom-of-infinity-t.
+  lean:
+  - holds: axiom-of-infinity-e
+    ref: Classicism.Map.Arguments.finite_support_one_object.axiom_of_infinity.axiom_of_infinity_e
 
 - id: axiom-of-infinity-t
   when: {frame: monoid-on-naturals}
@@ -516,6 +525,9 @@ arguments:
   - date: '2026-10-02'
     by: Claude Opus 5.5 (Anthropic), at Cian Dorr's direction
     note: Stated once for the group; each member's pinning sets moved to the condition pinned-atoms.
+  lean:
+  - holds: atomicity-r
+    ref: Classicism.Map.Arguments.finite_support_one_object.atomicity.atomicity_r
 
 - id: collapsing-atomless
   when: {frame: monoid-on-naturals}
@@ -618,6 +630,9 @@ arguments:
   - date: '2026-10-02'
     by: Claude Opus 5.5 (Anthropic), at Cian Dorr's direction
     note: The seven members' copies stated once, each member's family moved to the condition no-least-pinned-cover; the truncations' separate argument of 23 September, by Claude Fable 5.1 prompted by Cian Dorr, is now its witness, its own proof that the family is in the domain giving way to the profile above. The trawl's second arguments for the same verdict (25 September, DeepSeek, reviewed by OpenAI Codex) were dropped.
+  lean:
+  - fails: boolean-completeness-t
+    ref: Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t
 
 - id: countable-boolean-completeness-t
   requires: [no-least-pinned-cover]

@@ -105,6 +105,7 @@ lean:
     # cloud/r3-sigma-interpretations (12 December 2026)
     actuality-contingent: 'Classicism.Meta.Intensional.R3.actualityContingent_of_full (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.SmallFull.acbc_nonidentity)'
     irreversible-arrow: 'Classicism.Meta.Intensional.R3.irreversibleArrow_of_full (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.SmallFull.ACBC) (Classicism.Meta.Intensional.SmallFull.acbc_unretracted)'
+    independent-pair: 'Classicism.Meta.Intensional.R3.acbcFull_independentPair'
   variants:
     individuals-fixed-infinite:
       model: Classicism.Meta.Intensional.SmallFull.acbcNatModel
@@ -132,3 +133,4 @@ lean:
         # cloud/r3-sigma-interpretations (12 December 2026)
         actuality-contingent: 'Classicism.Meta.Intensional.R3.actualityContingent_of_full (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.acbc_nonidentity)'
         irreversible-arrow: 'Classicism.Meta.Intensional.R3.irreversibleArrow_of_full (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.acbc_unretracted)'
+        independent-pair: 'Classicism.Meta.Intensional.R3.acbcNat_independentPair'

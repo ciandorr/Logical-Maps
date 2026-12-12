@@ -1,6 +1,8 @@
 import Classicism.MapModels
 import Classicism.Models.R3Pair
 import Classicism.Models.R3Meets
+import Classicism.Models.R3MeetsSmallFull
+import Classicism.Models.R3MeetsSym
 
 /-!
 # Topic arguments certified on branch `cloud/r3-sigma-interpretations`

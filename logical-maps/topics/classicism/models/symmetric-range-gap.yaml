@@ -312,3 +312,7 @@ lean:
     # cloud/l6-topic-arguments (12 December 2026)
     finite-extension-properties-everywhere: Classicism.Meta.Intensional.SymBase.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)
     infinitely-many-individuals-everywhere: Classicism.Meta.Intensional.Premodel.InfinitelyManyIndividuals.everywhere (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _) (Classicism.Meta.Intensional.SymIdeal.infinitelyManyIndividuals Classicism.Meta.Intensional.SymIdeal.rangeGap)
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    independent-pair: 'Classicism.Meta.Intensional.R3.rangeGap_independentPair'
+    actuality-contingent: 'Classicism.Meta.Intensional.R3.rangeGap_actualityContingent'
+    irreversible-arrow: 'Classicism.Meta.Intensional.R3.rangeGap_irreversibleArrow'

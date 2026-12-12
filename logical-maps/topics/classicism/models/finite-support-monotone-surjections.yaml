@@ -243,6 +243,11 @@ lean:
     infinitely-many-propositions-everywhere: 'Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositionsEverywhere (Classicism.Meta.Intensional.Monoids.monoSurj)'
     infinitely-many-individuals: 'Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.monoSurj)'
     infinitely-many-propositions: 'Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.monoSurj)'
+    # cloud/l7-finite-support-group (12 December 2026)
+    no-least-pinned-cover: Classicism.Meta.Intensional.Monoids.monoSurj_noLeastPinnedCover
+    infinitely-many-propositions: Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.monoSurj_noLeastPinnedCover
+    infinitely-many-individuals: Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.monoSurj)
+    evens-avoidable: Classicism.Meta.Intensional.Monoids.monoSurj_evensAvoidable
   verdicts:
   - holds: atomlessness
     ref: Classicism.Map.Models.finite_support_monotone_surjections.atomlessness

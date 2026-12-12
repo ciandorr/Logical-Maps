@@ -27472,7 +27472,7 @@
       "file": "Classicism/Models/FullActionModels.lean"},
      {"name":
       "Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary",
-      "lines": [103, 110],
+      "lines": [105, 112],
       "file": "Classicism/MapArguments.lean"},
      {"name": "Classicism.Meta.Intensional.SmallFull.chainLoop_isolated",
       "lines": [116, 120],
@@ -27498,7 +27498,7 @@
       "file": "Classicism/Models/FullActionModels.lean"},
      {"name":
       "Classicism.Map.Arguments.transversal_choice_extensionally_full.transversal_choice_r",
-      "lines": [91, 97],
+      "lines": [93, 99],
       "file": "Classicism/MapArguments.lean"},
      {"name": "Classicism.Meta.Intensional.Premodel.Full.extFull",
       "lines": [40, 52],
@@ -27556,7 +27556,7 @@
       "file": "Classicism/Models/FullActionModels.lean"},
      {"name":
       "Classicism.Map.Arguments.relational_choice_full.relational_choice_r",
-      "lines": [67, 73],
+      "lines": [69, 75],
       "file": "Classicism/MapArguments.lean"},
      {"name": "Classicism.Meta.Intensional.FullActionModels.unitModel_full",
       "lines": [78, 78],
@@ -27581,7 +27581,7 @@
       "lines": [76, 76],
       "file": "Classicism/Models/FullActionModels.lean"},
      {"name": "Classicism.Map.Arguments.one_individual.possible_infinity_e",
-      "lines": [132, 136],
+      "lines": [134, 138],
       "file": "Classicism/MapArguments.lean"},
      {"name":
       "Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual",
@@ -27608,7 +27608,7 @@
       "file": "Classicism/Models/FullActionModels.lean"},
      {"name":
       "Classicism.Map.Arguments.full_rigid_comprehension.necessary_rigid_comprehension_r",
-      "lines": [228, 235],
+      "lines": [230, 237],
       "file": "Classicism/MapArguments.lean"},
      {"name": "Classicism.Meta.Intensional.FullActionModels.unitModel_full",
       "lines": [78, 78],
@@ -27634,7 +27634,7 @@
       "file": "Classicism/Models/FullActionModels.lean"},
      {"name":
       "Classicism.Map.Arguments.relational_choice_full_boxed.necessary_relational_choice_r",
-      "lines": [79, 85],
+      "lines": [81, 87],
       "file": "Classicism/MapArguments.lean"},
      {"name": "Classicism.Meta.Intensional.FullActionModels.unitModel_full",
       "lines": [78, 78],
@@ -27659,7 +27659,7 @@
       "lines": [76, 76],
       "file": "Classicism/Models/FullActionModels.lean"},
      {"name": "Classicism.Map.Arguments.full_atomicity.necessary_atomicity_r",
-      "lines": [217, 222],
+      "lines": [219, 224],
       "file": "Classicism/MapArguments.lean"},
      {"name": "Classicism.Meta.Intensional.FullActionModels.unitModel_full",
       "lines": [78, 78],
@@ -27684,7 +27684,7 @@
       "lines": [76, 76],
       "file": "Classicism/Models/FullActionModels.lean"},
      {"name": "Classicism.Map.Arguments.finitely_many_propositions.infinity_t",
-      "lines": [142, 152],
+      "lines": [144, 154],
       "file": "Classicism/MapArguments.lean"},
      {"name": "Classicism.Meta.Intensional.FullActionModels.unitModel_full",
       "lines": [78, 78],
@@ -27712,7 +27712,7 @@
       "lines": [76, 76],
       "file": "Classicism/Models/FullActionModels.lean"},
      {"name": "Classicism.Map.Arguments.one_individual.infinity_e",
-      "lines": [116, 123],
+      "lines": [118, 125],
       "file": "Classicism/MapArguments.lean"},
      {"name":
       "Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual",
@@ -39419,7 +39419,7 @@
       "lines": [76, 76],
       "file": "Classicism/Models/FullActionModels.lean"},
      {"name": "Classicism.Map.Arguments.sigma_top.independence_signature_r",
-      "lines": [378, 381],
+      "lines": [380, 383],
       "file": "Classicism/MapArguments.lean"},
      {"name": "Classicism.Meta.Intensional.Premodel.withTop_sigmaTop",
       "lines": [241, 246],
@@ -39450,7 +39450,7 @@
       "lines": [76, 76],
       "file": "Classicism/Models/FullActionModels.lean"},
      {"name": "Classicism.Map.Arguments.nonidentity_arrow.fregean_axiom",
-      "lines": [289, 292],
+      "lines": [291, 294],
       "file": "Classicism/MapArguments.lean"},
      {"name": "Classicism.Meta.Intensional.FullActionModels.unitModel_full",
       "lines": [78, 78],
@@ -39484,7 +39484,7 @@
       "file": "Classicism/Models/FullActionModels.lean"},
      {"name":
       "Classicism.Map.Arguments.unretracted_arrow.distinctness_necessary_t",
-      "lines": [280, 283],
+      "lines": [282, 285],
       "file": "Classicism/MapArguments.lean"},
      {"name": "Classicism.Meta.Intensional.FullActionModels.unitModel_full",
       "lines": [78, 78],
@@ -39519,7 +39519,7 @@
       "file": "Classicism/Models/FullActionModels.lean"},
      {"name":
       "Classicism.Map.Arguments.finitely_many_propositions.axiom_of_infinity_t",
-      "lines": [154, 160],
+      "lines": [156, 162],
       "file": "Classicism/MapArguments.lean"},
      {"name": "Classicism.Meta.Intensional.FullActionModels.unitModel_full",
       "lines": [78, 78],
@@ -39553,7 +39553,7 @@
       "lines": [76, 76],
       "file": "Classicism/Models/FullActionModels.lean"},
      {"name": "Classicism.Map.Arguments.one_individual.axiom_of_infinity_e",
-      "lines": [125, 130],
+      "lines": [127, 132],
       "file": "Classicism/MapArguments.lean"},
      {"name":
       "Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual",
@@ -51224,7 +51224,32 @@
      "file": "Classicism/MapModels.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "finite-support-truncations-sigma-independent-pair":
-  {"transversal-choice-r":
+  {"weakly-inextensible-comprehension-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.MonoidModel.model_isModel",
+      "lines": [66, 66],
+      "file": "Classicism/Models/MonoidModel.lean"},
+     {"name":
+      "Classicism.Map.Arguments.finite_support_one_object.weakly_inextensible_comprehension.weakly_inextensible_comprehension_r",
+      "lines": [61, 66],
+      "file": "Classicism/MapL7Arguments.lean"},
+     {"name": "Classicism.Meta.Intensional.Monoids.truncs_evensAvoidable",
+      "lines": [401, 410],
+      "file": "Classicism/Models/FiniteSupportL7Meets.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.Monoids.truncs",
+      "lines": [454, 465],
+      "file": "Classicism/Models/Monoids.lean"},
+     {"name": "Classicism.Meta.Intensional.MonoidModel.model",
+      "lines": [62, 64],
+      "file": "Classicism/Models/MonoidModel.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.finite_support_truncations_sigma_independent_pair.weakly_inextensible_comprehension_r",
+     "lines": [2160, 2162],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "transversal-choice-r":
    {"proofs":
     [{"name": "Classicism.Meta.Intensional.MonoidModel.model_isModel",
       "lines": [66, 66],
@@ -51429,7 +51454,32 @@
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "finite-support-truncations":
-  {"truths-are-nd-necessary":
+  {"weakly-inextensible-comprehension-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.MonoidModel.model_isModel",
+      "lines": [66, 66],
+      "file": "Classicism/Models/MonoidModel.lean"},
+     {"name":
+      "Classicism.Map.Arguments.finite_support_one_object.weakly_inextensible_comprehension.weakly_inextensible_comprehension_r",
+      "lines": [61, 66],
+      "file": "Classicism/MapL7Arguments.lean"},
+     {"name": "Classicism.Meta.Intensional.Monoids.truncs_evensAvoidable",
+      "lines": [401, 410],
+      "file": "Classicism/Models/FiniteSupportL7Meets.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.Monoids.truncs",
+      "lines": [454, 465],
+      "file": "Classicism/Models/Monoids.lean"},
+     {"name": "Classicism.Meta.Intensional.MonoidModel.model",
+      "lines": [62, 64],
+      "file": "Classicism/Models/MonoidModel.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.finite_support_truncations.weakly_inextensible_comprehension_r",
+     "lines": [2104, 2106],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "truths-are-nd-necessary":
    {"proofs":
     [{"name": "Classicism.Meta.Intensional.MonoidModel.model_isModel",
       "lines": [66, 66],
@@ -52359,7 +52409,29 @@
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "finite-support-permutations-sigma-independent-pair":
-  {"transversal-choice-r":
+  {"weakly-inextensible-comprehension-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.Perms.model_isModel",
+      "lines": [76, 76],
+      "file": "Classicism/Models/Permutations.lean"},
+     {"name":
+      "Classicism.Map.Arguments.finite_support_one_object.weakly_inextensible_comprehension.weakly_inextensible_comprehension_r",
+      "lines": [61, 66],
+      "file": "Classicism/MapL7Arguments.lean"},
+     {"name": "Classicism.Meta.Intensional.Monoids.perm_evensAvoidable",
+      "lines": [354, 364],
+      "file": "Classicism/Models/FiniteSupportL7Meets.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.Perms.model",
+      "lines": [72, 74],
+      "file": "Classicism/Models/Permutations.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.finite_support_permutations_sigma_independent_pair.weakly_inextensible_comprehension_r",
+     "lines": [1548, 1550],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "transversal-choice-r":
    {"proofs":
     [{"name": "Classicism.Meta.Intensional.Perms.model_isModel",
       "lines": [76, 76],
@@ -52461,7 +52533,29 @@
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "finite-support-permutations":
-  {"transversal-choice-r":
+  {"weakly-inextensible-comprehension-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.Perms.model_isModel",
+      "lines": [76, 76],
+      "file": "Classicism/Models/Permutations.lean"},
+     {"name":
+      "Classicism.Map.Arguments.finite_support_one_object.weakly_inextensible_comprehension.weakly_inextensible_comprehension_r",
+      "lines": [61, 66],
+      "file": "Classicism/MapL7Arguments.lean"},
+     {"name": "Classicism.Meta.Intensional.Monoids.perm_evensAvoidable",
+      "lines": [354, 364],
+      "file": "Classicism/Models/FiniteSupportL7Meets.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.Perms.model",
+      "lines": [72, 74],
+      "file": "Classicism/Models/Permutations.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.finite_support_permutations.weakly_inextensible_comprehension_r",
+     "lines": [1496, 1498],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "transversal-choice-r":
    {"proofs":
     [{"name": "Classicism.Meta.Intensional.Perms.model_isModel",
       "lines": [76, 76],
@@ -52600,6 +52694,28 @@
      "Classicism.Map.Models.finite_support_permutations.distinctness_necessary_r",
      "lines": [96, 98],
      "file": "Classicism/MapModels.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "boolean-completeness-t":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.Perms.model_isModel",
+      "lines": [76, 76],
+      "file": "Classicism/Models/Permutations.lean"},
+     {"name":
+      "Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t",
+      "lines": [40, 45],
+      "file": "Classicism/MapL7Arguments.lean"},
+     {"name": "Classicism.Meta.Intensional.Monoids.perm_noLeastPinnedCover",
+      "lines": [110, 135],
+      "file": "Classicism/Models/FiniteSupportL7Meets.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.Perms.model",
+      "lines": [72, 74],
+      "file": "Classicism/Models/Permutations.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.finite_support_permutations.boolean_completeness_t",
+     "lines": [1492, 1494],
+     "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "boolean-completeness-r":
    {"proofs":
@@ -53261,7 +53377,32 @@
      "file": "Classicism/MapModels.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "finite-support-monotone-surjections-sigma-independent-pair":
-  {"transversal-choice-r":
+  {"weakly-inextensible-comprehension-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.MonoidModel.model_isModel",
+      "lines": [66, 66],
+      "file": "Classicism/Models/MonoidModel.lean"},
+     {"name":
+      "Classicism.Map.Arguments.finite_support_one_object.weakly_inextensible_comprehension.weakly_inextensible_comprehension_r",
+      "lines": [61, 66],
+      "file": "Classicism/MapL7Arguments.lean"},
+     {"name": "Classicism.Meta.Intensional.Monoids.monoSurj_evensAvoidable",
+      "lines": [366, 382],
+      "file": "Classicism/Models/FiniteSupportL7Meets.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.Monoids.monoSurj",
+      "lines": [180, 184],
+      "file": "Classicism/Models/Monoids.lean"},
+     {"name": "Classicism.Meta.Intensional.MonoidModel.model",
+      "lines": [62, 64],
+      "file": "Classicism/Models/MonoidModel.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.finite_support_monotone_surjections_sigma_independent_pair.weakly_inextensible_comprehension_r",
+     "lines": [1636, 1638],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "transversal-choice-r":
    {"proofs":
     [{"name": "Classicism.Meta.Intensional.MonoidModel.model_isModel",
       "lines": [66, 66],
@@ -53510,7 +53651,32 @@
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "finite-support-monotone-surjections":
-  {"transversal-choice-r":
+  {"weakly-inextensible-comprehension-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.MonoidModel.model_isModel",
+      "lines": [66, 66],
+      "file": "Classicism/Models/MonoidModel.lean"},
+     {"name":
+      "Classicism.Map.Arguments.finite_support_one_object.weakly_inextensible_comprehension.weakly_inextensible_comprehension_r",
+      "lines": [61, 66],
+      "file": "Classicism/MapL7Arguments.lean"},
+     {"name": "Classicism.Meta.Intensional.Monoids.monoSurj_evensAvoidable",
+      "lines": [366, 382],
+      "file": "Classicism/Models/FiniteSupportL7Meets.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.Monoids.monoSurj",
+      "lines": [180, 184],
+      "file": "Classicism/Models/Monoids.lean"},
+     {"name": "Classicism.Meta.Intensional.MonoidModel.model",
+      "lines": [62, 64],
+      "file": "Classicism/Models/MonoidModel.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.finite_support_monotone_surjections.weakly_inextensible_comprehension_r",
+     "lines": [1580, 1582],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "transversal-choice-r":
    {"proofs":
     [{"name": "Classicism.Meta.Intensional.MonoidModel.model_isModel",
       "lines": [66, 66],
@@ -53772,6 +53938,31 @@
      "lines": [118, 120],
      "file": "Classicism/MapModels.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "boolean-completeness-t":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.MonoidModel.model_isModel",
+      "lines": [66, 66],
+      "file": "Classicism/Models/MonoidModel.lean"},
+     {"name":
+      "Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t",
+      "lines": [40, 45],
+      "file": "Classicism/MapL7Arguments.lean"},
+     {"name": "Classicism.Meta.Intensional.Monoids.monoSurj_noLeastPinnedCover",
+      "lines": [139, 156],
+      "file": "Classicism/Models/FiniteSupportL7Meets.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.Monoids.monoSurj",
+      "lines": [180, 184],
+      "file": "Classicism/Models/Monoids.lean"},
+     {"name": "Classicism.Meta.Intensional.MonoidModel.model",
+      "lines": [62, 64],
+      "file": "Classicism/Models/MonoidModel.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.finite_support_monotone_surjections.boolean_completeness_t",
+     "lines": [1576, 1578],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
    "boolean-completeness-r":
    {"proofs":
     [{"name": "Classicism.Meta.Intensional.MonoidModel.model_isModel",
@@ -53840,7 +54031,32 @@
      "file": "Classicism/MapModels.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "finite-support-monotone-maps-sigma-top":
-  {"transversal-choice-r":
+  {"weakly-inextensible-comprehension-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.MonoidModel.model_isModel",
+      "lines": [66, 66],
+      "file": "Classicism/Models/MonoidModel.lean"},
+     {"name":
+      "Classicism.Map.Arguments.finite_support_one_object.weakly_inextensible_comprehension.weakly_inextensible_comprehension_r",
+      "lines": [61, 66],
+      "file": "Classicism/MapL7Arguments.lean"},
+     {"name": "Classicism.Meta.Intensional.Monoids.mono_evensAvoidable",
+      "lines": [384, 399],
+      "file": "Classicism/Models/FiniteSupportL7Meets.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.Monoids.mono",
+      "lines": [232, 236],
+      "file": "Classicism/Models/Monoids.lean"},
+     {"name": "Classicism.Meta.Intensional.MonoidModel.model",
+      "lines": [62, 64],
+      "file": "Classicism/Models/MonoidModel.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.finite_support_monotone_maps_sigma_top.weakly_inextensible_comprehension_r",
+     "lines": [1720, 1722],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "transversal-choice-r":
    {"proofs":
     [{"name": "Classicism.Meta.Intensional.MonoidModel.model_isModel",
       "lines": [66, 66],
@@ -54113,7 +54329,32 @@
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "finite-support-monotone-maps-sigma-independent-pair":
-  {"transversal-choice-r":
+  {"weakly-inextensible-comprehension-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.MonoidModel.model_isModel",
+      "lines": [66, 66],
+      "file": "Classicism/Models/MonoidModel.lean"},
+     {"name":
+      "Classicism.Map.Arguments.finite_support_one_object.weakly_inextensible_comprehension.weakly_inextensible_comprehension_r",
+      "lines": [61, 66],
+      "file": "Classicism/MapL7Arguments.lean"},
+     {"name": "Classicism.Meta.Intensional.Monoids.mono_evensAvoidable",
+      "lines": [384, 399],
+      "file": "Classicism/Models/FiniteSupportL7Meets.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.Monoids.mono",
+      "lines": [232, 236],
+      "file": "Classicism/Models/Monoids.lean"},
+     {"name": "Classicism.Meta.Intensional.MonoidModel.model",
+      "lines": [62, 64],
+      "file": "Classicism/Models/MonoidModel.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.finite_support_monotone_maps_sigma_independent_pair.weakly_inextensible_comprehension_r",
+     "lines": [1772, 1774],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "transversal-choice-r":
    {"proofs":
     [{"name": "Classicism.Meta.Intensional.MonoidModel.model_isModel",
       "lines": [66, 66],
@@ -54322,7 +54563,32 @@
      "file": "Classicism/MapDerived.lean",
      "axioms": ["propext", "Classical.choice", "Quot.sound"]}}},
   "finite-support-monotone-maps":
-  {"transversal-choice-r":
+  {"weakly-inextensible-comprehension-r":
+   {"proofs":
+    [{"name": "Classicism.Meta.Intensional.MonoidModel.model_isModel",
+      "lines": [66, 66],
+      "file": "Classicism/Models/MonoidModel.lean"},
+     {"name":
+      "Classicism.Map.Arguments.finite_support_one_object.weakly_inextensible_comprehension.weakly_inextensible_comprehension_r",
+      "lines": [61, 66],
+      "file": "Classicism/MapL7Arguments.lean"},
+     {"name": "Classicism.Meta.Intensional.Monoids.mono_evensAvoidable",
+      "lines": [384, 399],
+      "file": "Classicism/Models/FiniteSupportL7Meets.lean"}],
+    "definitions":
+    [{"name": "Classicism.Meta.Intensional.Monoids.mono",
+      "lines": [232, 236],
+      "file": "Classicism/Models/Monoids.lean"},
+     {"name": "Classicism.Meta.Intensional.MonoidModel.model",
+      "lines": [62, 64],
+      "file": "Classicism/Models/MonoidModel.lean"}],
+    "certificate":
+    {"name":
+     "Classicism.Map.Models.finite_support_monotone_maps.weakly_inextensible_comprehension_r",
+     "lines": [1676, 1678],
+     "file": "Classicism/MapDerived.lean",
+     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+   "transversal-choice-r":
    {"proofs":
     [{"name": "Classicism.Meta.Intensional.MonoidModel.model_isModel",
       "lines": [66, 66],
@@ -63410,6 +63676,35 @@
     "lines": [168, 175],
     "file": "Classicism/MapArguments.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "finite-support-one-object/weakly-inextensible-comprehension/weakly-inextensible-comprehension-r":
+  {"proofs":
+   [{"name": "Classicism.Meta.Intensional.MonoidModel.model_isModel",
+     "lines": [66, 66],
+     "file": "Classicism/Models/MonoidModel.lean"},
+    {"name":
+     "Classicism.Meta.Intensional.MonoidModel.not_wic_of_evensAvoidable",
+     "lines": [302, 342],
+     "file": "Classicism/Models/FiniteSupportL7.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.Arguments.finite_support_one_object.weakly_inextensible_comprehension.weakly_inextensible_comprehension_r",
+    "lines": [61, 66],
+    "file": "Classicism/MapL7Arguments.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "finite-support-one-object/tame-rigidity/tame-rigidity-r":
+  {"proofs":
+   [{"name": "Classicism.Meta.Intensional.MonoidModel.model_isModel",
+     "lines": [66, 66],
+     "file": "Classicism/Models/MonoidModel.lean"},
+    {"name": "Classicism.Meta.Intensional.MonoidModel.holds_tameRigidity_of",
+     "lines": [267, 288],
+     "file": "Classicism/Models/FiniteSupportL7.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.Arguments.finite_support_one_object.tame_rigidity.tame_rigidity_r",
+    "lines": [51, 55],
+    "file": "Classicism/MapL7Arguments.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "finite-support-one-object/collapsing-atomless/atomicity-t":
   {"proofs":
    [{"name": "Classicism.Meta.Intensional.MonoidModel.model_isModel",
@@ -63440,6 +63735,21 @@
     "lines": [486, 489],
     "file": "Classicism/MapArguments.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "finite-support-one-object/boolean-completeness-t/boolean-completeness-t":
+  {"proofs":
+   [{"name": "Classicism.Meta.Intensional.MonoidModel.model_isModel",
+     "lines": [66, 66],
+     "file": "Classicism/Models/MonoidModel.lean"},
+    {"name":
+     "Classicism.Meta.Intensional.MonoidModel.not_bcT_of_noLeastPinnedCover",
+     "lines": [165, 198],
+     "file": "Classicism/Models/FiniteSupportL7.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.Arguments.finite_support_one_object.boolean_completeness_t.boolean_completeness_t",
+    "lines": [40, 45],
+    "file": "Classicism/MapL7Arguments.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "finite-support-one-object/barcan-positive/barcan-r":
   {"proofs":
    [{"name": "Classicism.Meta.Intensional.MonoidModel.model_isModel",
@@ -63453,6 +63763,35 @@
     "Classicism.Map.Arguments.finite_support_one_object.barcan_positive.barcan_r",
     "lines": [495, 502],
     "file": "Classicism/MapArguments.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "finite-support-one-object/axiom-of-infinity/axiom-of-infinity-e":
+  {"proofs":
+   [{"name": "Classicism.Meta.Intensional.MonoidModel.model_isModel",
+     "lines": [66, 66],
+     "file": "Classicism/Models/MonoidModel.lean"},
+    {"name": "Classicism.Meta.Intensional.MonoidModel.holds_axInf_e",
+     "lines": [347, 351],
+     "file": "Classicism/Models/FiniteSupportL7.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.Arguments.finite_support_one_object.axiom_of_infinity.axiom_of_infinity_e",
+    "lines": [21, 24],
+    "file": "Classicism/MapL7Arguments.lean",
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
+  "finite-support-one-object/atomicity/atomicity-r":
+  {"proofs":
+   [{"name": "Classicism.Meta.Intensional.MonoidModel.model_isModel",
+     "lines": [66, 66],
+     "file": "Classicism/Models/MonoidModel.lean"},
+    {"name":
+     "Classicism.Meta.Intensional.MonoidModel.holds_atomicity_of_pinnedAtoms",
+     "lines": [97, 136],
+     "file": "Classicism/Models/FiniteSupportL7.lean"}],
+   "certificate":
+   {"name":
+    "Classicism.Map.Arguments.finite_support_one_object.atomicity.atomicity_r",
+    "lines": [30, 34],
+    "file": "Classicism/MapL7Arguments.lean",
     "axioms": ["propext", "Classical.choice", "Quot.sound"]}},
   "finite-support-one-object/actual-world/actuality":
   {"proofs":

@@ -245,6 +245,12 @@ lean:
     infinitely-many-propositions-everywhere: 'Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositionsEverywhere (Classicism.Meta.Intensional.Monoids.shifts)'
     infinitely-many-individuals: 'Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.shifts)'
     infinitely-many-propositions: 'Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.shifts)'
+    # cloud/l7-finite-support-group (12 December 2026)
+    no-least-pinned-cover: Classicism.Meta.Intensional.Monoids.shifts_noLeastPinnedCover
+    infinitely-many-propositions: Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_noLeastPinnedCover Classicism.Meta.Intensional.Monoids.shifts_noLeastPinnedCover
+    infinitely-many-individuals: Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.shifts)
+    pinned-atoms: Classicism.Meta.Intensional.MonoidModel.pinnedAtoms_of_singletons Classicism.Meta.Intensional.Monoids.Shifts.singletons
+    arrows-finitely-determined: Classicism.Meta.Intensional.Monoids.shifts_arrowsFinitelyDetermined
   verdicts:
   - fails: boolean-completeness-r
     ref: Classicism.Map.Models.finite_support_truncated_shifts.boolean_completeness_r

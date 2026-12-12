@@ -16,6 +16,8 @@ import Mathlib.SetTheory.Cardinal.NatCard
 import Classicism.MapFrameArguments
 -- cloud/l6-topic-arguments (12 December 2026)
 import Classicism.MapL6Arguments
+-- cloud/l7-finite-support-group (12 December 2026)
+import Classicism.MapL7Arguments
 
 /-!
 # The map's general arguments, certified

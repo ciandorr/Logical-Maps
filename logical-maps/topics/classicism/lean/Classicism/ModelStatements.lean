@@ -10989,6 +10989,18 @@ def Models.symmetric_qualitative_links_sigma_true_atom.necessary_axiom_of_infini
 def Models.symmetric_qualitative_links_sigma_true_atom.no_pure_contingency_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.QualitativeLinks.base)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.QualitativeLinks.base)).HoldsAx (Classicism.Meta.AxiomSet.pureVersion Classicism.Meta.AxiomSet.noContingency)
 
+/-- `symmetric-qualitative-links-sigma-true-atom`: B for sentences of Σ fails. -/
+def Models.symmetric_qualitative_links_sigma_true_atom.signature_b_r : Prop :=
+  (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.QualitativeLinks.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.QualitativeLinks.base))).Admitted ∧ (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.QualitativeLinks.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.QualitativeLinks.base))).IsModel ∧ ¬ (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.QualitativeLinks.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.QualitativeLinks.base))).HoldsAx (Classicism.Meta.AxiomSet.signatureB _)
+
+/-- `symmetric-qualitative-links-sigma-true-atom`: Modal Freedom (signature Σ) fails. -/
+def Models.symmetric_qualitative_links_sigma_true_atom.modal_freedom_signature_r : Prop :=
+  (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.QualitativeLinks.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.QualitativeLinks.base))).Admitted ∧ (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.QualitativeLinks.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.QualitativeLinks.base))).IsModel ∧ ¬ (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.QualitativeLinks.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.QualitativeLinks.base))).HoldsAx (Classicism.Meta.AxiomSet.modalFreedom _)
+
+/-- `symmetric-qualitative-links-sigma-true-atom`: Independence (signature Σ) fails. -/
+def Models.symmetric_qualitative_links_sigma_true_atom.independence_signature_r : Prop :=
+  (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.QualitativeLinks.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.QualitativeLinks.base))).Admitted ∧ (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.QualitativeLinks.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.QualitativeLinks.base))).IsModel ∧ ¬ (Classicism.Meta.Intensional.R3.withTrueAtom (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.QualitativeLinks.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.QualitativeLinks.base))).HoldsAx (Classicism.Meta.AxiomSet.independence _)
+
 /-- `symmetric-qualitative-links-sigma-independent-pair`: Relational Choice fails. -/
 def Models.symmetric_qualitative_links_sigma_independent_pair.relational_choice_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.QualitativeLinks.base)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.QualitativeLinks.base)).HoldsAx Classicism.P.RelationalChoice.schemaIn
@@ -11032,6 +11044,14 @@ def Models.symmetric_qualitative_contrast_at_w1.independence_signature_r : Prop 
 /-- `symmetric-qualitative-contrast-at-w1-sigma-independent-pair`: Axiom of Infinity (type e) holds. -/
 def Models.symmetric_qualitative_contrast_at_w1_sigma_independent_pair.axiom_of_infinity_e : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.contrastBaseW₁)).IsModel ∧ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.contrastBaseW₁)).HoldsAx Classicism.P.AxiomOfInfinityE.schemaIn
+
+/-- `symmetric-qualitative-contrast-at-w1-sigma-independent-pair`: Independence (signature Σ) holds. -/
+def Models.symmetric_qualitative_contrast_at_w1_sigma_independent_pair.independence_signature_r : Prop :=
+  (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.contrastBaseW₁)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.contrastBaseW₁))).Admitted ∧ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.contrastBaseW₁)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.contrastBaseW₁))).IsModel ∧ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.contrastBaseW₁)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.contrastBaseW₁))).HoldsAx (Classicism.Meta.AxiomSet.independence _)
+
+/-- `symmetric-qualitative-contrast-at-w1-sigma-independent-pair`: Modal Freedom (signature Σ) fails. -/
+def Models.symmetric_qualitative_contrast_at_w1_sigma_independent_pair.modal_freedom_signature_r : Prop :=
+  (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.contrastBaseW₁)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.contrastBaseW₁))).Admitted ∧ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.contrastBaseW₁)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.contrastBaseW₁))).IsModel ∧ ¬ (Classicism.Meta.Intensional.R3.withPair (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.contrastBaseW₁)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.contrastBaseW₁))).HoldsAx (Classicism.Meta.AxiomSet.modalFreedom _)
 
 /-- `symmetric-collapse-pair-and-point`: Relational Choice fails. -/
 def Models.symmetric_collapse_pair_and_point.relational_choice_r : Prop :=

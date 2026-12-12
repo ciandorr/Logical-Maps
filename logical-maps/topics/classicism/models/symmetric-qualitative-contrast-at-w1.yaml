@@ -172,3 +172,5 @@ lean:
   param: Classicism.Meta.Intensional.SymIdeal.contrastBaseW₁
   meets:
     infinitely-many-individuals: Classicism.Meta.Intensional.SymIdeal.contrastW₁_infinitelyManyIndividuals
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    independent-pair: 'Classicism.Meta.Intensional.R3.contrastW1_independentPair'

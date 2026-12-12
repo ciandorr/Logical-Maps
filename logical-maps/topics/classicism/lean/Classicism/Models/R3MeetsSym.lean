@@ -3,6 +3,7 @@ import Classicism.Models.SymmetricIdeal
 import Classicism.Models.SymmetricIdealMeets
 import Classicism.Models.SymmetricCollapsePoint
 import Classicism.Models.SymmetricFull
+import Classicism.Models.QualitativeLinksMeets
 
 /-!
 # `independent-pair` in the symmetric ideally full models on one object
@@ -727,5 +728,105 @@ theorem contrast_independentPair : IndependentPair contrast := by
     exact alike 1 _ _ (show (1 : ℕ) = Equiv.swap (0 : ℕ) 2 1 by decide)
   · rw [hp']
     exact unlike 0 _ _ rfl (show Equiv.swap (0 : ℕ) 2 0 ≠ 0 by decide)
+
+/-- "The world is at `W₁` and its arrow sends `n` to `0`", in the qualitative contrast. -/
+def contrastPropW1 (n : ℕ) : Intension (SymT contrastBaseW₁.F.De contrastBaseW₁.G contrastBaseW₁.J) .t contrastBaseW₁.W₀ :=
+  {t | t.1 = W₁ ∧ FunCat.fn t.2.2 n = (0 : ℕ)}
+
+theorem contrastPropW1_mem (n : ℕ) : contrastPropW1 n ∈ Set.range (contrastBaseW₁.model.incl .t contrastBaseW₁.W₀) := by
+  refine (SymBase.mem_range_iff (S := contrastBaseW₁) .t (contrastPropW1 n)).2 ⟨⟨{n}, Set.finite_singleton n, ?_⟩, ?_⟩
+  · intro V h i hhi
+    ext ⟨U, ⟨⟩, j⟩
+    have e : FunCat.fn h n = FunCat.fn i n := hhi n rfl
+    show (U = W₁ ∧ FunCat.fn j (FunCat.fn h n) = (0 : ℕ)) ↔ (U = W₁ ∧ FunCat.fn j (FunCat.fn i n) = (0 : ℕ))
+    rw [e]
+  · rintro V ⟨⟩ k g hg ⟨rfl, hk⟩
+    have : g = 𝟙 _ := Set.mem_singleton_iff.1 hg
+    subst this
+    exact ⟨rfl, hk⟩
+
+/-- `symmetric-qualitative-contrast-at-w1`: based at `W₁`, among the arrows into `W₁`, `p := {h : h 0 = 0}` and
+`q := {h : h 1 = 0}`; `k := (0 1)`, `k' := (0 1 2)`, `l := 1`, `l' := (0 2)`, arrows `W₁ → W₁`. -/
+theorem contrastW1_independentPair : IndependentPair contrastBaseW₁.model := by
+  obtain ⟨p, hp⟩ := contrastPropW1_mem 0
+  obtain ⟨q, hq⟩ := contrastPropW1_mem 1
+  have hp' : contrastBaseW₁.model.incl .t contrastBaseW₁.model.W₀ p = contrastPropW1 0 := hp
+  have hq' : contrastBaseW₁.model.incl .t contrastBaseW₁.model.W₀ q = contrastPropW1 1 := hq
+  let A : ∀ {V U : contrastCat.Ob}, Equiv.Perm ℕ → (V ⟶ U) := fun e =>
+    FunCat.arr (F := contrastCat) e e.bijective
+  let toW₁ : contrastBaseW₁.W₀ ⟶ W₁ := A (Equiv.refl ℕ)
+  have alike : ∀ (n : ℕ) (k k' : contrastBaseW₁.W₀ ⟶ contrastBaseW₁.W₀), FunCat.fn k n = FunCat.fn k' n →
+      Intension.map contrastBaseW₁.model.inner k (contrastPropW1 n) = Intension.map contrastBaseW₁.model.inner k' (contrastPropW1 n) := by
+    intro n k k' e
+    ext ⟨U, ⟨⟩, j⟩
+    show (U = W₁ ∧ FunCat.fn j (FunCat.fn k n) = (0 : ℕ)) ↔ (U = W₁ ∧ FunCat.fn j (FunCat.fn k' n) = (0 : ℕ))
+    rw [e]
+  have unlike : ∀ (n : ℕ) (k k' : contrastBaseW₁.W₀ ⟶ contrastBaseW₁.W₀), FunCat.fn k n = (0 : ℕ) →
+      FunCat.fn k' n ≠ (0 : ℕ) →
+      Intension.map contrastBaseW₁.model.inner k (contrastPropW1 n) ≠ Intension.map contrastBaseW₁.model.inner k' (contrastPropW1 n) := by
+    intro n k k' hk hk' e
+    have := congrArg (fun T => (⟨W₁, PUnit.unit, toW₁⟩ : Tuple contrastBaseW₁.model.inner .t contrastBaseW₁.W₀) ∈ T) e
+    simp only [eq_iff_iff] at this
+    change (W₁ = W₁ ∧ FunCat.fn k n = (0 : ℕ)) ↔ (W₁ = W₁ ∧ FunCat.fn k' n = (0 : ℕ)) at this
+    exact hk' (this.1 ⟨rfl, hk⟩).2
+  refine ⟨p, q, ?_, ?_, ?_, ⟨contrastBaseW₁.W₀, A (Equiv.swap 0 1), A (Equiv.swap (0 : ℕ) 1 * Equiv.swap 1 2), ?_, ?_⟩,
+    ⟨contrastBaseW₁.W₀, 𝟙 _, A (Equiv.swap 0 2), ?_, ?_⟩⟩
+  · rw [hp']; exact ⟨⟨W₁, PUnit.unit, toW₁⟩, rfl, rfl⟩
+  · rw [hq']; exact ⟨⟨W₁, PUnit.unit, A (Equiv.swap 0 1)⟩, rfl, Equiv.swap_apply_right (0 : ℕ) 1⟩
+  · rw [hp', hq']
+    exact Set.disjoint_left.2 fun t h1 h2 =>
+      absurd (t.2.2.2 |> fun hb => hb.1 (h1.2.trans h2.2.symm)) (by decide)
+  · rw [hp']
+    exact alike 0 _ _ (show Equiv.swap (0 : ℕ) 1 0 = (Equiv.swap (0 : ℕ) 1 * Equiv.swap 1 2 : Equiv.Perm ℕ) 0 by decide)
+  · rw [hq']
+    exact unlike 1 _ _ (show Equiv.swap (0 : ℕ) 1 1 = 0 by decide)
+      (show (Equiv.swap (0 : ℕ) 1 * Equiv.swap 1 2 : Equiv.Perm ℕ) 1 ≠ 0 by decide)
+  · rw [hq']
+    exact alike 1 _ _ (show (1 : ℕ) = Equiv.swap (0 : ℕ) 2 1 by decide)
+  · rw [hp']
+    exact unlike 0 _ _ rfl (show Equiv.swap (0 : ℕ) 2 0 ≠ 0 by decide)
+
+/-! ### The qualitative links -/
+
+section links
+
+open QualitativeLinks
+
+/-- After the explicit collapse, no arrow is a symmetry: a symmetry or a collapser sends the
+distinguished points `0`, `1` into `{0, 1}` or to one point, and the collapse merges `0` and `1`. -/
+theorem links_collapse_after (h : QualitativeLinks.star ⟶ QualitativeLinks.star) : ¬ Sym (collapseFn ∘ FunCat.fn h) := by
+  intro hs
+  have e : collapseFn (FunCat.fn h (.point 0)) = collapseFn (FunCat.fn h (.point 1)) := by
+    rcases h.2 with ⟨-, -, hp⟩ | ⟨-, -, hc⟩
+    · rcases hp with ⟨a, b⟩ | ⟨a, b⟩ <;> simp [a, b, collapseFn]
+    · exact congrArg collapseFn hc
+  exact absurd (hs.1.1 e) (by simp)
+
+theorem links_actualityContingent : ActualityContingent base.model :=
+  symBase_actualityContingent base symmetryGroupPinned fun {V} h => by
+    obtain rfl : V = QualitativeLinks.star := Subsingleton.elim _ _
+    refine ⟨QualitativeLinks.star, collapse, fun g hg e => ?_⟩
+    have he2 : h ≫ collapse = g := (Prod.mk.inj (eq_of_heq (Sigma.mk.inj_iff.1 e).2)).2
+    have : FunCat.fn g = collapseFn ∘ FunCat.fn h := by rw [← he2]; rfl
+    exact links_collapse_after h (this ▸ hg)
+
+theorem links_irreversibleArrow : IrreversibleArrow base.model := by
+  obtain ⟨a, ha⟩ := (SymBase.mem_range_iff (S := base) .t base.groupProp).2 ⟨symmetryGroupPinned, SymBase.groupProp_sym⟩
+  have ha' : base.model.incl .t base.model.W₀ a = base.groupProp := ha
+  refine ⟨a, ?_, QualitativeLinks.star, collapse, fun U k => ?_⟩
+  · refine ⟨?_, fun p hp => ?_⟩
+    · show (⟨QualitativeLinks.star, PUnit.unit, 𝟙 QualitativeLinks.star⟩ : Tuple base.model.inner .t QualitativeLinks.star) ∈ base.model.incl .t base.model.W₀ a
+      rw [ha']; exact ⟨𝟙 _, base.G_id _, rfl⟩
+    · rw [ha']
+      rintro _ ⟨g, hg, rfl⟩
+      exact Premodel.Sym.at_id (symIdeal_domSym .t QualitativeLinks.star p) PUnit.unit hg hp
+  · rw [ha']
+    rintro ⟨g, hg, he⟩
+    obtain rfl : U = QualitativeLinks.star := Subsingleton.elim _ _
+    have he2 : collapse ≫ k = g := (Prod.mk.inj (eq_of_heq (Sigma.mk.inj_iff.1 he).2)).2
+    have : FunCat.fn g = FunCat.fn k ∘ collapseFn := by rw [← he2]; rfl
+    exact collapse_not_injective (Function.Injective.of_comp (f := FunCat.fn k) (this ▸ hg.1.1))
+
+end links
 
 end Classicism.Meta.Intensional.R3

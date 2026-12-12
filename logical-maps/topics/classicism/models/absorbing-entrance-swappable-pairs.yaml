@@ -182,3 +182,22 @@ notes: >-
   finitely supported selector. Astra's source also gives a full action model on the same category, without
   the finite-support restriction, in a metatheory without countable choice for sets of reals; it is not
   recorded.
+# cloud/r4-external-stone (12 December 2026): the supported model of Models/R4Absorbing.lean, of the
+# pure language; verdicts certified in MapR4Models.lean.
+lean:
+  model: Classicism.Meta.Intensional.R4Ext.Absorbing.model
+  is_model: Classicism.Meta.Intensional.R4Ext.Absorbing.model_isModel
+  meets:
+    infinitely-many-individuals: Classicism.Meta.Intensional.R4Ext.Absorbing.infinitelyManyIndividuals
+    infinitely-many-individuals-everywhere: Classicism.Meta.Intensional.R4Ext.Absorbing.infinitelyManyIndividualsEverywhere
+    finite-extension-properties-everywhere: Classicism.Meta.Intensional.R4Ext.Absorbing.finiteExtensionPropertiesEverywhere
+  verdicts:
+  - holds: necessary-boolean-completeness-r
+    ref: Classicism.Map.Models.absorbing_entrance_swappable_pairs.necessary_boolean_completeness_r
+    status: verified
+  - holds: necessary-rigid-comprehension-r
+    ref: Classicism.Map.Models.absorbing_entrance_swappable_pairs.necessary_rigid_comprehension_r
+    status: verified
+  - fails: transversal-choice-r
+    ref: Classicism.Map.Models.absorbing_entrance_swappable_pairs.transversal_choice_r
+    status: verified

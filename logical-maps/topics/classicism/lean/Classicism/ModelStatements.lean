@@ -32,6 +32,7 @@ import Classicism.Models.L6Conditions
 import Classicism.Models.FiniteSupportL7
 import Classicism.Models.R4FreeWords
 import Classicism.Models.R4StoneRoot
+import Classicism.Models.R4Absorbing
 
 /-!
 # Generated statements: models' verdicts
@@ -364,6 +365,18 @@ def Models.symmetric_old_new_individuals.boolean_completeness_r : Prop :=
 /-- `symmetric-old-new-individuals`: □Boolean Completeness fails. -/
 def Models.symmetric_old_new_individuals.necessary_boolean_completeness_r : Prop :=
   (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.OldNew.base)).IsModel ∧ ¬ (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.OldNew.base)).HoldsAx Classicism.P.NecBooleanCompleteness.schemaIn
+
+/-- `absorbing-entrance-swappable-pairs`: □Boolean Completeness holds. -/
+def Models.absorbing_entrance_swappable_pairs.necessary_boolean_completeness_r : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.Absorbing.model).IsModel ∧ (Classicism.Meta.Intensional.R4Ext.Absorbing.model).HoldsAx Classicism.P.NecBooleanCompleteness.schemaIn
+
+/-- `absorbing-entrance-swappable-pairs`: □Rigid Comprehension holds. -/
+def Models.absorbing_entrance_swappable_pairs.necessary_rigid_comprehension_r : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.Absorbing.model).IsModel ∧ (Classicism.Meta.Intensional.R4Ext.Absorbing.model).HoldsAx Classicism.P.NecRigidComprehension.schemaIn
+
+/-- `absorbing-entrance-swappable-pairs`: Transversal Choice fails. -/
+def Models.absorbing_entrance_swappable_pairs.transversal_choice_r : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.Absorbing.model).IsModel ∧ ¬ (Classicism.Meta.Intensional.R4Ext.Absorbing.model).HoldsAx Classicism.P.TransversalChoice.schemaIn
 
 /-- `stone-terminal-bounded-catalogue`: Maximalism (pure) holds. -/
 def Models.stone_terminal_bounded_catalogue.distinctness_schema_r : Prop :=
@@ -10956,6 +10969,10 @@ def Models.symmetric_old_new_individuals.axiom_of_infinity_e : Prop :=
 /-- `symmetric-old-new-individuals`: Independence (signature Σ) fails. -/
 def Models.symmetric_old_new_individuals.independence_signature_r : Prop :=
   (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.OldNew.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.OldNew.base))).Admitted ∧ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.OldNew.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.OldNew.base))).IsModel ∧ ¬ (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.OldNew.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.OldNew.base))).HoldsAx (Classicism.Meta.AxiomSet.independence _)
+
+/-- `absorbing-entrance-swappable-pairs`: □Axiom of Infinity (type e) holds. -/
+def Models.absorbing_entrance_swappable_pairs.necessary_axiom_of_infinity_e : Prop :=
+  (Classicism.Meta.Intensional.R4Ext.Absorbing.model).IsModel ∧ (Classicism.Meta.Intensional.R4Ext.Absorbing.model).HoldsAx Classicism.P.NecAxiomOfInfinityE.schemaIn
 
 /-- `free-words-supported-pair-flips`: □Rigid Comprehension holds. -/
 def Models.free_words_supported_pair_flips.necessary_rigid_comprehension_r : Prop :=

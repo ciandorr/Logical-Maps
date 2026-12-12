@@ -107,3 +107,8 @@ lean:
     finitely-many-propositions: Classicism.Meta.Intensional.SymFull.finitely_many_propositions (M := Classicism.Meta.Intensional.SymFull.permsCollapses)
     extensionally-full: Classicism.Meta.Intensional.SymFull.extFull (M := Classicism.Meta.Intensional.SymFull.permsCollapses)
     actual-world-isolated: Classicism.Meta.Intensional.SymFull.actualWorldIsolated (M := Classicism.Meta.Intensional.SymFull.permsCollapses)
+    # cloud/r2-finite-counting (12 December 2026)
+    finitely-many-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyArrowsEverywhere _'
+    finitely-many-individuals-everywhere: 'Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyIndividualsEverywhere _'
+    boundedly-many-individuals: 'Classicism.Meta.Intensional.R2Meets.symFull_boundedlyManyIndividuals _'
+    boundedly-many-propositions: 'Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyArrowsEverywhere _)'

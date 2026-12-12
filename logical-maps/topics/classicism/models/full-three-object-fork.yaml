@@ -121,6 +121,10 @@ lean:
     codomain-intensions: 'Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)'
     rigid-haecceity-disjunctions: 'Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)'
     finite-extension-properties-everywhere: 'Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))'
+    # cloud/r2-finite-counting (12 December 2026)
+    finitely-many-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _'
+    finitely-many-individuals-everywhere: 'Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _'
+    boundedly-many-propositions: 'Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _)'
   variants:
     individuals-fixed-infinite:
       model: Classicism.Meta.Intensional.SmallFull.forkNatModel
@@ -149,3 +153,6 @@ lean:
         rigid-haecceity-disjunctions: 'Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)'
         finite-extension-properties-everywhere: 'Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))'
         infinitely-many-individuals-everywhere: 'Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals_everywhere _'
+        # cloud/r2-finite-counting (12 December 2026)
+        finitely-many-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _'
+        boundedly-many-propositions: 'Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _)'

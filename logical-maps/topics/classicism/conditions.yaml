@@ -106,8 +106,10 @@ conditions:
   lean: Classicism.Meta.Intensional.Premodel.InfinitelyManyIndividualsEverywhere
 - id: finitely-many-individuals-somewhere
   text: Some object reachable from the evaluation point has finitely many individuals.
+  lean: Classicism.Meta.Intensional.Premodel.FinitelyManyIndividualsSomewhere
 - id: finitely-many-propositions-somewhere
   text: Some object reachable from the evaluation point has finitely many propositions.
+  lean: Classicism.Meta.Intensional.Premodel.FinitelyManyPropositionsSomewhere
 - id: finite-extension-properties-everywhere
   text: 'At every object $v$ reachable from the evaluation point, and for $\sigma=e$ and $\sigma=t$:
     identity at type $\sigma$ is literal at the identity arrow of $v$, and some entity of type $(\sigma
@@ -216,8 +218,10 @@ conditions:
   text: Some invertible arrow out of the evaluation object is not its identity.
 - id: finitely-many-arrows-everywhere
   text: Out of every object reachable from the evaluation point there are finitely many arrows.
+  lean: Classicism.Meta.Intensional.Premodel.FinitelyManyArrowsEverywhere
 - id: finitely-many-individuals-everywhere
   text: There are finitely many individuals at every object reachable from the evaluation point.
+  lean: Classicism.Meta.Intensional.Premodel.FinitelyManyIndividualsEverywhere
 - id: non-injective-arrow
   text: Some arrow out of the evaluation object sends two distinct points of the set the arrows act on
     to one point.
@@ -227,6 +231,7 @@ conditions:
     different from its value on $N$.
 - id: countably-many-arrows
   text: The arrows out of the evaluation object are countably many, in bijection with the natural numbers.
+  lean: Classicism.Meta.Intensional.Premodel.CountablyManyArrows
 - id: full-continuum-everywhere
   text: At every object $v$ reachable from the evaluation point, either every type has finitely many entities
     at $v$, or there is a set $D$ of continuum many entities of one type at $v$ such that, for each $k\ge1$,
@@ -270,9 +275,11 @@ conditions:
 - id: boundedly-many-individuals
   text: There is a natural number $n$ such that every object reachable from the evaluation point has at
     most $n$ individuals.
+  lean: Classicism.Meta.Intensional.Premodel.BoundedlyManyIndividuals
 - id: boundedly-many-propositions
   text: There is a natural number $n$ such that every object reachable from the evaluation point has at
     most $n$ propositions.
+  lean: Classicism.Meta.Intensional.Premodel.BoundedlyManyPropositions
 - id: boundedly-many-individuals-somewhere
   text: There are an object $v$ reachable from the evaluation point and a natural number $n$ such that
     every object reachable from $v$ has at most $n$ individuals.
@@ -285,6 +292,7 @@ conditions:
 - id: infinitely-many-propositions-eventually-everywhere
   text: Every object reachable from the evaluation point has an arrow to an object with infinitely many
     propositions.
+  lean: Classicism.Meta.Intensional.Premodel.InfinitelyManyPropositionsEventuallyEverywhere
 - id: integer-stages-with-countably-pinned-pair-profiles
   text: >-
     The pure action model, including its admitted profiles at every type,

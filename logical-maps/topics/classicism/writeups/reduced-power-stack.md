@@ -381,3 +381,45 @@ open ([[finite-weak-inextensibility-without-finitude]]).
 Not settled here: the Analytic Necessitism principles, Mathematical Possibilism, Irrecoverability,
 the principles comparing atoms, self-atoms and strong atoms, whether truths are 5-necessary or
 two-hat necessary, and the signature principles other than No Contingency.
+
+## Irrecoverability, strong atoms and two-hat necessity
+
+Added by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 12 December 2026. These settle three
+of the questions listed just above as not settled.
+
+By the lemma on necessity, $\Diamond\varphi$ is true under $g$ iff for some $m$ either $\varphi$ is
+true under $j^mg$, or the set of $s$ for which $\varphi$ is true under $h_sj^mg$ meets every broad
+tree.
+
+**Irrecoverability fails.** Let $p$ have truth value $1$ in its even layers, $0$ in its odd
+layers, and every forecast $0$. Under $h_sj^mg$ with $s$ nonempty, the layer-0 extension of the
+image of $p$ is $G^p_m(s)=0$; so the worlds the base sees where $p$ is true are those given by
+$j^m$ with $m$ even. Fix such an $m$ and let $q$ be the atom $a$ whose only $1$ is the truth value
+of layer 0. Under $j^mg$, $q$ is true. One further return makes $p$ false (layer $m+1$), a second
+makes it true again (layer $m+2$), and there the image of $q$ is $j^2a=\bot$, so $\Diamond q$ is
+false. Hence $\forall q\, .\,q\to\Box(\neg p\to\Box(p\to\Diamond q))$ fails at every world where
+$p$ is true that the base sees, and Irrecoverability fails for $p$. The worlds $j^m$ form an
+ascending chain of clusters, each $j^m$ seeing all the $h_sj^m$ and these seeing $j^m$ back, and
+$p$ alternates along the chain; this is the chain of [[full-omega-chain-new-individuals]] in the
+form the stack allows. Since No Pure Contingency holds, □Irrecoverability would follow from
+Irrecoverability, and it fails too.
+
+**Every atom is strong, necessarily.** At a relational type, by the lemma on necessity,
+$X\le Y$ iff for every $m$ the layer-$m$ extension of $X$ is included in that of $Y$ and so are
+the layer-$m$ forecasts at almost all sequences. The forecasts of sets have no atoms, by the
+splitting argument for $\mathbb T$ above, so the atoms are the entities with a single
+singleton extension in one layer and everything else empty. The return sends such an atom to an
+atom one layer up, or to $\bot$ when its singleton is in layer $0$; an entrance pushes it one
+layer down, with empty layers on top. An atom decides every entity of its type. So every image of
+an atom decides every entity, and every atom is a strong atom. The sentence saying so is closed,
+so it is necessary.
+
+**Truths are two-hat necessary, necessarily.** Let $a$ be as above and let $p$ be true. Write
+$\hat\Diamond x:=\forall v\, .\,v\to\Diamond(x\land\Diamond v)$, the dual of ND-necessity. We show
+$\Box(\hat\Diamond a\to p)$, so that $a$ witnesses $\hat{\hat\Box}p$. Under $g$ itself $p$ is true.
+Under $j^mg$ with $m\ge1$, and under $h_sj^mg$ with $m\ge1$, the image of $a$ is $\bot$, so
+$\hat\Diamond a$ is false. Under $h_sg$ with $s$ nonempty the image of $a$ is the atom whose $1$ is
+in layer $|s|$; it is true only after exactly $|s|$ returns, and there the image of the true atom
+$v:=a$, taken as a value under $h_sg$, is $j^{|s|}a=\bot$. So $\hat\Diamond a$ is false
+there as well. The sentence "every truth is two-hat necessary" is closed, so it is necessary, and
+by the chain $\hat{\hat\Box}\le\Box_5$ truths are also 5-necessary.

@@ -66,3 +66,42 @@ Every set of tuples is the actual extension of a root entity with constant loop 
 Weakly Rigid Power holds, and Weakly Inextensible Comprehension and the Barcan Formula at $t$ fail, by the section "Finite weakly rigid bounds" of the write-up of [[cantor-loops-with-reduced-returns-and-maximalist-exits]], whose testers are full on the old sections and so apply here unchanged. Necessary Finite Rigidity fails: at a site, the site entities over one root entity are the extension of a rigid relation.
 
 Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, 10 December 2026, in answer to Cian Dorr's questions whether Finite Inextensibility implies Actuality and whether the Maximalist part of Codex's model does any work. The proofs in the sections on Actuality, on inextensible relations and on the weak principle are new here and have not been independently checked.
+
+## ND, strong atoms, 5-necessity and the modal frame
+
+Added by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 12 December 2026.
+
+**ND holds.** Every arrow out of the root is injective at every type. A loop translates a locally
+constant table by a group element, a bijection. An entrance followed by its return sends a root
+entity to its constant sequence, and the loops of a later root, chosen at each index, translate
+index by index. So any arrow $f$ from the root, followed by a return if it ends at a site, sends
+$x$ to the class of a sequence of translates $g_lx$; and $x\ne y$ gives $g_lx\ne g_ly$ at every
+index. A map that becomes injective after composition is injective. The map then derives the
+rest: 5 and B hold at the root, hence Irrecoverability. Directly: a true root proposition $q$ is
+possible at every world the root sees, since from a site the return restores a translate of $q$
+and a loop takes it back to $q$.
+
+**Grz fails.** The proposition $w$ of "No actual-world proposition" is true at the root and false
+at every site. Every truth $q$ at the root is possible everywhere the root sees, so
+$\Box(\Diamond q\to w)$ fails and $w$ is not ND-necessary. So Truths are ND-necessary fails, and
+with it Everything Entails Its ND-Necessity and Grz.
+
+**□Irrecoverability fails**, at every site, by the group's shared argument (see the write-up of
+[[reduced-power-retraction]], section "□Irrecoverability fails at sites").
+
+**Necessarily every atom is strong.** At every relational type the root entities have no atoms: a
+nonzero entity is nonzero in one coordinate throughout a clopen set on which its table is constant,
+and making it bottom off one half of a splitting of that set gives a smaller nonzero entity. At a
+site, $(S,x)\le(S',x')$ iff $S\subseteq S'$ and $x\le x'$ at the root after the return, so the
+atoms are the $(\{\bar a\},\bot)$. Such an atom decides every entity at the site and goes to
+$\bot$ at the return. Later stages are ultrapowers of the base kinds, so by Łoś their atoms are
+families of base atoms.
+
+**Truths are not 5-necessary.** Let $X$ at type $tt$ have, at every loop, actual extension the root
+propositions with full loop table and germ the constant sequence of the site propositions with
+actual value $1$. At a root stage $X$ tests truth at all loops; at a site it is the identity. The
+loops of a root stage form a group, so testing at all of them is an S5 box, and the identity is N,
+K and B; so $X$ is an S5 operator, and $\Box_5\le X$. A truth whose loop table is a proper clopen set
+containing zero, with bottom germs, fails $X$. This is the argument of OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi, for [[cantor-loops-with-reduced-returns-and-maximalist-exits]], with the
+old model left out.

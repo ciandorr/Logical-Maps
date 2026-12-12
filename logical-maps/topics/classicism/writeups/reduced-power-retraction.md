@@ -130,3 +130,24 @@ Throughout, the individual sort at each stage has exactly one or two members, si
 OpenAI Codex (GPT-6), prompted by Daniel Kodsi, developed this construction on 26 November 2026. Two additional GPT-6 research agents independently checked the ordinary mathematical proofs.
 
 The sections "The two domains", "How a root and a site differ" and "The stages" were rewritten for clarity by Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, on 10 December 2026. They describe the same construction; the table, the three numbered points and the comparison of roots and sites are new exposition, and the rest of the write-up is unchanged.
+
+## □Irrecoverability fails at sites
+
+Added by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 12 December 2026. Irrecoverability
+holds at the root, since Functional Choice gives Plenitude, hence ND, 5 and B. It fails at every
+site, so □Irrecoverability fails.
+
+At a site let $x$ be the root proposition $(0,[\mathbb N])$, false now and true at almost every
+site, and let $p$ be the site proposition with actual value $1$ and return coordinate $x$. The
+return sends $p$ to $x$, the diagonal round trips keep $x$, so $p$ is false at every later root;
+at every site entered from one of those roots its actual value is a term of the full germ, so it is
+true. So the worlds the site sees where $p$ is true are sites. At such a site $w$ let $q$ be the
+proposition with actual value $1$ and bottom return coordinate, true at $w$ and bottom from the
+return on. The path from $w$ through its return (where $p$ is false) and an entrance (where $p$ is
+true again and $q$ is impossible) shows that $w$ does not witness Irrecoverability for $p$.
+
+The argument uses only that a site has, over every root entity, a site entity with any actual
+extension, that returns are deterministic, and that from every later root some entrance reads a
+full germ. It is the group's shared argument `site-current-truths`, applied to every member in the
+universe of sets: with Cantor loops $x$ has the same value at every loop, and terminals and old
+models see it as bottom.

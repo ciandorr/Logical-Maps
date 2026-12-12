@@ -680,3 +680,25 @@ arguments:
     the argument about the loops-only guard is weakly inextensible at the root and not
     inextensible: after an entrance into a site it is empty, and it has instances again after
     the return.
+# Added 12 December 2026 (Claude Opus 5.5, prompted by Cian Dorr).
+- id: site-current-truths
+  when: {ground: [universe]}
+  choice: uses
+  fails: [necessary-irrecoverability]
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-12'
+  writeup: reduced-power-retraction
+  text: >-
+    Irrecoverability fails at every site. At a site let $x$ be the root proposition that is false
+    at every loop, if there are loops, whose germ at every loop has every set of indices full,
+    and whose further coordinates, if there are any, are bottom; and let $p$ be the site
+    proposition with actual value $1$ and return coordinate $x$. A return and the loops that follow
+    send $x$ to an entity of the same description, and the diagonal round trips do too, so $x$ is
+    false at every root after the site, and so is $p$; and at every site entered from such a root
+    the actual value of the image of $p$ is a term of a full germ, so $p$ is true there. Terminals
+    and old models see $x$ as bottom. So the worlds the site sees where $p$ is true are sites. At
+    any such site $w$ let $q$ be the proposition with actual value $1$ and bottom return
+    coordinate: it is true at $w$ and bottom from the return on. From $w$ the return leads to a
+    root where $p$ is false, and an entrance from there to a site where $p$ is true and $q$ is not
+    possible. So no world that the site sees witnesses Irrecoverability for $p$. The first entrance
+    leads to a site, so □Irrecoverability fails at the root.

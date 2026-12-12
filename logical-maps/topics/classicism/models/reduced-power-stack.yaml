@@ -148,3 +148,39 @@ arguments:
     nonempty extension and a forecast whose values are nonempty at almost all sequences. Choose a
     member of each, and let $G$ have the singletons of the chosen members as its extensions and
     forecast values. Then $G\le F$ and $G$ necessarily has exactly one instance.
+- id: alternating-layers
+  choice: free
+  fails: [irrecoverability]
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-12'
+  writeup: reduced-power-stack
+  text: >-
+    Let $p$ have truth value 1 in its even layers and 0 in its odd layers, and every forecast 0.
+    By the lemma on necessity, $\Diamond\varphi$ is true under $g$ iff for some $m$, $\varphi$ is
+    true under $j^mg$ or under $h_sj^mg$ for a set of $s$ that meets every broad tree. Under
+    $h_sj^mg$ the image of $p$ has layer-0 extension $G^p_m(s)=0$, so the worlds where $p$ is true
+    are given by $j^m$ for even $m$. Under $j^mg$ let $q$ be the atom with truth value 1 in layer 0
+    and all else 0. After one return $p$ is false, after a second it is true again, and there the
+    image of $q$ is $j^2q=\bot$, which is not possible. So $\forall q\, .\,q\to\Box(\neg p\to\Box(p\to\Diamond q))$
+    is false under every $j^mg$ at which $p$ is true, and Irrecoverability fails for $p$.
+- id: atoms-and-two-hat-guard
+  choice: free
+  holds: [necessary-atoms-are-strong-atoms-r, necessary-truth-implies-two-hat-necessity]
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-12'
+  writeup: reduced-power-stack
+  text: >-
+    Both are closed sentences, so each is necessary if true. At a relational type $X\le Y$ just
+    when, in every layer, the extension of $X$ is included in that of $Y$ and so is its forecast at
+    almost all sequences; the forecasts have no atoms, so the atoms are the entities with a single
+    singleton extension in one layer and all else empty. The return sends such an atom to an
+    atom or to $\bot$, an entrance pushes it one layer down, and an atom decides every entity of
+    its type. So every atom is a strong atom.
+
+
+    Let $a$ be the true atom of type $t$, with its 1 in layer 0, and let $p$ be true. Then
+    $\Box(\hat\Diamond a\to p)$, where $\hat\Diamond a:=\forall v\, .\,v\to\Diamond(a\land\Diamond v)$
+    is the dual of ND-necessity: under $g$ itself $p$ is true; under $j^mg$, $m\ge1$, the image of
+    $a$ is $\bot$; and under $h_sj^mg$, $s$ nonempty, it is $\bot$ or the atom with its 1 in
+    layer $|s|$ when $m=0$, true only after exactly $|s|$ returns, where the image of the atom
+    $v$ with its 1 in layer 0 is $\bot$. So $a$ witnesses that $p$ is two-hat necessary.

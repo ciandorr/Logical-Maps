@@ -9005,6 +9005,22 @@ theorem coalesced_all_finite_individual_domains.distinctness_necessary_t : State
 theorem coalesced_all_finite_individual_domains.independence_signature_r : Statements.Models.coalesced_all_finite_individual_domains.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)) (Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel))) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel))) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.SumData.ofAppendixE Classicism.Meta.Coalesced.AllFinite.comp Classicism.Meta.Coalesced.AllFinite.comp_isModel)))⟩
 
+/-- `coalesced-all-maps-and-countable-s5-root`: Relational Choice holds, by `coalesced-sums`'s argument `relational-choice-free-root`. -/
+theorem coalesced_all_maps_and_countable_s5_root.relational_choice_r : Statements.Models.coalesced_all_maps_and_countable_s5_root.relational_choice_r :=
+  ⟨Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.R5AllMapsS5.data), Classicism.Map.Arguments.coalesced_sums.relational_choice_free_root.relational_choice_r (Classicism.Meta.Coalesced.R5AllMapsS5.data) (Classicism.Meta.Coalesced.R5AllMapsS5.data_free)⟩
+
+/-- `coalesced-all-maps-and-countable-s5-root`: Actuality holds, by `coalesced-sums`'s argument `actuality-singleton-root`. -/
+theorem coalesced_all_maps_and_countable_s5_root.actuality : Statements.Models.coalesced_all_maps_and_countable_s5_root.actuality :=
+  ⟨Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.R5AllMapsS5.data), Classicism.Map.Arguments.coalesced_sums.actuality_singleton_root.actuality (Classicism.Meta.Coalesced.R5AllMapsS5.data) (Classicism.Meta.Coalesced.R5AllMapsS5.data_isolated)⟩
+
+/-- `coalesced-all-maps-and-countable-s5-root`: Truths are ND-necessary holds, by the argument `nd-necessity-isolated-actual-world`. -/
+theorem coalesced_all_maps_and_countable_s5_root.truths_are_nd_necessary : Statements.Models.coalesced_all_maps_and_countable_s5_root.truths_are_nd_necessary :=
+  ⟨Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.R5AllMapsS5.data), Classicism.Map.Arguments.nd_necessity_isolated_actual_world.truths_are_nd_necessary (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.R5AllMapsS5.data)) (Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.R5AllMapsS5.data)) (Classicism.Meta.Coalesced.R5AllMapsS5.data_isolated)⟩
+
+/-- `coalesced-all-maps-and-countable-s5-root`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
+theorem coalesced_all_maps_and_countable_s5_root.independence_signature_r : Statements.Models.coalesced_all_maps_and_countable_s5_root.independence_signature_r :=
+  ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.R5AllMapsS5.data)), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Coalesced.SumData.model (Classicism.Meta.Coalesced.R5AllMapsS5.data)) (Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.R5AllMapsS5.data))) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.R5AllMapsS5.data))) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Coalesced.SumData.isModel (Classicism.Meta.Coalesced.R5AllMapsS5.data)))⟩
+
 /-- `coalesced-pinned-interpretations-root`: Relational Choice holds, by `coalesced-sums`'s argument `relational-choice-free-root`. -/
 theorem coalesced_pinned_interpretations_root.relational_choice_r : Statements.Models.coalesced_pinned_interpretations_root.relational_choice_r :=
   ⟨Classicism.Meta.Coalesced.pinnedInterpRoot_isModel, Classicism.Map.Arguments.coalesced_sums.relational_choice_free_root.relational_choice_r (Classicism.Meta.Coalesced.pinnedInterpData) (Classicism.Meta.Coalesced.pinnedInterpData_free)⟩
@@ -10313,6 +10329,106 @@ theorem symmetric_two_object_all_maps_sigma_independent_pair.modal_dot_two : Sta
 theorem symmetric_two_object_all_maps_sigma_independent_pair.necessary_modal_dot_two : Statements.Models.symmetric_two_object_all_maps_sigma_independent_pair.necessary_modal_dot_two :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.allMapsBase), Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.SymIdeal.allMapsBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.allMapsBase)) (Classicism.Meta.Intensional.SymIdeal.allMaps_directed_everywhere)⟩
 
+/-- `symmetric-finite-image-target`: Axiom of Infinity (type e) holds, by `symmetric-ideally-full`'s argument `axiom-of-infinity-e`. -/
+theorem symmetric_finite_image_target.axiom_of_infinity_e : Statements.Models.symmetric_finite_image_target.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base), Classicism.Map.Arguments.symmetric_ideally_full.axiom_of_infinity_e.axiom_of_infinity_e (Classicism.Meta.Intensional.R5FIT.base) (Classicism.Meta.Intensional.R5FIT.infinitelyManyIndividuals)⟩
+
+/-- `symmetric-finite-image-target`: Boolean Completeness holds, by `symmetric-ideally-full`'s argument `boolean-completeness`. -/
+theorem symmetric_finite_image_target.boolean_completeness_r : Statements.Models.symmetric_finite_image_target.boolean_completeness_r :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.R5FIT.base) (Classicism.Meta.Intensional.R5FIT.hullConditions)⟩
+
+/-- `symmetric-finite-image-target`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem symmetric_finite_image_target.modal_dot_three : Statements.Models.symmetric_finite_image_target.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5FIT.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base)) (Classicism.Meta.Intensional.R5FIT.crossing)⟩
+
+/-- `symmetric-finite-image-target`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem symmetric_finite_image_target.necessary_modal_dot_three : Statements.Models.symmetric_finite_image_target.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5FIT.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base)) (Classicism.Meta.Intensional.R5FIT.crossing_somewhere)⟩
+
+/-- `symmetric-finite-image-target`: .2 holds, by the argument `directed-dot-two`. -/
+theorem symmetric_finite_image_target.modal_dot_two : Statements.Models.symmetric_finite_image_target.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5FIT.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base)) (Classicism.Meta.Intensional.R5FIT.directed)⟩
+
+/-- `symmetric-finite-image-target`: □.2 holds, by the argument `directed-necessary-dot-two`. -/
+theorem symmetric_finite_image_target.necessary_modal_dot_two : Statements.Models.symmetric_finite_image_target.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base), Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5FIT.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base)) (Classicism.Meta.Intensional.R5FIT.directed_everywhere)⟩
+
+/-- `symmetric-finite-image-target`: McKinsey holds, by the argument `symmetric-dead-end-mckinsey`. -/
+theorem symmetric_finite_image_target.mckinsey : Statements.Models.symmetric_finite_image_target.mckinsey :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base), Classicism.Map.Arguments.symmetric_dead_end_mckinsey.mckinsey (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5FIT.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base)) (Classicism.Meta.Intensional.R5FIT.symmetricDeadEnd)⟩
+
+/-- `symmetric-finite-image-target`: □McKinsey holds, by the argument `symmetric-dead-end-necessary-mckinsey`. -/
+theorem symmetric_finite_image_target.necessary_mckinsey : Statements.Models.symmetric_finite_image_target.necessary_mckinsey :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base), Classicism.Map.Arguments.symmetric_dead_end_necessary_mckinsey.necessary_mckinsey (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5FIT.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base)) (Classicism.Meta.Intensional.R5FIT.symmetricDeadEnd_everywhere)⟩
+
+/-- `symmetric-finite-image-target`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
+theorem symmetric_finite_image_target.independence_signature_r : Statements.Models.symmetric_finite_image_target.independence_signature_r :=
+  ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base)), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5FIT.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base))) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base))) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base)))⟩
+
+/-- `symmetric-finite-image-target-sigma-true-atom`: Axiom of Infinity (type e) holds, by `symmetric-ideally-full`'s argument `axiom-of-infinity-e`. -/
+theorem symmetric_finite_image_target_sigma_true_atom.axiom_of_infinity_e : Statements.Models.symmetric_finite_image_target_sigma_true_atom.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base), Classicism.Map.Arguments.symmetric_ideally_full.axiom_of_infinity_e.axiom_of_infinity_e (Classicism.Meta.Intensional.R5FIT.base) (Classicism.Meta.Intensional.R5FIT.infinitelyManyIndividuals)⟩
+
+/-- `symmetric-finite-image-target-sigma-true-atom`: Boolean Completeness holds, by `symmetric-ideally-full`'s argument `boolean-completeness`. -/
+theorem symmetric_finite_image_target_sigma_true_atom.boolean_completeness_r : Statements.Models.symmetric_finite_image_target_sigma_true_atom.boolean_completeness_r :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.R5FIT.base) (Classicism.Meta.Intensional.R5FIT.hullConditions)⟩
+
+/-- `symmetric-finite-image-target-sigma-true-atom`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem symmetric_finite_image_target_sigma_true_atom.modal_dot_three : Statements.Models.symmetric_finite_image_target_sigma_true_atom.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5FIT.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base)) (Classicism.Meta.Intensional.R5FIT.crossing)⟩
+
+/-- `symmetric-finite-image-target-sigma-true-atom`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem symmetric_finite_image_target_sigma_true_atom.necessary_modal_dot_three : Statements.Models.symmetric_finite_image_target_sigma_true_atom.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5FIT.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base)) (Classicism.Meta.Intensional.R5FIT.crossing_somewhere)⟩
+
+/-- `symmetric-finite-image-target-sigma-true-atom`: .2 holds, by the argument `directed-dot-two`. -/
+theorem symmetric_finite_image_target_sigma_true_atom.modal_dot_two : Statements.Models.symmetric_finite_image_target_sigma_true_atom.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5FIT.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base)) (Classicism.Meta.Intensional.R5FIT.directed)⟩
+
+/-- `symmetric-finite-image-target-sigma-true-atom`: □.2 holds, by the argument `directed-necessary-dot-two`. -/
+theorem symmetric_finite_image_target_sigma_true_atom.necessary_modal_dot_two : Statements.Models.symmetric_finite_image_target_sigma_true_atom.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base), Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5FIT.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base)) (Classicism.Meta.Intensional.R5FIT.directed_everywhere)⟩
+
+/-- `symmetric-finite-image-target-sigma-true-atom`: McKinsey holds, by the argument `symmetric-dead-end-mckinsey`. -/
+theorem symmetric_finite_image_target_sigma_true_atom.mckinsey : Statements.Models.symmetric_finite_image_target_sigma_true_atom.mckinsey :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base), Classicism.Map.Arguments.symmetric_dead_end_mckinsey.mckinsey (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5FIT.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base)) (Classicism.Meta.Intensional.R5FIT.symmetricDeadEnd)⟩
+
+/-- `symmetric-finite-image-target-sigma-true-atom`: □McKinsey holds, by the argument `symmetric-dead-end-necessary-mckinsey`. -/
+theorem symmetric_finite_image_target_sigma_true_atom.necessary_mckinsey : Statements.Models.symmetric_finite_image_target_sigma_true_atom.necessary_mckinsey :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base), Classicism.Map.Arguments.symmetric_dead_end_necessary_mckinsey.necessary_mckinsey (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5FIT.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base)) (Classicism.Meta.Intensional.R5FIT.symmetricDeadEnd_everywhere)⟩
+
+/-- `symmetric-finite-image-target-sigma-independent-pair`: Axiom of Infinity (type e) holds, by `symmetric-ideally-full`'s argument `axiom-of-infinity-e`. -/
+theorem symmetric_finite_image_target_sigma_independent_pair.axiom_of_infinity_e : Statements.Models.symmetric_finite_image_target_sigma_independent_pair.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base), Classicism.Map.Arguments.symmetric_ideally_full.axiom_of_infinity_e.axiom_of_infinity_e (Classicism.Meta.Intensional.R5FIT.base) (Classicism.Meta.Intensional.R5FIT.infinitelyManyIndividuals)⟩
+
+/-- `symmetric-finite-image-target-sigma-independent-pair`: Boolean Completeness holds, by `symmetric-ideally-full`'s argument `boolean-completeness`. -/
+theorem symmetric_finite_image_target_sigma_independent_pair.boolean_completeness_r : Statements.Models.symmetric_finite_image_target_sigma_independent_pair.boolean_completeness_r :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base), Classicism.Map.Arguments.symmetric_ideally_full.boolean_completeness.boolean_completeness_r (Classicism.Meta.Intensional.R5FIT.base) (Classicism.Meta.Intensional.R5FIT.hullConditions)⟩
+
+/-- `symmetric-finite-image-target-sigma-independent-pair`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem symmetric_finite_image_target_sigma_independent_pair.modal_dot_three : Statements.Models.symmetric_finite_image_target_sigma_independent_pair.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5FIT.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base)) (Classicism.Meta.Intensional.R5FIT.crossing)⟩
+
+/-- `symmetric-finite-image-target-sigma-independent-pair`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem symmetric_finite_image_target_sigma_independent_pair.necessary_modal_dot_three : Statements.Models.symmetric_finite_image_target_sigma_independent_pair.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5FIT.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base)) (Classicism.Meta.Intensional.R5FIT.crossing_somewhere)⟩
+
+/-- `symmetric-finite-image-target-sigma-independent-pair`: .2 holds, by the argument `directed-dot-two`. -/
+theorem symmetric_finite_image_target_sigma_independent_pair.modal_dot_two : Statements.Models.symmetric_finite_image_target_sigma_independent_pair.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5FIT.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base)) (Classicism.Meta.Intensional.R5FIT.directed)⟩
+
+/-- `symmetric-finite-image-target-sigma-independent-pair`: □.2 holds, by the argument `directed-necessary-dot-two`. -/
+theorem symmetric_finite_image_target_sigma_independent_pair.necessary_modal_dot_two : Statements.Models.symmetric_finite_image_target_sigma_independent_pair.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base), Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5FIT.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base)) (Classicism.Meta.Intensional.R5FIT.directed_everywhere)⟩
+
+/-- `symmetric-finite-image-target-sigma-independent-pair`: McKinsey holds, by the argument `symmetric-dead-end-mckinsey`. -/
+theorem symmetric_finite_image_target_sigma_independent_pair.mckinsey : Statements.Models.symmetric_finite_image_target_sigma_independent_pair.mckinsey :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base), Classicism.Map.Arguments.symmetric_dead_end_mckinsey.mckinsey (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5FIT.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base)) (Classicism.Meta.Intensional.R5FIT.symmetricDeadEnd)⟩
+
+/-- `symmetric-finite-image-target-sigma-independent-pair`: □McKinsey holds, by the argument `symmetric-dead-end-necessary-mckinsey`. -/
+theorem symmetric_finite_image_target_sigma_independent_pair.necessary_mckinsey : Statements.Models.symmetric_finite_image_target_sigma_independent_pair.necessary_mckinsey :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base), Classicism.Map.Arguments.symmetric_dead_end_necessary_mckinsey.necessary_mckinsey (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5FIT.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5FIT.base)) (Classicism.Meta.Intensional.R5FIT.symmetricDeadEnd_everywhere)⟩
+
 /-- `symmetric-infinite-classes`: Relational Choice fails, by `symmetric-ideally-full`'s argument `relational-choice`. -/
 theorem symmetric_infinite_classes.relational_choice_r : Statements.Models.symmetric_infinite_classes.relational_choice_r :=
   ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses), Classicism.Map.Arguments.symmetric_ideally_full.relational_choice.relational_choice_r (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.infClasses) (Classicism.Meta.Intensional.SymIdeal.infClasses_transposable)⟩
@@ -10596,5 +10712,185 @@ theorem symmetric_old_new_individuals.axiom_of_infinity_e : Statements.Models.sy
 /-- `symmetric-old-new-individuals`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
 theorem symmetric_old_new_individuals.independence_signature_r : Statements.Models.symmetric_old_new_individuals.independence_signature_r :=
   ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.OldNew.base)), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.OldNew.base)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.OldNew.base))) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.OldNew.base))) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.OldNew.base)))⟩
+
+/-- `one-new-individual-upper-point`: Axiom of Infinity (type e) holds, by `symmetric-ideally-full`'s argument `axiom-of-infinity-e`. -/
+theorem one_new_individual_upper_point.axiom_of_infinity_e : Statements.Models.one_new_individual_upper_point.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5OldNew.oneNewBase), Classicism.Map.Arguments.symmetric_ideally_full.axiom_of_infinity_e.axiom_of_infinity_e (Classicism.Meta.Intensional.R5OldNew.oneNewBase) (Classicism.Meta.Intensional.R5OldNew.oneNew_infinitelyManyIndividuals)⟩
+
+/-- `one-new-individual-upper-point`: □.2 holds, by the argument `directed-necessary-dot-two`. -/
+theorem one_new_individual_upper_point.necessary_modal_dot_two : Statements.Models.one_new_individual_upper_point.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5OldNew.oneNewBase), Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5OldNew.oneNewBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5OldNew.oneNewBase)) (Classicism.Meta.Intensional.R5OldNew.oneNew_directed_everywhere)⟩
+
+/-- `one-new-individual-upper-point`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
+theorem one_new_individual_upper_point.independence_signature_r : Statements.Models.one_new_individual_upper_point.independence_signature_r :=
+  ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5OldNew.oneNewBase)), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5OldNew.oneNewBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5OldNew.oneNewBase))) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5OldNew.oneNewBase))) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5OldNew.oneNewBase)))⟩
+
+/-- `injective-entrances-to-old-and-new-individuals`: Axiom of Infinity (type e) holds, by `symmetric-ideally-full`'s argument `axiom-of-infinity-e`. -/
+theorem injective_entrances_to_old_and_new_individuals.axiom_of_infinity_e : Statements.Models.injective_entrances_to_old_and_new_individuals.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5OldNew.entrancesBase), Classicism.Map.Arguments.symmetric_ideally_full.axiom_of_infinity_e.axiom_of_infinity_e (Classicism.Meta.Intensional.R5OldNew.entrancesBase) (Classicism.Meta.Intensional.R5OldNew.entrances_infinitelyManyIndividuals)⟩
+
+/-- `injective-entrances-to-old-and-new-individuals`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem injective_entrances_to_old_and_new_individuals.modal_dot_three : Statements.Models.injective_entrances_to_old_and_new_individuals.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5OldNew.entrancesBase), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5OldNew.entrancesBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5OldNew.entrancesBase)) (Classicism.Meta.Intensional.R5OldNew.entrances_crossing)⟩
+
+/-- `injective-entrances-to-old-and-new-individuals`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem injective_entrances_to_old_and_new_individuals.necessary_modal_dot_three : Statements.Models.injective_entrances_to_old_and_new_individuals.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5OldNew.entrancesBase), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5OldNew.entrancesBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5OldNew.entrancesBase)) (Classicism.Meta.Intensional.R5OldNew.entrances_crossing_somewhere)⟩
+
+/-- `injective-entrances-to-old-and-new-individuals`: .2 holds, by the argument `directed-dot-two`. -/
+theorem injective_entrances_to_old_and_new_individuals.modal_dot_two : Statements.Models.injective_entrances_to_old_and_new_individuals.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5OldNew.entrancesBase), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5OldNew.entrancesBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5OldNew.entrancesBase)) (Classicism.Meta.Intensional.R5OldNew.entrances_directed)⟩
+
+/-- `injective-entrances-to-old-and-new-individuals`: □.2 holds, by the argument `directed-necessary-dot-two`. -/
+theorem injective_entrances_to_old_and_new_individuals.necessary_modal_dot_two : Statements.Models.injective_entrances_to_old_and_new_individuals.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5OldNew.entrancesBase), Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5OldNew.entrancesBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5OldNew.entrancesBase)) (Classicism.Meta.Intensional.R5OldNew.entrances_directed_everywhere)⟩
+
+/-- `injective-entrances-to-old-and-new-individuals-sigma-top`: Axiom of Infinity (type e) holds, by `symmetric-ideally-full`'s argument `axiom-of-infinity-e`. -/
+theorem injective_entrances_to_old_and_new_individuals_sigma_top.axiom_of_infinity_e : Statements.Models.injective_entrances_to_old_and_new_individuals_sigma_top.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5OldNew.entrancesBase), Classicism.Map.Arguments.symmetric_ideally_full.axiom_of_infinity_e.axiom_of_infinity_e (Classicism.Meta.Intensional.R5OldNew.entrancesBase) (Classicism.Meta.Intensional.R5OldNew.entrances_infinitelyManyIndividuals)⟩
+
+/-- `injective-entrances-to-old-and-new-individuals-sigma-top`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem injective_entrances_to_old_and_new_individuals_sigma_top.modal_dot_three : Statements.Models.injective_entrances_to_old_and_new_individuals_sigma_top.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5OldNew.entrancesBase), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5OldNew.entrancesBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5OldNew.entrancesBase)) (Classicism.Meta.Intensional.R5OldNew.entrances_crossing)⟩
+
+/-- `injective-entrances-to-old-and-new-individuals-sigma-top`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem injective_entrances_to_old_and_new_individuals_sigma_top.necessary_modal_dot_three : Statements.Models.injective_entrances_to_old_and_new_individuals_sigma_top.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5OldNew.entrancesBase), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5OldNew.entrancesBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5OldNew.entrancesBase)) (Classicism.Meta.Intensional.R5OldNew.entrances_crossing_somewhere)⟩
+
+/-- `injective-entrances-to-old-and-new-individuals-sigma-top`: .2 holds, by the argument `directed-dot-two`. -/
+theorem injective_entrances_to_old_and_new_individuals_sigma_top.modal_dot_two : Statements.Models.injective_entrances_to_old_and_new_individuals_sigma_top.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5OldNew.entrancesBase), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5OldNew.entrancesBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5OldNew.entrancesBase)) (Classicism.Meta.Intensional.R5OldNew.entrances_directed)⟩
+
+/-- `injective-entrances-to-old-and-new-individuals-sigma-top`: □.2 holds, by the argument `directed-necessary-dot-two`. -/
+theorem injective_entrances_to_old_and_new_individuals_sigma_top.necessary_modal_dot_two : Statements.Models.injective_entrances_to_old_and_new_individuals_sigma_top.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5OldNew.entrancesBase), Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5OldNew.entrancesBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5OldNew.entrancesBase)) (Classicism.Meta.Intensional.R5OldNew.entrances_directed_everywhere)⟩
+
+/-- `injective-entrances-to-old-and-new-individuals-sigma-top`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
+theorem injective_entrances_to_old_and_new_individuals_sigma_top.independence_signature_r : Statements.Models.injective_entrances_to_old_and_new_individuals_sigma_top.independence_signature_r :=
+  ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5OldNew.entrancesBase)), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5OldNew.entrancesBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5OldNew.entrancesBase))) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5OldNew.entrancesBase))) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5OldNew.entrancesBase)))⟩
+
+/-- `injective-entrances-to-old-and-new-individuals-sigma-independent-pair`: Axiom of Infinity (type e) holds, by `symmetric-ideally-full`'s argument `axiom-of-infinity-e`. -/
+theorem injective_entrances_to_old_and_new_individuals_sigma_independent_pair.axiom_of_infinity_e : Statements.Models.injective_entrances_to_old_and_new_individuals_sigma_independent_pair.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5OldNew.entrancesBase), Classicism.Map.Arguments.symmetric_ideally_full.axiom_of_infinity_e.axiom_of_infinity_e (Classicism.Meta.Intensional.R5OldNew.entrancesBase) (Classicism.Meta.Intensional.R5OldNew.entrances_infinitelyManyIndividuals)⟩
+
+/-- `injective-entrances-to-old-and-new-individuals-sigma-independent-pair`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem injective_entrances_to_old_and_new_individuals_sigma_independent_pair.modal_dot_three : Statements.Models.injective_entrances_to_old_and_new_individuals_sigma_independent_pair.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5OldNew.entrancesBase), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5OldNew.entrancesBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5OldNew.entrancesBase)) (Classicism.Meta.Intensional.R5OldNew.entrances_crossing)⟩
+
+/-- `injective-entrances-to-old-and-new-individuals-sigma-independent-pair`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem injective_entrances_to_old_and_new_individuals_sigma_independent_pair.necessary_modal_dot_three : Statements.Models.injective_entrances_to_old_and_new_individuals_sigma_independent_pair.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5OldNew.entrancesBase), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5OldNew.entrancesBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5OldNew.entrancesBase)) (Classicism.Meta.Intensional.R5OldNew.entrances_crossing_somewhere)⟩
+
+/-- `injective-entrances-to-old-and-new-individuals-sigma-independent-pair`: .2 holds, by the argument `directed-dot-two`. -/
+theorem injective_entrances_to_old_and_new_individuals_sigma_independent_pair.modal_dot_two : Statements.Models.injective_entrances_to_old_and_new_individuals_sigma_independent_pair.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5OldNew.entrancesBase), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5OldNew.entrancesBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5OldNew.entrancesBase)) (Classicism.Meta.Intensional.R5OldNew.entrances_directed)⟩
+
+/-- `injective-entrances-to-old-and-new-individuals-sigma-independent-pair`: □.2 holds, by the argument `directed-necessary-dot-two`. -/
+theorem injective_entrances_to_old_and_new_individuals_sigma_independent_pair.necessary_modal_dot_two : Statements.Models.injective_entrances_to_old_and_new_individuals_sigma_independent_pair.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5OldNew.entrancesBase), Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5OldNew.entrancesBase)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5OldNew.entrancesBase)) (Classicism.Meta.Intensional.R5OldNew.entrances_directed_everywhere)⟩
+
+/-- `symmetric-paired-sites-at-v`: Axiom of Infinity (type e) holds, by `symmetric-ideally-full`'s argument `axiom-of-infinity-e`. -/
+theorem symmetric_paired_sites_at_v.axiom_of_infinity_e : Statements.Models.symmetric_paired_sites_at_v.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseV), Classicism.Map.Arguments.symmetric_ideally_full.axiom_of_infinity_e.axiom_of_infinity_e (Classicism.Meta.Intensional.R5Paired.baseV) (Classicism.Meta.Intensional.R5Paired.infinitelyManyIndividuals_V)⟩
+
+/-- `symmetric-paired-sites-at-v`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem symmetric_paired_sites_at_v.modal_dot_three : Statements.Models.symmetric_paired_sites_at_v.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseV), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5Paired.baseV)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseV)) (Classicism.Meta.Intensional.R5Paired.crossing_V)⟩
+
+/-- `symmetric-paired-sites-at-v`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem symmetric_paired_sites_at_v.necessary_modal_dot_three : Statements.Models.symmetric_paired_sites_at_v.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseV), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5Paired.baseV)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseV)) (Classicism.Meta.Intensional.R5Paired.crossing_somewhere_V)⟩
+
+/-- `symmetric-paired-sites-at-v`: .2 holds, by the argument `directed-dot-two`. -/
+theorem symmetric_paired_sites_at_v.modal_dot_two : Statements.Models.symmetric_paired_sites_at_v.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseV), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5Paired.baseV)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseV)) (Classicism.Meta.Intensional.R5Paired.directed true)⟩
+
+/-- `symmetric-paired-sites-at-v`: □.2 holds, by the argument `directed-necessary-dot-two`. -/
+theorem symmetric_paired_sites_at_v.necessary_modal_dot_two : Statements.Models.symmetric_paired_sites_at_v.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseV), Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5Paired.baseV)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseV)) (Classicism.Meta.Intensional.R5Paired.directed_everywhere true)⟩
+
+/-- `symmetric-paired-sites-at-v`: McKinsey fails, by the argument `split-by-a-point-mckinsey`. -/
+theorem symmetric_paired_sites_at_v.mckinsey : Statements.Models.symmetric_paired_sites_at_v.mckinsey :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseV), Classicism.Map.Arguments.split_by_a_point_mckinsey.mckinsey (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5Paired.baseV)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseV)) (Classicism.Meta.Intensional.R5Paired.splitByAPoint_V)⟩
+
+/-- `symmetric-paired-sites-at-v`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
+theorem symmetric_paired_sites_at_v.independence_signature_r : Statements.Models.symmetric_paired_sites_at_v.independence_signature_r :=
+  ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseV)), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5Paired.baseV)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseV))) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseV))) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseV)))⟩
+
+/-- `symmetric-paired-sites-at-v-sigma-independent-pair`: Axiom of Infinity (type e) holds, by `symmetric-ideally-full`'s argument `axiom-of-infinity-e`. -/
+theorem symmetric_paired_sites_at_v_sigma_independent_pair.axiom_of_infinity_e : Statements.Models.symmetric_paired_sites_at_v_sigma_independent_pair.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseV), Classicism.Map.Arguments.symmetric_ideally_full.axiom_of_infinity_e.axiom_of_infinity_e (Classicism.Meta.Intensional.R5Paired.baseV) (Classicism.Meta.Intensional.R5Paired.infinitelyManyIndividuals_V)⟩
+
+/-- `symmetric-paired-sites-at-v-sigma-independent-pair`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem symmetric_paired_sites_at_v_sigma_independent_pair.modal_dot_three : Statements.Models.symmetric_paired_sites_at_v_sigma_independent_pair.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseV), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5Paired.baseV)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseV)) (Classicism.Meta.Intensional.R5Paired.crossing_V)⟩
+
+/-- `symmetric-paired-sites-at-v-sigma-independent-pair`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem symmetric_paired_sites_at_v_sigma_independent_pair.necessary_modal_dot_three : Statements.Models.symmetric_paired_sites_at_v_sigma_independent_pair.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseV), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5Paired.baseV)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseV)) (Classicism.Meta.Intensional.R5Paired.crossing_somewhere_V)⟩
+
+/-- `symmetric-paired-sites-at-v-sigma-independent-pair`: .2 holds, by the argument `directed-dot-two`. -/
+theorem symmetric_paired_sites_at_v_sigma_independent_pair.modal_dot_two : Statements.Models.symmetric_paired_sites_at_v_sigma_independent_pair.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseV), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5Paired.baseV)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseV)) (Classicism.Meta.Intensional.R5Paired.directed true)⟩
+
+/-- `symmetric-paired-sites-at-v-sigma-independent-pair`: □.2 holds, by the argument `directed-necessary-dot-two`. -/
+theorem symmetric_paired_sites_at_v_sigma_independent_pair.necessary_modal_dot_two : Statements.Models.symmetric_paired_sites_at_v_sigma_independent_pair.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseV), Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5Paired.baseV)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseV)) (Classicism.Meta.Intensional.R5Paired.directed_everywhere true)⟩
+
+/-- `symmetric-paired-sites-at-v-sigma-independent-pair`: McKinsey fails, by the argument `split-by-a-point-mckinsey`. -/
+theorem symmetric_paired_sites_at_v_sigma_independent_pair.mckinsey : Statements.Models.symmetric_paired_sites_at_v_sigma_independent_pair.mckinsey :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseV), Classicism.Map.Arguments.split_by_a_point_mckinsey.mckinsey (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5Paired.baseV)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseV)) (Classicism.Meta.Intensional.R5Paired.splitByAPoint_V)⟩
+
+/-- `symmetric-paired-sites-at-w`: Axiom of Infinity (type e) holds, by `symmetric-ideally-full`'s argument `axiom-of-infinity-e`. -/
+theorem symmetric_paired_sites_at_w.axiom_of_infinity_e : Statements.Models.symmetric_paired_sites_at_w.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseW), Classicism.Map.Arguments.symmetric_ideally_full.axiom_of_infinity_e.axiom_of_infinity_e (Classicism.Meta.Intensional.R5Paired.baseW) (Classicism.Meta.Intensional.R5Paired.infinitelyManyIndividuals_W)⟩
+
+/-- `symmetric-paired-sites-at-w`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem symmetric_paired_sites_at_w.modal_dot_three : Statements.Models.symmetric_paired_sites_at_w.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseW), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5Paired.baseW)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseW)) (Classicism.Meta.Intensional.R5Paired.crossing_W)⟩
+
+/-- `symmetric-paired-sites-at-w`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem symmetric_paired_sites_at_w.necessary_modal_dot_three : Statements.Models.symmetric_paired_sites_at_w.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseW), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5Paired.baseW)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseW)) (Classicism.Meta.Intensional.R5Paired.crossing_somewhere_W)⟩
+
+/-- `symmetric-paired-sites-at-w`: .2 holds, by the argument `directed-dot-two`. -/
+theorem symmetric_paired_sites_at_w.modal_dot_two : Statements.Models.symmetric_paired_sites_at_w.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseW), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5Paired.baseW)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseW)) (Classicism.Meta.Intensional.R5Paired.directed false)⟩
+
+/-- `symmetric-paired-sites-at-w`: □.2 holds, by the argument `directed-necessary-dot-two`. -/
+theorem symmetric_paired_sites_at_w.necessary_modal_dot_two : Statements.Models.symmetric_paired_sites_at_w.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseW), Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5Paired.baseW)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseW)) (Classicism.Meta.Intensional.R5Paired.directed_everywhere false)⟩
+
+/-- `symmetric-paired-sites-at-w`: McKinsey fails, by the argument `split-by-a-point-mckinsey`. -/
+theorem symmetric_paired_sites_at_w.mckinsey : Statements.Models.symmetric_paired_sites_at_w.mckinsey :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseW), Classicism.Map.Arguments.split_by_a_point_mckinsey.mckinsey (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5Paired.baseW)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseW)) (Classicism.Meta.Intensional.R5Paired.splitByAPoint_W)⟩
+
+/-- `symmetric-paired-sites-at-w`: Independence (signature Σ) fails, by the argument `sigma-top`. -/
+theorem symmetric_paired_sites_at_w.independence_signature_r : Statements.Models.symmetric_paired_sites_at_w.independence_signature_r :=
+  ⟨Classicism.Meta.Signature.sigmaTop_admitted, Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseW)), Classicism.Map.Arguments.sigma_top.independence_signature_r (Classicism.Meta.Intensional.Premodel.withTop (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5Paired.baseW)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseW))) (Classicism.Meta.Intensional.Premodel.withTop_isModel (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseW))) (Classicism.Meta.Signature.sigmaTop_admitted) (Classicism.Meta.Intensional.Premodel.withTop_sigmaTop (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseW)))⟩
+
+/-- `symmetric-paired-sites-at-w-sigma-independent-pair`: Axiom of Infinity (type e) holds, by `symmetric-ideally-full`'s argument `axiom-of-infinity-e`. -/
+theorem symmetric_paired_sites_at_w_sigma_independent_pair.axiom_of_infinity_e : Statements.Models.symmetric_paired_sites_at_w_sigma_independent_pair.axiom_of_infinity_e :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseW), Classicism.Map.Arguments.symmetric_ideally_full.axiom_of_infinity_e.axiom_of_infinity_e (Classicism.Meta.Intensional.R5Paired.baseW) (Classicism.Meta.Intensional.R5Paired.infinitelyManyIndividuals_W)⟩
+
+/-- `symmetric-paired-sites-at-w-sigma-independent-pair`: .3 fails, by the argument `crossing-persistent-dot-three`. -/
+theorem symmetric_paired_sites_at_w_sigma_independent_pair.modal_dot_three : Statements.Models.symmetric_paired_sites_at_w_sigma_independent_pair.modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseW), Classicism.Map.Arguments.crossing_persistent_dot_three.modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5Paired.baseW)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseW)) (Classicism.Meta.Intensional.R5Paired.crossing_W)⟩
+
+/-- `symmetric-paired-sites-at-w-sigma-independent-pair`: □.3 fails, by the argument `crossing-persistent-necessary-dot-three`. -/
+theorem symmetric_paired_sites_at_w_sigma_independent_pair.necessary_modal_dot_three : Statements.Models.symmetric_paired_sites_at_w_sigma_independent_pair.necessary_modal_dot_three :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseW), Classicism.Map.Arguments.crossing_persistent_necessary_dot_three.necessary_modal_dot_three (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5Paired.baseW)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseW)) (Classicism.Meta.Intensional.R5Paired.crossing_somewhere_W)⟩
+
+/-- `symmetric-paired-sites-at-w-sigma-independent-pair`: .2 holds, by the argument `directed-dot-two`. -/
+theorem symmetric_paired_sites_at_w_sigma_independent_pair.modal_dot_two : Statements.Models.symmetric_paired_sites_at_w_sigma_independent_pair.modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseW), Classicism.Map.Arguments.directed_dot_two.modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5Paired.baseW)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseW)) (Classicism.Meta.Intensional.R5Paired.directed false)⟩
+
+/-- `symmetric-paired-sites-at-w-sigma-independent-pair`: □.2 holds, by the argument `directed-necessary-dot-two`. -/
+theorem symmetric_paired_sites_at_w_sigma_independent_pair.necessary_modal_dot_two : Statements.Models.symmetric_paired_sites_at_w_sigma_independent_pair.necessary_modal_dot_two :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseW), Classicism.Map.Arguments.directed_necessary_dot_two.necessary_modal_dot_two (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5Paired.baseW)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseW)) (Classicism.Meta.Intensional.R5Paired.directed_everywhere false)⟩
+
+/-- `symmetric-paired-sites-at-w-sigma-independent-pair`: McKinsey fails, by the argument `split-by-a-point-mckinsey`. -/
+theorem symmetric_paired_sites_at_w_sigma_independent_pair.mckinsey : Statements.Models.symmetric_paired_sites_at_w_sigma_independent_pair.mckinsey :=
+  ⟨Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseW), Classicism.Map.Arguments.split_by_a_point_mckinsey.mckinsey (Classicism.Meta.Intensional.SymBase.model (Classicism.Meta.Intensional.R5Paired.baseW)) (Classicism.Meta.Intensional.SymBase.model_isModel (Classicism.Meta.Intensional.R5Paired.baseW)) (Classicism.Meta.Intensional.R5Paired.splitByAPoint_W)⟩
 
 end Classicism.Map.Models

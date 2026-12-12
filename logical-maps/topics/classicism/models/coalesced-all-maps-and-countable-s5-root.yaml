@@ -160,3 +160,12 @@ arguments:
     structure would carry one in $A$, whose domains are finite.
 notes: >-
   The original separation used strict propositional smallness. The revised smallness condition admits the Cantor regular-open algebra in this model.
+# cloud/r5-coalesced-symmetric (12 December 2026): the Lean model, a member of the group's Lean family,
+# and its proofs of the conditions it meets.
+lean:
+  param: Classicism.Meta.Coalesced.R5AllMapsS5.data
+  meets:
+    distinguished-arrows: Classicism.Meta.Coalesced.R5AllMapsS5.data_distinguished
+    fullest-domains: Classicism.Meta.Coalesced.R5AllMapsS5.data_fullest
+    free-root-component: Classicism.Meta.Coalesced.R5AllMapsS5.data_free
+    actual-world-isolated: Classicism.Meta.Coalesced.R5AllMapsS5.data_isolated

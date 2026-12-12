@@ -10,7 +10,7 @@ certificate:
   recorded_by: Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, 11 December 2026
   checked_by: []
   date: '2026-12-11'
-  lean: none
+  lean: stated
 sources:
 - Claude Fable 5.2 (Anthropic), original connecting proof, prompted by Cian Dorr's question of 11 December
   2026 whether necessary Finite Rigidity implies Finitude; see the write-up.

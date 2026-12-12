@@ -43,6 +43,7 @@ variants:
 - id: dual
   lean:
     ref: Classicism.P.NecTruthsAreNDNecessaryDual.schemaIn
+    status: stated
   name: Dual form
   statement: Necessarily, whatever is possible under the distinctness-preserving modality is true.
   formal: $\Box\forall p\, .\,\Diamond_{\ne}p\to p$

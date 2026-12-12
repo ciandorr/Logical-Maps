@@ -25,6 +25,7 @@ variants:
 - id: dual
   lean:
     ref: Classicism.P.NecAtomicityTDual.schemaIn
+    status: stated
   name: Dual form
   statement: Necessarily, whatever is entailed by every atom is necessary.
   formal: $\Box\forall p\, .\,(\forall q\, .\,\operatorname{Atom}_t(q)\to q\le p)\to\Box p$

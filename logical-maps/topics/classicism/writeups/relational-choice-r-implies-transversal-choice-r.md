@@ -5,6 +5,12 @@ without proof. Zachary Goodsell passed the observation on and raised the
 question here on 25 September 2026. The analysis below is by Claude Fable 5.1
 (Anthropic) and has not been independently checked.
 
+**Research notes, 13 December 2026.** The question remains open. The final
+section gives restrictions on countermodels and a conditional reduction to
+three-coloring. See the [research report](https://github.com/zwlgzwlg/Logical-Maps/tree/main/logical-maps/topics/classicism/verification/rc-tc-in-c),
+[mathematical notes](https://github.com/zwlgzwlg/Logical-Maps/tree/main/logical-maps/topics/classicism/verification/rc-tc-in-c/notes)
+and [supplementary Lean files](https://github.com/zwlgzwlg/Logical-Maps/tree/main/logical-maps/topics/classicism/verification/rc-tc-in-c/lean).
+
 **Transversal Choice.** For every type $\sigma$ and every $R^{\sigma\sigma t}$
 that is an equivalence relation,
 $\exists F^{\sigma t}\, .\,\forall x\, .\,\exists y\, .\,(Rx)y\land Fy\land
@@ -398,3 +404,119 @@ principles.
 The analysis in this section is by Claude Fable 5.2 (Anthropic), prompted by
 Zachary Goodsell, 28 November to 9 December 2026, except for the forcing
 credited in item 4.
+
+## Further restrictions and a coloring problem (13 December 2026)
+
+OpenAI Codex (GPT-6), prompted by Zachary Goodsell, 12–13 December 2026.
+These are partial results. The mathematical arguments have not been
+independently checked. The
+[supplementary Lean files](https://github.com/zwlgzwlg/Logical-Maps/tree/main/logical-maps/topics/classicism/verification/rc-tc-in-c/lean)
+check individual lemmas under their stated hypotheses. The
+[report and instructions for replaying the checks](https://github.com/zwlgzwlg/Logical-Maps/tree/main/logical-maps/topics/classicism/verification/rc-tc-in-c)
+explain the scope of the formalization.
+
+### When local transversals fit together
+
+Write $p\le q$ for $\Box(p\to q)$. For an equivalence $E$ at the evaluation
+point put
+$$
+ Q(x,y)=\forall z\,((Ex)z\leftrightarrow(Ey)z),\qquad
+ F_p(x,y)=\Box(p\to Q(x,y)).
+$$
+Agreement of rows makes $Q$ an equivalence everywhere. It agrees with $E$
+here. For true $p$, the argument above therefore supplies a transversal for
+$F_p$, even if $E$ can cease to be an equivalence.
+
+Suppose there is a well-ordered family $B$ of truths such that for each
+true $q$ some $p\in B$ satisfies $p\le q$. Under Relational Choice, $E$ has
+a transversal if and only if there is a graph assigning a true $u_x$ to
+each $x$ such that
+$$
+             (Ex)y\quad\Longrightarrow\quad u_x\land u_y\le Q(x,y).
+$$
+In one direction use $u_x=Q(x,a)$ for the representative $a$ of the
+class. Conversely, in each class take the first $p\in B$ below the guard
+$u_x$ of **some** member. All members eligible at this $p$ are
+$F_p$-equivalent. Their $F_p$-rows are identical properties, so a membership
+selector gives the same answer whichever eligible member supplies the row.
+The answer belongs to the original class. Existence of the family $B$ and
+of such guards in general remains open.
+
+### A restriction on changing the semantics
+
+Consider a proposed construction of a model of C from sets of ground
+objects with full function tables. Suppose the tables determine the
+ground functions, and a map into the new model preserves all term
+operations, including abstraction and quantification. In ordinary set
+theory with choice, these assumptions already imply Transversal Choice in
+the new model.
+
+Here is the key transfer step. Tables distinguishing any two inputs by
+truth and falsity make the map injective. Call the images old objects.
+For a formula with old parameters, if every old instance of $\varphi(x)$
+is necessary, the predicate $\lambda x\,.\,\varphi(x)$ has value $\top$
+on every old argument. By injectivity and determination by the ground
+table it is the constant $\top$ predicate. Hence
+$\Box\forall x\,\varphi(x)$. This works also when $x$ is a predicate
+variable.
+
+Represent an external well-order of a ground sort by its two-valued
+comparison table. The transfer step gives the linear order laws. For
+each old predicate, external induction on the ground order gives, at
+each old element, the necessity of the implication from progressiveness
+to membership. At each induction step use transfer on the predecessor
+variable. Transfer again on the element and then on the predicate to get
+induction for the entire sort in the new model. Taking the least member of
+each class gives a transversal. The
+[full argument](https://github.com/zwlgzwlg/Logical-Maps/blob/main/logical-maps/topics/classicism/verification/rc-tc-in-c/notes/ground-tables.md)
+allows additional objects and a change of valuation. A construction that
+restricts the tables or changes the interpretation of quantifiers may
+escape this argument.
+
+### A conditional reduction to three colors
+
+Assume Relational Choice at all types. Suppose $E$ has no transversal,
+each of its classes is separately well-orderable, and some well-order is
+too long to index a family of pairwise inequivalent elements. Then at
+least one of the following occurs.
+
+1. On a well-orderable field $B$, the equivalence of predicates by
+   agreement on $B$ has no transversal.
+2. There is a permutation within the classes on a subfield, with free
+   integer orbits, such that no admitted three-coloring gives different
+   colors to every point and its successor.
+
+The [reduction](https://github.com/zwlgzwlg/Logical-Maps/blob/main/logical-maps/topics/classicism/verification/rc-tc-in-c/notes/shift-truths.md)
+uses injections of the class parts into one well-ordered field on a
+suitable restriction. Label each ordered pair of distinct equivalent
+points by the two indices they assign to one another. Each fixed label
+gives a partial bijection. Colorings of all these graphs would give bit
+patterns distinguishing points within each class. Representatives for
+agreement on well-orderable fields allow recursion on the patterns,
+contradicting the length bound.
+
+There is a useful limit on the second alternative. It is impossible if
+every countable disjoint family of propositions below some true $g$ has
+a join under $\le$. To see the role of joins, let $f$ be the permutation,
+use orbit equivalence in the definition of $Q$, and put
+$p(x)=g\land Q(x,f(x))$. The event of the first failure at index $n$ is
+$$
+ D_n(x)=g\land\bigwedge_{i<n}p(f^i(x))\land\neg p(f^n(x)).
+$$
+For the list starting at $x$ take a proposition containing every even
+event and disjoint from every odd one. The join of the even events
+suffices. If separators at $x$ and $f(x)$ have the same current truth
+value, their biconditional conjoined with $p(x)$ is true and misses every
+$D_n(x)$, since $D_{n+1}(x)=p(x)\land D_n(f(x))$. Induction gives a
+common true lower bound for the forward list. Where no such bound exists,
+the signs of chosen separators therefore give two colors.
+
+Apply the same argument backwards. Where the full integer list has a
+true lower bound, the join hypothesis gives a true infimum by taking
+complements and subtracting earlier terms to make the list disjoint.
+That infimum is common to the orbit. The local transversal at that
+condition picks a common orbit member, so displacement from it supplies
+a coloring. The [coloring and join argument](https://github.com/zwlgzwlg/Logical-Maps/blob/main/logical-maps/topics/classicism/verification/rc-tc-in-c/notes/parity-joins.md)
+explains how to combine the colorings. Neither the join hypothesis nor
+the other extra assumptions have been derived from C and Relational
+Choice alone.

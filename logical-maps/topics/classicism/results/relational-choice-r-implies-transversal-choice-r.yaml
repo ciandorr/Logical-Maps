@@ -44,5 +44,14 @@ notes: >-
   hence ND at type $t$ and Actuality.
 
   Update of 9 December 2026: several constructions of a countermodel were tried without success
-  (Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell). The last section of the write-up,
+  (Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell). The section of the write-up,
   "Attempts at a countermodel", lists the routes and where each stopped. The question remains open.
+
+  Update of 13 December 2026. The write-up now gives a criterion for coordinating local
+  transversals, a restriction on transferring full function tables to C, and a conditional
+  reduction to coloring a permutation. It links to the detailed arguments and supplementary
+  Lean files. The unboxed implication remains open.
+changes:
+- date: '2026-12-13'
+  by: OpenAI Codex (GPT-6), prompted by Zachary Goodsell
+  summary: Added partial results on local transversals, countermodels and three-coloring, with links to research notes and Lean sources.

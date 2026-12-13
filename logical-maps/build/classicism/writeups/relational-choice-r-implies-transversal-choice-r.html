@@ -330,6 +330,15 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 literature without proof. Zachary Goodsell passed the observation on and
 raised the question here on 25 September 2026. The analysis below is by
 Claude Fable 5.1 (Anthropic) and has not been independently checked.</p>
+<p><strong>Research notes, 13 December 2026.</strong> The question
+remains open. The final section gives restrictions on countermodels and
+a conditional reduction to three-coloring. See the <a
+href="https://github.com/zwlgzwlg/Logical-Maps/tree/main/logical-maps/topics/classicism/verification/rc-tc-in-c">research
+report</a>, <a
+href="https://github.com/zwlgzwlg/Logical-Maps/tree/main/logical-maps/topics/classicism/verification/rc-tc-in-c/notes">mathematical
+notes</a> and <a
+href="https://github.com/zwlgzwlg/Logical-Maps/tree/main/logical-maps/topics/classicism/verification/rc-tc-in-c/lean">supplementary
+Lean files</a>.</p>
 <p><strong>Transversal Choice.</strong> For every type <span
 class="math inline">\sigma</span> and every <span
 class="math inline">R^{\sigma\sigma t}</span> that is an equivalence
@@ -526,9 +535,10 @@ count the remainder, so they coincide by the common-instance lemma for
 finite numbers.</p>
 <p>Apply the stated instance of Relational Choice to the serial
 relation</p>
-<p><span class="math display">U(B,a)\quad\leftrightarrow\quad
-(A(a)\land\neg B(a))\lor
-                              \forall x\,(A(x)\to B(x)).</span></p>
+<p><span class="math display">
+U(B,a)\quad\leftrightarrow\quad (A(a)\land\neg B(a))\lor
+                              \forall x\,(A(x)\to B(x)).
+</span></p>
 <p>Its chosen subrelation <span class="math inline">G(B,a)</span>
 determines a single update of each property entity <span
 class="math inline">B</span>, namely the entity <span
@@ -772,10 +782,12 @@ position of <span class="math inline">D</span>.</p>
 class="math inline">R</span> define the following current condition on
 <span class="math inline">x\in X</span> and <span
 class="math inline">d\in D</span>, taking it false off that product.</p>
-<p><span class="math display">\Phi(R)(x,d)\ \longleftrightarrow\
+<p><span class="math display">
+\Phi(R)(x,d)\ \longleftrightarrow\
   \bigl(\forall y&lt;x\,\exists b\prec d\,R(y,b)\bigr)
   \ \land\
-  \bigl(\forall b\prec d\,\exists y&lt;x\,R(y,b)\bigr).</span></p>
+  \bigl(\forall b\prec d\,\exists y&lt;x\,R(y,b)\bigr).
+</span></p>
 <p>The variable <span class="math inline">y</span> ranges over <span
 class="math inline">X</span> and <span class="math inline">b</span> over
 <span class="math inline">D</span>. This operation is monotone for
@@ -896,9 +908,11 @@ class="math inline">L(x,i)</span>, with <span
 class="math inline">x</span> ranging over representatives of <span
 class="math inline">Q</span> and <span class="math inline">i</span> over
 <span class="math inline">D</span>. In actual extension it satisfies</p>
-<p><span class="math display">L(x,i)\quad\longleftrightarrow\quad
+<p><span class="math display">
+L(x,i)\quad\longleftrightarrow\quad
 (\forall y&lt;x\,\exists jRi\,L(y,j))
-\land (\forall jRi\,\exists y&lt;x\,L(y,j)).</span></p>
+\land (\forall jRi\,\exists y&lt;x\,L(y,j)).
+</span></p>
 <p>External induction on the position <span
 class="math inline">\xi</span> of <span class="math inline">[x]</span>
 shows that <span class="math inline">L(x,i)</span> holds precisely when
@@ -916,8 +930,10 @@ Conversely, two well-orders of the same type have the same predecessor
 positions, giving both clauses by the induction hypothesis.</p>
 <p>Test the whole of <span class="math inline">D</span> by asking
 whether for some <span class="math inline">x</span>,</p>
-<p><span class="math display">(\forall y&lt;x\,\exists i\in D\,L(y,i))
-\land (\forall i\in D\,\exists y&lt;x\,L(y,i)).</span></p>
+<p><span class="math display">
+(\forall y&lt;x\,\exists i\in D\,L(y,i))
+\land (\forall i\in D\,\exists y&lt;x\,L(y,i)).
+</span></p>
 <p>The test succeeds precisely when <span class="math inline">D</span>
 has the order type of the predecessors of <span
 class="math inline">[x]</span>. Every represented genuine well-order has
@@ -1090,4 +1106,136 @@ principles.</p>
 <p>The analysis in this section is by Claude Fable 5.2 (Anthropic),
 prompted by Zachary Goodsell, 28 November to 9 December 2026, except for
 the forcing credited in item 4.</p>
+<h2
+id="further-restrictions-and-a-coloring-problem-13-december-2026">Further
+restrictions and a coloring problem (13 December 2026)</h2>
+<p>OpenAI Codex (GPT-6), prompted by Zachary Goodsell, 12–13 December
+2026. These are partial results. The mathematical arguments have not
+been independently checked. The <a
+href="https://github.com/zwlgzwlg/Logical-Maps/tree/main/logical-maps/topics/classicism/verification/rc-tc-in-c/lean">supplementary
+Lean files</a> check individual lemmas under their stated hypotheses.
+The <a
+href="https://github.com/zwlgzwlg/Logical-Maps/tree/main/logical-maps/topics/classicism/verification/rc-tc-in-c">report
+and instructions for replaying the checks</a> explain the scope of the
+formalization.</p>
+<h3 id="when-local-transversals-fit-together">When local transversals
+fit together</h3>
+<p>Write <span class="math inline">p\le q</span> for <span
+class="math inline">\Box(p\to q)</span>. For an equivalence <span
+class="math inline">E</span> at the evaluation point put <span
+class="math display">
+Q(x,y)=\forall z\,((Ex)z\leftrightarrow(Ey)z),\qquad
+F_p(x,y)=\Box(p\to Q(x,y)).
+</span> Agreement of rows makes <span class="math inline">Q</span> an
+equivalence everywhere. It agrees with <span
+class="math inline">E</span> here. For true <span
+class="math inline">p</span>, the argument above therefore supplies a
+transversal for <span class="math inline">F_p</span>, even if <span
+class="math inline">E</span> can cease to be an equivalence.</p>
+<p>Suppose there is a well-ordered family <span
+class="math inline">B</span> of truths such that for each true <span
+class="math inline">q</span> some <span class="math inline">p\in
+B</span> satisfies <span class="math inline">p\le q</span>. Under
+Relational Choice, <span class="math inline">E</span> has a transversal
+if and only if there is a graph assigning a true <span
+class="math inline">u_x</span> to each <span
+class="math inline">x</span> such that <span class="math display">
+             (Ex)y\quad\Longrightarrow\quad u_x\land u_y\le Q(x,y).
+</span> In one direction use <span class="math inline">u_x=Q(x,a)</span>
+for the representative <span class="math inline">a</span> of the class.
+Conversely, in each class take the first <span class="math inline">p\in
+B</span> below the guard <span class="math inline">u_x</span> of
+<strong>some</strong> member. All members eligible at this <span
+class="math inline">p</span> are <span
+class="math inline">F_p</span>-equivalent. Their <span
+class="math inline">F_p</span>-rows are identical properties, so a
+membership selector gives the same answer whichever eligible member
+supplies the row. The answer belongs to the original class. Existence of
+the family <span class="math inline">B</span> and of such guards in
+general remains open.</p>
+<h3 id="a-restriction-on-changing-the-semantics">A restriction on
+changing the semantics</h3>
+<p>Consider a proposed construction of a model of C from sets of ground
+objects with full function tables. Suppose the tables determine the
+ground functions, and a map into the new model preserves all term
+operations, including abstraction and quantification. In ordinary set
+theory with choice, these assumptions already imply Transversal Choice
+in the new model.</p>
+<p>Here is the key transfer step. Tables distinguishing any two inputs
+by truth and falsity make the map injective. Call the images old
+objects. For a formula with old parameters, if every old instance of
+<span class="math inline">\varphi(x)</span> is necessary, the predicate
+<span class="math inline">\lambda x\,.\,\varphi(x)</span> has value
+<span class="math inline">\top</span> on every old argument. By
+injectivity and determination by the ground table it is the constant
+<span class="math inline">\top</span> predicate. Hence <span
+class="math inline">\Box\forall x\,\varphi(x)</span>. This works also
+when <span class="math inline">x</span> is a predicate variable.</p>
+<p>Represent an external well-order of a ground sort by its two-valued
+comparison table. The transfer step gives the linear order laws. For
+each old predicate, external induction on the ground order gives, at
+each old element, the necessity of the implication from progressiveness
+to membership. At each induction step use transfer on the predecessor
+variable. Transfer again on the element and then on the predicate to get
+induction for the entire sort in the new model. Taking the least member
+of each class gives a transversal. The <a
+href="https://github.com/zwlgzwlg/Logical-Maps/blob/main/logical-maps/topics/classicism/verification/rc-tc-in-c/notes/ground-tables.md">full
+argument</a> allows additional objects and a change of valuation. A
+construction that restricts the tables or changes the interpretation of
+quantifiers may escape this argument.</p>
+<h3 id="a-conditional-reduction-to-three-colors">A conditional reduction
+to three colors</h3>
+<p>Assume Relational Choice at all types. Suppose <span
+class="math inline">E</span> has no transversal, each of its classes is
+separately well-orderable, and some well-order is too long to index a
+family of pairwise inequivalent elements. Then at least one of the
+following occurs.</p>
+<ol type="1">
+<li>On a well-orderable field <span class="math inline">B</span>, the
+equivalence of predicates by agreement on <span
+class="math inline">B</span> has no transversal.</li>
+<li>There is a permutation within the classes on a subfield, with free
+integer orbits, such that no admitted three-coloring gives different
+colors to every point and its successor.</li>
+</ol>
+<p>The <a
+href="https://github.com/zwlgzwlg/Logical-Maps/blob/main/logical-maps/topics/classicism/verification/rc-tc-in-c/notes/shift-truths.md">reduction</a>
+uses injections of the class parts into one well-ordered field on a
+suitable restriction. Label each ordered pair of distinct equivalent
+points by the two indices they assign to one another. Each fixed label
+gives a partial bijection. Colorings of all these graphs would give bit
+patterns distinguishing points within each class. Representatives for
+agreement on well-orderable fields allow recursion on the patterns,
+contradicting the length bound.</p>
+<p>There is a useful limit on the second alternative. It is impossible
+if every countable disjoint family of propositions below some true <span
+class="math inline">g</span> has a join under <span
+class="math inline">\le</span>. To see the role of joins, let <span
+class="math inline">f</span> be the permutation, use orbit equivalence
+in the definition of <span class="math inline">Q</span>, and put <span
+class="math inline">p(x)=g\land Q(x,f(x))</span>. The event of the first
+failure at index <span class="math inline">n</span> is <span
+class="math display">
+D_n(x)=g\land\bigwedge_{i&lt;n}p(f^i(x))\land\neg p(f^n(x)).
+</span> For the list starting at <span class="math inline">x</span> take
+a proposition containing every even event and disjoint from every odd
+one. The join of the even events suffices. If separators at <span
+class="math inline">x</span> and <span class="math inline">f(x)</span>
+have the same current truth value, their biconditional conjoined with
+<span class="math inline">p(x)</span> is true and misses every <span
+class="math inline">D_n(x)</span>, since <span
+class="math inline">D_{n+1}(x)=p(x)\land D_n(f(x))</span>. Induction
+gives a common true lower bound for the forward list. Where no such
+bound exists, the signs of chosen separators therefore give two
+colors.</p>
+<p>Apply the same argument backwards. Where the full integer list has a
+true lower bound, the join hypothesis gives a true infimum by taking
+complements and subtracting earlier terms to make the list disjoint.
+That infimum is common to the orbit. The local transversal at that
+condition picks a common orbit member, so displacement from it supplies
+a coloring. The <a
+href="https://github.com/zwlgzwlg/Logical-Maps/blob/main/logical-maps/topics/classicism/verification/rc-tc-in-c/notes/parity-joins.md">coloring
+and join argument</a> explains how to combine the colorings. Neither the
+join hypothesis nor the other extra assumptions have been derived from C
+and Relational Choice alone.</p>
 </body></html>

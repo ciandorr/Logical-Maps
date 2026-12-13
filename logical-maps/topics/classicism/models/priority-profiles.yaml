@@ -1,0 +1,101 @@
+id: priority-profiles
+name: Priority profiles
+certificate:
+  source_id: misc
+  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 13 December 2026
+  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 13 December 2026
+  checked_by: []
+  date: '2026-12-13'
+sources:
+- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, priority profiles, 13 December 2026. Original
+  construction, proofs and standalone Lean replay package in verification/priority-profiles.
+- Cian Dorr, conjecture of 10 December 2026. Analysis of earlier attempts by Claude Fable 5.2
+  (Anthropic), prompted by Cian Dorr.
+- Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, reduced-power stack, 11 December 2026.
+source_names:
+- Codex via Kodsi, 13 Dec
+- Dorr, 10 Dec
+- Fable 5.2, 11 Dec
+references:
+- paper: bacon-dorr-classicism
+  role: background
+  locator: §1.3, the definition of C
+definition: >-
+  One individual. A relation is a profile of extensions indexed by finite words of entrances
+  $H_{i,n}$ and returns $R_i$, with $i,n$ natural numbers. At every residual there is a finite
+  cutoff above which all letters fix the residual. An entrance followed by its matching return
+  restores the previous residual. Just after an entrance of index $i$ all letters of higher
+  index fix the residual. Identify profiles agreeing on a prefix tree containing the root and
+  retaining, at every retained node, every return and for each $i$ all but finitely many
+  entrances $H_{i,n}$. Truth is read at the empty word. The write-up gives the direct term
+  interpretation, the proofs in ZFC and the scope of the standalone Lean certificate.
+purpose: >-
+  Witnesses [[finite-weak-inextensibility-without-finitude]]. Even the necessary form of
+  Finite Weak Inextensibility is compatible with infinitely many propositions and with the
+  failure of Actuality. Each relation has a cutoff, so a tester can use a fresh index to
+  challenge it without changing it.
+sigma_scope: "any Σ"
+arguments:
+- id: signature
+  choice: free
+  holds: [no-contingency-signature-r]
+  fails: [independence-signature-r]
+  writeup: priority-profiles
+  text: >-
+    All relational names denote top and individual names denote the sole individual.
+    Every closed sentence has a constant profile. A relational name, available by the
+    signature convention, denotes the same entity as the closed pure top of its type.
+- id: finiteness
+  choice: uses
+  holds: [necessary-finite-weak-inextensibility-r, necessary-axiom-of-infinity-t]
+  fails: [finitude-r, actuality, infinity-e, potential-infinity-e]
+  writeup: priority-profiles
+  text: >-
+    For an infinite current extension take a fresh index above the cutoff. At each entrance
+    in that row omit one current member. Choose the omissions so each fixed tuple is hit
+    only finitely often. The stack in the write-up maintains this test through all nested
+    entrances and returns. Each tuple necessarily passes, but no broad tree witnesses
+    inclusion. Frege finiteness agrees with finiteness of the current extension. There are
+    infinitely many propositions, no actual-world proposition and just one individual.
+- id: splitting
+  choice: free
+  holds: [necessary-atomlessness]
+  writeup: priority-profiles
+  text: >-
+    Two forced returns above a nonzero profile's cutoff preserve that profile, while a
+    new proposition becomes permanently true at one return and permanently false at the
+    other. Restriction to it and to its complement splits the profile.
+- id: orders
+  choice: uses
+  holds: [modal-well-ordering-r]
+  writeup: priority-profiles
+  text: >-
+    Use the same set-theoretic well-order of the domain at every word. Every nonempty
+    extension has a least member for that order.
+- id: countable-joins
+  choice: uses
+  fails: [countable-boolean-completeness-t]
+  writeup: priority-profiles
+  text: >-
+    Partition the first row at index zero into countably many infinite sets. From any
+    upper bound of the corresponding propositions remove one entrance per set. This
+    shrinks the bound strictly while leaving it an upper bound of each member.
+- id: returns
+  choice: free
+  fails: [modal-dot-two, vicinity, mckinsey, irrecoverability]
+  writeup: priority-profiles
+  text: >-
+    Two absorbing outputs refute convergence. A fresh unmatched return kills a truth
+    while preserving any proposed vicinity. A proposition alternating on each return of
+    index zero refutes McKinsey and, using a truth lost permanently on that return,
+    Irrecoverability.
+- id: hats
+  choice: free
+  holds: [necessary-truth-implies-two-hat-necessity]
+  fails: [two-hat-implies-nd-necessity]
+  writeup: priority-profiles
+  text: >-
+    For a truth use as witness the proposition that the stack with its cutoff is back at
+    its live base. When a frame remains, a fresh stack can track the moves above it until
+    the return that removes it. The alternating proposition fails ND-necessity since every
+    first entrance of index zero has a matching return.

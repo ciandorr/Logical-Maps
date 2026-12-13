@@ -153,6 +153,7 @@ model_order:
 # Retractions and entrances over ideals and ultrafilters.
 - reduced-power-retractions
 - reduced-power-stack
+- priority-profiles
 - sequence-cover-reduced-retraction
 - principal-entrances
 - iterated-ultrafilter-fronts

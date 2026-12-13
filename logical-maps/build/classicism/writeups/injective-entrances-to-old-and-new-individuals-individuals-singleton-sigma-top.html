@@ -327,51 +327,311 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
 <script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Injective entrances to old and new individuals [one individual; Σ top]</h1></header><p class="cert">
-Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026; checked by Independently reviewed by two further OpenAI Codex (GPT-6) agents, 26 November 2026.
+Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by
+Daniel Kodsi, 26 November 2026; recorded by OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi, 26 November 2026; checked by Independently
+reviewed by two further OpenAI Codex (GPT-6) agents, 26 November 2026.
 </p>
 <h2 id="package">Package</h2>
 <ul>
-<li><strong>Arithmetic Necessitism.</strong> Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at <span class="math inline">\sigma</span> form a rigid property. One sentence for each type <span class="math inline">\sigma</span>.</li>
-<li><strong>¬ Axiom of Infinity (type e).</strong> There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.</li>
-<li><strong>¬ Infinity Schema (type e).</strong> There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.</li>
-<li><strong>¬ Possible Infinity (type e).</strong> Possibly there are not finitely many individuals: the Axiom of Infinity at this type, under a diamond.</li>
-<li><strong>¬ Potential Infinity (type e).</strong> For every natural number, there could be at least that many individuals: each number counted at type <span class="math inline">e</span> possibly holds of some property of individuals.</li>
-<li><strong>¬ Witnessed Possibility.</strong> For pure-formulas P with free variables among a finite tuple x, and distinct matching nonlogical constants c, a witness to P entails that P at those constants is possible.</li>
-<li><strong>¬ Separated Structure.</strong> For each typed nonlogical constant c and closed same-typed terms F,G not containing c, equality after application to c implies equality of F and G.</li>
-<li><strong>¬ Independence (signature Σ).</strong> No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.</li>
-<li><strong>¬ Maximalism (signature Σ).</strong> The Maximalism schema for the fixed nonlogical signature Σ: every closed identity of its language not provable in C(Σ) is false.</li>
+<li><strong>Arithmetic Necessitism.</strong> Given that necessarily zero
+is not a successor and successor is injective on numbers, the numbers at
+<span class="math inline">\sigma</span> form a rigid property. One
+sentence for each type <span class="math inline">\sigma</span>.</li>
+<li><strong>.2.</strong> The Geach axiom, or .2: whatever is possibly
+necessary is necessarily possible.</li>
+<li><strong>□.2.</strong> Necessarily, whatever is possibly necessary is
+necessarily possible.</li>
+<li><strong>¬ .3.</strong> The axiom .3: of any two propositions,
+necessarily the first is false unless settled true, or necessarily the
+second is.</li>
+<li><strong>¬ □.3.</strong> Necessarily, of any two propositions,
+necessarily the first is false unless settled true, or necessarily the
+second is.</li>
+<li><strong>¬ Axiom of Infinity (type e).</strong> There are not
+finitely many individuals. No finite cardinality holds of the universal
+property, so the domain of the type cannot be exhausted by finitely many
+steps from the empty property.</li>
+<li><strong>¬ Infinity Schema (type e).</strong> There are arbitrarily
+many pairwise distinct entities of this fixed type; one sentence for
+each positive integer n.</li>
+<li><strong>¬ Possible Infinity (type e).</strong> Possibly there are
+not finitely many individuals: the Axiom of Infinity at this type, under
+a diamond.</li>
+<li><strong>¬ Potential Infinity (type e).</strong> For every natural
+number, there could be at least that many individuals: each number
+counted at type <span class="math inline">e</span> possibly holds of
+some property of individuals.</li>
+<li><strong>¬ Witnessed Possibility.</strong> For pure-formulas P with
+free variables among a finite tuple x, and distinct matching nonlogical
+constants c, a witness to P entails that P at those constants is
+possible.</li>
+<li><strong>¬ Separated Structure.</strong> For each typed nonlogical
+constant c and closed same-typed terms F,G not containing c, equality
+after application to c implies equality of F and G.</li>
+<li><strong>¬ Independence (signature Σ).</strong> No constant of Sigma
+is a pure operation applied to other constants: for a closed pure term A
+and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied
+to the d’s. With n = 0, no constant denotes a pure entity.</li>
+<li><strong>¬ Maximalism (signature Σ).</strong> The Maximalism schema
+for the fixed nonlogical signature Σ: every closed identity of its
+language not provable in C(Σ) is false.</li>
 </ul>
 <h2 id="definition">Definition</h2>
-<p>A symmetric ideally-full model in the sense of Dorr’s draft (Definitions 15–18): each object <span class="math inline">V</span> carries a group <span class="math inline">G_V</span> of arrows <span class="math inline">V\to V</span>, its <a class="xref" data-xref="symmetry-constraint" href="../index.html#background/models/symmetry-constraint">symmetries</a>, the arrows act on a base of points (usually the individuals), and the pinning sets at each object are its finite sets of base points. The relational domains hold exactly the symmetric intensions <a class="xref" data-xref="pinning" href="../index.html#background/models/pinning">pinned down</a> by a finite set.</p>
-<p>A symmetric ideally-full intensional action model over three objects. <span class="math inline">E</span> and <span class="math inline">O</span> are those of <a class="xref" data-xref="one-new-individual-upper-point" data-default="1" href="one-new-individual-upper-point.html">Old individuals with one new individual at the upper point</a>: individuals <span class="math inline">E=\mathbb N</span> and <span class="math inline">O=\mathbb N\sqcup\{*\}</span>; from <span class="math inline">E</span> and <span class="math inline">O</span> to <span class="math inline">E</span> all injections, to <span class="math inline">O</span> the injections with range in <span class="math inline">\mathbb N</span> and, from <span class="math inline">O</span>, the permutations fixing <span class="math inline">*</span>. A root <span class="math inline">R</span> with countably infinitely many individuals has only its identity loop and admits every injection into <span class="math inline">E</span> and into <span class="math inline">O</span>, including injections whose ranges contain <span class="math inline">*</span>; there are no arrows back to <span class="math inline">R</span>. The symmetry groups are <span class="math inline">\operatorname{Sym}(E)</span>, the permutations of <span class="math inline">O</span> fixing <span class="math inline">*</span>, and the trivial group at <span class="math inline">R</span>; every object carries the ideal of finite sets, so the root’s actual extension is unrestricted. The evaluation point is the identity arrow on <span class="math inline">R</span>.</p>
-<p>Individuals, fixed for this record: there is a single individual at every object. The arrows still act on the base as the construction says, and the base still supplies the pinning sets and the symmetry groups.</p>
-<p>Interpretation of Σ, fixed for this record: every constant of Σ is relational, and each denotes the top element of its type.</p>
-<p><em>A member of the group Symmetric ideally-full models, which supplies this definition with the record’s settings, and the arguments marked as shared.</em></p>
+<p>A symmetric ideally-full model in the sense of Dorr’s draft
+(Definitions 15–18): each object <span class="math inline">V</span>
+carries a group <span class="math inline">G_V</span> of arrows <span
+class="math inline">V\to V</span>, its
+<a class="xref" data-xref="symmetry-constraint" href="../index.html#background/models/symmetry-constraint">symmetries</a>,
+the arrows act on a base of points (usually the individuals), and the
+pinning sets at each object are its finite sets of base points. The
+relational domains hold exactly the symmetric intensions
+<a class="xref" data-xref="pinning" href="../index.html#background/models/pinning">pinned
+down</a> by a finite set.</p>
+<p>A symmetric ideally-full intensional action model over three objects.
+<span class="math inline">E</span> and <span
+class="math inline">O</span> are those of
+<a class="xref" data-xref="one-new-individual-upper-point" data-default="1" href="one-new-individual-upper-point.html">Old
+individuals with one new individual at the upper point</a>: individuals
+<span class="math inline">E=\mathbb N</span> and <span
+class="math inline">O=\mathbb N\sqcup\{*\}</span>; from <span
+class="math inline">E</span> and <span class="math inline">O</span> to
+<span class="math inline">E</span> all injections, to <span
+class="math inline">O</span> the injections with range in <span
+class="math inline">\mathbb N</span> and, from <span
+class="math inline">O</span>, the permutations fixing <span
+class="math inline">*</span>. A root <span class="math inline">R</span>
+with countably infinitely many individuals has only its identity loop
+and admits every injection into <span class="math inline">E</span> and
+into <span class="math inline">O</span>, including injections whose
+ranges contain <span class="math inline">*</span>; there are no arrows
+back to <span class="math inline">R</span>. The symmetry groups are
+<span class="math inline">\operatorname{Sym}(E)</span>, the permutations
+of <span class="math inline">O</span> fixing <span
+class="math inline">*</span>, and the trivial group at <span
+class="math inline">R</span>; every object carries the ideal of finite
+sets, so the root’s actual extension is unrestricted. The evaluation
+point is the identity arrow on <span class="math inline">R</span>.</p>
+<p>Individuals, fixed for this record: there is a single individual at
+every object. The arrows still act on the base as the construction says,
+and the base still supplies the pinning sets and the symmetry
+groups.</p>
+<p>Interpretation of Σ, fixed for this record: every constant of Σ is
+relational, and each denotes the top element of its type.</p>
+<p><em>A member of the group Symmetric ideally-full models, which
+supplies this definition with the record’s settings, and the arguments
+marked as shared.</em></p>
 <h2 id="arguments">Arguments</h2>
-<h3 id="holds-arithmetic-necessitism.">Holds Arithmetic Necessitism.</h3>
-<p>As the argument arithmetic-necessitism-extensionally-full, with the property of being a numeral supplied by pinning. The intension <span class="math inline">Z</span> whose value at each arrow <span class="math inline">k</span> out of the evaluation object is the set of numerals <span class="math inline">\mathbf 0_\sigma,\operatorname{Suc}_\sigma\mathbf 0_\sigma,\ldots</span> at the target of <span class="math inline">k</span> is pinned down by the empty set, its value depending on the arrow only through its target, and is symmetric, transport along a permutation of the points carrying numerals to numerals, as transport along any arrow does, numerals being closed terms; so it is in the domain, and so is its transport <span class="math inline">k\cdot Z</span> to any reachable object, whose extension there is exactly the numerals. Hence at every reachable object the numbers at <span class="math inline">\sigma</span>, the instances of the least inductive property, are exactly the numerals, which transport to numerals; persistence and, given <span class="math inline">\Box I^*_\sigma</span>, necessary distinctness are theorems of C, and inextensibility follows as in that argument. So Arithmetic Necessitism holds at every type. No choice is used.</p>
-<p><em>General argument <code>arguments/arithmetic-necessitism-finitely-pinned</code>. It requires that Write an entity of relational type at the evaluation object as its intension <span class="math inline">k\mapsto Y_k</span> over the arrows <span class="math inline">k</span> out of it, so that <span class="math inline">Y\bar a</span> holds at <span class="math inline">k</span> iff <span class="math inline">k\cdot\bar a\in Y_k</span>; <span class="math inline">Y</span> is pinned down by a finite set <span class="math inline">N</span> of the points the arrows act on when <span class="math inline">Y_k=Y_{k^{\prime}}</span> for any arrows <span class="math inline">k,k^{\prime}</span> agreeing on <span class="math inline">N</span>. Every entity in a domain is pinned down by a finite set, in the sense that <span class="math inline">k\cdot x=k^{\prime}\cdot x</span> for arrows agreeing on it, and the domain of each relational type at the evaluation object holds every intension pinned down by a finite set (in a symmetric model, every symmetric one). Here: Every object carries the ideal of finite sets: the domains hold every symmetric intension pinned down by a finite set, and every entity in them is one. By Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell, 2026-10-23.</em></p>
-<h3 id="fails-axiom-of-infinity-type-e-infinity-schema-type-e-possible-infinity-type-e.">Fails Axiom of Infinity (type e), Infinity Schema (type e), Possible Infinity (type e).</h3>
-<p>No two individuals are distinct, and the numeral <span class="math inline">\operatorname{Suc}_e\mathbf{0}_e</span> holds of the universal property at type <span class="math inline">e</span> at every world.</p>
-<p><em>General argument <code>arguments/one-individual</code>. It requires that There is exactly one individual, at every world. Here: There is a single individual at every object. By Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction, 2026-10-02.</em></p>
-<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> Moved from the group finite-support-one-object to the topic.</p>
-<h3 id="fails-potential-infinity-type-e.">Fails Potential Infinity (type e).</h3>
-<p>The numeral <span class="math inline">\operatorname{Suc}_e\operatorname{Suc}_e\mathbf{0}_e</span>, a finite cardinality, holds of no property at any world: a property it holds of has two distinct instances, and no two individuals are distinct. So Potential Infinity (type <span class="math inline">e</span>) fails, at that number. This is the strongest of the failures of infinity at type <span class="math inline">e</span> in such a model, the Axiom of Infinity and Possible Infinity each implying Potential Infinity.</p>
-<p><em>General argument <code>arguments/potential-infinity-one-individual</code>. It requires that There is exactly one individual, at every world. Here: There is a single individual at every object. By Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell, 2026-11-24.</em></p>
-<h3 id="fails-witnessed-possibility-separated-structure-independence-signature-σ-maximalism-signature-σ.">Fails Witnessed Possibility, Separated Structure, Independence (signature Σ), Maximalism (signature Σ).</h3>
-<p>Let <span class="math inline">c\in\Sigma</span> have relational type <span class="math inline">\tau</span>, so <span class="math inline">c=\top_\tau</span> necessarily. Witnessed Possibility fails for the pure formula <span class="math inline">x\ne\top_\tau</span>, witnessed by <span class="math inline">\bot_\tau</span> but impossible of <span class="math inline">c</span>; Separated Structure fails since <span class="math inline">\lambda x\, .\,x</span> and <span class="math inline">\lambda x\, .\,\top_\tau</span> agree on <span class="math inline">c</span> and differ; Independence (signature Σ) fails since <span class="math inline">c</span> denotes what the closed pure term <span class="math inline">\top_\tau</span> denotes; Distinctness Maximalism (signature Σ) fails since <span class="math inline">c=\top_\tau</span> is a true identity that C(Σ) does not prove.</p>
-<p><em>General argument <code>arguments/sigma-top</code>. It requires that Every constant of Σ is relational, and each denotes the top element of its type. Here: This is the interpretation. By Claude Fable 5.1 (Anthropic), at Cian Dorr’s request, 2026-09-22.</em></p>
-<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> Moved from the group finite-support-one-object to the topic; it uses nothing about the model.</p>
+<h3 id="holds-arithmetic-necessitism.">Holds Arithmetic
+Necessitism.</h3>
+<p>As the argument arithmetic-necessitism-extensionally-full, with the
+property of being a numeral supplied by pinning. The intension <span
+class="math inline">Z</span> whose value at each arrow <span
+class="math inline">k</span> out of the evaluation object is the set of
+numerals <span class="math inline">\mathbf
+0_\sigma,\operatorname{Suc}_\sigma\mathbf 0_\sigma,\ldots</span> at the
+target of <span class="math inline">k</span> is pinned down by the empty
+set, its value depending on the arrow only through its target, and is
+symmetric, transport along a permutation of the points carrying numerals
+to numerals, as transport along any arrow does, numerals being closed
+terms; so it is in the domain, and so is its transport <span
+class="math inline">k\cdot Z</span> to any reachable object, whose
+extension there is exactly the numerals. Hence at every reachable object
+the numbers at <span class="math inline">\sigma</span>, the instances of
+the least inductive property, are exactly the numerals, which transport
+to numerals; persistence and, given <span class="math inline">\Box
+I^*_\sigma</span>, necessary distinctness are theorems of C, and
+inextensibility follows as in that argument. So Arithmetic Necessitism
+holds at every type. No choice is used.</p>
+<p><em>General argument
+<code>arguments/arithmetic-necessitism-finitely-pinned</code>. It
+requires that Write an entity of relational type at the evaluation
+object as its intension <span class="math inline">k\mapsto Y_k</span>
+over the arrows <span class="math inline">k</span> out of it, so that
+<span class="math inline">Y\bar a</span> holds at <span
+class="math inline">k</span> iff <span class="math inline">k\cdot\bar
+a\in Y_k</span>; <span class="math inline">Y</span> is pinned down by a
+finite set <span class="math inline">N</span> of the points the arrows
+act on when <span class="math inline">Y_k=Y_{k^{\prime}}</span> for any
+arrows <span class="math inline">k,k^{\prime}</span> agreeing on <span
+class="math inline">N</span>. Every entity in a domain is pinned down by
+a finite set, in the sense that <span class="math inline">k\cdot
+x=k^{\prime}\cdot x</span> for arrows agreeing on it, and the domain of
+each relational type at the evaluation object holds every intension
+pinned down by a finite set (in a symmetric model, every symmetric one).
+Here: Every object carries the ideal of finite sets: the domains hold
+every symmetric intension pinned down by a finite set, and every entity
+in them is one. By Claude Fable 5.1 (Anthropic), prompted by Zachary
+Goodsell, 2026-10-23.</em></p>
+<h3 id="fails-.3.">Fails .3.</h3>
+<p>Let <span class="math inline">h\in p\setminus q</span> and <span
+class="math inline">h^{\prime}\in q\setminus p</span>. Since <span
+class="math inline">p</span> is persistent, every world after <span
+class="math inline">h</span> is in <span class="math inline">p</span>,
+so <span class="math inline">\Box p\land\neg q</span> holds at <span
+class="math inline">h</span>; symmetrically <span
+class="math inline">\Box q\land\neg p</span> holds at <span
+class="math inline">h^{\prime}</span>. So <span
+class="math inline">\Diamond(\Box p\land\neg q)\land\Diamond(\Box
+q\land\neg p)</span> holds at the evaluation point, against .3. This is
+incomparable-dot-three without fullness: in a full model the sets of
+worlds after two incomparable arrows are such propositions, and in a
+restricted model it is enough that some persistent propositions cross,
+such as the sets of arrows identifying two given points.</p>
+<p><em>General argument
+<code>arguments/crossing-persistent-dot-three</code>. It requires that
+Two propositions <span class="math inline">p,q</span> at the evaluation
+object are persistent, <span class="math inline">h\in p</span> implying
+<span class="math inline">m\circ h\in p</span> for every arrow <span
+class="math inline">m</span> out of the target of <span
+class="math inline">h</span> (and likewise for <span
+class="math inline">q</span>), and neither includes the other. Here:
+<span class="math inline">p=\{k:\operatorname{cod}k\ne R,\
+k(y)\ne*\}</span> and <span
+class="math inline">q=\{k:\operatorname{cod}k\ne R,\ k(x)\ne*\}</span>
+for distinct individuals <span class="math inline">x,y</span> of <span
+class="math inline">R</span>: symmetric, pinned down by <span
+class="math inline">\{y\}</span> and <span
+class="math inline">\{x\}</span>, and persistent, since no arrow out of
+<span class="math inline">E</span> or <span class="math inline">O</span>
+sends a point other than <span class="math inline">*</span> to <span
+class="math inline">*</span> (the root’s identity is left out, since
+some injection into <span class="math inline">O</span> after it sends
+<span class="math inline">y</span> to <span
+class="math inline">*</span>); an injection into <span
+class="math inline">O</span> sending <span class="math inline">x</span>
+to <span class="math inline">*</span> is in <span
+class="math inline">p\setminus q</span>, one sending <span
+class="math inline">y</span> to <span class="math inline">*</span> in
+<span class="math inline">q\setminus p</span>. By Claude Opus 5.5
+(Anthropic), prompted by Cian Dorr, 2026-12-11.</em></p>
+<h3 id="fails-.3.-1">Fails □.3.</h3>
+<p>The argument crossing-persistent-dot-three at the identity of that
+object refutes .3 there; an arrow into it is a world at which .3
+fails.</p>
+<p><em>General argument
+<code>arguments/crossing-persistent-necessary-dot-three</code>. It
+requires that At some object reachable from the evaluation point, two
+persistent propositions neither of which includes the other, as in
+crossing-persistent-propositions. Here: At <span
+class="math inline">R</span>, as in crossing-persistent-propositions. By
+Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.</em></p>
+<h3 id="holds-.2.">Holds .2.</h3>
+<p>Suppose <span class="math inline">\Box p</span> holds at an arrow
+<span class="math inline">h</span>, so <span
+class="math inline">p</span> holds at every <span
+class="math inline">m\circ h</span>. Every arrow <span
+class="math inline">h^{\prime}</span> has a later world <span
+class="math inline">m^{\prime}\circ h^{\prime}=m\circ h</span> in common
+with <span class="math inline">h</span>, at which <span
+class="math inline">p</span> holds; so <span
+class="math inline">\Box\Diamond p</span> holds at the evaluation point.
+This is .2, and no fullness is needed.</p>
+<p><em>General argument <code>arguments/directed-dot-two</code>. It
+requires that Any two arrows <span
+class="math inline">h,h^{\prime}</span> out of the evaluation object
+have a common later world: <span class="math inline">m\circ
+h=m^{\prime}\circ h^{\prime}</span> for some arrows <span
+class="math inline">m,m^{\prime}</span>. Here: Every arrow leads to an
+injection into <span class="math inline">E</span>, and two injections
+into <span class="math inline">E</span> have a common later world, as in
+<a class="xref" data-xref="symmetric-old-new-individuals" data-default="1" href="symmetric-old-new-individuals.html">Symmetric
+ideally-full model: old and new individuals</a>. By Claude Opus 5.5
+(Anthropic), prompted by Cian Dorr, 2026-12-09.</em></p>
+<h3 id="holds-.2.-1">Holds □.2.</h3>
+<p>The argument directed-dot-two at the identity of every reachable
+object gives .2 there, so .2 is necessary.</p>
+<p><em>General argument
+<code>arguments/directed-necessary-dot-two</code>. It requires that At
+every object reachable from the evaluation point, any two arrows <span
+class="math inline">h,h^{\prime}</span> out of it have a common later
+world, <span class="math inline">m\circ h=m^{\prime}\circ
+h^{\prime}</span> for some arrows <span
+class="math inline">m,m^{\prime}</span>. Here: At each of <span
+class="math inline">R</span>, <span class="math inline">E</span> and
+<span class="math inline">O</span>, every arrow leads to an injection
+into <span class="math inline">E</span>, and two such have a common
+later world. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr,
+2026-12-09.</em></p>
+<h3
+id="fails-axiom-of-infinity-type-e-infinity-schema-type-e-possible-infinity-type-e.">Fails
+Axiom of Infinity (type e), Infinity Schema (type e), Possible Infinity
+(type e).</h3>
+<p>No two individuals are distinct, and the numeral <span
+class="math inline">\operatorname{Suc}_e\mathbf{0}_e</span> holds of the
+universal property at type <span class="math inline">e</span> at every
+world.</p>
+<p><em>General argument <code>arguments/one-individual</code>. It
+requires that There is exactly one individual, at every world. Here:
+There is a single individual at every object. By Claude Opus 5.5
+(Anthropic), at Cian Dorr’s direction, 2026-10-02.</em></p>
+<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction:</em> Moved from the group finite-support-one-object to the
+topic.</p>
+<h3 id="fails-potential-infinity-type-e.">Fails Potential Infinity (type
+e).</h3>
+<p>The numeral <span
+class="math inline">\operatorname{Suc}_e\operatorname{Suc}_e\mathbf{0}_e</span>,
+a finite cardinality, holds of no property at any world: a property it
+holds of has two distinct instances, and no two individuals are
+distinct. So Potential Infinity (type <span
+class="math inline">e</span>) fails, at that number. This is the
+strongest of the failures of infinity at type <span
+class="math inline">e</span> in such a model, the Axiom of Infinity and
+Possible Infinity each implying Potential Infinity.</p>
+<p><em>General argument
+<code>arguments/potential-infinity-one-individual</code>. It requires
+that There is exactly one individual, at every world. Here: There is a
+single individual at every object. By Claude Fable 5.2 (Anthropic),
+prompted by Zachary Goodsell, 2026-11-24.</em></p>
+<h3
+id="fails-witnessed-possibility-separated-structure-independence-signature-σ-maximalism-signature-σ.">Fails
+Witnessed Possibility, Separated Structure, Independence (signature Σ),
+Maximalism (signature Σ).</h3>
+<p>Let <span class="math inline">c\in\Sigma</span> have relational type
+<span class="math inline">\tau</span>, so <span
+class="math inline">c=\top_\tau</span> necessarily. Witnessed
+Possibility fails for the pure formula <span
+class="math inline">x\ne\top_\tau</span>, witnessed by <span
+class="math inline">\bot_\tau</span> but impossible of <span
+class="math inline">c</span>; Separated Structure fails since <span
+class="math inline">\lambda x\, .\,x</span> and <span
+class="math inline">\lambda x\, .\,\top_\tau</span> agree on <span
+class="math inline">c</span> and differ; Independence (signature Σ)
+fails since <span class="math inline">c</span> denotes what the closed
+pure term <span class="math inline">\top_\tau</span> denotes;
+Distinctness Maximalism (signature Σ) fails since <span
+class="math inline">c=\top_\tau</span> is a true identity that C(Σ) does
+not prove.</p>
+<p><em>General argument <code>arguments/sigma-top</code>. It requires
+that Every constant of Σ is relational, and each denotes the top element
+of its type. Here: This is the interpretation. By Claude Fable 5.1
+(Anthropic), at Cian Dorr’s request, 2026-09-22.</em></p>
+<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction:</em> Moved from the group finite-support-one-object to the
+topic; it uses nothing about the model.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><strong>Dorr and Claude, 6 Oct</strong> — Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 6 October 2026: the symmetric old-and-new model and obstruction to Inextensible Comprehension, with later verification by Claude Opus 5.5.</li>
-<li><strong>Codex via Kodsi, 26 Nov</strong> — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026, the single new individual and the independent root with unrestricted injective entrances.</li>
+<li><strong>Dorr and Claude, 6 Oct</strong> — Claude Fable 5.1
+(Anthropic), prompted by Cian Dorr, 6 October 2026: the symmetric
+old-and-new model and obstruction to Inextensible Comprehension, with
+later verification by Claude Opus 5.5.</li>
+<li><strong>Codex via Kodsi, 26 Nov</strong> — OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi, 26 November 2026, the single new individual
+and the independent root with unrestricted injective entrances.</li>
 </ul>
 <p class="cert">
-Record: <code>topics/classicism/models/injective-entrances-to-old-and-new-individuals.yaml</code>
+Record:
+<code>topics/classicism/models/injective-entrances-to-old-and-new-individuals.yaml</code>
 </p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — Appendix D, symmetric intensional models</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. —
+Appendix D, symmetric intensional models</li>
 </ul>
 </body></html>

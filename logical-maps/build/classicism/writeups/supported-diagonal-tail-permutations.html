@@ -20,6 +20,8 @@
   --open: #e2e5d9;
   --open-ink: #65705f;
   --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
   --node-fill: #f8f7f0;
   --node-stroke: #98a68b;
   --junction: #52634b;
@@ -59,6 +61,8 @@
   --open: #243327;
   --open-ink: #a2b398;
   --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
   --node-fill: #19261c;
   --node-stroke: #627957;
   --junction: #b3c1a7;
@@ -322,88 +326,326 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Supported model over Cantor space with diagonal tail permutations</h1></header><p>The construction and its verdicts are due to GPT-6 Astra (OpenAI), prompted by Cian Dorr, on 30 October 2026. Astra was answering a brief by Claude Opus 5.5 (Anthropic) on whether Intensional Choice implies Transversal. Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, checked it and adapted this text. No independent checker or Lean verification is recorded.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Supported model over Cantor space with diagonal tail permutations</h1></header><p>The construction and its verdicts are due to GPT-6 Astra (OpenAI),
+prompted by Cian Dorr, on 30 October 2026. Astra was answering a brief
+by Claude Opus 5.5 (Anthropic) on whether Intensional Choice implies
+Transversal. Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, checked
+it and adapted this text. No independent checker or Lean verification is
+recorded.</p>
 <p>The model satisfies:</p>
 <ul>
 <li>C5;</li>
 <li>□BF;</li>
-<li>□Boolean Completeness (type <span class="math inline">t</span>);</li>
+<li>□Boolean Completeness (type <span
+class="math inline">t</span>);</li>
 <li>□Atomlessness;</li>
 <li>□Intensional Choice;</li>
 <li>Vicinity.</li>
 </ul>
-<p>Transversal fails at type <span class="math inline">t</span>, as do Actuality and Relational Choice. So Intensional Choice does not imply Transversal, even with all those principles together.</p>
-<p>The model belongs to the group of supported S5 components, like <a href="transversal-supported-boolean-component.md">the supported Boolean-complete model’s component</a>. There Transversal holds, because the symmetry group is all of <span class="math inline">\operatorname{Aut}(\mathrm{RO}(2^\omega))</span>. Two facts about that group give every coextension class a canonical representative:</p>
+<p>Transversal fails at type <span class="math inline">t</span>, as do
+Actuality and Relational Choice. So Intensional Choice does not imply
+Transversal, even with all those principles together.</p>
+<p>The model belongs to the group of supported S5 components, like <a
+href="transversal-supported-boolean-component.md">the supported
+Boolean-complete model’s component</a>. There Transversal holds, because
+the symmetry group is all of <span
+class="math inline">\operatorname{Aut}(\mathrm{RO}(2^\omega))</span>.
+Two facts about that group give every coextension class a canonical
+representative:</p>
 <ul>
 <li>supports intersect;</li>
-<li>an entity is determined on a whole cell of its support by its restriction to any nonzero piece.</li>
+<li>an entity is determined on a whole cell of its support by its
+restriction to any nonzero piece.</li>
 </ul>
-<p>Here the group is much smaller. It is still rich enough for finite attainment, which closes the domains under the quantifiers and gives Intensional Choice by compactness. But an entity’s support is fixed only by permutations that act <em>in the same way</em> in every cell, and that obstructs canonical representatives.</p>
+<p>Here the group is much smaller. It is still rich enough for finite
+attainment, which closes the domains under the quantifiers and gives
+Intensional Choice by compactness. But an entity’s support is fixed only
+by permutations that act <em>in the same way</em> in every cell, and
+that obstructs canonical representatives.</p>
 <h2 id="the-construction">The construction</h2>
-<p>Let <span class="math inline">W=2^{\mathbb N}</span>, with coordinates numbered from <span class="math inline">1</span>, and let <span class="math inline">B</span> be its algebra of clopen sets. For a finite binary string <span class="math inline">s</span>, write <span class="math inline">[s]</span> for its cylinder.</p>
+<p>Let <span class="math inline">W=2^{\mathbb N}</span>, with
+coordinates numbered from <span class="math inline">1</span>, and let
+<span class="math inline">B</span> be its algebra of clopen sets. For a
+finite binary string <span class="math inline">s</span>, write <span
+class="math inline">[s]</span> for its cylinder.</p>
 <ul>
-<li><strong>The group.</strong> <span class="math inline">\Gamma_r</span> is the finite group of all permutations of the strings of length <span class="math inline">r</span>, acting on the first <span class="math inline">r</span> coordinates and trivially on the rest. Under the natural inclusions, <span class="math inline">\Gamma=\bigcup_r\Gamma_r</span> is a group of homeomorphisms of <span class="math inline">W</span>.</li>
-<li><strong>The diagonal tail groups.</strong> For each <span class="math inline">n</span>, <span class="math inline">K_n\le\Gamma</span> consists of the maps <span class="math inline">s^\frown z\mapsto s^\frown h(z)</span> (<span class="math inline">|s|=n</span>, <span class="math inline">h\in\Gamma</span>): the same transformation <span class="math inline">h</span> of the tail in every cylinder of length <span class="math inline">n</span>. Then <span class="math display">K_{n+1}\subseteq K_n,\qquad [\Gamma_r,K_n]=1\quad(n\ge r).\tag{1}</span></li>
-<li><strong>The domains.</strong> An entity is <em>supported at level <span class="math inline">n</span></em> if <span class="math inline">K_n</span> fixes it. Take <span class="math inline">D_e=\{*\}</span> and <span class="math inline">D_t=B</span>, and for a relational type <span class="math inline">\bar\sigma t</span> <span class="math display">D_{\bar\sigma t}=\Bigl\{F:\textstyle\prod_iD_{\sigma_i}\to B\;:\;K_n\text{ fixes }F\text{ for some }n\Bigr\},
-\qquad(g\cdot F)(\bar a)=g\bigl(F(g^{-1}\cdot\bar a)\bigr).</span> For the empty argument list this gives <span class="math inline">B</span> itself, since every clopen set depends on finitely many coordinates. The domains are <span class="math inline">\Gamma</span>-stable: if <span class="math inline">K_m</span> fixes <span class="math inline">F</span> and <span class="math inline">g\in\Gamma_r</span>, then for <span class="math inline">n\ge m,r</span>, <span class="math inline">K_n</span> fixes <span class="math inline">g\cdot F</span> by (1).</li>
-<li><strong>The action model.</strong> The objects are the points of <span class="math inline">W</span>, with exactly one arrow between any two. The single individual is fixed by every arrow, and transport is the identity on the domains. The intension of <span class="math inline">F</span> has at the arrow ending at <span class="math inline">w</span> the extension <span class="math inline">\{\bar a:w\in F(\bar a)\}</span>.</li>
+<li><strong>The group.</strong> <span
+class="math inline">\Gamma_r</span> is the finite group of all
+permutations of the strings of length <span
+class="math inline">r</span>, acting on the first <span
+class="math inline">r</span> coordinates and trivially on the rest.
+Under the natural inclusions, <span
+class="math inline">\Gamma=\bigcup_r\Gamma_r</span> is a group of
+homeomorphisms of <span class="math inline">W</span>.</li>
+<li><strong>The diagonal tail groups.</strong> For each <span
+class="math inline">n</span>, <span
+class="math inline">K_n\le\Gamma</span> consists of the maps <span
+class="math inline">s^\frown z\mapsto s^\frown h(z)</span> (<span
+class="math inline">|s|=n</span>, <span
+class="math inline">h\in\Gamma</span>): the same transformation <span
+class="math inline">h</span> of the tail in every cylinder of length
+<span class="math inline">n</span>. Then <span
+class="math display">K_{n+1}\subseteq K_n,\qquad
+[\Gamma_r,K_n]=1\quad(n\ge r).\tag{1}</span></li>
+<li><strong>The domains.</strong> An entity is <em>supported at level
+<span class="math inline">n</span></em> if <span
+class="math inline">K_n</span> fixes it. Take <span
+class="math inline">D_e=\{*\}</span> and <span
+class="math inline">D_t=B</span>, and for a relational type <span
+class="math inline">\bar\sigma t</span> <span
+class="math display">D_{\bar\sigma
+t}=\Bigl\{F:\textstyle\prod_iD_{\sigma_i}\to B\;:\;K_n\text{ fixes
+}F\text{ for some }n\Bigr\},
+\qquad(g\cdot F)(\bar a)=g\bigl(F(g^{-1}\cdot\bar a)\bigr).</span> For
+the empty argument list this gives <span class="math inline">B</span>
+itself, since every clopen set depends on finitely many coordinates. The
+domains are <span class="math inline">\Gamma</span>-stable: if <span
+class="math inline">K_m</span> fixes <span class="math inline">F</span>
+and <span class="math inline">g\in\Gamma_r</span>, then for <span
+class="math inline">n\ge m,r</span>, <span
+class="math inline">K_n</span> fixes <span class="math inline">g\cdot
+F</span> by (1).</li>
+<li><strong>The action model.</strong> The objects are the points of
+<span class="math inline">W</span>, with exactly one arrow between any
+two. The single individual is fixed by every arrow, and transport is the
+identity on the domains. The intension of <span
+class="math inline">F</span> has at the arrow ending at <span
+class="math inline">w</span> the extension <span
+class="math inline">\{\bar a:w\in F(\bar a)\}</span>.</li>
 </ul>
-<p>In the terms of the group, the support points are <span class="math inline">B</span> together with the cosets <span class="math inline">\Gamma/K_n</span>. The stabiliser of the coset <span class="math inline">K_n</span> is <span class="math inline">K_n</span> itself. Conversely, the pointwise stabiliser of a finite set of support points contains some <span class="math inline">K_N</span>: if <span class="math inline">g\in\Gamma_r</span>, then <span class="math inline">K_N\subseteq gK_ng^{-1}</span> for <span class="math inline">N\ge n,r</span>, by (1), and a clopen set depending on the first <span class="math inline">r</span> coordinates is fixed by <span class="math inline">K_N</span> for <span class="math inline">N\ge r</span>. So being supported by a finite set of support points is being fixed by some <span class="math inline">K_n</span>. The fibres are clopen, so the condition stone-worlds holds.</p>
+<p>In the terms of the group, the support points are <span
+class="math inline">B</span> together with the cosets <span
+class="math inline">\Gamma/K_n</span>. The stabiliser of the coset <span
+class="math inline">K_n</span> is <span class="math inline">K_n</span>
+itself. Conversely, the pointwise stabiliser of a finite set of support
+points contains some <span class="math inline">K_N</span>: if <span
+class="math inline">g\in\Gamma_r</span>, then <span
+class="math inline">K_N\subseteq gK_ng^{-1}</span> for <span
+class="math inline">N\ge n,r</span>, by (1), and a clopen set depending
+on the first <span class="math inline">r</span> coordinates is fixed by
+<span class="math inline">K_N</span> for <span class="math inline">N\ge
+r</span>. So being supported by a finite set of support points is being
+fixed by some <span class="math inline">K_n</span>. The fibres are
+clopen, so the condition stone-worlds holds.</p>
 <h2 id="a-model-of-c">A model of C</h2>
-<p>Every <span class="math inline">K_n</span>-orbit is dense in its cylinder of length <span class="math inline">n</span>, because <span class="math inline">\Gamma</span> acts transitively on the strings of each length. Hence:</p>
-<p><span class="math display">\text{every }K_n\text{-invariant open subset of }W\text{ is a union of cylinders of length }n.\tag{2}</span></p>
-<p>If such a set meets a cylinder, it contains a point of that cylinder whose orbit is dense in the cylinder, so by openness and invariance it contains every point of the cylinder.</p>
+<p>Every <span class="math inline">K_n</span>-orbit is dense in its
+cylinder of length <span class="math inline">n</span>, because <span
+class="math inline">\Gamma</span> acts transitively on the strings of
+each length. Hence:</p>
+<p><span class="math display">\text{every }K_n\text{-invariant open
+subset of }W\text{ is a union of cylinders of length
+}n.\tag{2}</span></p>
+<p>If such a set meets a cylinder, it contains a point of that cylinder
+whose orbit is dense in the cylinder, so by openness and invariance it
+contains every point of the cylinder.</p>
 <ul>
-<li><strong>Quantifiers.</strong> Let <span class="math inline">F\in D_{\sigma t}</span> be fixed by <span class="math inline">K_n</span>. Then <span class="math inline">\exists x\,Fx</span> has the value <span class="math inline">\bigcup_{a\in D_\sigma}F(a)</span>. This set is open, and it is <span class="math inline">K_n</span>-invariant because <span class="math inline">K_n</span> permutes <span class="math inline">D_\sigma</span> and <span class="math inline">F</span> is equivariant. By (2) it is a finite union of cylinders, so it is clopen. <span class="math inline">\forall</span> follows by complementation. With further free arguments, fix them and take a common level for them and for <span class="math inline">F</span>; the resulting relation is fixed by <span class="math inline">K_n</span>, quantification being equivariant.</li>
-<li><strong>Term-forming operations.</strong> The Boolean operations preserve support. So do application and currying, after passing to a common level, which exists because the <span class="math inline">K_n</span> are nested. Abstraction preserves support because the logical operations are equivariant.</li>
-<li><strong>Identity</strong> is strict, with values <span class="math inline">W</span> and <span class="math inline">\varnothing</span>. This agrees with Leibniz identity, because the crisp singleton of an entity <span class="math inline">a</span> is supported wherever <span class="math inline">a</span> is.</li>
+<li><strong>Quantifiers.</strong> Let <span class="math inline">F\in
+D_{\sigma t}</span> be fixed by <span class="math inline">K_n</span>.
+Then <span class="math inline">\exists x\,Fx</span> has the value <span
+class="math inline">\bigcup_{a\in D_\sigma}F(a)</span>. This set is
+open, and it is <span class="math inline">K_n</span>-invariant because
+<span class="math inline">K_n</span> permutes <span
+class="math inline">D_\sigma</span> and <span
+class="math inline">F</span> is equivariant. By (2) it is a finite union
+of cylinders, so it is clopen. <span class="math inline">\forall</span>
+follows by complementation. With further free arguments, fix them and
+take a common level for them and for <span class="math inline">F</span>;
+the resulting relation is fixed by <span class="math inline">K_n</span>,
+quantification being equivariant.</li>
+<li><strong>Term-forming operations.</strong> The Boolean operations
+preserve support. So do application and currying, after passing to a
+common level, which exists because the <span
+class="math inline">K_n</span> are nested. Abstraction preserves support
+because the logical operations are equivariant.</li>
+<li><strong>Identity</strong> is strict, with values <span
+class="math inline">W</span> and <span
+class="math inline">\varnothing</span>. This agrees with Leibniz
+identity, because the crisp singleton of an entity <span
+class="math inline">a</span> is supported wherever <span
+class="math inline">a</span> is.</li>
 </ul>
-<p>So the domains contain the denotations of all terms, and the structure is an action model of C. <span class="math inline">\Box p</span> is <span class="math inline">W</span> if <span class="math inline">p=W</span> and <span class="math inline">\varnothing</span> otherwise. Identity is rigid, and the domains and transport are constant, so C5 and □BF hold. Atomlessness holds because <span class="math inline">B</span> is atomless. Actuality fails because no point has a least clopen neighbourhood. Vicinity holds with <span class="math inline">\top</span> as witness: every true proposition is nonempty, so it is necessarily possible.</p>
+<p>So the domains contain the denotations of all terms, and the
+structure is an action model of C. <span class="math inline">\Box
+p</span> is <span class="math inline">W</span> if <span
+class="math inline">p=W</span> and <span
+class="math inline">\varnothing</span> otherwise. Identity is rigid, and
+the domains and transport are constant, so C5 and □BF hold. Atomlessness
+holds because <span class="math inline">B</span> is atomless. Actuality
+fails because no point has a least clopen neighbourhood. Vicinity holds
+with <span class="math inline">\top</span> as witness: every true
+proposition is nonempty, so it is necessarily possible.</p>
 <h2 id="intensional-choice">Intensional Choice</h2>
-<p>This is the group’s compactness argument. Let <span class="math inline">F\in D_{\sigma t}</span> be necessarily instantiated, so that <span class="math inline">W=\bigcup_aF(a)</span>. By compactness, <span class="math inline">W=F(a_1)\cup\dots\cup F(a_k)</span> for some <span class="math inline">a_1,\dots,a_k</span>. Disjointify, taking <span class="math inline">c_i:=F(a_i)\setminus\bigcup_{j&lt;i}F(a_j)</span>, and let <span class="math inline">G(a):=\bigcup\{c_i:a_i=a\}</span>. The finitely many <span class="math inline">a_i</span> and <span class="math inline">c_i</span> have a common level, which supports <span class="math inline">G</span>. <span class="math inline">G</span> lies below <span class="math inline">F</span> and has exactly one instance at every world. So □Intensional Choice holds at every type.</p>
-<h2 id="transversal-fails-at-type-t">Transversal fails at type <span class="math inline">t</span></h2>
-<p>Fix <span class="math inline">w=000\cdots</span>. For <span class="math inline">g\in\Gamma</span>, let <span class="math inline">F_g(p):=g^{-1}[p]</span>. If <span class="math inline">g\in\Gamma_r</span>, then <span class="math inline">K_r</span> fixes <span class="math inline">F_g</span>, by (1). Its extension at <span class="math inline">w</span> is given by <span class="math inline">w\in F_g(p)\iff g(w)\in p</span>.</p>
-<p>Suppose <span class="math inline">K_n</span> fixes <span class="math inline">\Phi\in D_{(tt)t}</span> and <span class="math inline">\Phi</span> witnesses Transversal at <span class="math inline">w</span>. Let <span class="math inline">g</span> flip coordinate <span class="math inline">n+1</span>, and <span class="math inline">v:=g(w)</span>. Let <span class="math inline">Y</span> be the unique <span class="math inline">\Phi</span>-selected property coextensive with <span class="math inline">F_g</span> at <span class="math inline">w</span>, so that</p>
-<p><span class="math display">w\in Y(p)\iff v\in p\qquad(p\in B).\tag{3}</span></p>
-<p><strong>Step 1: <span class="math inline">Y</span> is fixed by the elements of <span class="math inline">K_n</span> that fix <span class="math inline">w</span> and <span class="math inline">v</span>.</strong> Let <span class="math inline">L:=\{h\in K_n:h(w)=w,\ h(v)=v\}</span>. Each <span class="math inline">h\in L</span> fixes <span class="math inline">\Phi</span> and <span class="math inline">w</span>, so <span class="math inline">h\cdot Y</span> is also selected at <span class="math inline">w</span>. It also satisfies (3), because <span class="math inline">h(v)=v</span>. By uniqueness, <span class="math inline">h\cdot Y=Y</span>.</p>
-<p><strong>Step 2: an element fixing <span class="math inline">Y</span> and <span class="math inline">w</span> but moving <span class="math inline">v</span>.</strong> Choose <span class="math inline">m\ge n+1</span> such that <span class="math inline">K_m</span> fixes <span class="math inline">Y</span>. Let <span class="math inline">k\in K_m</span> flip coordinate <span class="math inline">m+1</span>, and put <span class="math inline">w&#39;:=k(w)</span>, <span class="math inline">v&#39;:=k(v)</span>. All four points lie in <span class="math inline">[0^n]</span>, and their tails after coordinate <span class="math inline">n</span> begin as follows, with <span class="math inline">j:=m-n</span>:</p>
+<p>This is the group’s compactness argument. Let <span
+class="math inline">F\in D_{\sigma t}</span> be necessarily
+instantiated, so that <span class="math inline">W=\bigcup_aF(a)</span>.
+By compactness, <span class="math inline">W=F(a_1)\cup\dots\cup
+F(a_k)</span> for some <span class="math inline">a_1,\dots,a_k</span>.
+Disjointify, taking <span
+class="math inline">c_i:=F(a_i)\setminus\bigcup_{j&lt;i}F(a_j)</span>,
+and let <span class="math inline">G(a):=\bigcup\{c_i:a_i=a\}</span>. The
+finitely many <span class="math inline">a_i</span> and <span
+class="math inline">c_i</span> have a common level, which supports <span
+class="math inline">G</span>. <span class="math inline">G</span> lies
+below <span class="math inline">F</span> and has exactly one instance at
+every world. So □Intensional Choice holds at every type.</p>
+<h2 id="transversal-fails-at-type-t">Transversal fails at type <span
+class="math inline">t</span></h2>
+<p>Fix <span class="math inline">w=000\cdots</span>. For <span
+class="math inline">g\in\Gamma</span>, let <span
+class="math inline">F_g(p):=g^{-1}[p]</span>. If <span
+class="math inline">g\in\Gamma_r</span>, then <span
+class="math inline">K_r</span> fixes <span
+class="math inline">F_g</span>, by (1). Its extension at <span
+class="math inline">w</span> is given by <span class="math inline">w\in
+F_g(p)\iff g(w)\in p</span>.</p>
+<p>Suppose <span class="math inline">K_n</span> fixes <span
+class="math inline">\Phi\in D_{(tt)t}</span> and <span
+class="math inline">\Phi</span> witnesses Transversal at <span
+class="math inline">w</span>. Let <span class="math inline">g</span>
+flip coordinate <span class="math inline">n+1</span>, and <span
+class="math inline">v:=g(w)</span>. Let <span
+class="math inline">Y</span> be the unique <span
+class="math inline">\Phi</span>-selected property coextensive with <span
+class="math inline">F_g</span> at <span class="math inline">w</span>, so
+that</p>
+<p><span class="math display">w\in Y(p)\iff v\in p\qquad(p\in
+B).\tag{3}</span></p>
+<p><strong>Step 1: <span class="math inline">Y</span> is fixed by the
+elements of <span class="math inline">K_n</span> that fix <span
+class="math inline">w</span> and <span
+class="math inline">v</span>.</strong> Let <span
+class="math inline">L:=\{h\in K_n:h(w)=w,\ h(v)=v\}</span>. Each <span
+class="math inline">h\in L</span> fixes <span
+class="math inline">\Phi</span> and <span class="math inline">w</span>,
+so <span class="math inline">h\cdot Y</span> is also selected at <span
+class="math inline">w</span>. It also satisfies (3), because <span
+class="math inline">h(v)=v</span>. By uniqueness, <span
+class="math inline">h\cdot Y=Y</span>.</p>
+<p><strong>Step 2: an element fixing <span class="math inline">Y</span>
+and <span class="math inline">w</span> but moving <span
+class="math inline">v</span>.</strong> Choose <span
+class="math inline">m\ge n+1</span> such that <span
+class="math inline">K_m</span> fixes <span class="math inline">Y</span>.
+Let <span class="math inline">k\in K_m</span> flip coordinate <span
+class="math inline">m+1</span>, and put <span
+class="math inline">w&#39;:=k(w)</span>, <span
+class="math inline">v&#39;:=k(v)</span>. All four points lie in <span
+class="math inline">[0^n]</span>, and their tails after coordinate <span
+class="math inline">n</span> begin as follows, with <span
+class="math inline">j:=m-n</span>:</p>
 <table>
 <thead>
-<tr class="header">
+<tr>
 <th>point</th>
 <th>tail prefix</th>
 </tr>
 </thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td><span class="math inline">w</span></td>
 <td><span class="math inline">0^{j+2}</span></td>
 </tr>
-<tr class="even">
+<tr>
 <td><span class="math inline">v</span></td>
 <td><span class="math inline">10^{j+1}</span></td>
 </tr>
-<tr class="odd">
+<tr>
 <td><span class="math inline">w&#39;</span></td>
 <td><span class="math inline">0^j10</span></td>
 </tr>
-<tr class="even">
+<tr>
 <td><span class="math inline">v&#39;</span></td>
 <td><span class="math inline">10^{j-1}10</span></td>
 </tr>
 </tbody>
 </table>
-<p>Let <span class="math inline">l\in K_n</span> apply, in every cylinder of length <span class="math inline">n</span>, the transposition of the tail prefixes <span class="math inline">10^{j-1}10</span> and <span class="math inline">10^{j-1}11</span>. Then <span class="math inline">l</span> fixes <span class="math inline">w</span>, <span class="math inline">v</span> and <span class="math inline">w&#39;</span> and moves <span class="math inline">v&#39;</span>, so <span class="math inline">l\in L</span>. Since <span class="math inline">k</span> and <span class="math inline">l</span> both fix <span class="math inline">Y</span>, so does <span class="math inline">s:=k^{-1}lk</span>. Moreover <span class="math inline">s(w)=w</span> and <span class="math inline">s(v)\ne v</span>.</p>
-<p><strong>Step 3: the contradiction.</strong> Applying <span class="math inline">s\cdot Y=Y</span> to (3) gives, for every clopen <span class="math inline">p</span>, <span class="math display">v\in p\iff w\in Y(p)\iff w\in Y(s^{-1}p)\iff v\in s^{-1}p\iff s(v)\in p.</span> Clopen sets separate the points of Cantor space, so <span class="math inline">s(v)=v</span>, a contradiction.</p>
-<p>So Transversal fails at <span class="math inline">w</span>, at type <span class="math inline">t</span>.</p>
-<h2 id="boolean-completeness-at-type-t-necessarily">Boolean Completeness at type <span class="math inline">t</span>, necessarily</h2>
-<p>Fix a world <span class="math inline">u=a^\frown z</span> with <span class="math inline">|a|=n</span>, and <span class="math inline">X\in D_{tt}</span> fixed by <span class="math inline">K_n</span>. The extension of <span class="math inline">X</span> at <span class="math inline">u</span> is <span class="math inline">S:=\{b:u\in X(b)\}</span>, which is invariant under <span class="math inline">H:=K_n\cap\operatorname{Stab}(u)</span>.</p>
-<p><strong>Density.</strong> In each cylinder <span class="math inline">[b]</span> of length <span class="math inline">n</span>, <span class="math inline">H</span> fixes <span class="math inline">b^\frown z</span>, and every other point <span class="math inline">b^\frown y</span> has an <span class="math inline">H</span>-orbit dense in <span class="math inline">[b]</span>. To see this, take a target cylinder. At a long enough level <span class="math inline">R</span>, the prefixes of <span class="math inline">y</span> and <span class="math inline">z</span> differ, and the target contains a string <span class="math inline">t</span> of length <span class="math inline">R</span> other than <span class="math inline">z{\restriction}R</span>. The transposition of <span class="math inline">y{\restriction}R</span> and <span class="math inline">t</span> fixes <span class="math inline">z{\restriction}R</span>.</p>
-<p><strong>The least upper bound.</strong> The union <span class="math inline">O:=\bigcup S</span> is open and <span class="math inline">H</span>-invariant. If it meets a cylinder of length <span class="math inline">n</span>, it contains a point there other than the fixed one, so by density its closure contains the whole cylinder. So <span class="math inline">\overline O</span> is a finite union of such cylinders, hence clopen, and it is the least clopen upper bound of <span class="math inline">S</span>. Greatest lower bounds follow by complementation, <span class="math inline">\lambda p\,.\,X(\neg p)</span> being in the domain. This is Boolean Completeness for the properties in the domain; the clopen algebra itself is not complete.</p>
+<p>Let <span class="math inline">l\in K_n</span> apply, in every
+cylinder of length <span class="math inline">n</span>, the transposition
+of the tail prefixes <span class="math inline">10^{j-1}10</span> and
+<span class="math inline">10^{j-1}11</span>. Then <span
+class="math inline">l</span> fixes <span class="math inline">w</span>,
+<span class="math inline">v</span> and <span
+class="math inline">w&#39;</span> and moves <span
+class="math inline">v&#39;</span>, so <span class="math inline">l\in
+L</span>. Since <span class="math inline">k</span> and <span
+class="math inline">l</span> both fix <span
+class="math inline">Y</span>, so does <span
+class="math inline">s:=k^{-1}lk</span>. Moreover <span
+class="math inline">s(w)=w</span> and <span class="math inline">s(v)\ne
+v</span>.</p>
+<p><strong>Step 3: the contradiction.</strong> Applying <span
+class="math inline">s\cdot Y=Y</span> to (3) gives, for every clopen
+<span class="math inline">p</span>, <span class="math display">v\in
+p\iff w\in Y(p)\iff w\in Y(s^{-1}p)\iff v\in s^{-1}p\iff s(v)\in
+p.</span> Clopen sets separate the points of Cantor space, so <span
+class="math inline">s(v)=v</span>, a contradiction.</p>
+<p>So Transversal fails at <span class="math inline">w</span>, at type
+<span class="math inline">t</span>.</p>
+<h2 id="boolean-completeness-at-type-t-necessarily">Boolean Completeness
+at type <span class="math inline">t</span>, necessarily</h2>
+<p>Fix a world <span class="math inline">u=a^\frown z</span> with <span
+class="math inline">|a|=n</span>, and <span class="math inline">X\in
+D_{tt}</span> fixed by <span class="math inline">K_n</span>. The
+extension of <span class="math inline">X</span> at <span
+class="math inline">u</span> is <span class="math inline">S:=\{b:u\in
+X(b)\}</span>, which is invariant under <span
+class="math inline">H:=K_n\cap\operatorname{Stab}(u)</span>.</p>
+<p><strong>Density.</strong> In each cylinder <span
+class="math inline">[b]</span> of length <span
+class="math inline">n</span>, <span class="math inline">H</span> fixes
+<span class="math inline">b^\frown z</span>, and every other point <span
+class="math inline">b^\frown y</span> has an <span
+class="math inline">H</span>-orbit dense in <span
+class="math inline">[b]</span>. To see this, take a target cylinder. At
+a long enough level <span class="math inline">R</span>, the prefixes of
+<span class="math inline">y</span> and <span
+class="math inline">z</span> differ, and the target contains a string
+<span class="math inline">t</span> of length <span
+class="math inline">R</span> other than <span
+class="math inline">z{\restriction}R</span>. The transposition of <span
+class="math inline">y{\restriction}R</span> and <span
+class="math inline">t</span> fixes <span
+class="math inline">z{\restriction}R</span>.</p>
+<p><strong>The least upper bound.</strong> The union <span
+class="math inline">O:=\bigcup S</span> is open and <span
+class="math inline">H</span>-invariant. If it meets a cylinder of length
+<span class="math inline">n</span>, it contains a point there other than
+the fixed one, so by density its closure contains the whole cylinder. So
+<span class="math inline">\overline O</span> is a finite union of such
+cylinders, hence clopen, and it is the least clopen upper bound of <span
+class="math inline">S</span>. Greatest lower bounds follow by
+complementation, <span class="math inline">\lambda p\,.\,X(\neg
+p)</span> being in the domain. This is Boolean Completeness for the
+properties in the domain; the clopen algebra itself is not complete.</p>
 <h2 id="relational-choice-fails">Relational Choice fails</h2>
-<p>Let <span class="math inline">R(p,q):=(p\land q\land q&lt;p)\lor(\neg p\land q=\bot)</span>, a closed term. It is serial at every world, because a true clopen proposition has a proper clopen part containing that world. Suppose a functional <span class="math inline">S\le R</span> at <span class="math inline">u</span> is fixed by <span class="math inline">K_n</span>, and let <span class="math inline">p</span> be the cylinder of length <span class="math inline">n</span> containing <span class="math inline">u</span>. The unique <span class="math inline">q</span> with <span class="math inline">S(p,q)</span> at <span class="math inline">u</span> is fixed by <span class="math inline">H=K_n\cap\operatorname{Stab}(u)</span>, since <span class="math inline">H</span> fixes <span class="math inline">S</span>, <span class="math inline">p</span> and <span class="math inline">u</span>. But by density an <span class="math inline">H</span>-invariant clopen part of <span class="math inline">p</span> is empty or all of <span class="math inline">p</span>, so it cannot be a proper true part of <span class="math inline">p</span>.</p>
+<p>Let <span class="math inline">R(p,q):=(p\land q\land q&lt;p)\lor(\neg
+p\land q=\bot)</span>, a closed term. It is serial at every world,
+because a true clopen proposition has a proper clopen part containing
+that world. Suppose a functional <span class="math inline">S\le R</span>
+at <span class="math inline">u</span> is fixed by <span
+class="math inline">K_n</span>, and let <span
+class="math inline">p</span> be the cylinder of length <span
+class="math inline">n</span> containing <span
+class="math inline">u</span>. The unique <span
+class="math inline">q</span> with <span
+class="math inline">S(p,q)</span> at <span class="math inline">u</span>
+is fixed by <span
+class="math inline">H=K_n\cap\operatorname{Stab}(u)</span>, since <span
+class="math inline">H</span> fixes <span class="math inline">S</span>,
+<span class="math inline">p</span> and <span
+class="math inline">u</span>. But by density an <span
+class="math inline">H</span>-invariant clopen part of <span
+class="math inline">p</span> is empty or all of <span
+class="math inline">p</span>, so it cannot be a proper true part of
+<span class="math inline">p</span>.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — §3.5, pp. 58–61. Action models.</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. — §3.5,
+pp. 58–61. Action models.</li>
 </ul>
 </body></html>

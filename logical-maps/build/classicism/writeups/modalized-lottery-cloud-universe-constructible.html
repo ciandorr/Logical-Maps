@@ -327,108 +327,508 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
 <script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Modalized domains: lottery cloud [built in L]</h1></header><p class="cert">
-Model — Source: Modalized Domains (2026); produced by Andrew Bacon and Claude Opus 5.5 (Anthropic); recorded by OpenAI Codex, prompted by Andrew Bacon, 21 October 2026.
+Model — Source: Modalized Domains (2026); produced by Andrew Bacon and
+Claude Opus 5.5 (Anthropic); recorded by OpenAI Codex, prompted by
+Andrew Bacon, 21 October 2026.
 </p>
 <h2 id="package">Package</h2>
 <ul>
-<li><strong>Axiom of Infinity (type t).</strong> There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.</li>
-<li><strong>Relational Choice.</strong> Every serial binary relation has a functional subrelation.</li>
-<li><strong>□Self-Atomicity.</strong> Necessarily, at each relational type, every possible entity (one distinct from bottom) is entailed by a self-atom: a possible entity that necessarily, if instantiated, is an atom.</li>
-<li><strong>□Rigid Comprehension.</strong> Necessarily, every relation, including a proposition, is coextensive with a rigid one.</li>
-<li><strong>□Intensional Choice.</strong> Necessarily, if a property is necessarily instantiated, then some property entailing it is necessarily uniquely instantiated.</li>
-<li><strong>□BF.</strong> Necessarily, the Barcan Formula holds at every type. The predicate formulation closes the formula schema using lambda abstraction.</li>
-<li><strong>Axiom of Infinity (type e).</strong> There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.</li>
-<li><strong>□Truths are ND-necessary.</strong> Necessarily, every truth is ND-necessary. In C this is the identity <span class="math inline">\Box_{\ne}=\lambda p\, .\,p</span>.</li>
-<li><strong>¬ Mathematical Possibilism.</strong> At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.</li>
-<li><strong>¬ Non-contingency of the Continuum Hypothesis.</strong> Either necessarily every real number structure satisfies the continuum hypothesis, or necessarily every real number structure falsifies it: that every subproperty of the continuum either injects into the natural numbers or is in bijection with the continuum. One sentence for each type <span class="math inline">\sigma</span>.</li>
-<li><strong>¬ Self-atoms are atoms (type t).</strong> Every self-atom is an atom.</li>
-<li><strong>¬ Atomicity (type t).</strong> Every non-bottom proposition has an atom below it.</li>
-<li><strong>¬ ND (type t).</strong> Distinct propositions are necessarily distinct.</li>
-<li><strong>¬ Rigid Rigidity.</strong> Being rigid is a rigid property of relations, including propositions.</li>
-<li><strong>¬ Rigid Power.</strong> If a relation is rigid, so is the property of being a rigid relation that entails it.</li>
-<li><strong>¬ □Axiom of Infinity (type t).</strong> Necessarily, there are not finitely many propositions.</li>
-<li><strong>¬ □Potential Infinity (type t).</strong> Necessarily, for every natural number there could be at least that many propositions.</li>
-<li><strong>¬ B for pure sentences.</strong> The B instance for every closed sentence in the pure language.</li>
-<li><strong>¬ Analytic Necessitism.</strong> If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type <span class="math inline">\sigma</span>.</li>
-<li><strong>¬ Second-Order Analytic Necessitism.</strong> If there could be a real number structure, there is a rigid one, necessarily a real number structure, together with represented powers of every arity up to <span class="math inline">n</span>: rigid properties of rigid relations among the structure’s numbers and reals that necessarily represent every relation on them. One sentence for each type <span class="math inline">\sigma</span> and each <span class="math inline">n\ge1</span>.</li>
-<li><strong>¬ Necessity of Analysis.</strong> Every first-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type <span class="math inline">\sigma</span> and each first-order analytical sentence.</li>
+<li><strong>Axiom of Infinity (type t).</strong> There are not finitely
+many propositions. No finite cardinality holds of the universal
+property, so the domain of the type cannot be exhausted by finitely many
+steps from the empty property.</li>
+<li><strong>Relational Choice.</strong> Every serial binary relation has
+a functional subrelation.</li>
+<li><strong>□Self-Atomicity.</strong> Necessarily, at each relational
+type, every possible entity (one distinct from bottom) is entailed by a
+self-atom: a possible entity that necessarily, if instantiated, is an
+atom.</li>
+<li><strong>□Rigid Comprehension.</strong> Necessarily, every relation,
+including a proposition, is coextensive with a rigid one.</li>
+<li><strong>□Intensional Choice.</strong> Necessarily, if a property is
+necessarily instantiated, then some property entailing it is necessarily
+uniquely instantiated.</li>
+<li><strong>□BF.</strong> Necessarily, the Barcan Formula holds at every
+type. The predicate formulation closes the formula schema using lambda
+abstraction.</li>
+<li><strong>Axiom of Infinity (type e).</strong> There are not finitely
+many individuals. No finite cardinality holds of the universal property,
+so the domain of the type cannot be exhausted by finitely many steps
+from the empty property.</li>
+<li><strong>□Truths are ND-necessary.</strong> Necessarily, every truth
+is ND-necessary. In C this is the identity <span
+class="math inline">\Box_{\ne}=\lambda p\, .\,p</span>.</li>
+<li><strong>¬ Mathematical Possibilism.</strong> At each admitted
+carrier type, every complete Boolean algebra whose carrier contains no
+power-closed subcollection strictly larger than the inexact ordinal
+benchmark over individuals is relationally order-isomorphic to the
+propositions entailing some proposition.</li>
+<li><strong>¬ Non-contingency of the Continuum Hypothesis.</strong>
+Either necessarily every real number structure satisfies the continuum
+hypothesis, or necessarily every real number structure falsifies it:
+that every subproperty of the continuum either injects into the natural
+numbers or is in bijection with the continuum. One sentence for each
+type <span class="math inline">\sigma</span>.</li>
+<li><strong>¬ Self-atoms are atoms (type t).</strong> Every self-atom is
+an atom.</li>
+<li><strong>¬ Atomicity (type t).</strong> Every non-bottom proposition
+has an atom below it.</li>
+<li><strong>¬ ND (type t).</strong> Distinct propositions are
+necessarily distinct.</li>
+<li><strong>¬ Rigid Rigidity.</strong> Being rigid is a rigid property
+of relations, including propositions.</li>
+<li><strong>¬ Rigid Power.</strong> If a relation is rigid, so is the
+property of being a rigid relation that entails it.</li>
+<li><strong>¬ □Axiom of Infinity (type t).</strong> Necessarily, there
+are not finitely many propositions.</li>
+<li><strong>¬ □Potential Infinity (type t).</strong> Necessarily, for
+every natural number there could be at least that many
+propositions.</li>
+<li><strong>¬ B for pure sentences.</strong> The B instance for every
+closed sentence in the pure language.</li>
+<li><strong>¬ Analytic Necessitism.</strong> If there could be a real
+number structure, there is a rigid one that is necessarily a real number
+structure: rigid numbers and reals, necessarily distinct, with rigid
+successor and membership. One sentence for each type <span
+class="math inline">\sigma</span>.</li>
+<li><strong>¬ Second-Order Analytic Necessitism.</strong> If there could
+be a real number structure, there is a rigid one, necessarily a real
+number structure, together with represented powers of every arity up to
+<span class="math inline">n</span>: rigid properties of rigid relations
+among the structure’s numbers and reals that necessarily represent every
+relation on them. One sentence for each type <span
+class="math inline">\sigma</span> and each <span
+class="math inline">n\ge1</span>.</li>
+<li><strong>¬ Necessity of Analysis.</strong> Every first-order
+analytical sentence is either true in every real number structure in
+every possible world or false in every real number structure in every
+possible world. One sentence for each type <span
+class="math inline">\sigma</span> and each first-order analytical
+sentence.</li>
 </ul>
 <h2 id="definition">Definition</h2>
-<p>Carry out the entire construction inside Gödel’s constructible universe L. The algebras, domains and evaluations are those formed in L. In place of the Cohen algebra of <a class="xref" data-xref="modalized-cohen-cloud" data-default="1" href="modalized-cohen-cloud.html">Modalized domains: Cohen cloud</a>, fix a strong limit cardinal μ&gt;ω with cf(μ)=ω. Use one representative of every nontrivial complete Boolean algebra of cardinality &lt;μ (Definition 6.4). Take the disjoint union of the nonzero parts of these complete Boolean algebras, with refinement given by their Boolean orders, and adjoin a refinement-isolated root r. The root sees every point and each cloud point sees its refinements. Use the full modalized-domain model of Definitions 2.1–2.10 and 4.1, with constant individual domain ω and literal individual identity. At t use all regular-open propositions; at function types use the full underlying function sets with the partial equivalence relations of Definition 2.2. Quantification uses existing entities at all refinements, as in §2.3. Evaluate at r. Interpret any relational signature constants as top; no signature verdict is recorded.</p>
-<p><em>A member of the group Modalized domains on possibility frames, which supplies this definition with the record’s settings, and the arguments marked as shared.</em></p>
+<p>Carry out the entire construction inside Gödel’s constructible
+universe L. The algebras, domains and evaluations are those formed in L.
+In place of the Cohen algebra of
+<a class="xref" data-xref="modalized-cohen-cloud" data-default="1" href="modalized-cohen-cloud.html">Modalized
+domains: Cohen cloud</a>, fix a strong limit cardinal μ&gt;ω with
+cf(μ)=ω. Use one representative of every nontrivial complete Boolean
+algebra of cardinality &lt;μ (Definition 6.4). Take the disjoint union
+of the nonzero parts of these complete Boolean algebras, with refinement
+given by their Boolean orders, and adjoin a refinement-isolated root r.
+The root sees every point and each cloud point sees its refinements. Use
+the full modalized-domain model of Definitions 2.1–2.10 and 4.1, with
+constant individual domain ω and literal individual identity. At t use
+all regular-open propositions; at function types use the full underlying
+function sets with the partial equivalence relations of Definition 2.2.
+Quantification uses existing entities at all refinements, as in §2.3.
+Evaluate at r. Interpret any relational signature constants as top; no
+signature verdict is recorded.</p>
+<p><em>A member of the group Modalized domains on possibility frames,
+which supplies this definition with the record’s settings, and the
+arguments marked as shared.</em></p>
 <h2 id="arguments">Arguments</h2>
-<h3 id="holds-mathematical-possibilism.-conjectured.">Holds Mathematical Possibilism. Conjectured.</h3>
-<p><em>Withdrawn 2026-11-26 by OpenAI Codex (GPT-6), prompted by Daniel Kodsi: The ordinal thresholds below give the reverse cardinal bound. The conjecture that the model satisfies revised Mathematical Possibilism (Andrew Bacon and Claude Opus 5.5, 21 October 2026, recorded as a separate conjectured model) is thereby refuted; that record was removed on 1 December 2026.</em></p>
-<p>The lottery represents all complete Boolean algebras of size below μ. To obtain the revised verdict it suffices to prove that the root inexact ordinal carrier has size below μ. Then any carrier of size at least μ contains a subset of size μ, strictly larger than H and power-closed by strong limit and full actual extensions. The strict-propositional-smallness calculation alone does not give the ordinal bound.</p>
-<p><em>Address: <code>modalized-lottery-cloud-universe-constructible#mathematical-possibilism</code>. By OpenAI Codex (GPT-6), prompted by Andrew Bacon, 2026-11-16.</em></p>
-<h3 id="fails-mathematical-possibilism.">Fails Mathematical Possibilism.</h3>
-<p>Rigid check-closures generate a distinct inexact ordinal threshold for each ordinal below μ. Small collapse factors distinguish them, so the root ordinal carrier has at least μ members. Root fullness now supplies a revised-small complete algebra at type t with every nonzero interval of size <span class="math inline">2^\mu</span>, whereas each nonzero proposition has a nonzero subinterval of size below μ. A second witness is the powerset of the root proposition carrier.</p>
-<p><em>Write-up: <a href="singular-lottery-ordinal-thresholds.html">singular-lottery-ordinal-thresholds</a>. Address: <code>modalized-lottery-cloud-universe-constructible#revised-small-unrepresentable</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
-<h3 id="fails-non-contingency-of-the-continuum-hypothesis.">Fails Non-contingency of the Continuum Hypothesis.</h3>
-<p>The family contains <span class="math inline">\mathrm{RO}(\mathrm{Add}(\omega,\omega_2))</span> and <span class="math inline">\mathrm{RO}(\mathrm{Col}(\omega_1,2^{\aleph_0}))</span>, each of cardinality below the strong limit <span class="math inline">\mu</span>. At a point of a component with algebra <span class="math inline">B</span> the model is the full <span class="math inline">B</span>-valued model over <span class="math inline">\omega</span>, whose type hierarchy is that of <span class="math inline">V^B</span>, so a formula about real number structures holds there iff the point forces it. The points of the first component force a real number structure of sets of naturals satisfying <span class="math inline">\neg\mathrm{CH}</span>, those of the second one satisfying CH; the root sees both, so neither disjunct of Non-contingency of CH holds at type <span class="math inline">e\to t</span>.</p>
-<p><em>Address: <code>modalized-lottery-cloud-universe-constructible#ch-contingent</code>. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-29.</em></p>
-<h3 id="holds-axiom-of-infinity-type-t.">Holds Axiom of Infinity (type t).</h3>
-<p>As in <a class="xref" data-xref="modalized-cohen-cloud" data-default="1" href="modalized-cohen-cloud.html">Modalized domains: Cohen cloud</a>’s argument infinity-t, with the <span class="math inline">2^\mu</span> propositions at the root, whose identity there is literal.</p>
-<p><em>Address: <code>modalized-lottery-cloud-universe-constructible#infinity-t</code>. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, checking a proposal made in a survey of filling-in verdicts the same day, 2026-12-03.</em></p>
+<h3 id="holds-mathematical-possibilism.-conjectured.">Holds Mathematical
+Possibilism. Conjectured.</h3>
+<p><em>Withdrawn 2026-11-26 by OpenAI Codex (GPT-6), prompted by Daniel
+Kodsi: The ordinal thresholds below give the reverse cardinal bound. The
+conjecture that the model satisfies revised Mathematical Possibilism
+(Andrew Bacon and Claude Opus 5.5, 21 October 2026, recorded as a
+separate conjectured model) is thereby refuted; that record was removed
+on 1 December 2026.</em></p>
+<p>The lottery represents all complete Boolean algebras of size below μ.
+To obtain the revised verdict it suffices to prove that the root inexact
+ordinal carrier has size below μ. Then any carrier of size at least μ
+contains a subset of size μ, strictly larger than H and power-closed by
+strong limit and full actual extensions. The
+strict-propositional-smallness calculation alone does not give the
+ordinal bound.</p>
+<p><em>Address:
+<code>modalized-lottery-cloud-universe-constructible#mathematical-possibilism</code>.
+By OpenAI Codex (GPT-6), prompted by Andrew Bacon, 2026-11-16.</em></p>
+<h3 id="fails-mathematical-possibilism.">Fails Mathematical
+Possibilism.</h3>
+<p>Rigid check-closures generate a distinct inexact ordinal threshold
+for each ordinal below μ. Small collapse factors distinguish them, so
+the root ordinal carrier has at least μ members. Root fullness now
+supplies a revised-small complete algebra at type t with every nonzero
+interval of size <span class="math inline">2^\mu</span>, whereas each
+nonzero proposition has a nonzero subinterval of size below μ. A second
+witness is the powerset of the root proposition carrier.</p>
+<p><em>Write-up: <a
+href="singular-lottery-ordinal-thresholds.html">singular-lottery-ordinal-thresholds</a>.
+Address:
+<code>modalized-lottery-cloud-universe-constructible#revised-small-unrepresentable</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<h3 id="fails-non-contingency-of-the-continuum-hypothesis.">Fails
+Non-contingency of the Continuum Hypothesis.</h3>
+<p>The family contains <span
+class="math inline">\mathrm{RO}(\mathrm{Add}(\omega,\omega_2))</span>
+and <span
+class="math inline">\mathrm{RO}(\mathrm{Col}(\omega_1,2^{\aleph_0}))</span>,
+each of cardinality below the strong limit <span
+class="math inline">\mu</span>. At a point of a component with algebra
+<span class="math inline">B</span> the model is the full <span
+class="math inline">B</span>-valued model over <span
+class="math inline">\omega</span>, whose type hierarchy is that of <span
+class="math inline">V^B</span>, so a formula about real number
+structures holds there iff the point forces it. The points of the first
+component force a real number structure of sets of naturals satisfying
+<span class="math inline">\neg\mathrm{CH}</span>, those of the second
+one satisfying CH; the root sees both, so neither disjunct of
+Non-contingency of CH holds at type <span class="math inline">e\to
+t</span>.</p>
+<p><em>Address:
+<code>modalized-lottery-cloud-universe-constructible#ch-contingent</code>.
+By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for
+cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic),
+prompted by Cian Dorr, 2026-10-29.</em></p>
+<h3 id="holds-axiom-of-infinity-type-t.">Holds Axiom of Infinity (type
+t).</h3>
+<p>As in
+<a class="xref" data-xref="modalized-cohen-cloud" data-default="1" href="modalized-cohen-cloud.html">Modalized
+domains: Cohen cloud</a>’s argument infinity-t, with the <span
+class="math inline">2^\mu</span> propositions at the root, whose
+identity there is literal.</p>
+<p><em>Address:
+<code>modalized-lottery-cloud-universe-constructible#infinity-t</code>.
+By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, checking a
+proposal made in a survey of filling-in verdicts the same day,
+2026-12-03.</em></p>
 <h3 id="holds-relational-choice.">Holds Relational Choice.</h3>
-<p>At the root <span class="math inline">r</span>, quantifiers range over the entities existing at <span class="math inline">r</span> and identity is <span class="math inline">\sim_r</span> (Lemma 2.13), and every set of tuples of such entities closed under <span class="math inline">\sim_r</span> is the extension at <span class="math inline">r</span> of a relation existing at <span class="math inline">r</span> (Lemma 6.7: the relation with value <span class="math inline">\{r\}</span> on the tuples in the set and <span class="math inline">\emptyset</span> elsewhere, which respects identity at every cloud point because it is empty there). Given a relation <span class="math inline">U</span> serial at <span class="math inline">r</span>, choose in the metatheory, for each <span class="math inline">\sim_r</span>-class of inputs, one <span class="math inline">\sim_r</span>-class of outputs to which its members bear <span class="math inline">U</span> at <span class="math inline">r</span>. The set of pairs from chosen classes is closed under <span class="math inline">\sim_r</span>, so it is the extension at <span class="math inline">r</span> of some <span class="math inline">S</span> existing at <span class="math inline">r</span>; <span class="math inline">S</span> is functional at <span class="math inline">r</span> and its pairs bear <span class="math inline">U</span>. This holds whatever the output type, <span class="math inline">e</span> included.</p>
-<p><em>Source: Modalized Domains on Possibility Frames, Lemma 6.7, p. 31 (numbered so in the draft of 23 October 2026). <a href="https://andrew-bacon.github.io/techdoc/modalized-domains.pdf">Paper</a> From the group </em>Modalized domains on possibility frames<em>, shared argument <code>modalized-atomless-cloud#relational-choice</code>. By GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 25 October 2026; checked and recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-28.</em></p>
-<h3 id="holds-self-atomicity.-fails-self-atoms-are-atoms-type-t.">Holds □Self-Atomicity. Fails Self-atoms are atoms (type t).</h3>
-<p>At a cloud point <span class="math inline">t</span> every proposition is identical to <span class="math inline">\top</span> or to <span class="math inline">\bot</span> (Remark 4.6(iv)), and Atom <span class="math inline">q</span> holds at <span class="math inline">t</span> exactly when <span class="math inline">q</span> holds at <span class="math inline">t</span>: if <span class="math inline">t\in q</span>, then at every refinement <span class="math inline">t^{\prime}</span> a <span class="math inline">z\le q</span> is distinct from <span class="math inline">q</span> there iff <span class="math inline">z</span> is bottom there; if <span class="math inline">t\notin q</span>, some refinement has <span class="math inline">q=\bot</span>, where Atom <span class="math inline">q</span> fails, and holding persists. So a proposition not containing the root is a self-atom at the root whenever it is nonzero, and <span class="math inline">\{r\}</span> is an atom; every possible proposition has one of these below it, and Self-Atomicity (type t) holds at the root. At relational types, a possible <span class="math inline">X</span> at any point has, by no new entities (Lemma 4.3), an actual tuple <span class="math inline">\bar x</span> with <span class="math inline">X\bar x</span> possible; <span class="math inline">Y:=\lambda\bar y\, .\,\bar y=\bar x\land X\bar x</span> lies below <span class="math inline">X</span>, is possible, and has at most one instance at every point, which at a cloud point where it is instantiated makes it an atom there (its parts are <span class="math inline">\{\bar x\}</span> cut down by propositions, and such a part differs from <span class="math inline">Y</span> at a refinement exactly when it is bottom there); so <span class="math inline">Y</span> is a self-atom. At cloud points every possible <span class="math inline">X</span> likewise has such a <span class="math inline">Y</span> below it, so Self-Atomicity holds at every point and every type. Self-atoms are atoms (type t) fails at the root: the set of points of an atomless component is a self-atom, and by Theorem 4.4(d) no atom lies below it.</p>
-<p><em>From the group </em>Modalized domains on possibility frames<em>, shared argument <code>modalized-atomless-cloud#self-atoms</code>. By Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 25 October 2026.</em></p>
+<p>At the root <span class="math inline">r</span>, quantifiers range
+over the entities existing at <span class="math inline">r</span> and
+identity is <span class="math inline">\sim_r</span> (Lemma 2.13), and
+every set of tuples of such entities closed under <span
+class="math inline">\sim_r</span> is the extension at <span
+class="math inline">r</span> of a relation existing at <span
+class="math inline">r</span> (Lemma 6.7: the relation with value <span
+class="math inline">\{r\}</span> on the tuples in the set and <span
+class="math inline">\emptyset</span> elsewhere, which respects identity
+at every cloud point because it is empty there). Given a relation <span
+class="math inline">U</span> serial at <span
+class="math inline">r</span>, choose in the metatheory, for each <span
+class="math inline">\sim_r</span>-class of inputs, one <span
+class="math inline">\sim_r</span>-class of outputs to which its members
+bear <span class="math inline">U</span> at <span
+class="math inline">r</span>. The set of pairs from chosen classes is
+closed under <span class="math inline">\sim_r</span>, so it is the
+extension at <span class="math inline">r</span> of some <span
+class="math inline">S</span> existing at <span
+class="math inline">r</span>; <span class="math inline">S</span> is
+functional at <span class="math inline">r</span> and its pairs bear
+<span class="math inline">U</span>. This holds whatever the output type,
+<span class="math inline">e</span> included.</p>
+<p><em>Source: Modalized Domains on Possibility Frames, Lemma 6.7, p. 31
+(numbered so in the draft of 23 October 2026). <a
+href="https://andrew-bacon.github.io/techdoc/modalized-domains.pdf">Paper</a>
+From the group </em>Modalized domains on possibility frames<em>, shared
+argument <code>modalized-atomless-cloud#relational-choice</code>. By
+GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 25 October 2026; checked
+and recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr,
+2026-10-28.</em></p>
+<h3 id="holds-self-atomicity.-fails-self-atoms-are-atoms-type-t.">Holds
+□Self-Atomicity. Fails Self-atoms are atoms (type t).</h3>
+<p>At a cloud point <span class="math inline">t</span> every proposition
+is identical to <span class="math inline">\top</span> or to <span
+class="math inline">\bot</span> (Remark 4.6(iv)), and Atom <span
+class="math inline">q</span> holds at <span class="math inline">t</span>
+exactly when <span class="math inline">q</span> holds at <span
+class="math inline">t</span>: if <span class="math inline">t\in
+q</span>, then at every refinement <span
+class="math inline">t^{\prime}</span> a <span class="math inline">z\le
+q</span> is distinct from <span class="math inline">q</span> there iff
+<span class="math inline">z</span> is bottom there; if <span
+class="math inline">t\notin q</span>, some refinement has <span
+class="math inline">q=\bot</span>, where Atom <span
+class="math inline">q</span> fails, and holding persists. So a
+proposition not containing the root is a self-atom at the root whenever
+it is nonzero, and <span class="math inline">\{r\}</span> is an atom;
+every possible proposition has one of these below it, and Self-Atomicity
+(type t) holds at the root. At relational types, a possible <span
+class="math inline">X</span> at any point has, by no new entities (Lemma
+4.3), an actual tuple <span class="math inline">\bar x</span> with <span
+class="math inline">X\bar x</span> possible; <span
+class="math inline">Y:=\lambda\bar y\, .\,\bar y=\bar x\land X\bar
+x</span> lies below <span class="math inline">X</span>, is possible, and
+has at most one instance at every point, which at a cloud point where it
+is instantiated makes it an atom there (its parts are <span
+class="math inline">\{\bar x\}</span> cut down by propositions, and such
+a part differs from <span class="math inline">Y</span> at a refinement
+exactly when it is bottom there); so <span class="math inline">Y</span>
+is a self-atom. At cloud points every possible <span
+class="math inline">X</span> likewise has such a <span
+class="math inline">Y</span> below it, so Self-Atomicity holds at every
+point and every type. Self-atoms are atoms (type t) fails at the root:
+the set of points of an atomless component is a self-atom, and by
+Theorem 4.4(d) no atom lies below it.</p>
+<p><em>From the group </em>Modalized domains on possibility frames<em>,
+shared argument <code>modalized-atomless-cloud#self-atoms</code>. By
+Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 25 October
+2026.</em></p>
 <h3 id="holds-rigid-comprehension.">Holds □Rigid Comprehension.</h3>
-<p>The frame is a world–cloud frame. At transparent cloud points every relation is rigid. At the isolated root, the check-closure of an actual extension is a coextensive rigid relation (Definition 3.11 and Theorem 3.12). Thus RC holds at every point, and each boxed instance is valid.</p>
-<p><em>Source: Modalized Domains on Possibility Frames, Theorem 3.12, pp. 17–18; Theorem 4.4(b), p. 21. <a href="https://andrew-bacon.github.io/techdoc/modalized-domains.pdf">Paper</a> From the group </em>Modalized domains on possibility frames<em>, shared argument <code>modalized-atomless-cloud#rigid-comprehension</code>. By Andrew Bacon and Claude Opus 5.5 (Anthropic), 2026-10-21.</em></p>
+<p>The frame is a world–cloud frame. At transparent cloud points every
+relation is rigid. At the isolated root, the check-closure of an actual
+extension is a coextensive rigid relation (Definition 3.11 and Theorem
+3.12). Thus RC holds at every point, and each boxed instance is
+valid.</p>
+<p><em>Source: Modalized Domains on Possibility Frames, Theorem 3.12,
+pp. 17–18; Theorem 4.4(b), p. 21. <a
+href="https://andrew-bacon.github.io/techdoc/modalized-domains.pdf">Paper</a>
+From the group </em>Modalized domains on possibility frames<em>, shared
+argument <code>modalized-atomless-cloud#rigid-comprehension</code>. By
+Andrew Bacon and Claude Opus 5.5 (Anthropic), 2026-10-21.</em></p>
 <h3 id="holds-intensional-choice.">Holds □Intensional Choice.</h3>
-<p>Theorem 3.14 selects witnesses on a maximal antichain of decided cloud pieces and mixes their identity profiles. At a world, choose one actual witness; the world part and the cloud mixture together form a necessarily uniquely instantiated subrelation of the given necessarily instantiated relation. Hence IC and its necessitation are valid. The proof uses ZFC.</p>
-<p><em>Source: Modalized Domains on Possibility Frames, Theorem 3.14, pp. 18–19; Theorem 4.4(b), p. 21. <a href="https://andrew-bacon.github.io/techdoc/modalized-domains.pdf">Paper</a> From the group </em>Modalized domains on possibility frames<em>, shared argument <code>modalized-atomless-cloud#intensional-choice</code>. By Andrew Bacon and Claude Opus 5.5 (Anthropic), 2026-10-21.</em></p>
+<p>Theorem 3.14 selects witnesses on a maximal antichain of decided
+cloud pieces and mixes their identity profiles. At a world, choose one
+actual witness; the world part and the cloud mixture together form a
+necessarily uniquely instantiated subrelation of the given necessarily
+instantiated relation. Hence IC and its necessitation are valid. The
+proof uses ZFC.</p>
+<p><em>Source: Modalized Domains on Possibility Frames, Theorem 3.14,
+pp. 18–19; Theorem 4.4(b), p. 21. <a
+href="https://andrew-bacon.github.io/techdoc/modalized-domains.pdf">Paper</a>
+From the group </em>Modalized domains on possibility frames<em>, shared
+argument <code>modalized-atomless-cloud#intensional-choice</code>. By
+Andrew Bacon and Claude Opus 5.5 (Anthropic), 2026-10-21.</em></p>
 <h3 id="holds-bf.">Holds □BF.</h3>
-<p>Lemma 4.3 proves no new entities at any type: at a cloud point x a relation can be cut down to the regular-open closure of the principal downset of x, yielding an entity existing at the root and identical to the original at x. Proposition 3.16 therefore gives BF and □BF at every type. This uses the paper’s variable-domain quantifiers, not a fixed-domain meet calculation.</p>
-<p><em>Source: Modalized Domains on Possibility Frames, Lemma 4.3 and Theorem 4.4(b), pp. 20–21. <a href="https://andrew-bacon.github.io/techdoc/modalized-domains.pdf">Paper</a> From the group </em>Modalized domains on possibility frames<em>, shared argument <code>modalized-atomless-cloud#barcan</code>. By Andrew Bacon and Claude Opus 5.5 (Anthropic), 2026-10-21.</em></p>
+<p>Lemma 4.3 proves no new entities at any type: at a cloud point x a
+relation can be cut down to the regular-open closure of the principal
+downset of x, yielding an entity existing at the root and identical to
+the original at x. Proposition 3.16 therefore gives BF and □BF at every
+type. This uses the paper’s variable-domain quantifiers, not a
+fixed-domain meet calculation.</p>
+<p><em>Source: Modalized Domains on Possibility Frames, Lemma 4.3 and
+Theorem 4.4(b), pp. 20–21. <a
+href="https://andrew-bacon.github.io/techdoc/modalized-domains.pdf">Paper</a>
+From the group </em>Modalized domains on possibility frames<em>, shared
+argument <code>modalized-atomless-cloud#barcan</code>. By Andrew Bacon
+and Claude Opus 5.5 (Anthropic), 2026-10-21.</em></p>
 <h3 id="fails-atomicity-type-t.">Fails Atomicity (type t).</h3>
-<p>The component proposition for an atomless factor is nonzero. At the root, propositional identity is literal and entailment is inclusion, so its lower interval is the atomless factor algebra. It therefore has no propositional atom below it.</p>
-<p><em>Source: Modalized Domains on Possibility Frames, Theorem 4.4(d), p. 21. <a href="https://andrew-bacon.github.io/techdoc/modalized-domains.pdf">Paper</a> From the group </em>Modalized domains on possibility frames<em>, shared argument <code>modalized-atomless-cloud#non-atomicity</code>. By Andrew Bacon and Claude Opus 5.5 (Anthropic), 2026-10-21.</em></p>
+<p>The component proposition for an atomless factor is nonzero. At the
+root, propositional identity is literal and entailment is inclusion, so
+its lower interval is the atomless factor algebra. It therefore has no
+propositional atom below it.</p>
+<p><em>Source: Modalized Domains on Possibility Frames, Theorem 4.4(d),
+p. 21. <a
+href="https://andrew-bacon.github.io/techdoc/modalized-domains.pdf">Paper</a>
+From the group </em>Modalized domains on possibility frames<em>, shared
+argument <code>modalized-atomless-cloud#non-atomicity</code>. By Andrew
+Bacon and Claude Opus 5.5 (Anthropic), 2026-10-21.</em></p>
 <h3 id="fails-nd-type-t.">Fails ND (type t).</h3>
-<p>The top proposition S and the cloud S minus {r} are distinct at the root, but identical at every cloud point. They witness failure of ND at type t.</p>
-<p><em>Source: Modalized Domains on Possibility Frames, Theorem 4.4(c), p. 21. <a href="https://andrew-bacon.github.io/techdoc/modalized-domains.pdf">Paper</a> From the group </em>Modalized domains on possibility frames<em>, shared argument <code>modalized-atomless-cloud#distinctness</code>. By Andrew Bacon and Claude Opus 5.5 (Anthropic), 2026-10-21.</em></p>
-<h3 id="holds-axiom-of-infinity-type-e.">Holds Axiom of Infinity (type e).</h3>
-<p>At the root identity of individuals is literal and every <span class="math inline">\sim_r</span>-closed set of tuples is the root extension of a relation existing there (Lemma 6.7). So the property of cardinalities false at the root of every property with an infinite root extension exists at the root; it holds of <span class="math inline">\mathbf 0_e</span> and is closed under successor, so contains every finite cardinality, none of which holds of <span class="math inline">\lambda u\,.\,\top</span>, whose root extension is <span class="math inline">\omega</span>.</p>
-<p><em>From the group </em>Modalized domains on possibility frames<em>, shared argument <code>modalized-atomless-cloud#axiom-of-infinity-e</code>. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-29.</em></p>
-<h3 id="holds-truths-are-nd-necessary.">Holds □Truths are ND-necessary.</h3>
-<p>At the root, <span class="math inline">\{r\}</span> is a true proposition (Proposition 1.12) possible only at <span class="math inline">r</span>, which no cloud point sees, so every truth <span class="math inline">p</span> has <span class="math inline">\Box(\Diamond\{r\}\to p)</span>. At a cloud point the box is idle (Lemma 3.9(c)), so with <span class="math inline">q:=\top</span> the condition is <span class="math inline">p</span> itself.</p>
-<p><em>From the group </em>Modalized domains on possibility frames<em>, shared argument <code>modalized-atomless-cloud#truth-implies-nd-necessity</code>. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-29.</em></p>
-<h3 id="fails-rigid-rigidity-rigid-power.">Fails Rigid Rigidity, Rigid Power.</h3>
-<p>Each member has the Cohen algebra as a component (the lottery’s family includes it, of cardinality <span class="math inline">2^{\aleph_0}&lt;\mu</span>). At type <span class="math inline">e\to t</span> let <span class="math inline">c</span> send <span class="math inline">n</span> to the Cohen bit <span class="math inline">\{p:p(n)=1\}</span> on that component and to <span class="math inline">\varnothing</span> elsewhere; it is rigid at every Cohen point (Lemma 3.10). A relation rigid at the root with root extension <span class="math inline">D</span> agrees on the Cohen component with the check-closure <span class="math inline">\check D</span> (persistence, and inextensibility against <span class="math inline">\check D</span>), which decides every <span class="math inline">n</span>; so its identity with <span class="math inline">c</span> holds at no Cohen point. If <span class="math inline">\lambda X\,.\,\operatorname{Rigid}(X)</span> were rigid at the root, inextensibility against the check-closure of its root extension would make it entail, at every Cohen point, a join of such identities, none containing a Cohen point; but it holds of <span class="math inline">c</span> on the whole Cohen component. The same refutes Rigid Power at <span class="math inline">\lambda x\,.\,\top</span>.</p>
-<p><em>From the group </em>Modalized domains on possibility frames<em>, shared argument <code>modalized-atomless-cloud#rigid-rigidity</code>. It requires that The family contains the Cohen algebra <span class="math inline">\mathrm{RO}(\mathrm{Fn}(\omega,2))</span>. Here: The family contains the Cohen algebra, of cardinality <span class="math inline">2^{\aleph_0}&lt;\mu</span>. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-29.</em></p>
-<h3 id="fails-axiom-of-infinity-type-t.">Fails □Axiom of Infinity (type t).</h3>
-<p>At a cloud point every proposition is identical to <span class="math inline">\top</span> or to <span class="math inline">\bot</span> (Remark 4.6(iv), as in self-atoms), so no three propositions are pairwise distinct there, and the Infinity schema at type <span class="math inline">t</span> fails; so does the Axiom of Infinity at type <span class="math inline">t</span>, which implies it in C (axiom-of-infinity-t-implies-infinity-t), the model being a model of C (Theorem 4.4). The root sees every cloud point, so the boxed Axiom fails at the root.</p>
-<p><em>From the group </em>Modalized domains on possibility frames<em>, shared argument <code>modalized-atomless-cloud#necessary-axiom-of-infinity-t</code>. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-31.</em></p>
-<h3 id="fails-potential-infinity-type-t.">Fails □Potential Infinity (type t).</h3>
-<p>At a cloud point every proposition is identical to <span class="math inline">\top</span> or to <span class="math inline">\bot</span> (Remark 4.6(iv), as in self-atoms), and a cloud point sees only cloud points. So at no point that a cloud point sees are three propositions pairwise distinct, and the numeral <span class="math inline">\operatorname{Suc}_t\operatorname{Suc}_t\operatorname{Suc}_t\mathbf 0_t</span>, a finite cardinality, holds there of no property of propositions: Potential Infinity (type <span class="math inline">t</span>) fails at every cloud point, the model being a model of C (Theorem 4.4). The root sees every cloud point, so its necessitation fails at the root.</p>
-<p><em>From the group </em>Modalized domains on possibility frames<em>, shared argument <code>modalized-atomless-cloud#necessary-potential-infinity-t</code>. By Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell, 2026-11-24.</em></p>
+<p>The top proposition S and the cloud S minus {r} are distinct at the
+root, but identical at every cloud point. They witness failure of ND at
+type t.</p>
+<p><em>Source: Modalized Domains on Possibility Frames, Theorem 4.4(c),
+p. 21. <a
+href="https://andrew-bacon.github.io/techdoc/modalized-domains.pdf">Paper</a>
+From the group </em>Modalized domains on possibility frames<em>, shared
+argument <code>modalized-atomless-cloud#distinctness</code>. By Andrew
+Bacon and Claude Opus 5.5 (Anthropic), 2026-10-21.</em></p>
+<h3 id="holds-axiom-of-infinity-type-e.">Holds Axiom of Infinity (type
+e).</h3>
+<p>At the root identity of individuals is literal and every <span
+class="math inline">\sim_r</span>-closed set of tuples is the root
+extension of a relation existing there (Lemma 6.7). So the property of
+cardinalities false at the root of every property with an infinite root
+extension exists at the root; it holds of <span
+class="math inline">\mathbf 0_e</span> and is closed under successor, so
+contains every finite cardinality, none of which holds of <span
+class="math inline">\lambda u\,.\,\top</span>, whose root extension is
+<span class="math inline">\omega</span>.</p>
+<p><em>From the group </em>Modalized domains on possibility frames<em>,
+shared argument
+<code>modalized-atomless-cloud#axiom-of-infinity-e</code>. By Claude
+Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply
+settled verdicts; checked by Claude Opus 5.5 (Anthropic), prompted by
+Cian Dorr, 2026-10-29.</em></p>
+<h3 id="holds-truths-are-nd-necessary.">Holds □Truths are
+ND-necessary.</h3>
+<p>At the root, <span class="math inline">\{r\}</span> is a true
+proposition (Proposition 1.12) possible only at <span
+class="math inline">r</span>, which no cloud point sees, so every truth
+<span class="math inline">p</span> has <span
+class="math inline">\Box(\Diamond\{r\}\to p)</span>. At a cloud point
+the box is idle (Lemma 3.9(c)), so with <span
+class="math inline">q:=\top</span> the condition is <span
+class="math inline">p</span> itself.</p>
+<p><em>From the group </em>Modalized domains on possibility frames<em>,
+shared argument
+<code>modalized-atomless-cloud#truth-implies-nd-necessity</code>. By
+Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for
+cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic),
+prompted by Cian Dorr, 2026-10-29.</em></p>
+<h3 id="fails-rigid-rigidity-rigid-power.">Fails Rigid Rigidity, Rigid
+Power.</h3>
+<p>Each member has the Cohen algebra as a component (the lottery’s
+family includes it, of cardinality <span
+class="math inline">2^{\aleph_0}&lt;\mu</span>). At type <span
+class="math inline">e\to t</span> let <span class="math inline">c</span>
+send <span class="math inline">n</span> to the Cohen bit <span
+class="math inline">\{p:p(n)=1\}</span> on that component and to <span
+class="math inline">\varnothing</span> elsewhere; it is rigid at every
+Cohen point (Lemma 3.10). A relation rigid at the root with root
+extension <span class="math inline">D</span> agrees on the Cohen
+component with the check-closure <span class="math inline">\check
+D</span> (persistence, and inextensibility against <span
+class="math inline">\check D</span>), which decides every <span
+class="math inline">n</span>; so its identity with <span
+class="math inline">c</span> holds at no Cohen point. If <span
+class="math inline">\lambda X\,.\,\operatorname{Rigid}(X)</span> were
+rigid at the root, inextensibility against the check-closure of its root
+extension would make it entail, at every Cohen point, a join of such
+identities, none containing a Cohen point; but it holds of <span
+class="math inline">c</span> on the whole Cohen component. The same
+refutes Rigid Power at <span class="math inline">\lambda
+x\,.\,\top</span>.</p>
+<p><em>From the group </em>Modalized domains on possibility frames<em>,
+shared argument <code>modalized-atomless-cloud#rigid-rigidity</code>. It
+requires that The family contains the Cohen algebra <span
+class="math inline">\mathrm{RO}(\mathrm{Fn}(\omega,2))</span>. Here: The
+family contains the Cohen algebra, of cardinality <span
+class="math inline">2^{\aleph_0}&lt;\mu</span>. By Claude Opus 5.5
+(Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled
+verdicts; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr,
+2026-10-29.</em></p>
+<h3 id="fails-axiom-of-infinity-type-t.">Fails □Axiom of Infinity (type
+t).</h3>
+<p>At a cloud point every proposition is identical to <span
+class="math inline">\top</span> or to <span
+class="math inline">\bot</span> (Remark 4.6(iv), as in self-atoms), so
+no three propositions are pairwise distinct there, and the Infinity
+schema at type <span class="math inline">t</span> fails; so does the
+Axiom of Infinity at type <span class="math inline">t</span>, which
+implies it in C (axiom-of-infinity-t-implies-infinity-t), the model
+being a model of C (Theorem 4.4). The root sees every cloud point, so
+the boxed Axiom fails at the root.</p>
+<p><em>From the group </em>Modalized domains on possibility frames<em>,
+shared argument
+<code>modalized-atomless-cloud#necessary-axiom-of-infinity-t</code>. By
+Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-31.</em></p>
+<h3 id="fails-potential-infinity-type-t.">Fails □Potential Infinity
+(type t).</h3>
+<p>At a cloud point every proposition is identical to <span
+class="math inline">\top</span> or to <span
+class="math inline">\bot</span> (Remark 4.6(iv), as in self-atoms), and
+a cloud point sees only cloud points. So at no point that a cloud point
+sees are three propositions pairwise distinct, and the numeral <span
+class="math inline">\operatorname{Suc}_t\operatorname{Suc}_t\operatorname{Suc}_t\mathbf
+0_t</span>, a finite cardinality, holds there of no property of
+propositions: Potential Infinity (type <span
+class="math inline">t</span>) fails at every cloud point, the model
+being a model of C (Theorem 4.4). The root sees every cloud point, so
+its necessitation fails at the root.</p>
+<p><em>From the group </em>Modalized domains on possibility frames<em>,
+shared argument
+<code>modalized-atomless-cloud#necessary-potential-infinity-t</code>. By
+Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell,
+2026-11-24.</em></p>
 <h3 id="fails-b-for-pure-sentences.">Fails B for pure sentences.</h3>
-<p>Extensionality at <span class="math inline">t</span> fails at the root (Theorem 4.4(c)) and holds at every cloud point (Remark 4.6(iv)), which sees only cloud points; so its negation is true at the root and not possible at any cloud point.</p>
-<p><em>From the group </em>Modalized domains on possibility frames<em>, shared argument <code>modalized-atomless-cloud#pure-b</code>. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-29.</em></p>
-<h3 id="fails-analytic-necessitism-second-order-analytic-necessitism.">Fails Analytic Necessitism, Second-Order Analytic Necessitism.</h3>
-<p>The atomless factor has a countable disjoint family of nonzero elements, whose joins give at least continuum many root propositions. All actual extensions on their identity classes are available at the root. At type <span class="math inline">t</span> these present the usual numbers, reals, successor and membership, giving an actual real number structure. At every cloud point propositions are internally limited to top and bottom (Remark 4.6(iv)), so no real number structure of this type exists there. Hence none is necessarily a real number structure. This refutes both principles.</p>
-<p><em>Write-up: <a href="modalized-cloud-analysis.html">modalized-cloud-analysis</a>. From the group </em>Modalized domains on possibility frames<em>, shared argument <code>modalized-atomless-cloud#analytic-necessitism-finite-cloud-propositions</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, independently checked by a second GPT-6 agent, 2026-11-26.</em></p>
+<p>Extensionality at <span class="math inline">t</span> fails at the
+root (Theorem 4.4(c)) and holds at every cloud point (Remark 4.6(iv)),
+which sees only cloud points; so its negation is true at the root and
+not possible at any cloud point.</p>
+<p><em>From the group </em>Modalized domains on possibility frames<em>,
+shared argument <code>modalized-atomless-cloud#pure-b</code>. By Claude
+Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply
+settled verdicts; checked by Claude Opus 5.5 (Anthropic), prompted by
+Cian Dorr, 2026-10-29.</em></p>
+<h3
+id="fails-analytic-necessitism-second-order-analytic-necessitism.">Fails
+Analytic Necessitism, Second-Order Analytic Necessitism.</h3>
+<p>The atomless factor has a countable disjoint family of nonzero
+elements, whose joins give at least continuum many root propositions.
+All actual extensions on their identity classes are available at the
+root. At type <span class="math inline">t</span> these present the usual
+numbers, reals, successor and membership, giving an actual real number
+structure. At every cloud point propositions are internally limited to
+top and bottom (Remark 4.6(iv)), so no real number structure of this
+type exists there. Hence none is necessarily a real number structure.
+This refutes both principles.</p>
+<p><em>Write-up: <a
+href="modalized-cloud-analysis.html">modalized-cloud-analysis</a>. From
+the group </em>Modalized domains on possibility frames<em>, shared
+argument
+<code>modalized-atomless-cloud#analytic-necessitism-finite-cloud-propositions</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, independently checked
+by a second GPT-6 agent, 2026-11-26.</em></p>
 <h3 id="fails-necessity-of-analysis.">Fails Necessity of Analysis.</h3>
-<p>The Cohen algebra occurs as a factor (in the lottery it has size below the strong limit <span class="math inline">\mu</span>). The parameter-free analytical sentence that every real is constructible holds at the isolated root built in <span class="math inline">L</span>. The Cohen factor forces a nonconstructible real. At type <span class="math inline">et</span> there is a real number structure at the root and a forced one in that factor, so neither necessity disjunct holds. In an arbitrary ground universe the verdict depends on its analytical theory.</p>
-<p><em>Write-up: <a href="modalized-cloud-analysis.html">modalized-cloud-analysis</a>. From the group </em>Modalized domains on possibility frames<em>, shared argument <code>modalized-atomless-cloud#necessity-of-analysis-constructible</code>. It requires that The family contains the Cohen algebra <span class="math inline">\mathrm{RO}(\mathrm{Fn}(\omega,2))</span>. Here: The family contains the Cohen algebra, of cardinality <span class="math inline">2^{\aleph_0}&lt;\mu</span>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, independently checked by a second GPT-6 agent, 2026-11-26.</em></p>
-<p><em>Revised 2026-12-01 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr:</em> Merged from the members’ own arguments of the same id, whose texts differed only in their first sentence (“Its one factor is the Cohen algebra.” for modalized-cohen-cloud; “The Cohen algebra has size below the strong limit <span class="math inline">\mu</span> and occurs as a factor.” for modalized-lottery-cloud).</p>
-<p><em>Revised 2026-12-02 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr:</em> Now also applies to the variant of modalized-cohen-idempotent-sum built in <span class="math inline">L</span>: its Cohen component is the full modalized-domain model on the Cohen algebra, and its refinement-isolated root has every <span class="math inline">\sim_r</span>-closed set of root tuples as a root extension (its argument infinity), so the same two real number structures exist and the same sentence separates them. Text unchanged.</p>
+<p>The Cohen algebra occurs as a factor (in the lottery it has size
+below the strong limit <span class="math inline">\mu</span>). The
+parameter-free analytical sentence that every real is constructible
+holds at the isolated root built in <span class="math inline">L</span>.
+The Cohen factor forces a nonconstructible real. At type <span
+class="math inline">et</span> there is a real number structure at the
+root and a forced one in that factor, so neither necessity disjunct
+holds. In an arbitrary ground universe the verdict depends on its
+analytical theory.</p>
+<p><em>Write-up: <a
+href="modalized-cloud-analysis.html">modalized-cloud-analysis</a>. From
+the group </em>Modalized domains on possibility frames<em>, shared
+argument
+<code>modalized-atomless-cloud#necessity-of-analysis-constructible</code>.
+It requires that The family contains the Cohen algebra <span
+class="math inline">\mathrm{RO}(\mathrm{Fn}(\omega,2))</span>. Here: The
+family contains the Cohen algebra, of cardinality <span
+class="math inline">2^{\aleph_0}&lt;\mu</span>. By OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi, independently checked by a second GPT-6 agent,
+2026-11-26.</em></p>
+<p><em>Revised 2026-12-01 by Claude Opus 5.5 (Anthropic), prompted by
+Cian Dorr:</em> Merged from the members’ own arguments of the same id,
+whose texts differed only in their first sentence (“Its one factor is
+the Cohen algebra.” for modalized-cohen-cloud; “The Cohen algebra has
+size below the strong limit <span class="math inline">\mu</span> and
+occurs as a factor.” for modalized-lottery-cloud).</p>
+<p><em>Revised 2026-12-02 by Claude Opus 5.5 (Anthropic), prompted by
+Cian Dorr:</em> Now also applies to the variant of
+modalized-cohen-idempotent-sum built in <span
+class="math inline">L</span>: its Cohen component is the full
+modalized-domain model on the Cohen algebra, and its refinement-isolated
+root has every <span class="math inline">\sim_r</span>-closed set of
+root tuples as a root extension (its argument infinity), so the same two
+real number structures exist and the same sentence separates them. Text
+unchanged.</p>
 <h2 id="notes">Notes</h2>
-<p>There are 2^μ propositions at the root and 2^ℵ₀ rigid properties of individuals up to root identity. Choosing μ above any prescribed cardinal gives the unbounded-size assertion of Corollary 6.9. The original source uses strict propositional smallness. This model implements the paper’s full modalized-domain semantics. Bacon’s handout of 19 October 2026 presents the same frame, proposition algebra and individuals with constant domains, the functions self-related at every point, and quantifiers as meets and joins over them; it was recorded until 23 October 2026 as the separate model lottery-algebra-actual-point, with the same verdicts, and was folded into this record by Zachary Goodsell’s decision. The two are believed elementarily equivalent, since the handout’s domains are the root-existing entities of this model, every entity existing at a cloud point is identical there to a root-existing one (Lemma 4.3), and both models’ root-existing relations are, up to identity, the pairs of an actual extension and an extensional cloud profile, so every formula denotes the same proposition in both (argument by Claude Fable 5.1, prompted by Zachary Goodsell, 23 October 2026, not independently checked).</p>
+<p>There are 2^μ propositions at the root and 2^ℵ₀ rigid properties of
+individuals up to root identity. Choosing μ above any prescribed
+cardinal gives the unbounded-size assertion of Corollary 6.9. The
+original source uses strict propositional smallness. This model
+implements the paper’s full modalized-domain semantics. Bacon’s handout
+of 19 October 2026 presents the same frame, proposition algebra and
+individuals with constant domains, the functions self-related at every
+point, and quantifiers as meets and joins over them; it was recorded
+until 23 October 2026 as the separate model
+lottery-algebra-actual-point, with the same verdicts, and was folded
+into this record by Zachary Goodsell’s decision. The two are believed
+elementarily equivalent, since the handout’s domains are the
+root-existing entities of this model, every entity existing at a cloud
+point is identical there to a root-existing one (Lemma 4.3), and both
+models’ root-existing relations are, up to identity, the pairs of an
+actual extension and an extensional cloud profile, so every formula
+denotes the same proposition in both (argument by Claude Fable 5.1,
+prompted by Zachary Goodsell, 23 October 2026, not independently
+checked).</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><strong>Modalized Domains (2026)</strong> — Andrew Bacon and Claude Opus 5.5 (Anthropic), Modalized Domains on Possibility Frames, draft of 20 October 2026, Theorem C; Theorem 6.8 and Corollary 6.9, p. 29.</li>
-<li><strong>Large models handout</strong> — Andrew Bacon, Arbitrarily Large Models of Classicism with □Rigid Comprehension, Intensional Choice and Mathematical Possibilism, handout supplied 19 October 2026, §§2–8, the same frame and proposition algebra with constant domains, recorded until 23 October 2026 as lottery-algebra-actual-point.</li>
+<li><strong>Modalized Domains (2026)</strong> — Andrew Bacon and Claude
+Opus 5.5 (Anthropic), Modalized Domains on Possibility Frames, draft of
+20 October 2026, Theorem C; Theorem 6.8 and Corollary 6.9, p. 29.</li>
+<li><strong>Large models handout</strong> — Andrew Bacon, Arbitrarily
+Large Models of Classicism with □Rigid Comprehension, Intensional Choice
+and Mathematical Possibilism, handout supplied 19 October 2026, §§2–8,
+the same frame and proposition algebra with constant domains, recorded
+until 23 October 2026 as lottery-algebra-actual-point.</li>
 </ul>
 <p class="cert">
-Record: <code>topics/classicism/models/modalized-lottery-cloud.yaml</code>
+Record:
+<code>topics/classicism/models/modalized-lottery-cloud.yaml</code>
 </p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Proof: <a href="https://andrew-bacon.github.io/techdoc/modalized-domains.pdf">Modalized Domains on Possibility Frames</a>.</strong> Andrew Bacon and Claude Opus 5.5 (Anthropic), Modalized Domains on Possibility Frames, draft of 20 October 2026. — Theorem C; Theorem 6.8 and Corollary 6.9, p. 29</li>
+<li><strong>Proof: <a
+href="https://andrew-bacon.github.io/techdoc/modalized-domains.pdf">Modalized
+Domains on Possibility Frames</a>.</strong> Andrew Bacon and Claude Opus
+5.5 (Anthropic), Modalized Domains on Possibility Frames, draft of 20
+October 2026. — Theorem C; Theorem 6.8 and Corollary 6.9, p. 29</li>
 </ul>
 </body></html>

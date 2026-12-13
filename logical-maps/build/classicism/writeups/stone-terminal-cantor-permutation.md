@@ -17,7 +17,7 @@
 - **¬ Atomicity (type t).** Every non-bottom proposition has an atom below it.
 - **¬ Truths are ND-necessary.** Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.
 - **¬ Actuality.** There is a true proposition that entails every true proposition.
-- **¬ Countable Boolean Completeness.** Every countable property of entities of a relational type has a least upper bound in that type, where a property is countable relative to a type $\sigma$ when it injects into the finite cardinalities of properties of type $\sigma$; one instance for each $\sigma$.
+- **¬ Countable Boolean Completeness (type t).** Every countable property of propositions has a least upper bound, where a property is countable relative to a type $\sigma$ when it injects into the finite cardinalities of properties of type $\sigma$; one instance for each $\sigma$.
 - **¬ Boolean Completeness (type t).** Every property of propositions has a greatest lower bound.
 - **¬ □Actuality.** Necessarily, there is a true proposition that entails every true proposition.
 - **¬ □Potential Infinity (type e).** Necessarily, for every natural number there could be at least that many individuals.
@@ -58,7 +58,7 @@ Choose a truth false at another loop. Every proposed true guard becomes possibly
 
 *Write-up: [stone-terminal-cantor](stone-terminal-cantor.html). From the group *Roots with Stone catalogues of terminals*, shared argument `stone-terminal-roots#returning-loop`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
 
-### Holds Vicinity. Fails Actuality, Countable Boolean Completeness, Boolean Completeness (type t).
+### Holds Vicinity. Fails Actuality, Countable Boolean Completeness (type t), Boolean Completeness (type t).
 
 The whole loop region entails the possibility of every truth. Every neighbourhood of the identity splits at a fresh bit, and alternating first-one cylinders have no least clopen upper bound.
 

@@ -1,0 +1,1017 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Analytic Necessitism, instance by instance</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Analytic Necessitism, instance by instance</h1></header><p>Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, 12 December
+2026. The plan (constant intensions at every relational type, transports
+<span class="math inline">h\cdot d</span> in place of fixed entities at
+type <span class="math inline">t</span>, vacuity at type <span
+class="math inline">e</span> where no world has a continuum of
+individuals, failure where arrows collapse) was suggested by Cian
+Dorr.</p>
+<p>Analytic Necessitism and its second-order form are schemas: one
+sentence for each type <span class="math inline">\sigma</span> (and, for
+the second-order form, each <span class="math inline">n\ge1</span>),</p>
+<p><span class="math display">\Diamond\exists\mathfrak
+R\,.\,\operatorname{Real}_\sigma(\mathfrak R)\;\to\;
+\exists\mathfrak R\,\mathcal P_1\cdots\mathcal
+P_n\,.\,\operatorname{RigidStr}(\mathfrak R)\land
+\Box\operatorname{Real}_\sigma(\mathfrak
+R)\land\textstyle\bigwedge_{k\le n}\operatorname{RepPower}_k(\mathcal
+P_k,\mathfrak R).</span></p>
+<p>A model satisfies the principle only if it satisfies every instance.
+This note says what an instance requires of an action model, gives the
+constructions that settle all instances at once in several families of
+models, and gives a failure criterion. It replaces eight arguments that
+built a rigid structure at a single type.</p>
+<p>Throughout, <span class="math inline">W_0</span> is the evaluation
+object, an <em>arrow</em> is an arrow out of <span
+class="math inline">W_0</span> unless another source is named, <span
+class="math inline">h\cdot x</span> is the transport of <span
+class="math inline">x</span> along <span class="math inline">h</span>,
+and an entity of relational type is given by its extensions at the
+arrows out of its object
+(<a class="xref" data-xref="tagged-tuples" data-default="1" href="../index.html#background/models/tagged-tuples">Definition
+(tagged tuples, extensions and transport)</a>). <span
+class="math inline">\mathcal P(\omega)</span> is the set of sets of
+natural numbers. No choice is used anywhere in this note, except where a
+model’s own description uses it.</p>
+<h2 id="carried-structures">1. Carried structures</h2>
+<p>Fix a type <span class="math inline">\sigma</span>. A <em>separated
+continuum</em> at <span class="math inline">\sigma</span> is a family
+<span class="math inline">(d_A)_{A\subseteq\omega}</span> of entities of
+type <span class="math inline">\sigma</span> at <span
+class="math inline">W_0</span> such that <span
+class="math inline">h\cdot d_A\ne h\cdot d_B</span> for every arrow
+<span class="math inline">h</span> and all <span
+class="math inline">A\ne B</span>. For a set <span
+class="math inline">T</span> of <span
+class="math inline">k</span>-tuples of sets of natural numbers, the
+relation <em>carried</em> by <span class="math inline">T</span> is the
+intension <span class="math inline">\hat T</span> of type <span
+class="math inline">\sigma^kt</span> at <span
+class="math inline">W_0</span> whose extension at an arrow <span
+class="math inline">h</span> is</p>
+<p><span class="math display">\hat T_h:=\{(h\cdot d_{A_1},\dots,h\cdot
+d_{A_k}):(A_1,\dots,A_k)\in T\},</span></p>
+<p>and the <em>carried power</em> of arity <span
+class="math inline">k</span> is the intension <span
+class="math inline">\mathcal P_k</span> of type <span
+class="math inline">(\sigma^kt)t</span> whose extension at <span
+class="math inline">h</span> is <span class="math inline">\{h\cdot\hat
+T:T\subseteq\mathcal P(\omega)^k\}</span>. (The extension of <span
+class="math inline">h\cdot\hat T</span> at an arrow <span
+class="math inline">i</span> out of the target of <span
+class="math inline">h</span> is <span class="math inline">\hat T_{i\circ
+h}</span>, the same formula one object on.) A separated continuum is
+<em>carried</em> when every <span class="math inline">\hat T</span> and
+every <span class="math inline">\mathcal P_k</span> is in the domain at
+<span class="math inline">W_0</span>. The domains being closed under
+transport, their transports are then in the domains of the targets.</p>
+<p><strong>Lemma 1 (carried structures).</strong> If <span
+class="math inline">(d_A)</span> is a carried separated continuum at
+<span class="math inline">\sigma</span>, then the consequent of every
+instance of Second-Order Analytic Necessitism at <span
+class="math inline">\sigma</span> holds at <span
+class="math inline">W_0</span>, hence that of Analytic Necessitism too:
+with</p>
+<p><span class="math display">N:=\widehat{\{\{n\}:n\in\omega\}},\quad
+0:=d_{\{0\}},\quad
+S:=\widehat{\{(\{n\},\{n+1\})\}},\quad X:=\widehat{\mathcal
+P(\omega)},\quad
+E:=\widehat{\{(\{n\},A):n\in A\}},</span></p>
+<p><span class="math inline">\mathfrak R:=(N,0,S,X,E)</span> is rigid
+and necessarily a real number structure, and <span
+class="math inline">\mathcal P_k</span> is a represented power of arity
+<span class="math inline">k</span> for it.</p>
+<p><em>Proof.</em> Identity among the carried entities is literal: the
+relation carried by <span class="math inline">\{A\}</span> has <span
+class="math inline">\{h\cdot d_A\}</span> as its extension at each <span
+class="math inline">h</span>, so at every arrow it holds of <span
+class="math inline">h\cdot d_A</span> alone, and an entity identical to
+<span class="math inline">h\cdot d_A</span> in the model’s sense has
+that property and so is <span class="math inline">h\cdot d_A</span>. Fix
+an arrow <span class="math inline">h</span> with target <span
+class="math inline">V</span>. Since <span class="math inline">A\mapsto
+h\cdot d_A</span> is injective, the extensions of <span
+class="math inline">N,S,X,E</span> at <span class="math inline">h</span>
+are an isomorphic copy of <span class="math inline">\omega</span> with
+its successor, <span class="math inline">\mathcal P(\omega)</span> and
+membership (a set <span class="math inline">\{n\}</span> standing for
+the number <span class="math inline">n</span>). So the clauses on zero
+and successor, on membership and extensionality hold at <span
+class="math inline">h</span>. Leastness: a property at <span
+class="math inline">V</span> whose extension at <span
+class="math inline">1_V</span> contains <span class="math inline">h\cdot
+d_{\{0\}}</span> and is closed under the successor contains every <span
+class="math inline">h\cdot d_{\{n\}}</span>, by induction in the
+metatheory. Fullness: given a property <span
+class="math inline">Y</span> at <span class="math inline">V</span>, let
+<span class="math inline">A</span> be the set of <span
+class="math inline">n</span> with <span class="math inline">h\cdot
+d_{\{n\}}</span> in the extension of <span class="math inline">Y</span>
+at <span class="math inline">1_V</span>; the real <span
+class="math inline">h\cdot d_A</span> has just those members. So <span
+class="math inline">\operatorname{Real}_\sigma(\mathfrak R)</span> holds
+at every arrow.</p>
+<p>Rigidity. Let <span class="math inline">Q</span> be <span
+class="math inline">\hat T</span> or <span class="math inline">\mathcal
+P_k</span>. By construction its extension at <span
+class="math inline">i\circ h</span> is the set of transports along <span
+class="math inline">i</span> of the members of its extension at <span
+class="math inline">h</span>. Persistence at <span
+class="math inline">h</span> is the inclusion <span
+class="math inline">\supseteq</span>. Inextensibility at <span
+class="math inline">h</span>: if <span class="math inline">Y</span> at
+<span class="math inline">V</span> is such that every member <span
+class="math inline">x</span> of <span class="math inline">Q_h</span> has
+<span class="math inline">i\cdot x</span> in the extension of <span
+class="math inline">Y</span> at <span class="math inline">i</span> for
+every <span class="math inline">i</span> out of <span
+class="math inline">V</span>, then <span class="math inline">Q_{i\circ
+h}</span>, consisting of such <span class="math inline">i\cdot x</span>,
+is included in the extension of <span class="math inline">Y</span> at
+<span class="math inline">i</span>. Numbers and reals are necessarily
+distinct because the family is separated. So <span
+class="math inline">\operatorname{RigidStr}(\mathfrak R)</span>.</p>
+<p>Powers. <span class="math inline">\mathcal P_k</span> is rigid, as
+just shown. Its instances at <span class="math inline">W_0</span> are
+the <span class="math inline">\hat T</span>, which are rigid and hold
+only of numbers and reals. At an arrow <span
+class="math inline">h</span> into <span class="math inline">V</span> and
+for a <span class="math inline">k</span>-ary relation <span
+class="math inline">R</span> at <span class="math inline">V</span>, let
+<span class="math inline">T</span> be the set of tuples <span
+class="math inline">\bar A</span> with <span class="math inline">(h\cdot
+d_{A_1},\dots,h\cdot d_{A_k})</span> in the extension of <span
+class="math inline">R</span> at <span class="math inline">1_V</span>;
+then <span class="math inline">h\cdot\hat T</span> is an instance of
+<span class="math inline">\mathcal P_k</span> at <span
+class="math inline">h</span> that agrees with <span
+class="math inline">R</span> on the numbers and reals. <span
+class="math inline">\square</span></p>
+<p><strong>Lemma 2 (lifting).</strong> If there is a carried separated
+continuum at <span class="math inline">t</span>, there is one at every
+relational type. More generally a carried separated continuum at <span
+class="math inline">\tau</span> gives one at every relational type that
+has <span class="math inline">\tau</span> among its argument types, and
+one at <span class="math inline">\bar\rho\bar\pi t</span> when <span
+class="math inline">\tau=\bar\pi t</span>.</p>
+<p><em>Proof.</em> For <span class="math inline">\sigma=\bar\rho
+t</span> put <span class="math inline">d&#39;_A:=\lambda\bar
+x\,.\,d_A</span>. Transport commutes with <span
+class="math inline">\lambda</span>, the domains are nonempty, so <span
+class="math inline">h\cdot d&#39;_A=\lambda\bar x\,.\,h\cdot d_A</span>
+and the family is separated. Its carried relations and powers are
+definable from those of <span class="math inline">(d_A)</span>, for
+instance <span class="math inline">\hat T&#39;=\lambda\bar
+Y\,.\,\exists\bar p\,(\hat T\bar p\land\bigwedge_iY_i=\lambda\bar
+x\,.\,p_i)</span>, and a model’s domains are closed under definability.
+The other cases use <span class="math inline">\lambda\bar
+x\,.\,x_i=d_A</span> and <span class="math inline">\lambda\bar
+y\,.\,d_A</span> in the same way. <span
+class="math inline">\square</span></p>
+<p><strong>Lemma 3 (what an instance needs).</strong> Call the model
+<em>extensionally full</em> at an object <span
+class="math inline">V</span> when every set of tuples of entities at
+<span class="math inline">V</span> is the extension at <span
+class="math inline">1_V</span> of a relation in the domain.</p>
+<ol type="1">
+<li>If the model is extensionally full at <span
+class="math inline">V</span>, there is a real number structure at <span
+class="math inline">\sigma</span> at <span class="math inline">V</span>
+iff <span class="math inline">\mathcal P(\omega)</span> injects into the
+entities of type <span class="math inline">\sigma</span> at <span
+class="math inline">V</span>.</li>
+<li>In any action model, if <span
+class="math inline">\operatorname{RigidStr}(\mathfrak
+R)\land\operatorname{Real}_\sigma(\mathfrak R)</span> holds at <span
+class="math inline">W_0</span>, then the numbers of <span
+class="math inline">\mathfrak R</span> include infinitely many entities
+that every arrow sends to pairwise distinct entities; if the model is
+extensionally full at <span class="math inline">W_0</span>, its reals
+are a separated continuum.</li>
+</ol>
+<p><em>Proof.</em> (1) Given an injection <span
+class="math inline">f</span>, the sets of tuples that copy <span
+class="math inline">\omega</span> and <span class="math inline">\mathcal
+P(\omega)</span> onto the <span class="math inline">f(\{n\})</span> and
+the <span class="math inline">f(A)</span> are extensions of relations in
+the domain; leastness and fullness hold as in Lemma 1. Conversely, in a
+real number structure the entities <span
+class="math inline">n_0:=0</span>, <span
+class="math inline">n_{k+1}:=</span> the successor of <span
+class="math inline">n_k</span> are pairwise distinct, and for each <span
+class="math inline">A</span> extensional fullness gives a property true
+of just the <span class="math inline">n_k</span> with <span
+class="math inline">k\in A</span>, hence, by fullness and extensionality
+of the structure, a unique real with just those among the <span
+class="math inline">n_k</span> as members; <span
+class="math inline">A\mapsto</span> that real is injective. (2) The
+<span class="math inline">n_k</span> are pairwise distinct numbers, and
+<span class="math inline">\operatorname{RigidStr}</span> makes distinct
+numbers and reals necessarily distinct, which in an action model says
+that every transport keeps them distinct. <span
+class="math inline">\square</span></p>
+<p>So in a <em>full</em> action model the instance at <span
+class="math inline">\sigma</span> holds exactly when either no object
+reachable from <span class="math inline">W_0</span> has <span
+class="math inline">\mathcal P(\omega)</span> injecting into its
+entities of type <span class="math inline">\sigma</span>, or there is a
+separated continuum at <span class="math inline">\sigma</span> at <span
+class="math inline">W_0</span> (which is then carried, every intension
+being in the domain).</p>
+<h2 id="type-t-coloured-arrows">2. Type <span
+class="math inline">t</span>: coloured arrows</h2>
+<p>A proposition at <span class="math inline">W_0</span> is a set of
+arrows, and <span class="math inline">h\cdot p=\{i:i\circ h\in
+p\}</span> depends only on which arrows <span class="math inline">i\circ
+h</span> <em>after</em> <span class="math inline">h</span> are in <span
+class="math inline">p</span>. In a one-object model the only
+propositions fixed by every arrow are <span
+class="math inline">\bot</span> and <span
+class="math inline">\top</span>, so fixed (constant) entities cannot
+serve at type <span class="math inline">t</span>. What is needed is a
+continuum of propositions that differ after every arrow.</p>
+<p>A <em>recurrent colouring</em> is a function <span
+class="math inline">c</span> from the arrows out of <span
+class="math inline">W_0</span> to the natural numbers such that every
+arrow is followed by arrows of every colour: for every arrow <span
+class="math inline">h</span> and every <span
+class="math inline">n</span> there is an arrow <span
+class="math inline">i</span> out of the target of <span
+class="math inline">h</span> with <span class="math inline">c(i\circ
+h)=n</span>. Put <span class="math inline">d_A:=\{k:c(k)\in
+A\}</span>.</p>
+<p><strong>Lemma 4.</strong> The <span class="math inline">d_A</span> of
+a recurrent colouring are a separated continuum at <span
+class="math inline">t</span>.</p>
+<p><em>Proof.</em> For <span class="math inline">A\ne B</span> and an
+arrow <span class="math inline">h</span> take <span
+class="math inline">n</span> in one of <span
+class="math inline">A,B</span> and not the other and <span
+class="math inline">i</span> with <span class="math inline">c(i\circ
+h)=n</span>; then <span class="math inline">i</span> is in exactly one
+of <span class="math inline">h\cdot d_A</span>, <span
+class="math inline">h\cdot d_B</span>. <span
+class="math inline">\square</span></p>
+<p>So in a model with a recurrent colouring whose carried relations and
+powers are in the domain, every instance at <span
+class="math inline">t</span> and at every relational type holds (Lemmas
+1, 2, 4). In a full model the carried entities are in the domain. In an
+ideally full model with finite pins
+(<a class="xref" data-xref="pinning" data-default="1" href="../index.html#background/models/pinning">Definition
+(pinning and ideally full models)</a>) they are whenever <span
+class="math inline">c(k)</span> depends only on the values of <span
+class="math inline">k</span> on a fixed finite set <span
+class="math inline">N_0</span> of points: then <span
+class="math inline">h\cdot d_A</span> depends only on the values of
+<span class="math inline">h</span> on <span
+class="math inline">N_0</span>, so every <span class="math inline">\hat
+T</span> and <span class="math inline">\mathcal P_k</span> is pinned
+down by <span class="math inline">N_0</span>.</p>
+<p>Examples. A point <span class="math inline">x_0</span> and a
+labelling <span class="math inline">\pi</span> of the points by numbers
+such that after every arrow <span class="math inline">h</span> the later
+arrows send <span class="math inline">h(x_0)</span> to points of every
+label: <span class="math inline">c(k):=\pi(k(x_0))</span>, pinned down
+by <span class="math inline">\{x_0\}</span>. In a free monoid, or a free
+product with a free factor on generators <span
+class="math inline">f_1,f_2,\dots</span>: <span
+class="math inline">c(w):=n</span> when the last-applied letter of <span
+class="math inline">w</span> is <span
+class="math inline">f_{n+1}</span>, and <span
+class="math inline">0</span> otherwise. On the chain <span
+class="math inline">\omega</span>: <span
+class="math inline">c(f_{0k}):=</span> the exponent of <span
+class="math inline">2</span> in <span
+class="math inline">k+1</span>.</p>
+<p>In a full model the criterion at <span class="math inline">t</span>
+is exact (Lemma 3): the instance at <span class="math inline">t</span>
+fails just when some reachable object has <span
+class="math inline">\mathcal P(\omega)</span> injecting into its
+propositions and no continuum of propositions at <span
+class="math inline">W_0</span> differs after every arrow. An arrow with
+no retraction is no obstacle (the monoid of surjections of an infinite
+set, the chain <span class="math inline">\omega</span> and the free
+monoids all have recurrent colourings). What is an obstacle is an arrow
+<span class="math inline">h</span> whose transport takes only finitely
+many values on the propositions of <span class="math inline">W_0</span>:
+one followed by only finitely many arrows <span
+class="math inline">i\circ h</span>, a dead end for instance, or one
+into an object with finitely many propositions.</p>
+<p><strong>Lemma 5 (failure at <span
+class="math inline">t</span>).</strong> In any action model, if some
+arrow <span class="math inline">h</span> out of <span
+class="math inline">W_0</span> sends the propositions at <span
+class="math inline">W_0</span> to only finitely many propositions, and a
+real number structure at type <span class="math inline">t</span> exists
+at some object reachable from <span class="math inline">W_0</span>, then
+the instance of Analytic Necessitism at <span
+class="math inline">t</span> fails.</p>
+<p><em>Proof.</em> The antecedent holds. If <span
+class="math inline">\operatorname{RigidStr}(\mathfrak R)\land
+\operatorname{Real}_t(\mathfrak R)</span> held at <span
+class="math inline">W_0</span>, Lemma 3(2) would give infinitely many
+propositions with pairwise distinct transports along <span
+class="math inline">h</span>. <span
+class="math inline">\square</span></p>
+<p>The same argument at type <span class="math inline">e</span>: if
+every infinite set of individuals at <span
+class="math inline">W_0</span> contains two that some arrow out of <span
+class="math inline">W_0</span> identifies, while a real number structure
+of individuals is possible, the instance at <span
+class="math inline">e</span> fails. This is the general condition behind
+the failure in the graded-maps models, where a constant map identifies
+any two individuals.</p>
+<h2 id="type-e">3. Type <span class="math inline">e</span></h2>
+<p>The instance at <span class="math inline">e</span> holds in each of
+these cases.</p>
+<ul>
+<li>No reachable object has a real number structure of individuals. This
+is so when every reachable object has finitely many individuals (a real
+number structure has infinitely many numbers), and when the model is
+extensionally full at every reachable object and at none does <span
+class="math inline">\mathcal P(\omega)</span> inject into the
+individuals (Lemma 3(1)); in particular when the individuals are
+countable. In an extensionally full model a countable infinity of
+individuals does <em>not</em> make the antecedent true.</li>
+<li>There is a carried separated continuum of individuals. This is so
+when the individuals are the same set <span class="math inline">D</span>
+at every reachable object, every arrow acts on them as the identity,
+<span class="math inline">\mathcal P(\omega)</span> injects into <span
+class="math inline">D</span> by <span class="math inline">A\mapsto
+a_A</span>, and the domains hold the relations with the same extension
+at every arrow: the carried relations of <span
+class="math inline">(a_A)</span> are such relations.</li>
+</ul>
+<p>With fixed individuals <span class="math inline">D</span> in a model
+that has codomain intensions the instance therefore holds whatever <span
+class="math inline">D</span> is: if <span class="math inline">\mathcal
+P(\omega)</span> injects into <span class="math inline">D</span> the
+second case applies, and if not, the first, such a model being
+extensionally full.</p>
+<h2 id="relational-types-by-codomain-only-intensions">4. Relational
+types by codomain-only intensions</h2>
+<p>Let <span class="math inline">\sigma=\bar\sigma t</span> with <span
+class="math inline">\bar\sigma</span> nonempty, in a model whose domains
+hold every intension whose value at an arrow depends only on the arrow’s
+codomain (so that it is extensionally full at every reachable object).
+Suppose that for each reachable object <span
+class="math inline">U</span> a map <span class="math inline">f_U</span>
+of the <span class="math inline">\bar\sigma</span>-tuples at <span
+class="math inline">U</span> onto the natural numbers is given. (A
+sequence of pairwise distinct entities at <span
+class="math inline">U</span> of one of the argument types gives one:
+send a tuple to <span class="math inline">n</span> when its entry there
+is the <span class="math inline">n</span>th term, and to <span
+class="math inline">0</span> otherwise.) Let <span
+class="math inline">d_A</span> be the intension whose extension at an
+arrow into <span class="math inline">U</span> is <span
+class="math inline">f_U^{-1}[A]</span>. Its transport along an arrow
+into <span class="math inline">U&#39;</span> is the like intension at
+<span class="math inline">U&#39;</span>, whose extension at <span
+class="math inline">1_{U&#39;}</span> is <span
+class="math inline">f_{U&#39;}^{-1}[A]</span>; so the family is
+separated, and its carried relations and powers depend only on the
+codomain. By Lemma 1 the instances at <span
+class="math inline">\sigma</span> hold. With one object the <span
+class="math inline">d_A</span> are constant intensions fixed by every
+arrow, the construction of the withdrawn arguments, here at every
+relational type whose argument tuples are infinite.</p>
+<p><strong>Countably many propositions.</strong> Suppose the model has
+codomain intensions and that at every reachable object the propositions
+are countably infinite, an enumeration being given for each object.
+Then:</p>
+<ul>
+<li>the instance at <span class="math inline">t</span> is vacuous (Lemma
+3(1), by Cantor’s theorem);</li>
+<li>every relational type has, at every reachable object, the sequence
+<span class="math inline">\lambda\bar x\,.\,p_n</span> of pairwise
+distinct entities, <span class="math inline">p_n</span> the enumerated
+propositions, so every type <span class="math inline">\bar\sigma
+t</span> with an argument type other than <span
+class="math inline">e</span> is settled by the construction above;</li>
+<li>if the individuals at every reachable object are countably infinite
+and enumerated, the instance at <span class="math inline">e</span> is
+vacuous and the types <span class="math inline">e^kt</span> are settled
+by the construction above;</li>
+<li>if there is one individual <span class="math inline">a</span> at
+every object, the instance at <span class="math inline">e</span> is
+vacuous, and so is the instance at <span
+class="math inline">e^kt</span>: <span class="math inline">Y\mapsto
+Y(a,\dots,a)</span> is an injection of the entities of type <span
+class="math inline">e^kt</span> at an object into its propositions,
+since two such entities differ at some tagged tuple <span
+class="math inline">\langle(a,\dots,a),k\rangle</span> and then <span
+class="math inline">k</span> is in one of the two propositions and not
+the other.</li>
+</ul>
+<p>So Analytic Necessitism and its second-order form hold in such
+models. In an ideally full one-object model on <span
+class="math inline">\mathbb N</span> with finite pins the propositions
+are countable just when every point has a finite orbit: a proposition is
+a set of restrictions of arrows to some finite set of points, and these
+are finitely many for each finite set when orbits are finite, while a
+point with an infinite orbit gives a continuum of propositions <span
+class="math inline">\{k:k(x)\in A\}</span>.</p>
+<h2 id="full-models-with-finitely-many-arrows-and-fixed-individuals">5.
+Full models with finitely many arrows and fixed individuals</h2>
+<p>Let the model be full, with finitely many arrows out of every
+reachable object (hence finitely many reachable objects), the
+individuals the same set <span class="math inline">D</span> at every
+object and fixed by every arrow. Every instance holds. Type <span
+class="math inline">e</span> is §3. Let <span
+class="math inline">\sigma=\bar\sigma t</span> (<span
+class="math inline">\bar\sigma</span> possibly empty), and write <span
+class="math inline">T_U</span> for the set of tagged tuples at <span
+class="math inline">U</span>, the disjoint union over the arrows <span
+class="math inline">k</span> out of <span class="math inline">U</span>
+of the sets of <span class="math inline">\bar\sigma</span>-tuples at the
+target of <span class="math inline">k</span>; the entities of type <span
+class="math inline">\sigma</span> at <span class="math inline">U</span>
+are the subsets of <span class="math inline">T_U</span>.</p>
+<p><em>Uniformity.</em> For every type <span
+class="math inline">\tau</span>, whether the entities of type <span
+class="math inline">\tau</span> at <span class="math inline">U</span>
+are finitely many does not depend on the reachable object <span
+class="math inline">U</span>; and for relational <span
+class="math inline">\tau</span> they map onto <span
+class="math inline">\omega</span> iff they are infinite. Induction on
+<span class="math inline">\tau</span>: for <span
+class="math inline">e</span> the set is <span
+class="math inline">D</span>. For <span
+class="math inline">\tau=\bar\tau t</span> the entities are the subsets
+of a set <span class="math inline">T</span>, finitely many iff <span
+class="math inline">T</span> is finite, and mapping onto <span
+class="math inline">\omega</span> iff <span class="math inline">T</span>
+is infinite (send a finite subset to its size). And <span
+class="math inline">T</span> is infinite iff some argument type has
+infinitely many entities at the target of some arrow out of <span
+class="math inline">U</span>, which by the induction hypothesis does not
+depend on <span class="math inline">U</span>. It follows that whether
+the <span class="math inline">\bar\sigma</span>-tuples at <span
+class="math inline">U</span> map onto <span
+class="math inline">\omega</span> does not depend on <span
+class="math inline">U</span>: if some relational argument type is
+infinite they do, by projection; otherwise the tuples are <span
+class="math inline">D^m\times F_U</span> with <span
+class="math inline">F_U</span> finite and nonempty, which maps onto
+<span class="math inline">\omega</span> iff <span
+class="math inline">D^m</span> does (a map of a finite union onto <span
+class="math inline">\omega</span> maps one of the pieces onto an
+infinite subset of <span class="math inline">\omega</span>).</p>
+<p><em>The instance.</em> If no reachable object has a real number
+structure at <span class="math inline">\sigma</span>, the instance is
+vacuous. Otherwise <span class="math inline">\mathcal P(\omega)</span>
+injects into the subsets of some <span class="math inline">T_V</span>
+(Lemma 3(1)), so <span class="math inline">T_V</span> maps onto <span
+class="math inline">\omega</span> (Kuratowski: a set whose power set is
+Dedekind-infinite maps onto <span class="math inline">\omega</span>), so
+the <span class="math inline">\bar\sigma</span>-tuples at the target of
+one of the finitely many arrows out of <span
+class="math inline">V</span> do, and hence those at every reachable
+object do. Choose such maps <span class="math inline">f_U</span> for the
+finitely many reachable objects and apply §4; the model is full, so the
+carried entities are in the domain.</p>
+<p>With one individual every type is finite at every object and all
+instances are vacuous.</p>
+<h2 id="symmetric-one-object-models">6. Symmetric one-object models</h2>
+<p>Let the model have one object with a symmetry group <span
+class="math inline">G</span>
+(<a class="xref" data-xref="symmetry-constraint" data-default="1" href="../index.html#background/models/symmetry-constraint">Definition
+(symmetry constraints)</a>), every entity being symmetric and finitely
+supported: each entity is fixed by transport along every symmetry that
+fixes some finite set of points pointwise, and a relation pinned down by
+a finite set <span class="math inline">F</span> has the same extension
+at such a symmetry as at the identity. Write <span
+class="math inline">G_F</span> for the symmetries fixing <span
+class="math inline">F</span> pointwise.</p>
+<p><strong>Lemma 6 (no successor among few fixed entities).</strong>
+Suppose that there is a finite set <span class="math inline">F_0</span>
+of points such that for every finite <span
+class="math inline">F\supseteq F_0</span> only finitely many entities of
+type <span class="math inline">\sigma</span> are fixed by every member
+of <span class="math inline">G_F</span>, and that identity at <span
+class="math inline">\sigma</span> is literal. Then there is no real
+number structure at <span class="math inline">\sigma</span>.</p>
+<p><em>Proof.</em> Let <span class="math inline">(N,0,S,X,E)</span> be
+one and let <span class="math inline">F\supseteq F_0</span> be finite,
+with <span class="math inline">0</span> fixed by <span
+class="math inline">G_F</span> and <span class="math inline">S</span>
+pinned down by a subset of <span class="math inline">F</span>. For <span
+class="math inline">g\in G_F</span> the extension of <span
+class="math inline">S</span> at the identity is closed under transport
+by <span class="math inline">g</span>: if <span
+class="math inline">(a,b)</span> is in it, symmetry puts <span
+class="math inline">(g\cdot a,g\cdot b)</span> in the extension at <span
+class="math inline">g</span>, which is the extension at the identity. So
+if a number <span class="math inline">a</span> is fixed by <span
+class="math inline">G_F</span>, so is its successor <span
+class="math inline">b</span>: <span class="math inline">(a,g\cdot
+b)</span> is in the extension, and a number has one successor. By
+induction <span class="math inline">0</span> and its iterated
+successors, infinitely many entities, are all fixed by <span
+class="math inline">G_F</span>. <span
+class="math inline">\square</span></p>
+<p>In the symmetric ideally-full models with finite pins whose arrows
+are all the surjections of <span class="math inline">\mathbb N</span>,
+or enough of them, the hypothesis holds at <span
+class="math inline">e</span>, <span class="math inline">t</span> and
+<span class="math inline">e^mt</span>. The pattern of proof, for a
+proposition <span class="math inline">p</span> fixed by <span
+class="math inline">G_F</span> and pinned down by a finite set <span
+class="math inline">N</span>: <span class="math inline">p</span> is then
+pinned down by <span class="math inline">g(N)</span> for every <span
+class="math inline">g\in G_F</span> (since <span
+class="math inline">i\in p</span> iff <span class="math inline">i\circ
+g^{-1}\in p</span>, which depends on the values of <span
+class="math inline">i</span> on <span class="math inline">g(N)</span>).
+Take <span class="math inline">g</span> moving <span
+class="math inline">N\setminus F</span> off <span
+class="math inline">N</span>. Given arrows <span
+class="math inline">k,k&#39;</span> that agree on <span
+class="math inline">F</span>, an arrow <span
+class="math inline">k&#39;&#39;</span> agreeing with <span
+class="math inline">k</span> on <span class="math inline">N</span> and
+with <span class="math inline">k&#39;</span> on <span
+class="math inline">g(N)</span> (<em>amalgamation</em>) gives <span
+class="math inline">k\in p</span> iff <span
+class="math inline">k&#39;&#39;\in p</span> iff <span
+class="math inline">k&#39;\in p</span>. So <span
+class="math inline">p</span> is pinned down by <span
+class="math inline">F</span>; being symmetric, it is a union of classes
+of restrictions <span class="math inline">k|_F</span> under composition
+with symmetries, of which there are finitely many. The same argument
+shows an entity <span class="math inline">Y</span> of type <span
+class="math inline">e^mt</span> fixed by <span
+class="math inline">G_F</span> to be pinned down by <span
+class="math inline">F</span>, and symmetry makes its extension at <span
+class="math inline">k</span> invariant under <span
+class="math inline">G_{k(F)}</span>, which has finitely many orbits on
+<span class="math inline">m</span>-tuples; so there are finitely many
+such <span class="math inline">Y</span>. The individuals fixed by <span
+class="math inline">G_F</span> are those of <span
+class="math inline">F</span> and finitely many distinguished ones. The
+conditions recorded on the models say how amalgamation goes in each.</p>
+<p>At the remaining types <span class="math inline">\bar\sigma t</span>,
+those with an argument type other than <span
+class="math inline">e</span>, constant intensions work as in §4, with
+values invariant under <span class="math inline">G</span>: given a
+sequence of propositions <span class="math inline">p_1,p_2,\dots</span>
+no two of which are carried to one another by transport along a
+symmetry, the entities <span class="math inline">\lambda\bar
+x\,.\,p_n</span> of any relational type lie in pairwise distinct orbits
+<span class="math inline">O_n</span> (the map <span
+class="math inline">p\mapsto\lambda\bar x\,.\,p</span> is injective and
+commutes with transport), and the set <span
+class="math inline">S_A</span> of <span
+class="math inline">\bar\sigma</span>-tuples whose entry at a chosen
+argument place other than <span class="math inline">e</span> lies in
+<span class="math inline">O_n</span> for some <span
+class="math inline">n\in A</span> is closed under transport by <span
+class="math inline">G</span>. The constant intension <span
+class="math inline">d_A</span> with value <span
+class="math inline">S_A</span> is symmetric and pinned down by <span
+class="math inline">\varnothing</span>, fixed by every arrow, and <span
+class="math inline">A\mapsto d_A</span> is injective; the carried
+relations and powers are constant intensions whose values, sets of
+tuples of entities fixed by every arrow, are closed under <span
+class="math inline">G</span>. So the family is a carried separated
+continuum.</p>
+<p>Thus in such a model the instances at <span
+class="math inline">e</span>, <span class="math inline">t</span> and
+<span class="math inline">e^mt</span> are vacuous and the others hold by
+fixed entities. That the instance at <span class="math inline">t</span>
+is vacuous here although the propositions are infinitely many, and
+although the type <span class="math inline">tt</span> carries a real
+number structure, is the informative point: the symmetric propositions
+are countably many and no successor relation on infinitely many of them
+is finitely supported.</p>
+<p><strong>Several objects.</strong> The same goes through object by
+object. If no reachable object has a real number structure at <span
+class="math inline">e</span>, <span class="math inline">t</span> or
+<span class="math inline">e^mt</span> (Lemma 6 at the objects with
+symmetries and finite pins, finiteness at the others), and from every
+reachable object one can reach an object <span
+class="math inline">U</span> with a sequence of propositions in pairwise
+distinct orbits under its symmetry group <span
+class="math inline">G_U</span>, then the codomain-only intensions with
+value <span class="math inline">S^U_A</span> at the arrows into such
+<span class="math inline">U</span>, and empty elsewhere, are a carried
+separated continuum at each remaining type.</p>
+<p><strong>A failure.</strong> Lemma 6 also refutes an instance. In the
+two-object model whose root carries finite pins and whose second object
+carries the improper ideal (<code>symmetric-two-object-unpinned</code>),
+the second object has a real number structure of propositions: the
+propositions “the arrow’s range has a finite size in <span
+class="math inline">A</span>” are symmetric and fixed by every
+permutation, and without pins any set of tuples of them is the extension
+at the identity of a symmetric relation. The root has none, by Lemma 6.
+The consequent of the instance at <span class="math inline">t</span>
+asks for a structure that is actually a real number structure, so the
+instance fails.</p>
+<h2 id="what-the-withdrawn-arguments-proved-and-what-is-recorded-now">7.
+What the withdrawn arguments proved, and what is recorded now</h2>
+<p>Each withdrawn argument built a carried separated continuum at one
+type (<span class="math inline">tt</span>, <span
+class="math inline">et</span>, or the type of its condition) out of
+codomain-only or constant intensions; by §4 and §6 the same construction
+works at every relational type whose argument tuples are rich enough,
+and the represented powers go with it. The base types and the types
+<span class="math inline">e^kt</span> over finitely many individuals are
+where it does not reach: there the instance is vacuous, or needs a
+recurrent colouring, or fails.</p>
+<p>The general arguments recorded from this note:</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Argument</th>
+<th>Conditions</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>analytic-necessitism-recurrent-colouring</code></td>
+<td>a recurrent colouring with its carried entities in the domain; type
+<span class="math inline">e</span> settled as in §3</td>
+<td>holds</td>
+</tr>
+<tr>
+<td><code>analytic-necessitism-countable-propositions-one-individual</code></td>
+<td>codomain intensions; countably many propositions everywhere; one
+individual</td>
+<td>holds</td>
+</tr>
+<tr>
+<td><code>analytic-necessitism-countable-propositions-and-individuals</code></td>
+<td>codomain intensions; countably many propositions and individuals
+everywhere</td>
+<td>holds</td>
+</tr>
+<tr>
+<td><code>analytic-necessitism-finitely-many-arrows-fixed-individuals</code></td>
+<td>full; finitely many arrows everywhere; fixed individuals</td>
+<td>holds</td>
+</tr>
+<tr>
+<td><code>analytic-necessitism-symmetric-few-fixed-entities</code></td>
+<td>one object, symmetric, invariant codomain intensions; few fixed
+entities at <span class="math inline">e</span>, <span
+class="math inline">t</span>, <span class="math inline">e^mt</span>; a
+sequence of propositions in distinct orbits</td>
+<td>holds</td>
+</tr>
+<tr>
+<td><code>analytic-necessitism-invariant-codomain-intensions</code></td>
+<td>invariant codomain intensions; no real number structure at <span
+class="math inline">e</span>, <span class="math inline">t</span>, <span
+class="math inline">e^mt</span> anywhere; sequences of propositions in
+distinct orbits within reach</td>
+<td>holds</td>
+</tr>
+<tr>
+<td><code>analytic-necessitism-no-real-number-structure-of-propositions</code></td>
+<td>a real number structure of propositions possible; none at the
+evaluation object</td>
+<td>fails</td>
+</tr>
+<tr>
+<td><code>analytic-necessitism-propositions-collapsed-after-an-arrow</code></td>
+<td>an arrow with finitely many transports of propositions; a real
+number structure of propositions possible</td>
+<td>fails</td>
+</tr>
+</tbody>
+</table>
+</body></html>

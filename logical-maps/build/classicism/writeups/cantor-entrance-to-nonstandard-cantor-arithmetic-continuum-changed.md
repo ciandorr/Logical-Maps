@@ -4,6 +4,7 @@
 
 ## Package
 
+- **□Irrecoverability.** Necessarily, every truth could be true in such a way that, once it has been given up, it can be regained only at worlds from which everything then true is still possible.
 - **□BF.** Necessarily, the Barcan Formula holds at every type. The predicate formulation closes the formula schema using lambda abstraction.
 - **□Rigid Power.** Necessarily, if a relation is rigid, so is the property of being a rigid relation that entails it.
 - **□Weakly Rigid Power.** Necessarily, if a relation is weakly rigid, so is the property of being a weakly rigid relation that entails it.
@@ -17,6 +18,9 @@
 - **□Vicinity.** Necessarily, there is a true proposition that entails the possibility of each true proposition.
 - **□5-necessities are ND-necessary.** Necessarily, whatever is 5-necessary is ND-necessary. In C this is the identity $\Box_5=\Box_{\ne}$.
 - **Independence (signature Σ).** No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.
+- **.3.** The axiom .3: of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
+- **□.3.** Necessarily, of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
+- **¬ McKinsey.** The McKinsey axiom: whatever is necessarily possible is possibly necessary.
 - **¬ Necessity of Arithmetic.** Every arithmetical sentence is either necessarily true or necessarily false, given that possibly zero is not a successor and successor is injective on numbers, where the numbers are the finite cardinalities of properties of a type $\sigma$. One sentence for each type $\sigma$ and each arithmetical sentence at $\sigma$.
 - **¬ Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
 - **¬ Necessity of Analysis.** Every first-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type $\sigma$ and each first-order analytical sentence.
@@ -24,7 +28,7 @@
 - **¬ Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
 - **¬ Weakly Inextensible Comprehension.** Every relation, including a proposition, is coextensive with a weakly inextensible one.
 - **¬ Truths are 5-necessary.** Every truth is 5-necessary: necessary under every S5 operator.
-- **¬ Countable Boolean Completeness.** Every countable property of entities of a relational type has a least upper bound in that type, where a property is countable relative to a type $\sigma$ when it injects into the finite cardinalities of properties of type $\sigma$; one instance for each $\sigma$.
+- **¬ Countable Boolean Completeness (type t).** Every countable property of propositions has a least upper bound, where a property is countable relative to a type $\sigma$ when it injects into the finite cardinalities of properties of type $\sigma$; one instance for each $\sigma$.
 - **¬ Witnessed Possibility.** For pure-formulas P with free variables among a finite tuple x, and distinct matching nonlogical constants c, a witness to P entails that P at those constants is possible.
 - **¬ Non-contingency of the Continuum Hypothesis.** Either necessarily every real number structure satisfies the continuum hypothesis, or necessarily every real number structure falsifies it: that every subproperty of the continuum either injects into the natural numbers or is in bijection with the continuum. One sentence for each type $\sigma$.
 - **¬ Axiom of Infinity (type e).** There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
@@ -42,6 +46,12 @@ The Cantor-loop version of [[entrance-to-one-nonstandard-group]], with the loop 
 
 ## Arguments
 
+### Holds □Irrecoverability. Fails McKinsey.
+
+The worlds after the root are the loops $g\in C$, a cluster, and the composites $k\circ h$ with $k\in K$, a second cluster after the first, which does not see it. The root proposition with any table and whole value the internal proposition that bit zero of $k$ is zero splits the second cluster, and every world sees both of its parts, so McKinsey fails. Irrecoverability holds at the root: if $p$ holds somewhere in the second cluster, such a world witnesses it, every later world seeing it back; otherwise a $p$-loop does, since every later $p$-world is a loop and sees it back. In the component, a group model, every world sees every other, so Irrecoverability holds there too, and it is necessary.
+
+*Address: `cantor-entrance-to-nonstandard-cantor-arithmetic-continuum-changed#clusters-after-root`. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.*
+
 ### Holds □BF, □Rigid Power, □Weakly Rigid Power, □Tame Rigidity, □Rigid Rigidity, □Weakly Rigid Weak Rigidity.
 
 All maps are onto. A weakly rigid bound has hereditary persistence, hence exact images along invertible loops. If an extra old tuple occurs at the entrance, delete all its translates at their respective old loops using its internally finite prefix, with the source extensions full. This contradicts weak inextensibility. For an old rigid subbound with actual extension D, intersect the source extension and all its extensions at the loops with the inverse image of D. That intersection preserves the prefix bound and gives a rigid lift of the entire old relation. Taking the whole source inverse image also lifts arbitrary old rigid relations.
@@ -56,7 +66,7 @@ Source actual extensions select the standard numeral orbit; the old group has fu
 
 *Revised 2026-12-01 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr:* Its last sentence, on CH, is now the argument structural-ch-agrees, which applies only when the component takes the ambient sign of CH (the group's shared argument of the same name gives the same verdict there).
 
-### Holds □Atomlessness, Modal Well-Ordering, □Modalized Relational Choice, □Vicinity, □5-necessities are ND-necessary, Independence (signature Σ). Fails Mathematical Possibilism, Weakly Inextensible Comprehension, Truths are 5-necessary, Countable Boolean Completeness, Witnessed Possibility.
+### Holds □Atomlessness, Modal Well-Ordering, □Modalized Relational Choice, □Vicinity, □5-necessities are ND-necessary, Independence (signature Σ). Fails Mathematical Possibilism, Weakly Inextensible Comprehension, Truths are 5-necessary, Countable Boolean Completeness (type t), Witnessed Possibility.
 
 Split any occupied extension by a fresh bit beyond its prefix, in the appropriate universe. Current well-orders and choices of functional subrows on finitely many cells give the modal choice conclusions. Inverse loops preserve the possibility of each actual truth; the represented S5 operator testing truth throughout each mode bounds 5-necessity. The coordinate halfspaces have no common open stabilizer and hence no weakly inextensible coextension. Alternate first-one cylinders give a countable family without a join. The name moves under a loop and never becomes top.
 
@@ -67,6 +77,18 @@ Split any occupied extension by a fresh bit beyond its prefix, in the appropriat
 At a common higher type the root has a copy of all ambient reals and the old component a copy of all its internal reals. These disagree on CH.
 
 *Write-up: [one-nonstandard-arithmetic-terminal](one-nonstandard-arithmetic-terminal.html). From the group *Roots over hierarchies built inside countable set models*, shared argument `roots-over-internal-hierarchies#changed-continuum`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+
+### Holds .3.
+
+Suppose $\Box p\land\neg q$ holds at an arrow $h$ and $\Box q\land\neg p$ at $h^{\prime}$. They are comparable; if $h^{\prime}=m\circ h$, then $\Box p$ at $h$ gives $p$ at $h^{\prime}$, and if $h=m\circ h^{\prime}$, then $\Box q$ at $h^{\prime}$ gives $q$ at $h$. Either way a contradiction, so the no-branching form of .3 holds. No fullness is needed.
+
+*General argument `arguments/comparable-dot-three`. It requires that Any two arrows $h,h^{\prime}$ out of the evaluation object are comparable: $h^{\prime}=m\circ h$ or $h=m\circ h^{\prime}$ for some arrow $m$. Here: The arrows out of the root are the loops, with $g^{\prime}=(g^{\prime}-g)\circ g$, and the composites $k\circ h=k\circ h\circ g$, with $k^{\prime}\circ h=(k^{\prime}-k)\circ(k\circ h)$. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.*
+
+### Holds □.3.
+
+The argument comparable-dot-three at the identity of every reachable object gives .3 there, so .3 is necessary.
+
+*General argument `arguments/comparable-necessary-dot-three`. It requires that At every object reachable from the evaluation point, any two arrows out of it are comparable, one a left multiple of the other. Here: Out of the root as in comparable-arrows; the component is a group. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.*
 
 ### Fails Axiom of Infinity (type e), Infinity Schema (type e), Possible Infinity (type e).
 

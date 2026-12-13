@@ -326,29 +326,249 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Maximalism with returning finite cardinalities and both powers</h1></header><p>Use a public signature with a relational constant and at most one individual constant. Take the auxiliary language, theory <span class="math inline">T</span> and complete family of old points from <a class="xref" data-xref="coalesced-finite-support-rigid-root" data-default="1" href="coalesced-finite-support-rigid-root.html">Coalesced sum: finite descriptor support for weakly rigid bounds</a>. There is exactly one individual name <span class="math inline">d</span> after adjoining the auxiliary marker if needed. Include the full finite Fregean models with arbitrary finite individual carriers and all relational names bottom among the old points. The construction takes place in ZFC.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Maximalism with returning finite cardinalities and both powers</h1></header><p>Use a public signature with a relational constant and at most one
+individual constant. Take the auxiliary language, theory <span
+class="math inline">T</span> and complete family of old points from
+<a class="xref" data-xref="coalesced-finite-support-rigid-root" data-default="1" href="coalesced-finite-support-rigid-root.html">Coalesced
+sum: finite descriptor support for weakly rigid bounds</a>. There is
+exactly one individual name <span class="math inline">d</span> after
+adjoining the auxiliary marker if needed. Include the full finite
+Fregean models with arbitrary finite individual carriers and all
+relational names bottom among the old points. The construction takes
+place in ZFC.</p>
 <h2 id="the-sites-and-their-profiles">The sites and their profiles</h2>
-<p>The new sites are <span class="math inline">r</span> and <span class="math inline">s_j</span>, one for each positive integer <span class="math inline">j</span>. Add arrows <span class="math inline">f_j:r\to s_j</span> and two arrows <span class="math inline">g_{j0},g_{j1}:s_j\to r</span>, subject only to <span class="math inline">g_{jk}f_j=1_r</span>. Thus the core arrows out of <span class="math inline">r</span> are <span class="math inline">1_r</span> and the <span class="math inline">f_i</span>. Out of <span class="math inline">s_j</span> they are the identity, the two <span class="math inline">g_{jk}</span>, and the distinct <span class="math inline">f_i g_{jk}</span>. From <span class="math inline">r</span> adjoin the original separate entrances to the old components, with all their old postcomposites freely retained. Paths from <span class="math inline">s_j</span> into the old components have two disjoint sectors according to their <span class="math inline">g_{jk}</span> prefix. No old path enters the core.</p>
-<p>The individual carrier has one member at <span class="math inline">r</span> and <span class="math inline">j</span> at <span class="math inline">s_j</span>. Each <span class="math inline">f_j</span> sends the singleton to a designated member and each <span class="math inline">g_{jk}</span> sends all individuals to the singleton. The entrance at an old point sends the root individual to its interpretation of <span class="math inline">d</span>.</p>
-<p>At each new site and each relational type admit an arbitrary extension on the target tuples at <strong>each outgoing core arrow</strong>. At <span class="math inline">r</span> supplement these extensions by the old profile of one closed <span class="math inline">T</span>-language term of that type. At <span class="math inline">s_j</span> supply two such descriptors, independently, for the two sectors. Quotient descriptors by equality on the complete family of old points and their continuations. The domain definition is recursive on types since the target tuples are of lower types. Transport restricts the extensions and old profiles by precomposition. Thus <span class="math inline">f_j</span> duplicates the old descriptor into both sectors, and <span class="math inline">g_{jk}</span> takes the descriptor in sector <span class="math inline">k</span>. The two retraction identities hold at every type.</p>
-<p>Unequal new relational entities have a separating extension either at a core arrow or at an old continuation, by the original descriptor identity criterion. A lambda takes the extension obtained from its body at each core arrow on the whole target tuple domain. On an old sector it takes its ordinary old lambda with the sector descriptors of its parameters substituted. Every one of these descriptors is available. This also verifies evaluation with quantifiers over new target entities. Interpret each relational name with its own descriptor in each sector, and give the auxiliary predicates empty extensions throughout the core. For example, give the public relational names empty extensions at core arrows as well. All prescribed interpretations transport coherently between core sites. The point at <span class="math inline">r</span> satisfies <span class="math inline">T</span>. Its pure and signature Possibility+ instances follow from the original complete family and the singleton individual side condition. Any free individual in a nonvacuous instance can use the unique name, fresh for that instance.</p>
-<h2 id="actuality-hats-and-finite-returns">Actuality, hats and finite returns</h2>
-<p>The scalar <span class="math inline">a</span> supported only at <span class="math inline">1_r</span>, with bottom descriptor, is the actual atom. For each <span class="math inline">j</span>, <span class="math inline">f_j a</span> is false at the identity of <span class="math inline">s_j</span> but either <span class="math inline">g_{jk}</span> takes it back to <span class="math inline">a</span>. In particular every current truth at <span class="math inline">r</span> is possible after <span class="math inline">f_j</span>. The pure sentence asserting that there are exactly <span class="math inline">j</span> individuals is therefore ND-possible. The current individual Frege numbers are the standard numerals: the unrestricted extension consisting of the iterates of the closed successor from zero supplies an induction test, and the finite old models distinguish the iterates. At <span class="math inline">s_j</span> the transported <span class="math inline">(j-1)</span>st numeral has a successor counting all individuals. Thus even the single internally quantified sentence asserting an ND-possible return through the successor cardinality of every current number holds.</p>
-<p>For each nonzero relational entity <span class="math inline">X</span> at <span class="math inline">r</span>, choose any witness of instantiation along a core or old arrow. It gives witnesses in both return sectors of <span class="math inline">f_j X</span>, since both returns recover <span class="math inline">X</span>. A tester at <span class="math inline">s_j</span> includes every tuple at every core address in one return sector and none in the other, using the top and bottom old descriptors in the respective sectors. Thus <span class="math inline">f_j X</span> is nonzero and splits. This proves that there are no strong atoms at <span class="math inline">r</span>, including at type <span class="math inline">t</span>. The scalar supported only at a single <span class="math inline">f_j</span> is an atom at <span class="math inline">r</span> and becomes a true nonatom at <span class="math inline">s_j</span>, so it has no self-atom below it. Conversely the scalar with empty extensions at core arrows and old descriptor the Fregean Axiom is a self-atom. Wherever instantiated it is in an old Fregean cone, and it splits at <span class="math inline">r</span> by the one-individual and two-individual old Fregean models.</p>
-<p>At <span class="math inline">s_j</span> the scalar <span class="math inline">v_j</span> supported just at <span class="math inline">1_{s_j}</span> with both old descriptors bottom is true. Wherever <span class="math inline">f_j a</span> holds, the evaluating arrow is one of the <span class="math inline">g_{jk}</span>. No continuation of that arrow is <span class="math inline">1_{s_j}</span>, so <span class="math inline">v_j</span> is impossible there. In particular <span class="math inline">\Diamond_{\ne}(f_j a)</span> fails. At all old points <span class="math inline">a</span> is bottom. Consequently at <span class="math inline">r</span> every current truth <span class="math inline">p</span> satisfies <span class="math inline">\Box(\Diamond_{\ne}a\to p)</span>, which, using <span class="math inline">a</span>, gives two-hat necessity of <span class="math inline">p</span>. But <span class="math inline">a</span> is false at each <span class="math inline">f_j</span> where every current truth remains possible. Hence <span class="math inline">a</span> is not ND-necessary. At this point 5-necessity and two-hat necessity agree with truth.</p>
+<p>The new sites are <span class="math inline">r</span> and <span
+class="math inline">s_j</span>, one for each positive integer <span
+class="math inline">j</span>. Add arrows <span
+class="math inline">f_j:r\to s_j</span> and two arrows <span
+class="math inline">g_{j0},g_{j1}:s_j\to r</span>, subject only to <span
+class="math inline">g_{jk}f_j=1_r</span>. Thus the core arrows out of
+<span class="math inline">r</span> are <span
+class="math inline">1_r</span> and the <span
+class="math inline">f_i</span>. Out of <span
+class="math inline">s_j</span> they are the identity, the two <span
+class="math inline">g_{jk}</span>, and the distinct <span
+class="math inline">f_i g_{jk}</span>. From <span
+class="math inline">r</span> adjoin the original separate entrances to
+the old components, with all their old postcomposites freely retained.
+Paths from <span class="math inline">s_j</span> into the old components
+have two disjoint sectors according to their <span
+class="math inline">g_{jk}</span> prefix. No old path enters the
+core.</p>
+<p>The individual carrier has one member at <span
+class="math inline">r</span> and <span class="math inline">j</span> at
+<span class="math inline">s_j</span>. Each <span
+class="math inline">f_j</span> sends the singleton to a designated
+member and each <span class="math inline">g_{jk}</span> sends all
+individuals to the singleton. The entrance at an old point sends the
+root individual to its interpretation of <span
+class="math inline">d</span>.</p>
+<p>At each new site and each relational type admit an arbitrary
+extension on the target tuples at <strong>each outgoing core
+arrow</strong>. At <span class="math inline">r</span> supplement these
+extensions by the old profile of one closed <span
+class="math inline">T</span>-language term of that type. At <span
+class="math inline">s_j</span> supply two such descriptors,
+independently, for the two sectors. Quotient descriptors by equality on
+the complete family of old points and their continuations. The domain
+definition is recursive on types since the target tuples are of lower
+types. Transport restricts the extensions and old profiles by
+precomposition. Thus <span class="math inline">f_j</span> duplicates the
+old descriptor into both sectors, and <span
+class="math inline">g_{jk}</span> takes the descriptor in sector <span
+class="math inline">k</span>. The two retraction identities hold at
+every type.</p>
+<p>Unequal new relational entities have a separating extension either at
+a core arrow or at an old continuation, by the original descriptor
+identity criterion. A lambda takes the extension obtained from its body
+at each core arrow on the whole target tuple domain. On an old sector it
+takes its ordinary old lambda with the sector descriptors of its
+parameters substituted. Every one of these descriptors is available.
+This also verifies evaluation with quantifiers over new target entities.
+Interpret each relational name with its own descriptor in each sector,
+and give the auxiliary predicates empty extensions throughout the core.
+For example, give the public relational names empty extensions at core
+arrows as well. All prescribed interpretations transport coherently
+between core sites. The point at <span class="math inline">r</span>
+satisfies <span class="math inline">T</span>. Its pure and signature
+Possibility+ instances follow from the original complete family and the
+singleton individual side condition. Any free individual in a nonvacuous
+instance can use the unique name, fresh for that instance.</p>
+<h2 id="actuality-hats-and-finite-returns">Actuality, hats and finite
+returns</h2>
+<p>The scalar <span class="math inline">a</span> supported only at <span
+class="math inline">1_r</span>, with bottom descriptor, is the actual
+atom. For each <span class="math inline">j</span>, <span
+class="math inline">f_j a</span> is false at the identity of <span
+class="math inline">s_j</span> but either <span
+class="math inline">g_{jk}</span> takes it back to <span
+class="math inline">a</span>. In particular every current truth at <span
+class="math inline">r</span> is possible after <span
+class="math inline">f_j</span>. The pure sentence asserting that there
+are exactly <span class="math inline">j</span> individuals is therefore
+ND-possible. The current individual Frege numbers are the standard
+numerals: the unrestricted extension consisting of the iterates of the
+closed successor from zero supplies an induction test, and the finite
+old models distinguish the iterates. At <span
+class="math inline">s_j</span> the transported <span
+class="math inline">(j-1)</span>st numeral has a successor counting all
+individuals. Thus even the single internally quantified sentence
+asserting an ND-possible return through the successor cardinality of
+every current number holds.</p>
+<p>For each nonzero relational entity <span class="math inline">X</span>
+at <span class="math inline">r</span>, choose any witness of
+instantiation along a core or old arrow. It gives witnesses in both
+return sectors of <span class="math inline">f_j X</span>, since both
+returns recover <span class="math inline">X</span>. A tester at <span
+class="math inline">s_j</span> includes every tuple at every core
+address in one return sector and none in the other, using the top and
+bottom old descriptors in the respective sectors. Thus <span
+class="math inline">f_j X</span> is nonzero and splits. This proves that
+there are no strong atoms at <span class="math inline">r</span>,
+including at type <span class="math inline">t</span>. The scalar
+supported only at a single <span class="math inline">f_j</span> is an
+atom at <span class="math inline">r</span> and becomes a true nonatom at
+<span class="math inline">s_j</span>, so it has no self-atom below it.
+Conversely the scalar with empty extensions at core arrows and old
+descriptor the Fregean Axiom is a self-atom. Wherever instantiated it is
+in an old Fregean cone, and it splits at <span
+class="math inline">r</span> by the one-individual and two-individual
+old Fregean models.</p>
+<p>At <span class="math inline">s_j</span> the scalar <span
+class="math inline">v_j</span> supported just at <span
+class="math inline">1_{s_j}</span> with both old descriptors bottom is
+true. Wherever <span class="math inline">f_j a</span> holds, the
+evaluating arrow is one of the <span class="math inline">g_{jk}</span>.
+No continuation of that arrow is <span
+class="math inline">1_{s_j}</span>, so <span
+class="math inline">v_j</span> is impossible there. In particular <span
+class="math inline">\Diamond_{\ne}(f_j a)</span> fails. At all old
+points <span class="math inline">a</span> is bottom. Consequently at
+<span class="math inline">r</span> every current truth <span
+class="math inline">p</span> satisfies <span
+class="math inline">\Box(\Diamond_{\ne}a\to p)</span>, which, using
+<span class="math inline">a</span>, gives two-hat necessity of <span
+class="math inline">p</span>. But <span class="math inline">a</span> is
+false at each <span class="math inline">f_j</span> where every current
+truth remains possible. Hence <span class="math inline">a</span> is not
+ND-necessary. At this point 5-necessity and two-hat necessity agree with
+truth.</p>
 <h2 id="rigidity-and-both-powers">Rigidity and both powers</h2>
-<p>For a root weakly rigid <span class="math inline">F</span> let <span class="math inline">E</span> be its actual extension. The original fresh-predicate proof shows that the tuples in <span class="math inline">E</span> represent only finitely many distinct old descriptor tuples. Indeed each auxiliary predicate necessarily misses every root tuple, since it has empty extensions at core arrows and the ground nonmembership axioms hold at the old exits. The argument bounding the descriptors uses only this fact, weak persistence, weak inextensibility and the unmodified auxiliary second root in the original proof.</p>
-<p>At each core arrow <span class="math inline">h</span> the extension of <span class="math inline">hF</span> is exactly <span class="math inline">h[E]</span>. Weak persistence gives inclusion of <span class="math inline">h[E]</span>. For the reverse, use a tester with all other extensions at core arrows and its old descriptor top that deletes a proposed excess tuple at <span class="math inline">h</span>. The same exact-image statement at each old arrow follows from the tester with all extensions at core arrows full and old descriptor the finite union of the represented tuple-haecceities. The argument applies to the empty tuple as well.</p>
-<p>For any external <span class="math inline">E&#39;\subseteq E</span> define <span class="math inline">W(E&#39;)</span> by its exact direct images at the core arrows and the finite union of the haecceities of its represented old descriptors on the old exits. This has exactly the direct images of <span class="math inline">E&#39;</span> at <em>all</em> arrows. Any exact direct-image profile is rigid: at an arrow <span class="math inline">h</span> and its continuation <span class="math inline">k</span> the extension at <span class="math inline">kh</span> is <span class="math inline">k[h[E&#39;]]</span>, giving persistence and forcing every necessary test on members of <span class="math inline">h[E&#39;]</span> to cover it. In particular <span class="math inline">F=W(E)</span> is rigid.</p>
-<p>At any core target <span class="math inline">s_j</span>, a weakly rigid <span class="math inline">Y\le f_jF</span> is determined by its actual extension <span class="math inline">D\subseteq f_j[E]</span>. Indeed <span class="math inline">D=f_j[E&#39;]</span> with <span class="math inline">E&#39;=E\cap f_j^{-1}[D]</span>, and <span class="math inline">f_jW(E&#39;)</span> is rigid with that extension. Weakly rigid relations with the same actual extension coincide: use each one’s persistence as the other’s weak-inextensibility test. At an old target any weakly rigid subrelation is the finite union of haecceities of its current tuples, and it lifts from a finite selection of original tuples. Thus every weak subrelation counted by the power at any target is rigid and lifts from <span class="math inline">r</span>.</p>
-<p>The canonical weak and rigid powers agree throughout the root cone. Their common profile consists at every arrow exactly of the image of its current root extension: forward inclusion is rigidity and persistence of order, reverse inclusion is the lift just proved. Hence this power is rigid. Weakly Rigid Power, Tame Rigidity and Rigid Power all hold at <span class="math inline">r</span>. Weak Rigid Comprehension fails: a relation coextensive with the universal property of propositions would represent infinitely many distinct old descriptors, as witnessed by the finite-cardinality sentences. The same fresh-predicate witness for the failure of Barcan at <span class="math inline">t</span> as in the original model applies.</p>
+<p>For a root weakly rigid <span class="math inline">F</span> let <span
+class="math inline">E</span> be its actual extension. The original
+fresh-predicate proof shows that the tuples in <span
+class="math inline">E</span> represent only finitely many distinct old
+descriptor tuples. Indeed each auxiliary predicate necessarily misses
+every root tuple, since it has empty extensions at core arrows and the
+ground nonmembership axioms hold at the old exits. The argument bounding
+the descriptors uses only this fact, weak persistence, weak
+inextensibility and the unmodified auxiliary second root in the original
+proof.</p>
+<p>At each core arrow <span class="math inline">h</span> the extension
+of <span class="math inline">hF</span> is exactly <span
+class="math inline">h[E]</span>. Weak persistence gives inclusion of
+<span class="math inline">h[E]</span>. For the reverse, use a tester
+with all other extensions at core arrows and its old descriptor top that
+deletes a proposed excess tuple at <span class="math inline">h</span>.
+The same exact-image statement at each old arrow follows from the tester
+with all extensions at core arrows full and old descriptor the finite
+union of the represented tuple-haecceities. The argument applies to the
+empty tuple as well.</p>
+<p>For any external <span class="math inline">E&#39;\subseteq E</span>
+define <span class="math inline">W(E&#39;)</span> by its exact direct
+images at the core arrows and the finite union of the haecceities of its
+represented old descriptors on the old exits. This has exactly the
+direct images of <span class="math inline">E&#39;</span> at <em>all</em>
+arrows. Any exact direct-image profile is rigid: at an arrow <span
+class="math inline">h</span> and its continuation <span
+class="math inline">k</span> the extension at <span
+class="math inline">kh</span> is <span
+class="math inline">k[h[E&#39;]]</span>, giving persistence and forcing
+every necessary test on members of <span
+class="math inline">h[E&#39;]</span> to cover it. In particular <span
+class="math inline">F=W(E)</span> is rigid.</p>
+<p>At any core target <span class="math inline">s_j</span>, a weakly
+rigid <span class="math inline">Y\le f_jF</span> is determined by its
+actual extension <span class="math inline">D\subseteq f_j[E]</span>.
+Indeed <span class="math inline">D=f_j[E&#39;]</span> with <span
+class="math inline">E&#39;=E\cap f_j^{-1}[D]</span>, and <span
+class="math inline">f_jW(E&#39;)</span> is rigid with that extension.
+Weakly rigid relations with the same actual extension coincide: use each
+one’s persistence as the other’s weak-inextensibility test. At an old
+target any weakly rigid subrelation is the finite union of haecceities
+of its current tuples, and it lifts from a finite selection of original
+tuples. Thus every weak subrelation counted by the power at any target
+is rigid and lifts from <span class="math inline">r</span>.</p>
+<p>The canonical weak and rigid powers agree throughout the root cone.
+Their common profile consists at every arrow exactly of the image of its
+current root extension: forward inclusion is rigidity and persistence of
+order, reverse inclusion is the lift just proved. Hence this power is
+rigid. Weakly Rigid Power, Tame Rigidity and Rigid Power all hold at
+<span class="math inline">r</span>. Weak Rigid Comprehension fails: a
+relation coextensive with the universal property of propositions would
+represent infinitely many distinct old descriptors, as witnessed by the
+finite-cardinality sentences. The same fresh-predicate witness for the
+failure of Barcan at <span class="math inline">t</span> as in the
+original model applies.</p>
 <h2 id="other-current-verdicts">Other current verdicts</h2>
-<p>The independent actual extension gives arbitrary actual graphs, including well-orders, transversals and selector relations by external choice. The profile with only this extension and empty old descriptor is inextensible. The singleton individual domain is finite. The scalar domain is infinite and its Frege numbers are the standard iterates by the same unrestricted current induction test, so it satisfies the quantified Axiom of Infinity at <span class="math inline">t</span>.</p>
-<p>The scalar algebra is <span class="math inline">\mathcal P(\{1_r,f_1,f_2,\ldots\})\times L_T</span>, where <span class="math inline">L_T</span> is the old closed-sentence Boolean algebra. Let <span class="math inline">b_j</span> be the Fregean finite-size-<span class="math inline">j</span> cell. In any join of a subfamily of these pairwise disjoint nonzero scalars the bit at the all-bottom finite Fregean model of size <span class="math inline">j</span> must be its membership bit. At these particular models every old descriptor reduces to a pure sentence with the one individual marker. Their countably many traces omit a subset of the positive integers. Its family is an admitted actual extension with a current injection into the type-<span class="math inline">t</span> numerals. This refutes countable Boolean completeness and Boolean Completeness at <span class="math inline">t</span>.</p>
-<p>No infinite principal interval of <span class="math inline">L_T</span> is complete. Otherwise take disjoint nonzero <span class="math inline">a_n</span> in such an interval <span class="math inline">[0,b]</span>. The representatives of these elements and <span class="math inline">b</span> use a countable set of names. A join of a subfamily, if it exists, is fixed modulo <span class="math inline">T</span> by every renaming preserving that set pointwise. Choose countable spare pools of every auxiliary arity and public type, adding the entire remaining pool when finite. The finitely many remaining names of each join representative can be moved into these pools by a renaming of its respective kind. The joins would therefore all be represented in one countable language, impossible for the distinct joins of continuum many subfamilies. This uses the permutation symmetry of the unrestricted auxiliary theory. As a consequence every nonzero complete principal interval of the product has an atom, either in the powerset factor or in a nonzero finite old factor.</p>
-<p>The ordinal benchmark has at least countably many members because its standard finite thresholds are distinguished at the old finite linear orders. With unrestricted actual extensions and graphs the Cantor regular-open algebra of size continuum therefore has a revised-small presentation, as in <a class="xref" data-xref="coalesced-definable-root-signature" data-default="1" href="coalesced-definable-root-signature.html">Coalesced sum: exits into components for Σ, definable root</a>: any <span class="math inline">H&lt;Y</span> within its carrier has a countably infinite proper-smaller subcollection whose continuum many subsets cannot be coded in a set smaller than <span class="math inline">Y</span>. The Cantor algebra is complete and atomless, so it has no isomorphic scalar principal interval. This refutes revised Mathematical Possibilism.</p>
+<p>The independent actual extension gives arbitrary actual graphs,
+including well-orders, transversals and selector relations by external
+choice. The profile with only this extension and empty old descriptor is
+inextensible. The singleton individual domain is finite. The scalar
+domain is infinite and its Frege numbers are the standard iterates by
+the same unrestricted current induction test, so it satisfies the
+quantified Axiom of Infinity at <span class="math inline">t</span>.</p>
+<p>The scalar algebra is <span class="math inline">\mathcal
+P(\{1_r,f_1,f_2,\ldots\})\times L_T</span>, where <span
+class="math inline">L_T</span> is the old closed-sentence Boolean
+algebra. Let <span class="math inline">b_j</span> be the Fregean
+finite-size-<span class="math inline">j</span> cell. In any join of a
+subfamily of these pairwise disjoint nonzero scalars the bit at the
+all-bottom finite Fregean model of size <span
+class="math inline">j</span> must be its membership bit. At these
+particular models every old descriptor reduces to a pure sentence with
+the one individual marker. Their countably many traces omit a subset of
+the positive integers. Its family is an admitted actual extension with a
+current injection into the type-<span class="math inline">t</span>
+numerals. This refutes countable Boolean completeness and Boolean
+Completeness at <span class="math inline">t</span>.</p>
+<p>No infinite principal interval of <span
+class="math inline">L_T</span> is complete. Otherwise take disjoint
+nonzero <span class="math inline">a_n</span> in such an interval <span
+class="math inline">[0,b]</span>. The representatives of these elements
+and <span class="math inline">b</span> use a countable set of names. A
+join of a subfamily, if it exists, is fixed modulo <span
+class="math inline">T</span> by every renaming preserving that set
+pointwise. Choose countable spare pools of every auxiliary arity and
+public type, adding the entire remaining pool when finite. The finitely
+many remaining names of each join representative can be moved into these
+pools by a renaming of its respective kind. The joins would therefore
+all be represented in one countable language, impossible for the
+distinct joins of continuum many subfamilies. This uses the permutation
+symmetry of the unrestricted auxiliary theory. As a consequence every
+nonzero complete principal interval of the product has an atom, either
+in the powerset factor or in a nonzero finite old factor.</p>
+<p>The ordinal benchmark has at least countably many members because its
+standard finite thresholds are distinguished at the old finite linear
+orders. With unrestricted actual extensions and graphs the Cantor
+regular-open algebra of size continuum therefore has a revised-small
+presentation, as in
+<a class="xref" data-xref="coalesced-definable-root-signature" data-default="1" href="coalesced-definable-root-signature.html">Coalesced
+sum: exits into components for Σ, definable root</a>: any <span
+class="math inline">H&lt;Y</span> within its carrier has a countably
+infinite proper-smaller subcollection whose continuum many subsets
+cannot be coded in a set smaller than <span
+class="math inline">Y</span>. The Cantor algebra is complete and
+atomless, so it has no isomorphic scalar principal interval. This
+refutes revised Mathematical Possibilism.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — Appendix E, Definition E.2, pp. 80–83</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. —
+Appendix E, Definition E.2, pp. 80–83</li>
 </ul>
 </body></html>

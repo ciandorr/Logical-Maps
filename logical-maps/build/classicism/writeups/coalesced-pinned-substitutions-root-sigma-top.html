@@ -327,112 +327,668 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
 <script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Coalesced sum: interpretation and substitution arrows, finitely pinned root [Σ top]</h1></header><p class="cert">
-Model — Source: Misc.; produced by Cian Dorr, 19 October 2026 (the construction, a variant of coalesced-pinned-interpretations-root with substitutions of constants as further root arrows), with Claude Opus 5.5 (Anthropic), who wrote the verification; recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 19 October 2026.
+Model — Source: Misc.; produced by Cian Dorr, 19 October 2026 (the
+construction, a variant of coalesced-pinned-interpretations-root with
+substitutions of constants as further root arrows), with Claude Opus 5.5
+(Anthropic), who wrote the verification; recorded by Claude Opus 5.5
+(Anthropic), prompted by Cian Dorr, 19 October 2026.
 </p>
 <h2 id="package">Package</h2>
 <ul>
-<li><strong>Possibility+ (pure).</strong> The strengthened Possibility Maximalism schema for pure C-consistent formulas whose only free variables are the displayed individual variables; include the empty tuple.</li>
-<li><strong>BF.</strong> The Barcan Formula at every type. The predicate formulation closes the formula schema using lambda abstraction.</li>
-<li><strong>Atomlessness.</strong> Atomlessness in the displayed closed propositional formulation.</li>
-<li><strong>Two-hat necessities are ND-necessary.</strong> Whatever is two-hat necessary is ND-necessary: the distinctness-preserving modality agrees with its hat.</li>
-<li><strong>5-necessities are two-hat necessary.</strong> Whatever is 5-necessary is two-hat necessary.</li>
-<li><strong>Transversal Choice.</strong> Every equivalence relation, at any type including e, has a transversal, that is, a property with exactly one instance in each of its cells.</li>
-<li><strong>Arithmetic Necessitism.</strong> Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at <span class="math inline">\sigma</span> form a rigid property. One sentence for each type <span class="math inline">\sigma</span>.</li>
-<li><strong>Axiom of Infinity (type e).</strong> There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.</li>
-<li><strong>¬ Self-atoms are atoms (type t).</strong> Every self-atom is an atom.</li>
-<li><strong>¬ Self-atoms are strong atoms (type t).</strong> Every self-atom is a strong atom.</li>
-<li><strong>¬ Actuality.</strong> There is a true proposition that entails every true proposition.</li>
-<li><strong>¬ Truths are ND-necessary.</strong> Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.</li>
-<li><strong>¬ Vicinity.</strong> There is a true proposition that entails the possibility of each true proposition.</li>
-<li><strong>¬ Weakly Inextensible Comprehension.</strong> Every relation, including a proposition, is coextensive with a weakly inextensible one.</li>
-<li><strong>¬ Boolean Completeness (type t).</strong> Every property of propositions has a greatest lower bound.</li>
-<li><strong>¬ Truths are 5-necessary.</strong> Every truth is 5-necessary: necessary under every S5 operator.</li>
-<li><strong>¬ □Vicinity.</strong> Necessarily, there is a true proposition that entails the possibility of each true proposition.</li>
-<li><strong>¬ □Weakly Inextensible Comprehension.</strong> Necessarily, every relation, including a proposition, is coextensive with a weakly inextensible one.</li>
-<li><strong>¬ □Transversal.</strong> Necessarily, there is a property of properties that picks out exactly one property from each coextension class, that is, exactly one property coextensive with any given property.</li>
-<li><strong>¬ □Axiom of Infinity (type e).</strong> Necessarily, there are not finitely many individuals.</li>
-<li><strong>¬ □Axiom of Infinity (type t).</strong> Necessarily, there are not finitely many propositions.</li>
-<li><strong>¬ Necessity of Analysis.</strong> Every first-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type <span class="math inline">\sigma</span> and each first-order analytical sentence.</li>
-<li><strong>¬ Countable Boolean Completeness.</strong> Every countable property of entities of a relational type has a least upper bound in that type, where a property is countable relative to a type <span class="math inline">\sigma</span> when it injects into the finite cardinalities of properties of type <span class="math inline">\sigma</span>; one instance for each <span class="math inline">\sigma</span>.</li>
-<li><strong>¬ Witnessed Possibility.</strong> For pure-formulas P with free variables among a finite tuple x, and distinct matching nonlogical constants c, a witness to P entails that P at those constants is possible.</li>
-<li><strong>¬ Separated Structure.</strong> For each typed nonlogical constant c and closed same-typed terms F,G not containing c, equality after application to c implies equality of F and G.</li>
-<li><strong>¬ Independence (signature Σ).</strong> No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.</li>
-<li><strong>¬ Maximalism (signature Σ).</strong> The Maximalism schema for the fixed nonlogical signature Σ: every closed identity of its language not provable in C(Σ) is false.</li>
+<li><strong>Possibility+ (pure).</strong> The strengthened Possibility
+Maximalism schema for pure C-consistent formulas whose only free
+variables are the displayed individual variables; include the empty
+tuple.</li>
+<li><strong>BF.</strong> The Barcan Formula at every type. The predicate
+formulation closes the formula schema using lambda abstraction.</li>
+<li><strong>Atomlessness.</strong> Atomlessness in the displayed closed
+propositional formulation.</li>
+<li><strong>Two-hat necessities are ND-necessary.</strong> Whatever is
+two-hat necessary is ND-necessary: the distinctness-preserving modality
+agrees with its hat.</li>
+<li><strong>5-necessities are two-hat necessary.</strong> Whatever is
+5-necessary is two-hat necessary.</li>
+<li><strong>Transversal Choice.</strong> Every equivalence relation, at
+any type including e, has a transversal, that is, a property with
+exactly one instance in each of its cells.</li>
+<li><strong>Arithmetic Necessitism.</strong> Given that necessarily zero
+is not a successor and successor is injective on numbers, the numbers at
+<span class="math inline">\sigma</span> form a rigid property. One
+sentence for each type <span class="math inline">\sigma</span>.</li>
+<li><strong>Axiom of Infinity (type e).</strong> There are not finitely
+many individuals. No finite cardinality holds of the universal property,
+so the domain of the type cannot be exhausted by finitely many steps
+from the empty property.</li>
+<li><strong>¬ Self-atoms are atoms (type t).</strong> Every self-atom is
+an atom.</li>
+<li><strong>¬ Self-atoms are strong atoms (type t).</strong> Every
+self-atom is a strong atom.</li>
+<li><strong>¬ Actuality.</strong> There is a true proposition that
+entails every true proposition.</li>
+<li><strong>¬ Truths are ND-necessary.</strong> Every truth is
+ND-necessary, that is, necessary under the distinctness-preserving
+modality.</li>
+<li><strong>¬ Vicinity.</strong> There is a true proposition that
+entails the possibility of each true proposition.</li>
+<li><strong>¬ Weakly Inextensible Comprehension.</strong> Every
+relation, including a proposition, is coextensive with a weakly
+inextensible one.</li>
+<li><strong>¬ Boolean Completeness (type t).</strong> Every property of
+propositions has a greatest lower bound.</li>
+<li><strong>¬ Truths are 5-necessary.</strong> Every truth is
+5-necessary: necessary under every S5 operator.</li>
+<li><strong>¬ □Vicinity.</strong> Necessarily, there is a true
+proposition that entails the possibility of each true proposition.</li>
+<li><strong>¬ □Weakly Inextensible Comprehension.</strong> Necessarily,
+every relation, including a proposition, is coextensive with a weakly
+inextensible one.</li>
+<li><strong>¬ □Transversal.</strong> Necessarily, there is a property of
+properties that picks out exactly one property from each coextension
+class, that is, exactly one property coextensive with any given
+property.</li>
+<li><strong>¬ □Axiom of Infinity (type e).</strong> Necessarily, there
+are not finitely many individuals.</li>
+<li><strong>¬ □Axiom of Infinity (type t).</strong> Necessarily, there
+are not finitely many propositions.</li>
+<li><strong>¬ Necessity of Analysis.</strong> Every first-order
+analytical sentence is either true in every real number structure in
+every possible world or false in every real number structure in every
+possible world. One sentence for each type <span
+class="math inline">\sigma</span> and each first-order analytical
+sentence.</li>
+<li><strong>¬ Countable Boolean Completeness (type t).</strong> Every
+countable property of propositions has a least upper bound, where a
+property is countable relative to a type <span
+class="math inline">\sigma</span> when it injects into the finite
+cardinalities of properties of type <span
+class="math inline">\sigma</span>; one instance for each <span
+class="math inline">\sigma</span>.</li>
+<li><strong>¬ Finite Rigidity.</strong> Every rigid relation, including
+a proposition, is finite.</li>
+<li><strong>¬ Witnessed Possibility.</strong> For pure-formulas P with
+free variables among a finite tuple x, and distinct matching nonlogical
+constants c, a witness to P entails that P at those constants is
+possible.</li>
+<li><strong>¬ Separated Structure.</strong> For each typed nonlogical
+constant c and closed same-typed terms F,G not containing c, equality
+after application to c implies equality of F and G.</li>
+<li><strong>¬ Independence (signature Σ).</strong> No constant of Sigma
+is a pure operation applied to other constants: for a closed pure term A
+and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied
+to the d’s. With n = 0, no constant denotes a pure entity.</li>
+<li><strong>¬ Maximalism (signature Σ).</strong> The Maximalism schema
+for the fixed nonlogical signature Σ: every closed identity of its
+language not provable in C(Σ) is false.</li>
 </ul>
 <h2 id="definition">Definition</h2>
-<p>As in <a class="xref" data-xref="coalesced-pinned-interpretations-root" data-default="1" href="coalesced-pinned-interpretations-root.html">Coalesced sum: interpretation arrows into every component object, finitely pinned root</a>, with further arrows from <span class="math inline">W_0</span> to itself: one for every type-preserving map <span class="math inline">f</span> of the constants of <span class="math inline">\Sigma^+</span> to themselves, the identity among them. <span class="math inline">f</span> acts on the individuals at <span class="math inline">W_0</span> as on constants; maps compose with each other as functions, and <span class="math inline">\langle V,I\rangle\circ f=\langle V,I\circ f\rangle</span>. Evaluation point: <span class="math inline">W_0</span>, at its identity arrow. Interpretation of Σ, fixed for this record: each constant <span class="math inline">c</span> of Σ denotes <span class="math inline">\hat c</span>, with transport <span class="math inline">I(c)</span> along <span class="math inline">\langle V,I\rangle</span> and <span class="math inline">\widehat{f(c)}</span> along <span class="math inline">f</span>, and empty extension at every map.</p>
+<p>As in
+<a class="xref" data-xref="coalesced-pinned-interpretations-root" data-default="1" href="coalesced-pinned-interpretations-root.html">Coalesced
+sum: interpretation arrows into every component object, finitely pinned
+root</a>, with further arrows from <span class="math inline">W_0</span>
+to itself: one for every type-preserving map <span
+class="math inline">f</span> of the constants of <span
+class="math inline">\Sigma^+</span> to themselves, the identity among
+them. <span class="math inline">f</span> acts on the individuals at
+<span class="math inline">W_0</span> as on constants; maps compose with
+each other as functions, and <span class="math inline">\langle
+V,I\rangle\circ f=\langle V,I\circ f\rangle</span>. Evaluation point:
+<span class="math inline">W_0</span>, at its identity arrow.
+Interpretation of Σ, fixed for this record: each constant <span
+class="math inline">c</span> of Σ denotes <span class="math inline">\hat
+c</span>, with transport <span class="math inline">I(c)</span> along
+<span class="math inline">\langle V,I\rangle</span> and <span
+class="math inline">\widehat{f(c)}</span> along <span
+class="math inline">f</span>, and empty extension at every map.</p>
 <p>The components are those of the construction above.</p>
-<p>As for interpretation arrows, and the root has besides an arrow to itself for every type-preserving map of the signature’s constants to themselves, acting on the root’s individuals and composing with the interpretation arrows by precomposition.</p>
-<p>An entity at <span class="math inline">W_0</span> of a relational type is an intension over the arrows out of <span class="math inline">W_0</span> that is pinned down by a finite set <span class="math inline">S</span> of constants of <span class="math inline">\Sigma^+</span> (two arrows <span class="math inline">\langle V,I\rangle</span>, <span class="math inline">\langle V,I^{\prime}\rangle</span> with <span class="math inline">I{\restriction}S=I^{\prime}{\restriction}S</span>, or two maps of the constants agreeing on <span class="math inline">S</span>, give it the same value) and whose transport along every arrow <span class="math inline">\langle V,I\rangle</span> is in the domain of <span class="math inline">V</span> in its component. Transport along a map <span class="math inline">f</span> keeps an entity in the domain: it is pinned down by <span class="math inline">f(S)</span>, and its transports are transports of the original.</p>
-<p>Interpretation of Σ, fixed for this record: every constant of Σ is relational, and each denotes the top element of its type. Where the construction above interprets Σ otherwise, this replaces that interpretation on the model’s pure reduct, with the same category, arrow action, domains and evaluation point; a pure formula denotes what it did, by induction on terms.</p>
-<p><em>A member of the group Coalesced sums, which supplies this definition with the record’s settings, and the arguments marked as shared.</em></p>
+<p>As for interpretation arrows, and the root has besides an arrow to
+itself for every type-preserving map of the signature’s constants to
+themselves, acting on the root’s individuals and composing with the
+interpretation arrows by precomposition.</p>
+<p>An entity at <span class="math inline">W_0</span> of a relational
+type is an intension over the arrows out of <span
+class="math inline">W_0</span> that is pinned down by a finite set <span
+class="math inline">S</span> of constants of <span
+class="math inline">\Sigma^+</span> (two arrows <span
+class="math inline">\langle V,I\rangle</span>, <span
+class="math inline">\langle V,I^{\prime}\rangle</span> with <span
+class="math inline">I{\restriction}S=I^{\prime}{\restriction}S</span>,
+or two maps of the constants agreeing on <span
+class="math inline">S</span>, give it the same value) and whose
+transport along every arrow <span class="math inline">\langle
+V,I\rangle</span> is in the domain of <span class="math inline">V</span>
+in its component. Transport along a map <span
+class="math inline">f</span> keeps an entity in the domain: it is pinned
+down by <span class="math inline">f(S)</span>, and its transports are
+transports of the original.</p>
+<p>Interpretation of Σ, fixed for this record: every constant of Σ is
+relational, and each denotes the top element of its type. Where the
+construction above interprets Σ otherwise, this replaces that
+interpretation on the model’s pure reduct, with the same category, arrow
+action, domains and evaluation point; a pure formula denotes what it
+did, by induction on terms.</p>
+<p><em>A member of the group Coalesced sums, which supplies this
+definition with the record’s settings, and the arguments marked as
+shared.</em></p>
 <h2 id="arguments">Arguments</h2>
 <h3 id="holds-possibility-pure.">Holds Possibility+ (pure).</h3>
-<p>The interpretation and substitution arrows, supports and component interpretations all remain part of the underlying action. Its pure Possibility statements still use the same pure benchmark theory. The pure verdicts below are those of the source or consequences of its recorded verdicts over C. They transfer by the pure term induction in the group definition.</p>
-<p><em>Address: <code>coalesced-pinned-substitutions-root-sigma-top#pure-reduct</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
-<h3 id="fails-self-atoms-are-atoms-type-t-self-atoms-are-strong-atoms-type-t.">Fails Self-atoms are atoms (type t), Self-atoms are strong atoms (type t).</h3>
-<p>Self-atoms are atoms (type t) fails at the root, and with it Self-atoms are strong atoms (type t). Some component has an object <span class="math inline">V</span> satisfying Actuality, with true atom <span class="math inline">a_V</span>, since the components are complete and Actuality is consistent with C(Σ); and <span class="math inline">a_V</span> is a self-atom, so for an arrow <span class="math inline">m</span> out of <span class="math inline">V</span> its transport is <span class="math inline">a_V</span> exactly when <span class="math inline">m\in a_V</span> (then <span class="math inline">a_V</span> is the true atom at <span class="math inline">m</span>’s target, the atom containing the identity there), and otherwise excludes the identity. Let <span class="math inline">c</span> be a propositional constant of <span class="math inline">\Sigma^+</span> and <span class="math inline">P</span> the root proposition false at the identity and at every map of the constants and true exactly at the arrows <span class="math inline">\langle V,I\rangle</span> with <span class="math inline">I(c)=a_V</span>: pinned down by <span class="math inline">\{c\}</span>, with transport along such an arrow the set of <span class="math inline">m</span> with <span class="math inline">m\cdot a_V=a_V</span>, that is <span class="math inline">a_V</span>, an atom at <span class="math inline">V</span>. So <span class="math inline">P</span> is possible and a self-atom. It is not an atom: for another propositional constant <span class="math inline">c^{\prime}</span>, the arrows with <span class="math inline">I(c)=a_V</span> and <span class="math inline">I(c^{\prime})=\top</span> form a proper nonempty part pinned down by <span class="math inline">\{c,c^{\prime}\}</span>.</p>
-<p><em>By Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 25 October 2026.</em></p>
+<p>The interpretation and substitution arrows, supports and component
+interpretations all remain part of the underlying action. Its pure
+Possibility statements still use the same pure benchmark theory. The
+pure verdicts below are those of the source or consequences of its
+recorded verdicts over C. They transfer by the pure term induction in
+the group definition.</p>
+<p><em>Address:
+<code>coalesced-pinned-substitutions-root-sigma-top#pure-reduct</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<h3
+id="fails-self-atoms-are-atoms-type-t-self-atoms-are-strong-atoms-type-t.">Fails
+Self-atoms are atoms (type t), Self-atoms are strong atoms (type
+t).</h3>
+<p>Self-atoms are atoms (type t) fails at the root, and with it
+Self-atoms are strong atoms (type t). Some component has an object <span
+class="math inline">V</span> satisfying Actuality, with true atom <span
+class="math inline">a_V</span>, since the components are complete and
+Actuality is consistent with C(Σ); and <span
+class="math inline">a_V</span> is a self-atom, so for an arrow <span
+class="math inline">m</span> out of <span class="math inline">V</span>
+its transport is <span class="math inline">a_V</span> exactly when <span
+class="math inline">m\in a_V</span> (then <span
+class="math inline">a_V</span> is the true atom at <span
+class="math inline">m</span>’s target, the atom containing the identity
+there), and otherwise excludes the identity. Let <span
+class="math inline">c</span> be a propositional constant of <span
+class="math inline">\Sigma^+</span> and <span
+class="math inline">P</span> the root proposition false at the identity
+and at every map of the constants and true exactly at the arrows <span
+class="math inline">\langle V,I\rangle</span> with <span
+class="math inline">I(c)=a_V</span>: pinned down by <span
+class="math inline">\{c\}</span>, with transport along such an arrow the
+set of <span class="math inline">m</span> with <span
+class="math inline">m\cdot a_V=a_V</span>, that is <span
+class="math inline">a_V</span>, an atom at <span
+class="math inline">V</span>. So <span class="math inline">P</span> is
+possible and a self-atom. It is not an atom: for another propositional
+constant <span class="math inline">c^{\prime}</span>, the arrows with
+<span class="math inline">I(c)=a_V</span> and <span
+class="math inline">I(c^{\prime})=\top</span> form a proper nonempty
+part pinned down by <span
+class="math inline">\{c,c^{\prime}\}</span>.</p>
+<p><em>By Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 25
+October 2026.</em></p>
 <h3 id="holds-bf.">Holds BF.</h3>
-<p>At every type, in the form <span class="math inline">\Diamond\exists x\, .\,Fx\to\exists x\, .\,\Diamond Fx</span>, for <span class="math inline">F</span> pinned down by a finite <span class="math inline">S</span>. A witness <span class="math inline">y</span> at an arrow <span class="math inline">\langle V,I\rangle</span> is handled as in coalesced-pinned-interpretations-root, by a fresh constant <span class="math inline">c</span> with <span class="math inline">I^{\prime}(c)=y</span>. A witness <span class="math inline">y</span> at a map <span class="math inline">f</span> is an entity at <span class="math inline">W_0</span>, pinned down by some finite <span class="math inline">S_y</span>: let <span class="math inline">g</span> send <span class="math inline">S_y</span> to fresh constants outside <span class="math inline">S</span>, and <span class="math inline">f^{\prime}</span> agree with <span class="math inline">f</span> on <span class="math inline">S</span> and send them back, so that <span class="math inline">f^{\prime}\circ g</span> fixes <span class="math inline">S_y</span>. Then <span class="math inline">F</span> holds at <span class="math inline">f^{\prime}</span> of <span class="math inline">y=f^{\prime}\cdot(g\cdot y)</span>, so <span class="math inline">\Diamond F(g\cdot y)</span>.</p>
-<p><em>Write-up: <a href="coalesced-pinned-substitutions-root.html">coalesced-pinned-substitutions-root</a>. Address: <code>coalesced-pinned-substitutions-root-sigma-top#barcan</code>. By Cian Dorr, recorded by Claude Opus 5.5 (Anthropic), 2026-10-19.</em></p>
+<p>At every type, in the form <span class="math inline">\Diamond\exists
+x\, .\,Fx\to\exists x\, .\,\Diamond Fx</span>, for <span
+class="math inline">F</span> pinned down by a finite <span
+class="math inline">S</span>. A witness <span
+class="math inline">y</span> at an arrow <span
+class="math inline">\langle V,I\rangle</span> is handled as in
+coalesced-pinned-interpretations-root, by a fresh constant <span
+class="math inline">c</span> with <span
+class="math inline">I^{\prime}(c)=y</span>. A witness <span
+class="math inline">y</span> at a map <span class="math inline">f</span>
+is an entity at <span class="math inline">W_0</span>, pinned down by
+some finite <span class="math inline">S_y</span>: let <span
+class="math inline">g</span> send <span class="math inline">S_y</span>
+to fresh constants outside <span class="math inline">S</span>, and <span
+class="math inline">f^{\prime}</span> agree with <span
+class="math inline">f</span> on <span class="math inline">S</span> and
+send them back, so that <span class="math inline">f^{\prime}\circ
+g</span> fixes <span class="math inline">S_y</span>. Then <span
+class="math inline">F</span> holds at <span
+class="math inline">f^{\prime}</span> of <span
+class="math inline">y=f^{\prime}\cdot(g\cdot y)</span>, so <span
+class="math inline">\Diamond F(g\cdot y)</span>.</p>
+<p><em>Write-up: <a
+href="coalesced-pinned-substitutions-root.html">coalesced-pinned-substitutions-root</a>.
+Address:
+<code>coalesced-pinned-substitutions-root-sigma-top#barcan</code>. By
+Cian Dorr, recorded by Claude Opus 5.5 (Anthropic), 2026-10-19.</em></p>
 <h3 id="fails-actuality.">Fails Actuality.</h3>
-<p>A true proposition pinned down by a finite <span class="math inline">S</span> contains every map of the constants fixing <span class="math inline">S</span> pointwise, since such a map agrees with the identity on <span class="math inline">S</span>. For a constant <span class="math inline">c\notin S</span> the set of maps fixing <span class="math inline">S\cup\{c\}</span>, together with no arrow into a component, is a truth not entailed by it: a map fixing <span class="math inline">S</span> and moving <span class="math inline">c</span> separates them. So no truth entails every truth, as in the all-maps finitely pinned model.</p>
-<p><em>Address: <code>coalesced-pinned-substitutions-root-sigma-top#actuality</code>. By Cian Dorr, recorded by Claude Opus 5.5 (Anthropic), 2026-10-19.</em></p>
-<h3 id="fails-truths-are-nd-necessary-vicinity-weakly-inextensible-comprehension-boolean-completeness-type-t.">Fails Truths are ND-necessary, Vicinity, Weakly Inextensible Comprehension, Boolean Completeness (type t).</h3>
-<p>The arguments of finite-support-two-object-all-maps carry over, the maps of the constants playing the part of the maps of <span class="math inline">\mathbb N</span>, with every proposition used containing no arrow into a component, so that its transports there are empty and land. Truths are ND-necessary: the transposition of two constants <span class="math inline">c,d</span> is invertible, so it sees every truth, while the true proposition that <span class="math inline">c</span> is fixed is false there. Vicinity: a truth pinned down by <span class="math inline">S</span> contains a map fixing <span class="math inline">S</span> that collapses two individual constants outside <span class="math inline">S</span>; that they are distinct is true and possible at no world seen from there. Weakly Inextensible Comprehension at type <span class="math inline">t\to t</span>: as there, for the propositions <span class="math inline">p_c</span> that the individual constant <span class="math inline">c</span> is fixed, the test property <span class="math inline">X</span> being defined at the maps as there and as the property of being <span class="math inline">\bot</span> at the arrows into components, which is definable and so lands. Boolean Completeness at type <span class="math inline">t</span>: enumerate the individual constants and take the propositions <span class="math inline">A_m</span> that a map is constant on the first <span class="math inline">2m</span> of them and first changes value at the next, whose least pinned covers strictly shrink; the property with that family as its value at every map and empty at the components is in the domain.</p>
-<p><em>Address: <code>coalesced-pinned-substitutions-root-sigma-top#as-in-all-maps</code>. By Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction, 2026-10-19.</em></p>
+<p>A true proposition pinned down by a finite <span
+class="math inline">S</span> contains every map of the constants fixing
+<span class="math inline">S</span> pointwise, since such a map agrees
+with the identity on <span class="math inline">S</span>. For a constant
+<span class="math inline">c\notin S</span> the set of maps fixing <span
+class="math inline">S\cup\{c\}</span>, together with no arrow into a
+component, is a truth not entailed by it: a map fixing <span
+class="math inline">S</span> and moving <span
+class="math inline">c</span> separates them. So no truth entails every
+truth, as in the all-maps finitely pinned model.</p>
+<p><em>Address:
+<code>coalesced-pinned-substitutions-root-sigma-top#actuality</code>. By
+Cian Dorr, recorded by Claude Opus 5.5 (Anthropic), 2026-10-19.</em></p>
+<h3
+id="fails-truths-are-nd-necessary-vicinity-weakly-inextensible-comprehension-boolean-completeness-type-t.">Fails
+Truths are ND-necessary, Vicinity, Weakly Inextensible Comprehension,
+Boolean Completeness (type t).</h3>
+<p>The arguments of finite-support-two-object-all-maps carry over, the
+maps of the constants playing the part of the maps of <span
+class="math inline">\mathbb N</span>, with every proposition used
+containing no arrow into a component, so that its transports there are
+empty and land. Truths are ND-necessary: the transposition of two
+constants <span class="math inline">c,d</span> is invertible, so it sees
+every truth, while the true proposition that <span
+class="math inline">c</span> is fixed is false there. Vicinity: a truth
+pinned down by <span class="math inline">S</span> contains a map fixing
+<span class="math inline">S</span> that collapses two individual
+constants outside <span class="math inline">S</span>; that they are
+distinct is true and possible at no world seen from there. Weakly
+Inextensible Comprehension at type <span class="math inline">t\to
+t</span>: as there, for the propositions <span
+class="math inline">p_c</span> that the individual constant <span
+class="math inline">c</span> is fixed, the test property <span
+class="math inline">X</span> being defined at the maps as there and as
+the property of being <span class="math inline">\bot</span> at the
+arrows into components, which is definable and so lands. Boolean
+Completeness at type <span class="math inline">t</span>: enumerate the
+individual constants and take the propositions <span
+class="math inline">A_m</span> that a map is constant on the first <span
+class="math inline">2m</span> of them and first changes value at the
+next, whose least pinned covers strictly shrink; the property with that
+family as its value at every map and empty at the components is in the
+domain.</p>
+<p><em>Address:
+<code>coalesced-pinned-substitutions-root-sigma-top#as-in-all-maps</code>.
+By Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction,
+2026-10-19.</em></p>
 <h3 id="holds-atomlessness.">Holds Atomlessness.</h3>
-<p>Let <span class="math inline">p</span> be possible, pinned down by a finite <span class="math inline">S</span>. If <span class="math inline">p</span> contains a map <span class="math inline">f</span>, the maps in <span class="math inline">p</span> agreeing with <span class="math inline">f</span> at a fresh individual constant <span class="math inline">c</span> form a possible proposition below <span class="math inline">p</span>, pinned down by <span class="math inline">S\cup\{c\}</span> and landing (it has no arrow into a component), and a map agreeing with <span class="math inline">f</span> on <span class="math inline">S</span> and not at <span class="math inline">c</span> shows that it is not <span class="math inline">p</span>. Otherwise <span class="math inline">p</span> contains some <span class="math inline">\langle V,I\rangle</span>; for a fresh constant <span class="math inline">c</span> of type <span class="math inline">t</span>, the members of <span class="math inline">p</span> whose interpretation sends <span class="math inline">c</span> to <span class="math inline">\top</span> form a proposition pinned down by <span class="math inline">S\cup\{c\}</span> whose transports are the conjunctions of those of <span class="math inline">p</span> with the propositions that the interpretation of <span class="math inline">c</span> is <span class="math inline">\top</span>, so it lands; it is possible and below <span class="math inline">p</span>, and an interpretation agreeing with <span class="math inline">I</span> on <span class="math inline">S</span> and sending <span class="math inline">c</span> to <span class="math inline">\bot</span> shows it is not <span class="math inline">p</span>. The atom of finite-support-two-object-all-maps, at its singleton object, has no counterpart.</p>
-<p><em>Address: <code>coalesced-pinned-substitutions-root-sigma-top#atomlessness</code>. By Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction, 2026-10-19.</em></p>
-<h3 id="holds-two-hat-necessities-are-nd-necessary-5-necessities-are-two-hat-necessary.-fails-truths-are-5-necessary.">Holds Two-hat necessities are ND-necessary, 5-necessities are two-hat necessary. Fails Truths are 5-necessary.</h3>
-<p>As in collapse-at-root of finite-support-two-object-all-maps. Write <span class="math inline">\mathrm{fix}_S</span> for the maps of the constants fixing the finite set <span class="math inline">S</span> pointwise, the least truth pinned down by <span class="math inline">S</span>, and <span class="math inline">\delta_S</span> for the maps injective on <span class="math inline">S</span>. <span class="math inline">\Diamond\,\mathrm{fix}_S=\delta_S</span>: no composite with an arrow into a component is a map, and a map injective on <span class="math inline">S</span> is undone on <span class="math inline">S</span> by another. At a map <span class="math inline">k</span>, <span class="math inline">\Diamond_{\ne}</span> of the transport of <span class="math inline">\mathrm{fix}_S</span> holds iff <span class="math inline">k\in\delta_S</span>, and at an arrow into a component that transport is <span class="math inline">\bot</span>; so <span class="math inline">\hat\Diamond\,\mathrm{fix}_S=\delta_S</span> too, and <span class="math inline">\Box_{\ne}</span> and <span class="math inline">\hat{\hat\Box}</span> coincide, each holding of exactly the propositions containing some <span class="math inline">\delta_S</span>. BF at type <span class="math inline">t</span> holds for <span class="math inline">\hat{\hat\Box}</span>: an arrow in <span class="math inline">\delta_N</span> agrees on any pinning set with a bijection <span class="math inline">b</span> of the constants, and an entity pinned down there has at it the value it has at <span class="math inline">b</span>, which contains every transport along <span class="math inline">b</span>, that is, everything. So by Proposition D8 of The Bounds of Possibility <span class="math inline">\Box_5</span> implies two-hat necessity. The truth <span class="math inline">\mathrm{fix}_{\{c\}}</span> is not two-hat necessary, every <span class="math inline">\delta_S</span> containing a bijection moving <span class="math inline">c</span>, so not 5-necessary.</p>
-<p><em>Address: <code>coalesced-pinned-substitutions-root-sigma-top#collapse-at-root</code>. By Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction, 2026-10-19.</em></p>
+<p>Let <span class="math inline">p</span> be possible, pinned down by a
+finite <span class="math inline">S</span>. If <span
+class="math inline">p</span> contains a map <span
+class="math inline">f</span>, the maps in <span
+class="math inline">p</span> agreeing with <span
+class="math inline">f</span> at a fresh individual constant <span
+class="math inline">c</span> form a possible proposition below <span
+class="math inline">p</span>, pinned down by <span
+class="math inline">S\cup\{c\}</span> and landing (it has no arrow into
+a component), and a map agreeing with <span class="math inline">f</span>
+on <span class="math inline">S</span> and not at <span
+class="math inline">c</span> shows that it is not <span
+class="math inline">p</span>. Otherwise <span
+class="math inline">p</span> contains some <span
+class="math inline">\langle V,I\rangle</span>; for a fresh constant
+<span class="math inline">c</span> of type <span
+class="math inline">t</span>, the members of <span
+class="math inline">p</span> whose interpretation sends <span
+class="math inline">c</span> to <span class="math inline">\top</span>
+form a proposition pinned down by <span
+class="math inline">S\cup\{c\}</span> whose transports are the
+conjunctions of those of <span class="math inline">p</span> with the
+propositions that the interpretation of <span
+class="math inline">c</span> is <span class="math inline">\top</span>,
+so it lands; it is possible and below <span
+class="math inline">p</span>, and an interpretation agreeing with <span
+class="math inline">I</span> on <span class="math inline">S</span> and
+sending <span class="math inline">c</span> to <span
+class="math inline">\bot</span> shows it is not <span
+class="math inline">p</span>. The atom of
+finite-support-two-object-all-maps, at its singleton object, has no
+counterpart.</p>
+<p><em>Address:
+<code>coalesced-pinned-substitutions-root-sigma-top#atomlessness</code>.
+By Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction,
+2026-10-19.</em></p>
+<h3
+id="holds-two-hat-necessities-are-nd-necessary-5-necessities-are-two-hat-necessary.-fails-truths-are-5-necessary.">Holds
+Two-hat necessities are ND-necessary, 5-necessities are two-hat
+necessary. Fails Truths are 5-necessary.</h3>
+<p>As in collapse-at-root of finite-support-two-object-all-maps. Write
+<span class="math inline">\mathrm{fix}_S</span> for the maps of the
+constants fixing the finite set <span class="math inline">S</span>
+pointwise, the least truth pinned down by <span
+class="math inline">S</span>, and <span
+class="math inline">\delta_S</span> for the maps injective on <span
+class="math inline">S</span>. <span
+class="math inline">\Diamond\,\mathrm{fix}_S=\delta_S</span>: no
+composite with an arrow into a component is a map, and a map injective
+on <span class="math inline">S</span> is undone on <span
+class="math inline">S</span> by another. At a map <span
+class="math inline">k</span>, <span
+class="math inline">\Diamond_{\ne}</span> of the transport of <span
+class="math inline">\mathrm{fix}_S</span> holds iff <span
+class="math inline">k\in\delta_S</span>, and at an arrow into a
+component that transport is <span class="math inline">\bot</span>; so
+<span class="math inline">\hat\Diamond\,\mathrm{fix}_S=\delta_S</span>
+too, and <span class="math inline">\Box_{\ne}</span> and <span
+class="math inline">\hat{\hat\Box}</span> coincide, each holding of
+exactly the propositions containing some <span
+class="math inline">\delta_S</span>. BF at type <span
+class="math inline">t</span> holds for <span
+class="math inline">\hat{\hat\Box}</span>: an arrow in <span
+class="math inline">\delta_N</span> agrees on any pinning set with a
+bijection <span class="math inline">b</span> of the constants, and an
+entity pinned down there has at it the value it has at <span
+class="math inline">b</span>, which contains every transport along <span
+class="math inline">b</span>, that is, everything. So by Proposition D8
+of The Bounds of Possibility <span class="math inline">\Box_5</span>
+implies two-hat necessity. The truth <span
+class="math inline">\mathrm{fix}_{\{c\}}</span> is not two-hat
+necessary, every <span class="math inline">\delta_S</span> containing a
+bijection moving <span class="math inline">c</span>, so not
+5-necessary.</p>
+<p><em>Address:
+<code>coalesced-pinned-substitutions-root-sigma-top#collapse-at-root</code>.
+By Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction,
+2026-10-19.</em></p>
 <h3 id="holds-transversal-choice.">Holds Transversal Choice.</h3>
-<p>At the root, by the general argument transversal-choice-extensionally-full, which uses extensional fullness at the evaluation point alone: any set of tuples at the identity is the extension there of the entity with that value at the identity and empty at every arrow into a component, pinned down by <span class="math inline">\emptyset</span>. The components, any action models complete for C(<span class="math inline">\Sigma</span>), need not be extensionally full, so the model does not meet the condition extensionally-full, which asks for it at every object.</p>
-<p><em>By Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell, 2026-10-23.</em></p>
-<h3 id="fails-vicinity-weakly-inextensible-comprehension.">Fails □Vicinity, □Weakly Inextensible Comprehension.</h3>
-<p>The components are complete for C and a closed pure sentence at the distinguished arrow into a component has its truth value at that component root, so every pure sentence consistent with C is possible at the root; the negation of Vicinity is consistent (the truncation model) and so is the negation of a closed instance of Weakly Inextensible Comprehension at type <span class="math inline">t\to t</span> (the permutation model). Since □Actuality fails here while Vicinity and Weakly Inextensible Comprehension hold, the boxed results show that at least one of the boxed principles had to fail.</p>
-<p><em>From the group </em>Coalesced sums<em>, shared argument <code>coalesced-sums#pure-sentences-possible</code>. It requires that The components are a family of action models complete for C: every sentence consistent with C is true at the root of some component. Here: The models in <span class="math inline">A</span> are complete for C(<span class="math inline">\Sigma</span>), so in particular for C. By Claude Opus 5.5 (Anthropic), at Cian Dorr’s request, 2026-09-27.</em></p>
-<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> The three members’ verbatim copies stated once.</p>
+<p>At the root, by the general argument
+transversal-choice-extensionally-full, which uses extensional fullness
+at the evaluation point alone: any set of tuples at the identity is the
+extension there of the entity with that value at the identity and empty
+at every arrow into a component, pinned down by <span
+class="math inline">\emptyset</span>. The components, any action models
+complete for C(<span class="math inline">\Sigma</span>), need not be
+extensionally full, so the model does not meet the condition
+extensionally-full, which asks for it at every object.</p>
+<p><em>By Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell,
+2026-10-23.</em></p>
+<h3 id="fails-vicinity-weakly-inextensible-comprehension.">Fails
+□Vicinity, □Weakly Inextensible Comprehension.</h3>
+<p>The components are complete for C and a closed pure sentence at the
+distinguished arrow into a component has its truth value at that
+component root, so every pure sentence consistent with C is possible at
+the root; the negation of Vicinity is consistent (the truncation model)
+and so is the negation of a closed instance of Weakly Inextensible
+Comprehension at type <span class="math inline">t\to t</span> (the
+permutation model). Since □Actuality fails here while Vicinity and
+Weakly Inextensible Comprehension hold, the boxed results show that at
+least one of the boxed principles had to fail.</p>
+<p><em>From the group </em>Coalesced sums<em>, shared argument
+<code>coalesced-sums#pure-sentences-possible</code>. It requires that
+The components are a family of action models complete for C: every
+sentence consistent with C is true at the root of some component. Here:
+The models in <span class="math inline">A</span> are complete for
+C(<span class="math inline">\Sigma</span>), so in particular for C. By
+Claude Opus 5.5 (Anthropic), at Cian Dorr’s request,
+2026-09-27.</em></p>
+<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction:</em> The three members’ verbatim copies stated once.</p>
 <h3 id="fails-transversal.">Fails □Transversal.</h3>
-<p>Every pure sentence consistent with C is possible at the root (pure-sentences-possible): the negation of the type-<span class="math inline">e</span> instance of Transversal is a pure sentence consistent with C, since it holds in symmetric-infinite-classes, so it is possible at the root.</p>
-<p><em>From the group </em>Coalesced sums<em>, shared argument <code>coalesced-sums#transversal-boxed</code>. It requires that The components are a family of action models complete for C: every sentence consistent with C is true at the root of some component. Here: The models in <span class="math inline">A</span> are complete for C(<span class="math inline">\Sigma</span>), so in particular for C. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-09-28.</em></p>
-<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> The three members’ verbatim copies stated once; “By the same argument” became a reference to pure-sentences-possible.</p>
-<h3 id="holds-arithmetic-necessitism.">Holds Arithmetic Necessitism.</h3>
-<p>Vacuously, at every type <span class="math inline">\sigma</span>. The negation of <span class="math inline">I^*_\sigma</span>, that zero is a successor or successor is not injective on the numbers at <span class="math inline">\sigma</span>, is a pure sentence consistent with C: it holds in the full model with one world, one individual and two propositions, where every type is finite and the finite cardinalities beyond the size of the type coincide. So it is possible at the root (pure-sentences-possible), the antecedent <span class="math inline">\Box I^*_\sigma</span> fails there, and the instance of Arithmetic Necessitism at <span class="math inline">\sigma</span> is true.</p>
-<p><em>From the group </em>Coalesced sums<em>, shared argument <code>coalesced-sums#arithmetic-necessitism-complete-components</code>. It requires that The components are a family of action models complete for C: every sentence consistent with C is true at the root of some component. Here: The models in <span class="math inline">A</span> are complete for C(<span class="math inline">\Sigma</span>), so in particular for C. By Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell, 2026-10-23.</em></p>
-<h3 id="fails-axiom-of-infinity-type-e-axiom-of-infinity-type-t.">Fails □Axiom of Infinity (type e), □Axiom of Infinity (type t).</h3>
-<p>The negations of the Axioms of Infinity at types <span class="math inline">e</span> and <span class="math inline">t</span> are closed pure sentences consistent with C: both hold in the full model with one world, one individual and two propositions, where a numeral holds of the universal property at each type. So they are possible at the root (pure-sentences-possible), and the boxed Axioms fail there.</p>
-<p><em>From the group </em>Coalesced sums<em>, shared argument <code>coalesced-sums#necessary-axiom-of-infinity-complete-components</code>. It requires that The components are a family of action models complete for C: every sentence consistent with C is true at the root of some component. Here: The models in <span class="math inline">A</span> are complete for C(<span class="math inline">\Sigma</span>), so in particular for C. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-31.</em></p>
+<p>Every pure sentence consistent with C is possible at the root
+(pure-sentences-possible): the negation of the type-<span
+class="math inline">e</span> instance of Transversal is a pure sentence
+consistent with C, since it holds in symmetric-infinite-classes, so it
+is possible at the root.</p>
+<p><em>From the group </em>Coalesced sums<em>, shared argument
+<code>coalesced-sums#transversal-boxed</code>. It requires that The
+components are a family of action models complete for C: every sentence
+consistent with C is true at the root of some component. Here: The
+models in <span class="math inline">A</span> are complete for C(<span
+class="math inline">\Sigma</span>), so in particular for C. By Claude
+Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-09-28.</em></p>
+<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction:</em> The three members’ verbatim copies stated once; “By the
+same argument” became a reference to pure-sentences-possible.</p>
+<h3 id="holds-arithmetic-necessitism.">Holds Arithmetic
+Necessitism.</h3>
+<p>Vacuously, at every type <span class="math inline">\sigma</span>. The
+negation of <span class="math inline">I^*_\sigma</span>, that zero is a
+successor or successor is not injective on the numbers at <span
+class="math inline">\sigma</span>, is a pure sentence consistent with C:
+it holds in the full model with one world, one individual and two
+propositions, where every type is finite and the finite cardinalities
+beyond the size of the type coincide. So it is possible at the root
+(pure-sentences-possible), the antecedent <span class="math inline">\Box
+I^*_\sigma</span> fails there, and the instance of Arithmetic
+Necessitism at <span class="math inline">\sigma</span> is true.</p>
+<p><em>From the group </em>Coalesced sums<em>, shared argument
+<code>coalesced-sums#arithmetic-necessitism-complete-components</code>.
+It requires that The components are a family of action models complete
+for C: every sentence consistent with C is true at the root of some
+component. Here: The models in <span class="math inline">A</span> are
+complete for C(<span class="math inline">\Sigma</span>), so in
+particular for C. By Claude Fable 5.1 (Anthropic), prompted by Zachary
+Goodsell, 2026-10-23.</em></p>
+<h3 id="fails-axiom-of-infinity-type-e-axiom-of-infinity-type-t.">Fails
+□Axiom of Infinity (type e), □Axiom of Infinity (type t).</h3>
+<p>The negations of the Axioms of Infinity at types <span
+class="math inline">e</span> and <span class="math inline">t</span> are
+closed pure sentences consistent with C: both hold in the full model
+with one world, one individual and two propositions, where a numeral
+holds of the universal property at each type. So they are possible at
+the root (pure-sentences-possible), and the boxed Axioms fail there.</p>
+<p><em>From the group </em>Coalesced sums<em>, shared argument
+<code>coalesced-sums#necessary-axiom-of-infinity-complete-components</code>.
+It requires that The components are a family of action models complete
+for C: every sentence consistent with C is true at the root of some
+component. Here: The models in <span class="math inline">A</span> are
+complete for C(<span class="math inline">\Sigma</span>), so in
+particular for C. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr,
+2026-10-31.</em></p>
 <h3 id="fails-necessity-of-analysis.">Fails Necessity of Analysis.</h3>
-<p>The negation of an instance of the Necessity of Analysis is a closed pure sentence consistent with C: at the root of coalesced-two-extensional-arithmetics-root, with <span class="math inline">\sigma</span> and <span class="math inline">A</span> as in that model’s argument, both <span class="math inline">\Diamond\exists\mathfrak R\,.\,(\operatorname{Real}_\sigma(\mathfrak R)\land A(\mathfrak R))</span> and <span class="math inline">\Diamond\exists\mathfrak R\,.\,(\operatorname{Real}_\sigma(\mathfrak R)\land\neg A(\mathfrak R))</span> hold. So it is possible at the root (pure-sentences-possible), and since arrows compose, what is possibly possible is possible: both conjuncts hold at the root, and the instance fails.</p>
-<p><em>From the group </em>Coalesced sums<em>, shared argument <code>coalesced-sums#necessity-of-analysis-complete-components</code>. It requires that The components are a family of action models complete for C: every sentence consistent with C is true at the root of some component. Here: The models in <span class="math inline">A</span> are complete for C(<span class="math inline">\Sigma</span>), so in particular for C. By Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell, 2026-10-23.</em></p>
-<h3 id="holds-bf-two-hat-necessities-are-nd-necessary-5-necessities-are-two-hat-necessary.-fails-truths-are-nd-necessary-vicinity-weakly-inextensible-comprehension-boolean-completeness-type-t-truths-are-5-necessary.">Holds BF, Two-hat necessities are ND-necessary, 5-necessities are two-hat necessary. Fails Truths are ND-necessary, Vicinity, Weakly Inextensible Comprehension, Boolean Completeness (type t), Truths are 5-necessary.</h3>
-<p>The arguments barcan, as-in-all-maps and collapse-at-root of coalesced-pinned-substitutions-root, stated once for every member with substitution arrows, since none depends on which action models the components are. BF uses only fresh constants: a witness at an arrow <span class="math inline">\langle V,I\rangle</span> is moved onto a fresh constant by changing <span class="math inline">I</span> there, and one at a map by a map sending its pinning set to fresh constants. The others use the maps of the constants and propositions and properties containing no arrow into a component, whose transports along the arrows into a component are <span class="math inline">\bot</span> and so land in any component’s domains, together with the fact that no composite of an arrow into a component with anything is a map. For Vicinity, the worlds seen from a map <span class="math inline">f</span> collapsing two individual constants <span class="math inline">c,d</span> are the maps <span class="math inline">g\circ f</span> and the arrows <span class="math inline">\langle V,I\circ f\rangle</span>, all of which identify them.</p>
-<p><em>Write-up: <a href="coalesced-pinned-substitutions-root.html">coalesced-pinned-substitutions-root</a>. From the group </em>Coalesced sums<em>, shared argument <code>coalesced-sums#substitution-root</code>. It requires that The root is built as in coalesced-pinned-substitutions-root: its arrows are the interpretation arrows <span class="math inline">\langle V,I\rangle</span> into every object of every component and the maps of the constants of <span class="math inline">\Sigma^+</span>; its entities are the intensions pinned down by a finite set of constants whose transports land in the component domains; and each constant <span class="math inline">c</span> of <span class="math inline">\Sigma</span> denotes <span class="math inline">\hat c</span>, with transport <span class="math inline">I(c)</span> along <span class="math inline">\langle V,I\rangle</span> and empty extension at every map. Here: This is the model whose root the condition describes. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts, 2026-10-30.</em></p>
+<p>The negation of an instance of the Necessity of Analysis is a closed
+pure sentence consistent with C: at the root of
+coalesced-two-extensional-arithmetics-root, with <span
+class="math inline">\sigma</span> and <span class="math inline">A</span>
+as in that model’s argument, both <span
+class="math inline">\Diamond\exists\mathfrak
+R\,.\,(\operatorname{Real}_\sigma(\mathfrak R)\land A(\mathfrak
+R))</span> and <span class="math inline">\Diamond\exists\mathfrak
+R\,.\,(\operatorname{Real}_\sigma(\mathfrak R)\land\neg A(\mathfrak
+R))</span> hold. So it is possible at the root
+(pure-sentences-possible), and since arrows compose, what is possibly
+possible is possible: both conjuncts hold at the root, and the instance
+fails.</p>
+<p><em>From the group </em>Coalesced sums<em>, shared argument
+<code>coalesced-sums#necessity-of-analysis-complete-components</code>.
+It requires that The components are a family of action models complete
+for C: every sentence consistent with C is true at the root of some
+component. Here: The models in <span class="math inline">A</span> are
+complete for C(<span class="math inline">\Sigma</span>), so in
+particular for C. By Claude Fable 5.1 (Anthropic), prompted by Zachary
+Goodsell, 2026-10-23.</em></p>
+<h3
+id="holds-bf-two-hat-necessities-are-nd-necessary-5-necessities-are-two-hat-necessary.-fails-truths-are-nd-necessary-vicinity-weakly-inextensible-comprehension-boolean-completeness-type-t-truths-are-5-necessary.">Holds
+BF, Two-hat necessities are ND-necessary, 5-necessities are two-hat
+necessary. Fails Truths are ND-necessary, Vicinity, Weakly Inextensible
+Comprehension, Boolean Completeness (type t), Truths are
+5-necessary.</h3>
+<p>The arguments barcan, as-in-all-maps and collapse-at-root of
+coalesced-pinned-substitutions-root, stated once for every member with
+substitution arrows, since none depends on which action models the
+components are. BF uses only fresh constants: a witness at an arrow
+<span class="math inline">\langle V,I\rangle</span> is moved onto a
+fresh constant by changing <span class="math inline">I</span> there, and
+one at a map by a map sending its pinning set to fresh constants. The
+others use the maps of the constants and propositions and properties
+containing no arrow into a component, whose transports along the arrows
+into a component are <span class="math inline">\bot</span> and so land
+in any component’s domains, together with the fact that no composite of
+an arrow into a component with anything is a map. For Vicinity, the
+worlds seen from a map <span class="math inline">f</span> collapsing two
+individual constants <span class="math inline">c,d</span> are the maps
+<span class="math inline">g\circ f</span> and the arrows <span
+class="math inline">\langle V,I\circ f\rangle</span>, all of which
+identify them.</p>
+<p><em>Write-up: <a
+href="coalesced-pinned-substitutions-root.html">coalesced-pinned-substitutions-root</a>.
+From the group </em>Coalesced sums<em>, shared argument
+<code>coalesced-sums#substitution-root</code>. It requires that The root
+is built as in coalesced-pinned-substitutions-root: its arrows are the
+interpretation arrows <span class="math inline">\langle
+V,I\rangle</span> into every object of every component and the maps of
+the constants of <span class="math inline">\Sigma^+</span>; its entities
+are the intensions pinned down by a finite set of constants whose
+transports land in the component domains; and each constant <span
+class="math inline">c</span> of <span class="math inline">\Sigma</span>
+denotes <span class="math inline">\hat c</span>, with transport <span
+class="math inline">I(c)</span> along <span class="math inline">\langle
+V,I\rangle</span> and empty extension at every map. Here: This is the
+model whose root the condition describes. By Claude Opus 5.5
+(Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled
+verdicts, 2026-10-30.</em></p>
 <h3 id="holds-transversal-choice.-1">Holds Transversal Choice.</h3>
-<p>By the general argument transversal-choice-extensionally-full applied at the root alone: any set of tuples at the identity is the extension there of the entity with that value at every map of the constants and empty at every arrow into a component, pinned down by <span class="math inline">\emptyset</span> and landing. Stated once for the members with substitution arrows, as in coalesced-pinned-substitutions-root.</p>
-<p><em>From the group </em>Coalesced sums<em>, shared argument <code>coalesced-sums#substitution-root-transversal-choice</code>. It requires that The root is built as in coalesced-pinned-substitutions-root: its arrows are the interpretation arrows <span class="math inline">\langle V,I\rangle</span> into every object of every component and the maps of the constants of <span class="math inline">\Sigma^+</span>; its entities are the intensions pinned down by a finite set of constants whose transports land in the component domains; and each constant <span class="math inline">c</span> of <span class="math inline">\Sigma</span> denotes <span class="math inline">\hat c</span>, with transport <span class="math inline">I(c)</span> along <span class="math inline">\langle V,I\rangle</span> and empty extension at every map. Here: This is the model whose root the condition describes. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts, 2026-10-30.</em></p>
-<h3 id="holds-axiom-of-infinity-type-e.-fails-countable-boolean-completeness.">Holds Axiom of Infinity (type e). Fails Countable Boolean Completeness.</h3>
-<p>The root is extensionally full at its identity: any set of tuples there is the extension of the entity with that value at every map of the constants and <span class="math inline">\bot</span> at every arrow into a component, pinned down by <span class="math inline">\emptyset</span> and landing; and quantifiers at the identity range over the root domains. So the argument infinitely-many-individuals applies at the root alone: the property of cardinalities true of <span class="math inline">Z</span> exactly when every property <span class="math inline">Z</span> holds of has a finite extension contains <span class="math inline">\mathbf 0_e</span> and is closed under successor, so every finite cardinality has it, and none holds of the universal property, the individuals being the infinitely many individual constants. For the same reason the numbers at <span class="math inline">e</span> at the root are the numerals. Countable Boolean Completeness fails at type <span class="math inline">t</span> by the argument parity-family of coalesced-pinned-interpretations-root, which uses only arrows <span class="math inline">\langle V,I\rangle</span> into one component object and interpretations differing at fresh propositional constants; the property <span class="math inline">Y</span> is now given the value <span class="math inline">\{a_n:n\text{ even}\}</span> at every map and <span class="math inline">\emptyset</span> at the arrows into components, pinned down by <span class="math inline">\emptyset</span>. The family is countable at the root: the relation whose extension at the identity pairs <span class="math inline">a_{2k}</span> with the numeral <span class="math inline">\mathbf k_e</span> is in the domain, by extensional fullness at the identity, and is an injection into the numbers at <span class="math inline">e</span>. So the countable property <span class="math inline">Y</span> has no least upper bound.</p>
-<p><em>From the group </em>Coalesced sums<em>, shared argument <code>coalesced-sums#substitution-root-infinity-and-countable-completeness</code>. It requires that The root is built as in coalesced-pinned-substitutions-root: its arrows are the interpretation arrows <span class="math inline">\langle V,I\rangle</span> into every object of every component and the maps of the constants of <span class="math inline">\Sigma^+</span>; its entities are the intensions pinned down by a finite set of constants whose transports land in the component domains; and each constant <span class="math inline">c</span> of <span class="math inline">\Sigma</span> denotes <span class="math inline">\hat c</span>, with transport <span class="math inline">I(c)</span> along <span class="math inline">\langle V,I\rangle</span> and empty extension at every map. Here: This is the model whose root the condition describes. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts, 2026-10-30.</em></p>
-<h3 id="fails-witnessed-possibility-separated-structure-independence-signature-σ-maximalism-signature-σ.">Fails Witnessed Possibility, Separated Structure, Independence (signature Σ), Maximalism (signature Σ).</h3>
-<p>Let <span class="math inline">c\in\Sigma</span> have relational type <span class="math inline">\tau</span>, so <span class="math inline">c=\top_\tau</span> necessarily. Witnessed Possibility fails for the pure formula <span class="math inline">x\ne\top_\tau</span>, witnessed by <span class="math inline">\bot_\tau</span> but impossible of <span class="math inline">c</span>; Separated Structure fails since <span class="math inline">\lambda x\, .\,x</span> and <span class="math inline">\lambda x\, .\,\top_\tau</span> agree on <span class="math inline">c</span> and differ; Independence (signature Σ) fails since <span class="math inline">c</span> denotes what the closed pure term <span class="math inline">\top_\tau</span> denotes; Distinctness Maximalism (signature Σ) fails since <span class="math inline">c=\top_\tau</span> is a true identity that C(Σ) does not prove.</p>
-<p><em>General argument <code>arguments/sigma-top</code>. It requires that Every constant of Σ is relational, and each denotes the top element of its type. Here: This is the interpretation. By Claude Fable 5.1 (Anthropic), at Cian Dorr’s request, 2026-09-22.</em></p>
-<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> Moved from the group finite-support-one-object to the topic; it uses nothing about the model.</p>
+<p>By the general argument transversal-choice-extensionally-full applied
+at the root alone: any set of tuples at the identity is the extension
+there of the entity with that value at every map of the constants and
+empty at every arrow into a component, pinned down by <span
+class="math inline">\emptyset</span> and landing. Stated once for the
+members with substitution arrows, as in
+coalesced-pinned-substitutions-root.</p>
+<p><em>From the group </em>Coalesced sums<em>, shared argument
+<code>coalesced-sums#substitution-root-transversal-choice</code>. It
+requires that The root is built as in
+coalesced-pinned-substitutions-root: its arrows are the interpretation
+arrows <span class="math inline">\langle V,I\rangle</span> into every
+object of every component and the maps of the constants of <span
+class="math inline">\Sigma^+</span>; its entities are the intensions
+pinned down by a finite set of constants whose transports land in the
+component domains; and each constant <span class="math inline">c</span>
+of <span class="math inline">\Sigma</span> denotes <span
+class="math inline">\hat c</span>, with transport <span
+class="math inline">I(c)</span> along <span class="math inline">\langle
+V,I\rangle</span> and empty extension at every map. Here: This is the
+model whose root the condition describes. By Claude Opus 5.5
+(Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled
+verdicts, 2026-10-30.</em></p>
+<h3
+id="holds-axiom-of-infinity-type-e.-fails-countable-boolean-completeness-type-t.">Holds
+Axiom of Infinity (type e). Fails Countable Boolean Completeness (type
+t).</h3>
+<p>The root is extensionally full at its identity: any set of tuples
+there is the extension of the entity with that value at every map of the
+constants and <span class="math inline">\bot</span> at every arrow into
+a component, pinned down by <span class="math inline">\emptyset</span>
+and landing; and quantifiers at the identity range over the root
+domains. So the argument infinitely-many-individuals applies at the root
+alone: the property of cardinalities true of <span
+class="math inline">Z</span> exactly when every property <span
+class="math inline">Z</span> holds of has a finite extension contains
+<span class="math inline">\mathbf 0_e</span> and is closed under
+successor, so every finite cardinality has it, and none holds of the
+universal property, the individuals being the infinitely many individual
+constants. For the same reason the numbers at <span
+class="math inline">e</span> at the root are the numerals. Countable
+Boolean Completeness fails at type <span class="math inline">t</span> by
+the argument parity-family of coalesced-pinned-interpretations-root,
+which uses only arrows <span class="math inline">\langle
+V,I\rangle</span> into one component object and interpretations
+differing at fresh propositional constants; the property <span
+class="math inline">Y</span> is now given the value <span
+class="math inline">\{a_n:n\text{ even}\}</span> at every map and <span
+class="math inline">\emptyset</span> at the arrows into components,
+pinned down by <span class="math inline">\emptyset</span>. The family is
+countable at the root: the relation whose extension at the identity
+pairs <span class="math inline">a_{2k}</span> with the numeral <span
+class="math inline">\mathbf k_e</span> is in the domain, by extensional
+fullness at the identity, and is an injection into the numbers at <span
+class="math inline">e</span>. So the countable property <span
+class="math inline">Y</span> has no least upper bound.</p>
+<p><em>From the group </em>Coalesced sums<em>, shared argument
+<code>coalesced-sums#substitution-root-infinity-and-countable-completeness</code>.
+It requires that The root is built as in
+coalesced-pinned-substitutions-root: its arrows are the interpretation
+arrows <span class="math inline">\langle V,I\rangle</span> into every
+object of every component and the maps of the constants of <span
+class="math inline">\Sigma^+</span>; its entities are the intensions
+pinned down by a finite set of constants whose transports land in the
+component domains; and each constant <span class="math inline">c</span>
+of <span class="math inline">\Sigma</span> denotes <span
+class="math inline">\hat c</span>, with transport <span
+class="math inline">I(c)</span> along <span class="math inline">\langle
+V,I\rangle</span> and empty extension at every map. Here: This is the
+model whose root the condition describes. By Claude Opus 5.5
+(Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled
+verdicts, 2026-10-30.</em></p>
+<h3 id="fails-finite-rigidity.">Fails Finite Rigidity.</h3>
+<p>The root’s individuals are the countably many individual constants of
+<span class="math inline">\Sigma^+</span>. For each set <span
+class="math inline">A</span> of them let <span
+class="math inline">x_A</span> be the root property of individuals with
+value <span class="math inline">A</span> at every arrow into the root
+(the identity and every map of the constants) and, at every
+interpretation arrow into <span class="math inline">V</span>, the value
+there of <span class="math inline">\lambda y\, .\,\bot</span>. It is
+pinned down by <span class="math inline">\varnothing</span> and its
+transports are in the component domains, so it is a root entity in both
+the finitely pinned and the fullest domains; and every map <span
+class="math inline">f</span> fixes it, <span class="math inline">f\cdot
+x_A=x_A</span>. Let <span class="math inline">F</span>, of type <span
+class="math inline">(et)t</span>, have value <span
+class="math inline">\{x_A\}</span> (for every <span
+class="math inline">A</span>) at every arrow into the root and, at the
+interpretation arrows, the haecceity of the value of <span
+class="math inline">\lambda y\, .\,\bot</span>; it is likewise a root
+entity, fixed by the maps. <span class="math inline">F</span> is
+persistent, its members being fixed by the maps and going to <span
+class="math inline">\lambda y\, .\,\bot</span> in the components. It is
+weakly inextensible at every world of the root: a tester necessarily
+true there of every member of <span class="math inline">F</span>
+contains every <span class="math inline">x_A</span> at every later arrow
+into the root and the value of <span class="math inline">\lambda y\,
+.\,\bot</span> at every later arrow into a component, which is all that
+<span class="math inline">F</span> holds of. In the components <span
+class="math inline">F</span> is a haecceity. So <span
+class="math inline">F</span> is rigid, and its actual extension is
+infinite. It is not
+<a class="xref" data-xref="finite-relations" href="../index.html#background/arithmetic/finite-relations">finite</a>
+at the root: the root entity pinned down by <span
+class="math inline">\varnothing</span> whose value at every arrow into
+the root is the set of cardinalities that hold, at the identity, only of
+relations with finite actual extension (with the old values of any
+closed term) holds of <span class="math inline">\mathbf 0</span> and is
+closed under successor. So Finite Rigidity fails at type <span
+class="math inline">(et)t</span>.</p>
+<p><em>From the group </em>Coalesced sums<em>, shared argument
+<code>coalesced-sums#finite-rigidity-substitution-roots</code>. By
+Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-07.</em></p>
+<h3
+id="fails-witnessed-possibility-separated-structure-independence-signature-σ-maximalism-signature-σ.">Fails
+Witnessed Possibility, Separated Structure, Independence (signature Σ),
+Maximalism (signature Σ).</h3>
+<p>Let <span class="math inline">c\in\Sigma</span> have relational type
+<span class="math inline">\tau</span>, so <span
+class="math inline">c=\top_\tau</span> necessarily. Witnessed
+Possibility fails for the pure formula <span
+class="math inline">x\ne\top_\tau</span>, witnessed by <span
+class="math inline">\bot_\tau</span> but impossible of <span
+class="math inline">c</span>; Separated Structure fails since <span
+class="math inline">\lambda x\, .\,x</span> and <span
+class="math inline">\lambda x\, .\,\top_\tau</span> agree on <span
+class="math inline">c</span> and differ; Independence (signature Σ)
+fails since <span class="math inline">c</span> denotes what the closed
+pure term <span class="math inline">\top_\tau</span> denotes;
+Distinctness Maximalism (signature Σ) fails since <span
+class="math inline">c=\top_\tau</span> is a true identity that C(Σ) does
+not prove.</p>
+<p><em>General argument <code>arguments/sigma-top</code>. It requires
+that Every constant of Σ is relational, and each denotes the top element
+of its type. Here: This is the interpretation. By Claude Fable 5.1
+(Anthropic), at Cian Dorr’s request, 2026-09-22.</em></p>
+<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction:</em> Moved from the group finite-support-one-object to the
+topic; it uses nothing about the model.</p>
 <h2 id="notes">Notes</h2>
-<p>A variant of coalesced-pinned-interpretations-root, suggested by Cian Dorr on 19 October 2026: the substitutions of constants make Actuality fail, as in the finitely pinned model on all maps, while Maximalism and BF still hold. The argument that it is a model of C is that of the original with the maps added (see the write-up) and has not been checked by a second reader. No Lean verification is claimed.</p>
+<p>A variant of coalesced-pinned-interpretations-root, suggested by Cian
+Dorr on 19 October 2026: the substitutions of constants make Actuality
+fail, as in the finitely pinned model on all maps, while Maximalism and
+BF still hold. The argument that it is a model of C is that of the
+original with the maps added (see the write-up) and has not been checked
+by a second reader. No Lean verification is claimed.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><strong>Dorr 19 Oct</strong> — Cian Dorr, construction of 19 October 2026, with Claude Opus 5.5 (Anthropic); verification in the write-up.</li>
-<li><strong>Classicism</strong> — Andrew Bacon and Cian Dorr, Classicism, draft of 16 May 2023, Appendix D, Definitions D.1–D.3 and Proposition D.4, pp. 73–74; Appendix E, Definition E.2, pp. 80–83.</li>
+<li><strong>Dorr 19 Oct</strong> — Cian Dorr, construction of 19 October
+2026, with Claude Opus 5.5 (Anthropic); verification in the
+write-up.</li>
+<li><strong>Classicism</strong> — Andrew Bacon and Cian Dorr,
+Classicism, draft of 16 May 2023, Appendix D, Definitions D.1–D.3 and
+Proposition D.4, pp. 73–74; Appendix E, Definition E.2, pp. 80–83.</li>
 </ul>
 <p class="cert">
-Record: <code>topics/classicism/models/coalesced-pinned-substitutions-root.yaml</code>
+Record:
+<code>topics/classicism/models/coalesced-pinned-substitutions-root.yaml</code>
 </p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — Appendix D, Definitions D.1–D.3, Proposition D.4, pp. 73–74; Appendix E, Definition E.2, pp. 80–83. The finitely pinned domains of Appendix D, with finite sets of constants in place of finite sets of individuals, over the components of a coalesced sum as in Appendix E.</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. —
+Appendix D, Definitions D.1–D.3, Proposition D.4, pp. 73–74; Appendix E,
+Definition E.2, pp. 80–83. The finitely pinned domains of Appendix D,
+with finite sets of constants in place of finite sets of individuals,
+over the components of a coalesced sum as in Appendix E.</li>
 </ul>
 </body></html>

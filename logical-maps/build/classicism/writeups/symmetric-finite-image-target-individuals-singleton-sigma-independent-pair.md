@@ -4,6 +4,7 @@
 
 ## Package
 
+- **□Grz.** Necessarily, every truth could be true and necessarily impossible if false.
 - **□Self-atoms are strong atoms.** Necessarily, at each relational type, every self-atom is a strong atom: it necessarily entails every entity of the type or its negation.
 - **□Strong Actuality.** Necessarily, there is a true strong atom: a true proposition that necessarily entails every proposition or its negation.
 - **□Truths are ND-necessary.** Necessarily, every truth is ND-necessary. In C this is the identity $\Box_{\ne}=\lambda p\, .\,p$.
@@ -12,10 +13,17 @@
 - **□Inextensible Comprehension.** Necessarily, every relation, including a proposition, is coextensive with an inextensible one.
 - **□Rigid Power.** Necessarily, if a relation is rigid, so is the property of being a rigid relation that entails it.
 - **Boolean Completeness.** Every property of entities of a relational type has a greatest lower bound in that type.
+- **Grz.** The Grzegorczyk axiom: every truth could be true and necessarily impossible if false.
+- **.2.** The Geach axiom, or .2: whatever is possibly necessary is necessarily possible.
+- **□.2.** Necessarily, whatever is possibly necessary is necessarily possible.
 - **Independence (signature Σ).** No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.
+- **McKinsey.** The McKinsey axiom: whatever is necessarily possible is possibly necessary.
+- **□McKinsey.** Necessarily, whatever is necessarily possible is possibly necessary.
 - **¬ Tame Rigidity.** Every weakly rigid relation, including a proposition, is rigid.
 - **¬ Rigid Comprehension.** Every relation, including a proposition, is coextensive with a rigid one.
 - **¬ Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
+- **¬ .3.** The axiom .3: of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
+- **¬ □.3.** Necessarily, of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
 - **¬ Modal Freedom (signature Σ).** For pure formulas P and Q with free variables among the disjoint tuples x and y, and distinct constants c and d of matching types, if P is possible at c and Q is possible at d then P and Q are jointly possible there.
 - **¬ No Contingency (signature Σ).** Each closed sentence of the language of the fixed signature Sigma, if true, is necessary. A sentence schema, standing to No Pure Contingency as Possibility Maximalism (signature Σ) stands to Possibility Maximalism (pure).
 - **¬ Axiom of Infinity (type e).** There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
@@ -36,6 +44,12 @@ Interpretation of Σ, fixed for this record: Σ is two propositional constants $
 *A member of the group Symmetric ideally-full models, which supplies this definition with the record's settings, and the arguments marked as shared.*
 
 ## Arguments
+
+### Holds □Grz.
+
+Grz holds at the first object by bounded-rank-grz. At the second, every symmetric set of arrows is a proposition, and the arrows out of it are the permutations and the functions with finite image. Let $p$ be true there. If $p$ has a member of finite image, let $x$ be one with fewest values; otherwise let $x$ be the identity. A world after $x$ that is followed by a $p$-world has, in the first case, as many values as $x$ and so the same kernel, and in the second case is a permutation; either way it is the image of $x$ under a permutation, and so in $p$. So $p\land\Box(\neg p\to\Box\neg p)$ holds at $x$. A closed sentence holds at an arrow just when it holds at the identity of its target, so Grz is necessary.
+
+*Address: `symmetric-finite-image-target-individuals-singleton-sigma-independent-pair#second-object-fewest-values-grz`. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.*
 
 ### Holds □Self-atoms are strong atoms, □Strong Actuality, □Truths are ND-necessary.
 
@@ -77,6 +91,36 @@ At every relational type: a property $F$ of type-$\tau$ entities has a least upp
 
 *Revised 2026-10-06 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* No longer requires one-object-action-model: as the draft notes (proof of Proposition 40), nothing in the theorem uses a single object, pinning, separation, amalgamability and hulls all quantifying over arrows with a fixed target; the condition hull-conditions now says so.
 
+### Holds Grz.
+
+Let $p$ be true, pinned down by the finite set $N$, and let $x$ be a $p$-world of greatest rank $r_N$, the identity being a $p$-world and the ranks bounded. If $y=m\circ x$ comes after $x$ and a $p$-world $z$ after $y$, then $r_N(z)\ge r_N(y)\ge r_N(x)\ge r_N(z)$, so $r_N(y)=r_N(x)$ and $y$ agrees on $N$ with some $g\circ x$, which is in $p$ by symmetry; by pinning $y$ is in $p$. So $p\land\Box(\neg p\to\Box\neg p)$ holds at $x$, and Grz holds. This generalizes non-increasing-grz: the ranks need only be bounded and change only when the arrow's behaviour on $N$, up to symmetry, changes.
+
+*General argument `arguments/bounded-rank-grz`. It requires that Every proposition at the evaluation object is symmetric and pinned down by a finite set of points, and for every finite set $N$ of points the arrows $h$ out of the evaluation object have ranks $r_N(h)$ in some finite set of natural numbers, with $r_N(m\circ h)\ge r_N(h)$ for every arrow $m$ out of the target of $h$, and equality only if $m\circ h$ agrees on $N$ with $g\circ h$ for some symmetry $g$ at the target of $h$ (in a model without symmetries, with $h$ itself). Here: $r_N(h)$, the number of pairs from $N$ that $h$ identifies, plus one if $h$ leads to the second object: no arrow leads back, a later arrow identifies at least those pairs, and arrows into the same object identifying the same pairs from $N$ differ on $N$ by a permutation. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.*
+
+### Fails .3.
+
+Let $h\in p\setminus q$ and $h^{\prime}\in q\setminus p$. Since $p$ is persistent, every world after $h$ is in $p$, so $\Box p\land\neg q$ holds at $h$; symmetrically $\Box q\land\neg p$ holds at $h^{\prime}$. So $\Diamond(\Box p\land\neg q)\land\Diamond(\Box q\land\neg p)$ holds at the evaluation point, against .3. This is incomparable-dot-three without fullness: in a full model the sets of worlds after two incomparable arrows are such propositions, and in a restricted model it is enough that some persistent propositions cross, such as the sets of arrows identifying two given points.
+
+*General argument `arguments/crossing-persistent-dot-three`. It requires that Two propositions $p,q$ at the evaluation object are persistent, $h\in p$ implying $m\circ h\in p$ for every arrow $m$ out of the target of $h$ (and likewise for $q$), and neither includes the other. Here: $p=\{k:k(0)=k(1)\}$ and $q=\{k:k(1)=k(2)\}$, symmetric, pinned down by finite sets, and persistent, since a later arrow keeps identified points identified; an entrance collapsing $0,1$ and nothing else is in $p\setminus q$, one collapsing $1,2$ and nothing else in $q\setminus p$. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.*
+
+### Fails □.3.
+
+The argument crossing-persistent-dot-three at the identity of that object refutes .3 there; an arrow into it is a world at which .3 fails.
+
+*General argument `arguments/crossing-persistent-necessary-dot-three`. It requires that At some object reachable from the evaluation point, two persistent propositions neither of which includes the other, as in crossing-persistent-propositions. Here: At the first object, as in crossing-persistent-propositions. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.*
+
+### Holds .2.
+
+Suppose $\Box p$ holds at an arrow $h$, so $p$ holds at every $m\circ h$. Every arrow $h^{\prime}$ has a later world $m^{\prime}\circ h^{\prime}=m\circ h$ in common with $h$, at which $p$ holds; so $\Box\Diamond p$ holds at the evaluation point. This is .2, and no fullness is needed.
+
+*General argument `arguments/directed-dot-two`. It requires that Any two arrows $h,h^{\prime}$ out of the evaluation object have a common later world: $m\circ h=m^{\prime}\circ h^{\prime}$ for some arrows $m,m^{\prime}$. Here: Every arrow leads to a constant map into the second object, constant maps having finite image. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
+
+### Holds □.2.
+
+The argument directed-dot-two at the identity of every reachable object gives .2 there, so .2 is necessary.
+
+*General argument `arguments/directed-necessary-dot-two`. It requires that At every object reachable from the evaluation point, any two arrows $h,h^{\prime}$ out of it have a common later world, $m\circ h=m^{\prime}\circ h^{\prime}$ for some arrows $m,m^{\prime}$. Here: At both objects every arrow leads to a constant map into the second object. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
+
 ### Holds Independence (signature Σ). Fails Modal Freedom (signature Σ), No Contingency (signature Σ).
 
 Let $c,d$ denote $p,q$. A closed pure term denotes, relative to an arrow $h$, an entity depending only on $h$'s target (Classicism, §3.5, p. 58), and its denotation relative to $h$ is the transport along $h$ of its denotation at the evaluation point. So for a closed pure term $A$ and arrows $k,k'$ out of the evaluation object with a common target, $k\cdot A=k'\cdot A$; and transport commutes with application, $k\cdot(A\,x)=(k\cdot A)(k\cdot x)$. Hence two such arrows that agree on $x$ agree on $A$ and on $A\,x$. By (2), $k\cdot q\ne k'\cdot q$ while $k$ and $k'$ agree on $p$, so $q\ne A$ and $q\ne A\,p$ for every closed pure $A$; by (3), likewise $p\ne A$ and $p\ne A\,q$. With $\Sigma=\{c,d\}$ these are all the instances of Independence (signature Σ) ($n\le1$, the constants being distinct), so it holds. Modal Freedom (signature Σ) fails at $P(x):=x$, $Q(y):=y$: $\Diamond c$ and $\Diamond d$ hold since $p$ and $q$ are nonempty, and $\Diamond(c\land d)$ fails since $p\cap q=\varnothing$. No Contingency (signature Σ) fails: if $p$ is true, $c$ is true and not necessary, since $q$ is nonempty and disjoint from $p$; if $p$ is false, $\neg c$ is true and not necessary, since $p$ is nonempty.
@@ -96,6 +140,18 @@ No two individuals are distinct, and the numeral $\operatorname{Suc}_e\mathbf{0}
 The numeral $\operatorname{Suc}_e\operatorname{Suc}_e\mathbf{0}_e$, a finite cardinality, holds of no property at any world: a property it holds of has two distinct instances, and no two individuals are distinct. So Potential Infinity (type $e$) fails, at that number. This is the strongest of the failures of infinity at type $e$ in such a model, the Axiom of Infinity and Possible Infinity each implying Potential Infinity.
 
 *General argument `arguments/potential-infinity-one-individual`. It requires that There is exactly one individual, at every world. Here: There is a single individual at every object. By Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell, 2026-11-24.*
+
+### Holds McKinsey.
+
+The worlds after $h$ are its images $g\circ h$ under symmetries, and a symmetric proposition contains $g\circ h$ just when it contains $h$, the symmetries forming a group. So at $h$ every proposition is necessary or necessarily false, and McKinsey holds as at a dead end: the symmetry makes a cluster of worlds behave as a single world.
+
+*General argument `arguments/symmetric-dead-end-mckinsey`. It requires that The propositions at the evaluation object are symmetric, $h\in p$ implying $g\circ h\in p$ for each symmetry $g$ at the target of $h$; and some arrow $h$ out of the evaluation object is a dead end up to symmetry: for every arrow $m$ out of its target, $m\circ h=g\circ h$ for some symmetry $g$ there. Here: A constant map into the second object: every later arrow is another, its image under a permutation. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
+
+### Holds □McKinsey.
+
+The argument symmetric-dead-end-mckinsey at the identity of every reachable object gives McKinsey there, so McKinsey is necessary.
+
+*General argument `arguments/symmetric-dead-end-necessary-mckinsey`. It requires that At every object reachable from the evaluation point the propositions are symmetric and some arrow out of it is a dead end up to symmetry, as in symmetric-dead-end. Here: At both objects, a constant map into the second object. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
 
 
 ## Notes

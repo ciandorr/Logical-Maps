@@ -327,24 +327,63 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
 <script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>ND (type t) ∧ Strong Actuality ⇒ Self-atoms are strong atoms</h1></header><p class="cert">
-Result — Source: Misc., Lean <code>Classicism.Map.distinctness_necessary_t_and_strong_actuality_imply_self_atoms_are_strong_atoms_r</code>; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Two other OpenAI Codex researchers independently checked the use of propositional ND, selfhood and the strong actual atom with new parameters..
+Result — Source: Misc., Lean
+<code>Classicism.Map.distinctness_necessary_t_and_strong_actuality_imply_self_atoms_are_strong_atoms_r</code>;
+produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Two other
+OpenAI Codex researchers independently checked the use of propositional
+ND, selfhood and the strong actual atom with new parameters..
 </p>
 <h2 id="premises">Premises</h2>
 <ul>
-<li><strong>ND (type t).</strong> Distinct propositions are necessarily distinct.</li>
-<li><strong>Strong Actuality.</strong> There is a true strong atom: a true proposition that necessarily entails every proposition or its negation.</li>
+<li><strong>ND (type t).</strong> Distinct propositions are necessarily
+distinct.</li>
+<li><strong>Strong Actuality.</strong> There is a true strong atom: a
+true proposition that necessarily entails every proposition or its
+negation.</li>
 </ul>
 <h2 id="conclusion">Conclusion</h2>
 <ul>
-<li><strong>Self-atoms are strong atoms.</strong> At each relational type, every self-atom is a strong atom: it necessarily entails every entity of the type or its negation.</li>
+<li><strong>Self-atoms are strong atoms.</strong> At each relational
+type, every self-atom is a strong atom: it necessarily entails every
+entity of the type or its negation.</li>
 </ul>
 <h2 id="proof">Proof</h2>
-<p>Let <span class="math inline">a</span> be a true strong atom and <span class="math inline">X</span> a self-atom of a relational type. Since <span class="math inline">a\ne\bot</span> and <span class="math inline">\exists X\ne\bot</span>, ND at type <span class="math inline">t</span> makes both necessary: necessarily <span class="math inline">\Diamond a</span> and <span class="math inline">X\ne\bot</span>. Suppose that possibly some <span class="math inline">Y</span> has <span class="math inline">X\land Y\ne\bot</span> and <span class="math inline">X\land\neg Y\ne\bot</span>, and take a world where this is so. There it is possible that <span class="math inline">X\land Y</span> is instantiated; then <span class="math inline">X</span> is instantiated, hence an atom, so <span class="math inline">X\le Y</span>, which, being an identity, is necessary; and <span class="math inline">\Diamond a</span>. So, by 4, it is possible there that <span class="math inline">a</span> and <span class="math inline">X\le Y</span>. Likewise it is possible there that <span class="math inline">a</span> and <span class="math inline">X\le\neg Y</span>, and so, as <span class="math inline">X\ne\bot</span>, that <span class="math inline">a</span> and <span class="math inline">X\not\le Y</span>. But by 4, <span class="math inline">a</span> is still a strong atom there, so it entails either the proposition that <span class="math inline">X\le Y</span> or its negation, a contradiction. Hence necessarily <span class="math inline">X</span> decides every <span class="math inline">Y</span>, and <span class="math inline">X</span> is a strong atom. In particular the result applies under Gallin Extensional Comprehension, by its recorded implications to ND and Strong Actuality.</p>
+<p>Let <span class="math inline">a</span> be a true strong atom and
+<span class="math inline">X</span> a self-atom of a relational type.
+Since <span class="math inline">a\ne\bot</span> and <span
+class="math inline">\exists X\ne\bot</span>, ND at type <span
+class="math inline">t</span> makes both necessary: necessarily <span
+class="math inline">\Diamond a</span> and <span
+class="math inline">X\ne\bot</span>. Suppose that possibly some <span
+class="math inline">Y</span> has <span class="math inline">X\land
+Y\ne\bot</span> and <span class="math inline">X\land\neg
+Y\ne\bot</span>, and take a world where this is so. There it is possible
+that <span class="math inline">X\land Y</span> is instantiated; then
+<span class="math inline">X</span> is instantiated, hence an atom, so
+<span class="math inline">X\le Y</span>, which, being an identity, is
+necessary; and <span class="math inline">\Diamond a</span>. So, by 4, it
+is possible there that <span class="math inline">a</span> and <span
+class="math inline">X\le Y</span>. Likewise it is possible there that
+<span class="math inline">a</span> and <span
+class="math inline">X\le\neg Y</span>, and so, as <span
+class="math inline">X\ne\bot</span>, that <span
+class="math inline">a</span> and <span class="math inline">X\not\le
+Y</span>. But by 4, <span class="math inline">a</span> is still a strong
+atom there, so it entails either the proposition that <span
+class="math inline">X\le Y</span> or its negation, a contradiction.
+Hence necessarily <span class="math inline">X</span> decides every <span
+class="math inline">Y</span>, and <span class="math inline">X</span> is
+a strong atom. In particular the result applies under Gallin Extensional
+Comprehension, by its recorded implications to ND and Strong
+Actuality.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><strong>Codex via Kodsi, 27 Nov</strong> — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.</li>
+<li><strong>Codex via Kodsi, 27 Nov</strong> — OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi, 27 November 2026.</li>
 </ul>
 <p class="cert">
-Record: <code>topics/classicism/results/distinctness-necessary-t-and-strong-actuality-imply-self-atoms-are-strong-atoms-r.yaml</code>
+Record:
+<code>topics/classicism/results/distinctness-necessary-t-and-strong-actuality-imply-self-atoms-are-strong-atoms-r.yaml</code>
 </p>
 </body></html>

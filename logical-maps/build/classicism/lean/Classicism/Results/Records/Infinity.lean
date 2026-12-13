@@ -163,4 +163,33 @@ theorem potential_infinity_t_and_bf_t_imply_axiom_of_infinity_t :
     PotentialInfinityT → BarcanT → AxiomOfInfinityT :=
   fun h bf => axiomOfInfinity_of_potentialInfinity_bf bf h
 
+/-! ## Countable Boolean Completeness at `t` (7 December 2026) -/
+
+/-- `countable-boolean-completeness-implies-countable-boolean-completeness-t`: the instance at
+`t`. -/
+theorem countable_boolean_completeness_implies_countable_boolean_completeness_t
+    {σ : Type} [Ty σ] :
+    CountableBooleanCompleteness σ Prop → CountableBooleanCompletenessT σ := fun h => h
+/-- `necessary-countable-boolean-completeness-implies-necessary-countable-boolean-completeness-t`:
+the instance at `t`, boxed. -/
+theorem necessary_countable_boolean_completeness_implies_necessary_countable_boolean_completeness_t
+    {σ : Type} [Ty σ] :
+    NecCountableBooleanCompleteness σ Prop → NecCountableBooleanCompletenessT σ := fun h => h
+/-- `necessary-countable-boolean-completeness-t-implies-countable-boolean-completeness-t`: `T`. -/
+theorem necessary_countable_boolean_completeness_t_implies_countable_boolean_completeness_t
+    {σ : Type} [Ty σ] :
+    NecCountableBooleanCompletenessT σ → CountableBooleanCompletenessT σ := box_elim
+/-- `boolean-completeness-t-implies-countable-boolean-completeness-t`: the least upper bound of
+every property of propositions, countable or not (the record at `t` of
+`boolean_completeness_r_implies_countable_boolean_completeness_r`). -/
+theorem boolean_completeness_t_implies_countable_boolean_completeness_t {σ : Type} [Ty σ] :
+    BooleanCompletenessT → CountableBooleanCompletenessT σ :=
+  boolean_completeness_r_implies_countable_boolean_completeness_r (σ := σ) (τ := Prop)
+/-- `necessary-boolean-completeness-t-implies-necessary-countable-boolean-completeness-t`: the
+unboxed record, necessitated. -/
+theorem necessary_boolean_completeness_t_implies_necessary_countable_boolean_completeness_t
+    {σ : Type} [Ty σ] :
+    NecBooleanCompletenessT → NecCountableBooleanCompletenessT σ :=
+  modal_K _ _ (nec% (boolean_completeness_t_implies_countable_boolean_completeness_t (σ := σ)))
+
 end Classicism.Proofs

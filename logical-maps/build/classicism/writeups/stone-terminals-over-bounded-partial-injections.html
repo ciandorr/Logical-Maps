@@ -326,24 +326,204 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Signature Possibility+ and Mathematical Possibilism without Transversal</h1></header><p>There is a C model of signature Possibility+ and revised Mathematical Possibilism in which coextension classes of properties of propositions have no transversal. The two choice principles also fail, and some countable family of propositions has no join. Work in ZFC.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Signature Possibility+ and Mathematical Possibilism without Transversal</h1></header><p>There is a C model of signature Possibility+ and revised Mathematical
+Possibilism in which coextension classes of properties of propositions
+have no transversal. The two choice principles also fail, and some
+countable family of propositions has no join. Work in ZFC.</p>
 <h2 id="the-root-and-its-exits">The root and its exits</h2>
-<p>Fix an old signature Possibility+ point <span class="math inline">v</span>, for example the <a href="coalesced-definable-root-signature.html">signature-definable root</a>. Its individual domain <span class="math inline">I</span> is the individual domain at the new point. All core arrows act by the identity on <span class="math inline">I</span>. The entrance into <span class="math inline">v</span> acts by the identity on individuals and absorbs every preceding core arrow. Include its composites with all old arrows. There is also an absorbing entrance to a functionally full, singleton-individual extensionalist sink for every point of the Stone space described below.</p>
-<p>Take an auxiliary set of <span class="math inline">\kappa^+</span> equivalence classes of <span class="math inline">\kappa^+</span> sites each, with class-preserving permutation group <span class="math inline">G=\operatorname{Aut}(A,E)</span> (classes can be exchanged). A core arrow consists of a partial injection <span class="math inline">f</span> of sites, a tag <span class="math inline">k\in\omega\cup\{\infty\}</span> and a word <span class="math inline">w</span> in a countably infinite alphabet. At a finite tag require <span class="math inline">|\operatorname{dom} f|\le k</span>. Compose partial injections and words and take the minimum of tags. Core extensions of relations are equivariant for target postcomposition by <span class="math inline">G</span>. For each profile, their dependence on the arrow factors through <span class="math inline">f|_P,\min(k,b),w</span> for some <span class="math inline">|P|\le\kappa</span> and finite <span class="math inline">b</span>. The pin and bound are specific to the profile. <a href="bounded-partial-injections.html">Partial-injection action</a></p>
-<p>At each relational type add two independent coordinates to the extensions at core arrows, one whole old entity at <span class="math inline">v</span> and one locally constant section of the finite discrete sink carrier <span class="math inline">F_\tau</span> over the Stone space. Every core transport preserves these two coordinates. The interpretation of a relational name has its prescribed old value, constant sink value and bottom extensions at core arrows; interpret individual names by their old values. Parameter transport in the core depends on the common pin, cutoff and word because agreement there persists under left composition. At an old target abstraction is ordinary old abstraction. At sinks the finite list of parameter values is locally constant and all sinks have the same structure. Thus the profiles are closed under typed abstraction, including quantification over the entire target domains. Identity of profiles is detected at an arrow and tuple. This gives the C action model. The old entrance preserves each eligible tuple of individuals and its distinctness from the names in the instance. Signature Possibility+ therefore transfers. <a href="stone-terminal-maximalist.html">Stone exits and signature transfer</a></p>
-<p>We will use the following fact about actual extensions. For a set <span class="math inline">V</span> of tuples invariant under <span class="math inline">G_P</span>, the pointwise stabilizer of <span class="math inline">P</span>, assign extension at core arrows <span class="math inline">\pi[V]</span> whenever <span class="math inline">f|_P=\pi|_P</span> for some <span class="math inline">\pi\in G</span>, and the empty extension otherwise. Two matching permutations differ on the right by an element of <span class="math inline">G_P</span>, so this is well defined and equivariant. Take bottom at both kinds of exits. In particular, every subset of a set of at most <span class="math inline">\kappa</span> typed entities is represented in an actual extension, since the union of their pins has size at most <span class="math inline">\kappa</span>. This also applies to a graph between two such sets.</p>
-<h2 id="a-bound-independent-of-the-number-of-sites">A bound independent of the number of sites</h2>
-<p>At <span class="math inline">\rho=(eet)(et)t</span> consider the set <span class="math inline">Z</span> of profiles with a single extensional truth table on the order and field subsets of <span class="math inline">I^2</span> and <span class="math inline">I</span> at every core arrow, arbitrary whole old coordinate, and one constant sink value. Every member of <span class="math inline">Z</span> is fixed by every core transport. Its cardinality is at most <span class="math display">B=2^{|\mathcal P(I^2)\times\mathcal P(I)|}\,|D_\rho(v)|\,|F_\rho|.</span> This estimate precedes the choices of <span class="math inline">\kappa</span> and the Stone space. The set <span class="math inline">Z</span> is an admissible current test by the preceding fact for the empty stabilizer pin.</p>
-<p>Zero and ordinal successor preserve the test. Every subset of <span class="math inline">I</span> and every current relation on its elements is represented, since all individuals are fixed by <span class="math inline">G</span>. Hence actual well-orderhood is extensional at every core arrow. Taking the initial segment below a specified point also uses only its current order and field. At every singleton sink the same calculation yields the same value.</p>
-<p>For a rigid family with current member set <span class="math inline">U\subseteq Z</span>, use the tester whose extension at core arrows is <span class="math inline">U</span> at every arrow and whose old and sink coordinates are top. This profile is equivariant since its members are fixed by the core. Every current family member necessarily satisfies it. Inextensibility therefore bounds every extension at core arrows of the family by <span class="math inline">U</span>, while persistence and fixedness give the reverse inclusion. At sinks instead use a tester with top core and old parts and with constant sink predicate the set of sink values of members of <span class="math inline">U</span>. Inextensibility and persistence give equality there as well. The ordinal limit now tests the same extensional table on orders and fields across the core, and has one constant sink value. Thus <span class="math inline">Z</span> contains all inexact ordinals by induction under the native three constructors. <a href="stone-terminal-maximalist.html">Ordinal constructors</a></p>
-<p>Choose an infinite strong limit <span class="math inline">\mu&gt;B</span>, then choose <span class="math inline">\kappa\ge\mu</span>. Let <span class="math inline">L</span> be the Boolean product of representatives of all nontrivial complete Boolean algebras of cardinality below <span class="math inline">\mu</span> and use the Stone space of <span class="math inline">L</span> for the sinks. For a carrier of size at least <span class="math inline">\mu</span>, choose a subset <span class="math inline">Y</span> of cardinality <span class="math inline">\mu</span>. A single pin fixes <span class="math inline">Y</span> pointwise together with all actual ordinal codes. All graphs comparing these sets are admitted. Thus <span class="math inline">Y</span> strictly exceeds the ordinal benchmark. An internally strictly smaller subextension <span class="math inline">A\subseteq Y</span> has external size <span class="math inline">&lt;\mu</span>, since an external bijection between it and <span class="math inline">Y</span> would be admitted. Choose inside <span class="math inline">Y</span> a set of <span class="math inline">2^{|A|}</span> codes for the subsets of <span class="math inline">A</span>. Both the code set and the membership graph are admitted by the same pin. Consequently <span class="math inline">Y</span> is power-closed and the original carrier fails revised smallness.</p>
-<p>Every revised-small CBA therefore has external size <span class="math inline">&lt;\mu</span>. Every subset of its carrier is admitted, so it is externally complete. Clopens of the sink space form <span class="math inline">L</span> under entailment. A proposition with empty core and old parts and sink part the unit of the corresponding factor has a principal interval isomorphic to the given algebra. The one-element algebra uses bottom. The interval and the given carrier have size <span class="math inline">&lt;\mu</span> and their isomorphism is an admitted graph. This verifies revised Mathematical Possibilism at every type.</p>
-<h2 id="the-missing-selections-and-join">The missing selections and join</h2>
-<p>For each site <span class="math inline">a</span> let <span class="math inline">p_a</span> be the proposition testing that <span class="math inline">f(a)</span> is defined, with old and sink values bottom. The codes are distinct and <span class="math inline">\pi p_a=p_{\pi a}</span>. For each class <span class="math inline">C</span> there is a property with actual extension <span class="math inline">\{p_a:a\in C\}</span>, obtained by pinning one member <span class="math inline">c</span> and taking the extension of codes in the class of <span class="math inline">f(c)</span> whenever that value is defined. A putative classifier with pin <span class="math inline">P</span> selects a representative <span class="math inline">Y</span> of this extension for a class <span class="math inline">C</span> disjoint from <span class="math inline">P</span>. Uniqueness fixes <span class="math inline">Y</span> under the joint stabilizer of <span class="math inline">P</span> pointwise and <span class="math inline">C</span> setwise. Enlarge its pin <span class="math inline">S</span> to include <span class="math inline">P</span>. Move <span class="math inline">S</span> by such a permutation to <span class="math inline">S&#39;</span> disjoint from <span class="math inline">S</span> off <span class="math inline">P</span>, so both pin the same <span class="math inline">Y</span>. The infinite-tag partial identity on <span class="math inline">S</span> forces the actual extension on that arrow to remain the codes of <span class="math inline">C</span>. After postcomposition by a permutation fixing <span class="math inline">P</span> and exchanging <span class="math inline">C</span> with a fresh class, the restrictions on <span class="math inline">S&#39;</span> still agree. The extensions must coincide by pinning and differ by equivariance. Hence Transversal fails at propositional argument type.</p>
-<p>The invariant relation requiring a code to choose a different code in its class, and noncodes to choose themselves, has no choice function. A permutation fixing its pin and a fresh input code could move the chosen classmate. Likewise there is no transversal of the equivalence relation with these code classes and singleton noncode classes. Both current relations exist by the actual-extension construction.</p>
-<p>The propositions supported at exactly the even finite tags, one proposition per tag with bottom at both exits, form an admitted current family. Its indexing graph by standard Frege numerals is invariant, and these numerals are pairwise distinct because there are arbitrarily large finite sets of codes. The invariant current predicate of the standard numerals excludes additional Frege numbers by induction. Each odd-tag complement bounds the family. Its supremum would distinguish all sufficiently large even and odd tags on the empty coefficient and empty word, contrary to its finite cutoff. Finally, given any currently true proposition with pin <span class="math inline">P</span>, the infinite-tag partial identity on <span class="math inline">P</span> preserves its truth. At this arrow a currently true live-input test for a fresh site is false. No current truth therefore entails every current truth.</p>
+<p>Fix an old signature Possibility+ point <span
+class="math inline">v</span>, for example the <a
+href="coalesced-definable-root-signature.html">signature-definable
+root</a>. Its individual domain <span class="math inline">I</span> is
+the individual domain at the new point. All core arrows act by the
+identity on <span class="math inline">I</span>. The entrance into <span
+class="math inline">v</span> acts by the identity on individuals and
+absorbs every preceding core arrow. Include its composites with all old
+arrows. There is also an absorbing entrance to a functionally full,
+singleton-individual extensionalist sink for every point of the Stone
+space described below.</p>
+<p>Take an auxiliary set of <span class="math inline">\kappa^+</span>
+equivalence classes of <span class="math inline">\kappa^+</span> sites
+each, with class-preserving permutation group <span
+class="math inline">G=\operatorname{Aut}(A,E)</span> (classes can be
+exchanged). A core arrow consists of a partial injection <span
+class="math inline">f</span> of sites, a tag <span
+class="math inline">k\in\omega\cup\{\infty\}</span> and a word <span
+class="math inline">w</span> in a countably infinite alphabet. At a
+finite tag require <span class="math inline">|\operatorname{dom} f|\le
+k</span>. Compose partial injections and words and take the minimum of
+tags. Core extensions of relations are equivariant for target
+postcomposition by <span class="math inline">G</span>. For each profile,
+their dependence on the arrow factors through <span
+class="math inline">f|_P,\min(k,b),w</span> for some <span
+class="math inline">|P|\le\kappa</span> and finite <span
+class="math inline">b</span>. The pin and bound are specific to the
+profile. <a href="bounded-partial-injections.html">Partial-injection
+action</a></p>
+<p>At each relational type add two independent coordinates to the
+extensions at core arrows, one whole old entity at <span
+class="math inline">v</span> and one locally constant section of the
+finite discrete sink carrier <span class="math inline">F_\tau</span>
+over the Stone space. Every core transport preserves these two
+coordinates. The interpretation of a relational name has its prescribed
+old value, constant sink value and bottom extensions at core arrows;
+interpret individual names by their old values. Parameter transport in
+the core depends on the common pin, cutoff and word because agreement
+there persists under left composition. At an old target abstraction is
+ordinary old abstraction. At sinks the finite list of parameter values
+is locally constant and all sinks have the same structure. Thus the
+profiles are closed under typed abstraction, including quantification
+over the entire target domains. Identity of profiles is detected at an
+arrow and tuple. This gives the C action model. The old entrance
+preserves each eligible tuple of individuals and its distinctness from
+the names in the instance. Signature Possibility+ therefore transfers.
+<a href="stone-terminal-maximalist.html">Stone exits and signature
+transfer</a></p>
+<p>We will use the following fact about actual extensions. For a set
+<span class="math inline">V</span> of tuples invariant under <span
+class="math inline">G_P</span>, the pointwise stabilizer of <span
+class="math inline">P</span>, assign extension at core arrows <span
+class="math inline">\pi[V]</span> whenever <span
+class="math inline">f|_P=\pi|_P</span> for some <span
+class="math inline">\pi\in G</span>, and the empty extension otherwise.
+Two matching permutations differ on the right by an element of <span
+class="math inline">G_P</span>, so this is well defined and equivariant.
+Take bottom at both kinds of exits. In particular, every subset of a set
+of at most <span class="math inline">\kappa</span> typed entities is
+represented in an actual extension, since the union of their pins has
+size at most <span class="math inline">\kappa</span>. This also applies
+to a graph between two such sets.</p>
+<h2 id="a-bound-independent-of-the-number-of-sites">A bound independent
+of the number of sites</h2>
+<p>At <span class="math inline">\rho=(eet)(et)t</span> consider the set
+<span class="math inline">Z</span> of profiles with a single extensional
+truth table on the order and field subsets of <span
+class="math inline">I^2</span> and <span class="math inline">I</span> at
+every core arrow, arbitrary whole old coordinate, and one constant sink
+value. Every member of <span class="math inline">Z</span> is fixed by
+every core transport. Its cardinality is at most <span
+class="math display">B=2^{|\mathcal P(I^2)\times\mathcal
+P(I)|}\,|D_\rho(v)|\,|F_\rho|.</span> This estimate precedes the choices
+of <span class="math inline">\kappa</span> and the Stone space. The set
+<span class="math inline">Z</span> is an admissible current test by the
+preceding fact for the empty stabilizer pin.</p>
+<p>Zero and ordinal successor preserve the test. Every subset of <span
+class="math inline">I</span> and every current relation on its elements
+is represented, since all individuals are fixed by <span
+class="math inline">G</span>. Hence actual well-orderhood is extensional
+at every core arrow. Taking the initial segment below a specified point
+also uses only its current order and field. At every singleton sink the
+same calculation yields the same value.</p>
+<p>For a rigid family with current member set <span
+class="math inline">U\subseteq Z</span>, use the tester whose extension
+at core arrows is <span class="math inline">U</span> at every arrow and
+whose old and sink coordinates are top. This profile is equivariant
+since its members are fixed by the core. Every current family member
+necessarily satisfies it. Inextensibility therefore bounds every
+extension at core arrows of the family by <span
+class="math inline">U</span>, while persistence and fixedness give the
+reverse inclusion. At sinks instead use a tester with top core and old
+parts and with constant sink predicate the set of sink values of members
+of <span class="math inline">U</span>. Inextensibility and persistence
+give equality there as well. The ordinal limit now tests the same
+extensional table on orders and fields across the core, and has one
+constant sink value. Thus <span class="math inline">Z</span> contains
+all inexact ordinals by induction under the native three constructors.
+<a href="stone-terminal-maximalist.html">Ordinal constructors</a></p>
+<p>Choose an infinite strong limit <span
+class="math inline">\mu&gt;B</span>, then choose <span
+class="math inline">\kappa\ge\mu</span>. Let <span
+class="math inline">L</span> be the Boolean product of representatives
+of all nontrivial complete Boolean algebras of cardinality below <span
+class="math inline">\mu</span> and use the Stone space of <span
+class="math inline">L</span> for the sinks. For a carrier of size at
+least <span class="math inline">\mu</span>, choose a subset <span
+class="math inline">Y</span> of cardinality <span
+class="math inline">\mu</span>. A single pin fixes <span
+class="math inline">Y</span> pointwise together with all actual ordinal
+codes. All graphs comparing these sets are admitted. Thus <span
+class="math inline">Y</span> strictly exceeds the ordinal benchmark. An
+internally strictly smaller subextension <span
+class="math inline">A\subseteq Y</span> has external size <span
+class="math inline">&lt;\mu</span>, since an external bijection between
+it and <span class="math inline">Y</span> would be admitted. Choose
+inside <span class="math inline">Y</span> a set of <span
+class="math inline">2^{|A|}</span> codes for the subsets of <span
+class="math inline">A</span>. Both the code set and the membership graph
+are admitted by the same pin. Consequently <span
+class="math inline">Y</span> is power-closed and the original carrier
+fails revised smallness.</p>
+<p>Every revised-small CBA therefore has external size <span
+class="math inline">&lt;\mu</span>. Every subset of its carrier is
+admitted, so it is externally complete. Clopens of the sink space form
+<span class="math inline">L</span> under entailment. A proposition with
+empty core and old parts and sink part the unit of the corresponding
+factor has a principal interval isomorphic to the given algebra. The
+one-element algebra uses bottom. The interval and the given carrier have
+size <span class="math inline">&lt;\mu</span> and their isomorphism is
+an admitted graph. This verifies revised Mathematical Possibilism at
+every type.</p>
+<h2 id="the-missing-selections-and-join">The missing selections and
+join</h2>
+<p>For each site <span class="math inline">a</span> let <span
+class="math inline">p_a</span> be the proposition testing that <span
+class="math inline">f(a)</span> is defined, with old and sink values
+bottom. The codes are distinct and <span class="math inline">\pi
+p_a=p_{\pi a}</span>. For each class <span class="math inline">C</span>
+there is a property with actual extension <span
+class="math inline">\{p_a:a\in C\}</span>, obtained by pinning one
+member <span class="math inline">c</span> and taking the extension of
+codes in the class of <span class="math inline">f(c)</span> whenever
+that value is defined. A putative classifier with pin <span
+class="math inline">P</span> selects a representative <span
+class="math inline">Y</span> of this extension for a class <span
+class="math inline">C</span> disjoint from <span
+class="math inline">P</span>. Uniqueness fixes <span
+class="math inline">Y</span> under the joint stabilizer of <span
+class="math inline">P</span> pointwise and <span
+class="math inline">C</span> setwise. Enlarge its pin <span
+class="math inline">S</span> to include <span
+class="math inline">P</span>. Move <span class="math inline">S</span> by
+such a permutation to <span class="math inline">S&#39;</span> disjoint
+from <span class="math inline">S</span> off <span
+class="math inline">P</span>, so both pin the same <span
+class="math inline">Y</span>. The infinite-tag partial identity on <span
+class="math inline">S</span> forces the actual extension on that arrow
+to remain the codes of <span class="math inline">C</span>. After
+postcomposition by a permutation fixing <span
+class="math inline">P</span> and exchanging <span
+class="math inline">C</span> with a fresh class, the restrictions on
+<span class="math inline">S&#39;</span> still agree. The extensions must
+coincide by pinning and differ by equivariance. Hence Transversal fails
+at propositional argument type.</p>
+<p>The invariant relation requiring a code to choose a different code in
+its class, and noncodes to choose themselves, has no choice function. A
+permutation fixing its pin and a fresh input code could move the chosen
+classmate. Likewise there is no transversal of the equivalence relation
+with these code classes and singleton noncode classes. Both current
+relations exist by the actual-extension construction.</p>
+<p>The propositions supported at exactly the even finite tags, one
+proposition per tag with bottom at both exits, form an admitted current
+family. Its indexing graph by standard Frege numerals is invariant, and
+these numerals are pairwise distinct because there are arbitrarily large
+finite sets of codes. The invariant current predicate of the standard
+numerals excludes additional Frege numbers by induction. Each odd-tag
+complement bounds the family. Its supremum would distinguish all
+sufficiently large even and odd tags on the empty coefficient and empty
+word, contrary to its finite cutoff. Finally, given any currently true
+proposition with pin <span class="math inline">P</span>, the
+infinite-tag partial identity on <span class="math inline">P</span>
+preserves its truth. At this arrow a currently true live-input test for
+a fresh site is false. No current truth therefore entails every current
+truth.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — Appendices D and E, action models and coalesced sums.</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. —
+Appendices D and E, action models and coalesced sums.</li>
 </ul>
 </body></html>

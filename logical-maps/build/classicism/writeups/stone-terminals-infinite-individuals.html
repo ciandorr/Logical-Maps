@@ -326,51 +326,421 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Mathematical Possibilism with necessarily infinitely many individuals</h1></header><p>There is a model of revised Mathematical Possibilism in which individuals are necessarily infinite, propositional Boolean Completeness and Barcan at every type are necessary, and accessible worlds disagree about arithmetic, analysis and CH. There is also a model with the same three necessary principles in which arithmetic and second-order analysis are necessary. Both models lack a join for a countable family of individual properties.</p>
-<p>The <a href="stone-terminals-witnessed-possibility.html">free-word variants</a> satisfy Possibly Witnessed Possibility as well.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Mathematical Possibilism with necessarily infinitely many individuals</h1></header><p>There is a model of revised Mathematical Possibilism in which
+individuals are necessarily infinite, propositional Boolean Completeness
+and Barcan at every type are necessary, and accessible worlds disagree
+about arithmetic, analysis and CH. There is also a model with the same
+three necessary principles in which arithmetic and second-order analysis
+are necessary. Both models lack a join for a countable family of
+individual properties.</p>
+<p>The <a href="stone-terminals-witnessed-possibility.html">free-word
+variants</a> satisfy Possibly Witnessed Possibility as well.</p>
 <h2 id="the-sinks-and-root">The sinks and root</h2>
-<p>Work in ZFC. Use the <a href="stone-terminal-maximalist.html">Stone-sink construction</a> with countably infinitely many root individuals <span class="math inline">I</span> and only the identity root loop. The ordinary sinks are extensionalist, copies of one functionally full type hierarchy on <span class="math inline">I</span>. Write <span class="math inline">F_\tau</span> for its domain at type <span class="math inline">\tau</span>. A second version includes three additional one-world Henkin components, described below. Write <span class="math inline">K^j_\tau</span> for their domains. There are no arrows between sinks. Use <span class="math inline">I=\omega\times\prod_j K^j_e</span> as the root individual domain. All ordinary sinks receive the first coordinate, and each additional sink receives its respective coordinate. The product with no additional components identifies with <span class="math inline">\omega</span>. Interpret any free relational names by top and individual names by fixed individuals and their images.</p>
-<p>Fix a strong limit cardinal <span class="math inline">\mu</span>, chosen below. Let <span class="math inline">L</span> be the Boolean product of representatives of the nontrivial complete Boolean algebras of cardinality below <span class="math inline">\mu</span> and <span class="math inline">X</span> its Stone space. There is an ordinary sink at every <span class="math inline">x\in X</span>. An entity of relational type <span class="math inline">\tau=\sigma_1\cdots\sigma_n t</span> at the root has the following independent coordinates.</p>
+<p>Work in ZFC. Use the <a
+href="stone-terminal-maximalist.html">Stone-sink construction</a> with
+countably infinitely many root individuals <span
+class="math inline">I</span> and only the identity root loop. The
+ordinary sinks are extensionalist, copies of one functionally full type
+hierarchy on <span class="math inline">I</span>. Write <span
+class="math inline">F_\tau</span> for its domain at type <span
+class="math inline">\tau</span>. A second version includes three
+additional one-world Henkin components, described below. Write <span
+class="math inline">K^j_\tau</span> for their domains. There are no
+arrows between sinks. Use <span
+class="math inline">I=\omega\times\prod_j K^j_e</span> as the root
+individual domain. All ordinary sinks receive the first coordinate, and
+each additional sink receives its respective coordinate. The product
+with no additional components identifies with <span
+class="math inline">\omega</span>. Interpret any free relational names
+by top and individual names by fixed individuals and their images.</p>
+<p>Fix a strong limit cardinal <span class="math inline">\mu</span>,
+chosen below. Let <span class="math inline">L</span> be the Boolean
+product of representatives of the nontrivial complete Boolean algebras
+of cardinality below <span class="math inline">\mu</span> and <span
+class="math inline">X</span> its Stone space. There is an ordinary sink
+at every <span class="math inline">x\in X</span>. An entity of
+relational type <span class="math inline">\tau=\sigma_1\cdots\sigma_n
+t</span> at the root has the following independent coordinates.</p>
 <ol type="1">
-<li>An arbitrary subset of the product of its root argument domains, its actual extension.</li>
-<li>A locally constant map <span class="math inline">X\to F_\tau</span>, with <span class="math inline">F_\tau</span> discrete.</li>
-<li>One whole <span class="math inline">K^j_\tau</span> value for each additional entrance.</li>
+<li>An arbitrary subset of the product of its root argument domains, its
+actual extension.</li>
+<li>A locally constant map <span class="math inline">X\to F_\tau</span>,
+with <span class="math inline">F_\tau</span> discrete.</li>
+<li>One whole <span class="math inline">K^j_\tau</span> value for each
+additional entrance.</li>
 </ol>
-<p>Application takes the corresponding slices on transported arguments. To check a lambda term at an ordinary sink, fix all its parameters on a common clopen neighbourhood. The whole denotation there is constant, including its values on all bound arguments, because the sink structure and the parameter values are identical. The computation applies equally to quantified bodies. At each additional sink use its own Henkin closure. All actual extensions are admitted. This gives term closure and reindexing at every type. The original Stone construction proves soundness for C with its theoremhood clause for Logical Equivalence.</p>
-<h2 id="the-ordinal-bound-and-mathematical-possibilism">The ordinal bound and Mathematical Possibilism</h2>
-<p>Let <span class="math inline">\rho=(e\to e\to t)\to(e\to t)\to t</span>. Use the current test <span class="math inline">Z</span> of ordinal-type entities whose current value depends only on the order and field extensions and whose ordinary sink value is constant on <span class="math inline">X</span>. Give this tester arbitrary other extensions. Zero and the successor of a member of <span class="math inline">Z</span> belong to <span class="math inline">Z</span>. Indeed, current fullness makes well-orderhood and restriction to an initial segment extensional, and every ordinary sink performs the same computation on a constant input.</p>
-<p>For a rigid family with current members in <span class="math inline">Z</span>, let <span class="math inline">S\subseteq F_\rho</span> be the set of their constant ordinary sink values. The predicate constantly <span class="math inline">S</span> at all ordinary sinks and full elsewhere necessarily holds of every current member. It exists because the ordinary sink hierarchy is full, even for an infinite <span class="math inline">S</span>. Inextensibility bounds the family by <span class="math inline">S</span> at each ordinary sink, and persistence gives the reverse inclusion. Its limit consequently has a constant ordinary sink value. Its current application depends only on the order and field extensions, by the defining limit test on its current members. This proves closure of <span class="math inline">Z</span> under all the constructors of the inexact ordinals. Their impredicative definition therefore puts the entire current ordinal benchmark <span class="math inline">H</span> in <span class="math inline">Z</span>.</p>
-<p>The number of possible extension-invariant actual extensions is at most <span class="math inline">B=2^{|\mathcal P(I^2)\times\mathcal P(I)|}</span>. Hence <span class="math inline">|H|\leq B\,|F_\rho|\prod_j|K^j_\rho|</span>, a bound fixed before <span class="math inline">X</span> is chosen. Take <span class="math inline">\mu</span> above this bound and <span class="math inline">2^{\aleph_0}</span>, for example by iterating the power-set cardinal operation and taking its supremum after countably many steps. In any current carrier of size at least <span class="math inline">\mu</span>, a subcollection of size <span class="math inline">\mu</span> is larger than <span class="math inline">H</span> and power-closed. Every smaller subcollection <span class="math inline">A</span> has <span class="math inline">2^{|A|}&lt;\mu</span> subsets. Code those subsets bijectively in the chosen subcollection and use membership for the graph. All these actual extensions are admitted. Thus every revised-small algebra has size below <span class="math inline">\mu</span>.</p>
-<p>At the root the propositional order is the product of the current two-element algebra, one copy of <span class="math inline">2</span> for each isolated component, and <span class="math inline">\operatorname{Clop}(X)\cong L</span>. A nontrivial revised-small complete algebra appears as the principal lower interval supported at the top of its own factor of <span class="math inline">L</span>. The trivial algebra is the interval below bottom. Current fullness admits the isomorphism graph. This proves revised Mathematical Possibilism at every admitted carrier type and gives Boolean Completeness at <span class="math inline">t</span>. Every sink has proposition algebra <span class="math inline">2</span>, so propositional Boolean Completeness is necessary.</p>
-<h2 id="infinity-and-a-missing-countable-join">Infinity and a missing countable join</h2>
-<p>At the root, take the property of Frege cardinalities whose actual extension is exactly the actual standard numerals. It is inductive in the map’s unboxed sense. Conversely every inductive property contains those numerals. The <span class="math inline">n</span>th numeral counts the <span class="math inline">n</span>-element actual extensions by the finite successor and removal calculation. The root individuals therefore satisfy the quantified Axiom of Infinity. The ordinary sinks have the usual infinite domain. Each additional sink satisfies the same assertion by its internal finite-cardinality calculation. This proves necessary individual infinity. Each entrance is onto in every type, by constant sections, independent component values and the projections on individuals. Every sink has only its identity arrow, so Barcan holds necessarily at every type. <a href="../index.html#background/arithmetic">Frege cardinalities and the Peano condition</a></p>
-<p>The same current numeral cut at type <span class="math inline">t</span> proves the unboxed propositional Axiom of Infinity. The root has infinitely many propositions from the <span class="math inline">\mathcal P(\omega)</span> factor, so no standard finite numeral counts its universal property. At an ordinary sink the proposition domain has two elements. The third successor of the Frege zero is a number by induction, and no property there has three instances. That sink sees only itself, so the number cannot even possibly count a property. This refutes necessary Potential Infinity at <span class="math inline">t</span> for all four choices of root frame and component list.</p>
-<p>The factor <span class="math inline">\mathcal P(\omega)</span> of <span class="math inline">L</span> has infinitely many atoms. They give distinct isolated points <span class="math inline">x_n</span> of <span class="math inline">X</span>. Take the property <span class="math inline">U_n</span> of individuals with empty current and additional-component extensions, value <span class="math inline">\{n\}</span> at <span class="math inline">x_n</span> and empty value at every other ordinary sink. The family and the injection <span class="math inline">U_n\mapsto\overline n_e</span> exist as actual extensions. In a least upper bound the value at <span class="math inline">x_n</span> would have to be exactly <span class="math inline">\{n\}</span>, since restricting an upper bound to that value at this one clopen singleton leaves an upper bound. Every continuous map from compact <span class="math inline">X</span> to discrete <span class="math inline">F_{et}</span> has finite range. The displayed family therefore has no join.</p>
+<p>Application takes the corresponding slices on transported arguments.
+To check a lambda term at an ordinary sink, fix all its parameters on a
+common clopen neighbourhood. The whole denotation there is constant,
+including its values on all bound arguments, because the sink structure
+and the parameter values are identical. The computation applies equally
+to quantified bodies. At each additional sink use its own Henkin
+closure. All actual extensions are admitted. This gives term closure and
+reindexing at every type. The original Stone construction proves
+soundness for C with its theoremhood clause for Logical Equivalence.</p>
+<h2 id="the-ordinal-bound-and-mathematical-possibilism">The ordinal
+bound and Mathematical Possibilism</h2>
+<p>Let <span class="math inline">\rho=(e\to e\to t)\to(e\to t)\to
+t</span>. Use the current test <span class="math inline">Z</span> of
+ordinal-type entities whose current value depends only on the order and
+field extensions and whose ordinary sink value is constant on <span
+class="math inline">X</span>. Give this tester arbitrary other
+extensions. Zero and the successor of a member of <span
+class="math inline">Z</span> belong to <span
+class="math inline">Z</span>. Indeed, current fullness makes
+well-orderhood and restriction to an initial segment extensional, and
+every ordinary sink performs the same computation on a constant
+input.</p>
+<p>For a rigid family with current members in <span
+class="math inline">Z</span>, let <span class="math inline">S\subseteq
+F_\rho</span> be the set of their constant ordinary sink values. The
+predicate constantly <span class="math inline">S</span> at all ordinary
+sinks and full elsewhere necessarily holds of every current member. It
+exists because the ordinary sink hierarchy is full, even for an infinite
+<span class="math inline">S</span>. Inextensibility bounds the family by
+<span class="math inline">S</span> at each ordinary sink, and
+persistence gives the reverse inclusion. Its limit consequently has a
+constant ordinary sink value. Its current application depends only on
+the order and field extensions, by the defining limit test on its
+current members. This proves closure of <span
+class="math inline">Z</span> under all the constructors of the inexact
+ordinals. Their impredicative definition therefore puts the entire
+current ordinal benchmark <span class="math inline">H</span> in <span
+class="math inline">Z</span>.</p>
+<p>The number of possible extension-invariant actual extensions is at
+most <span class="math inline">B=2^{|\mathcal P(I^2)\times\mathcal
+P(I)|}</span>. Hence <span class="math inline">|H|\leq
+B\,|F_\rho|\prod_j|K^j_\rho|</span>, a bound fixed before <span
+class="math inline">X</span> is chosen. Take <span
+class="math inline">\mu</span> above this bound and <span
+class="math inline">2^{\aleph_0}</span>, for example by iterating the
+power-set cardinal operation and taking its supremum after countably
+many steps. In any current carrier of size at least <span
+class="math inline">\mu</span>, a subcollection of size <span
+class="math inline">\mu</span> is larger than <span
+class="math inline">H</span> and power-closed. Every smaller
+subcollection <span class="math inline">A</span> has <span
+class="math inline">2^{|A|}&lt;\mu</span> subsets. Code those subsets
+bijectively in the chosen subcollection and use membership for the
+graph. All these actual extensions are admitted. Thus every
+revised-small algebra has size below <span
+class="math inline">\mu</span>.</p>
+<p>At the root the propositional order is the product of the current
+two-element algebra, one copy of <span class="math inline">2</span> for
+each isolated component, and <span
+class="math inline">\operatorname{Clop}(X)\cong L</span>. A nontrivial
+revised-small complete algebra appears as the principal lower interval
+supported at the top of its own factor of <span
+class="math inline">L</span>. The trivial algebra is the interval below
+bottom. Current fullness admits the isomorphism graph. This proves
+revised Mathematical Possibilism at every admitted carrier type and
+gives Boolean Completeness at <span class="math inline">t</span>. Every
+sink has proposition algebra <span class="math inline">2</span>, so
+propositional Boolean Completeness is necessary.</p>
+<h2 id="infinity-and-a-missing-countable-join">Infinity and a missing
+countable join</h2>
+<p>At the root, take the property of Frege cardinalities whose actual
+extension is exactly the actual standard numerals. It is inductive in
+the map’s unboxed sense. Conversely every inductive property contains
+those numerals. The <span class="math inline">n</span>th numeral counts
+the <span class="math inline">n</span>-element actual extensions by the
+finite successor and removal calculation. The root individuals therefore
+satisfy the quantified Axiom of Infinity. The ordinary sinks have the
+usual infinite domain. Each additional sink satisfies the same assertion
+by its internal finite-cardinality calculation. This proves necessary
+individual infinity. Each entrance is onto in every type, by constant
+sections, independent component values and the projections on
+individuals. Every sink has only its identity arrow, so Barcan holds
+necessarily at every type. <a
+href="../index.html#background/arithmetic">Frege cardinalities and the
+Peano condition</a></p>
+<p>The same current numeral cut at type <span
+class="math inline">t</span> proves the unboxed propositional Axiom of
+Infinity. The root has infinitely many propositions from the <span
+class="math inline">\mathcal P(\omega)</span> factor, so no standard
+finite numeral counts its universal property. At an ordinary sink the
+proposition domain has two elements. The third successor of the Frege
+zero is a number by induction, and no property there has three
+instances. That sink sees only itself, so the number cannot even
+possibly count a property. This refutes necessary Potential Infinity at
+<span class="math inline">t</span> for all four choices of root frame
+and component list.</p>
+<p>The factor <span class="math inline">\mathcal P(\omega)</span> of
+<span class="math inline">L</span> has infinitely many atoms. They give
+distinct isolated points <span class="math inline">x_n</span> of <span
+class="math inline">X</span>. Take the property <span
+class="math inline">U_n</span> of individuals with empty current and
+additional-component extensions, value <span
+class="math inline">\{n\}</span> at <span class="math inline">x_n</span>
+and empty value at every other ordinary sink. The family and the
+injection <span class="math inline">U_n\mapsto\overline n_e</span> exist
+as actual extensions. In a least upper bound the value at <span
+class="math inline">x_n</span> would have to be exactly <span
+class="math inline">\{n\}</span>, since restricting an upper bound to
+that value at this one clopen singleton leaves an upper bound. Every
+continuous map from compact <span class="math inline">X</span> to
+discrete <span class="math inline">F_{et}</span> has finite range. The
+displayed family therefore has no join.</p>
 <h2 id="choice-and-atoms">Choice and atoms</h2>
-<p>Choose an external well-order of each relevant root domain, a constant ordinary sink well-order of the corresponding domain, and an internal well-order at each additional component. Their independent extensions give a necessary well-order at each type. The proposition true just at the root is a strong atom, as is the true proposition at each sink. For a relational atom supported entirely at ordinary sinks, two different points of support could be separated by a clopen, splitting the atom. Its nonempty support is clopen by local constancy, so it must be a single isolated point. Its value there must be a singleton tuple. The other atomic possibilities are one current tuple or a singleton in one independent component. All atom transports are therefore atoms or bottom, giving necessary strongness of atoms. The factor given by the regular open algebra of Cantor space has no atoms. Its supporting proposition is nevertheless a self-atom since every ordinary sink where it is true is extensionalist. Atomicity at <span class="math inline">t</span> and the claim that all propositional self-atoms are atoms both fail.</p>
-<p>Any actual extension has a coextension empty at every proper exit. It is weakly inextensible at the root, since every required future inclusion at an exit is vacuous. It remains weakly inextensible at every sink. This gives necessary Inextensible Comprehension. A weakly rigid relation at the root is rigid since all proper targets have only the identity arrow. This gives necessary Tame Rigidity.</p>
-<h2 id="rigidity-of-the-rigidity-predicate">Rigidity of the rigidity predicate</h2>
-<p>Fix a sink relation <span class="math inline">T</span> of any arity. For each argument type lift its entities to the root by holding all other independent coordinates fixed. For an individual use the coordinate product. For a relational argument use arbitrary current data and the given sink value, choosing a constant ordinary section whenever the ordinary sink is the chosen one. Take as the new relation’s actual extension the resulting lifted tuples of <span class="math inline">T</span>. At every sink give it the exact image of these tuples. At the chosen component the image is <span class="math inline">T</span>. At others it is empty or a fixed singleton tuple, with all ordinary sink images identical. These extensions exist even in the Henkin components. For propositions take the empty tuple in the same construction.</p>
-<p>This relation is rigid. It is persistent by construction. A tester necessarily accepting all old tuples accepts every member at every sink because every such member is their image. Inextensibility at a sink is automatic. Thus every sink relation has a rigid representative at the root. Applying the same exact-image argument to the property of being rigid gives Rigid Rigidity. Tame Rigidity identifies the weakly rigid and rigid relations at every point, giving Weakly Rigid Weak Rigidity as well. Both properties hold necessarily. Together with the atomless factor this gives a counterexample to the implication from necessary Actuality and necessary Weakly Rigid Weak Rigidity to Atomicity, already at propositional type.</p>
-<h2 id="a-power-obstruction-using-only-ordinary-sinks">A power obstruction using only ordinary sinks</h2>
-<p>Choose distinct isolated points <span class="math inline">x_*,x_0,x_1,\ldots</span> from the <span class="math inline">\mathcal P(\omega)</span> factor, and distinct labels <span class="math inline">b_j=\{j\}</span> in the ordinary sink type <span class="math inline">\sigma=et</span>. For each <span class="math inline">n</span> let <span class="math inline">\pi_n</span> exchange <span class="math inline">b_{2n}</span> and <span class="math inline">b_{2n+1}</span> and fix the other labels. Define a root entity <span class="math inline">d_j</span> of type <span class="math inline">\sigma</span> with value <span class="math inline">\pi_n(b_j)</span> at <span class="math inline">x_n</span> and <span class="math inline">b_j</span> at every other ordinary point. For a fixed <span class="math inline">j</span> its section differs from <span class="math inline">b_j</span> only on a single clopen point, so it is continuous. Use empty actual extensions and bottom in the additional components. In the free-word versions repeat this entire choice at every word. Then every root word fixes <span class="math inline">d_j</span>.</p>
-<p>Let <span class="math inline">D=\{d_j:j\in\omega\}</span> and <span class="math inline">B=\{b_j:j\in\omega\}</span>. Form a predicate <span class="math inline">R</span> with extensions at the words <span class="math inline">D</span>, constant ordinary value <span class="math inline">B</span>, and singleton <span class="math inline">\{\bot_\sigma\}</span> in each additional component. Each extension is exactly the image of the current members of <span class="math inline">R</span>. This gives both persistence and inextensibility throughout the cone, so <span class="math inline">R</span> is rigid.</p>
-<p>At <span class="math inline">x_*</span> the set <span class="math inline">A=\{b_{2n}:n\in\omega\}</span> is a rigid subproperty of <span class="math inline">B</span>. Suppose a current weakly rigid <span class="math inline">Y\le R</span> transported to <span class="math inline">A</span> there. At each isolated ordinary sink <span class="math inline">x</span>, the extension of <span class="math inline">Y</span> is exactly the projection of its actual extension. Persistence gives one inclusion. For the reverse, any sink element outside the projection can be omitted by a tester full everywhere else, including every root-word extension and every other word’s sink section. The exceptional point is clopen and the test’s ordinary range is finite. Weak inextensibility gives the required exclusion.</p>
-<p>At <span class="math inline">x_*</span> the distinct values <span class="math inline">b_j</span> now force the current members of <span class="math inline">Y</span> to be precisely <span class="math inline">d_{2n}</span>. Its values at the <span class="math inline">x_n</span> must then be <span class="math inline">\pi_n[A]</span>, all different. A continuous section on compact <span class="math inline">X</span> into the discrete sink domain has finite range, a contradiction. Finally take a tester on subproperties that accepts everything except the entity <span class="math inline">A</span> at this one <span class="math inline">x_*</span> entrance. Every current weakly rigid subproperty of <span class="math inline">R</span> necessarily satisfies the tester, yet the future rigid and weakly rigid powers both contain <span class="math inline">A</span>. Their weak inextensibility fails. The proof applies to all four variants, including those with only standard sinks.</p>
-<p>At every root object the proposition supported just at its identity word witnesses distinctness-preserving necessity of every truth. At a sink each truth is necessary, so the same implication holds necessarily throughout. The closed pure sentence <span class="math inline">\exists p\,(p\land\Diamond\neg p)</span> holds at a root, witnessed by the identity proposition. At an ordinary sink it is impossible. This refutes its instance of B for pure sentences. <a href="stone-terminals-witnessed-possibility.html">Free-word construction</a></p>
-<h2 id="agreement-with-standard-sinks">Agreement with standard sinks</h2>
-<p>In the version with only ordinary sinks, current fullness at every point gives exactly the standard Frege numerals, with the ordinary arithmetic, whenever the Peano condition holds. The root domains are infinite at every type (the propositional algebra is infinite and the empty-argument distinctions also give infinitely many distinct relations at each positive arity). At an extensionalist sink a finite counting domain fails the Peano condition. Thus all instances of Necessity of Arithmetic hold. When the Peano condition is necessary, the actual numbers transport to exactly the standard numerals everywhere by definability and remain pairwise distinct. Exact transport of the membership sets gives persistence and inextensibility at each point, so Arithmetic Necessitism holds.</p>
-<p>A real number structure at any point has the standard natural numbers by full local induction. By local fullness and extensionality its reals represent exactly their ground-model powerset, and quantification over relations on these carriers ranges over all such relations. Every real number structure at every point therefore has the same full second-order analytical theory. This proves Necessity of Second-Order Analysis, including Non-contingency of CH in this version.</p>
-<p>In both versions the <span class="math inline">\mathcal P(\omega)</span> factor gives at least continuum many distinct root propositions. Choose a real number structure on propositions using current fullness. An ordinary sink has only two propositions. Even the first three numerals of a real number structure must be distinct. Thus no such structure at <span class="math inline">t</span> can be a real number structure necessarily. This refutes both Analytic Necessitism principles at this type.</p>
+<p>Choose an external well-order of each relevant root domain, a
+constant ordinary sink well-order of the corresponding domain, and an
+internal well-order at each additional component. Their independent
+extensions give a necessary well-order at each type. The proposition
+true just at the root is a strong atom, as is the true proposition at
+each sink. For a relational atom supported entirely at ordinary sinks,
+two different points of support could be separated by a clopen,
+splitting the atom. Its nonempty support is clopen by local constancy,
+so it must be a single isolated point. Its value there must be a
+singleton tuple. The other atomic possibilities are one current tuple or
+a singleton in one independent component. All atom transports are
+therefore atoms or bottom, giving necessary strongness of atoms. The
+factor given by the regular open algebra of Cantor space has no atoms.
+Its supporting proposition is nevertheless a self-atom since every
+ordinary sink where it is true is extensionalist. Atomicity at <span
+class="math inline">t</span> and the claim that all propositional
+self-atoms are atoms both fail.</p>
+<p>Any actual extension has a coextension empty at every proper exit. It
+is weakly inextensible at the root, since every required future
+inclusion at an exit is vacuous. It remains weakly inextensible at every
+sink. This gives necessary Inextensible Comprehension. A weakly rigid
+relation at the root is rigid since all proper targets have only the
+identity arrow. This gives necessary Tame Rigidity.</p>
+<h2 id="rigidity-of-the-rigidity-predicate">Rigidity of the rigidity
+predicate</h2>
+<p>Fix a sink relation <span class="math inline">T</span> of any arity.
+For each argument type lift its entities to the root by holding all
+other independent coordinates fixed. For an individual use the
+coordinate product. For a relational argument use arbitrary current data
+and the given sink value, choosing a constant ordinary section whenever
+the ordinary sink is the chosen one. Take as the new relation’s actual
+extension the resulting lifted tuples of <span
+class="math inline">T</span>. At every sink give it the exact image of
+these tuples. At the chosen component the image is <span
+class="math inline">T</span>. At others it is empty or a fixed singleton
+tuple, with all ordinary sink images identical. These extensions exist
+even in the Henkin components. For propositions take the empty tuple in
+the same construction.</p>
+<p>This relation is rigid. It is persistent by construction. A tester
+necessarily accepting all old tuples accepts every member at every sink
+because every such member is their image. Inextensibility at a sink is
+automatic. Thus every sink relation has a rigid representative at the
+root. Applying the same exact-image argument to the property of being
+rigid gives Rigid Rigidity. Tame Rigidity identifies the weakly rigid
+and rigid relations at every point, giving Weakly Rigid Weak Rigidity as
+well. Both properties hold necessarily. Together with the atomless
+factor this gives a counterexample to the implication from necessary
+Actuality and necessary Weakly Rigid Weak Rigidity to Atomicity, already
+at propositional type.</p>
+<h2 id="a-power-obstruction-using-only-ordinary-sinks">A power
+obstruction using only ordinary sinks</h2>
+<p>Choose distinct isolated points <span
+class="math inline">x_*,x_0,x_1,\ldots</span> from the <span
+class="math inline">\mathcal P(\omega)</span> factor, and distinct
+labels <span class="math inline">b_j=\{j\}</span> in the ordinary sink
+type <span class="math inline">\sigma=et</span>. For each <span
+class="math inline">n</span> let <span class="math inline">\pi_n</span>
+exchange <span class="math inline">b_{2n}</span> and <span
+class="math inline">b_{2n+1}</span> and fix the other labels. Define a
+root entity <span class="math inline">d_j</span> of type <span
+class="math inline">\sigma</span> with value <span
+class="math inline">\pi_n(b_j)</span> at <span
+class="math inline">x_n</span> and <span class="math inline">b_j</span>
+at every other ordinary point. For a fixed <span
+class="math inline">j</span> its section differs from <span
+class="math inline">b_j</span> only on a single clopen point, so it is
+continuous. Use empty actual extensions and bottom in the additional
+components. In the free-word versions repeat this entire choice at every
+word. Then every root word fixes <span
+class="math inline">d_j</span>.</p>
+<p>Let <span class="math inline">D=\{d_j:j\in\omega\}</span> and <span
+class="math inline">B=\{b_j:j\in\omega\}</span>. Form a predicate <span
+class="math inline">R</span> with extensions at the words <span
+class="math inline">D</span>, constant ordinary value <span
+class="math inline">B</span>, and singleton <span
+class="math inline">\{\bot_\sigma\}</span> in each additional component.
+Each extension is exactly the image of the current members of <span
+class="math inline">R</span>. This gives both persistence and
+inextensibility throughout the cone, so <span
+class="math inline">R</span> is rigid.</p>
+<p>At <span class="math inline">x_*</span> the set <span
+class="math inline">A=\{b_{2n}:n\in\omega\}</span> is a rigid
+subproperty of <span class="math inline">B</span>. Suppose a current
+weakly rigid <span class="math inline">Y\le R</span> transported to
+<span class="math inline">A</span> there. At each isolated ordinary sink
+<span class="math inline">x</span>, the extension of <span
+class="math inline">Y</span> is exactly the projection of its actual
+extension. Persistence gives one inclusion. For the reverse, any sink
+element outside the projection can be omitted by a tester full
+everywhere else, including every root-word extension and every other
+word’s sink section. The exceptional point is clopen and the test’s
+ordinary range is finite. Weak inextensibility gives the required
+exclusion.</p>
+<p>At <span class="math inline">x_*</span> the distinct values <span
+class="math inline">b_j</span> now force the current members of <span
+class="math inline">Y</span> to be precisely <span
+class="math inline">d_{2n}</span>. Its values at the <span
+class="math inline">x_n</span> must then be <span
+class="math inline">\pi_n[A]</span>, all different. A continuous section
+on compact <span class="math inline">X</span> into the discrete sink
+domain has finite range, a contradiction. Finally take a tester on
+subproperties that accepts everything except the entity <span
+class="math inline">A</span> at this one <span
+class="math inline">x_*</span> entrance. Every current weakly rigid
+subproperty of <span class="math inline">R</span> necessarily satisfies
+the tester, yet the future rigid and weakly rigid powers both contain
+<span class="math inline">A</span>. Their weak inextensibility fails.
+The proof applies to all four variants, including those with only
+standard sinks.</p>
+<p>At every root object the proposition supported just at its identity
+word witnesses distinctness-preserving necessity of every truth. At a
+sink each truth is necessary, so the same implication holds necessarily
+throughout. The closed pure sentence <span class="math inline">\exists
+p\,(p\land\Diamond\neg p)</span> holds at a root, witnessed by the
+identity proposition. At an ordinary sink it is impossible. This refutes
+its instance of B for pure sentences. <a
+href="stone-terminals-witnessed-possibility.html">Free-word
+construction</a></p>
+<h2 id="agreement-with-standard-sinks">Agreement with standard
+sinks</h2>
+<p>In the version with only ordinary sinks, current fullness at every
+point gives exactly the standard Frege numerals, with the ordinary
+arithmetic, whenever the Peano condition holds. The root domains are
+infinite at every type (the propositional algebra is infinite and the
+empty-argument distinctions also give infinitely many distinct relations
+at each positive arity). At an extensionalist sink a finite counting
+domain fails the Peano condition. Thus all instances of Necessity of
+Arithmetic hold. When the Peano condition is necessary, the actual
+numbers transport to exactly the standard numerals everywhere by
+definability and remain pairwise distinct. Exact transport of the
+membership sets gives persistence and inextensibility at each point, so
+Arithmetic Necessitism holds.</p>
+<p>A real number structure at any point has the standard natural numbers
+by full local induction. By local fullness and extensionality its reals
+represent exactly their ground-model powerset, and quantification over
+relations on these carriers ranges over all such relations. Every real
+number structure at every point therefore has the same full second-order
+analytical theory. This proves Necessity of Second-Order Analysis,
+including Non-contingency of CH in this version.</p>
+<p>In both versions the <span class="math inline">\mathcal
+P(\omega)</span> factor gives at least continuum many distinct root
+propositions. Choose a real number structure on propositions using
+current fullness. An ordinary sink has only two propositions. Even the
+first three numerals of a real number structure must be distinct. Thus
+no such structure at <span class="math inline">t</span> can be a real
+number structure necessarily. This refutes both Analytic Necessitism
+principles at this type.</p>
 <h2 id="components-that-disagree">Components that disagree</h2>
-<p>Write ZC for Zermelo set theory with Choice, using the well-ordering form of Choice and omitting Replacement. In ZFC, <span class="math inline">V_{\omega+\omega}</span> is a model of ZC. In particular its finite products, power sets, subsets in the ambient universe, and well-orders of its sets all have rank below <span class="math inline">\omega+\omega</span>. Gödel’s second incompleteness theorem and completeness give a countable model <span class="math inline">M_0</span> of <span class="math inline">\mathrm{ZC}+\neg\operatorname{Con}(\mathrm{ZC})</span>. Its natural numbers are nonstandard.</p>
-<p>Choose also countable models <span class="math inline">M_+</span> and <span class="math inline">M_-</span> of ZC in which the structural formulation of CH has opposite truth values. This asserts that every subset of <span class="math inline">\mathcal P(\omega)</span> injects into <span class="math inline">\omega</span> or is in bijection with <span class="math inline">\mathcal P(\omega)</span>. For the positive theory use <span class="math inline">V_{\omega+\omega}</span> as computed in <span class="math inline">L</span>. For the negative theory, adding <span class="math inline">\aleph_2</span> Cohen reals is ccc and forces the indicated rank segment to satisfy ZC and the negative structural statement. A finite proof of contradiction from that theory in the ground universe would remain a proof in the forcing extension. Thus the negative theory too is consistent in the ground universe, and completeness and downward Löwenheim–Skolem supply the models. The structural formulation requires only finite-rank powersets and function graphs above <span class="math inline">\omega</span>. <a href="coalesced-two-extensional-ch-models-root.html">The map’s construction from components disagreeing on CH</a></p>
-<p>For each of <span class="math inline">M_0,M_+,M_-</span> use as an additional component its internal full hierarchy over its own <span class="math inline">\omega</span>. The external individuals form a countably infinite set. At each standard relational type take the external members of its internal power set of the argument product. Induction on typed formulas gives internal and external Henkin satisfaction in agreement, and Separation gives closure under every lambda term with parameters. The Frege numbers at individual type identify with the internal natural numbers, with internal addition and multiplication. At type <span class="math inline">et</span> the singleton sets code the numbers, all internal subsets of <span class="math inline">\omega</span> serve as reals, and the membership and successor graphs are internal. These are real number structures in the sense of the map. <a href="coalesced-two-extensional-arithmetics-root.html">Coalescing components that disagree about arithmetic</a></p>
-<p>An ordinary sink and <span class="math inline">M_0</span> now disagree on the fixed arithmetical sentence <span class="math inline">\operatorname{Con}(\mathrm{ZC})</span>. Both satisfy the Peano condition at <span class="math inline">e</span>, so this refutes Necessity of Arithmetic. Reading the same sentence in their real number structures at <span class="math inline">et</span> refutes Necessity of Analysis. The structures at <span class="math inline">et</span> in <span class="math inline">M_+</span> and <span class="math inline">M_-</span> disagree on CH. Hence both necessity disjuncts in Non-contingency of CH fail at that one type.</p>
-<p>Finally, omit one internal nonstandard Frege number in the extension at <span class="math inline">M_0</span> of a root tester and make it full elsewhere. Its exceptional extension is an internal complement of a singleton. Every root Frege number counted at <span class="math inline">e</span> necessarily satisfies it, since each is a standard numeral and transports to the corresponding standard numeral. The omitted object is a number in the <span class="math inline">M_0</span> component. The number property therefore fails weak inextensibility despite the necessary Peano condition. This refutes Arithmetic Necessitism.</p>
-<h3 id="a-rigid-bound-whose-power-is-extensible">A rigid bound whose power is extensible</h3>
-<p>Choose an external bijection <span class="math inline">b:\omega\to\omega^{M_0}</span> and fixed individuals <span class="math inline">c_+,c_-</span> in the two CH components. Take a root property <span class="math inline">F</span> of individuals with current members <span class="math inline">(n,b(n),c_+,c_-)</span>, and exactly their images in each sink. These sink values are whole domains or singletons. Thus <span class="math inline">F</span> is rigid by exact transport.</p>
-<p>Choose <span class="math inline">A\subseteq\omega</span> such that <span class="math inline">b[A]</span> is not the extension of any internal subset of <span class="math inline">\omega^{M_0}</span>. Such an <span class="math inline">A</span> exists because <span class="math inline">M_0</span> is countable. At an isolated ordinary Stone sink <span class="math inline">x</span>, <span class="math inline">A</span> is a rigid subrelation of the whole image of <span class="math inline">F</span>. If a root weakly rigid <span class="math inline">U\le F</span> transported to <span class="math inline">A</span> there, its current tuples would project to exactly <span class="math inline">A</span> at <span class="math inline">x</span>. Persistence gives one inclusion. For the other, any value outside the projected current set can be omitted by a tester full everywhere else and omitting only that value at <span class="math inline">x</span>. This tester exists since <span class="math inline">x</span> is clopen. The same argument works at the isolated <span class="math inline">M_0</span> component using the internal complement of a singleton. Thus the current tuples of <span class="math inline">U</span> would be exactly <span class="math inline">(n,b(n),c_+,c_-)</span> for <span class="math inline">n\in A</span>, and its <span class="math inline">M_0</span> value would have extension <span class="math inline">b[A]</span>. No such <span class="math inline">U</span> exists.</p>
-<p>At the higher type now take a tester full everywhere except at <span class="math inline">x</span>, where it omits just the entity <span class="math inline">A</span>. Every current weakly rigid subrelation of <span class="math inline">F</span> necessarily satisfies it. The future power at <span class="math inline">x</span> includes <span class="math inline">A</span>, so its weak inextensibility fails. This refutes both power principles despite necessary Rigid Rigidity and necessary individual infinity. The separation of Rigid Rigidity from Rigid Power without these additional premises was already known for Dorr’s coalesced arithmetic model. <a href="coalesced-two-extensional-arithmetics-root.html">Earlier model record</a></p>
-<p>Construction by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026. Multiple further GPT-6 agents independently checked the constructions and their stated mathematical verdicts.</p>
+<p>Write ZC for Zermelo set theory with Choice, using the well-ordering
+form of Choice and omitting Replacement. In ZFC, <span
+class="math inline">V_{\omega+\omega}</span> is a model of ZC. In
+particular its finite products, power sets, subsets in the ambient
+universe, and well-orders of its sets all have rank below <span
+class="math inline">\omega+\omega</span>. Gödel’s second incompleteness
+theorem and completeness give a countable model <span
+class="math inline">M_0</span> of <span
+class="math inline">\mathrm{ZC}+\neg\operatorname{Con}(\mathrm{ZC})</span>.
+Its natural numbers are nonstandard.</p>
+<p>Choose also countable models <span class="math inline">M_+</span> and
+<span class="math inline">M_-</span> of ZC in which the structural
+formulation of CH has opposite truth values. This asserts that every
+subset of <span class="math inline">\mathcal P(\omega)</span> injects
+into <span class="math inline">\omega</span> or is in bijection with
+<span class="math inline">\mathcal P(\omega)</span>. For the positive
+theory use <span class="math inline">V_{\omega+\omega}</span> as
+computed in <span class="math inline">L</span>. For the negative theory,
+adding <span class="math inline">\aleph_2</span> Cohen reals is ccc and
+forces the indicated rank segment to satisfy ZC and the negative
+structural statement. A finite proof of contradiction from that theory
+in the ground universe would remain a proof in the forcing extension.
+Thus the negative theory too is consistent in the ground universe, and
+completeness and downward Löwenheim–Skolem supply the models. The
+structural formulation requires only finite-rank powersets and function
+graphs above <span class="math inline">\omega</span>. <a
+href="coalesced-two-extensional-ch-models-root.html">The map’s
+construction from components disagreeing on CH</a></p>
+<p>For each of <span class="math inline">M_0,M_+,M_-</span> use as an
+additional component its internal full hierarchy over its own <span
+class="math inline">\omega</span>. The external individuals form a
+countably infinite set. At each standard relational type take the
+external members of its internal power set of the argument product.
+Induction on typed formulas gives internal and external Henkin
+satisfaction in agreement, and Separation gives closure under every
+lambda term with parameters. The Frege numbers at individual type
+identify with the internal natural numbers, with internal addition and
+multiplication. At type <span class="math inline">et</span> the
+singleton sets code the numbers, all internal subsets of <span
+class="math inline">\omega</span> serve as reals, and the membership and
+successor graphs are internal. These are real number structures in the
+sense of the map. <a
+href="coalesced-two-extensional-arithmetics-root.html">Coalescing
+components that disagree about arithmetic</a></p>
+<p>An ordinary sink and <span class="math inline">M_0</span> now
+disagree on the fixed arithmetical sentence <span
+class="math inline">\operatorname{Con}(\mathrm{ZC})</span>. Both satisfy
+the Peano condition at <span class="math inline">e</span>, so this
+refutes Necessity of Arithmetic. Reading the same sentence in their real
+number structures at <span class="math inline">et</span> refutes
+Necessity of Analysis. The structures at <span
+class="math inline">et</span> in <span class="math inline">M_+</span>
+and <span class="math inline">M_-</span> disagree on CH. Hence both
+necessity disjuncts in Non-contingency of CH fail at that one type.</p>
+<p>Finally, omit one internal nonstandard Frege number in the extension
+at <span class="math inline">M_0</span> of a root tester and make it
+full elsewhere. Its exceptional extension is an internal complement of a
+singleton. Every root Frege number counted at <span
+class="math inline">e</span> necessarily satisfies it, since each is a
+standard numeral and transports to the corresponding standard numeral.
+The omitted object is a number in the <span
+class="math inline">M_0</span> component. The number property therefore
+fails weak inextensibility despite the necessary Peano condition. This
+refutes Arithmetic Necessitism.</p>
+<h3 id="a-rigid-bound-whose-power-is-extensible">A rigid bound whose
+power is extensible</h3>
+<p>Choose an external bijection <span
+class="math inline">b:\omega\to\omega^{M_0}</span> and fixed individuals
+<span class="math inline">c_+,c_-</span> in the two CH components. Take
+a root property <span class="math inline">F</span> of individuals with
+current members <span class="math inline">(n,b(n),c_+,c_-)</span>, and
+exactly their images in each sink. These sink values are whole domains
+or singletons. Thus <span class="math inline">F</span> is rigid by exact
+transport.</p>
+<p>Choose <span class="math inline">A\subseteq\omega</span> such that
+<span class="math inline">b[A]</span> is not the extension of any
+internal subset of <span class="math inline">\omega^{M_0}</span>. Such
+an <span class="math inline">A</span> exists because <span
+class="math inline">M_0</span> is countable. At an isolated ordinary
+Stone sink <span class="math inline">x</span>, <span
+class="math inline">A</span> is a rigid subrelation of the whole image
+of <span class="math inline">F</span>. If a root weakly rigid <span
+class="math inline">U\le F</span> transported to <span
+class="math inline">A</span> there, its current tuples would project to
+exactly <span class="math inline">A</span> at <span
+class="math inline">x</span>. Persistence gives one inclusion. For the
+other, any value outside the projected current set can be omitted by a
+tester full everywhere else and omitting only that value at <span
+class="math inline">x</span>. This tester exists since <span
+class="math inline">x</span> is clopen. The same argument works at the
+isolated <span class="math inline">M_0</span> component using the
+internal complement of a singleton. Thus the current tuples of <span
+class="math inline">U</span> would be exactly <span
+class="math inline">(n,b(n),c_+,c_-)</span> for <span
+class="math inline">n\in A</span>, and its <span
+class="math inline">M_0</span> value would have extension <span
+class="math inline">b[A]</span>. No such <span
+class="math inline">U</span> exists.</p>
+<p>At the higher type now take a tester full everywhere except at <span
+class="math inline">x</span>, where it omits just the entity <span
+class="math inline">A</span>. Every current weakly rigid subrelation of
+<span class="math inline">F</span> necessarily satisfies it. The future
+power at <span class="math inline">x</span> includes <span
+class="math inline">A</span>, so its weak inextensibility fails. This
+refutes both power principles despite necessary Rigid Rigidity and
+necessary individual infinity. The separation of Rigid Rigidity from
+Rigid Power without these additional premises was already known for
+Dorr’s coalesced arithmetic model. <a
+href="coalesced-two-extensional-arithmetics-root.html">Earlier model
+record</a></p>
+<p>Construction by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26
+November 2026. Multiple further GPT-6 agents independently checked the
+constructions and their stated mathematical verdicts.</p>
 </body></html>

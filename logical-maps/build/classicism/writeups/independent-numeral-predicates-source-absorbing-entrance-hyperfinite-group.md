@@ -8,6 +8,7 @@
 - **Potential Infinity (type t).** For every natural number, there could be at least that many propositions: each number counted at type $t$ possibly holds of some property of propositions.
 - **¬ Witnessed Possibility.** For pure-formulas P with free variables among a finite tuple x, and distinct matching nonlogical constants c, a witness to P entails that P at those constants is possible.
 - **¬ Possible Infinity (type t).** Possibly there are not finitely many propositions: the Axiom of Infinity at this type, under a diamond.
+- **¬ Finite Weak Rigidity.** Every weakly rigid relation, including a proposition, is finite.
 
 ## Definition
 
@@ -28,6 +29,12 @@ In the numerical variants every finite list of closed pure terms excludes at mos
 The designated point of [[absorbing-entrance-hyperfinite-group]] has these pure verdicts. The construction preserves its complete pure theory.
 
 *Write-up: [independent-numeral-predicates](independent-numeral-predicates.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#reduct-absorbing-entrance-hyperfinite-group`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+
+### Fails Finite Weak Rigidity.
+
+Finite Weak Rigidity is a pure schema, and it fails at the designated point of each of these two sources: there the map derives its failure from the source's own verdicts. The construction preserves the source's complete pure theory, and a failing schema has a failing pure instance, so it fails here too.
+
+*Write-up: [independent-numeral-predicates](independent-numeral-predicates.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#reduct-finite-weak-rigidity`. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-12.*
 
 
 ## Sources

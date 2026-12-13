@@ -326,15 +326,111 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Analysis in the modalized Cohen and lottery clouds</h1></header><p>At the designated root of either construction, Analytic Necessitism and Second-Order Analytic Necessitism fail in every ground universe. The Necessity of Analysis depends on which parameter-free sentences of second-order arithmetic retain their ground truth under the component forcings.</p>
-<h2 id="the-absence-of-a-necessarily-real-number-structure-at-type-t">The absence of a necessarily real number structure at type t</h2>
-<p>The root proposition algebra contains the complete atomless Cohen factor. Choose countably many disjoint nonzero elements of this factor. Their subfamily joins give at least continuum many distinct root propositions. Every set of current tuples of root identity classes occurs as a relation at the root (Bacon and Opus, Lemma 6.7). Choose codes of type <span class="math inline">t</span> for the elements of <span class="math inline">\omega</span> and <span class="math inline">\mathcal P(\omega)</span> and realize the usual successor and membership as root extensions. The resulting structure satisfies the map’s leastness, extensionality and fullness clauses. Its existence gives the antecedent of Analytic Necessitism already at the root.</p>
-<p>In each cloud the internal statement that every proposition equals top or bottom has full truth value (Remark 4.6(iv)). Three pairwise distinct propositions are impossible there, while the first three iterates of zero in any Peano structure are pairwise distinct. Thus no type-<span class="math inline">t</span> real number structure can be a real number structure necessarily. This same instance refutes Second-Order Analytic Necessitism for every positive arity. <a href="https://andrew-bacon.github.io/techdoc/modalized-domains.pdf">Full modalized-domain construction</a></p>
-<h2 id="exactly-when-first-order-analytical-truth-is-necessary">Exactly when first-order analytical truth is necessary</h2>
-<p>Write <span class="math inline">\mathcal A^V=(\omega,\mathcal P(\omega)^V,+,\cdot,\in)</span> in the ground universe. For each parameter-free first-order analytical sentence <span class="math inline">A</span>, let <span class="math inline">A^V</span> denote its truth there. The schema at the root holds exactly when for every such <span class="math inline">A</span> and every component algebra <span class="math inline">B</span>, the Boolean value in <span class="math inline">V^B</span> of <span class="math inline">A</span> is <span class="math inline">1_B</span> if <span class="math inline">A^V</span> holds and <span class="math inline">0_B</span> otherwise. In the lottery this ranges over all nontrivial complete Boolean algebras of cardinality less than <span class="math inline">\mu</span>.</p>
-<p>At the root every extension on current identity classes is represented. Any real number structure there has the usual natural numbers by leastness and exactly their ground powerset by fullness and extensionality. In a component the full modalized hierarchy over the individuals <span class="math inline">\omega</span> has the typed interpretation of the Boolean-valued extension. Each set of naturals there is represented at type <span class="math inline">et</span> by its Boolean-valued characteristic function. At that type the canonical real number structure can use singleton sets as codes for the numbers and all sets as its reals. Within the component the usual categoricity proof identifies any other real number structure with this one, on the condition where that other structure exists. At the root there are at least continuum many distinct <span class="math inline">et</span> entities, since arbitrary subsets of the current individual domain <span class="math inline">\omega</span> are available as extensions. Root fullness supplies the ordinary successor and membership relations on chosen codes. It follows that a component condition forcing the opposite truth from the root refutes both necessity disjuncts at this one type. Agreement on all component conditions conversely gives the correct necessity disjunct at every type, including types which cannot carry a structure at some points. <a href="../index.html#background/arithmetic">Analysis and the definition of a real number structure</a></p>
-<p>Inside <span class="math inline">L</span>, the analytical sentence asserting that every real is constructible holds at the root. The predicate that a real is constructible has a <span class="math inline">\Sigma^1_2</span> definition, so its universal closure is a parameter-free first-order analytical sentence in the map’s sense. Both named constructions include the Cohen algebra, which in the lottery has cardinality <span class="math inline">2^{\aleph_0}&lt;\mu</span>. Cohen forcing over <span class="math inline">L</span> adds a real outside <span class="math inline">L</span> and preserves the ordinals, so that the constructible universe of the extension is still <span class="math inline">L</span>. Thus the Cohen factor forces the negation. The generated variants built in <span class="math inline">L</span> consequently both fail Necessity of Analysis. <a href="full-boolean-valued-atom-and-atomless-universe-constructible.html">Earlier constructible-universe calculation for full Boolean-valued models</a></p>
-<p>In a ground universe with a proper class of Woodin cardinals, Woodin’s generic absoluteness theorem gives the same parameter-free theory of <span class="math inline">L(\mathbb R)</span> in any two set-forcing extensions. Take one extension to be trivial. The two-sorted analytical structure and the interpretation of each of its sentences are definable in <span class="math inline">L(\mathbb R)</span>, which contains every real of that universe. Hence every component forces agreement with its ground analytical theory. In this setting both constructions satisfy Necessity of Analysis. This positive statement is conditional on the ground-universe hypothesis. <a href="https://math.berkeley.edu/~steel/papers/godelsprogrampub.pdf">Woodin’s 1985 theorem as stated in John Steel, <em>Gödel’s program</em>, Theorem 3.2</a> <a href="https://www.fomarchive.ugent.be/2000-January/003643.html">Steel’s account of generic absoluteness for <span class="math inline">L(\mathbb R)</span></a></p>
-<p>The lottery’s existing CH separation concerns the map’s second-order analytical language, which also quantifies over relations on reals. It continues to hold in the large-cardinal setting. <a href="modalized-lottery-cloud.html">Lottery-cloud CH calculation</a></p>
-<p>Ordinary mathematical proof by OpenAI Codex (GPT-6), prompted by Daniel Kodsi and independently checked by a second GPT-6 research agent, 26 November 2026.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Analysis in the modalized Cohen and lottery clouds</h1></header><p>At the designated root of either construction, Analytic Necessitism
+and Second-Order Analytic Necessitism fail in every ground universe. The
+Necessity of Analysis depends on which parameter-free sentences of
+second-order arithmetic retain their ground truth under the component
+forcings.</p>
+<h2
+id="the-absence-of-a-necessarily-real-number-structure-at-type-t">The
+absence of a necessarily real number structure at type t</h2>
+<p>The root proposition algebra contains the complete atomless Cohen
+factor. Choose countably many disjoint nonzero elements of this factor.
+Their subfamily joins give at least continuum many distinct root
+propositions. Every set of current tuples of root identity classes
+occurs as a relation at the root (Bacon and Opus, Lemma 6.7). Choose
+codes of type <span class="math inline">t</span> for the elements of
+<span class="math inline">\omega</span> and <span
+class="math inline">\mathcal P(\omega)</span> and realize the usual
+successor and membership as root extensions. The resulting structure
+satisfies the map’s leastness, extensionality and fullness clauses. Its
+existence gives the antecedent of Analytic Necessitism already at the
+root.</p>
+<p>In each cloud the internal statement that every proposition equals
+top or bottom has full truth value (Remark 4.6(iv)). Three pairwise
+distinct propositions are impossible there, while the first three
+iterates of zero in any Peano structure are pairwise distinct. Thus no
+type-<span class="math inline">t</span> real number structure can be a
+real number structure necessarily. This same instance refutes
+Second-Order Analytic Necessitism for every positive arity. <a
+href="https://andrew-bacon.github.io/techdoc/modalized-domains.pdf">Full
+modalized-domain construction</a></p>
+<h2 id="exactly-when-first-order-analytical-truth-is-necessary">Exactly
+when first-order analytical truth is necessary</h2>
+<p>Write <span class="math inline">\mathcal A^V=(\omega,\mathcal
+P(\omega)^V,+,\cdot,\in)</span> in the ground universe. For each
+parameter-free first-order analytical sentence <span
+class="math inline">A</span>, let <span class="math inline">A^V</span>
+denote its truth there. The schema at the root holds exactly when for
+every such <span class="math inline">A</span> and every component
+algebra <span class="math inline">B</span>, the Boolean value in <span
+class="math inline">V^B</span> of <span class="math inline">A</span> is
+<span class="math inline">1_B</span> if <span
+class="math inline">A^V</span> holds and <span
+class="math inline">0_B</span> otherwise. In the lottery this ranges
+over all nontrivial complete Boolean algebras of cardinality less than
+<span class="math inline">\mu</span>.</p>
+<p>At the root every extension on current identity classes is
+represented. Any real number structure there has the usual natural
+numbers by leastness and exactly their ground powerset by fullness and
+extensionality. In a component the full modalized hierarchy over the
+individuals <span class="math inline">\omega</span> has the typed
+interpretation of the Boolean-valued extension. Each set of naturals
+there is represented at type <span class="math inline">et</span> by its
+Boolean-valued characteristic function. At that type the canonical real
+number structure can use singleton sets as codes for the numbers and all
+sets as its reals. Within the component the usual categoricity proof
+identifies any other real number structure with this one, on the
+condition where that other structure exists. At the root there are at
+least continuum many distinct <span class="math inline">et</span>
+entities, since arbitrary subsets of the current individual domain <span
+class="math inline">\omega</span> are available as extensions. Root
+fullness supplies the ordinary successor and membership relations on
+chosen codes. It follows that a component condition forcing the opposite
+truth from the root refutes both necessity disjuncts at this one type.
+Agreement on all component conditions conversely gives the correct
+necessity disjunct at every type, including types which cannot carry a
+structure at some points. <a
+href="../index.html#background/arithmetic">Analysis and the definition
+of a real number structure</a></p>
+<p>Inside <span class="math inline">L</span>, the analytical sentence
+asserting that every real is constructible holds at the root. The
+predicate that a real is constructible has a <span
+class="math inline">\Sigma^1_2</span> definition, so its universal
+closure is a parameter-free first-order analytical sentence in the map’s
+sense. Both named constructions include the Cohen algebra, which in the
+lottery has cardinality <span
+class="math inline">2^{\aleph_0}&lt;\mu</span>. Cohen forcing over <span
+class="math inline">L</span> adds a real outside <span
+class="math inline">L</span> and preserves the ordinals, so that the
+constructible universe of the extension is still <span
+class="math inline">L</span>. Thus the Cohen factor forces the negation.
+The generated variants built in <span class="math inline">L</span>
+consequently both fail Necessity of Analysis. <a
+href="full-boolean-valued-atom-and-atomless-universe-constructible.html">Earlier
+constructible-universe calculation for full Boolean-valued
+models</a></p>
+<p>In a ground universe with a proper class of Woodin cardinals,
+Woodin’s generic absoluteness theorem gives the same parameter-free
+theory of <span class="math inline">L(\mathbb R)</span> in any two
+set-forcing extensions. Take one extension to be trivial. The two-sorted
+analytical structure and the interpretation of each of its sentences are
+definable in <span class="math inline">L(\mathbb R)</span>, which
+contains every real of that universe. Hence every component forces
+agreement with its ground analytical theory. In this setting both
+constructions satisfy Necessity of Analysis. This positive statement is
+conditional on the ground-universe hypothesis. <a
+href="https://math.berkeley.edu/~steel/papers/godelsprogrampub.pdf">Woodin’s
+1985 theorem as stated in John Steel, <em>Gödel’s program</em>, Theorem
+3.2</a> <a
+href="https://www.fomarchive.ugent.be/2000-January/003643.html">Steel’s
+account of generic absoluteness for <span class="math inline">L(\mathbb
+R)</span></a></p>
+<p>The lottery’s existing CH separation concerns the map’s second-order
+analytical language, which also quantifies over relations on reals. It
+continues to hold in the large-cardinal setting. <a
+href="modalized-lottery-cloud.html">Lottery-cloud CH calculation</a></p>
+<p>Ordinary mathematical proof by OpenAI Codex (GPT-6), prompted by
+Daniel Kodsi and independently checked by a second GPT-6 research agent,
+26 November 2026.</p>
 </body></html>

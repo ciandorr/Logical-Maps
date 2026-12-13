@@ -326,26 +326,224 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Fixed analytical truth and a missing represented power</h1></header><p>Two instances of the same Boolean-valued construction separate three principles. In both, Analytic Necessitism holds and the continuum hypothesis remains true. In the first, every sentence of second-order analysis is fixed, yet Second-Order Analytic Necessitism fails. In the second, a specific second-order analytical sentence changes truth value. Both constructions give relative consistency over ZFC.</p>
-<h2 id="adding-a-subset-of-the-ground-continuum">Adding a subset of the ground continuum</h2>
-<p>Work in a ground universe <span class="math inline">W</span> satisfying CH. Let <span class="math inline">Q</span> consist of countable partial functions from <span class="math inline">\omega_1</span> to <span class="math inline">2</span>, ordered by extension. Unions of descending countable chains are lower bounds. Deciding one coordinate of a name at each step shows that <span class="math inline">Q</span> adds no countable sequence from a ground set. In particular the reals and <span class="math inline">\omega_1</span> are preserved. CH also gives <span class="math inline">|Q|=\aleph_1</span>, so <span class="math inline">\omega_2</span> is preserved. The generic union <span class="math inline">H</span> is a new subset of <span class="math inline">\omega_1</span>. Given a condition and a proposed ground subset, extend the condition at a coordinate outside its domain with the opposite bit.</p>
-<p>Use the <a href="boolean-valued-collapse-without-new-reals.html">full Boolean-valued construction over a designated atom</a>, with <span class="math inline">A=\operatorname{RO}(Q)</span> and <span class="math inline">B=\mathbf2\times A</span>. The individual type is a singleton. The proposition type is <span class="math inline">B</span>, and relational types are full ground function spaces. Identity is crisp ground identity. Truth is projected to the <span class="math inline">\mathbf2</span> coordinate at the designated point, and <span class="math inline">\Box p</span> tests whether <span class="math inline">p=1_B</span>. For each fixed ground tuple set, a name for a subset is represented by the ground function taking each tuple to its Boolean membership value. The same holds at every finite arity. Thus an extensional real structure and second-order quantification over its numbers and reals are interpreted with all available subsets and relations in the corresponding universe. This is the <a href="https://andrew-bacon.github.io/papers/Could%20mathematics%20have%20been%20different.pdf">Boolean-valued interpretation of Bacon, online appendix §B.2</a>.</p>
-<p>Every relational carrier contains a ground copy of <span class="math inline">B</span> by constant functions. Conditions assigning all bits on a fixed countably infinite set give a ground antichain of size continuum. At each relational type we can therefore choose disjoint ground labels for the naturals and the reals. Give the usual number, successor, real and membership relations crisp characteristic functions on the labels. A crisp ground relation is rigid. Its members persist, and if a tester necessarily covers each member, its value there is top, so the boxed inclusion of the whole extension is top. Both conditions continue to hold in the Boolean semantics. Distinct labels have crisp distinctness. Since <span class="math inline">Q</span> adds no sets of numbers, every new name for such a set takes ground-real values locally on a maximal antichain. The Boolean join saying that some old label represents the set is top. Thus the structure is necessarily real. At the singleton individual type no Peano structure is possible. This proves all-type Analytic Necessitism. In either coordinate every actual real structure computes CH in its universe, so CH holds necessarily.</p>
-<h3 id="failure-for-every-proposed-power">Failure for every proposed power</h3>
-<p>Work at propositional type, where the displayed structure already witnesses possibility. Consider <em>any</em> proposed rigid, necessarily real structure. Its real carrier and defining relations are crisp ground extensions. Indeed each relation is coextensive at the designated atom with the crisp predicate of its actual extension; two coextensive weakly rigid relations are identical. To see uniqueness, weak persistence of either relation makes each of the other’s actual members necessarily an instance. Weak inextensibility gives both inclusions in the entailment order.</p>
-<p>For a proposed unary represented power <span class="math inline">\mathcal P</span>, the same argument makes the property <span class="math inline">\mathcal P</span> crisp. Each member of its ground extension is itself rigid by the native definition of a represented power, hence crisp by the same uniqueness argument. The actual real carrier <span class="math inline">X</span> of this arbitrary structure has continuum many members in <span class="math inline">W</span>. Its number part is standard by full current predicates, and fullness and extensionality identify the reals with the subsets of that number part. Take a ground injection <span class="math inline">i:\omega_1\to X</span>.</p>
-<p>The forcing-coordinate predicate selecting <span class="math inline">i(\xi)</span> precisely when <span class="math inline">\xi\in H</span> has a ground Boolean-valued representative. For any particular ground member of <span class="math inline">\mathcal P</span>, its restriction to the labels <span class="math inline">i(\xi)</span> is a fixed ground subset of <span class="math inline">\omega_1</span>. No positive condition forces agreement with <span class="math inline">H</span>. Each candidate therefore has Boolean value zero for the required agreement on those labels. Candidates outside the ground extension already have membership value zero. Even the Boolean existential over condition-dependent choices has value zero. The native boxed coverage clause fails, although it asks only for agreement on the numbers and reals. This refutes the unary instance of Second-Order Analytic Necessitism.</p>
-<h2 id="the-example-fixing-every-analytical-sentence">The example fixing every analytical sentence</h2>
-<p>Begin in <span class="math inline">V=L</span>. First force with the countable partial binary functions on <span class="math inline">\omega\times\omega_1</span>, obtaining <span class="math inline">W=V[G]</span>. This forcing <span class="math inline">P</span> is countably closed, preserves CH, and is weakly homogeneous. Given two conditions, flipping the bits on their disagreements produces an automorphism making the first compatible with the second. In particular the top condition decides each fixed parameter-free sentence of set theory.</p>
-<p>Since <span class="math inline">P</span> adds no countable sequences of ground objects, <span class="math inline">Q^W</span> is the same poset as <span class="math inline">Q^V</span>. Their iteration is consequently forcing-equivalent to <span class="math inline">P\times Q</span>. Reindexing the countably many columns together with the extra column gives an isomorphism <span class="math inline">P\times Q\cong P</span>. Thus <span class="math inline">W</span> and every further <span class="math inline">W[H]</span> have the same parameter-free set-theoretic theory. For each sentence, its truth in both extensions is the sign decided by the top of the original <span class="math inline">P</span>. This uses only the ordinary product and homogeneity arguments for forcing. <a href="https://mathweb.ucsd.edu/~sbuss/CourseWeb/Math260_2012F2013W/Shoenfield_UnramifiedForcing.pdf">Shoenfield, <em>Unramified Forcing</em>, §§8–9</a></p>
-<p>Each fixed closed second-order analytical sentence has a parameter-free set-theoretic translation in the standard structure of numbers and reals. Full local subsets force every realized real structure’s number system to be standard, and extensionality and fullness make its real part precisely the subsets of that system. Full relations give the same interpretation for quantifiers of every finite arity. Consequently at each carrier all real structures in both coordinates satisfy the same sign of the analytical sentence. This is Necessity of Second-Order Analysis. The unary represented power still fails by the preceding argument.</p>
-<h2 id="the-example-changing-one-analytical-sentence">The example changing one analytical sentence</h2>
-<p>Instead use <span class="math inline">W=L</span> directly, without the preliminary forcing. A second-order analytical sentence can express that <span class="math inline">H_{\mathfrak c^+}</span> satisfies <span class="math inline">V=L</span>, where <span class="math inline">H_{\mathfrak c^+}</span> consists of the sets whose transitive closure has size at most continuum. Here is how to obtain one fixed sentence without naming a cardinal, a well-order of the reals or the generic.</p>
-<p>Use a unary predicate to select a domain of real labels, a binary edge relation on it for membership, and a root. Require well-foundedness by quantification over unary subsets and extensionality by comparison of immediate predecessors. Require every vertex to lie in every predecessor-closed subset containing the root. This gives precisely the downward cone of the root. Such a code collapses to the transitive closure of a set together with the set as root. Conversely every hereditarily size-at-most-continuum set has such a code by choosing enough real labels. Equality of coded sets is existence of a isomorphism, expressible by a binary relation. Membership is isomorphism to the subcode rooted at an immediate predecessor; its downward cone is definable by the same closed-subset test. Relativize the quantifiers of a fixed first-order set-theoretic sentence to these codes. The result uses only the real carrier, element variables, and unary and binary relation quantifiers of second-order analysis. Apply this translation to the single sentence <span class="math inline">V=L</span>.</p>
-<p>In <span class="math inline">L</span> we have <span class="math inline">H_{\omega_2}=L_{\omega_2}</span>. For the nontrivial inclusion, put a set’s transitive closure of size at most <span class="math inline">\aleph_1</span> into an elementary submodel of a sufficiently large limit <span class="math inline">L_\theta</span>, using at most <span class="math inline">\aleph_1</span> elements. By condensation its transitive collapse is <span class="math inline">L_\beta</span> for <span class="math inline">\beta&lt;\omega_2</span>, and it fixes the set in question. Each <span class="math inline">L_\beta</span> below <span class="math inline">\omega_2</span> itself has size at most <span class="math inline">\aleph_1</span>. The coded sentence is therefore true. In <span class="math inline">L[H]</span> the new set <span class="math inline">H\subseteq\omega_1</span> lies in <span class="math inline">H_{\omega_2}</span> and is not constructible. This <span class="math inline">H_{\omega_2}</span> computes its levels <span class="math inline">L_\alpha</span> correctly for <span class="math inline">\alpha&lt;\omega_2</span>: those levels and the sequences constructing them have hereditary size at most <span class="math inline">\aleph_1</span>, and the constructible hierarchy is absolute. The same analytical sentence is false there. The rigid labelled structure at type <span class="math inline">t</span> thus witnesses a failure of Necessity of Second-Order Analysis while CH stays fixed and Analytic Necessitism holds.</p>
-<h2 id="other-verdicts-in-the-two-models">Other verdicts in the two models</h2>
-<p>The designated atom gives arbitrary joins of actual ground families at each relational type, computed pointwise. In the forcing coordinate a countable subfamily of any fixed ground carrier still belongs to the ground because the forcing adds no countable sequences. Native Frege numbers lie in the countable ground orbit of the standard numerals: that crisp orbit is an admitted inductive test. Hence necessary Countable Boolean Completeness holds at all types.</p>
-<p>Full propositional Boolean Completeness fails to be necessary. Choose a disjoint family of positive <span class="math inline">d_\xi\in B</span> indexed by <span class="math inline">\omega_1</span> from the antichain of countable conditions. At the forcing coordinate take the family <span class="math inline">\{\neg d_\xi:\xi\in H\}</span>. Its ground greatest lower bound <span class="math inline">y</span>, if one existed on a positive condition, would determine <span class="math inline">\xi\notin H</span> exactly by <span class="math inline">d_\xi\le y</span> on that condition. Disjointness makes <span class="math inline">d_\xi</span> itself a lower bound when <span class="math inline">\xi\notin H</span>, and when <span class="math inline">\xi\in H</span> it is incompatible with <span class="math inline">y</span>. Each putative ground <span class="math inline">y</span> therefore has Boolean value zero for being the greatest lower bound.</p>
-<p>Full ground functions at the designated atom give Functional Choice. Crisp identities give necessary ND, and joins over constant ground carriers give all Barcan instances. For Intensional Choice, well-order the ground carrier and remove earlier Boolean values from each candidate’s value, obtaining pairwise disjoint values with the same join. Ground well-orders remain well-orders and furnish Modal Well-Ordering. The designated atom gives Strong Actuality, while the forcing factor is atomless. No interval of <span class="math inline">B</span> has exactly four elements: an interval meeting the forcing factor nontrivially is infinite, and one disjoint from it has at most two elements. Thus revised Mathematical Possibilism fails already for the finite four-element algebra.</p>
-<p>The constructions and the analytical separations are by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. Two further GPT-6 researchers independently checked the two forcing arguments, the representation of <span class="math inline">H_{\mathfrak c^+}</span> and the exclusion of every proposed represented power.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Fixed analytical truth and a missing represented power</h1></header><p>Two instances of the same Boolean-valued construction separate three
+principles. In both, Analytic Necessitism holds and the continuum
+hypothesis remains true. In the first, every sentence of second-order
+analysis is fixed, yet Second-Order Analytic Necessitism fails. In the
+second, a specific second-order analytical sentence changes truth value.
+Both constructions give relative consistency over ZFC.</p>
+<h2 id="adding-a-subset-of-the-ground-continuum">Adding a subset of the
+ground continuum</h2>
+<p>Work in a ground universe <span class="math inline">W</span>
+satisfying CH. Let <span class="math inline">Q</span> consist of
+countable partial functions from <span
+class="math inline">\omega_1</span> to <span
+class="math inline">2</span>, ordered by extension. Unions of descending
+countable chains are lower bounds. Deciding one coordinate of a name at
+each step shows that <span class="math inline">Q</span> adds no
+countable sequence from a ground set. In particular the reals and <span
+class="math inline">\omega_1</span> are preserved. CH also gives <span
+class="math inline">|Q|=\aleph_1</span>, so <span
+class="math inline">\omega_2</span> is preserved. The generic union
+<span class="math inline">H</span> is a new subset of <span
+class="math inline">\omega_1</span>. Given a condition and a proposed
+ground subset, extend the condition at a coordinate outside its domain
+with the opposite bit.</p>
+<p>Use the <a href="boolean-valued-collapse-without-new-reals.html">full
+Boolean-valued construction over a designated atom</a>, with <span
+class="math inline">A=\operatorname{RO}(Q)</span> and <span
+class="math inline">B=\mathbf2\times A</span>. The individual type is a
+singleton. The proposition type is <span class="math inline">B</span>,
+and relational types are full ground function spaces. Identity is crisp
+ground identity. Truth is projected to the <span
+class="math inline">\mathbf2</span> coordinate at the designated point,
+and <span class="math inline">\Box p</span> tests whether <span
+class="math inline">p=1_B</span>. For each fixed ground tuple set, a
+name for a subset is represented by the ground function taking each
+tuple to its Boolean membership value. The same holds at every finite
+arity. Thus an extensional real structure and second-order
+quantification over its numbers and reals are interpreted with all
+available subsets and relations in the corresponding universe. This is
+the <a
+href="https://andrew-bacon.github.io/papers/Could%20mathematics%20have%20been%20different.pdf">Boolean-valued
+interpretation of Bacon, online appendix §B.2</a>.</p>
+<p>Every relational carrier contains a ground copy of <span
+class="math inline">B</span> by constant functions. Conditions assigning
+all bits on a fixed countably infinite set give a ground antichain of
+size continuum. At each relational type we can therefore choose disjoint
+ground labels for the naturals and the reals. Give the usual number,
+successor, real and membership relations crisp characteristic functions
+on the labels. A crisp ground relation is rigid. Its members persist,
+and if a tester necessarily covers each member, its value there is top,
+so the boxed inclusion of the whole extension is top. Both conditions
+continue to hold in the Boolean semantics. Distinct labels have crisp
+distinctness. Since <span class="math inline">Q</span> adds no sets of
+numbers, every new name for such a set takes ground-real values locally
+on a maximal antichain. The Boolean join saying that some old label
+represents the set is top. Thus the structure is necessarily real. At
+the singleton individual type no Peano structure is possible. This
+proves all-type Analytic Necessitism. In either coordinate every actual
+real structure computes CH in its universe, so CH holds necessarily.</p>
+<h3 id="failure-for-every-proposed-power">Failure for every proposed
+power</h3>
+<p>Work at propositional type, where the displayed structure already
+witnesses possibility. Consider <em>any</em> proposed rigid, necessarily
+real structure. Its real carrier and defining relations are crisp ground
+extensions. Indeed each relation is coextensive at the designated atom
+with the crisp predicate of its actual extension; two coextensive weakly
+rigid relations are identical. To see uniqueness, weak persistence of
+either relation makes each of the other’s actual members necessarily an
+instance. Weak inextensibility gives both inclusions in the entailment
+order.</p>
+<p>For a proposed unary represented power <span
+class="math inline">\mathcal P</span>, the same argument makes the
+property <span class="math inline">\mathcal P</span> crisp. Each member
+of its ground extension is itself rigid by the native definition of a
+represented power, hence crisp by the same uniqueness argument. The
+actual real carrier <span class="math inline">X</span> of this arbitrary
+structure has continuum many members in <span
+class="math inline">W</span>. Its number part is standard by full
+current predicates, and fullness and extensionality identify the reals
+with the subsets of that number part. Take a ground injection <span
+class="math inline">i:\omega_1\to X</span>.</p>
+<p>The forcing-coordinate predicate selecting <span
+class="math inline">i(\xi)</span> precisely when <span
+class="math inline">\xi\in H</span> has a ground Boolean-valued
+representative. For any particular ground member of <span
+class="math inline">\mathcal P</span>, its restriction to the labels
+<span class="math inline">i(\xi)</span> is a fixed ground subset of
+<span class="math inline">\omega_1</span>. No positive condition forces
+agreement with <span class="math inline">H</span>. Each candidate
+therefore has Boolean value zero for the required agreement on those
+labels. Candidates outside the ground extension already have membership
+value zero. Even the Boolean existential over condition-dependent
+choices has value zero. The native boxed coverage clause fails, although
+it asks only for agreement on the numbers and reals. This refutes the
+unary instance of Second-Order Analytic Necessitism.</p>
+<h2 id="the-example-fixing-every-analytical-sentence">The example fixing
+every analytical sentence</h2>
+<p>Begin in <span class="math inline">V=L</span>. First force with the
+countable partial binary functions on <span
+class="math inline">\omega\times\omega_1</span>, obtaining <span
+class="math inline">W=V[G]</span>. This forcing <span
+class="math inline">P</span> is countably closed, preserves CH, and is
+weakly homogeneous. Given two conditions, flipping the bits on their
+disagreements produces an automorphism making the first compatible with
+the second. In particular the top condition decides each fixed
+parameter-free sentence of set theory.</p>
+<p>Since <span class="math inline">P</span> adds no countable sequences
+of ground objects, <span class="math inline">Q^W</span> is the same
+poset as <span class="math inline">Q^V</span>. Their iteration is
+consequently forcing-equivalent to <span class="math inline">P\times
+Q</span>. Reindexing the countably many columns together with the extra
+column gives an isomorphism <span class="math inline">P\times Q\cong
+P</span>. Thus <span class="math inline">W</span> and every further
+<span class="math inline">W[H]</span> have the same parameter-free
+set-theoretic theory. For each sentence, its truth in both extensions is
+the sign decided by the top of the original <span
+class="math inline">P</span>. This uses only the ordinary product and
+homogeneity arguments for forcing. <a
+href="https://mathweb.ucsd.edu/~sbuss/CourseWeb/Math260_2012F2013W/Shoenfield_UnramifiedForcing.pdf">Shoenfield,
+<em>Unramified Forcing</em>, §§8–9</a></p>
+<p>Each fixed closed second-order analytical sentence has a
+parameter-free set-theoretic translation in the standard structure of
+numbers and reals. Full local subsets force every realized real
+structure’s number system to be standard, and extensionality and
+fullness make its real part precisely the subsets of that system. Full
+relations give the same interpretation for quantifiers of every finite
+arity. Consequently at each carrier all real structures in both
+coordinates satisfy the same sign of the analytical sentence. This is
+Necessity of Second-Order Analysis. The unary represented power still
+fails by the preceding argument.</p>
+<h2 id="the-example-changing-one-analytical-sentence">The example
+changing one analytical sentence</h2>
+<p>Instead use <span class="math inline">W=L</span> directly, without
+the preliminary forcing. A second-order analytical sentence can express
+that <span class="math inline">H_{\mathfrak c^+}</span> satisfies <span
+class="math inline">V=L</span>, where <span
+class="math inline">H_{\mathfrak c^+}</span> consists of the sets whose
+transitive closure has size at most continuum. Here is how to obtain one
+fixed sentence without naming a cardinal, a well-order of the reals or
+the generic.</p>
+<p>Use a unary predicate to select a domain of real labels, a binary
+edge relation on it for membership, and a root. Require well-foundedness
+by quantification over unary subsets and extensionality by comparison of
+immediate predecessors. Require every vertex to lie in every
+predecessor-closed subset containing the root. This gives precisely the
+downward cone of the root. Such a code collapses to the transitive
+closure of a set together with the set as root. Conversely every
+hereditarily size-at-most-continuum set has such a code by choosing
+enough real labels. Equality of coded sets is existence of a
+isomorphism, expressible by a binary relation. Membership is isomorphism
+to the subcode rooted at an immediate predecessor; its downward cone is
+definable by the same closed-subset test. Relativize the quantifiers of
+a fixed first-order set-theoretic sentence to these codes. The result
+uses only the real carrier, element variables, and unary and binary
+relation quantifiers of second-order analysis. Apply this translation to
+the single sentence <span class="math inline">V=L</span>.</p>
+<p>In <span class="math inline">L</span> we have <span
+class="math inline">H_{\omega_2}=L_{\omega_2}</span>. For the nontrivial
+inclusion, put a set’s transitive closure of size at most <span
+class="math inline">\aleph_1</span> into an elementary submodel of a
+sufficiently large limit <span class="math inline">L_\theta</span>,
+using at most <span class="math inline">\aleph_1</span> elements. By
+condensation its transitive collapse is <span
+class="math inline">L_\beta</span> for <span
+class="math inline">\beta&lt;\omega_2</span>, and it fixes the set in
+question. Each <span class="math inline">L_\beta</span> below <span
+class="math inline">\omega_2</span> itself has size at most <span
+class="math inline">\aleph_1</span>. The coded sentence is therefore
+true. In <span class="math inline">L[H]</span> the new set <span
+class="math inline">H\subseteq\omega_1</span> lies in <span
+class="math inline">H_{\omega_2}</span> and is not constructible. This
+<span class="math inline">H_{\omega_2}</span> computes its levels <span
+class="math inline">L_\alpha</span> correctly for <span
+class="math inline">\alpha&lt;\omega_2</span>: those levels and the
+sequences constructing them have hereditary size at most <span
+class="math inline">\aleph_1</span>, and the constructible hierarchy is
+absolute. The same analytical sentence is false there. The rigid
+labelled structure at type <span class="math inline">t</span> thus
+witnesses a failure of Necessity of Second-Order Analysis while CH stays
+fixed and Analytic Necessitism holds.</p>
+<h2 id="other-verdicts-in-the-two-models">Other verdicts in the two
+models</h2>
+<p>The designated atom gives arbitrary joins of actual ground families
+at each relational type, computed pointwise. In the forcing coordinate a
+countable subfamily of any fixed ground carrier still belongs to the
+ground because the forcing adds no countable sequences. Native Frege
+numbers lie in the countable ground orbit of the standard numerals: that
+crisp orbit is an admitted inductive test. Hence necessary Countable
+Boolean Completeness holds at all types.</p>
+<p>Full propositional Boolean Completeness fails to be necessary. Choose
+a disjoint family of positive <span class="math inline">d_\xi\in
+B</span> indexed by <span class="math inline">\omega_1</span> from the
+antichain of countable conditions. At the forcing coordinate take the
+family <span class="math inline">\{\neg d_\xi:\xi\in H\}</span>. Its
+ground greatest lower bound <span class="math inline">y</span>, if one
+existed on a positive condition, would determine <span
+class="math inline">\xi\notin H</span> exactly by <span
+class="math inline">d_\xi\le y</span> on that condition. Disjointness
+makes <span class="math inline">d_\xi</span> itself a lower bound when
+<span class="math inline">\xi\notin H</span>, and when <span
+class="math inline">\xi\in H</span> it is incompatible with <span
+class="math inline">y</span>. Each putative ground <span
+class="math inline">y</span> therefore has Boolean value zero for being
+the greatest lower bound.</p>
+<p>Full ground functions at the designated atom give Functional Choice.
+Crisp identities give necessary ND, and joins over constant ground
+carriers give all Barcan instances. For Intensional Choice, well-order
+the ground carrier and remove earlier Boolean values from each
+candidate’s value, obtaining pairwise disjoint values with the same
+join. Ground well-orders remain well-orders and furnish Modal
+Well-Ordering. The designated atom gives Strong Actuality, while the
+forcing factor is atomless. No interval of <span
+class="math inline">B</span> has exactly four elements: an interval
+meeting the forcing factor nontrivially is infinite, and one disjoint
+from it has at most two elements. Thus revised Mathematical Possibilism
+fails already for the finite four-element algebra.</p>
+<p>The constructions and the analytical separations are by OpenAI Codex
+(GPT-6), prompted by Daniel Kodsi, 27 November 2026. Two further GPT-6
+researchers independently checked the two forcing arguments, the
+representation of <span class="math inline">H_{\mathfrak c^+}</span> and
+the exclusion of every proposed represented power.</p>
 </body></html>

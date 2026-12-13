@@ -4,6 +4,8 @@
 
 ## Package
 
+- **Finite Weak Inextensibility.** Every weakly inextensible relation, including a proposition, is finite.
+- **□Finite Weak Inextensibility.** Necessarily, every weakly inextensible relation, including a proposition, is finite.
 - **Extensionality.** At each relational type, coextensive relations are identical; include the nullary propositional case.
 - **Functional Choice.** Every serial binary relation admits a selecting operation. Its output type is relational, as required by the type system.
 - **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
@@ -27,6 +29,12 @@ Interpretation of Σ, fixed for this record: every constant of Σ is relational,
 *A member of the group Henkin models, which supplies this definition with the record's settings, and the arguments marked as shared.*
 
 ## Arguments
+
+### Holds Finite Weak Inextensibility, □Finite Weak Inextensibility.
+
+There is one world and finitely many individuals, so every type is finite, by induction on types. So every relation has a finite extension, of some size $n$, and is counted by $\operatorname{Suc}^n\mathbf 0$, a finite cardinality; C proves this for each $n$. Every relation is therefore [[finite-relations|finite]], so Finite Weak Inextensibility holds, and since there is one world so does its necessitation; the other finiteness principles follow.
+
+*By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-07.*
 
 ### Holds Extensionality.
 

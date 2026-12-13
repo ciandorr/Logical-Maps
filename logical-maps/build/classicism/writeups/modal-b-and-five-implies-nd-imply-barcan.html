@@ -326,12 +326,47 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Local Modal B and the Barcan formula</h1></header><p>Modal B is equivalent in C to <span class="math inline">\forall p.\,\Box_{\ne}p\to\Box p</span>. If a true <span class="math inline">q</span> witnesses <span class="math inline">\Box_{\ne}p</span>, B gives <span class="math inline">\Box\Diamond q</span>; the witness supplies <span class="math inline">\Box(\Diamond q\to p)</span>, so <span class="math inline">\Box p</span>. Conversely, any true <span class="math inline">q</span> witnesses <span class="math inline">\Box_{\ne}\Diamond q</span>, and the implication gives <span class="math inline">\Box\Diamond q</span>, the instance of B.</p>
-<p>So if also <span class="math inline">\Box_5p\to\Box_{\ne}p</span> for every <span class="math inline">p</span>, then, since <span class="math inline">\Box\le\Box_{\ne}\le\Box_5</span> in C, the three operators are coextensive. Now let <span class="math inline">F^{\sigma t}</span> be a property, and suppose <span class="math inline">\Box F(x)</span> for every <span class="math inline">x</span>. Then <span class="math inline">\Box_5F(x)</span> for every <span class="math inline">x</span>, and <a href="../index.html#background/varieties/box5-barcan">the Barcan formula for 5-necessity</a> gives <span class="math inline">\Box_5\forall x.\,F(x)</span>, hence <span class="math inline">\Box\forall x.\,F(x)</span>. This is the Barcan formula at every input type <span class="math inline">\sigma</span>.</p>
-<p>C proves B equivalent to ND at type <span class="math inline">t</span>; Plenitude entails ND, and Functional Choice entails Plenitude, so each can replace B here. Neither premise needs to hold necessarily.</p>
-<p>Ordinary proof by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, independently checked by two other GPT-6 research agents on 26 November 2026.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Local Modal B and the Barcan formula</h1></header><p>Modal B is equivalent in C to <span class="math inline">\forall
+p.\,\Box_{\ne}p\to\Box p</span>. If a true <span
+class="math inline">q</span> witnesses <span
+class="math inline">\Box_{\ne}p</span>, B gives <span
+class="math inline">\Box\Diamond q</span>; the witness supplies <span
+class="math inline">\Box(\Diamond q\to p)</span>, so <span
+class="math inline">\Box p</span>. Conversely, any true <span
+class="math inline">q</span> witnesses <span
+class="math inline">\Box_{\ne}\Diamond q</span>, and the implication
+gives <span class="math inline">\Box\Diamond q</span>, the instance of
+B.</p>
+<p>So if also <span class="math inline">\Box_5p\to\Box_{\ne}p</span> for
+every <span class="math inline">p</span>, then, since <span
+class="math inline">\Box\le\Box_{\ne}\le\Box_5</span> in C, the three
+operators are coextensive. Now let <span class="math inline">F^{\sigma
+t}</span> be a property, and suppose <span class="math inline">\Box
+F(x)</span> for every <span class="math inline">x</span>. Then <span
+class="math inline">\Box_5F(x)</span> for every <span
+class="math inline">x</span>, and <a
+href="../index.html#background/varieties/box5-barcan">the Barcan formula
+for 5-necessity</a> gives <span class="math inline">\Box_5\forall
+x.\,F(x)</span>, hence <span class="math inline">\Box\forall
+x.\,F(x)</span>. This is the Barcan formula at every input type <span
+class="math inline">\sigma</span>.</p>
+<p>C proves B equivalent to ND at type <span
+class="math inline">t</span>; Plenitude entails ND, and Functional
+Choice entails Plenitude, so each can replace B here. Neither premise
+needs to hold necessarily.</p>
+<p>Ordinary proof by OpenAI Codex (GPT-6), prompted by Daniel Kodsi,
+independently checked by two other GPT-6 research agents on 26 November
+2026.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: The Bounds of Possibility.</strong> Dorr, Cian, John Hawthorne, and Juhani Yli-Vakkuri (2021). The Bounds of Possibility. Oxford University Press. Appendix D, Narrower Modalities in Higher-Order S4, pp. 400–409; locators follow the OUP corrected proof dated 9 May 2024. Its background logic HS4 (a primitive S4 operator over higher-order logic) is read into C by interpreting the primitive box as <span class="math inline">\lambda p\, .\,p=\top</span>, under which every theorem of HS4 is a theorem of C. — Appendix D, pp. 400–409, for the two operators.</li>
+<li><strong>Background: The Bounds of Possibility.</strong> Dorr, Cian,
+John Hawthorne, and Juhani Yli-Vakkuri (2021). The Bounds of
+Possibility. Oxford University Press. Appendix D, Narrower Modalities in
+Higher-Order S4, pp. 400–409; locators follow the OUP corrected proof
+dated 9 May 2024. Its background logic HS4 (a primitive S4 operator over
+higher-order logic) is read into C by interpreting the primitive box as
+<span class="math inline">\lambda p\, .\,p=\top</span>, under which
+every theorem of HS4 is a theorem of C. — Appendix D, pp. 400–409, for
+the two operators.</li>
 </ul>
 </body></html>

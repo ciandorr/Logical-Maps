@@ -18,7 +18,7 @@
 - **¬ □Transversal Choice.** Necessarily, every equivalence relation, at any type including e, has a transversal, that is, a property with exactly one instance in each of its cells.
 - **¬ Actuality.** There is a true proposition that entails every true proposition.
 - **¬ Boolean Completeness (type t).** Every property of propositions has a greatest lower bound.
-- **¬ Countable Boolean Completeness.** Every countable property of entities of a relational type has a least upper bound in that type, where a property is countable relative to a type $\sigma$ when it injects into the finite cardinalities of properties of type $\sigma$; one instance for each $\sigma$.
+- **¬ Countable Boolean Completeness (type t).** Every countable property of propositions has a least upper bound, where a property is countable relative to a type $\sigma$ when it injects into the finite cardinalities of properties of type $\sigma$; one instance for each $\sigma$.
 - **¬ Witnessed Possibility.** For pure-formulas P with free variables among a finite tuple x, and distinct matching nonlogical constants c, a witness to P entails that P at those constants is possible.
 - **¬ Separated Structure.** For each typed nonlogical constant c and closed same-typed terms F,G not containing c, equality after application to c implies equality of F and G.
 - **¬ Independence (signature Σ).** No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.
@@ -72,7 +72,7 @@ At the nth fixed world ask for one of the two propositions testing bit n on the 
 
 *Write-up: [profinite-s5-boolean-algebras](profinite-s5-boolean-algebras.html). From the group *Action models supported under an external group*, shared argument `externally-supported-action-models#necessary-choice-failures`. It requires that The worlds are countably many fixed points, one regular orbit of the Cantor group, and the induced Stone spaces of the countable algebras specified in the write-up profinite-s5-boolean-algebras. Here: The worlds are the fixed points, the regular orbit and the Stone spaces. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.*
 
-### Holds Well-Ordering. Fails Actuality, Boolean Completeness (type t), Countable Boolean Completeness.
+### Holds Well-Ordering. Fails Actuality, Boolean Completeness (type t), Countable Boolean Completeness (type t).
 
 Transport an arbitrary chosen actual extension along the free group orbit, taking the extension empty elsewhere. This admits every current well-order and every counting graph. The cylinders with first 1 at an even position have no least clopen upper bound.
 

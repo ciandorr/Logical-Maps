@@ -326,29 +326,261 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>An atomless Maximalist point with both rigid powers</h1></header><p>Work in ZFC. The model combines the finite-orbit loop action from <a class="xref" data-xref="cantor-copies-of-a-signature-root" data-default="1" href="cantor-copies-of-a-signature-root.html">Cantor root loops with entrances to Cantor-many copies of an old model</a> with the <a class="xref" data-xref="reduced-power-retraction" data-default="1" href="reduced-power-retraction.html">Reduced-power retraction</a>. It gives signature Possibility+, Atomlessness and Weakly Rigid Power at the same point. Every weakly rigid bound there has externally finite actual extension.</p>
-<h2 id="profiles-and-histories">Profiles and histories</h2>
-<p>Let <span class="math inline">G=2^\omega</span> be the Cantor group, and <span class="math inline">X</span> a second copy of Cantor space. Fix a signature Possibility+ model <span class="math inline">K</span>. For the stated finite-individual verdict choose the signature-definable root with a single propositional constant and its one auxiliary individual marker. The individuals at the initial kind <span class="math inline">r</span> are those of <span class="math inline">K</span>, fixed by the <span class="math inline">G</span>-action. At <span class="math inline">s</span> include these and one new individual. Let <span class="math inline">j</span> retract that inclusion and send the new individual to the marker. At relational type <span class="math inline">\tau</span> let <span class="math inline">A_r,A_s</span> denote the target tuple spaces in the two base kinds, determined at the lower argument types. Set <span class="math display">\begin{aligned}
- R_\tau={}&amp;\operatorname{LC}(G,\mathcal P(A_r))\times
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>An atomless Maximalist point with both rigid powers</h1></header><p>Work in ZFC. The model combines the finite-orbit loop action from
+<a class="xref" data-xref="cantor-copies-of-a-signature-root" data-default="1" href="cantor-copies-of-a-signature-root.html">Cantor
+root loops with entrances to Cantor-many copies of an old model</a> with
+the
+<a class="xref" data-xref="reduced-power-retraction" data-default="1" href="reduced-power-retraction.html">Reduced-power
+retraction</a>. It gives signature Possibility+, Atomlessness and Weakly
+Rigid Power at the same point. Every weakly rigid bound there has
+externally finite actual extension.</p>
+<h2 id="the-construction">The construction</h2>
+<p>The model is
+<a class="xref" data-xref="reduced-power-retraction-with-cantor-loops" data-default="1" href="reduced-power-retraction-with-cantor-loops.html">Reduced-power
+retraction with Cantor loops</a> with one more coordinate, for entrances
+into an old model. That is the
+<a class="xref" data-xref="reduced-power-retraction" data-default="1" href="reduced-power-retraction.html">Reduced-power
+retraction</a>, with its two kinds of stage, roots (kind <span
+class="math inline">r</span>) and sites (kind <span
+class="math inline">s</span>), and with loops added at the roots. Three
+things are fixed: the Cantor group <span
+class="math inline">G=2^\omega</span>, whose elements give the loops; a
+second copy <span class="math inline">X</span> of Cantor space, whose
+points give the entrances into the old model; and a signature
+Possibility+ model <span class="math inline">K</span>, the old model.
+For the stated finite-individual verdict choose the signature-definable
+root with a single propositional constant and its one auxiliary
+individual marker.</p>
+<p><strong>Individuals.</strong> The individuals at the initial kind
+<span class="math inline">r</span> are those of <span
+class="math inline">K</span>, fixed by the <span
+class="math inline">G</span>-action. At <span
+class="math inline">s</span> include these and one new individual. Let
+<span class="math inline">j</span> retract that inclusion and send the
+new individual to the marker.</p>
+<p><strong>Entities.</strong> At relational type <span
+class="math inline">\tau</span> let <span
+class="math inline">A_r,A_s</span> denote the target tuple spaces in the
+two base kinds, determined at the lower argument types. Set <span
+class="math display">\begin{aligned}
+R_\tau={}&amp;\operatorname{LC}(G,\mathcal P(A_r))\times
   \operatorname{LC}(G,\mathcal P(A_s)^\omega/{=^*})\times
   \operatorname{LC}(X,K_\tau),\\
- S_\tau={}&amp;\mathcal P(A_s)\times R_\tau.
- \end{aligned}</span> The value spaces are discrete. Equality in a reduced sequence factor means cofinite equality of its whole extensions. At <span class="math inline">r</span> a loop <span class="math inline">g</span> right-translates the first two functions and fixes the old section. Each entity has a finite orbit, since its two locally constant functions on compact <span class="math inline">G</span> are constant on cosets of an open subgroup of finite index. Every actual extension is admitted using a constant first function.</p>
-<p>For <span class="math inline">x</span> at <span class="math inline">r</span> choose representative extensions <span class="math inline">U^x_i</span> of the value of its second function at the identity loop. Put <span class="math inline">h_i x=(U^x_i,x)</span> at <span class="math inline">s</span>, with <span class="math inline">j</span> selecting the return coordinate. At the individual type use the inclusion and its stated retraction. An ordinary exit <span class="math inline">p_v</span> for <span class="math inline">v\in X</span> evaluates the third function and takes individuals identically to <span class="math inline">K</span>. Interpret the public name with a constant old section having its given <span class="math inline">K</span> interpretation; its values elsewhere follow transport along the history. The original signature Possibility+ witnesses are accessible after an ordinary exit and the individual side condition is preserved there.</p>
-<p>Use the finite histories of the reduced-power retraction. At an <span class="math inline">r</span>-stage <span class="math inline">R^I/D</span> allow every <span class="math inline">G^I/D</span> loop, entrances to the Fubini product obtained by choosing a free ultrafilter on <span class="math inline">\omega</span> separately at each index, and an exit to <span class="math inline">K^I/D</span> for every indexwise choice <span class="math inline">v_l\in X</span>. Each entry acts pointwise by <span class="math inline">h_i</span>, and each <span class="math inline">s</span>-return by <span class="math inline">j</span>. In the old ultraproduct retain all arrows of the entire typed action structure, also varying by index. Distinct new entities separate by an extension at the loop, by one of the reduced coordinates after an appropriate loop and entry, or by an old section and its continuation. At an iterated stage make the witnessing choices indexwise.</p>
-<p>For an abstract at <span class="math inline">r</span>, evaluate its actual extension on the parameters after each loop <span class="math inline">g</span>. For its <span class="math inline">g</span>-indexed germ evaluate the entire <span class="math inline">s</span> extension on <span class="math inline">h_i</span> of the loop-translated parameters. Their joint loop orbit is finite and the tuple of translated parameters is locally constant, so both functions just constructed are locally constant into their displayed discrete ranges. At <span class="math inline">v</span> apply the old evaluation on the projected parameters; that whole value is locally constant. At <span class="math inline">s</span> use the actual extension of the abstract and its <span class="math inline">r</span>-denotation on the returned parameters. The <span class="math inline">r</span> case needs only current evaluations of proper subterms. The return coordinates agree by <span class="math inline">jh_i=1</span>. Comparison of entire extensions at the entrances is cofinite at each fixed loop and hence also along the varying products. This verifies term transport, arbitrary target arguments in a lambda and the pointwise Łoś computation of current truth throughout the histories.</p>
+S_\tau={}&amp;\mathcal P(A_s)\times R_\tau.
+\end{aligned}</span> Here <span
+class="math inline">\operatorname{LC}</span> is the set of locally
+constant functions: the value spaces are discrete, so the value of such
+a function depends on only finitely many coordinates of its argument.
+Equality in a reduced sequence factor means cofinite equality of its
+whole extensions. So a root entity has three independent
+coordinates.</p>
+<ul>
+<li>Its <em>loop table</em> gives its extension at each loop <span
+class="math inline">g</span>. Its actual extension is the value at the
+identity loop, and every actual extension is admitted using a constant
+first function.</li>
+<li>Its second function gives, for each loop <span
+class="math inline">g</span>, the germ of a sequence of extensions at
+the entrances, as in the reduced-power retraction.</li>
+<li>Its <em>old section</em> gives, for each point <span
+class="math inline">v</span> of <span class="math inline">X</span>, an
+entity of <span class="math inline">K</span>: its whole value at the
+entrance for <span class="math inline">v</span>.</li>
+</ul>
+<p>A site entity is an actual extension, any set of site tuples,
+together with a root entity, its return coordinate.</p>
+<p><strong>Loops.</strong> At <span class="math inline">r</span> a loop
+<span class="math inline">g</span> right-translates the first two
+functions and fixes the old section. Each entity has a finite orbit,
+since its two locally constant functions on compact <span
+class="math inline">G</span> are constant on cosets of an open subgroup
+of finite index.</p>
+<p><strong>Entrances and returns.</strong> For <span
+class="math inline">x</span> at <span class="math inline">r</span>
+choose representative extensions <span class="math inline">U^x_i</span>
+of the value of its second function at the identity loop. Put <span
+class="math inline">h_i x=(U^x_i,x)</span> at <span
+class="math inline">s</span>, with <span class="math inline">j</span>
+selecting the return coordinate. At the individual type use the
+inclusion and its stated retraction.</p>
+<p><strong>Entrances into the old model.</strong> An ordinary exit <span
+class="math inline">p_v</span> for <span class="math inline">v\in
+X</span> evaluates the third function and takes individuals identically
+to <span class="math inline">K</span>. These entrances into <span
+class="math inline">K</span> are called exits throughout this write-up,
+and nothing returns from them. Interpret the public name with a constant
+old section having its given <span class="math inline">K</span>
+interpretation; its values elsewhere follow transport along the history.
+The original signature Possibility+ witnesses are accessible after an
+ordinary exit and the individual side condition is preserved there.</p>
+<p><strong>Stages.</strong> Use the finite histories of the
+reduced-power retraction. So the stages are ultrapowers of the two base
+kinds and form a tree, in which a return leads to a fresh root; see the
+section “The stages” of that model’s write-up. At an <span
+class="math inline">r</span>-stage <span
+class="math inline">R^I/D</span> allow every <span
+class="math inline">G^I/D</span> loop, entrances to the Fubini product
+obtained by choosing a free ultrafilter on <span
+class="math inline">\omega</span> separately at each index, and an exit
+to <span class="math inline">K^I/D</span> for every indexwise choice
+<span class="math inline">v_l\in X</span>. Each entry acts pointwise by
+<span class="math inline">h_i</span>, and each <span
+class="math inline">s</span>-return by <span
+class="math inline">j</span>. In the old ultraproduct retain all arrows
+of the entire typed action structure, also varying by index.</p>
+<h2 id="why-this-is-a-model-of-c">Why this is a model of C</h2>
+<p>Distinct new entities separate by an extension at the loop, by one of
+the reduced coordinates after an appropriate loop and entry, or by an
+old section and its continuation. At an iterated stage make the
+witnessing choices indexwise.</p>
+<p>For an abstract at <span class="math inline">r</span>, evaluate its
+actual extension on the parameters after each loop <span
+class="math inline">g</span>. For its <span
+class="math inline">g</span>-indexed germ evaluate the entire <span
+class="math inline">s</span> extension on <span
+class="math inline">h_i</span> of the loop-translated parameters. Their
+joint loop orbit is finite and the tuple of translated parameters is
+locally constant, so both functions just constructed are locally
+constant into their displayed discrete ranges. At <span
+class="math inline">v</span> apply the old evaluation on the projected
+parameters; that whole value is locally constant. At <span
+class="math inline">s</span> use the actual extension of the abstract
+and its <span class="math inline">r</span>-denotation on the returned
+parameters. The <span class="math inline">r</span> case needs only
+current evaluations of proper subterms. The return coordinates agree by
+<span class="math inline">jh_i=1</span>. Comparison of entire extensions
+at the entrances is cofinite at each fixed loop and hence also along the
+varying products. This verifies term transport, arbitrary target
+arguments in a lambda and the pointwise Łoś computation of current truth
+throughout the histories.</p>
 <h2 id="finite-weakly-rigid-bounds">Finite weakly rigid bounds</h2>
-<p>If <span class="math inline">F</span> is weakly rigid at <span class="math inline">r</span> and its actual extension is infinite, choose <span class="math inline">x_0,x_1,\ldots</span> from it in pairwise disjoint <span class="math inline">G</span>-orbits, which is possible because each orbit is finite. For each <span class="math inline">n</span>, weak persistence puts <span class="math inline">h_i x_n</span> in the <span class="math inline">i</span>th extension of the identity-loop germ of <span class="math inline">F</span> cofinitely often. An infinite exceptional set could be used for a free-ultrafilter entrance. Choose <span class="math inline">k(i)\le i</span> tending to infinity modulo finite sets such that <span class="math inline">h_i x_{k(i)}</span> belongs to that extension cofinitely often: take the greatest <span class="math inline">k\le i</span> for which the first <span class="math inline">k+1</span> membership tests all succeed when there is one.</p>
-<p>Use a tester with actual extensions at the loops full, constant old section top, and germ at every loop given by the same sequence omitting <span class="math inline">h_i x_{k(i)}</span> on the good indices only. Every current tuple <span class="math inline">x</span> necessarily passes the tester. At a first entry after any loop, <span class="math inline">h_i(gx)=h_ix_{k(i)}</span> would require <span class="math inline">gx=x_{k(i)}</span> by the return. The finite orbit of <span class="math inline">x</span> meets at most one of the chosen orbits, and the corresponding exceptional indices are finite. A return restores the loop-translated diagonal of <span class="math inline">x</span>; all later loop choices, including varying choices in the iterated products, still lie in that same ground orbit. The excluded indices can therefore be bounded by the same finite set at every entry. At an old exit the tester is top. But at the first free-ultrafilter entrance the moving tuple belongs to <span class="math inline">F</span> and fails the tester. This contradicts weak inextensibility.</p>
-<p>Thus each weakly rigid bound has a finite actual extension, hence is the rigid finite union of its tuple-haecceities and has both rigid canonical powers by <a class="xref" data-xref="internally-finite-rigid-power" data-default="1" href="../index.html#background/rigidity/internally-finite-rigid-power">Lemma (both canonical powers are rigid for a Frege-finite weakly rigid bound)</a>. This uses current finiteness of the weakly rigid bound itself.</p>
-<p>Local Weakly Inextensible Comprehension fails. For a weakly inextensible <span class="math inline">Y</span> with actual extension <span class="math inline">E</span>, take any <span class="math inline">a\notin E</span>. The tester whose extension at the loop at <span class="math inline">g</span> omits only <span class="math inline">ga</span>, and whose germ and old sections are full, necessarily accepts all of <span class="math inline">E</span>. Its loop table is locally constant by the finite orbit of <span class="math inline">a</span>. Thus for all <span class="math inline">g</span>, the extension of <span class="math inline">Y</span> at <span class="math inline">g</span> lies in <span class="math inline">g[E]</span>. Some open subgroup fixes the loop table of <span class="math inline">Y</span> at the identity, giving <span class="math inline">E\subseteq g[E]</span> there, and hence equality by inversion. Now take the actual truth extension on propositions. Its stabilizer is trivial: any nonidentity <span class="math inline">g</span> is distinguished from the identity by a clopen scalar loop table. The trivial subgroup is not open in <span class="math inline">G</span>, excluding a weakly inextensible coextension.</p>
-<p>The propositional Barcan counterexample uses the tester with all extensions at the loops and old section top and with germ at every loop given by <span class="math inline">h_i[R_t]</span>. It necessarily accepts each source proposition, including after any loop and return. At each first entry there is a new <span class="math inline">s</span> proposition with a fixed return value but the opposite current bit to the prescribed extension at the entrance for that value. Its class fails the tester.</p>
+<p>If <span class="math inline">F</span> is weakly rigid at <span
+class="math inline">r</span> and its actual extension is infinite,
+choose <span class="math inline">x_0,x_1,\ldots</span> from it in
+pairwise disjoint <span class="math inline">G</span>-orbits, which is
+possible because each orbit is finite. For each <span
+class="math inline">n</span>, weak persistence puts <span
+class="math inline">h_i x_n</span> in the <span
+class="math inline">i</span>th extension of the identity-loop germ of
+<span class="math inline">F</span> cofinitely often. An infinite
+exceptional set could be used for a free-ultrafilter entrance. Choose
+<span class="math inline">k(i)\le i</span> tending to infinity modulo
+finite sets such that <span class="math inline">h_i x_{k(i)}</span>
+belongs to that extension cofinitely often: take the greatest <span
+class="math inline">k\le i</span> for which the first <span
+class="math inline">k+1</span> membership tests all succeed when there
+is one.</p>
+<p>Use a tester with actual extensions at the loops full, constant old
+section top, and germ at every loop given by the same sequence omitting
+<span class="math inline">h_i x_{k(i)}</span> on the good indices only.
+Every current tuple <span class="math inline">x</span> necessarily
+passes the tester. At a first entry after any loop, <span
+class="math inline">h_i(gx)=h_ix_{k(i)}</span> would require <span
+class="math inline">gx=x_{k(i)}</span> by the return. The finite orbit
+of <span class="math inline">x</span> meets at most one of the chosen
+orbits, and the corresponding exceptional indices are finite. A return
+restores the loop-translated diagonal of <span
+class="math inline">x</span>; all later loop choices, including varying
+choices in the iterated products, still lie in that same ground orbit.
+The excluded indices can therefore be bounded by the same finite set at
+every entry. At an old exit the tester is top. But at the first
+free-ultrafilter entrance the moving tuple belongs to <span
+class="math inline">F</span> and fails the tester. This contradicts weak
+inextensibility.</p>
+<p>Thus each weakly rigid bound has a finite actual extension, hence is
+the rigid finite union of its tuple-haecceities and has both rigid
+canonical powers by
+<a class="xref" data-xref="internally-finite-rigid-power" data-default="1" href="../index.html#background/rigidity/internally-finite-rigid-power">Lemma
+(both canonical powers are rigid for a Frege-finite weakly rigid
+bound)</a>. This uses current finiteness of the weakly rigid bound
+itself.</p>
+<p>Local Weakly Inextensible Comprehension fails. For a weakly
+inextensible <span class="math inline">Y</span> with actual extension
+<span class="math inline">E</span>, take any <span
+class="math inline">a\notin E</span>. The tester whose extension at the
+loop at <span class="math inline">g</span> omits only <span
+class="math inline">ga</span>, and whose germ and old sections are full,
+necessarily accepts all of <span class="math inline">E</span>. Its loop
+table is locally constant by the finite orbit of <span
+class="math inline">a</span>. Thus for all <span
+class="math inline">g</span>, the extension of <span
+class="math inline">Y</span> at <span class="math inline">g</span> lies
+in <span class="math inline">g[E]</span>. Some open subgroup fixes the
+loop table of <span class="math inline">Y</span> at the identity, giving
+<span class="math inline">E\subseteq g[E]</span> there, and hence
+equality by inversion. Now take the actual truth extension on
+propositions. Its stabilizer is trivial: any nonidentity <span
+class="math inline">g</span> is distinguished from the identity by a
+clopen scalar loop table. The trivial subgroup is not open in <span
+class="math inline">G</span>, excluding a weakly inextensible
+coextension.</p>
+<p>The propositional Barcan counterexample uses the tester with all
+extensions at the loops and old section top and with germ at every loop
+given by <span class="math inline">h_i[R_t]</span>. It necessarily
+accepts each source proposition, including after any loop and return. At
+each first entry there is a new <span class="math inline">s</span>
+proposition with a fixed return value but the opposite current bit to
+the prescribed extension at the entrance for that value. Its class fails
+the tester.</p>
 <h2 id="necessity-operators">Necessity operators</h2>
-<p>At <span class="math inline">r</span> the two-hat and 5 modalities agree with truth on every root loop. For the two-hat forward direction, each true guard <span class="math inline">q</span> at <span class="math inline">r</span> is ND-possible after any loop <span class="math inline">g</span>: for any further true test, use the inverse loop to realize <span class="math inline">q</span> and the loop back to realize that test. Thus a two-hat necessity holds on every loop. Conversely let <span class="math inline">w</span> have full root loop table and both other coordinates bottom. Its image at an <span class="math inline">s</span> entry is ND-impossible, since a current-only truth there becomes bottom at the return, and at all old exits <span class="math inline">w</span> is bottom. At every intervening <span class="math inline">r</span>-return the original parameters are diagonals up to indexwise loop translation. A proposition true on every original loop is true there. Hence <span class="math inline">w</span> is a two-hat guard for that proposition.</p>
-<p>For 5-necessity take the operator testing truth on all loops at <span class="math inline">r</span>. Give it the invariant loop table testing that the scalar input’s loop table is full, and at every extension at the entrance test the current truth of the <span class="math inline">s</span> input. Its old section is the identity operator of <span class="math inline">K</span>. At an <span class="math inline">r</span>-stage it has the all-loops interpretation on the group ultrapower. At an <span class="math inline">s</span>-stage and in <span class="math inline">K</span> it acts at current truth as identity. It is necessarily N, K and B: the all-loops accessibility is a group and identity at the other kinds satisfies these laws directly. This S5 operator bounds 5-necessity above by all-loop truth, while the general two-hat bound gives the converse. The true <span class="math inline">w</span> is false at an entrance where every current truth is possible by the return, so <span class="math inline">w</span> is not ND-necessary. A proper clopen loop truth containing the identity witnesses failure of Truth implies 5-necessity.</p>
-<h2 id="boolean-and-current-structure">Boolean and current structure</h2>
-<p>At <span class="math inline">t</span> the order is componentwise in <span class="math display">\operatorname{Clop}(G)\times
- \operatorname{LC}(G,\mathcal P(\omega)/\mathrm{Fin})\times
- \operatorname{LC}(X,K_t).</span> A nonzero clopen patch in any coordinate can be split in the Cantor parameter. This gives Atomlessness, including failure of Actuality. The scalar loop-coordinate clopens whose first one has even index have no supremum as a family: any clopen upper bound contains the all-zero point and therefore includes an entire unwanted odd-index cylinder that can be removed. The family and its injection into distinct Frege numerals at <span class="math inline">t</span> have admitted actual extensions. This refutes both countable and propositional Boolean Completeness.</p>
-<p>Actual extensions give arbitrary graphs and hence well-orders and transversals by external choice. There is one individual and infinitely many scalars. The actual property of the standard Frege numeral values is an available inductive test, so every current number is a standard iterate. It follows that the scalar domain has no Frege finite cardinality.</p>
+<p>At <span class="math inline">r</span> the two-hat and 5 modalities
+agree with truth on every root loop. For the two-hat forward direction,
+each true guard <span class="math inline">q</span> at <span
+class="math inline">r</span> is ND-possible after any loop <span
+class="math inline">g</span>: for any further true test, use the inverse
+loop to realize <span class="math inline">q</span> and the loop back to
+realize that test. Thus a two-hat necessity holds on every loop.
+Conversely let <span class="math inline">w</span> have full root loop
+table and both other coordinates bottom. Its image at an <span
+class="math inline">s</span> entry is ND-impossible, since a
+current-only truth there becomes bottom at the return, and at all old
+exits <span class="math inline">w</span> is bottom. At every intervening
+<span class="math inline">r</span>-return the original parameters are
+diagonals up to indexwise loop translation. A proposition true on every
+original loop is true there. Hence <span class="math inline">w</span> is
+a two-hat guard for that proposition.</p>
+<p>For 5-necessity take the operator testing truth on all loops at <span
+class="math inline">r</span>. Give it the invariant loop table testing
+that the scalar input’s loop table is full, and at every extension at
+the entrance test the current truth of the <span
+class="math inline">s</span> input. Its old section is the identity
+operator of <span class="math inline">K</span>. At an <span
+class="math inline">r</span>-stage it has the all-loops interpretation
+on the group ultrapower. At an <span class="math inline">s</span>-stage
+and in <span class="math inline">K</span> it acts at current truth as
+identity. It is necessarily N, K and B: the all-loops accessibility is a
+group and identity at the other kinds satisfies these laws directly.
+This S5 operator bounds 5-necessity above by all-loop truth, while the
+general two-hat bound gives the converse. The true <span
+class="math inline">w</span> is false at an entrance where every current
+truth is possible by the return, so <span class="math inline">w</span>
+is not ND-necessary. A proper clopen loop truth containing the identity
+witnesses failure of Truth implies 5-necessity.</p>
+<h2 id="boolean-and-current-structure">Boolean and current
+structure</h2>
+<p>At <span class="math inline">t</span> the order is componentwise in
+<span class="math display">\operatorname{Clop}(G)\times
+\operatorname{LC}(G,\mathcal P(\omega)/\mathrm{Fin})\times
+\operatorname{LC}(X,K_t).</span> A nonzero clopen patch in any
+coordinate can be split in the Cantor parameter. This gives
+Atomlessness, including failure of Actuality. The scalar loop-coordinate
+clopens whose first one has even index have no supremum as a family: any
+clopen upper bound contains the all-zero point and therefore includes an
+entire unwanted odd-index cylinder that can be removed. The family and
+its injection into distinct Frege numerals at <span
+class="math inline">t</span> have admitted actual extensions. This
+refutes both countable and propositional Boolean Completeness.</p>
+<p>Actual extensions give arbitrary graphs and hence well-orders and
+transversals by external choice. There is one individual and infinitely
+many scalars. The actual property of the standard Frege numeral values
+is an available inductive test, so every current number is a standard
+iterate. It follows that the scalar domain has no Frege finite
+cardinality.</p>
+<p>The construction is by OpenAI Codex (GPT-6), prompted by Daniel
+Kodsi, 27 November 2026. The section “The construction” was reorganized
+for clarity by Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, on
+10 December 2026, from the former section “Profiles and histories”: its
+sentences are kept, under headings, with the description of the three
+coordinates and the pointer to the stages added. The rest of the
+write-up is unchanged.</p>
 </body></html>

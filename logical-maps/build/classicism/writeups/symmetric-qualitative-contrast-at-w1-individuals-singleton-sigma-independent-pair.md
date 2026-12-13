@@ -17,7 +17,7 @@
 - **¬ Actuality.** There is a true proposition that entails every true proposition.
 - **¬ Atomicity (type t).** Every non-bottom proposition has an atom below it.
 - **¬ Boolean Completeness (type t).** Every property of propositions has a greatest lower bound.
-- **¬ Countable Boolean Completeness.** Every countable property of entities of a relational type has a least upper bound in that type, where a property is countable relative to a type $\sigma$ when it injects into the finite cardinalities of properties of type $\sigma$; one instance for each $\sigma$.
+- **¬ Countable Boolean Completeness (type t).** Every countable property of propositions has a least upper bound, where a property is countable relative to a type $\sigma$ when it injects into the finite cardinalities of properties of type $\sigma$; one instance for each $\sigma$.
 - **¬ Atomlessness.** Atomlessness in the displayed closed propositional formulation.
 - **¬ Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
 - **¬ Modal Freedom (signature Σ).** For pure formulas P and Q with free variables among the disjoint tuples x and y, and distinct constants c and d of matching types, if P is possible at c and Q is possible at d then P and Q are jointly possible there.
@@ -41,7 +41,7 @@ Interpretation of Σ, fixed for this record: Σ is two propositional constants $
 
 ## Arguments
 
-### Holds Well-Ordering, □Intensional Choice. Fails Actuality, Atomicity (type t), Boolean Completeness (type t), Countable Boolean Completeness.
+### Holds Well-Ordering, □Intensional Choice. Fails Actuality, Atomicity (type t), Boolean Completeness (type t), Countable Boolean Completeness (type t).
 
 A well-order of any current type is represented by using its graph on all arrows into the object with trivial symmetries and the empty extension elsewhere. For any nonzero proposition confined to this object, take an arrow it contains and a fresh coefficient outside its finite pin. Testing the image of that coefficient splits the proposition by permuting two fresh inputs. The object-only truth therefore contains no atom, and no atom is true here. The countable nonjoin at this same point is the family in the necessary-countable-boolean-completeness argument of symmetric-qualitative-contrast. Neither its counting graph nor its permutations require moving actual individuals. The proof of Intensional Choice at both objects in that record also applies with singleton individuals. The objects reached from either evaluation are the same.
 

@@ -327,54 +327,293 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
 <script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Symmetric paired sites evaluated at V</h1></header><p class="cert">
-Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; checked by Two other OpenAI Codex (GPT-6) researchers independently checked the two recovery maps, target symmetry, and the 5-necessity argument on 27 November 2026..
+Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by
+Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi, 27 November 2026; checked by Two other OpenAI
+Codex (GPT-6) researchers independently checked the two recovery maps,
+target symmetry, and the 5-necessity argument on 27 November 2026..
 </p>
 <h2 id="package">Package</h2>
 <ul>
-<li><strong>□Truths are 5-necessary.</strong> Necessarily, every truth is 5-necessary: necessary under every S5 operator. In C this is the identity <span class="math inline">\Box_5=\lambda p\, .\,p</span>.</li>
-<li><strong>Truths are two-hat necessary.</strong> Every truth is two-hat necessary.</li>
-<li><strong>5-necessities are two-hat necessary.</strong> Whatever is 5-necessary is two-hat necessary.</li>
-<li><strong>Axiom of Infinity (type e).</strong> There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.</li>
-<li><strong>¬ Truths are ND-necessary.</strong> Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.</li>
-<li><strong>¬ Two-hat necessities are ND-necessary.</strong> Whatever is two-hat necessary is ND-necessary: the distinctness-preserving modality agrees with its hat.</li>
-<li><strong>¬ □Truths are two-hat necessary.</strong> Necessarily, every truth is two-hat necessary. In C this is the identity <span class="math inline">\hat{\hat\Box}=\lambda p\, .\,p</span>.</li>
-<li><strong>¬ Witnessed Possibility.</strong> For pure-formulas P with free variables among a finite tuple x, and distinct matching nonlogical constants c, a witness to P entails that P at those constants is possible.</li>
-<li><strong>¬ Separated Structure.</strong> For each typed nonlogical constant c and closed same-typed terms F,G not containing c, equality after application to c implies equality of F and G.</li>
-<li><strong>¬ Independence (signature Σ).</strong> No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.</li>
-<li><strong>¬ Maximalism (signature Σ).</strong> The Maximalism schema for the fixed nonlogical signature Σ: every closed identity of its language not provable in C(Σ) is false.</li>
+<li><strong>□Truths are 5-necessary.</strong> Necessarily, every truth
+is 5-necessary: necessary under every S5 operator. In C this is the
+identity <span class="math inline">\Box_5=\lambda p\, .\,p</span>.</li>
+<li><strong>Truths are two-hat necessary.</strong> Every truth is
+two-hat necessary.</li>
+<li><strong>5-necessities are two-hat necessary.</strong> Whatever is
+5-necessary is two-hat necessary.</li>
+<li><strong>Axiom of Infinity (type e).</strong> There are not finitely
+many individuals. No finite cardinality holds of the universal property,
+so the domain of the type cannot be exhausted by finitely many steps
+from the empty property.</li>
+<li><strong>.2.</strong> The Geach axiom, or .2: whatever is possibly
+necessary is necessarily possible.</li>
+<li><strong>□.2.</strong> Necessarily, whatever is possibly necessary is
+necessarily possible.</li>
+<li><strong>¬ Truths are ND-necessary.</strong> Every truth is
+ND-necessary, that is, necessary under the distinctness-preserving
+modality.</li>
+<li><strong>¬ Two-hat necessities are ND-necessary.</strong> Whatever is
+two-hat necessary is ND-necessary: the distinctness-preserving modality
+agrees with its hat.</li>
+<li><strong>¬ □Truths are two-hat necessary.</strong> Necessarily, every
+truth is two-hat necessary. In C this is the identity <span
+class="math inline">\hat{\hat\Box}=\lambda p\, .\,p</span>.</li>
+<li><strong>¬ .3.</strong> The axiom .3: of any two propositions,
+necessarily the first is false unless settled true, or necessarily the
+second is.</li>
+<li><strong>¬ □.3.</strong> Necessarily, of any two propositions,
+necessarily the first is false unless settled true, or necessarily the
+second is.</li>
+<li><strong>¬ Witnessed Possibility.</strong> For pure-formulas P with
+free variables among a finite tuple x, and distinct matching nonlogical
+constants c, a witness to P entails that P at those constants is
+possible.</li>
+<li><strong>¬ Separated Structure.</strong> For each typed nonlogical
+constant c and closed same-typed terms F,G not containing c, equality
+after application to c implies equality of F and G.</li>
+<li><strong>¬ Independence (signature Σ).</strong> No constant of Sigma
+is a pure operation applied to other constants: for a closed pure term A
+and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied
+to the d’s. With n = 0, no constant denotes a pure entity.</li>
+<li><strong>¬ Maximalism (signature Σ).</strong> The Maximalism schema
+for the fixed nonlogical signature Σ: every closed identity of its
+language not provable in C(Σ) is false.</li>
+<li><strong>¬ McKinsey.</strong> The McKinsey axiom: whatever is
+necessarily possible is possibly necessary.</li>
 </ul>
 <h2 id="definition">Definition</h2>
-<p>A symmetric ideally-full model in the sense of Dorr’s draft (Definitions 15–18): each object <span class="math inline">V</span> carries a group <span class="math inline">G_V</span> of arrows <span class="math inline">V\to V</span>, its <a class="xref" data-xref="symmetry-constraint" href="../index.html#background/models/symmetry-constraint">symmetries</a>, the arrows act on a base of points (usually the individuals), and the pinning sets at each object are its finite sets of base points. The relational domains hold exactly the symmetric intensions <a class="xref" data-xref="pinning" href="../index.html#background/models/pinning">pinned down</a> by a finite set.</p>
-<p>W has countably many two-element blocks; V adds one singleton. Between either pair of objects the arrows are all block-respecting functions. A relational entity is a finitely source-pinned tuple-extension profile equivariant under the target group of all block permutations. Evaluate at the identity of V. The block maps are those of <a class="xref" data-xref="paired-individuals-two-object" data-default="1" href="paired-individuals-two-object.html">Paired-individuals two-object model: block-respecting maps</a>, with the target symmetry of <a class="xref" data-xref="symmetric-integer-paired-stages" data-default="1" href="symmetric-integer-paired-stages.html">Symmetric integer stages of paired individuals</a>; <a class="xref" data-xref="symmetric-paired-sites-at-w" data-default="1" href="symmetric-paired-sites-at-w.html">Symmetric paired sites evaluated at W</a> evaluates the same model at W.</p>
-<p>Individuals, fixed for this record: the individuals at each object are the base the construction describes, and the arrows act on them as on the base.</p>
-<p>Interpretation of Σ, fixed for this record: every constant of Σ is relational, and each denotes the top element of its type.</p>
-<p><em>A member of the group Symmetric ideally-full models, which supplies this definition with the record’s settings, and the arguments marked as shared.</em></p>
+<p>A symmetric ideally-full model in the sense of Dorr’s draft
+(Definitions 15–18): each object <span class="math inline">V</span>
+carries a group <span class="math inline">G_V</span> of arrows <span
+class="math inline">V\to V</span>, its
+<a class="xref" data-xref="symmetry-constraint" href="../index.html#background/models/symmetry-constraint">symmetries</a>,
+the arrows act on a base of points (usually the individuals), and the
+pinning sets at each object are its finite sets of base points. The
+relational domains hold exactly the symmetric intensions
+<a class="xref" data-xref="pinning" href="../index.html#background/models/pinning">pinned
+down</a> by a finite set.</p>
+<p>W has countably many two-element blocks; V adds one singleton.
+Between either pair of objects the arrows are all block-respecting
+functions. A relational entity is a finitely source-pinned
+tuple-extension profile equivariant under the target group of all block
+permutations. Evaluate at the identity of V. The block maps are those of
+<a class="xref" data-xref="paired-individuals-two-object" data-default="1" href="paired-individuals-two-object.html">Paired-individuals
+two-object model: block-respecting maps</a>, with the target symmetry of
+<a class="xref" data-xref="symmetric-integer-paired-stages" data-default="1" href="symmetric-integer-paired-stages.html">Symmetric
+integer stages of paired individuals</a>;
+<a class="xref" data-xref="symmetric-paired-sites-at-w" data-default="1" href="symmetric-paired-sites-at-w.html">Symmetric
+paired sites evaluated at W</a> evaluates the same model at W.</p>
+<p>Individuals, fixed for this record: the individuals at each object
+are the base the construction describes, and the arrows act on them as
+on the base.</p>
+<p>Interpretation of Σ, fixed for this record: every constant of Σ is
+relational, and each denotes the top element of its type.</p>
+<p><em>A member of the group Symmetric ideally-full models, which
+supplies this definition with the record’s settings, and the arguments
+marked as shared.</em></p>
 <h2 id="arguments">Arguments</h2>
-<h3 id="holds-truths-are-5-necessary.">Holds □Truths are 5-necessary.</h3>
-<p>At W the proposition P of ending at W is 5-necessary by the Barcan theorem for 5-necessity and the predicate of having a pin omitting V’s singleton. For every W truth p, an injectivity guard on its saturated pin gives ND-necessity of P implying p. Normality gives 5-necessity of p. At V every truth is already two-hat necessary.</p>
-<p><em>Write-up: <a href="symmetric-paired-sites-and-truth-necessity.html">symmetric-paired-sites-and-truth-necessity</a>. Address: <code>symmetric-paired-sites-at-v#all-truths-five</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.</em></p>
-<h3 id="holds-truths-are-two-hat-necessary-5-necessities-are-two-hat-necessary.-fails-truths-are-nd-necessary-two-hat-necessities-are-nd-necessary-truths-are-two-hat-necessary.">Holds Truths are two-hat necessary, 5-necessities are two-hat necessary. Fails Truths are ND-necessary, Two-hat necessities are ND-necessary, □Truths are two-hat necessary.</h3>
-<p>Protect the singleton and the saturated pin of a truth by an endomorphism guard. ND-possibility of that guard forces the singleton to remain at the singleton, by testing distinct images of the doublet it would otherwise enter. Thus the transport agrees on the pin with a symmetry and the truth is two-hat necessary. Sending the singleton into a fresh doublet defeats ND-necessity of the V-target proposition. W is accessible and has a truth failing two-hat necessity.</p>
-<p><em>Write-up: <a href="symmetric-paired-sites-and-truth-necessity.html">symmetric-paired-sites-and-truth-necessity</a>. Address: <code>symmetric-paired-sites-at-v#equality-at-v</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.</em></p>
-<h3 id="holds-axiom-of-infinity-type-e.">Holds Axiom of Infinity (type e).</h3>
-<p>There are infinitely many individuals, and identity at the identity arrow is literal, so no numeral counts them. The set of numerals at type <span class="math inline">e</span> is fixed by every arrow, hence symmetric and pinned down by the empty set, so finite cardinality is standard and no finite cardinality holds of the universal property.</p>
-<p><em>From the group </em>Symmetric ideally-full models<em>, shared argument <code>symmetric-ideally-full#axiom-of-infinity-e</code>. It requires that There are infinitely many individuals at the evaluation world. Here: The base is infinite. By Claude Fable 5.1 (Anthropic), at Cian Dorr’s direction, 2026-09-20.</em></p>
-<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> The type-<span class="math inline">e</span> half of the members’ argument, stated once; “the individuals are the natural numbers” became “there are infinitely many individuals”, which also covers the qualitative links model. The type-<span class="math inline">t</span> half is axiom-of-infinity-t.</p>
-<h3 id="fails-witnessed-possibility-separated-structure-independence-signature-σ-maximalism-signature-σ.">Fails Witnessed Possibility, Separated Structure, Independence (signature Σ), Maximalism (signature Σ).</h3>
-<p>Let <span class="math inline">c\in\Sigma</span> have relational type <span class="math inline">\tau</span>, so <span class="math inline">c=\top_\tau</span> necessarily. Witnessed Possibility fails for the pure formula <span class="math inline">x\ne\top_\tau</span>, witnessed by <span class="math inline">\bot_\tau</span> but impossible of <span class="math inline">c</span>; Separated Structure fails since <span class="math inline">\lambda x\, .\,x</span> and <span class="math inline">\lambda x\, .\,\top_\tau</span> agree on <span class="math inline">c</span> and differ; Independence (signature Σ) fails since <span class="math inline">c</span> denotes what the closed pure term <span class="math inline">\top_\tau</span> denotes; Distinctness Maximalism (signature Σ) fails since <span class="math inline">c=\top_\tau</span> is a true identity that C(Σ) does not prove.</p>
-<p><em>General argument <code>arguments/sigma-top</code>. It requires that Every constant of Σ is relational, and each denotes the top element of its type. Here: This is the interpretation. By Claude Fable 5.1 (Anthropic), at Cian Dorr’s request, 2026-09-22.</em></p>
-<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> Moved from the group finite-support-one-object to the topic; it uses nothing about the model.</p>
+<h3 id="holds-truths-are-5-necessary.">Holds □Truths are
+5-necessary.</h3>
+<p>At W the proposition P of ending at W is 5-necessary by the Barcan
+theorem for 5-necessity and the predicate of having a pin omitting V’s
+singleton. For every W truth p, an injectivity guard on its saturated
+pin gives ND-necessity of P implying p. Normality gives 5-necessity of
+p. At V every truth is already two-hat necessary.</p>
+<p><em>Write-up: <a
+href="symmetric-paired-sites-and-truth-necessity.html">symmetric-paired-sites-and-truth-necessity</a>.
+Address: <code>symmetric-paired-sites-at-v#all-truths-five</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November
+2026.</em></p>
+<h3
+id="holds-truths-are-two-hat-necessary-5-necessities-are-two-hat-necessary.-fails-truths-are-nd-necessary-two-hat-necessities-are-nd-necessary-truths-are-two-hat-necessary.">Holds
+Truths are two-hat necessary, 5-necessities are two-hat necessary. Fails
+Truths are ND-necessary, Two-hat necessities are ND-necessary, □Truths
+are two-hat necessary.</h3>
+<p>Protect the singleton and the saturated pin of a truth by an
+endomorphism guard. ND-possibility of that guard forces the singleton to
+remain at the singleton, by testing distinct images of the doublet it
+would otherwise enter. Thus the transport agrees on the pin with a
+symmetry and the truth is two-hat necessary. Sending the singleton into
+a fresh doublet defeats ND-necessity of the V-target proposition. W is
+accessible and has a truth failing two-hat necessity.</p>
+<p><em>Write-up: <a
+href="symmetric-paired-sites-and-truth-necessity.html">symmetric-paired-sites-and-truth-necessity</a>.
+Address: <code>symmetric-paired-sites-at-v#equality-at-v</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November
+2026.</em></p>
+<h3 id="holds-axiom-of-infinity-type-e.">Holds Axiom of Infinity (type
+e).</h3>
+<p>There are infinitely many individuals, and identity at the identity
+arrow is literal, so no numeral counts them. The set of numerals at type
+<span class="math inline">e</span> is fixed by every arrow, hence
+symmetric and pinned down by the empty set, so finite cardinality is
+standard and no finite cardinality holds of the universal property.</p>
+<p><em>From the group </em>Symmetric ideally-full models<em>, shared
+argument <code>symmetric-ideally-full#axiom-of-infinity-e</code>. It
+requires that There are infinitely many individuals at the evaluation
+world. Here: The base is infinite. By Claude Fable 5.1 (Anthropic), at
+Cian Dorr’s direction, 2026-09-20.</em></p>
+<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction:</em> The type-<span class="math inline">e</span> half of the
+members’ argument, stated once; “the individuals are the natural
+numbers” became “there are infinitely many individuals”, which also
+covers the qualitative links model. The type-<span
+class="math inline">t</span> half is axiom-of-infinity-t.</p>
+<h3 id="fails-.3.">Fails .3.</h3>
+<p>Let <span class="math inline">h\in p\setminus q</span> and <span
+class="math inline">h^{\prime}\in q\setminus p</span>. Since <span
+class="math inline">p</span> is persistent, every world after <span
+class="math inline">h</span> is in <span class="math inline">p</span>,
+so <span class="math inline">\Box p\land\neg q</span> holds at <span
+class="math inline">h</span>; symmetrically <span
+class="math inline">\Box q\land\neg p</span> holds at <span
+class="math inline">h^{\prime}</span>. So <span
+class="math inline">\Diamond(\Box p\land\neg q)\land\Diamond(\Box
+q\land\neg p)</span> holds at the evaluation point, against .3. This is
+incomparable-dot-three without fullness: in a full model the sets of
+worlds after two incomparable arrows are such propositions, and in a
+restricted model it is enough that some persistent propositions cross,
+such as the sets of arrows identifying two given points.</p>
+<p><em>General argument
+<code>arguments/crossing-persistent-dot-three</code>. It requires that
+Two propositions <span class="math inline">p,q</span> at the evaluation
+object are persistent, <span class="math inline">h\in p</span> implying
+<span class="math inline">m\circ h\in p</span> for every arrow <span
+class="math inline">m</span> out of the target of <span
+class="math inline">h</span> (and likewise for <span
+class="math inline">q</span>), and neither includes the other. Here:
+<span class="math inline">p=\{k:k(0)=k(2)\}</span> and <span
+class="math inline">q=\{k:k(2)=k(4)\}</span>, points of <span
+class="math inline">W</span> in different blocks, symmetric, pinned down
+by finite sets, and persistent, since a later arrow keeps identified
+points identified; an arrow mapping the blocks of <span
+class="math inline">0</span> and <span class="math inline">2</span>
+identically onto one block and the other blocks onto distinct blocks is
+in <span class="math inline">p\setminus q</span>, one doing so for the
+blocks of <span class="math inline">2</span> and <span
+class="math inline">4</span> in <span class="math inline">q\setminus
+p</span>. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr,
+2026-12-11.</em></p>
+<h3 id="fails-.3.-1">Fails □.3.</h3>
+<p>The argument crossing-persistent-dot-three at the identity of that
+object refutes .3 there; an arrow into it is a world at which .3
+fails.</p>
+<p><em>General argument
+<code>arguments/crossing-persistent-necessary-dot-three</code>. It
+requires that At some object reachable from the evaluation point, two
+persistent propositions neither of which includes the other, as in
+crossing-persistent-propositions. Here: At <span
+class="math inline">V</span>, as in crossing-persistent-propositions. By
+Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.</em></p>
+<h3 id="holds-.2.">Holds .2.</h3>
+<p>Suppose <span class="math inline">\Box p</span> holds at an arrow
+<span class="math inline">h</span>, so <span
+class="math inline">p</span> holds at every <span
+class="math inline">m\circ h</span>. Every arrow <span
+class="math inline">h^{\prime}</span> has a later world <span
+class="math inline">m^{\prime}\circ h^{\prime}=m\circ h</span> in common
+with <span class="math inline">h</span>, at which <span
+class="math inline">p</span> holds; so <span
+class="math inline">\Box\Diamond p</span> holds at the evaluation point.
+This is .2, and no fullness is needed.</p>
+<p><em>General argument <code>arguments/directed-dot-two</code>. It
+requires that Any two arrows <span
+class="math inline">h,h^{\prime}</span> out of the evaluation object
+have a common later world: <span class="math inline">m\circ
+h=m^{\prime}\circ h^{\prime}</span> for some arrows <span
+class="math inline">m,m^{\prime}</span>. Here: Constant maps are
+block-respecting, and a constant map into <span
+class="math inline">W</span> comes after every arrow. By Claude Opus 5.5
+(Anthropic), prompted by Cian Dorr, 2026-12-09.</em></p>
+<h3 id="holds-.2.-1">Holds □.2.</h3>
+<p>The argument directed-dot-two at the identity of every reachable
+object gives .2 there, so .2 is necessary.</p>
+<p><em>General argument
+<code>arguments/directed-necessary-dot-two</code>. It requires that At
+every object reachable from the evaluation point, any two arrows <span
+class="math inline">h,h^{\prime}</span> out of it have a common later
+world, <span class="math inline">m\circ h=m^{\prime}\circ
+h^{\prime}</span> for some arrows <span
+class="math inline">m,m^{\prime}</span>. Here: At both objects every
+arrow leads to the same constant map into <span
+class="math inline">W</span>. By Claude Opus 5.5 (Anthropic), prompted
+by Cian Dorr, 2026-12-09.</em></p>
+<h3
+id="fails-witnessed-possibility-separated-structure-independence-signature-σ-maximalism-signature-σ.">Fails
+Witnessed Possibility, Separated Structure, Independence (signature Σ),
+Maximalism (signature Σ).</h3>
+<p>Let <span class="math inline">c\in\Sigma</span> have relational type
+<span class="math inline">\tau</span>, so <span
+class="math inline">c=\top_\tau</span> necessarily. Witnessed
+Possibility fails for the pure formula <span
+class="math inline">x\ne\top_\tau</span>, witnessed by <span
+class="math inline">\bot_\tau</span> but impossible of <span
+class="math inline">c</span>; Separated Structure fails since <span
+class="math inline">\lambda x\, .\,x</span> and <span
+class="math inline">\lambda x\, .\,\top_\tau</span> agree on <span
+class="math inline">c</span> and differ; Independence (signature Σ)
+fails since <span class="math inline">c</span> denotes what the closed
+pure term <span class="math inline">\top_\tau</span> denotes;
+Distinctness Maximalism (signature Σ) fails since <span
+class="math inline">c=\top_\tau</span> is a true identity that C(Σ) does
+not prove.</p>
+<p><em>General argument <code>arguments/sigma-top</code>. It requires
+that Every constant of Σ is relational, and each denotes the top element
+of its type. Here: This is the interpretation. By Claude Fable 5.1
+(Anthropic), at Cian Dorr’s request, 2026-09-22.</em></p>
+<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction:</em> Moved from the group finite-support-one-object to the
+topic; it uses nothing about the model.</p>
+<h3 id="fails-mckinsey.">Fails McKinsey.</h3>
+<p>Every world sees a <span class="math inline">p</span>-world and a
+<span class="math inline">\neg p</span>-world, so <span
+class="math inline">\Box\Diamond p\land\Box\Diamond\neg p</span>,
+against McKinsey.</p>
+<p><em>General argument
+<code>arguments/split-by-a-point-mckinsey</code>. It requires that For
+some point <span class="math inline">a</span> and set <span
+class="math inline">E</span> of points, the set <span
+class="math inline">p</span> of arrows <span
+class="math inline">h</span> out of the evaluation object with <span
+class="math inline">h(a)\in E</span> is in the domain, and after every
+arrow there are a later arrow in <span class="math inline">p</span> and
+a later arrow outside it. Here: <span class="math inline">a</span> a
+point, <span class="math inline">E=\{\star\}</span>, fixed by every
+block permutation: every world sees a constant map at <span
+class="math inline">\star</span> and one into <span
+class="math inline">W</span>. By Claude Opus 5.5 (Anthropic), prompted
+by Cian Dorr, 2026-12-09.</em></p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><strong>Dorr, 29 Oct 2026</strong> — Cian Dorr’s two-object block-map model and the modal tests on paired sites, 29 October 2026.</li>
-<li><strong>Codex via Kodsi, 27 Nov 2026</strong> — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, single-coordinate target symmetry and modal comparison, 27 November 2026.</li>
+<li><strong>Dorr, 29 Oct 2026</strong> — Cian Dorr’s two-object
+block-map model and the modal tests on paired sites, 29 October
+2026.</li>
+<li><strong>Codex via Kodsi, 27 Nov 2026</strong> — OpenAI Codex
+(GPT-6), prompted by Daniel Kodsi, single-coordinate target symmetry and
+modal comparison, 27 November 2026.</li>
 </ul>
 <p class="cert">
-Record: <code>topics/classicism/models/symmetric-paired-sites-at-v.yaml</code>
+Record:
+<code>topics/classicism/models/symmetric-paired-sites-at-v.yaml</code>
 </p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: The Bounds of Possibility.</strong> Dorr, Cian, John Hawthorne, and Juhani Yli-Vakkuri (2021). The Bounds of Possibility. Oxford University Press. Appendix D, Narrower Modalities in Higher-Order S4, pp. 400–409; locators follow the OUP corrected proof dated 9 May 2024. Its background logic HS4 (a primitive S4 operator over higher-order logic) is read into C by interpreting the primitive box as <span class="math inline">\lambda p\, .\,p=\top</span>, under which every theorem of HS4 is a theorem of C. — Appendix D, Propositions D17 and D21 and the Barcan theorem for 5-necessity</li>
-<li><strong>Background: Boolean Completeness does not imply Rigid Comprehension.</strong> Dorr, Cian. Boolean Completeness does not imply Rigid Comprehension. Unpublished draft in progress, 30 July 2026, 27 pages. All page, proposition and lemma locators for this source refer to that draft. Parts of the draft were drafted with AI assistance; its mathematical claims are attributed to the author. — Definitions 15–18 and Lemma 21</li>
+<li><strong>Background: The Bounds of Possibility.</strong> Dorr, Cian,
+John Hawthorne, and Juhani Yli-Vakkuri (2021). The Bounds of
+Possibility. Oxford University Press. Appendix D, Narrower Modalities in
+Higher-Order S4, pp. 400–409; locators follow the OUP corrected proof
+dated 9 May 2024. Its background logic HS4 (a primitive S4 operator over
+higher-order logic) is read into C by interpreting the primitive box as
+<span class="math inline">\lambda p\, .\,p=\top</span>, under which
+every theorem of HS4 is a theorem of C. — Appendix D, Propositions D17
+and D21 and the Barcan theorem for 5-necessity</li>
+<li><strong>Background: Boolean Completeness does not imply Rigid
+Comprehension.</strong> Dorr, Cian. Boolean Completeness does not imply
+Rigid Comprehension. Unpublished draft in progress, 30 July 2026, 27
+pages. All page, proposition and lemma locators for this source refer to
+that draft. Parts of the draft were drafted with AI assistance; its
+mathematical claims are attributed to the author. — Definitions 15–18
+and Lemma 21</li>
 </ul>
 </body></html>

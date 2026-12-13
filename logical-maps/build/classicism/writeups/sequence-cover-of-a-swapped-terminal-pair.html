@@ -327,41 +327,124 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
 <script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Sequence cover of a swapped terminal pair</h1></header><p class="cert">
-Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Independent OpenAI Codex researchers checked the old atom, root density and modal scopes..
+Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by
+Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel
+Kodsi; checked by Independent OpenAI Codex researchers checked the old
+atom, root density and modal scopes..
 </p>
 <h2 id="package">Package</h2>
 <ul>
-<li><strong>Strong Atomicity.</strong> At each relational type, every possible entity (one distinct from bottom) is entailed by a strong atom: a possible entity that necessarily entails every entity of the type or its negation. The right-to-left direction is a theorem of C; the principle records the substantive direction.</li>
-<li><strong>□Atomicity.</strong> Necessarily, every non-bottom entity of each relational type has an atom below it.</li>
-<li><strong>□Strong Atomicity (type t).</strong> Necessarily, every possible proposition is entailed by a strong atom, one that is possible and necessarily entails every proposition or its negation.</li>
-<li><strong>□Atoms are strong atoms (type t).</strong> Necessarily, every atom is a strong atom.</li>
-<li><strong>□Strong Actuality.</strong> Necessarily, there is a true strong atom: a true proposition that necessarily entails every proposition or its negation.</li>
-<li><strong>BF.</strong> The Barcan Formula at every type. The predicate formulation closes the formula schema using lambda abstraction.</li>
-<li><strong>□BF (type t).</strong> Necessarily, if every proposition necessarily has a property, then necessarily every proposition has it.</li>
-<li><strong>¬ □Atoms are self-atoms.</strong> Necessarily, at each relational type, every atom is a self-atom: necessarily, if it is instantiated, it is an atom.</li>
-<li><strong>¬ □Atoms are strong atoms.</strong> Necessarily, at each relational type, every atom is a strong atom: it necessarily entails every entity of the type or its negation.</li>
-<li><strong>¬ □BF (relational types).</strong> Necessarily, BF holds at every relational type.</li>
-<li><strong>¬ Mathematical Possibilism.</strong> At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.</li>
+<li><strong>Strong Atomicity.</strong> At each relational type, every
+possible entity (one distinct from bottom) is entailed by a strong atom:
+a possible entity that necessarily entails every entity of the type or
+its negation. The right-to-left direction is a theorem of C; the
+principle records the substantive direction.</li>
+<li><strong>□Atomicity.</strong> Necessarily, every non-bottom entity of
+each relational type has an atom below it.</li>
+<li><strong>□Strong Atomicity (type t).</strong> Necessarily, every
+possible proposition is entailed by a strong atom, one that is possible
+and necessarily entails every proposition or its negation.</li>
+<li><strong>□Atoms are strong atoms (type t).</strong> Necessarily,
+every atom is a strong atom.</li>
+<li><strong>□Strong Actuality.</strong> Necessarily, there is a true
+strong atom: a true proposition that necessarily entails every
+proposition or its negation.</li>
+<li><strong>BF.</strong> The Barcan Formula at every type. The predicate
+formulation closes the formula schema using lambda abstraction.</li>
+<li><strong>□BF (type t).</strong> Necessarily, if every proposition
+necessarily has a property, then necessarily every proposition has
+it.</li>
+<li><strong>¬ □Atoms are self-atoms.</strong> Necessarily, at each
+relational type, every atom is a self-atom: necessarily, if it is
+instantiated, it is an atom.</li>
+<li><strong>¬ □Atoms are strong atoms.</strong> Necessarily, at each
+relational type, every atom is a strong atom: it necessarily entails
+every entity of the type or its negation.</li>
+<li><strong>¬ □BF (relational types).</strong> Necessarily, BF holds at
+every relational type.</li>
+<li><strong>¬ Mathematical Possibilism.</strong> At each admitted
+carrier type, every complete Boolean algebra whose carrier contains no
+power-closed subcollection strictly larger than the inexact ordinal
+benchmark over individuals is relationally order-isomorphic to the
+propositions entailing some proposition.</li>
 </ul>
 <h2 id="definition">Definition</h2>
-<p>The old model has an object <span class="math inline">u</span> with one individual and an entrance <span class="math inline">h</span> landing at the fixed point of the classical full type hierarchy on three individuals <span class="math inline">\{*,0,1\}</span>, whose loops are the identity and the swap of <span class="math inline">0</span> and <span class="math inline">1</span>. Old relations at <span class="math inline">u</span> have an arbitrary actual extension and an invariant extension at the terminal. There is one target, the terminal, with <span class="math inline">k=h</span>, and the designated individual is <span class="math inline">*</span>. Freely adjoin a <a class="xref" data-xref="roots-and-entrances" href="../index.html#background/models/roots-and-entrances">root</a> <span class="math inline">r</span> with one entrance <span class="math inline">a:r\to u</span> and, for each target <span class="math inline">v</span>, countably many independent entrances <span class="math inline">b^v_n:r\to v</span>, together with all their postcomposites with old arrows. A root relation consists of an arbitrary actual extension <span class="math inline">R</span>, an old entity <span class="math inline">X</span> at <span class="math inline">u</span> (its whole value along <span class="math inline">a</span>), and for each target <span class="math inline">v</span> old entities <span class="math inline">Y^v_n</span> at <span class="math inline">v</span> (its whole values along the <span class="math inline">b^v_n</span>) with <span class="math inline">Y^v_n=k_vX</span> for all but finitely many <span class="math inline">n</span>. Individuals have the same old-coordinate and sequence specification. Each new arrow projects to the corresponding entity, and entailment is inclusion in every coordinate. Evaluate at <span class="math inline">r</span>, with relational names top and individual names the individual whose every projection is the old model’s designated fixed individual.</p>
-<p><em>A member of the group Sequence covers of old action models, which supplies this definition with the record’s settings, and the arguments marked as shared.</em></p>
+<p>The old model has an object <span class="math inline">u</span> with
+one individual and an entrance <span class="math inline">h</span>
+landing at the fixed point of the classical full type hierarchy on three
+individuals <span class="math inline">\{*,0,1\}</span>, whose loops are
+the identity and the swap of <span class="math inline">0</span> and
+<span class="math inline">1</span>. Old relations at <span
+class="math inline">u</span> have an arbitrary actual extension and an
+invariant extension at the terminal. There is one target, the terminal,
+with <span class="math inline">k=h</span>, and the designated individual
+is <span class="math inline">*</span>. Freely adjoin a
+<a class="xref" data-xref="roots-and-entrances" href="../index.html#background/models/roots-and-entrances">root</a>
+<span class="math inline">r</span> with one entrance <span
+class="math inline">a:r\to u</span> and, for each target <span
+class="math inline">v</span>, countably many independent entrances <span
+class="math inline">b^v_n:r\to v</span>, together with all their
+postcomposites with old arrows. A root relation consists of an arbitrary
+actual extension <span class="math inline">R</span>, an old entity <span
+class="math inline">X</span> at <span class="math inline">u</span> (its
+whole value along <span class="math inline">a</span>), and for each
+target <span class="math inline">v</span> old entities <span
+class="math inline">Y^v_n</span> at <span class="math inline">v</span>
+(its whole values along the <span class="math inline">b^v_n</span>) with
+<span class="math inline">Y^v_n=k_vX</span> for all but finitely many
+<span class="math inline">n</span>. Individuals have the same
+old-coordinate and sequence specification. Each new arrow projects to
+the corresponding entity, and entailment is inclusion in every
+coordinate. Evaluate at <span class="math inline">r</span>, with
+relational names top and individual names the individual whose every
+projection is the old model’s designated fixed individual.</p>
+<p><em>A member of the group Sequence covers of old action models, which
+supplies this definition with the record’s settings, and the arguments
+marked as shared.</em></p>
 <h2 id="arguments">Arguments</h2>
-<h3 id="holds-strong-atomicity-atomicity-strong-atomicity-type-t-atoms-are-strong-atoms-type-t-strong-actuality-bf-bf-type-t.-fails-atoms-are-self-atoms-atoms-are-strong-atoms-bf-relational-types.">Holds Strong Atomicity, □Atomicity, □Strong Atomicity (type t), □Atoms are strong atoms (type t), □Strong Actuality, BF, □BF (type t). Fails □Atoms are self-atoms, □Atoms are strong atoms, □BF (relational types).</h3>
-<p>The two swapped individuals form one orbit and hence an old source atom, which splits at the terminal. The scalar bits stay strong. Current and isolated tuple singletons supply strong atoms densely at the new root. Every possible witness for a root predicate at the limit also occurs at an isolated coordinate where it lifts.</p>
-<p><em>Write-up: <a href="sequence-covers-of-a-pair-and-a-fork.html">sequence-covers-of-a-pair-and-a-fork</a>. Address: <code>sequence-cover-of-a-swapped-terminal-pair#atom-scopes</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="fails-mathematical-possibilism.">Fails Mathematical Possibilism.</h3>
-<p>Changing one component in the sequence of terminal individuals gives arbitrarily large finite root fields. Arbitrary actual extensions present the small regular-open algebra of Cantor space, whereas each nonzero scalar interval has an atom.</p>
-<p><em>Write-up: <a href="countable-bases-and-mathematical-possibilism.html">countable-bases-and-mathematical-possibilism</a>. Address: <code>sequence-cover-of-a-swapped-terminal-pair#ordinal-benchmark-and-scalar-intervals</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3
+id="holds-strong-atomicity-atomicity-strong-atomicity-type-t-atoms-are-strong-atoms-type-t-strong-actuality-bf-bf-type-t.-fails-atoms-are-self-atoms-atoms-are-strong-atoms-bf-relational-types.">Holds
+Strong Atomicity, □Atomicity, □Strong Atomicity (type t), □Atoms are
+strong atoms (type t), □Strong Actuality, BF, □BF (type t). Fails □Atoms
+are self-atoms, □Atoms are strong atoms, □BF (relational types).</h3>
+<p>The two swapped individuals form one orbit and hence an old source
+atom, which splits at the terminal. The scalar bits stay strong. Current
+and isolated tuple singletons supply strong atoms densely at the new
+root. Every possible witness for a root predicate at the limit also
+occurs at an isolated coordinate where it lifts.</p>
+<p><em>Write-up: <a
+href="sequence-covers-of-a-pair-and-a-fork.html">sequence-covers-of-a-pair-and-a-fork</a>.
+Address:
+<code>sequence-cover-of-a-swapped-terminal-pair#atom-scopes</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3 id="fails-mathematical-possibilism.">Fails Mathematical
+Possibilism.</h3>
+<p>Changing one component in the sequence of terminal individuals gives
+arbitrarily large finite root fields. Arbitrary actual extensions
+present the small regular-open algebra of Cantor space, whereas each
+nonzero scalar interval has an atom.</p>
+<p><em>Write-up: <a
+href="countable-bases-and-mathematical-possibilism.html">countable-bases-and-mathematical-possibilism</a>.
+Address:
+<code>sequence-cover-of-a-swapped-terminal-pair#ordinal-benchmark-and-scalar-intervals</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><strong>Codex via Kodsi, 27 Nov</strong> — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, sequence cover, 27 November 2026.</li>
+<li><strong>Codex via Kodsi, 27 Nov</strong> — OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi, sequence cover, 27 November 2026.</li>
 </ul>
 <p class="cert">
-Record: <code>topics/classicism/models/sequence-cover-of-a-swapped-terminal-pair.yaml</code>
+Record:
+<code>topics/classicism/models/sequence-cover-of-a-swapped-terminal-pair.yaml</code>
 </p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — Appendix D, intensional action models.</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. —
+Appendix D, intensional action models.</li>
 </ul>
 </body></html>

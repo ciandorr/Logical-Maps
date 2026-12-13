@@ -326,13 +326,131 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Both rigid powers at the unrestricted paired stages</h1></header><p>The integer stages with unrestricted maps on pairs satisfy necessary Rigid Power and necessary Weakly Rigid Power. Both conclusions also hold with absorbing zero coefficients and with the designated constants interpreted as top. The proof uses the countable-pin description of rigid relations. <a href="integer-stages-paired-individuals-glued-constants.html">Integer stages</a> · <a href="paired-stages-with-zero-arrows.html">Zero coefficients</a> · <a href="tame-rigidity-at-the-paired-stages.html">Tame Rigidity at the paired stages</a></p>
-<p>Fix a stage. Write <span class="math inline">E</span> for the actual extension of a rigid <span class="math inline">F</span>. A pin <span class="math inline">N</span> can always be enlarged to a countable union of source blocks containing all singletons. At an ordinary arrow <span class="math inline">h</span>, let <span class="math inline">B_N(E)_h</span> be the union of <span class="math inline">d[E]</span> over ordinary <span class="math inline">d</span> with the target and word of <span class="math inline">h</span> and the same values on <span class="math inline">N</span>. At a zero arrow <span class="math inline">h</span>, put <span class="math inline">B_N(E)_h=h[E]</span>. The Tame Rigidity proof gives <span class="math inline">F=B_N(E)</span> whenever <span class="math inline">N</span> pins <span class="math inline">F</span>. In particular <span class="math inline">E</span> is closed under empty-word endomorphisms fixing <span class="math inline">N</span>.</p>
-<p>We also need the converse. If <span class="math inline">A</span> is any current tuple set closed under the empty-word endomorphisms fixing <span class="math inline">C</span>, then <span class="math inline">B_C(A)</span> has actual extension <span class="math inline">A</span> and is weakly persistent. A tester necessarily covering <span class="math inline">A</span> covers its ordinary extensions by the countable factorization in the Tame Rigidity proof, taking the first arrow to be the identity. The adjusted first arrow fixes <span class="math inline">C</span> and carries the chosen tuple back into <span class="math inline">A</span>. At a zero arrow exact images give the same inclusion directly. This gives weak inextensibility. Tame Rigidity therefore makes <span class="math inline">B_C(A)</span> rigid.</p>
-<p>Let <span class="math inline">Z</span> necessarily hold of every current rigid subrelation of <span class="math inline">F</span>. Enlarge <span class="math inline">N</span> to pin both <span class="math inline">Z</span> and <span class="math inline">F</span>. At any ordinary <span class="math inline">h</span>, take a rigid <span class="math inline">X\le hF</span> and a block-closed pin <span class="math inline">T</span> of <span class="math inline">X</span> containing the target singletons. Build an arrow <span class="math inline">j</span> with the word of <span class="math inline">h</span>, agreeing with <span class="math inline">h</span> on <span class="math inline">N</span>, as follows. Enlarge <span class="math inline">T\cup h[N]</span> to a countable union <span class="math inline">D</span> of target blocks. Reserve a different fresh source doublet in the corresponding coordinate for every block of <span class="math inline">D</span>, including its singletons. On each reserved doublet let <span class="math inline">j</span> cover the designated block. Let <span class="math inline">C</span> consist of <span class="math inline">N</span> and the reserved doublets. Outside <span class="math inline">C</span> use a block isomorphism to the complement of <span class="math inline">D</span>. Each coordinate has uncountably many ordinary doublets and all singletons are accounted for. The map part of <span class="math inline">j</span> has a block-respecting section.</p>
-<p>Write <span class="math inline">V</span> for the actual extension of <span class="math inline">X</span>. At <span class="math inline">j</span>, the saturation extension of <span class="math inline">F</span> equals <span class="math inline">j[E]</span>. Indeed, if <span class="math inline">d</span> agrees with <span class="math inline">j</span> on <span class="math inline">N</span>, factor <span class="math inline">d=ju</span> with <span class="math inline">u</span> the identity on <span class="math inline">N</span> and a section of <span class="math inline">j</span> composed with <span class="math inline">d</span> elsewhere. Here <span class="math inline">u</span> has empty word. Thus <span class="math inline">u[E]\subseteq E</span>. Also <span class="math inline">jF=hF</span> as whole entities by pinning, so <span class="math inline">V\subseteq j[E]</span>.</p>
-<p>Take <span class="math inline">A=E\cap j^{-1}[V]</span>, using the typed tuple transport of <span class="math inline">j</span>. Every empty-word endomap <span class="math inline">u</span> fixing <span class="math inline">C</span> fits a square <span class="math inline">ju=vj</span>, where <span class="math inline">v</span> fixes <span class="math inline">D</span> and <span class="math inline">v(jx)=j(ux)</span> outside <span class="math inline">D</span>. This is well defined by the block isomorphism there. Then <span class="math inline">u[E]\subseteq E</span> and <span class="math inline">v[V]\subseteq V</span> by persistence and pinning. Hence <span class="math inline">A</span> is closed under these <span class="math inline">u</span>, and <span class="math inline">Y=B_C(A)</span> is rigid. The inclusion <span class="math inline">C\supseteq N</span> gives <span class="math inline">Y\le F</span>, including at zeros by exact images. The same section factorization, now fixing <span class="math inline">C</span>, gives <span class="math inline">Y_j=j[A]=V</span>. The rigid relations <span class="math inline">jY,X</span> with that actual extension are equal, since each necessarily contains the present members of the other and each is weakly inextensible. Thus <span class="math inline">Z_j</span> accepts <span class="math inline">X</span>, and so does <span class="math inline">Z_h</span> by its pin. This ordinary-arrow argument is also given for the equivariant submodel. <a href="symmetric-integer-paired-stages.html">Symmetric integer stages</a></p>
-<p>For a zero <span class="math inline">h</span> one already has <span class="math inline">F_h=h[E]</span>. Given a rigid <span class="math inline">X\le hF</span> with actual extension <span class="math inline">V</span>, take <span class="math inline">A=E\cap h^{-1}[V]</span>. Every empty-word ordinary endomap <span class="math inline">u</span> fixing <span class="math inline">N</span> sends <span class="math inline">E</span> into <span class="math inline">E</span> and satisfies <span class="math inline">hu=h</span>. This proves the closure of <span class="math inline">A</span>. The rigid <span class="math inline">B_N(A)</span> lies below <span class="math inline">F</span> and has extension <span class="math inline">h[A]=V</span> at <span class="math inline">h</span>. Rigid coextension again gives <span class="math inline">hB_N(A)=X</span>.</p>
-<p>This proves weak inextensibility for the property of being a rigid subrelation of <span class="math inline">F</span>. Its membership persists because rigidity and necessary inclusion persist. Tame Rigidity upgrades it to rigidity, and identifies weakly rigid subrelations with rigid subrelations at every stage. Both power principles follow at every stage.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Both rigid powers at the unrestricted paired stages</h1></header><p>The integer stages with unrestricted maps on pairs satisfy necessary
+Rigid Power and necessary Weakly Rigid Power. Both conclusions also hold
+with absorbing zero coefficients and with the designated constants
+interpreted as top. The proof uses the countable-pin description of
+rigid relations. <a
+href="integer-stages-paired-individuals-glued-constants.html">Integer
+stages</a> · <a href="paired-stages-with-zero-arrows.html">Zero
+coefficients</a> · <a
+href="tame-rigidity-at-the-paired-stages.html">Tame Rigidity at the
+paired stages</a></p>
+<p>Fix a stage. Write <span class="math inline">E</span> for the actual
+extension of a rigid <span class="math inline">F</span>. A pin <span
+class="math inline">N</span> can always be enlarged to a countable union
+of source blocks containing all singletons. At an ordinary arrow <span
+class="math inline">h</span>, let <span
+class="math inline">B_N(E)_h</span> be the union of <span
+class="math inline">d[E]</span> over ordinary <span
+class="math inline">d</span> with the target and word of <span
+class="math inline">h</span> and the same values on <span
+class="math inline">N</span>. At a zero arrow <span
+class="math inline">h</span>, put <span
+class="math inline">B_N(E)_h=h[E]</span>. The Tame Rigidity proof gives
+<span class="math inline">F=B_N(E)</span> whenever <span
+class="math inline">N</span> pins <span class="math inline">F</span>. In
+particular <span class="math inline">E</span> is closed under empty-word
+endomorphisms fixing <span class="math inline">N</span>.</p>
+<p>We also need the converse. If <span class="math inline">A</span> is
+any current tuple set closed under the empty-word endomorphisms fixing
+<span class="math inline">C</span>, then <span
+class="math inline">B_C(A)</span> has actual extension <span
+class="math inline">A</span> and is weakly persistent. A tester
+necessarily covering <span class="math inline">A</span> covers its
+ordinary extensions by the countable factorization in the Tame Rigidity
+proof, taking the first arrow to be the identity. The adjusted first
+arrow fixes <span class="math inline">C</span> and carries the chosen
+tuple back into <span class="math inline">A</span>. At a zero arrow
+exact images give the same inclusion directly. This gives weak
+inextensibility. Tame Rigidity therefore makes <span
+class="math inline">B_C(A)</span> rigid.</p>
+<p>Let <span class="math inline">Z</span> necessarily hold of every
+current rigid subrelation of <span class="math inline">F</span>. Enlarge
+<span class="math inline">N</span> to pin both <span
+class="math inline">Z</span> and <span class="math inline">F</span>. At
+any ordinary <span class="math inline">h</span>, take a rigid <span
+class="math inline">X\le hF</span> and a block-closed pin <span
+class="math inline">T</span> of <span class="math inline">X</span>
+containing the target singletons. Build an arrow <span
+class="math inline">j</span> with the word of <span
+class="math inline">h</span>, agreeing with <span
+class="math inline">h</span> on <span class="math inline">N</span>, as
+follows. Enlarge <span class="math inline">T\cup h[N]</span> to a
+countable union <span class="math inline">D</span> of target blocks.
+Reserve a different fresh source doublet in the corresponding coordinate
+for every block of <span class="math inline">D</span>, including its
+singletons. On each reserved doublet let <span
+class="math inline">j</span> cover the designated block. Let <span
+class="math inline">C</span> consist of <span
+class="math inline">N</span> and the reserved doublets. Outside <span
+class="math inline">C</span> use a block isomorphism to the complement
+of <span class="math inline">D</span>. Each coordinate has uncountably
+many ordinary doublets and all singletons are accounted for. The map
+part of <span class="math inline">j</span> has a block-respecting
+section.</p>
+<p>Write <span class="math inline">V</span> for the actual extension of
+<span class="math inline">X</span>. At <span
+class="math inline">j</span>, the saturation extension of <span
+class="math inline">F</span> equals <span
+class="math inline">j[E]</span>. Indeed, if <span
+class="math inline">d</span> agrees with <span
+class="math inline">j</span> on <span class="math inline">N</span>,
+factor <span class="math inline">d=ju</span> with <span
+class="math inline">u</span> the identity on <span
+class="math inline">N</span> and a section of <span
+class="math inline">j</span> composed with <span
+class="math inline">d</span> elsewhere. Here <span
+class="math inline">u</span> has empty word. Thus <span
+class="math inline">u[E]\subseteq E</span>. Also <span
+class="math inline">jF=hF</span> as whole entities by pinning, so <span
+class="math inline">V\subseteq j[E]</span>.</p>
+<p>Take <span class="math inline">A=E\cap j^{-1}[V]</span>, using the
+typed tuple transport of <span class="math inline">j</span>. Every
+empty-word endomap <span class="math inline">u</span> fixing <span
+class="math inline">C</span> fits a square <span
+class="math inline">ju=vj</span>, where <span
+class="math inline">v</span> fixes <span class="math inline">D</span>
+and <span class="math inline">v(jx)=j(ux)</span> outside <span
+class="math inline">D</span>. This is well defined by the block
+isomorphism there. Then <span class="math inline">u[E]\subseteq E</span>
+and <span class="math inline">v[V]\subseteq V</span> by persistence and
+pinning. Hence <span class="math inline">A</span> is closed under these
+<span class="math inline">u</span>, and <span
+class="math inline">Y=B_C(A)</span> is rigid. The inclusion <span
+class="math inline">C\supseteq N</span> gives <span
+class="math inline">Y\le F</span>, including at zeros by exact images.
+The same section factorization, now fixing <span
+class="math inline">C</span>, gives <span
+class="math inline">Y_j=j[A]=V</span>. The rigid relations <span
+class="math inline">jY,X</span> with that actual extension are equal,
+since each necessarily contains the present members of the other and
+each is weakly inextensible. Thus <span class="math inline">Z_j</span>
+accepts <span class="math inline">X</span>, and so does <span
+class="math inline">Z_h</span> by its pin. This ordinary-arrow argument
+is also given for the equivariant submodel. <a
+href="symmetric-integer-paired-stages.html">Symmetric integer
+stages</a></p>
+<p>For a zero <span class="math inline">h</span> one already has <span
+class="math inline">F_h=h[E]</span>. Given a rigid <span
+class="math inline">X\le hF</span> with actual extension <span
+class="math inline">V</span>, take <span class="math inline">A=E\cap
+h^{-1}[V]</span>. Every empty-word ordinary endomap <span
+class="math inline">u</span> fixing <span class="math inline">N</span>
+sends <span class="math inline">E</span> into <span
+class="math inline">E</span> and satisfies <span
+class="math inline">hu=h</span>. This proves the closure of <span
+class="math inline">A</span>. The rigid <span
+class="math inline">B_N(A)</span> lies below <span
+class="math inline">F</span> and has extension <span
+class="math inline">h[A]=V</span> at <span class="math inline">h</span>.
+Rigid coextension again gives <span
+class="math inline">hB_N(A)=X</span>.</p>
+<p>This proves weak inextensibility for the property of being a rigid
+subrelation of <span class="math inline">F</span>. Its membership
+persists because rigidity and necessary inclusion persist. Tame Rigidity
+upgrades it to rigidity, and identifies weakly rigid subrelations with
+rigid subrelations at every stage. Both power principles follow at every
+stage.</p>
 <p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.</p>
 </body></html>

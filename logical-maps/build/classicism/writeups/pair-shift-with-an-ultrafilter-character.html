@@ -326,35 +326,257 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>A propositional atom can stay strong while a unary atom splits</h1></header><p>For every set-sized signature, Logical Necessity is consistent with necessary Strong Atomicity at type <span class="math inline">t</span> and necessary ordinary Atomicity at every relational type, while a unary relation is an ordinary atom and fails to be a self-atom. The splitting occurs at a point where the unary relation is instantiated. Countable Boolean Completeness holds necessarily, and Boolean Completeness fails at the binary individual relation type.</p>
-<h2 id="the-action-on-individuals-and-relations">The action on individuals and relations</h2>
-<p>Let <span class="math inline">I=\mathbb N\times\omega_1</span>. There is one raw pair of labels <span class="math inline">(k,i,b)</span>, <span class="math inline">b\in\mathbf F_2</span>, for each <span class="math inline">(k,i)\in I</span>. The group <span class="math inline">G=\mathbf F_2^I</span> acts on these pairs by addition to the last coordinate. Choose an ultrafilter on <span class="math inline">I</span> extending the cocountable filter. Put <span class="math inline">\chi(g)=\lim_{\mathcal U}g(k,i)</span>. Since the range is the finite discrete group <span class="math inline">\mathbf F_2</span>, <span class="math inline">\chi</span> is a homomorphism. For every countable <span class="math inline">P\subseteq I</span>, the element which is zero on <span class="math inline">P</span> and one on its complement has <span class="math inline">\chi(g)=1</span>.</p>
-<p>There is one object. Its arrows form the free monoid <span class="math inline">M</span> on a letter <span class="math inline">h</span> and an infinite set of additional letters, large enough for the chosen signature. Write <span class="math inline">vk</span> for the composite that follows <span class="math inline">k</span> and then <span class="math inline">v</span>. Associate to <span class="math inline">h</span> the endomorphism of <span class="math inline">G</span> given by</p>
-<p><span class="math display">\beta_h(g)_{0,i}=\chi(g),\qquad \beta_h(g)_{m+1,i}=g_{m,i}.</span></p>
-<p>Associate the identity to every other letter, and put <span class="math inline">\beta_{vk}=\beta_v\beta_k</span>. Write <span class="math inline">K_P</span> for the permutations which are zero on the countable pin <span class="math inline">P\subseteq I</span>.</p>
-<p>An individual is an array <span class="math inline">a</span> assigning a raw label to every word. Set <span class="math inline">(ga)(v)=\beta_v(g)a(v)</span> and <span class="math inline">(T_k a)(v)=a(vk)</span>. Admit exactly the arrays for which <strong>every</strong> <span class="math inline">T_k a</span>, including <span class="math inline">a</span> itself, is fixed by some <span class="math inline">K_P</span>. The pin may depend on <span class="math inline">k</span>.</p>
-<p>Inductively at a relational type admit profiles <span class="math inline">F</span> with one extension <span class="math inline">F_v</span> at each word, with the same requirement on all their suffix restrictions. The group action on the extensions is</p>
-<p><span class="math display">(gF)_v=\beta_v(g)[F_v],\qquad (T_kF)_v=F_{vk},</span></p>
-<p>using the already constructed action on the input tuple. At type <span class="math inline">t</span> there is no tuple input and the carrier is all of <span class="math inline">\mathcal P(M)</span>. Transport in the action model is <span class="math inline">T_k</span> and application reads the actual extension at the empty word.</p>
-<p>These domains are closed under transport by their definition. On all entities <span class="math inline">T_k(gF)=\beta_k(g)T_kF</span> by composition of the <span class="math inline">\beta</span> maps. Since <span class="math inline">G</span> is abelian, acting by <span class="math inline">\beta_k(g)</span> preserves support by any <span class="math inline">K_P</span>. Hence the domains are closed under the group action as well. The logical operations commute with the action: at each word the transported parameters and the tuple are transformed by the same group element, which permutes the entire domain of bound variables. Boolean operations, equality, modal evaluation and quantification consequently preserve this equivariance. For a lambda, the union of the pins of its parameters supports its profile; at any suffix use the pins of the transported parameters there. This gives a hereditarily admitted profile for the lambda and the usual commutation with transport. Equality of relation profiles is equivalent to equality of all extensions at all words.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>A propositional atom can stay strong while a unary atom splits</h1></header><p>For every set-sized signature, Logical Necessity is consistent with
+necessary Strong Atomicity at type <span class="math inline">t</span>
+and necessary ordinary Atomicity at every relational type, while a unary
+relation is an ordinary atom and fails to be a self-atom. The splitting
+occurs at a point where the unary relation is instantiated. Countable
+Boolean Completeness holds necessarily, and Boolean Completeness fails
+at the binary individual relation type.</p>
+<h2 id="the-action-on-individuals-and-relations">The action on
+individuals and relations</h2>
+<p>Let <span class="math inline">I=\mathbb N\times\omega_1</span>. There
+is one raw pair of labels <span class="math inline">(k,i,b)</span>,
+<span class="math inline">b\in\mathbf F_2</span>, for each <span
+class="math inline">(k,i)\in I</span>. The group <span
+class="math inline">G=\mathbf F_2^I</span> acts on these pairs by
+addition to the last coordinate. Choose an ultrafilter on <span
+class="math inline">I</span> extending the cocountable filter. Put <span
+class="math inline">\chi(g)=\lim_{\mathcal U}g(k,i)</span>. Since the
+range is the finite discrete group <span class="math inline">\mathbf
+F_2</span>, <span class="math inline">\chi</span> is a homomorphism. For
+every countable <span class="math inline">P\subseteq I</span>, the
+element which is zero on <span class="math inline">P</span> and one on
+its complement has <span class="math inline">\chi(g)=1</span>.</p>
+<p>There is one object. Its arrows form the free monoid <span
+class="math inline">M</span> on a letter <span
+class="math inline">h</span> and an infinite set of additional letters,
+large enough for the chosen signature. Write <span
+class="math inline">vk</span> for the composite that follows <span
+class="math inline">k</span> and then <span
+class="math inline">v</span>. Associate to <span
+class="math inline">h</span> the endomorphism of <span
+class="math inline">G</span> given by</p>
+<p><span class="math display">\beta_h(g)_{0,i}=\chi(g),\qquad
+\beta_h(g)_{m+1,i}=g_{m,i}.</span></p>
+<p>Associate the identity to every other letter, and put <span
+class="math inline">\beta_{vk}=\beta_v\beta_k</span>. Write <span
+class="math inline">K_P</span> for the permutations which are zero on
+the countable pin <span class="math inline">P\subseteq I</span>.</p>
+<p>An individual is an array <span class="math inline">a</span>
+assigning a raw label to every word. Set <span
+class="math inline">(ga)(v)=\beta_v(g)a(v)</span> and <span
+class="math inline">(T_k a)(v)=a(vk)</span>. Admit exactly the arrays
+for which <strong>every</strong> <span class="math inline">T_k a</span>,
+including <span class="math inline">a</span> itself, is fixed by some
+<span class="math inline">K_P</span>. The pin may depend on <span
+class="math inline">k</span>.</p>
+<p>Inductively at a relational type admit profiles <span
+class="math inline">F</span> with one extension <span
+class="math inline">F_v</span> at each word, with the same requirement
+on all their suffix restrictions. The group action on the extensions
+is</p>
+<p><span class="math display">(gF)_v=\beta_v(g)[F_v],\qquad
+(T_kF)_v=F_{vk},</span></p>
+<p>using the already constructed action on the input tuple. At type
+<span class="math inline">t</span> there is no tuple input and the
+carrier is all of <span class="math inline">\mathcal P(M)</span>.
+Transport in the action model is <span class="math inline">T_k</span>
+and application reads the actual extension at the empty word.</p>
+<p>These domains are closed under transport by their definition. On all
+entities <span class="math inline">T_k(gF)=\beta_k(g)T_kF</span> by
+composition of the <span class="math inline">\beta</span> maps. Since
+<span class="math inline">G</span> is abelian, acting by <span
+class="math inline">\beta_k(g)</span> preserves support by any <span
+class="math inline">K_P</span>. Hence the domains are closed under the
+group action as well. The logical operations commute with the action: at
+each word the transported parameters and the tuple are transformed by
+the same group element, which permutes the entire domain of bound
+variables. Boolean operations, equality, modal evaluation and
+quantification consequently preserve this equivariance. For a lambda,
+the union of the pins of its parameters supports its profile; at any
+suffix use the pins of the transported parameters there. This gives a
+hereditarily admitted profile for the lambda and the usual commutation
+with transport. Equality of relation profiles is equivalent to equality
+of all extensions at all words.</p>
 <h2 id="gluing-the-signature">Gluing the signature</h2>
-<p>The pure theory is constant because there is one object. For each realized pure matrix and finite variable-type list choose one actual witnessing tuple. There are countably many matrices and type lists. For each matching tuple of distinct names assign its occurrence of the matrix a separate letter <span class="math inline">j\ne h</span>. For a participating constant prescribe its extension or individual value at <span class="math inline">vj</span> by the value of its designated witness at <span class="math inline">v</span>. Give it bottom extensions elsewhere at relational types. At individual type use a fixed default array <span class="math inline">a(v)=(\#_h(v),i_0,0)</span> on all remaining words, where <span class="math inline">\#_h</span> counts occurrences of <span class="math inline">h</span>. Its pin is the single coordinate <span class="math inline">(0,i_0)</span>; its suffixes have the corresponding shifted single-coordinate pins.</p>
-<p>For a fixed name only countably many distinct witness entities enter these prescriptions, even if the signature has uncountably many names. Their pins and the default pin have countable union. This supports the prescribed profile at the empty word since <span class="math inline">\beta_{vj}=\beta_v</span>. At a nonempty suffix the final letter is already fixed: the suffix restriction is a transported witness or a transported default. Hence the interpretation of every constant is admitted, including individual constants. At its designated letter a named tuple transports to the entire witness. This proves Logical Necessity for the chosen signature. <a href="free-words-supported-pair-flips.html">Free-word gluing in an action model</a></p>
+<p>The pure theory is constant because there is one object. For each
+realized pure matrix and finite variable-type list choose one actual
+witnessing tuple. There are countably many matrices and type lists. For
+each matching tuple of distinct names assign its occurrence of the
+matrix a separate letter <span class="math inline">j\ne h</span>. For a
+participating constant prescribe its extension or individual value at
+<span class="math inline">vj</span> by the value of its designated
+witness at <span class="math inline">v</span>. Give it bottom extensions
+elsewhere at relational types. At individual type use a fixed default
+array <span class="math inline">a(v)=(\#_h(v),i_0,0)</span> on all
+remaining words, where <span class="math inline">\#_h</span> counts
+occurrences of <span class="math inline">h</span>. Its pin is the single
+coordinate <span class="math inline">(0,i_0)</span>; its suffixes have
+the corresponding shifted single-coordinate pins.</p>
+<p>For a fixed name only countably many distinct witness entities enter
+these prescriptions, even if the signature has uncountably many names.
+Their pins and the default pin have countable union. This supports the
+prescribed profile at the empty word since <span
+class="math inline">\beta_{vj}=\beta_v</span>. At a nonempty suffix the
+final letter is already fixed: the suffix restriction is a transported
+witness or a transported default. Hence the interpretation of every
+constant is admitted, including individual constants. At its designated
+letter a named tuple transports to the entire witness. This proves
+Logical Necessity for the chosen signature. <a
+href="free-words-supported-pair-flips.html">Free-word gluing in an
+action model</a></p>
 <h2 id="the-unary-atom">The unary atom</h2>
-<p>For <span class="math inline">i&lt;\omega_1</span> and <span class="math inline">b\in\mathbf F_2</span> put <span class="math inline">x_{i,b}(v)=(\#_h(v),i,b)</span>. These are admitted individuals. The ordinary group action sends <span class="math inline">x_{i,b}</span> to <span class="math inline">x_{i,b+g_{0,i}}</span>. Fix <span class="math inline">i_0</span> and let <span class="math inline">Q</span> have precisely the pair <span class="math inline">\{x_{i_0,0},x_{i_0,1}\}</span> at the one-letter word <span class="math inline">h</span>, and empty extensions elsewhere. The pair is invariant under every group element. All suffixes are admitted, so <span class="math inline">Q</span> belongs to the domain.</p>
-<p>A nonzero part of <span class="math inline">Q</span> must contain at least one of these two individuals in its extension at <span class="math inline">h</span>. If it contained exactly one, an element <span class="math inline">g</span> fixing its entire source pin with <span class="math inline">\chi(g)=1</span> would exchange the two individuals at that extension: <span class="math inline">\beta_h(g)_{0,i_0}=\chi(g)</span>. Thus no such part is admitted and <span class="math inline">Q</span> is an atom. Its transport <span class="math inline">T_hQ</span> has the whole pair at the identity and is empty at the proper words. There the identity-only singleton of either individual is admitted using the one-coordinate pin <span class="math inline">(0,i_0)</span>. Hence <span class="math inline">T_hQ</span> is instantiated and is not an atom. This refutes the all-type principle that atoms are self-atoms.</p>
-<p>At type <span class="math inline">t</span>, the singleton word propositions are all admitted. Right cancellation makes each transport of one of them either another singleton word or bottom. They are strong atoms and cover every nonzero proposition. The identity-word singleton also gives Strong Actuality. These verdicts hold at every point of the one-object model.</p>
-<h2 id="ordinary-atomicity-at-all-types">Ordinary atomicity at all types</h2>
-<p>Take any <span class="math inline">\bar a\in F_w</span> and let <span class="math inline">T</span> be a countable pin fixing its tuple. For every factorization <span class="math inline">w=vk</span> choose a countable <span class="math inline">P_k</span> pinning the whole transported relation <span class="math inline">T_kF</span>. Enlarge it by the pairs <span class="math inline">(m-\#_h(v),i)</span> for <span class="math inline">(m,i)\in T</span> with <span class="math inline">m\ge\#_h(v)</span>. Each subgroup <span class="math inline">\beta_v(K_{P_k})</span> preserves <span class="math inline">F_w</span>. On the previously specified tuple pin <span class="math inline">T</span>, its permutations are zero on the levels <span class="math inline">m\ge\#_h(v)</span>; at each lower level the flip is a single bit shared by all labels <span class="math inline">i</span>. This follows by iterating the definition of <span class="math inline">\beta_h</span>.</p>
-<p>There are only finitely many factorizations of <span class="math inline">w</span>. The subgroup generated by all these subgroups therefore has only finitely many possible restrictions to <span class="math inline">T</span>. Since agreement on <span class="math inline">T</span> gives the same image of <span class="math inline">\bar a</span>, the orbit <span class="math inline">O</span> of <span class="math inline">\bar a</span> is finite and contained in <span class="math inline">F_w</span>. Take the profile assigning just <span class="math inline">O</span> at <span class="math inline">w</span> and nothing elsewhere. For <span class="math inline">w=vk</span> its <span class="math inline">k</span>-restriction is fixed by <span class="math inline">K_{P_k}</span>, since the generating subgroup contains <span class="math inline">\beta_v(K_{P_k})</span>. Other suffix restrictions are bottom. Thus the profile is admitted. Its nonempty admitted subprofiles form a nonempty finite set under inclusion, so one of them is a minimal nonzero subrelation of <span class="math inline">F</span>. This proves ordinary Atomicity at each relational type.</p>
+<p>For <span class="math inline">i&lt;\omega_1</span> and <span
+class="math inline">b\in\mathbf F_2</span> put <span
+class="math inline">x_{i,b}(v)=(\#_h(v),i,b)</span>. These are admitted
+individuals. The ordinary group action sends <span
+class="math inline">x_{i,b}</span> to <span
+class="math inline">x_{i,b+g_{0,i}}</span>. Fix <span
+class="math inline">i_0</span> and let <span
+class="math inline">Q</span> have precisely the pair <span
+class="math inline">\{x_{i_0,0},x_{i_0,1}\}</span> at the one-letter
+word <span class="math inline">h</span>, and empty extensions elsewhere.
+The pair is invariant under every group element. All suffixes are
+admitted, so <span class="math inline">Q</span> belongs to the
+domain.</p>
+<p>A nonzero part of <span class="math inline">Q</span> must contain at
+least one of these two individuals in its extension at <span
+class="math inline">h</span>. If it contained exactly one, an element
+<span class="math inline">g</span> fixing its entire source pin with
+<span class="math inline">\chi(g)=1</span> would exchange the two
+individuals at that extension: <span
+class="math inline">\beta_h(g)_{0,i_0}=\chi(g)</span>. Thus no such part
+is admitted and <span class="math inline">Q</span> is an atom. Its
+transport <span class="math inline">T_hQ</span> has the whole pair at
+the identity and is empty at the proper words. There the identity-only
+singleton of either individual is admitted using the one-coordinate pin
+<span class="math inline">(0,i_0)</span>. Hence <span
+class="math inline">T_hQ</span> is instantiated and is not an atom. This
+refutes the all-type principle that atoms are self-atoms.</p>
+<p>At type <span class="math inline">t</span>, the singleton word
+propositions are all admitted. Right cancellation makes each transport
+of one of them either another singleton word or bottom. They are strong
+atoms and cover every nonzero proposition. The identity-word singleton
+also gives Strong Actuality. These verdicts hold at every point of the
+one-object model.</p>
+<h2 id="ordinary-atomicity-at-all-types">Ordinary atomicity at all
+types</h2>
+<p>Take any <span class="math inline">\bar a\in F_w</span> and let <span
+class="math inline">T</span> be a countable pin fixing its tuple. For
+every factorization <span class="math inline">w=vk</span> choose a
+countable <span class="math inline">P_k</span> pinning the whole
+transported relation <span class="math inline">T_kF</span>. Enlarge it
+by the pairs <span class="math inline">(m-\#_h(v),i)</span> for <span
+class="math inline">(m,i)\in T</span> with <span
+class="math inline">m\ge\#_h(v)</span>. Each subgroup <span
+class="math inline">\beta_v(K_{P_k})</span> preserves <span
+class="math inline">F_w</span>. On the previously specified tuple pin
+<span class="math inline">T</span>, its permutations are zero on the
+levels <span class="math inline">m\ge\#_h(v)</span>; at each lower level
+the flip is a single bit shared by all labels <span
+class="math inline">i</span>. This follows by iterating the definition
+of <span class="math inline">\beta_h</span>.</p>
+<p>There are only finitely many factorizations of <span
+class="math inline">w</span>. The subgroup generated by all these
+subgroups therefore has only finitely many possible restrictions to
+<span class="math inline">T</span>. Since agreement on <span
+class="math inline">T</span> gives the same image of <span
+class="math inline">\bar a</span>, the orbit <span
+class="math inline">O</span> of <span class="math inline">\bar a</span>
+is finite and contained in <span class="math inline">F_w</span>. Take
+the profile assigning just <span class="math inline">O</span> at <span
+class="math inline">w</span> and nothing elsewhere. For <span
+class="math inline">w=vk</span> its <span
+class="math inline">k</span>-restriction is fixed by <span
+class="math inline">K_{P_k}</span>, since the generating subgroup
+contains <span class="math inline">\beta_v(K_{P_k})</span>. Other suffix
+restrictions are bottom. Thus the profile is admitted. Its nonempty
+admitted subprofiles form a nonempty finite set under inclusion, so one
+of them is a minimal nonzero subrelation of <span
+class="math inline">F</span>. This proves ordinary Atomicity at each
+relational type.</p>
 <h2 id="joins">Joins</h2>
-<p>The standard numeral denotations at any sort form an available current inductive set: the identity-only profile for this set is fixed by <span class="math inline">G</span>, since all standard numeral terms are pure. Thus an internally countable family is externally at most countable. Its rowwise union is admitted, since at every suffix the countably many constituent profiles have a countable union of their pins. This gives necessary Countable Boolean Completeness. At type <span class="math inline">t</span> every external union is a proposition.</p>
-<p>For each <span class="math inline">i\ne i_0</span> take the binary property <span class="math inline">F_i</span> whose only extension is at <span class="math inline">h</span>, consisting of <span class="math inline">(x_{i_0,b},x_{i,b})</span> for the two equal bits <span class="math inline">b</span>. Define <span class="math inline">B_i</span> at the same word by taking opposite bits. Every <span class="math inline">F_i</span> and <span class="math inline">B_i</span> is invariant as a whole at the source: at <span class="math inline">h</span> the new-level bit added to both entries is <span class="math inline">\chi(g)</span>. After transport to the actual extension the two coordinates <span class="math inline">(0,i_0),(0,i)</span> pin each relation. The current-only family with extension <span class="math inline">\{F_i:i\ne i_0\}</span> is therefore admitted. Every <span class="math inline">\neg B_i</span> bounds this family. A least upper bound <span class="math inline">L</span> would have to include every equal-bit pair at <span class="math inline">h</span> and omit every corresponding opposite-bit pair there. Choose <span class="math inline">i\ne i_0</span> outside a countable pin for <span class="math inline">T_hL</span> at level zero. Flipping only <span class="math inline">(0,i)</span> preserves this pin but exchanges the required truth values at the actual extension of <span class="math inline">T_hL</span>. Hence the family has no join at type <span class="math inline">eet</span>.</p>
-<h2 id="the-propositional-and-relational-barcan-formulas">The propositional and relational Barcan formulas</h2>
-<p>At type <span class="math inline">t</span>, every suffix transport <span class="math inline">T_k</span> is onto. For any set <span class="math inline">A</span> of words, take the proposition <span class="math inline">\{vk:v\in A\}</span>; right cancellation gives exactly <span class="math inline">A</span> after transport along <span class="math inline">k</span>. Thus any tester necessarily holding of every current proposition holds of every proposition at every continuation. This proves Barcan at <span class="math inline">t</span>. The proposition domain is infinite, and every finite collection of propositions is represented by a current predicate, since the group acts trivially on propositions. The inductive test for precisely the standard numeral values described above shows that no current Frege number counts the whole proposition domain. This gives the Axiom of Infinity at <span class="math inline">t</span>. Both statements hold necessarily because there is one object and they are pure.</p>
-<p>Barcan fails for the input type <span class="math inline">et</span>. Let <span class="math inline">I_b</span> be the unary property with just <span class="math inline">x_{i_0,b}</span> in its actual extension and empty extensions elsewhere. Both <span class="math inline">I_b</span> are admitted. If <span class="math inline">F</span> is any source unary property pinned by <span class="math inline">P</span>, then <span class="math inline">T_hF</span> is fixed by every <span class="math inline">\beta_h(g)</span> with <span class="math inline">g\in K_P</span>. One such <span class="math inline">g</span> has <span class="math inline">\chi(g)=1</span>, so <span class="math inline">\beta_h(g)</span> exchanges <span class="math inline">I_0</span> and <span class="math inline">I_1</span>. Consequently neither can be <span class="math inline">T_h F</span>. Define a tester on unary properties by using the full extension at every word except <span class="math inline">h</span>, where its extension excludes precisely <span class="math inline">I_0</span> and <span class="math inline">I_1</span>. The pair is invariant as a set, so the tester and all its suffixes are admitted. Every current unary property necessarily passes, but <span class="math inline">I_0</span> fails the test at <span class="math inline">h</span>. These arguments were independently checked by two other OpenAI Codex (GPT-6) research agents, prompted by Daniel Kodsi, on 27 November 2026.</p>
+<p>The standard numeral denotations at any sort form an available
+current inductive set: the identity-only profile for this set is fixed
+by <span class="math inline">G</span>, since all standard numeral terms
+are pure. Thus an internally countable family is externally at most
+countable. Its rowwise union is admitted, since at every suffix the
+countably many constituent profiles have a countable union of their
+pins. This gives necessary Countable Boolean Completeness. At type <span
+class="math inline">t</span> every external union is a proposition.</p>
+<p>For each <span class="math inline">i\ne i_0</span> take the binary
+property <span class="math inline">F_i</span> whose only extension is at
+<span class="math inline">h</span>, consisting of <span
+class="math inline">(x_{i_0,b},x_{i,b})</span> for the two equal bits
+<span class="math inline">b</span>. Define <span
+class="math inline">B_i</span> at the same word by taking opposite bits.
+Every <span class="math inline">F_i</span> and <span
+class="math inline">B_i</span> is invariant as a whole at the source: at
+<span class="math inline">h</span> the new-level bit added to both
+entries is <span class="math inline">\chi(g)</span>. After transport to
+the actual extension the two coordinates <span
+class="math inline">(0,i_0),(0,i)</span> pin each relation. The
+current-only family with extension <span class="math inline">\{F_i:i\ne
+i_0\}</span> is therefore admitted. Every <span class="math inline">\neg
+B_i</span> bounds this family. A least upper bound <span
+class="math inline">L</span> would have to include every equal-bit pair
+at <span class="math inline">h</span> and omit every corresponding
+opposite-bit pair there. Choose <span class="math inline">i\ne
+i_0</span> outside a countable pin for <span
+class="math inline">T_hL</span> at level zero. Flipping only <span
+class="math inline">(0,i)</span> preserves this pin but exchanges the
+required truth values at the actual extension of <span
+class="math inline">T_hL</span>. Hence the family has no join at type
+<span class="math inline">eet</span>.</p>
+<h2 id="the-propositional-and-relational-barcan-formulas">The
+propositional and relational Barcan formulas</h2>
+<p>At type <span class="math inline">t</span>, every suffix transport
+<span class="math inline">T_k</span> is onto. For any set <span
+class="math inline">A</span> of words, take the proposition <span
+class="math inline">\{vk:v\in A\}</span>; right cancellation gives
+exactly <span class="math inline">A</span> after transport along <span
+class="math inline">k</span>. Thus any tester necessarily holding of
+every current proposition holds of every proposition at every
+continuation. This proves Barcan at <span class="math inline">t</span>.
+The proposition domain is infinite, and every finite collection of
+propositions is represented by a current predicate, since the group acts
+trivially on propositions. The inductive test for precisely the standard
+numeral values described above shows that no current Frege number counts
+the whole proposition domain. This gives the Axiom of Infinity at <span
+class="math inline">t</span>. Both statements hold necessarily because
+there is one object and they are pure.</p>
+<p>Barcan fails for the input type <span class="math inline">et</span>.
+Let <span class="math inline">I_b</span> be the unary property with just
+<span class="math inline">x_{i_0,b}</span> in its actual extension and
+empty extensions elsewhere. Both <span class="math inline">I_b</span>
+are admitted. If <span class="math inline">F</span> is any source unary
+property pinned by <span class="math inline">P</span>, then <span
+class="math inline">T_hF</span> is fixed by every <span
+class="math inline">\beta_h(g)</span> with <span
+class="math inline">g\in K_P</span>. One such <span
+class="math inline">g</span> has <span
+class="math inline">\chi(g)=1</span>, so <span
+class="math inline">\beta_h(g)</span> exchanges <span
+class="math inline">I_0</span> and <span class="math inline">I_1</span>.
+Consequently neither can be <span class="math inline">T_h F</span>.
+Define a tester on unary properties by using the full extension at every
+word except <span class="math inline">h</span>, where its extension
+excludes precisely <span class="math inline">I_0</span> and <span
+class="math inline">I_1</span>. The pair is invariant as a set, so the
+tester and all its suffixes are admitted. Every current unary property
+necessarily passes, but <span class="math inline">I_0</span> fails the
+test at <span class="math inline">h</span>. These arguments were
+independently checked by two other OpenAI Codex (GPT-6) research agents,
+prompted by Daniel Kodsi, on 27 November 2026.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — §2.5, n. 57, p. 38, and §3.5, pp. 58–61</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. — §2.5,
+n. 57, p. 38, and §3.5, pp. 58–61</li>
 </ul>
 </body></html>

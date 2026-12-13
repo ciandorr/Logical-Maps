@@ -326,18 +326,123 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Rigid Power over rooted substitution components</h1></header><p>Use <a href="coalesced-pinned-substitutions-root.html">Dorr’s finitely pinned substitution construction</a>, with the rooted action categories of Appendix D: every object of each component is reachable from its designated point. The original proofs of signature Possibility+ and Barcan are unchanged. Both Rigid Power and Weakly Rigid Power fail for every complete family satisfying this convention.</p>
-<p>The argument works for any of the complete families of rooted components permitted in this construction. Let <span class="math inline">K</span> be a component whose root satisfies the Fregean Axiom and the Axiom of Infinity at <span class="math inline">e</span>. Such a root is required by completeness: the ordinary full one-world model on the natural numbers satisfies this conjunction. A Fregean point makes each of its true propositions necessary. Every object of the rooted component is reachable from its root, so the whole component is Fregean and satisfies the Axiom of Infinity at <span class="math inline">e</span>. In particular it has infinitely many individuals at every point: on an externally finite domain the corresponding standard numeral counts the universal property. Every relation at a Fregean point is rigid. Indeed current membership is necessary there, and any current universal inclusion is necessary as well; these properties hold at every successor. <a href="https://github.com/zwlgzwlg/Logical-Maps/blob/4bb9287187ed7cb09567eb3a6302cb896c986ec4/logical-maps/topics/classicism/lean/Classicism/Semantics/Action.lean#L135">Definition D.1 and the formalization’s rootedness convention</a></p>
-<p>For every unary property name <span class="math inline">c</span> in the expanded signature define a source property <span class="math inline">x_c</span> as follows. At every substitution its extension is empty. At every interpretation into <span class="math inline">K</span> its transported value is <span class="math inline">I(c)</span>, and in every other component its value is bottom. These prescriptions respect component arrows and the pin <span class="math inline">\{c\}</span> suffices. Different names give different entities because their values can be assigned independently in <span class="math inline">K</span>. Substitution satisfies <span class="math inline">f x_c=x_{f(c)}</span>.</p>
-<p>Let <span class="math inline">E=\{x_c:c\text{ has type }et\}</span>. Take the source relation <span class="math inline">F</span> on unary properties whose extension is <span class="math inline">E</span> at every substitution, whose whole value in <span class="math inline">K</span> is top, and whose whole value in every other component is the haecceity of the bottom unary property. This is an empty-pinned relation and every substitution preserves it. Its current members persist throughout the model.</p>
-<p>To check weak inextensibility, let a tester <span class="math inline">W</span> necessarily hold of every current member. Choose a name <span class="math inline">c</span> outside its finite pin. At an arbitrary substitution <span class="math inline">f</span>, to test the member <span class="math inline">x_d</span> of the extension <span class="math inline">E</span>, change <span class="math inline">f</span> just by sending <span class="math inline">c</span> to <span class="math inline">d</span>. The extension of <span class="math inline">W</span> is unchanged, and it contains the image <span class="math inline">x_d</span> of <span class="math inline">x_c</span>. At any interpretation into <span class="math inline">K</span>, change <span class="math inline">I(c)</span> to the unary property being tested. Once again the extension of <span class="math inline">W</span> is unchanged and it contains that property. The other components have only bottom to test, the image there of any <span class="math inline">x_c</span>. These cases cover every arrow, so <span class="math inline">F\le W</span>. At each substitution <span class="math inline">F</span> is still the same weakly rigid relation; at the other arrows it is either top in a Fregean component or a haecceity. This proves that <span class="math inline">F</span> is rigid.</p>
-<p>Consider any source weakly rigid <span class="math inline">Z\le F</span>. Its actual members form a subset <span class="math inline">E&#39;\subseteq E</span>. If <span class="math inline">E&#39;</span> is finite, <span class="math inline">Z</span> equals the finite disjunction of the haecceities of those members: persistence gives one inclusion and weak inextensibility against that disjunction gives the other. If <span class="math inline">E&#39;</span> is infinite, choose <span class="math inline">x_c\in E&#39;</span> whose name lies outside a finite pin for <span class="math inline">Z</span>. For every <span class="math inline">d</span> the substitution fixing that pin but sending <span class="math inline">c</span> to <span class="math inline">d</span> preserves the actual extension of <span class="math inline">Z</span>. Persistence places <span class="math inline">x_d</span> in that extension. Consequently <span class="math inline">E&#39;=E</span>, and <span class="math inline">Z=F</span> because two weakly rigid coextensive relations are identical.</p>
-<p>At a point of <span class="math inline">K</span> take the property <span class="math inline">U</span> of unary properties that are individual haecceities, defined by <span class="math inline">U(Y)\leftrightarrow\exists a\,(Y=\lambda z.z=a)</span>. This is a rigid subrelation of the transported <span class="math inline">F</span>. It has infinitely many members and omits the bottom unary property. It therefore differs, at every interpretation into <span class="math inline">K</span>, both from the image of any finite source subfamily and from the universal image of <span class="math inline">F</span>.</p>
-<p>Use a tester that is full at every substitution and in every other component, and in <span class="math inline">K</span> has the uniform definable value <span class="math inline">\lambda Y.Y\ne U</span>. Its pin is empty. The finite-or-total alternative shows that every current weakly rigid or rigid subrelation of <span class="math inline">F</span> necessarily passes. At an interpretation into <span class="math inline">K</span>, the rigid subrelation <span class="math inline">U</span> itself fails. Neither power predicate is weakly inextensible at the source.</p>
-<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, obtained this argument on 27 November 2026. Two other GPT-6 research agents checked it independently, including the use of rootedness, the pin-changing tests and the finite-or-total conclusion.</p>
-<p>This argument uses the paper’s rooted-component convention. The repository’s Lean premodel type also allows categories with objects unreachable from the base. Its particular untruncated canonical family has a separate formal question: a Fregean base alone says nothing about unreachable objects in its component.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Rigid Power over rooted substitution components</h1></header><p>Use <a href="coalesced-pinned-substitutions-root.html">Dorr’s
+finitely pinned substitution construction</a>, with the rooted action
+categories of Appendix D: every object of each component is reachable
+from its designated point. The original proofs of signature Possibility+
+and Barcan are unchanged. Both Rigid Power and Weakly Rigid Power fail
+for every complete family satisfying this convention.</p>
+<p>The argument works for any of the complete families of rooted
+components permitted in this construction. Let <span
+class="math inline">K</span> be a component whose root satisfies the
+Fregean Axiom and the Axiom of Infinity at <span
+class="math inline">e</span>. Such a root is required by completeness:
+the ordinary full one-world model on the natural numbers satisfies this
+conjunction. A Fregean point makes each of its true propositions
+necessary. Every object of the rooted component is reachable from its
+root, so the whole component is Fregean and satisfies the Axiom of
+Infinity at <span class="math inline">e</span>. In particular it has
+infinitely many individuals at every point: on an externally finite
+domain the corresponding standard numeral counts the universal property.
+Every relation at a Fregean point is rigid. Indeed current membership is
+necessary there, and any current universal inclusion is necessary as
+well; these properties hold at every successor. <a
+href="https://github.com/zwlgzwlg/Logical-Maps/blob/4bb9287187ed7cb09567eb3a6302cb896c986ec4/logical-maps/topics/classicism/lean/Classicism/Semantics/Action.lean#L135">Definition
+D.1 and the formalization’s rootedness convention</a></p>
+<p>For every unary property name <span class="math inline">c</span> in
+the expanded signature define a source property <span
+class="math inline">x_c</span> as follows. At every substitution its
+extension is empty. At every interpretation into <span
+class="math inline">K</span> its transported value is <span
+class="math inline">I(c)</span>, and in every other component its value
+is bottom. These prescriptions respect component arrows and the pin
+<span class="math inline">\{c\}</span> suffices. Different names give
+different entities because their values can be assigned independently in
+<span class="math inline">K</span>. Substitution satisfies <span
+class="math inline">f x_c=x_{f(c)}</span>.</p>
+<p>Let <span class="math inline">E=\{x_c:c\text{ has type }et\}</span>.
+Take the source relation <span class="math inline">F</span> on unary
+properties whose extension is <span class="math inline">E</span> at
+every substitution, whose whole value in <span
+class="math inline">K</span> is top, and whose whole value in every
+other component is the haecceity of the bottom unary property. This is
+an empty-pinned relation and every substitution preserves it. Its
+current members persist throughout the model.</p>
+<p>To check weak inextensibility, let a tester <span
+class="math inline">W</span> necessarily hold of every current member.
+Choose a name <span class="math inline">c</span> outside its finite pin.
+At an arbitrary substitution <span class="math inline">f</span>, to test
+the member <span class="math inline">x_d</span> of the extension <span
+class="math inline">E</span>, change <span class="math inline">f</span>
+just by sending <span class="math inline">c</span> to <span
+class="math inline">d</span>. The extension of <span
+class="math inline">W</span> is unchanged, and it contains the image
+<span class="math inline">x_d</span> of <span
+class="math inline">x_c</span>. At any interpretation into <span
+class="math inline">K</span>, change <span
+class="math inline">I(c)</span> to the unary property being tested. Once
+again the extension of <span class="math inline">W</span> is unchanged
+and it contains that property. The other components have only bottom to
+test, the image there of any <span class="math inline">x_c</span>. These
+cases cover every arrow, so <span class="math inline">F\le W</span>. At
+each substitution <span class="math inline">F</span> is still the same
+weakly rigid relation; at the other arrows it is either top in a Fregean
+component or a haecceity. This proves that <span
+class="math inline">F</span> is rigid.</p>
+<p>Consider any source weakly rigid <span class="math inline">Z\le
+F</span>. Its actual members form a subset <span
+class="math inline">E&#39;\subseteq E</span>. If <span
+class="math inline">E&#39;</span> is finite, <span
+class="math inline">Z</span> equals the finite disjunction of the
+haecceities of those members: persistence gives one inclusion and weak
+inextensibility against that disjunction gives the other. If <span
+class="math inline">E&#39;</span> is infinite, choose <span
+class="math inline">x_c\in E&#39;</span> whose name lies outside a
+finite pin for <span class="math inline">Z</span>. For every <span
+class="math inline">d</span> the substitution fixing that pin but
+sending <span class="math inline">c</span> to <span
+class="math inline">d</span> preserves the actual extension of <span
+class="math inline">Z</span>. Persistence places <span
+class="math inline">x_d</span> in that extension. Consequently <span
+class="math inline">E&#39;=E</span>, and <span
+class="math inline">Z=F</span> because two weakly rigid coextensive
+relations are identical.</p>
+<p>At a point of <span class="math inline">K</span> take the property
+<span class="math inline">U</span> of unary properties that are
+individual haecceities, defined by <span
+class="math inline">U(Y)\leftrightarrow\exists a\,(Y=\lambda
+z.z=a)</span>. This is a rigid subrelation of the transported <span
+class="math inline">F</span>. It has infinitely many members and omits
+the bottom unary property. It therefore differs, at every interpretation
+into <span class="math inline">K</span>, both from the image of any
+finite source subfamily and from the universal image of <span
+class="math inline">F</span>.</p>
+<p>Use a tester that is full at every substitution and in every other
+component, and in <span class="math inline">K</span> has the uniform
+definable value <span class="math inline">\lambda Y.Y\ne U</span>. Its
+pin is empty. The finite-or-total alternative shows that every current
+weakly rigid or rigid subrelation of <span class="math inline">F</span>
+necessarily passes. At an interpretation into <span
+class="math inline">K</span>, the rigid subrelation <span
+class="math inline">U</span> itself fails. Neither power predicate is
+weakly inextensible at the source.</p>
+<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, obtained this
+argument on 27 November 2026. Two other GPT-6 research agents checked it
+independently, including the use of rootedness, the pin-changing tests
+and the finite-or-total conclusion.</p>
+<p>This argument uses the paper’s rooted-component convention. The
+repository’s Lean premodel type also allows categories with objects
+unreachable from the base. Its particular untruncated canonical family
+has a separate formal question: a Fregean base alone says nothing about
+unreachable objects in its component.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — Appendix D, rooted action models; Appendix E, coalesced sums.</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. —
+Appendix D, rooted action models; Appendix E, coalesced sums.</li>
 </ul>
 </body></html>

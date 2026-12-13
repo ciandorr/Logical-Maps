@@ -16,9 +16,15 @@
 - **¬ Relational Choice.** Every serial binary relation has a functional subrelation.
 - **¬ Truths are 5-necessary.** Every truth is 5-necessary: necessary under every S5 operator.
 - **¬ Boolean Completeness (type t).** Every property of propositions has a greatest lower bound.
-- **¬ Countable Boolean Completeness.** Every countable property of entities of a relational type has a least upper bound in that type, where a property is countable relative to a type $\sigma$ when it injects into the finite cardinalities of properties of type $\sigma$; one instance for each $\sigma$.
+- **¬ Countable Boolean Completeness (type t).** Every countable property of propositions has a least upper bound, where a property is countable relative to a type $\sigma$ when it injects into the finite cardinalities of properties of type $\sigma$; one instance for each $\sigma$.
 - **¬ Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
 - **¬ Potential Infinity (type e).** For every natural number, there could be at least that many individuals: each number counted at type $e$ possibly holds of some property of individuals.
+- **¬ .3.** The axiom .3: of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
+- **¬ □.3.** Necessarily, of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
+- **¬ .2.** The Geach axiom, or .2: whatever is possibly necessary is necessarily possible.
+- **¬ □.2.** Necessarily, whatever is possibly necessary is necessarily possible.
+- **¬ McKinsey.** The McKinsey axiom: whatever is necessarily possible is possibly necessary.
+- **¬ □McKinsey.** Necessarily, whatever is necessarily possible is possibly necessary.
 
 ## Definition
 
@@ -42,13 +48,13 @@ Quantifying over the entire subgroup of permutation units gives an admitted S5 o
 
 *Write-up: [partial-embeddings-of-infinite-classes](partial-embeddings-of-infinite-classes.html). From the group *Tagged partial injections on infinite classes*, shared argument `partial-embeddings-of-infinite-classes#modal-comparison-on-permutation-units`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
 
-### Holds □Atomicity. Fails Boolean Completeness (type t), Countable Boolean Completeness, Mathematical Possibilism.
+### Holds □Atomicity. Fails Boolean Completeness (type t), Countable Boolean Completeness (type t), Mathematical Possibilism.
 
 A saturated finite-rank orbit supplies an atom below every nonzero extension. The even-tag family has no join and the represented Dedekind-finite clopen algebra has no atomic principal interval as its representative.
 
 *Write-up: [partial-embeddings-of-infinite-classes](partial-embeddings-of-infinite-classes.html). From the group *Tagged partial injections on infinite classes*, shared argument `partial-embeddings-of-infinite-classes#finite-rank`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
 
-### Holds Second-Order Analytic Necessitism, Arithmetic Necessitism. Fails Countable Boolean Completeness, Boolean Completeness (type t).
+### Holds Second-Order Analytic Necessitism, Arithmetic Necessitism. Fails Countable Boolean Completeness (type t), Boolean Completeness (type t).
 
 Distinct sets of initial letters label propositions, or full-or-empty higher-type extensions, that stay distinct after every suffix shift. Arbitrary relations on these labels and their represented powers have exact image extensions depending only on the word. At individual type a finite group pin cannot fix infinitely many distinct successor iterates. The invariant numeral extension makes all Frege numbers standard. In contrast, the internally countable family of exact even tags has no join, since no scalar can alternate indefinitely at a fixed coefficient and word.
 
@@ -71,6 +77,42 @@ Exactly one individual exists at every stage.
 At finitely many distinct final letters prescribe whole witnessing profiles and pass to a Henkin model by compactness.
 
 *Write-up: [partial-embeddings-of-infinite-classes](partial-embeddings-of-infinite-classes.html). From the group *Tagged partial injections on infinite classes*, shared argument `partial-embeddings-of-infinite-classes#logical-necessity`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+
+### Fails .3.
+
+Let $h\in p\setminus q$ and $h^{\prime}\in q\setminus p$. Since $p$ is persistent, every world after $h$ is in $p$, so $\Box p\land\neg q$ holds at $h$; symmetrically $\Box q\land\neg p$ holds at $h^{\prime}$. So $\Diamond(\Box p\land\neg q)\land\Diamond(\Box q\land\neg p)$ holds at the evaluation point, against .3. This is incomparable-dot-three without fullness: in a full model the sets of worlds after two incomparable arrows are such propositions, and in a restricted model it is enough that some persistent propositions cross, such as the sets of arrows identifying two given points.
+
+*General argument `arguments/crossing-persistent-dot-three`. It requires that Two propositions $p,q$ at the evaluation object are persistent, $h\in p$ implying $m\circ h\in p$ for every arrow $m$ out of the target of $h$ (and likewise for $q$), and neither includes the other. Here: The two propositions of disjoint-persistent-propositions. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.*
+
+### Fails □.3.
+
+The argument crossing-persistent-dot-three at the identity of that object refutes .3 there; an arrow into it is a world at which .3 fails.
+
+*General argument `arguments/crossing-persistent-necessary-dot-three`. It requires that At some object reachable from the evaluation point, two persistent propositions neither of which includes the other, as in crossing-persistent-propositions. Here: At the evaluation object, as in crossing-persistent-propositions. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.*
+
+### Fails .2.
+
+At a world $h$ in $p$ every later world is in $p$, so $\Box p$ holds there; at a world $h^{\prime}$ in $q$ every later world is in $q$ and so outside $p$, so $\Box\neg p$ holds there. So $\Diamond\Box p\land\Diamond\Box\neg p$ holds at the evaluation point, against .2. This is undirected-dot-two without fullness: in a full model the sets of worlds after two arrows with no common later world are such propositions.
+
+*General argument `arguments/disjoint-persistent-dot-two`. It requires that Two nonempty propositions $p,q$ at the evaluation object are disjoint and persistent: $h\in p$ implies $m\circ h\in p$ for every arrow $m$ out of the target of $h$, and likewise for $q$. Here: For distinct letters $a,b$, the propositions, depending only on the word and so admitted with the empty pin, true at the arrows whose word ends in $a$, and in $b$; a later arrow's word ends in the same letter. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.*
+
+### Fails □.2.
+
+The argument disjoint-persistent-dot-two at the identity of that object refutes .2 there; an arrow into it is a world at which .2 fails.
+
+*General argument `arguments/disjoint-persistent-necessary-dot-two`. It requires that At some object reachable from the evaluation point, two nonempty disjoint persistent propositions, as in disjoint-persistent-propositions. Here: At the evaluation object, as in disjoint-persistent-propositions. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.*
+
+### Fails McKinsey.
+
+Every world sees a $p$-world and a $\neg p$-world, so $\Box\Diamond p\land\Box\Diamond\neg p$ holds, against McKinsey. This is split-by-a-point-mckinsey for a split proposition of any kind.
+
+*General argument `arguments/split-proposition-mckinsey`. It requires that Some proposition $p$ at the evaluation object is split: after every arrow out of the evaluation object there are a later arrow in $p$ and a later arrow outside it. Here: The propositions, depending only on the word and so admitted with the empty pin, true at the arrows whose word has even length: a later arrow can add one letter or two. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.*
+
+### Fails □McKinsey.
+
+The argument split-proposition-mckinsey at the identity of that object refutes McKinsey there; an arrow into it is a world at which McKinsey fails.
+
+*General argument `arguments/split-proposition-necessary-mckinsey`. It requires that At some object reachable from the evaluation point, some proposition is split, as in split-proposition. Here: At the evaluation object, as in split-proposition. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.*
 
 
 ## Sources

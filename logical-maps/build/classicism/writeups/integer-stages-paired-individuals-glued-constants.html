@@ -326,38 +326,367 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Integer stages of paired individuals with glued constants</h1></header><p><strong>Claim.</strong> For any admitted signature consisting of relational constants, there is a C action model of Logical Necessity in which a proposition is 5-necessary and fails to be two-hat necessary. In fact the pure reduct has the same theory at every object, so the failure is necessary. A signature with a single propositional constant already witnesses the nonimplication.</p>
-<p>The construction modifies Cian Dorr’s <a href="paired-individuals-two-object.html">paired-individuals two-object model</a>. It makes the stages of the construction interchangeable in the pure language. For the interpretation of the constant it adapts the <a href="supported-product-free-monoids-glued-constants.html">free-word gluing construction</a>.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Integer stages of paired individuals with glued constants</h1></header><p><strong>Claim.</strong> For any admitted signature consisting of
+relational constants, there is a C action model of Logical Necessity in
+which a proposition is 5-necessary and fails to be two-hat necessary. In
+fact the pure reduct has the same theory at every object, so the failure
+is necessary. A signature with a single propositional constant already
+witnesses the nonimplication.</p>
+<p>The construction modifies Cian Dorr’s <a
+href="paired-individuals-two-object.html">paired-individuals two-object
+model</a>. It makes the stages of the construction interchangeable in
+the pure language. For the interpretation of the constant it adapts the
+<a href="supported-product-free-monoids-glued-constants.html">free-word
+gluing construction</a>.</p>
 <h2 id="stages-arrows-and-domains">Stages, arrows and domains</h2>
-<p>Let <span class="math inline">W=\omega_1\times\{0,1\}</span>, partitioned into pairs, and let <span class="math inline">V=W\sqcup\{\star\}</span>, whose additional point is a singleton block. At stage <span class="math inline">n\in\mathbb Z</span>, coordinate <span class="math inline">i\in\mathbb Z</span> has the individual set <span class="math inline">V</span> for <span class="math inline">i\le n</span> and <span class="math inline">W</span> for <span class="math inline">i&gt;n</span>. The full individual domain <span class="math inline">D_e(n)</span> is the disjoint union of these labelled coordinates. Take all arrows <span class="math inline">g:n\to m</span> given by coordinate-preserving functions that send members of any one block to members of a single block. Decorate each with any finite word <span class="math inline">w</span> on a countably infinite alphabet. Composition of <span class="math inline">(g,w)</span> followed by <span class="math inline">(h,v)</span> is <span class="math inline">(hg,vw)</span>. Identities have the empty word. There is an arrow between every two objects. Evaluate at the identity of 0.</p>
-<p>Induct on types. An entity <span class="math inline">F</span> of relational type <span class="math inline">\sigma_1\ldots\sigma_k t</span> at <span class="math inline">n</span> is a profile assigning to each arrow <span class="math inline">(g,w):n\to m</span> an arbitrary subset <span class="math inline">F_{g,w}</span> of <span class="math inline">D_{\sigma_1}(m)\times\cdots\times D_{\sigma_k}(m)</span>, subject to one condition. Some countable set <span class="math inline">S\subseteq D_e(n)</span> pins the profile: among arrows with common target and common word, individual maps agreeing on <span class="math inline">S</span> give identical extensions. At <span class="math inline">k=0</span> the extension is a truth value. Transport is precomposition, <span class="math inline">((g,w)\cdot F)_{h,v}=F_{hg,vw}</span>. The set <span class="math inline">g(S)</span> pins the transport. Arrows with equal target, word and restriction to <span class="math inline">S</span> transport the <em>whole</em> entity <span class="math inline">F</span> equally: compare the two composites with any common continuation. An individual is pinned by its singleton.</p>
-<p>These domains contain the denotations of all terms. For a lambda with parameters, its extension at <span class="math inline">(g,w)</span> is given by evaluating its body at <span class="math inline">m</span> on the argument tuple there and the transported parameters. The union of their pins pins this entire profile, since comparison of arrows on it transports all parameters equally. This is also the ordinary term-and-transport induction, including the quantifiers over the admitted domains at each object. Equality uses equality of entities; agreement at every continuation and tuple gives equality of relational profiles. This is a set-sized C action model under the standard pinned-profile semantics.</p>
+<p>Let <span class="math inline">W=\omega_1\times\{0,1\}</span>,
+partitioned into pairs, and let <span
+class="math inline">V=W\sqcup\{\star\}</span>, whose additional point is
+a singleton block. At stage <span class="math inline">n\in\mathbb
+Z</span>, coordinate <span class="math inline">i\in\mathbb Z</span> has
+the individual set <span class="math inline">V</span> for <span
+class="math inline">i\le n</span> and <span class="math inline">W</span>
+for <span class="math inline">i&gt;n</span>. The full individual domain
+<span class="math inline">D_e(n)</span> is the disjoint union of these
+labelled coordinates. Take all arrows <span class="math inline">g:n\to
+m</span> given by coordinate-preserving functions that send members of
+any one block to members of a single block. Decorate each with any
+finite word <span class="math inline">w</span> on a countably infinite
+alphabet. Composition of <span class="math inline">(g,w)</span> followed
+by <span class="math inline">(h,v)</span> is <span
+class="math inline">(hg,vw)</span>. Identities have the empty word.
+There is an arrow between every two objects. Evaluate at the identity of
+0.</p>
+<p>Induct on types. An entity <span class="math inline">F</span> of
+relational type <span class="math inline">\sigma_1\ldots\sigma_k
+t</span> at <span class="math inline">n</span> is a profile assigning to
+each arrow <span class="math inline">(g,w):n\to m</span> an arbitrary
+subset <span class="math inline">F_{g,w}</span> of <span
+class="math inline">D_{\sigma_1}(m)\times\cdots\times
+D_{\sigma_k}(m)</span>, subject to one condition. Some countable set
+<span class="math inline">S\subseteq D_e(n)</span> pins the profile:
+among arrows with common target and common word, individual maps
+agreeing on <span class="math inline">S</span> give identical
+extensions. At <span class="math inline">k=0</span> the extension is a
+truth value. Transport is precomposition, <span
+class="math inline">((g,w)\cdot F)_{h,v}=F_{hg,vw}</span>. The set <span
+class="math inline">g(S)</span> pins the transport. Arrows with equal
+target, word and restriction to <span class="math inline">S</span>
+transport the <em>whole</em> entity <span class="math inline">F</span>
+equally: compare the two composites with any common continuation. An
+individual is pinned by its singleton.</p>
+<p>These domains contain the denotations of all terms. For a lambda with
+parameters, its extension at <span class="math inline">(g,w)</span> is
+given by evaluating its body at <span class="math inline">m</span> on
+the argument tuple there and the transported parameters. The union of
+their pins pins this entire profile, since comparison of arrows on it
+transports all parameters equally. This is also the ordinary
+term-and-transport induction, including the quantifiers over the
+admitted domains at each object. Equality uses equality of entities;
+agreement at every continuation and tuple gives equality of relational
+profiles. This is a set-sized C action model under the standard
+pinned-profile semantics.</p>
 <h2 id="logical-necessity">Logical Necessity</h2>
-<p>Translation <span class="math inline">n\mapsto n+1</span>, <span class="math inline">i\mapsto i+1</span> relabels coordinates, individuals, arrows, pins and profiles. It induces an automorphism of the pure interpretation. Thus every pure sentence has the same truth value at all objects. In particular a pure formula with one proposition variable has a satisfying assignment anywhere exactly when it has one at 0.</p>
-<p>Enumerate the realizable pure formulas <span class="math inline">\varphi_j(x^t)</span> (including formulas where <span class="math inline">x</span> does not occur), choosing a witness <span class="math inline">p_j\in D_t(0)</span> for each. Use distinct alphabet letters <span class="math inline">j</span>. Interpret <span class="math inline">c</span> at the root by <span class="math inline">c_{g,wj}=(p_j)_{g,w}</span> whenever the final letter is <span class="math inline">j</span>. Give the remaining extensions the value false. The union of a countable pin for each <span class="math inline">p_j</span> is countable and pins <span class="math inline">c</span>. At the loop <span class="math inline">(1_0,j)</span>, its whole transported intension is <span class="math inline">p_j</span>. Hence for every such formula, if it is satisfiable at any accessible object then <span class="math inline">\Diamond\varphi(c)</span>. Conversely any truth of <span class="math inline">\varphi(c)</span> at an accessible object gives a witness there; the translation of objects gives a witness at 0. Thus the possible and converse witnessed possibility schemata hold. The empty-parameter case is pure homogeneity. These are all tuple cases in this signature. Equivalently, for each pure matrix <span class="math inline">P(x^t)</span>, <span class="math inline">\forall x\,P(x)</span> at 0 iff <span class="math inline">\Box P(c)</span> at 0, by negation.</p>
-<p>For a set-sized purely relational signature <span class="math inline">\Sigma</span>, take the alphabet of size <span class="math inline">\max(\aleph_0,|\Sigma|)</span>. In this fixed pure model choose one realizing tuple for each realizable pure matrix and ordered variable-type list. There are only countably many matrices and type lists. Give each matching tuple of distinct named constants for each such matrix its own letter. On an extension whose word ends in that letter, the extension for each participating constant is the extension of its chosen witness with that letter removed. Other extensions can be empty. Even if there are uncountably many letters, each fixed constant uses only countably many distinct witness entities, so it has a countable pin. The corresponding loop realizes the whole tuple simultaneously. This proves Logical Necessity for the full schema. This gluing uses the relational form of the constants. If global sections are used to present fixed constants, take the rooted unfolding whose objects are arrows <span class="math inline">k</span> from stage 0. Interpret each constant at <span class="math inline">k</span> by its transport along <span class="math inline">k</span>. The resulting section is coherent, and the future arrows and local typed evaluations over <span class="math inline">k</span> are precisely those of the original target of <span class="math inline">k</span>.</p>
-<h2 id="a-proposition-which-fails-two-hat-necessity">A proposition which fails two-hat necessity</h2>
-<p>Let <span class="math inline">P</span> at 0 hold on exactly the arrows ending at <span class="math inline">n&lt;1</span>, i.e. on the stages where coordinate 1 is <span class="math inline">W</span>. It is pinned by the empty set. Recall</p>
+<p>Translation <span class="math inline">n\mapsto n+1</span>, <span
+class="math inline">i\mapsto i+1</span> relabels coordinates,
+individuals, arrows, pins and profiles. It induces an automorphism of
+the pure interpretation. Thus every pure sentence has the same truth
+value at all objects. In particular a pure formula with one proposition
+variable has a satisfying assignment anywhere exactly when it has one at
+0.</p>
+<p>Enumerate the realizable pure formulas <span
+class="math inline">\varphi_j(x^t)</span> (including formulas where
+<span class="math inline">x</span> does not occur), choosing a witness
+<span class="math inline">p_j\in D_t(0)</span> for each. Use distinct
+alphabet letters <span class="math inline">j</span>. Interpret <span
+class="math inline">c</span> at the root by <span
+class="math inline">c_{g,wj}=(p_j)_{g,w}</span> whenever the final
+letter is <span class="math inline">j</span>. Give the remaining
+extensions the value false. The union of a countable pin for each <span
+class="math inline">p_j</span> is countable and pins <span
+class="math inline">c</span>. At the loop <span
+class="math inline">(1_0,j)</span>, its whole transported intension is
+<span class="math inline">p_j</span>. Hence for every such formula, if
+it is satisfiable at any accessible object then <span
+class="math inline">\Diamond\varphi(c)</span>. Conversely any truth of
+<span class="math inline">\varphi(c)</span> at an accessible object
+gives a witness there; the translation of objects gives a witness at 0.
+Thus the possible and converse witnessed possibility schemata hold. The
+empty-parameter case is pure homogeneity. These are all tuple cases in
+this signature. Equivalently, for each pure matrix <span
+class="math inline">P(x^t)</span>, <span class="math inline">\forall
+x\,P(x)</span> at 0 iff <span class="math inline">\Box P(c)</span> at 0,
+by negation.</p>
+<p>For a set-sized purely relational signature <span
+class="math inline">\Sigma</span>, take the alphabet of size <span
+class="math inline">\max(\aleph_0,|\Sigma|)</span>. In this fixed pure
+model choose one realizing tuple for each realizable pure matrix and
+ordered variable-type list. There are only countably many matrices and
+type lists. Give each matching tuple of distinct named constants for
+each such matrix its own letter. On an extension whose word ends in that
+letter, the extension for each participating constant is the extension
+of its chosen witness with that letter removed. Other extensions can be
+empty. Even if there are uncountably many letters, each fixed constant
+uses only countably many distinct witness entities, so it has a
+countable pin. The corresponding loop realizes the whole tuple
+simultaneously. This proves Logical Necessity for the full schema. This
+gluing uses the relational form of the constants. If global sections are
+used to present fixed constants, take the rooted unfolding whose objects
+are arrows <span class="math inline">k</span> from stage 0. Interpret
+each constant at <span class="math inline">k</span> by its transport
+along <span class="math inline">k</span>. The resulting section is
+coherent, and the future arrows and local typed evaluations over <span
+class="math inline">k</span> are precisely those of the original target
+of <span class="math inline">k</span>.</p>
+<h2 id="a-proposition-which-fails-two-hat-necessity">A proposition which
+fails two-hat necessity</h2>
+<p>Let <span class="math inline">P</span> at 0 hold on exactly the
+arrows ending at <span class="math inline">n&lt;1</span>, i.e. on the
+stages where coordinate 1 is <span class="math inline">W</span>. It is
+pinned by the empty set. Recall</p>
 <p><span class="math display">\hat{\hat\Box}P\quad\leftrightarrow\quad
 \exists q\,(q\land\Box(\Diamond_{\ne}q\to P)).</span></p>
-<p>At an arrow <span class="math inline">k</span>, the condition <span class="math inline">\Diamond_{\ne}q</span> says that for every currently true proposition <span class="math inline">r</span> at its target there are continuations <span class="math inline">v,x</span> such that <span class="math inline">q</span> holds at <span class="math inline">vk</span> and <span class="math inline">r</span> holds at <span class="math inline">xv</span>, the latter evaluated as a proposition of the target of <span class="math inline">k</span>. Indeed it is <span class="math inline">\forall r\,(r\to\Diamond(q\land\Diamond r))</span> there.</p>
-<p>Let <span class="math inline">u:0\to1</span> be the inclusion in coordinate 1 and identity in every other coordinate, with empty word. At <span class="math inline">u</span>, <span class="math inline">P</span> is false. Fix any <span class="math inline">q</span> true at 0 and any <span class="math inline">r</span> true at 1. Choose a countable pin <span class="math inline">T</span> for <span class="math inline">r</span>. In coordinate 1 choose a pair <span class="math inline">B</span> disjoint from <span class="math inline">T</span>. Let <span class="math inline">v:1\to0</span> be the identity on the old individuals and send the added singleton at coordinate 1 to one member of <span class="math inline">B</span>. Then <span class="math inline">vu=1_0</span>. Let <span class="math inline">x:0\to1</span> send both members of <span class="math inline">B</span> to the singleton and fix all other old individuals. All other coordinates and words in <span class="math inline">v,x</span> are identities. The loop <span class="math inline">xv</span> fixes <span class="math inline">T</span> and has empty word, so <span class="math inline">r</span> is true there. Hence at <span class="math inline">u</span> we have <span class="math inline">\Diamond_{\ne}q</span>. This same <span class="math inline">u</span> defeats each possible true <span class="math inline">q</span>, proving <span class="math inline">\neg\hat{\hat\Box}P</span>.</p>
-<h2 id="the-same-proposition-is-5-necessary">The same proposition is 5-necessary</h2>
-<p>Define a root property <span class="math inline">Y</span> of propositions. On an arrow ending at <span class="math inline">n&lt;1</span> its extension contains every proposition. On an arrow ending at <span class="math inline">n\ge1</span> its extension contains exactly the propositions at <span class="math inline">n</span> admitting a countable pin that omits the singleton of coordinate 1. These extensions depend only on the target, so the empty set pins <span class="math inline">Y</span>. Moreover <span class="math inline">\big(\forall z\,Yz\big)=P</span> as proposition entities. For <span class="math inline">n\ge1</span>, the local proposition consisting of endomorphisms at <span class="math inline">n</span> that fix that singleton has a singleton pin and has no pin omitting it. Indeed the identity and the endomorphism moving just that singleton to one old individual agree on every set omitting it and have the same word and target.</p>
-<p>For each current proposition <span class="math inline">z</span> choose a countable pin <span class="math inline">S</span>. Add the partners of all members of <span class="math inline">S</span> in coordinate 1 to obtain a countable <span class="math inline">N</span>. Let <span class="math inline">q</span> consist of the endomorphisms of 0 with empty word fixing <span class="math inline">N</span> pointwise. This proposition is true and pinned by <span class="math inline">N</span>. If <span class="math inline">\Diamond_{\ne}q</span> at some <span class="math inline">k</span>, then <span class="math inline">\Diamond q</span> there, so some return <span class="math inline">v</span> has <span class="math inline">vk</span> fixing <span class="math inline">N</span>. In particular <span class="math inline">k</span> is injective on <span class="math inline">N</span>. Whenever the target contains the coordinate-1 singleton, no coordinate-1 member of <span class="math inline">S</span> can have been sent to it: its distinct partner was also in <span class="math inline">N</span>, and a block-respecting map hitting a singleton block must identify them. Consequently <span class="math inline">k(S)</span> is a pin for <span class="math inline">k\cdot z</span> omitting the specified singleton. Thus <span class="math inline">Yz</span> holds on every <span class="math inline">k</span> satisfying <span class="math inline">\Diamond_{\ne}q</span>. It follows that each current <span class="math inline">z</span> satisfies <span class="math inline">\hat{\hat\Box}(Yz)</span> and hence <span class="math inline">\Box_5(Yz)</span>.</p>
-<p>The Barcan formula for <span class="math inline">\Box_5</span> at type <span class="math inline">t</span> now gives <span class="math inline">\Box_5\forall z\,Yz</span>, which is <span class="math inline">\Box_5 P</span>. This uses a theorem of C for the particular operator <span class="math inline">\Box_5</span> (Appendix D and <code>Classicism.box5_barcan</code>); ordinary BF plays no role. The witnessed failure is a pure existential sentence. Translation therefore gives a failure of the implication at every accessible object.</p>
-<h2 id="two-hat-necessity-also-differs-from-distinctness-preserving-necessity">Two-hat necessity also differs from distinctness-preserving necessity</h2>
-<p>Let <span class="math inline">T</span> say that coordinate 0 has a singleton, so that its target is a stage <span class="math inline">n\ge0</span>. Write <span class="math inline">a</span> for this singleton at 0. Let <span class="math inline">q</span> consist of the endomorphisms of 0 with empty word that fix <span class="math inline">a</span>. For any arrow <span class="math inline">k:0\to m</span> with <span class="math inline">m&lt;0</span>, the image <span class="math inline">b=k(a)</span> belongs to a doublet with mate <span class="math inline">b&#39;</span>. Use the true proposition <span class="math inline">r</span> at <span class="math inline">m</span> requiring an endomorphism to fix both <span class="math inline">b,b&#39;</span>. Any <span class="math inline">v</span> with <span class="math inline">vk\in q</span> sends <span class="math inline">b</span> to <span class="math inline">a</span>, so <span class="math inline">v</span> sends both <span class="math inline">b,b&#39;</span> to <span class="math inline">a</span>. No subsequent <span class="math inline">x</span> can then have <span class="math inline">xv\in r</span>. This defeats <span class="math inline">\Diamond_{\ne}q</span> at <span class="math inline">k</span>; hence <span class="math inline">q</span> witnesses <span class="math inline">\hat{\hat\Box}T</span> at 0.</p>
-<p>For any true <span class="math inline">r</span> at 0, choose a countable pin <span class="math inline">S</span>. Take a pair in coordinate 0 outside <span class="math inline">S</span>. Define <span class="math inline">k:0\to-1</span> to send <span class="math inline">a</span> to one member of that pair and fix the ordinary individuals. Return <span class="math inline">v:-1\to0</span> by collapsing this pair onto <span class="math inline">a</span> and fixing all other ordinary individuals. Use identities in every other coordinate and empty words. Then <span class="math inline">vk</span> fixes <span class="math inline">S</span> and <span class="math inline">a</span>, so <span class="math inline">\Diamond r</span> at <span class="math inline">k</span>, but <span class="math inline">T</span> is false there. No true <span class="math inline">r</span> witnesses <span class="math inline">\Box_{\ne}T</span>. The two strict separations hold at every stage by translation.</p>
+<p>At an arrow <span class="math inline">k</span>, the condition <span
+class="math inline">\Diamond_{\ne}q</span> says that for every currently
+true proposition <span class="math inline">r</span> at its target there
+are continuations <span class="math inline">v,x</span> such that <span
+class="math inline">q</span> holds at <span
+class="math inline">vk</span> and <span class="math inline">r</span>
+holds at <span class="math inline">xv</span>, the latter evaluated as a
+proposition of the target of <span class="math inline">k</span>. Indeed
+it is <span class="math inline">\forall r\,(r\to\Diamond(q\land\Diamond
+r))</span> there.</p>
+<p>Let <span class="math inline">u:0\to1</span> be the inclusion in
+coordinate 1 and identity in every other coordinate, with empty word. At
+<span class="math inline">u</span>, <span class="math inline">P</span>
+is false. Fix any <span class="math inline">q</span> true at 0 and any
+<span class="math inline">r</span> true at 1. Choose a countable pin
+<span class="math inline">T</span> for <span
+class="math inline">r</span>. In coordinate 1 choose a pair <span
+class="math inline">B</span> disjoint from <span
+class="math inline">T</span>. Let <span
+class="math inline">v:1\to0</span> be the identity on the old
+individuals and send the added singleton at coordinate 1 to one member
+of <span class="math inline">B</span>. Then <span
+class="math inline">vu=1_0</span>. Let <span
+class="math inline">x:0\to1</span> send both members of <span
+class="math inline">B</span> to the singleton and fix all other old
+individuals. All other coordinates and words in <span
+class="math inline">v,x</span> are identities. The loop <span
+class="math inline">xv</span> fixes <span class="math inline">T</span>
+and has empty word, so <span class="math inline">r</span> is true there.
+Hence at <span class="math inline">u</span> we have <span
+class="math inline">\Diamond_{\ne}q</span>. This same <span
+class="math inline">u</span> defeats each possible true <span
+class="math inline">q</span>, proving <span
+class="math inline">\neg\hat{\hat\Box}P</span>.</p>
+<h2 id="the-same-proposition-is-5-necessary">The same proposition is
+5-necessary</h2>
+<p>Define a root property <span class="math inline">Y</span> of
+propositions. On an arrow ending at <span
+class="math inline">n&lt;1</span> its extension contains every
+proposition. On an arrow ending at <span
+class="math inline">n\ge1</span> its extension contains exactly the
+propositions at <span class="math inline">n</span> admitting a countable
+pin that omits the singleton of coordinate 1. These extensions depend
+only on the target, so the empty set pins <span
+class="math inline">Y</span>. Moreover <span
+class="math inline">\big(\forall z\,Yz\big)=P</span> as proposition
+entities. For <span class="math inline">n\ge1</span>, the local
+proposition consisting of endomorphisms at <span
+class="math inline">n</span> that fix that singleton has a singleton pin
+and has no pin omitting it. Indeed the identity and the endomorphism
+moving just that singleton to one old individual agree on every set
+omitting it and have the same word and target.</p>
+<p>For each current proposition <span class="math inline">z</span>
+choose a countable pin <span class="math inline">S</span>. Add the
+partners of all members of <span class="math inline">S</span> in
+coordinate 1 to obtain a countable <span class="math inline">N</span>.
+Let <span class="math inline">q</span> consist of the endomorphisms of 0
+with empty word fixing <span class="math inline">N</span> pointwise.
+This proposition is true and pinned by <span
+class="math inline">N</span>. If <span
+class="math inline">\Diamond_{\ne}q</span> at some <span
+class="math inline">k</span>, then <span class="math inline">\Diamond
+q</span> there, so some return <span class="math inline">v</span> has
+<span class="math inline">vk</span> fixing <span
+class="math inline">N</span>. In particular <span
+class="math inline">k</span> is injective on <span
+class="math inline">N</span>. Whenever the target contains the
+coordinate-1 singleton, no coordinate-1 member of <span
+class="math inline">S</span> can have been sent to it: its distinct
+partner was also in <span class="math inline">N</span>, and a
+block-respecting map hitting a singleton block must identify them.
+Consequently <span class="math inline">k(S)</span> is a pin for <span
+class="math inline">k\cdot z</span> omitting the specified singleton.
+Thus <span class="math inline">Yz</span> holds on every <span
+class="math inline">k</span> satisfying <span
+class="math inline">\Diamond_{\ne}q</span>. It follows that each current
+<span class="math inline">z</span> satisfies <span
+class="math inline">\hat{\hat\Box}(Yz)</span> and hence <span
+class="math inline">\Box_5(Yz)</span>.</p>
+<p>The Barcan formula for <span class="math inline">\Box_5</span> at
+type <span class="math inline">t</span> now gives <span
+class="math inline">\Box_5\forall z\,Yz</span>, which is <span
+class="math inline">\Box_5 P</span>. This uses a theorem of C for the
+particular operator <span class="math inline">\Box_5</span> (Appendix D
+and <code>Classicism.box5_barcan</code>); ordinary BF plays no role. The
+witnessed failure is a pure existential sentence. Translation therefore
+gives a failure of the implication at every accessible object.</p>
+<h2
+id="two-hat-necessity-also-differs-from-distinctness-preserving-necessity">Two-hat
+necessity also differs from distinctness-preserving necessity</h2>
+<p>Let <span class="math inline">T</span> say that coordinate 0 has a
+singleton, so that its target is a stage <span
+class="math inline">n\ge0</span>. Write <span
+class="math inline">a</span> for this singleton at 0. Let <span
+class="math inline">q</span> consist of the endomorphisms of 0 with
+empty word that fix <span class="math inline">a</span>. For any arrow
+<span class="math inline">k:0\to m</span> with <span
+class="math inline">m&lt;0</span>, the image <span
+class="math inline">b=k(a)</span> belongs to a doublet with mate <span
+class="math inline">b&#39;</span>. Use the true proposition <span
+class="math inline">r</span> at <span class="math inline">m</span>
+requiring an endomorphism to fix both <span
+class="math inline">b,b&#39;</span>. Any <span
+class="math inline">v</span> with <span class="math inline">vk\in
+q</span> sends <span class="math inline">b</span> to <span
+class="math inline">a</span>, so <span class="math inline">v</span>
+sends both <span class="math inline">b,b&#39;</span> to <span
+class="math inline">a</span>. No subsequent <span
+class="math inline">x</span> can then have <span
+class="math inline">xv\in r</span>. This defeats <span
+class="math inline">\Diamond_{\ne}q</span> at <span
+class="math inline">k</span>; hence <span class="math inline">q</span>
+witnesses <span class="math inline">\hat{\hat\Box}T</span> at 0.</p>
+<p>For any true <span class="math inline">r</span> at 0, choose a
+countable pin <span class="math inline">S</span>. Take a pair in
+coordinate 0 outside <span class="math inline">S</span>. Define <span
+class="math inline">k:0\to-1</span> to send <span
+class="math inline">a</span> to one member of that pair and fix the
+ordinary individuals. Return <span class="math inline">v:-1\to0</span>
+by collapsing this pair onto <span class="math inline">a</span> and
+fixing all other ordinary individuals. Use identities in every other
+coordinate and empty words. Then <span class="math inline">vk</span>
+fixes <span class="math inline">S</span> and <span
+class="math inline">a</span>, so <span class="math inline">\Diamond
+r</span> at <span class="math inline">k</span>, but <span
+class="math inline">T</span> is false there. No true <span
+class="math inline">r</span> witnesses <span
+class="math inline">\Box_{\ne}T</span>. The two strict separations hold
+at every stage by translation.</p>
 <h2 id="further-properties">Further properties</h2>
-<p>Every subset of the local tuple domain is the actual extension of a relation. One can take that same extension on all arrows ending at its stage and the empty extension elsewhere. In particular, choose external well-orders on the argument domains of each type at each stage. The relation assigning the chosen well-order to every arrow’s target has empty pin and is necessarily a well-order. This gives Modal Well-Ordering and its usual choice consequences.</p>
-<p>Countable Boolean Completeness holds at every stage and counting type. The current numbers consist of standard numeral denotations: their set is an available current inductive extension, and each standard numeral is in every inductive extension. Thus an internally countable family of relations has at most countably many current members. Their pointwise union over all arrows and tuples is a relation pinned by the countable union of their pins, and is their least upper bound in the native order. Individuals are uncountable at every stage, so no current number counts all individuals. The Axiom of Infinity at <span class="math inline">e</span> holds necessarily.</p>
-<p>The proposition algebra is atomless at every stage. For a nonzero proposition, choose an arrow <span class="math inline">h</span> where it holds and a source pair disjoint from its pin. In that pair choose <span class="math inline">b</span>. Keeping the target and word fixed, vary the function on the pair so that <span class="math inline">b</span> has a different image. Both arrows lie in the given proposition. Intersecting it with the proposition that the target is that of <span class="math inline">h</span> and that <span class="math inline">b</span> maps to <span class="math inline">h(b)</span> gives a nonzero proper part.</p>
-<p>Full Boolean Completeness at <span class="math inline">t</span> fails. In one source coordinate fix <span class="math inline">d</span> and choose uncountably many distinct pairs, disjoint from <span class="math inline">d</span> and its mate, with representatives <span class="math inline">a_j</span>. Choose distinct old target values <span class="math inline">c_j</span> and a value <span class="math inline">b</span> in that same coordinate. Let <span class="math inline">p_j</span> hold on just the empty-word root endomorphisms sending <span class="math inline">d</span> to <span class="math inline">c_j</span> and <span class="math inline">a_j</span> to <span class="math inline">b</span>. These propositions form an admitted current family. Suppose its join <span class="math inline">L</span> had countable pin <span class="math inline">S</span>. Choose <span class="math inline">j</span> whose <span class="math inline">a_j</span>-pair misses <span class="math inline">S</span>. There are two empty-word root endomorphisms agreeing on <span class="math inline">S</span>, both sending <span class="math inline">d</span> to <span class="math inline">c_j</span>, one sending <span class="math inline">a_j</span> to <span class="math inline">b</span> and the other elsewhere. The first lies in <span class="math inline">p_j</span>, hence in <span class="math inline">L</span>. The cylinder of root endomorphisms sending <span class="math inline">d</span> to <span class="math inline">c_j</span> and <span class="math inline">a_j</span> elsewhere is disjoint from every <span class="math inline">p_i</span>, so its complement is an upper bound of the family. The second endomorphism must therefore be outside <span class="math inline">L</span>, contradicting its pin. Translation repeats the failure everywhere.</p>
-<p>The ordinary Barcan formula holds necessarily at every type. Fix an arrow <span class="math inline">(h,w):A\to B</span>, a tester <span class="math inline">F</span> at <span class="math inline">A</span> with countable pin <span class="math inline">S</span>, and a target argument <span class="math inline">b</span>. For a relational argument let <span class="math inline">T</span> be a countable pin for <span class="math inline">b</span>. Modify <span class="math inline">h</span> off all source blocks meeting <span class="math inline">S</span> to a block-respecting <span class="math inline">j</span> whose image contains <span class="math inline">T</span>. For each member of <span class="math inline">T</span> one may collapse a fresh source pair in its coordinate onto that point. Choose a countable <span class="math inline">T&#39;\subseteq D_e(A)</span> mapping onto <span class="math inline">T</span>. Define a source argument <span class="math inline">y</span> with pin <span class="math inline">T&#39;</span> as follows. On an arrow <span class="math inline">(l,u):A\to C</span>, if some <span class="math inline">(k,v):B\to C</span> has <span class="math inline">u=vw</span> and <span class="math inline">l|_{T&#39;}=(kj)|_{T&#39;}</span>, give <span class="math inline">y</span> the extension <span class="math inline">b_{k,v}</span>; otherwise give it an empty extension. Two such presentations have equal <span class="math inline">v</span> by right cancellation of words, and their <span class="math inline">k</span> agree on <span class="math inline">T</span>, so the extension is well defined. Then <span class="math inline">(j,w)\cdot y=b</span>. For an individual argument send a fresh source member directly to <span class="math inline">b</span>. Since <span class="math inline">j</span> and <span class="math inline">h</span> agree on <span class="math inline">S</span> and have the same word and target, they give the same extension of <span class="math inline">F</span>. If <span class="math inline">F</span> necessarily holds of every current argument, use <span class="math inline">y</span> to show its extension at <span class="math inline">(h,w)</span> contains <span class="math inline">b</span>. This is the ordinary Barcan implication at every stage.</p>
+<p>Every subset of the local tuple domain is the actual extension of a
+relation. One can take that same extension on all arrows ending at its
+stage and the empty extension elsewhere. In particular, choose external
+well-orders on the argument domains of each type at each stage. The
+relation assigning the chosen well-order to every arrow’s target has
+empty pin and is necessarily a well-order. This gives Modal
+Well-Ordering and its usual choice consequences.</p>
+<p>Countable Boolean Completeness holds at every stage and counting
+type. The current numbers consist of standard numeral denotations: their
+set is an available current inductive extension, and each standard
+numeral is in every inductive extension. Thus an internally countable
+family of relations has at most countably many current members. Their
+pointwise union over all arrows and tuples is a relation pinned by the
+countable union of their pins, and is their least upper bound in the
+native order. Individuals are uncountable at every stage, so no current
+number counts all individuals. The Axiom of Infinity at <span
+class="math inline">e</span> holds necessarily.</p>
+<p>The proposition algebra is atomless at every stage. For a nonzero
+proposition, choose an arrow <span class="math inline">h</span> where it
+holds and a source pair disjoint from its pin. In that pair choose <span
+class="math inline">b</span>. Keeping the target and word fixed, vary
+the function on the pair so that <span class="math inline">b</span> has
+a different image. Both arrows lie in the given proposition.
+Intersecting it with the proposition that the target is that of <span
+class="math inline">h</span> and that <span class="math inline">b</span>
+maps to <span class="math inline">h(b)</span> gives a nonzero proper
+part.</p>
+<p>Full Boolean Completeness at <span class="math inline">t</span>
+fails. In one source coordinate fix <span class="math inline">d</span>
+and choose uncountably many distinct pairs, disjoint from <span
+class="math inline">d</span> and its mate, with representatives <span
+class="math inline">a_j</span>. Choose distinct old target values <span
+class="math inline">c_j</span> and a value <span
+class="math inline">b</span> in that same coordinate. Let <span
+class="math inline">p_j</span> hold on just the empty-word root
+endomorphisms sending <span class="math inline">d</span> to <span
+class="math inline">c_j</span> and <span class="math inline">a_j</span>
+to <span class="math inline">b</span>. These propositions form an
+admitted current family. Suppose its join <span
+class="math inline">L</span> had countable pin <span
+class="math inline">S</span>. Choose <span class="math inline">j</span>
+whose <span class="math inline">a_j</span>-pair misses <span
+class="math inline">S</span>. There are two empty-word root
+endomorphisms agreeing on <span class="math inline">S</span>, both
+sending <span class="math inline">d</span> to <span
+class="math inline">c_j</span>, one sending <span
+class="math inline">a_j</span> to <span class="math inline">b</span> and
+the other elsewhere. The first lies in <span
+class="math inline">p_j</span>, hence in <span
+class="math inline">L</span>. The cylinder of root endomorphisms sending
+<span class="math inline">d</span> to <span
+class="math inline">c_j</span> and <span class="math inline">a_j</span>
+elsewhere is disjoint from every <span class="math inline">p_i</span>,
+so its complement is an upper bound of the family. The second
+endomorphism must therefore be outside <span
+class="math inline">L</span>, contradicting its pin. Translation repeats
+the failure everywhere.</p>
+<p>The ordinary Barcan formula holds necessarily at every type. Fix an
+arrow <span class="math inline">(h,w):A\to B</span>, a tester <span
+class="math inline">F</span> at <span class="math inline">A</span> with
+countable pin <span class="math inline">S</span>, and a target argument
+<span class="math inline">b</span>. For a relational argument let <span
+class="math inline">T</span> be a countable pin for <span
+class="math inline">b</span>. Modify <span class="math inline">h</span>
+off all source blocks meeting <span class="math inline">S</span> to a
+block-respecting <span class="math inline">j</span> whose image contains
+<span class="math inline">T</span>. For each member of <span
+class="math inline">T</span> one may collapse a fresh source pair in its
+coordinate onto that point. Choose a countable <span
+class="math inline">T&#39;\subseteq D_e(A)</span> mapping onto <span
+class="math inline">T</span>. Define a source argument <span
+class="math inline">y</span> with pin <span
+class="math inline">T&#39;</span> as follows. On an arrow <span
+class="math inline">(l,u):A\to C</span>, if some <span
+class="math inline">(k,v):B\to C</span> has <span
+class="math inline">u=vw</span> and <span
+class="math inline">l|_{T&#39;}=(kj)|_{T&#39;}</span>, give <span
+class="math inline">y</span> the extension <span
+class="math inline">b_{k,v}</span>; otherwise give it an empty
+extension. Two such presentations have equal <span
+class="math inline">v</span> by right cancellation of words, and their
+<span class="math inline">k</span> agree on <span
+class="math inline">T</span>, so the extension is well defined. Then
+<span class="math inline">(j,w)\cdot y=b</span>. For an individual
+argument send a fresh source member directly to <span
+class="math inline">b</span>. Since <span class="math inline">j</span>
+and <span class="math inline">h</span> agree on <span
+class="math inline">S</span> and have the same word and target, they
+give the same extension of <span class="math inline">F</span>. If <span
+class="math inline">F</span> necessarily holds of every current
+argument, use <span class="math inline">y</span> to show its extension
+at <span class="math inline">(h,w)</span> contains <span
+class="math inline">b</span>. This is the ordinary Barcan implication at
+every stage.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — §3.5, pp. 58–61; Appendix D, pp. 73–76</li>
-<li><strong>Background: The Bounds of Possibility.</strong> Dorr, Cian, John Hawthorne, and Juhani Yli-Vakkuri (2021). The Bounds of Possibility. Oxford University Press. Appendix D, Narrower Modalities in Higher-Order S4, pp. 400–409; locators follow the OUP corrected proof dated 9 May 2024. Its background logic HS4 (a primitive S4 operator over higher-order logic) is read into C by interpreting the primitive box as <span class="math inline">\lambda p\, .\,p=\top</span>, under which every theorem of HS4 is a theorem of C. — Appendix D, pp. 400–409. The hat operation, 5-necessity, and its Barcan formula.</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. — §3.5,
+pp. 58–61; Appendix D, pp. 73–76</li>
+<li><strong>Background: The Bounds of Possibility.</strong> Dorr, Cian,
+John Hawthorne, and Juhani Yli-Vakkuri (2021). The Bounds of
+Possibility. Oxford University Press. Appendix D, Narrower Modalities in
+Higher-Order S4, pp. 400–409; locators follow the OUP corrected proof
+dated 9 May 2024. Its background logic HS4 (a primitive S4 operator over
+higher-order logic) is read into C by interpreting the primitive box as
+<span class="math inline">\lambda p\, .\,p=\top</span>, under which
+every theorem of HS4 is a theorem of C. — Appendix D, pp. 400–409. The
+hat operation, 5-necessity, and its Barcan formula.</li>
 </ul>
 </body></html>

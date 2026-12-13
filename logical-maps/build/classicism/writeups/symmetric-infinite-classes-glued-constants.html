@@ -326,35 +326,252 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Logical Necessity with no transversal of coextension</h1></header><p>For each admissible set-sized signature, Logical Necessity can hold at a point where Transversal fails at type <span class="math inline">e</span>. The same model satisfies necessary Boolean Completeness, ordinary BF, Tame Rigidity and both rigid power principles at every relational type. Transversal here asks for a property containing exactly one representative of every actual coextension class of individual properties.</p>
-<p>The construction combines Dorr’s proposal of symmetric models over rich individual structures, as implemented in the map’s <a href="symmetric-infinite-classes.html">symmetric infinite classes model</a>, with the <a href="symmetric-surjection-products.html">word-coordinate gluing construction</a>. The argument below replaces the finite model’s least-pinning-set step by a two-pin argument that works for infinite pinning sets.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Logical Necessity with no transversal of coextension</h1></header><p>For each admissible set-sized signature, Logical Necessity can hold
+at a point where Transversal fails at type <span
+class="math inline">e</span>. The same model satisfies necessary Boolean
+Completeness, ordinary BF, Tame Rigidity and both rigid power principles
+at every relational type. Transversal here asks for a property
+containing exactly one representative of every actual coextension class
+of individual properties.</p>
+<p>The construction combines Dorr’s proposal of symmetric models over
+rich individual structures, as implemented in the map’s <a
+href="symmetric-infinite-classes.html">symmetric infinite classes
+model</a>, with the <a
+href="symmetric-surjection-products.html">word-coordinate gluing
+construction</a>. The argument below replaces the finite model’s
+least-pinning-set step by a two-pin argument that works for infinite
+pinning sets.</p>
 <h2 id="action-model">Action model</h2>
-<p>Fix an infinite cardinal <span class="math inline">\kappa\ge|\Sigma|</span>. Individuals form a set <span class="math inline">A</span> partitioned into <span class="math inline">\kappa^+</span> classes, each of size <span class="math inline">\kappa^+</span>. Write <span class="math inline">a\sim b</span> for membership in the same class. Let <span class="math inline">G=\operatorname{Aut}(A,\sim)</span>. There is one object with arrows <span class="math inline">(w,s)</span>, where <span class="math inline">w</span> is a word in a free monoid on <span class="math inline">\kappa</span> letters and <span class="math inline">s:A\to A</span> is any surjection. Composition is <span class="math inline">(v,t)(w,s)=(vw,ts)</span>. Individuals transport by <span class="math inline">s</span>.</p>
-<p>At a relational type <span class="math inline">\tau</span>, an entity <span class="math inline">X</span> assigns a set of admitted argument tuples <span class="math inline">X_{(w,s)}</span> to every arrow. It must satisfy two conditions.</p>
+<p>Fix an infinite cardinal <span
+class="math inline">\kappa\ge|\Sigma|</span>. Individuals form a set
+<span class="math inline">A</span> partitioned into <span
+class="math inline">\kappa^+</span> classes, each of size <span
+class="math inline">\kappa^+</span>. Write <span
+class="math inline">a\sim b</span> for membership in the same class. Let
+<span class="math inline">G=\operatorname{Aut}(A,\sim)</span>. There is
+one object with arrows <span class="math inline">(w,s)</span>, where
+<span class="math inline">w</span> is a word in a free monoid on <span
+class="math inline">\kappa</span> letters and <span
+class="math inline">s:A\to A</span> is any surjection. Composition is
+<span class="math inline">(v,t)(w,s)=(vw,ts)</span>. Individuals
+transport by <span class="math inline">s</span>.</p>
+<p>At a relational type <span class="math inline">\tau</span>, an entity
+<span class="math inline">X</span> assigns a set of admitted argument
+tuples <span class="math inline">X_{(w,s)}</span> to every arrow. It
+must satisfy two conditions.</p>
 <ul>
-<li>Some <span class="math inline">P\subseteq A</span>, <span class="math inline">|P|\le\kappa</span>, pins <span class="math inline">X</span>: for fixed <span class="math inline">w</span> the extension depends only on <span class="math inline">s|_P</span>. The same <span class="math inline">P</span> works for every word.</li>
-<li><span class="math inline">X_{(w,gs)}=g[X_{(w,s)}]</span> for <span class="math inline">g\in G</span>, with the componentwise action on argument tuples. Here <span class="math inline">g</span> denotes transport by <span class="math inline">(\varepsilon,g)</span>.</li>
+<li>Some <span class="math inline">P\subseteq A</span>, <span
+class="math inline">|P|\le\kappa</span>, pins <span
+class="math inline">X</span>: for fixed <span
+class="math inline">w</span> the extension depends only on <span
+class="math inline">s|_P</span>. The same <span
+class="math inline">P</span> works for every word.</li>
+<li><span class="math inline">X_{(w,gs)}=g[X_{(w,s)}]</span> for <span
+class="math inline">g\in G</span>, with the componentwise action on
+argument tuples. Here <span class="math inline">g</span> denotes
+transport by <span class="math inline">(\varepsilon,g)</span>.</li>
 </ul>
-<p>Transport of a relation is <span class="math inline">(hX)_k=X_{kh}</span>. If <span class="math inline">P</span> pins <span class="math inline">X</span> then <span class="math inline">s[P]</span> pins <span class="math inline">(w,s)X</span>. Agreement of two arrows of the same word on <span class="math inline">P</span> gives equality of the whole transported entities, by composing on the left. Transport preserves the symmetry condition. At the identity point each <span class="math inline">g\in G</span> acts as an automorphism: it takes the current membership of tuples in <span class="math inline">X</span> to current membership of their images in <span class="math inline">gX</span>. Such a bijection respects equality and quantification, and evaluation along an arrow uses the transported parameters. The lambda profile with finitely many parameters is therefore symmetric and pinned by the union of their pins. This is the term-closure argument of the <a href="symmetric-surjection-products.html">word-coordinate model</a>, §1. A pure sentence has constant truth throughout this one-object model.</p>
+<p>Transport of a relation is <span
+class="math inline">(hX)_k=X_{kh}</span>. If <span
+class="math inline">P</span> pins <span class="math inline">X</span>
+then <span class="math inline">s[P]</span> pins <span
+class="math inline">(w,s)X</span>. Agreement of two arrows of the same
+word on <span class="math inline">P</span> gives equality of the whole
+transported entities, by composing on the left. Transport preserves the
+symmetry condition. At the identity point each <span
+class="math inline">g\in G</span> acts as an automorphism: it takes the
+current membership of tuples in <span class="math inline">X</span> to
+current membership of their images in <span
+class="math inline">gX</span>. Such a bijection respects equality and
+quantification, and evaluation along an arrow uses the transported
+parameters. The lambda profile with finitely many parameters is
+therefore symmetric and pinned by the union of their pins. This is the
+term-closure argument of the <a
+href="symmetric-surjection-products.html">word-coordinate model</a>, §1.
+A pure sentence has constant truth throughout this one-object model.</p>
 <h2 id="gluing-the-signature">Gluing the signature</h2>
-<p>Every arrow transports onto every type. For an individual this is the definition. For a relation <span class="math inline">X</span> pinned by <span class="math inline">P</span> and a surjection <span class="math inline">s</span>, choose distinct preimages of <span class="math inline">P</span> and extend the resulting injection <span class="math inline">p\mapsto s^{-1}(p)_{\rm chosen}</span> to a permutation <span class="math inline">u</span> of <span class="math inline">A</span>. Then <span class="math inline">su</span> fixes <span class="math inline">P</span> pointwise, so <span class="math inline">(\varepsilon,s)((\varepsilon,u)X)=X</span>. Transport by <span class="math inline">u</span> is admissible for every permutation of <span class="math inline">A</span>, even one which fails to preserve the classes: all surjections are arrows, and the preceding term-closure argument distinguishes those arrows from the symmetry group <span class="math inline">G</span>. Along a word <span class="math inline">w</span> lift <span class="math inline">X</span> by placing its extension at <span class="math inline">(v,t)</span> into the extension at <span class="math inline">(vw,t)</span>, with empty extensions off that suffix. Right cancellation makes this well-defined. The lift has the original pin and symmetry. In particular ordinary BF holds at every type at every point.</p>
-<p>There are at most <span class="math inline">\kappa</span> signature sentences. For each one realized under some assignment of its constants, choose such an assignment and a separate letter <span class="math inline">j</span>. Initially assign distinct individuals to the individual names. Choose a surjection <span class="math inline">s_j</span> taking these individuals to their chosen values for the given sentence; at most <span class="math inline">\kappa</span> prescriptions leave <span class="math inline">\kappa^+</span> points free. For each relational name <span class="math inline">c</span>, lift the chosen value to <span class="math inline">B_{j,c}</span> along <span class="math inline">(\varepsilon,s_j)</span>. In the designated interpretation put the extension of <span class="math inline">c</span> at <span class="math inline">(vj,t)</span> equal to the extension at <span class="math inline">(v,t)</span> of <span class="math inline">B_{j,c}</span> and use empty extensions elsewhere. The union of the pins for <span class="math inline">B_{j,c}</span> has size at most <span class="math inline">\kappa</span>, and each profile is symmetric. Transport along <span class="math inline">(j,s_j)</span> simultaneously realizes the chosen assignment on the sentence’s constants. Conversely, truth at any arrow gives truth under the transported assignment at the single object. This gives the dual Logical Necessity schema for each pure matrix and each list of distinct matching constants. For a global interpretation use the rooted unfolding with each history carrying the transport of the designated constants.</p>
-<h2 id="two-pins-suffice-to-refute-transversal">Two pins suffice to refute Transversal</h2>
-<p>If <span class="math inline">P_1,P_2</span> both pin a profile <span class="math inline">Y</span>, then <span class="math inline">P_1\cap P_2</span> pins it. Indeed, given <span class="math inline">s,t</span> agreeing on their intersection, combine <span class="math inline">s|_{P_1}</span> with <span class="math inline">t|_{P_2}</span>. The prescriptions agree and their entire domain has size at most <span class="math inline">\kappa</span>, so they extend to a surjection <span class="math inline">u:A\to A</span>. At every fixed word <span class="math inline">Y_{(w,s)}=Y_{(w,u)}=Y_{(w,t)}</span>.</p>
-<p>Suppose that <span class="math inline">F</span> selects exactly one individual property from each current coextension class, and let <span class="math inline">P</span> pin <span class="math inline">F</span>. Take a class <span class="math inline">C</span> disjoint from <span class="math inline">P</span> and <span class="math inline">a\in C</span>. The profile <span class="math inline">X_a(w,s)=[s(a)]_\sim</span> is symmetric, pinned by <span class="math inline">\{a\}</span>, and has actual extension <span class="math inline">C</span>. Let <span class="math inline">Y</span> be the unique <span class="math inline">F</span>-selected representative with this extension, and choose a pin <span class="math inline">T</span> for <span class="math inline">Y</span>. Write <span class="math inline">H</span> for the subgroup fixing <span class="math inline">P</span> pointwise and <span class="math inline">C</span> as a set.</p>
-<p>For <span class="math inline">g\in H</span>, pinning gives <span class="math inline">gF=F</span> and symmetry takes the current membership of <span class="math inline">Y</span> to that of <span class="math inline">gY</span>. The actual extension of <span class="math inline">gY</span> is <span class="math inline">gC=C</span>, so uniqueness gives <span class="math inline">gY=Y</span> as entire entities. Choose <span class="math inline">g\in H</span> moving every element of <span class="math inline">T\setminus P</span> outside <span class="math inline">T\cup P</span>. This is possible by transposing those elements with fresh individuals in their own classes; each class has size <span class="math inline">\kappa^+</span>, and the forbidden set has size at most <span class="math inline">\kappa</span>. The set <span class="math inline">g[T]</span> pins <span class="math inline">gY=Y</span>. The intersection lemma gives a pin <span class="math inline">T\cap g[T]\subseteq P</span> for <span class="math inline">Y</span>. Hence <span class="math inline">P</span> pins <span class="math inline">Y</span>.</p>
-<p>Every automorphism fixing <span class="math inline">P</span> now fixes <span class="math inline">Y</span> and its actual extension <span class="math inline">C</span>. Choose another class disjoint from <span class="math inline">P</span> and swap the two classes by a bijection, fixing their complement. This contradicts invariance of <span class="math inline">C</span>. Thus Transversal itself fails. Its unboxed and necessary forms both fail at the designated point.</p>
+<p>Every arrow transports onto every type. For an individual this is the
+definition. For a relation <span class="math inline">X</span> pinned by
+<span class="math inline">P</span> and a surjection <span
+class="math inline">s</span>, choose distinct preimages of <span
+class="math inline">P</span> and extend the resulting injection <span
+class="math inline">p\mapsto s^{-1}(p)_{\rm chosen}</span> to a
+permutation <span class="math inline">u</span> of <span
+class="math inline">A</span>. Then <span class="math inline">su</span>
+fixes <span class="math inline">P</span> pointwise, so <span
+class="math inline">(\varepsilon,s)((\varepsilon,u)X)=X</span>.
+Transport by <span class="math inline">u</span> is admissible for every
+permutation of <span class="math inline">A</span>, even one which fails
+to preserve the classes: all surjections are arrows, and the preceding
+term-closure argument distinguishes those arrows from the symmetry group
+<span class="math inline">G</span>. Along a word <span
+class="math inline">w</span> lift <span class="math inline">X</span> by
+placing its extension at <span class="math inline">(v,t)</span> into the
+extension at <span class="math inline">(vw,t)</span>, with empty
+extensions off that suffix. Right cancellation makes this well-defined.
+The lift has the original pin and symmetry. In particular ordinary BF
+holds at every type at every point.</p>
+<p>There are at most <span class="math inline">\kappa</span> signature
+sentences. For each one realized under some assignment of its constants,
+choose such an assignment and a separate letter <span
+class="math inline">j</span>. Initially assign distinct individuals to
+the individual names. Choose a surjection <span
+class="math inline">s_j</span> taking these individuals to their chosen
+values for the given sentence; at most <span
+class="math inline">\kappa</span> prescriptions leave <span
+class="math inline">\kappa^+</span> points free. For each relational
+name <span class="math inline">c</span>, lift the chosen value to <span
+class="math inline">B_{j,c}</span> along <span
+class="math inline">(\varepsilon,s_j)</span>. In the designated
+interpretation put the extension of <span class="math inline">c</span>
+at <span class="math inline">(vj,t)</span> equal to the extension at
+<span class="math inline">(v,t)</span> of <span
+class="math inline">B_{j,c}</span> and use empty extensions elsewhere.
+The union of the pins for <span class="math inline">B_{j,c}</span> has
+size at most <span class="math inline">\kappa</span>, and each profile
+is symmetric. Transport along <span class="math inline">(j,s_j)</span>
+simultaneously realizes the chosen assignment on the sentence’s
+constants. Conversely, truth at any arrow gives truth under the
+transported assignment at the single object. This gives the dual Logical
+Necessity schema for each pure matrix and each list of distinct matching
+constants. For a global interpretation use the rooted unfolding with
+each history carrying the transport of the designated constants.</p>
+<h2 id="two-pins-suffice-to-refute-transversal">Two pins suffice to
+refute Transversal</h2>
+<p>If <span class="math inline">P_1,P_2</span> both pin a profile <span
+class="math inline">Y</span>, then <span class="math inline">P_1\cap
+P_2</span> pins it. Indeed, given <span class="math inline">s,t</span>
+agreeing on their intersection, combine <span
+class="math inline">s|_{P_1}</span> with <span
+class="math inline">t|_{P_2}</span>. The prescriptions agree and their
+entire domain has size at most <span class="math inline">\kappa</span>,
+so they extend to a surjection <span class="math inline">u:A\to
+A</span>. At every fixed word <span
+class="math inline">Y_{(w,s)}=Y_{(w,u)}=Y_{(w,t)}</span>.</p>
+<p>Suppose that <span class="math inline">F</span> selects exactly one
+individual property from each current coextension class, and let <span
+class="math inline">P</span> pin <span class="math inline">F</span>.
+Take a class <span class="math inline">C</span> disjoint from <span
+class="math inline">P</span> and <span class="math inline">a\in
+C</span>. The profile <span
+class="math inline">X_a(w,s)=[s(a)]_\sim</span> is symmetric, pinned by
+<span class="math inline">\{a\}</span>, and has actual extension <span
+class="math inline">C</span>. Let <span class="math inline">Y</span> be
+the unique <span class="math inline">F</span>-selected representative
+with this extension, and choose a pin <span class="math inline">T</span>
+for <span class="math inline">Y</span>. Write <span
+class="math inline">H</span> for the subgroup fixing <span
+class="math inline">P</span> pointwise and <span
+class="math inline">C</span> as a set.</p>
+<p>For <span class="math inline">g\in H</span>, pinning gives <span
+class="math inline">gF=F</span> and symmetry takes the current
+membership of <span class="math inline">Y</span> to that of <span
+class="math inline">gY</span>. The actual extension of <span
+class="math inline">gY</span> is <span class="math inline">gC=C</span>,
+so uniqueness gives <span class="math inline">gY=Y</span> as entire
+entities. Choose <span class="math inline">g\in H</span> moving every
+element of <span class="math inline">T\setminus P</span> outside <span
+class="math inline">T\cup P</span>. This is possible by transposing
+those elements with fresh individuals in their own classes; each class
+has size <span class="math inline">\kappa^+</span>, and the forbidden
+set has size at most <span class="math inline">\kappa</span>. The set
+<span class="math inline">g[T]</span> pins <span
+class="math inline">gY=Y</span>. The intersection lemma gives a pin
+<span class="math inline">T\cap g[T]\subseteq P</span> for <span
+class="math inline">Y</span>. Hence <span class="math inline">P</span>
+pins <span class="math inline">Y</span>.</p>
+<p>Every automorphism fixing <span class="math inline">P</span> now
+fixes <span class="math inline">Y</span> and its actual extension <span
+class="math inline">C</span>. Choose another class disjoint from <span
+class="math inline">P</span> and swap the two classes by a bijection,
+fixing their complement. This contradicts invariance of <span
+class="math inline">C</span>. Thus Transversal itself fails. Its unboxed
+and necessary forms both fail at the designated point.</p>
 <h2 id="additional-verdicts">Additional verdicts</h2>
-<p>The <a href="symmetric-surjection-products.html">symmetric surjection product</a>, §§4–8, supplies the proofs of the following positive verdicts. We spell out where restricting the symmetry group matters.</p>
+<p>The <a href="symmetric-surjection-products.html">symmetric surjection
+product</a>, §§4–8, supplies the proofs of the following positive
+verdicts. We spell out where restricting the symmetry group matters.</p>
 <ul>
-<li><strong>Necessary Boolean Completeness.</strong> Given the actual extension <span class="math inline">E</span> of a <span class="math inline">P</span>-pinned family, form the rowwise union of <span class="math inline">a_{(w,t)}</span> over <span class="math inline">a\in E</span> and <span class="math inline">t|_P=s|_P</span> at <span class="math inline">(w,s)</span>. This is symmetric and <span class="math inline">P</span>-pinned. For a proposed upper bound with pin <span class="math inline">Q</span>, and member <span class="math inline">a\in E</span> with pin <span class="math inline">L</span>, choose <span class="math inline">g\in G</span> fixing <span class="math inline">P</span> and moving <span class="math inline">L\setminus P</span> off <span class="math inline">Q</span>. Use within-class transpositions as above. Then <span class="math inline">ga\in E</span>. Combine <span class="math inline">s|_Q</span> with the prescription <span class="math inline">u(g l)=t(l)</span> on <span class="math inline">g[L]</span> to obtain a surjection <span class="math inline">u</span>. Thus <span class="math inline">a_{(w,t)}=(ga)_{(w,u)}</span> is below the proposed bound at <span class="math inline">(w,s)</span>. This proves leastness for every admitted family.</li>
-<li><strong>Necessary Tame Rigidity and the two rigid powers.</strong> The exact-image argument and the power lifting argument of §§6–7 apply verbatim. Their hulls at <span class="math inline">(w,s)</span> are unions of <span class="math inline">(w,t)</span>-images for <span class="math inline">t</span> agreeing with <span class="math inline">s</span> on the pin; left composition by <span class="math inline">g\in G</span> gives their symmetry. Factorizations, bounded partial prescriptions and bijections between the complements of pins use arbitrary surjection arrows. No step requires such a bijection to be a member of <span class="math inline">G</span>. In particular the power lifting argument chooses <span class="math inline">j</span> agreeing with <span class="math inline">s</span> on the tester’s pin, bijective from its complement onto the complement of its image. The pullback of a rigid subrelation along <span class="math inline">(w,j)</span> is stable under all surjections fixing the tester’s pin and the preimage of the target pin. Its direct-image profile is the required rigid witness.</li>
-<li><strong>Atomlessness and both Axioms of Infinity.</strong> Split a nonzero proposition by whether a surjection identifies two individuals outside its pin. Both choices extend to surjections agreeing on the pin, and the splitting condition is symmetric. The profile whose extensions are all the sets of standard numeral denotations at the indicated type is symmetric and empty-pinned. Its actual extension is inductive, and every inductive property contains those numerals. The infinite individual and proposition domains therefore have no finite Frege count.</li>
-<li><strong>Failure of Relational and Intensional Choice.</strong> A selector for membership in nonempty individual properties has a pin <span class="math inline">P</span>. Take two distinct individuals <span class="math inline">a,b</span> in a class outside <span class="math inline">P</span> and use the union of their haecceities. The transposition of <span class="math inline">a,b</span> fixes this property and the selector, and exchanges its two potential outputs. For Intensional Choice take the necessarily nonempty property <span class="math inline">\lambda x.x\ne a</span>. If a uniquely instantiated subproperty has pin <span class="math inline">P</span>, choose a surjection collapsing <span class="math inline">P\cup\{a\}</span> onto <span class="math inline">b</span>. Its unique current output there is some <span class="math inline">y\ne b</span>. A class automorphism fixing <span class="math inline">b</span> can move <span class="math inline">y</span> within its class. Composing that automorphism with the collapse preserves its restriction to <span class="math inline">P</span>, contradicting symmetry of the singleton output.</li>
+<li><strong>Necessary Boolean Completeness.</strong> Given the actual
+extension <span class="math inline">E</span> of a <span
+class="math inline">P</span>-pinned family, form the rowwise union of
+<span class="math inline">a_{(w,t)}</span> over <span
+class="math inline">a\in E</span> and <span
+class="math inline">t|_P=s|_P</span> at <span
+class="math inline">(w,s)</span>. This is symmetric and <span
+class="math inline">P</span>-pinned. For a proposed upper bound with pin
+<span class="math inline">Q</span>, and member <span
+class="math inline">a\in E</span> with pin <span
+class="math inline">L</span>, choose <span class="math inline">g\in
+G</span> fixing <span class="math inline">P</span> and moving <span
+class="math inline">L\setminus P</span> off <span
+class="math inline">Q</span>. Use within-class transpositions as above.
+Then <span class="math inline">ga\in E</span>. Combine <span
+class="math inline">s|_Q</span> with the prescription <span
+class="math inline">u(g l)=t(l)</span> on <span
+class="math inline">g[L]</span> to obtain a surjection <span
+class="math inline">u</span>. Thus <span
+class="math inline">a_{(w,t)}=(ga)_{(w,u)}</span> is below the proposed
+bound at <span class="math inline">(w,s)</span>. This proves leastness
+for every admitted family.</li>
+<li><strong>Necessary Tame Rigidity and the two rigid powers.</strong>
+The exact-image argument and the power lifting argument of §§6–7 apply
+verbatim. Their hulls at <span class="math inline">(w,s)</span> are
+unions of <span class="math inline">(w,t)</span>-images for <span
+class="math inline">t</span> agreeing with <span
+class="math inline">s</span> on the pin; left composition by <span
+class="math inline">g\in G</span> gives their symmetry. Factorizations,
+bounded partial prescriptions and bijections between the complements of
+pins use arbitrary surjection arrows. No step requires such a bijection
+to be a member of <span class="math inline">G</span>. In particular the
+power lifting argument chooses <span class="math inline">j</span>
+agreeing with <span class="math inline">s</span> on the tester’s pin,
+bijective from its complement onto the complement of its image. The
+pullback of a rigid subrelation along <span
+class="math inline">(w,j)</span> is stable under all surjections fixing
+the tester’s pin and the preimage of the target pin. Its direct-image
+profile is the required rigid witness.</li>
+<li><strong>Atomlessness and both Axioms of Infinity.</strong> Split a
+nonzero proposition by whether a surjection identifies two individuals
+outside its pin. Both choices extend to surjections agreeing on the pin,
+and the splitting condition is symmetric. The profile whose extensions
+are all the sets of standard numeral denotations at the indicated type
+is symmetric and empty-pinned. Its actual extension is inductive, and
+every inductive property contains those numerals. The infinite
+individual and proposition domains therefore have no finite Frege
+count.</li>
+<li><strong>Failure of Relational and Intensional Choice.</strong> A
+selector for membership in nonempty individual properties has a pin
+<span class="math inline">P</span>. Take two distinct individuals <span
+class="math inline">a,b</span> in a class outside <span
+class="math inline">P</span> and use the union of their haecceities. The
+transposition of <span class="math inline">a,b</span> fixes this
+property and the selector, and exchanges its two potential outputs. For
+Intensional Choice take the necessarily nonempty property <span
+class="math inline">\lambda x.x\ne a</span>. If a uniquely instantiated
+subproperty has pin <span class="math inline">P</span>, choose a
+surjection collapsing <span class="math inline">P\cup\{a\}</span> onto
+<span class="math inline">b</span>. Its unique current output there is
+some <span class="math inline">y\ne b</span>. A class automorphism
+fixing <span class="math inline">b</span> can move <span
+class="math inline">y</span> within its class. Composing that
+automorphism with the collapse preserves its restriction to <span
+class="math inline">P</span>, contradicting symmetry of the singleton
+output.</li>
 </ul>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Boolean Completeness does not imply Rigid Comprehension.</strong> Dorr, Cian. Boolean Completeness does not imply Rigid Comprehension. Unpublished draft in progress, 30 July 2026, 27 pages. All page, proposition and lemma locators for this source refer to that draft. Parts of the draft were drafted with AI assistance; its mathematical claims are attributed to the author. — §3, Lemma 21 and Theorem 36</li>
-<li><strong>Background: Logical Combinatorialism.</strong> Bacon, Andrew (2020). Logical Combinatorialism. Philosophical Review 129(4), 537–589. As cited in Classicism, §§2.5 and 3.5. Read directly for the import of 22 September 2026; section, footnote and page locators refer to the published pagination. — Appendix A.3</li>
+<li><strong>Background: Boolean Completeness does not imply Rigid
+Comprehension.</strong> Dorr, Cian. Boolean Completeness does not imply
+Rigid Comprehension. Unpublished draft in progress, 30 July 2026, 27
+pages. All page, proposition and lemma locators for this source refer to
+that draft. Parts of the draft were drafted with AI assistance; its
+mathematical claims are attributed to the author. — §3, Lemma 21 and
+Theorem 36</li>
+<li><strong>Background: Logical Combinatorialism.</strong> Bacon, Andrew
+(2020). Logical Combinatorialism. Philosophical Review 129(4), 537–589.
+As cited in Classicism, §§2.5 and 3.5. Read directly for the import of
+22 September 2026; section, footnote and page locators refer to the
+published pagination. — Appendix A.3</li>
 </ul>
 </body></html>

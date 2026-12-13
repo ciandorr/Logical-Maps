@@ -326,28 +326,252 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>A finite-image target for Dorr’s two-object construction</h1></header><p>At the lower object Tame Rigidity and Rigid Comprehension fail. At both objects Boolean Completeness, Strong Actuality, Weak Rigid Comprehension and Inextensible Comprehension hold, truths are ND-necessary, and every self-atom of every relational type is strong.</p>
-<p>Cian Dorr introduced the two-object construction and proved the original comprehension separation in <em>Boolean Completeness does not imply Rigid Comprehension</em>, Definition 39 and Propositions 40–41. GPT-6 Astra, prompted by Cian Dorr, gave the singleton-individuals version of the separation on 11 October 2026. OpenAI Codex (GPT-6), prompted by Daniel Kodsi, restricted the target monoid and proved the necessary self-atom bridge on 27 November 2026. Two other GPT-6 researchers independently reviewed the change and its consequences. <a href="../index.html#model/symmetric-two-object-unpinned">Original model</a></p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>A finite-image target for Dorr’s two-object construction</h1></header><p>At the lower object Tame Rigidity and Rigid Comprehension fail. At
+both objects Boolean Completeness, Strong Actuality, Weak Rigid
+Comprehension and Inextensible Comprehension hold, truths are
+ND-necessary, and every self-atom of every relational type is
+strong.</p>
+<p>Cian Dorr introduced the two-object construction and proved the
+original comprehension separation in <em>Boolean Completeness does not
+imply Rigid Comprehension</em>, Definition 39 and Propositions 40–41.
+GPT-6 Astra, prompted by Cian Dorr, gave the singleton-individuals
+version of the separation on 11 October 2026. OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi, restricted the target monoid and proved the
+necessary self-atom bridge on 27 November 2026. Two other GPT-6
+researchers independently reviewed the change and its consequences. <a
+href="../index.html#model/symmetric-two-object-unpinned">Original
+model</a></p>
 <h2 id="objects-and-arrows">Objects and arrows</h2>
-<p>Use two copies <span class="math inline">R,S</span> of <span class="math inline">\mathbb N</span>. The loops at <span class="math inline">R</span> are its permutations. Every function <span class="math inline">R\to S</span> is an entrance, with no arrow back. At <span class="math inline">S</span> take the permutations and all finite-image functions. Composing a finite-image map on either side with an endomap leaves its image finite, so these arrows form a category. At each object use its full permutation group for the target symmetry of extensions. The source pin is finite at <span class="math inline">R</span> and unrestricted at <span class="math inline">S</span>. A relational entity is an arrow-indexed extension obeying these symmetry and pin requirements, and transport is precomposition. These are Dorr’s symmetric ideally-full domains. The individual type can consist of the sites with their given maps or of a singleton with identity transports.</p>
+<p>Use two copies <span class="math inline">R,S</span> of <span
+class="math inline">\mathbb N</span>. The loops at <span
+class="math inline">R</span> are its permutations. Every function <span
+class="math inline">R\to S</span> is an entrance, with no arrow back. At
+<span class="math inline">S</span> take the permutations and all
+finite-image functions. Composing a finite-image map on either side with
+an endomap leaves its image finite, so these arrows form a category. At
+each object use its full permutation group for the target symmetry of
+extensions. The source pin is finite at <span
+class="math inline">R</span> and unrestricted at <span
+class="math inline">S</span>. A relational entity is an arrow-indexed
+extension obeying these symmetry and pin requirements, and transport is
+precomposition. These are Dorr’s symmetric ideally-full domains. The
+individual type can consist of the sites with their given maps or of a
+singleton with identity transports.</p>
 <h2 id="the-permutation-scalar">The permutation scalar</h2>
-<p>At either object write <span class="math inline">G</span> for the proposition supported precisely on its permutation arrows. It is admissible and true. By target equivariance every scalar true at the identity is true on every permutation. Thus <span class="math inline">G</span> is an atom. Every nonpermutation out of <span class="math inline">S</span> has finite image and can never reach a permutation by postcomposition. At <span class="math inline">R</span> no entrance can return. Consequently the transport of <span class="math inline">G</span> along a permutation is the target’s <span class="math inline">G</span> and its transport elsewhere is bottom. It is a true strong atom. For any current truth <span class="math inline">p</span>, the guard <span class="math inline">G</span> also gives <span class="math inline">\Box(\Diamond G\to p)</span>. This proves Truths are ND-necessary at both objects.</p>
-<p>Let <span class="math inline">X</span> be any relational entity, including a scalar. If <span class="math inline">X</span> has a tuple on a finite-image arrow <span class="math inline">f:S\to S</span>, choose a finite-image endomap <span class="math inline">m:S\to S</span> fixing <span class="math inline">f[S]</span> pointwise. Then <span class="math inline">mf=f</span>. The transport <span class="math inline">fX</span> has the given tuple in both its actual extension and its extension at <span class="math inline">m</span>. Intersecting it with the constant-on-tuples lift of <span class="math inline">G</span> yields a nonzero proper part. Thus <span class="math inline">fX</span> is instantiated and fails to be an atom.</p>
-<p>For <span class="math inline">X</span> at <span class="math inline">R</span>, suppose it has a tuple on an entrance <span class="math inline">h</span>, and let <span class="math inline">N</span> be a finite pin for <span class="math inline">X</span>. Choose a finite-image <span class="math inline">m</span> fixing <span class="math inline">h[N]</span>, using any constant if <span class="math inline">N</span> is empty. The extensions <span class="math inline">X_h</span> and <span class="math inline">X_{mh}</span> are equal because the two entrances have the same target and agree on <span class="math inline">N</span>. The same splitting therefore shows that <span class="math inline">hX</span> is instantiated and fails to be an atom. It follows that any self-atom at either object has no tuples except on permutation arrows. Some such arrow instantiates it. There it is an atom, hence it is already an atom by invertibility. Every nonunit kills it and every unit preserves atomhood. This proves the necessary all-type bridge from self-atoms to strong atoms.</p>
+<p>At either object write <span class="math inline">G</span> for the
+proposition supported precisely on its permutation arrows. It is
+admissible and true. By target equivariance every scalar true at the
+identity is true on every permutation. Thus <span
+class="math inline">G</span> is an atom. Every nonpermutation out of
+<span class="math inline">S</span> has finite image and can never reach
+a permutation by postcomposition. At <span class="math inline">R</span>
+no entrance can return. Consequently the transport of <span
+class="math inline">G</span> along a permutation is the target’s <span
+class="math inline">G</span> and its transport elsewhere is bottom. It
+is a true strong atom. For any current truth <span
+class="math inline">p</span>, the guard <span
+class="math inline">G</span> also gives <span
+class="math inline">\Box(\Diamond G\to p)</span>. This proves Truths are
+ND-necessary at both objects.</p>
+<p>Let <span class="math inline">X</span> be any relational entity,
+including a scalar. If <span class="math inline">X</span> has a tuple on
+a finite-image arrow <span class="math inline">f:S\to S</span>, choose a
+finite-image endomap <span class="math inline">m:S\to S</span> fixing
+<span class="math inline">f[S]</span> pointwise. Then <span
+class="math inline">mf=f</span>. The transport <span
+class="math inline">fX</span> has the given tuple in both its actual
+extension and its extension at <span class="math inline">m</span>.
+Intersecting it with the constant-on-tuples lift of <span
+class="math inline">G</span> yields a nonzero proper part. Thus <span
+class="math inline">fX</span> is instantiated and fails to be an
+atom.</p>
+<p>For <span class="math inline">X</span> at <span
+class="math inline">R</span>, suppose it has a tuple on an entrance
+<span class="math inline">h</span>, and let <span
+class="math inline">N</span> be a finite pin for <span
+class="math inline">X</span>. Choose a finite-image <span
+class="math inline">m</span> fixing <span
+class="math inline">h[N]</span>, using any constant if <span
+class="math inline">N</span> is empty. The extensions <span
+class="math inline">X_h</span> and <span
+class="math inline">X_{mh}</span> are equal because the two entrances
+have the same target and agree on <span class="math inline">N</span>.
+The same splitting therefore shows that <span
+class="math inline">hX</span> is instantiated and fails to be an atom.
+It follows that any self-atom at either object has no tuples except on
+permutation arrows. Some such arrow instantiates it. There it is an
+atom, hence it is already an atom by invertibility. Every nonunit kills
+it and every unit preserves atomhood. This proves the necessary all-type
+bridge from self-atoms to strong atoms.</p>
 <h2 id="comprehension">Comprehension</h2>
-<p>At <span class="math inline">R</span> Dorr’s Boolean hull conditions hold with empty distinguished set. The loops are separated as permutations. On entrances arbitrary functions splice on compatible finite prescriptions, and a permutation fixing a finite pin can move the remaining points of a finite set off any prescribed finite set. These checks concern just the hom-sets out of <span class="math inline">R</span>. At <span class="math inline">S</span>, each relation is an arbitrary target-equivariant profile, with no pin restriction. The union of any current family of its profiles is again target-equivariant and is its least upper bound. Thus both objects satisfy all-type Boolean Completeness. Together with Actuality this gives Weak Rigid Comprehension at both. <a href="../index.html#result/completeness-and-actuality-imply-weak-rigid-comprehension">Weak Rigid Comprehension from Boolean Completeness and Actuality</a></p>
-<p>For Inextensible Comprehension at <span class="math inline">R</span>, take an admitted actual extension <span class="math inline">E</span> with pin <span class="math inline">N</span> for its original profile. Form a profile with extension <span class="math inline">gE</span> at each permutation <span class="math inline">g</span> and empty extensions at the entrances. Permutations fixing <span class="math inline">N</span> fix <span class="math inline">E</span>, so the profile has pin <span class="math inline">N</span>. Any test necessarily accepting the current members contains <span class="math inline">gE</span> at <span class="math inline">g</span>, and all extensions at the entrances are already empty. The same proof applies after a permutation, and after an entrance the profile is bottom. This proves inextensibility. At <span class="math inline">S</span> every extension <span class="math inline">E</span> has a rigid coextension with extensions <span class="math inline">kE</span> for all arrows <span class="math inline">k</span>: it is target-equivariant and its extensions are exact images after every continuation. In particular Inextensible Comprehension holds necessarily at <span class="math inline">R</span>.</p>
+<p>At <span class="math inline">R</span> Dorr’s Boolean hull conditions
+hold with empty distinguished set. The loops are separated as
+permutations. On entrances arbitrary functions splice on compatible
+finite prescriptions, and a permutation fixing a finite pin can move the
+remaining points of a finite set off any prescribed finite set. These
+checks concern just the hom-sets out of <span
+class="math inline">R</span>. At <span class="math inline">S</span>,
+each relation is an arbitrary target-equivariant profile, with no pin
+restriction. The union of any current family of its profiles is again
+target-equivariant and is its least upper bound. Thus both objects
+satisfy all-type Boolean Completeness. Together with Actuality this
+gives Weak Rigid Comprehension at both. <a
+href="../index.html#result/completeness-and-actuality-imply-weak-rigid-comprehension">Weak
+Rigid Comprehension from Boolean Completeness and Actuality</a></p>
+<p>For Inextensible Comprehension at <span class="math inline">R</span>,
+take an admitted actual extension <span class="math inline">E</span>
+with pin <span class="math inline">N</span> for its original profile.
+Form a profile with extension <span class="math inline">gE</span> at
+each permutation <span class="math inline">g</span> and empty extensions
+at the entrances. Permutations fixing <span class="math inline">N</span>
+fix <span class="math inline">E</span>, so the profile has pin <span
+class="math inline">N</span>. Any test necessarily accepting the current
+members contains <span class="math inline">gE</span> at <span
+class="math inline">g</span>, and all extensions at the entrances are
+already empty. The same proof applies after a permutation, and after an
+entrance the profile is bottom. This proves inextensibility. At <span
+class="math inline">S</span> every extension <span
+class="math inline">E</span> has a rigid coextension with extensions
+<span class="math inline">kE</span> for all arrows <span
+class="math inline">k</span>: it is target-equivariant and its
+extensions are exact images after every continuation. In particular
+Inextensible Comprehension holds necessarily at <span
+class="math inline">R</span>.</p>
 <h2 id="the-untamed-relation">The untamed relation</h2>
-<p>With the sites as individuals, let <span class="math inline">F</span> be the universal individual property. For a finitely pinned tester <span class="math inline">Z</span> necessarily true of every current <span class="math inline">a\in R</span>, a permutation <span class="math inline">g</span> has <span class="math inline">g[R]=R</span>, so <span class="math inline">Z_g</span> is full. At an entrance <span class="math inline">h</span>, for any <span class="math inline">y\in S</span> choose <span class="math inline">a</span> outside the pin and change <span class="math inline">h(a)</span> to <span class="math inline">y</span> without changing <span class="math inline">h</span> on the pin. The new entrance has the same extension at <span class="math inline">Z</span>, which therefore includes <span class="math inline">y</span>. This gives weak inextensibility of <span class="math inline">F</span>, and its persistence is immediate. At <span class="math inline">S</span> the tester with extension <span class="math inline">k[S]</span> at each <span class="math inline">k</span> is target-equivariant and necessarily accepts every current individual. Its extension at a constant map omits other individuals. The transported <span class="math inline">F</span> therefore fails weak inextensibility. Since coextensive weakly rigid relations are equal, <span class="math inline">F</span> has no rigid coextension. <a href="../index.html#background/rigidity">Definitions and coextension uniqueness</a></p>
-<p>For singleton individuals use the site labels only to define propositions, following Astra’s original argument. At either object let <span class="math inline">q_{ab}</span> be true at exactly the arrows identifying sites <span class="math inline">a,b</span>. It has pin <span class="math inline">\{a,b\}</span>, and <span class="math inline">h q_{ab}=q_{ha,hb}</span>. At <span class="math inline">R</span> fix a site <span class="math inline">a</span> and put <span class="math inline">X_h=\{q_{y,h(a)}: y \text{ a site at the target of }h\}</span>. This profile is equivariant and pinned by <span class="math inline">\{a\}</span>. It is weakly persistent. If a test necessarily accepts all <span class="math inline">q_{x,a}</span> at <span class="math inline">R</span>, then at a permutation all its required images are present. At an entrance <span class="math inline">h</span>, change the value of a fresh <span class="math inline">x</span> outside <span class="math inline">\{a\}</span> and the test pin to any desired <span class="math inline">y</span>, keeping <span class="math inline">h(a)</span> fixed. Thus the test includes <span class="math inline">X_h</span>, giving weak inextensibility. After an entrance <span class="math inline">h</span>, take a constant <span class="math inline">k</span> with value <span class="math inline">c</span>. The image <span class="math inline">k[X_h]</span> is <span class="math inline">\{\top\}</span>, while <span class="math inline">X_{kh}</span> contains <span class="math inline">q_{y,c}\ne\top</span> for <span class="math inline">y\ne c</span>, as witnessed by the identity arrow. The exact-image tester of <span class="math inline">X_h</span> at <span class="math inline">S</span> detects this difference. Hence Tame Rigidity and Rigid Comprehension also fail in this variant.</p>
+<p>With the sites as individuals, let <span class="math inline">F</span>
+be the universal individual property. For a finitely pinned tester <span
+class="math inline">Z</span> necessarily true of every current <span
+class="math inline">a\in R</span>, a permutation <span
+class="math inline">g</span> has <span
+class="math inline">g[R]=R</span>, so <span
+class="math inline">Z_g</span> is full. At an entrance <span
+class="math inline">h</span>, for any <span class="math inline">y\in
+S</span> choose <span class="math inline">a</span> outside the pin and
+change <span class="math inline">h(a)</span> to <span
+class="math inline">y</span> without changing <span
+class="math inline">h</span> on the pin. The new entrance has the same
+extension at <span class="math inline">Z</span>, which therefore
+includes <span class="math inline">y</span>. This gives weak
+inextensibility of <span class="math inline">F</span>, and its
+persistence is immediate. At <span class="math inline">S</span> the
+tester with extension <span class="math inline">k[S]</span> at each
+<span class="math inline">k</span> is target-equivariant and necessarily
+accepts every current individual. Its extension at a constant map omits
+other individuals. The transported <span class="math inline">F</span>
+therefore fails weak inextensibility. Since coextensive weakly rigid
+relations are equal, <span class="math inline">F</span> has no rigid
+coextension. <a href="../index.html#background/rigidity">Definitions and
+coextension uniqueness</a></p>
+<p>For singleton individuals use the site labels only to define
+propositions, following Astra’s original argument. At either object let
+<span class="math inline">q_{ab}</span> be true at exactly the arrows
+identifying sites <span class="math inline">a,b</span>. It has pin <span
+class="math inline">\{a,b\}</span>, and <span class="math inline">h
+q_{ab}=q_{ha,hb}</span>. At <span class="math inline">R</span> fix a
+site <span class="math inline">a</span> and put <span
+class="math inline">X_h=\{q_{y,h(a)}: y \text{ a site at the target of
+}h\}</span>. This profile is equivariant and pinned by <span
+class="math inline">\{a\}</span>. It is weakly persistent. If a test
+necessarily accepts all <span class="math inline">q_{x,a}</span> at
+<span class="math inline">R</span>, then at a permutation all its
+required images are present. At an entrance <span
+class="math inline">h</span>, change the value of a fresh <span
+class="math inline">x</span> outside <span
+class="math inline">\{a\}</span> and the test pin to any desired <span
+class="math inline">y</span>, keeping <span
+class="math inline">h(a)</span> fixed. Thus the test includes <span
+class="math inline">X_h</span>, giving weak inextensibility. After an
+entrance <span class="math inline">h</span>, take a constant <span
+class="math inline">k</span> with value <span
+class="math inline">c</span>. The image <span
+class="math inline">k[X_h]</span> is <span
+class="math inline">\{\top\}</span>, while <span
+class="math inline">X_{kh}</span> contains <span
+class="math inline">q_{y,c}\ne\top</span> for <span
+class="math inline">y\ne c</span>, as witnessed by the identity arrow.
+The exact-image tester of <span class="math inline">X_h</span> at <span
+class="math inline">S</span> detects this difference. Hence Tame
+Rigidity and Rigid Comprehension also fail in this variant.</p>
 <h2 id="rigid-power">Rigid Power</h2>
-<p>At the upper object any tuple set <span class="math inline">D</span> admits its exact-image profile with extensions <span class="math inline">k[D]</span>. This profile is rigid. Every weakly rigid relation there equals the exact-image profile of its actual extension by coextension uniqueness. In particular every bounded rigid subrelation at <span class="math inline">k</span> lifts by inverse image within the actual bound.</p>
-<p>Let <span class="math inline">F</span> be fully rigid at <span class="math inline">R</span>, with current tuples <span class="math inline">E</span> and nonempty finite pin <span class="math inline">N</span>. At an entrance <span class="math inline">h</span>, weak rigidity gives <span class="math display">F_h=\{f a:a\in E,\ f|_N=h|_N\}.</span> Persistence and pinning give inclusion from right to left. For the reverse, use the displayed right-hand side as the extensions at the entrances of a tester, with permutation extensions <span class="math inline">gE</span>. This is an equivariant <span class="math inline">N</span>-pinned profile. Each member of <span class="math inline">E</span> necessarily passes it, so it bounds <span class="math inline">F</span>.</p>
-<p>Fix a bijective entrance <span class="math inline">b</span>. Choose a finite-image retraction <span class="math inline">m</span> of <span class="math inline">S</span> onto <span class="math inline">b[N]</span>. Since <span class="math inline">bF</span> is rigid at <span class="math inline">S</span>, its exact-image property gives <span class="math inline">m[F_b]=F_{mb}=F_b</span>; the second equality uses the pin <span class="math inline">N</span>. An idempotent fixes each element of its image. In particular <span class="math inline">m(ba)=ba</span> for every <span class="math inline">a\in E</span>.</p>
-<p>If entrances <span class="math inline">h,h&#39;</span> agree on <span class="math inline">N</span>, then <span class="math inline">ha=h&#39;a</span> as whole tuples for every <span class="math inline">a\in E</span>. Indeed, let <span class="math inline">M\supseteq N</span> be a finite pin for <span class="math inline">a</span>. The finite prescriptions <span class="math inline">b(x)\mapsto h(x)</span> and <span class="math inline">b(x)\mapsto h&#39;(x)</span>, for <span class="math inline">x\in M</span>, extend to finite-image endomaps <span class="math inline">k,k&#39;</span> of <span class="math inline">S</span>. Thus <span class="math inline">ha=kba</span> and <span class="math inline">h&#39;a=k&#39;ba</span>. Because <span class="math inline">k,k&#39;</span> agree on <span class="math inline">b[N]</span>, <span class="math inline">km=k&#39;m</span>; the fixed-point identity for <span class="math inline">ba</span> now gives the claim. In the displayed hull formula this gives <span class="math inline">F_h=h[E]</span>.</p>
-<p>Given rigid <span class="math inline">Z\le hF</span>, let <span class="math inline">D</span> be its upper actual extension and <span class="math inline">A=\{a\in E:ha\in D\}</span>. Any lower permutation <span class="math inline">g</span> fixing <span class="math inline">N</span> preserves <span class="math inline">E</span> and satisfies <span class="math inline">hga=ha</span> there, so it preserves <span class="math inline">A</span>. Form <span class="math inline">Y</span> with extensions <span class="math inline">g[A]</span> at permutations and <span class="math inline">f[A]</span> at entrances. Its permutation extensions have pin <span class="math inline">N</span> by invariance of <span class="math inline">A</span>, its extensions at the entrances by the common pin just proved. This exact-image profile is rigid, lies below <span class="math inline">F</span>, and <span class="math inline">hY=Z</span> because their actual extensions agree and both are rigid. At a lower permutation an inverse transports each bounded subrelation back. It follows that the power of a rigid lower bound has exact transported extensions, hence is rigid. All upper bounds have rigid powers by the preceding upper argument. This proves necessary Rigid Power, while the untamed relation excludes Weakly Rigid Power. The retraction-on-a-finite-pin step adapts the power argument for <a href="../index.html#model/symmetric-two-object-unpinned">Dorr’s original model</a>.</p>
+<p>At the upper object any tuple set <span class="math inline">D</span>
+admits its exact-image profile with extensions <span
+class="math inline">k[D]</span>. This profile is rigid. Every weakly
+rigid relation there equals the exact-image profile of its actual
+extension by coextension uniqueness. In particular every bounded rigid
+subrelation at <span class="math inline">k</span> lifts by inverse image
+within the actual bound.</p>
+<p>Let <span class="math inline">F</span> be fully rigid at <span
+class="math inline">R</span>, with current tuples <span
+class="math inline">E</span> and nonempty finite pin <span
+class="math inline">N</span>. At an entrance <span
+class="math inline">h</span>, weak rigidity gives <span
+class="math display">F_h=\{f a:a\in E,\ f|_N=h|_N\}.</span> Persistence
+and pinning give inclusion from right to left. For the reverse, use the
+displayed right-hand side as the extensions at the entrances of a
+tester, with permutation extensions <span class="math inline">gE</span>.
+This is an equivariant <span class="math inline">N</span>-pinned
+profile. Each member of <span class="math inline">E</span> necessarily
+passes it, so it bounds <span class="math inline">F</span>.</p>
+<p>Fix a bijective entrance <span class="math inline">b</span>. Choose a
+finite-image retraction <span class="math inline">m</span> of <span
+class="math inline">S</span> onto <span class="math inline">b[N]</span>.
+Since <span class="math inline">bF</span> is rigid at <span
+class="math inline">S</span>, its exact-image property gives <span
+class="math inline">m[F_b]=F_{mb}=F_b</span>; the second equality uses
+the pin <span class="math inline">N</span>. An idempotent fixes each
+element of its image. In particular <span
+class="math inline">m(ba)=ba</span> for every <span
+class="math inline">a\in E</span>.</p>
+<p>If entrances <span class="math inline">h,h&#39;</span> agree on <span
+class="math inline">N</span>, then <span
+class="math inline">ha=h&#39;a</span> as whole tuples for every <span
+class="math inline">a\in E</span>. Indeed, let <span
+class="math inline">M\supseteq N</span> be a finite pin for <span
+class="math inline">a</span>. The finite prescriptions <span
+class="math inline">b(x)\mapsto h(x)</span> and <span
+class="math inline">b(x)\mapsto h&#39;(x)</span>, for <span
+class="math inline">x\in M</span>, extend to finite-image endomaps <span
+class="math inline">k,k&#39;</span> of <span
+class="math inline">S</span>. Thus <span
+class="math inline">ha=kba</span> and <span
+class="math inline">h&#39;a=k&#39;ba</span>. Because <span
+class="math inline">k,k&#39;</span> agree on <span
+class="math inline">b[N]</span>, <span
+class="math inline">km=k&#39;m</span>; the fixed-point identity for
+<span class="math inline">ba</span> now gives the claim. In the
+displayed hull formula this gives <span
+class="math inline">F_h=h[E]</span>.</p>
+<p>Given rigid <span class="math inline">Z\le hF</span>, let <span
+class="math inline">D</span> be its upper actual extension and <span
+class="math inline">A=\{a\in E:ha\in D\}</span>. Any lower permutation
+<span class="math inline">g</span> fixing <span
+class="math inline">N</span> preserves <span
+class="math inline">E</span> and satisfies <span
+class="math inline">hga=ha</span> there, so it preserves <span
+class="math inline">A</span>. Form <span class="math inline">Y</span>
+with extensions <span class="math inline">g[A]</span> at permutations
+and <span class="math inline">f[A]</span> at entrances. Its permutation
+extensions have pin <span class="math inline">N</span> by invariance of
+<span class="math inline">A</span>, its extensions at the entrances by
+the common pin just proved. This exact-image profile is rigid, lies
+below <span class="math inline">F</span>, and <span
+class="math inline">hY=Z</span> because their actual extensions agree
+and both are rigid. At a lower permutation an inverse transports each
+bounded subrelation back. It follows that the power of a rigid lower
+bound has exact transported extensions, hence is rigid. All upper bounds
+have rigid powers by the preceding upper argument. This proves necessary
+Rigid Power, while the untamed relation excludes Weakly Rigid Power. The
+retraction-on-a-finite-pin step adapts the power argument for <a
+href="../index.html#model/symmetric-two-object-unpinned">Dorr’s original
+model</a>.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Boolean Completeness does not imply Rigid Comprehension.</strong> Dorr, Cian. Boolean Completeness does not imply Rigid Comprehension. Unpublished draft in progress, 30 July 2026, 27 pages. All page, proposition and lemma locators for this source refer to that draft. Parts of the draft were drafted with AI assistance; its mathematical claims are attributed to the author. — Definition 39, p. 19, Propositions 40–41, p. 20, and Remark 42, p. 21</li>
+<li><strong>Background: Boolean Completeness does not imply Rigid
+Comprehension.</strong> Dorr, Cian. Boolean Completeness does not imply
+Rigid Comprehension. Unpublished draft in progress, 30 July 2026, 27
+pages. All page, proposition and lemma locators for this source refer to
+that draft. Parts of the draft were drafted with AI assistance; its
+mathematical claims are attributed to the author. — Definition 39,
+p. 19, Propositions 40–41, p. 20, and Remark 42, p. 21</li>
 </ul>
 </body></html>

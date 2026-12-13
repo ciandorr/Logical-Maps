@@ -326,36 +326,191 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>□Rigid Comprehension, Rigid Power and □Axiom of Infinity imply the Necessity of Second-Order Analysis</h1></header><p>The idea is Cian Dorr’s (30 October 2026). If the numbers are rigid, Rigid Power makes the rigid properties of numbers, the reals, a rigid property, and then makes the rigid properties of reals a rigid property. Under □Rigid Comprehension every real, and every class of reals, at any world is one of these, so there can be no new reals and no new sets of reals.</p>
-<p>The argument is Barton and Goodsell’s (<em>Continuum Contingency</em>, §§5.6–5.9, Theorems 2–7). In their CR∞, □Rigid Comprehension with their axiom of Infinity, the one missing ingredient is the inextensibility of the reals and of the classes of reals; Rigid Power supplies it. Written out by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr. Not Lean-verified.</p>
-<p>§4 and two sentences of §5 were revised by Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell, 26 November 2026, for real number structures as numbers and reals with a membership relation: the canonical structure is the reals of §2 with the numbers, where it was a field of Dedekind cuts among them.</p>
-<p>Fix the type <span class="math inline">\sigma</span> of the infinity premise (<span class="math inline">e</span> here, <span class="math inline">t</span> in the companion record), and write <span class="math inline">\mathbb N:=\mathbb N_\sigma</span> for the finite cardinalities at <span class="math inline">\sigma</span>, of type <span class="math inline">\nu_\sigma</span>. Assume □Rigid Comprehension, Rigid Power, and <span class="math inline">\Box\operatorname{AxInf}_\sigma</span>. “At every world” means at every world accessible from the actual one. Rigid Power is used only at the actual world, and only at two instances.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>□Rigid Comprehension, Rigid Power and □Axiom of Infinity imply the Necessity of Second-Order Analysis</h1></header><p>The idea is Cian Dorr’s (30 October 2026). If the numbers are rigid,
+Rigid Power makes the rigid properties of numbers, the reals, a rigid
+property, and then makes the rigid properties of reals a rigid property.
+Under □Rigid Comprehension every real, and every class of reals, at any
+world is one of these, so there can be no new reals and no new sets of
+reals.</p>
+<p>The argument is Barton and Goodsell’s (<em>Continuum
+Contingency</em>, §§5.6–5.9, Theorems 2–7). In their CR∞, □Rigid
+Comprehension with their axiom of Infinity, the one missing ingredient
+is the inextensibility of the reals and of the classes of reals; Rigid
+Power supplies it. Written out by Claude Opus 5.5 (Anthropic), prompted
+by Cian Dorr. Not Lean-verified.</p>
+<p>§4 and two sentences of §5 were revised by Claude Fable 5.2
+(Anthropic), prompted by Zachary Goodsell, 26 November 2026, for real
+number structures as numbers and reals with a membership relation: the
+canonical structure is the reals of §2 with the numbers, where it was a
+field of Dedekind cuts among them.</p>
+<p>Fix the type <span class="math inline">\sigma</span> of the infinity
+premise (<span class="math inline">e</span> here, <span
+class="math inline">t</span> in the companion record), and write <span
+class="math inline">\mathbb N:=\mathbb N_\sigma</span> for the finite
+cardinalities at <span class="math inline">\sigma</span>, of type <span
+class="math inline">\nu_\sigma</span>. Assume □Rigid Comprehension,
+Rigid Power, and <span
+class="math inline">\Box\operatorname{AxInf}_\sigma</span>. “At every
+world” means at every world accessible from the actual one. Rigid Power
+is used only at the actual world, and only at two instances.</p>
 <h2 id="the-numbers">1. The numbers</h2>
-<p><span class="math inline">\Box\operatorname{AxInf}_\sigma</span> gives <span class="math inline">\Box I^*_\sigma</span> (<a class="xref" data-xref="necessary-infinity-injective-successor" data-default="1" href="../index.html#background/arithmetic/necessary-infinity-injective-successor">Lemma (necessary infinity makes successor injective)</a>). So □Rigid Comprehension gives Arithmetic Necessitism at <span class="math inline">\sigma</span> (<a class="xref" data-xref="necessary-rigid-comprehension-implies-arithmetic-necessitism" data-default="1" href="../index.html#result/necessary-rigid-comprehension-implies-arithmetic-necessitism">□Rigid Comprehension ⇒ Arithmetic Necessitism</a>, Barton and Goodsell’s Theorem 3): <span class="math inline">\mathbb N</span> is rigid and its members are necessarily distinct. Arithmetical sentences are then non-contingent, and all the second-order Peano axioms hold at every world, by their Theorem 2.</p>
+<p><span class="math inline">\Box\operatorname{AxInf}_\sigma</span>
+gives <span class="math inline">\Box I^*_\sigma</span>
+(<a class="xref" data-xref="necessary-infinity-injective-successor" data-default="1" href="../index.html#background/arithmetic/necessary-infinity-injective-successor">Lemma
+(necessary infinity makes successor injective)</a>). So □Rigid
+Comprehension gives Arithmetic Necessitism at <span
+class="math inline">\sigma</span>
+(<a class="xref" data-xref="necessary-rigid-comprehension-implies-arithmetic-necessitism" data-default="1" href="../index.html#result/necessary-rigid-comprehension-implies-arithmetic-necessitism">□Rigid
+Comprehension ⇒ Arithmetic Necessitism</a>, Barton and Goodsell’s
+Theorem 3): <span class="math inline">\mathbb N</span> is rigid and its
+members are necessarily distinct. Arithmetical sentences are then
+non-contingent, and all the second-order Peano axioms hold at every
+world, by their Theorem 2.</p>
 <h2 id="the-reals">2. The reals</h2>
-<p>Let <span class="math inline">R:=\lambda X^{\nu_\sigma t}\, .\,\operatorname{Rigid}(X)\land X\le\mathbb N</span>, the rigid properties of numbers. Rigid Power at the rigid <span class="math inline">\mathbb N</span> says that <span class="math inline">R</span> is rigid.</p>
-<p>Distinct reals are necessarily distinct (Barton and Goodsell’s Theorem 4). Two coextensive rigid properties are identical (Background), so distinct reals <span class="math inline">X,Y</span> differ on some number <span class="math inline">n</span>, say <span class="math inline">Xn</span> and <span class="math inline">\neg Yn</span>. Then <span class="math inline">\Box Xn</span>, by persistence. And <span class="math inline">\Box\neg Yn</span>: every instance of <span class="math inline">Y</span> is a number other than <span class="math inline">n</span>, hence necessarily other than <span class="math inline">n</span>, so weak inextensibility puts <span class="math inline">Y</span> below <span class="math inline">\lambda x\, .\,x\ne n</span>.</p>
-<p><strong>No new reals.</strong> At any world <span class="math inline">u</span>, take a property <span class="math inline">G</span> of numbers. By Rigid Comprehension at <span class="math inline">u</span>, <span class="math inline">G</span> is coextensive there with a rigid <span class="math inline">X</span>. The instances of <span class="math inline">X</span> are numbers, and numbers are necessarily numbers, so weak inextensibility at <span class="math inline">u</span> gives <span class="math inline">X\le\mathbb N</span>, and <span class="math inline">RX</span> holds at <span class="math inline">u</span>. Since <span class="math inline">R</span> is rigid, <span class="math inline">X</span> is one of the actual reals. So at every world, every property of numbers is coextensive with an actual real.</p>
-<h2 id="classes-of-reals-and-relations-among-them">3. Classes of reals, and relations among them</h2>
-<p>Let <span class="math inline">\mathcal P R:=\lambda Y\, .\,\operatorname{Rigid}(Y)\land Y\le R</span>. Rigid Power at the rigid <span class="math inline">R</span> says that <span class="math inline">\mathcal P R</span> is rigid. Its members are necessarily distinct, by the argument of §2 using the necessary distinctness of reals (their Theorem 6). The argument of §2, one type up, shows that at every world every property of reals agrees on the reals with an actual member of <span class="math inline">\mathcal P R</span>.</p>
-<p>Relations reduce to classes, as in Barton and Goodsell’s §5.7: - Pairs of reals are coded by reals: <span class="math inline">X\oplus Y</span> holds of <span class="math inline">2n</span> iff <span class="math inline">Xn</span> and of <span class="math inline">2n+1</span> iff <span class="math inline">Yn</span>. At each world this is a property of numbers, so it is coextensive with a real, by §2. - Numbers are coded by reals, as singletons.</p>
-<p>So at every world, every relation of finite arity among reals and numbers agrees on them with a relation coded by an actual member of <span class="math inline">\mathcal P R</span>.</p>
-<h2 id="the-canonical-real-number-structure">4. The canonical real number structure</h2>
-<p>Its reals are the members of <span class="math inline">R</span>. Its numbers are the properties <span class="math inline">\{n\}:=\lambda m\, .\,m=n</span> of being a given number <span class="math inline">n</span> in <span class="math inline">\mathbb N</span>, with <span class="math inline">\{\mathbf 0\}</span> for zero and <span class="math inline">\{\operatorname{Suc} n\}</span> for the successor of <span class="math inline">\{n\}</span>; and <span class="math inline">\{n\}</span> is a member of a real <span class="math inline">X</span> when <span class="math inline">Xn</span> (Background, <a class="xref" data-xref="rigid-power-of-the-numbers" data-default="1" href="../index.html#background/arithmetic/rigid-power-of-the-numbers">Lemma (the rigid properties of the numbers are the reals of a real number structure)</a>).</p>
-<p><strong>It is necessarily a real number structure.</strong> - At any world its numbers satisfy the conditions on zero and successor, by §1. - It is extensional there: reals with the same members are coextensive rigid properties, so identical (Background). - It is full there. A property of the <span class="math inline">\{n\}</span> picks out a property of numbers, which by §2 is coextensive with an actual real.</p>
-<p><strong>Its components are rigid.</strong> They are defined from rigid properties by formulas whose atomic parts are non-contingent, and they are restricted to rigid domains. Its numbers are among its reals, which are necessarily distinct (§2).</p>
+<p>Let <span class="math inline">R:=\lambda X^{\nu_\sigma t}\,
+.\,\operatorname{Rigid}(X)\land X\le\mathbb N</span>, the rigid
+properties of numbers. Rigid Power at the rigid <span
+class="math inline">\mathbb N</span> says that <span
+class="math inline">R</span> is rigid.</p>
+<p>Distinct reals are necessarily distinct (Barton and Goodsell’s
+Theorem 4). Two coextensive rigid properties are identical (Background),
+so distinct reals <span class="math inline">X,Y</span> differ on some
+number <span class="math inline">n</span>, say <span
+class="math inline">Xn</span> and <span class="math inline">\neg
+Yn</span>. Then <span class="math inline">\Box Xn</span>, by
+persistence. And <span class="math inline">\Box\neg Yn</span>: every
+instance of <span class="math inline">Y</span> is a number other than
+<span class="math inline">n</span>, hence necessarily other than <span
+class="math inline">n</span>, so weak inextensibility puts <span
+class="math inline">Y</span> below <span class="math inline">\lambda x\,
+.\,x\ne n</span>.</p>
+<p><strong>No new reals.</strong> At any world <span
+class="math inline">u</span>, take a property <span
+class="math inline">G</span> of numbers. By Rigid Comprehension at <span
+class="math inline">u</span>, <span class="math inline">G</span> is
+coextensive there with a rigid <span class="math inline">X</span>. The
+instances of <span class="math inline">X</span> are numbers, and numbers
+are necessarily numbers, so weak inextensibility at <span
+class="math inline">u</span> gives <span class="math inline">X\le\mathbb
+N</span>, and <span class="math inline">RX</span> holds at <span
+class="math inline">u</span>. Since <span class="math inline">R</span>
+is rigid, <span class="math inline">X</span> is one of the actual reals.
+So at every world, every property of numbers is coextensive with an
+actual real.</p>
+<h2 id="classes-of-reals-and-relations-among-them">3. Classes of reals,
+and relations among them</h2>
+<p>Let <span class="math inline">\mathcal P R:=\lambda Y\,
+.\,\operatorname{Rigid}(Y)\land Y\le R</span>. Rigid Power at the rigid
+<span class="math inline">R</span> says that <span
+class="math inline">\mathcal P R</span> is rigid. Its members are
+necessarily distinct, by the argument of §2 using the necessary
+distinctness of reals (their Theorem 6). The argument of §2, one type
+up, shows that at every world every property of reals agrees on the
+reals with an actual member of <span class="math inline">\mathcal P
+R</span>.</p>
+<p>Relations reduce to classes, as in Barton and Goodsell’s §5.7: -
+Pairs of reals are coded by reals: <span class="math inline">X\oplus
+Y</span> holds of <span class="math inline">2n</span> iff <span
+class="math inline">Xn</span> and of <span
+class="math inline">2n+1</span> iff <span class="math inline">Yn</span>.
+At each world this is a property of numbers, so it is coextensive with a
+real, by §2. - Numbers are coded by reals, as singletons.</p>
+<p>So at every world, every relation of finite arity among reals and
+numbers agrees on them with a relation coded by an actual member of
+<span class="math inline">\mathcal P R</span>.</p>
+<h2 id="the-canonical-real-number-structure">4. The canonical real
+number structure</h2>
+<p>Its reals are the members of <span class="math inline">R</span>. Its
+numbers are the properties <span class="math inline">\{n\}:=\lambda m\,
+.\,m=n</span> of being a given number <span class="math inline">n</span>
+in <span class="math inline">\mathbb N</span>, with <span
+class="math inline">\{\mathbf 0\}</span> for zero and <span
+class="math inline">\{\operatorname{Suc} n\}</span> for the successor of
+<span class="math inline">\{n\}</span>; and <span
+class="math inline">\{n\}</span> is a member of a real <span
+class="math inline">X</span> when <span class="math inline">Xn</span>
+(Background,
+<a class="xref" data-xref="rigid-power-of-the-numbers" data-default="1" href="../index.html#background/arithmetic/rigid-power-of-the-numbers">Lemma
+(the rigid properties of the numbers are the reals of a real number
+structure)</a>).</p>
+<p><strong>It is necessarily a real number structure.</strong> - At any
+world its numbers satisfy the conditions on zero and successor, by §1. -
+It is extensional there: reals with the same members are coextensive
+rigid properties, so identical (Background). - It is full there. A
+property of the <span class="math inline">\{n\}</span> picks out a
+property of numbers, which by §2 is coextensive with an actual real.</p>
+<p><strong>Its components are rigid.</strong> They are defined from
+rigid properties by formulas whose atomic parts are non-contingent, and
+they are restricted to rigid domains. Its numbers are among its reals,
+which are necessarily distinct (§2).</p>
 <h2 id="non-contingency">5. Non-contingency</h2>
-<p>Take a second-order analytical sentence <span class="math inline">A</span>. - By §3, at every world, <span class="math inline">A</span> read in the canonical structure is equivalent to a sentence <span class="math inline">A^*</span> of Barton and Goodsell’s second order. Its first-order variables range over <span class="math inline">\mathbb N</span> and <span class="math inline">R</span>, its second-order variables over <span class="math inline">\mathcal P R</span>, and its atomic formulas are memberships and identities, with the sums and products of numbers, which §1 makes non-contingent. - By their Theorem 7, <span class="math inline">\Box A^*\lor\Box\neg A^*</span>: - the atomic formulas are non-contingent, by rigidity and necessary distinctness; - Boolean combinations of non-contingent formulas are non-contingent; - a quantifier restricted to a rigid property with a non-contingent matrix gives a non-contingent formula. - So <span class="math inline">A</span> is non-contingent in the canonical structure.</p>
-<p>Finally, compare with an arbitrary real number structure. At any world, any real number structure, at any type, is isomorphic to the canonical one there (Background, <a class="xref" data-xref="real-structures-isomorphic" data-default="1" href="../index.html#background/arithmetic/real-structures-isomorphic">Lemma (real number structures are isomorphic)</a>, in the non-modal fragment). Isomorphic structures agree on second-order analytical sentences, because relations transfer along the isomorphism by composition, which Ordinary Comprehension supplies. Hence <span class="math inline">\Box\forall\mathfrak R\, .\,\operatorname{Real}(\mathfrak R)\to A(\mathfrak R)</span> or the same with <span class="math inline">\neg A</span>. <span class="math inline">\square</span></p>
+<p>Take a second-order analytical sentence <span
+class="math inline">A</span>. - By §3, at every world, <span
+class="math inline">A</span> read in the canonical structure is
+equivalent to a sentence <span class="math inline">A^*</span> of Barton
+and Goodsell’s second order. Its first-order variables range over <span
+class="math inline">\mathbb N</span> and <span
+class="math inline">R</span>, its second-order variables over <span
+class="math inline">\mathcal P R</span>, and its atomic formulas are
+memberships and identities, with the sums and products of numbers, which
+§1 makes non-contingent. - By their Theorem 7, <span
+class="math inline">\Box A^*\lor\Box\neg A^*</span>: - the atomic
+formulas are non-contingent, by rigidity and necessary distinctness; -
+Boolean combinations of non-contingent formulas are non-contingent; - a
+quantifier restricted to a rigid property with a non-contingent matrix
+gives a non-contingent formula. - So <span class="math inline">A</span>
+is non-contingent in the canonical structure.</p>
+<p>Finally, compare with an arbitrary real number structure. At any
+world, any real number structure, at any type, is isomorphic to the
+canonical one there (Background,
+<a class="xref" data-xref="real-structures-isomorphic" data-default="1" href="../index.html#background/arithmetic/real-structures-isomorphic">Lemma
+(real number structures are isomorphic)</a>, in the non-modal fragment).
+Isomorphic structures agree on second-order analytical sentences,
+because relations transfer along the isomorphism by composition, which
+Ordinary Comprehension supplies. Hence <span
+class="math inline">\Box\forall\mathfrak R\,
+.\,\operatorname{Real}(\mathfrak R)\to A(\mathfrak R)</span> or the same
+with <span class="math inline">\neg A</span>. <span
+class="math inline">\square</span></p>
 <h2 id="remarks">Remarks</h2>
 <ul>
-<li><strong>Only one infinite type is needed.</strong> Every comparison of structures is made within a world, so one type with necessarily infinitely many members suffices. That is why the record holds with □Axiom of Infinity at <span class="math inline">e</span> and, by the same proof, at <span class="math inline">t</span>. The two premises are independent.</li>
-<li><strong>The box on Rigid Comprehension is needed.</strong> With Rigid Comprehension only at the actual world, a world can have a property of numbers coextensive with no rigid property there: a new real that Rigid Power does not constrain. <a class="xref" data-xref="full-boolean-valued-atom-and-atomless" data-default="1" href="full-boolean-valued-atom-and-atomless.html">Full Boolean-valued model: one atom and an atomless component</a> has Rigid Comprehension, Rigid Power, □Rigid Power and Arithmetic Necessitism, and refutes the Non-contingency of CH.</li>
-<li><strong>Rigid Power is needed.</strong> Barton and Goodsell’s stitched models satisfy □Rigid Comprehension, their Infinity and Arithmetic Necessitism, and refute it, as they must.</li>
-<li><strong>The infinity premise may not be.</strong> Whether it can be dropped is open. Bacon’s Theorem 5.2 gets the same conclusion from Atomicity and □Rigid Comprehension with no infinity premise, by relativizing to worlds with a natural number structure, and its use of Atomicity is essentially to get Rigid Power.</li>
+<li><strong>Only one infinite type is needed.</strong> Every comparison
+of structures is made within a world, so one type with necessarily
+infinitely many members suffices. That is why the record holds with
+□Axiom of Infinity at <span class="math inline">e</span> and, by the
+same proof, at <span class="math inline">t</span>. The two premises are
+independent.</li>
+<li><strong>The box on Rigid Comprehension is needed.</strong> With
+Rigid Comprehension only at the actual world, a world can have a
+property of numbers coextensive with no rigid property there: a new real
+that Rigid Power does not constrain.
+<a class="xref" data-xref="full-boolean-valued-atom-and-atomless" data-default="1" href="full-boolean-valued-atom-and-atomless.html">Full
+Boolean-valued model: one atom and an atomless component</a> has Rigid
+Comprehension, Rigid Power, □Rigid Power and Arithmetic Necessitism, and
+refutes the Non-contingency of CH.</li>
+<li><strong>Rigid Power is needed.</strong> Barton and Goodsell’s
+stitched models satisfy □Rigid Comprehension, their Infinity and
+Arithmetic Necessitism, and refute it, as they must.</li>
+<li><strong>The infinity premise may not be.</strong> Whether it can be
+dropped is open. Bacon’s Theorem 5.2 gets the same conclusion from
+Atomicity and □Rigid Comprehension with no infinity premise, by
+relativizing to worlds with a natural number structure, and its use of
+Atomicity is essentially to get Rigid Power.</li>
 </ul>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Proof: Continuum Contingency.</strong> Barton, Neil, and Zachary Goodsell. Continuum Contingency. Draft dated 14 October 2026, 47 pages. Stitches a ground model of set theory to the canonical model of a forcing extension to show that Classicism with □Rigid Comprehension, □Relational Choice and an axiom of infinity is consistent with first- and second-order continuum contingency, together with □Atomicity at type t (Theorem 21) or with Recombination (Theorem 22, which refutes Atomicity at type t, Corollary 23); formalizes the coin-toss argument (Theorem 9). Read directly on 19 October 2026; locators refer to this draft. — §§5.6–5.9, Theorems 3–7 and eqs. (22)–(33), pp. 16–21. Their reals are the rigid properties of numbers, R = PN, and their Theorem 7 derives the non-contingency of analytical sentences from continuum necessitism; Rigid Power at N and at R is that necessitism.</li>
+<li><strong>Proof: Continuum Contingency.</strong> Barton, Neil, and
+Zachary Goodsell. Continuum Contingency. Draft dated 14 October 2026, 47
+pages. Stitches a ground model of set theory to the canonical model of a
+forcing extension to show that Classicism with □Rigid Comprehension,
+□Relational Choice and an axiom of infinity is consistent with first-
+and second-order continuum contingency, together with □Atomicity at type
+t (Theorem 21) or with Recombination (Theorem 22, which refutes
+Atomicity at type t, Corollary 23); formalizes the coin-toss argument
+(Theorem 9). Read directly on 19 October 2026; locators refer to this
+draft. — §§5.6–5.9, Theorems 3–7 and eqs. (22)–(33), pp. 16–21. Their
+reals are the rigid properties of numbers, R = PN, and their Theorem 7
+derives the non-contingency of analytical sentences from continuum
+necessitism; Rigid Power at N and at R is that necessitism.</li>
 </ul>
 </body></html>

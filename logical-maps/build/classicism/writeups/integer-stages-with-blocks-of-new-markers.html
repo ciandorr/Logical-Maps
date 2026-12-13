@@ -326,32 +326,249 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Integer stages with blocks of new markers</h1></header><p>Logical Necessity and necessary Rigid Power can hold while Tame Rigidity fails. In this model a rigid relation has a single set of coordinates that pins every tuple in its actual extension. The resulting uniformity gives exact rigid representatives for arbitrary subsets of a rigid bound. A weakly rigid relation need not have that uniformity.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Integer stages with blocks of new markers</h1></header><p>Logical Necessity and necessary Rigid Power can hold while Tame
+Rigidity fails. In this model a rigid relation has a single set of
+coordinates that pins every tuple in its actual extension. The resulting
+uniformity gives exact rigid representatives for arbitrary subsets of a
+rigid bound. A weakly rigid relation need not have that uniformity.</p>
 <h2 id="the-stages">The stages</h2>
-<p>Let <span class="math inline">\kappa</span> be infinite and <span class="math inline">O</span> a set of <span class="math inline">\kappa^+</span> ordinary individuals. At stage <span class="math inline">n\in\mathbb Z</span> the individuals are <span class="math display">O\sqcup M_n,\qquad M_n=\{i\in\mathbb Z:i\le n\}\times\kappa.</span> An arrow <span class="math inline">f:n\to m</span> is an injection together with a free word on a countable alphabet. Ordinary individuals must map to ordinary individuals. Each source marker may map to itself if present at the target, or to an ordinary individual. All images are jointly distinct. Compose injections and concatenate words. Target symmetries are arbitrary permutations of <span class="math inline">O</span>, with empty word, fixing all markers. Ordinary pins at any source stage have size at most <span class="math inline">\kappa</span>.</p>
-<p>As in <a href="injective-integer-stages.html">the injective integer stages</a>, a relation assigns extensions at all arrows. Postcomposition with a target symmetry acts equivariantly on each extension. At a fixed word and target, two arrows agreeing on a pin have equal extensions. Precompose profiles for transport. Agreement on a pin survives postcomposition, so two arrows agreeing there give the same whole transported entity. Transported pins are given by their images. For individuals themselves one point pins the individual. The union of the pins of the finitely many parameters controls the open term at a target, including all bound arguments in an abstraction. These facts give a separated typed action model of C. Evaluate at stage zero.</p>
+<p>Let <span class="math inline">\kappa</span> be infinite and <span
+class="math inline">O</span> a set of <span
+class="math inline">\kappa^+</span> ordinary individuals. At stage <span
+class="math inline">n\in\mathbb Z</span> the individuals are <span
+class="math display">O\sqcup M_n,\qquad M_n=\{i\in\mathbb Z:i\le
+n\}\times\kappa.</span> An arrow <span class="math inline">f:n\to
+m</span> is an injection together with a free word on a countable
+alphabet. Ordinary individuals must map to ordinary individuals. Each
+source marker may map to itself if present at the target, or to an
+ordinary individual. All images are jointly distinct. Compose injections
+and concatenate words. Target symmetries are arbitrary permutations of
+<span class="math inline">O</span>, with empty word, fixing all markers.
+Ordinary pins at any source stage have size at most <span
+class="math inline">\kappa</span>.</p>
+<p>As in <a href="injective-integer-stages.html">the injective integer
+stages</a>, a relation assigns extensions at all arrows. Postcomposition
+with a target symmetry acts equivariantly on each extension. At a fixed
+word and target, two arrows agreeing on a pin have equal extensions.
+Precompose profiles for transport. Agreement on a pin survives
+postcomposition, so two arrows agreeing there give the same whole
+transported entity. Transported pins are given by their images. For
+individuals themselves one point pins the individual. The union of the
+pins of the finitely many parameters controls the open term at a target,
+including all bound arguments in an abstraction. These facts give a
+separated typed action model of C. Evaluate at stage zero.</p>
 <h2 id="two-facts-about-pins">Two facts about pins</h2>
-<p>Include all <span class="math inline">M_n</span> in designated pins at <span class="math inline">n</span>, which adds at most <span class="math inline">\kappa</span> points. An arrow kind is specified by target, word and the set of source markers retained as themselves. For each kind take a representative <span class="math inline">d</span> that maps the whole source bijectively onto <span class="math inline">O</span> together with just the retained markers. Allocate distinct ordinary images to the discarded source markers and map the ordinary source bijectively onto the remaining pool. Any arrow of this kind agrees on a prescribed pin with some <span class="math inline">gd</span> for a target symmetry <span class="math inline">g</span>. Extend the resulting partial bijection on the ordinary pool; only <span class="math inline">\kappa</span> ordinary positions have been prescribed.</p>
-<p>A group support for an entity <span class="math inline">x</span> is a set whose pointwise stabilizer fixes <span class="math inline">x</span>. An arrow pin is a group support by equivariance. Group supports are closed under binary intersections on <span class="math inline">O</span>. Given supports <span class="math inline">P,Q</span> and a permutation <span class="math inline">g</span> fixing their intersection, first move <span class="math inline">Q\setminus P</span> off <span class="math inline">P\cup gP</span> using a permutation fixing <span class="math inline">P</span>. The moved <span class="math inline">Q</span> still supports <span class="math inline">x</span>. Extend <span class="math inline">g|P</span> to a permutation fixing that moved support; this permutation fixes <span class="math inline">x</span> and has the same action on <span class="math inline">x</span> as <span class="math inline">g</span>. There are <span class="math inline">\kappa^+</span> ordinary points and each mentioned set has size at most <span class="math inline">\kappa</span>.</p>
-<p>Conversely, suppose <span class="math inline">x</span> is fixed by the pointwise stabilizer of <span class="math inline">N\supseteq M_n</span>. Then <span class="math inline">N</span> is an arrow pin for <span class="math inline">x</span>. To see this at a relation type, let <span class="math inline">S</span> be any existing arrow pin. For arrows <span class="math inline">f,f&#39;</span> agreeing on <span class="math inline">N</span> with the same target and word, use their common kind representative <span class="math inline">d</span>. Choose target symmetries <span class="math inline">g,g&#39;</span> matching <span class="math inline">gd,g&#39;d</span> to <span class="math inline">f,f&#39;</span> on <span class="math inline">N\cup S</span>. Then <span class="math inline">g^{-1}g&#39;</span> fixes <span class="math inline">dN</span>. The image of <span class="math inline">d</span> consists of the whole ordinary pool and some fixed markers, so it is invariant under every target symmetry. Conjugating <span class="math inline">g^{-1}g&#39;</span> along <span class="math inline">d</span> on this image yields a source symmetry fixing <span class="math inline">N</span>, in particular fixing every source marker. Thus <span class="math inline">(g^{-1}g&#39;)x_d=x_d</span> by equivariance, pinning and the assumed fixity of <span class="math inline">x</span>. It follows that <span class="math inline">x_f=x_{f&#39;}</span>. This establishes the extension pin and hence equality of whole transports. At individual type the same assertion is immediate: an ordinary individual fixed by the stabilizer of <span class="math inline">N</span> belongs to <span class="math inline">N</span>, while all markers already belong to <span class="math inline">N</span>. The result applies componentwise to tuples.</p>
-<h2 id="a-common-pin-for-every-member-of-a-rigid-relation">A common pin for every member of a rigid relation</h2>
-<p>Let <span class="math inline">F</span> be rigid at <span class="math inline">n</span>, let <span class="math inline">E</span> be its actual tuple set and let <span class="math inline">N</span> be an arrow pin for <span class="math inline">F</span> containing <span class="math inline">M_n</span>. Write <span class="math inline">B=M_{n+1}\setminus M_n</span> and let <span class="math inline">b:n\to n+1</span> be the inclusion with empty word.</p>
-<p>At each arrow <span class="math inline">n\to n+1</span>, the image of every current tuple has an arrow pin avoiding all of <span class="math inline">B</span>: its transported pin lies in the image of the source, and none of the fresh markers can be in that image. Use the tester that at every arrow ending in <span class="math inline">n+1</span> accepts just those tuples admitting a pin disjoint from <span class="math inline">B</span>, and is full at other targets. This is empty-pinned and target-equivariant. Weak inextensibility of <span class="math inline">F</span> now shows that every tuple in the actual extension of <span class="math inline">bF</span> has a pin disjoint from <span class="math inline">B</span>.</p>
-<p>At <span class="math inline">n+1</span> use a second tester whose extension at <span class="math inline">k</span> accepts tuples with a pin disjoint from <span class="math inline">k[B]</span>. It is <span class="math inline">B</span>-pinned and target-equivariant. It necessarily accepts each current member of <span class="math inline">bF</span> because <span class="math inline">k</span> is injective and transports a disjoint pin to a disjoint pin. Rigidity of <span class="math inline">F</span> supplies weak inextensibility at this second stage. The tester therefore holds on <span class="math inline">F_{cb}</span> for every return <span class="math inline">c:n+1\to n</span>.</p>
-<p>Fix <span class="math inline">x\in E</span> and one of its pins <span class="math inline">S</span>. The set <span class="math inline">S\setminus N</span> consists entirely of ordinary points, at most <span class="math inline">\kappa</span> of them. Choose <span class="math inline">c</span> preserving every old marker and fixing the ordinary points of <span class="math inline">N</span>. Use the <span class="math inline">\kappa</span> fresh markers to cover <span class="math inline">S\setminus N</span> by their ordinary images, filling any remaining such images with distinct points outside <span class="math inline">N</span>. Map the remaining ordinary inputs injectively into the untouched ordinary reserve. Then <span class="math inline">cb</span> agrees with the identity on <span class="math inline">N</span>, and hence <span class="math inline">F_{cb}=E</span>. The second tester gives <span class="math inline">x</span> another pin <span class="math inline">T</span> disjoint from <span class="math inline">S\setminus N</span>. The group-support intersection lemma shows that <span class="math inline">x</span> is fixed by the stabilizer of <span class="math inline">N</span>, since <span class="math inline">S\cap T\subseteq N</span>. The converse pin lemma makes <span class="math inline">N</span> an arrow pin for <span class="math inline">x</span>. The same <span class="math inline">N</span> thus pins every tuple in <span class="math inline">E</span>.</p>
+<p>Include all <span class="math inline">M_n</span> in designated pins
+at <span class="math inline">n</span>, which adds at most <span
+class="math inline">\kappa</span> points. An arrow kind is specified by
+target, word and the set of source markers retained as themselves. For
+each kind take a representative <span class="math inline">d</span> that
+maps the whole source bijectively onto <span
+class="math inline">O</span> together with just the retained markers.
+Allocate distinct ordinary images to the discarded source markers and
+map the ordinary source bijectively onto the remaining pool. Any arrow
+of this kind agrees on a prescribed pin with some <span
+class="math inline">gd</span> for a target symmetry <span
+class="math inline">g</span>. Extend the resulting partial bijection on
+the ordinary pool; only <span class="math inline">\kappa</span> ordinary
+positions have been prescribed.</p>
+<p>A group support for an entity <span class="math inline">x</span> is a
+set whose pointwise stabilizer fixes <span class="math inline">x</span>.
+An arrow pin is a group support by equivariance. Group supports are
+closed under binary intersections on <span class="math inline">O</span>.
+Given supports <span class="math inline">P,Q</span> and a permutation
+<span class="math inline">g</span> fixing their intersection, first move
+<span class="math inline">Q\setminus P</span> off <span
+class="math inline">P\cup gP</span> using a permutation fixing <span
+class="math inline">P</span>. The moved <span
+class="math inline">Q</span> still supports <span
+class="math inline">x</span>. Extend <span
+class="math inline">g|P</span> to a permutation fixing that moved
+support; this permutation fixes <span class="math inline">x</span> and
+has the same action on <span class="math inline">x</span> as <span
+class="math inline">g</span>. There are <span
+class="math inline">\kappa^+</span> ordinary points and each mentioned
+set has size at most <span class="math inline">\kappa</span>.</p>
+<p>Conversely, suppose <span class="math inline">x</span> is fixed by
+the pointwise stabilizer of <span class="math inline">N\supseteq
+M_n</span>. Then <span class="math inline">N</span> is an arrow pin for
+<span class="math inline">x</span>. To see this at a relation type, let
+<span class="math inline">S</span> be any existing arrow pin. For arrows
+<span class="math inline">f,f&#39;</span> agreeing on <span
+class="math inline">N</span> with the same target and word, use their
+common kind representative <span class="math inline">d</span>. Choose
+target symmetries <span class="math inline">g,g&#39;</span> matching
+<span class="math inline">gd,g&#39;d</span> to <span
+class="math inline">f,f&#39;</span> on <span class="math inline">N\cup
+S</span>. Then <span class="math inline">g^{-1}g&#39;</span> fixes <span
+class="math inline">dN</span>. The image of <span
+class="math inline">d</span> consists of the whole ordinary pool and
+some fixed markers, so it is invariant under every target symmetry.
+Conjugating <span class="math inline">g^{-1}g&#39;</span> along <span
+class="math inline">d</span> on this image yields a source symmetry
+fixing <span class="math inline">N</span>, in particular fixing every
+source marker. Thus <span
+class="math inline">(g^{-1}g&#39;)x_d=x_d</span> by equivariance,
+pinning and the assumed fixity of <span class="math inline">x</span>. It
+follows that <span class="math inline">x_f=x_{f&#39;}</span>. This
+establishes the extension pin and hence equality of whole transports. At
+individual type the same assertion is immediate: an ordinary individual
+fixed by the stabilizer of <span class="math inline">N</span> belongs to
+<span class="math inline">N</span>, while all markers already belong to
+<span class="math inline">N</span>. The result applies componentwise to
+tuples.</p>
+<h2 id="a-common-pin-for-every-member-of-a-rigid-relation">A common pin
+for every member of a rigid relation</h2>
+<p>Let <span class="math inline">F</span> be rigid at <span
+class="math inline">n</span>, let <span class="math inline">E</span> be
+its actual tuple set and let <span class="math inline">N</span> be an
+arrow pin for <span class="math inline">F</span> containing <span
+class="math inline">M_n</span>. Write <span
+class="math inline">B=M_{n+1}\setminus M_n</span> and let <span
+class="math inline">b:n\to n+1</span> be the inclusion with empty
+word.</p>
+<p>At each arrow <span class="math inline">n\to n+1</span>, the image of
+every current tuple has an arrow pin avoiding all of <span
+class="math inline">B</span>: its transported pin lies in the image of
+the source, and none of the fresh markers can be in that image. Use the
+tester that at every arrow ending in <span
+class="math inline">n+1</span> accepts just those tuples admitting a pin
+disjoint from <span class="math inline">B</span>, and is full at other
+targets. This is empty-pinned and target-equivariant. Weak
+inextensibility of <span class="math inline">F</span> now shows that
+every tuple in the actual extension of <span
+class="math inline">bF</span> has a pin disjoint from <span
+class="math inline">B</span>.</p>
+<p>At <span class="math inline">n+1</span> use a second tester whose
+extension at <span class="math inline">k</span> accepts tuples with a
+pin disjoint from <span class="math inline">k[B]</span>. It is <span
+class="math inline">B</span>-pinned and target-equivariant. It
+necessarily accepts each current member of <span
+class="math inline">bF</span> because <span class="math inline">k</span>
+is injective and transports a disjoint pin to a disjoint pin. Rigidity
+of <span class="math inline">F</span> supplies weak inextensibility at
+this second stage. The tester therefore holds on <span
+class="math inline">F_{cb}</span> for every return <span
+class="math inline">c:n+1\to n</span>.</p>
+<p>Fix <span class="math inline">x\in E</span> and one of its pins <span
+class="math inline">S</span>. The set <span
+class="math inline">S\setminus N</span> consists entirely of ordinary
+points, at most <span class="math inline">\kappa</span> of them. Choose
+<span class="math inline">c</span> preserving every old marker and
+fixing the ordinary points of <span class="math inline">N</span>. Use
+the <span class="math inline">\kappa</span> fresh markers to cover <span
+class="math inline">S\setminus N</span> by their ordinary images,
+filling any remaining such images with distinct points outside <span
+class="math inline">N</span>. Map the remaining ordinary inputs
+injectively into the untouched ordinary reserve. Then <span
+class="math inline">cb</span> agrees with the identity on <span
+class="math inline">N</span>, and hence <span
+class="math inline">F_{cb}=E</span>. The second tester gives <span
+class="math inline">x</span> another pin <span
+class="math inline">T</span> disjoint from <span
+class="math inline">S\setminus N</span>. The group-support intersection
+lemma shows that <span class="math inline">x</span> is fixed by the
+stabilizer of <span class="math inline">N</span>, since <span
+class="math inline">S\cap T\subseteq N</span>. The converse pin lemma
+makes <span class="math inline">N</span> an arrow pin for <span
+class="math inline">x</span>. The same <span
+class="math inline">N</span> thus pins every tuple in <span
+class="math inline">E</span>.</p>
 <h2 id="necessary-rigid-power">Necessary Rigid Power</h2>
-<p>For any external <span class="math inline">U\subseteq E</span>, take the extensions <span class="math display">H_U(f)=f[U].</span> They are equivariant, and the common pin <span class="math inline">N</span> pins them because it controls the whole transports of all members of <span class="math inline">U</span>. This gives an admitted relation. Its extensions are exact images both now and after every transport, so it is rigid. At <span class="math inline">U=E</span>, rigid coextension yields <span class="math inline">F=H_E</span>.</p>
-<p>Given a future weakly rigid <span class="math inline">Z\le hF</span>, let <span class="math inline">U=E\cap h^{-1}[Z_1]</span>. By exactness <span class="math inline">h[U]=Z_1</span>. The relation <span class="math inline">hH_U</span> is rigid and has that same actual extension, so <span class="math inline">Z=hH_U</span> by weak persistence and weak inextensibility in the two directions. Every target rigid subrelation of <span class="math inline">hF</span> is therefore exactly the transport of a rigid source subrelation. Conversely these transports are rigid subrelations, by persistence of both defining conditions. The rigid power predicate for <span class="math inline">F</span> consequently has exact images along all source arrows, and these identities are hereditary by composition. It is rigid. This proves Rigid Power at every stage, for all finite arities including the empty tuple.</p>
+<p>For any external <span class="math inline">U\subseteq E</span>, take
+the extensions <span class="math display">H_U(f)=f[U].</span> They are
+equivariant, and the common pin <span class="math inline">N</span> pins
+them because it controls the whole transports of all members of <span
+class="math inline">U</span>. This gives an admitted relation. Its
+extensions are exact images both now and after every transport, so it is
+rigid. At <span class="math inline">U=E</span>, rigid coextension yields
+<span class="math inline">F=H_E</span>.</p>
+<p>Given a future weakly rigid <span class="math inline">Z\le hF</span>,
+let <span class="math inline">U=E\cap h^{-1}[Z_1]</span>. By exactness
+<span class="math inline">h[U]=Z_1</span>. The relation <span
+class="math inline">hH_U</span> is rigid and has that same actual
+extension, so <span class="math inline">Z=hH_U</span> by weak
+persistence and weak inextensibility in the two directions. Every target
+rigid subrelation of <span class="math inline">hF</span> is therefore
+exactly the transport of a rigid source subrelation. Conversely these
+transports are rigid subrelations, by persistence of both defining
+conditions. The rigid power predicate for <span
+class="math inline">F</span> consequently has exact images along all
+source arrows, and these identities are hereditary by composition. It is
+rigid. This proves Rigid Power at every stage, for all finite arities
+including the empty tuple.</p>
 <h2 id="failure-of-tame-rigidity">Failure of Tame Rigidity</h2>
-<p>At <span class="math inline">n</span> choose the unary individual predicate <span class="math inline">D</span> whose extension at <span class="math inline">h</span> is <span class="math inline">O\setminus h[M_n]</span>. It is pinned by <span class="math inline">M_n</span>. Every current ordinary individual remains in that extension under all arrows by injectivity, proving weak persistence. Suppose a tester necessarily accepts all current members, and at <span class="math inline">h</span> take <span class="math inline">y\in O\setminus h[M_n]</span>. Keep <span class="math inline">h</span> on its original markers and on the tester’s pin. If <span class="math inline">y</span> is already the image of a pinned ordinary point the tester accepts <span class="math inline">y</span>. Otherwise assign it as the image of a fresh ordinary source point and extend to an allowed injection with the same target and word. The tester’s extension does not change and must contain <span class="math inline">y</span> there. Thus <span class="math inline">D</span> is weakly rigid.</p>
-<p>At the inclusion <span class="math inline">b:n\to n+1</span>, all current members of <span class="math inline">bD</span> are ordinary, so necessarily differ from any chosen new marker <span class="math inline">z\in B</span>. Choose a return <span class="math inline">c</span> preserving the old markers. The ordinary <span class="math inline">c(z)</span> belongs to <span class="math inline">D_{cb}</span> and fails the distinctness test from <span class="math inline">z</span> there. Thus <span class="math inline">bD</span> fails weak inextensibility and <span class="math inline">D</span> fails rigidity. Tame Rigidity fails at each stage.</p>
+<p>At <span class="math inline">n</span> choose the unary individual
+predicate <span class="math inline">D</span> whose extension at <span
+class="math inline">h</span> is <span class="math inline">O\setminus
+h[M_n]</span>. It is pinned by <span class="math inline">M_n</span>.
+Every current ordinary individual remains in that extension under all
+arrows by injectivity, proving weak persistence. Suppose a tester
+necessarily accepts all current members, and at <span
+class="math inline">h</span> take <span class="math inline">y\in
+O\setminus h[M_n]</span>. Keep <span class="math inline">h</span> on its
+original markers and on the tester’s pin. If <span
+class="math inline">y</span> is already the image of a pinned ordinary
+point the tester accepts <span class="math inline">y</span>. Otherwise
+assign it as the image of a fresh ordinary source point and extend to an
+allowed injection with the same target and word. The tester’s extension
+does not change and must contain <span class="math inline">y</span>
+there. Thus <span class="math inline">D</span> is weakly rigid.</p>
+<p>At the inclusion <span class="math inline">b:n\to n+1</span>, all
+current members of <span class="math inline">bD</span> are ordinary, so
+necessarily differ from any chosen new marker <span
+class="math inline">z\in B</span>. Choose a return <span
+class="math inline">c</span> preserving the old markers. The ordinary
+<span class="math inline">c(z)</span> belongs to <span
+class="math inline">D_{cb}</span> and fails the distinctness test from
+<span class="math inline">z</span> there. Thus <span
+class="math inline">bD</span> fails weak inextensibility and <span
+class="math inline">D</span> fails rigidity. Tame Rigidity fails at each
+stage.</p>
 <h2 id="modal-and-boolean-properties">Modal and Boolean properties</h2>
-<p>Integer translation acts simultaneously on stages and the first component of marker labels. All pure sentences therefore have the same truth at every stage. For one proposition name, assign each realized pure matrix with a proposition variable a different last letter. On the whole corresponding final-letter sector set the name equal to the chosen witnessing profile with that last letter stripped. Use bottom elsewhere. The countably many witness pins fit the common bound. Evaluation after each chosen letter recovers the entire witness. This gives Logical Necessity for a nonvacuous signature.</p>
-<p>The representative-extension proof of Boolean Completeness for <a href="injective-integer-stages.html">the injective stages</a> also applies. At each kind representative <span class="math inline">d</span> take the union of the extensions at <span class="math inline">d</span> of the current members of a family pinned by <span class="math inline">N\supseteq M_n</span>. Symmetries fixing <span class="math inline">dN</span> conjugate back to symmetries fixing <span class="math inline">N</span>, which permute the current family. Therefore extend the union equivariantly to all arrows in this kind by matching restrictions to <span class="math inline">N</span>. Comparing on the union with any member’s or upper bound’s pin gives precisely the least upper bound. This holds at every stage.</p>
-<p>The empty-word endomorphisms keeping every current marker form one scalar atom containing the identity. After a word of positive length or an arrow losing a marker it is impossible. Otherwise the target is <span class="math inline">m\ge n</span>, and an arrow back to <span class="math inline">n</span> must preserve exactly all the <span class="math inline">M_n</span> markers and carry the necessarily discarded <span class="math inline">M_m\setminus M_n</span> into the ordinary pool. With the empty word, this describes exactly one return kind. Thus the original atom is strong, giving necessary Strong Actuality.</p>
-<p>These are ordinary mathematical proofs, with independent review of the two successive tests, uniform pin reduction, exact powers and modal separation.</p>
+<p>Integer translation acts simultaneously on stages and the first
+component of marker labels. All pure sentences therefore have the same
+truth at every stage. For one proposition name, assign each realized
+pure matrix with a proposition variable a different last letter. On the
+whole corresponding final-letter sector set the name equal to the chosen
+witnessing profile with that last letter stripped. Use bottom elsewhere.
+The countably many witness pins fit the common bound. Evaluation after
+each chosen letter recovers the entire witness. This gives Logical
+Necessity for a nonvacuous signature.</p>
+<p>The representative-extension proof of Boolean Completeness for <a
+href="injective-integer-stages.html">the injective stages</a> also
+applies. At each kind representative <span class="math inline">d</span>
+take the union of the extensions at <span class="math inline">d</span>
+of the current members of a family pinned by <span
+class="math inline">N\supseteq M_n</span>. Symmetries fixing <span
+class="math inline">dN</span> conjugate back to symmetries fixing <span
+class="math inline">N</span>, which permute the current family.
+Therefore extend the union equivariantly to all arrows in this kind by
+matching restrictions to <span class="math inline">N</span>. Comparing
+on the union with any member’s or upper bound’s pin gives precisely the
+least upper bound. This holds at every stage.</p>
+<p>The empty-word endomorphisms keeping every current marker form one
+scalar atom containing the identity. After a word of positive length or
+an arrow losing a marker it is impossible. Otherwise the target is <span
+class="math inline">m\ge n</span>, and an arrow back to <span
+class="math inline">n</span> must preserve exactly all the <span
+class="math inline">M_n</span> markers and carry the necessarily
+discarded <span class="math inline">M_m\setminus M_n</span> into the
+ordinary pool. With the empty word, this describes exactly one return
+kind. Thus the original atom is strong, giving necessary Strong
+Actuality.</p>
+<p>These are ordinary mathematical proofs, with independent review of
+the two successive tests, uniform pin reduction, exact powers and modal
+separation.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Boolean Completeness does not imply Rigid Comprehension.</strong> Dorr, Cian. Boolean Completeness does not imply Rigid Comprehension. Unpublished draft in progress, 30 July 2026, 27 pages. All page, proposition and lemma locators for this source refer to that draft. Parts of the draft were drafted with AI assistance; its mathematical claims are attributed to the author. — Definitions 15–18 and Proposition 20. Source pins and target equivariance in action models.</li>
+<li><strong>Background: Boolean Completeness does not imply Rigid
+Comprehension.</strong> Dorr, Cian. Boolean Completeness does not imply
+Rigid Comprehension. Unpublished draft in progress, 30 July 2026, 27
+pages. All page, proposition and lemma locators for this source refer to
+that draft. Parts of the draft were drafted with AI assistance; its
+mathematical claims are attributed to the author. — Definitions 15–18
+and Proposition 20. Source pins and target equivariance in action
+models.</li>
 </ul>
 </body></html>

@@ -326,23 +326,190 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Rigid powers on the increasing hyperfinite stages</h1></header><p>Use the stage and germ notation of the <a href="increasing-hyperfinite-stages.html">increasing hyperfinite stages</a>. For the first two arguments start in <span class="math inline">(H_\kappa,\in,U)</span> for <span class="math inline">\kappa=(\beth_\omega)^+</span>. This structure has Collection and Choice, by regularity of <span class="math inline">\kappa</span>, and contains the powersets used at each fixed relation type. Take each elementary extension to be the internal ultrapower of the preceding stage structure by its ultrafilter on the positive integers. Internally represented functions suffice for Łoś’s theorem: Collection and Choice supply the family of witnesses for any one formula. Choose the fresh integer to be the class of the identity. Write <span class="math inline">j</span> for an elementary inclusion in this presentation. It is bijective from any internally finite source set onto the elements of its image. Indeed, internally, an ultrafilter picks one cell of every finite partition, including every partition with a nonstandard but internally finite number of cells. The same applies to the powerset of an internally finite source set and to a finite iteration of these elementary inclusions.</p>
-<h2 id="an-internal-subset-of-the-old-elements">An internal subset of the old elements</h2>
-<p>Let <span class="math inline">A</span> be a set in one stage structure. Suppose <span class="math inline">B</span> is an internal subset of <span class="math inline">j(A)</span> in its internal ultrapower and every element of <span class="math inline">B</span> belongs to <span class="math inline">j&#39;&#39;A</span>. Then <span class="math inline">B=j(S)</span> for some internally finite source subset <span class="math inline">S</span> of <span class="math inline">A</span>.</p>
-<p>Write <span class="math inline">B=[y\mapsto B_y]</span>. Define in the source <span class="math inline">S=\{a\in A:\{y:a\in B_y\}\in U\}</span>. If <span class="math inline">S</span> were internally infinite, internal Choice would provide a sequence of distinct <span class="math inline">a_n\in S</span>. For each <span class="math inline">y</span> let <span class="math inline">l(y)</span> be the greatest <span class="math inline">m\le y</span> such that all <span class="math inline">a_0,\ldots,a_{m-1}</span> belong to <span class="math inline">B_y</span>. For each fixed internal <span class="math inline">n</span>, the set where <span class="math inline">l(y)&gt;n</span> is large, by the finite intersection property inside the stage structure. Thus the class of <span class="math inline">y\mapsto a_{l(y)-1}</span>, with any default when <span class="math inline">l(y)=0</span>, belongs to <span class="math inline">B</span> and differs from every constant class. This contradicts the hypothesis. So <span class="math inline">S</span> is internally finite and <span class="math inline">B=j(S)</span>.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Rigid powers on the increasing hyperfinite stages</h1></header><p>Use the stage and germ notation of the <a
+href="increasing-hyperfinite-stages.html">increasing hyperfinite
+stages</a>. For the first two arguments start in <span
+class="math inline">(H_\kappa,\in,U)</span> for <span
+class="math inline">\kappa=(\beth_\omega)^+</span>. This structure has
+Collection and Choice, by regularity of <span
+class="math inline">\kappa</span>, and contains the powersets used at
+each fixed relation type. Take each elementary extension to be the
+internal ultrapower of the preceding stage structure by its ultrafilter
+on the positive integers. Internally represented functions suffice for
+Łoś’s theorem: Collection and Choice supply the family of witnesses for
+any one formula. Choose the fresh integer to be the class of the
+identity. Write <span class="math inline">j</span> for an elementary
+inclusion in this presentation. It is bijective from any internally
+finite source set onto the elements of its image. Indeed, internally, an
+ultrafilter picks one cell of every finite partition, including every
+partition with a nonstandard but internally finite number of cells. The
+same applies to the powerset of an internally finite source set and to a
+finite iteration of these elementary inclusions.</p>
+<h2 id="an-internal-subset-of-the-old-elements">An internal subset of
+the old elements</h2>
+<p>Let <span class="math inline">A</span> be a set in one stage
+structure. Suppose <span class="math inline">B</span> is an internal
+subset of <span class="math inline">j(A)</span> in its internal
+ultrapower and every element of <span class="math inline">B</span>
+belongs to <span class="math inline">j&#39;&#39;A</span>. Then <span
+class="math inline">B=j(S)</span> for some internally finite source
+subset <span class="math inline">S</span> of <span
+class="math inline">A</span>.</p>
+<p>Write <span class="math inline">B=[y\mapsto B_y]</span>. Define in
+the source <span class="math inline">S=\{a\in A:\{y:a\in B_y\}\in
+U\}</span>. If <span class="math inline">S</span> were internally
+infinite, internal Choice would provide a sequence of distinct <span
+class="math inline">a_n\in S</span>. For each <span
+class="math inline">y</span> let <span class="math inline">l(y)</span>
+be the greatest <span class="math inline">m\le y</span> such that all
+<span class="math inline">a_0,\ldots,a_{m-1}</span> belong to <span
+class="math inline">B_y</span>. For each fixed internal <span
+class="math inline">n</span>, the set where <span
+class="math inline">l(y)&gt;n</span> is large, by the finite
+intersection property inside the stage structure. Thus the class of
+<span class="math inline">y\mapsto a_{l(y)-1}</span>, with any default
+when <span class="math inline">l(y)=0</span>, belongs to <span
+class="math inline">B</span> and differs from every constant class. This
+contradicts the hypothesis. So <span class="math inline">S</span> is
+internally finite and <span class="math inline">B=j(S)</span>.</p>
 <h2 id="what-weak-rigidity-implies">What weak rigidity implies</h2>
-<p>Fix a weakly rigid relation <span class="math inline">F</span> at <span class="math inline">i</span>, with current tuple set <span class="math inline">E</span> and tail represented by <span class="math inline">f</span>. At a loop <span class="math inline">g</span>, a tester with unrestricted extensions except for <span class="math inline">g[E]</span> at <span class="math inline">g</span> forces the extension of <span class="math inline">F</span> to lie in <span class="math inline">g[E]</span>. Weak persistence gives the opposite inclusion. The tester’s strict extensions can all be full.</p>
-<p>At the first strict target, the extension <span class="math inline">f(k_{i+1})</span> is exactly the image of <span class="math inline">E</span> under the strict-arrow transport <span class="math inline">T</span>. To see the upper bound, suppose <span class="math inline">z</span> belongs to that extension and differs from <span class="math inline">T(e)</span> for every <span class="math inline">e\in E</span>. Represent the tuple <span class="math inline">z</span> by an internal family <span class="math inline">z(y)</span> of tuples at <span class="math inline">y</span>. The root tester with full extensions at the loops and tail extension the complement of <span class="math inline">\{z(y)\}</span> rejects <span class="math inline">z</span>. For every fixed <span class="math inline">e\in E</span>, the stage-<span class="math inline">i</span> condition <span class="math inline">e[y]\ne z(y)</span> holds on a large set. Consequently the tester accepts the transport of <span class="math inline">e</span> at every later fresh stage and every loop. This contradicts weak inextensibility. Weak persistence again gives the lower bound.</p>
-<p>The tuple of germs of a strict transport <span class="math inline">T(e)</span> is the elementary image of the tuple of germs of <span class="math inline">e</span>. Ignore individual coordinates, which are singletons. The projection of <span class="math inline">f(k_{i+1})</span> onto its tuple of germs is therefore an internal subset of <span class="math inline">j&#39;&#39;A</span> for the source product <span class="math inline">A</span> of germ sorts. By the preceding observation it equals <span class="math inline">j(S)</span> for an internally finite source set <span class="math inline">S</span>. Choose <span class="math inline">e_s\in E</span> of germ tuple <span class="math inline">s</span> for every <span class="math inline">s\in S</span>. There is only one strict transport for each such germ tuple, since strict transport discards every local loop table. Hence the original tail extension <span class="math inline">f(y)</span> agrees on a large set with the extension <span class="math inline">\{e_s[y]:s\in S\}</span>, using fixed representatives for all selected germs. Representatives for this internal finite family can be chosen internally.</p>
-<p>It follows that every strict target extension is the image of the same family of representatives. This also follows at later stages because the inclusions are bijective on the elements of the internally finite indexing set <span class="math inline">S</span>. Thus <span class="math inline">F</span> has exact image extensions along all arrows. Exactness is preserved by composition and gives weak rigidity at every target. We have proved necessary Tame Rigidity.</p>
+<p>Fix a weakly rigid relation <span class="math inline">F</span> at
+<span class="math inline">i</span>, with current tuple set <span
+class="math inline">E</span> and tail represented by <span
+class="math inline">f</span>. At a loop <span
+class="math inline">g</span>, a tester with unrestricted extensions
+except for <span class="math inline">g[E]</span> at <span
+class="math inline">g</span> forces the extension of <span
+class="math inline">F</span> to lie in <span
+class="math inline">g[E]</span>. Weak persistence gives the opposite
+inclusion. The tester’s strict extensions can all be full.</p>
+<p>At the first strict target, the extension <span
+class="math inline">f(k_{i+1})</span> is exactly the image of <span
+class="math inline">E</span> under the strict-arrow transport <span
+class="math inline">T</span>. To see the upper bound, suppose <span
+class="math inline">z</span> belongs to that extension and differs from
+<span class="math inline">T(e)</span> for every <span
+class="math inline">e\in E</span>. Represent the tuple <span
+class="math inline">z</span> by an internal family <span
+class="math inline">z(y)</span> of tuples at <span
+class="math inline">y</span>. The root tester with full extensions at
+the loops and tail extension the complement of <span
+class="math inline">\{z(y)\}</span> rejects <span
+class="math inline">z</span>. For every fixed <span
+class="math inline">e\in E</span>, the stage-<span
+class="math inline">i</span> condition <span class="math inline">e[y]\ne
+z(y)</span> holds on a large set. Consequently the tester accepts the
+transport of <span class="math inline">e</span> at every later fresh
+stage and every loop. This contradicts weak inextensibility. Weak
+persistence again gives the lower bound.</p>
+<p>The tuple of germs of a strict transport <span
+class="math inline">T(e)</span> is the elementary image of the tuple of
+germs of <span class="math inline">e</span>. Ignore individual
+coordinates, which are singletons. The projection of <span
+class="math inline">f(k_{i+1})</span> onto its tuple of germs is
+therefore an internal subset of <span
+class="math inline">j&#39;&#39;A</span> for the source product <span
+class="math inline">A</span> of germ sorts. By the preceding observation
+it equals <span class="math inline">j(S)</span> for an internally finite
+source set <span class="math inline">S</span>. Choose <span
+class="math inline">e_s\in E</span> of germ tuple <span
+class="math inline">s</span> for every <span class="math inline">s\in
+S</span>. There is only one strict transport for each such germ tuple,
+since strict transport discards every local loop table. Hence the
+original tail extension <span class="math inline">f(y)</span> agrees on
+a large set with the extension <span class="math inline">\{e_s[y]:s\in
+S\}</span>, using fixed representatives for all selected germs.
+Representatives for this internal finite family can be chosen
+internally.</p>
+<p>It follows that every strict target extension is the image of the
+same family of representatives. This also follows at later stages
+because the inclusions are bijective on the elements of the internally
+finite indexing set <span class="math inline">S</span>. Thus <span
+class="math inline">F</span> has exact image extensions along all
+arrows. Exactness is preserved by composition and gives weak rigidity at
+every target. We have proved necessary Tame Rigidity.</p>
 <h2 id="lifting-subrelations">Lifting subrelations</h2>
-<p>Let <span class="math inline">F</span> be rigid and fix a strict target <span class="math inline">j&gt;i</span>. Its actual members there are the transported <span class="math inline">e_s</span> indexed by the internally finite set <span class="math inline">S</span> just constructed. They are distinct since their tuples of germs are distinct. A rigid subrelation <span class="math inline">G</span> of the transported <span class="math inline">F</span> therefore has an actual extension indexed by a subset of the image of <span class="math inline">S</span>. This subset comes from a stage-<span class="math inline">i</span> subset <span class="math inline">S&#39;</span> of <span class="math inline">S</span>, by the internally finite powerset observation.</p>
-<p>There is an admitted root relation with exact image extensions of <span class="math inline">\{e_s:s\in S&#39;\}</span>. Use these images on the loops and the germ of the extension function <span class="math inline">y\mapsto\{e_s[y]:s\in S&#39;\}</span>. The finite indexing set guarantees exactness at every strict stage. This relation is rigid, entails <span class="math inline">F</span>, and its transport has the same actual extension as <span class="math inline">G</span>. Coextensive rigid relations are identical. At loops every subrelation lifts by the inverse loop. Consequently the rigid power of <span class="math inline">F</span> has exact image extensions along every arrow, so it too is rigid. Necessary Tame Rigidity also gives the weakly rigid version. Both conclusions hold at every stage.</p>
-<p>The proof works with any positive starting integer <span class="math inline">k</span>. It gives the uniform first-order set-theoretic translation of each closed rigidity instance at every <span class="math inline">k</span> in the starting structure. Evaluation of any fixed typed formula quantifies only over the indicated type domains, extension sets and representatives; these lie in the common finite-rank levels above <span class="math inline">\omega</span> of <span class="math inline">H_\kappa</span> and <span class="math inline">V_{\omega+\omega}</span>, with the same ultrafilter. The two transitive starting structures therefore agree on this translation for every positive integer. By elementarity the same verdicts hold throughout the original elementary-extension construction.</p>
-<h2 id="inextensible-comprehension-and-modal-well-ordering">Inextensible Comprehension and Modal Well-Ordering</h2>
-<p>For an arbitrary internal current tuple set <span class="math inline">E</span>, prescribe the extension <span class="math inline">g[E]</span> at each loop <span class="math inline">g</span> and an empty germ. At a loop every subsequent extension at the loop is the exact image of the current one; at every strict target every extension is empty. Thus at every accessible object a tester necessarily accepting the candidate’s current members includes it at every subsequent arrow. The candidate is inextensible and has actual extension <span class="math inline">E</span>. This proves necessary Inextensible Comprehension.</p>
-<p>For any fixed sort <span class="math inline">\sigma</span>, use internal Choice to select a well-order of <span class="math inline">D_\sigma(y)</span> for every <span class="math inline">y</span>. At the current loops give a binary relation an internal well-order of the current domain as its extension; take as its germ the function assigning the selected well-order at <span class="math inline">y</span>. At accessible loops and strict targets the relevant extension is an internal well-order by elementarity. Every admitted nonempty property has an internal actual extension and hence a least element in it. This witnesses Modal Well-Ordering at every sort.</p>
+<p>Let <span class="math inline">F</span> be rigid and fix a strict
+target <span class="math inline">j&gt;i</span>. Its actual members there
+are the transported <span class="math inline">e_s</span> indexed by the
+internally finite set <span class="math inline">S</span> just
+constructed. They are distinct since their tuples of germs are distinct.
+A rigid subrelation <span class="math inline">G</span> of the
+transported <span class="math inline">F</span> therefore has an actual
+extension indexed by a subset of the image of <span
+class="math inline">S</span>. This subset comes from a stage-<span
+class="math inline">i</span> subset <span
+class="math inline">S&#39;</span> of <span class="math inline">S</span>,
+by the internally finite powerset observation.</p>
+<p>There is an admitted root relation with exact image extensions of
+<span class="math inline">\{e_s:s\in S&#39;\}</span>. Use these images
+on the loops and the germ of the extension function <span
+class="math inline">y\mapsto\{e_s[y]:s\in S&#39;\}</span>. The finite
+indexing set guarantees exactness at every strict stage. This relation
+is rigid, entails <span class="math inline">F</span>, and its transport
+has the same actual extension as <span class="math inline">G</span>.
+Coextensive rigid relations are identical. At loops every subrelation
+lifts by the inverse loop. Consequently the rigid power of <span
+class="math inline">F</span> has exact image extensions along every
+arrow, so it too is rigid. Necessary Tame Rigidity also gives the weakly
+rigid version. Both conclusions hold at every stage.</p>
+<p>The proof works with any positive starting integer <span
+class="math inline">k</span>. It gives the uniform first-order
+set-theoretic translation of each closed rigidity instance at every
+<span class="math inline">k</span> in the starting structure. Evaluation
+of any fixed typed formula quantifies only over the indicated type
+domains, extension sets and representatives; these lie in the common
+finite-rank levels above <span class="math inline">\omega</span> of
+<span class="math inline">H_\kappa</span> and <span
+class="math inline">V_{\omega+\omega}</span>, with the same ultrafilter.
+The two transitive starting structures therefore agree on this
+translation for every positive integer. By elementarity the same
+verdicts hold throughout the original elementary-extension
+construction.</p>
+<h2 id="inextensible-comprehension-and-modal-well-ordering">Inextensible
+Comprehension and Modal Well-Ordering</h2>
+<p>For an arbitrary internal current tuple set <span
+class="math inline">E</span>, prescribe the extension <span
+class="math inline">g[E]</span> at each loop <span
+class="math inline">g</span> and an empty germ. At a loop every
+subsequent extension at the loop is the exact image of the current one;
+at every strict target every extension is empty. Thus at every
+accessible object a tester necessarily accepting the candidate’s current
+members includes it at every subsequent arrow. The candidate is
+inextensible and has actual extension <span
+class="math inline">E</span>. This proves necessary Inextensible
+Comprehension.</p>
+<p>For any fixed sort <span class="math inline">\sigma</span>, use
+internal Choice to select a well-order of <span
+class="math inline">D_\sigma(y)</span> for every <span
+class="math inline">y</span>. At the current loops give a binary
+relation an internal well-order of the current domain as its extension;
+take as its germ the function assigning the selected well-order at <span
+class="math inline">y</span>. At accessible loops and strict targets the
+relevant extension is an internal well-order by elementarity. Every
+admitted nonempty property has an internal actual extension and hence a
+least element in it. This witnesses Modal Well-Ordering at every
+sort.</p>
 <h2 id="the-three-modal-operators">The three modal operators</h2>
-<p>At each stage a proposition <span class="math inline">p</span> is ND-necessary precisely when all its loop values are true. For every true guard <span class="math inline">q</span> and loop <span class="math inline">g</span>, the inverse loop makes <span class="math inline">q</span> possible at <span class="math inline">g</span>. Thus <span class="math inline">\Box(\Diamond q\to p)</span> requires <span class="math inline">p</span> at every loop. Conversely the guard that is true at all current loops with zero germ is true at the identity and impossible after each strict entrance. It works whenever <span class="math inline">p</span> is true on every loop.</p>
-<p>The operator that tests every loop has N and K, and satisfies B because every loop can be inverted. The characterization holds at all stages, so ND-necessity is an S5 operator in the map’s sense. By its definition 5-necessity implies necessity under this particular operator. Together with the general inequalities <span class="math inline">\Box_{\ne}\le\hat{\hat\Box}\le\Box_5</span> this proves that all three coincide necessarily. In the original generic-start model the identity-only proposition is true and fails the loop test, since the first cyclic group already has more than one member. Thus there is a truth that fails 5-necessity.</p>
+<p>At each stage a proposition <span class="math inline">p</span> is
+ND-necessary precisely when all its loop values are true. For every true
+guard <span class="math inline">q</span> and loop <span
+class="math inline">g</span>, the inverse loop makes <span
+class="math inline">q</span> possible at <span
+class="math inline">g</span>. Thus <span
+class="math inline">\Box(\Diamond q\to p)</span> requires <span
+class="math inline">p</span> at every loop. Conversely the guard that is
+true at all current loops with zero germ is true at the identity and
+impossible after each strict entrance. It works whenever <span
+class="math inline">p</span> is true on every loop.</p>
+<p>The operator that tests every loop has N and K, and satisfies B
+because every loop can be inverted. The characterization holds at all
+stages, so ND-necessity is an S5 operator in the map’s sense. By its
+definition 5-necessity implies necessity under this particular operator.
+Together with the general inequalities <span
+class="math inline">\Box_{\ne}\le\hat{\hat\Box}\le\Box_5</span> this
+proves that all three coincide necessarily. In the original
+generic-start model the identity-only proposition is true and fails the
+loop test, since the first cyclic group already has more than one
+member. Thus there is a truth that fails 5-necessity.</p>
 </body></html>

@@ -326,23 +326,170 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Mathematical Possibilism requires infinitely many propositional atoms</h1></header><p>At a point satisfying revised Mathematical Possibilism, the current property of being a propositional atom has no Frege-finite cardinality. In particular, for every external finite <span class="math inline">k</span> the propositional entailment algebra has at least <span class="math inline">k</span> atoms. These atoms can all be found below a single proposition whose principal interval has exactly <span class="math inline">2^k</span> members. The finite cases extend the two-element-algebra argument for Atomlessness. <a href="../index.html#result/atomlessness-incompatible-with-forcing-possibilism">Atomlessness and Mathematical Possibilism</a> · <a href="../index.html#result/forcing-possibilism-implies-axiom-of-infinity-t">Smallness of finite carriers</a></p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Mathematical Possibilism requires infinitely many propositional atoms</h1></header><p>At a point satisfying revised Mathematical Possibilism, the current
+property of being a propositional atom has no Frege-finite cardinality.
+In particular, for every external finite <span
+class="math inline">k</span> the propositional entailment algebra has at
+least <span class="math inline">k</span> atoms. These atoms can all be
+found below a single proposition whose principal interval has exactly
+<span class="math inline">2^k</span> members. The finite cases extend
+the two-element-algebra argument for Atomlessness. <a
+href="../index.html#result/atomlessness-incompatible-with-forcing-possibilism">Atomlessness
+and Mathematical Possibilism</a> · <a
+href="../index.html#result/forcing-possibilism-implies-axiom-of-infinity-t">Smallness
+of finite carriers</a></p>
 <h2 id="finite-powers-at-a-point">Finite powers at a point</h2>
-<p>Let <span class="math inline">U</span> be a current Frege-finite property of propositions. There is a Frege-finite property <span class="math inline">L</span> of predicates of propositions such that their actual extensions lie in <span class="math inline">U</span> and give exactly one representative for every admitted current subset of <span class="math inline">U</span>. Prove this by Frege induction on the cardinality of <span class="math inline">U</span>, quantifying over all properties it counts. For the empty <span class="math inline">U</span> take <span class="math inline">L</span> to contain only the constantly false predicate. At a successor count, remove a member <span class="math inline">a</span> and construct <span class="math inline">L&#39;</span> for the remainder. Take the members of <span class="math inline">L</span> to be the members <span class="math inline">x</span> of <span class="math inline">L&#39;</span> and the predicates <span class="math inline">x\lor H_a</span> for <span class="math inline">x\in L&#39;</span>, where <span class="math inline">H_a(p)</span> means <span class="math inline">p=a</span>. The latter extensions add <span class="math inline">a</span>, so the two copies are disjoint and each copy has distinct actual extensions. Restricting any proposed subset to the remainder gives its unique old representative. Its membership decision on <span class="math inline">a</span> gives the required representative in <span class="math inline">L</span>. Existential quantification over <span class="math inline">L&#39;</span> defines the new property; the graph adding <span class="math inline">H_a</span> is an admitted bijection of the two copies. A bijective image of a Frege-finite carrier is Frege-finite, by transporting the single-element removals in the successor clause; disjoint finite unions are finite by the same induction. Thus <span class="math inline">L</span> is finite at its own sort. All these constructions use current parameters.</p>
-<p>Order <span class="math inline">L</span> by inclusion of actual extensions. The usual unions, intersections and complements relative to <span class="math inline">U</span> exist by the preceding representation property and are unique. For an arbitrary admitted subfamily <span class="math inline">Y</span> of <span class="math inline">L</span>, its union on <span class="math inline">U</span> is given by <span class="math inline">p\mapsto U(p)\land\exists x\,(Y(x)\land L(x)\land x(p))</span>. Its representative is the supremum. Hence this is a complete Boolean algebra with finite carrier, and therefore small for revised Mathematical Possibilism. Its atoms are precisely the representatives of the singletons of <span class="math inline">U</span>. The relation pairing each <span class="math inline">a\in U</span> with its unique singleton representative is admitted.</p>
-<p>Suppose the scalar atoms themselves form a Frege-finite property. Take <span class="math inline">U</span> to consist of those atoms together with <span class="math inline">\bot</span>. Mathematical Possibilism supplies an isomorphism from the algebra above onto a principal interval of the scalar entailment order. An atom of that interval is an ambient atom, since every scalar below it lies in the interval. Composing the two represented graphs injects <span class="math inline">U</span> into the property of scalar atoms, contradicting finite pigeonhole. This argument applies also to a hypothetical nonstandard internal cardinality.</p>
-<p>For the external finite version one can work entirely with closed labels. Starting with <span class="math inline">\bot,\top</span>, form all finite unions of the haecceities of a list of distinct labels to get a longer list at the next type. Each union has exactly the indicated members at the current point. After finitely many iterations choose <span class="math inline">k</span> labels together at one type, and form their <span class="math inline">2^k</span> unions. Their order by inclusion of actual extensions represents the required small algebra. Its principal representation supplies <span class="math inline">k</span> scalar atoms. This version and the internal argument use no choice.</p>
-<h2 id="scalar-atoms-in-the-named-models">Scalar atoms in the named models</h2>
-<p>The following counts concern the designated object. All the scalar sectors used below are definable by the target, the indicated finite tests, or both. They are independent of the interpretation of signature constants and of choosing the pinning base or a singleton for the individuals.</p>
+<p>Let <span class="math inline">U</span> be a current Frege-finite
+property of propositions. There is a Frege-finite property <span
+class="math inline">L</span> of predicates of propositions such that
+their actual extensions lie in <span class="math inline">U</span> and
+give exactly one representative for every admitted current subset of
+<span class="math inline">U</span>. Prove this by Frege induction on the
+cardinality of <span class="math inline">U</span>, quantifying over all
+properties it counts. For the empty <span class="math inline">U</span>
+take <span class="math inline">L</span> to contain only the constantly
+false predicate. At a successor count, remove a member <span
+class="math inline">a</span> and construct <span
+class="math inline">L&#39;</span> for the remainder. Take the members of
+<span class="math inline">L</span> to be the members <span
+class="math inline">x</span> of <span class="math inline">L&#39;</span>
+and the predicates <span class="math inline">x\lor H_a</span> for <span
+class="math inline">x\in L&#39;</span>, where <span
+class="math inline">H_a(p)</span> means <span
+class="math inline">p=a</span>. The latter extensions add <span
+class="math inline">a</span>, so the two copies are disjoint and each
+copy has distinct actual extensions. Restricting any proposed subset to
+the remainder gives its unique old representative. Its membership
+decision on <span class="math inline">a</span> gives the required
+representative in <span class="math inline">L</span>. Existential
+quantification over <span class="math inline">L&#39;</span> defines the
+new property; the graph adding <span class="math inline">H_a</span> is
+an admitted bijection of the two copies. A bijective image of a
+Frege-finite carrier is Frege-finite, by transporting the single-element
+removals in the successor clause; disjoint finite unions are finite by
+the same induction. Thus <span class="math inline">L</span> is finite at
+its own sort. All these constructions use current parameters.</p>
+<p>Order <span class="math inline">L</span> by inclusion of actual
+extensions. The usual unions, intersections and complements relative to
+<span class="math inline">U</span> exist by the preceding representation
+property and are unique. For an arbitrary admitted subfamily <span
+class="math inline">Y</span> of <span class="math inline">L</span>, its
+union on <span class="math inline">U</span> is given by <span
+class="math inline">p\mapsto U(p)\land\exists x\,(Y(x)\land L(x)\land
+x(p))</span>. Its representative is the supremum. Hence this is a
+complete Boolean algebra with finite carrier, and therefore small for
+revised Mathematical Possibilism. Its atoms are precisely the
+representatives of the singletons of <span class="math inline">U</span>.
+The relation pairing each <span class="math inline">a\in U</span> with
+its unique singleton representative is admitted.</p>
+<p>Suppose the scalar atoms themselves form a Frege-finite property.
+Take <span class="math inline">U</span> to consist of those atoms
+together with <span class="math inline">\bot</span>. Mathematical
+Possibilism supplies an isomorphism from the algebra above onto a
+principal interval of the scalar entailment order. An atom of that
+interval is an ambient atom, since every scalar below it lies in the
+interval. Composing the two represented graphs injects <span
+class="math inline">U</span> into the property of scalar atoms,
+contradicting finite pigeonhole. This argument applies also to a
+hypothetical nonstandard internal cardinality.</p>
+<p>For the external finite version one can work entirely with closed
+labels. Starting with <span class="math inline">\bot,\top</span>, form
+all finite unions of the haecceities of a list of distinct labels to get
+a longer list at the next type. Each union has exactly the indicated
+members at the current point. After finitely many iterations choose
+<span class="math inline">k</span> labels together at one type, and form
+their <span class="math inline">2^k</span> unions. Their order by
+inclusion of actual extensions represents the required small algebra.
+Its principal representation supplies <span class="math inline">k</span>
+scalar atoms. This version and the internal argument use no choice.</p>
+<h2 id="scalar-atoms-in-the-named-models">Scalar atoms in the named
+models</h2>
+<p>The following counts concern the designated object. All the scalar
+sectors used below are definable by the target, the indicated finite
+tests, or both. They are independent of the interpretation of signature
+constants and of choosing the pinning base or a singleton for the
+individuals.</p>
 <ul>
-<li>In <strong>symmetric-collapse-pair</strong> and <strong>symmetric-qualitative-links</strong> the permutation sector is a single atom by left symmetry. Every other arrow is a collapser. The published splitting proofs take a nonempty pinned part of that sector, keep its finite prescription, and vary a fresh merge. In the qualitative model the new point and its companions are included in the extension of the prescription. The two resulting arrows can be separated by a finite equality test. There is exactly one scalar atom in each model. <a href="../index.html#model/symmetric-collapse-pair">Fixed-pair collapsers</a> · <a href="../index.html#model/symmetric-qualitative-links">Qualitative links</a></li>
-<li>In <strong>symmetric-range-gap</strong>, the sector of permutations fixing the distinguished point is one left orbit. Every other arrow omits that point. Given any finite pin and any allowed values on it, choose two fresh inputs and send them to the same or to different nondistinguished outputs. Equality of their images separates two arrows in the original pinned cylinder. This leaves exactly the permutation atom. <a href="../index.html#model/symmetric-range-gap">Range gap</a></li>
-<li>In <strong>symmetric-collapse-pair-and-point</strong> at the natural-number object, the permutation sector and the unique exit to the point each give one atom. In the remaining sector the old collapser argument also splits any cylinder that contains a constant map. Keep its values on the pin together with the distinguished pair, send a fresh input either to the pair’s image or elsewhere, and cover the target by the remaining inputs. Both extensions are surjective collapsers in the same cylinder. There are exactly two scalar atoms. <a href="../index.html#model/symmetric-collapse-pair-and-point">Collapsers and a point</a></li>
-<li>In <strong>symmetric-two-object-all-maps</strong> and <strong>finite-support-two-object-all-maps</strong> at the natural-number object, the sole map to the singleton gives one atom. At an endomap with a finite prescribed restriction, two fresh inputs can have equal or unequal images. That equality test is also invariant under every target permutation in the symmetric model. Thus the singleton exit is the only scalar atom. <a href="../index.html#model/symmetric-two-object-all-maps">Symmetric all-maps model</a> · <a href="../index.html#model/finite-support-two-object-all-maps">Finite-support all-maps model</a></li>
-<li>In <strong>symmetric-two-object-unpinned</strong> and <strong>symmetric-finite-image-target</strong> the permutation loops at the initial object form one atom. Every function to the other natural-number object is an entrance. The same fresh-input equality test splits each nonempty supported part of the entrance sector. Restrictions on subsequent loops at the target do not enter this count. <a href="../index.html#model/symmetric-two-object-unpinned">Unpinned target</a> · <a href="symmetric-finite-image-target.html">Finite-image target</a></li>
-<li>At either object of <strong>symmetric-qualitative-contrast</strong>, every arrow to <span class="math inline">W_0</span> is a permutation, and all of them lie in one orbit under its full target symmetry group. The target symmetry at <span class="math inline">W_1</span> is trivial. If an occupied arrow to <span class="math inline">W_1</span> has its values prescribed on a finite pin, choose a fresh input <span class="math inline">x</span> and two target values outside the image of the pin. Two permutations extending the prescription can take <span class="math inline">x</span> to those respective values. The finite test that <span class="math inline">x</span> takes the first value splits the cylinder. This gives one atom at either choice of designated object. <a href="../index.html#model/symmetric-qualitative-contrast">First object</a> · <a href="../index.html#model/symmetric-qualitative-contrast-at-w1">Second object</a></li>
-<li>In <strong>isolated-root-before-symmetric-paired-stages</strong> the current truth bit gives one atom. The old scalar factor is atomless, so there is no second atom. <a href="isolated-entrances-and-modal-necessities.html">Isolated entrance</a></li>
+<li>In <strong>symmetric-collapse-pair</strong> and
+<strong>symmetric-qualitative-links</strong> the permutation sector is a
+single atom by left symmetry. Every other arrow is a collapser. The
+published splitting proofs take a nonempty pinned part of that sector,
+keep its finite prescription, and vary a fresh merge. In the qualitative
+model the new point and its companions are included in the extension of
+the prescription. The two resulting arrows can be separated by a finite
+equality test. There is exactly one scalar atom in each model. <a
+href="../index.html#model/symmetric-collapse-pair">Fixed-pair
+collapsers</a> · <a
+href="../index.html#model/symmetric-qualitative-links">Qualitative
+links</a></li>
+<li>In <strong>symmetric-range-gap</strong>, the sector of permutations
+fixing the distinguished point is one left orbit. Every other arrow
+omits that point. Given any finite pin and any allowed values on it,
+choose two fresh inputs and send them to the same or to different
+nondistinguished outputs. Equality of their images separates two arrows
+in the original pinned cylinder. This leaves exactly the permutation
+atom. <a href="../index.html#model/symmetric-range-gap">Range
+gap</a></li>
+<li>In <strong>symmetric-collapse-pair-and-point</strong> at the
+natural-number object, the permutation sector and the unique exit to the
+point each give one atom. In the remaining sector the old collapser
+argument also splits any cylinder that contains a constant map. Keep its
+values on the pin together with the distinguished pair, send a fresh
+input either to the pair’s image or elsewhere, and cover the target by
+the remaining inputs. Both extensions are surjective collapsers in the
+same cylinder. There are exactly two scalar atoms. <a
+href="../index.html#model/symmetric-collapse-pair-and-point">Collapsers
+and a point</a></li>
+<li>In <strong>symmetric-two-object-all-maps</strong> and
+<strong>finite-support-two-object-all-maps</strong> at the
+natural-number object, the sole map to the singleton gives one atom. At
+an endomap with a finite prescribed restriction, two fresh inputs can
+have equal or unequal images. That equality test is also invariant under
+every target permutation in the symmetric model. Thus the singleton exit
+is the only scalar atom. <a
+href="../index.html#model/symmetric-two-object-all-maps">Symmetric
+all-maps model</a> · <a
+href="../index.html#model/finite-support-two-object-all-maps">Finite-support
+all-maps model</a></li>
+<li>In <strong>symmetric-two-object-unpinned</strong> and
+<strong>symmetric-finite-image-target</strong> the permutation loops at
+the initial object form one atom. Every function to the other
+natural-number object is an entrance. The same fresh-input equality test
+splits each nonempty supported part of the entrance sector. Restrictions
+on subsequent loops at the target do not enter this count. <a
+href="../index.html#model/symmetric-two-object-unpinned">Unpinned
+target</a> · <a href="symmetric-finite-image-target.html">Finite-image
+target</a></li>
+<li>At either object of <strong>symmetric-qualitative-contrast</strong>,
+every arrow to <span class="math inline">W_0</span> is a permutation,
+and all of them lie in one orbit under its full target symmetry group.
+The target symmetry at <span class="math inline">W_1</span> is trivial.
+If an occupied arrow to <span class="math inline">W_1</span> has its
+values prescribed on a finite pin, choose a fresh input <span
+class="math inline">x</span> and two target values outside the image of
+the pin. Two permutations extending the prescription can take <span
+class="math inline">x</span> to those respective values. The finite test
+that <span class="math inline">x</span> takes the first value splits the
+cylinder. This gives one atom at either choice of designated object. <a
+href="../index.html#model/symmetric-qualitative-contrast">First
+object</a> · <a
+href="../index.html#model/symmetric-qualitative-contrast-at-w1">Second
+object</a></li>
+<li>In <strong>isolated-root-before-symmetric-paired-stages</strong> the
+current truth bit gives one atom. The old scalar factor is atomless, so
+there is no second atom. <a
+href="isolated-entrances-and-modal-necessities.html">Isolated
+entrance</a></li>
 </ul>
-<p>In an independent-numeral expansion the sentence asserting a specified finite bound on the number of scalar atoms remains true because the complete pure theory at the point is preserved. The finite obstruction therefore transfers to the indicated source settings. <a href="independent-numeral-predicates.html">Independent expansions</a></p>
-<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. Two OpenAI Codex researchers independently checked the internal finite coding argument. The named arrow constructions and their original splitting arguments are due to the authors identified in the respective model records.</p>
+<p>In an independent-numeral expansion the sentence asserting a
+specified finite bound on the number of scalar atoms remains true
+because the complete pure theory at the point is preserved. The finite
+obstruction therefore transfers to the indicated source settings. <a
+href="independent-numeral-predicates.html">Independent
+expansions</a></p>
+<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. Two
+OpenAI Codex researchers independently checked the internal finite
+coding argument. The named arrow constructions and their original
+splitting arguments are due to the authors identified in the respective
+model records.</p>
 </body></html>

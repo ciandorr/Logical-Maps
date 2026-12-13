@@ -23,10 +23,16 @@
 - **Second-Order Analytic Necessitism.** If there could be a real number structure, there is a rigid one, necessarily a real number structure, together with represented powers of every arity up to $n$: rigid properties of rigid relations among the structure's numbers and reals that necessarily represent every relation on them. One sentence for each type $\sigma$ and each $n\ge1$.
 - **Necessity of Second-Order Analysis.** Every second-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type $\sigma$ and each second-order analytical sentence.
 - **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
+- **.2.** The Geach axiom, or .2: whatever is possibly necessary is necessarily possible.
+- **□.2.** Necessarily, whatever is possibly necessary is necessarily possible.
+- **Finite Weak Inextensibility.** Every weakly inextensible relation, including a proposition, is finite.
+- **□Finite Weak Inextensibility.** Necessarily, every weakly inextensible relation, including a proposition, is finite.
 - **Necessity of Arithmetic.** Every arithmetical sentence is either necessarily true or necessarily false, given that possibly zero is not a successor and successor is injective on numbers, where the numbers are the finite cardinalities of properties of a type $\sigma$. One sentence for each type $\sigma$ and each arithmetical sentence at $\sigma$.
 - **Rigid Power.** If a relation is rigid, so is the property of being a rigid relation that entails it.
 - **□Rigid Power.** Necessarily, if a relation is rigid, so is the property of being a rigid relation that entails it.
 - **Transversal Choice.** Every equivalence relation, at any type including e, has a transversal, that is, a property with exactly one instance in each of its cells.
+- **¬ Grz.** The Grzegorczyk axiom: every truth could be true and necessarily impossible if false.
+- **¬ McKinsey.** The McKinsey axiom: whatever is necessarily possible is possibly necessary.
 - **¬ Infinity Schema (type e).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
 - **¬ Axiom of Infinity (type e).** There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
 - **¬ Possible Infinity (type e).** Possibly there are not finitely many individuals: the Axiom of Infinity at this type, under a diamond.
@@ -37,6 +43,7 @@
 - **¬ Atoms are self-atoms (type t).** Every atom is a self-atom: necessarily, if it is true, it is an atom.
 - **¬ Potential Infinity (type e).** For every natural number, there could be at least that many individuals: each number counted at type $e$ possibly holds of some property of individuals.
 - **¬ Potential Infinity (type t).** For every natural number, there could be at least that many propositions: each number counted at type $t$ possibly holds of some property of propositions.
+- **¬ □.3.** Necessarily, of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
 - **¬ Possible Infinity (type t).** Possibly there are not finitely many propositions: the Axiom of Infinity at this type, under a diamond.
 - **¬ Intensional Choice.** If a property is necessarily instantiated, then some property entailing it is necessarily uniquely instantiated.
 - **¬ Witnessed Possibility.** For pure-formulas P with free variables among a finite tuple x, and distinct matching nonlogical constants c, a witness to P entails that P at those constants is possible.
@@ -55,6 +62,18 @@ Interpretation of Σ, fixed for this record: every constant of Σ is relational,
 *A member of the group Symmetry-constrained full models, which supplies this definition with the record's settings, and the arguments marked as shared.*
 
 ## Arguments
+
+### Fails Grz.
+
+The singleton of the identity of $W_0$ is a proposition, symmetric since the symmetry group at $W_0$ is trivial. It holds at the root; its only world is the root, which sees $h_0$, outside it, which sees the root again through the map back. So no world witnesses Grz for it.
+
+*Address: `symmetry-constrained-full-point-and-three#returning-point-grz`. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
+
+### Fails McKinsey.
+
+Every world sees the identity of $W_0$ and some $h_n$. The singleton of the identity is symmetric, the symmetry group at $W_0$ being trivial, so it is a proposition; every world sees it and its negation, and McKinsey fails.
+
+*Address: `symmetry-constrained-full-point-and-three#returning-point-mckinsey`. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
 
 ### Holds □Strong Actuality.
 
@@ -166,6 +185,30 @@ As for individuals (the argument boundedly-many-individuals), at type $t$. Let $
 
 *General argument `arguments/boundedly-many-propositions`. It requires that There is a natural number $n$ such that every object reachable from the evaluation point has at most $n$ propositions. Here: There are one or two objects, each with finitely many arrows out of it, and the propositions at an object are symmetric sets of those arrows; so their number is bounded. By Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell, 2026-11-24.*
 
+### Fails □.3.
+
+The argument crossing-persistent-dot-three at the identity of that object refutes .3 there; an arrow into it is a world at which .3 fails.
+
+*General argument `arguments/crossing-persistent-necessary-dot-three`. It requires that At some object reachable from the evaluation point, two persistent propositions neither of which includes the other, as in crossing-persistent-propositions. Here: At $X$: The arrows identifying $0$ and $1$, and those identifying $1$ and $2$: symmetric sets, so propositions, and persistent; a map merging $0,1$ but not $2$ is in the first only, one merging $1,2$ but not $0$ in the second only. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.*
+
+### Holds .2.
+
+Suppose $\Box p$ holds at an arrow $h$, so $p$ holds at every $m\circ h$. Every arrow $h^{\prime}$ has a later world $m^{\prime}\circ h^{\prime}=m\circ h$ in common with $h$, at which $p$ holds; so $\Box\Diamond p$ holds at the evaluation point. This is .2, and no fullness is needed.
+
+*General argument `arguments/directed-dot-two`. It requires that Any two arrows $h,h^{\prime}$ out of the evaluation object have a common later world: $m\circ h=m^{\prime}\circ h^{\prime}$ for some arrows $m,m^{\prime}$. Here: Every world sees the identity of $W_0$: the map back composes with each $h_n$ to it. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
+
+### Holds □.2.
+
+The argument directed-dot-two at the identity of every reachable object gives .2 there, so .2 is necessary.
+
+*General argument `arguments/directed-necessary-dot-two`. It requires that At every object reachable from the evaluation point, any two arrows $h,h^{\prime}$ out of it have a common later world, $m\circ h=m^{\prime}\circ h^{\prime}$ for some arrows $m,m^{\prime}$. Here: Out of $W_0$ every world sees the identity; out of $X$ every arrow leads to the map back to $W_0$, which every map of $X$ precedes. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
+
+### Holds Finite Weak Inextensibility, □Finite Weak Inextensibility.
+
+As in [[analysis-finite-everywhere]], every type is finite at every object reachable from the evaluation point. So every relation there has a finite extension, of some size $n$, and a relation whose extension is exactly $n$ distinct tuples is counted by $\operatorname{Suc}^n\mathbf 0$, a finite cardinality; C proves this for each $n$, and the model satisfies C. Every relation is therefore [[finite-relations|finite]] at every reachable object, rigid or not, and Finite Weak Inextensibility holds there with its necessitation, and with it the other finiteness principles. No choice is used.
+
+*General argument `arguments/finite-rigidity-finite-everywhere`. It requires that Out of every object reachable from the evaluation point there are finitely many arrows. Here: The arrows are maps among the three-element set $X$ and, in the two-object member, the one-point $W_0$: finitely many out of every object. It requires that There are finitely many individuals at every object reachable from the evaluation point. Here: The individuals are the three elements of $X$ or one, and in the two-object member the single point of $W_0$. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-07.*
+
 ### Fails Possible Infinity (type t).
 
 At a world with $n$ propositions, the numeral $\operatorname{Suc}^n_t\mathbf{0}_t$, a finite cardinality, holds of the universal property of propositions, so the Axiom of Infinity at type $t$ fails there. It fails at every world, so Possible Infinity at type $t$ fails.
@@ -174,13 +217,15 @@ At a world with $n$ propositions, the numeral $\operatorname{Suc}^n_t\mathbf{0}_
 
 ### Fails Intensional Choice.
 
-At type $e$. Let $F$ and $a$ be as the condition gives them, and suppose $G\le F$ is necessarily uniquely instantiated. $G$ is in the domain, so it is symmetric and pinned down by a finite set, which we may take to contain $a$; call it $N$. Let $h$ be the arrow the condition gives for $N$. Then $G_h=\{y\}$ for some $y$ in $F_h$. If $\sigma$ in the symmetry group fixes $p$, then $\sigma\circ h$ agrees with $h$ on $N$, so $G_{\sigma\circ h}=G_h$ by pinning, while symmetry gives $G_{\sigma\circ h}=\{\sigma y\}$. So no symmetry fixing $p$ moves $y$, and by the condition $y=p$. Each model's witness takes $F$ with $p$ outside its extension at $h$, a contradiction. $\Box$Intensional Choice fails with it, by T.
+At type $e$. Let $F$ and $a$ be as the condition gives them, and suppose $G\le F$ is necessarily uniquely instantiated. $G$ is in the domain, so it is symmetric and pinned down by a finite set, which we may take to contain $a$; call it $N$. Let $h$ be the arrow the condition gives for $N$. Then $G_h=\{y\}$ for some $y$ in $F_h$. If $\sigma$ in the symmetry group fixes $p$, then $\sigma\circ h$ agrees with $h$ on $N$, so $G_{\sigma\circ h}=G_h$ by pinning, while symmetry gives $G_{\sigma\circ h}=\{\sigma y\}$. So no symmetry fixing $p$ moves $y$, although $y$ is in $F_h$, against the condition. $\Box$Intensional Choice fails with it, by T.
 
-*General argument `arguments/intensional-choice-collapse`. It requires that A group $G$ acts on the individuals at the evaluation object, and every element of a relational domain there is symmetric, meaning that $\langle\bar x,h\rangle\in D$ implies $\langle g\cdot\bar x,g\circ h\rangle\in D$ whenever $g\in G$ and $g\circ h$ is an arrow, and is pinned down by a finite set of individuals, its extension at an arrow depending only on the arrow's values there. Here: The domains hold exactly the symmetric intensions, the symmetry group being trivial at $W_0$ and the permutations of $X$ at $X$; every intension at $W_0$ is pinned down by $\{x\}$, an arrow out of $W_0$ being fixed by its value at $x$. It requires that The individuals at the evaluation object are those the construction acts on, and the arrows act on them as the construction says. Here: The individuals are the three elements the arrows act on. It requires that There are an individual $a$ and a necessarily instantiated property $F$ in the domain such that, for every finite set $N$ of individuals at the evaluation object, some arrow $h$ sends $N\cup\{a\}$ to a single individual $p$, and every individual $y\ne p$ in $F$'s extension at $h$ is moved by a member $\sigma$ of the symmetry group that fixes $p$, with $\sigma\circ h$ again an arrow. Here: Take $a:=x$ and $F:=\lambda y\, .\,(\exists z\, .\,z\ne x)\to y\ne x$, necessarily instantiated: its extension is $\{x\}$ at the identity and $X\setminus\{n\}$ at $h_n$. For any $N$, $h_n$ sends $N\cup\{x\}\subseteq\{x\}$ to the single point $n$, and every $y\ne n$ in $X\setminus\{n\}$ is moved by the transposition of $y$ with the third point, which fixes $n$, with $\sigma\circ h_n=h_n$ an arrow. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-03.*
+*General argument `arguments/intensional-choice-collapse`. It requires that A group $G$ acts on the individuals at the evaluation object, and every element of a relational domain there is symmetric, meaning that $\langle\bar x,h\rangle\in D$ implies $\langle g\cdot\bar x,g\circ h\rangle\in D$ whenever $g\in G$ and $g\circ h$ is an arrow, and is pinned down by a finite set of individuals, its extension at an arrow depending only on the arrow's values there. Here: The domains hold exactly the symmetric intensions, the symmetry group being trivial at $W_0$ and the permutations of $X$ at $X$; every intension at $W_0$ is pinned down by $\{x\}$, an arrow out of $W_0$ being fixed by its value at $x$. It requires that The individuals at the evaluation object are those the construction acts on, and the arrows act on them as the construction says. Here: The individuals are the three elements the arrows act on. It requires that There are an individual $a$ and a necessarily instantiated property $F$ in the domain such that, for every finite set $N$ of individuals at the evaluation object, some arrow $h$ sends $N\cup\{a\}$ to a single individual $p$ outside $F$'s extension at $h$, and every individual $y$ in that extension is moved by a member $\sigma$ of the symmetry group that fixes $p$, with $\sigma\circ h$ again an arrow. Here: Take $a:=x$ and $F:=\lambda y\, .\,(\exists z\, .\,z\ne x)\to y\ne x$, necessarily instantiated: its extension is $\{x\}$ at the identity and $X\setminus\{n\}$ at $h_n$. For any $N$, $h_n$ sends $N\cup\{x\}\subseteq\{x\}$ to the single point $n$, and every $y\ne n$ in $X\setminus\{n\}$ is moved by the transposition of $y$ with the third point, which fixes $n$, with $\sigma\circ h_n=h_n$ an arrow. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-03.*
 
 *Revised 2026-10-03 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* Recorded from the collapse lemma deferred in extraction.md on 3 October until the model records' new format landed (not yet checked by a human). It needs the individuals the construction gives. Not covered: the qualitative-links model, whose arrows preserve a ternary relation and so cannot send everything to one point, and the qualitative-contrast model, whose arrows are bijections and where Intensional Choice holds.
 
 *Revised 2026-10-04 by Claude Fable 5.1 (Anthropic), at Cian Dorr's direction:* Moved from the group symmetric-ideally-full to the topic, so that the symmetry-constrained full models use it too: in those models every intension is pinned down by the finite set of all individuals, and the collapses are the constant maps. The group's `when: individuals: base` is now the condition construction-individuals, met by that parameter value.
+
+*Revised 2026-12-12 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* The condition collapse-onto-point now says that $p$ is outside $F$'s extension at $h$. The last step used this, but the condition did not state it (found by the Lean agent L6, 12 December 2026). Every model meeting the condition already chose a witness with that property.
 
 ### Holds Necessity of Arithmetic.
 

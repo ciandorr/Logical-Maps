@@ -326,39 +326,335 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Free words over disagreeing arithmetics</h1></header><p>Possibly Witnessed Possibility holds for every set-sized free signature in a model where Necessity of Arithmetic fails at the individual type. Necessary Strong Atomicity, necessary BF, necessary propositional Boolean Completeness, necessary individual Infinity and Modal Well-Ordering hold at the same root.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Free words over disagreeing arithmetics</h1></header><p>Possibly Witnessed Possibility holds for every set-sized free
+signature in a model where Necessity of Arithmetic fails at the
+individual type. Necessary Strong Atomicity, necessary BF, necessary
+propositional Boolean Completeness, necessary individual Infinity and
+Modal Well-Ordering hold at the same root.</p>
 <h2 id="the-interpreting-objects">The interpreting objects</h2>
-<p>Use the two-component method of Cian Dorr’s <a href="coalesced-two-extensional-arithmetics-root.html">coalesced arithmetics</a>, with a free-word root as in the <a href="full-free-monoid-glued-constants.html">signature gluing construction</a>. Here every word has its own entrances to the components. Work in ZFC.</p>
-<p>The first extensionalist sink <span class="math inline">S</span> has the functionally full type hierarchy on <span class="math inline">\mathbb N</span>. For the second, choose a countable model <span class="math inline">M</span> of Zermelo set theory with Choice and <span class="math inline">\neg\operatorname{Con}(\mathrm{ZC})</span>. Such a model exists: <span class="math inline">V_{\omega+\omega}</span> models ZC, which is effectively axiomatized and interprets arithmetic, so Gödel’s second incompleteness theorem gives consistency of <span class="math inline">\mathrm{ZC}+\neg\operatorname{Con}(\mathrm{ZC})</span>. Completeness and downward Löwenheim–Skolem give <span class="math inline">M</span>. At the sink <span class="math inline">H</span> use the hierarchy on <span class="math inline">\omega^M</span> formed inside <span class="math inline">M</span>, using its products and powersets for every standard finite type. External satisfaction of each fixed typed formula agrees with satisfaction in this internal hierarchy by induction on the formula. Separation gives comprehension. Add as further extensionalist sinks the two Henkin models <span class="math inline">H_+,H_-</span> from the <a href="stone-terminals-infinite-individuals.html">construction with disagreement on CH</a>: one computes structural CH in its own hierarchy and the other computes its negation. Their existence in ZFC and their construction from countable models of ZC are given there. Write <span class="math inline">J=\{S,H,H_+,H_-\}</span>. Each sink has only its identity arrow.</p>
-<p>At a third object <span class="math inline">r</span> take a free monoid <span class="math inline">W</span> on <span class="math inline">\kappa=\max(\aleph_0,|\Sigma|)</span> letters. The other arrows are <span class="math inline">h_{i,w}:r\to i</span> for each <span class="math inline">i\in J</span> and each <span class="math inline">w\in W</span>, with <span class="math inline">h_{i,w}u=h_{i,wu}</span>. A later word is prepended. The individual sort of <span class="math inline">r</span> is the product <span class="math inline">I=(\prod_{i\in J}D_{i,e})^W</span>. Transport along <span class="math inline">u</span> sends an array <span class="math inline">a</span> to the array <span class="math inline">w\mapsto a(wu)</span>, and <span class="math inline">h_{i,w}</span> reads the <span class="math inline">i</span>-coordinate of <span class="math inline">a(w)</span>. These maps are surjective.</p>
-<p>At a relational type <span class="math inline">\tau=\bar\sigma t</span>, a root entity consists of an arbitrary extension on <span class="math inline">D_{r,\bar\sigma}</span> for each word <span class="math inline">w</span>, and a whole entity of <span class="math inline">D_{i,\tau}</span> at each <span class="math inline">h_{i,w}</span>. All coordinates are independent. The actual extension is the empty word’s extension. Transport along <span class="math inline">u</span> reads extensions and coordinates indexed by <span class="math inline">wu</span>. Transport to a sink reads its specified coordinate. These operations respect composition. A difference of source values is observable at the differing word or sink coordinate, using one-world extensionality in each sink. An abstract at a root word takes its extension from its body with the transported parameters and all root arguments. At a sink it takes the sink denotation on the transported parameters. All such extensions at the root are admitted and sink term closure supplies all the required coordinates. Thus the interpretation validates C.</p>
+<p>Use the two-component method of Cian Dorr’s <a
+href="coalesced-two-extensional-arithmetics-root.html">coalesced
+arithmetics</a>, with a free-word root as in the <a
+href="full-free-monoid-glued-constants.html">signature gluing
+construction</a>. Here every word has its own entrances to the
+components. Work in ZFC.</p>
+<p>The first extensionalist sink <span class="math inline">S</span> has
+the functionally full type hierarchy on <span
+class="math inline">\mathbb N</span>. For the second, choose a countable
+model <span class="math inline">M</span> of Zermelo set theory with
+Choice and <span
+class="math inline">\neg\operatorname{Con}(\mathrm{ZC})</span>. Such a
+model exists: <span class="math inline">V_{\omega+\omega}</span> models
+ZC, which is effectively axiomatized and interprets arithmetic, so
+Gödel’s second incompleteness theorem gives consistency of <span
+class="math inline">\mathrm{ZC}+\neg\operatorname{Con}(\mathrm{ZC})</span>.
+Completeness and downward Löwenheim–Skolem give <span
+class="math inline">M</span>. At the sink <span
+class="math inline">H</span> use the hierarchy on <span
+class="math inline">\omega^M</span> formed inside <span
+class="math inline">M</span>, using its products and powersets for every
+standard finite type. External satisfaction of each fixed typed formula
+agrees with satisfaction in this internal hierarchy by induction on the
+formula. Separation gives comprehension. Add as further extensionalist
+sinks the two Henkin models <span class="math inline">H_+,H_-</span>
+from the <a
+href="stone-terminals-infinite-individuals.html">construction with
+disagreement on CH</a>: one computes structural CH in its own hierarchy
+and the other computes its negation. Their existence in ZFC and their
+construction from countable models of ZC are given there. Write <span
+class="math inline">J=\{S,H,H_+,H_-\}</span>. Each sink has only its
+identity arrow.</p>
+<p>At a third object <span class="math inline">r</span> take a free
+monoid <span class="math inline">W</span> on <span
+class="math inline">\kappa=\max(\aleph_0,|\Sigma|)</span> letters. The
+other arrows are <span class="math inline">h_{i,w}:r\to i</span> for
+each <span class="math inline">i\in J</span> and each <span
+class="math inline">w\in W</span>, with <span
+class="math inline">h_{i,w}u=h_{i,wu}</span>. A later word is prepended.
+The individual sort of <span class="math inline">r</span> is the product
+<span class="math inline">I=(\prod_{i\in J}D_{i,e})^W</span>. Transport
+along <span class="math inline">u</span> sends an array <span
+class="math inline">a</span> to the array <span
+class="math inline">w\mapsto a(wu)</span>, and <span
+class="math inline">h_{i,w}</span> reads the <span
+class="math inline">i</span>-coordinate of <span
+class="math inline">a(w)</span>. These maps are surjective.</p>
+<p>At a relational type <span class="math inline">\tau=\bar\sigma
+t</span>, a root entity consists of an arbitrary extension on <span
+class="math inline">D_{r,\bar\sigma}</span> for each word <span
+class="math inline">w</span>, and a whole entity of <span
+class="math inline">D_{i,\tau}</span> at each <span
+class="math inline">h_{i,w}</span>. All coordinates are independent. The
+actual extension is the empty word’s extension. Transport along <span
+class="math inline">u</span> reads extensions and coordinates indexed by
+<span class="math inline">wu</span>. Transport to a sink reads its
+specified coordinate. These operations respect composition. A difference
+of source values is observable at the differing word or sink coordinate,
+using one-world extensionality in each sink. An abstract at a root word
+takes its extension from its body with the transported parameters and
+all root arguments. At a sink it takes the sink denotation on the
+transported parameters. All such extensions at the root are admitted and
+sink term closure supplies all the required coordinates. Thus the
+interpretation validates C.</p>
 <h2 id="realizing-the-signature">Realizing the signature</h2>
-<p>A source requirement is a pure matrix, a list of distinct matching names, and the fact that some tuple realizes it at <span class="math inline">r</span>. For each such requirement choose one realizing tuple. A sink requirement specifies the same information with a witnessing tuple at one of the sinks. There are at most <span class="math inline">\kappa</span> requirements in total. Assign a different letter <span class="math inline">\alpha</span> to each requirement.</p>
-<p>For a source requirement, place each individual witness’s array on the suffix <span class="math inline">\alpha</span> of its matching individual name. Give each matching relational name the extensions at the root at <span class="math inline">w\alpha</span> and all sink coordinates at <span class="math inline">h_{i,w\alpha}</span> of its witness at <span class="math inline">w</span> and <span class="math inline">h_{i,w}</span>, for every <span class="math inline">w</span>. After <span class="math inline">\alpha</span> each such constant is exactly its witness as a whole typed entity. For a sink requirement at <span class="math inline">i</span>, put the sink value of each name into its single <span class="math inline">h_{i,\alpha}</span> coordinate, including the indicated entry of an individual array. Distinct final letters keep these prescriptions disjoint; use arbitrary defaults elsewhere.</p>
-<p>Any possible witness to the pure matrix occurs at one of the objects and hence has one of these requirements. At its chosen entrance or word the assigned names realize the matrix. This proves <a href="../index.html#principle/possibly-witnessed-possibility-r">Possibly Witnessed Possibility</a>, including ordinary Witnessed Possibility.</p>
-<h2 id="arithmetic-and-the-other-principles">Arithmetic and the other principles</h2>
-<p>At each sink the finite cardinalities of individual properties are the cardinalities indexed by its own natural numbers. For each internal <span class="math inline">n</span> the cardinality exists by separation and is distinguished by a set of size <span class="math inline">n</span>. The property consisting of these cardinalities is inductive and available in that hierarchy. Conversely internal induction shows that each lies in every inductive property. The Frege arithmetic operations therefore compute the sink’s ordinary arithmetic, and <span class="math inline">I_e^*</span> holds. Thus the arithmetical sentence <span class="math inline">\operatorname{Con}(\mathrm{ZC})</span> holds at <span class="math inline">S</span> and fails at <span class="math inline">H</span>. The two sink witnesses refute both alternatives in the root’s <a href="../index.html#principle/necessity-of-arithmetic">Necessity of Arithmetic</a> instance.</p>
-<p>The same disagreement refutes first-order <a href="../index.html#principle/necessity-of-analysis">Necessity of Analysis</a> at type <span class="math inline">et</span>. In each sink the individual powerset carries its internal real number structure: take the singleton subsets as its numbers, all subsets as reals, and use membership of the corresponding individual. An internally available property of numbers corresponds to exactly one subset, by separation. The first-order analytical sentence expressing the same arithmetical consistency claim in the number sort differs between these structures. The real structures at the same type in <span class="math inline">H_+</span> and <span class="math inline">H_-</span> disagree on CH; this refutes Non-contingency of CH.</p>
-<p>At the root one can take a predicate of cardinalities with actual extension consisting exactly of the externally standard Frege numerals, since all extensions at the root are admitted. Its extension contains zero and is closed under successor, so every root finite cardinality equals a standard numeral. By external finite induction the <span class="math inline">n</span>th numeral holds of exactly those current properties having <span class="math inline">n</span> instances. As <span class="math inline">I</span> is infinite, none counts the universal property. The sinks satisfy the same axiom by their internal arithmetic, yielding necessary Axiom of Infinity at <span class="math inline">e</span>.</p>
-<p>The Peano antecedent <span class="math inline">\Box I_e^*</span> holds, by the same numeral calculation at the root and the internal arithmetic at the sinks. Root numbers are standard numeral entities. Their <span class="math inline">H</span>-images omit each nonstandard number of <span class="math inline">M</span>. A tester excluding one such entity at <span class="math inline">h_{H,\varepsilon}</span> and nowhere else witnesses that <span class="math inline">\mathbb N_e</span> fails weak inextensibility. Thus Arithmetic Necessitism fails at <span class="math inline">e</span>. The same current cut proves the Axiom of Infinity at <span class="math inline">t</span> locally, since there are infinitely many propositions supported on distinct words. Potential Infinity at <span class="math inline">t</span> fails in each sink, whose only two propositions cannot supply arbitrarily many distinct values.</p>
-<p>Every outgoing arrow is surjective on each type. A root-word map lifts a higher-type target by writing its entire family on the corresponding word suffix. A sink entrance lifts a value by placing it in that coordinate. At individuals, extend the requested suffix or single product entry. This gives necessary BF at every type.</p>
-<p>The root proposition algebra is the full powerset of the collection of root words and sink entrances, since each sink has just two propositions. All sink algebras are complete. Thus necessary Boolean Completeness holds at <span class="math inline">t</span>. At any relational type a nonzero root entity contains the single tuple at a single occupied word or sink coordinate. Even <span class="math inline">H</span> has these singleton predicates by internal comprehension with parameters. A word shift has at most one preimage of the chosen address by right cancellation. Therefore every transport of a singleton of this kind is bottom or another single tuple at one address; it decides every admitted tester. In both sinks the same singleton argument is immediate. This proves necessary Strong Atomicity at all relational types.</p>
-<p>For each type put a fixed external well-order of its root domain in every extension at the word, the appropriate internal well-order in every sink coordinate. The resulting relation is necessarily a well-order in the required internal sense. This gives <a href="../index.html#principle/modal-well-ordering-r">Modal Well-Ordering</a>.</p>
-<p>The truth supported at the empty word can never become possible again after a nonidentity arrow. It therefore witnesses that every actual truth is ND-necessary. At a sink the true proposition witnesses the same claim, giving its necessary form. The proposition true at every sink and at no word is a self-atom: whenever it holds it is the top of a two-valued sink. Its support splits between sink coordinates, so it is not an atom at the root. The pure sentence <span class="math inline">\exists p(p\land
-\Diamond\neg p)</span> holds at the root and cannot become true from a sink. Consequently pure B fails.</p>
-<p>The revised Mathematical Possibilism schema fails at this root. Its inexact ordinal benchmark contains the successively generated finite ordinal thresholds; they are distinguished by external finite orders on the infinite root individuals. The actual extensions and hence all finite-order tests are available. The root has at least continuum many propositions, so on a present subcollection represent the atomless complete Boolean algebra of regular open subsets of Cantor space (cardinality <span class="math inline">2^{\aleph_0}</span>). This carrier is revised-small. Indeed a subcollection <span class="math inline">Y</span> strictly above the ordinal benchmark must be uncountable, since present cardinal comparisons have all maps. A countably infinite subset of <span class="math inline">Y</span> has <span class="math inline">2^{\aleph_0}</span> subextensions, all available at the root. Their power codes cannot fit in a proper smaller-cardinality subcollection of <span class="math inline">Y</span>, since <span class="math inline">|Y|\le2^{\aleph_0}</span>. Thus <span class="math inline">Y</span> cannot be power-closed. Every principal interval of the root proposition algebra is a powerset and hence atomic, so none represents this nontrivial atomless algebra. <a href="singular-lottery-ordinal-thresholds.html">Ordinal thresholds and the power-coding test</a></p>
-<h2 id="rigid-relations-lift-at-every-arrow">Rigid relations lift at every arrow</h2>
-<p>At the root, a relation <span class="math inline">F</span> with present extension <span class="math inline">E</span> is weakly rigid if and only if its extension at every arrow <span class="math inline">h</span> is exactly <span class="math inline">h[E]</span>. Weak persistence gives one inclusion. To exclude a target tuple not in <span class="math inline">h[E]</span>, take a tester that is top everywhere except at <span class="math inline">h</span>, where it omits that tuple. Its relation at a sink is available even in <span class="math inline">H</span>, by comprehension with the tuple as parameter. Weak inextensibility of <span class="math inline">F</span> gives the reverse inclusion. Conversely these direct images give both definitions immediately. Composition propagates the equality through every further arrow, so a weakly rigid relation is rigid. In every sink every relation is rigid.</p>
-<p>Every rigid relation <span class="math inline">R</span> at a specified word <span class="math inline">u</span> has a rigid root preimage. At each argument sort choose a section of the shift by <span class="math inline">u</span>: copy the argument onto its suffix and assign fixed data at all remaining addresses. This includes individual arrays. Apply these sections coordinatewise to <span class="math inline">R</span>’s current tuple set to get <span class="math inline">E&#39;</span>. Its direct image at each sink inside the suffix is the corresponding sink extension of <span class="math inline">R</span>. At each outside sink it is a singleton or empty. Thus all the sink projections of <span class="math inline">E&#39;</span> are admitted in the respective sink, and all extensions at the words are unrestricted. Taking those direct images as the extensions gives a rigid root relation whose transport by <span class="math inline">u</span> is <span class="math inline">R</span>. For an entrance to any sink, lift each argument by varying just that one sink coordinate, using fixed data elsewhere. The same proof produces a rigid preimage of every relation at the sink. Consequently, at every arrow the rigidity predicate itself has exactly the images of its current members. This proves necessary <a href="../index.html#principle/rigid-rigidity-r">Rigid Rigidity</a> and necessary Weakly Rigid Weak Rigidity.</p>
+<p>A source requirement is a pure matrix, a list of distinct matching
+names, and the fact that some tuple realizes it at <span
+class="math inline">r</span>. For each such requirement choose one
+realizing tuple. A sink requirement specifies the same information with
+a witnessing tuple at one of the sinks. There are at most <span
+class="math inline">\kappa</span> requirements in total. Assign a
+different letter <span class="math inline">\alpha</span> to each
+requirement.</p>
+<p>For a source requirement, place each individual witness’s array on
+the suffix <span class="math inline">\alpha</span> of its matching
+individual name. Give each matching relational name the extensions at
+the root at <span class="math inline">w\alpha</span> and all sink
+coordinates at <span class="math inline">h_{i,w\alpha}</span> of its
+witness at <span class="math inline">w</span> and <span
+class="math inline">h_{i,w}</span>, for every <span
+class="math inline">w</span>. After <span
+class="math inline">\alpha</span> each such constant is exactly its
+witness as a whole typed entity. For a sink requirement at <span
+class="math inline">i</span>, put the sink value of each name into its
+single <span class="math inline">h_{i,\alpha}</span> coordinate,
+including the indicated entry of an individual array. Distinct final
+letters keep these prescriptions disjoint; use arbitrary defaults
+elsewhere.</p>
+<p>Any possible witness to the pure matrix occurs at one of the objects
+and hence has one of these requirements. At its chosen entrance or word
+the assigned names realize the matrix. This proves <a
+href="../index.html#principle/possibly-witnessed-possibility-r">Possibly
+Witnessed Possibility</a>, including ordinary Witnessed Possibility.</p>
+<h2 id="arithmetic-and-the-other-principles">Arithmetic and the other
+principles</h2>
+<p>At each sink the finite cardinalities of individual properties are
+the cardinalities indexed by its own natural numbers. For each internal
+<span class="math inline">n</span> the cardinality exists by separation
+and is distinguished by a set of size <span
+class="math inline">n</span>. The property consisting of these
+cardinalities is inductive and available in that hierarchy. Conversely
+internal induction shows that each lies in every inductive property. The
+Frege arithmetic operations therefore compute the sink’s ordinary
+arithmetic, and <span class="math inline">I_e^*</span> holds. Thus the
+arithmetical sentence <span
+class="math inline">\operatorname{Con}(\mathrm{ZC})</span> holds at
+<span class="math inline">S</span> and fails at <span
+class="math inline">H</span>. The two sink witnesses refute both
+alternatives in the root’s <a
+href="../index.html#principle/necessity-of-arithmetic">Necessity of
+Arithmetic</a> instance.</p>
+<p>The same disagreement refutes first-order <a
+href="../index.html#principle/necessity-of-analysis">Necessity of
+Analysis</a> at type <span class="math inline">et</span>. In each sink
+the individual powerset carries its internal real number structure: take
+the singleton subsets as its numbers, all subsets as reals, and use
+membership of the corresponding individual. An internally available
+property of numbers corresponds to exactly one subset, by separation.
+The first-order analytical sentence expressing the same arithmetical
+consistency claim in the number sort differs between these structures.
+The real structures at the same type in <span
+class="math inline">H_+</span> and <span class="math inline">H_-</span>
+disagree on CH; this refutes Non-contingency of CH.</p>
+<p>At the root one can take a predicate of cardinalities with actual
+extension consisting exactly of the externally standard Frege numerals,
+since all extensions at the root are admitted. Its extension contains
+zero and is closed under successor, so every root finite cardinality
+equals a standard numeral. By external finite induction the <span
+class="math inline">n</span>th numeral holds of exactly those current
+properties having <span class="math inline">n</span> instances. As <span
+class="math inline">I</span> is infinite, none counts the universal
+property. The sinks satisfy the same axiom by their internal arithmetic,
+yielding necessary Axiom of Infinity at <span
+class="math inline">e</span>.</p>
+<p>The Peano antecedent <span class="math inline">\Box I_e^*</span>
+holds, by the same numeral calculation at the root and the internal
+arithmetic at the sinks. Root numbers are standard numeral entities.
+Their <span class="math inline">H</span>-images omit each nonstandard
+number of <span class="math inline">M</span>. A tester excluding one
+such entity at <span class="math inline">h_{H,\varepsilon}</span> and
+nowhere else witnesses that <span class="math inline">\mathbb N_e</span>
+fails weak inextensibility. Thus Arithmetic Necessitism fails at <span
+class="math inline">e</span>. The same current cut proves the Axiom of
+Infinity at <span class="math inline">t</span> locally, since there are
+infinitely many propositions supported on distinct words. Potential
+Infinity at <span class="math inline">t</span> fails in each sink, whose
+only two propositions cannot supply arbitrarily many distinct
+values.</p>
+<p>Every outgoing arrow is surjective on each type. A root-word map
+lifts a higher-type target by writing its entire family on the
+corresponding word suffix. A sink entrance lifts a value by placing it
+in that coordinate. At individuals, extend the requested suffix or
+single product entry. This gives necessary BF at every type.</p>
+<p>The root proposition algebra is the full powerset of the collection
+of root words and sink entrances, since each sink has just two
+propositions. All sink algebras are complete. Thus necessary Boolean
+Completeness holds at <span class="math inline">t</span>. At any
+relational type a nonzero root entity contains the single tuple at a
+single occupied word or sink coordinate. Even <span
+class="math inline">H</span> has these singleton predicates by internal
+comprehension with parameters. A word shift has at most one preimage of
+the chosen address by right cancellation. Therefore every transport of a
+singleton of this kind is bottom or another single tuple at one address;
+it decides every admitted tester. In both sinks the same singleton
+argument is immediate. This proves necessary Strong Atomicity at all
+relational types.</p>
+<p>For each type put a fixed external well-order of its root domain in
+every extension at the word, the appropriate internal well-order in
+every sink coordinate. The resulting relation is necessarily a
+well-order in the required internal sense. This gives <a
+href="../index.html#principle/modal-well-ordering-r">Modal
+Well-Ordering</a>.</p>
+<p>The truth supported at the empty word can never become possible again
+after a nonidentity arrow. It therefore witnesses that every actual
+truth is ND-necessary. At a sink the true proposition witnesses the same
+claim, giving its necessary form. The proposition true at every sink and
+at no word is a self-atom: whenever it holds it is the top of a
+two-valued sink. Its support splits between sink coordinates, so it is
+not an atom at the root. The pure sentence <span
+class="math inline">\exists p(p\land
+\Diamond\neg p)</span> holds at the root and cannot become true from a
+sink. Consequently pure B fails.</p>
+<p>The revised Mathematical Possibilism schema fails at this root. Its
+inexact ordinal benchmark contains the successively generated finite
+ordinal thresholds; they are distinguished by external finite orders on
+the infinite root individuals. The actual extensions and hence all
+finite-order tests are available. The root has at least continuum many
+propositions, so on a present subcollection represent the atomless
+complete Boolean algebra of regular open subsets of Cantor space
+(cardinality <span class="math inline">2^{\aleph_0}</span>). This
+carrier is revised-small. Indeed a subcollection <span
+class="math inline">Y</span> strictly above the ordinal benchmark must
+be uncountable, since present cardinal comparisons have all maps. A
+countably infinite subset of <span class="math inline">Y</span> has
+<span class="math inline">2^{\aleph_0}</span> subextensions, all
+available at the root. Their power codes cannot fit in a proper
+smaller-cardinality subcollection of <span class="math inline">Y</span>,
+since <span class="math inline">|Y|\le2^{\aleph_0}</span>. Thus <span
+class="math inline">Y</span> cannot be power-closed. Every principal
+interval of the root proposition algebra is a powerset and hence atomic,
+so none represents this nontrivial atomless algebra. <a
+href="singular-lottery-ordinal-thresholds.html">Ordinal thresholds and
+the power-coding test</a></p>
+<h2 id="rigid-relations-lift-at-every-arrow">Rigid relations lift at
+every arrow</h2>
+<p>At the root, a relation <span class="math inline">F</span> with
+present extension <span class="math inline">E</span> is weakly rigid if
+and only if its extension at every arrow <span
+class="math inline">h</span> is exactly <span
+class="math inline">h[E]</span>. Weak persistence gives one inclusion.
+To exclude a target tuple not in <span class="math inline">h[E]</span>,
+take a tester that is top everywhere except at <span
+class="math inline">h</span>, where it omits that tuple. Its relation at
+a sink is available even in <span class="math inline">H</span>, by
+comprehension with the tuple as parameter. Weak inextensibility of <span
+class="math inline">F</span> gives the reverse inclusion. Conversely
+these direct images give both definitions immediately. Composition
+propagates the equality through every further arrow, so a weakly rigid
+relation is rigid. In every sink every relation is rigid.</p>
+<p>Every rigid relation <span class="math inline">R</span> at a
+specified word <span class="math inline">u</span> has a rigid root
+preimage. At each argument sort choose a section of the shift by <span
+class="math inline">u</span>: copy the argument onto its suffix and
+assign fixed data at all remaining addresses. This includes individual
+arrays. Apply these sections coordinatewise to <span
+class="math inline">R</span>’s current tuple set to get <span
+class="math inline">E&#39;</span>. Its direct image at each sink inside
+the suffix is the corresponding sink extension of <span
+class="math inline">R</span>. At each outside sink it is a singleton or
+empty. Thus all the sink projections of <span
+class="math inline">E&#39;</span> are admitted in the respective sink,
+and all extensions at the words are unrestricted. Taking those direct
+images as the extensions gives a rigid root relation whose transport by
+<span class="math inline">u</span> is <span
+class="math inline">R</span>. For an entrance to any sink, lift each
+argument by varying just that one sink coordinate, using fixed data
+elsewhere. The same proof produces a rigid preimage of every relation at
+the sink. Consequently, at every arrow the rigidity predicate itself has
+exactly the images of its current members. This proves necessary <a
+href="../index.html#principle/rigid-rigidity-r">Rigid Rigidity</a> and
+necessary Weakly Rigid Weak Rigidity.</p>
 <h2 id="both-power-principles-fail">Both power principles fail</h2>
-<p>The map’s <a href="coalesced-two-extensional-arithmetics-root.html">two-arithmetic counterexample</a> already separates Rigid Rigidity from Rigid Power. Here the failure occurs with Possibly Witnessed Possibility for the given signature.</p>
-<p>Use the sort <span class="math inline">\sigma=et</span>, choose a single letter <span class="math inline">d</span>, and write <span class="math inline">h</span> for the <span class="math inline">H</span> entrance at the empty word. At distinct letters <span class="math inline">j_n</span> take the propositions <span class="math inline">p_n</span> true just at that word and at no sink. The distinct unary individual properties <span class="math inline">u_n=\lambda x^e.p_n</span> form a set <span class="math inline">U</span>. Every sink projects <span class="math inline">U</span> onto the singleton containing the bottom individual property. Thus the relation <span class="math inline">R_U</span> with the direct images of <span class="math inline">U</span> as its extensions is admitted and rigid.</p>
-<p>Let <span class="math inline">V</span> be the external family of singleton subsets of the standard numerals in <span class="math inline">\omega^M</span>. This family is not an admitted relation in <span class="math inline">H</span>: otherwise separation would define the standard cut in <span class="math inline">M</span>, a proper inductive subset of its naturals, contradicting internal induction. The cut is proper since <span class="math inline">M</span> asserts the existence of a proof of contradiction in the actually consistent theory ZC. Choose a surjection <span class="math inline">\beta:D_{r,et}\to D_{H,et}</span> mapping <span class="math inline">U</span> onto <span class="math inline">V</span>. There are enough remaining inputs for surjectivity since <span class="math inline">D_{H,et}</span> is externally countable and the root sort contains the unrestricted profiles.</p>
-<p>Take <span class="math inline">D=\{a:h a=\beta(d a)\}</span>. Every nonempty word projects <span class="math inline">D</span> onto the full sort: first lift a desired value along that word, then set the empty-word <span class="math inline">H</span>-coordinate to <span class="math inline">\beta(d a)</span>. This coordinate is outside every nonempty-word suffix, so changing it preserves the prescribed value and <span class="math inline">d a</span>. Every entrance following a nonempty word is therefore onto on <span class="math inline">D</span>. Every other empty-word sink coordinate is independent of the two specified values; the empty-word <span class="math inline">H</span> coordinate attains every value by surjectivity of <span class="math inline">\beta</span> and of the shift by <span class="math inline">d</span>. Thus the relation <span class="math inline">R_D</span> with extension <span class="math inline">D</span> now and full extensions everywhere else is an admitted rigid relation.</p>
-<p>At <span class="math inline">d</span>, the rigid <span class="math inline">R_U</span> is a subrelation of the transported <span class="math inline">R_D</span>, which is top. If a weakly rigid subrelation <span class="math inline">Y</span> of <span class="math inline">R_D</span> had <span class="math inline">dY=R_U</span>, its current set <span class="math inline">E</span> would satisfy <span class="math inline">E\subseteq D</span> and <span class="math inline">d[E]=U</span>. Its extension at <span class="math inline">h</span> would be <span class="math inline">h[E]=\beta[U]=V</span>, which is not admitted at <span class="math inline">H</span>. The tester that omits <span class="math inline">R_U</span> only at the word <span class="math inline">d</span> therefore holds necessarily of every old eligible subrelation. It omits a new eligible member at <span class="math inline">d</span>. This refutes weak inextensibility of both canonical powers of <span class="math inline">R_D</span>, witnessing failure of <a href="../index.html#principle/rigid-power-r">Rigid Power</a> and <a href="../index.html#principle/weakly-rigid-power-r">Weakly Rigid Power</a>.</p>
-<p>The free-word extension and its signature and model calculations are by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026. Two further GPT-6 research agents independently checked the arguments.</p>
+<p>The map’s <a
+href="coalesced-two-extensional-arithmetics-root.html">two-arithmetic
+counterexample</a> already separates Rigid Rigidity from Rigid Power.
+Here the failure occurs with Possibly Witnessed Possibility for the
+given signature.</p>
+<p>Use the sort <span class="math inline">\sigma=et</span>, choose a
+single letter <span class="math inline">d</span>, and write <span
+class="math inline">h</span> for the <span class="math inline">H</span>
+entrance at the empty word. At distinct letters <span
+class="math inline">j_n</span> take the propositions <span
+class="math inline">p_n</span> true just at that word and at no sink.
+The distinct unary individual properties <span
+class="math inline">u_n=\lambda x^e.p_n</span> form a set <span
+class="math inline">U</span>. Every sink projects <span
+class="math inline">U</span> onto the singleton containing the bottom
+individual property. Thus the relation <span
+class="math inline">R_U</span> with the direct images of <span
+class="math inline">U</span> as its extensions is admitted and
+rigid.</p>
+<p>Let <span class="math inline">V</span> be the external family of
+singleton subsets of the standard numerals in <span
+class="math inline">\omega^M</span>. This family is not an admitted
+relation in <span class="math inline">H</span>: otherwise separation
+would define the standard cut in <span class="math inline">M</span>, a
+proper inductive subset of its naturals, contradicting internal
+induction. The cut is proper since <span class="math inline">M</span>
+asserts the existence of a proof of contradiction in the actually
+consistent theory ZC. Choose a surjection <span
+class="math inline">\beta:D_{r,et}\to D_{H,et}</span> mapping <span
+class="math inline">U</span> onto <span class="math inline">V</span>.
+There are enough remaining inputs for surjectivity since <span
+class="math inline">D_{H,et}</span> is externally countable and the root
+sort contains the unrestricted profiles.</p>
+<p>Take <span class="math inline">D=\{a:h a=\beta(d a)\}</span>. Every
+nonempty word projects <span class="math inline">D</span> onto the full
+sort: first lift a desired value along that word, then set the
+empty-word <span class="math inline">H</span>-coordinate to <span
+class="math inline">\beta(d a)</span>. This coordinate is outside every
+nonempty-word suffix, so changing it preserves the prescribed value and
+<span class="math inline">d a</span>. Every entrance following a
+nonempty word is therefore onto on <span class="math inline">D</span>.
+Every other empty-word sink coordinate is independent of the two
+specified values; the empty-word <span class="math inline">H</span>
+coordinate attains every value by surjectivity of <span
+class="math inline">\beta</span> and of the shift by <span
+class="math inline">d</span>. Thus the relation <span
+class="math inline">R_D</span> with extension <span
+class="math inline">D</span> now and full extensions everywhere else is
+an admitted rigid relation.</p>
+<p>At <span class="math inline">d</span>, the rigid <span
+class="math inline">R_U</span> is a subrelation of the transported <span
+class="math inline">R_D</span>, which is top. If a weakly rigid
+subrelation <span class="math inline">Y</span> of <span
+class="math inline">R_D</span> had <span
+class="math inline">dY=R_U</span>, its current set <span
+class="math inline">E</span> would satisfy <span
+class="math inline">E\subseteq D</span> and <span
+class="math inline">d[E]=U</span>. Its extension at <span
+class="math inline">h</span> would be <span
+class="math inline">h[E]=\beta[U]=V</span>, which is not admitted at
+<span class="math inline">H</span>. The tester that omits <span
+class="math inline">R_U</span> only at the word <span
+class="math inline">d</span> therefore holds necessarily of every old
+eligible subrelation. It omits a new eligible member at <span
+class="math inline">d</span>. This refutes weak inextensibility of both
+canonical powers of <span class="math inline">R_D</span>, witnessing
+failure of <a href="../index.html#principle/rigid-power-r">Rigid
+Power</a> and <a
+href="../index.html#principle/weakly-rigid-power-r">Weakly Rigid
+Power</a>.</p>
+<p>The free-word extension and its signature and model calculations are
+by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026. Two
+further GPT-6 research agents independently checked the arguments.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — Appendix E, Definition E.2, pp. 80–83</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. —
+Appendix E, Definition E.2, pp. 80–83</li>
 </ul>
 </body></html>

@@ -326,19 +326,142 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Mathematical Possibilism and Functional Choice without Barcan</h1></header><p>At the designated point, revised Mathematical Possibilism, Functional Choice and Gallin Extensional Comprehension all hold. The Barcan Formula fails for each input type. Work in ZFC.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Mathematical Possibilism and Functional Choice without Barcan</h1></header><p>At the designated point, revised Mathematical Possibilism, Functional
+Choice and Gallin Extensional Comprehension all hold. The Barcan Formula
+fails for each input type. Work in ZFC.</p>
 <h2 id="the-category-and-its-model">The category and its model</h2>
-<p>Take two objects <span class="math inline">r,s</span> and generators <span class="math inline">f_i:r\longrightarrow s</span> for <span class="math inline">i\in\mathbb N</span> and <span class="math inline">j:s\longrightarrow r</span>, with <span class="math inline">jf_i=1_r</span> for every <span class="math inline">i</span>. The nonidentity arrows are <span class="math inline">f_i</span>, <span class="math inline">j</span>, and <span class="math inline">e_i=f_ij:s\longrightarrow s</span>. They satisfy <span class="math inline">e_i f_k=f_i</span>, <span class="math inline">je_i=j</span> and <span class="math inline">e_ie_k=e_i</span>. These normal forms are distinct, since the word reductions <span class="math inline">jf_i\mapsto1</span> have no overlapping left-hand sides. The individual set at <span class="math inline">r</span> is <span class="math inline">\{0\}</span> and at <span class="math inline">s</span> it is <span class="math inline">\{0,1\}</span>; each <span class="math inline">f_i</span> sends <span class="math inline">0</span> to <span class="math inline">0</span> and <span class="math inline">j</span> is constant. Take the ordinary full action model. A relational entity at an object has one freely chosen extension on target tuples for each outgoing arrow; transport precomposes the arrow index. Equality is agreement of all extensions. Evaluate at <span class="math inline">r</span>. <a href="full-two-object-retract.html">Full action-model construction</a></p>
-<h2 id="choosing-entire-outputs-and-refuting-barcan">Choosing entire outputs and refuting Barcan</h2>
-<p>Since <span class="math inline">jf_i=1_r</span>, each <span class="math inline">f_i</span> is injective on every type. For any serial relation choose, for each actual input <span class="math inline">x</span>, an output entity <span class="math inline">Y_x</span>. At the identity put the actual extension of <span class="math inline">Y_x</span> in the <span class="math inline">x</span>-slice of the selecting operator. At <span class="math inline">f_i</span> put the actual extension of <span class="math inline">f_i Y_x</span> in its <span class="math inline">f_i x</span>-slice, filling all other slices arbitrarily. Injectivity at each input type makes the prescriptions compatible. These extensions exhaust the description of the operator at <span class="math inline">r</span>, and its value at each <span class="math inline">x</span> is <span class="math inline">Y_x</span> as an entire entity. For Gallin Extensional Comprehension, pull any actual extension back at each <span class="math inline">f_i</span> along <span class="math inline">j</span>, using the identity at <span class="math inline">r</span>. Since <span class="math inline">je_i=j</span>, the resulting relation and its complement are persistent.</p>
-<p>At input type <span class="math inline">\sigma</span> give a tester full actual extension and extension <span class="math inline">f_i[D_\sigma(r)]</span> at <span class="math inline">f_i</span>. It necessarily accepts every actual input. A missing individual is <span class="math inline">1</span> at <span class="math inline">s</span>. For any relational sort a target entity with full extension at <span class="math inline">1_s</span> and empty extension at <span class="math inline">e_i</span> cannot be in <span class="math inline">f_i</span>’s image: since <span class="math inline">e_i f_i=f_i</span>, those two extensions of every image coincide. Thus <span class="math inline">\forall x\,\Box Xx</span> and <span class="math inline">\neg\Box\forall x\,Xx</span> at <span class="math inline">r</span>.</p>
-<h2 id="the-ordinal-benchmark-and-the-boolean-intervals">The ordinal benchmark and the Boolean intervals</h2>
-<p>Write <span class="math inline">\rho=(eet)(et)t</span> for the ordinal-predicate type. Consider the set <span class="math inline">Z</span> of all <span class="math inline">r</span>-entities at this type whose actual extension depends only on the actual extensions of the supplied relation and field and whose extensions at <strong>all</strong> <span class="math inline">f_i</span> use one common Boolean table on their actual extensions at <span class="math inline">s</span>. The individual domains have respectively one and two elements. There are finitely many possible current relation/field tables on either domain, hence <span class="math inline">Z</span> is finite as a set of <em>whole entities</em>. It is the actual extension of an admitted predicate.</p>
-<p>Ordinal zero, which tests well-ordering, belongs to <span class="math inline">Z</span>. All current subfields are present and the test uses only the current order and field extensions. Ordinal successor forms the initial segment below a current member and tests the previous ordinal there. Its field and relation are determined extensionally at each point, so it preserves <span class="math inline">Z</span>. Suppose that <span class="math inline">Y</span> is rigid and that its current members belong to <span class="math inline">Z</span>. Its current members then form a finite list. Equality to the disjunction of their haecceities follows from weak persistence and weak inextensibility: each member’s haecceity lies below <span class="math inline">Y</span>, while their finite union necessarily accepts each current member. At each <span class="math inline">f_i</span> the current instances of <span class="math inline">f_iY</span> are consequently exactly the transported members of this same list. The ordinal limit tests well-ordering and the conjunction of the listed ordinal applications. The list thus determines a current extensional table at <span class="math inline">r</span> and a single common extensional table at all <span class="math inline">f_i</span>. Repetitions after transport do not affect conjunction. Therefore the limit belongs to <span class="math inline">Z</span>. Instantiating the impredicative ordinal test with the predicate having actual extension <span class="math inline">Z</span> now bounds the actual ordinal carrier by this finite set. This specializes the map’s one-individual threshold argument to the present two individual domains. <a href="../index.html#principle/forcing-possibilism">Ordinal benchmark and smallness</a></p>
-<p>At the root every external subset and every graph between current types is admitted as an actual extension. An infinite carrier therefore contains a countably infinite subset <span class="math inline">D</span>, strictly larger than the finite benchmark. Every subset <span class="math inline">A</span> of size strictly smaller than <span class="math inline">D</span> is finite. A finite subset of <span class="math inline">D</span> of size <span class="math inline">2^{|A|}</span> codes all subsets of <span class="math inline">A</span> by an admitted relation, giving the required power-closed witness. Thus every revised-small algebra is finite. Conversely, a finite Boolean algebra with <span class="math inline">k</span> atoms is isomorphic to the powerset of <span class="math inline">k</span> points. The root proposition algebra is the full powerset of <span class="math inline">\{1_r,f_0,f_1,\ldots\}</span> ordered by inclusion. A proposition consisting of <span class="math inline">k</span> arrows has exactly that powerset as its principal ideal; the case <span class="math inline">k=0</span> uses the empty proposition. Full current graphs supply the requested order isomorphism at every carrier type.</p>
-<p>The construction is a countably branching version of the two-object retraction of Bacon and Dorr. OpenAI Codex (GPT-6), prompted by Daniel Kodsi, developed the argument on 26 November 2026. Two additional GPT-6 agents independently checked the ordinary proof.</p>
+<p>Take two objects <span class="math inline">r,s</span> and generators
+<span class="math inline">f_i:r\longrightarrow s</span> for <span
+class="math inline">i\in\mathbb N</span> and <span
+class="math inline">j:s\longrightarrow r</span>, with <span
+class="math inline">jf_i=1_r</span> for every <span
+class="math inline">i</span>. The nonidentity arrows are <span
+class="math inline">f_i</span>, <span class="math inline">j</span>, and
+<span class="math inline">e_i=f_ij:s\longrightarrow s</span>. They
+satisfy <span class="math inline">e_i f_k=f_i</span>, <span
+class="math inline">je_i=j</span> and <span
+class="math inline">e_ie_k=e_i</span>. These normal forms are distinct,
+since the word reductions <span class="math inline">jf_i\mapsto1</span>
+have no overlapping left-hand sides. The individual set at <span
+class="math inline">r</span> is <span class="math inline">\{0\}</span>
+and at <span class="math inline">s</span> it is <span
+class="math inline">\{0,1\}</span>; each <span
+class="math inline">f_i</span> sends <span class="math inline">0</span>
+to <span class="math inline">0</span> and <span
+class="math inline">j</span> is constant. Take the ordinary full action
+model. A relational entity at an object has one freely chosen extension
+on target tuples for each outgoing arrow; transport precomposes the
+arrow index. Equality is agreement of all extensions. Evaluate at <span
+class="math inline">r</span>. <a
+href="full-two-object-retract.html">Full action-model
+construction</a></p>
+<h2 id="choosing-entire-outputs-and-refuting-barcan">Choosing entire
+outputs and refuting Barcan</h2>
+<p>Since <span class="math inline">jf_i=1_r</span>, each <span
+class="math inline">f_i</span> is injective on every type. For any
+serial relation choose, for each actual input <span
+class="math inline">x</span>, an output entity <span
+class="math inline">Y_x</span>. At the identity put the actual extension
+of <span class="math inline">Y_x</span> in the <span
+class="math inline">x</span>-slice of the selecting operator. At <span
+class="math inline">f_i</span> put the actual extension of <span
+class="math inline">f_i Y_x</span> in its <span class="math inline">f_i
+x</span>-slice, filling all other slices arbitrarily. Injectivity at
+each input type makes the prescriptions compatible. These extensions
+exhaust the description of the operator at <span
+class="math inline">r</span>, and its value at each <span
+class="math inline">x</span> is <span class="math inline">Y_x</span> as
+an entire entity. For Gallin Extensional Comprehension, pull any actual
+extension back at each <span class="math inline">f_i</span> along <span
+class="math inline">j</span>, using the identity at <span
+class="math inline">r</span>. Since <span
+class="math inline">je_i=j</span>, the resulting relation and its
+complement are persistent.</p>
+<p>At input type <span class="math inline">\sigma</span> give a tester
+full actual extension and extension <span
+class="math inline">f_i[D_\sigma(r)]</span> at <span
+class="math inline">f_i</span>. It necessarily accepts every actual
+input. A missing individual is <span class="math inline">1</span> at
+<span class="math inline">s</span>. For any relational sort a target
+entity with full extension at <span class="math inline">1_s</span> and
+empty extension at <span class="math inline">e_i</span> cannot be in
+<span class="math inline">f_i</span>’s image: since <span
+class="math inline">e_i f_i=f_i</span>, those two extensions of every
+image coincide. Thus <span class="math inline">\forall x\,\Box Xx</span>
+and <span class="math inline">\neg\Box\forall x\,Xx</span> at <span
+class="math inline">r</span>.</p>
+<h2 id="the-ordinal-benchmark-and-the-boolean-intervals">The ordinal
+benchmark and the Boolean intervals</h2>
+<p>Write <span class="math inline">\rho=(eet)(et)t</span> for the
+ordinal-predicate type. Consider the set <span
+class="math inline">Z</span> of all <span
+class="math inline">r</span>-entities at this type whose actual
+extension depends only on the actual extensions of the supplied relation
+and field and whose extensions at <strong>all</strong> <span
+class="math inline">f_i</span> use one common Boolean table on their
+actual extensions at <span class="math inline">s</span>. The individual
+domains have respectively one and two elements. There are finitely many
+possible current relation/field tables on either domain, hence <span
+class="math inline">Z</span> is finite as a set of <em>whole
+entities</em>. It is the actual extension of an admitted predicate.</p>
+<p>Ordinal zero, which tests well-ordering, belongs to <span
+class="math inline">Z</span>. All current subfields are present and the
+test uses only the current order and field extensions. Ordinal successor
+forms the initial segment below a current member and tests the previous
+ordinal there. Its field and relation are determined extensionally at
+each point, so it preserves <span class="math inline">Z</span>. Suppose
+that <span class="math inline">Y</span> is rigid and that its current
+members belong to <span class="math inline">Z</span>. Its current
+members then form a finite list. Equality to the disjunction of their
+haecceities follows from weak persistence and weak inextensibility: each
+member’s haecceity lies below <span class="math inline">Y</span>, while
+their finite union necessarily accepts each current member. At each
+<span class="math inline">f_i</span> the current instances of <span
+class="math inline">f_iY</span> are consequently exactly the transported
+members of this same list. The ordinal limit tests well-ordering and the
+conjunction of the listed ordinal applications. The list thus determines
+a current extensional table at <span class="math inline">r</span> and a
+single common extensional table at all <span
+class="math inline">f_i</span>. Repetitions after transport do not
+affect conjunction. Therefore the limit belongs to <span
+class="math inline">Z</span>. Instantiating the impredicative ordinal
+test with the predicate having actual extension <span
+class="math inline">Z</span> now bounds the actual ordinal carrier by
+this finite set. This specializes the map’s one-individual threshold
+argument to the present two individual domains. <a
+href="../index.html#principle/forcing-possibilism">Ordinal benchmark and
+smallness</a></p>
+<p>At the root every external subset and every graph between current
+types is admitted as an actual extension. An infinite carrier therefore
+contains a countably infinite subset <span class="math inline">D</span>,
+strictly larger than the finite benchmark. Every subset <span
+class="math inline">A</span> of size strictly smaller than <span
+class="math inline">D</span> is finite. A finite subset of <span
+class="math inline">D</span> of size <span
+class="math inline">2^{|A|}</span> codes all subsets of <span
+class="math inline">A</span> by an admitted relation, giving the
+required power-closed witness. Thus every revised-small algebra is
+finite. Conversely, a finite Boolean algebra with <span
+class="math inline">k</span> atoms is isomorphic to the powerset of
+<span class="math inline">k</span> points. The root proposition algebra
+is the full powerset of <span
+class="math inline">\{1_r,f_0,f_1,\ldots\}</span> ordered by inclusion.
+A proposition consisting of <span class="math inline">k</span> arrows
+has exactly that powerset as its principal ideal; the case <span
+class="math inline">k=0</span> uses the empty proposition. Full current
+graphs supply the requested order isomorphism at every carrier type.</p>
+<p>The construction is a countably branching version of the two-object
+retraction of Bacon and Dorr. OpenAI Codex (GPT-6), prompted by Daniel
+Kodsi, developed the argument on 26 November 2026. Two additional GPT-6
+agents independently checked the ordinary proof.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — §3.5, pp. 58–61 and Appendix D</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. — §3.5,
+pp. 58–61 and Appendix D</li>
 </ul>
 </body></html>

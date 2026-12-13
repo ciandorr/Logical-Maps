@@ -74,6 +74,14 @@ that passes from a cardinality to its successor. -/
 def FiniteCardinality {σ : Type} [Ty σ] (Z : (σ → Prop) → Prop) : Prop :=
   ∀ W : ((σ → Prop) → Prop) → Prop, (W (ZeroCard σ) ∧ ∀ Y, W Y → W (SucCard Y)) → W Z
 
+/-- `Finite(X) := ∃Z. FiniteCardinality_σ(Z) ∧ ZX`, the Background's definition
+`finite-relations`: some finite cardinality holds of `X`. Stated for a property of type
+`σ → t`; the map's form for a relation `X^{σ̄t}`, with `𝟎`, `Suc` and `FiniteCardinality`
+taken at the tuple `σ̄` (`ū ≠ ȳ` for `¬⋀ᵢ uᵢ = yᵢ`), is the list form of a principle using it,
+vectorized along `σ ↦ σ̄` (`Tools/Schema.lean`, *List forms*), the empty tuple included. -/
+def FiniteRel {σ : Type} [Ty σ] (X : σ → Prop) : Prop :=
+  ∃ Z : (σ → Prop) → Prop, FiniteCardinality Z ∧ Z X
+
 /-- `Ctbl_{σ,τ}(X)`: `X` injects into the natural numbers counted at `σ`, the finite
 cardinalities of properties of type `σ`. -/
 def Ctbl (σ : Type) [Ty σ] {τ : Type} [Ty τ] (X : τ → Prop) : Prop :=

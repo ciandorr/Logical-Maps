@@ -326,27 +326,179 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Finite multisets with free words</h1></header><p>For each set-sized signature there is a C action model in which Logical Necessity holds, Strong Atomicity at every relational type holds necessarily, and the Barcan Formula holds necessarily at every type. An admitted family of propositions has no least upper bound. In particular, Logical Necessity and necessary Strong Atomicity together do not imply propositional Boolean Completeness.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Finite multisets with free words</h1></header><p>For each set-sized signature there is a C action model in which
+Logical Necessity holds, Strong Atomicity at every relational type holds
+necessarily, and the Barcan Formula holds necessarily at every type. An
+admitted family of propositions has no least upper bound. In particular,
+Logical Necessity and necessary Strong Atomicity together do not imply
+propositional Boolean Completeness.</p>
 <h2 id="a-one-object-action">A one-object action</h2>
-<p>Put <span class="math inline">\kappa=\max(\aleph_0,|\Sigma|)</span> and take an index set <span class="math inline">I</span> of cardinality <span class="math inline">\kappa^+</span>. A finite multiset is a finitely supported function <span class="math inline">s:I\to\mathbb N</span>. Its size is <span class="math inline">|s|=\sum_i s(i)</span>. Write <span class="math inline">W</span> for the free monoid of finite words on an alphabet of size <span class="math inline">\kappa</span>. The arrows at the sole object are all pairs <span class="math inline">(s,w)</span>, with composition <span class="math display">(t,v)(s,w)=(t+s,vw).</span> The identity is <span class="math inline">(0,\epsilon)</span>. There is one individual.</p>
-<p>Define the domains recursively. At type <span class="math inline">\alpha_1\ldots\alpha_k t</span> a profile <span class="math inline">X</span> assigns each arrow <span class="math inline">(s,w)</span> an extension <span class="math inline">X_{s,w}</span> of tuples from <span class="math inline">D_{\alpha_1}\times\cdots\times D_{\alpha_k}</span>. At <span class="math inline">k=0</span> the extensions are truth values. For admission there must be an <span class="math inline">S\subseteq I</span> of size at most <span class="math inline">\kappa</span> such that <span class="math display">|s|=|s&#39;|,\quad s|_S=s&#39;|_S
-  \quad\Longrightarrow\quad X_{s,w}=X_{s&#39;,w}</span> for every <span class="math inline">w</span>. Call <span class="math inline">S</span> a pin. Transport is precomposition. The same <span class="math inline">S</span> pins every transport of <span class="math inline">X</span>. Moreover arrows of the same size and word agreeing on <span class="math inline">S</span> transport the whole entity <span class="math inline">X</span> equally, since adding a common multiset and prepending a common word preserves the comparisons.</p>
-<p>The union of the pins of finitely many parameters pins the profile of any lambda term in them. Indeed, comparison arrows transport all parameters equally to the sole object, where the body can be evaluated at every argument tuple. This includes modal and quantified bodies. The individual parameter does not affect a comparison. Application evaluates the actual extension, and equality at relational types is agreement of extensions on all tuples after all continuations. These operations give the action semantics of C. Native entailment is inclusion at every extension. Each external set of current tuples occurs as an actual extension, for example in the profile with that same extension everywhere. Truth of a closed pure formula is consequently the same at the target of every arrow, because there is only one object.</p>
-<h2 id="strong-atoms-at-every-relational-type">Strong atoms at every relational type</h2>
-<p>Every single arrow <span class="math inline">(s,w)</span> is isolated by its word, size, and the multiplicities on <span class="math inline">\operatorname{supp}(s)</span>. In fact these finitely many coordinates carry its full size, so a matching multiset has zero multiplicity off that support. Suppose <span class="math inline">X\ne\bot</span> and <span class="math inline">b\in X_{s,w}</span>. Take <span class="math inline">Q</span> with sole nonempty extension <span class="math inline">\{b\}</span> at <span class="math inline">(s,w)</span>. It is pinned by <span class="math inline">\operatorname{supp}(s)</span>, satisfies <span class="math inline">Q\le X</span>, and is an atom by extension inclusion. Given an arrow <span class="math inline">h</span>, at most one continuation <span class="math inline">u</span> solves <span class="math inline">uh=(s,w)</span>, by cancellation of multiset addition and right cancellation of words. Thus <span class="math inline">hQ</span> is bottom or has a single extension consisting of a single tuple. In either case it entails every entity of its type or its complement. This proves <span class="math inline">Q</span> is a strong atom and gives necessary Strong Atomicity, including the propositional instance. At the identity the single-arrow proposition is a true strong atom as well.</p>
-<p>At the designated point let <span class="math inline">q</span> be the proposition true only at the identity. Every proper arrow takes <span class="math inline">q</span> to bottom, so at its target <span class="math inline">\Diamond q</span> is false. At the identity, any current truth <span class="math inline">p</span> holds. Hence <span class="math inline">q</span> witnesses <span class="math inline">\Box_{\ne}p</span> by <span class="math inline">q\land\Box(\Diamond q\to p)</span>. The resulting universal statement is pure and holds at every object.</p>
+<p>Put <span class="math inline">\kappa=\max(\aleph_0,|\Sigma|)</span>
+and take an index set <span class="math inline">I</span> of cardinality
+<span class="math inline">\kappa^+</span>. A finite multiset is a
+finitely supported function <span class="math inline">s:I\to\mathbb
+N</span>. Its size is <span class="math inline">|s|=\sum_i s(i)</span>.
+Write <span class="math inline">W</span> for the free monoid of finite
+words on an alphabet of size <span class="math inline">\kappa</span>.
+The arrows at the sole object are all pairs <span
+class="math inline">(s,w)</span>, with composition <span
+class="math display">(t,v)(s,w)=(t+s,vw).</span> The identity is <span
+class="math inline">(0,\epsilon)</span>. There is one individual.</p>
+<p>Define the domains recursively. At type <span
+class="math inline">\alpha_1\ldots\alpha_k t</span> a profile <span
+class="math inline">X</span> assigns each arrow <span
+class="math inline">(s,w)</span> an extension <span
+class="math inline">X_{s,w}</span> of tuples from <span
+class="math inline">D_{\alpha_1}\times\cdots\times D_{\alpha_k}</span>.
+At <span class="math inline">k=0</span> the extensions are truth values.
+For admission there must be an <span class="math inline">S\subseteq
+I</span> of size at most <span class="math inline">\kappa</span> such
+that <span class="math display">|s|=|s&#39;|,\quad s|_S=s&#39;|_S
+  \quad\Longrightarrow\quad X_{s,w}=X_{s&#39;,w}</span> for every <span
+class="math inline">w</span>. Call <span class="math inline">S</span> a
+pin. Transport is precomposition. The same <span
+class="math inline">S</span> pins every transport of <span
+class="math inline">X</span>. Moreover arrows of the same size and word
+agreeing on <span class="math inline">S</span> transport the whole
+entity <span class="math inline">X</span> equally, since adding a common
+multiset and prepending a common word preserves the comparisons.</p>
+<p>The union of the pins of finitely many parameters pins the profile of
+any lambda term in them. Indeed, comparison arrows transport all
+parameters equally to the sole object, where the body can be evaluated
+at every argument tuple. This includes modal and quantified bodies. The
+individual parameter does not affect a comparison. Application evaluates
+the actual extension, and equality at relational types is agreement of
+extensions on all tuples after all continuations. These operations give
+the action semantics of C. Native entailment is inclusion at every
+extension. Each external set of current tuples occurs as an actual
+extension, for example in the profile with that same extension
+everywhere. Truth of a closed pure formula is consequently the same at
+the target of every arrow, because there is only one object.</p>
+<h2 id="strong-atoms-at-every-relational-type">Strong atoms at every
+relational type</h2>
+<p>Every single arrow <span class="math inline">(s,w)</span> is isolated
+by its word, size, and the multiplicities on <span
+class="math inline">\operatorname{supp}(s)</span>. In fact these
+finitely many coordinates carry its full size, so a matching multiset
+has zero multiplicity off that support. Suppose <span
+class="math inline">X\ne\bot</span> and <span class="math inline">b\in
+X_{s,w}</span>. Take <span class="math inline">Q</span> with sole
+nonempty extension <span class="math inline">\{b\}</span> at <span
+class="math inline">(s,w)</span>. It is pinned by <span
+class="math inline">\operatorname{supp}(s)</span>, satisfies <span
+class="math inline">Q\le X</span>, and is an atom by extension
+inclusion. Given an arrow <span class="math inline">h</span>, at most
+one continuation <span class="math inline">u</span> solves <span
+class="math inline">uh=(s,w)</span>, by cancellation of multiset
+addition and right cancellation of words. Thus <span
+class="math inline">hQ</span> is bottom or has a single extension
+consisting of a single tuple. In either case it entails every entity of
+its type or its complement. This proves <span
+class="math inline">Q</span> is a strong atom and gives necessary Strong
+Atomicity, including the propositional instance. At the identity the
+single-arrow proposition is a true strong atom as well.</p>
+<p>At the designated point let <span class="math inline">q</span> be the
+proposition true only at the identity. Every proper arrow takes <span
+class="math inline">q</span> to bottom, so at its target <span
+class="math inline">\Diamond q</span> is false. At the identity, any
+current truth <span class="math inline">p</span> holds. Hence <span
+class="math inline">q</span> witnesses <span
+class="math inline">\Box_{\ne}p</span> by <span
+class="math inline">q\land\Box(\Diamond q\to p)</span>. The resulting
+universal statement is pure and holds at every object.</p>
 <h2 id="the-barcan-formula">The Barcan Formula</h2>
-<p>Transport is onto at every type along every arrow. This is immediate for the one individual. Let <span class="math inline">X</span> be a relation with pin <span class="math inline">S</span> and let <span class="math inline">h=(a,w)</span>. For a source profile <span class="math inline">Y</span>, prescribe <span class="math display">Y_{t,v}=
- \begin{cases}
+<p>Transport is onto at every type along every arrow. This is immediate
+for the one individual. Let <span class="math inline">X</span> be a
+relation with pin <span class="math inline">S</span> and let <span
+class="math inline">h=(a,w)</span>. For a source profile <span
+class="math inline">Y</span>, prescribe <span
+class="math display">Y_{t,v}=
+\begin{cases}
    X_{t-a,u},&amp; t\ge a\text{ coordinatewise and }v=uw,\\
    \varnothing,&amp;\text{otherwise}.
- \end{cases}</span> The condition <span class="math inline">t\ge a</span> can be decided on the finite support of <span class="math inline">a</span>. At equal total sizes, subtraction of <span class="math inline">a</span> leaves equal total sizes; agreement on <span class="math inline">S</span> remains agreement there. Thus <span class="math inline">S\cup\operatorname{supp}(a)</span> pins <span class="math inline">Y</span>. By construction <span class="math inline">hY=X</span>. Every possible existential witness therefore lifts along its witnessing arrow to a current entity, proving Barcan at each type. This also holds necessarily.</p>
-<h2 id="countable-boolean-completeness">Countable Boolean Completeness</h2>
-<p>For each base type <span class="math inline">\sigma</span> take as a current property of numerical entities the externally enumerated set of values of the standard Frege numerals at <span class="math inline">\sigma</span>. This is an admitted actual extension. It contains zero and is closed at this object under successor, so Frege induction puts every current <span class="math inline">\sigma</span>-number in this set. In particular, there are at most countably many current numbers, including when different numerals have the same value.</p>
-<p>The map’s predicate for countability provides each current member of a countable family with a nonempty fiber of numerical values, with disjoint fibers for distinct members. Taking the least standard index representing a value in each fiber injects the family into the ordinary natural numbers. For any such family of relations, form the union of its members extension by extension. A countable union of pins of size at most <span class="math inline">\kappa</span> has size at most <span class="math inline">\kappa</span>, so the union profile is admitted. By rowwise inclusion it is the least upper bound. This proves necessary Countable Boolean Completeness at all the indicated types.</p>
+\end{cases}</span> The condition <span class="math inline">t\ge a</span>
+can be decided on the finite support of <span
+class="math inline">a</span>. At equal total sizes, subtraction of <span
+class="math inline">a</span> leaves equal total sizes; agreement on
+<span class="math inline">S</span> remains agreement there. Thus <span
+class="math inline">S\cup\operatorname{supp}(a)</span> pins <span
+class="math inline">Y</span>. By construction <span
+class="math inline">hY=X</span>. Every possible existential witness
+therefore lifts along its witnessing arrow to a current entity, proving
+Barcan at each type. This also holds necessarily.</p>
+<h2 id="countable-boolean-completeness">Countable Boolean
+Completeness</h2>
+<p>For each base type <span class="math inline">\sigma</span> take as a
+current property of numerical entities the externally enumerated set of
+values of the standard Frege numerals at <span
+class="math inline">\sigma</span>. This is an admitted actual extension.
+It contains zero and is closed at this object under successor, so Frege
+induction puts every current <span
+class="math inline">\sigma</span>-number in this set. In particular,
+there are at most countably many current numbers, including when
+different numerals have the same value.</p>
+<p>The map’s predicate for countability provides each current member of
+a countable family with a nonempty fiber of numerical values, with
+disjoint fibers for distinct members. Taking the least standard index
+representing a value in each fiber injects the family into the ordinary
+natural numbers. For any such family of relations, form the union of its
+members extension by extension. A countable union of pins of size at
+most <span class="math inline">\kappa</span> has size at most <span
+class="math inline">\kappa</span>, so the union profile is admitted. By
+rowwise inclusion it is the least upper bound. This proves necessary
+Countable Boolean Completeness at all the indicated types.</p>
 <h2 id="logical-necessity">Logical Necessity</h2>
-<p>Use the <a href="supported-product-free-monoids-glued-constants.html">free-word gluing of typed constants</a>. For each <span class="math inline">\Sigma</span>-sentence realizable by an assignment to the constants at this object, choose such an assignment <span class="math inline">J_i</span> and a distinct letter <span class="math inline">i</span>. There are at most <span class="math inline">\kappa</span> sentences. Give every individual name its unique interpretation. For each relational name <span class="math inline">c</span>, set <span class="math display">c_{s,vi}=(J_i(c))_{s,v}</span> on words ending in a designated letter, with empty extensions elsewhere. The union of the at most <span class="math inline">\kappa</span> constituent pins has size at most <span class="math inline">\kappa</span>. Transport along <span class="math inline">(0,i)</span> now takes all the constants simultaneously to the assignment <span class="math inline">J_i</span>. Hence each realizable sentence is possible under this interpretation. Conversely a possible instance is realized at the sole object under the transported values. For a pure matrix with its free variables replaced by distinct matching names, classical duality gives <span class="math inline">\Box P[\bar c]\leftrightarrow\forall\bar x\,P[\bar x]</span>, also for the empty tuple. This proves Logical Necessity at the designated identity.</p>
-<h2 id="a-family-of-atoms-without-a-join">A family of atoms without a join</h2>
-<p>Partition <span class="math inline">I</span> into <span class="math inline">J</span> and <span class="math inline">K</span>, each of cardinality <span class="math inline">\kappa^+</span>. Write <span class="math inline">\delta_i</span> for the one-element multiset supported at <span class="math inline">i</span> and let <span class="math inline">p_i</span> be the single-arrow proposition supported at <span class="math inline">(\delta_i,\epsilon)</span>. The current family <span class="math inline">\{p_i:i\in J\}</span> is an actual extension of an admitted property of propositions. If it had a least upper bound <span class="math inline">L</span>, then <span class="math inline">L</span> would hold at all <span class="math inline">(\delta_i,\epsilon)</span> for <span class="math inline">i\in J</span>. For each <span class="math inline">j\in K</span>, the complement of <span class="math inline">p_j</span> is an upper bound, so <span class="math inline">L</span> would fail at <span class="math inline">(\delta_j,\epsilon)</span>. A pin for <span class="math inline">L</span> misses an <span class="math inline">i</span> in <span class="math inline">J</span> and a <span class="math inline">j</span> in <span class="math inline">K</span>. The corresponding multisets agree on the entire pin, both have total size one, and both arrows have the empty word. Their <span class="math inline">L</span>-values must coincide, a contradiction. This gives failure of propositional Boolean Completeness and its necessary form.</p>
-<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, developed this construction on 26 November 2026. Two additional OpenAI Codex agents independently checked the construction and the separation.</p>
+<p>Use the <a
+href="supported-product-free-monoids-glued-constants.html">free-word
+gluing of typed constants</a>. For each <span
+class="math inline">\Sigma</span>-sentence realizable by an assignment
+to the constants at this object, choose such an assignment <span
+class="math inline">J_i</span> and a distinct letter <span
+class="math inline">i</span>. There are at most <span
+class="math inline">\kappa</span> sentences. Give every individual name
+its unique interpretation. For each relational name <span
+class="math inline">c</span>, set <span
+class="math display">c_{s,vi}=(J_i(c))_{s,v}</span> on words ending in a
+designated letter, with empty extensions elsewhere. The union of the at
+most <span class="math inline">\kappa</span> constituent pins has size
+at most <span class="math inline">\kappa</span>. Transport along <span
+class="math inline">(0,i)</span> now takes all the constants
+simultaneously to the assignment <span class="math inline">J_i</span>.
+Hence each realizable sentence is possible under this interpretation.
+Conversely a possible instance is realized at the sole object under the
+transported values. For a pure matrix with its free variables replaced
+by distinct matching names, classical duality gives <span
+class="math inline">\Box P[\bar c]\leftrightarrow\forall\bar x\,P[\bar
+x]</span>, also for the empty tuple. This proves Logical Necessity at
+the designated identity.</p>
+<h2 id="a-family-of-atoms-without-a-join">A family of atoms without a
+join</h2>
+<p>Partition <span class="math inline">I</span> into <span
+class="math inline">J</span> and <span class="math inline">K</span>,
+each of cardinality <span class="math inline">\kappa^+</span>. Write
+<span class="math inline">\delta_i</span> for the one-element multiset
+supported at <span class="math inline">i</span> and let <span
+class="math inline">p_i</span> be the single-arrow proposition supported
+at <span class="math inline">(\delta_i,\epsilon)</span>. The current
+family <span class="math inline">\{p_i:i\in J\}</span> is an actual
+extension of an admitted property of propositions. If it had a least
+upper bound <span class="math inline">L</span>, then <span
+class="math inline">L</span> would hold at all <span
+class="math inline">(\delta_i,\epsilon)</span> for <span
+class="math inline">i\in J</span>. For each <span
+class="math inline">j\in K</span>, the complement of <span
+class="math inline">p_j</span> is an upper bound, so <span
+class="math inline">L</span> would fail at <span
+class="math inline">(\delta_j,\epsilon)</span>. A pin for <span
+class="math inline">L</span> misses an <span
+class="math inline">i</span> in <span class="math inline">J</span> and a
+<span class="math inline">j</span> in <span
+class="math inline">K</span>. The corresponding multisets agree on the
+entire pin, both have total size one, and both arrows have the empty
+word. Their <span class="math inline">L</span>-values must coincide, a
+contradiction. This gives failure of propositional Boolean Completeness
+and its necessary form.</p>
+<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, developed this
+construction on 26 November 2026. Two additional OpenAI Codex agents
+independently checked the construction and the separation.</p>
 </body></html>

@@ -326,12 +326,79 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Fixed CH with disagreement on arithmetic</h1></header><p>Non-contingency of CH does not entail Necessity of Arithmetic. In one countermodel it holds together with revised Mathematical Possibilism and both necessary rigid powers. In another it holds with necessary Barcan at all types, necessary propositional Boolean Completeness and Possibly Witnessed Possibility. In each case two accessible extensionalist sinks disagree about a single arithmetical consistency sentence.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Fixed CH with disagreement on arithmetic</h1></header><p>Non-contingency of CH does not entail Necessity of Arithmetic. In one
+countermodel it holds together with revised Mathematical Possibilism and
+both necessary rigid powers. In another it holds with necessary Barcan
+at all types, necessary propositional Boolean Completeness and Possibly
+Witnessed Possibility. In each case two accessible extensionalist sinks
+disagree about a single arithmetical consistency sentence.</p>
 <h2 id="choosing-the-sink-theories">Choosing the sink theories</h2>
-<p>Work in ZFC. Let <span class="math inline">\varepsilon</span> denote the truth value of CH in the ambient set universe. Take <span class="math inline">T</span> to be Zermelo set theory with Choice, augmented by CH if <span class="math inline">\varepsilon</span> is true and by its negation otherwise. Either choice gives a recursively axiomatized theory interpreting elementary arithmetic. The rank segment <span class="math inline">V_{\omega+\omega}</span> is a model of <span class="math inline">T</span>. It contains the reals, all their subsets, and the graphs of the functions that enter CH. In particular the ordinary natural numbers satisfy <span class="math inline">\operatorname{Con}(T)</span>. By Gödel’s second incompleteness theorem and first-order completeness there is a countable <span class="math inline">M\models T+\neg\operatorname{Con}(T)</span>.</p>
-<p>Use the functionally full type hierarchy on <span class="math inline">\mathbb N</span> as one extensionalist sink. Use the full finite-type hierarchy on <span class="math inline">\omega^M</span>, computed inside <span class="math inline">M</span>, as another. The latter is a Henkin hierarchy externally. At individual type both satisfy the Peano guard, and their Frege arithmetic agrees with their respective natural-number arithmetic. Thus they disagree on <span class="math inline">\operatorname{Con}(T)</span>. Reading that sentence in real structures at individual-property type also separates Necessity of Analysis. Such a structure exists in each hierarchy: encode natural numbers by their singletons and reals by subsets of the naturals.</p>
-<p>At any type where a real structure exists, the ambient full hierarchy identifies its numbers with <span class="math inline">\mathbb N</span> by induction and its reals with <span class="math inline">\mathcal P(\mathbb N)</span> by extensionality and fullness. All relations on these carriers are present. Its structural CH therefore has sign <span class="math inline">\varepsilon</span>. The identical proof inside <span class="math inline">M</span>, at each standard type, gives the same sign because <span class="math inline">M\models T</span>. This argument applies to every real structure at that type, including structures with overlapping number and real sorts.</p>
+<p>Work in ZFC. Let <span class="math inline">\varepsilon</span> denote
+the truth value of CH in the ambient set universe. Take <span
+class="math inline">T</span> to be Zermelo set theory with Choice,
+augmented by CH if <span class="math inline">\varepsilon</span> is true
+and by its negation otherwise. Either choice gives a recursively
+axiomatized theory interpreting elementary arithmetic. The rank segment
+<span class="math inline">V_{\omega+\omega}</span> is a model of <span
+class="math inline">T</span>. It contains the reals, all their subsets,
+and the graphs of the functions that enter CH. In particular the
+ordinary natural numbers satisfy <span
+class="math inline">\operatorname{Con}(T)</span>. By Gödel’s second
+incompleteness theorem and first-order completeness there is a countable
+<span class="math inline">M\models
+T+\neg\operatorname{Con}(T)</span>.</p>
+<p>Use the functionally full type hierarchy on <span
+class="math inline">\mathbb N</span> as one extensionalist sink. Use the
+full finite-type hierarchy on <span class="math inline">\omega^M</span>,
+computed inside <span class="math inline">M</span>, as another. The
+latter is a Henkin hierarchy externally. At individual type both satisfy
+the Peano guard, and their Frege arithmetic agrees with their respective
+natural-number arithmetic. Thus they disagree on <span
+class="math inline">\operatorname{Con}(T)</span>. Reading that sentence
+in real structures at individual-property type also separates Necessity
+of Analysis. Such a structure exists in each hierarchy: encode natural
+numbers by their singletons and reals by subsets of the naturals.</p>
+<p>At any type where a real structure exists, the ambient full hierarchy
+identifies its numbers with <span class="math inline">\mathbb N</span>
+by induction and its reals with <span class="math inline">\mathcal
+P(\mathbb N)</span> by extensionality and fullness. All relations on
+these carriers are present. Its structural CH therefore has sign <span
+class="math inline">\varepsilon</span>. The identical proof inside <span
+class="math inline">M</span>, at each standard type, gives the same sign
+because <span class="math inline">M\models T</span>. This argument
+applies to every real structure at that type, including structures with
+overlapping number and real sorts.</p>
 <h2 id="checking-the-non-sink-points">Checking the non-sink points</h2>
-<p>In the <a href="boolean-retraction-disagreeing-arithmetic.html">Boolean retraction</a> use two copies of each sink. The four projections and all the base mode calculations are as in that construction. At either base mode <span class="math inline">r,s</span> every subset of a typed tuple carrier is the actual extension of a relation. Consequently each real structure there also has the ordinary numbers, all their subsets, and every relation needed to test its CH sentence. For each fixed type <span class="math inline">\sigma</span>, the universal sentence saying that every <span class="math inline">\operatorname{Real}_\sigma</span> has sign <span class="math inline">\varepsilon</span> is a sentence of the many-sorted language. Łoś’s theorem gives it at all iterated stages and all sink ultrapowers. This verifies the required disjunct of Non-contingency of CH at the initial root. The two uniterated sink exits already witness the arithmetical disagreement. The proofs of necessary Rigid Power, necessary Weakly Rigid Power and revised Mathematical Possibilism use the number of sink coordinates, their size bound, and their semantics as extensionalist sinks. All three conditions hold with these choices.</p>
-<p>For the <a href="stone-terminals-infinite-individuals.html">Stone sinks</a> keep the ordinary sinks and use three isolated copies of the <span class="math inline">M</span>-hierarchy. Each root word again admits all current subsets of every tuple carrier. The same calculation verifies CH at every root word and all sinks. The two sink theories still refute Necessity of Arithmetic. A tester omitting just one nonstandard Frege number at an isolated <span class="math inline">M</span>-sink also refutes Arithmetic Necessitism, by the original argument. Necessary Barcan and necessary propositional Boolean Completeness use only the surjective projections and the completeness of the propositional factors. In the word version the disjoint last-letter assignments still witness Possibly Witnessed Possibility.</p>
+<p>In the <a
+href="boolean-retraction-disagreeing-arithmetic.html">Boolean
+retraction</a> use two copies of each sink. The four projections and all
+the base mode calculations are as in that construction. At either base
+mode <span class="math inline">r,s</span> every subset of a typed tuple
+carrier is the actual extension of a relation. Consequently each real
+structure there also has the ordinary numbers, all their subsets, and
+every relation needed to test its CH sentence. For each fixed type <span
+class="math inline">\sigma</span>, the universal sentence saying that
+every <span class="math inline">\operatorname{Real}_\sigma</span> has
+sign <span class="math inline">\varepsilon</span> is a sentence of the
+many-sorted language. Łoś’s theorem gives it at all iterated stages and
+all sink ultrapowers. This verifies the required disjunct of
+Non-contingency of CH at the initial root. The two uniterated sink exits
+already witness the arithmetical disagreement. The proofs of necessary
+Rigid Power, necessary Weakly Rigid Power and revised Mathematical
+Possibilism use the number of sink coordinates, their size bound, and
+their semantics as extensionalist sinks. All three conditions hold with
+these choices.</p>
+<p>For the <a href="stone-terminals-infinite-individuals.html">Stone
+sinks</a> keep the ordinary sinks and use three isolated copies of the
+<span class="math inline">M</span>-hierarchy. Each root word again
+admits all current subsets of every tuple carrier. The same calculation
+verifies CH at every root word and all sinks. The two sink theories
+still refute Necessity of Arithmetic. A tester omitting just one
+nonstandard Frege number at an isolated <span
+class="math inline">M</span>-sink also refutes Arithmetic Necessitism,
+by the original argument. Necessary Barcan and necessary propositional
+Boolean Completeness use only the surjective projections and the
+completeness of the propositional factors. In the word version the
+disjoint last-letter assignments still witness Possibly Witnessed
+Possibility.</p>
 </body></html>

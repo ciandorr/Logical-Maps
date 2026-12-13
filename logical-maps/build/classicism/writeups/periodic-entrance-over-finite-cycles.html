@@ -327,54 +327,247 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
 <script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>A periodic entrance over shared finite cycles</h1></header><p class="cert">
-Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by An independent OpenAI Codex (GPT-6) researcher checked the shared-domain variant, the regular orbit of the zero-residue selector and the represented analytical powers..
+Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by
+Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel
+Kodsi; checked by An independent OpenAI Codex (GPT-6) researcher checked
+the shared-domain variant, the regular orbit of the zero-residue
+selector and the represented analytical powers..
 </p>
 <h2 id="package">Package</h2>
 <ul>
-<li><strong>□Atoms are strong atoms.</strong> Necessarily, at each relational type, every atom is a strong atom: it necessarily entails every entity of the type or its negation.</li>
-<li><strong>□Self-atoms are strong atoms.</strong> Necessarily, at each relational type, every self-atom is a strong atom: it necessarily entails every entity of the type or its negation.</li>
-<li><strong>□Strong Atomicity (type t).</strong> Necessarily, every possible proposition is entailed by a strong atom, one that is possible and necessarily entails every proposition or its negation.</li>
-<li><strong>□Strong Actuality.</strong> Necessarily, there is a true strong atom: a true proposition that necessarily entails every proposition or its negation.</li>
-<li><strong>□Truths are ND-necessary.</strong> Necessarily, every truth is ND-necessary. In C this is the identity <span class="math inline">\Box_{\ne}=\lambda p\, .\,p</span>.</li>
-<li><strong>□Boolean Completeness.</strong> Necessarily, every property of entities of a relational type has a greatest lower bound in that type.</li>
-<li><strong>□Rigid Comprehension.</strong> Necessarily, every relation, including a proposition, is coextensive with a rigid one.</li>
-<li><strong>□Tame Rigidity.</strong> Necessarily, every weakly rigid relation, including a proposition, is rigid.</li>
-<li><strong>□BF (type t).</strong> Necessarily, if every proposition necessarily has a property, then necessarily every proposition has it.</li>
-<li><strong>□Transversal.</strong> Necessarily, there is a property of properties that picks out exactly one property from each coextension class, that is, exactly one property coextensive with any given property.</li>
-<li><strong>□Axiom of Infinity (type e).</strong> Necessarily, there are not finitely many individuals.</li>
-<li><strong>Second-Order Analytic Necessitism.</strong> If there could be a real number structure, there is a rigid one, necessarily a real number structure, together with represented powers of every arity up to <span class="math inline">n</span>: rigid properties of rigid relations among the structure’s numbers and reals that necessarily represent every relation on them. One sentence for each type <span class="math inline">\sigma</span> and each <span class="math inline">n\ge1</span>.</li>
-<li><strong>Arithmetic Necessitism.</strong> Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at <span class="math inline">\sigma</span> form a rigid property. One sentence for each type <span class="math inline">\sigma</span>.</li>
-<li><strong>Necessity of Arithmetic.</strong> Every arithmetical sentence is either necessarily true or necessarily false, given that possibly zero is not a successor and successor is injective on numbers, where the numbers are the finite cardinalities of properties of a type <span class="math inline">\sigma</span>. One sentence for each type <span class="math inline">\sigma</span> and each arithmetical sentence at <span class="math inline">\sigma</span>.</li>
-<li><strong>¬ Self-Atomicity.</strong> At each relational type, every possible entity (one distinct from bottom) is entailed by a self-atom: a possible entity that necessarily, if instantiated, is an atom.</li>
-<li><strong>¬ Atomicity.</strong> Every non-bottom entity of each relational type has an atom below it.</li>
-<li><strong>¬ Rigid Power.</strong> If a relation is rigid, so is the property of being a rigid relation that entails it.</li>
-<li><strong>¬ Weakly Rigid Power.</strong> If a relation is weakly rigid, so is the property of being a weakly rigid relation that entails it.</li>
-<li><strong>¬ Rigid Rigidity.</strong> Being rigid is a rigid property of relations, including propositions.</li>
-<li><strong>¬ Weakly Rigid Weak Rigidity.</strong> Being weakly rigid is a weakly rigid property of relations, including propositions.</li>
-<li><strong>¬ BF (relational types).</strong> The Barcan Formula at every relational type, that is, at every type other than e.</li>
-<li><strong>¬ Transversal Choice.</strong> Every equivalence relation, at any type including e, has a transversal, that is, a property with exactly one instance in each of its cells.</li>
-<li><strong>¬ Relational Choice.</strong> Every serial binary relation has a functional subrelation.</li>
-<li><strong>¬ Mathematical Possibilism.</strong> At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.</li>
+<li><strong>□Grz.</strong> Necessarily, every truth could be true and
+necessarily impossible if false.</li>
+<li><strong>□McKinsey.</strong> Necessarily, whatever is necessarily
+possible is possibly necessary.</li>
+<li><strong>□Atoms are strong atoms.</strong> Necessarily, at each
+relational type, every atom is a strong atom: it necessarily entails
+every entity of the type or its negation.</li>
+<li><strong>□Self-atoms are strong atoms.</strong> Necessarily, at each
+relational type, every self-atom is a strong atom: it necessarily
+entails every entity of the type or its negation.</li>
+<li><strong>□Strong Atomicity (type t).</strong> Necessarily, every
+possible proposition is entailed by a strong atom, one that is possible
+and necessarily entails every proposition or its negation.</li>
+<li><strong>□Strong Actuality.</strong> Necessarily, there is a true
+strong atom: a true proposition that necessarily entails every
+proposition or its negation.</li>
+<li><strong>□Truths are ND-necessary.</strong> Necessarily, every truth
+is ND-necessary. In C this is the identity <span
+class="math inline">\Box_{\ne}=\lambda p\, .\,p</span>.</li>
+<li><strong>□Boolean Completeness.</strong> Necessarily, every property
+of entities of a relational type has a greatest lower bound in that
+type.</li>
+<li><strong>□Rigid Comprehension.</strong> Necessarily, every relation,
+including a proposition, is coextensive with a rigid one.</li>
+<li><strong>□Tame Rigidity.</strong> Necessarily, every weakly rigid
+relation, including a proposition, is rigid.</li>
+<li><strong>□BF (type t).</strong> Necessarily, if every proposition
+necessarily has a property, then necessarily every proposition has
+it.</li>
+<li><strong>□Transversal.</strong> Necessarily, there is a property of
+properties that picks out exactly one property from each coextension
+class, that is, exactly one property coextensive with any given
+property.</li>
+<li><strong>□Axiom of Infinity (type e).</strong> Necessarily, there are
+not finitely many individuals.</li>
+<li><strong>Second-Order Analytic Necessitism.</strong> If there could
+be a real number structure, there is a rigid one, necessarily a real
+number structure, together with represented powers of every arity up to
+<span class="math inline">n</span>: rigid properties of rigid relations
+among the structure’s numbers and reals that necessarily represent every
+relation on them. One sentence for each type <span
+class="math inline">\sigma</span> and each <span
+class="math inline">n\ge1</span>.</li>
+<li><strong>Arithmetic Necessitism.</strong> Given that necessarily zero
+is not a successor and successor is injective on numbers, the numbers at
+<span class="math inline">\sigma</span> form a rigid property. One
+sentence for each type <span class="math inline">\sigma</span>.</li>
+<li><strong>Necessity of Arithmetic.</strong> Every arithmetical
+sentence is either necessarily true or necessarily false, given that
+possibly zero is not a successor and successor is injective on numbers,
+where the numbers are the finite cardinalities of properties of a type
+<span class="math inline">\sigma</span>. One sentence for each type
+<span class="math inline">\sigma</span> and each arithmetical sentence
+at <span class="math inline">\sigma</span>.</li>
+<li><strong>.3.</strong> The axiom .3: of any two propositions,
+necessarily the first is false unless settled true, or necessarily the
+second is.</li>
+<li><strong>□.3.</strong> Necessarily, of any two propositions,
+necessarily the first is false unless settled true, or necessarily the
+second is.</li>
+<li><strong>¬ Self-Atomicity.</strong> At each relational type, every
+possible entity (one distinct from bottom) is entailed by a self-atom: a
+possible entity that necessarily, if instantiated, is an atom.</li>
+<li><strong>¬ Atomicity.</strong> Every non-bottom entity of each
+relational type has an atom below it.</li>
+<li><strong>¬ Rigid Power.</strong> If a relation is rigid, so is the
+property of being a rigid relation that entails it.</li>
+<li><strong>¬ Weakly Rigid Power.</strong> If a relation is weakly
+rigid, so is the property of being a weakly rigid relation that entails
+it.</li>
+<li><strong>¬ Rigid Rigidity.</strong> Being rigid is a rigid property
+of relations, including propositions.</li>
+<li><strong>¬ Weakly Rigid Weak Rigidity.</strong> Being weakly rigid is
+a weakly rigid property of relations, including propositions.</li>
+<li><strong>¬ BF (relational types).</strong> The Barcan Formula at
+every relational type, that is, at every type other than e.</li>
+<li><strong>¬ Transversal Choice.</strong> Every equivalence relation,
+at any type including e, has a transversal, that is, a property with
+exactly one instance in each of its cells.</li>
+<li><strong>¬ Relational Choice.</strong> Every serial binary relation
+has a functional subrelation.</li>
+<li><strong>¬ Mathematical Possibilism.</strong> At each admitted
+carrier type, every complete Boolean algebra whose carrier contains no
+power-closed subcollection strictly larger than the inexact ordinal
+benchmark over individuals is relationally order-isomorphic to the
+propositions entailing some proposition.</li>
 </ul>
 <h2 id="definition">Definition</h2>
-<p>There are two objects <span class="math inline">r</span> and <span class="math inline">s</span>, with an <a class="xref" data-xref="roots-and-entrances" href="../index.html#background/models/roots-and-entrances">entrance</a> <span class="math inline">h:r\to s</span> and no <a class="xref" data-xref="loops-and-returns" href="../index.html#background/models/loops-and-returns">returns</a>, and an additive copy of <span class="math inline">\mathbb Z</span> as <a class="xref" data-xref="loops-and-returns" href="../index.html#background/models/loops-and-returns">loops</a> at each; <span class="math inline">hn=nh</span>, and all translates of the entrance are arrows. Both objects have the countable individual domain <span class="math inline">\{*\}\sqcup\bigsqcup_{n\ge2}\mathbb Z/n\mathbb Z</span>, the integers rotating each cycle and fixing <span class="math inline">*</span>; the entrance is the identity on individuals. At <span class="math inline">s</span> take the full classical hierarchy on its individuals, the integers acting on sets and relations by direct image. A relation of type <span class="math inline">\bar\sigma t</span> at <span class="math inline">r</span> is a pair <span class="math inline">(R,Y)</span> of a <a class="xref" data-xref="tagged-tuples" href="../index.html#background/models/tagged-tuples">actual extension</a> <span class="math inline">R\subseteq D_{\bar\sigma}(r)</span> and an extension <span class="math inline">Y\subseteq D_{\bar\sigma}(s)</span>, its <a class="xref" data-xref="roots-and-entrances" href="../index.html#background/models/roots-and-entrances">whole value</a> at <span class="math inline">s</span>, each fixed by a finite-index subgroup of <span class="math inline">\mathbb Z</span>; integers translate both extensions and <span class="math inline">h</span> projects to <span class="math inline">Y</span>. Names denote the fixed individual and top relations. Evaluate at <span class="math inline">r</span>.</p>
-<p><em>A member of the group Periodic integer entrances, which supplies this definition with the record’s settings, and the arguments marked as shared.</em></p>
+<p>There are two objects <span class="math inline">r</span> and <span
+class="math inline">s</span>, with an
+<a class="xref" data-xref="roots-and-entrances" href="../index.html#background/models/roots-and-entrances">entrance</a>
+<span class="math inline">h:r\to s</span> and no
+<a class="xref" data-xref="loops-and-returns" href="../index.html#background/models/loops-and-returns">returns</a>,
+and an additive copy of <span class="math inline">\mathbb Z</span> as
+<a class="xref" data-xref="loops-and-returns" href="../index.html#background/models/loops-and-returns">loops</a>
+at each; <span class="math inline">hn=nh</span>, and all translates of
+the entrance are arrows. Both objects have the countable individual
+domain <span class="math inline">\{*\}\sqcup\bigsqcup_{n\ge2}\mathbb
+Z/n\mathbb Z</span>, the integers rotating each cycle and fixing <span
+class="math inline">*</span>; the entrance is the identity on
+individuals. At <span class="math inline">s</span> take the full
+classical hierarchy on its individuals, the integers acting on sets and
+relations by direct image. A relation of type <span
+class="math inline">\bar\sigma t</span> at <span
+class="math inline">r</span> is a pair <span
+class="math inline">(R,Y)</span> of a
+<a class="xref" data-xref="tagged-tuples" href="../index.html#background/models/tagged-tuples">actual
+extension</a> <span class="math inline">R\subseteq
+D_{\bar\sigma}(r)</span> and an extension <span
+class="math inline">Y\subseteq D_{\bar\sigma}(s)</span>, its
+<a class="xref" data-xref="roots-and-entrances" href="../index.html#background/models/roots-and-entrances">whole
+value</a> at <span class="math inline">s</span>, each fixed by a
+finite-index subgroup of <span class="math inline">\mathbb Z</span>;
+integers translate both extensions and <span
+class="math inline">h</span> projects to <span
+class="math inline">Y</span>. Names denote the fixed individual and top
+relations. Evaluate at <span class="math inline">r</span>.</p>
+<p><em>A member of the group Periodic integer entrances, which supplies
+this definition with the record’s settings, and the arguments marked as
+shared.</em></p>
 <h2 id="arguments">Arguments</h2>
-<h3 id="holds-atoms-are-strong-atoms-self-atoms-are-strong-atoms-strong-atomicity-type-t-strong-actuality-truths-are-nd-necessary-boolean-completeness-rigid-comprehension-tame-rigidity-bf-type-t-transversal.-fails-self-atomicity-atomicity-rigid-power-weakly-rigid-power-rigid-rigidity-weakly-rigid-weak-rigidity-bf-relational-types-transversal-choice-relational-choice.">Holds □Atoms are strong atoms, □Self-atoms are strong atoms, □Strong Atomicity (type t), □Strong Actuality, □Truths are ND-necessary, □Boolean Completeness, □Rigid Comprehension, □Tame Rigidity, □BF (type t), □Transversal. Fails Self-Atomicity, Atomicity, Rigid Power, Weakly Rigid Power, Rigid Rigidity, Weakly Rigid Weak Rigidity, BF (relational types), Transversal Choice, Relational Choice.</h3>
-<p>Both extensions have finite orbit. Every nonsingleton orbit splits under a smaller finite-index subgroup, so the atoms remain strong. The subset choosing the zero element of every terminal cycle has an infinite orbit. That orbit admits no self-atom, and the subset itself is a new rigid subproperty of the transported universal individual property. Families have periodic unions and exact image extensions give rigid comprehension.</p>
-<p><em>Write-up: <a href="periodic-integer-entrance.html">periodic-integer-entrance</a>. Address: <code>periodic-entrance-over-finite-cycles#periodic-extensions</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="holds-axiom-of-infinity-type-e-second-order-analytic-necessitism-arithmetic-necessitism-necessity-of-arithmetic.-fails-mathematical-possibilism.">Holds □Axiom of Infinity (type e), Second-Order Analytic Necessitism, Arithmetic Necessitism, Necessity of Arithmetic. Fails Mathematical Possibilism.</h3>
-<p>Unions of whole cycles give continuum many distinct fixed labels, which pass up the relational types. Their source copies project to the corresponding labels and every relation on them has exact rigid extensions. These provide an ordinary continuum with all its represented powers. Both countable individual domains are infinite and their current Frege numbers are standard. The finite scalar algebra still omits a small finite Boolean algebra.</p>
-<p><em>Write-up: <a href="periodic-integer-entrance.html">periodic-integer-entrance</a>. Address: <code>periodic-entrance-over-finite-cycles#fixed-labels</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3 id="holds-grz-mckinsey.">Holds □Grz, □McKinsey.</h3>
+<p>A proposition at <span class="math inline">r</span> is a pair <span
+class="math inline">(R,Y)</span> of truth values, which translation
+leaves alone, so it is constant on each of the two clusters of worlds:
+the loops <span class="math inline">n</span>, which see each other and
+the entrances <span class="math inline">n\circ h</span>, and those
+entrances, which see only each other. At <span
+class="math inline">s</span> there is one cluster and so only the two
+trivial propositions. Given <span class="math inline">p</span> true at
+<span class="math inline">r</span>, the entrance <span
+class="math inline">h</span> witnesses Grz if <span
+class="math inline">p</span> holds at the entrances; otherwise the
+identity does, since every <span class="math inline">\neg p</span>-world
+is then an entrance, after which only entrances come. At <span
+class="math inline">h</span>, <span class="math inline">\Box p</span> or
+<span class="math inline">\Box\neg p</span> holds, so McKinsey holds.
+Both hold trivially at <span class="math inline">s</span>, so both are
+necessary.</p>
+<p><em>Address:
+<code>periodic-entrance-over-finite-cycles#two-clusters-grz-mckinsey</code>.
+By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr,
+2026-12-11.</em></p>
+<h3
+id="holds-atoms-are-strong-atoms-self-atoms-are-strong-atoms-strong-atomicity-type-t-strong-actuality-truths-are-nd-necessary-boolean-completeness-rigid-comprehension-tame-rigidity-bf-type-t-transversal.-fails-self-atomicity-atomicity-rigid-power-weakly-rigid-power-rigid-rigidity-weakly-rigid-weak-rigidity-bf-relational-types-transversal-choice-relational-choice.">Holds
+□Atoms are strong atoms, □Self-atoms are strong atoms, □Strong Atomicity
+(type t), □Strong Actuality, □Truths are ND-necessary, □Boolean
+Completeness, □Rigid Comprehension, □Tame Rigidity, □BF (type t),
+□Transversal. Fails Self-Atomicity, Atomicity, Rigid Power, Weakly Rigid
+Power, Rigid Rigidity, Weakly Rigid Weak Rigidity, BF (relational
+types), Transversal Choice, Relational Choice.</h3>
+<p>Both extensions have finite orbit. Every nonsingleton orbit splits
+under a smaller finite-index subgroup, so the atoms remain strong. The
+subset choosing the zero element of every terminal cycle has an infinite
+orbit. That orbit admits no self-atom, and the subset itself is a new
+rigid subproperty of the transported universal individual property.
+Families have periodic unions and exact image extensions give rigid
+comprehension.</p>
+<p><em>Write-up: <a
+href="periodic-integer-entrance.html">periodic-integer-entrance</a>.
+Address:
+<code>periodic-entrance-over-finite-cycles#periodic-extensions</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3
+id="holds-axiom-of-infinity-type-e-second-order-analytic-necessitism-arithmetic-necessitism-necessity-of-arithmetic.-fails-mathematical-possibilism.">Holds
+□Axiom of Infinity (type e), Second-Order Analytic Necessitism,
+Arithmetic Necessitism, Necessity of Arithmetic. Fails Mathematical
+Possibilism.</h3>
+<p>Unions of whole cycles give continuum many distinct fixed labels,
+which pass up the relational types. Their source copies project to the
+corresponding labels and every relation on them has exact rigid
+extensions. These provide an ordinary continuum with all its represented
+powers. Both countable individual domains are infinite and their current
+Frege numbers are standard. The finite scalar algebra still omits a
+small finite Boolean algebra.</p>
+<p><em>Write-up: <a
+href="periodic-integer-entrance.html">periodic-integer-entrance</a>.
+Address: <code>periodic-entrance-over-finite-cycles#fixed-labels</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3 id="holds-.3.">Holds .3.</h3>
+<p>Suppose <span class="math inline">\Box p\land\neg q</span> holds at
+an arrow <span class="math inline">h</span> and <span
+class="math inline">\Box q\land\neg p</span> at <span
+class="math inline">h^{\prime}</span>. They are comparable; if <span
+class="math inline">h^{\prime}=m\circ h</span>, then <span
+class="math inline">\Box p</span> at <span class="math inline">h</span>
+gives <span class="math inline">p</span> at <span
+class="math inline">h^{\prime}</span>, and if <span
+class="math inline">h=m\circ h^{\prime}</span>, then <span
+class="math inline">\Box q</span> at <span
+class="math inline">h^{\prime}</span> gives <span
+class="math inline">q</span> at <span class="math inline">h</span>.
+Either way a contradiction, so the no-branching form of .3 holds. No
+fullness is needed.</p>
+<p><em>General argument <code>arguments/comparable-dot-three</code>. It
+requires that Any two arrows <span
+class="math inline">h,h^{\prime}</span> out of the evaluation object are
+comparable: <span class="math inline">h^{\prime}=m\circ h</span> or
+<span class="math inline">h=m\circ h^{\prime}</span> for some arrow
+<span class="math inline">m</span>. Here: Out of <span
+class="math inline">r</span>, <span class="math inline">m=(m-n)\circ
+n</span> for loops, and <span class="math inline">k\circ h=(k\circ
+h\circ(-n))\circ n</span> for an entrance and a loop; two entrances
+differ by a loop at <span class="math inline">s</span>. By Claude Opus
+5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.</em></p>
+<h3 id="holds-.3.-1">Holds □.3.</h3>
+<p>The argument comparable-dot-three at the identity of every reachable
+object gives .3 there, so .3 is necessary.</p>
+<p><em>General argument
+<code>arguments/comparable-necessary-dot-three</code>. It requires that
+At every object reachable from the evaluation point, any two arrows out
+of it are comparable, one a left multiple of the other. Here: Out of
+<span class="math inline">r</span> as in comparable-arrows; out of <span
+class="math inline">s</span> the arrows are the loops, a group. By
+Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.</em></p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><strong>Codex via Kodsi, 27 Nov</strong> — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, the periodic action on finite cycles of unbounded orders, 27 November 2026.</li>
+<li><strong>Codex via Kodsi, 27 Nov</strong> — OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi, the periodic action on finite cycles of
+unbounded orders, 27 November 2026.</li>
 </ul>
 <p class="cert">
-Record: <code>topics/classicism/models/periodic-entrance-over-finite-cycles.yaml</code>
+Record:
+<code>topics/classicism/models/periodic-entrance-over-finite-cycles.yaml</code>
 </p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — Appendix D, action models.</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. —
+Appendix D, action models.</li>
 </ul>
 </body></html>

@@ -1499,6 +1499,18 @@ theorem no_pure_contingency_implies_necessity_of_arithmetic : Statements.no_pure
 theorem c5_implies_necessity_of_arithmetic : Statements.c5_implies_necessity_of_arithmetic := by
   map_cert c5_entails_necessityOfArithmetic
 
+/-- `second-order-analytic-necessitism-implies-analytic-necessitism` -/
+theorem second_order_analytic_necessitism_implies_analytic_necessitism : Statements.second_order_analytic_necessitism_implies_analytic_necessitism := by
+  map_cert secondOrderAnalyticNecessitism_entails_analyticNecessitism
+
+/-- `necessity-of-second-order-analysis-implies-necessity-of-analysis` -/
+theorem necessity_of_second_order_analysis_implies_necessity_of_analysis : Statements.necessity_of_second_order_analysis_implies_necessity_of_analysis := by
+  map_cert necessityOfSecondOrderAnalysis_entails_necessityOfAnalysis
+
+/-- `necessity-of-second-order-analysis-implies-non-contingency-of-ch` -/
+theorem necessity_of_second_order_analysis_implies_non_contingency_of_ch : Statements.necessity_of_second_order_analysis_implies_non_contingency_of_ch := by
+  map_cert necessityOfSecondOrderAnalysis_entails_nonContingencyOfCH
+
 /-- `c5-implies-necessary-rigid-power` -/
 theorem c5_implies_necessary_rigid_power : Statements.c5_implies_necessary_rigid_power := by
   map_cert Meta.c5_implies_necessary_rigid_power
@@ -2427,5 +2439,207 @@ theorem strong_possibility_r_inconsistent : Statements.strong_possibility_r_inco
 /-- `strong-possibility-signature-r-inconsistent` -/
 theorem strong_possibility_signature_r_inconsistent : Statements.strong_possibility_signature_r_inconsistent :=
   Meta.StrongPossibilityMap.strong_possibility_signature_r_inconsistent
+
+/-! ## Countable Boolean Completeness at `t`, Vanishing Actuality and Finite Rigidity (7 December 2026)
+
+The finiteness principles are stated in list form (`Principles/Rigidity.lean`), so their
+records are certified by their list entailments. -/
+
+/-- `countable-boolean-completeness-implies-countable-boolean-completeness-t` -/
+theorem countable_boolean_completeness_implies_countable_boolean_completeness_t : Statements.countable_boolean_completeness_implies_countable_boolean_completeness_t := by
+  map_cert Proofs.countable_boolean_completeness_implies_countable_boolean_completeness_t.entails
+
+/-- `necessary-countable-boolean-completeness-implies-necessary-countable-boolean-completeness-t` -/
+theorem necessary_countable_boolean_completeness_implies_necessary_countable_boolean_completeness_t : Statements.necessary_countable_boolean_completeness_implies_necessary_countable_boolean_completeness_t := by
+  map_cert Proofs.necessary_countable_boolean_completeness_implies_necessary_countable_boolean_completeness_t.entails
+
+/-- `necessary-countable-boolean-completeness-t-implies-countable-boolean-completeness-t` -/
+theorem necessary_countable_boolean_completeness_t_implies_countable_boolean_completeness_t : Statements.necessary_countable_boolean_completeness_t_implies_countable_boolean_completeness_t := by
+  map_cert Proofs.necessary_countable_boolean_completeness_t_implies_countable_boolean_completeness_t.entails
+
+/-- `boolean-completeness-t-implies-countable-boolean-completeness-t` -/
+theorem boolean_completeness_t_implies_countable_boolean_completeness_t : Statements.boolean_completeness_t_implies_countable_boolean_completeness_t := by
+  map_cert Proofs.boolean_completeness_t_implies_countable_boolean_completeness_t.entails
+
+/-- `necessary-boolean-completeness-t-implies-necessary-countable-boolean-completeness-t` -/
+theorem necessary_boolean_completeness_t_implies_necessary_countable_boolean_completeness_t : Statements.necessary_boolean_completeness_t_implies_necessary_countable_boolean_completeness_t := by
+  map_cert Proofs.necessary_boolean_completeness_t_implies_necessary_countable_boolean_completeness_t.entails
+
+/-- `vanishing-actuality-implies-actuality` -/
+theorem vanishing_actuality_implies_actuality : Statements.vanishing_actuality_implies_actuality := by
+  map_cert Proofs.vanishing_actuality_implies_actuality.entails
+
+/-- `vanishing-actuality-implies-truths-are-nd-necessary` -/
+theorem vanishing_actuality_implies_truths_are_nd_necessary : Statements.vanishing_actuality_implies_truths_are_nd_necessary := by
+  map_cert Proofs.vanishing_actuality_implies_truths_are_nd_necessary.entails
+
+/-- `actuality-and-truths-are-nd-necessary-imply-vanishing-actuality` -/
+theorem actuality_and_truths_are_nd_necessary_imply_vanishing_actuality : Statements.actuality_and_truths_are_nd_necessary_imply_vanishing_actuality := by
+  map_cert Proofs.actuality_and_truths_are_nd_necessary_imply_vanishing_actuality.entails
+
+/-- `necessary-vanishing-actuality-implies-vanishing-actuality` -/
+theorem necessary_vanishing_actuality_implies_vanishing_actuality : Statements.necessary_vanishing_actuality_implies_vanishing_actuality := by
+  map_cert Proofs.necessary_vanishing_actuality_implies_vanishing_actuality.entails
+
+/-- `necessary-vanishing-actuality-implies-necessary-actuality` -/
+theorem necessary_vanishing_actuality_implies_necessary_actuality : Statements.necessary_vanishing_actuality_implies_necessary_actuality := by
+  map_cert Proofs.necessary_vanishing_actuality_implies_necessary_actuality.entails
+
+/-- `necessary-vanishing-actuality-implies-necessary-truths-are-nd-necessary` -/
+theorem necessary_vanishing_actuality_implies_necessary_truths_are_nd_necessary : Statements.necessary_vanishing_actuality_implies_necessary_truths_are_nd_necessary := by
+  map_cert Proofs.necessary_vanishing_actuality_implies_necessary_truths_are_nd_necessary.entails
+
+/-- `necessary-actuality-and-necessary-truths-are-nd-necessary-imply-necessary-vanishing-actuality` -/
+theorem necessary_actuality_and_necessary_truths_are_nd_necessary_imply_necessary_vanishing_actuality : Statements.necessary_actuality_and_necessary_truths_are_nd_necessary_imply_necessary_vanishing_actuality := by
+  map_cert Proofs.necessary_actuality_and_necessary_truths_are_nd_necessary_imply_necessary_vanishing_actuality.entails
+
+/-- `no-pure-contingency-and-countable-boolean-completeness-t-imply-necessary-countable-boolean-completeness-t` -/
+theorem no_pure_contingency_and_countable_boolean_completeness_t_imply_necessary_countable_boolean_completeness_t : Statements.no_pure_contingency_and_countable_boolean_completeness_t_imply_necessary_countable_boolean_completeness_t := by
+  map_cert (Entails.mono_right (Ax₃ := P.NecCountableBooleanCompletenessT.schema) (by map_box) (npc_union_entails_box_pure P.CountableBooleanCompletenessT.schema_closedTypes))
+
+/-- `no-pure-contingency-and-vanishing-actuality-imply-necessary-vanishing-actuality` -/
+theorem no_pure_contingency_and_vanishing_actuality_imply_necessary_vanishing_actuality : Statements.no_pure_contingency_and_vanishing_actuality_imply_necessary_vanishing_actuality := by
+  map_cert (Entails.mono_right (Ax₃ := P.NecVanishingActuality.schema) (by map_box) (npc_union_entails_box_pure P.VanishingActuality.schema_closedTypes))
+
+/-- `finite-weak-inextensibility-implies-finite-inextensibility` -/
+theorem finite_weak_inextensibility_implies_finite_inextensibility : Statements.finite_weak_inextensibility_implies_finite_inextensibility := by
+  map_cert Proofs.finite_weak_inextensibility_implies_finite_inextensibility.listEntails
+
+/-- `finite-inextensibility-implies-finite-rigidity` -/
+theorem finite_inextensibility_implies_finite_rigidity : Statements.finite_inextensibility_implies_finite_rigidity := by
+  map_cert Proofs.finite_inextensibility_implies_finite_rigidity.listEntails
+
+/-- `finite-weak-rigidity-implies-finite-rigidity` -/
+theorem finite_weak_rigidity_implies_finite_rigidity : Statements.finite_weak_rigidity_implies_finite_rigidity := by
+  map_cert Proofs.finite_weak_rigidity_implies_finite_rigidity.listEntails
+
+/-- `finite-weak-inextensibility-implies-finite-weak-rigidity` -/
+theorem finite_weak_inextensibility_implies_finite_weak_rigidity : Statements.finite_weak_inextensibility_implies_finite_weak_rigidity := by
+  map_cert Proofs.finite_weak_inextensibility_implies_finite_weak_rigidity.listEntails
+
+/-- `tame-rigidity-and-finite-rigidity-imply-finite-weak-rigidity` -/
+theorem tame_rigidity_and_finite_rigidity_imply_finite_weak_rigidity : Statements.tame_rigidity_and_finite_rigidity_imply_finite_weak_rigidity := by
+  map_cert Proofs.tame_rigidity_and_finite_rigidity_imply_finite_weak_rigidity.listEntails
+
+/-- `necessary-finite-rigidity-r-implies-finite-rigidity-r` -/
+theorem necessary_finite_rigidity_r_implies_finite_rigidity_r : Statements.necessary_finite_rigidity_r_implies_finite_rigidity_r := by
+  map_cert Proofs.necessary_finite_rigidity_r_implies_finite_rigidity_r.listEntails
+
+/-- `necessary-finite-weak-rigidity-r-implies-finite-weak-rigidity-r` -/
+theorem necessary_finite_weak_rigidity_r_implies_finite_weak_rigidity_r : Statements.necessary_finite_weak_rigidity_r_implies_finite_weak_rigidity_r := by
+  map_cert Proofs.necessary_finite_weak_rigidity_r_implies_finite_weak_rigidity_r.listEntails
+
+/-- `necessary-finite-inextensibility-r-implies-finite-inextensibility-r` -/
+theorem necessary_finite_inextensibility_r_implies_finite_inextensibility_r : Statements.necessary_finite_inextensibility_r_implies_finite_inextensibility_r := by
+  map_cert Proofs.necessary_finite_inextensibility_r_implies_finite_inextensibility_r.listEntails
+
+/-- `necessary-finite-weak-inextensibility-r-implies-finite-weak-inextensibility-r` -/
+theorem necessary_finite_weak_inextensibility_r_implies_finite_weak_inextensibility_r : Statements.necessary_finite_weak_inextensibility_r_implies_finite_weak_inextensibility_r := by
+  map_cert Proofs.necessary_finite_weak_inextensibility_r_implies_finite_weak_inextensibility_r.listEntails
+
+/-- `necessary-finite-weak-inextensibility-implies-necessary-finite-inextensibility` -/
+theorem necessary_finite_weak_inextensibility_implies_necessary_finite_inextensibility : Statements.necessary_finite_weak_inextensibility_implies_necessary_finite_inextensibility := by
+  map_cert Proofs.necessary_finite_weak_inextensibility_implies_necessary_finite_inextensibility.listEntails
+
+/-- `necessary-finite-inextensibility-implies-necessary-finite-rigidity` -/
+theorem necessary_finite_inextensibility_implies_necessary_finite_rigidity : Statements.necessary_finite_inextensibility_implies_necessary_finite_rigidity := by
+  map_cert Proofs.necessary_finite_inextensibility_implies_necessary_finite_rigidity.listEntails
+
+/-- `necessary-finite-weak-rigidity-implies-necessary-finite-rigidity` -/
+theorem necessary_finite_weak_rigidity_implies_necessary_finite_rigidity : Statements.necessary_finite_weak_rigidity_implies_necessary_finite_rigidity := by
+  map_cert Proofs.necessary_finite_weak_rigidity_implies_necessary_finite_rigidity.listEntails
+
+/-- `necessary-finite-weak-inextensibility-implies-necessary-finite-weak-rigidity` -/
+theorem necessary_finite_weak_inextensibility_implies_necessary_finite_weak_rigidity : Statements.necessary_finite_weak_inextensibility_implies_necessary_finite_weak_rigidity := by
+  map_cert Proofs.necessary_finite_weak_inextensibility_implies_necessary_finite_weak_rigidity.listEntails
+
+/-- `necessary-tame-rigidity-and-necessary-finite-rigidity-imply-necessary-finite-weak-rigidity` -/
+theorem necessary_tame_rigidity_and_necessary_finite_rigidity_imply_necessary_finite_weak_rigidity : Statements.necessary_tame_rigidity_and_necessary_finite_rigidity_imply_necessary_finite_weak_rigidity := by
+  map_cert Proofs.necessary_tame_rigidity_and_necessary_finite_rigidity_imply_necessary_finite_weak_rigidity.listEntails
+
+/-- `maximalist-distinctness-incompatible-with-necessary-vanishing-actuality`: □Vanishing
+Actuality gives □Actuality, which Maximalism refutes. -/
+theorem maximalist_distinctness_incompatible_with_necessary_vanishing_actuality :
+    Statements.maximalist_distinctness_incompatible_with_necessary_vanishing_actuality :=
+  fun hS Ax h₁ h₂ => maximalist_distinctness_incompatible_with_necessary_actuality hS Ax h₁
+    (AxiomSet.Entails.trans h₂ (AxiomSet.Entails.ofPure
+      Proofs.necessary_vanishing_actuality_implies_necessary_actuality.entails))
+
+
+/-! ## Grz, Irrecoverability and Everything Entails Its ND-Necessity (7 December 2026)
+
+Shallow records in `Results/Records/Necessity.lean`; the forms of Grz and Irrecoverability
+in `Principles/Coarse.lean`. -/
+
+/-- `everything-entails-its-nd-necessity-implies-truths-are-nd-necessary` -/
+theorem everything_entails_its_nd_necessity_implies_truths_are_nd_necessary : Statements.everything_entails_its_nd_necessity_implies_truths_are_nd_necessary := by
+  map_cert Proofs.everything_entails_its_nd_necessity_implies_truths_are_nd_necessary.entails
+
+/-- `necessary-truths-are-nd-necessary-implies-everything-entails-its-nd-necessity` -/
+theorem necessary_truths_are_nd_necessary_implies_everything_entails_its_nd_necessity : Statements.necessary_truths_are_nd_necessary_implies_everything_entails_its_nd_necessity := by
+  map_cert Proofs.necessary_truths_are_nd_necessary_implies_everything_entails_its_nd_necessity.entails
+
+/-- `barcan-t-and-everything-entails-its-nd-necessity-imply-necessary-truths-are-nd-necessary` -/
+theorem barcan_t_and_everything_entails_its_nd_necessity_imply_necessary_truths_are_nd_necessary : Statements.barcan_t_and_everything_entails_its_nd_necessity_imply_necessary_truths_are_nd_necessary := by
+  map_cert Proofs.barcan_t_and_everything_entails_its_nd_necessity_imply_necessary_truths_are_nd_necessary.entails
+
+/-- `grz-implies-irrecoverability` -/
+theorem grz_implies_irrecoverability : Statements.grz_implies_irrecoverability := by
+  map_cert Proofs.grz_implies_irrecoverability.entails
+
+/-- `necessary-grz-implies-grz` -/
+theorem necessary_grz_implies_grz : Statements.necessary_grz_implies_grz := by
+  map_cert Proofs.necessary_grz_implies_grz.entails
+
+/-- `necessary-irrecoverability-implies-irrecoverability` -/
+theorem necessary_irrecoverability_implies_irrecoverability : Statements.necessary_irrecoverability_implies_irrecoverability := by
+  map_cert Proofs.necessary_irrecoverability_implies_irrecoverability.entails
+
+/-- `necessary-grz-implies-necessary-irrecoverability` -/
+theorem necessary_grz_implies_necessary_irrecoverability : Statements.necessary_grz_implies_necessary_irrecoverability := by
+  map_cert Proofs.necessary_grz_implies_necessary_irrecoverability.entails
+
+/-- `grz-implies-everything-entails-its-nd-necessity` -/
+theorem grz_implies_everything_entails_its_nd_necessity : Statements.grz_implies_everything_entails_its_nd_necessity := by
+  map_cert Proofs.grz_implies_everything_entails_its_nd_necessity.entails
+
+/-- `everything-entails-its-nd-necessity-and-irrecoverability-imply-grz` -/
+theorem everything_entails_its_nd_necessity_and_irrecoverability_imply_grz : Statements.everything_entails_its_nd_necessity_and_irrecoverability_imply_grz := by
+  map_cert Proofs.everything_entails_its_nd_necessity_and_irrecoverability_imply_grz.entails
+
+/-- `barcan-t-and-grz-imply-necessary-grz` -/
+theorem barcan_t_and_grz_imply_necessary_grz : Statements.barcan_t_and_grz_imply_necessary_grz := by
+  map_cert Proofs.barcan_t_and_grz_imply_necessary_grz.entails
+
+/-- `necessary-grz-implies-necessary-truths-are-nd-necessary` -/
+theorem necessary_grz_implies_necessary_truths_are_nd_necessary : Statements.necessary_grz_implies_necessary_truths_are_nd_necessary := by
+  map_cert Proofs.necessary_grz_implies_necessary_truths_are_nd_necessary.entails
+
+/-- `necessary-truths-are-nd-necessary-and-necessary-irrecoverability-imply-necessary-grz` -/
+theorem necessary_truths_are_nd_necessary_and_necessary_irrecoverability_imply_necessary_grz : Statements.necessary_truths_are_nd_necessary_and_necessary_irrecoverability_imply_necessary_grz := by
+  map_cert Proofs.necessary_truths_are_nd_necessary_and_necessary_irrecoverability_imply_necessary_grz.entails
+
+/-- `no-pure-contingency-and-grz-imply-necessary-grz` -/
+theorem no_pure_contingency_and_grz_imply_necessary_grz : Statements.no_pure_contingency_and_grz_imply_necessary_grz := by
+  map_cert (Entails.mono_right (Ax₃ := P.NecGrz.schema) (by map_box) (npc_union_entails_box_pure P.Grz.schema_closedTypes))
+
+/-- `no-pure-contingency-and-irrecoverability-imply-necessary-irrecoverability` -/
+theorem no_pure_contingency_and_irrecoverability_imply_necessary_irrecoverability : Statements.no_pure_contingency_and_irrecoverability_imply_necessary_irrecoverability := by
+  map_cert (Entails.mono_right (Ax₃ := P.NecIrrecoverability.schema) (by map_box) (npc_union_entails_box_pure P.Irrecoverability.schema_closedTypes))
+
+/-- `grz`, form `standard` -/
+theorem grz.standard : Statements.grz.standard := by
+  map_form P.Grz.to_standard.entails
+    P.Grz.of_standard.entails
+
+/-- `grz`, form `self-recurrence` -/
+theorem grz.self_recurrence : Statements.grz.self_recurrence := by
+  map_form P.Grz.to_self_recurrence.entails
+    P.Grz.of_self_recurrence.entails
+
+/-- `irrecoverability`, form `neighbourhood` -/
+theorem irrecoverability.neighbourhood : Statements.irrecoverability.neighbourhood := by
+  map_form P.Irrecoverability.to_neighbourhood.entails
+    P.Irrecoverability.of_neighbourhood.entails
 
 end Classicism.Map

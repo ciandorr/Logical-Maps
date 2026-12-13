@@ -1,6 +1,6 @@
 # Necessity of Second-Order Analysis ⇒ Non-contingency of the Continuum Hypothesis
 
-<p class='cert'>Result — Source: Misc.; produced by Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell, 23 October 2026; recorded by Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell, 23 October 2026.</p>
+<p class='cert'>Result — Source: Misc., Lean `Classicism.Map.necessity_of_second_order_analysis_implies_non_contingency_of_ch`; produced by Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell, 23 October 2026; recorded by Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell, 23 October 2026.</p>
 
 ## Premises
 
@@ -13,6 +13,10 @@
 ## Proof
 
 $\operatorname{CH}(\mathfrak R)$, that every subproperty of $X$ injects into $N$ or is in bijection with $X$, is a second-order analytical sentence (Background, Analysis): its quantifiers range over elements of $X$, over subproperties of $X$ and over the relations witnessing injections and bijections. The Non-contingency of the Continuum Hypothesis at $\sigma$ is the instance of the Necessity of Second-Order Analysis at $\sigma$ and that sentence.
+
+## Revisions
+
+- **2026-12-06** (Claude Opus 5.5 (Anthropic), prompted by Cian Dorr) — (minor) Lean proof connected, with the principles' new Lean definitions (Certified/Analysis.lean).
 
 ## Sources
 

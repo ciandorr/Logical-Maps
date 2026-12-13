@@ -326,33 +326,189 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Witnessed Possibility and finite numbers of propositions</h1></header><p><strong>Witnessed Possibility implies the Infinity Schema at type <span class="math inline">t</span>.</strong> Every fixed finite lower bound on the number of distinct propositions follows.</p>
-<h2 id="arbitrarily-many-propositions">Arbitrarily many propositions</h2>
-<p>The following recursion in the metalanguage defines, for each ordinary integer <span class="math inline">j\ge0</span> and each <span class="math inline">b\in\{0,1\}</span>, closed terms <span class="math inline">A_j^b</span>, <span class="math inline">L_j</span>, <span class="math inline">E_j^b</span> and <span class="math inline">E_j</span> of type <span class="math inline">tt</span>:</p>
-<p><span class="math display">A_0^1:=\lambda p.\,p,\qquad A_{j+1}^1:=\lambda p.\,p\land\Diamond A_j^0(p),\qquad
- A_0^0:=\lambda p.\,\neg p,\qquad A_{j+1}^0:=\lambda p.\,\neg p\land\Diamond A_j^1(p),</span> <span class="math display">L_j:=\lambda p.\,A_j^0(p)\lor A_j^1(p),</span> <span class="math display">E_j^b:=\lambda p.\,A_j^b(p)\land\neg L_{j+1}(p),\qquad E_j:=\lambda p.\,E_j^0(p)\lor E_j^1(p).</span></p>
-<p>Say that <span class="math inline">p</span> has <em>truth value</em> <span class="math inline">1</span> if <span class="math inline">p</span> is true and <span class="math inline">0</span> if it is false. Read <span class="math inline">A_j^1(p)</span> as saying that <span class="math inline">p</span> is true and its truth value could then change <span class="math inline">j</span> times in succession: possibly <span class="math inline">p</span> is false, and then possibly true again, and so on. <span class="math inline">A_j^0(p)</span> says the same starting from falsity. So <span class="math inline">L_j(p)</span> says that <span class="math inline">p</span>’s truth value could change <span class="math inline">j</span> times in succession, and <span class="math inline">E_j(p)</span> that <span class="math inline">j</span> is the largest such number; <span class="math inline">E_j^b(p)</span> adds that <span class="math inline">p</span> has truth value <span class="math inline">b</span>. Say that <span class="math inline">p</span> has <em>rank</em> <span class="math inline">j</span> when <span class="math inline">E_j(p)</span>.</p>
-<p>For each fixed <span class="math inline">j</span> and <span class="math inline">b</span>, the following are theorems of C.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Witnessed Possibility and finite numbers of propositions</h1></header><p><strong>Witnessed Possibility implies the Infinity Schema at type
+<span class="math inline">t</span>.</strong> Every fixed finite lower
+bound on the number of distinct propositions follows.</p>
+<h2 id="arbitrarily-many-propositions">Arbitrarily many
+propositions</h2>
+<p>The following recursion in the metalanguage defines, for each
+ordinary integer <span class="math inline">j\ge0</span> and each <span
+class="math inline">b\in\{0,1\}</span>, closed terms <span
+class="math inline">A_j^b</span>, <span class="math inline">L_j</span>,
+<span class="math inline">E_j^b</span> and <span
+class="math inline">E_j</span> of type <span
+class="math inline">tt</span>:</p>
+<p><span class="math display">A_0^1:=\lambda p.\,p,\qquad
+A_{j+1}^1:=\lambda p.\,p\land\Diamond A_j^0(p),\qquad
+A_0^0:=\lambda p.\,\neg p,\qquad A_{j+1}^0:=\lambda p.\,\neg
+p\land\Diamond A_j^1(p),</span> <span class="math display">L_j:=\lambda
+p.\,A_j^0(p)\lor A_j^1(p),</span> <span
+class="math display">E_j^b:=\lambda p.\,A_j^b(p)\land\neg
+L_{j+1}(p),\qquad E_j:=\lambda p.\,E_j^0(p)\lor E_j^1(p).</span></p>
+<p>Say that <span class="math inline">p</span> has <em>truth value</em>
+<span class="math inline">1</span> if <span class="math inline">p</span>
+is true and <span class="math inline">0</span> if it is false. Read
+<span class="math inline">A_j^1(p)</span> as saying that <span
+class="math inline">p</span> is true and its truth value could then
+change <span class="math inline">j</span> times in succession: possibly
+<span class="math inline">p</span> is false, and then possibly true
+again, and so on. <span class="math inline">A_j^0(p)</span> says the
+same starting from falsity. So <span class="math inline">L_j(p)</span>
+says that <span class="math inline">p</span>’s truth value could change
+<span class="math inline">j</span> times in succession, and <span
+class="math inline">E_j(p)</span> that <span
+class="math inline">j</span> is the largest such number; <span
+class="math inline">E_j^b(p)</span> adds that <span
+class="math inline">p</span> has truth value <span
+class="math inline">b</span>. Say that <span
+class="math inline">p</span> has <em>rank</em> <span
+class="math inline">j</span> when <span
+class="math inline">E_j(p)</span>.</p>
+<p>For each fixed <span class="math inline">j</span> and <span
+class="math inline">b</span>, the following are theorems of C.</p>
 <ol type="1">
-<li><span class="math inline">A_{j+1}^b\le A_j^b</span>, by induction on <span class="math inline">j</span>; hence <span class="math inline">L_{j+1}\le L_j</span>.</li>
-<li><span class="math inline">\Diamond L_j(p)\to L_j(p)</span>, and so <span class="math inline">\neg L_j(p)\to\Box\neg L_j(p)</span>. For <span class="math inline">j=0</span> this is trivial. For <span class="math inline">j&gt;0</span>, suppose <span class="math inline">\Diamond A_j^b(p)</span>. If <span class="math inline">p</span> has truth value <span class="math inline">b</span>, then <span class="math inline">\Diamond A_{j-1}^{1-b}(p)</span> by 4, so <span class="math inline">A_j^b(p)</span>. Otherwise <span class="math inline">A_{j+1}^{1-b}(p)</span>, so <span class="math inline">L_j(p)</span> by fact 1.</li>
-<li><span class="math inline">E_{j+1}^b\le\Diamond E_j^{1-b}</span>. Suppose <span class="math inline">E_{j+1}^b(p)</span>. Since <span class="math inline">p</span> has truth value <span class="math inline">b</span> and <span class="math inline">\neg A_{j+2}^b(p)</span>, <span class="math inline">A_{j+1}^{1-b}(p)</span> is impossible; and <span class="math inline">A_{j+1}^b(p)</span> fails whenever <span class="math inline">p</span> has truth value <span class="math inline">1-b</span>. So <span class="math inline">A_j^{1-b}(p)</span> necessarily implies <span class="math inline">E_j^{1-b}(p)</span>, and <span class="math inline">\Diamond A_j^{1-b}(p)</span> gives <span class="math inline">\Diamond E_j^{1-b}(p)</span>.</li>
+<li><span class="math inline">A_{j+1}^b\le A_j^b</span>, by induction on
+<span class="math inline">j</span>; hence <span
+class="math inline">L_{j+1}\le L_j</span>.</li>
+<li><span class="math inline">\Diamond L_j(p)\to L_j(p)</span>, and so
+<span class="math inline">\neg L_j(p)\to\Box\neg L_j(p)</span>. For
+<span class="math inline">j=0</span> this is trivial. For <span
+class="math inline">j&gt;0</span>, suppose <span
+class="math inline">\Diamond A_j^b(p)</span>. If <span
+class="math inline">p</span> has truth value <span
+class="math inline">b</span>, then <span class="math inline">\Diamond
+A_{j-1}^{1-b}(p)</span> by 4, so <span
+class="math inline">A_j^b(p)</span>. Otherwise <span
+class="math inline">A_{j+1}^{1-b}(p)</span>, so <span
+class="math inline">L_j(p)</span> by fact 1.</li>
+<li><span class="math inline">E_{j+1}^b\le\Diamond E_j^{1-b}</span>.
+Suppose <span class="math inline">E_{j+1}^b(p)</span>. Since <span
+class="math inline">p</span> has truth value <span
+class="math inline">b</span> and <span class="math inline">\neg
+A_{j+2}^b(p)</span>, <span class="math inline">A_{j+1}^{1-b}(p)</span>
+is impossible; and <span class="math inline">A_{j+1}^b(p)</span> fails
+whenever <span class="math inline">p</span> has truth value <span
+class="math inline">1-b</span>. So <span
+class="math inline">A_j^{1-b}(p)</span> necessarily implies <span
+class="math inline">E_j^{1-b}(p)</span>, and <span
+class="math inline">\Diamond A_j^{1-b}(p)</span> gives <span
+class="math inline">\Diamond E_j^{1-b}(p)</span>.</li>
 </ol>
-<p>Section 3 of <a href="witnessed-possibility-and-no-pure-contingency-imply-necessary-axiom-of-infinity-t.html">the write-up for Witnessed Possibility with No Pure Contingency</a> proves internal versions of these facts.</p>
-<p>We show by induction on <span class="math inline">j</span>, in the metalanguage, that for each <span class="math inline">b</span> some proposition has rank <span class="math inline">j</span> and truth value <span class="math inline">b</span>, that is, <span class="math inline">E_j^b(r)</span> for some <span class="math inline">r</span>. For <span class="math inline">j=0</span> take <span class="math inline">\top</span> and <span class="math inline">\bot</span>.</p>
-<p>For the step, take a relational signature constant <span class="math inline">C</span> and put <span class="math inline">c=\forall\bar x.\,C(\bar x)</span> (or <span class="math inline">c=C</span> if <span class="math inline">C</span> has type <span class="math inline">t</span>). Every proposition <span class="math inline">r</span> is <span class="math inline">\forall\bar x.\,X(\bar x)</span> for <span class="math inline">X=\lambda\bar x.\,r</span>. So, by the induction hypothesis, for each <span class="math inline">b</span> the pure formula <span class="math inline">E_j^b(\forall\bar x.\,X(\bar x))</span> has a witness <span class="math inline">X</span>, and Witnessed Possibility gives <span class="math inline">\Diamond E_j^0(c)</span> and <span class="math inline">\Diamond E_j^1(c)</span>, for the same <span class="math inline">c</span>. Let <span class="math inline">q:=L_{j+1}(c)</span>. Then <span class="math inline">q</span> is true: if <span class="math inline">c</span> is true, <span class="math inline">\Diamond E_j^0(c)</span> gives <span class="math inline">\Diamond A_j^0(c)</span> and hence <span class="math inline">A_{j+1}^1(c)</span>; if <span class="math inline">c</span> is false, <span class="math inline">\Diamond E_j^1(c)</span> gives <span class="math inline">A_{j+1}^0(c)</span> likewise.</p>
-<p>Now fix <span class="math inline">d\in\{0,1\}</span>, and let <span class="math inline">r</span> be <span class="math inline">c</span> altered to have truth value <span class="math inline">1-d</span> wherever <span class="math inline">q</span> holds: <span class="math inline">r:=\neg q\land c</span> if <span class="math inline">d=1</span> and <span class="math inline">r:=q\lor c</span> if <span class="math inline">d=0</span>. So <span class="math inline">q</span> implies that <span class="math inline">r</span> has truth value <span class="math inline">1-d</span>, and <span class="math inline">\neg q</span> implies <span class="math inline">r\leftrightarrow c</span>. We show <span class="math inline">E_{j+1}^{1-d}(r)</span>; doing this for both values of <span class="math inline">d</span> completes the induction step.</p>
+<p>Section 3 of <a
+href="witnessed-possibility-and-no-pure-contingency-imply-necessary-axiom-of-infinity-t.html">the
+write-up for Witnessed Possibility with No Pure Contingency</a> proves
+internal versions of these facts.</p>
+<p>We show by induction on <span class="math inline">j</span>, in the
+metalanguage, that for each <span class="math inline">b</span> some
+proposition has rank <span class="math inline">j</span> and truth value
+<span class="math inline">b</span>, that is, <span
+class="math inline">E_j^b(r)</span> for some <span
+class="math inline">r</span>. For <span class="math inline">j=0</span>
+take <span class="math inline">\top</span> and <span
+class="math inline">\bot</span>.</p>
+<p>For the step, take a relational signature constant <span
+class="math inline">C</span> and put <span
+class="math inline">c=\forall\bar x.\,C(\bar x)</span> (or <span
+class="math inline">c=C</span> if <span class="math inline">C</span> has
+type <span class="math inline">t</span>). Every proposition <span
+class="math inline">r</span> is <span class="math inline">\forall\bar
+x.\,X(\bar x)</span> for <span class="math inline">X=\lambda\bar
+x.\,r</span>. So, by the induction hypothesis, for each <span
+class="math inline">b</span> the pure formula <span
+class="math inline">E_j^b(\forall\bar x.\,X(\bar x))</span> has a
+witness <span class="math inline">X</span>, and Witnessed Possibility
+gives <span class="math inline">\Diamond E_j^0(c)</span> and <span
+class="math inline">\Diamond E_j^1(c)</span>, for the same <span
+class="math inline">c</span>. Let <span
+class="math inline">q:=L_{j+1}(c)</span>. Then <span
+class="math inline">q</span> is true: if <span
+class="math inline">c</span> is true, <span class="math inline">\Diamond
+E_j^0(c)</span> gives <span class="math inline">\Diamond A_j^0(c)</span>
+and hence <span class="math inline">A_{j+1}^1(c)</span>; if <span
+class="math inline">c</span> is false, <span
+class="math inline">\Diamond E_j^1(c)</span> gives <span
+class="math inline">A_{j+1}^0(c)</span> likewise.</p>
+<p>Now fix <span class="math inline">d\in\{0,1\}</span>, and let <span
+class="math inline">r</span> be <span class="math inline">c</span>
+altered to have truth value <span class="math inline">1-d</span>
+wherever <span class="math inline">q</span> holds: <span
+class="math inline">r:=\neg q\land c</span> if <span
+class="math inline">d=1</span> and <span class="math inline">r:=q\lor
+c</span> if <span class="math inline">d=0</span>. So <span
+class="math inline">q</span> implies that <span
+class="math inline">r</span> has truth value <span
+class="math inline">1-d</span>, and <span class="math inline">\neg
+q</span> implies <span class="math inline">r\leftrightarrow c</span>. We
+show <span class="math inline">E_{j+1}^{1-d}(r)</span>; doing this for
+both values of <span class="math inline">d</span> completes the
+induction step.</p>
 <ul>
-<li><strong><span class="math inline">\neg q</span> implies <span class="math inline">r=c</span>.</strong> By fact 2, <span class="math inline">\neg q</span> implies <span class="math inline">\Box\neg q</span>, hence <span class="math inline">\Box(r\leftrightarrow c)</span>, and in C necessarily equivalent propositions are identical. This is a theorem of C, so it holds necessarily.</li>
-<li><strong><span class="math inline">L_{j+1}(r)</span>.</strong> Possibly <span class="math inline">E_j^d(c)</span>. As <span class="math inline">E_j^d(c)</span> implies <span class="math inline">\neg L_{j+1}(c)</span>, that is <span class="math inline">\neg q</span>, it implies <span class="math inline">r=c</span> and so <span class="math inline">E_j^d(r)</span>. Hence <span class="math inline">\Diamond A_j^d(r)</span>. Since <span class="math inline">q</span> is true, <span class="math inline">r</span> has truth value <span class="math inline">1-d</span>, so <span class="math inline">A_{j+1}^{1-d}(r)</span>.</li>
-<li><strong><span class="math inline">\neg L_{j+2}(r)</span>.</strong> Since <span class="math inline">r</span> has truth value <span class="math inline">1-d</span>, it suffices to refute <span class="math inline">A_{j+2}^{1-d}(r)</span>, that is, to show <span class="math inline">A_{j+1}^d(r)</span> impossible. Necessarily, if <span class="math inline">A_{j+1}^d(r)</span>, then <span class="math inline">r</span> has truth value <span class="math inline">d</span>, so <span class="math inline">\neg q</span>, so <span class="math inline">r=c</span> and <span class="math inline">A_{j+1}^d(c)</span>; but that implies <span class="math inline">L_{j+1}(c)</span>, which is <span class="math inline">q</span>.</li>
+<li><strong><span class="math inline">\neg q</span> implies <span
+class="math inline">r=c</span>.</strong> By fact 2, <span
+class="math inline">\neg q</span> implies <span
+class="math inline">\Box\neg q</span>, hence <span
+class="math inline">\Box(r\leftrightarrow c)</span>, and in C
+necessarily equivalent propositions are identical. This is a theorem of
+C, so it holds necessarily.</li>
+<li><strong><span class="math inline">L_{j+1}(r)</span>.</strong>
+Possibly <span class="math inline">E_j^d(c)</span>. As <span
+class="math inline">E_j^d(c)</span> implies <span
+class="math inline">\neg L_{j+1}(c)</span>, that is <span
+class="math inline">\neg q</span>, it implies <span
+class="math inline">r=c</span> and so <span
+class="math inline">E_j^d(r)</span>. Hence <span
+class="math inline">\Diamond A_j^d(r)</span>. Since <span
+class="math inline">q</span> is true, <span class="math inline">r</span>
+has truth value <span class="math inline">1-d</span>, so <span
+class="math inline">A_{j+1}^{1-d}(r)</span>.</li>
+<li><strong><span class="math inline">\neg L_{j+2}(r)</span>.</strong>
+Since <span class="math inline">r</span> has truth value <span
+class="math inline">1-d</span>, it suffices to refute <span
+class="math inline">A_{j+2}^{1-d}(r)</span>, that is, to show <span
+class="math inline">A_{j+1}^d(r)</span> impossible. Necessarily, if
+<span class="math inline">A_{j+1}^d(r)</span>, then <span
+class="math inline">r</span> has truth value <span
+class="math inline">d</span>, so <span class="math inline">\neg
+q</span>, so <span class="math inline">r=c</span> and <span
+class="math inline">A_{j+1}^d(c)</span>; but that implies <span
+class="math inline">L_{j+1}(c)</span>, which is <span
+class="math inline">q</span>.</li>
 </ul>
-<p>Finally, take a proposition <span class="math inline">r</span> of rank <span class="math inline">j</span>, say with <span class="math inline">E_j^b(r)</span>. By fact 3 and axiom 4, each of <span class="math inline">E_0(r),\ldots,E_j(r)</span> is possible. They are pairwise incompatible: <span class="math inline">E_i\le L_i\land\neg L_{i+1}</span>, and for <span class="math inline">i&lt;k</span> fact 1 gives <span class="math inline">L_k\le L_{i+1}</span>. So they are <span class="math inline">j+1</span> distinct propositions. As <span class="math inline">j</span> was arbitrary, every instance of the Infinity Schema holds.</p>
-<p>With No Pure Contingency as a further premise, the argument can be internalized, replacing the induction on <span class="math inline">j</span> by an induction on the internal numbers. This gives the necessary Axiom of Infinity at type <span class="math inline">t</span> (<a href="witnessed-possibility-and-no-pure-contingency-imply-necessary-axiom-of-infinity-t.html">Witnessed Possibility with No Pure Contingency</a>).</p>
-<h2 id="the-schema-cannot-be-strengthened-to-internal-infinity">The schema cannot be strengthened to internal infinity</h2>
-<p>Even Possibly Witnessed Possibility is consistent with its being necessary that there are only finitely many propositions, so that the Axiom of Infinity, Possible Infinity and Potential Infinity at type <span class="math inline">t</span> all fail. The countermodel is <a class="xref" data-xref="ultraproduct-finite-binary-trees" href="ultraproduct-finite-binary-trees.html">the Henkin ultraproduct of finite binary trees with named witnesses</a>. Its root still has arbitrarily many externally distinct propositions, as the result requires, while its internal count is nonstandard.</p>
+<p>Finally, take a proposition <span class="math inline">r</span> of
+rank <span class="math inline">j</span>, say with <span
+class="math inline">E_j^b(r)</span>. By fact 3 and axiom 4, each of
+<span class="math inline">E_0(r),\ldots,E_j(r)</span> is possible. They
+are pairwise incompatible: <span class="math inline">E_i\le L_i\land\neg
+L_{i+1}</span>, and for <span class="math inline">i&lt;k</span> fact 1
+gives <span class="math inline">L_k\le L_{i+1}</span>. So they are <span
+class="math inline">j+1</span> distinct propositions. As <span
+class="math inline">j</span> was arbitrary, every instance of the
+Infinity Schema holds.</p>
+<p>With No Pure Contingency as a further premise, the argument can be
+internalized, replacing the induction on <span
+class="math inline">j</span> by an induction on the internal numbers.
+This gives the necessary Axiom of Infinity at type <span
+class="math inline">t</span> (<a
+href="witnessed-possibility-and-no-pure-contingency-imply-necessary-axiom-of-infinity-t.html">Witnessed
+Possibility with No Pure Contingency</a>).</p>
+<h2 id="the-schema-cannot-be-strengthened-to-internal-infinity">The
+schema cannot be strengthened to internal infinity</h2>
+<p>Even Possibly Witnessed Possibility is consistent with its being
+necessary that there are only finitely many propositions, so that the
+Axiom of Infinity, Possible Infinity and Potential Infinity at type
+<span class="math inline">t</span> all fail. The countermodel is
+<a class="xref" data-xref="ultraproduct-finite-binary-trees" href="ultraproduct-finite-binary-trees.html">the
+Henkin ultraproduct of finite binary trees with named witnesses</a>. Its
+root still has arbitrarily many externally distinct propositions, as the
+result requires, while its internal count is nonstandard.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — §2.5, n. 57, p. 38. Signature side conditions for Witnessed Possibility.</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. — §2.5,
+n. 57, p. 38. Signature side conditions for Witnessed Possibility.</li>
 </ul>
 </body></html>

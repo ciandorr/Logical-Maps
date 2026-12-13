@@ -326,29 +326,254 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>A sharp cardinal bound for rigid extensions at a complete point</h1></header><p>For each of three cardinals <span class="math inline">\lambda</span>, there is a point satisfying Functional Choice, Boolean Completeness at all relation types, and necessary Countable Boolean Completeness. A current tuple set has an inextensible coextension exactly when its internal size is at most <span class="math inline">\lambda</span>. Every current set has a weakly rigid coextension. At the cutoff itself a rigid bound fails Rigid Power. Changing <span class="math inline">\lambda</span> separates three levels of rigidity for arithmetic, analysis and second-order analysis.</p>
-<h2 id="the-stages-and-the-cardinal-bound">The stages and the cardinal bound</h2>
-<p>Use the <a href="principal-entrances-with-generic-returns.html">principal entrances</a> with countably many ordinary entrances and singleton individuals. In the ordinary site’s return germ replace the finite ideal by the ideal <span class="math inline">\mathcal I=[K]^{\le\lambda}</span> for <span class="math inline">K=\lambda^+</span>. In the ground set model take <span class="math inline">\lambda=\aleph_0</span>, <span class="math inline">2^{\aleph_0}</span> or <span class="math inline">2^{2^{\aleph_0}}</span>. Compute all parameters in each successor by elementary image. For an optional fourth setting take <span class="math inline">\lambda=2^{\aleph_0}</span> in a ground satisfying <span class="math inline">\neg\mathrm{CH}</span> and include the <a href="cardinal-ideal-retraction-with-continuum-collapse.html">countably closed collapse entrance</a> making that ground cardinal have size <span class="math inline">\aleph_1</span>. All four constructions start with a countable elementary substructure of a sufficiently large regular <span class="math inline">H_\theta</span>. The optional forcing uses the relative consistency assumption of the linked collapse construction.</p>
-<p>For a relation type, let <span class="math inline">A_R,A_S</span> be the corresponding products of lower carriers, including the singleton product for propositions. The two ordinary domains are <span class="math display">R=\mathcal P(A_R)\times\mathcal P(A_S)^\omega,\qquad
- S=\mathcal P(A_S)\times R^K/{=_{\mathcal I}}.</span> At the <span class="math inline">i</span>th entrance <span class="math inline">h_i</span>, an entity <span class="math inline">x</span> goes to its <span class="math inline">i</span>th extension with constant return tag <span class="math inline">x</span>. At a return by a generic ultrafilter the second coordinate gives the entire new root entity in the ultrapower. Hence every pair of steps starting at a root acts on its parameters by the elementary map <span class="math inline">j</span>. With forcing, include the ground Boolean name for the forcing extension and give its evaluation the literal ground return tag as in the linked construction. Iterate both kinds of excursion on finite histories. The verification of term transport and intensional extensionality for the principal entrances uses only finite unions of null sets, Łoś’s theorem and a generic through each positive condition. These apply to <span class="math inline">\mathcal I</span> at every stage. All cardinality assertions below are internal to the set model at the indicated stage.</p>
-<p>For each <span class="math inline">|E|\le\lambda</span>, one has <span class="math inline">jE=j[E]</span>. Indeed, a function from <span class="math inline">K</span> into <span class="math inline">E</span> partitions each positive condition into at most <span class="math inline">\lambda</span> fibers. They cannot all be of size at most <span class="math inline">\lambda</span>, so the conditions deciding a fiber are dense. Apply this at every return. Write <span class="math inline">K_E</span> for the root predicate with actual extension <span class="math inline">E</span> and extensions at the entrances <span class="math inline">h_i[E]</span>, including the name for the direct image of the checked ground set at a forcing entrance. For every <span class="math inline">E</span>, its members persist and every tester necessarily accepting each member contains these prescribed extensions at every coordinate. Thus <span class="math inline">K_E</span> is weakly rigid. For <span class="math inline">|E|\le\lambda</span>, its actual extension at every continuation is exactly the direct image of <span class="math inline">E</span>, by the partition argument on each completed ordinary excursion and the literal tag on forcing returns. This makes <span class="math inline">K_E</span> rigid everywhere in the cone.</p>
-<p>Conversely, every inextensible root predicate <span class="math inline">P</span> with extension <span class="math inline">E</span> lies below <span class="math inline">K_E</span> by weak inextensibility. If <span class="math inline">|E|&gt;\lambda</span>, choose an internal sequence of distinct <span class="math inline">a_\xi\in E</span> for <span class="math inline">\xi\in K</span>. At an ordinary site after <span class="math inline">h_i</span>, take the tester with full actual extension and low germ <span class="math inline">\xi\mapsto(\lambda z.\,z\ne a_\xi)</span>. All current members of <span class="math inline">h_iP</span> are in <span class="math inline">h_i[E]</span>. Each goes on return to the elementary image of a fixed tuple, which differs from <span class="math inline">[a_\xi]</span> because each individual fiber is null. The inequality persists at every further step out of this new root, since ordinary and forcing entrances are injective on root parameters and completed excursions preserve their distinctions. Yet the returned <span class="math inline">jP</span> contains <span class="math inline">[a_\xi]\in jE</span> there. This violates weak inextensibility of <span class="math inline">h_iP</span>. Hence <span class="math inline">P</span> could not be inextensible. There are sets of size greater than any of the three cutoffs at a fixed finite type. The root scalar sort has at least continuum many distinct entrance profiles, and taking powersets of actual extensions at higher types exceeds the power of the continuum. This proves the asserted characterization and refutes Tame Rigidity and Inextensible Comprehension.</p>
-<h2 id="failure-of-both-powers-at-the-cutoff">Failure of both powers at the cutoff</h2>
-<p>Choose a current set <span class="math inline">E</span> of exactly <span class="math inline">\lambda</span> tuples in a sufficiently large type and an injection <span class="math inline">D:K\to\mathcal P(E)</span>. The bound <span class="math inline">K_E</span> is rigid. At a fixed ordinary entrance, every current weakly rigid subrelation <span class="math inline">Z</span> of <span class="math inline">h_i K_E</span> has an extension of the form <span class="math inline">h_i[B]</span> with <span class="math inline">B\subseteq E</span> in the same set model. It equals <span class="math inline">h_i K_B</span>: the latter is rigid and coextensive there. Two coextensive weakly rigid relations entail each other, since each necessarily accepts every current member of the other.</p>
-<p>At this site take the tester with full actual extension and the germ of <span class="math inline">\xi\mapsto(\lambda z.\,z\ne K_{D(\xi)})</span>. The return of <span class="math inline">h_i K_B</span> is <span class="math inline">jK_B</span>. It passes the test at every return, since <span class="math inline">D(\xi)=B</span> at most once. The distinction persists through the cone from the returned root. At a return generic, <span class="math inline">B&#39;=(jD)([\mathrm{id}])</span> is a subset of <span class="math inline">jE</span> with <span class="math inline">|B&#39;|\le j\lambda</span>. Its canonical property <span class="math inline">K_{B&#39;}</span> is a rigid subrelation of the returned <span class="math inline">K_E</span> and fails the test there. Thus even at the ordinary site, the predicates for rigid and for weakly rigid subrelations of the bound fail weak inextensibility. In particular the power of rigid subrelations at the original root is not rigid. This refutes Rigid Power. Weakly Rigid Power also fails, since it entails Tame Rigidity, already refuted at this root.</p>
-<h2 id="local-algebras-countable-joins-and-the-signature">Local algebras, countable joins and the signature</h2>
-<p>The proof for principal entrances gives all-type Boolean Completeness, Functional Choice and a necessary well-order chosen at the root. At a site an actual extension with bottom return is inextensible. Together with the root representatives <span class="math inline">K_E</span> this proves necessary Weakly Inextensible Comprehension. The one propositional name denotes an ordinary entrance address, moved by a permutation of the addresses but always nonbottom. This yields Independence and failure of Possibly Witnessed Possibility. With singleton individuals, the finite ordinal benchmark and arbitrarily many principal address atoms give revised Mathematical Possibilism by the finite-algebra argument for <a href="principal-entrances-with-generic-returns.html">principal entrances</a>.</p>
-<p>At ordinary sites, countably many germ coordinates have a join taken pointwise on representatives. Every competing upper bound fails the pointwise inclusions on at most a countable union of null sets, still null. For all types, a family countable in the native sense has an internal enumeration: for each member choose its least assigned Frege number in its counting sort. These numbers form an initial segment of the internal naturals in finite sorts and the internal naturals in infinite sorts, by the full actual extensions. At root stages all joins exist. At a forcing site, the countably closed collapse adds no countable sequence of old elements. A countable family of its return coordinates has a countable enumeration in the ground, and its ground join and current union give the least upper bound. This proves necessary Countable Boolean Completeness in all four settings.</p>
-<p>At a site a nonzero ordinary scalar germ splits on two positive subsets, giving failure of Atomicity at that site. A current-only root atom transports to such a splittable germ. A root scalar supported on just one ordinary address splits where instantiated. These arguments give respectively failure of Strong Actuality, failure of the scalar self-atom strength bridge and failure of local Self-Atomicity. As in the principal-entrance proof, any root self-atom must have empty extensions at the entrances and a singleton actual extension. Local scalar Barcan fails by the tester omitting an ordinary-site scalar with a nonconstant low return. The current root bit guards two-hat necessity of every truth, while it is itself a truth failing ND-necessity. At an ordinary or forcing site a current-only true bit guards ND-necessity there. Without forcing the root has all-type Atomicity. With forcing the name coordinate has an atomless scalar interval.</p>
-<h2 id="arithmetic-and-higher-analysis">Arithmetic and higher analysis</h2>
-<p>All ordinary ultrapower maps are onto the target naturals by the partition argument. The initial structure has standard naturals; so does every structure in the history, also after the optional forcing. At every counting type satisfying the Peano guard, the full internal actual extensions identify the Frege numbers with these naturals. Their values transport as the corresponding numerals and exhaust the numbers everywhere under the necessary Peano guard. Hence Arithmetic Necessitism holds for all counting types.</p>
-<p>At every relational type there are at least continuum many persistent distinct labels. At <span class="math inline">t</span> use scalars coding subsets of the countable entrance addresses. At other relational types use their all-or-nothing extensions on nonempty argument domains. The injective entrance tags preserve distinctness, including at a forcing site. At <span class="math inline">e</span>, singleton individuals preclude a real structure anywhere. At <span class="math inline">t</span> a real structure always exists at the root because all internal current relations exist. Any real structure has at least continuum many distinct real labels, as its number labels are an internal copy of the naturals with every internal subset available. For <span class="math inline">\lambda=\aleph_0</span>, the size bound excludes a rigid real carrier there, so Analytic Necessitism fails.</p>
-<p>For <span class="math inline">\lambda</span> at least the continuum, choose disjoint natural and real labels at each relational type and represent their carriers, successor and membership graphs by the corresponding <span class="math inline">K_E</span>. Their sizes are at most <span class="math inline">\lambda</span>. The exact-image calculation proves the rigidity of every such relation. At every ordinary return the ultrapower is onto its set of reals from the old reals; at the forcing site the collapse adds no real. Therefore every internal subset of the transported natural labels has its corresponding real label at each continuation. This proves Analytic Necessitism, including in the collapse setting. If <span class="math inline">\lambda</span> equals the continuum, a represented power of the real carrier would need at least <span class="math inline">2^\lambda</span> current members to cover the distinct current subsets. At <span class="math inline">t</span> its required rigidity contradicts the size bound. Thus Second-Order Analytic Necessitism fails at this cutoff.</p>
-<p>For <span class="math inline">\lambda=2^{2^{\aleph_0}}</span> with no forcing, each set of finite-arity relations on the chosen natural and real labels has size at most <span class="math inline">\lambda</span>. Take the family of the <span class="math inline">K_B</span> for every such subset <span class="math inline">B</span> of the appropriate finite product. This family itself has a rigid <span class="math inline">K_E</span> representative. At each stage every current subset of the transported product is the transport of an old one, by surjectivity on the powerset. Distinct chosen predicates have distinct actual extensions, and their extensions cover every actual extension, so the native represented-power clause holds throughout. This proves Second-Order Analytic Necessitism at this cutoff, although Rigid Power fails for larger carriers.</p>
-<p>Without the collapse, full current relations interpret each fixed second-order analytical sentence in the underlying set model and elementary excursions preserve its sign. With the collapse, the ground and extension have real structures at type <span class="math inline">t</span> and agree on first-order analysis, while CH changes from false to true. This gives failure of Non-contingency of CH.</p>
-<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. Two independent GPT-6 researchers checked the low generic, the inextensibility cutoff and the power tester. The argument uses the <a href="countable-ideal-retraction.html">larger-ideal analysis construction</a> on the return side of an ordinary entrance.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>A sharp cardinal bound for rigid extensions at a complete point</h1></header><p>For each of three cardinals <span class="math inline">\lambda</span>,
+there is a point satisfying Functional Choice, Boolean Completeness at
+all relation types, and necessary Countable Boolean Completeness. A
+current tuple set has an inextensible coextension exactly when its
+internal size is at most <span class="math inline">\lambda</span>. Every
+current set has a weakly rigid coextension. At the cutoff itself a rigid
+bound fails Rigid Power. Changing <span
+class="math inline">\lambda</span> separates three levels of rigidity
+for arithmetic, analysis and second-order analysis.</p>
+<h2 id="the-stages-and-the-cardinal-bound">The stages and the cardinal
+bound</h2>
+<p>Use the <a
+href="principal-entrances-with-generic-returns.html">principal
+entrances</a> with countably many ordinary entrances and singleton
+individuals. In the ordinary site’s return germ replace the finite ideal
+by the ideal <span class="math inline">\mathcal
+I=[K]^{\le\lambda}</span> for <span
+class="math inline">K=\lambda^+</span>. In the ground set model take
+<span class="math inline">\lambda=\aleph_0</span>, <span
+class="math inline">2^{\aleph_0}</span> or <span
+class="math inline">2^{2^{\aleph_0}}</span>. Compute all parameters in
+each successor by elementary image. For an optional fourth setting take
+<span class="math inline">\lambda=2^{\aleph_0}</span> in a ground
+satisfying <span class="math inline">\neg\mathrm{CH}</span> and include
+the <a
+href="cardinal-ideal-retraction-with-continuum-collapse.html">countably
+closed collapse entrance</a> making that ground cardinal have size <span
+class="math inline">\aleph_1</span>. All four constructions start with a
+countable elementary substructure of a sufficiently large regular <span
+class="math inline">H_\theta</span>. The optional forcing uses the
+relative consistency assumption of the linked collapse construction.</p>
+<p>For a relation type, let <span class="math inline">A_R,A_S</span> be
+the corresponding products of lower carriers, including the singleton
+product for propositions. The two ordinary domains are <span
+class="math display">R=\mathcal P(A_R)\times\mathcal
+P(A_S)^\omega,\qquad
+S=\mathcal P(A_S)\times R^K/{=_{\mathcal I}}.</span> At the <span
+class="math inline">i</span>th entrance <span
+class="math inline">h_i</span>, an entity <span
+class="math inline">x</span> goes to its <span
+class="math inline">i</span>th extension with constant return tag <span
+class="math inline">x</span>. At a return by a generic ultrafilter the
+second coordinate gives the entire new root entity in the ultrapower.
+Hence every pair of steps starting at a root acts on its parameters by
+the elementary map <span class="math inline">j</span>. With forcing,
+include the ground Boolean name for the forcing extension and give its
+evaluation the literal ground return tag as in the linked construction.
+Iterate both kinds of excursion on finite histories. The verification of
+term transport and intensional extensionality for the principal
+entrances uses only finite unions of null sets, Łoś’s theorem and a
+generic through each positive condition. These apply to <span
+class="math inline">\mathcal I</span> at every stage. All cardinality
+assertions below are internal to the set model at the indicated
+stage.</p>
+<p>For each <span class="math inline">|E|\le\lambda</span>, one has
+<span class="math inline">jE=j[E]</span>. Indeed, a function from <span
+class="math inline">K</span> into <span class="math inline">E</span>
+partitions each positive condition into at most <span
+class="math inline">\lambda</span> fibers. They cannot all be of size at
+most <span class="math inline">\lambda</span>, so the conditions
+deciding a fiber are dense. Apply this at every return. Write <span
+class="math inline">K_E</span> for the root predicate with actual
+extension <span class="math inline">E</span> and extensions at the
+entrances <span class="math inline">h_i[E]</span>, including the name
+for the direct image of the checked ground set at a forcing entrance.
+For every <span class="math inline">E</span>, its members persist and
+every tester necessarily accepting each member contains these prescribed
+extensions at every coordinate. Thus <span
+class="math inline">K_E</span> is weakly rigid. For <span
+class="math inline">|E|\le\lambda</span>, its actual extension at every
+continuation is exactly the direct image of <span
+class="math inline">E</span>, by the partition argument on each
+completed ordinary excursion and the literal tag on forcing returns.
+This makes <span class="math inline">K_E</span> rigid everywhere in the
+cone.</p>
+<p>Conversely, every inextensible root predicate <span
+class="math inline">P</span> with extension <span
+class="math inline">E</span> lies below <span
+class="math inline">K_E</span> by weak inextensibility. If <span
+class="math inline">|E|&gt;\lambda</span>, choose an internal sequence
+of distinct <span class="math inline">a_\xi\in E</span> for <span
+class="math inline">\xi\in K</span>. At an ordinary site after <span
+class="math inline">h_i</span>, take the tester with full actual
+extension and low germ <span class="math inline">\xi\mapsto(\lambda
+z.\,z\ne a_\xi)</span>. All current members of <span
+class="math inline">h_iP</span> are in <span
+class="math inline">h_i[E]</span>. Each goes on return to the elementary
+image of a fixed tuple, which differs from <span
+class="math inline">[a_\xi]</span> because each individual fiber is
+null. The inequality persists at every further step out of this new
+root, since ordinary and forcing entrances are injective on root
+parameters and completed excursions preserve their distinctions. Yet the
+returned <span class="math inline">jP</span> contains <span
+class="math inline">[a_\xi]\in jE</span> there. This violates weak
+inextensibility of <span class="math inline">h_iP</span>. Hence <span
+class="math inline">P</span> could not be inextensible. There are sets
+of size greater than any of the three cutoffs at a fixed finite type.
+The root scalar sort has at least continuum many distinct entrance
+profiles, and taking powersets of actual extensions at higher types
+exceeds the power of the continuum. This proves the asserted
+characterization and refutes Tame Rigidity and Inextensible
+Comprehension.</p>
+<h2 id="failure-of-both-powers-at-the-cutoff">Failure of both powers at
+the cutoff</h2>
+<p>Choose a current set <span class="math inline">E</span> of exactly
+<span class="math inline">\lambda</span> tuples in a sufficiently large
+type and an injection <span class="math inline">D:K\to\mathcal
+P(E)</span>. The bound <span class="math inline">K_E</span> is rigid. At
+a fixed ordinary entrance, every current weakly rigid subrelation <span
+class="math inline">Z</span> of <span class="math inline">h_i K_E</span>
+has an extension of the form <span class="math inline">h_i[B]</span>
+with <span class="math inline">B\subseteq E</span> in the same set
+model. It equals <span class="math inline">h_i K_B</span>: the latter is
+rigid and coextensive there. Two coextensive weakly rigid relations
+entail each other, since each necessarily accepts every current member
+of the other.</p>
+<p>At this site take the tester with full actual extension and the germ
+of <span class="math inline">\xi\mapsto(\lambda z.\,z\ne
+K_{D(\xi)})</span>. The return of <span class="math inline">h_i
+K_B</span> is <span class="math inline">jK_B</span>. It passes the test
+at every return, since <span class="math inline">D(\xi)=B</span> at most
+once. The distinction persists through the cone from the returned root.
+At a return generic, <span
+class="math inline">B&#39;=(jD)([\mathrm{id}])</span> is a subset of
+<span class="math inline">jE</span> with <span
+class="math inline">|B&#39;|\le j\lambda</span>. Its canonical property
+<span class="math inline">K_{B&#39;}</span> is a rigid subrelation of
+the returned <span class="math inline">K_E</span> and fails the test
+there. Thus even at the ordinary site, the predicates for rigid and for
+weakly rigid subrelations of the bound fail weak inextensibility. In
+particular the power of rigid subrelations at the original root is not
+rigid. This refutes Rigid Power. Weakly Rigid Power also fails, since it
+entails Tame Rigidity, already refuted at this root.</p>
+<h2 id="local-algebras-countable-joins-and-the-signature">Local
+algebras, countable joins and the signature</h2>
+<p>The proof for principal entrances gives all-type Boolean
+Completeness, Functional Choice and a necessary well-order chosen at the
+root. At a site an actual extension with bottom return is inextensible.
+Together with the root representatives <span
+class="math inline">K_E</span> this proves necessary Weakly Inextensible
+Comprehension. The one propositional name denotes an ordinary entrance
+address, moved by a permutation of the addresses but always nonbottom.
+This yields Independence and failure of Possibly Witnessed Possibility.
+With singleton individuals, the finite ordinal benchmark and arbitrarily
+many principal address atoms give revised Mathematical Possibilism by
+the finite-algebra argument for <a
+href="principal-entrances-with-generic-returns.html">principal
+entrances</a>.</p>
+<p>At ordinary sites, countably many germ coordinates have a join taken
+pointwise on representatives. Every competing upper bound fails the
+pointwise inclusions on at most a countable union of null sets, still
+null. For all types, a family countable in the native sense has an
+internal enumeration: for each member choose its least assigned Frege
+number in its counting sort. These numbers form an initial segment of
+the internal naturals in finite sorts and the internal naturals in
+infinite sorts, by the full actual extensions. At root stages all joins
+exist. At a forcing site, the countably closed collapse adds no
+countable sequence of old elements. A countable family of its return
+coordinates has a countable enumeration in the ground, and its ground
+join and current union give the least upper bound. This proves necessary
+Countable Boolean Completeness in all four settings.</p>
+<p>At a site a nonzero ordinary scalar germ splits on two positive
+subsets, giving failure of Atomicity at that site. A current-only root
+atom transports to such a splittable germ. A root scalar supported on
+just one ordinary address splits where instantiated. These arguments
+give respectively failure of Strong Actuality, failure of the scalar
+self-atom strength bridge and failure of local Self-Atomicity. As in the
+principal-entrance proof, any root self-atom must have empty extensions
+at the entrances and a singleton actual extension. Local scalar Barcan
+fails by the tester omitting an ordinary-site scalar with a nonconstant
+low return. The current root bit guards two-hat necessity of every
+truth, while it is itself a truth failing ND-necessity. At an ordinary
+or forcing site a current-only true bit guards ND-necessity there.
+Without forcing the root has all-type Atomicity. With forcing the name
+coordinate has an atomless scalar interval.</p>
+<h2 id="arithmetic-and-higher-analysis">Arithmetic and higher
+analysis</h2>
+<p>All ordinary ultrapower maps are onto the target naturals by the
+partition argument. The initial structure has standard naturals; so does
+every structure in the history, also after the optional forcing. At
+every counting type satisfying the Peano guard, the full internal actual
+extensions identify the Frege numbers with these naturals. Their values
+transport as the corresponding numerals and exhaust the numbers
+everywhere under the necessary Peano guard. Hence Arithmetic Necessitism
+holds for all counting types.</p>
+<p>At every relational type there are at least continuum many persistent
+distinct labels. At <span class="math inline">t</span> use scalars
+coding subsets of the countable entrance addresses. At other relational
+types use their all-or-nothing extensions on nonempty argument domains.
+The injective entrance tags preserve distinctness, including at a
+forcing site. At <span class="math inline">e</span>, singleton
+individuals preclude a real structure anywhere. At <span
+class="math inline">t</span> a real structure always exists at the root
+because all internal current relations exist. Any real structure has at
+least continuum many distinct real labels, as its number labels are an
+internal copy of the naturals with every internal subset available. For
+<span class="math inline">\lambda=\aleph_0</span>, the size bound
+excludes a rigid real carrier there, so Analytic Necessitism fails.</p>
+<p>For <span class="math inline">\lambda</span> at least the continuum,
+choose disjoint natural and real labels at each relational type and
+represent their carriers, successor and membership graphs by the
+corresponding <span class="math inline">K_E</span>. Their sizes are at
+most <span class="math inline">\lambda</span>. The exact-image
+calculation proves the rigidity of every such relation. At every
+ordinary return the ultrapower is onto its set of reals from the old
+reals; at the forcing site the collapse adds no real. Therefore every
+internal subset of the transported natural labels has its corresponding
+real label at each continuation. This proves Analytic Necessitism,
+including in the collapse setting. If <span
+class="math inline">\lambda</span> equals the continuum, a represented
+power of the real carrier would need at least <span
+class="math inline">2^\lambda</span> current members to cover the
+distinct current subsets. At <span class="math inline">t</span> its
+required rigidity contradicts the size bound. Thus Second-Order Analytic
+Necessitism fails at this cutoff.</p>
+<p>For <span class="math inline">\lambda=2^{2^{\aleph_0}}</span> with no
+forcing, each set of finite-arity relations on the chosen natural and
+real labels has size at most <span class="math inline">\lambda</span>.
+Take the family of the <span class="math inline">K_B</span> for every
+such subset <span class="math inline">B</span> of the appropriate finite
+product. This family itself has a rigid <span
+class="math inline">K_E</span> representative. At each stage every
+current subset of the transported product is the transport of an old
+one, by surjectivity on the powerset. Distinct chosen predicates have
+distinct actual extensions, and their extensions cover every actual
+extension, so the native represented-power clause holds throughout. This
+proves Second-Order Analytic Necessitism at this cutoff, although Rigid
+Power fails for larger carriers.</p>
+<p>Without the collapse, full current relations interpret each fixed
+second-order analytical sentence in the underlying set model and
+elementary excursions preserve its sign. With the collapse, the ground
+and extension have real structures at type <span
+class="math inline">t</span> and agree on first-order analysis, while CH
+changes from false to true. This gives failure of Non-contingency of
+CH.</p>
+<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. Two
+independent GPT-6 researchers checked the low generic, the
+inextensibility cutoff and the power tester. The argument uses the <a
+href="countable-ideal-retraction.html">larger-ideal analysis
+construction</a> on the return side of an ordinary entrance.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — Appendices D and E, action models and intensional extensionality.</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. —
+Appendices D and E, action models and intensional extensionality.</li>
 </ul>
 </body></html>

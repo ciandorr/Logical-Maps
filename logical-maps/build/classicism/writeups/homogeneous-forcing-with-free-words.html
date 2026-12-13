@@ -326,24 +326,217 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Homogeneous forcing with free words</h1></header><p>Logical Necessity and necessary Rigid Comprehension can hold while Second-Order Analytic Necessitism fails. With countable conditions the model has Analytic Necessitism. With finite conditions even Analytic Necessitism fails. Both models have the same pure theory at every point of their respective cones.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Homogeneous forcing with free words</h1></header><p>Logical Necessity and necessary Rigid Comprehension can hold while
+Second-Order Analytic Necessitism fails. With countable conditions the
+model has Analytic Necessitism. With finite conditions even Analytic
+Necessitism fails. Both models have the same pure theory at every point
+of their respective cones.</p>
 <h3 id="ground-models-and-arrows">Ground models and arrows</h3>
-<p>Use one of two definable forcing notions <span class="math inline">Q</span>. The first consists of countable partial binary functions on <span class="math inline">\omega_1</span> ordered by extension. The second consists of finite partial binary functions on <span class="math inline">\omega</span>. The first adds a subset of <span class="math inline">\omega_1</span> and no countable sequences of ground elements. The second adds a real. In either case <span class="math inline">Q</span> remains the same poset after any finite iteration. In the first case use countable closure, which also preserves <span class="math inline">\omega_1</span>. A product of any positive finite number of copies is isomorphic to <span class="math inline">Q</span> by reindexing coordinates. These posets are weakly homogeneous, since bit flips can make two conditions compatible.</p>
-<p>Start with a countable transitive collapse <span class="math inline">M</span> of an elementary substructure of a sufficiently large regular <span class="math inline">H_\theta</span>. Choose <span class="math inline">\theta</span> larger than all the finite simple-type ranks and the sizes of their required forcing-name sets, for example above <span class="math inline">\beth_{\omega+\omega}</span>. The constructions below use forcing for finite products, bounded names for subsets of given sets, and ordinary choice and replacement on the displayed sets. Equivalently one may perform them in the corresponding <span class="math inline">H_\theta</span> of the ambient forcing extensions. Force once before taking the designated site, which has ground <span class="math inline">K=M[G_0]</span>. At any site with current universe <span class="math inline">L</span>, the letters <span class="math inline">a,b</span> keep <span class="math inline">L</span>, and <span class="math inline">f</span> can enter <span class="math inline">L[H]</span> for every <span class="math inline">L</span>-generic filter on <span class="math inline">Q</span>. Sites are finite histories starting at <span class="math inline">K</span>. Retain all composites and identities.</p>
+<p>Use one of two definable forcing notions <span
+class="math inline">Q</span>. The first consists of countable partial
+binary functions on <span class="math inline">\omega_1</span> ordered by
+extension. The second consists of finite partial binary functions on
+<span class="math inline">\omega</span>. The first adds a subset of
+<span class="math inline">\omega_1</span> and no countable sequences of
+ground elements. The second adds a real. In either case <span
+class="math inline">Q</span> remains the same poset after any finite
+iteration. In the first case use countable closure, which also preserves
+<span class="math inline">\omega_1</span>. A product of any positive
+finite number of copies is isomorphic to <span
+class="math inline">Q</span> by reindexing coordinates. These posets are
+weakly homogeneous, since bit flips can make two conditions
+compatible.</p>
+<p>Start with a countable transitive collapse <span
+class="math inline">M</span> of an elementary substructure of a
+sufficiently large regular <span class="math inline">H_\theta</span>.
+Choose <span class="math inline">\theta</span> larger than all the
+finite simple-type ranks and the sizes of their required forcing-name
+sets, for example above <span
+class="math inline">\beth_{\omega+\omega}</span>. The constructions
+below use forcing for finite products, bounded names for subsets of
+given sets, and ordinary choice and replacement on the displayed sets.
+Equivalently one may perform them in the corresponding <span
+class="math inline">H_\theta</span> of the ambient forcing extensions.
+Force once before taking the designated site, which has ground <span
+class="math inline">K=M[G_0]</span>. At any site with current universe
+<span class="math inline">L</span>, the letters <span
+class="math inline">a,b</span> keep <span class="math inline">L</span>,
+and <span class="math inline">f</span> can enter <span
+class="math inline">L[H]</span> for every <span
+class="math inline">L</span>-generic filter on <span
+class="math inline">Q</span>. Sites are finite histories starting at
+<span class="math inline">K</span>. Retain all composites and
+identities.</p>
 <h3 id="type-domains-and-terms">Type domains and terms</h3>
-<p>The individual type is a singleton. Construct the relational domains by induction on simple types. In each current universe <span class="math inline">L</span> a relation of type <span class="math inline">\bar\tau t</span> is an <span class="math inline">L</span>-sequence indexed by the finite words <span class="math inline">w</span> on <span class="math inline">a,b,f</span>. If <span class="math inline">w</span> contains <span class="math inline">j</span> forcing letters, its coordinate is a <span class="math inline">Q^j</span>-name, modulo forced equality, for a subset of the product of the <span class="math inline">\bar\tau</span>-domains in the extension. For <span class="math inline">j=0</span> it is an ordinary ground extension. At each type use a set of bounded names for these subsets. For example, the Boolean-valued powerset of the product of the previously constructed domain names supplies representatives for every extension. No compatibility restriction is placed between the coordinates. The empty tuple convention gives the scalar type. Application at the current point reads the empty-word extension.</p>
-<p>After an arrow with word <span class="math inline">v</span>, the remaining coordinate at <span class="math inline">w</span> is the coordinate originally at <span class="math inline">vw</span>, partially evaluated at the first forcing filters. Successive partial evaluations compose. Quotienting names by forced equality makes the result independent of all representatives. Different profiles disagree at some word on a nonzero forcing condition. Since the universe is externally countable there is a generic containing that condition, with an actual tuple distinguishing the extensions. Thus profiles distinguish precisely the required relational entities.</p>
-<p>For a fixed native term, its value is uniformly definable in the current universe. In an abstraction, at <span class="math inline">w</span> use the name for the extension of its matrix on all current argument tuples in the <span class="math inline">Q^j</span>-extension, with the old parameters transported to that word. This is a bounded extension by induction on the subterm, so the forcing theorem gives its name. Application and current quantification are evaluated on the full current domains, equality is whole-profile equality, and <span class="math inline">\Box p</span> is <span class="math inline">p=\top</span>. Induction on terms, using the product forcing theorem for partial evaluation, proves transport under every arrow, including on new arguments in extensions. In particular each fixed closed pure sentence has a parameter-free set-theoretic translation, uniform at all sites. The original homogeneous forcing <span class="math inline">Q</span> decides its translation at the top condition. Since every finite positive product is isomorphic to <span class="math inline">Q</span>, this sign in <span class="math inline">M[G_0]</span> is also its sign at every later site. Hence there is necessarily No Pure Contingency.</p>
-<h3 id="rigid-relations-joins-and-choice">Rigid relations, joins and choice</h3>
-<p>For every current ground set <span class="math inline">E</span> of tuples let <span class="math inline">H_E</span> assign at each word the direct image of <span class="math inline">E</span> under its tuple transport. The map on the checked ground tuple domain is definable in the extension by partial evaluation of its names, so replacement and the forcing theorem supply the required extension name uniformly. These direct images compose. Every member persists, and a tester necessarily holding of every current member therefore covers the entire transported relation. The same argument works at each continuation, so <span class="math inline">H_E</span> is rigid. Coextensive weakly rigid relations are identical, by applying each relation’s weak inextensibility to the other’s persistent membership. Thus every weakly rigid relation is <span class="math inline">H_E</span> for its actual extension. This proves necessary Rigid Comprehension and necessary Tame Rigidity.</p>
-<p>Every current family of relations has an ambient Boolean join. At <span class="math inline">w</span> take the union of the extensions there of its transported ground members. The name is formed in the same way as the direct image. Any upper bound covers their union at every word and every generic. This proves necessary Boolean Completeness at all types. Each fixed type also has a necessarily well-ordering relation. At every word appeal to choice in the forcing extension and the maximum principle to choose a name for a well-order of the entire current domain there. Assemble the names into a single profile. At every site there is a true strong atom with true empty-word bit and all nonempty coordinates false.</p>
-<p>Every arrow is onto at each type. For <span class="math inline">a</span> or <span class="math inline">b</span> put a desired profile on its cylinder. For a forcing entrance choose a <span class="math inline">Q</span>-name for the desired target profile, forced to have that type everywhere by using a default off a condition in the actual generic. At all words <span class="math inline">fw</span> use the product-name version of this name’s <span class="math inline">w</span>-coordinate. This gives a ground profile specializing to that entire target entity. Consequently Barcan holds at all types throughout the cone.</p>
+<p>The individual type is a singleton. Construct the relational domains
+by induction on simple types. In each current universe <span
+class="math inline">L</span> a relation of type <span
+class="math inline">\bar\tau t</span> is an <span
+class="math inline">L</span>-sequence indexed by the finite words <span
+class="math inline">w</span> on <span class="math inline">a,b,f</span>.
+If <span class="math inline">w</span> contains <span
+class="math inline">j</span> forcing letters, its coordinate is a <span
+class="math inline">Q^j</span>-name, modulo forced equality, for a
+subset of the product of the <span
+class="math inline">\bar\tau</span>-domains in the extension. For <span
+class="math inline">j=0</span> it is an ordinary ground extension. At
+each type use a set of bounded names for these subsets. For example, the
+Boolean-valued powerset of the product of the previously constructed
+domain names supplies representatives for every extension. No
+compatibility restriction is placed between the coordinates. The empty
+tuple convention gives the scalar type. Application at the current point
+reads the empty-word extension.</p>
+<p>After an arrow with word <span class="math inline">v</span>, the
+remaining coordinate at <span class="math inline">w</span> is the
+coordinate originally at <span class="math inline">vw</span>, partially
+evaluated at the first forcing filters. Successive partial evaluations
+compose. Quotienting names by forced equality makes the result
+independent of all representatives. Different profiles disagree at some
+word on a nonzero forcing condition. Since the universe is externally
+countable there is a generic containing that condition, with an actual
+tuple distinguishing the extensions. Thus profiles distinguish precisely
+the required relational entities.</p>
+<p>For a fixed native term, its value is uniformly definable in the
+current universe. In an abstraction, at <span
+class="math inline">w</span> use the name for the extension of its
+matrix on all current argument tuples in the <span
+class="math inline">Q^j</span>-extension, with the old parameters
+transported to that word. This is a bounded extension by induction on
+the subterm, so the forcing theorem gives its name. Application and
+current quantification are evaluated on the full current domains,
+equality is whole-profile equality, and <span class="math inline">\Box
+p</span> is <span class="math inline">p=\top</span>. Induction on terms,
+using the product forcing theorem for partial evaluation, proves
+transport under every arrow, including on new arguments in extensions.
+In particular each fixed closed pure sentence has a parameter-free
+set-theoretic translation, uniform at all sites. The original
+homogeneous forcing <span class="math inline">Q</span> decides its
+translation at the top condition. Since every finite positive product is
+isomorphic to <span class="math inline">Q</span>, this sign in <span
+class="math inline">M[G_0]</span> is also its sign at every later site.
+Hence there is necessarily No Pure Contingency.</p>
+<h3 id="rigid-relations-joins-and-choice">Rigid relations, joins and
+choice</h3>
+<p>For every current ground set <span class="math inline">E</span> of
+tuples let <span class="math inline">H_E</span> assign at each word the
+direct image of <span class="math inline">E</span> under its tuple
+transport. The map on the checked ground tuple domain is definable in
+the extension by partial evaluation of its names, so replacement and the
+forcing theorem supply the required extension name uniformly. These
+direct images compose. Every member persists, and a tester necessarily
+holding of every current member therefore covers the entire transported
+relation. The same argument works at each continuation, so <span
+class="math inline">H_E</span> is rigid. Coextensive weakly rigid
+relations are identical, by applying each relation’s weak
+inextensibility to the other’s persistent membership. Thus every weakly
+rigid relation is <span class="math inline">H_E</span> for its actual
+extension. This proves necessary Rigid Comprehension and necessary Tame
+Rigidity.</p>
+<p>Every current family of relations has an ambient Boolean join. At
+<span class="math inline">w</span> take the union of the extensions
+there of its transported ground members. The name is formed in the same
+way as the direct image. Any upper bound covers their union at every
+word and every generic. This proves necessary Boolean Completeness at
+all types. Each fixed type also has a necessarily well-ordering
+relation. At every word appeal to choice in the forcing extension and
+the maximum principle to choose a name for a well-order of the entire
+current domain there. Assemble the names into a single profile. At every
+site there is a true strong atom with true empty-word bit and all
+nonempty coordinates false.</p>
+<p>Every arrow is onto at each type. For <span
+class="math inline">a</span> or <span class="math inline">b</span> put a
+desired profile on its cylinder. For a forcing entrance choose a <span
+class="math inline">Q</span>-name for the desired target profile, forced
+to have that type everywhere by using a default off a condition in the
+actual generic. At all words <span class="math inline">fw</span> use the
+product-name version of this name’s <span
+class="math inline">w</span>-coordinate. This gives a ground profile
+specializing to that entire target entity. Consequently Barcan holds at
+all types throughout the cone.</p>
 <h3 id="naming-the-witnesses">Naming the witnesses</h3>
-<p>One scalar name suffices for a nonvacuous signature. More generally use any of the map’s fixed set-sized signatures. For each requested pure matrix whose existential closure holds, take a tuple of current witnesses. For finitely many such matrices choose pairwise incomparable ordinary words, for example <span class="math inline">ba^ib</span> for distinct positive <span class="math inline">i</span>. On the corresponding cylinder of coordinates, give each named relational constant in that matrix the whole profile of its witness, stripping the chosen prefix. Words are incomparable and the names in any one tuple are distinct. Individual names automatically name the sole individual. A possible instance of a pure matrix always gives the pure existential at the source by No Pure Contingency. Thus every finite set of the dual Logical Necessity instances can be realized, together with the complete original pure theory. Compactness for the many-sorted action semantics gives a single expansion satisfying Logical Necessity along with all the stated pure verdicts. Constants are interpreted along histories by transport. This compactness step asserts Logical Necessity at the designated point.</p>
+<p>One scalar name suffices for a nonvacuous signature. More generally
+use any of the map’s fixed set-sized signatures. For each requested pure
+matrix whose existential closure holds, take a tuple of current
+witnesses. For finitely many such matrices choose pairwise incomparable
+ordinary words, for example <span class="math inline">ba^ib</span> for
+distinct positive <span class="math inline">i</span>. On the
+corresponding cylinder of coordinates, give each named relational
+constant in that matrix the whole profile of its witness, stripping the
+chosen prefix. Words are incomparable and the names in any one tuple are
+distinct. Individual names automatically name the sole individual. A
+possible instance of a pure matrix always gives the pure existential at
+the source by No Pure Contingency. Thus every finite set of the dual
+Logical Necessity instances can be realized, together with the complete
+original pure theory. Compactness for the many-sorted action semantics
+gives a single expansion satisfying Logical Necessity along with all the
+stated pure verdicts. Constants are interpreted along histories by
+transport. This compactness step asserts Logical Necessity at the
+designated point.</p>
 <h3 id="the-continuum-and-its-powers">The continuum and its powers</h3>
-<p>For each ground real <span class="math inline">A\subseteq\omega</span> let a scalar read the bit <span class="math inline">A(n)</span> at every word ending in <span class="math inline">ba^n</span>, and read false otherwise. Distinct reals give distinct profiles after every path, since one can always append <span class="math inline">ba^n</span>. At any other relational type use the same bits as full or empty extensions. All tuple domains are inhabited. These labels provide disjoint, necessarily separated copies of the numbers and reals at every relational type, and at each site their full current number, successor, real and membership extensions form an actual real structure. At the individual type the singleton precludes a Peano structure. The canonical Frege-number instance of Arithmetic Necessitism follows in both variants from necessary Rigid Comprehension by the <a href="../index.html#result/necessary-rigid-comprehension-implies-arithmetic-necessitism">native implication</a>. With countable conditions there are no new subsets of the numbers at a successor, and the transported real labels and their exact-image membership extensions give a necessary real structure. This proves Analytic Necessitism in that variant.</p>
-<p>Consider any proposed rigid, necessarily real structure at type <span class="math inline">t</span>. Its current number part is standard internally in <span class="math inline">L</span>, by induction using all current subsets, and extensionality identifies its real part <span class="math inline">X</span> with <span class="math inline">\mathcal P(\omega)^L</span>. Its structure relations must all be the exact-image relations described above. The necessary-distinctness clause in RigidStr makes the map <span class="math inline">h</span> at a forcing entrance injective on its numbers and reals. With finite conditions the new Cohen real defines a new subset of the transported numbers. Each transported old real has exactly the transported old members by injectivity, and the real carrier at the successor is precisely <span class="math inline">h[X]</span>. No member there represents the new real. This contradiction excludes Analytic Necessitism.</p>
-<p>With countable conditions suppose also that there is a represented unary power. Its rigid property is the exact image of its ground members. By the definition of a represented power, each ground member is rigid and its extension is contained in the original carrier <span class="math inline">D=N\cup X</span>. At the successor its extension is exactly the image of this ground extension, and <span class="math inline">h</span> is injective on all of <span class="math inline">D</span>. Fix a ground injection <span class="math inline">i:\omega_1\to X</span>. If <span class="math inline">G</span> is the new generic subset, <span class="math inline">B=i[G]</span> is a new subset of <span class="math inline">X</span>. The extension admits <span class="math inline">h[B]</span> as a current subset of <span class="math inline">h[X]</span>. Were a member of the transported power to agree with it on the carrier, injectivity of <span class="math inline">h</span> on that carrier would give <span class="math inline">B</span> as the real-carrier portion of an old extension. This contradicts its newness. Thus even the unary instance of Second-Order Analytic Necessitism fails.</p>
-<p>Both variants also fail the weak and strong rigid power principles. Take <span class="math inline">H_E</span> on a continuum of separated real labels as above. At the source the rigid and weakly rigid subrelations are exactly <span class="math inline">H_A</span> for ground <span class="math inline">A\subseteq E</span>. At the next forcing site the newly added subset gives a new rigid subrelation. The exact-image tester of the old family necessarily covers each old member and misses the new one. Thus the defining family of subrelations fails weak inextensibility in either case. For finite conditions use a countably infinite subfamily of labels.</p>
-<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. Two further GPT-6 researchers independently checked the forcing profiles, signature witnesses, rigid direct images and failure of the represented unary power.</p>
+<p>For each ground real <span
+class="math inline">A\subseteq\omega</span> let a scalar read the bit
+<span class="math inline">A(n)</span> at every word ending in <span
+class="math inline">ba^n</span>, and read false otherwise. Distinct
+reals give distinct profiles after every path, since one can always
+append <span class="math inline">ba^n</span>. At any other relational
+type use the same bits as full or empty extensions. All tuple domains
+are inhabited. These labels provide disjoint, necessarily separated
+copies of the numbers and reals at every relational type, and at each
+site their full current number, successor, real and membership
+extensions form an actual real structure. At the individual type the
+singleton precludes a Peano structure. The canonical Frege-number
+instance of Arithmetic Necessitism follows in both variants from
+necessary Rigid Comprehension by the <a
+href="../index.html#result/necessary-rigid-comprehension-implies-arithmetic-necessitism">native
+implication</a>. With countable conditions there are no new subsets of
+the numbers at a successor, and the transported real labels and their
+exact-image membership extensions give a necessary real structure. This
+proves Analytic Necessitism in that variant.</p>
+<p>Consider any proposed rigid, necessarily real structure at type <span
+class="math inline">t</span>. Its current number part is standard
+internally in <span class="math inline">L</span>, by induction using all
+current subsets, and extensionality identifies its real part <span
+class="math inline">X</span> with <span class="math inline">\mathcal
+P(\omega)^L</span>. Its structure relations must all be the exact-image
+relations described above. The necessary-distinctness clause in RigidStr
+makes the map <span class="math inline">h</span> at a forcing entrance
+injective on its numbers and reals. With finite conditions the new Cohen
+real defines a new subset of the transported numbers. Each transported
+old real has exactly the transported old members by injectivity, and the
+real carrier at the successor is precisely <span
+class="math inline">h[X]</span>. No member there represents the new
+real. This contradiction excludes Analytic Necessitism.</p>
+<p>With countable conditions suppose also that there is a represented
+unary power. Its rigid property is the exact image of its ground
+members. By the definition of a represented power, each ground member is
+rigid and its extension is contained in the original carrier <span
+class="math inline">D=N\cup X</span>. At the successor its extension is
+exactly the image of this ground extension, and <span
+class="math inline">h</span> is injective on all of <span
+class="math inline">D</span>. Fix a ground injection <span
+class="math inline">i:\omega_1\to X</span>. If <span
+class="math inline">G</span> is the new generic subset, <span
+class="math inline">B=i[G]</span> is a new subset of <span
+class="math inline">X</span>. The extension admits <span
+class="math inline">h[B]</span> as a current subset of <span
+class="math inline">h[X]</span>. Were a member of the transported power
+to agree with it on the carrier, injectivity of <span
+class="math inline">h</span> on that carrier would give <span
+class="math inline">B</span> as the real-carrier portion of an old
+extension. This contradicts its newness. Thus even the unary instance of
+Second-Order Analytic Necessitism fails.</p>
+<p>Both variants also fail the weak and strong rigid power principles.
+Take <span class="math inline">H_E</span> on a continuum of separated
+real labels as above. At the source the rigid and weakly rigid
+subrelations are exactly <span class="math inline">H_A</span> for ground
+<span class="math inline">A\subseteq E</span>. At the next forcing site
+the newly added subset gives a new rigid subrelation. The exact-image
+tester of the old family necessarily covers each old member and misses
+the new one. Thus the defining family of subrelations fails weak
+inextensibility in either case. For finite conditions use a countably
+infinite subfamily of labels.</p>
+<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. Two
+further GPT-6 researchers independently checked the forcing profiles,
+signature witnesses, rigid direct images and failure of the represented
+unary power.</p>
 </body></html>

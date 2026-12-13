@@ -326,38 +326,266 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Maximalism with revised Mathematical Possibilism</h1></header><p>For each set-sized free relational signature <span class="math inline">\Sigma</span> there is a C action model satisfying both signature Maximalism and revised Mathematical Possibilism at every admitted carrier type. The same construction transfers pure Maximalism. The version with the signature-definable old component also satisfies signature Possibility+. The construction and proof are due to OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026. Work in ZFC.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Maximalism with revised Mathematical Possibilism</h1></header><p>For each set-sized free relational signature <span
+class="math inline">\Sigma</span> there is a C action model satisfying
+both signature Maximalism and revised Mathematical Possibilism at every
+admitted carrier type. The same construction transfers pure Maximalism.
+The version with the signature-definable old component also satisfies
+signature Possibility+. The construction and proof are due to OpenAI
+Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026. Work in
+ZFC.</p>
 <h2 id="the-old-model-and-the-sinks">The old model and the sinks</h2>
-<p>Start with a set-sized signature-Maximalist model <span class="math inline">K,w</span>. One choice is the <a href="coalesced-definable-root-signature.html">signature-definable coalesced root</a>. Take <span class="math inline">I=D_e(w)</span> as the new root’s individuals. There is an entrance to <span class="math inline">w</span>, identity on individuals, and its composites with every old arrow out of <span class="math inline">w</span>. More generally one may take finitely many independent old entrances with compatible interpretations of the individual names.</p>
-<p>Fix a strong limit cardinal <span class="math inline">\mu</span> larger than the cardinal bound on the ordinal codes calculated below. Take a set of representatives of all nontrivial complete Boolean algebras of size <span class="math inline">&lt;\mu</span>, their Boolean product <span class="math inline">L</span>, and its Stone space <span class="math inline">X</span>. For each ultrafilter <span class="math inline">x\in X</span> add an entrance to an extensionalist sink whose Henkin model is the functionally full one over one individual. It has the same finite discrete domain <span class="math inline">F_\tau</span> at every fixed type <span class="math inline">\tau</span> as every other such sink. The external components have no arrows back to the root. The root initially has only its identity loop.</p>
-<p>At a root relational type <span class="math inline">\tau=\sigma_1\cdots\sigma_n t</span>, choose independently</p>
+<p>Start with a set-sized signature-Maximalist model <span
+class="math inline">K,w</span>. One choice is the <a
+href="coalesced-definable-root-signature.html">signature-definable
+coalesced root</a>. Take <span class="math inline">I=D_e(w)</span> as
+the new root’s individuals. There is an entrance to <span
+class="math inline">w</span>, identity on individuals, and its
+composites with every old arrow out of <span
+class="math inline">w</span>. More generally one may take finitely many
+independent old entrances with compatible interpretations of the
+individual names.</p>
+<p>Fix a strong limit cardinal <span class="math inline">\mu</span>
+larger than the cardinal bound on the ordinal codes calculated below.
+Take a set of representatives of all nontrivial complete Boolean
+algebras of size <span class="math inline">&lt;\mu</span>, their Boolean
+product <span class="math inline">L</span>, and its Stone space <span
+class="math inline">X</span>. For each ultrafilter <span
+class="math inline">x\in X</span> add an entrance to an extensionalist
+sink whose Henkin model is the functionally full one over one
+individual. It has the same finite discrete domain <span
+class="math inline">F_\tau</span> at every fixed type <span
+class="math inline">\tau</span> as every other such sink. The external
+components have no arrows back to the root. The root initially has only
+its identity loop.</p>
+<p>At a root relational type <span
+class="math inline">\tau=\sigma_1\cdots\sigma_n t</span>, choose
+independently</p>
 <ol type="1">
 <li>any current subset of the product of the root argument domains,</li>
-<li>any whole entity of <span class="math inline">D_\tau(w)</span> as the old value, and</li>
-<li>any locally constant function <span class="math inline">X\to F_\tau</span> as the family of sink values.</li>
+<li>any whole entity of <span class="math inline">D_\tau(w)</span> as
+the old value, and</li>
+<li>any locally constant function <span class="math inline">X\to
+F_\tau</span> as the family of sink values.</li>
 </ol>
-<p>For a second old component use a second independent coordinate. These definitions recurse on the argument types. The prescribed value at each entrance gives all extensions at its composites by old transport. Root individuals go to the sole sink individual. Give each relational signature constant its old value, an arbitrary actual extension and a homogeneous sink interpretation. The signatures at the old entrances must agree with this assignment.</p>
-<p>These domains are closed under terms with parameters. At an old entrance the term is evaluated on the transported assignment in the old model. At a sink the resulting whole denotation is a function of the finite tuple of parameter values in the same fixed finite structure. Their tuple map is locally constant. The calculation includes abstraction and quantification over the target domains, including arguments outside the image of an entrance. Every resulting actual extension is admitted. Thus the ordinary action-model soundness theorem applies with the original theoremhood clause for Logical Equivalence. All old possibilities remain accessible by composition, proving the Maximalism transfer. For Possibility+ the entrance into the signature-definable point preserves the eligible individual tuple and its inequalities with named individuals, so its old prescribed witness still works.</p>
-<h2 id="bounding-the-inexact-ordinals">Bounding the inexact ordinals</h2>
-<p>Let <span class="math inline">\rho=(e\to e\to t)\to(e\to t)\to t</span>, and <span class="math inline">H</span> be the set of actual <span class="math inline">\rho</span>-entities satisfying the impredicative inexact ordinal predicate. Its constructors test well-orderhood, passage to a strict initial segment, and limits of rigid families. Let <span class="math inline">Z</span> consist of exactly those <span class="math inline">\rho</span>-entities whose current application depends only on the extensions of their order and field on <span class="math inline">I</span>, and whose sink section is constant. The root admits <span class="math inline">Z</span> as the actual extension of a test predicate. <a href="https://github.com/andrew-bacon/Logical-Maps/blob/82133f4969047baa6ce02700483c9741c5857699/logical-maps/topics/classicism/verification/finite-power-ch/Classicism/Results/MathematicalContingency/InductiveOrdinals.lean">Ordinal definitions</a></p>
-<p>Zero is in <span class="math inline">Z</span>. Current well-orderhood depends only on the order and field, because all subcollections are available as actual extensions. At each sink the calculation is identical. If <span class="math inline">z\in Z</span>, the current order and field below a candidate cut point are determined extensionally by the original order, field and point. Thus the successor of <span class="math inline">z</span> is in <span class="math inline">Z</span> as well.</p>
-<p>Suppose <span class="math inline">Y</span> is rigid and its current members all lie in <span class="math inline">Z</span>. Let <span class="math inline">S\subseteq F_\rho</span> collect the common sink values of its current members. Define a tester with current and old extensions everywhere top and sink predicate constantly <span class="math inline">S</span>. Every current member of <span class="math inline">Y</span> satisfies this tester necessarily. Inextensibility therefore forces every sink <span class="math inline">Y</span>-member into <span class="math inline">S</span>, even members with no known root preimage. Conversely persistence puts each value in <span class="math inline">S</span> in <span class="math inline">Y</span> at every sink. The sink extension of <span class="math inline">Y</span> is consequently the same set <span class="math inline">S</span> everywhere. The limit tests well-orderhood and the applications of the current <span class="math inline">Y</span>-members. Those applications are extensional in the order and field, and the identical sink calculation now gives a constant value. Thus the limit lies in <span class="math inline">Z</span>. Instantiating the ordinal definition with this test gives <span class="math inline">H\subseteq Z</span>.</p>
-<p>There are at most <span class="math inline">B=2^{|\mathcal P(I^2)\times\mathcal P(I)|}</span> extension-invariant actual extensions, one whole old coordinate from <span class="math inline">D_\rho(w)</span>, and one value in the finite <span class="math inline">F_\rho</span>. This bounds the number of whole root ordinal entities independently of <span class="math inline">X</span>. The old coordinates for several components contribute their finite product. Choose <span class="math inline">\mu</span> greater than this bound and than <span class="math inline">\aleph_0</span> by taking a supremum of a strictly increasing sequence of beth iterates.</p>
-<h2 id="smallness-and-representing-algebras">Smallness and representing algebras</h2>
-<p>If a current carrier has size at least <span class="math inline">\mu</span>, take a subset <span class="math inline">Y</span> of size <span class="math inline">\mu&gt;|H|</span>. For every strictly smaller <span class="math inline">A\subseteq Y</span>, its powerset has size <span class="math inline">2^{|A|}&lt;\mu</span>. Choose a subset of <span class="math inline">Y</span> of that size, biject it with the subsets of <span class="math inline">A</span>, and take the membership incidence as the power-coding graph. Current fullness admits the subset, the code set and the graph. Every subextension has exactly one code, including when several properties share that subextension. This makes <span class="math inline">Y</span> power-closed in the sense of the revised smallness test. Consequently every revised-small CBA has size below <span class="math inline">\mu</span>. Current fullness also means that a CBA in the root satisfies the ordinary complete Boolean algebra laws for all its subsets. <a href="https://github.com/zwlgzwlg/Logical-Maps/blob/4bb9287187ed7cb09567eb3a6302cb896c986ec4/logical-maps/topics/classicism/principles/forcing-possibilism.yaml">Revised definition</a></p>
-<p>The root proposition algebra is <span class="math inline">2\times D_t(w)\times\operatorname{Clop}(X)</span> with componentwise entailment, since the box checks the root, all old composites and every sink. Stone representation identifies the clopen order with <span class="math inline">L</span>. In the product, the element supported at the unit of one algebra factor has precisely that algebra as its principal lower interval. Use root and old coordinates bottom to retain that interval in the root algebra. The trivial algebra is the interval below bottom. In each case the mixed graph of the order isomorphism is an admitted current relation. This gives the required interval for every revised-small CBA in one model.</p>
-<p>Lean proves the joint verdict for a concrete identity-loop catalogue. For each countable signature whose constants have closed types, <code>maximalist_mathematical_possibilism</code> constructs one model satisfying signature and pure Maximalism in their official distinctness forms and revised Mathematical Possibilism at every type. Its catalogue contains every Boolean algebra on every subset of a fixed bounding type. The proof bounds the actual native inexact ordinals and derives a strong-limit cut above them. Full current unary and binary relations let the native represented-power test exclude every carrier of at least that size. The mixed graph then realizes the complete principal entailment interval. The corollary <code>joint_complete_theory</code> gives a consistent complete theory entailing all three schemata in a signature with one proposition constant. <a href="../lean/Classicism/Coalesced/StonePossibilism.lean">Joint theorem and complete theory in Lean</a> · <a href="../lean/Classicism/Coalesced/StoneSmall.lean">Revised smallness in Lean</a> · <a href="../lean/Classicism/Coalesced/StoneOrdinalBound.lean">Inexact ordinal bound in Lean</a> · <a href="../lean/Classicism/Coalesced/StoneCatalogue.lean">Bounded catalogue in Lean</a></p>
-<p>Two other verdicts use this calculation. The regular-open algebra of Cantor space is an atomless complete factor. Its supporting proposition has no atom below it and yet is a self-atom: at each sink where it is true it equals the top of the two-valued algebra. For each of the listed discrete-loop examples an old point fails propositional Boolean Completeness (the signature-definable root or the finite-support permutation point). Its offending family can be placed in the corresponding old principal interval and is admitted as a current predicate. A root supremum would lie in that interval and supply an old supremum. Finally, unrestricted current graphs admit well-orders and the graphs of ordinary transversals and relational choices.</p>
-<h2 id="propositional-infinity-at-the-root-and-finite-ordinary-sinks">Propositional infinity at the root and finite ordinary sinks</h2>
-<p>The root proposition carrier contains the factor <span class="math inline">\mathcal P(\omega)</span>, and the ordinary standard Frege numerals are exactly its current numbers. Indeed their external set is the extension of an admitted current inductive property, and every inductive property contains each standard iterate. Each numeral counts just the extensions of its finite size, so none counts the universal root proposition property. This proves the unboxed Axiom of Infinity at <span class="math inline">t</span> for each choice of root loops and old components. In the Cantor-loop cases an arbitrary actual extension can be assigned constantly on the loop group.</p>
-<p>An ordinary one-world sink has one individual and two propositions. Its second numeral at <span class="math inline">e</span> and third at <span class="math inline">t</span> belong to the corresponding Frege number properties by successor closure. They have no instances, even possibly, since the sink sees only itself. Thus both necessary Potential Infinity principles fail. The pure sentence <span class="math inline">\exists p\,(p\land\Diamond\neg p)</span> holds at the root, witnessed by the proposition true on the root loops and false at the exits. At an ordinary sink it is impossible, so B for pure sentences fails as well. <a href="../index.html#background/arithmetic">Frege arithmetic</a></p>
-<h2 id="varying-the-loops-and-old-components">Varying the loops and old components</h2>
-<p>For a root group or monoid <span class="math inline">M</span> let every external exit absorb precomposition by a loop. The designated root symmetry subgroup is trivial. A root relation now has a table of ordinary extensions indexed by <span class="math inline">M</span>, transported by right translation. On the discrete examples every such table is admitted. To bound ordinals require extension invariance at every loop and constant sink value. This condition is stable under translation. For rigid <span class="math inline">Y</span> with current member set <span class="math inline">U</span>, its extension at <span class="math inline">m</span> is exactly <span class="math inline">mU</span>. Persistence gives one inclusion. For the reverse, use the tester with extension <span class="math inline">mU</span> at <span class="math inline">m</span> and top everywhere else. Inextensibility forces that extension inclusion. For a group one can instead apply persistence along the inverse. The sink tester above has top at all loops. The old induction now applies at each loop and the bound on its extension factor becomes <span class="math inline">B^{|M|}</span>, still fixed before <span class="math inline">\mu</span>.</p>
-<p>For a single loop, the proposition supported at the identity is a true strong atom and witnesses the ND-necessity of every current truth. For the two-element group the identity singleton remains a strong atom, and its nontrivial translate refutes Truths are ND-necessary. To see the latter, take a truth false at the other loop; any true guard can return to truth from that loop along its inverse.</p>
-<p>The paired old components give a Barcan counterexample. At the old pure definable point a property <span class="math inline">F</span> has a possible instance but no current proposition possibly satisfies it. Give a new property old value <span class="math inline">F</span> on that branch and empty extensions elsewhere. The old existential witness remains accessible. Every new root argument has an old value and hence cannot possibly witness the property on that branch. For the pure expansion with one name reinterpreted as top, the pure Possibility+ instances survive verbatim. The closed identity of that free name with top holds there although it is not C-provable in the free signature.</p>
-<p>Other members use <a href="stone-terminal-left-inverses.html">two different left inverses</a>, <a href="stone-terminal-cantor.html">Cantor group loops</a>, or <a href="stone-terminal-permutation.html">an old permutation component</a>. The Lean library verifies the identity-loop action construction, term closure, coordinate order, rigid-family uniformity, and transfer of Maximalism. The loop variants use the ordinary mathematical proof above. The catalogue specialization of the identity-loop model also has the joint Lean theorem. <a href="../lean/Classicism/Coalesced/StoneMaximalist.lean">Maximalism in Lean</a> · <a href="../lean/Classicism/Coalesced/StoneCurrent.lean">Actual extensions and graphs in Lean</a></p>
+<p>For a second old component use a second independent coordinate. These
+definitions recurse on the argument types. The prescribed value at each
+entrance gives all extensions at its composites by old transport. Root
+individuals go to the sole sink individual. Give each relational
+signature constant its old value, an arbitrary actual extension and a
+homogeneous sink interpretation. The signatures at the old entrances
+must agree with this assignment.</p>
+<p>These domains are closed under terms with parameters. At an old
+entrance the term is evaluated on the transported assignment in the old
+model. At a sink the resulting whole denotation is a function of the
+finite tuple of parameter values in the same fixed finite structure.
+Their tuple map is locally constant. The calculation includes
+abstraction and quantification over the target domains, including
+arguments outside the image of an entrance. Every resulting actual
+extension is admitted. Thus the ordinary action-model soundness theorem
+applies with the original theoremhood clause for Logical Equivalence.
+All old possibilities remain accessible by composition, proving the
+Maximalism transfer. For Possibility+ the entrance into the
+signature-definable point preserves the eligible individual tuple and
+its inequalities with named individuals, so its old prescribed witness
+still works.</p>
+<h2 id="bounding-the-inexact-ordinals">Bounding the inexact
+ordinals</h2>
+<p>Let <span class="math inline">\rho=(e\to e\to t)\to(e\to t)\to
+t</span>, and <span class="math inline">H</span> be the set of actual
+<span class="math inline">\rho</span>-entities satisfying the
+impredicative inexact ordinal predicate. Its constructors test
+well-orderhood, passage to a strict initial segment, and limits of rigid
+families. Let <span class="math inline">Z</span> consist of exactly
+those <span class="math inline">\rho</span>-entities whose current
+application depends only on the extensions of their order and field on
+<span class="math inline">I</span>, and whose sink section is constant.
+The root admits <span class="math inline">Z</span> as the actual
+extension of a test predicate. <a
+href="https://github.com/andrew-bacon/Logical-Maps/blob/82133f4969047baa6ce02700483c9741c5857699/logical-maps/topics/classicism/verification/finite-power-ch/Classicism/Results/MathematicalContingency/InductiveOrdinals.lean">Ordinal
+definitions</a></p>
+<p>Zero is in <span class="math inline">Z</span>. Current well-orderhood
+depends only on the order and field, because all subcollections are
+available as actual extensions. At each sink the calculation is
+identical. If <span class="math inline">z\in Z</span>, the current order
+and field below a candidate cut point are determined extensionally by
+the original order, field and point. Thus the successor of <span
+class="math inline">z</span> is in <span class="math inline">Z</span> as
+well.</p>
+<p>Suppose <span class="math inline">Y</span> is rigid and its current
+members all lie in <span class="math inline">Z</span>. Let <span
+class="math inline">S\subseteq F_\rho</span> collect the common sink
+values of its current members. Define a tester with current and old
+extensions everywhere top and sink predicate constantly <span
+class="math inline">S</span>. Every current member of <span
+class="math inline">Y</span> satisfies this tester necessarily.
+Inextensibility therefore forces every sink <span
+class="math inline">Y</span>-member into <span
+class="math inline">S</span>, even members with no known root preimage.
+Conversely persistence puts each value in <span
+class="math inline">S</span> in <span class="math inline">Y</span> at
+every sink. The sink extension of <span class="math inline">Y</span> is
+consequently the same set <span class="math inline">S</span> everywhere.
+The limit tests well-orderhood and the applications of the current <span
+class="math inline">Y</span>-members. Those applications are extensional
+in the order and field, and the identical sink calculation now gives a
+constant value. Thus the limit lies in <span
+class="math inline">Z</span>. Instantiating the ordinal definition with
+this test gives <span class="math inline">H\subseteq Z</span>.</p>
+<p>There are at most <span class="math inline">B=2^{|\mathcal
+P(I^2)\times\mathcal P(I)|}</span> extension-invariant actual
+extensions, one whole old coordinate from <span
+class="math inline">D_\rho(w)</span>, and one value in the finite <span
+class="math inline">F_\rho</span>. This bounds the number of whole root
+ordinal entities independently of <span class="math inline">X</span>.
+The old coordinates for several components contribute their finite
+product. Choose <span class="math inline">\mu</span> greater than this
+bound and than <span class="math inline">\aleph_0</span> by taking a
+supremum of a strictly increasing sequence of beth iterates.</p>
+<h2 id="smallness-and-representing-algebras">Smallness and representing
+algebras</h2>
+<p>If a current carrier has size at least <span
+class="math inline">\mu</span>, take a subset <span
+class="math inline">Y</span> of size <span
+class="math inline">\mu&gt;|H|</span>. For every strictly smaller <span
+class="math inline">A\subseteq Y</span>, its powerset has size <span
+class="math inline">2^{|A|}&lt;\mu</span>. Choose a subset of <span
+class="math inline">Y</span> of that size, biject it with the subsets of
+<span class="math inline">A</span>, and take the membership incidence as
+the power-coding graph. Current fullness admits the subset, the code set
+and the graph. Every subextension has exactly one code, including when
+several properties share that subextension. This makes <span
+class="math inline">Y</span> power-closed in the sense of the revised
+smallness test. Consequently every revised-small CBA has size below
+<span class="math inline">\mu</span>. Current fullness also means that a
+CBA in the root satisfies the ordinary complete Boolean algebra laws for
+all its subsets. <a
+href="https://github.com/zwlgzwlg/Logical-Maps/blob/4bb9287187ed7cb09567eb3a6302cb896c986ec4/logical-maps/topics/classicism/principles/forcing-possibilism.yaml">Revised
+definition</a></p>
+<p>The root proposition algebra is <span class="math inline">2\times
+D_t(w)\times\operatorname{Clop}(X)</span> with componentwise entailment,
+since the box checks the root, all old composites and every sink. Stone
+representation identifies the clopen order with <span
+class="math inline">L</span>. In the product, the element supported at
+the unit of one algebra factor has precisely that algebra as its
+principal lower interval. Use root and old coordinates bottom to retain
+that interval in the root algebra. The trivial algebra is the interval
+below bottom. In each case the mixed graph of the order isomorphism is
+an admitted current relation. This gives the required interval for every
+revised-small CBA in one model.</p>
+<p>Lean proves the joint verdict for a concrete identity-loop catalogue.
+For each countable signature whose constants have closed types,
+<code>maximalist_mathematical_possibilism</code> constructs one model
+satisfying signature and pure Maximalism in their official distinctness
+forms and revised Mathematical Possibilism at every type. Its catalogue
+contains every Boolean algebra on every subset of a fixed bounding type.
+The proof bounds the actual native inexact ordinals and derives a
+strong-limit cut above them. Full current unary and binary relations let
+the native represented-power test exclude every carrier of at least that
+size. The mixed graph then realizes the complete principal entailment
+interval. The corollary <code>joint_complete_theory</code> gives a
+consistent complete theory entailing all three schemata in a signature
+with one proposition constant. <a
+href="../lean/Classicism/Coalesced/StonePossibilism.lean">Joint theorem
+and complete theory in Lean</a> · <a
+href="../lean/Classicism/Coalesced/StoneSmall.lean">Revised smallness in
+Lean</a> · <a
+href="../lean/Classicism/Coalesced/StoneOrdinalBound.lean">Inexact
+ordinal bound in Lean</a> · <a
+href="../lean/Classicism/Coalesced/StoneCatalogue.lean">Bounded
+catalogue in Lean</a></p>
+<p>Two other verdicts use this calculation. The regular-open algebra of
+Cantor space is an atomless complete factor. Its supporting proposition
+has no atom below it and yet is a self-atom: at each sink where it is
+true it equals the top of the two-valued algebra. For each of the listed
+discrete-loop examples an old point fails propositional Boolean
+Completeness (the signature-definable root or the finite-support
+permutation point). Its offending family can be placed in the
+corresponding old principal interval and is admitted as a current
+predicate. A root supremum would lie in that interval and supply an old
+supremum. Finally, unrestricted current graphs admit well-orders and the
+graphs of ordinary transversals and relational choices.</p>
+<h2
+id="propositional-infinity-at-the-root-and-finite-ordinary-sinks">Propositional
+infinity at the root and finite ordinary sinks</h2>
+<p>The root proposition carrier contains the factor <span
+class="math inline">\mathcal P(\omega)</span>, and the ordinary standard
+Frege numerals are exactly its current numbers. Indeed their external
+set is the extension of an admitted current inductive property, and
+every inductive property contains each standard iterate. Each numeral
+counts just the extensions of its finite size, so none counts the
+universal root proposition property. This proves the unboxed Axiom of
+Infinity at <span class="math inline">t</span> for each choice of root
+loops and old components. In the Cantor-loop cases an arbitrary actual
+extension can be assigned constantly on the loop group.</p>
+<p>An ordinary one-world sink has one individual and two propositions.
+Its second numeral at <span class="math inline">e</span> and third at
+<span class="math inline">t</span> belong to the corresponding Frege
+number properties by successor closure. They have no instances, even
+possibly, since the sink sees only itself. Thus both necessary Potential
+Infinity principles fail. The pure sentence <span
+class="math inline">\exists p\,(p\land\Diamond\neg p)</span> holds at
+the root, witnessed by the proposition true on the root loops and false
+at the exits. At an ordinary sink it is impossible, so B for pure
+sentences fails as well. <a
+href="../index.html#background/arithmetic">Frege arithmetic</a></p>
+<h2 id="varying-the-loops-and-old-components">Varying the loops and old
+components</h2>
+<p>For a root group or monoid <span class="math inline">M</span> let
+every external exit absorb precomposition by a loop. The designated root
+symmetry subgroup is trivial. A root relation now has a table of
+ordinary extensions indexed by <span class="math inline">M</span>,
+transported by right translation. On the discrete examples every such
+table is admitted. To bound ordinals require extension invariance at
+every loop and constant sink value. This condition is stable under
+translation. For rigid <span class="math inline">Y</span> with current
+member set <span class="math inline">U</span>, its extension at <span
+class="math inline">m</span> is exactly <span
+class="math inline">mU</span>. Persistence gives one inclusion. For the
+reverse, use the tester with extension <span
+class="math inline">mU</span> at <span class="math inline">m</span> and
+top everywhere else. Inextensibility forces that extension inclusion.
+For a group one can instead apply persistence along the inverse. The
+sink tester above has top at all loops. The old induction now applies at
+each loop and the bound on its extension factor becomes <span
+class="math inline">B^{|M|}</span>, still fixed before <span
+class="math inline">\mu</span>.</p>
+<p>For a single loop, the proposition supported at the identity is a
+true strong atom and witnesses the ND-necessity of every current truth.
+For the two-element group the identity singleton remains a strong atom,
+and its nontrivial translate refutes Truths are ND-necessary. To see the
+latter, take a truth false at the other loop; any true guard can return
+to truth from that loop along its inverse.</p>
+<p>The paired old components give a Barcan counterexample. At the old
+pure definable point a property <span class="math inline">F</span> has a
+possible instance but no current proposition possibly satisfies it. Give
+a new property old value <span class="math inline">F</span> on that
+branch and empty extensions elsewhere. The old existential witness
+remains accessible. Every new root argument has an old value and hence
+cannot possibly witness the property on that branch. For the pure
+expansion with one name reinterpreted as top, the pure Possibility+
+instances survive verbatim. The closed identity of that free name with
+top holds there although it is not C-provable in the free signature.</p>
+<p>Other members use <a href="stone-terminal-left-inverses.html">two
+different left inverses</a>, <a href="stone-terminal-cantor.html">Cantor
+group loops</a>, or <a href="stone-terminal-permutation.html">an old
+permutation component</a>. The Lean library verifies the identity-loop
+action construction, term closure, coordinate order, rigid-family
+uniformity, and transfer of Maximalism. The loop variants use the
+ordinary mathematical proof above. The catalogue specialization of the
+identity-loop model also has the joint Lean theorem. <a
+href="../lean/Classicism/Coalesced/StoneMaximalist.lean">Maximalism in
+Lean</a> · <a
+href="../lean/Classicism/Coalesced/StoneCurrent.lean">Actual extensions
+and graphs in Lean</a></p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — Appendix D, action models, and Appendix E, coalesced sums.</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. —
+Appendix D, action models, and Appendix E, coalesced sums.</li>
 </ul>
 </body></html>

@@ -326,27 +326,320 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Injective stages with a surjection coordinate</h1></header><p>At every point this model satisfies Boolean Completeness and Atomlessness. With one proposition name it satisfies Logical Necessity. A weakly rigid individual property loses weak inextensibility after one entrance, and its actual extension has no inextensible coextension.</p>
-<p>Use the <a href="injective-integer-stages.html">injective integer stages</a>, including their actual individuals, permitted coordinate injections and free words. Take an auxiliary set <span class="math inline">U</span> of cardinality <span class="math inline">\kappa^+</span>. Each arrow also bears an arbitrary surjection <span class="math inline">s:U\to U</span>, composed as functions. Extend target symmetry by <span class="math inline">\operatorname{Sym}(U)</span>. Add up to <span class="math inline">\kappa</span> auxiliary points to each support, and let the auxiliary maps act trivially on actual individuals. Extensions are equivariant under the whole target group and equal for arrows agreeing on their supports at the same target and word. Precomposition transports relations and pins as before. Term abstraction is admitted because the finitely many parameter pins give equality of the entire transported parameters, and evaluation is equivariant at each target.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Injective stages with a surjection coordinate</h1></header><p>At every point this model satisfies Boolean Completeness and
+Atomlessness. With one proposition name it satisfies Logical Necessity.
+A weakly rigid individual property loses weak inextensibility after one
+entrance, and its actual extension has no inextensible coextension.</p>
+<p>Use the <a href="injective-integer-stages.html">injective integer
+stages</a>, including their actual individuals, permitted coordinate
+injections and free words. Take an auxiliary set <span
+class="math inline">U</span> of cardinality <span
+class="math inline">\kappa^+</span>. Each arrow also bears an arbitrary
+surjection <span class="math inline">s:U\to U</span>, composed as
+functions. Extend target symmetry by <span
+class="math inline">\operatorname{Sym}(U)</span>. Add up to <span
+class="math inline">\kappa</span> auxiliary points to each support, and
+let the auxiliary maps act trivially on actual individuals. Extensions
+are equivariant under the whole target group and equal for arrows
+agreeing on their supports at the same target and word. Precomposition
+transports relations and pins as before. Term abstraction is admitted
+because the finitely many parameter pins give equality of the entire
+transported parameters, and evaluation is equivariant at each
+target.</p>
 <h2 id="boolean-joins">Boolean joins</h2>
-<p>Fix a stage and a family <span class="math inline">A</span> of relations with current members <span class="math inline">E</span>. Write its pin as <span class="math inline">(N,P)</span>, where <span class="math inline">N</span> contains all source markers and <span class="math inline">P\subseteq U</span>. For each stage, word and injection kind choose a representative <span class="math inline">b</span> coordinatewise bijective onto its permitted range, as in the injection model. Write <span class="math inline">(b,s)</span> for the arrow with auxiliary surjection <span class="math inline">s</span>. Set <span class="math display">J_{b,s}=\bigcup\{F_{b,t}: F\in E,\ t|_P=s|_P\}.</span> These extensions are <span class="math inline">P</span>-pinned in the auxiliary coordinate and equivariant there. If a target injection-coordinate symmetry fixes <span class="math inline">bN</span>, it conjugates along <span class="math inline">b</span> to a source symmetry fixing <span class="math inline">N</span>. Its action permutes <span class="math inline">E</span> and sends <span class="math inline">J_{b,s}</span> to itself. Thus for an injection coefficient <span class="math inline">f</span> in this kind set <span class="math inline">J_{f,s}=gJ_{b,s}</span> for any target injection-coordinate symmetry <span class="math inline">g</span> with <span class="math inline">gb|_N=f|_N</span>. This is well defined and equivariant with combined pin <span class="math inline">(N,P)</span>.</p>
-<p>The representative extensions contain <span class="math inline">F_{b,s}</span> for all <span class="math inline">F\in E</span>. They are also below every upper bound <span class="math inline">V</span> at every <span class="math inline">(b,s)</span>. To see this, take <span class="math inline">F\in E</span> and <span class="math inline">t|_P=s|_P</span>. For the auxiliary pins <span class="math inline">L</span> of <span class="math inline">F</span> and <span class="math inline">T</span> of <span class="math inline">V</span> take a permutation <span class="math inline">\pi</span> fixing <span class="math inline">P</span> and moving <span class="math inline">L\setminus P</span> off <span class="math inline">T</span>. It acts only on <span class="math inline">U</span> and keeps <span class="math inline">\pi F</span> in <span class="math inline">E</span>. Extend the compatible prescriptions <span class="math inline">r|_T=s|_T</span> and <span class="math inline">r\pi|_L=t|_L</span> to a surjection of <span class="math inline">U</span>, using the untouched <span class="math inline">\kappa^+</span> points. With the injection coefficient <span class="math inline">b</span> unchanged, <span class="math display">F_{b,t}=F_{b,r\pi}=(\pi F)_{b,r}\subseteq V_{b,r}=V_{b,s}.</span> For general <span class="math inline">(f,s)</span> use a target injection-coordinate symmetry matching <span class="math inline">b</span> to <span class="math inline">f</span> on the union of <span class="math inline">N</span> with the injection pin of whichever member or upper bound is being compared. The inclusions then transport from <span class="math inline">(b,s)</span> to <span class="math inline">(f,s)</span>. This gives the least upper bound at every relational type and every stage. The argument at a fixed representative is the one used for <a href="symmetric-surjection-products.html">symmetric surjection products</a>.</p>
-<h2 id="splitting-and-weak-inextensibility">Splitting and weak inextensibility</h2>
-<p>Given a nonempty extension of any relation, take two distinct auxiliary source points outside its pin. The scalar condition that their two images coincide splits the relation into two parts. At the chosen extension, extend the same restriction on the auxiliary pin to surjections identifying the two fresh inputs or separating them. The original extension, including the chosen tuple, is the same on both extensions. Thus every nonzero relation splits at every stage. In particular propositional Atomlessness holds necessarily. There are neither atoms nor self-atoms of any relational type at any stage.</p>
-<p>The old-and-new coordinate tests work unchanged. At <span class="math inline">n</span> the ordinary individuals of coordinate <span class="math inline">i=n+1</span> form a weakly rigid property. While testing weak inextensibility keep the auxiliary surjection fixed and place a fresh ordinary individual onto a prescribed target point by extending the injection on the tester’s pin. At the entrance to <span class="math inline">n+1</span> and the return to <span class="math inline">n</span> choose the identity auxiliary coordinate. All original markers survive the composite. It agrees on any proposed coextension’s pin with a source symmetry acting identically on <span class="math inline">U</span>. The missing marker test at the entrance and its contradicting instance on the return therefore apply exactly as in the injection model. Every stage fails Tame Rigidity and Inextensible Comprehension.</p>
-<p>Integer translation preserves the augmented pure system. Disjoint final-word prescriptions for one proposition name have a common pin on each coordinate, and give Logical Necessity as in the injection model. The argument for the failure of propositional Barcan compares the identity and a marker-losing endomorphism at the stage after the entrance, both with the identical auxiliary coordinate. A transported original scalar has the same value on their composites by matching just the injection coordinates while keeping that auxiliary coordinate fixed. The fresh ordinary transposition still refutes Relational Choice. Standard Frege numeral cuts remain admitted and the guarded arithmetic stays standard. ## Rigid Power with auxiliary surjections</p>
-<p>Write <span class="math inline">\lambda=\kappa^+</span> and <span class="math inline">U</span> for the auxiliary set of size <span class="math inline">\lambda</span>. For the injection coordinates use the representatives bijective onto their permitted ranges in <a href="injective-integer-stages.html">the injective integer stages</a>. In the auxiliary coordinate use surjections <span class="math inline">s:U\to U</span> for which every fibre has size <span class="math inline">\lambda</span>. Every prescribed function on at most <span class="math inline">\kappa</span> elements extends to such a surjection. Two such surjections agreeing on a set <span class="math inline">P</span> of size at most <span class="math inline">\kappa</span> differ by precomposition with a source permutation fixing <span class="math inline">P</span>, by matching each pair of fibres off <span class="math inline">P</span>.</p>
-<p>Let <span class="math inline">E</span> be a set of current tuples supported under symmetries by an individual pin <span class="math inline">N</span> and an auxiliary pin <span class="math inline">P</span>. Enlarge <span class="math inline">N</span> by all source markers. Give a relation <span class="math inline">W(E)</span> the extension <span class="math inline">b[E]</span> at every representative <span class="math inline">b</span> as above. At another arrow take the extension of any representative of its injection kind agreeing on <span class="math inline">N</span> and <span class="math inline">P</span>. For two such representatives, the injection components differ by a target symmetry fixing the individual images of <span class="math inline">N</span>. Conjugation along their permitted ranges gives the corresponding source symmetry fixing <span class="math inline">N</span>. The auxiliary components differ by a source permutation fixing <span class="math inline">P</span>. Thus the prescribed direct images agree. The extensions are equivariant and pinned by <span class="math inline">(N,P)</span>. Weak persistence follows by choosing the representative also agreeing on the pin of any particular member of <span class="math inline">E</span>; the resulting transported member belongs to the extension. If a tester necessarily covers all members of <span class="math inline">E</span>, it contains these extensions at every representative. Matching its pin in addition proves inclusion at every arrow. At the identity one can choose a representative with identity injection coordinates and auxiliary map agreeing with the identity on <span class="math inline">P</span>. Its action sends <span class="math inline">E</span> into <span class="math inline">E</span> whenever <span class="math inline">E</span> is the actual extension of a weakly persistent relation pinned by <span class="math inline">(N,P)</span>: interpolate on that pin and use persistence. Additional facts about the actual extension needed below are verified explicitly.</p>
-<p>For such a weakly persistent relation <span class="math inline">F</span> with actual extension <span class="math inline">E</span>, the actual extension of <span class="math inline">W(E)</span> is exactly <span class="math inline">E</span>. For the reverse inclusion, given <span class="math inline">x\in E</span>, choose an auxiliary representative agreeing with the identity also on a pin for <span class="math inline">x</span>. It then transports <span class="math inline">x</span> to itself. These representatives all give the same extension at the identity. Thus whenever <span class="math inline">F</span> is weakly rigid the profile <span class="math inline">W(E)</span> has the same actual extension and is itself weakly rigid by the preceding tester argument. Uniqueness of weakly rigid coextensions gives <span class="math inline">F=W(E)</span>.</p>
-<p>Consider a fully rigid <span class="math inline">F=W(E)</span> and a subset <span class="math inline">E_0\subseteq E</span> supported by enlarged pins <span class="math inline">(N,P)</span>. We shall use the following sufficient additional condition. For every auxiliary surjection fixing <span class="math inline">P</span>, with identity injection and word coordinates, its action carries <span class="math inline">E_0</span> into <span class="math inline">E_0</span>. Under this condition the same actual-extension argument gives <span class="math inline">W(E_0)_1=E_0</span> and proves <span class="math inline">W(E_0)</span> weakly rigid. Its extension at every representative is contained in that of <span class="math inline">F</span>.</p>
-<p>In fact <span class="math inline">W(E_0)</span> is fully rigid. For successive representatives <span class="math inline">b,c</span>, their composite still has an auxiliary surjection with all fibres of size <span class="math inline">\lambda</span>. In the representative <span class="math inline">d</span> of the composite injection kind use exactly this composite auxiliary coordinate and make <span class="math inline">d</span> agree with <span class="math inline">cb</span> on <span class="math inline">N</span>. On the target individual coordinates take the virtual injection <span class="math inline">t</span> with <span class="math inline">td=cb</span> from the injective integer-stage argument, and let <span class="math inline">t</span> be the identity on the auxiliary coordinate. On tuples it acts by interpolating the injection part with a target symmetry on the tuple’s pin. Full rigidity gives <span class="math display">t(d[E])=(cb)[E]=F_{cb}=d[E].</span> Here the two representative direct-image formulas apply successively at <span class="math inline">b</span> and then at <span class="math inline">c</span>. The extension <span class="math inline">S=d[E_0]</span> is invariant under the individual target symmetries fixing <span class="math inline">dN</span> and acting trivially on auxiliary labels, by conjugating on the permitted ranges. The map <span class="math inline">t</span> preserves and reflects membership in <span class="math inline">S</span> by interpolation on <span class="math inline">dN</span> and a tuple pin. Thus <span class="math inline">tS=S</span>. It follows that the extension at <span class="math inline">c</span> of <span class="math inline">bW(E_0)</span> is <span class="math inline">c[b[E_0]]</span>. At <span class="math inline">m</span>, the target of <span class="math inline">b</span>, its actual extension <span class="math inline">b[E_0]</span> is preserved into itself by auxiliary surjections fixing a target pin: for such an endomorphism <span class="math inline">k</span> fixing <span class="math inline">bP</span>, the composite <span class="math inline">kb</span> remains an auxiliary representative agreeing with <span class="math inline">b</span> on the full pin, so <span class="math inline">k(b[E_0])=(kb)[E_0]=b[E_0]</span>. Consequently the representative and tester characterization makes <span class="math inline">bW(E_0)</span> weakly rigid there. Every arrow agrees with some representative on the pin of the whole profile, hence the result holds after every arrow.</p>
-<p>To construct the required <span class="math inline">E_0</span>, take at a representative <span class="math inline">b</span> any rigid subrelation <span class="math inline">Y</span> of <span class="math inline">bF</span> with actual extension <span class="math inline">T\subseteq b[E]</span>. Let <span class="math inline">s</span> denote the auxiliary coordinate of <span class="math inline">b</span> and <span class="math inline">Q</span> an auxiliary pin for <span class="math inline">Y</span>. Choose a section <span class="math inline">j:U\to U</span> of <span class="math inline">s</span> such that <span class="math inline">j(s[P])\subseteq P</span>. Take the source auxiliary pin <span class="math inline">L=P\cup j[Q]</span>. Enlarge the source individual pin <span class="math inline">N</span> by the inverse image of an individual pin of <span class="math inline">Y</span> under the injection coordinates of <span class="math inline">b</span>.</p>
-<p>For each <span class="math inline">y\in T</span> choose <span class="math inline">x\in E</span> with <span class="math inline">bx=y</span>. Make an auxiliary surjection <span class="math inline">u</span> fixing <span class="math inline">P</span> and sending each <span class="math inline">a</span> of a pin of <span class="math inline">x</span> outside <span class="math inline">P</span> to <span class="math inline">j(s(a))</span>. Its partial prescription leaves <span class="math inline">\lambda</span> unused inputs to assure surjectivity. Use the identity on the other coordinates. Since <span class="math inline">F</span> is persistent and <span class="math inline">u</span> fixes its pin, <span class="math inline">x&#39;=ux</span> belongs to <span class="math inline">E</span>. Also <span class="math inline">bx&#39;=bx=y</span>, and the auxiliary pin of <span class="math inline">x&#39;</span> lies in <span class="math inline">P\cup j[U]</span>.</p>
-<p>Let <span class="math inline">E_0</span> contain all images of these <span class="math inline">x&#39;</span> under source endomorphisms whose individual coordinates are symmetries fixing <span class="math inline">N</span>, whose auxiliary coordinates are arbitrary surjections fixing <span class="math inline">L</span>, and whose word is empty. These transformations form a monoid and preserve <span class="math inline">E</span> by persistence of <span class="math inline">F</span> and pinning. Thus <span class="math inline">E_0\subseteq E</span> is symmetry-supported by <span class="math inline">(N,L)</span> and is preserved by auxiliary surjections fixing <span class="math inline">L</span>, exactly the extra condition above.</p>
-<p>For any of these endomorphisms <span class="math inline">v</span>, <span class="math inline">bvx&#39;</span> still belongs to <span class="math inline">T</span>. Conjugate its individual symmetry along <span class="math inline">b</span> and fix omitted markers to give a target symmetry fixing the individual pin of <span class="math inline">Y</span>. On the auxiliary pin of <span class="math inline">x&#39;</span> factor <span class="math inline">sv</span> as <span class="math inline">ks</span>, with <span class="math inline">k</span> a target surjection fixing <span class="math inline">Q</span>. Indeed distinct points of its normalized pin with the same <span class="math inline">s</span>-image must both lie in <span class="math inline">P</span>, where <span class="math inline">v</span> is the identity. At an <span class="math inline">s</span>-value in <span class="math inline">Q</span> its normalized preimages lie in <span class="math inline">P</span> or equal <span class="math inline">j(q)\in L</span>, where <span class="math inline">v</span> again is the identity. This makes the prescription for <span class="math inline">k</span> well defined, and its domain of size at most <span class="math inline">\kappa</span> leaves room for surjectivity. Combining the target maps gives an endomorphism fixing a pin of <span class="math inline">Y</span> and sending <span class="math inline">y</span> to <span class="math inline">bvx&#39;</span>. Persistence of <span class="math inline">Y</span> therefore puts <span class="math inline">bvx&#39;</span> in its actual extension. This proves <span class="math inline">b[E_0]=T</span>. The rigid subrelation <span class="math inline">W(E_0)</span> now transports to <span class="math inline">Y</span> by uniqueness at its actual extension.</p>
-<p>Thus, for any fully rigid bound <span class="math inline">F</span>, each representative extension of its canonical power consists exactly of direct images of the current rigid subrelations. That power is persistent. The representative and tester characterization gives weak rigidity, and applies again to every transported rigid bound at every stage. This proves necessary Rigid Power.</p>
+<p>Fix a stage and a family <span class="math inline">A</span> of
+relations with current members <span class="math inline">E</span>. Write
+its pin as <span class="math inline">(N,P)</span>, where <span
+class="math inline">N</span> contains all source markers and <span
+class="math inline">P\subseteq U</span>. For each stage, word and
+injection kind choose a representative <span
+class="math inline">b</span> coordinatewise bijective onto its permitted
+range, as in the injection model. Write <span
+class="math inline">(b,s)</span> for the arrow with auxiliary surjection
+<span class="math inline">s</span>. Set <span
+class="math display">J_{b,s}=\bigcup\{F_{b,t}: F\in E,\
+t|_P=s|_P\}.</span> These extensions are <span
+class="math inline">P</span>-pinned in the auxiliary coordinate and
+equivariant there. If a target injection-coordinate symmetry fixes <span
+class="math inline">bN</span>, it conjugates along <span
+class="math inline">b</span> to a source symmetry fixing <span
+class="math inline">N</span>. Its action permutes <span
+class="math inline">E</span> and sends <span
+class="math inline">J_{b,s}</span> to itself. Thus for an injection
+coefficient <span class="math inline">f</span> in this kind set <span
+class="math inline">J_{f,s}=gJ_{b,s}</span> for any target
+injection-coordinate symmetry <span class="math inline">g</span> with
+<span class="math inline">gb|_N=f|_N</span>. This is well defined and
+equivariant with combined pin <span
+class="math inline">(N,P)</span>.</p>
+<p>The representative extensions contain <span
+class="math inline">F_{b,s}</span> for all <span
+class="math inline">F\in E</span>. They are also below every upper bound
+<span class="math inline">V</span> at every <span
+class="math inline">(b,s)</span>. To see this, take <span
+class="math inline">F\in E</span> and <span
+class="math inline">t|_P=s|_P</span>. For the auxiliary pins <span
+class="math inline">L</span> of <span class="math inline">F</span> and
+<span class="math inline">T</span> of <span class="math inline">V</span>
+take a permutation <span class="math inline">\pi</span> fixing <span
+class="math inline">P</span> and moving <span
+class="math inline">L\setminus P</span> off <span
+class="math inline">T</span>. It acts only on <span
+class="math inline">U</span> and keeps <span class="math inline">\pi
+F</span> in <span class="math inline">E</span>. Extend the compatible
+prescriptions <span class="math inline">r|_T=s|_T</span> and <span
+class="math inline">r\pi|_L=t|_L</span> to a surjection of <span
+class="math inline">U</span>, using the untouched <span
+class="math inline">\kappa^+</span> points. With the injection
+coefficient <span class="math inline">b</span> unchanged, <span
+class="math display">F_{b,t}=F_{b,r\pi}=(\pi F)_{b,r}\subseteq
+V_{b,r}=V_{b,s}.</span> For general <span
+class="math inline">(f,s)</span> use a target injection-coordinate
+symmetry matching <span class="math inline">b</span> to <span
+class="math inline">f</span> on the union of <span
+class="math inline">N</span> with the injection pin of whichever member
+or upper bound is being compared. The inclusions then transport from
+<span class="math inline">(b,s)</span> to <span
+class="math inline">(f,s)</span>. This gives the least upper bound at
+every relational type and every stage. The argument at a fixed
+representative is the one used for <a
+href="symmetric-surjection-products.html">symmetric surjection
+products</a>.</p>
+<h2 id="splitting-and-weak-inextensibility">Splitting and weak
+inextensibility</h2>
+<p>Given a nonempty extension of any relation, take two distinct
+auxiliary source points outside its pin. The scalar condition that their
+two images coincide splits the relation into two parts. At the chosen
+extension, extend the same restriction on the auxiliary pin to
+surjections identifying the two fresh inputs or separating them. The
+original extension, including the chosen tuple, is the same on both
+extensions. Thus every nonzero relation splits at every stage. In
+particular propositional Atomlessness holds necessarily. There are
+neither atoms nor self-atoms of any relational type at any stage.</p>
+<p>The old-and-new coordinate tests work unchanged. At <span
+class="math inline">n</span> the ordinary individuals of coordinate
+<span class="math inline">i=n+1</span> form a weakly rigid property.
+While testing weak inextensibility keep the auxiliary surjection fixed
+and place a fresh ordinary individual onto a prescribed target point by
+extending the injection on the tester’s pin. At the entrance to <span
+class="math inline">n+1</span> and the return to <span
+class="math inline">n</span> choose the identity auxiliary coordinate.
+All original markers survive the composite. It agrees on any proposed
+coextension’s pin with a source symmetry acting identically on <span
+class="math inline">U</span>. The missing marker test at the entrance
+and its contradicting instance on the return therefore apply exactly as
+in the injection model. Every stage fails Tame Rigidity and Inextensible
+Comprehension.</p>
+<p>Integer translation preserves the augmented pure system. Disjoint
+final-word prescriptions for one proposition name have a common pin on
+each coordinate, and give Logical Necessity as in the injection model.
+The argument for the failure of propositional Barcan compares the
+identity and a marker-losing endomorphism at the stage after the
+entrance, both with the identical auxiliary coordinate. A transported
+original scalar has the same value on their composites by matching just
+the injection coordinates while keeping that auxiliary coordinate fixed.
+The fresh ordinary transposition still refutes Relational Choice.
+Standard Frege numeral cuts remain admitted and the guarded arithmetic
+stays standard. ## Rigid Power with auxiliary surjections</p>
+<p>Write <span class="math inline">\lambda=\kappa^+</span> and <span
+class="math inline">U</span> for the auxiliary set of size <span
+class="math inline">\lambda</span>. For the injection coordinates use
+the representatives bijective onto their permitted ranges in <a
+href="injective-integer-stages.html">the injective integer stages</a>.
+In the auxiliary coordinate use surjections <span
+class="math inline">s:U\to U</span> for which every fibre has size <span
+class="math inline">\lambda</span>. Every prescribed function on at most
+<span class="math inline">\kappa</span> elements extends to such a
+surjection. Two such surjections agreeing on a set <span
+class="math inline">P</span> of size at most <span
+class="math inline">\kappa</span> differ by precomposition with a source
+permutation fixing <span class="math inline">P</span>, by matching each
+pair of fibres off <span class="math inline">P</span>.</p>
+<p>Let <span class="math inline">E</span> be a set of current tuples
+supported under symmetries by an individual pin <span
+class="math inline">N</span> and an auxiliary pin <span
+class="math inline">P</span>. Enlarge <span class="math inline">N</span>
+by all source markers. Give a relation <span
+class="math inline">W(E)</span> the extension <span
+class="math inline">b[E]</span> at every representative <span
+class="math inline">b</span> as above. At another arrow take the
+extension of any representative of its injection kind agreeing on <span
+class="math inline">N</span> and <span class="math inline">P</span>. For
+two such representatives, the injection components differ by a target
+symmetry fixing the individual images of <span
+class="math inline">N</span>. Conjugation along their permitted ranges
+gives the corresponding source symmetry fixing <span
+class="math inline">N</span>. The auxiliary components differ by a
+source permutation fixing <span class="math inline">P</span>. Thus the
+prescribed direct images agree. The extensions are equivariant and
+pinned by <span class="math inline">(N,P)</span>. Weak persistence
+follows by choosing the representative also agreeing on the pin of any
+particular member of <span class="math inline">E</span>; the resulting
+transported member belongs to the extension. If a tester necessarily
+covers all members of <span class="math inline">E</span>, it contains
+these extensions at every representative. Matching its pin in addition
+proves inclusion at every arrow. At the identity one can choose a
+representative with identity injection coordinates and auxiliary map
+agreeing with the identity on <span class="math inline">P</span>. Its
+action sends <span class="math inline">E</span> into <span
+class="math inline">E</span> whenever <span class="math inline">E</span>
+is the actual extension of a weakly persistent relation pinned by <span
+class="math inline">(N,P)</span>: interpolate on that pin and use
+persistence. Additional facts about the actual extension needed below
+are verified explicitly.</p>
+<p>For such a weakly persistent relation <span
+class="math inline">F</span> with actual extension <span
+class="math inline">E</span>, the actual extension of <span
+class="math inline">W(E)</span> is exactly <span
+class="math inline">E</span>. For the reverse inclusion, given <span
+class="math inline">x\in E</span>, choose an auxiliary representative
+agreeing with the identity also on a pin for <span
+class="math inline">x</span>. It then transports <span
+class="math inline">x</span> to itself. These representatives all give
+the same extension at the identity. Thus whenever <span
+class="math inline">F</span> is weakly rigid the profile <span
+class="math inline">W(E)</span> has the same actual extension and is
+itself weakly rigid by the preceding tester argument. Uniqueness of
+weakly rigid coextensions gives <span
+class="math inline">F=W(E)</span>.</p>
+<p>Consider a fully rigid <span class="math inline">F=W(E)</span> and a
+subset <span class="math inline">E_0\subseteq E</span> supported by
+enlarged pins <span class="math inline">(N,P)</span>. We shall use the
+following sufficient additional condition. For every auxiliary
+surjection fixing <span class="math inline">P</span>, with identity
+injection and word coordinates, its action carries <span
+class="math inline">E_0</span> into <span
+class="math inline">E_0</span>. Under this condition the same
+actual-extension argument gives <span
+class="math inline">W(E_0)_1=E_0</span> and proves <span
+class="math inline">W(E_0)</span> weakly rigid. Its extension at every
+representative is contained in that of <span
+class="math inline">F</span>.</p>
+<p>In fact <span class="math inline">W(E_0)</span> is fully rigid. For
+successive representatives <span class="math inline">b,c</span>, their
+composite still has an auxiliary surjection with all fibres of size
+<span class="math inline">\lambda</span>. In the representative <span
+class="math inline">d</span> of the composite injection kind use exactly
+this composite auxiliary coordinate and make <span
+class="math inline">d</span> agree with <span
+class="math inline">cb</span> on <span class="math inline">N</span>. On
+the target individual coordinates take the virtual injection <span
+class="math inline">t</span> with <span class="math inline">td=cb</span>
+from the injective integer-stage argument, and let <span
+class="math inline">t</span> be the identity on the auxiliary
+coordinate. On tuples it acts by interpolating the injection part with a
+target symmetry on the tuple’s pin. Full rigidity gives <span
+class="math display">t(d[E])=(cb)[E]=F_{cb}=d[E].</span> Here the two
+representative direct-image formulas apply successively at <span
+class="math inline">b</span> and then at <span
+class="math inline">c</span>. The extension <span
+class="math inline">S=d[E_0]</span> is invariant under the individual
+target symmetries fixing <span class="math inline">dN</span> and acting
+trivially on auxiliary labels, by conjugating on the permitted ranges.
+The map <span class="math inline">t</span> preserves and reflects
+membership in <span class="math inline">S</span> by interpolation on
+<span class="math inline">dN</span> and a tuple pin. Thus <span
+class="math inline">tS=S</span>. It follows that the extension at <span
+class="math inline">c</span> of <span class="math inline">bW(E_0)</span>
+is <span class="math inline">c[b[E_0]]</span>. At <span
+class="math inline">m</span>, the target of <span
+class="math inline">b</span>, its actual extension <span
+class="math inline">b[E_0]</span> is preserved into itself by auxiliary
+surjections fixing a target pin: for such an endomorphism <span
+class="math inline">k</span> fixing <span class="math inline">bP</span>,
+the composite <span class="math inline">kb</span> remains an auxiliary
+representative agreeing with <span class="math inline">b</span> on the
+full pin, so <span
+class="math inline">k(b[E_0])=(kb)[E_0]=b[E_0]</span>. Consequently the
+representative and tester characterization makes <span
+class="math inline">bW(E_0)</span> weakly rigid there. Every arrow
+agrees with some representative on the pin of the whole profile, hence
+the result holds after every arrow.</p>
+<p>To construct the required <span class="math inline">E_0</span>, take
+at a representative <span class="math inline">b</span> any rigid
+subrelation <span class="math inline">Y</span> of <span
+class="math inline">bF</span> with actual extension <span
+class="math inline">T\subseteq b[E]</span>. Let <span
+class="math inline">s</span> denote the auxiliary coordinate of <span
+class="math inline">b</span> and <span class="math inline">Q</span> an
+auxiliary pin for <span class="math inline">Y</span>. Choose a section
+<span class="math inline">j:U\to U</span> of <span
+class="math inline">s</span> such that <span
+class="math inline">j(s[P])\subseteq P</span>. Take the source auxiliary
+pin <span class="math inline">L=P\cup j[Q]</span>. Enlarge the source
+individual pin <span class="math inline">N</span> by the inverse image
+of an individual pin of <span class="math inline">Y</span> under the
+injection coordinates of <span class="math inline">b</span>.</p>
+<p>For each <span class="math inline">y\in T</span> choose <span
+class="math inline">x\in E</span> with <span
+class="math inline">bx=y</span>. Make an auxiliary surjection <span
+class="math inline">u</span> fixing <span class="math inline">P</span>
+and sending each <span class="math inline">a</span> of a pin of <span
+class="math inline">x</span> outside <span class="math inline">P</span>
+to <span class="math inline">j(s(a))</span>. Its partial prescription
+leaves <span class="math inline">\lambda</span> unused inputs to assure
+surjectivity. Use the identity on the other coordinates. Since <span
+class="math inline">F</span> is persistent and <span
+class="math inline">u</span> fixes its pin, <span
+class="math inline">x&#39;=ux</span> belongs to <span
+class="math inline">E</span>. Also <span
+class="math inline">bx&#39;=bx=y</span>, and the auxiliary pin of <span
+class="math inline">x&#39;</span> lies in <span
+class="math inline">P\cup j[U]</span>.</p>
+<p>Let <span class="math inline">E_0</span> contain all images of these
+<span class="math inline">x&#39;</span> under source endomorphisms whose
+individual coordinates are symmetries fixing <span
+class="math inline">N</span>, whose auxiliary coordinates are arbitrary
+surjections fixing <span class="math inline">L</span>, and whose word is
+empty. These transformations form a monoid and preserve <span
+class="math inline">E</span> by persistence of <span
+class="math inline">F</span> and pinning. Thus <span
+class="math inline">E_0\subseteq E</span> is symmetry-supported by <span
+class="math inline">(N,L)</span> and is preserved by auxiliary
+surjections fixing <span class="math inline">L</span>, exactly the extra
+condition above.</p>
+<p>For any of these endomorphisms <span class="math inline">v</span>,
+<span class="math inline">bvx&#39;</span> still belongs to <span
+class="math inline">T</span>. Conjugate its individual symmetry along
+<span class="math inline">b</span> and fix omitted markers to give a
+target symmetry fixing the individual pin of <span
+class="math inline">Y</span>. On the auxiliary pin of <span
+class="math inline">x&#39;</span> factor <span
+class="math inline">sv</span> as <span class="math inline">ks</span>,
+with <span class="math inline">k</span> a target surjection fixing <span
+class="math inline">Q</span>. Indeed distinct points of its normalized
+pin with the same <span class="math inline">s</span>-image must both lie
+in <span class="math inline">P</span>, where <span
+class="math inline">v</span> is the identity. At an <span
+class="math inline">s</span>-value in <span class="math inline">Q</span>
+its normalized preimages lie in <span class="math inline">P</span> or
+equal <span class="math inline">j(q)\in L</span>, where <span
+class="math inline">v</span> again is the identity. This makes the
+prescription for <span class="math inline">k</span> well defined, and
+its domain of size at most <span class="math inline">\kappa</span>
+leaves room for surjectivity. Combining the target maps gives an
+endomorphism fixing a pin of <span class="math inline">Y</span> and
+sending <span class="math inline">y</span> to <span
+class="math inline">bvx&#39;</span>. Persistence of <span
+class="math inline">Y</span> therefore puts <span
+class="math inline">bvx&#39;</span> in its actual extension. This proves
+<span class="math inline">b[E_0]=T</span>. The rigid subrelation <span
+class="math inline">W(E_0)</span> now transports to <span
+class="math inline">Y</span> by uniqueness at its actual extension.</p>
+<p>Thus, for any fully rigid bound <span class="math inline">F</span>,
+each representative extension of its canonical power consists exactly of
+direct images of the current rigid subrelations. That power is
+persistent. The representative and tester characterization gives weak
+rigidity, and applies again to every transported rigid bound at every
+stage. This proves necessary Rigid Power.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Boolean Completeness does not imply Rigid Comprehension.</strong> Dorr, Cian. Boolean Completeness does not imply Rigid Comprehension. Unpublished draft in progress, 30 July 2026, 27 pages. All page, proposition and lemma locators for this source refer to that draft. Parts of the draft were drafted with AI assistance; its mathematical claims are attributed to the author. — Theorem 36 and the use of source pins and target symmetry.</li>
+<li><strong>Background: Boolean Completeness does not imply Rigid
+Comprehension.</strong> Dorr, Cian. Boolean Completeness does not imply
+Rigid Comprehension. Unpublished draft in progress, 30 July 2026, 27
+pages. All page, proposition and lemma locators for this source refer to
+that draft. Parts of the draft were drafted with AI assistance; its
+mathematical claims are attributed to the author. — Theorem 36 and the
+use of source pins and target symmetry.</li>
 </ul>
 </body></html>

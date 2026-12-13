@@ -17,6 +17,7 @@
 - **¬ Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
 - **¬ BF.** The Barcan Formula at every type. The predicate formulation closes the formula schema using lambda abstraction.
 - **¬ Boolean Completeness (type t).** Every property of propositions has a greatest lower bound.
+- **¬ Countable Boolean Completeness (type t).** Every countable property of propositions has a least upper bound, where a property is countable relative to a type $\sigma$ when it injects into the finite cardinalities of properties of type $\sigma$; one instance for each $\sigma$.
 - **¬ Weakly Rigid Power.** If a relation is weakly rigid, so is the property of being a weakly rigid relation that entails it.
 - **¬ Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
 - **¬ Witnessed Possibility.** For pure-formulas P with free variables among a finite tuple x, and distinct matching nonlogical constants c, a witness to P entails that P at those constants is possible.
@@ -32,7 +33,7 @@ Start with [[iterated-ultrafilter-fronts]]. Take its pure reduct with the same a
 
 ## Arguments
 
-### Holds Modal Well-Ordering, □Axiom of Infinity (type e), □Axiom of Infinity (type t), □BF (relational types), □Strong Atomicity, □Tame Rigidity, □Truths are ND-necessary, No Pure Contingency. Fails Arithmetic Necessitism, BF, Boolean Completeness (type t), Weakly Rigid Power.
+### Holds Modal Well-Ordering, □Axiom of Infinity (type e), □Axiom of Infinity (type t), □BF (relational types), □Strong Atomicity, □Tame Rigidity, □Truths are ND-necessary, No Pure Contingency. Fails Arithmetic Necessitism, BF, Boolean Completeness (type t), Countable Boolean Completeness (type t), Weakly Rigid Power.
 
 The one-step branching front introduces an ultrapower Frege number omitted by the root tester. The same obstruction prevents a rigid real-number structure. The iterated Łoś calculation makes the stages agree on every closed pure sentence. The pure verdicts below are those of the source or consequences of its recorded verdicts over C. They transfer by the pure term induction in the group definition.
 

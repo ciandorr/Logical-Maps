@@ -326,34 +326,363 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Necessary rigid powers with disagreement about arithmetic</h1></header><p>Both Rigid Power and Weakly Rigid Power hold necessarily in a model with revised Mathematical Possibilism and necessarily infinitely many individuals. Its extensionalist sinks disagree about arithmetic and the continuum hypothesis. In particular neither necessary power principle implies Necessity of Arithmetic.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Necessary rigid powers with disagreement about arithmetic</h1></header><p>Both Rigid Power and Weakly Rigid Power hold necessarily in a model
+with revised Mathematical Possibilism and necessarily infinitely many
+individuals. Its extensionalist sinks disagree about arithmetic and the
+continuum hypothesis. In particular neither necessary power principle
+implies Necessity of Arithmetic.</p>
 <h2 id="four-extra-coordinates">Four extra coordinates</h2>
-<p>Start with the <a href="universal-boolean-retraction.html">universal Boolean retraction</a>. Its two base individual sets are <span class="math inline">E^r_e=\mathbb N</span> and <span class="math inline">E^s_e=\mathbb N\sqcup\{\star\}</span>. The entrance includes <span class="math inline">\mathbb N</span> and the return <span class="math inline">j</span> sends <span class="math inline">\star</span> to zero. The entrance indices form <span class="math inline">P=A\sqcup B</span>, with <span class="math inline">B</span> countably infinite. The ideal <span class="math inline">J</span> on <span class="math inline">P</span> restricts to an ideal <span class="math inline">K</span> on <span class="math inline">A</span> and to the finite-set ideal on <span class="math inline">B</span>. The quotient <span class="math inline">\mathcal P(A)/K</span> is the product <span class="math inline">L</span> of representatives of all nontrivial complete Boolean algebras of cardinality below a strong limit <span class="math inline">\mu</span>. Choose <span class="math inline">\mu</span> after the bound in the last section. The construction of <span class="math inline">K</span> and the componentwise Boolean operations are those of the universal Boolean retraction.</p>
-<p>Fix four Henkin models <span class="math inline">C_d</span>, with carriers <span class="math inline">C^d_\sigma</span>. The first is the full hierarchy over <span class="math inline">\mathbb N</span>. For the others use the internal full hierarchies on the naturals of countable models of Zermelo set theory with Choice, denoted ZC. Choose one model of <span class="math inline">\mathrm{ZC}+\neg\operatorname{Con}(\mathrm{ZC})</span>, one of <span class="math inline">\mathrm{ZC}+\mathrm{CH}</span>, and one of <span class="math inline">\mathrm{ZC}+\neg\mathrm{CH}</span>. In ZFC, <span class="math inline">V_{\omega+\omega}</span> models ZC. Incompleteness and completeness give the first countable model. The constructible universe and a Cohen extension violating CH give consistency of ZC with the indicated two signs by their corresponding rank segments, hence countable models by completeness. The internal full hierarchy at each standard finite type gives a Henkin model, functionally full only in the internal sense, with the required internal arithmetic, real structures and internal well-orders. <a href="stone-terminals-infinite-individuals.html">Detailed component construction</a></p>
-<p>Write <span class="math inline">A_d</span> for the product of the appropriate argument carriers at <span class="math inline">d=r,s</span> in a relational type <span class="math inline">\tau=\bar\sigma t</span>. Define, recursively in the types, <span class="math display">E^r_\tau=\mathcal P(A_r)\times
+<p>Start with the <a href="universal-boolean-retraction.html">universal
+Boolean retraction</a>. Its two base individual sets are <span
+class="math inline">E^r_e=\mathbb N</span> and <span
+class="math inline">E^s_e=\mathbb N\sqcup\{\star\}</span>. The entrance
+includes <span class="math inline">\mathbb N</span> and the return <span
+class="math inline">j</span> sends <span
+class="math inline">\star</span> to zero. The entrance indices form
+<span class="math inline">P=A\sqcup B</span>, with <span
+class="math inline">B</span> countably infinite. The ideal <span
+class="math inline">J</span> on <span class="math inline">P</span>
+restricts to an ideal <span class="math inline">K</span> on <span
+class="math inline">A</span> and to the finite-set ideal on <span
+class="math inline">B</span>. The quotient <span
+class="math inline">\mathcal P(A)/K</span> is the product <span
+class="math inline">L</span> of representatives of all nontrivial
+complete Boolean algebras of cardinality below a strong limit <span
+class="math inline">\mu</span>. Choose <span
+class="math inline">\mu</span> after the bound in the last section. The
+construction of <span class="math inline">K</span> and the componentwise
+Boolean operations are those of the universal Boolean retraction.</p>
+<p>Fix four Henkin models <span class="math inline">C_d</span>, with
+carriers <span class="math inline">C^d_\sigma</span>. The first is the
+full hierarchy over <span class="math inline">\mathbb N</span>. For the
+others use the internal full hierarchies on the naturals of countable
+models of Zermelo set theory with Choice, denoted ZC. Choose one model
+of <span
+class="math inline">\mathrm{ZC}+\neg\operatorname{Con}(\mathrm{ZC})</span>,
+one of <span class="math inline">\mathrm{ZC}+\mathrm{CH}</span>, and one
+of <span class="math inline">\mathrm{ZC}+\neg\mathrm{CH}</span>. In ZFC,
+<span class="math inline">V_{\omega+\omega}</span> models ZC.
+Incompleteness and completeness give the first countable model. The
+constructible universe and a Cohen extension violating CH give
+consistency of ZC with the indicated two signs by their corresponding
+rank segments, hence countable models by completeness. The internal full
+hierarchy at each standard finite type gives a Henkin model,
+functionally full only in the internal sense, with the required internal
+arithmetic, real structures and internal well-orders. <a
+href="stone-terminals-infinite-individuals.html">Detailed component
+construction</a></p>
+<p>Write <span class="math inline">A_d</span> for the product of the
+appropriate argument carriers at <span class="math inline">d=r,s</span>
+in a relational type <span class="math inline">\tau=\bar\sigma t</span>.
+Define, recursively in the types, <span
+class="math display">E^r_\tau=\mathcal P(A_r)\times
   \bigl(\mathcal P(A_s)^P/{=}_J\bigr)\times\prod_{d=1}^4 C^d_\tau,
- \qquad E^s_\tau=\mathcal P(A_s)\times E^r_\tau.</span> The quotient identifies sequences whose <strong>entire</strong> extensions agree outside a set in <span class="math inline">J</span>. Return by <span class="math inline">j(S,x)=x</span>. Choose representative extensions at the entrances <span class="math inline">U_i^x</span> for each <span class="math inline">x\in E^r_\tau</span> and put <span class="math inline">h_i x=(U_i^x,x)</span>, so <span class="math inline">jh_i=1</span> literally. Write <span class="math inline">p_d</span> for the projection from <span class="math inline">E^r_\tau</span> onto <span class="math inline">C^d_\tau</span>. At individual type <span class="math inline">p_d</span> sends the root individuals to any one fixed individual in <span class="math inline">C_d</span>.</p>
-<p>Use the finite-history construction of the <a href="reduced-power-retraction.html">reduced-power retraction</a>. At an <span class="math inline">r</span>-stage based on an index ultrafilter <span class="math inline">D</span> on <span class="math inline">I</span>, each old entrance chooses a <span class="math inline">J</span>-disjoint ultrafilter on <span class="math inline">P</span> separately at each outer index. It passes to the corresponding Fubini product and applies the <span class="math inline">h_i</span> pointwise. At <span class="math inline">s</span> the sole nonidentity immediate step retains <span class="math inline">D</span> and returns by <span class="math inline">j</span>. In addition, at <strong>every</strong> <span class="math inline">r</span>-stage there are four exit arrows, retaining <span class="math inline">D</span> and applying <span class="math inline">p_d</span> pointwise, into the Henkin models <span class="math inline">C_d^I/D</span>. Such a sink has no further proper arrow, so it is extensionalist. Compose all arrows along their finite histories. At a later exit after any number of returns, the original sink coordinates have been carried diagonally through the intervening products.</p>
-<p>For the action-model check, distinct relational entities at <span class="math inline">r</span> differ in the actual extension, on a <span class="math inline">J</span>-positive set of extensions at the entrances, or in one of the four sink coordinates. A <span class="math inline">J</span>-positive set belongs to some <span class="math inline">J</span>-disjoint ultrafilter. A differing sink coordinate is distinguished at its projection by a tuple there, using extensionality of that sink. At an ultrapower stage one of these finitely many kinds of disagreement occurs on a <span class="math inline">D</span>-large set; choose the required local ultrafilters or tuples on that set. Distinct <span class="math inline">s</span>-entities differ currently or after their return.</p>
-<p>In computing each <span class="math inline">r</span>-term on parameters, keep the original actual extension and the extension at the entrance evaluated on <span class="math inline">h_i</span> of the parameters. For its <span class="math inline">d</span>-coordinate evaluate the same term on <span class="math inline">p_d</span> of the parameters in the whole model <span class="math inline">C_d</span>. Abstraction there ranges over all sink arguments. The <span class="math inline">s</span>-term has its own actual extension and the corresponding <span class="math inline">r</span>-term on the returned parameters. The <span class="math inline">J</span>-large equality of entire extensions at the entrances in the original term calculation is unaffected, and <span class="math inline">jh_i=1</span> recovers the extra coordinates along with the original ones. Thus all terms commute with every entrance, return and exit. Current truth and term evaluation at the iterated stages satisfy Łoś by the same induction, using usual many-sorted Łoś at the four sink kinds. This verifies the C action-model clauses, including the comparison of abstractions of H-provably equivalent formulas at all continuations.</p>
-<h2 id="why-all-the-powers-remain-rigid">Why all the powers remain rigid</h2>
-<p>At base <span class="math inline">r</span>, every weakly rigid relation has finitely many current tuples. Suppose distinct current members are <span class="math inline">x_n</span> for <span class="math inline">n\in\omega</span>. For each <span class="math inline">n</span> weak persistence puts <span class="math inline">h_i x_n</span> in the <span class="math inline">i</span>th extension at the entrance for cofinitely many <span class="math inline">i\in B</span>, since all free ultrafilters on <span class="math inline">B</span> are allowed. Choose <span class="math inline">k(i)\le i</span> tending to infinity in the cofinite filter such that <span class="math inline">h_i x_{k(i)}</span> belongs to that extension on a cofinite set of <span class="math inline">B</span>. For example use the largest <span class="math inline">k\le i</span> for which the first <span class="math inline">k+1</span> tests hold, where defined. Omit that one tuple at those indices in an otherwise full tester. Put top on <span class="math inline">A</span> and <strong>every sink coordinate</strong>. Each fixed current tuple passes at all but finitely many indices by injectivity of <span class="math inline">h_i</span>. The return restores the original tuple, and future entrances with iterated indices satisfy the same almost-everywhere observation. Every arithmetic exit also accepts it. Thus all current tuples necessarily pass, yet the variable tuple fails at the first free-ultrafilter entrance on <span class="math inline">B</span>. This contradicts weak inextensibility.</p>
-<p>A weakly rigid finite bound is the finite union of the haecceities of its actual members. Persistence gives one containment, and testing inextensibility against that union gives the other, including on all four exits. The union is rigid. Both power predicates below it are rigid by the <a href="../index.html#background/rigidity">finite-bound theorem</a>.</p>
-<p>At base <span class="math inline">s</span>, let <span class="math inline">G=(S,H)</span> be weakly rigid. The actual extension of <span class="math inline">H</span> is <span class="math inline">j[S]</span>. Persistence gives inclusion of these projected members. For the reverse, use a tester full at <span class="math inline">s</span> whose return has actual extension <span class="math inline">j[S]</span>, full extensions at the entrances and full sink coordinates. To see that <span class="math inline">H</span> is weakly inextensible, lift any <span class="math inline">r</span>-tester <span class="math inline">T</span> necessarily accepting <span class="math inline">j[S]</span> to <span class="math inline">(\top,T)</span> at <span class="math inline">s</span>. Persistence of <span class="math inline">H</span> follows from persistence of the chosen preimage of each member in <span class="math inline">S</span>. Therefore <span class="math inline">H</span> is the finite haecceity union of <span class="math inline">j[S]</span>. Conversely any <span class="math inline">(S,H)</span> with rigid <span class="math inline">H</span> and that actual extension is rigid, since every proper continuation from <span class="math inline">s</span> factors through <span class="math inline">j</span>. This proves Tame Rigidity locally at both base kinds and at the extensionalist sinks, hence at each iterated stage by Łoś.</p>
-<p>For a proper continuation <span class="math inline">fj</span> from <span class="math inline">s</span>, any weakly rigid subrelation of <span class="math inline">fH</span> is a union of haecceities of a subset of the finitely many transported tuples. Choose a subset <span class="math inline">T\subseteq j[S]</span> having exactly those images, allowing different tuples to coincide after transport. It lifts to the rigid subrelation <span class="math display">\bigl(S\cap j^{-1}[T],\;\bigvee_{t\in T}H_t\bigr)</span> of <span class="math inline">G</span>, where <span class="math inline">H_t</span> denotes the tuple-haecceity. At the identity the subrelation lifts to itself. Thus every future eligible subrelation, including every such relation at an arithmetic sink, necessarily satisfies any tester that necessarily accepts every current eligible subrelation. This gives weak inextensibility of both power predicates. They are persistent because rigidity and entailment persist and weak rigidity coincides with full rigidity throughout. Tame Rigidity gives full rigidity. Both powers hold at base <span class="math inline">r,s</span> and in the Henkin models at the sinks, and all their fixed type instances pass by Łoś to every iterated stage.</p>
-<h2 id="arithmetic-ch-and-small-boolean-algebras">Arithmetic, CH and small Boolean algebras</h2>
-<p>At both retraction base kinds the current subsets of each carrier are unrestricted, so the standard finite Frege numerals form an available inductive actual extension. Their individual domains are infinite, giving the quantified individual Axiom of Infinity. Each sink has its own internal infinite individual set. By Łoś the assertion holds throughout the model. At the direct exits into the standard and arithmetically nonstandard sinks the Peano guard holds at type <span class="math inline">e</span> and the arithmetical sentence <span class="math inline">\operatorname{Con}(\mathrm{ZC})</span> has opposite truth values. Thus Necessity of Arithmetic fails. The same arithmetic is interpreted in their real number structures at <span class="math inline">et</span>, giving failure of Necessity of Analysis. At that same type the other two sinks disagree on structural CH. The root has continuum many propositions and full actual extensions, hence a current real number structure at type <span class="math inline">t</span>. Since the sink proposition domains have two elements, none can host such a structure, refuting Analytic Necessitism.</p>
-<p>For revised Mathematical Possibilism use the two-table argument of the <a href="universal-boolean-retraction.html">universal Boolean retraction</a>. At ordinal type <span class="math inline">\rho=(eet)(et)t</span> let <span class="math inline">Z</span> consist of the entities defined, on the current <span class="math inline">r</span>-extensions of the order and field, by one Boolean table and, on all extensions at the entrances outside a <span class="math inline">J</span>-small set, by a single Boolean table on the current <span class="math inline">s</span>-extensions. Leave all four sink values unrestricted. Zero and successor preserve this condition by the extensional current computation of well-orderhood and initial segments. A rigid limit family of such ordinals has finite actual extension and equals its members’ haecceity union. Outside a single <span class="math inline">J</span>-small set its transported members therefore use their common <span class="math inline">s</span>-tables, and the extensional limit calculation again gives a single <span class="math inline">s</span>-table. The actual extension is extensional as well. The full current <span class="math inline">Z</span>-test bounds all current inexact ordinal codes. Its external cardinality is at most <span class="math display">2^{2^{\aleph_0}}\prod_{d=1}^4|C^d_\rho|.</span> This bound is fixed before choosing <span class="math inline">\mu</span>. Choose <span class="math inline">\mu</span> strong limit strictly above it. A current carrier of size at least <span class="math inline">\mu</span> has a <span class="math inline">\mu</span>-sized power-closed subset above the ordinal bound: for <span class="math inline">\lambda&lt;\mu</span> a <span class="math inline">\lambda</span>-element subset has <span class="math inline">2^\lambda&lt;\mu</span> subextensions, which can be coded by other members with their ground membership graph. The required actual extensions are unrestricted. Each revised-small CBA therefore has size below <span class="math inline">\mu</span>. It occurs in its own factor of <span class="math inline">L</span>, with bottom on every other coordinate including the four sinks. Use bottom itself for the trivial algebra. The isomorphism graph is an admitted actual extension.</p>
-<p>The orders on the two retraction carriers can be chosen as actual well-orders in their actual extensions, with one common <span class="math inline">s</span>-order on the extensions at the entrances and the four respective internal or full well-orders on their exit coordinates. These give Modal Well-Ordering by Łoś. Each retraction mode has a true current-only strong atom, and each sink a true atom, its top proposition. The atomless <span class="math inline">\mathcal P(B)/\mathrm{Fin}</span> factor keeps its disjoint countable family without a join; the family admits a current injection into the Frege numerals. It also witnesses the failure of propositional Atomicity. At <span class="math inline">r</span> the universal actual individual extension cannot have a rigid coextension because that extension is infinite. Finally the root has a continuum of propositions and only countably many closed pure terms. Choosing the sole proposition name outside their denotations gives Independence.</p>
+\qquad E^s_\tau=\mathcal P(A_s)\times E^r_\tau.</span> The quotient
+identifies sequences whose <strong>entire</strong> extensions agree
+outside a set in <span class="math inline">J</span>. Return by <span
+class="math inline">j(S,x)=x</span>. Choose representative extensions at
+the entrances <span class="math inline">U_i^x</span> for each <span
+class="math inline">x\in E^r_\tau</span> and put <span
+class="math inline">h_i x=(U_i^x,x)</span>, so <span
+class="math inline">jh_i=1</span> literally. Write <span
+class="math inline">p_d</span> for the projection from <span
+class="math inline">E^r_\tau</span> onto <span
+class="math inline">C^d_\tau</span>. At individual type <span
+class="math inline">p_d</span> sends the root individuals to any one
+fixed individual in <span class="math inline">C_d</span>.</p>
+<p>Use the finite-history construction of the <a
+href="reduced-power-retraction.html">reduced-power retraction</a>. At an
+<span class="math inline">r</span>-stage based on an index ultrafilter
+<span class="math inline">D</span> on <span
+class="math inline">I</span>, each old entrance chooses a <span
+class="math inline">J</span>-disjoint ultrafilter on <span
+class="math inline">P</span> separately at each outer index. It passes
+to the corresponding Fubini product and applies the <span
+class="math inline">h_i</span> pointwise. At <span
+class="math inline">s</span> the sole nonidentity immediate step retains
+<span class="math inline">D</span> and returns by <span
+class="math inline">j</span>. In addition, at <strong>every</strong>
+<span class="math inline">r</span>-stage there are four exit arrows,
+retaining <span class="math inline">D</span> and applying <span
+class="math inline">p_d</span> pointwise, into the Henkin models <span
+class="math inline">C_d^I/D</span>. Such a sink has no further proper
+arrow, so it is extensionalist. Compose all arrows along their finite
+histories. At a later exit after any number of returns, the original
+sink coordinates have been carried diagonally through the intervening
+products.</p>
+<p>For the action-model check, distinct relational entities at <span
+class="math inline">r</span> differ in the actual extension, on a <span
+class="math inline">J</span>-positive set of extensions at the
+entrances, or in one of the four sink coordinates. A <span
+class="math inline">J</span>-positive set belongs to some <span
+class="math inline">J</span>-disjoint ultrafilter. A differing sink
+coordinate is distinguished at its projection by a tuple there, using
+extensionality of that sink. At an ultrapower stage one of these
+finitely many kinds of disagreement occurs on a <span
+class="math inline">D</span>-large set; choose the required local
+ultrafilters or tuples on that set. Distinct <span
+class="math inline">s</span>-entities differ currently or after their
+return.</p>
+<p>In computing each <span class="math inline">r</span>-term on
+parameters, keep the original actual extension and the extension at the
+entrance evaluated on <span class="math inline">h_i</span> of the
+parameters. For its <span class="math inline">d</span>-coordinate
+evaluate the same term on <span class="math inline">p_d</span> of the
+parameters in the whole model <span class="math inline">C_d</span>.
+Abstraction there ranges over all sink arguments. The <span
+class="math inline">s</span>-term has its own actual extension and the
+corresponding <span class="math inline">r</span>-term on the returned
+parameters. The <span class="math inline">J</span>-large equality of
+entire extensions at the entrances in the original term calculation is
+unaffected, and <span class="math inline">jh_i=1</span> recovers the
+extra coordinates along with the original ones. Thus all terms commute
+with every entrance, return and exit. Current truth and term evaluation
+at the iterated stages satisfy Łoś by the same induction, using usual
+many-sorted Łoś at the four sink kinds. This verifies the C action-model
+clauses, including the comparison of abstractions of H-provably
+equivalent formulas at all continuations.</p>
+<h2 id="why-all-the-powers-remain-rigid">Why all the powers remain
+rigid</h2>
+<p>At base <span class="math inline">r</span>, every weakly rigid
+relation has finitely many current tuples. Suppose distinct current
+members are <span class="math inline">x_n</span> for <span
+class="math inline">n\in\omega</span>. For each <span
+class="math inline">n</span> weak persistence puts <span
+class="math inline">h_i x_n</span> in the <span
+class="math inline">i</span>th extension at the entrance for cofinitely
+many <span class="math inline">i\in B</span>, since all free
+ultrafilters on <span class="math inline">B</span> are allowed. Choose
+<span class="math inline">k(i)\le i</span> tending to infinity in the
+cofinite filter such that <span class="math inline">h_i x_{k(i)}</span>
+belongs to that extension on a cofinite set of <span
+class="math inline">B</span>. For example use the largest <span
+class="math inline">k\le i</span> for which the first <span
+class="math inline">k+1</span> tests hold, where defined. Omit that one
+tuple at those indices in an otherwise full tester. Put top on <span
+class="math inline">A</span> and <strong>every sink coordinate</strong>.
+Each fixed current tuple passes at all but finitely many indices by
+injectivity of <span class="math inline">h_i</span>. The return restores
+the original tuple, and future entrances with iterated indices satisfy
+the same almost-everywhere observation. Every arithmetic exit also
+accepts it. Thus all current tuples necessarily pass, yet the variable
+tuple fails at the first free-ultrafilter entrance on <span
+class="math inline">B</span>. This contradicts weak inextensibility.</p>
+<p>A weakly rigid finite bound is the finite union of the haecceities of
+its actual members. Persistence gives one containment, and testing
+inextensibility against that union gives the other, including on all
+four exits. The union is rigid. Both power predicates below it are rigid
+by the <a href="../index.html#background/rigidity">finite-bound
+theorem</a>.</p>
+<p>At base <span class="math inline">s</span>, let <span
+class="math inline">G=(S,H)</span> be weakly rigid. The actual extension
+of <span class="math inline">H</span> is <span
+class="math inline">j[S]</span>. Persistence gives inclusion of these
+projected members. For the reverse, use a tester full at <span
+class="math inline">s</span> whose return has actual extension <span
+class="math inline">j[S]</span>, full extensions at the entrances and
+full sink coordinates. To see that <span class="math inline">H</span> is
+weakly inextensible, lift any <span class="math inline">r</span>-tester
+<span class="math inline">T</span> necessarily accepting <span
+class="math inline">j[S]</span> to <span
+class="math inline">(\top,T)</span> at <span
+class="math inline">s</span>. Persistence of <span
+class="math inline">H</span> follows from persistence of the chosen
+preimage of each member in <span class="math inline">S</span>. Therefore
+<span class="math inline">H</span> is the finite haecceity union of
+<span class="math inline">j[S]</span>. Conversely any <span
+class="math inline">(S,H)</span> with rigid <span
+class="math inline">H</span> and that actual extension is rigid, since
+every proper continuation from <span class="math inline">s</span>
+factors through <span class="math inline">j</span>. This proves Tame
+Rigidity locally at both base kinds and at the extensionalist sinks,
+hence at each iterated stage by Łoś.</p>
+<p>For a proper continuation <span class="math inline">fj</span> from
+<span class="math inline">s</span>, any weakly rigid subrelation of
+<span class="math inline">fH</span> is a union of haecceities of a
+subset of the finitely many transported tuples. Choose a subset <span
+class="math inline">T\subseteq j[S]</span> having exactly those images,
+allowing different tuples to coincide after transport. It lifts to the
+rigid subrelation <span class="math display">\bigl(S\cap
+j^{-1}[T],\;\bigvee_{t\in T}H_t\bigr)</span> of <span
+class="math inline">G</span>, where <span class="math inline">H_t</span>
+denotes the tuple-haecceity. At the identity the subrelation lifts to
+itself. Thus every future eligible subrelation, including every such
+relation at an arithmetic sink, necessarily satisfies any tester that
+necessarily accepts every current eligible subrelation. This gives weak
+inextensibility of both power predicates. They are persistent because
+rigidity and entailment persist and weak rigidity coincides with full
+rigidity throughout. Tame Rigidity gives full rigidity. Both powers hold
+at base <span class="math inline">r,s</span> and in the Henkin models at
+the sinks, and all their fixed type instances pass by Łoś to every
+iterated stage.</p>
+<h2 id="arithmetic-ch-and-small-boolean-algebras">Arithmetic, CH and
+small Boolean algebras</h2>
+<p>At both retraction base kinds the current subsets of each carrier are
+unrestricted, so the standard finite Frege numerals form an available
+inductive actual extension. Their individual domains are infinite,
+giving the quantified individual Axiom of Infinity. Each sink has its
+own internal infinite individual set. By Łoś the assertion holds
+throughout the model. At the direct exits into the standard and
+arithmetically nonstandard sinks the Peano guard holds at type <span
+class="math inline">e</span> and the arithmetical sentence <span
+class="math inline">\operatorname{Con}(\mathrm{ZC})</span> has opposite
+truth values. Thus Necessity of Arithmetic fails. The same arithmetic is
+interpreted in their real number structures at <span
+class="math inline">et</span>, giving failure of Necessity of Analysis.
+At that same type the other two sinks disagree on structural CH. The
+root has continuum many propositions and full actual extensions, hence a
+current real number structure at type <span
+class="math inline">t</span>. Since the sink proposition domains have
+two elements, none can host such a structure, refuting Analytic
+Necessitism.</p>
+<p>For revised Mathematical Possibilism use the two-table argument of
+the <a href="universal-boolean-retraction.html">universal Boolean
+retraction</a>. At ordinal type <span
+class="math inline">\rho=(eet)(et)t</span> let <span
+class="math inline">Z</span> consist of the entities defined, on the
+current <span class="math inline">r</span>-extensions of the order and
+field, by one Boolean table and, on all extensions at the entrances
+outside a <span class="math inline">J</span>-small set, by a single
+Boolean table on the current <span
+class="math inline">s</span>-extensions. Leave all four sink values
+unrestricted. Zero and successor preserve this condition by the
+extensional current computation of well-orderhood and initial segments.
+A rigid limit family of such ordinals has finite actual extension and
+equals its members’ haecceity union. Outside a single <span
+class="math inline">J</span>-small set its transported members therefore
+use their common <span class="math inline">s</span>-tables, and the
+extensional limit calculation again gives a single <span
+class="math inline">s</span>-table. The actual extension is extensional
+as well. The full current <span class="math inline">Z</span>-test bounds
+all current inexact ordinal codes. Its external cardinality is at most
+<span
+class="math display">2^{2^{\aleph_0}}\prod_{d=1}^4|C^d_\rho|.</span>
+This bound is fixed before choosing <span
+class="math inline">\mu</span>. Choose <span
+class="math inline">\mu</span> strong limit strictly above it. A current
+carrier of size at least <span class="math inline">\mu</span> has a
+<span class="math inline">\mu</span>-sized power-closed subset above the
+ordinal bound: for <span class="math inline">\lambda&lt;\mu</span> a
+<span class="math inline">\lambda</span>-element subset has <span
+class="math inline">2^\lambda&lt;\mu</span> subextensions, which can be
+coded by other members with their ground membership graph. The required
+actual extensions are unrestricted. Each revised-small CBA therefore has
+size below <span class="math inline">\mu</span>. It occurs in its own
+factor of <span class="math inline">L</span>, with bottom on every other
+coordinate including the four sinks. Use bottom itself for the trivial
+algebra. The isomorphism graph is an admitted actual extension.</p>
+<p>The orders on the two retraction carriers can be chosen as actual
+well-orders in their actual extensions, with one common <span
+class="math inline">s</span>-order on the extensions at the entrances
+and the four respective internal or full well-orders on their exit
+coordinates. These give Modal Well-Ordering by Łoś. Each retraction mode
+has a true current-only strong atom, and each sink a true atom, its top
+proposition. The atomless <span class="math inline">\mathcal
+P(B)/\mathrm{Fin}</span> factor keeps its disjoint countable family
+without a join; the family admits a current injection into the Frege
+numerals. It also witnesses the failure of propositional Atomicity. At
+<span class="math inline">r</span> the universal actual individual
+extension cannot have a rigid coextension because that extension is
+infinite. Finally the root has a continuum of propositions and only
+countably many closed pure terms. Choosing the sole proposition name
+outside their denotations gives Independence.</p>
 <h2 id="further-local-separations">Further local separations</h2>
-<p>At each <span class="math inline">r</span>-stage the true current-only proposition <span class="math inline">a</span> holds along the even returns, where the original parameters are diagonal and preserve every current truth. At an odd <span class="math inline">s</span>-stage take its current-only truth <span class="math inline">v</span>. It becomes bottom at the return, so no <span class="math inline">a</span>-point reachable from this stage can make <span class="math inline">v</span> possible. Thus <span class="math inline">\Diamond_{\ne}a</span> fails there. At each sink <span class="math inline">a</span> is bottom as well. The guard <span class="math inline">a</span> proves that every <span class="math inline">r</span>-truth is two-hat necessary. The current-only guard at <span class="math inline">s</span> is bottom after its return, and at a sink every truth is necessary. These statements pass by Łoś, giving necessary two-hat necessity of truths. In contrast, at a first <span class="math inline">s</span>-entrance the transported <span class="math inline">a</span> is false, but every true <span class="math inline">r</span>-guard is possible by the diagonal return. Hence <span class="math inline">a</span> is not ND-necessary. The pure sentence asserting the existence of a contingent truth holds at <span class="math inline">r</span> and is impossible at an extensionalist sink, refuting B for pure sentences. The third Frege numeral at an extensionalist sink, with two propositions, counts nothing even possibly, refuting necessary Potential Infinity at <span class="math inline">t</span>.</p>
-<p>For the propositional Barcan counterexample, retain the old tester with full actual extension and extension at the entrance <span class="math inline">h_i[E^r_t]</span>, putting top on all the sink coordinates. Each transported old proposition passes through every round. At a free-ultrafilter entrance choose, at every index, an <span class="math inline">s</span>-proposition with a fixed return coordinate but a current bit opposite to the corresponding <span class="math inline">h_i</span>-image. This tuple is outside the image because <span class="math inline">jh_i=1</span>. The old proof that an inextensible root extension must be finite also survives: the <span class="math inline">s</span>-return tester proving <span class="math inline">R\subseteq j[S]</span> is top at all four sinks, and the diagonal tester omitting one varying tuple on the countable <span class="math inline">B</span> part is full there as well. Consequently the universal infinite individual extension has no inextensible coextension. Gallin Extensional Comprehension fails for a different reason. Choose a current predicate containing one individual and omitting a second. A persistent coextension with persistent complement would have to keep them apart at the standard sink, where the individual projection is constant. <a href="reduced-power-retraction.html">Diagonal comprehension argument</a></p>
-<p>Every weakly rigid root property of individuals projects to a finite union of singletons. In the standard arithmetic sink its universal property is infinite and rigid. The tester full elsewhere and admitting just the finite properties of individuals at this sink necessarily holds of every current weakly rigid property, yet misses that universal property. This refutes weak inextensibility of both the rigidity predicate and the weak-rigidity predicate.</p>
-<p>A nonzero proposition supported solely on the mod-finite part admits no self-atom below it. Any nonzero part has a <span class="math inline">J</span>-disjoint ultrafilter concentrating on its support. At that entrance its <span class="math inline">s</span>-image has both a true current bit and a nonzero return coordinate. Splitting off the current bit shows that it is instantiated there without being an atom. The same reasoning applies to a root atom supported solely on an atom of <span class="math inline">L</span>, for instance the unit of its two-element factor. Hence even a propositional atom can fail to be a self-atom. In the other direction, take the proposition supported solely on two of the four sink units. All its <span class="math inline">r</span>- and <span class="math inline">s</span>-current truth bits are false. Wherever it is instantiated it is the top of a two-valued sink, hence an atom there. The two distinct sink contributions split this self-atom at the root, so it fails to be a strong atom.</p>
-<p>Choose the one propositional name <span class="math inline">c</span> outside all pure denotations with the additional requirement that its four sink values be top. There remain continuum many choices in the countable entrance factor. Its value can never equal bottom, since the sink coordinates survive every retraction history and each direct sink value is true. Witnessed Possibility fails on the pure matrix <span class="math inline">p=\bot</span>. Let <span class="math inline">F</span> be the Fregean Axiom. At a retraction stage it is false, and at a sink it is true. Thus <span class="math inline">c\land F=F</span> as entities. The pure functions <span class="math inline">p\mapsto p\land F</span> and <span class="math inline">p\mapsto F</span> agree at <span class="math inline">c</span> but differ at bottom, since <span class="math inline">F</span> is possible. Separated Structure fails for this independent name.</p>
-<p>The extension and its verdicts were found by OpenAI Codex (GPT-6), prompted by Daniel Kodsi. Two further GPT-6 agents independently checked its terms, iterated exits, power proofs and ordinal bound on 27 November 2026.</p>
+<p>At each <span class="math inline">r</span>-stage the true
+current-only proposition <span class="math inline">a</span> holds along
+the even returns, where the original parameters are diagonal and
+preserve every current truth. At an odd <span
+class="math inline">s</span>-stage take its current-only truth <span
+class="math inline">v</span>. It becomes bottom at the return, so no
+<span class="math inline">a</span>-point reachable from this stage can
+make <span class="math inline">v</span> possible. Thus <span
+class="math inline">\Diamond_{\ne}a</span> fails there. At each sink
+<span class="math inline">a</span> is bottom as well. The guard <span
+class="math inline">a</span> proves that every <span
+class="math inline">r</span>-truth is two-hat necessary. The
+current-only guard at <span class="math inline">s</span> is bottom after
+its return, and at a sink every truth is necessary. These statements
+pass by Łoś, giving necessary two-hat necessity of truths. In contrast,
+at a first <span class="math inline">s</span>-entrance the transported
+<span class="math inline">a</span> is false, but every true <span
+class="math inline">r</span>-guard is possible by the diagonal return.
+Hence <span class="math inline">a</span> is not ND-necessary. The pure
+sentence asserting the existence of a contingent truth holds at <span
+class="math inline">r</span> and is impossible at an extensionalist
+sink, refuting B for pure sentences. The third Frege numeral at an
+extensionalist sink, with two propositions, counts nothing even
+possibly, refuting necessary Potential Infinity at <span
+class="math inline">t</span>.</p>
+<p>For the propositional Barcan counterexample, retain the old tester
+with full actual extension and extension at the entrance <span
+class="math inline">h_i[E^r_t]</span>, putting top on all the sink
+coordinates. Each transported old proposition passes through every
+round. At a free-ultrafilter entrance choose, at every index, an <span
+class="math inline">s</span>-proposition with a fixed return coordinate
+but a current bit opposite to the corresponding <span
+class="math inline">h_i</span>-image. This tuple is outside the image
+because <span class="math inline">jh_i=1</span>. The old proof that an
+inextensible root extension must be finite also survives: the <span
+class="math inline">s</span>-return tester proving <span
+class="math inline">R\subseteq j[S]</span> is top at all four sinks, and
+the diagonal tester omitting one varying tuple on the countable <span
+class="math inline">B</span> part is full there as well. Consequently
+the universal infinite individual extension has no inextensible
+coextension. Gallin Extensional Comprehension fails for a different
+reason. Choose a current predicate containing one individual and
+omitting a second. A persistent coextension with persistent complement
+would have to keep them apart at the standard sink, where the individual
+projection is constant. <a href="reduced-power-retraction.html">Diagonal
+comprehension argument</a></p>
+<p>Every weakly rigid root property of individuals projects to a finite
+union of singletons. In the standard arithmetic sink its universal
+property is infinite and rigid. The tester full elsewhere and admitting
+just the finite properties of individuals at this sink necessarily holds
+of every current weakly rigid property, yet misses that universal
+property. This refutes weak inextensibility of both the rigidity
+predicate and the weak-rigidity predicate.</p>
+<p>A nonzero proposition supported solely on the mod-finite part admits
+no self-atom below it. Any nonzero part has a <span
+class="math inline">J</span>-disjoint ultrafilter concentrating on its
+support. At that entrance its <span class="math inline">s</span>-image
+has both a true current bit and a nonzero return coordinate. Splitting
+off the current bit shows that it is instantiated there without being an
+atom. The same reasoning applies to a root atom supported solely on an
+atom of <span class="math inline">L</span>, for instance the unit of its
+two-element factor. Hence even a propositional atom can fail to be a
+self-atom. In the other direction, take the proposition supported solely
+on two of the four sink units. All its <span
+class="math inline">r</span>- and <span
+class="math inline">s</span>-current truth bits are false. Wherever it
+is instantiated it is the top of a two-valued sink, hence an atom there.
+The two distinct sink contributions split this self-atom at the root, so
+it fails to be a strong atom.</p>
+<p>Choose the one propositional name <span class="math inline">c</span>
+outside all pure denotations with the additional requirement that its
+four sink values be top. There remain continuum many choices in the
+countable entrance factor. Its value can never equal bottom, since the
+sink coordinates survive every retraction history and each direct sink
+value is true. Witnessed Possibility fails on the pure matrix <span
+class="math inline">p=\bot</span>. Let <span
+class="math inline">F</span> be the Fregean Axiom. At a retraction stage
+it is false, and at a sink it is true. Thus <span
+class="math inline">c\land F=F</span> as entities. The pure functions
+<span class="math inline">p\mapsto p\land F</span> and <span
+class="math inline">p\mapsto F</span> agree at <span
+class="math inline">c</span> but differ at bottom, since <span
+class="math inline">F</span> is possible. Separated Structure fails for
+this independent name.</p>
+<p>The extension and its verdicts were found by OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi. Two further GPT-6 agents independently checked
+its terms, iterated exits, power proofs and ordinal bound on 27 November
+2026.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — Appendices D and E, action models and coalesced components</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. —
+Appendices D and E, action models and coalesced components</li>
 </ul>
 </body></html>

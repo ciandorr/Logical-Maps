@@ -326,27 +326,134 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Possibly Witnessed Possibility and pure B without Logical Necessity</h1></header><p>Fix the map’s set-sized free signature <span class="math inline">\Sigma</span>. There is a model of C satisfying Possibly Witnessed Possibility and every pure B instance in which a closed pure sentence is true and possibly false. The empty-tuple instance of Logical Necessity therefore fails.</p>
-<h2 id="two-sites-with-different-pure-theories">Two sites with different pure theories</h2>
-<p>Use the free category on two objects <span class="math inline">r,s</span>. Give each the individual carrier <span class="math inline">I</span> of size <span class="math inline">\kappa=\max(\aleph_0,|\Sigma|)</span>. At <span class="math inline">r</span> interpret the individual names by distinct labels. For each <span class="math inline">v\in\{r,s\}</span> and each finite prescription taking individual-name labels to members of <span class="math inline">I</span> at <span class="math inline">v</span>, include <span class="math inline">\kappa</span> generators <span class="math inline">r\to v</span> whose individual maps extend that prescription. Include a spare <span class="math inline">r</span>-loop acting identically on <span class="math inline">I</span>, and a constant generator <span class="math inline">r\to s</span>. The only generator leaving <span class="math inline">s</span> is a constant map <span class="math inline">s\to r</span>. Individual maps on paths are composites. Different formal paths remain different arrows even if their maps on individuals agree.</p>
-<p>At either object <span class="math inline">u</span> an entity of relational type <span class="math inline">\bar\sigma t</span> has an arbitrary extension on <span class="math inline">D_{v,\bar\sigma}</span> for each outgoing arrow <span class="math inline">p:u\to v</span>. For propositions the tuple is empty. The actual extension gives current application. Transport along <span class="math inline">p</span> restricts the array to paths starting with <span class="math inline">p</span> and drops this prefix. Extensions at all paths and tuples determine the entire entity. An abstract takes at <span class="math inline">p</span> the extension of its body on the transported parameters and all arguments at <span class="math inline">v</span>. These extensions are admitted, so this is the full action interpretation of C.</p>
-<p>The scalar Boolean algebra at <span class="math inline">u</span> is the powerset of its outgoing paths. Consider the pure sentence</p>
-<p><span class="math display">Q=\exists x^e\,y^e\bigl(x\ne y\land\operatorname{Atom}_t(x\ne y)\bigr).</span></p>
-<p>At <span class="math inline">s</span> the disequality of any distinct pair is supported on precisely <span class="math inline">1_s</span>, since every proper path begins with the constant map. This support is an atom. At <span class="math inline">r</span> the support of each actual disequality includes both <span class="math inline">1_r</span> and the spare loop, so it cannot be an atom. Hence <span class="math inline">\neg Q</span> is true at <span class="math inline">r</span> and false at an accessible point.</p>
-<p>Closed pure sentences depend only on the object. From either site, every target can reach that site again. A closed pure sentence true at the site consequently remains possible after every arrow. This proves pure B at each site.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Possibly Witnessed Possibility and pure B without Logical Necessity</h1></header><p>Fix the map’s set-sized free signature <span
+class="math inline">\Sigma</span>. There is a model of C satisfying
+Possibly Witnessed Possibility and every pure B instance in which a
+closed pure sentence is true and possibly false. The empty-tuple
+instance of Logical Necessity therefore fails.</p>
+<h2 id="two-sites-with-different-pure-theories">Two sites with different
+pure theories</h2>
+<p>Use the free category on two objects <span
+class="math inline">r,s</span>. Give each the individual carrier <span
+class="math inline">I</span> of size <span
+class="math inline">\kappa=\max(\aleph_0,|\Sigma|)</span>. At <span
+class="math inline">r</span> interpret the individual names by distinct
+labels. For each <span class="math inline">v\in\{r,s\}</span> and each
+finite prescription taking individual-name labels to members of <span
+class="math inline">I</span> at <span class="math inline">v</span>,
+include <span class="math inline">\kappa</span> generators <span
+class="math inline">r\to v</span> whose individual maps extend that
+prescription. Include a spare <span class="math inline">r</span>-loop
+acting identically on <span class="math inline">I</span>, and a constant
+generator <span class="math inline">r\to s</span>. The only generator
+leaving <span class="math inline">s</span> is a constant map <span
+class="math inline">s\to r</span>. Individual maps on paths are
+composites. Different formal paths remain different arrows even if their
+maps on individuals agree.</p>
+<p>At either object <span class="math inline">u</span> an entity of
+relational type <span class="math inline">\bar\sigma t</span> has an
+arbitrary extension on <span class="math inline">D_{v,\bar\sigma}</span>
+for each outgoing arrow <span class="math inline">p:u\to v</span>. For
+propositions the tuple is empty. The actual extension gives current
+application. Transport along <span class="math inline">p</span>
+restricts the array to paths starting with <span
+class="math inline">p</span> and drops this prefix. Extensions at all
+paths and tuples determine the entire entity. An abstract takes at <span
+class="math inline">p</span> the extension of its body on the
+transported parameters and all arguments at <span
+class="math inline">v</span>. These extensions are admitted, so this is
+the full action interpretation of C.</p>
+<p>The scalar Boolean algebra at <span class="math inline">u</span> is
+the powerset of its outgoing paths. Consider the pure sentence</p>
+<p><span class="math display">Q=\exists x^e\,y^e\bigl(x\ne
+y\land\operatorname{Atom}_t(x\ne y)\bigr).</span></p>
+<p>At <span class="math inline">s</span> the disequality of any distinct
+pair is supported on precisely <span class="math inline">1_s</span>,
+since every proper path begins with the constant map. This support is an
+atom. At <span class="math inline">r</span> the support of each actual
+disequality includes both <span class="math inline">1_r</span> and the
+spare loop, so it cannot be an atom. Hence <span
+class="math inline">\neg Q</span> is true at <span
+class="math inline">r</span> and false at an accessible point.</p>
+<p>Closed pure sentences depend only on the object. From either site,
+every target can reach that site again. A closed pure sentence true at
+the site consequently remains possible after every arrow. This proves
+pure B at each site.</p>
 <h2 id="interpreting-the-signature">Interpreting the signature</h2>
-<p>In the fixed pure model list the pure matrices and matching lists of distinct names having a witness at either site. There are at most <span class="math inline">\kappa</span> requirements. For each choose a site and a witnessing tuple. Choose a different first generator from <span class="math inline">r</span> to that site implementing the finite prescription on the individual names. There are <span class="math inline">\kappa</span> compatible choices for each requirement, so the selection works also for singular <span class="math inline">\kappa</span>.</p>
-<p>For each matching relational name set its entire array below the chosen generator equal to the array of the chosen witness, identifying continuations with outgoing paths at the target. Each first generator has a disjoint set of continuations. Fill all remaining extensions arbitrarily. At the chosen arrow the named tuple is exactly the witness, including its values at all continuations. This proves Possibly Witnessed Possibility at <span class="math inline">r</span>. The interpretation of the names leaves <span class="math inline">Q</span> and pure B unchanged.</p>
+<p>In the fixed pure model list the pure matrices and matching lists of
+distinct names having a witness at either site. There are at most <span
+class="math inline">\kappa</span> requirements. For each choose a site
+and a witnessing tuple. Choose a different first generator from <span
+class="math inline">r</span> to that site implementing the finite
+prescription on the individual names. There are <span
+class="math inline">\kappa</span> compatible choices for each
+requirement, so the selection works also for singular <span
+class="math inline">\kappa</span>.</p>
+<p>For each matching relational name set its entire array below the
+chosen generator equal to the array of the chosen witness, identifying
+continuations with outgoing paths at the target. Each first generator
+has a disjoint set of continuations. Fill all remaining extensions
+arbitrarily. At the chosen arrow the named tuple is exactly the witness,
+including its values at all continuations. This proves Possibly
+Witnessed Possibility at <span class="math inline">r</span>. The
+interpretation of the names leaves <span class="math inline">Q</span>
+and pure B unchanged.</p>
 <h2 id="other-verdicts">Other verdicts</h2>
 <ul>
-<li>At every relational type, joins are unions of sets of path-and-tuple positions. Each occupied position supplies an atom below its relation. Unique factorization sends such a singleton under any transport to another singleton or bottom. This gives necessary Boolean Completeness and Strong Atomicity at every relational type. The proposition supported just at the identity is a true strong atom. It becomes bottom after every proper path. For any current truth <span class="math inline">p</span> it therefore gives <span class="math inline">q\land\Box(\Diamond q\to p)</span>, establishing necessary Truths are ND-necessary.</li>
-<li>Restriction of a relational array is surjective by extension on the corresponding path sector, giving necessary relational BF. At the constant <span class="math inline">r\to s</span> generator a missing individual is detected by the property which is full at all positions except for that individual at that one path. It necessarily accepts every current individual but fails there. This refutes all-type BF at <span class="math inline">r</span>.</li>
-<li>A relation with actual extension <span class="math inline">E</span> is weakly rigid precisely when its extension at each <span class="math inline">p</span> is <span class="math inline">p[E]</span>. Weak persistence gives one inclusion. If a new tuple were present, the tester full except for that tuple at that path would contradict weak inextensibility. The direct-image description implies both weak conditions and is hereditary by composition. All direct-image arrays are admitted, giving necessary Rigid Comprehension. Below a rigid bound with extension <span class="math inline">E</span>, consider a rigid subrelation at <span class="math inline">p</span> with extension <span class="math inline">V\subseteq p[E]</span>. The source subset <span class="math inline">\{x\in E:p(x)\in V\}</span> maps onto <span class="math inline">V</span>. Its direct-image profile is a rigid subrelation of the bound and transports to the requested whole subrelation. Thus both canonical powers have exactly the direct images of their members throughout, giving necessary Rigid Power and necessary Weakly Rigid Power.</li>
-<li>In ZFC choose a well-order at each target as its corresponding path extension. This single relation necessarily well-orders the carrier. For a necessarily inhabited property, choosing one member of each extension likewise gives a necessary singleton subrelation. These give Modal Well-Ordering and necessary Intensional Choice.</li>
+<li>At every relational type, joins are unions of sets of path-and-tuple
+positions. Each occupied position supplies an atom below its relation.
+Unique factorization sends such a singleton under any transport to
+another singleton or bottom. This gives necessary Boolean Completeness
+and Strong Atomicity at every relational type. The proposition supported
+just at the identity is a true strong atom. It becomes bottom after
+every proper path. For any current truth <span
+class="math inline">p</span> it therefore gives <span
+class="math inline">q\land\Box(\Diamond q\to p)</span>, establishing
+necessary Truths are ND-necessary.</li>
+<li>Restriction of a relational array is surjective by extension on the
+corresponding path sector, giving necessary relational BF. At the
+constant <span class="math inline">r\to s</span> generator a missing
+individual is detected by the property which is full at all positions
+except for that individual at that one path. It necessarily accepts
+every current individual but fails there. This refutes all-type BF at
+<span class="math inline">r</span>.</li>
+<li>A relation with actual extension <span class="math inline">E</span>
+is weakly rigid precisely when its extension at each <span
+class="math inline">p</span> is <span class="math inline">p[E]</span>.
+Weak persistence gives one inclusion. If a new tuple were present, the
+tester full except for that tuple at that path would contradict weak
+inextensibility. The direct-image description implies both weak
+conditions and is hereditary by composition. All direct-image arrays are
+admitted, giving necessary Rigid Comprehension. Below a rigid bound with
+extension <span class="math inline">E</span>, consider a rigid
+subrelation at <span class="math inline">p</span> with extension <span
+class="math inline">V\subseteq p[E]</span>. The source subset <span
+class="math inline">\{x\in E:p(x)\in V\}</span> maps onto <span
+class="math inline">V</span>. Its direct-image profile is a rigid
+subrelation of the bound and transports to the requested whole
+subrelation. Thus both canonical powers have exactly the direct images
+of their members throughout, giving necessary Rigid Power and necessary
+Weakly Rigid Power.</li>
+<li>In ZFC choose a well-order at each target as its corresponding path
+extension. This single relation necessarily well-orders the carrier. For
+a necessarily inhabited property, choosing one member of each extension
+likewise gives a necessary singleton subrelation. These give Modal
+Well-Ordering and necessary Intensional Choice.</li>
 </ul>
-<p>The free-path signature gluing adapts <a href="full-free-monoid-glued-constants.html">the map’s full free-monoid construction</a>. The two-site separation is by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. Two further GPT-6 researchers independently checked the core separation. One also checked the supplementary verdicts.</p>
+<p>The free-path signature gluing adapts <a
+href="full-free-monoid-glued-constants.html">the map’s full free-monoid
+construction</a>. The two-site separation is by OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi, 27 November 2026. Two further GPT-6
+researchers independently checked the core separation. One also checked
+the supplementary verdicts.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — §2.5, n. 57, and §3.5</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. — §2.5,
+n. 57, and §3.5</li>
 </ul>
 </body></html>

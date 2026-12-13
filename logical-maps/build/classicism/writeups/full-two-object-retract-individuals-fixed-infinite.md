@@ -8,6 +8,10 @@
 - **Second-Order Analytic Necessitism.** If there could be a real number structure, there is a rigid one, necessarily a real number structure, together with represented powers of every arity up to $n$: rigid properties of rigid relations among the structure's numbers and reals that necessarily represent every relation on them. One sentence for each type $\sigma$ and each $n\ge1$.
 - **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
 - **Gallin Extensional Comprehension.** Every relation is coextensive with one that is persistent and has a persistent pointwise negation. This is the source’s comparison with Gallin’s different rigidity convention.
+- **.3.** The axiom .3: of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
+- **□.3.** Necessarily, of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
+- **.2.** The Geach axiom, or .2: whatever is possibly necessary is necessarily possible.
+- **□.2.** Necessarily, whatever is possibly necessary is necessarily possible.
 - **□Truths are 5-necessary.** Necessarily, every truth is 5-necessary: necessary under every S5 operator. In C this is the identity $\Box_5=\lambda p\, .\,p$.
 - **□Atomicity.** Necessarily, every non-bottom entity of each relational type has an atom below it.
 - **□Self-atoms are atoms.** Necessarily, at each relational type, every self-atom is an atom.
@@ -28,7 +32,9 @@
 - **Strong Actuality.** There is a true strong atom: a true proposition that necessarily entails every proposition or its negation.
 - **□Strong Actuality.** Necessarily, there is a true strong atom: a true proposition that necessarily entails every proposition or its negation.
 - **Transversal Choice.** Every equivalence relation, at any type including e, has a transversal, that is, a property with exactly one instance in each of its cells.
+- **¬ □Irrecoverability.** Necessarily, every truth could be true in such a way that, once it has been given up, it can be regained only at worlds from which everything then true is still possible.
 - **¬ Potential Infinity (type t).** For every natural number, there could be at least that many propositions: each number counted at type $t$ possibly holds of some property of propositions.
+- **¬ Finite Rigidity.** Every rigid relation, including a proposition, is finite.
 - **¬ Possible Infinity (type t).** Possibly there are not finitely many propositions: the Axiom of Infinity at this type, under a diamond.
 - **¬ Infinity Schema (type t).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
 - **¬ Axiom of Infinity (type t).** There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
@@ -38,6 +44,7 @@
 - **¬ Truths are ND-necessary.** Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.
 - **¬ Strong Atomicity (type t).** Every possible proposition is entailed by a strong atom, one that is possible and necessarily entails every proposition or its negation.
 - **¬ Fregean Axiom.** Materially equivalent propositions are identical.
+- **¬ McKinsey.** The McKinsey axiom: whatever is necessarily possible is possibly necessary.
 - **¬ Witnessed Possibility.** For pure-formulas P with free variables among a finite tuple x, and distinct matching nonlogical constants c, a witness to P entails that P at those constants is possible.
 - **¬ Separated Structure.** For each typed nonlogical constant c and closed same-typed terms F,G not containing c, equality after application to c implies equality of F and G.
 - **¬ Independence (signature Σ).** No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.
@@ -58,13 +65,27 @@ Metatheory, fixed for this record: the axiom of choice is used freely, as in ord
 
 ## Arguments
 
+### Fails □Irrecoverability.
+
+The world $h$ ends at $W_1$, where Irrecoverability fails ([[full-two-object-retract-at-w1]]); a closed sentence holds at $h$ just when it holds at the identity of $W_1$. So Irrecoverability is not necessary, although it holds here, B holding.
+
+*Address: `full-two-object-retract-individuals-fixed-infinite#second-object-irrecoverability`. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-10.*
+
 ### Holds Analytic Necessitism, Second-Order Analytic Necessitism.
+
+*Withdrawn 2026-12-12 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, after the report of a subagent (M6): Analytic Necessitism and its second-order form are schemas, one sentence for each type $\sigma$, and hold only if every instance does. The argument builds a rigid real number structure at $et$ alone, so it proves only that instance. The instances at other types are not settled by it, and at the base types they can fail: in a one-object model the only propositions fixed by every arrow are $\bot$ and $\top$, so constant intensions cannot carry a rigid continuum at type $t$, and where arrows collapse individuals none is possible at type $e$ (as in the graded-maps models, whose own argument refutes the instance at $e$ and so conflicted with this one). The construction is kept: it still gives the instance at its type, and with it, by categoricity across types ([[real-structures-isomorphic]]), the necessity of every (second-order) analytical sentence at every type, which other arguments already record.*
 
 At type $\tau:=et$, as analytic-necessitism-codomain-everywhere with the individuals in place of the propositions: the individuals are the same infinite set $D$ at every object, so the codomain-only intension $Y_A$ whose value at every arrow is $E^A$, for an injection $A\mapsto E^A$ from the sets of natural numbers into the sets of individuals, is in the domain, and its transports are the $Y_A$ of the targets, distinct for distinct $A$; the real number structure on the $Y_A$ by codomain-only relations is carried along every arrow to an isomorphic one. Such a structure is rigid, its numbers and reals are necessarily distinct, and it is necessarily a real number structure; and the codomain-only intension of type $((\tau)^kt)t$ whose value at each object is the set of codomain-only $k$-ary relations among its numbers and reals there is a represented power of arity $k$, since at every world each $k$-ary relation agrees on them with one of them. So the consequents of Analytic Necessitism and of its second-order form hold, and both principles hold. (The argument of the withdrawn analytic-necessitism-unretracted-arrow would refute this structure; its step from inextensibility is the gap.)
 
 *General argument `arguments/analytic-necessitism-codomain-fixed-infinite-individuals`. It requires that At every object reachable from the evaluation point, the domain contains every intension whose value at an arrow depends only on the arrow's codomain. Here: The domains are full at every object. It requires that At every object the individuals are the same infinite set, and every arrow acts on them as the identity. Here: This is the choice of individuals. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, auditing the withdrawn arguments for the failure of Analytic Necessitism, 2026-10-29.*
 
 *Revised 2026-11-26 by Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell:* Reworded for real number structures as numbers and reals with a membership relation (Background, Analysis), in place of complete ordered fields. The verdict is unchanged.
+
+### Holds Analytic Necessitism, Second-Order Analytic Necessitism.
+
+Every instance (write-up, §5). The reachable objects are finitely many, the individuals are one set $D$ at each, and the model is full, so a real number structure at a type at an object exists just when the sets of natural numbers inject into the entities of that type there. Type $e$: if they inject into $D$, by $A\mapsto a_A$, the relations among the $a_A$ with the same extension at every arrow carry a rigid structure that is necessarily a real number structure, with its represented powers; if not, the instance is vacuous. A relational type $\sigma=\bar\sigma t$ ($\bar\sigma$ possibly empty): its entities at $U$ are the sets of tagged tuples, a tuple of entities at the target of an arrow out of $U$ tagged by the arrow. By induction on types, whether a type has finitely many entities at an object does not depend on the object, a relational type maps onto $\omega$ iff it is infinite, and so whether the $\bar\sigma$-tuples at an object map onto $\omega$ does not depend on the object (if no relational argument type is infinite they are $D^m\times F$ with $F$ finite, which maps onto $\omega$ iff $D^m$ does). If some reachable object has a real number structure at $\sigma$, the sets of natural numbers inject into the sets of its tagged tuples, so the tagged tuples map onto $\omega$ (Kuratowski), so the $\bar\sigma$-tuples at the target of one of its finitely many arrows do, and so those at every reachable object $U$ do, by maps $f_U$. The intensions $d_A$ with extension $f_U^{-1}[A]$ at every arrow into $U$ are sent by each arrow to the like intensions at its target, pairwise distinct; the relations carried by them are in the full domain, and give a rigid structure that is at every arrow a real number structure, with represented powers. Otherwise the instance is vacuous. So Analytic Necessitism and its second-order form hold. No choice is used: the maps $f_U$ are finitely many, and $D$ may be any set.
+
+*Write-up: [analytic-necessitism-instance-by-instance](analytic-necessitism-instance-by-instance.html). General argument `arguments/analytic-necessitism-finitely-many-arrows-fixed-individuals`. It requires that The model is a full action model: an action model (Classicism, Appendix D) that is full at every object. Here: An action model, full at every object (Classicism, §3.5, p. 59; Appendix D). It requires that Out of every object reachable from the evaluation point there are finitely many arrows. Here: Two arrows out of $W_0$ and three out of $W_1$. It requires that At every object the individuals are the same infinite set, and every arrow acts on them as the identity. Here: This is the choice of individuals. By Claude Fable 5.2 (Anthropic), prompted by Cian Dorr; the codomain-intension construction at every relational type, and the treatment of type $e$ with fixed individuals, were suggested by Cian Dorr, 2026-12-12.*
 
 ### Fails Analytic Necessitism.
 
@@ -91,6 +112,36 @@ As for individuals (the argument boundedly-many-individuals), at type $t$. Let $
 Given $X$ with extension $E$ at the evaluation object, let $Y$ hold at an arrow $g$ of a tuple $\bar b$ at $g$'s target iff $r_g\cdot\bar b\in E$; it is in the domain since the model is full. It is coextensive with $X$, since $r_1=1$. And whether it holds is unchanged along every arrow: at $x\circ g$, of $x\cdot\bar b$, it holds iff $r_{x\circ g}\cdot x\cdot\bar b=r_g\cdot\bar b\in E$. So $Y$ and its negation are persistent. (The retract's own argument of 25 September, generalized.)
 
 *General argument `arguments/coherent-retractions`. It requires that The model is full: at each object, the domain of each relational type contains every intension of that type. Here: Every intension of every relational type is present at every object (Classicism, §3.5, p. 59). It requires that Every arrow $g$ out of the evaluation object has a retraction $r_g$, chosen so that $r_{x\circ g}\circ x=r_g$ for every arrow $x$ after $g$. Here: Every arrow into $W_0$ is the one function to its single member, so any choice is coherent. By Claude Opus 5.5 (Anthropic), at Cian Dorr's direction, 2026-10-06.*
+
+### Holds .3.
+
+Suppose $\Box p\land\neg q$ holds at an arrow $h$ and $\Box q\land\neg p$ at $h^{\prime}$. They are comparable; if $h^{\prime}=m\circ h$, then $\Box p$ at $h$ gives $p$ at $h^{\prime}$, and if $h=m\circ h^{\prime}$, then $\Box q$ at $h^{\prime}$ gives $q$ at $h$. Either way a contradiction, so the no-branching form of .3 holds. No fullness is needed.
+
+*General argument `arguments/comparable-dot-three`. It requires that Any two arrows $h,h^{\prime}$ out of the evaluation object are comparable: $h^{\prime}=m\circ h$ or $h=m\circ h^{\prime}$ for some arrow $m$. Here: The arrows out of $W_0$ are $1$ and $h=h\circ1$. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.*
+
+### Holds □.3.
+
+The argument comparable-dot-three at the identity of every reachable object gives .3 there, so .3 is necessary.
+
+*General argument `arguments/comparable-necessary-dot-three`. It requires that At every object reachable from the evaluation point, any two arrows out of it are comparable, one a left multiple of the other. Here: Out of $W_0$ the arrows are $1$ and $h$; out of $W_1$, $1$, $j$ and $k=h\circ j$, with $j=j\circ k$. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.*
+
+### Holds .2.
+
+Suppose $\Box p$ holds at an arrow $h$, so $p$ holds at every $m\circ h$. Every arrow $h^{\prime}$ has a later world $m^{\prime}\circ h^{\prime}=m\circ h$ in common with $h$, at which $p$ holds; so $\Box\Diamond p$ holds at the evaluation point. This is .2, and no fullness is needed.
+
+*General argument `arguments/directed-dot-two`. It requires that Any two arrows $h,h^{\prime}$ out of the evaluation object have a common later world: $m\circ h=m^{\prime}\circ h^{\prime}$ for some arrows $m,m^{\prime}$. Here: Every world sees the identity of $W_0$: $j\circ h=1$. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
+
+### Holds □.2.
+
+The argument directed-dot-two at the identity of every reachable object gives .2 there, so .2 is necessary.
+
+*General argument `arguments/directed-necessary-dot-two`. It requires that At every object reachable from the evaluation point, any two arrows $h,h^{\prime}$ out of it have a common later world, $m\circ h=m^{\prime}\circ h^{\prime}$ for some arrows $m,m^{\prime}$. Here: Out of $W_0$ every world sees the identity; out of $W_1$ every arrow leads to $j$ ($j\circ k=j$). By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
+
+### Fails Finite Rigidity.
+
+Call an intension *codomain-constant* if its value at an arrow depends only on the arrow's codomain. Transport keeps such an entity codomain-constant, with the same value at each codomain. Let $C$ be the codomain-constant entity of type $(et)t$ whose value at each arrow is the set of codomain-constant properties of individuals at the arrow's codomain. $C$ is rigid. It is persistent, since transport keeps a property codomain-constant. For inextensibility at a world $k$ into $U$: every codomain-constant property $B$ at $U$ is $k\cdot Y$ for the codomain-constant $Y$ at the evaluation object whose value at an arrow is $B$'s value at that arrow's codomain (empty at codomains not reachable from $U$), and $Y$ is a current member of $C$; so a tester necessarily true of the members of $C$ is true at $k$ of every member of $C$ there, and likewise at every world. The actual extension of $C$ is infinite, since each set of the infinitely many individuals is the value at the identity of a codomain-constant property. Nor is $C$ [[finite-relations|finite]] in the model: the codomain-constant property of cardinalities true, at each arrow, of those that hold at the identity of its codomain only of relations with finite extension there holds of $\mathbf 0$ and is closed under successor, so a finite cardinality holding of $C$ would give it a finite extension. So Finite Rigidity fails at type $(et)t$.
+
+*General argument `arguments/finite-rigidity-codomain-constants-individuals`. It requires that At every object reachable from the evaluation point, the domain contains every intension whose value at an arrow depends only on the arrow's codomain. Here: The domains are full at every object. It requires that There are infinitely many individuals at the evaluation world. Here: $D$ is infinite. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-07.*
 
 ### Fails Possible Infinity (type t).
 
@@ -227,6 +278,12 @@ With choice in the metatheory a serial relation has a functional subrelation, an
 The action of an arrow out of the evaluation object is undone by the action of its retraction, so it is injective at every type, and ND holds there (Proposition 3.24(i)).
 
 *Source: Classicism, §3.5, Proposition 3.24(i). General argument `arguments/retractions`. It requires that Every arrow out of the evaluation object has a retraction: an arrow back after which it composes to the identity. Here: The arrows out of $W_0$ are its identity and $h$, which $j$ retracts. By Claude Opus 5.5 (Anthropic), at Cian Dorr's direction, 2026-10-06.*
+
+### Fails McKinsey.
+
+Let $p$ be the singleton of the identity arrow, a proposition since the model is full. Every arrow has a retraction, so every world sees the identity and $\Box\Diamond p$ holds. A world seeing only $p$-worlds would be the identity seeing only itself, but some arrow out of the evaluation object is not its identity; and no world sees only $\neg p$-worlds. So $\Diamond\Box p$ fails.
+
+*General argument `arguments/returning-worlds-mckinsey`. It requires that The model is full: at each object, the domain of each relational type contains every intension of that type. Here: Every intension of every relational type is present at every object (Classicism, §3.5, p. 59). It requires that Every arrow out of the evaluation object has a retraction: an arrow back after which it composes to the identity. Here: The arrows out of $W_0$ are its identity and $h$, which $j$ retracts. It requires that Some arrow out of the evaluation object is not its identity. Here: The arrow $h:W_0\to W_1$. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
 
 ### Holds Rigid Power, □Rigid Power.
 

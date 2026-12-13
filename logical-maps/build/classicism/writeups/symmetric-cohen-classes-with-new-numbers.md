@@ -83,6 +83,75 @@ Necessity of Arithmetic also holds. At every type the ground set of standard num
 
 In the model above the individual sort is a singleton throughout. The numeral for two never counts any individual property, and the numeral for one counts all individuals everywhere. Alternatively, use $\{*\}\sqcup A$ for both the source and auxiliary individual sorts, with the given label permutations fixing $*$. The proper map on individuals is the diagonal into the sink ultrapower. It intertwines the group actions. The constructions of extensions, germs, terms, local traces and their supports apply without change. Now every individual carrier at the two base points is infinite, and the same numeric calculation as at $t$, with Łoś at the sink, proves necessary Axiom of Infinity at $e$. The same germ tester also refutes weak inextensibility of the individual-type numbers in this version.
 
+## Finite Rigidity fails at the source
+
+Added by Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, 12 December 2026, who asked whether
+Finite Rigidity holds at the source. It does not. The witness is the orbit of a class bit, a
+property of propositions that is rigid and has infinitely many instances.
+
+For a label $l$ let $b_l:=b_{l,0}\in B$ be the value of "the real of the class of $l$ has first bit
+one". Distinct labels have distinct $b_l$, and a finite permutation $g$ sends $b_l$ to $b_{gl}$. Let
+$u_l:=(b_l,[n\mapsto b_l]_U)$, a source proposition supported by $\{l\}$; then $gu_l=u_{gl}$ and
+$\pi u_l=[b_l]_V$, the class of the constant sequence. Let $O\in E_{tt}$ be the auxiliary property
+with value $1$ at each $b_l$ and $0$ elsewhere, and let $F$ be the source property
+
+$$
+F:=(d,[n\mapsto O]_U),\qquad d(u_l)=1,\quad d(p)=0\text{ for every other source proposition }p.
+$$
+
+$d$ and $O$ are fixed by every permutation, so $F$ is a source entity with empty support. Every
+source loop fixes $F$, $\pi F=[O]_V$, and every sink loop $[h_n]_V$ fixes $[O]_V$. The actual
+instances of $F$ are the $u_l$. There are infinitely many, and a numeral counts only properties
+with finitely many instances, the numbers at the source being the standard numerals; so $F$ is not
+[[finite-relations|finite]].
+
+**$F$ is persistent.** At a source loop the instances of $F$ are the $u_l$, and each loop and each
+arrow $h\pi g$ to the sink sends $u_l$ to an instance of the image of $F$: $gu_l=u_{gl}$, and
+$h\pi gu_l=[h_nb_{gl}]_V=[b_{h_ngl}]_V$, at which $[O]_V$ has value $1$. At the sink an instance of
+$[O]_V$ is a class $[b_{l(n)}]_V$ for some sequence of labels $l(n)$, since the values of $O$ are
+$0$ and $1$; a sink loop sends it to $[b_{h_nl(n)}]_V$.
+
+**$F$ is weakly inextensible at the source.** Let $Z=(z,[w]_U)$ necessarily hold of every $u_l$,
+where $w=(w_n)$ is a ground sequence in $E_{tt}$ supported, as a sequence, by a finite set $S$ of
+labels.
+
+- *At the loops.* $(gZ)(gu_l)=g(z(u_l))$ is in $H$ for every $g$. If $z(u_l)\ne1$, some permutation
+  moves its complement into $H$. So $z(u_l)=1$ for every $l$.
+- *At the sink.* For every sequence of permutations $(h_n)$, $h_n(w_n(b_l))\in H$ for $V$-most $n$.
+  Put $A_l:=\{n:w_n(b_l)=1\}$, a set in the ground. If $A_l\notin V$, choose for each $n\notin A_l$
+  a permutation $h_n$ moving the complement of $w_n(b_l)$ into $H$; this contradicts the last
+  sentence. So $A_l\in V$ for every $l$.
+- *One set for all labels.* A permutation $\rho$ fixing $S$ pointwise fixes every $w_n$, so
+  $w_n(b_{\rho l})=\rho(w_n(b_l))$, and $A_{\rho l}=A_l$. Any two labels outside $S$ are exchanged
+  by such a $\rho$. So $A_l$ is one set for all $l\notin S$, and the intersection $A$ of it with the
+  finitely many $A_l$, $l\in S$, is in $V$. For $n\in A$, $w_n(b_l)=1$ for every label $l$.
+
+Now $F\le Z$. At a loop $g$ the instances of $gF=F$ are the $u_l$, and $(gZ)(u_l)=g(z(u_{g^{-1}l}))=1$.
+After an arrow $h\pi g$ an instance of the image of $F$ is a class $[b_{l(n)}]_V$, at which the image
+of $Z$ has the value $[h_ng(w_n(b_{g^{-1}h_n^{-1}l(n)}))]_V$, which is $1$ for $n\in A$.
+
+The classes $[b_{l(n)}]_V$ with $l(n)$ not constant on a set in $V$ are new instances at the sink.
+For the numbers, the tester of the section "New Frege numbers" leaves the $i$th numeral out at the
+$i$th coordinate, and that sequence is a source germ because every permutation fixes the numerals.
+Here the corresponding sequence $n\mapsto O$ without $b_{l(n)}$ has no finite support, and a
+supported sequence treats all labels outside its support alike.
+
+**$F$ is inextensible.** The loops fix $F$, so the argument above applies at each of them. At a
+point of the sink the image of $F$ is $[O]_V$, and a tester is a class $[w_n]_V$ of auxiliary
+entities, with any supports, that necessarily holds of every $[b_{l(n)}]_V$. As above, for each
+sequence $l(n)$, $w_n(b_{l(n)})=1$ for $V$-most $n$. So $\{n:w_n(b_l)=1\text{ for every }l\}\in V$:
+otherwise choose $l(n)$ with $w_n(b_{l(n)})\ne1$ on a set in $V$. Hence $[O]_V\le[w_n]_V$, the sink
+loops carrying instances to instances.
+
+So $F$ is rigid and not finite: **Finite Rigidity fails at the source**, and Finite Weak Rigidity
+with it. The individuals play no part, so the same holds with the labels as individuals.
+
+The argument uses only that the loops form a group under which some entity has an infinite orbit,
+and that a source entity's coordinates at the entrance have one finite support. In
+[[reduced-power-stack-with-cantor-loops]], where Finite Weak Rigidity is necessary and the
+propositions have no atoms either, every entity is a locally constant function on a compact group
+of loops, so every orbit is finite.
+
 ## Paper references
 
 - **Background: Classicism.** Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft's numbering. — Appendix D, Definitions D.1–D.3 and Proposition D.4

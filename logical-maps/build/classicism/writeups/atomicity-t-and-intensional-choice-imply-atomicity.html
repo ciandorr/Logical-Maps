@@ -327,26 +327,54 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
 <script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Atomicity (type t) ∧ Intensional Choice ⇒ Atomicity</h1></header><p class="cert">
-Result — Source: Misc., Lean <code>Classicism.Map.atomicity_t_and_intensional_choice_imply_atomicity</code>; produced by Cian Dorr, 30 October 2026; written out by Claude Opus 5.5 (Anthropic); recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 30 October 2026.
+Result — Source: Misc., Lean
+<code>Classicism.Map.atomicity_t_and_intensional_choice_imply_atomicity</code>;
+produced by Cian Dorr, 30 October 2026; written out by Claude Opus 5.5
+(Anthropic); recorded by Claude Opus 5.5 (Anthropic), prompted by Cian
+Dorr, 30 October 2026.
 </p>
 <h2 id="premises">Premises</h2>
 <ul>
-<li><strong>Atomicity (type t).</strong> Every non-bottom proposition has an atom below it.</li>
-<li><strong>Intensional Choice.</strong> If a property is necessarily instantiated, then some property entailing it is necessarily uniquely instantiated.</li>
+<li><strong>Atomicity (type t).</strong> Every non-bottom proposition
+has an atom below it.</li>
+<li><strong>Intensional Choice.</strong> If a property is necessarily
+instantiated, then some property entailing it is necessarily uniquely
+instantiated.</li>
 </ul>
 <h2 id="conclusion">Conclusion</h2>
 <ul>
-<li><strong>Atomicity.</strong> Every non-bottom entity of each relational type has an atom below it.</li>
+<li><strong>Atomicity.</strong> Every non-bottom entity of each
+relational type has an atom below it.</li>
 </ul>
 <h2 id="proof">Proof</h2>
-<p>Let <span class="math inline">X^{\bar\sigma t}\ne\bot</span>, so that <span class="math inline">\Diamond\exists\bar x\, .\,X\bar x</span> by Intensionality. Atomicity (type t) gives an atom <span class="math inline">w\le\exists\bar x\, .\,X\bar x</span>. Intensional Choice (polyadic form), applied to <span class="math inline">\lambda\bar x\, .\,w\to X\bar x</span>, which is necessarily instantiated, gives a necessarily uniquely instantiated <span class="math inline">G</span> with <span class="math inline">A_w:=\lambda\bar x\, .\,w\land G\bar x\le X</span>. By <a class="xref" data-xref="unique-instance-copies" data-default="1" href="../index.html#background/atoms/unique-instance-copies">Lemma (copies of propositions along a uniquely instantiated property)</a>, <span class="math inline">A_w</span> is an atom because <span class="math inline">w</span> is one.</p>
+<p>Let <span class="math inline">X^{\bar\sigma t}\ne\bot</span>, so that
+<span class="math inline">\Diamond\exists\bar x\, .\,X\bar x</span> by
+Intensionality. Atomicity (type t) gives an atom <span
+class="math inline">w\le\exists\bar x\, .\,X\bar x</span>. Intensional
+Choice (polyadic form), applied to <span class="math inline">\lambda\bar
+x\, .\,w\to X\bar x</span>, which is necessarily instantiated, gives a
+necessarily uniquely instantiated <span class="math inline">G</span>
+with <span class="math inline">A_w:=\lambda\bar x\, .\,w\land G\bar x\le
+X</span>. By
+<a class="xref" data-xref="unique-instance-copies" data-default="1" href="../index.html#background/atoms/unique-instance-copies">Lemma
+(copies of propositions along a uniquely instantiated property)</a>,
+<span class="math inline">A_w</span> is an atom because <span
+class="math inline">w</span> is one.</p>
 <h2 id="notes">Notes</h2>
-<p>The Intensional Choice counterpart of <a class="xref" data-xref="atomicity-t-and-bf-imply-atomicity" data-default="1" href="atomicity-t-and-bf-imply-atomicity.html">Atomicity (type t) ∧ BF ⇒ Atomicity</a>: there BF supplies an instance <span class="math inline">\bar x</span> of <span class="math inline">X</span> and the atom is <span class="math inline">\lambda\bar y\, .\,w\land\bar y=\bar x</span>; here Intensional Choice supplies an instance that may vary from world to world.</p>
+<p>The Intensional Choice counterpart of
+<a class="xref" data-xref="atomicity-t-and-bf-imply-atomicity" data-default="1" href="atomicity-t-and-bf-imply-atomicity.html">Atomicity
+(type t) ∧ BF ⇒ Atomicity</a>: there BF supplies an instance <span
+class="math inline">\bar x</span> of <span class="math inline">X</span>
+and the atom is <span class="math inline">\lambda\bar y\, .\,w\land\bar
+y=\bar x</span>; here Intensional Choice supplies an instance that may
+vary from world to world.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><strong>Dorr 30 Oct</strong> — Cian Dorr, observation of 30 October 2026 (session transcript).</li>
+<li><strong>Dorr 30 Oct</strong> — Cian Dorr, observation of 30 October
+2026 (session transcript).</li>
 </ul>
 <p class="cert">
-Record: <code>topics/classicism/results/atomicity-t-and-intensional-choice-imply-atomicity.yaml</code>
+Record:
+<code>topics/classicism/results/atomicity-t-and-intensional-choice-imply-atomicity.yaml</code>
 </p>
 </body></html>

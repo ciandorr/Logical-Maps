@@ -326,14 +326,89 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Necessary Transversal and Necessity of Analysis imply Necessity of Arithmetic</h1></header><p>Fix a counting type <span class="math inline">\sigma</span>, let <span class="math inline">\nu=(\sigma t)t</span> and <span class="math inline">\tau=\nu t</span>, and fix an arithmetical sentence <span class="math inline">A</span> at <span class="math inline">\sigma</span>. Let <span class="math inline">A^\dagger</span> be its translation into a first-order analytical sentence that mentions only the numbers, zero, successor, sum and product of a real number structure. We show in C that Transversal for properties of <span class="math inline">\nu</span>, together with <span class="math inline">I_\sigma</span>, gives a real number structure <span class="math inline">\mathfrak R</span> at <span class="math inline">\tau</span> with <span class="math inline">A\leftrightarrow A^\dagger(\mathfrak R)</span>.</p>
-<p><strong>Numbers.</strong> Assume <span class="math inline">I_\sigma</span>; then <span class="math inline">I^*_\sigma</span>, by the equivalence in C. Write <span class="math inline">N</span> for the Frege numbers at <span class="math inline">\sigma</span>, and for <span class="math inline">n\in N</span> let <span class="math inline">h_n=\lambda m^\nu.\,m=n</span> be a number of type <span class="math inline">\tau</span>; applying <span class="math inline">h_n</span> to <span class="math inline">n</span> shows that distinct numbers have distinct haecceities. The zero is <span class="math inline">h_0</span>, and <span class="math inline">h_n</span> has successor <span class="math inline">h_{Sn}</span>. Pulling back along <span class="math inline">n\mapsto h_n</span> takes inductive properties to inductive properties, so this is a Peano system.</p>
-<p><strong>Reals.</strong> Transversal provides a representative of each class of coextensive properties of <span class="math inline">\nu</span>. Take as reals the representatives that hold only of members of <span class="math inline">N</span>, and let <span class="math inline">h_n</span> be a member of such a real <span class="math inline">x</span> just when <span class="math inline">xn</span>. Two reals with the same members are coextensive, and as both are representatives they are identical. For fullness, given a property <span class="math inline">Y</span> of type <span class="math inline">\tau t</span>, the representative of <span class="math inline">\lambda n.\,Nn\land Y(h_n)</span> is a real with exactly the members <span class="math inline">h_n</span> with <span class="math inline">Y(h_n)</span>. So this is a real number structure at <span class="math inline">\tau</span>. <a href="analytic-necessitism-and-transversal-imply-arithmetic-necessitism.html">Local construction</a> · <a href="../index.html#background/arithmetic">Peano and real structures</a></p>
-<p><strong>Translation.</strong> The bijection <span class="math inline">n\mapsto h_n</span> preserves zero and successor. It preserves sum because both sum relations satisfy the same recursion, which by Peano induction on the second argument has a unique solution; and it preserves product likewise, by the recursion through sum. Equivalently, the inductive definitions of these relations pull back and push forward along the bijection. The terms of <span class="math inline">A</span> are built from number variables, zero and successor, and the bijection is onto, so the quantifiers over numbers correspond too. By induction on formulas, <span class="math inline">A\leftrightarrow A^\dagger(\mathfrak R)</span>.</p>
-<p><strong>Conclusion.</strong> By the Necessity of Analysis at <span class="math inline">\tau</span>, either necessarily every real number structure at <span class="math inline">\tau</span> satisfies <span class="math inline">A^\dagger</span>, or necessarily every one satisfies <span class="math inline">\neg A^\dagger</span>. Since Transversal is necessary, the construction shows that necessarily, if <span class="math inline">I_\sigma</span> then <span class="math inline">A</span> agrees with <span class="math inline">A^\dagger</span> in some real number structure at <span class="math inline">\tau</span>. So <span class="math inline">\Box(I_\sigma\to A)\lor\Box(I_\sigma\to\neg A)</span>. Varying <span class="math inline">A</span> and <span class="math inline">\sigma</span> gives the full schema.</p>
-<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026. Two additional GPT-6 agents independently checked the ordinary argument.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Necessary Transversal and Necessity of Analysis imply Necessity of Arithmetic</h1></header><p>Fix a counting type <span class="math inline">\sigma</span>, let
+<span class="math inline">\nu=(\sigma t)t</span> and <span
+class="math inline">\tau=\nu t</span>, and fix an arithmetical sentence
+<span class="math inline">A</span> at <span
+class="math inline">\sigma</span>. Let <span
+class="math inline">A^\dagger</span> be its translation into a
+first-order analytical sentence that mentions only the numbers, zero,
+successor, sum and product of a real number structure. We show in C that
+Transversal for properties of <span class="math inline">\nu</span>,
+together with <span class="math inline">I_\sigma</span>, gives a real
+number structure <span class="math inline">\mathfrak R</span> at <span
+class="math inline">\tau</span> with <span
+class="math inline">A\leftrightarrow A^\dagger(\mathfrak R)</span>.</p>
+<p><strong>Numbers.</strong> Assume <span
+class="math inline">I_\sigma</span>; then <span
+class="math inline">I^*_\sigma</span>, by the equivalence in C. Write
+<span class="math inline">N</span> for the Frege numbers at <span
+class="math inline">\sigma</span>, and for <span
+class="math inline">n\in N</span> let <span
+class="math inline">h_n=\lambda m^\nu.\,m=n</span> be a number of type
+<span class="math inline">\tau</span>; applying <span
+class="math inline">h_n</span> to <span class="math inline">n</span>
+shows that distinct numbers have distinct haecceities. The zero is <span
+class="math inline">h_0</span>, and <span class="math inline">h_n</span>
+has successor <span class="math inline">h_{Sn}</span>. Pulling back
+along <span class="math inline">n\mapsto h_n</span> takes inductive
+properties to inductive properties, so this is a Peano system.</p>
+<p><strong>Reals.</strong> Transversal provides a representative of each
+class of coextensive properties of <span class="math inline">\nu</span>.
+Take as reals the representatives that hold only of members of <span
+class="math inline">N</span>, and let <span
+class="math inline">h_n</span> be a member of such a real <span
+class="math inline">x</span> just when <span
+class="math inline">xn</span>. Two reals with the same members are
+coextensive, and as both are representatives they are identical. For
+fullness, given a property <span class="math inline">Y</span> of type
+<span class="math inline">\tau t</span>, the representative of <span
+class="math inline">\lambda n.\,Nn\land Y(h_n)</span> is a real with
+exactly the members <span class="math inline">h_n</span> with <span
+class="math inline">Y(h_n)</span>. So this is a real number structure at
+<span class="math inline">\tau</span>. <a
+href="analytic-necessitism-and-transversal-imply-arithmetic-necessitism.html">Local
+construction</a> · <a href="../index.html#background/arithmetic">Peano
+and real structures</a></p>
+<p><strong>Translation.</strong> The bijection <span
+class="math inline">n\mapsto h_n</span> preserves zero and successor. It
+preserves sum because both sum relations satisfy the same recursion,
+which by Peano induction on the second argument has a unique solution;
+and it preserves product likewise, by the recursion through sum.
+Equivalently, the inductive definitions of these relations pull back and
+push forward along the bijection. The terms of <span
+class="math inline">A</span> are built from number variables, zero and
+successor, and the bijection is onto, so the quantifiers over numbers
+correspond too. By induction on formulas, <span
+class="math inline">A\leftrightarrow A^\dagger(\mathfrak R)</span>.</p>
+<p><strong>Conclusion.</strong> By the Necessity of Analysis at <span
+class="math inline">\tau</span>, either necessarily every real number
+structure at <span class="math inline">\tau</span> satisfies <span
+class="math inline">A^\dagger</span>, or necessarily every one satisfies
+<span class="math inline">\neg A^\dagger</span>. Since Transversal is
+necessary, the construction shows that necessarily, if <span
+class="math inline">I_\sigma</span> then <span
+class="math inline">A</span> agrees with <span
+class="math inline">A^\dagger</span> in some real number structure at
+<span class="math inline">\tau</span>. So <span
+class="math inline">\Box(I_\sigma\to A)\lor\Box(I_\sigma\to\neg
+A)</span>. Varying <span class="math inline">A</span> and <span
+class="math inline">\sigma</span> gives the full schema.</p>
+<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026. Two
+additional GPT-6 agents independently checked the ordinary argument.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Formulation: <a href="https://doi.org/10.1007/s10992-024-09760-9">Arithmetic is Necessary</a>.</strong> Goodsell, Zachary (2024). Arithmetic is Necessary. Journal of Philosophical Logic 53(4), pp. 1145–1159. DOI 10.1007/s10992-024-09760-9. Imported from the draft dated 5 June 2024, 28 pages. Derives the necessity of arithmetic in the logic HKC (H plus K plus Countable Boolean Completeness) and shows that Boolean Completeness is inconsistent with the maximalization of any recursively enumerable extension of HK consistent with I, answering the question of Classicism, §2.6. Locators still refer to the draft’s pages and numbering, pending a check against the published version. — Definitions 3–9, arithmetical sentences and their interpretation</li>
+<li><strong>Formulation: <a
+href="https://doi.org/10.1007/s10992-024-09760-9">Arithmetic is
+Necessary</a>.</strong> Goodsell, Zachary (2024). Arithmetic is
+Necessary. Journal of Philosophical Logic 53(4), pp. 1145–1159. DOI
+10.1007/s10992-024-09760-9. Imported from the draft dated 5 June 2024,
+28 pages. Derives the necessity of arithmetic in the logic HKC (H plus K
+plus Countable Boolean Completeness) and shows that Boolean Completeness
+is inconsistent with the maximalization of any recursively enumerable
+extension of HK consistent with I, answering the question of Classicism,
+§2.6. Locators still refer to the draft’s pages and numbering, pending a
+check against the published version. — Definitions 3–9, arithmetical
+sentences and their interpretation</li>
 </ul>
 </body></html>

@@ -326,30 +326,292 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Distinctness-preserving necessity on partial embeddings of equivalence classes</h1></header><p>A true proposition can have a distinctness-preserving necessity guard even when coextension classes have no transversal. In one example every relational algebra is atomic and there is Logical Necessity. In another, the scalar algebra is atomless and complete, every relational algebra has countable joins, and a particular family of unary relations has no join. A third satisfies Mathematical Possibilism with the same obstruction to a transversal.</p>
-<h2 id="coefficients-and-their-two-modal-calculations">Coefficients and their two modal calculations</h2>
-<p>Start with the <a href="bounded-partial-injections.html">bounded partial injections</a>. Partition the set <span class="math inline">A</span> of sites into infinitely many infinite classes. Write <span class="math inline">G</span> for the permutations preserving the equivalence relation in both directions. Restrict the coefficient <span class="math inline">f</span> to be a partial injection <strong>preserving and reflecting</strong> equivalence on its live domain. Thus every restriction of a class automorphism is a permissible coefficient. The product of two permissible maps is permissible. Undefined sites go to the default point when the sites are individuals. Retain the independent free word. At relational types use exactly the extensions determined by the word, the indicated tag information and the restriction of <span class="math inline">f</span> to some pin <span class="math inline">P</span>, with the usual equivariance under postcomposition by <span class="math inline">G</span>. A finite-pin model uses countably many countable classes. A countable-pin model uses <span class="math inline">\aleph_1</span> classes of size <span class="math inline">\aleph_1</span>. Application, abstraction and intensional extensionality follow as in the bounded partial-injection model: agreement on the observed data survives left composition, the image of the live part of a source pin pins the transport, and every class automorphism still acts.</p>
-<p>In the finite-pin setting a tag <span class="math inline">k\in\omega\cup\{\infty\}</span> bounds the rank when finite, composition takes the minimum, and a profile can read <span class="math inline">\min(k,b)</span> for some finite <span class="math inline">b</span>. In the countable-pin setting with singleton individuals, use the same ranks but allow the extension to read the exact tag. In the countable-pin setting with moving individuals, omit the rank and the tag entirely. The word alphabet is countably infinite. The signature can have just one propositional name.</p>
-<p>Let <span class="math inline">p</span> be any true proposition with pin <span class="math inline">P</span>. Use the true scalar <span class="math inline">q</span> requiring an empty word and every site in <span class="math inline">P</span> to be live. With a cutoff <span class="math inline">b</span> also require tag at least <span class="math inline">b</span>; with exact observation require tag <span class="math inline">\infty</span>. If <span class="math inline">q</span> can be recovered beyond <span class="math inline">h</span>, the word at <span class="math inline">h</span> is already empty, its tag meets the requirement and every site in <span class="math inline">P</span> is live. The partial class embedding <span class="math inline">h|_P</span> extends to some <span class="math inline">\pi\in G</span>: first complete the partial bijection on classes and then the bijections on their elements. The complement on each side has the full ambient cardinality. Equivariance gives <span class="math inline">p(\pi)=p(1)</span>, and pinning gives <span class="math inline">p(h)=p(\pi)</span>. Thus <span class="math inline">q\land\Box(\Diamond q\to p)</span> holds. This proves that every truth is ND-necessary, necessarily since the model has one object. It adapts Dorr’s <a href="symmetric-class-reflecting-surjections.html">guard for class-reflecting surjections</a>.</p>
-<p>For comparison the earlier, unrestricted <a href="bounded-partial-injections.html">bounded partial injections</a> and <a href="symmetric-infinite-classes-glued-constants.html">surjection product with classes</a> admit all permutations as units at the empty word and identity tag. In those original models the three forms of necessity agree, even though some truths fail 5-necessity. Let <span class="math inline">U</span> be this group of all permutation units, including the ones outside <span class="math inline">G</span>. The extension <span class="math inline">O</span> of propositions true at every member of <span class="math inline">U</span> is invariant under <span class="math inline">G</span>, since right multiplication by a class automorphism permutes <span class="math inline">U</span>. The operator with this same extension at every arrow is therefore admitted with empty pin. Applied to <span class="math inline">p</span> at <span class="math inline">h</span> it tests <span class="math inline">p(uh)</span> for every <span class="math inline">u\in U</span>. These orbits are equivalence classes, so the operator satisfies the S5 laws at every stage. A 5-necessary <span class="math inline">p</span> holds in particular at every <span class="math inline">u\in U</span>. The guard requiring the empty word, a sufficiently high tag when present, and a live injective restriction to the pin is return-closed. On this guard the pin restriction extends to an arbitrary permutation; its values need not respect classes in these original models. The value of <span class="math inline">p</span> is therefore true. This proves <span class="math inline">\Box(\Box_5p\to\Box_{\ne}p)</span> universally. Choose two distinct sites in one class and let <span class="math inline">p</span> require their images to be live and in one class. The proposition is true and fails at a unit taking the pair to different classes. It fails 5-necessity by the same S5 operator. These two original-model statements are pure and pass through the compactness interpretation of names.</p>
-<h2 id="selection-analysis-and-signatures">Selection, analysis and signatures</h2>
-<p>Write <span class="math inline">p_x</span> for the scalar testing liveness of site <span class="math inline">x</span>. Under <span class="math inline">f</span> it becomes <span class="math inline">p_{fx}</span> if <span class="math inline">x</span> lives and bottom otherwise. Distinct sites give distinct scalars by the partial identity on a singleton. The current set of codes of any class is realized by a property pinned on one member: at <span class="math inline">f</span> use the class of that member’s image when it is live. Generally any set of current tuples invariant under the pointwise stabilizer of <span class="math inline">P</span> is an actual extension. Assign its <span class="math inline">\pi</span>-image when <span class="math inline">f|_P=\pi|_P</span> for some <span class="math inline">\pi\in G</span>, and the empty extension otherwise. The possible matching permutations agree on the value of the extension.</p>
-<p>The <a href="bounded-partial-injections.html">two-pin proof</a> of failure of Transversal now applies to these properties of scalar codes. A classifier with pin <span class="math inline">P</span> would select a unique representative <span class="math inline">Y</span> of a class <span class="math inline">C</span> disjoint from <span class="math inline">P</span>. Move a pin <span class="math inline">S\supseteq P</span> of <span class="math inline">Y</span> off itself outside <span class="math inline">P</span> by a class automorphism fixing <span class="math inline">P</span> and preserving <span class="math inline">C</span>. This leaves <span class="math inline">Y</span> unchanged by uniqueness. The partial identity on <span class="math inline">S</span> retains <span class="math inline">C</span> as its extension. If followed by a class swap fixing <span class="math inline">P</span> and moving <span class="math inline">C</span>, the composite agrees with this partial identity on the moved pin of <span class="math inline">Y</span>, but equivariance requires its extension to move. The same class symmetries prevent a transversal of the actual equivalence relation on codes, and prevent a selection for the relation requesting a different code in the input’s class. Thus Transversal, Transversal Choice and Relational Choice all fail.</p>
-<p>At a tagged model a true scalar with a pin <span class="math inline">P</span> is still true if a site outside <span class="math inline">P</span> is deleted from the identity at tag <span class="math inline">\infty</span>. Separating this case by the site’s liveness splits the scalar, so no true atom exists. The untagged case has the same split. Since there is just one object, a nonzero self-atom would be instantiated as an atom at that object. This excludes propositional Self-Atomicity as well as Actuality.</p>
-<p>The <a href="bounded-partial-injections.html">word-label construction</a> gives continuum many distinct labels at each relational type, distinguished by the first letter of a future word. Any subset of their tuples and its transported exact images is available. The number and real carriers, the arithmetic and membership graphs and all the finite-arity families of subset representatives therefore have the required rigid exact images. Natural-number labels exhaust the Frege numbers under the Peano guard, by testing with the invariant current set of standard numeral values. In the moving-individual case, a common countable pin of a proposed real structure fixes its numeral orbit pointwise. The orbit itself is an admitted inductive property by the actual-extension construction. Every subset of these numbers is admitted by the same pin. Extensionality forces each corresponding real individual to be fixed by the pointwise stabilizer. Its only fixed individuals are the countably many pinned sites and the default. This is incompatible with the continuum many real labels required by comprehension. At singleton individual type no such structure is possible either. This proves Arithmetic Necessitism and Second-Order Analytic Necessitism in the three settings.</p>
-<p>For names interpreted by top the one-object construction has No Signature Contingency. Alternatively add Logical Necessity by the <a href="bounded-partial-injections.html">finite last-letter gluing argument</a>. In our signature with one propositional name, choose one witnessed input and one distinct final letter for each of finitely many witnessed matrices, prescribing the name on the corresponding word cones. A finite union of their pins and the greatest of the finitely many cutoffs suffice. For every possible instance the transported name is already a current input at this object. Compactness preserves the complete pure theory while realizing all instances. Every pure verdict used here is a sentence or a schema of such sentences.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Distinctness-preserving necessity on partial embeddings of equivalence classes</h1></header><p>A true proposition can have a distinctness-preserving necessity guard
+even when coextension classes have no transversal. In one example every
+relational algebra is atomic and there is Logical Necessity. In another,
+the scalar algebra is atomless and complete, every relational algebra
+has countable joins, and a particular family of unary relations has no
+join. A third satisfies Mathematical Possibilism with the same
+obstruction to a transversal.</p>
+<h2 id="coefficients-and-their-two-modal-calculations">Coefficients and
+their two modal calculations</h2>
+<p>Start with the <a href="bounded-partial-injections.html">bounded
+partial injections</a>. Partition the set <span
+class="math inline">A</span> of sites into infinitely many infinite
+classes. Write <span class="math inline">G</span> for the permutations
+preserving the equivalence relation in both directions. Restrict the
+coefficient <span class="math inline">f</span> to be a partial injection
+<strong>preserving and reflecting</strong> equivalence on its live
+domain. Thus every restriction of a class automorphism is a permissible
+coefficient. The product of two permissible maps is permissible.
+Undefined sites go to the default point when the sites are individuals.
+Retain the independent free word. At relational types use exactly the
+extensions determined by the word, the indicated tag information and the
+restriction of <span class="math inline">f</span> to some pin <span
+class="math inline">P</span>, with the usual equivariance under
+postcomposition by <span class="math inline">G</span>. A finite-pin
+model uses countably many countable classes. A countable-pin model uses
+<span class="math inline">\aleph_1</span> classes of size <span
+class="math inline">\aleph_1</span>. Application, abstraction and
+intensional extensionality follow as in the bounded partial-injection
+model: agreement on the observed data survives left composition, the
+image of the live part of a source pin pins the transport, and every
+class automorphism still acts.</p>
+<p>In the finite-pin setting a tag <span
+class="math inline">k\in\omega\cup\{\infty\}</span> bounds the rank when
+finite, composition takes the minimum, and a profile can read <span
+class="math inline">\min(k,b)</span> for some finite <span
+class="math inline">b</span>. In the countable-pin setting with
+singleton individuals, use the same ranks but allow the extension to
+read the exact tag. In the countable-pin setting with moving
+individuals, omit the rank and the tag entirely. The word alphabet is
+countably infinite. The signature can have just one propositional
+name.</p>
+<p>Let <span class="math inline">p</span> be any true proposition with
+pin <span class="math inline">P</span>. Use the true scalar <span
+class="math inline">q</span> requiring an empty word and every site in
+<span class="math inline">P</span> to be live. With a cutoff <span
+class="math inline">b</span> also require tag at least <span
+class="math inline">b</span>; with exact observation require tag <span
+class="math inline">\infty</span>. If <span class="math inline">q</span>
+can be recovered beyond <span class="math inline">h</span>, the word at
+<span class="math inline">h</span> is already empty, its tag meets the
+requirement and every site in <span class="math inline">P</span> is
+live. The partial class embedding <span class="math inline">h|_P</span>
+extends to some <span class="math inline">\pi\in G</span>: first
+complete the partial bijection on classes and then the bijections on
+their elements. The complement on each side has the full ambient
+cardinality. Equivariance gives <span
+class="math inline">p(\pi)=p(1)</span>, and pinning gives <span
+class="math inline">p(h)=p(\pi)</span>. Thus <span
+class="math inline">q\land\Box(\Diamond q\to p)</span> holds. This
+proves that every truth is ND-necessary, necessarily since the model has
+one object. It adapts Dorr’s <a
+href="symmetric-class-reflecting-surjections.html">guard for
+class-reflecting surjections</a>.</p>
+<p>For comparison the earlier, unrestricted <a
+href="bounded-partial-injections.html">bounded partial injections</a>
+and <a href="symmetric-infinite-classes-glued-constants.html">surjection
+product with classes</a> admit all permutations as units at the empty
+word and identity tag. In those original models the three forms of
+necessity agree, even though some truths fail 5-necessity. Let <span
+class="math inline">U</span> be this group of all permutation units,
+including the ones outside <span class="math inline">G</span>. The
+extension <span class="math inline">O</span> of propositions true at
+every member of <span class="math inline">U</span> is invariant under
+<span class="math inline">G</span>, since right multiplication by a
+class automorphism permutes <span class="math inline">U</span>. The
+operator with this same extension at every arrow is therefore admitted
+with empty pin. Applied to <span class="math inline">p</span> at <span
+class="math inline">h</span> it tests <span
+class="math inline">p(uh)</span> for every <span
+class="math inline">u\in U</span>. These orbits are equivalence classes,
+so the operator satisfies the S5 laws at every stage. A 5-necessary
+<span class="math inline">p</span> holds in particular at every <span
+class="math inline">u\in U</span>. The guard requiring the empty word, a
+sufficiently high tag when present, and a live injective restriction to
+the pin is return-closed. On this guard the pin restriction extends to
+an arbitrary permutation; its values need not respect classes in these
+original models. The value of <span class="math inline">p</span> is
+therefore true. This proves <span
+class="math inline">\Box(\Box_5p\to\Box_{\ne}p)</span> universally.
+Choose two distinct sites in one class and let <span
+class="math inline">p</span> require their images to be live and in one
+class. The proposition is true and fails at a unit taking the pair to
+different classes. It fails 5-necessity by the same S5 operator. These
+two original-model statements are pure and pass through the compactness
+interpretation of names.</p>
+<h2 id="selection-analysis-and-signatures">Selection, analysis and
+signatures</h2>
+<p>Write <span class="math inline">p_x</span> for the scalar testing
+liveness of site <span class="math inline">x</span>. Under <span
+class="math inline">f</span> it becomes <span
+class="math inline">p_{fx}</span> if <span class="math inline">x</span>
+lives and bottom otherwise. Distinct sites give distinct scalars by the
+partial identity on a singleton. The current set of codes of any class
+is realized by a property pinned on one member: at <span
+class="math inline">f</span> use the class of that member’s image when
+it is live. Generally any set of current tuples invariant under the
+pointwise stabilizer of <span class="math inline">P</span> is an actual
+extension. Assign its <span class="math inline">\pi</span>-image when
+<span class="math inline">f|_P=\pi|_P</span> for some <span
+class="math inline">\pi\in G</span>, and the empty extension otherwise.
+The possible matching permutations agree on the value of the
+extension.</p>
+<p>The <a href="bounded-partial-injections.html">two-pin proof</a> of
+failure of Transversal now applies to these properties of scalar codes.
+A classifier with pin <span class="math inline">P</span> would select a
+unique representative <span class="math inline">Y</span> of a class
+<span class="math inline">C</span> disjoint from <span
+class="math inline">P</span>. Move a pin <span
+class="math inline">S\supseteq P</span> of <span
+class="math inline">Y</span> off itself outside <span
+class="math inline">P</span> by a class automorphism fixing <span
+class="math inline">P</span> and preserving <span
+class="math inline">C</span>. This leaves <span
+class="math inline">Y</span> unchanged by uniqueness. The partial
+identity on <span class="math inline">S</span> retains <span
+class="math inline">C</span> as its extension. If followed by a class
+swap fixing <span class="math inline">P</span> and moving <span
+class="math inline">C</span>, the composite agrees with this partial
+identity on the moved pin of <span class="math inline">Y</span>, but
+equivariance requires its extension to move. The same class symmetries
+prevent a transversal of the actual equivalence relation on codes, and
+prevent a selection for the relation requesting a different code in the
+input’s class. Thus Transversal, Transversal Choice and Relational
+Choice all fail.</p>
+<p>At a tagged model a true scalar with a pin <span
+class="math inline">P</span> is still true if a site outside <span
+class="math inline">P</span> is deleted from the identity at tag <span
+class="math inline">\infty</span>. Separating this case by the site’s
+liveness splits the scalar, so no true atom exists. The untagged case
+has the same split. Since there is just one object, a nonzero self-atom
+would be instantiated as an atom at that object. This excludes
+propositional Self-Atomicity as well as Actuality.</p>
+<p>The <a href="bounded-partial-injections.html">word-label
+construction</a> gives continuum many distinct labels at each relational
+type, distinguished by the first letter of a future word. Any subset of
+their tuples and its transported exact images is available. The number
+and real carriers, the arithmetic and membership graphs and all the
+finite-arity families of subset representatives therefore have the
+required rigid exact images. Natural-number labels exhaust the Frege
+numbers under the Peano guard, by testing with the invariant current set
+of standard numeral values. In the moving-individual case, a common
+countable pin of a proposed real structure fixes its numeral orbit
+pointwise. The orbit itself is an admitted inductive property by the
+actual-extension construction. Every subset of these numbers is admitted
+by the same pin. Extensionality forces each corresponding real
+individual to be fixed by the pointwise stabilizer. Its only fixed
+individuals are the countably many pinned sites and the default. This is
+incompatible with the continuum many real labels required by
+comprehension. At singleton individual type no such structure is
+possible either. This proves Arithmetic Necessitism and Second-Order
+Analytic Necessitism in the three settings.</p>
+<p>For names interpreted by top the one-object construction has No
+Signature Contingency. Alternatively add Logical Necessity by the <a
+href="bounded-partial-injections.html">finite last-letter gluing
+argument</a>. In our signature with one propositional name, choose one
+witnessed input and one distinct final letter for each of finitely many
+witnessed matrices, prescribing the name on the corresponding word
+cones. A finite union of their pins and the greatest of the finitely
+many cutoffs suffice. For every possible instance the transported name
+is already a current input at this object. Compactness preserves the
+complete pure theory while realizing all instances. Every pure verdict
+used here is a sentence or a schema of such sentences.</p>
 <h2 id="rank-bounds-and-joins">Rank bounds and joins</h2>
-<p>With finite pins and truncated tags, an inhabited relation at any address is also inhabited at a finite tag saturated by an allowed coefficient of that rank. Match the given values on its pin and pad the rank with a fresh source class for each fresh target class, keeping all prescribed dead sites dead. Its post-<span class="math inline">G</span> orbit together with the chosen tuple is an atom, as in the original bounded model. The original <a href="dedekind-finite-small-algebras-at-bounded-partial-injections.html">Dedekind-finite clopen algebra</a> still precludes Mathematical Possibilism. Every finite live/dead pattern used to distinguish its codes is realized by a partial identity. The proof of completeness and Dedekind finiteness uses the same full class-automorphism group. The family testing the individual even tags still lacks a supremum because every profile reads only a finite cutoff.</p>
-<p>With countably many sites allowed in a pin, the union of countably many pins is a pin. In both countable-pin settings each externally countable family has a pointwise join: the coordinatewise union is equivariant, and a common pin now suffices at every word and every exact tag. The current numeral cut described above makes the native countability graph an external countability witness. Countable Boolean Completeness therefore holds necessarily at every relational type.</p>
-<p>When the tag is read exactly, fix a countably infinite set <span class="math inline">P</span> and take the scalar requiring all of <span class="math inline">P</span> live. It can occur only at tag <span class="math inline">\infty</span>. Any nonzero subscalar can be split by the liveness of a fresh site outside its pin together with <span class="math inline">P</span>. Restrict the witnessing coefficient to the old pin and then extend it on the fresh site, assigning an image compatible with its class. This proves failure of scalar Atomicity. Yet every word-specific zero-tag address is a scalar atom, giving arbitrarily many finite Boolean intervals. Since individuals form a singleton and a countable set of entities always has a common pin, the <a href="bounded-partial-injections.html">finite benchmark argument</a> gives revised Mathematical Possibilism.</p>
-<p>At tag one and the empty word, each condition that a specified site <span class="math inline">x</span> lives is an atom <span class="math inline">a_x</span>. The current family of these atoms for <span class="math inline">x</span> in a fixed class <span class="math inline">C</span> is admitted. A least upper bound would contain all its members and exclude every <span class="math inline">a_y</span> with <span class="math inline">y\notin C</span>, by comparison with its complement. Live singleton maps on <span class="math inline">x\in C</span> and <span class="math inline">y\notin C</span> outside the putative bound’s pin agree on that pin, and the tag and word agree. This contradiction refutes full Boolean Completeness at scalar type.</p>
-<h2 id="a-complete-atomless-scalar-algebra-without-higher-type-completeness">A complete atomless scalar algebra without higher-type completeness</h2>
-<p>In the untagged setting a scalar is a function of the word <span class="math inline">w</span> and the live subset <span class="math inline">D\cap P</span> of its pin. Any two partial embeddings with the same live subset there differ on its live images by a target automorphism. Conversely every such truth function defines a scalar. Every nonzero scalar splits by the liveness of a fresh site, so atomlessness holds necessarily.</p>
-<p>For an admitted family <span class="math inline">\mathcal F</span> of scalars choose a pin <span class="math inline">P</span> whose pointwise stabilizer preserves its actual extension. At <span class="math inline">(w,D)</span> define <span class="math inline">u</span> to hold if some member is true at <span class="math inline">(w,D&#39;)</span> with <span class="math inline">D&#39;\cap P=D\cap P</span>. This admitted scalar bounds the family. To see it is least, suppose a competing upper bound pinned on <span class="math inline">Q</span> fails at <span class="math inline">(w,D)</span>. If <span class="math inline">u</span> held there, choose a witnessing member <span class="math inline">s</span> with pin <span class="math inline">L</span> and such a <span class="math inline">D&#39;</span>. A class automorphism fixing <span class="math inline">P</span> can move <span class="math inline">L\setminus P</span> off <span class="math inline">Q</span>. The moved member still belongs to <span class="math inline">\mathcal F</span>. Its required live bits on its moved pin and the bits of <span class="math inline">D</span> on <span class="math inline">Q</span> agree on their overlap. Realize their union by a partial identity at the same word. The moved member then holds and the competing upper bound fails, a contradiction. Consequently Boolean Completeness at <span class="math inline">t</span> holds necessarily.</p>
-<p>For higher-type failure take the family indexed by one class <span class="math inline">C</span> whose member at <span class="math inline">x</span> has the singleton extension <span class="math inline">\{p_{fx}\}</span> when <span class="math inline">x</span> lives, and the empty extension otherwise. These individual predicates of scalars have pin <span class="math inline">x</span>, and the family is an actual extension with a pin in <span class="math inline">C</span>. For each <span class="math inline">y\notin C</span> the tester which omits <span class="math inline">p_{fy}</span> if <span class="math inline">y</span> lives and otherwise omits nothing is an upper bound by partial injectivity. Any proposed supremum with pin <span class="math inline">P</span> has the same extension at the two singleton maps <span class="math inline">x\mapsto z</span> and <span class="math inline">y\mapsto z</span> where <span class="math inline">x\in C</span>, <span class="math inline">y\notin C</span> and both are outside <span class="math inline">P</span>. Its extension must contain <span class="math inline">p_z</span> at the first and omit it at the second. Thus Boolean Completeness at all relational types fails. The lack of scalar atoms also prevents representation of the two-element Boolean algebra by a principal interval and refutes revised Mathematical Possibilism.</p>
-<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. Independent GPT-6 researchers checked the guards, the unrestricted permutation operator, the class obstructions, the scalar joins and the higher-type counterexample.</p>
+<p>With finite pins and truncated tags, an inhabited relation at any
+address is also inhabited at a finite tag saturated by an allowed
+coefficient of that rank. Match the given values on its pin and pad the
+rank with a fresh source class for each fresh target class, keeping all
+prescribed dead sites dead. Its post-<span class="math inline">G</span>
+orbit together with the chosen tuple is an atom, as in the original
+bounded model. The original <a
+href="dedekind-finite-small-algebras-at-bounded-partial-injections.html">Dedekind-finite
+clopen algebra</a> still precludes Mathematical Possibilism. Every
+finite live/dead pattern used to distinguish its codes is realized by a
+partial identity. The proof of completeness and Dedekind finiteness uses
+the same full class-automorphism group. The family testing the
+individual even tags still lacks a supremum because every profile reads
+only a finite cutoff.</p>
+<p>With countably many sites allowed in a pin, the union of countably
+many pins is a pin. In both countable-pin settings each externally
+countable family has a pointwise join: the coordinatewise union is
+equivariant, and a common pin now suffices at every word and every exact
+tag. The current numeral cut described above makes the native
+countability graph an external countability witness. Countable Boolean
+Completeness therefore holds necessarily at every relational type.</p>
+<p>When the tag is read exactly, fix a countably infinite set <span
+class="math inline">P</span> and take the scalar requiring all of <span
+class="math inline">P</span> live. It can occur only at tag <span
+class="math inline">\infty</span>. Any nonzero subscalar can be split by
+the liveness of a fresh site outside its pin together with <span
+class="math inline">P</span>. Restrict the witnessing coefficient to the
+old pin and then extend it on the fresh site, assigning an image
+compatible with its class. This proves failure of scalar Atomicity. Yet
+every word-specific zero-tag address is a scalar atom, giving
+arbitrarily many finite Boolean intervals. Since individuals form a
+singleton and a countable set of entities always has a common pin, the
+<a href="bounded-partial-injections.html">finite benchmark argument</a>
+gives revised Mathematical Possibilism.</p>
+<p>At tag one and the empty word, each condition that a specified site
+<span class="math inline">x</span> lives is an atom <span
+class="math inline">a_x</span>. The current family of these atoms for
+<span class="math inline">x</span> in a fixed class <span
+class="math inline">C</span> is admitted. A least upper bound would
+contain all its members and exclude every <span
+class="math inline">a_y</span> with <span class="math inline">y\notin
+C</span>, by comparison with its complement. Live singleton maps on
+<span class="math inline">x\in C</span> and <span
+class="math inline">y\notin C</span> outside the putative bound’s pin
+agree on that pin, and the tag and word agree. This contradiction
+refutes full Boolean Completeness at scalar type.</p>
+<h2
+id="a-complete-atomless-scalar-algebra-without-higher-type-completeness">A
+complete atomless scalar algebra without higher-type completeness</h2>
+<p>In the untagged setting a scalar is a function of the word <span
+class="math inline">w</span> and the live subset <span
+class="math inline">D\cap P</span> of its pin. Any two partial
+embeddings with the same live subset there differ on its live images by
+a target automorphism. Conversely every such truth function defines a
+scalar. Every nonzero scalar splits by the liveness of a fresh site, so
+atomlessness holds necessarily.</p>
+<p>For an admitted family <span class="math inline">\mathcal F</span> of
+scalars choose a pin <span class="math inline">P</span> whose pointwise
+stabilizer preserves its actual extension. At <span
+class="math inline">(w,D)</span> define <span
+class="math inline">u</span> to hold if some member is true at <span
+class="math inline">(w,D&#39;)</span> with <span
+class="math inline">D&#39;\cap P=D\cap P</span>. This admitted scalar
+bounds the family. To see it is least, suppose a competing upper bound
+pinned on <span class="math inline">Q</span> fails at <span
+class="math inline">(w,D)</span>. If <span class="math inline">u</span>
+held there, choose a witnessing member <span
+class="math inline">s</span> with pin <span class="math inline">L</span>
+and such a <span class="math inline">D&#39;</span>. A class automorphism
+fixing <span class="math inline">P</span> can move <span
+class="math inline">L\setminus P</span> off <span
+class="math inline">Q</span>. The moved member still belongs to <span
+class="math inline">\mathcal F</span>. Its required live bits on its
+moved pin and the bits of <span class="math inline">D</span> on <span
+class="math inline">Q</span> agree on their overlap. Realize their union
+by a partial identity at the same word. The moved member then holds and
+the competing upper bound fails, a contradiction. Consequently Boolean
+Completeness at <span class="math inline">t</span> holds
+necessarily.</p>
+<p>For higher-type failure take the family indexed by one class <span
+class="math inline">C</span> whose member at <span
+class="math inline">x</span> has the singleton extension <span
+class="math inline">\{p_{fx}\}</span> when <span
+class="math inline">x</span> lives, and the empty extension otherwise.
+These individual predicates of scalars have pin <span
+class="math inline">x</span>, and the family is an actual extension with
+a pin in <span class="math inline">C</span>. For each <span
+class="math inline">y\notin C</span> the tester which omits <span
+class="math inline">p_{fy}</span> if <span class="math inline">y</span>
+lives and otherwise omits nothing is an upper bound by partial
+injectivity. Any proposed supremum with pin <span
+class="math inline">P</span> has the same extension at the two singleton
+maps <span class="math inline">x\mapsto z</span> and <span
+class="math inline">y\mapsto z</span> where <span
+class="math inline">x\in C</span>, <span class="math inline">y\notin
+C</span> and both are outside <span class="math inline">P</span>. Its
+extension must contain <span class="math inline">p_z</span> at the first
+and omit it at the second. Thus Boolean Completeness at all relational
+types fails. The lack of scalar atoms also prevents representation of
+the two-element Boolean algebra by a principal interval and refutes
+revised Mathematical Possibilism.</p>
+<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.
+Independent GPT-6 researchers checked the guards, the unrestricted
+permutation operator, the class obstructions, the scalar joins and the
+higher-type counterexample.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Boolean Completeness does not imply Rigid Comprehension.</strong> Dorr, Cian. Boolean Completeness does not imply Rigid Comprehension. Unpublished draft in progress, 30 July 2026, 27 pages. All page, proposition and lemma locators for this source refer to that draft. Parts of the draft were drafted with AI assistance; its mathematical claims are attributed to the author. — Section 3, symmetric models and finite pinning.</li>
+<li><strong>Background: Boolean Completeness does not imply Rigid
+Comprehension.</strong> Dorr, Cian. Boolean Completeness does not imply
+Rigid Comprehension. Unpublished draft in progress, 30 July 2026, 27
+pages. All page, proposition and lemma locators for this source refer to
+that draft. Parts of the draft were drafted with AI assistance; its
+mathematical claims are attributed to the author. — Section 3, symmetric
+models and finite pinning.</li>
 </ul>
 </body></html>

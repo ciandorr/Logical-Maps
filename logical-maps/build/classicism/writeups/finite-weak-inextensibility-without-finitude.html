@@ -1,0 +1,742 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Does Finite Weak Inextensibility imply Finitude?</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Does Finite Weak Inextensibility imply Finitude?</h1></header><p>Cian Dorr introduced Finite Weak Inextensibility on 7 December 2026
+and Finitude on 9 December, asked whether they are equivalent, and
+conjectures that they are not. Finitude implies Finite Weak
+Inextensibility
+(<a class="xref" data-xref="finitude-implies-necessary-finite-weak-inextensibility" data-default="1" href="../index.html#result/finitude-implies-necessary-finite-weak-inextensibility">Finitude
+⇒ □Finite Weak Inextensibility</a>). No model on the map satisfies
+Finite Weak Inextensibility without Finitude. This write-up records a
+search for one on 10 December 2026, which found no model and no proof of
+the implication. The analysis is by Claude Fable 5.2 (Anthropic),
+prompted by Cian Dorr. It starts from a note of 9 December 2026 by
+Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, which supplied the
+first necessary condition below and the analysis of the reduced-power
+retraction. Nothing here has been independently checked.</p>
+<p>Call <span class="math inline">X</span> a <em>tester</em> for a
+relation <span class="math inline">F^{\bar\sigma t}</span> when <span
+class="math inline">\forall\bar x\, .\,F\bar x\to\Box X\bar x</span>.
+Then <span class="math inline">F</span> is weakly inextensible when
+<span class="math inline">F\le X</span> for every tester <span
+class="math inline">X</span>, and Finite Weak Inextensibility says that
+every relation that is not finite has a tester <span
+class="math inline">X</span> with <span
+class="math inline">\Diamond\exists\bar x\, .\,F\bar x\land\neg X\bar
+x</span>. Finitude says that <span class="math inline">\lambda\bar
+x^{\bar\sigma}\, .\,\top</span> is finite for every tuple of types. Both
+are evaluated at one point; nothing below assumes their
+necessitations.</p>
+<h2 id="the-question-is-whether-it-implies-actuality">The question is
+whether it implies Actuality</h2>
+<p>Finitude implies Actuality, through Rigid Comprehension
+(<a class="xref" data-xref="finitude-implies-necessary-rigid-comprehension" data-default="1" href="../index.html#result/finitude-implies-necessary-rigid-comprehension">Finitude
+⇒ □Rigid Comprehension</a>,
+<a class="xref" data-xref="rigid-comprehension-r-implies-actuality" data-default="1" href="../index.html#result/rigid-comprehension-r-implies-actuality">Rigid
+Comprehension ⇒ Actuality</a>). Actuality implies Weakly Inextensible
+Comprehension
+(<a class="xref" data-xref="actuality-implies-weakly-inextensible-comprehension-r" data-default="1" href="../index.html#result/actuality-implies-weakly-inextensible-comprehension-r">Actuality
+⇒ Weakly Inextensible Comprehension</a>), which with Finite Weak
+Inextensibility implies Finitude
+(<a class="xref" data-xref="weakly-inextensible-comprehension-and-finite-weak-inextensibility-imply-finitude" data-default="1" href="../index.html#result/weakly-inextensible-comprehension-and-finite-weak-inextensibility-imply-finitude">Weakly
+Inextensible Comprehension ∧ Finite Weak Inextensibility ⇒
+Finitude</a>). So given Finite Weak Inextensibility, Finitude and
+Actuality are equivalent, and a countermodel is exactly a model of
+Finite Weak Inextensibility with no actual-world proposition. In such a
+model type <span class="math inline">t</span> is infinite, and the map
+refutes, among others, the Barcan Formula, Boolean Completeness,
+Plenitude, Persistent Comprehension and Self-Atomicity at <span
+class="math inline">t</span>.</p>
+<p>For the weaker Finite Inextensibility
+(<a class="xref" data-xref="finite-weak-inextensibility-implies-finite-inextensibility" data-default="1" href="../index.html#result/finite-weak-inextensibility-implies-finite-inextensibility">Finite
+Weak Inextensibility ⇒ Finite Inextensibility</a>) the corresponding
+question has a negative answer. It holds without Actuality at the root
+of
+<a class="xref" data-xref="reduced-power-retraction-with-cantor-loops" data-default="1" href="reduced-power-retraction-with-cantor-loops.html">Reduced-power
+retraction with Cantor loops</a>; see item 3 of the constructions
+below.</p>
+<h2 id="barcan-fails-inside-every-truth">Barcan fails inside every
+truth</h2>
+<p>Let <span class="math inline">F</span> be a relation that is not
+finite and <span class="math inline">r</span> a truth. Then <span
+class="math inline">\lambda\bar x\, .\,(F\bar x\land r)</span> is
+coextensive with <span class="math inline">F</span>, so it is not finite
+and has a tester:</p>
+<p><span class="math display">\exists X\, .\,(\forall\bar x\, .\,F\bar
+x\to\Box X\bar x)\land
+\Diamond(r\land\exists\bar x\, .\,F\bar x\land\neg X\bar x).</span></p>
+<p>With <span class="math inline">F=\lambda\bar x\, .\,\top</span> at an
+infinite tuple of types this says that the Barcan Formula fails inside
+every truth. With <span class="math inline">r</span> an actual-world
+proposition it is impossible, which is the proof that Actuality implies
+Weakly Inextensible Comprehension read backwards.</p>
+<h2 id="the-evaluation-point-is-a-limit-of-its-other-arrows">The
+evaluation point is a limit of its other arrows</h2>
+<p><strong>Lemma.</strong> Suppose Actuality fails at the evaluation
+point of an action model, with base object <span
+class="math inline">W_0</span>. Then there is an ultrafilter <span
+class="math inline">\mathcal W</span> on the arrows out of <span
+class="math inline">W_0</span> other than the identity such that every
+formula, under every assignment at <span class="math inline">W_0</span>,
+holds at <span class="math inline">W_0</span> if and only if the set of
+arrows at which it is true belongs to <span class="math inline">\mathcal
+W</span>.</p>
+<p><em>Proof.</em> A proposition at <span class="math inline">W_0</span>
+is a set of arrows out of <span class="math inline">W_0</span>, true
+when it contains the identity. Suppose finitely many true propositions
+had no common member besides the identity. Their conjunction would be
+the proposition <span class="math inline">\{1_{W_0}\}</span>. It is
+true, and it entails every truth <span class="math inline">q</span>,
+since the conditional from it to <span class="math inline">q</span>
+contains every arrow. That is Actuality. So the sets <span
+class="math inline">p\setminus\{1_{W_0}\}</span>, for <span
+class="math inline">p</span> true, have the finite intersection
+property; let <span class="math inline">\mathcal W</span> be an
+ultrafilter containing them. A false formula has a true negation, so its
+set of arrows is not in <span class="math inline">\mathcal W</span>.
+<span class="math inline">\square</span></p>
+<p>A closed formula is true at an arrow just when it holds at the
+arrow’s target. So every sentence true at the evaluation point holds at
+the targets of <span class="math inline">\mathcal W</span>-most arrows,
+and in particular at some arrow other than the identity inside each
+truth. Three consequences for a countermodel:</p>
+<ol type="1">
+<li>Finite Weak Inextensibility and the failure of Actuality hold again
+at arrows inside every truth, and at those arrows again, and so on. The
+self-similarity is forced.</li>
+<li>A base object with no loops, all of whose other reachable objects
+satisfy Actuality, satisfies Actuality. So no root added in front of
+models of Actuality can serve, whatever its domains are.</li>
+<li>The lemma applies with parameters. The witnesses that the Barcan
+Formula fails inside a truth lie outside a set in <span
+class="math inline">\mathcal W</span>, since <span
+class="math inline">\forall\bar x\, .\,X\bar x</span> is true at the
+point for any tester <span class="math inline">X</span> of <span
+class="math inline">\lambda\bar x\, .\,\top</span>. The worlds that
+matter for different testers are different exceptional sets.</li>
+</ol>
+<h2 id="new-numbers-inside-every-truth">New numbers inside every
+truth</h2>
+<p>Let <span class="math inline">\sigma</span> be a type at which <span
+class="math inline">\lambda x^\sigma\, .\,\top</span> is not finite, for
+instance <span class="math inline">t</span>. Then <span
+class="math inline">\mathbb N_\sigma</span> is not finite either: every
+number counted at <span class="math inline">\sigma</span> holds of some
+property, zero is not a successor and successor is injective, as in the
+equivalence recorded for the necessitated form of Finitude
+(<a class="xref" data-xref="potential-infinity-forms" data-default="1" href="../index.html#background/arithmetic/potential-infinity-forms">Lemma
+(the forms of Potential Infinity)</a>,
+<a class="xref" data-xref="finite-subrelations-and-minimal-instances" data-default="1" href="../index.html#background/arithmetic/finite-subrelations-and-minimal-instances">Lemma
+(subrelations, injections and minimal instances of finite
+relations)</a>). So for every truth <span class="math inline">r</span>
+the property <span class="math inline">\lambda n\, .\,(\mathbb N_\sigma
+n\land r)</span> has a tester <span class="math inline">X</span> that
+fails of some number at some world where <span
+class="math inline">r</span> holds. Every actual number is necessarily
+<span class="math inline">X</span>, in particular zero. At that world,
+then, <span class="math inline">X</span> is not closed under successor,
+by the induction the numbers provide: some number is <span
+class="math inline">X</span> and its successor is not. This is the step
+of
+<a class="xref" data-xref="weakly-inextensible-numbers" data-default="1" href="../index.html#background/arithmetic/weakly-inextensible-numbers">Lemma
+(Countable Boolean Completeness makes the numbers weakly
+inextensible)</a> in reverse, and it shows that Countable Boolean
+Completeness fails at the types concerned.</p>
+<p>Suppose that at every world inside some truth <span
+class="math inline">r</span> the standard numerals at <span
+class="math inline">\sigma</span> are the extension of a property. Then
+every number there is a standard numeral. Numerals are denoted by closed
+terms, so each is the transport of the actual numeral and is <span
+class="math inline">X</span>. So <span class="math inline">\lambda n\,
+.\,(\mathbb N_\sigma n\land r)</span> is weakly inextensible. A
+countermodel therefore has, inside every truth, worlds whose numbers at
+<span class="math inline">\sigma</span> are nonstandard, with the tester
+ceasing to be closed under successor at a nonstandard number. In a model
+with one object the numbers at that object are themselves nonstandard,
+and inside every truth some arrow fails to map them onto themselves.</p>
+<h2 id="where-the-infinite-weakly-inextensible-relation-is">Where the
+infinite weakly inextensible relation is</h2>
+<p>In every model examined some relation with infinite extension is
+weakly inextensible, and it has the same form each time: <span
+class="math inline">\lambda\bar x\, .\,s</span>, or <span
+class="math inline">\lambda n\, .\,(\mathbb N_\sigma n\land s)</span>,
+for a truth <span class="math inline">s</span> inside which nothing new
+appears. What <span class="math inline">s</span> is varies.</p>
+<ul>
+<li><strong>Ideally full, symmetric and supported models.</strong> <span
+class="math inline">s</span> is <span class="math inline">\top</span>.
+The standard numerals are a property at every object, so <span
+class="math inline">\mathbb N_\sigma</span> is rigid. The general
+arguments <code>finite-rigidity-codomain-constants-individuals</code>,
+<code>finite-rigidity-codomain-constants-propositions</code> and
+<code>finite-rigidity-pinned-size-classes</code> give other rigid
+infinite relations, of entities fixed by every arrow.</li>
+<li><strong>The reduced-power retraction</strong>
+(<a class="xref" data-xref="reduced-power-retraction" data-default="1" href="reduced-power-retraction.html">Reduced-power
+retraction</a>). <span class="math inline">s</span> is <span
+class="math inline">k=(1,[\varnothing])</span>, true at the root and
+after each return and false after each entrance; in that model it is the
+sentence “there is at most one individual”. A root relation <span
+class="math inline">(R,[U_i])</span> is weakly inextensible exactly when
+there is a finite <span class="math inline">R^*\subseteq R</span> with
+<span class="math inline">U_i\subseteq h_i[R^*]</span> for all but
+finitely many <span class="math inline">i</span>. If <span
+class="math inline">U_i\not\subseteq h_i[R]</span> for infinitely many
+<span class="math inline">i</span>, exclude one such tuple at each of
+those indices. If <span class="math inline">U_i=h_i[R_i]</span> with the
+<span class="math inline">R_i</span> contained in no finite set from
+some index on, choose distinct <span class="math inline">x_k\in
+R_{i_k}</span> along an infinite set of indices and exclude <span
+class="math inline">h_{i_k}x_k</span> at <span
+class="math inline">i_k</span>; each member of <span
+class="math inline">R</span> is excluded at most once, and the sequence
+of excluded tuples is a member of the relation after a suitable
+entrance. Conversely a tester contains <span
+class="math inline">h_i[R^*]</span> for almost every <span
+class="math inline">i</span>. So the infinite weakly inextensible
+relations are those of the form <span class="math inline">\lambda\bar
+x\, .\,(R\bar x\land k)</span> together with finitely many members kept
+at the entrances.</li>
+<li><strong>Cantor loops with reduced returns</strong>
+(<a class="xref" data-xref="cantor-loops-with-reduced-returns-and-maximalist-exits" data-default="1" href="cantor-loops-with-reduced-returns-and-maximalist-exits.html">Reduced-power
+retraction with Cantor loops and an entrance to a Maximalist model</a>),
+where Actuality fails. <span class="math inline">s</span> is <span
+class="math inline">w</span>, with full loop table and the other two
+coordinates bottom. It is true at the loops and after returns and false
+after an entrance or an exit. A tester for <span
+class="math inline">\lambda p\, .\,w</span> is full at every loop, since
+loops are bijections, and so full at every later stage of kind <span
+class="math inline">r</span> by Łoś. So <span
+class="math inline">\lambda p\, .\,w</span> is weakly inextensible and
+Finite Weak Inextensibility fails there (the shared argument
+<code>loops-only-guard</code> of the group
+<a class="xref" data-xref="reduced-power-retractions" data-default="1" href="../index.html#group/reduced-power-retractions">Reduced-power
+retractions</a>). It is not inextensible. After an entrance it is empty
+and will have instances again after the return, so <span
+class="math inline">\lambda p\, .\,\bot</span> is a tester there that it
+does not entail.</li>
+<li><strong>Symmetric Cohen classes with new numbers</strong>
+(<a class="xref" data-xref="symmetric-cohen-classes-with-new-numbers" data-default="1" href="symmetric-cohen-classes-with-new-numbers.html">Generic
+labelled classes with an ultrapower entrance</a>), where Actuality fails
+and <span class="math inline">\mathbb N_t</span> is infinite and not
+weakly inextensible. <span class="math inline">s</span> is the source
+proposition with actual value <span class="math inline">1</span> and
+germ <span class="math inline">0</span>. It is what the closed sentence
+<span class="math inline">\neg\operatorname{WeaklyInextensible}(\mathbb
+N_t)</span> denotes: that sentence is true at the source’s loops and
+false at the sink, whose arrows are a group. Inside it there are only
+the source’s permutation loops. So the closed term <span
+class="math inline">\lambda n\, .\,(\mathbb N_t
+n\land\neg\operatorname{WeaklyInextensible}(\mathbb N_t))</span> is
+weakly inextensible with infinite extension, and Finite Weak
+Inextensibility fails. Nothing returns from the sink, where the relation
+is necessarily empty, so it is inextensible as well, and Finite
+Inextensibility fails (recorded in that model as the argument
+<code>source-loops-guard</code>).</li>
+</ul>
+<p>No single closed term is the obstacle. For each of <span
+class="math inline">\lambda p\, .\,\top</span> and <span
+class="math inline">\mathbb N_t</span> there is a model without
+Actuality in which it is infinite and not weakly inextensible (item 2 of
+the next section; the Cohen model). What cannot be arranged so far is
+that <span class="math inline">\lambda n\, .\,(\mathbb N_t n\land
+r)</span> fail weak inextensibility for every truth <span
+class="math inline">r</span> at once.</p>
+<h2 id="constructions-that-do-not-work">Constructions that do not
+work</h2>
+<ol type="1">
+<li><strong>A root in front of models of Actuality.</strong> Excluded by
+the lemma. This covers coalesced sums and the entrance constructions,
+and the ultralimit root proposed in the note of 9 December: a root whose
+actual extensions are the limit, along a fixed free ultrafilter <span
+class="math inline">V_0</span>, of its entrance extensions.</li>
+<li><strong>Full domains over a category of arrows.</strong> Ideally
+full, symmetric and supported models have the standard numerals as a
+property at every object. So does the Boolean-valued auxiliary model of
+<a class="xref" data-xref="symmetric-cohen-classes-with-new-numbers" data-default="1" href="symmetric-cohen-classes-with-new-numbers.html">Generic
+labelled classes with an ultrapower entrance</a>, read at a generic
+ultrafilter. One partial success: in the finitely pinned model on the
+monoid of subsets of <span class="math inline">\mathbb N</span> under
+intersection, with the coordinates as points and one individual,
+Actuality fails and every infinite set of propositions fails weak
+inextensibility. Given <span class="math inline">F</span> pinned by
+<span class="math inline">S</span>, take a member <span
+class="math inline">p</span> depending on a coordinate <span
+class="math inline">j\notin S</span>; the tester whose extension at
+<span class="math inline">b</span> is the set of transports <span
+class="math inline">b&#39;q</span> of actual members <span
+class="math inline">q</span> along arrows <span
+class="math inline">b&#39;</span> agreeing with <span
+class="math inline">b</span> on <span
+class="math inline">S\cup\{j\}</span> omits <span
+class="math inline">p</span> at the arrow <span
+class="math inline">\mathbb N\setminus\{j\}</span>, since no transport
+along an arrow omitting <span class="math inline">j</span> depends on
+<span class="math inline">j</span>. Finite Weak Inextensibility fails
+there at the type of properties of propositions, by the constant
+properties.</li>
+<li><strong>Loops in front of ultrapower entrances.</strong> As in the
+Cantor-loops and Cohen models above: the loops kill Actuality and the
+entrances supply new numbers, but the two are independent coordinates of
+a root entity, so “still among the loops” is a proposition, and inside
+it nothing is new. With returns from the entrances the construction does
+give the weaker Finite Inextensibility without Actuality.
+Inextensibility requires weak inextensibility after each entrance as
+well, and there “still among the loops” is false and possible again. At
+the root of the Cantor-loops model every inextensible relation is finite
+(the shared argument <code>finite-inextensible-relations</code> of the
+group
+<a class="xref" data-xref="reduced-power-retractions" data-default="1" href="../index.html#group/reduced-power-retractions">Reduced-power
+retractions</a>, by Claude Fable 5.2, prompted by Cian Dorr, who asked
+the question on 10 December 2026). The old model that the Cantor-loops
+model also enters does no work here, and
+<a class="xref" data-xref="reduced-power-retraction-with-cantor-loops" data-default="1" href="reduced-power-retraction-with-cantor-loops.html">Reduced-power
+retraction with Cantor loops</a> is the same construction without it;
+its write-up has the proof. So Finite Inextensibility does not imply
+Actuality, and neither do Finite Rigidity and Finite Weak Rigidity,
+which the map derives at that root. Without returns, as in the Cohen
+model, the relation stays inextensible.</li>
+<li><strong>Coupling the coordinates.</strong> Let the truth of a root
+proposition at a loop be the <span class="math inline">V_0</span>-limit
+of its entrance values, so that the loop coordinate disappears. The
+proposition a formula denotes must then have, at the root, the limit of
+its truth values at the entrance stages. Actuality is true at every
+entrance stage of a reduced-power retraction, because a stage element
+<span class="math inline">(S,x)</span> has a current coordinate <span
+class="math inline">S</span> independent of its return coordinate <span
+class="math inline">x</span>, and false at the root. The independence
+cannot be removed: root entities are identified modulo finite sets of
+indices, so every family <span class="math inline">(S_i,x_i)</span>
+agrees with a family of the form <span class="math inline">h_i
+x_i</span> for suitable representatives. The diagonal testers that make
+the finite principles true at the retraction’s root exclude one stage
+element per index, and need that independence.</li>
+<li><strong>Infinitely many kinds.</strong> Give the stage entities
+germs of their own, to be read at a further entrance, so that no kind
+has a free current coordinate: a root entity becomes a tree of
+extensions, each node the <span class="math inline">V_0</span>-limit of
+its children, with returns from each depth to the one before. The root
+is then not an elementary substructure of its <span
+class="math inline">V_0</span>-entrance: a family of stage elements with
+different return coordinates can witness an existential formula there
+with no witness at the root.</li>
+<li><strong>The same trees without returns.</strong> Take the profiles
+of
+<a class="xref" data-xref="iterated-ultrafilter-fronts" data-default="1" href="iterated-ultrafilter-fronts.html">Iterated
+ultrafilters on well-founded fronts</a> and require each extension to be
+the <span class="math inline">V_0</span>-limit of the extensions at its
+branches. If other ultrafilters are allowed at a branching node, <span
+class="math inline">\Box p</span> does not satisfy the requirement when
+<span class="math inline">p</span> does. If only <span
+class="math inline">V_0</span> is allowed, the branching arrows are
+elementary and “no deterministic letter has been traversed” is an
+actual-world proposition.</li>
+<li><strong>Folding the stage kind into the root kind.</strong> Let a
+stage entity be <span class="math inline">(x_i)</span> with current
+extension read from the germ of <span class="math inline">x_i</span>.
+Two root entities then have the same profile when each argument belongs
+to all but finitely many of the extensions of one just when it does for
+the other. The domains collapse to all functions into <span
+class="math inline">\mathcal P(\mathbb N)/\mathrm{Fin}</span>, a model
+with constant domains in which the Barcan Formula holds.</li>
+<li><strong>Worlds <span class="math inline">(A,V)</span> with <span
+class="math inline">A</span> an infinite set of indices and <span
+class="math inline">V</span> an ultrafilter containing it,</strong>
+seeing <span class="math inline">(B,V&#39;)</span> for <span
+class="math inline">B\subseteq^*A</span>. The propositions generated by
+“<span class="math inline">p\in V</span>” and “<span
+class="math inline">A\subseteq^*q</span>” are closed under <span
+class="math inline">\Box</span> and have no atoms. With domains of
+sequences modulo finite sets the transports are restrictions, which are
+surjective, so the Barcan Formula holds.</li>
+<li><strong>Restricting the arrows of an ultrapower.</strong> Take an
+ultrapower of a model without Actuality and keep the arrows infinitely
+close to the identity, or take the initial self-embeddings of a
+recursively saturated model of arithmetic. Necessity becomes “for some
+standard <span class="math inline">n</span>” and is not denoted by an
+internal entity.</li>
+<li><strong>Compactness and nonstandard ground models.</strong> An
+ultraproduct of models of the first <span class="math inline">n</span>
+instances of Finite Weak Inextensibility needs each of them to have
+<span class="math inline">t</span> infinite, hence new numbers at the
+type of the numbers at <span class="math inline">t</span> as soon as
+that type is among the instances. Letting the infinite type recede with
+<span class="math inline">n</span> makes every type finite in the
+ultraproduct. Carrying out a construction inside an ill-founded model of
+set theory returns that model’s own verdict.</li>
+<li><strong>Topological semantics.</strong> Read entities as germs at a
+point of a space, with <span class="math inline">\Box</span> as
+interior. On <span class="math inline">\mathbb N\cup\{x_0\}</span>,
+where the neighbourhoods of each point are the cofinite sets containing
+it and <span class="math inline">x_0</span>, the germs of sets are the
+root and stage propositions of the reduced-power retraction. Soundness
+of C for this semantics was not checked. A model with all subsets as
+propositions has <span class="math inline">\{x\}</span> as an
+actual-world proposition at each point <span
+class="math inline">x</span>. In a Hausdorff space sections glue along a
+sequence of distinct points converging to a point with a countable
+neighbourhood base, so the Barcan Formula holds there.</li>
+</ol>
+<h2 id="what-a-model-has-to-be-like">What a model has to be like</h2>
+<ul>
+<li>Actuality fails, so the evaluation point is a limit of its other
+arrows, and everything true at the point is true again at arrows inside
+every truth.</li>
+<li>For every relation that is not finite and every truth, a tester
+fails inside the truth. For the numbers at an infinite type the tester
+stops being closed under successor there.</li>
+<li>No truth confines one to worlds where the standard numerals are a
+property, or where the arrows met are bijections or elementary
+embeddings. So the domains are thin, in the way of an ultrapower, at
+worlds inside every truth.</li>
+<li>The known thin domains, the stages of the reduced-power retractions,
+have a free current coordinate, hence Actuality. Such worlds may occur
+inside every truth, but they are outside a set in <span
+class="math inline">\mathcal W</span>, and “not at such a world” must
+not be a proposition true at the point. Every attempt to tie the two
+kinds of world together failed at term closure.</li>
+</ul>
+<h2 id="what-would-settle-the-question">What would settle the
+question</h2>
+<p>A model. Or a proof that Finite Weak Inextensibility implies
+Actuality: from the absence of an actual-world proposition one would
+construct a relation that is weakly inextensible and not finite. No
+definable candidate was found; <span class="math inline">\lambda p\,
+.\,\top</span> and <span class="math inline">\mathbb N_t</span> are both
+refuted as candidates by models without Actuality. The recurring failure
+has one shape, that thin domains need closure under limits and closure
+under limits produces an atom, and it was not turned into an
+argument.</p>
+<p>A sharper test case: is it consistent that <span
+class="math inline">t</span> is infinite and, for every truth <span
+class="math inline">r</span>, the property <span
+class="math inline">\lambda n\, .\,(\mathbb N_t n\land r)</span> is not
+weakly inextensible? This is one type and one propositional parameter,
+it follows from Finite Weak Inextensibility without Finitude, and it
+already excludes every model on the map.</p>
+</body></html>

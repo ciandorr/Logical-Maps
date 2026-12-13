@@ -4,6 +4,8 @@
 
 ## Package
 
+- **Grz.** The Grzegorczyk axiom: every truth could be true and necessarily impossible if false.
+- **□Grz.** Necessarily, every truth could be true and necessarily impossible if false.
 - **Strong Actuality.** There is a true strong atom: a true proposition that necessarily entails every proposition or its negation.
 - **Well-Ordering.** Every type, including e, is well-ordered by some relation.
 - **Truths are ND-necessary.** Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.
@@ -35,6 +37,18 @@ A root relation has an arbitrary actual extension and one freely chosen whole va
 *A member of the group Coalesced sums, which supplies this definition with the record's settings, and the arguments marked as shared.*
 
 ## Arguments
+
+### Holds Grz.
+
+Let $p$ be true at the root. If no $\neg p$-world after the root is followed by a $p$-world, the root itself witnesses Grz. Otherwise some $p$-world $z$ follows a $\neg p$-world, and $z$ lies in a component $C$, the root being after no other world. Grz holds at the point of $C$ and is necessary there *de re* (the first part of barcan-t-and-grz-imply-necessary-grz uses no BF), so it holds at $z$ for the transport of $p$: some world after $z$ has $p\land\Box(\neg p\to\Box\neg p)$, read in $C$, and so read at the root, which sees it. Grz holds at the root whatever the components' frames.
+
+*From the group *Coalesced sums*, shared argument `coalesced-sums#components-grz-root`. It requires that The root's only arrow to itself is its identity; every other arrow out of it is an entrance into a component followed by an arrow of that component; no arrow returns to the root. A root proposition holds at such an arrow just when its transport along the entrance, a proposition of the component, holds at the component arrow. Here: This is the construction: the identity, the entrance and its composites with old arrows, and the catalogue entrances, with no arrow back; a root relation is its actual extension with its transports. It requires that Grz holds at the point of each component that its entrance reaches. Here: Grz holds in [[symmetry-constrained-full-point-and-three-forward]], whose pure reduct is the component, and at each catalogue terminal, which has a single world. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
+
+### Holds □Grz.
+
+By components-grz-root, through T at each component, Grz holds at the root; every other world lies in a component, where □Grz gives it. So Grz is necessary.
+
+*From the group *Coalesced sums*, shared argument `coalesced-sums#components-necessary-grz-root`. It requires that The root's only arrow to itself is its identity; every other arrow out of it is an entrance into a component followed by an arrow of that component; no arrow returns to the root. A root proposition holds at such an arrow just when its transport along the entrance, a proposition of the component, holds at the component arrow. Here: This is the construction: the identity, the entrance and its composites with old arrows, and the catalogue entrances, with no arrow back; a root relation is its actual extension with its transports. It requires that □Grz holds at the point of each component that its entrance reaches. Here: □Grz holds in [[symmetry-constrained-full-point-and-three-forward]] and at each one- world terminal. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
 
 ### Holds Strong Actuality, Well-Ordering, Truths are ND-necessary, Inextensible Comprehension.
 

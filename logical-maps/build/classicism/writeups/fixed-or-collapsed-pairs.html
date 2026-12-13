@@ -326,31 +326,326 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>All truths are 5-necessary while some truths fail two-hat necessity</h1></header><p>Restrict the arrows of the <a href="integer-stages-paired-individuals-glued-constants.html">integer-stage model</a>. Each ordinary pair must either be fixed pointwise or be sent to a single point. The source singleton of a coordinate, when present, may be sent to any point of that coordinate at the target. A composite still has this form: an ordinary pair that ever collapses remains collapsed, and a pair that never collapses is fixed pointwise. This restriction makes every truth 5-necessary, while preserving both strict modal separations.</p>
-<p>In detail, at stage <span class="math inline">n\in\mathbb Z</span> the labelled coordinate <span class="math inline">i\le n</span> has <span class="math inline">\omega_1</span> ordinary pairs and one singleton, and coordinate <span class="math inline">i&gt;n</span> has the same ordinary pairs alone. Use the disjoint union as the individual domain. Each arrow consists of the restricted coordinate maps just specified and a word in a free monoid on countably many letters, with composition <span class="math inline">(h,v)(g,w)=(hg,vw)</span>. At a relational type a profile has an extension of tuples of the target types at every arrow. A countable pin of source individuals determines all its extensions between arrows with the same target and word. Transport precomposes profiles. A common pin for the parameters of an abstraction pins the table obtained by evaluating its matrix at the target on the transported parameters, including quantification over the full target domains. This gives the same term-closure and C verification as the integer-stage model.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>All truths are 5-necessary while some truths fail two-hat necessity</h1></header><p>Restrict the arrows of the <a
+href="integer-stages-paired-individuals-glued-constants.html">integer-stage
+model</a>. Each ordinary pair must either be fixed pointwise or be sent
+to a single point. The source singleton of a coordinate, when present,
+may be sent to any point of that coordinate at the target. A composite
+still has this form: an ordinary pair that ever collapses remains
+collapsed, and a pair that never collapses is fixed pointwise. This
+restriction makes every truth 5-necessary, while preserving both strict
+modal separations.</p>
+<p>In detail, at stage <span class="math inline">n\in\mathbb Z</span>
+the labelled coordinate <span class="math inline">i\le n</span> has
+<span class="math inline">\omega_1</span> ordinary pairs and one
+singleton, and coordinate <span class="math inline">i&gt;n</span> has
+the same ordinary pairs alone. Use the disjoint union as the individual
+domain. Each arrow consists of the restricted coordinate maps just
+specified and a word in a free monoid on countably many letters, with
+composition <span class="math inline">(h,v)(g,w)=(hg,vw)</span>. At a
+relational type a profile has an extension of tuples of the target types
+at every arrow. A countable pin of source individuals determines all its
+extensions between arrows with the same target and word. Transport
+precomposes profiles. A common pin for the parameters of an abstraction
+pins the table obtained by evaluating its matrix at the target on the
+transported parameters, including quantification over the full target
+domains. This gives the same term-closure and C verification as the
+integer-stage model.</p>
 <h2 id="the-stage-predicate">The stage predicate</h2>
-<p>Fix <span class="math inline">n</span>. Let <span class="math inline">P</span> hold on every arrow from <span class="math inline">n</span> to <span class="math inline">m\le n</span>. It says that coordinate <span class="math inline">n+1</span> still lacks a singleton. We include the modal proof to check the restricted arrows. For <span class="math display">\hat{\hat\Box}B\leftrightarrow\ \exists q\,(q\land\Box(\Diamond_{\ne}q\to B)),</span> the test <span class="math inline">\Diamond_{\ne}q</span> at an arrow <span class="math inline">h</span> requires for every true target proposition <span class="math inline">r</span> continuations <span class="math inline">v,x</span> such that <span class="math inline">q</span> holds at <span class="math inline">vh</span> and <span class="math inline">r</span> holds at <span class="math inline">xv</span>.</p>
-<p>At the inclusion <span class="math inline">u:n\to n+1</span>, <span class="math inline">P</span> is false. Given any true <span class="math inline">q</span> at <span class="math inline">n</span> and true <span class="math inline">r</span> at <span class="math inline">n+1</span>, return by <span class="math inline">v</span> which sends the new singleton to a fresh pair outside a pin of <span class="math inline">r</span>, fixing ordinary sites. Continue by <span class="math inline">x</span> which collapses that pair onto the singleton and fixes the other ordinary sites. All other coordinates and words are identities. Then <span class="math inline">vu=1_n</span> and <span class="math inline">xv</span> fixes the pin of <span class="math inline">r</span> (including the singleton if it is in the pin). Hence <span class="math inline">\Diamond_{\ne}q</span> at <span class="math inline">u</span>, proving <span class="math inline">\neg\hat{\hat\Box}P</span>.</p>
-<p>For <span class="math inline">\Box_5P</span>, define the empty-pinned property <span class="math inline">Y</span> with full extension when <span class="math inline">m\le n</span>, and at <span class="math inline">m&gt;n</span> containing exactly the propositions with a pin omitting the coordinate-<span class="math inline">n+1</span> singleton. The latter extension omits the test that a target endomorphism fixes that singleton: moving the singleton while fixing all ordinary sites separates it from the identity and witnesses failure of every pin omitting it. Thus <span class="math inline">\forall z\,Yz=P</span>. For any <span class="math inline">z</span> with pin <span class="math inline">S</span>, use a true guard on the empty-word root endomorphisms fixing <span class="math inline">S</span> and the partners of its ordinary coordinate-<span class="math inline">n+1</span> sites. If the guard is ND-possible at <span class="math inline">h</span>, a return can fix this enlarged pin, so <span class="math inline">h</span> is injective there. No coordinate-<span class="math inline">n+1</span> member of <span class="math inline">S</span> can be sent to the singleton, since its partner would have to go there too. The image of <span class="math inline">S</span> therefore pins <span class="math inline">h\cdot z</span> and gives <span class="math inline">Yz</span>. This proves two-hat necessity and hence 5-necessity of each <span class="math inline">Yz</span> at <span class="math inline">n</span>. The C theorem giving Barcan for <span class="math inline">\Box_5</span> gives <span class="math inline">\Box_5\forall z\,Yz</span>.</p>
-<p>Let <span class="math inline">T</span> hold on arrows to <span class="math inline">m\ge n</span>, i.e. where coordinate <span class="math inline">n</span> still has a singleton. Write <span class="math inline">a</span> for that singleton at <span class="math inline">n</span>. Use the guard of empty-word root endomorphisms fixing <span class="math inline">a</span>. If <span class="math inline">m&lt;n</span>, <span class="math inline">h(a)=b</span> has a mate <span class="math inline">b&#39;</span>. Test the identity at <span class="math inline">m</span> by requiring an endomorphism to fix <span class="math inline">b,b&#39;</span>. A return <span class="math inline">v</span> with <span class="math inline">vh(a)=a</span> must collapse <span class="math inline">b,b&#39;</span> onto <span class="math inline">a</span>, after which no <span class="math inline">xv</span> passes the test. Thus <span class="math inline">\hat{\hat\Box}T</span>. Yet for any true ND guard <span class="math inline">r</span> one may send <span class="math inline">a</span> into a pair outside its pin at stage <span class="math inline">n-1</span>, then collapse that pair onto <span class="math inline">a</span> on return. The composite fixes the entire pin of <span class="math inline">r</span> while <span class="math inline">T</span> fails at the first step. Thus <span class="math inline">\neg\Box_{\ne}T</span>.</p>
-<p>Since both <span class="math inline">P</span> and <span class="math inline">T</span> are 5-necessary and <span class="math inline">\Box_5</span> satisfies K, their conjunction <span class="math inline">D</span>, the proposition that the target equals the source stage <span class="math inline">n</span>, is 5-necessary.</p>
+<p>Fix <span class="math inline">n</span>. Let <span
+class="math inline">P</span> hold on every arrow from <span
+class="math inline">n</span> to <span class="math inline">m\le n</span>.
+It says that coordinate <span class="math inline">n+1</span> still lacks
+a singleton. We include the modal proof to check the restricted arrows.
+For <span class="math display">\hat{\hat\Box}B\leftrightarrow\ \exists
+q\,(q\land\Box(\Diamond_{\ne}q\to B)),</span> the test <span
+class="math inline">\Diamond_{\ne}q</span> at an arrow <span
+class="math inline">h</span> requires for every true target proposition
+<span class="math inline">r</span> continuations <span
+class="math inline">v,x</span> such that <span
+class="math inline">q</span> holds at <span
+class="math inline">vh</span> and <span class="math inline">r</span>
+holds at <span class="math inline">xv</span>.</p>
+<p>At the inclusion <span class="math inline">u:n\to n+1</span>, <span
+class="math inline">P</span> is false. Given any true <span
+class="math inline">q</span> at <span class="math inline">n</span> and
+true <span class="math inline">r</span> at <span
+class="math inline">n+1</span>, return by <span
+class="math inline">v</span> which sends the new singleton to a fresh
+pair outside a pin of <span class="math inline">r</span>, fixing
+ordinary sites. Continue by <span class="math inline">x</span> which
+collapses that pair onto the singleton and fixes the other ordinary
+sites. All other coordinates and words are identities. Then <span
+class="math inline">vu=1_n</span> and <span
+class="math inline">xv</span> fixes the pin of <span
+class="math inline">r</span> (including the singleton if it is in the
+pin). Hence <span class="math inline">\Diamond_{\ne}q</span> at <span
+class="math inline">u</span>, proving <span
+class="math inline">\neg\hat{\hat\Box}P</span>.</p>
+<p>For <span class="math inline">\Box_5P</span>, define the empty-pinned
+property <span class="math inline">Y</span> with full extension when
+<span class="math inline">m\le n</span>, and at <span
+class="math inline">m&gt;n</span> containing exactly the propositions
+with a pin omitting the coordinate-<span class="math inline">n+1</span>
+singleton. The latter extension omits the test that a target
+endomorphism fixes that singleton: moving the singleton while fixing all
+ordinary sites separates it from the identity and witnesses failure of
+every pin omitting it. Thus <span class="math inline">\forall
+z\,Yz=P</span>. For any <span class="math inline">z</span> with pin
+<span class="math inline">S</span>, use a true guard on the empty-word
+root endomorphisms fixing <span class="math inline">S</span> and the
+partners of its ordinary coordinate-<span class="math inline">n+1</span>
+sites. If the guard is ND-possible at <span
+class="math inline">h</span>, a return can fix this enlarged pin, so
+<span class="math inline">h</span> is injective there. No
+coordinate-<span class="math inline">n+1</span> member of <span
+class="math inline">S</span> can be sent to the singleton, since its
+partner would have to go there too. The image of <span
+class="math inline">S</span> therefore pins <span
+class="math inline">h\cdot z</span> and gives <span
+class="math inline">Yz</span>. This proves two-hat necessity and hence
+5-necessity of each <span class="math inline">Yz</span> at <span
+class="math inline">n</span>. The C theorem giving Barcan for <span
+class="math inline">\Box_5</span> gives <span
+class="math inline">\Box_5\forall z\,Yz</span>.</p>
+<p>Let <span class="math inline">T</span> hold on arrows to <span
+class="math inline">m\ge n</span>, i.e. where coordinate <span
+class="math inline">n</span> still has a singleton. Write <span
+class="math inline">a</span> for that singleton at <span
+class="math inline">n</span>. Use the guard of empty-word root
+endomorphisms fixing <span class="math inline">a</span>. If <span
+class="math inline">m&lt;n</span>, <span
+class="math inline">h(a)=b</span> has a mate <span
+class="math inline">b&#39;</span>. Test the identity at <span
+class="math inline">m</span> by requiring an endomorphism to fix <span
+class="math inline">b,b&#39;</span>. A return <span
+class="math inline">v</span> with <span
+class="math inline">vh(a)=a</span> must collapse <span
+class="math inline">b,b&#39;</span> onto <span
+class="math inline">a</span>, after which no <span
+class="math inline">xv</span> passes the test. Thus <span
+class="math inline">\hat{\hat\Box}T</span>. Yet for any true ND guard
+<span class="math inline">r</span> one may send <span
+class="math inline">a</span> into a pair outside its pin at stage <span
+class="math inline">n-1</span>, then collapse that pair onto <span
+class="math inline">a</span> on return. The composite fixes the entire
+pin of <span class="math inline">r</span> while <span
+class="math inline">T</span> fails at the first step. Thus <span
+class="math inline">\neg\Box_{\ne}T</span>.</p>
+<p>Since both <span class="math inline">P</span> and <span
+class="math inline">T</span> are 5-necessary and <span
+class="math inline">\Box_5</span> satisfies K, their conjunction <span
+class="math inline">D</span>, the proposition that the target equals the
+source stage <span class="math inline">n</span>, is 5-necessary.</p>
 <h2 id="every-truth-is-5-necessary">Every truth is 5-necessary</h2>
-<p>Let <span class="math inline">p</span> be any truth at <span class="math inline">n</span>. Enlarge its countable pin <span class="math inline">S</span> by the partners of every ordinary site in it, and let <span class="math inline">q</span> be the proposition consisting of the empty-word endomorphisms of <span class="math inline">n</span> fixing this enlarged set pointwise. Suppose <span class="math inline">\Diamond_{\ne}q</span> holds at <span class="math inline">h:n\to n</span>; arrows with another target will automatically satisfy <span class="math inline">D\to p</span>. Some return <span class="math inline">v</span> has <span class="math inline">vh</span> in <span class="math inline">q</span>. The word of <span class="math inline">h</span> is empty and <span class="math inline">h</span> is injective on each of these ordinary pairs. An uncollapsed ordinary pair is fixed pointwise by the arrow rule. Thus <span class="math inline">h</span> fixes the ordinary part of <span class="math inline">S</span>.</p>
-<p>For each singleton <span class="math inline">a</span> in <span class="math inline">S</span>, suppose <span class="math inline">h(a)\ne a</span>. Its image must be an ordinary <span class="math inline">b</span> in that same coordinate. Use a true target test requiring an endomorphism to fix <span class="math inline">b</span> and its mate. Every <span class="math inline">v</span> with <span class="math inline">vh</span> in <span class="math inline">q</span> must send <span class="math inline">b</span> to <span class="math inline">a</span> and collapse the pair, so <span class="math inline">xv</span> cannot fix it pointwise for any continuation <span class="math inline">x</span>. This contradicts <span class="math inline">\Diamond_{\ne}q</span>. Therefore <span class="math inline">h</span> fixes the singleton part of <span class="math inline">S</span> as well. Its word, target and values on <span class="math inline">S</span> coincide with the identity’s, so <span class="math inline">p</span> holds at <span class="math inline">h</span>.</p>
-<p>We have proved <span class="math inline">\hat{\hat\Box}(D\to p)</span>, hence <span class="math inline">\Box_5(D\to p)</span>. With <span class="math inline">\Box_5D</span> this gives <span class="math inline">\Box_5p</span>. The proof applies at every stage to every truth there. Consequently every truth is necessarily 5-necessary in the sense <span class="math inline">\Box\forall p\,(p\to\Box_5p)</span>, while 5-necessities can fail to be two-hat necessary at each stage.</p>
-<h2 id="other-verifications-and-the-two-interpretations-of-the-name">Other verifications and the two interpretations of the name</h2>
-<p>Translation of all stages and coordinate labels by one preserves the arrow restriction and the admitted profile domains. The pure reduct therefore has the same theory at all stages. One interpretation gives a single propositional name its value top everywhere. Every closed sentence of that signature is then equivalent here to its pure substitution instance with top, giving No Signature Contingency. Alternatively use the <a href="integer-stages-paired-individuals-glued-constants.html">last-letter interpretation</a> in the very same pure model. Choose a root witness for each realizable pure one-variable formula, give each its own letter, and at a word ending in that letter let the name read the witness’s profile with the final letter removed. The union of the witnesses’ countably many countable pins pins the name. The loop labelled by a witness’s letter therefore realizes the corresponding assignment, and pure homogeneity supplies the converse direction. In this interpretation Logical Necessity holds for the signature with one propositional name. Use the rooted unfolding for a global interpretation of the glued name.</p>
-<p>Every actual extension is unrestricted. The argument for countable Boolean Completeness in the integer-stage model still works: internally countable current families are externally countable since the standard numeral denotations form an available inductive test at every counting type, and a countable union of countable pins pins the pointwise join. The same argument applies at every stage. Arbitrary target-specific well-orders with constant-by-target extensions witness Modal Well-Ordering.</p>
-<p>At each stage a nonzero proposition contains some arrow <span class="math inline">h</span>. Outside a countable pin of that proposition choose an ordinary pair and one of its members <span class="math inline">b</span>. Other arrows with the same word, target and pin values can send the pair to different one-point images (collapse both members to either of two distinct ordinary points). The test that <span class="math inline">b</span> has its given <span class="math inline">h</span>-image splits the proposition. Thus the algebra is atomless at every stage. The individual domain is uncountable and current subsets unrestricted, giving the Axiom of Infinity at <span class="math inline">e</span> at every stage.</p>
-<p>In the two models just described the ordinary Barcan Formula holds at all types at every stage. The lifting argument of the <a href="integer-stages-paired-individuals-glued-constants.html">integer-stage model</a> uses only the permitted arrows. Given an ordinary arrow <span class="math inline">(h,w)</span>, a pin <span class="math inline">S</span> for a tester, and a countable pin <span class="math inline">T</span> for a target argument <span class="math inline">z</span>, preserve <span class="math inline">h</span> on the blocks meeting <span class="math inline">S</span> and collapse fresh source pairs in each coordinate to the respective members of <span class="math inline">T</span> to obtain <span class="math inline">j</span>. Choose a countable <span class="math inline">T&#39;</span> mapped onto <span class="math inline">T</span> by <span class="math inline">j</span>. A root argument on a cylinder <span class="math inline">(l,vw)</span> with <span class="math inline">l|_{T&#39;}=(kj)|_{T&#39;}</span> can reproduce the target extension of <span class="math inline">z</span> at <span class="math inline">(k,v)</span>; use the empty extension off these cylinders. Right cancellation fixes <span class="math inline">v</span> and any two such <span class="math inline">k</span> agree on <span class="math inline">T</span>. Thus <span class="math inline">(j,w)</span> transports that argument to <span class="math inline">z</span> while giving the same tester extension as <span class="math inline">(h,w)</span>. For an individual, collapse a fresh source pair onto the desired point. This proves the ordinary Barcan formula.</p>
-<p>Full Boolean Completeness at <span class="math inline">t</span> fails in these models and in the variants below. Use the uncountable family of the <a href="integer-stages-paired-individuals-glued-constants.html">integer-stage construction</a>: <span class="math inline">p_i</span> requires an ordinary empty-word root endomorphism sending a fixed site <span class="math inline">d</span> to a distinguished <span class="math inline">c_i</span> and a fresh site <span class="math inline">a_i</span> to a fixed <span class="math inline">b</span>. The <span class="math inline">c_i</span> are distinct and the pairs of <span class="math inline">a_i</span> are distinct and disjoint from the pair of <span class="math inline">d</span>. All prescriptions on these two source pairs can be performed by collapsing each pair to the requisite point. Given a pin of a proposed join, choose an <span class="math inline">a_i</span>-pair missing it. Two arrows agreeing on the pin and both sending <span class="math inline">d</span> to <span class="math inline">c_i</span> disagree over whether <span class="math inline">a_i</span> goes to <span class="math inline">b</span>. The first must belong to the join; the second lies in a definable cylinder disjoint from every <span class="math inline">p_j</span>, whose complement is another upper bound. This contradicts the pinning condition.</p>
-<h2 id="variants-with-a-zero-coefficient">Variants with a zero coefficient</h2>
-<p>Take the same ordinary coefficient maps and add a zero coefficient from each stage to each target, absorbing multiplication with any coefficient. Decorate zeros with the same freely composed word as the ordinary arrows. Use a singleton individual domain at every stage and take the paired sets as external sites. Extensions on zero coefficients are independent for every word and target, with the same countable pin requirement on ordinary extensions as before. A zero transports every profile to an empty-pinned profile. For an ordinary arrow the original transport proof still applies, since zero continuations absorb the source maps. This is the <a href="paired-stages-with-zero-arrows.html">paired stages with zero arrows</a> with the additional restriction on uncollapsed pairs.</p>
-<p>Give <span class="math inline">P</span> and <span class="math inline">T</span> truth at every zero, and give <span class="math inline">Y</span> its full zero extensions. All old true guards in the two games use only ordinary empty-word endomorphisms. Hence a zero never has a return to one of them. The same proofs give the two strict separations and 5-necessity of <span class="math inline">D=P\land T</span>. In the proof for a general <span class="math inline">p</span>, any zero arrow automatically fails <span class="math inline">\Diamond_{\ne}q</span>, even if <span class="math inline">p</span> is false there. Thus <span class="math inline">\hat{\hat\Box}(D\to p)</span> still holds and all truths still are 5-necessary everywhere.</p>
-<p>Each isolated zero address supports a propositional atom, so finite sets of such addresses realize all finite Boolean algebras as principal intervals. Over the singleton individual domain, consider the finite set of ordinals represented by the same extensional order-and-field table at every arrow and stage. The set of all entities with that property is finite and available as a current tester. Zero and successor preserve it by current fullness. A rigid family whose present members belong to the set is the finite disjunction of their haecceities, by persistence and inextensibility, so its limit tests the same finite list of tables at every arrow. This bounds the inexact ordinal benchmark by a finite number. Full current graphs then make any countably infinite set power-closed and strictly larger than the benchmark; consequently every revised-small CBA is finite. Thus Mathematical Possibilism holds. On any one zero address a tester can admit exactly the image of all present propositions, with unrestricted full extensions elsewhere. Every such image is empty-pinned on ordinary continuations, whereas a target proposition can distinguish endomorphisms by the image of one ordinary site. This refutes ordinary Barcan at <span class="math inline">t</span>. The ordinary-only sector has a nonzero atomless interval by varying a fresh pair, refuting Atomicity at <span class="math inline">t</span>.</p>
-<p>The target-label codes of <a href="paired-stages-with-zero-arrows.html">the zero-arrow model</a> also work unchanged. At every relational type and for each subset of the integers, use a profile full precisely when the target stage belongs to that subset. All stages are reachable, so transport carries those codes bijectively to the corresponding codes at the target. For any relation on tuples of codes the target-specific extension containing just the corresponding tuples is admitted and rigid by exact images. The same holds for the target-specific power families of all such relations. Use continuum many codes for the numbers and reals of the ordinary full real structure; those powers realize every restriction of a local relation to the structure at every finite arity. Thus Second-Order Analytic Necessitism holds (there is no real structure at <span class="math inline">e</span>). Full current subsets and relations also give ordinary second-order analytical truth in every real structure at every stage. Countable Boolean Completeness and Modal Well-Ordering retain their proofs above. Stage translation preserves zeros. Either signature interpretation above therefore also gives its respective signature principle here.</p>
+<p>Let <span class="math inline">p</span> be any truth at <span
+class="math inline">n</span>. Enlarge its countable pin <span
+class="math inline">S</span> by the partners of every ordinary site in
+it, and let <span class="math inline">q</span> be the proposition
+consisting of the empty-word endomorphisms of <span
+class="math inline">n</span> fixing this enlarged set pointwise. Suppose
+<span class="math inline">\Diamond_{\ne}q</span> holds at <span
+class="math inline">h:n\to n</span>; arrows with another target will
+automatically satisfy <span class="math inline">D\to p</span>. Some
+return <span class="math inline">v</span> has <span
+class="math inline">vh</span> in <span class="math inline">q</span>. The
+word of <span class="math inline">h</span> is empty and <span
+class="math inline">h</span> is injective on each of these ordinary
+pairs. An uncollapsed ordinary pair is fixed pointwise by the arrow
+rule. Thus <span class="math inline">h</span> fixes the ordinary part of
+<span class="math inline">S</span>.</p>
+<p>For each singleton <span class="math inline">a</span> in <span
+class="math inline">S</span>, suppose <span class="math inline">h(a)\ne
+a</span>. Its image must be an ordinary <span
+class="math inline">b</span> in that same coordinate. Use a true target
+test requiring an endomorphism to fix <span class="math inline">b</span>
+and its mate. Every <span class="math inline">v</span> with <span
+class="math inline">vh</span> in <span class="math inline">q</span> must
+send <span class="math inline">b</span> to <span
+class="math inline">a</span> and collapse the pair, so <span
+class="math inline">xv</span> cannot fix it pointwise for any
+continuation <span class="math inline">x</span>. This contradicts <span
+class="math inline">\Diamond_{\ne}q</span>. Therefore <span
+class="math inline">h</span> fixes the singleton part of <span
+class="math inline">S</span> as well. Its word, target and values on
+<span class="math inline">S</span> coincide with the identity’s, so
+<span class="math inline">p</span> holds at <span
+class="math inline">h</span>.</p>
+<p>We have proved <span class="math inline">\hat{\hat\Box}(D\to
+p)</span>, hence <span class="math inline">\Box_5(D\to p)</span>. With
+<span class="math inline">\Box_5D</span> this gives <span
+class="math inline">\Box_5p</span>. The proof applies at every stage to
+every truth there. Consequently every truth is necessarily 5-necessary
+in the sense <span class="math inline">\Box\forall
+p\,(p\to\Box_5p)</span>, while 5-necessities can fail to be two-hat
+necessary at each stage.</p>
+<h2
+id="other-verifications-and-the-two-interpretations-of-the-name">Other
+verifications and the two interpretations of the name</h2>
+<p>Translation of all stages and coordinate labels by one preserves the
+arrow restriction and the admitted profile domains. The pure reduct
+therefore has the same theory at all stages. One interpretation gives a
+single propositional name its value top everywhere. Every closed
+sentence of that signature is then equivalent here to its pure
+substitution instance with top, giving No Signature Contingency.
+Alternatively use the <a
+href="integer-stages-paired-individuals-glued-constants.html">last-letter
+interpretation</a> in the very same pure model. Choose a root witness
+for each realizable pure one-variable formula, give each its own letter,
+and at a word ending in that letter let the name read the witness’s
+profile with the final letter removed. The union of the witnesses’
+countably many countable pins pins the name. The loop labelled by a
+witness’s letter therefore realizes the corresponding assignment, and
+pure homogeneity supplies the converse direction. In this interpretation
+Logical Necessity holds for the signature with one propositional name.
+Use the rooted unfolding for a global interpretation of the glued
+name.</p>
+<p>Every actual extension is unrestricted. The argument for countable
+Boolean Completeness in the integer-stage model still works: internally
+countable current families are externally countable since the standard
+numeral denotations form an available inductive test at every counting
+type, and a countable union of countable pins pins the pointwise join.
+The same argument applies at every stage. Arbitrary target-specific
+well-orders with constant-by-target extensions witness Modal
+Well-Ordering.</p>
+<p>At each stage a nonzero proposition contains some arrow <span
+class="math inline">h</span>. Outside a countable pin of that
+proposition choose an ordinary pair and one of its members <span
+class="math inline">b</span>. Other arrows with the same word, target
+and pin values can send the pair to different one-point images (collapse
+both members to either of two distinct ordinary points). The test that
+<span class="math inline">b</span> has its given <span
+class="math inline">h</span>-image splits the proposition. Thus the
+algebra is atomless at every stage. The individual domain is uncountable
+and current subsets unrestricted, giving the Axiom of Infinity at <span
+class="math inline">e</span> at every stage.</p>
+<p>In the two models just described the ordinary Barcan Formula holds at
+all types at every stage. The lifting argument of the <a
+href="integer-stages-paired-individuals-glued-constants.html">integer-stage
+model</a> uses only the permitted arrows. Given an ordinary arrow <span
+class="math inline">(h,w)</span>, a pin <span
+class="math inline">S</span> for a tester, and a countable pin <span
+class="math inline">T</span> for a target argument <span
+class="math inline">z</span>, preserve <span
+class="math inline">h</span> on the blocks meeting <span
+class="math inline">S</span> and collapse fresh source pairs in each
+coordinate to the respective members of <span
+class="math inline">T</span> to obtain <span
+class="math inline">j</span>. Choose a countable <span
+class="math inline">T&#39;</span> mapped onto <span
+class="math inline">T</span> by <span class="math inline">j</span>. A
+root argument on a cylinder <span class="math inline">(l,vw)</span> with
+<span class="math inline">l|_{T&#39;}=(kj)|_{T&#39;}</span> can
+reproduce the target extension of <span class="math inline">z</span> at
+<span class="math inline">(k,v)</span>; use the empty extension off
+these cylinders. Right cancellation fixes <span
+class="math inline">v</span> and any two such <span
+class="math inline">k</span> agree on <span
+class="math inline">T</span>. Thus <span
+class="math inline">(j,w)</span> transports that argument to <span
+class="math inline">z</span> while giving the same tester extension as
+<span class="math inline">(h,w)</span>. For an individual, collapse a
+fresh source pair onto the desired point. This proves the ordinary
+Barcan formula.</p>
+<p>Full Boolean Completeness at <span class="math inline">t</span> fails
+in these models and in the variants below. Use the uncountable family of
+the <a
+href="integer-stages-paired-individuals-glued-constants.html">integer-stage
+construction</a>: <span class="math inline">p_i</span> requires an
+ordinary empty-word root endomorphism sending a fixed site <span
+class="math inline">d</span> to a distinguished <span
+class="math inline">c_i</span> and a fresh site <span
+class="math inline">a_i</span> to a fixed <span
+class="math inline">b</span>. The <span class="math inline">c_i</span>
+are distinct and the pairs of <span class="math inline">a_i</span> are
+distinct and disjoint from the pair of <span
+class="math inline">d</span>. All prescriptions on these two source
+pairs can be performed by collapsing each pair to the requisite point.
+Given a pin of a proposed join, choose an <span
+class="math inline">a_i</span>-pair missing it. Two arrows agreeing on
+the pin and both sending <span class="math inline">d</span> to <span
+class="math inline">c_i</span> disagree over whether <span
+class="math inline">a_i</span> goes to <span
+class="math inline">b</span>. The first must belong to the join; the
+second lies in a definable cylinder disjoint from every <span
+class="math inline">p_j</span>, whose complement is another upper bound.
+This contradicts the pinning condition.</p>
+<h2 id="variants-with-a-zero-coefficient">Variants with a zero
+coefficient</h2>
+<p>Take the same ordinary coefficient maps and add a zero coefficient
+from each stage to each target, absorbing multiplication with any
+coefficient. Decorate zeros with the same freely composed word as the
+ordinary arrows. Use a singleton individual domain at every stage and
+take the paired sets as external sites. Extensions on zero coefficients
+are independent for every word and target, with the same countable pin
+requirement on ordinary extensions as before. A zero transports every
+profile to an empty-pinned profile. For an ordinary arrow the original
+transport proof still applies, since zero continuations absorb the
+source maps. This is the <a
+href="paired-stages-with-zero-arrows.html">paired stages with zero
+arrows</a> with the additional restriction on uncollapsed pairs.</p>
+<p>Give <span class="math inline">P</span> and <span
+class="math inline">T</span> truth at every zero, and give <span
+class="math inline">Y</span> its full zero extensions. All old true
+guards in the two games use only ordinary empty-word endomorphisms.
+Hence a zero never has a return to one of them. The same proofs give the
+two strict separations and 5-necessity of <span
+class="math inline">D=P\land T</span>. In the proof for a general <span
+class="math inline">p</span>, any zero arrow automatically fails <span
+class="math inline">\Diamond_{\ne}q</span>, even if <span
+class="math inline">p</span> is false there. Thus <span
+class="math inline">\hat{\hat\Box}(D\to p)</span> still holds and all
+truths still are 5-necessary everywhere.</p>
+<p>Each isolated zero address supports a propositional atom, so finite
+sets of such addresses realize all finite Boolean algebras as principal
+intervals. Over the singleton individual domain, consider the finite set
+of ordinals represented by the same extensional order-and-field table at
+every arrow and stage. The set of all entities with that property is
+finite and available as a current tester. Zero and successor preserve it
+by current fullness. A rigid family whose present members belong to the
+set is the finite disjunction of their haecceities, by persistence and
+inextensibility, so its limit tests the same finite list of tables at
+every arrow. This bounds the inexact ordinal benchmark by a finite
+number. Full current graphs then make any countably infinite set
+power-closed and strictly larger than the benchmark; consequently every
+revised-small CBA is finite. Thus Mathematical Possibilism holds. On any
+one zero address a tester can admit exactly the image of all present
+propositions, with unrestricted full extensions elsewhere. Every such
+image is empty-pinned on ordinary continuations, whereas a target
+proposition can distinguish endomorphisms by the image of one ordinary
+site. This refutes ordinary Barcan at <span
+class="math inline">t</span>. The ordinary-only sector has a nonzero
+atomless interval by varying a fresh pair, refuting Atomicity at <span
+class="math inline">t</span>.</p>
+<p>The target-label codes of <a
+href="paired-stages-with-zero-arrows.html">the zero-arrow model</a> also
+work unchanged. At every relational type and for each subset of the
+integers, use a profile full precisely when the target stage belongs to
+that subset. All stages are reachable, so transport carries those codes
+bijectively to the corresponding codes at the target. For any relation
+on tuples of codes the target-specific extension containing just the
+corresponding tuples is admitted and rigid by exact images. The same
+holds for the target-specific power families of all such relations. Use
+continuum many codes for the numbers and reals of the ordinary full real
+structure; those powers realize every restriction of a local relation to
+the structure at every finite arity. Thus Second-Order Analytic
+Necessitism holds (there is no real structure at <span
+class="math inline">e</span>). Full current subsets and relations also
+give ordinary second-order analytical truth in every real structure at
+every stage. Countable Boolean Completeness and Modal Well-Ordering
+retain their proofs above. Stage translation preserves zeros. Either
+signature interpretation above therefore also gives its respective
+signature principle here.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: The Bounds of Possibility.</strong> Dorr, Cian, John Hawthorne, and Juhani Yli-Vakkuri (2021). The Bounds of Possibility. Oxford University Press. Appendix D, Narrower Modalities in Higher-Order S4, pp. 400–409; locators follow the OUP corrected proof dated 9 May 2024. Its background logic HS4 (a primitive S4 operator over higher-order logic) is read into C by interpreting the primitive box as <span class="math inline">\lambda p\, .\,p=\top</span>, under which every theorem of HS4 is a theorem of C. — Appendix D, the hat operation and Barcan for 5-necessity.</li>
+<li><strong>Background: The Bounds of Possibility.</strong> Dorr, Cian,
+John Hawthorne, and Juhani Yli-Vakkuri (2021). The Bounds of
+Possibility. Oxford University Press. Appendix D, Narrower Modalities in
+Higher-Order S4, pp. 400–409; locators follow the OUP corrected proof
+dated 9 May 2024. Its background logic HS4 (a primitive S4 operator over
+higher-order logic) is read into C by interpreting the primitive box as
+<span class="math inline">\lambda p\, .\,p=\top</span>, under which
+every theorem of HS4 is a theorem of C. — Appendix D, the hat operation
+and Barcan for 5-necessity.</li>
 </ul>
 </body></html>

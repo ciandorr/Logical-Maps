@@ -327,27 +327,65 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
 <script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Self-Atomicity ∧ Strong Atomicity (type t) ⇒ Strong Atomicity</h1></header><p class="cert">
-Result — Source: Misc., Lean <code>Classicism.Map.self_atomicity_r_and_strong_atomicity_t_imply_strong_atomicity_r</code>; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; checked by Two other GPT-6 researchers independently checked the modal scopes and the argument at arbitrary relational types..
+Result — Source: Misc., Lean
+<code>Classicism.Map.self_atomicity_r_and_strong_atomicity_t_imply_strong_atomicity_r</code>;
+produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November
+2026; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27
+November 2026; checked by Two other GPT-6 researchers independently
+checked the modal scopes and the argument at arbitrary relational
+types..
 </p>
 <h2 id="premises">Premises</h2>
 <ul>
-<li><strong>Self-Atomicity.</strong> At each relational type, every possible entity (one distinct from bottom) is entailed by a self-atom: a possible entity that necessarily, if instantiated, is an atom.</li>
-<li><strong>Strong Atomicity (type t).</strong> Every possible proposition is entailed by a strong atom, one that is possible and necessarily entails every proposition or its negation.</li>
+<li><strong>Self-Atomicity.</strong> At each relational type, every
+possible entity (one distinct from bottom) is entailed by a self-atom: a
+possible entity that necessarily, if instantiated, is an atom.</li>
+<li><strong>Strong Atomicity (type t).</strong> Every possible
+proposition is entailed by a strong atom, one that is possible and
+necessarily entails every proposition or its negation.</li>
 </ul>
 <h2 id="conclusion">Conclusion</h2>
 <ul>
-<li><strong>Strong Atomicity.</strong> At each relational type, every possible entity (one distinct from bottom) is entailed by a strong atom: a possible entity that necessarily entails every entity of the type or its negation. The right-to-left direction is a theorem of C; the principle records the substantive direction.</li>
+<li><strong>Strong Atomicity.</strong> At each relational type, every
+possible entity (one distinct from bottom) is entailed by a strong atom:
+a possible entity that necessarily entails every entity of the type or
+its negation. The right-to-left direction is a theorem of C; the
+principle records the substantive direction.</li>
 </ul>
 <h2 id="proof">Proof</h2>
-<p>Let <span class="math inline">R\ne\bot</span> be a relation. By Self-Atomicity choose a self-atom <span class="math inline">X\le R</span>; then <span class="math inline">\exists X\ne\bot</span>, so by Strong Atomicity at type <span class="math inline">t</span> choose a strong atom <span class="math inline">w\le\exists X</span>. Put <span class="math inline">X_w:=\lambda\bar x.\,w\land X\bar x</span>. Then <span class="math inline">X_w\le R</span> and <span class="math inline">\exists X_w=w\land\exists X=w</span>, so <span class="math inline">X_w\ne\bot</span>. Necessarily, if <span class="math inline">X_w</span> is instantiated, it is a non-bottom subrelation of <span class="math inline">X</span>, which is then an atom, so <span class="math inline">X_w=X</span> and <span class="math inline">X_w</span> is an atom. So <span class="math inline">X_w</span> is a self-atom whose instance proposition is a strong atom, and hence a strong atom.</p>
+<p>Let <span class="math inline">R\ne\bot</span> be a relation. By
+Self-Atomicity choose a self-atom <span class="math inline">X\le
+R</span>; then <span class="math inline">\exists X\ne\bot</span>, so by
+Strong Atomicity at type <span class="math inline">t</span> choose a
+strong atom <span class="math inline">w\le\exists X</span>. Put <span
+class="math inline">X_w:=\lambda\bar x.\,w\land X\bar x</span>. Then
+<span class="math inline">X_w\le R</span> and <span
+class="math inline">\exists X_w=w\land\exists X=w</span>, so <span
+class="math inline">X_w\ne\bot</span>. Necessarily, if <span
+class="math inline">X_w</span> is instantiated, it is a non-bottom
+subrelation of <span class="math inline">X</span>, which is then an
+atom, so <span class="math inline">X_w=X</span> and <span
+class="math inline">X_w</span> is an atom. So <span
+class="math inline">X_w</span> is a self-atom whose instance proposition
+is a strong atom, and hence a strong atom.</p>
 <h2 id="notes">Notes</h2>
-<p>The last step, that a self-atom with a strong instance proposition is a strong atom, is shown in <a class="xref" data-xref="atoms-are-self-atoms-r-and-atoms-are-strong-atoms-t-imply-atoms-are-strong-atoms-r" data-default="1" href="atoms-are-self-atoms-r-and-atoms-are-strong-atoms-t-imply-atoms-are-strong-atoms-r.html">Atoms are self-atoms ∧ Atoms are strong atoms (type t) ⇒ Atoms are strong atoms</a>; it generalizes <a class="xref" data-xref="self-atoms-are-strong-atoms-t-implies-self-atoms-are-strong-atoms-r" data-default="1" href="../index.html#result/self-atoms-are-strong-atoms-t-implies-self-atoms-are-strong-atoms-r">Self-atoms are strong atoms (type t) ⇒ Self-atoms are strong atoms</a>.</p>
+<p>The last step, that a self-atom with a strong instance proposition is
+a strong atom, is shown in
+<a class="xref" data-xref="atoms-are-self-atoms-r-and-atoms-are-strong-atoms-t-imply-atoms-are-strong-atoms-r" data-default="1" href="atoms-are-self-atoms-r-and-atoms-are-strong-atoms-t-imply-atoms-are-strong-atoms-r.html">Atoms
+are self-atoms ∧ Atoms are strong atoms (type t) ⇒ Atoms are strong
+atoms</a>; it generalizes
+<a class="xref" data-xref="self-atoms-are-strong-atoms-t-implies-self-atoms-are-strong-atoms-r" data-default="1" href="../index.html#result/self-atoms-are-strong-atoms-t-implies-self-atoms-are-strong-atoms-r">Self-atoms
+are strong atoms (type t) ⇒ Self-atoms are strong atoms</a>.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><strong>Codex via Kodsi, 27 Nov</strong> — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.</li>
-<li><strong>Dorr and Opus, 30 Oct</strong> — Cian Dorr’s self-atoms and the 30 October instance-proposition argument of Claude Opus 5.5 prompted by Cian Dorr.</li>
+<li><strong>Codex via Kodsi, 27 Nov</strong> — OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi, 27 November 2026.</li>
+<li><strong>Dorr and Opus, 30 Oct</strong> — Cian Dorr’s self-atoms and
+the 30 October instance-proposition argument of Claude Opus 5.5 prompted
+by Cian Dorr.</li>
 </ul>
 <p class="cert">
-Record: <code>topics/classicism/results/self-atomicity-r-and-strong-atomicity-t-imply-strong-atomicity-r.yaml</code>
+Record:
+<code>topics/classicism/results/self-atomicity-r-and-strong-atomicity-t-imply-strong-atomicity-r.yaml</code>
 </p>
 </body></html>

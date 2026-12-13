@@ -327,26 +327,80 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
 <script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Maximalism (pure) ∧ Self-atoms are atoms (type t) ⇒ ⊥</h1></header><p class="cert">
-Result — Source: Misc.; produced by Cian Dorr (the argument, a pure self-atom that Maximalism splits, 28 October 2026), with Claude Opus 5.5 (Anthropic), who chose the self-atom so that one-world models witness the possibilities; recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 28 October 2026.
+Result — Source: Misc., Lean
+<code>Classicism.Map.maximalism_incompatible_with_self_atoms_are_atoms_t</code>;
+produced by Cian Dorr (the argument, a pure self-atom that Maximalism
+splits, 28 October 2026), with Claude Opus 5.5 (Anthropic), who chose
+the self-atom so that one-world models witness the possibilities;
+recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 28
+October 2026.
 </p>
 <h2 id="premises">Premises</h2>
 <ul>
-<li><strong>Maximalism (pure).</strong> Every closed pure identity not provable in C is false. The non-theorem condition is metalinguistic.</li>
-<li><strong>Self-atoms are atoms (type t).</strong> Every self-atom is an atom.</li>
+<li><strong>Maximalism (pure).</strong> Every closed pure identity not
+provable in C is false. The non-theorem condition is
+metalinguistic.</li>
+<li><strong>Self-atoms are atoms (type t).</strong> Every self-atom is
+an atom.</li>
 </ul>
 <h2 id="conclusion">Conclusion</h2>
 <ul>
 <li><strong>⊥.</strong> These premises cannot all hold together.</li>
 </ul>
 <h2 id="proof">Proof</h2>
-<p>Let <span class="math inline">p:=\operatorname{Atom}_t(\top)</span>, the closed pure sentence saying that <span class="math inline">\top</span> is an atom, that is, that every proposition is <span class="math inline">\top</span> or <span class="math inline">\bot</span>. In C, <span class="math inline">p</span> is necessarily an atom if true: if <span class="math inline">p</span>, then <span class="math inline">p\le\top</span> and <span class="math inline">p\ne\bot</span>, so <span class="math inline">p=\top</span>, which is then an atom. Let <span class="math inline">E_1:=\exists x^e\forall y^e\, .\,y=x</span>, saying that there is exactly one individual. The closed pure sentences <span class="math inline">p\land E_1</span> and <span class="math inline">p\land\neg E_1</span> are each consistent with C: they are true in the one-world full models <a class="xref" data-xref="full-henkin-singleton-base" data-default="1" href="full-henkin-singleton-base.html">Full Henkin model: singleton individual domain</a> and <a class="xref" data-xref="full-henkin-infinite-base" data-default="1" href="full-henkin-infinite-base.html">Full Henkin model: countably infinite individual domain</a> respectively, where <span class="math inline">\top</span> is an atom since <span class="math inline">D_t=\{0,1\}</span>. By the possibility form of Maximalism (pure), both are possible; in particular <span class="math inline">\Diamond p</span>, so <span class="math inline">p</span> is a self-atom, and by Self-atoms are atoms (type <span class="math inline">t</span>) it is an atom. Now <span class="math inline">p\land E_1</span> and <span class="math inline">p\land\neg E_1</span> are possible, hence distinct from <span class="math inline">\bot</span>, and lie below the atom <span class="math inline">p</span>, so each is <span class="math inline">p</span>. Then <span class="math inline">p=(p\land E_1)\land(p\land\neg E_1)=\bot</span>, contradicting <span class="math inline">\Diamond p</span>.</p>
+<p>Let <span class="math inline">p:=\operatorname{Atom}_t(\top)</span>,
+the closed pure sentence saying that <span
+class="math inline">\top</span> is an atom, that is, that every
+proposition is <span class="math inline">\top</span> or <span
+class="math inline">\bot</span>. In C, <span
+class="math inline">p</span> is necessarily an atom if true: if <span
+class="math inline">p</span>, then <span
+class="math inline">p\le\top</span> and <span
+class="math inline">p\ne\bot</span>, so <span
+class="math inline">p=\top</span>, which is then an atom. Let <span
+class="math inline">E_1:=\exists x^e\forall y^e\, .\,y=x</span>, saying
+that there is exactly one individual. The closed pure sentences <span
+class="math inline">p\land E_1</span> and <span
+class="math inline">p\land\neg E_1</span> are each consistent with C:
+they are true in the one-world full models
+<a class="xref" data-xref="full-henkin-singleton-base" data-default="1" href="full-henkin-singleton-base.html">Full
+Henkin model: singleton individual domain</a> and
+<a class="xref" data-xref="full-henkin-infinite-base" data-default="1" href="full-henkin-infinite-base.html">Full
+Henkin model: countably infinite individual domain</a> respectively,
+where <span class="math inline">\top</span> is an atom since <span
+class="math inline">D_t=\{0,1\}</span>. By the possibility form of
+Maximalism (pure), both are possible; in particular <span
+class="math inline">\Diamond p</span>, so <span
+class="math inline">p</span> is a self-atom, and by Self-atoms are atoms
+(type <span class="math inline">t</span>) it is an atom. Now <span
+class="math inline">p\land E_1</span> and <span
+class="math inline">p\land\neg E_1</span> are possible, hence distinct
+from <span class="math inline">\bot</span>, and lie below the atom <span
+class="math inline">p</span>, so each is <span
+class="math inline">p</span>. Then <span class="math inline">p=(p\land
+E_1)\land(p\land\neg E_1)=\bot</span>, contradicting <span
+class="math inline">\Diamond p</span>.</p>
 <h2 id="notes">Notes</h2>
-<p>Cian Dorr’s first version took <span class="math inline">p</span> to be “there is exactly one individual, and that proposition is an atom”, split by <span class="math inline">\Box</span> and <span class="math inline">\Diamond</span> of claims about the number of individuals; the possibilities it needs call for models in which the number of individuals grows along an arrow. With <span class="math inline">p:=\operatorname{Atom}_t(\top)</span>, <span class="math inline">\Box</span> is trivial wherever <span class="math inline">p</span> holds, and two one-world full models witness everything. Compare <a class="xref" data-xref="maximalist-distinctness-incompatible-with-atomicity-t" data-default="1" href="maximalist-distinctness-incompatible-with-atomicity-t.html">Maximalism (pure) ∧ Atomicity (type t) ⇒ ⊥</a>.</p>
+<p>Cian Dorr’s first version took <span class="math inline">p</span> to
+be “there is exactly one individual, and that proposition is an atom”,
+split by <span class="math inline">\Box</span> and <span
+class="math inline">\Diamond</span> of claims about the number of
+individuals; the possibilities it needs call for models in which the
+number of individuals grows along an arrow. With <span
+class="math inline">p:=\operatorname{Atom}_t(\top)</span>, <span
+class="math inline">\Box</span> is trivial wherever <span
+class="math inline">p</span> holds, and two one-world full models
+witness everything. Compare
+<a class="xref" data-xref="maximalist-distinctness-incompatible-with-atomicity-t" data-default="1" href="maximalist-distinctness-incompatible-with-atomicity-t.html">Maximalism
+(pure) ∧ Atomicity (type t) ⇒ ⊥</a>.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><strong>Dorr 28 Oct</strong> — Cian Dorr, argument of 28 October 2026 that Maximalism (pure) and Self-atoms are atoms are incompatible (session transcript).</li>
+<li><strong>Dorr 28 Oct</strong> — Cian Dorr, argument of 28 October
+2026 that Maximalism (pure) and Self-atoms are atoms are incompatible
+(session transcript).</li>
 </ul>
 <p class="cert">
-Record: <code>topics/classicism/results/maximalism-incompatible-with-self-atoms-are-atoms-t.yaml</code>
+Record:
+<code>topics/classicism/results/maximalism-incompatible-with-self-atoms-are-atoms-t.yaml</code>
 </p>
 </body></html>

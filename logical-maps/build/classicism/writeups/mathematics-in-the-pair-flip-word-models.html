@@ -326,14 +326,107 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Mathematics in the pair-flip word models</h1></header><p>The <a href="free-words-supported-pair-flips.html">pair-flip word models</a> satisfy Second-Order Analytic Necessitism and fail revised Mathematical Possibilism. These conclusions hold for both countable and uncountable infinite word alphabets. All calculations use the stated classical external metatheory.</p>
-<h2 id="a-small-atomless-complete-boolean-algebra">A small atomless complete Boolean algebra</h2>
-<p>The flip group acts on the individual pairs and fixes the words. In particular it acts trivially on the whole propositional carrier <span class="math inline">D_t=\mathcal P(W)</span>, where <span class="math inline">W</span> is the free word monoid. Every external set or relation on propositional inputs is an actual extension with empty group support. Fix a scalar code for each member of the complete atomless Boolean algebra <span class="math inline">B=\mathrm{RO}(2^\omega)</span> of regular open subsets of Cantor space, and use its external order as the presented order. This coding is possible since <span class="math inline">|B|=2^{\aleph_0}</span> and <span class="math inline">W</span> is infinite. Each regular open is determined by a set of basic cylinders, giving the upper bound. For a lower bound, take the regularizations of unions of subfamilies of a countable family of pairwise disjoint basic cylinders, each cylinder retaining its membership bit. Arbitrary joins are given by regularization of open unions. Every nonempty regular open contains two disjoint basic cylinders, so <span class="math inline">B</span> is atomless.</p>
-<p>The inexact ordinal benchmark contains infinitely many group-fixed values: take zero and the successive finite order thresholds obtained by applying its successor. The <span class="math inline">i</span>th threshold holds of a well-order on a finite field exactly when the field has at least <span class="math inline">i</span> elements, by induction using an initial segment below its last member. Every finite ordered set of individuals is admitted with its finite support. These thresholds are thus distinct, and each is fixed by the entire group as a closed term.</p>
-<p>No countable subset <span class="math inline">Y</span> of the scalar carrier of <span class="math inline">B</span> strictly exceeds the benchmark. An injection from <span class="math inline">Y</span> into those fixed finite-order thresholds has empty support and is a current graph. Consequently any <span class="math inline">Y\subseteq B</span> strictly above the benchmark has uncountable external cardinality, at most <span class="math inline">2^{\aleph_0}</span>. Choose an externally countably infinite subset <span class="math inline">A</span> of <span class="math inline">Y</span>. All subsets of <span class="math inline">A</span> are admitted, so representing its powers requires at least <span class="math inline">2^{\aleph_0}</span> distinct representatives. Every graph between subsets of <span class="math inline">Y</span> is admitted. Hence a subset <span class="math inline">C</span> strictly smaller than <span class="math inline">Y</span> in the model has strictly smaller external cardinality and cannot supply those representatives. This rules out the power-closed <span class="math inline">Y</span> forbidden by revised smallness, and proves that <span class="math inline">B</span> is small. But every principal interval in <span class="math inline">\mathcal P(W)</span> is a power set, including the one-element interval at bottom. None is isomorphic to the nontrivial atomless <span class="math inline">B</span>.</p>
-<h2 id="rigid-real-structures-at-the-relational-types">Rigid real structures at the relational types</h2>
-<p>Choose countably many letters from the infinite alphabet. For each <span class="math inline">S\subseteq\mathbb N</span> take a proposition whose truth at a nonempty word records whether the word’s first letter belongs to the corresponding set, using false at the empty word. For every fixed suffix <span class="math inline">h</span> the transported labels remain pairwise distinct, since prepending a single test letter reads that letter’s original membership. Lift the labels to any relational sort <span class="math inline">\tau</span> by taking the full argument extension when the proposition holds and the empty extension otherwise. Every such entity is fixed by the flip group. Nonemptiness of all argument domains ensures the same distinction among the labels after all words.</p>
-<p>Use disjoint such labels for the usual numbers and reals, with their successor and membership graphs. For any set <span class="math inline">A</span> of tuples of labels, prescribe the relation whose extension at <span class="math inline">h</span> is the image <span class="math inline">h[A]</span>. This is an admitted group-fixed profile. All its extensions are exact images, so the profile is rigid. At each word the labels are distinct, and every subset of the number labels occurs as the membership set of the appropriate real label. Every admitted local relation on the number and real labels has an external tuple restriction <span class="math inline">A</span>. Taking all the profiles for such <span class="math inline">A</span> and putting their images at each word gives an admitted group-fixed power relation, itself rigid by exactness. At a later word, each restriction of a newly available local relation is still the image of some such <span class="math inline">A</span> because transport is a bijection between the original labels and their designated images. This constructs the necessary real structure and its represented powers at all finite arities.</p>
-<p>There is no real structure at the individual type. Suppose one is presented, and take a common countable support for its finitely many parameters. Its pointwise stabilizer fixes the zero and every standard iterate of its successor. Their set is a supported current property, so Peano induction exhausts the number extension by those standard iterates. Every subset of this infinite extension has the same stabilizer and is admitted. For any element in the real extension, its image under any stabilizer flip has exactly the same number members. Extensionality therefore fixes that real individually. But the stabilizer fixes only the individuals in pairs meeting the countable support. Fullness for subsets of the number extension requires continuum many distinct reals, a contradiction. The same reasoning applies to the stated finite-support interpretation.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Mathematics in the pair-flip word models</h1></header><p>The <a href="free-words-supported-pair-flips.html">pair-flip word
+models</a> satisfy Second-Order Analytic Necessitism and fail revised
+Mathematical Possibilism. These conclusions hold for both countable and
+uncountable infinite word alphabets. All calculations use the stated
+classical external metatheory.</p>
+<h2 id="a-small-atomless-complete-boolean-algebra">A small atomless
+complete Boolean algebra</h2>
+<p>The flip group acts on the individual pairs and fixes the words. In
+particular it acts trivially on the whole propositional carrier <span
+class="math inline">D_t=\mathcal P(W)</span>, where <span
+class="math inline">W</span> is the free word monoid. Every external set
+or relation on propositional inputs is an actual extension with empty
+group support. Fix a scalar code for each member of the complete
+atomless Boolean algebra <span
+class="math inline">B=\mathrm{RO}(2^\omega)</span> of regular open
+subsets of Cantor space, and use its external order as the presented
+order. This coding is possible since <span
+class="math inline">|B|=2^{\aleph_0}</span> and <span
+class="math inline">W</span> is infinite. Each regular open is
+determined by a set of basic cylinders, giving the upper bound. For a
+lower bound, take the regularizations of unions of subfamilies of a
+countable family of pairwise disjoint basic cylinders, each cylinder
+retaining its membership bit. Arbitrary joins are given by
+regularization of open unions. Every nonempty regular open contains two
+disjoint basic cylinders, so <span class="math inline">B</span> is
+atomless.</p>
+<p>The inexact ordinal benchmark contains infinitely many group-fixed
+values: take zero and the successive finite order thresholds obtained by
+applying its successor. The <span class="math inline">i</span>th
+threshold holds of a well-order on a finite field exactly when the field
+has at least <span class="math inline">i</span> elements, by induction
+using an initial segment below its last member. Every finite ordered set
+of individuals is admitted with its finite support. These thresholds are
+thus distinct, and each is fixed by the entire group as a closed
+term.</p>
+<p>No countable subset <span class="math inline">Y</span> of the scalar
+carrier of <span class="math inline">B</span> strictly exceeds the
+benchmark. An injection from <span class="math inline">Y</span> into
+those fixed finite-order thresholds has empty support and is a current
+graph. Consequently any <span class="math inline">Y\subseteq B</span>
+strictly above the benchmark has uncountable external cardinality, at
+most <span class="math inline">2^{\aleph_0}</span>. Choose an externally
+countably infinite subset <span class="math inline">A</span> of <span
+class="math inline">Y</span>. All subsets of <span
+class="math inline">A</span> are admitted, so representing its powers
+requires at least <span class="math inline">2^{\aleph_0}</span> distinct
+representatives. Every graph between subsets of <span
+class="math inline">Y</span> is admitted. Hence a subset <span
+class="math inline">C</span> strictly smaller than <span
+class="math inline">Y</span> in the model has strictly smaller external
+cardinality and cannot supply those representatives. This rules out the
+power-closed <span class="math inline">Y</span> forbidden by revised
+smallness, and proves that <span class="math inline">B</span> is small.
+But every principal interval in <span class="math inline">\mathcal
+P(W)</span> is a power set, including the one-element interval at
+bottom. None is isomorphic to the nontrivial atomless <span
+class="math inline">B</span>.</p>
+<h2 id="rigid-real-structures-at-the-relational-types">Rigid real
+structures at the relational types</h2>
+<p>Choose countably many letters from the infinite alphabet. For each
+<span class="math inline">S\subseteq\mathbb N</span> take a proposition
+whose truth at a nonempty word records whether the word’s first letter
+belongs to the corresponding set, using false at the empty word. For
+every fixed suffix <span class="math inline">h</span> the transported
+labels remain pairwise distinct, since prepending a single test letter
+reads that letter’s original membership. Lift the labels to any
+relational sort <span class="math inline">\tau</span> by taking the full
+argument extension when the proposition holds and the empty extension
+otherwise. Every such entity is fixed by the flip group. Nonemptiness of
+all argument domains ensures the same distinction among the labels after
+all words.</p>
+<p>Use disjoint such labels for the usual numbers and reals, with their
+successor and membership graphs. For any set <span
+class="math inline">A</span> of tuples of labels, prescribe the relation
+whose extension at <span class="math inline">h</span> is the image <span
+class="math inline">h[A]</span>. This is an admitted group-fixed
+profile. All its extensions are exact images, so the profile is rigid.
+At each word the labels are distinct, and every subset of the number
+labels occurs as the membership set of the appropriate real label. Every
+admitted local relation on the number and real labels has an external
+tuple restriction <span class="math inline">A</span>. Taking all the
+profiles for such <span class="math inline">A</span> and putting their
+images at each word gives an admitted group-fixed power relation, itself
+rigid by exactness. At a later word, each restriction of a newly
+available local relation is still the image of some such <span
+class="math inline">A</span> because transport is a bijection between
+the original labels and their designated images. This constructs the
+necessary real structure and its represented powers at all finite
+arities.</p>
+<p>There is no real structure at the individual type. Suppose one is
+presented, and take a common countable support for its finitely many
+parameters. Its pointwise stabilizer fixes the zero and every standard
+iterate of its successor. Their set is a supported current property, so
+Peano induction exhausts the number extension by those standard
+iterates. Every subset of this infinite extension has the same
+stabilizer and is admitted. For any element in the real extension, its
+image under any stabilizer flip has exactly the same number members.
+Extensionality therefore fixes that real individually. But the
+stabilizer fixes only the individuals in pairs meeting the countable
+support. Fullness for subsets of the number extension requires continuum
+many distinct reals, a contradiction. The same reasoning applies to the
+stated finite-support interpretation.</p>
 <p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.</p>
 </body></html>

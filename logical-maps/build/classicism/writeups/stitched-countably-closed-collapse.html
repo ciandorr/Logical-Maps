@@ -326,24 +326,204 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>A stitched CH-changing collapse with Analytic Necessitism</h1></header><p>Barton and Goodsell’s two-world stitching construction with the bare countably closed collapse has a rigid real number structure at every type where a real number structure is possible. Nevertheless the two worlds disagree on the continuum hypothesis. The map’s 25 October record already identified that the bare collapse preserves the reals. The all-type argument below uses a family of ground codes whose transport remains injective. <a href="../index.html#model/stitched-ch-reversing">Earlier CH-reversing instance</a> · <a href="../index.html#principle/analytic-necessitism">Analytic Necessitism</a></p>
-<h2 id="the-forcing-and-its-two-worlds">The forcing and its two worlds</h2>
-<p>Work over a ground universe <span class="math inline">V</span> of ZFC with <span class="math inline">\neg\mathrm{CH}</span> and put <span class="math inline">\kappa=(2^{\aleph_0})^V</span>. Conditions are countable partial functions from <span class="math inline">\omega_1</span> to <span class="math inline">\kappa</span>, ordered by extension. A descending countable sequence has its union as a lower bound. Hence the forcing adds no countable sequences of ground objects and preserves <span class="math inline">\omega_1</span>. The generic union maps <span class="math inline">\omega_1</span> onto <span class="math inline">\kappa</span>, so CH holds in <span class="math inline">V[G]</span>. The forcing is weakly homogeneous. Given two conditions, ground permutations of the range at their common coordinates can make the first agree with the second there. Consequently any subset of a ground set definable in <span class="math inline">V[G]</span> from ground parameters belongs to <span class="math inline">V</span>. For each ground candidate for membership, weak homogeneity decides that statement at the top condition.</p>
-<p>Use the stitching construction of Barton and Goodsell, §8, with the trivial root group. There is one proper arrow <span class="math inline">h</span> from the ground root to the full one-world extensional hierarchy on <span class="math inline">\mathbb N</span> in <span class="math inline">V[G]</span>. It is the identity on individuals. At a relational type a root relation is an arbitrary actual extension <span class="math inline">E</span> in <span class="math inline">V</span> with a ground-parameter-definable sink relation <span class="math inline">D</span>. The encoding in <span class="math inline">V</span> is the ground naming construction of their Definition 1. The two extensions determine the curried function coherently on all arguments. The image set <span class="math inline">h[E]</span> is ground-parameter-definable via the ground set of names for the members of <span class="math inline">E</span>, as in their Lemma 16. Thus the exact-image pair <span class="math inline">(E,h[E])</span> is admitted. Persistence and weak inextensibility are equivalent to the two inclusions giving <span class="math inline">D=h[E]</span>. For the second inclusion take the exact-image pair as tester. A sink relation is already rigid. These facts give necessary Rigid Comprehension and Tame Rigidity. This is a relative consistency construction in the usual forcing sense. <a href="../index.html#model/stitched-ch-reversing">Stitched model and source references</a></p>
-<h2 id="the-types-admitting-real-number-structures">The types admitting real number structures</h2>
-<p>The individuals form a countable set at both objects. A real number structure there would have the standard natural numbers as its number part by full local induction and distinct real codes for all their subsets by local fullness, exceeding the carrier. A type formed solely from <span class="math inline">t</span> is finite at both objects. This follows by induction from the four root propositions and two sink propositions, since functions on finite ground domains and their compatible sink coordinates have only finitely many possibilities. The antecedent of Analytic Necessitism fails at each of these types.</p>
-<p>At every other relational type <span class="math inline">\tau</span>, the individual type occurs somewhere in its argument tree. Construct a ground-coded family of root labels with pairwise distinct sink images. The individuals already give a uniformly coded sequence of such pairs, <span class="math inline">n\mapsto(n,n)</span>. At an argument position whose type contains <span class="math inline">e</span>, use a sequence of such input labels and fix a ground-coded label in each other position. This gives distinct tuples <span class="math inline">a_n</span> with distinct sink tuples <span class="math inline">h(a_n)</span>. For every <span class="math inline">u\subseteq\mathbb N</span> in <span class="math inline">V</span>, take the root relation with actual extension <span class="math inline">\{a_n:n\in u\}</span> and sink extension <span class="math inline">\{h(a_n):n\in u\}</span>. Its ground code is uniform in <span class="math inline">u</span>, and distinct <span class="math inline">u</span> give distinct images. Taking the singleton-indexed subfamily <span class="math inline">u=\{k\}</span> supplies the sequence required for the next type. Induction therefore gives continuum many labels at each such <span class="math inline">\tau</span>, injective under <span class="math inline">h</span>.</p>
-<p>Choose disjoint subfamilies to label the numerals and the subsets of <span class="math inline">\mathbb N</span>; for example reserve separate first-bit tags in the real indices. On these labels place the standard number set, successor graph, real set and membership relation. For each of the four root relations use the exact sink image. They are rigid, and the members of the two carriers remain pairwise distinct because the transport of the joint label family is injective. All subsets of the number labels in <span class="math inline">V</span> are represented at the root. At the sink its number set still has the same enumeration by <span class="math inline">\omega</span> and <span class="math inline">V[G]</span> has no new subsets of <span class="math inline">\omega</span>. Thus every sink subset of the numbers is represented by exactly one transported real, and all the other clauses of the real number structure hold there as well. The four actual witnesses give a rigid structure that is necessarily a real number structure. This proves every instance of first-order Analytic Necessitism.</p>
-<p>At type <span class="math inline">et</span> this structure exists at both worlds. Current relations there range over the ground sets of tuples, and sink relations over all sets of the extension. Structural CH consequently has the two respective truth values of CH in <span class="math inline">V</span> and <span class="math inline">V[G]</span>. This refutes Non-contingency of CH and, by its recorded consequence, Second-Order Analytic Necessitism. <a href="../index.html#principle/second-order-analytic-necessitism">Second-order principle and its consequences</a></p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>A stitched CH-changing collapse with Analytic Necessitism</h1></header><p>Barton and Goodsell’s two-world stitching construction with the bare
+countably closed collapse has a rigid real number structure at every
+type where a real number structure is possible. Nevertheless the two
+worlds disagree on the continuum hypothesis. The map’s 25 October record
+already identified that the bare collapse preserves the reals. The
+all-type argument below uses a family of ground codes whose transport
+remains injective. <a
+href="../index.html#model/stitched-ch-reversing">Earlier CH-reversing
+instance</a> · <a
+href="../index.html#principle/analytic-necessitism">Analytic
+Necessitism</a></p>
+<h2 id="the-forcing-and-its-two-worlds">The forcing and its two
+worlds</h2>
+<p>Work over a ground universe <span class="math inline">V</span> of ZFC
+with <span class="math inline">\neg\mathrm{CH}</span> and put <span
+class="math inline">\kappa=(2^{\aleph_0})^V</span>. Conditions are
+countable partial functions from <span
+class="math inline">\omega_1</span> to <span
+class="math inline">\kappa</span>, ordered by extension. A descending
+countable sequence has its union as a lower bound. Hence the forcing
+adds no countable sequences of ground objects and preserves <span
+class="math inline">\omega_1</span>. The generic union maps <span
+class="math inline">\omega_1</span> onto <span
+class="math inline">\kappa</span>, so CH holds in <span
+class="math inline">V[G]</span>. The forcing is weakly homogeneous.
+Given two conditions, ground permutations of the range at their common
+coordinates can make the first agree with the second there. Consequently
+any subset of a ground set definable in <span
+class="math inline">V[G]</span> from ground parameters belongs to <span
+class="math inline">V</span>. For each ground candidate for membership,
+weak homogeneity decides that statement at the top condition.</p>
+<p>Use the stitching construction of Barton and Goodsell, §8, with the
+trivial root group. There is one proper arrow <span
+class="math inline">h</span> from the ground root to the full one-world
+extensional hierarchy on <span class="math inline">\mathbb N</span> in
+<span class="math inline">V[G]</span>. It is the identity on
+individuals. At a relational type a root relation is an arbitrary actual
+extension <span class="math inline">E</span> in <span
+class="math inline">V</span> with a ground-parameter-definable sink
+relation <span class="math inline">D</span>. The encoding in <span
+class="math inline">V</span> is the ground naming construction of their
+Definition 1. The two extensions determine the curried function
+coherently on all arguments. The image set <span
+class="math inline">h[E]</span> is ground-parameter-definable via the
+ground set of names for the members of <span
+class="math inline">E</span>, as in their Lemma 16. Thus the exact-image
+pair <span class="math inline">(E,h[E])</span> is admitted. Persistence
+and weak inextensibility are equivalent to the two inclusions giving
+<span class="math inline">D=h[E]</span>. For the second inclusion take
+the exact-image pair as tester. A sink relation is already rigid. These
+facts give necessary Rigid Comprehension and Tame Rigidity. This is a
+relative consistency construction in the usual forcing sense. <a
+href="../index.html#model/stitched-ch-reversing">Stitched model and
+source references</a></p>
+<h2 id="the-types-admitting-real-number-structures">The types admitting
+real number structures</h2>
+<p>The individuals form a countable set at both objects. A real number
+structure there would have the standard natural numbers as its number
+part by full local induction and distinct real codes for all their
+subsets by local fullness, exceeding the carrier. A type formed solely
+from <span class="math inline">t</span> is finite at both objects. This
+follows by induction from the four root propositions and two sink
+propositions, since functions on finite ground domains and their
+compatible sink coordinates have only finitely many possibilities. The
+antecedent of Analytic Necessitism fails at each of these types.</p>
+<p>At every other relational type <span class="math inline">\tau</span>,
+the individual type occurs somewhere in its argument tree. Construct a
+ground-coded family of root labels with pairwise distinct sink images.
+The individuals already give a uniformly coded sequence of such pairs,
+<span class="math inline">n\mapsto(n,n)</span>. At an argument position
+whose type contains <span class="math inline">e</span>, use a sequence
+of such input labels and fix a ground-coded label in each other
+position. This gives distinct tuples <span
+class="math inline">a_n</span> with distinct sink tuples <span
+class="math inline">h(a_n)</span>. For every <span
+class="math inline">u\subseteq\mathbb N</span> in <span
+class="math inline">V</span>, take the root relation with actual
+extension <span class="math inline">\{a_n:n\in u\}</span> and sink
+extension <span class="math inline">\{h(a_n):n\in u\}</span>. Its ground
+code is uniform in <span class="math inline">u</span>, and distinct
+<span class="math inline">u</span> give distinct images. Taking the
+singleton-indexed subfamily <span class="math inline">u=\{k\}</span>
+supplies the sequence required for the next type. Induction therefore
+gives continuum many labels at each such <span
+class="math inline">\tau</span>, injective under <span
+class="math inline">h</span>.</p>
+<p>Choose disjoint subfamilies to label the numerals and the subsets of
+<span class="math inline">\mathbb N</span>; for example reserve separate
+first-bit tags in the real indices. On these labels place the standard
+number set, successor graph, real set and membership relation. For each
+of the four root relations use the exact sink image. They are rigid, and
+the members of the two carriers remain pairwise distinct because the
+transport of the joint label family is injective. All subsets of the
+number labels in <span class="math inline">V</span> are represented at
+the root. At the sink its number set still has the same enumeration by
+<span class="math inline">\omega</span> and <span
+class="math inline">V[G]</span> has no new subsets of <span
+class="math inline">\omega</span>. Thus every sink subset of the numbers
+is represented by exactly one transported real, and all the other
+clauses of the real number structure hold there as well. The four actual
+witnesses give a rigid structure that is necessarily a real number
+structure. This proves every instance of first-order Analytic
+Necessitism.</p>
+<p>At type <span class="math inline">et</span> this structure exists at
+both worlds. Current relations there range over the ground sets of
+tuples, and sink relations over all sets of the extension. Structural CH
+consequently has the two respective truth values of CH in <span
+class="math inline">V</span> and <span class="math inline">V[G]</span>.
+This refutes Non-contingency of CH and, by its recorded consequence,
+Second-Order Analytic Necessitism. <a
+href="../index.html#principle/second-order-analytic-necessitism">Second-order
+principle and its consequences</a></p>
 <h2 id="where-the-power-fails">Where the power fails</h2>
-<p>The root properties of individuals transport onto every sink property of individuals because both universes have the same reals. For any rigid individual property with actual extension <span class="math inline">E</span>, each subset of its sink extension <span class="math inline">h[E]=E</span> lies in <span class="math inline">V</span> and lifts by its exact-image pair. The power thus has exact image and is rigid. Weak and full rigidity coincide for this two-world model. Both power principles hold at this specific argument type.</p>
-<p>Now take <span class="math inline">\sigma=et</span> and the universal relation with one argument of type <span class="math inline">\sigma</span>. It is rigid because transport at <span class="math inline">\sigma</span> is onto. A sink entity of type <span class="math inline">\sigma t</span> is a set of reals. The collapse adds a new subset of the ground reals. Indeed the generic surjection can be coded as a subset of <span class="math inline">\omega_1</span>, using a fixed ground coding of its values by reals and pairing <span class="math inline">\omega_1\times\omega</span> with <span class="math inline">\omega_1</span>; an injection of <span class="math inline">\omega_1</span> into the ground reals gives the claim. Every sink value of a root entity at <span class="math inline">\sigma t</span> is a ground-definable subset of the ground reals, hence belongs to <span class="math inline">V</span> by weak homogeneity.</p>
-<p>Take a root tester full on the actual extension and admitting just the members of <span class="math inline">\mathcal P^V(\mathbb R^V)</span> on the extension at the sink. The sink predicate is definable from that single ground set. Every current root <span class="math inline">\sigma t</span>-entity necessarily satisfies the tester. Yet at the sink every subset of the reals is a rigid subproperty of the indicated bound, including new subsets outside the tester. Thus Rigid Power, Weakly Rigid Power, Rigid Rigidity and Weakly Rigid Weak Rigidity fail locally. The same test refutes relational Barcan. Its sink complement is inhabited and has no ground-definable member. Use that complement with full actual extension to refute Intensional Choice: a necessarily singleton selection would give a ground-definable singleton in the sink complement. A root witness to Modal Well-Ordering at <span class="math inline">\sigma t</span> would also define its least member there. Each world separately has ordinary well-orders by choice in its own universe.</p>
-<p>Pair the class of new subsets with an empty extension at the root. This is a nonzero predicate. Any nonempty ground-definable subclass contains at least two different subsets, since a definable singleton has a definable member. Choose a ground real at which their membership differs, and split the subclass by that ground parameter. This shows directly that Atomicity fails at this higher type. For Boolean Completeness, the current join of any family <span class="math inline">E</span> of relational entities has actual extension the union of the extensions of its members and sink value the union of the relations in <span class="math inline">h[E]</span>. These are a ground extension and a ground-definable sink relation. They give the least upper bound under the coordinatewise order. The sink itself is full, so Boolean Completeness at all relational types holds necessarily.</p>
-<p>At <span class="math inline">t</span> the root has the four possible pairs of truth bits, every truth bit at the sink has a preimage, and the singleton root truth guards the distinctness-preserving necessity of each current truth. Both points have a true strong atom. For a self-atom at any relational type, a nonempty actual extension entails that the relation itself is an atom, so it consists of one current tuple and empty sink value. If only the sink is inhabited, its value there must be a singleton by self-atomicity. Its transports are then atoms or bottom. Thus at both objects every self-atom is strong. A higher-type root atom formed from the orbits of generics splits on transport, so the converse implications from atoms fail. <a href="stitched-forcing-generic-orbits.html">Proof of the generic-orbit separation</a></p>
-<p>Barton and Goodsell’s forcing and stitching construction is used with their original countably closed CH-reversing choice from Theorem 20. The all-type label and higher-type power calculations were supplied by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, and independently reviewed by two further GPT-6 agents on 26 November 2026.</p>
+<p>The root properties of individuals transport onto every sink property
+of individuals because both universes have the same reals. For any rigid
+individual property with actual extension <span
+class="math inline">E</span>, each subset of its sink extension <span
+class="math inline">h[E]=E</span> lies in <span
+class="math inline">V</span> and lifts by its exact-image pair. The
+power thus has exact image and is rigid. Weak and full rigidity coincide
+for this two-world model. Both power principles hold at this specific
+argument type.</p>
+<p>Now take <span class="math inline">\sigma=et</span> and the universal
+relation with one argument of type <span
+class="math inline">\sigma</span>. It is rigid because transport at
+<span class="math inline">\sigma</span> is onto. A sink entity of type
+<span class="math inline">\sigma t</span> is a set of reals. The
+collapse adds a new subset of the ground reals. Indeed the generic
+surjection can be coded as a subset of <span
+class="math inline">\omega_1</span>, using a fixed ground coding of its
+values by reals and pairing <span
+class="math inline">\omega_1\times\omega</span> with <span
+class="math inline">\omega_1</span>; an injection of <span
+class="math inline">\omega_1</span> into the ground reals gives the
+claim. Every sink value of a root entity at <span
+class="math inline">\sigma t</span> is a ground-definable subset of the
+ground reals, hence belongs to <span class="math inline">V</span> by
+weak homogeneity.</p>
+<p>Take a root tester full on the actual extension and admitting just
+the members of <span class="math inline">\mathcal P^V(\mathbb
+R^V)</span> on the extension at the sink. The sink predicate is
+definable from that single ground set. Every current root <span
+class="math inline">\sigma t</span>-entity necessarily satisfies the
+tester. Yet at the sink every subset of the reals is a rigid subproperty
+of the indicated bound, including new subsets outside the tester. Thus
+Rigid Power, Weakly Rigid Power, Rigid Rigidity and Weakly Rigid Weak
+Rigidity fail locally. The same test refutes relational Barcan. Its sink
+complement is inhabited and has no ground-definable member. Use that
+complement with full actual extension to refute Intensional Choice: a
+necessarily singleton selection would give a ground-definable singleton
+in the sink complement. A root witness to Modal Well-Ordering at <span
+class="math inline">\sigma t</span> would also define its least member
+there. Each world separately has ordinary well-orders by choice in its
+own universe.</p>
+<p>Pair the class of new subsets with an empty extension at the root.
+This is a nonzero predicate. Any nonempty ground-definable subclass
+contains at least two different subsets, since a definable singleton has
+a definable member. Choose a ground real at which their membership
+differs, and split the subclass by that ground parameter. This shows
+directly that Atomicity fails at this higher type. For Boolean
+Completeness, the current join of any family <span
+class="math inline">E</span> of relational entities has actual extension
+the union of the extensions of its members and sink value the union of
+the relations in <span class="math inline">h[E]</span>. These are a
+ground extension and a ground-definable sink relation. They give the
+least upper bound under the coordinatewise order. The sink itself is
+full, so Boolean Completeness at all relational types holds
+necessarily.</p>
+<p>At <span class="math inline">t</span> the root has the four possible
+pairs of truth bits, every truth bit at the sink has a preimage, and the
+singleton root truth guards the distinctness-preserving necessity of
+each current truth. Both points have a true strong atom. For a self-atom
+at any relational type, a nonempty actual extension entails that the
+relation itself is an atom, so it consists of one current tuple and
+empty sink value. If only the sink is inhabited, its value there must be
+a singleton by self-atomicity. Its transports are then atoms or bottom.
+Thus at both objects every self-atom is strong. A higher-type root atom
+formed from the orbits of generics splits on transport, so the converse
+implications from atoms fail. <a
+href="stitched-forcing-generic-orbits.html">Proof of the generic-orbit
+separation</a></p>
+<p>Barton and Goodsell’s forcing and stitching construction is used with
+their original countably closed CH-reversing choice from Theorem 20. The
+all-type label and higher-type power calculations were supplied by
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, and independently
+reviewed by two further GPT-6 agents on 26 November 2026.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Proof: Continuum Contingency.</strong> Barton, Neil, and Zachary Goodsell. Continuum Contingency. Draft dated 14 October 2026, 47 pages. Stitches a ground model of set theory to the canonical model of a forcing extension to show that Classicism with □Rigid Comprehension, □Relational Choice and an axiom of infinity is consistent with first- and second-order continuum contingency, together with □Atomicity at type t (Theorem 21) or with Recombination (Theorem 22, which refutes Atomicity at type t, Corollary 23); formalizes the coin-toss argument (Theorem 9). Read directly on 19 October 2026; locators refer to this draft. — §7.1, §7.2.5 and §8, Definition 1, Lemmas 15–19 and Theorem 20</li>
+<li><strong>Proof: Continuum Contingency.</strong> Barton, Neil, and
+Zachary Goodsell. Continuum Contingency. Draft dated 14 October 2026, 47
+pages. Stitches a ground model of set theory to the canonical model of a
+forcing extension to show that Classicism with □Rigid Comprehension,
+□Relational Choice and an axiom of infinity is consistent with first-
+and second-order continuum contingency, together with □Atomicity at type
+t (Theorem 21) or with Recombination (Theorem 22, which refutes
+Atomicity at type t, Corollary 23); formalizes the coin-toss argument
+(Theorem 9). Read directly on 19 October 2026; locators refer to this
+draft. — §7.1, §7.2.5 and §8, Definition 1, Lemmas 15–19 and Theorem
+20</li>
 </ul>
 </body></html>

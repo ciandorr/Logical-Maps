@@ -18,6 +18,7 @@
 - **¬ Analytic Necessitism.** If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type $\sigma$.
 - **¬ Non-contingency of the Continuum Hypothesis.** Either necessarily every real number structure satisfies the continuum hypothesis, or necessarily every real number structure falsifies it: that every subproperty of the continuum either injects into the natural numbers or is in bijection with the continuum. One sentence for each type $\sigma$.
 - **¬ Necessity of Analysis.** Every first-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type $\sigma$ and each first-order analytical sentence.
+- **¬ □Countable Boolean Completeness (type t).** Necessarily, every countable property of propositions has a least upper bound, with countability relative to a type $\sigma$ as in Countable Boolean Completeness (type t); one instance for each $\sigma$.
 - **¬ Axiom of Infinity (type e).** There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
 - **¬ Infinity Schema (type e).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
 - **¬ Possible Infinity (type e).** Possibly there are not finitely many individuals: the Axiom of Infinity at this type, under a diamond.
@@ -146,6 +147,12 @@ At type $t$, for the analytical sentence $\Phi$ saying that every real is constr
 *Revised 2026-11-26 by Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell:* Reworded for real number structures as numbers and reals with a membership relation (Background, Analysis), in place of complete ordered fields. The verdict is unchanged.
 
 *Revised 2026-12-01 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr:* Now requires adds-a-real: the argument uses a Cohen real over $L$, and the group's countably closed members add no reals.
+
+### Fails □Countable Boolean Completeness (type t).
+
+Write $\pi,\rho$ for the projections of $B=\mathbf 2\times A$. As $A$ adds a real there are $c_n\in A$ and a nonzero $d_0\in A$ such that no nonzero $d\le d_0$ lies below $c_n$ or $\neg c_n$ for every $n$. Take pairwise disjoint nonzero $a_n\in A$, put $w_n:=(0,a_n)$, and let $X\in D_{tt}$ send $w_n$ to $(0,c_n)$ and everything else to $\bot$. The crisp relation pairing $w_n$ with the $n$-th numeral at $t$ (the numerals at $t$ are crisply the standard ones, pairwise distinct) makes $\operatorname{Ctbl}_{t,t}(X)$ have value $\top$. With $S_q:=\{n:w_n\le q\}$, $q$ is an upper bound of $X$ with value $u(q)=(1,\bigwedge_{n\notin S_q}\neg c_n)$, and $\operatorname{LUB}_t(p,X)$ has value $u(p)\land\bigwedge_{q\not\ge p}\neg u(q)$, $\le$ being crisp. If its $\rho$-value met $d_0$ in a nonzero $d$, then $d\le\neg c_n$ for $n\notin S_p$, and for $m\in S_p$, taking $q:=p\land\neg w_m$, so that $S_q=S_p\setminus\{m\}$, $d\le c_m$: $d$ would decide every $c_n$. So $\rho[\![\exists p\,.\,\operatorname{LUB}_t(p,X)]\!]\land d_0=0_A$, the closed instance at $\sigma=t$ is not $\top$, and as $\Box p$ is $p=\top$ its box fails. In $V[G]$: for a new real $r$, $\{a_n:n\in r\}$ has no supremum in $\check A$, which would make $\{n:a_n\le p\}$ the least ground set containing $r$.
+
+*Write-up: [countable-completeness-in-full-boolean-valued-models](countable-completeness-in-full-boolean-valued-models.html). From the group *Full Boolean-valued models*, shared argument `full-boolean-valued#necessary-countable-boolean-completeness-t-new-real`. It requires that Forcing with $A$ adds a real: some subset of $\omega$ in $V^A$ is not in the universe of the construction. Here: Either way forcing with $A$ adds a Cohen real. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-12.*
 
 ### Fails Axiom of Infinity (type e), Infinity Schema (type e), Possible Infinity (type e).
 

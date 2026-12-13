@@ -326,21 +326,177 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>A Boolean-valued collapse which adds no reals</h1></header><p>First-order Analytic Necessitism is consistent with a contingent continuum hypothesis. The same model satisfies necessary Countable Boolean Completeness at every relational type, but full propositional Boolean Completeness fails to be necessary. The construction uses the bare countably closed collapse in the Boolean-valued model of Andrew Bacon. The <a href="full-boolean-valued-atom-and-atomless.html">earlier CH-reversing example</a> added a Cohen real as well.</p>
-<p>Work in a ground universe <span class="math inline">V</span> satisfying ZFC and <span class="math inline">\neg\mathrm{CH}</span>, and put <span class="math inline">\mathfrak c=2^{\aleph_0}</span>. The consistency strength here is relative to ZFC, since a preliminary Cohen extension can provide such a ground. Take <span class="math inline">P</span> to be the countable partial functions from <span class="math inline">\omega_1</span> to <span class="math inline">\mathfrak c</span>, ordered by extension, and put <span class="math inline">A=\mathrm{RO}(P)</span>, <span class="math inline">B=\mathbf 2\times A</span>. The union of a descending countable sequence of conditions is a condition. Deciding one term of a given countable sequence of ground elements at each step, then taking the union, shows that <span class="math inline">P</span> adds no countable sequence of elements of any ground set. In particular the forcing preserves <span class="math inline">\omega_1</span> and adds no reals. Density makes the generic function a surjection from <span class="math inline">\omega_1</span> onto the old continuum, so the extension satisfies CH. Conditions assigning a value at one fixed coordinate form a ground antichain of size <span class="math inline">\mathfrak c</span>. Every condition splits below itself.</p>
-<p>Use Bacon’s full Boolean-valued interpretation over <span class="math inline">B</span>, with one individual, <span class="math inline">D_t=B</span>, and full ground function spaces at relational types. Identity of entities has Boolean value zero or one according to ground identity. Universal and existential quantification take the meet and join over the ground typed domain. Designated truth is projection to <span class="math inline">\mathbf 2</span>; <span class="math inline">\Box p</span> is the crisp test <span class="math inline">p=1_B</span>. This is the same interpretation validated in the map’s <a href="full-boolean-valued-atom-and-atomless.html">full Boolean-valued model</a>. The forcing-coordinate reading used below concerns external ground carriers with relations applied to their tuples. Full Boolean-valued functions give all names for subsets of each fixed ground tuple set, by assigning to each tuple its Boolean membership value. Identity on the carrier itself remains crisp. In particular this calculation applies to the native real-structure and CH formulas. <a href="https://andrew-bacon.github.io/papers/Could%20mathematics%20have%20been%20different.pdf">Bacon, online appendix §B.2</a></p>
-<h2 id="a-necessary-rigid-real-number-structure">A necessary rigid real number structure</h2>
-<p>At every relational type <span class="math inline">\tau</span> the constant functions on all arguments with value <span class="math inline">b\in B</span> give an injection <span class="math inline">B\hookrightarrow D_\tau</span>, including the identity injection at <span class="math inline">t</span>. The antichain above allows us to choose disjoint ground labels for <span class="math inline">\omega</span> and <span class="math inline">\mathcal P(\omega)</span> in <span class="math inline">D_\tau</span>. Give the number and real carriers and the successor and membership graphs their crisp characteristic functions. These are full ground profiles. Members and distinctness persist. If a tester necessarily covers every member of a crisp ground relation, it takes value <span class="math inline">1_B</span> on each member, so its universal coverage has value <span class="math inline">1_B</span>. This is weak inextensibility over every tuple. More explicitly, at any Boolean value the antecedent testing necessary coverage of the crisp members is itself zero or one, and so is its boxed conclusion. This verifies boxed persistence and boxed inextensibility, hence rigidity, for all the indicated relations.</p>
-<p>The resulting structure is the full ordinary number-and-set structure at the designated coordinate. At the forcing coordinate its available sets of numbers are again exactly the standard ground reals because the forcing adds none. Although an individual name for a subset may choose different old reals on different conditions, the Boolean join expressing that some old real represents it is top. The other real-structure clauses hold there as well. Thus this rigid structure is necessarily a real number structure. At individual type a one-element carrier cannot support the required Peano system in either coordinate. This verifies every instance of Analytic Necessitism.</p>
-<p>At <span class="math inline">t</span> the same labelled real structure satisfies <span class="math inline">\neg\mathrm{CH}</span> in the ground coordinate and <span class="math inline">\mathrm{CH}</span> in the forcing coordinate. All relations of the required finite arities on its reals are available in each interpretation. Thus neither universal verdict on CH is necessary. By the map’s implications from Second-Order Analytic Necessitism to the Necessity of Second-Order Analysis and then to the Non-contingency of CH, both stronger principles fail. The choice of the ground, as well as omission of the extra Cohen real, matters to this example.</p>
-<h2 id="which-boolean-joins-are-necessary">Which Boolean joins are necessary</h2>
-<p>At each relational type the native entailment order is the crisp ground pointwise Boolean order: the box in the definition tests whether the pointwise implication everywhere has value <span class="math inline">1_B</span>. Every ground family has a pointwise supremum and infimum. At any counting sort the crisp property of the set of all standard Frege numeral denotations is admitted and inductive, so every entity counted as a number lies in that countable ground set. Some denotations can coincide at small types. At the forcing coordinate any family admitted as countable therefore gives a countable subset of the fixed ground carrier. No new countable sequences of its elements are added, so every such subset belongs to the ground and has its ground pointwise join and meet. The Boolean existential quantifier permits witnesses to vary by condition. At the designated coordinate arbitrary families already have their ground bounds. This proves necessary Countable Boolean Completeness, including all counting sorts and relational output types.</p>
-<p>For full Boolean Completeness, take a ground family of pairwise disjoint <span class="math inline">d_i&gt;0</span> in the <span class="math inline">A</span> factor of <span class="math inline">B</span> indexed by <span class="math inline">i&lt;\omega_1</span>. Code the generic surjection into ground reals as a subset <span class="math inline">S</span> of <span class="math inline">\omega_1</span> using a ground bijection <span class="math inline">\omega_1\times\omega\cong\omega_1</span>. No condition can force <span class="math inline">S</span> to equal a particular ground set, since a ground decoding would already give the forbidden ground surjection. The name for <span class="math inline">\{\neg d_i:i\in S\}</span> is represented in the forcing coordinate by an admitted property of propositions. If a ground <span class="math inline">y\in B</span> were its greatest lower bound in the ground Boolean order, then <span class="math display">i\notin S \quad\longleftrightarrow\quad d_i\le y .</span> Indeed for <span class="math inline">i\notin S</span>, <span class="math inline">d_i</span> itself is a lower bound of all the indicated complements. For <span class="math inline">i\in S</span> one has <span class="math inline">y\le\neg d_i</span> while <span class="math inline">d_i&gt;0</span>. Thus even a condition forcing a particular <span class="math inline">y</span> to be the greatest lower bound would make <span class="math inline">S</span> a specified ground subset. Every such condition is zero. The forced existential fails, so local propositional Boolean Completeness at the designated atom is not necessary.</p>
-<h2 id="other-ground-coordinate-properties">Other ground-coordinate properties</h2>
-<p>The projection at the designated atom preserves arbitrary joins and meets. For any actual extension the crisp predicate with that extension gives a rigid coextension. Every ground relation or choice graph is available, and a function with relational output is an admitted entity, so Functional Choice holds. Crisp identity and full constant domains give boxed ND and all Barcan instances. For a necessarily inhabited property, well-order its domain and trim each Boolean value by all earlier values. The resulting pairwise disjoint family has the same join and gives a necessarily singleton choice. A well-order of each ground carrier also remains a well-order in the forcing extension. The sole atom of <span class="math inline">B</span> witnesses Strong Actuality. The <span class="math inline">A</span> factor is atomless, and every nontrivial interval meeting it is infinite. Hence no interval has four elements, although the finite four-element Boolean algebra is small. Revised Mathematical Possibilism fails at the atom.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>A Boolean-valued collapse which adds no reals</h1></header><p>First-order Analytic Necessitism is consistent with a contingent
+continuum hypothesis. The same model satisfies necessary Countable
+Boolean Completeness at every relational type, but full propositional
+Boolean Completeness fails to be necessary. The construction uses the
+bare countably closed collapse in the Boolean-valued model of Andrew
+Bacon. The <a href="full-boolean-valued-atom-and-atomless.html">earlier
+CH-reversing example</a> added a Cohen real as well.</p>
+<p>Work in a ground universe <span class="math inline">V</span>
+satisfying ZFC and <span class="math inline">\neg\mathrm{CH}</span>, and
+put <span class="math inline">\mathfrak c=2^{\aleph_0}</span>. The
+consistency strength here is relative to ZFC, since a preliminary Cohen
+extension can provide such a ground. Take <span
+class="math inline">P</span> to be the countable partial functions from
+<span class="math inline">\omega_1</span> to <span
+class="math inline">\mathfrak c</span>, ordered by extension, and put
+<span class="math inline">A=\mathrm{RO}(P)</span>, <span
+class="math inline">B=\mathbf 2\times A</span>. The union of a
+descending countable sequence of conditions is a condition. Deciding one
+term of a given countable sequence of ground elements at each step, then
+taking the union, shows that <span class="math inline">P</span> adds no
+countable sequence of elements of any ground set. In particular the
+forcing preserves <span class="math inline">\omega_1</span> and adds no
+reals. Density makes the generic function a surjection from <span
+class="math inline">\omega_1</span> onto the old continuum, so the
+extension satisfies CH. Conditions assigning a value at one fixed
+coordinate form a ground antichain of size <span
+class="math inline">\mathfrak c</span>. Every condition splits below
+itself.</p>
+<p>Use Bacon’s full Boolean-valued interpretation over <span
+class="math inline">B</span>, with one individual, <span
+class="math inline">D_t=B</span>, and full ground function spaces at
+relational types. Identity of entities has Boolean value zero or one
+according to ground identity. Universal and existential quantification
+take the meet and join over the ground typed domain. Designated truth is
+projection to <span class="math inline">\mathbf 2</span>; <span
+class="math inline">\Box p</span> is the crisp test <span
+class="math inline">p=1_B</span>. This is the same interpretation
+validated in the map’s <a
+href="full-boolean-valued-atom-and-atomless.html">full Boolean-valued
+model</a>. The forcing-coordinate reading used below concerns external
+ground carriers with relations applied to their tuples. Full
+Boolean-valued functions give all names for subsets of each fixed ground
+tuple set, by assigning to each tuple its Boolean membership value.
+Identity on the carrier itself remains crisp. In particular this
+calculation applies to the native real-structure and CH formulas. <a
+href="https://andrew-bacon.github.io/papers/Could%20mathematics%20have%20been%20different.pdf">Bacon,
+online appendix §B.2</a></p>
+<h2 id="a-necessary-rigid-real-number-structure">A necessary rigid real
+number structure</h2>
+<p>At every relational type <span class="math inline">\tau</span> the
+constant functions on all arguments with value <span
+class="math inline">b\in B</span> give an injection <span
+class="math inline">B\hookrightarrow D_\tau</span>, including the
+identity injection at <span class="math inline">t</span>. The antichain
+above allows us to choose disjoint ground labels for <span
+class="math inline">\omega</span> and <span class="math inline">\mathcal
+P(\omega)</span> in <span class="math inline">D_\tau</span>. Give the
+number and real carriers and the successor and membership graphs their
+crisp characteristic functions. These are full ground profiles. Members
+and distinctness persist. If a tester necessarily covers every member of
+a crisp ground relation, it takes value <span
+class="math inline">1_B</span> on each member, so its universal coverage
+has value <span class="math inline">1_B</span>. This is weak
+inextensibility over every tuple. More explicitly, at any Boolean value
+the antecedent testing necessary coverage of the crisp members is itself
+zero or one, and so is its boxed conclusion. This verifies boxed
+persistence and boxed inextensibility, hence rigidity, for all the
+indicated relations.</p>
+<p>The resulting structure is the full ordinary number-and-set structure
+at the designated coordinate. At the forcing coordinate its available
+sets of numbers are again exactly the standard ground reals because the
+forcing adds none. Although an individual name for a subset may choose
+different old reals on different conditions, the Boolean join expressing
+that some old real represents it is top. The other real-structure
+clauses hold there as well. Thus this rigid structure is necessarily a
+real number structure. At individual type a one-element carrier cannot
+support the required Peano system in either coordinate. This verifies
+every instance of Analytic Necessitism.</p>
+<p>At <span class="math inline">t</span> the same labelled real
+structure satisfies <span class="math inline">\neg\mathrm{CH}</span> in
+the ground coordinate and <span class="math inline">\mathrm{CH}</span>
+in the forcing coordinate. All relations of the required finite arities
+on its reals are available in each interpretation. Thus neither
+universal verdict on CH is necessary. By the map’s implications from
+Second-Order Analytic Necessitism to the Necessity of Second-Order
+Analysis and then to the Non-contingency of CH, both stronger principles
+fail. The choice of the ground, as well as omission of the extra Cohen
+real, matters to this example.</p>
+<h2 id="which-boolean-joins-are-necessary">Which Boolean joins are
+necessary</h2>
+<p>At each relational type the native entailment order is the crisp
+ground pointwise Boolean order: the box in the definition tests whether
+the pointwise implication everywhere has value <span
+class="math inline">1_B</span>. Every ground family has a pointwise
+supremum and infimum. At any counting sort the crisp property of the set
+of all standard Frege numeral denotations is admitted and inductive, so
+every entity counted as a number lies in that countable ground set. Some
+denotations can coincide at small types. At the forcing coordinate any
+family admitted as countable therefore gives a countable subset of the
+fixed ground carrier. No new countable sequences of its elements are
+added, so every such subset belongs to the ground and has its ground
+pointwise join and meet. The Boolean existential quantifier permits
+witnesses to vary by condition. At the designated coordinate arbitrary
+families already have their ground bounds. This proves necessary
+Countable Boolean Completeness, including all counting sorts and
+relational output types.</p>
+<p>For full Boolean Completeness, take a ground family of pairwise
+disjoint <span class="math inline">d_i&gt;0</span> in the <span
+class="math inline">A</span> factor of <span
+class="math inline">B</span> indexed by <span
+class="math inline">i&lt;\omega_1</span>. Code the generic surjection
+into ground reals as a subset <span class="math inline">S</span> of
+<span class="math inline">\omega_1</span> using a ground bijection <span
+class="math inline">\omega_1\times\omega\cong\omega_1</span>. No
+condition can force <span class="math inline">S</span> to equal a
+particular ground set, since a ground decoding would already give the
+forbidden ground surjection. The name for <span
+class="math inline">\{\neg d_i:i\in S\}</span> is represented in the
+forcing coordinate by an admitted property of propositions. If a ground
+<span class="math inline">y\in B</span> were its greatest lower bound in
+the ground Boolean order, then <span class="math display">i\notin S
+\quad\longleftrightarrow\quad d_i\le y .</span> Indeed for <span
+class="math inline">i\notin S</span>, <span
+class="math inline">d_i</span> itself is a lower bound of all the
+indicated complements. For <span class="math inline">i\in S</span> one
+has <span class="math inline">y\le\neg d_i</span> while <span
+class="math inline">d_i&gt;0</span>. Thus even a condition forcing a
+particular <span class="math inline">y</span> to be the greatest lower
+bound would make <span class="math inline">S</span> a specified ground
+subset. Every such condition is zero. The forced existential fails, so
+local propositional Boolean Completeness at the designated atom is not
+necessary.</p>
+<h2 id="other-ground-coordinate-properties">Other ground-coordinate
+properties</h2>
+<p>The projection at the designated atom preserves arbitrary joins and
+meets. For any actual extension the crisp predicate with that extension
+gives a rigid coextension. Every ground relation or choice graph is
+available, and a function with relational output is an admitted entity,
+so Functional Choice holds. Crisp identity and full constant domains
+give boxed ND and all Barcan instances. For a necessarily inhabited
+property, well-order its domain and trim each Boolean value by all
+earlier values. The resulting pairwise disjoint family has the same join
+and gives a necessarily singleton choice. A well-order of each ground
+carrier also remains a well-order in the forcing extension. The sole
+atom of <span class="math inline">B</span> witnesses Strong Actuality.
+The <span class="math inline">A</span> factor is atomless, and every
+nontrivial interval meeting it is infinite. Hence no interval has four
+elements, although the finite four-element Boolean algebra is small.
+Revised Mathematical Possibilism fails at the atom.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Proof: <a href="https://andrew-bacon.github.io/papers/Could%20mathematics%20have%20been%20different.pdf">Could the truths of mathematics have been different?</a>.</strong> Bacon, Andrew (2025). Could the truths of mathematics have been different? Draft dated 9 October 2025, with online appendix; published in Philosophical Review 135(3), 2026, pp. 221–285, as cited by Barton and Goodsell. Locators refer to the draft. The full Boolean-valued construction is in appendix §B.2, pp. 7–9 of the separately paginated appendix (PDF pp. 41–43); Theorem 4.4 and its proof (Appendix C.1) and Lemma C.6 (Appendix C.2) were read directly on 19 October 2026. — Online appendix §B.2, Lemmas B.1–B.4</li>
-<li><strong>Background: Continuum Contingency.</strong> Barton, Neil, and Zachary Goodsell. Continuum Contingency. Draft dated 14 October 2026, 47 pages. Stitches a ground model of set theory to the canonical model of a forcing extension to show that Classicism with □Rigid Comprehension, □Relational Choice and an axiom of infinity is consistent with first- and second-order continuum contingency, together with □Atomicity at type t (Theorem 21) or with Recombination (Theorem 22, which refutes Atomicity at type t, Corollary 23); formalizes the coin-toss argument (Theorem 9). Read directly on 19 October 2026; locators refer to this draft. — §§7–8, Theorem 20</li>
+<li><strong>Proof: <a
+href="https://andrew-bacon.github.io/papers/Could%20mathematics%20have%20been%20different.pdf">Could
+the truths of mathematics have been different?</a>.</strong> Bacon,
+Andrew (2025). Could the truths of mathematics have been different?
+Draft dated 9 October 2025, with online appendix; published in
+Philosophical Review 135(3), 2026, pp. 221–285, as cited by Barton and
+Goodsell. Locators refer to the draft. The full Boolean-valued
+construction is in appendix §B.2, pp. 7–9 of the separately paginated
+appendix (PDF pp. 41–43); Theorem 4.4 and its proof (Appendix C.1) and
+Lemma C.6 (Appendix C.2) were read directly on 19 October 2026. — Online
+appendix §B.2, Lemmas B.1–B.4</li>
+<li><strong>Background: Continuum Contingency.</strong> Barton, Neil,
+and Zachary Goodsell. Continuum Contingency. Draft dated 14 October
+2026, 47 pages. Stitches a ground model of set theory to the canonical
+model of a forcing extension to show that Classicism with □Rigid
+Comprehension, □Relational Choice and an axiom of infinity is consistent
+with first- and second-order continuum contingency, together with
+□Atomicity at type t (Theorem 21) or with Recombination (Theorem 22,
+which refutes Atomicity at type t, Corollary 23); formalizes the
+coin-toss argument (Theorem 9). Read directly on 19 October 2026;
+locators refer to this draft. — §§7–8, Theorem 20</li>
 </ul>
 </body></html>

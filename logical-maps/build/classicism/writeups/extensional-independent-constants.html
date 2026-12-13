@@ -326,65 +326,173 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Extensional models with independent constants</h1></header><p>The construction for one predicate is due to OpenAI Codex (GPT-6), prompted by Daniel Kodsi. It appears in the <em>Central question audit</em> of 22 October 2026, and in the two models extensional-single-predicate-two-individuals and extensional-single-predicate-natural-individuals of his pull request #21. Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, extended it on 29 October 2026 to every signature for which it can work, and showed that no other signature is possible.</p>
-<p><strong>What the models show.</strong> Independence (signature Σ) is consistent with Extensionality and □Functional Choice whenever every constant of Σ has a type in which <span class="math inline">e</span> occurs. These are the variants with independent constants of the members of the Henkin models group:</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Extensional models with independent constants</h1></header><p>The construction for one predicate is due to OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi. It appears in the <em>Central question
+audit</em> of 22 October 2026, and in the two models
+extensional-single-predicate-two-individuals and
+extensional-single-predicate-natural-individuals of his pull request
+#21. Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, extended it on
+29 October 2026 to every signature for which it can work, and showed
+that no other signature is possible.</p>
+<p><strong>What the models show.</strong> Independence (signature Σ) is
+consistent with Extensionality and □Functional Choice whenever every
+constant of Σ has a type in which <span class="math inline">e</span>
+occurs. These are the variants with independent constants of the members
+of the Henkin models group:</p>
 <ul>
-<li>full-henkin-finite-base: finitely many individuals and finite Σ; both Infinity schemata fail.</li>
-<li>full-henkin-infinite-base: individuals <span class="math inline">\mathbb N</span> and countable Σ; the Axiom of Infinity holds at <span class="math inline">e</span>, while the Infinity schema fails at <span class="math inline">t</span>. With a larger set of individuals, Σ can be of any size.</li>
-<li>henkin-without-relational-choice: in ZF, with a serial relation that has no functional subrelation; finite Σ, and Relational Choice fails.</li>
+<li>full-henkin-finite-base: finitely many individuals and finite Σ;
+both Infinity schemata fail.</li>
+<li>full-henkin-infinite-base: individuals <span
+class="math inline">\mathbb N</span> and countable Σ; the Axiom of
+Infinity holds at <span class="math inline">e</span>, while the Infinity
+schema fails at <span class="math inline">t</span>. With a larger set of
+individuals, Σ can be of any size.</li>
+<li>henkin-without-relational-choice: in ZF, with a serial relation that
+has no functional subrelation; finite Σ, and Relational Choice
+fails.</li>
 </ul>
-<p><strong>The restriction on Σ is necessary.</strong> Extensionality and Independence (Σ) are inconsistent if Σ has a constant whose type does not contain <span class="math inline">e</span>. Under Extensionality there are just two propositions, by the Fregean Axiom. So each type built from <span class="math inline">t</span> alone has finitely many entities, and C proves that each of them is the denotation of one of finitely many closed pure terms <span class="math inline">A_1,\dots,A_m</span>. A constant <span class="math inline">c</span> of such a type then satisfies <span class="math inline">c=A_1\lor\dots\lor c=A_m</span>, while Independence, with <span class="math inline">n=0</span>, gives <span class="math inline">c\ne A_i</span> for each <span class="math inline">i</span>.</p>
+<p><strong>The restriction on Σ is necessary.</strong> Extensionality
+and Independence (Σ) are inconsistent if Σ has a constant whose type
+does not contain <span class="math inline">e</span>. Under
+Extensionality there are just two propositions, by the Fregean Axiom. So
+each type built from <span class="math inline">t</span> alone has
+finitely many entities, and C proves that each of them is the denotation
+of one of finitely many closed pure terms <span
+class="math inline">A_1,\dots,A_m</span>. A constant <span
+class="math inline">c</span> of such a type then satisfies <span
+class="math inline">c=A_1\lor\dots\lor c=A_m</span>, while Independence,
+with <span class="math inline">n=0</span>, gives <span
+class="math inline">c\ne A_i</span> for each <span
+class="math inline">i</span>.</p>
 <h2 id="the-construction">The construction</h2>
-<p><strong>The hierarchy.</strong> Fix a set <span class="math inline">E</span> of individuals. At type <span class="math inline">t</span> there are the two truth values, and at each relational type the full set of functions. Interpret application, abstraction, quantifiers and identity in the standard way. There is one world, so <span class="math inline">\Box p</span> is <span class="math inline">p=\top</span>. This is a model of C, and Extensionality holds.</p>
-<p><strong>Interpreting Σ.</strong> Let every constant of Σ have a type in which <span class="math inline">e</span> occurs.</p>
+<p><strong>The hierarchy.</strong> Fix a set <span
+class="math inline">E</span> of individuals. At type <span
+class="math inline">t</span> there are the two truth values, and at each
+relational type the full set of functions. Interpret application,
+abstraction, quantifiers and identity in the standard way. There is one
+world, so <span class="math inline">\Box p</span> is <span
+class="math inline">p=\top</span>. This is a model of C, and
+Extensionality holds.</p>
+<p><strong>Interpreting Σ.</strong> Let every constant of Σ have a type
+in which <span class="math inline">e</span> occurs.</p>
 <ul>
 <li>Give each individual constant its own individual.</li>
-<li>Give each relational constant <span class="math inline">c</span> two individuals of its own, <span class="math inline">a_c</span> and <span class="math inline">b_c</span>. All these individuals are distinct.</li>
-<li>An element <span class="math inline">x_\tau</span> of each type <span class="math inline">\tau</span> containing <span class="math inline">e</span> is built from <span class="math inline">a_c</span> by recursion on <span class="math inline">\tau</span>:
+<li>Give each relational constant <span class="math inline">c</span> two
+individuals of its own, <span class="math inline">a_c</span> and <span
+class="math inline">b_c</span>. All these individuals are distinct.</li>
+<li>An element <span class="math inline">x_\tau</span> of each type
+<span class="math inline">\tau</span> containing <span
+class="math inline">e</span> is built from <span
+class="math inline">a_c</span> by recursion on <span
+class="math inline">\tau</span>:
 <ul>
 <li><span class="math inline">x_e:=a_c</span>;</li>
-<li>for <span class="math inline">\tau=\bar\sigma t</span>, with <span class="math inline">e</span> occurring in some <span class="math inline">\sigma_i</span>, <span class="math inline">x_\tau:=\{\bar y : y_i=x_{\sigma_i}\}</span>.</li>
+<li>for <span class="math inline">\tau=\bar\sigma t</span>, with <span
+class="math inline">e</span> occurring in some <span
+class="math inline">\sigma_i</span>, <span
+class="math inline">x_\tau:=\{\bar y : y_i=x_{\sigma_i}\}</span>.</li>
 </ul></li>
-<li>Interpret <span class="math inline">c</span> of type <span class="math inline">\tau</span> as <span class="math inline">x_\tau</span>.</li>
+<li>Interpret <span class="math inline">c</span> of type <span
+class="math inline">\tau</span> as <span
+class="math inline">x_\tau</span>.</li>
 </ul>
-<p>So <span class="math inline">c</span> is fixed by every permutation of <span class="math inline">E</span> that fixes <span class="math inline">a_c</span>, and it is moved by the transposition of <span class="math inline">a_c</span> and <span class="math inline">b_c</span>. The second claim holds by induction: that transposition moves <span class="math inline">x_{\sigma_i}</span>, and hence moves <span class="math inline">x_\tau</span>.</p>
-<p><strong>Size of <span class="math inline">E</span>.</strong> <span class="math inline">E</span> needs at least twice as many points as Σ has relational constants, plus one for each individual constant.</p>
+<p>So <span class="math inline">c</span> is fixed by every permutation
+of <span class="math inline">E</span> that fixes <span
+class="math inline">a_c</span>, and it is moved by the transposition of
+<span class="math inline">a_c</span> and <span
+class="math inline">b_c</span>. The second claim holds by induction:
+that transposition moves <span class="math inline">x_{\sigma_i}</span>,
+and hence moves <span class="math inline">x_\tau</span>.</p>
+<p><strong>Size of <span class="math inline">E</span>.</strong> <span
+class="math inline">E</span> needs at least twice as many points as Σ
+has relational constants, plus one for each individual constant.</p>
 <ul>
-<li>When Σ is finite, <span class="math inline">E</span> can be finite.</li>
-<li>In general, <span class="math inline">E</span> can be any infinite set of at least the cardinality of Σ, for example <span class="math inline">\mathbb N</span> when Σ is countable.</li>
+<li>When Σ is finite, <span class="math inline">E</span> can be
+finite.</li>
+<li>In general, <span class="math inline">E</span> can be any infinite
+set of at least the cardinality of Σ, for example <span
+class="math inline">\mathbb N</span> when Σ is countable.</li>
 </ul>
 <h2 id="independence-σ-holds">Independence (Σ) holds</h2>
-<p>A permutation <span class="math inline">\pi</span> of <span class="math inline">E</span> extends to every type: <span class="math inline">\pi</span> is the identity at type <span class="math inline">t</span>, and <span class="math inline">\pi f:=\pi\circ f\circ\pi^{-1}</span> at function types. This preserves application, identity, the Boolean operations and the quantifiers. So, by induction on terms, every closed pure term <span class="math inline">A</span> is equivariant: <span class="math inline">\pi(A\,\bar d)=A\,(\pi\bar d)</span>.</p>
-<p>Let <span class="math inline">c,d_1,\dots,d_n</span> be distinct constants with <span class="math inline">n\ge0</span>.</p>
+<p>A permutation <span class="math inline">\pi</span> of <span
+class="math inline">E</span> extends to every type: <span
+class="math inline">\pi</span> is the identity at type <span
+class="math inline">t</span>, and <span class="math inline">\pi
+f:=\pi\circ f\circ\pi^{-1}</span> at function types. This preserves
+application, identity, the Boolean operations and the quantifiers. So,
+by induction on terms, every closed pure term <span
+class="math inline">A</span> is equivariant: <span
+class="math inline">\pi(A\,\bar d)=A\,(\pi\bar d)</span>.</p>
+<p>Let <span class="math inline">c,d_1,\dots,d_n</span> be distinct
+constants with <span class="math inline">n\ge0</span>.</p>
 <ul>
-<li>If <span class="math inline">c</span> is relational, the transposition of <span class="math inline">a_c</span> and <span class="math inline">b_c</span> fixes the individuals reserved for the other constants, and so fixes every <span class="math inline">d_i</span>. So it fixes <span class="math inline">A\,\bar d</span>, but it moves <span class="math inline">c</span>. Hence <span class="math inline">c\ne
+<li>If <span class="math inline">c</span> is relational, the
+transposition of <span class="math inline">a_c</span> and <span
+class="math inline">b_c</span> fixes the individuals reserved for the
+other constants, and so fixes every <span
+class="math inline">d_i</span>. So it fixes <span
+class="math inline">A\,\bar d</span>, but it moves <span
+class="math inline">c</span>. Hence <span class="math inline">c\ne
 A\,\bar d</span>.</li>
-<li>If <span class="math inline">c</span> is an individual constant, no term <span class="math inline">A\,\bar d</span> has type <span class="math inline">e</span>, since the relational types have no functions into <span class="math inline">e</span>. So the instance is vacuous.</li>
+<li>If <span class="math inline">c</span> is an individual constant, no
+term <span class="math inline">A\,\bar d</span> has type <span
+class="math inline">e</span>, since the relational types have no
+functions into <span class="math inline">e</span>. So the instance is
+vacuous.</li>
 </ul>
 <h2 id="the-other-verdicts">The other verdicts</h2>
 <ul>
 <li><strong>□Functional Choice.</strong>
 <ul>
-<li>Every relation is a function, and a serial relation has a functional subrelation, by choice in the metatheory.</li>
-<li>With finitely many individuals every type is finite, and finite choice suffices.</li>
+<li>Every relation is a function, and a serial relation has a functional
+subrelation, by choice in the metatheory.</li>
+<li>With finitely many individuals every type is finite, and finite
+choice suffices.</li>
 <li>There is one world, so the principle is necessary.</li>
 </ul></li>
 <li><strong>Infinity.</strong>
 <ul>
-<li>There are two propositions, so the Infinity schema fails at <span class="math inline">t</span>.</li>
-<li>With <span class="math inline">E</span> finite it also fails at <span class="math inline">e</span>.</li>
-<li>With <span class="math inline">E</span> infinite, the numbers at <span class="math inline">e</span> are the standard finite cardinalities, since the full hierarchy contains their family, which is closed under successor and contains zero. None of them holds of the universal property, so the Axiom of Infinity holds at <span class="math inline">e</span>.</li>
+<li>There are two propositions, so the Infinity schema fails at <span
+class="math inline">t</span>.</li>
+<li>With <span class="math inline">E</span> finite it also fails at
+<span class="math inline">e</span>.</li>
+<li>With <span class="math inline">E</span> infinite, the numbers at
+<span class="math inline">e</span> are the standard finite
+cardinalities, since the full hierarchy contains their family, which is
+closed under successor and contains zero. None of them holds of the
+universal property, so the Axiom of Infinity holds at <span
+class="math inline">e</span>.</li>
 </ul></li>
 </ul>
 <h2 id="scope">Scope</h2>
 <ul>
-<li><strong>One predicate.</strong> Codex’s models are the case Σ <span class="math inline">=\{c\}</span> with <span class="math inline">c</span> of type <span class="math inline">et</span>, interpreted as <span class="math inline">\{0\}</span>, over <span class="math inline">\{0,1\}</span> or over <span class="math inline">\mathbb N</span>.</li>
-<li><strong>Exactly two individuals.</strong> Two individuals are enough for just one relational constant. With two constants, the only nontrivial permutation, the swap, would have to fix one and move the other.</li>
-<li><strong>Finitely many individuals, infinite Σ.</strong> I have not settled whether infinitely many constants are possible with finitely many individuals. I expect not.
+<li><strong>One predicate.</strong> Codex’s models are the case Σ <span
+class="math inline">=\{c\}</span> with <span
+class="math inline">c</span> of type <span
+class="math inline">et</span>, interpreted as <span
+class="math inline">\{0\}</span>, over <span
+class="math inline">\{0,1\}</span> or over <span
+class="math inline">\mathbb N</span>.</li>
+<li><strong>Exactly two individuals.</strong> Two individuals are enough
+for just one relational constant. With two constants, the only
+nontrivial permutation, the swap, would have to fix one and move the
+other.</li>
+<li><strong>Finitely many individuals, infinite Σ.</strong> I have not
+settled whether infinitely many constants are possible with finitely
+many individuals. I expect not.
 <ul>
-<li>With <span class="math inline">E</span> finite, every type is finite. In a finite full hierarchy, an element fixed by every permutation fixing <span class="math inline">\bar d</span> should be definable from <span class="math inline">\bar d</span>.</li>
-<li>For each constant <span class="math inline">c</span>, let <span class="math inline">K_c</span> be the subgroup fixing all the other constants. It is the stabiliser of finitely many of them, since the group is finite.</li>
-<li>Independence would need each <span class="math inline">K_c</span> to move <span class="math inline">c</span> while fixing every other constant, so the <span class="math inline">K_c</span> would be pairwise distinct. But a finite group has only finitely many subgroups.</li>
+<li>With <span class="math inline">E</span> finite, every type is
+finite. In a finite full hierarchy, an element fixed by every
+permutation fixing <span class="math inline">\bar d</span> should be
+definable from <span class="math inline">\bar d</span>.</li>
+<li>For each constant <span class="math inline">c</span>, let <span
+class="math inline">K_c</span> be the subgroup fixing all the other
+constants. It is the stabiliser of finitely many of them, since the
+group is finite.</li>
+<li>Independence would need each <span class="math inline">K_c</span> to
+move <span class="math inline">c</span> while fixing every other
+constant, so the <span class="math inline">K_c</span> would be pairwise
+distinct. But a finite group has only finitely many subgroups.</li>
 </ul></li>
 </ul>
 </body></html>

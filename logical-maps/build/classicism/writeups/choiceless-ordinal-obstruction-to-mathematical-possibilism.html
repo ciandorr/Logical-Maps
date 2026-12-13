@@ -326,11 +326,80 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Infinite individuals refute Mathematical Possibilism in full action models over ZF</h1></header><p>The <a class="xref" data-xref="forcing-possibilism-continuum-arrows" href="../index.html#argument/forcing-possibilism-continuum-arrows">full-action obstruction to Mathematical Possibilism</a> applies over ZF, including when the individual set is infinite and has no countably infinite subset. Fix the evaluation point of a full action model with infinitely many individuals everywhere. Work throughout inside the metatheory in which the model is full.</p>
-<p>The inexact ordinal benchmark <span class="math inline">H</span> contains the values <span class="math inline">z_n</span> of its ordinal zero and the successive finite iterations of ordinal successor. All the <span class="math inline">z_n</span> are distinct. On a well-order of a finite field with <span class="math inline">k</span> members, <span class="math inline">z_n</span> holds exactly when <span class="math inline">k\ge n</span>. This follows by induction from the well-order test for zero and the initial-segment test for successor. For each particular <span class="math inline">k</span> the infinite individual carrier contains a <span class="math inline">k</span>-element set, and an order on that set is an available current relation. The map <span class="math inline">n\mapsto z_n</span> is defined by evaluating the closed terms. Its definition makes no selections of individuals or orders.</p>
-<p>Every subset <span class="math inline">S</span> of the ordinary naturals now has a specific code at type <span class="math inline">\rho t</span>, where <span class="math inline">\rho</span> is the ordinal-candidate type: use the action profile with extension <span class="math inline">\{z_n:n\in S\}</span> at the identity and empty extensions elsewhere. Fullness admits each of these profiles. This coding works uniformly in <span class="math inline">S</span>. Let <span class="math inline">B=\mathrm{RO}(2^\omega)</span>, the algebra of regular open subsets of Cantor space. It is complete in ZF since the regularization of the union of any given set of its members is their least upper bound. It is nontrivial and atomless since any nonempty open set contains two disjoint basic clopens. The map sending <span class="math inline">U</span> to the set of finite binary strings <span class="math inline">s</span> with <span class="math inline">[s]\subseteq U</span> injects <span class="math inline">B</span> into <span class="math inline">\mathcal P(\omega)</span> using a fixed recursive enumeration of the strings. Present <span class="math inline">B</span> on the corresponding typed codes. All of its subsets, its order, and the comparison graphs are available by fullness.</p>
-<p>Suppose <span class="math inline">Y\subseteq B</span> and <span class="math inline">H&lt;Y</span> in the native injection comparison. Take the witnessing injection <span class="math inline">f:H\to Y</span> and set <span class="math inline">A=\{f(z_n):n\in\omega\}</span>. Its displayed enumeration is a bijection with <span class="math inline">\omega</span>. Also <span class="math inline">A&lt;Y</span>: inclusion gives the forward injection, whereas an injection <span class="math inline">Y\to A</span> would compose with <span class="math inline">A\to H</span> to contradict <span class="math inline">H&lt;Y</span>. If <span class="math inline">Y</span> were power-closed there would be <span class="math inline">C\subseteq Y</span> with <span class="math inline">C&lt;Y</span> representing all subsets of <span class="math inline">A</span>. The native power condition requires both existence of a code and identity of two codes with the same extension. Hence the graph taking each subset to its unique code is a function in ZF. Its injectivity gives <span class="math inline">\mathcal P(A)\hookrightarrow C</span>. Composing the displayed injections <span class="math display">Y\hookrightarrow B\hookrightarrow\mathcal P(\omega)
-  \simeq\mathcal P(A)\hookrightarrow C</span> contradicts <span class="math inline">C&lt;Y</span>. Thus <span class="math inline">B</span> is small in the revised sense.</p>
-<p>In a full action model the propositional algebra at the designated point is the powerset of its outgoing arrows. Each nontrivial principal interval has singleton atoms and the interval at bottom is trivial. No such interval represents <span class="math inline">B</span>. This establishes the negative verdict in particular for fixed infinite individuals in the map’s full infinite S5, full permutation and full surjection examples, in both choiceless metatheories where the relevant variant is defined. The finite-individual cases require a separate argument because the injection into <span class="math inline">H</span> used above requires infinitely many finite order thresholds.</p>
-<p>The original full-action argument was recorded by OpenAI Codex, prompted by Andrew Bacon, on 16 November 2026. OpenAI Codex (GPT-6), prompted by Daniel Kodsi, supplied the choice-free proof on 27 November 2026.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Infinite individuals refute Mathematical Possibilism in full action models over ZF</h1></header><p>The
+<a class="xref" data-xref="forcing-possibilism-continuum-arrows" href="../index.html#argument/forcing-possibilism-continuum-arrows">full-action
+obstruction to Mathematical Possibilism</a> applies over ZF, including
+when the individual set is infinite and has no countably infinite
+subset. Fix the evaluation point of a full action model with infinitely
+many individuals everywhere. Work throughout inside the metatheory in
+which the model is full.</p>
+<p>The inexact ordinal benchmark <span class="math inline">H</span>
+contains the values <span class="math inline">z_n</span> of its ordinal
+zero and the successive finite iterations of ordinal successor. All the
+<span class="math inline">z_n</span> are distinct. On a well-order of a
+finite field with <span class="math inline">k</span> members, <span
+class="math inline">z_n</span> holds exactly when <span
+class="math inline">k\ge n</span>. This follows by induction from the
+well-order test for zero and the initial-segment test for successor. For
+each particular <span class="math inline">k</span> the infinite
+individual carrier contains a <span class="math inline">k</span>-element
+set, and an order on that set is an available current relation. The map
+<span class="math inline">n\mapsto z_n</span> is defined by evaluating
+the closed terms. Its definition makes no selections of individuals or
+orders.</p>
+<p>Every subset <span class="math inline">S</span> of the ordinary
+naturals now has a specific code at type <span class="math inline">\rho
+t</span>, where <span class="math inline">\rho</span> is the
+ordinal-candidate type: use the action profile with extension <span
+class="math inline">\{z_n:n\in S\}</span> at the identity and empty
+extensions elsewhere. Fullness admits each of these profiles. This
+coding works uniformly in <span class="math inline">S</span>. Let <span
+class="math inline">B=\mathrm{RO}(2^\omega)</span>, the algebra of
+regular open subsets of Cantor space. It is complete in ZF since the
+regularization of the union of any given set of its members is their
+least upper bound. It is nontrivial and atomless since any nonempty open
+set contains two disjoint basic clopens. The map sending <span
+class="math inline">U</span> to the set of finite binary strings <span
+class="math inline">s</span> with <span class="math inline">[s]\subseteq
+U</span> injects <span class="math inline">B</span> into <span
+class="math inline">\mathcal P(\omega)</span> using a fixed recursive
+enumeration of the strings. Present <span class="math inline">B</span>
+on the corresponding typed codes. All of its subsets, its order, and the
+comparison graphs are available by fullness.</p>
+<p>Suppose <span class="math inline">Y\subseteq B</span> and <span
+class="math inline">H&lt;Y</span> in the native injection comparison.
+Take the witnessing injection <span class="math inline">f:H\to Y</span>
+and set <span class="math inline">A=\{f(z_n):n\in\omega\}</span>. Its
+displayed enumeration is a bijection with <span
+class="math inline">\omega</span>. Also <span
+class="math inline">A&lt;Y</span>: inclusion gives the forward
+injection, whereas an injection <span class="math inline">Y\to A</span>
+would compose with <span class="math inline">A\to H</span> to contradict
+<span class="math inline">H&lt;Y</span>. If <span
+class="math inline">Y</span> were power-closed there would be <span
+class="math inline">C\subseteq Y</span> with <span
+class="math inline">C&lt;Y</span> representing all subsets of <span
+class="math inline">A</span>. The native power condition requires both
+existence of a code and identity of two codes with the same extension.
+Hence the graph taking each subset to its unique code is a function in
+ZF. Its injectivity gives <span class="math inline">\mathcal
+P(A)\hookrightarrow C</span>. Composing the displayed injections <span
+class="math display">Y\hookrightarrow B\hookrightarrow\mathcal P(\omega)
+  \simeq\mathcal P(A)\hookrightarrow C</span> contradicts <span
+class="math inline">C&lt;Y</span>. Thus <span
+class="math inline">B</span> is small in the revised sense.</p>
+<p>In a full action model the propositional algebra at the designated
+point is the powerset of its outgoing arrows. Each nontrivial principal
+interval has singleton atoms and the interval at bottom is trivial. No
+such interval represents <span class="math inline">B</span>. This
+establishes the negative verdict in particular for fixed infinite
+individuals in the map’s full infinite S5, full permutation and full
+surjection examples, in both choiceless metatheories where the relevant
+variant is defined. The finite-individual cases require a separate
+argument because the injection into <span class="math inline">H</span>
+used above requires infinitely many finite order thresholds.</p>
+<p>The original full-action argument was recorded by OpenAI Codex,
+prompted by Andrew Bacon, on 16 November 2026. OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi, supplied the choice-free proof on 27 November
+2026.</p>
 </body></html>

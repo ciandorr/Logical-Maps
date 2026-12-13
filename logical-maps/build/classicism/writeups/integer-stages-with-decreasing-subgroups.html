@@ -326,26 +326,214 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Integer stages with decreasing subgroups</h1></header><p>Necessary Rigid Comprehension and Logical Necessity can hold while Rigid Power fails at every stage. The same model satisfies necessary Tame Rigidity and Boolean Completeness. The missing future subrelation distinguishes between infinitely many finite cycles of a permutation.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Integer stages with decreasing subgroups</h1></header><p>Necessary Rigid Comprehension and Logical Necessity can hold while
+Rigid Power fails at every stage. The same model satisfies necessary
+Tame Rigidity and Boolean Completeness. The missing future subrelation
+distinguishes between infinitely many finite cycles of a
+permutation.</p>
 <h2 id="the-action-and-domains">The action and domains</h2>
-<p>Let <span class="math inline">G=\bigoplus_{i\in\mathbb Z}\mathbb Z q_i</span> and <span class="math inline">H_n=\bigoplus_{i\ge n}\mathbb Z q_i</span>. The objects are the integers. There are arrows <span class="math inline">n\to m</span> exactly when <span class="math inline">n\le m</span>. Each such arrow bears an arbitrary group coefficient and a word over a countably infinite alphabet. Compose by group addition and word concatenation. At every stage the individual domain is the same disjoint union <span class="math inline">\bigcup_i A_i</span>. The set <span class="math inline">A_i</span> consists of one cycle of each positive finite length, rotated by <span class="math inline">q_i</span>; all other generators fix these points. An arrow acts on individuals by its group coefficient. Every individual has a finite group orbit.</p>
-<p>At relation type, form profiles of arbitrary extensions on arrows out of <span class="math inline">n</span> satisfying two conditions. First, postcomposition by a target group unit <span class="math inline">g</span> transports an extension by <span class="math inline">g</span> on its tuple inputs. Second, the orbit of the <em>whole profile</em> under the source units in <span class="math inline">H_n</span> is finite. The actions on tuple arguments are already defined by induction on type. On the ordinary profile, source units and all other arrows act by precomposition. Since <span class="math inline">H_m\subseteq H_n</span> and coefficients commute, transport to <span class="math inline">m</span> has finite <span class="math inline">H_m</span> orbit. Target equivariance survives restriction as well. Group units act bijectively on all types.</p>
-<p>For an abstraction, evaluate its body at each target on the transported parameters and all the target arguments. Equivariance under group units follows by induction on terms: they act bijectively on quantified variables, and also on the outgoing arrows by right composition. The source translates of this entire abstract depend on the source translates of its parameter tuple. This tuple has finite <span class="math inline">H_n</span> orbit, and the abstract therefore meets the second condition. Partial application and abstraction respect transport by the same evaluation formula. Different profiles differ at a definite extension and tuple, giving the separation needed for the C action semantics.</p>
-<h2 id="exact-relations-and-boolean-joins">Exact relations and Boolean joins</h2>
-<p>For a current relation <span class="math inline">X</span> at <span class="math inline">n</span>, its current tuple set <span class="math inline">E</span> has finite <span class="math inline">H_n</span> orbit: for each group unit <span class="math inline">g</span>, the actual extension of <span class="math inline">gX</span> is <span class="math inline">gE</span>. The exact-image profile <span class="math display">K_E(f)=f[E]</span> is target-equivariant and its source translate by <span class="math inline">g</span> is the exact-image profile of <span class="math inline">gE</span>. Thus it has finite <span class="math inline">H_n</span> orbit and is admitted. Its extensions are exact after every transport. This gives persistence and weak inextensibility everywhere: any future member is the image of a current one along the tested arrow. Hence <span class="math inline">K_E</span> is a rigid coextension. If <span class="math inline">X</span> itself is weakly rigid, persistence gives the inclusion from <span class="math inline">K_E</span> to <span class="math inline">X</span>, and its weak inextensibility gives the reverse inclusion, since <span class="math inline">K_E</span> necessarily accepts each current member. Therefore <span class="math inline">X=K_E</span> and is rigid. This proves necessary Rigid Comprehension and necessary Tame Rigidity.</p>
-<p>For a current family <span class="math inline">E</span> of relation entities take the pointwise union <span class="math inline">J_f=\bigcup_{Y\in E}Y_f</span>. Target equivariance is immediate. Its source translate by <span class="math inline">g</span> is the union formed from the family <span class="math inline">gE</span>, so the finite orbit condition follows from that of the current family. Because the native order compares all extensions on all future tuples, this union is the least upper bound at its type. Boolean Completeness holds necessarily.</p>
+<p>Let <span class="math inline">G=\bigoplus_{i\in\mathbb Z}\mathbb Z
+q_i</span> and <span class="math inline">H_n=\bigoplus_{i\ge n}\mathbb Z
+q_i</span>. The objects are the integers. There are arrows <span
+class="math inline">n\to m</span> exactly when <span
+class="math inline">n\le m</span>. Each such arrow bears an arbitrary
+group coefficient and a word over a countably infinite alphabet. Compose
+by group addition and word concatenation. At every stage the individual
+domain is the same disjoint union <span class="math inline">\bigcup_i
+A_i</span>. The set <span class="math inline">A_i</span> consists of one
+cycle of each positive finite length, rotated by <span
+class="math inline">q_i</span>; all other generators fix these points.
+An arrow acts on individuals by its group coefficient. Every individual
+has a finite group orbit.</p>
+<p>At relation type, form profiles of arbitrary extensions on arrows out
+of <span class="math inline">n</span> satisfying two conditions. First,
+postcomposition by a target group unit <span
+class="math inline">g</span> transports an extension by <span
+class="math inline">g</span> on its tuple inputs. Second, the orbit of
+the <em>whole profile</em> under the source units in <span
+class="math inline">H_n</span> is finite. The actions on tuple arguments
+are already defined by induction on type. On the ordinary profile,
+source units and all other arrows act by precomposition. Since <span
+class="math inline">H_m\subseteq H_n</span> and coefficients commute,
+transport to <span class="math inline">m</span> has finite <span
+class="math inline">H_m</span> orbit. Target equivariance survives
+restriction as well. Group units act bijectively on all types.</p>
+<p>For an abstraction, evaluate its body at each target on the
+transported parameters and all the target arguments. Equivariance under
+group units follows by induction on terms: they act bijectively on
+quantified variables, and also on the outgoing arrows by right
+composition. The source translates of this entire abstract depend on the
+source translates of its parameter tuple. This tuple has finite <span
+class="math inline">H_n</span> orbit, and the abstract therefore meets
+the second condition. Partial application and abstraction respect
+transport by the same evaluation formula. Different profiles differ at a
+definite extension and tuple, giving the separation needed for the C
+action semantics.</p>
+<h2 id="exact-relations-and-boolean-joins">Exact relations and Boolean
+joins</h2>
+<p>For a current relation <span class="math inline">X</span> at <span
+class="math inline">n</span>, its current tuple set <span
+class="math inline">E</span> has finite <span
+class="math inline">H_n</span> orbit: for each group unit <span
+class="math inline">g</span>, the actual extension of <span
+class="math inline">gX</span> is <span class="math inline">gE</span>.
+The exact-image profile <span class="math display">K_E(f)=f[E]</span> is
+target-equivariant and its source translate by <span
+class="math inline">g</span> is the exact-image profile of <span
+class="math inline">gE</span>. Thus it has finite <span
+class="math inline">H_n</span> orbit and is admitted. Its extensions are
+exact after every transport. This gives persistence and weak
+inextensibility everywhere: any future member is the image of a current
+one along the tested arrow. Hence <span class="math inline">K_E</span>
+is a rigid coextension. If <span class="math inline">X</span> itself is
+weakly rigid, persistence gives the inclusion from <span
+class="math inline">K_E</span> to <span class="math inline">X</span>,
+and its weak inextensibility gives the reverse inclusion, since <span
+class="math inline">K_E</span> necessarily accepts each current member.
+Therefore <span class="math inline">X=K_E</span> and is rigid. This
+proves necessary Rigid Comprehension and necessary Tame Rigidity.</p>
+<p>For a current family <span class="math inline">E</span> of relation
+entities take the pointwise union <span
+class="math inline">J_f=\bigcup_{Y\in E}Y_f</span>. Target equivariance
+is immediate. Its source translate by <span class="math inline">g</span>
+is the union formed from the family <span class="math inline">gE</span>,
+so the finite orbit condition follows from that of the current family.
+Because the native order compares all extensions on all future tuples,
+this union is the least upper bound at its type. Boolean Completeness
+holds necessarily.</p>
 <h2 id="a-missing-rigid-subrelation">A missing rigid subrelation</h2>
-<p>At <span class="math inline">n</span> the universal individual property is exact, since every arrow is a bijection on the identical individual carrier. It is therefore rigid. At <span class="math inline">n+1</span> let <span class="math inline">W\subseteq A_n</span> contain one point of each <span class="math inline">q_n</span>-cycle. Its whole <span class="math inline">q_n</span>-orbit as a set is infinite: an integer fixing this choice must be divisible by every positive length. Every member of <span class="math inline">H_{n+1}</span> fixes <span class="math inline">A_n</span> pointwise. Thus <span class="math inline">W</span> has its admitted rigid exact representative <span class="math inline">K_W</span> at <span class="math inline">n+1</span>. Its <span class="math inline">q_n</span>-orbit is still infinite by evaluating the actual extensions. It lies below the transported universal individual property.</p>
-<p>For every arrow <span class="math inline">h:n\to n+1</span> the image of any source relation <span class="math inline">Y</span> has finite <span class="math inline">q_n</span>-orbit: some positive multiple of <span class="math inline">q_n</span> fixes <span class="math inline">Y</span> as a whole entity at <span class="math inline">n</span>, and commutation carries this identity to <span class="math inline">hY</span>. At <span class="math inline">n</span> form a tester whose extension at arrows to <span class="math inline">n+1</span> requires finite whole <span class="math inline">q_n</span>-orbit, and which is full elsewhere. It is target-equivariant since all group units commute. It has trivial source orbit since its extensions depend only on the endpoint. Hence it is admitted and necessarily accepts every current relation. Yet it rejects <span class="math inline">K_W</span> at <span class="math inline">n+1</span>. This refutes weak inextensibility for both the rigid and weakly rigid power properties of the bound, as well as ordinary Barcan at the type of individual properties. The argument works at every <span class="math inline">n</span>.</p>
-<h2 id="logical-necessity-and-the-scalar-algebra">Logical Necessity and the scalar algebra</h2>
-<p>Shifting the stage, generator index and individual coordinate together by one is an isomorphism of the pure systems. In particular the same pure matrices are instantiated at every stage. Scalar profiles are unrestricted subsets of the pairs consisting of an accessible target stage and a word: target equivariance makes them independent of the coefficient, and then their source group orbit is trivial. For one proposition name select a witness at stage zero for each instantiated pure matrix, allocating distinct final letters. On each sector ending in its assigned letter specify the scalar by the witness on the word with that letter stripped. Off those sectors use bottom. Transport through the assigned letter at the identity coefficient recovers the full witness. This gives Logical Necessity for a nonvacuous signature.</p>
-<p>The scalar algebra is atomic at all stages, with atoms the singleton stage/word addresses. After any transport the permitted stage order and cancellation of words leave one possible address or none. The atoms are therefore strong. The true atom at the current stage and empty word is possible only after an empty-word arrow remaining at that stage, where all true scalars still hold. It witnesses ND-necessity for each truth. Scalar transport is onto: any desired post-entrance profile can be prescribed arbitrarily on that entrance’s word sector at the later stages and extended elsewhere by bottom. The individual maps are bijections. Thus BF at <span class="math inline">e</span> and <span class="math inline">t</span>, strong scalar atomicity and truth collapse all hold necessarily.</p>
+<p>At <span class="math inline">n</span> the universal individual
+property is exact, since every arrow is a bijection on the identical
+individual carrier. It is therefore rigid. At <span
+class="math inline">n+1</span> let <span class="math inline">W\subseteq
+A_n</span> contain one point of each <span
+class="math inline">q_n</span>-cycle. Its whole <span
+class="math inline">q_n</span>-orbit as a set is infinite: an integer
+fixing this choice must be divisible by every positive length. Every
+member of <span class="math inline">H_{n+1}</span> fixes <span
+class="math inline">A_n</span> pointwise. Thus <span
+class="math inline">W</span> has its admitted rigid exact representative
+<span class="math inline">K_W</span> at <span
+class="math inline">n+1</span>. Its <span
+class="math inline">q_n</span>-orbit is still infinite by evaluating the
+actual extensions. It lies below the transported universal individual
+property.</p>
+<p>For every arrow <span class="math inline">h:n\to n+1</span> the image
+of any source relation <span class="math inline">Y</span> has finite
+<span class="math inline">q_n</span>-orbit: some positive multiple of
+<span class="math inline">q_n</span> fixes <span
+class="math inline">Y</span> as a whole entity at <span
+class="math inline">n</span>, and commutation carries this identity to
+<span class="math inline">hY</span>. At <span
+class="math inline">n</span> form a tester whose extension at arrows to
+<span class="math inline">n+1</span> requires finite whole <span
+class="math inline">q_n</span>-orbit, and which is full elsewhere. It is
+target-equivariant since all group units commute. It has trivial source
+orbit since its extensions depend only on the endpoint. Hence it is
+admitted and necessarily accepts every current relation. Yet it rejects
+<span class="math inline">K_W</span> at <span
+class="math inline">n+1</span>. This refutes weak inextensibility for
+both the rigid and weakly rigid power properties of the bound, as well
+as ordinary Barcan at the type of individual properties. The argument
+works at every <span class="math inline">n</span>.</p>
+<h2 id="logical-necessity-and-the-scalar-algebra">Logical Necessity and
+the scalar algebra</h2>
+<p>Shifting the stage, generator index and individual coordinate
+together by one is an isomorphism of the pure systems. In particular the
+same pure matrices are instantiated at every stage. Scalar profiles are
+unrestricted subsets of the pairs consisting of an accessible target
+stage and a word: target equivariance makes them independent of the
+coefficient, and then their source group orbit is trivial. For one
+proposition name select a witness at stage zero for each instantiated
+pure matrix, allocating distinct final letters. On each sector ending in
+its assigned letter specify the scalar by the witness on the word with
+that letter stripped. Off those sectors use bottom. Transport through
+the assigned letter at the identity coefficient recovers the full
+witness. This gives Logical Necessity for a nonvacuous signature.</p>
+<p>The scalar algebra is atomic at all stages, with atoms the singleton
+stage/word addresses. After any transport the permitted stage order and
+cancellation of words leave one possible address or none. The atoms are
+therefore strong. The true atom at the current stage and empty word is
+possible only after an empty-word arrow remaining at that stage, where
+all true scalars still hold. It witnesses ND-necessity for each truth.
+Scalar transport is onto: any desired post-entrance profile can be
+prescribed arbitrarily on that entrance’s word sector at the later
+stages and extended elsewhere by bottom. The individual maps are
+bijections. Thus BF at <span class="math inline">e</span> and <span
+class="math inline">t</span>, strong scalar atomicity and truth collapse
+all hold necessarily.</p>
 <h2 id="atoms-at-higher-types">Atoms at higher types</h2>
-<p>At one target-stage and word address <span class="math inline">(m,w)</span> the whole table is determined by its extension at the zero coefficient, by target equivariance. Restricting a relation to this single address preserves the finite source orbit. Any atom therefore has exactly one nonempty address, with an extension <span class="math inline">D</span> fixed by a finite-index subgroup <span class="math inline">K</span> of <span class="math inline">H_n</span>.</p>
-<p>For <span class="math inline">x\in D</span>, the tuple has finite <span class="math inline">H_m</span> orbit. As <span class="math inline">m-n</span> is finite, <span class="math inline">H_n/H_m</span> is finitely generated abelian. Thus <span class="math inline">H_n/\operatorname{Stab}_{H_n}(x)</span> is finitely generated abelian too: the image of <span class="math inline">H_m</span> is finite and the quotient by this finite group is finitely generated. If <span class="math inline">Kx</span> is not a singleton, there exists a finite-index subgroup of <span class="math inline">K</span> whose orbit of <span class="math inline">x</span> is a proper nonempty part of <span class="math inline">Kx</span>. Indeed every nonzero element of a finitely generated abelian group survives in some finite quotient, by its decomposition into cyclic factors. This suborbit has finite orbit as a set under <span class="math inline">H_n</span> and gives an admitted proper part of the one-address relation. If instead <span class="math inline">Kx</span> is a singleton, the singleton extension itself is admitted, so atomhood forces <span class="math inline">D=\{x\}</span>. Conversely, any one-address singleton whose tuple has finite <span class="math inline">H_n</span> orbit is an atom. Its sole address either disappears after transport or yields a new single address with one translated tuple, whose orbit under the new subgroup is still finite. Consequently all atoms are strong at every type and stage.</p>
-<p>The orbit under <span class="math inline">H_n</span> of the witness <span class="math inline">K_W</span> at <span class="math inline">n+1</span> from the power counterexample defines an admitted extension at one address. It is nonempty and contains no tuple with finite <span class="math inline">H_n</span> orbit. Hence this nonzero higher relation has no atom below it, although the scalar algebra is strongly atomic.</p>
+<p>At one target-stage and word address <span
+class="math inline">(m,w)</span> the whole table is determined by its
+extension at the zero coefficient, by target equivariance. Restricting a
+relation to this single address preserves the finite source orbit. Any
+atom therefore has exactly one nonempty address, with an extension <span
+class="math inline">D</span> fixed by a finite-index subgroup <span
+class="math inline">K</span> of <span
+class="math inline">H_n</span>.</p>
+<p>For <span class="math inline">x\in D</span>, the tuple has finite
+<span class="math inline">H_m</span> orbit. As <span
+class="math inline">m-n</span> is finite, <span
+class="math inline">H_n/H_m</span> is finitely generated abelian. Thus
+<span class="math inline">H_n/\operatorname{Stab}_{H_n}(x)</span> is
+finitely generated abelian too: the image of <span
+class="math inline">H_m</span> is finite and the quotient by this finite
+group is finitely generated. If <span class="math inline">Kx</span> is
+not a singleton, there exists a finite-index subgroup of <span
+class="math inline">K</span> whose orbit of <span
+class="math inline">x</span> is a proper nonempty part of <span
+class="math inline">Kx</span>. Indeed every nonzero element of a
+finitely generated abelian group survives in some finite quotient, by
+its decomposition into cyclic factors. This suborbit has finite orbit as
+a set under <span class="math inline">H_n</span> and gives an admitted
+proper part of the one-address relation. If instead <span
+class="math inline">Kx</span> is a singleton, the singleton extension
+itself is admitted, so atomhood forces <span
+class="math inline">D=\{x\}</span>. Conversely, any one-address
+singleton whose tuple has finite <span class="math inline">H_n</span>
+orbit is an atom. Its sole address either disappears after transport or
+yields a new single address with one translated tuple, whose orbit under
+the new subgroup is still finite. Consequently all atoms are strong at
+every type and stage.</p>
+<p>The orbit under <span class="math inline">H_n</span> of the witness
+<span class="math inline">K_W</span> at <span
+class="math inline">n+1</span> from the power counterexample defines an
+admitted extension at one address. It is nonempty and contains no tuple
+with finite <span class="math inline">H_n</span> orbit. Hence this
+nonzero higher relation has no atom below it, although the scalar
+algebra is strongly atomic.</p>
 <h2 id="analysis-and-arithmetic">Analysis and arithmetic</h2>
-<p>Choose continuum-many binary sequences on the integers with pairwise cofinally different values. For instance, on positive stages repeat the <span class="math inline">j</span>th input bit on an unbounded set of addresses disjoint from those used for other bits. Let a sequence’s scalar label depend only on the final absolute stage. From every starting stage these labels are still distinct, and transports take each to the label of the same sequence. Their orbits under all the coefficient groups are trivial. Constant abstraction supplies such labels in every relational type.</p>
-<p>For any external subset of tuples of these labels, its exact profile is available by the same construction as <span class="math inline">K_E</span>. The family of all such profiles on a fixed arity of labelled tuples is again a trivial-orbit set, with an exact profile of its own. Disjoint sets of labels for the naturals and their subsets thus support the ordinary full real structure, persistently, with represented powers of every positive arity. At the individual type there cannot be a real structure. A common finite-index subgroup of <span class="math inline">H_n</span> fixes its finitely many proposed parameters. It fixes each standard successor iterate of zero. Arbitrary subsets of the standard iterates therefore have exact, admitted current predicates, including the set of those iterates itself. Induction identifies the number extension with the standard iterates, and fullness would require continuum-many distinct coded reals on a countable individual carrier. This proves Second-Order Analytic Necessitism.</p>
-<p>At any counting type the standard closed Frege numeral values have a trivial group orbit as a set, so they too have an exact current representative. This inductive cut restricts the local Frege numbers to standard values. The individual and scalar carriers are infinite at every stage. Their Infinity Axioms hold necessarily. Guarded arithmetic is standard, with all the same closed numeral values transported to each subsequent stage under the necessary Peano guard. Arithmetic Necessitism and Necessity of Arithmetic follow.</p>
+<p>Choose continuum-many binary sequences on the integers with pairwise
+cofinally different values. For instance, on positive stages repeat the
+<span class="math inline">j</span>th input bit on an unbounded set of
+addresses disjoint from those used for other bits. Let a sequence’s
+scalar label depend only on the final absolute stage. From every
+starting stage these labels are still distinct, and transports take each
+to the label of the same sequence. Their orbits under all the
+coefficient groups are trivial. Constant abstraction supplies such
+labels in every relational type.</p>
+<p>For any external subset of tuples of these labels, its exact profile
+is available by the same construction as <span
+class="math inline">K_E</span>. The family of all such profiles on a
+fixed arity of labelled tuples is again a trivial-orbit set, with an
+exact profile of its own. Disjoint sets of labels for the naturals and
+their subsets thus support the ordinary full real structure,
+persistently, with represented powers of every positive arity. At the
+individual type there cannot be a real structure. A common finite-index
+subgroup of <span class="math inline">H_n</span> fixes its finitely many
+proposed parameters. It fixes each standard successor iterate of zero.
+Arbitrary subsets of the standard iterates therefore have exact,
+admitted current predicates, including the set of those iterates itself.
+Induction identifies the number extension with the standard iterates,
+and fullness would require continuum-many distinct coded reals on a
+countable individual carrier. This proves Second-Order Analytic
+Necessitism.</p>
+<p>At any counting type the standard closed Frege numeral values have a
+trivial group orbit as a set, so they too have an exact current
+representative. This inductive cut restricts the local Frege numbers to
+standard values. The individual and scalar carriers are infinite at
+every stage. Their Infinity Axioms hold necessarily. Guarded arithmetic
+is standard, with all the same closed numeral values transported to each
+subsequent stage under the necessary Peano guard. Arithmetic Necessitism
+and Necessity of Arithmetic follow.</p>
 </body></html>

@@ -13,6 +13,8 @@
 - **¬ □Two-hat necessities are ND-necessary.** Necessarily, whatever is two-hat necessary is ND-necessary: the distinctness-preserving modality agrees with its hat. In C this is the identity $\hat{\hat\Box}=\Box_{\ne}$.
 - **¬ □5-necessities are two-hat necessary.** Necessarily, whatever is 5-necessary is two-hat necessary. In C this is the identity $\Box_5=\hat{\hat\Box}$.
 - **¬ □Truths are 5-necessary.** Necessarily, every truth is 5-necessary: necessary under every S5 operator. In C this is the identity $\Box_5=\lambda p\, .\,p$.
+- **¬ Grz.** The Grzegorczyk axiom: every truth could be true and necessarily impossible if false.
+- **¬ Irrecoverability.** Every truth could be true in such a way that, once it has been given up, it can be regained only at worlds from which everything now true is still possible.
 - **¬ Tame Rigidity.** Every weakly rigid relation, including a proposition, is rigid.
 - **¬ Rigid Power.** If a relation is rigid, so is the property of being a rigid relation that entails it.
 - **¬ Intensional Choice.** If a property is necessarily instantiated, then some property entailing it is necessarily uniquely instantiated.
@@ -29,6 +31,8 @@
 - **¬ Self-atoms are strong atoms (type t).** Every self-atom is a strong atom.
 - **¬ Self-Atomicity (type t).** Every possible proposition is entailed by a self-atom: a possible proposition that necessarily, if true, is an atom, that is, one that entails that it is the actual world.
 - **¬ Atoms are self-atoms (type t).** Every atom is a self-atom: necessarily, if it is true, it is an atom.
+- **¬ Finite Rigidity.** Every rigid relation, including a proposition, is finite.
+- **¬ .2.** The Geach axiom, or .2: whatever is possibly necessary is necessarily possible.
 
 ## Definition
 
@@ -75,6 +79,18 @@ Let every constant of $\Sigma$ be relational, take the source action models comp
 Let every constant of $\Sigma$ be relational and denote, at the root and in every component, the top element of its type, which is in the root domain. The general argument sigma-top then applies: for $c\in\Sigma$ of type $\tau$, $c=\top_\tau$ necessarily, so Witnessed Possibility fails for the pure formula $x\ne\top_\tau$, Separated Structure fails, $\lambda x\,.\,x$ and $\lambda x\,.\,\top_\tau$ agreeing on $c$, Independence (signature Σ) fails, and Maximalism (signature Σ) fails, $c=\top_\tau$ being a true identity that C($\Sigma$) does not prove.
 
 *Address: `coalesced-single-individual-root#signature-top`. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-03.*
+
+### Fails Grz.
+
+The negation of Grz is consistent with C (it holds in full-involution-group), so it is true at the root of some component, and component-fails-grz-root applies.
+
+*From the group *Coalesced sums*, shared argument `coalesced-sums#complete-components-grz-root`. It requires that The root's only arrow to itself is its identity; every other arrow out of it is an entrance into a component followed by an arrow of that component; no arrow returns to the root. A root proposition holds at such an arrow just when its transport along the entrance, a proposition of the component, holds at the component arrow. Here: Definition E.2: the root has only its identity loop, every other arrow out of it is a distinguished arrow followed by a component arrow, and the components have no arrows back; a root entity is its actual extension with its transports. It requires that For each component $C$ and proposition $q$ of $C$ at the point its entrance reaches, some root proposition is true at the root, has transport $q$ into $C$, and is false throughout every other component. Here: Choose $q$ for $C$, the false proposition for every other component, and truth at the root. It requires that The components are a family of action models complete for C: every sentence consistent with C is true at the root of some component. Here: The source action models are a set complete for C. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
+
+### Fails Irrecoverability.
+
+The negation of Irrecoverability is consistent with C (it holds in full-omega-chain-new-individuals), so it is true at the root of some component, and component-fails-irrecoverability-root applies.
+
+*From the group *Coalesced sums*, shared argument `coalesced-sums#complete-components-irrecoverability-root`. It requires that The root's only arrow to itself is its identity; every other arrow out of it is an entrance into a component followed by an arrow of that component; no arrow returns to the root. A root proposition holds at such an arrow just when its transport along the entrance, a proposition of the component, holds at the component arrow. Here: Definition E.2: the root has only its identity loop, every other arrow out of it is a distinguished arrow followed by a component arrow, and the components have no arrows back; a root entity is its actual extension with its transports. It requires that For each component $C$ and proposition $q$ of $C$ at the point its entrance reaches, some root proposition is true at the root, has transport $q$ into $C$, and is false throughout every other component. Here: Choose $q$ for $C$, the false proposition for every other component, and truth at the root. It requires that The components are a family of action models complete for C: every sentence consistent with C is true at the root of some component. Here: The source action models are a set complete for C. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.*
 
 ### Fails Tame Rigidity.
 
@@ -197,6 +213,12 @@ Atoms are self-atoms (type t) fails in a model of C, the full idempotent monoid,
 
 *Revised 2026-10-31 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr:* Condition fullest-domains added to the requirements: the argument builds root entities whose parts in the components are chosen freely, which needs the root domains to be the fullest. Every member with distinguished arrows has them, so no member's verdicts change.
 
+### Fails Finite Rigidity.
+
+The identity is the only arrow into the root, so a root entity's value there, its actual extension, can be changed at will while its old values are kept. Let $c$ be the root entity of type $tt$ denoted by $\lambda p\, .\,\bot$. For each set $A$ of root propositions let $x_A$ have actual extension $A$ and the old values of $c$; and let $F$, of type $(tt)t$, have actual extension $\{x_A\}$ (for every $A$) and the old values of $\lambda X\, .\,X=\lambda p\, .\,\bot$, so that in each component $F$ is the haecceity of the transport of $c$. $F$ is persistent, every member being $c$ at every arrow into a component. It is weakly inextensible at the root: a tester necessarily true of every $x_A$ contains them at the root and, at every arrow into a component, the transport of $c$, which is all that $F$ holds of there. In the components $F$ is a haecceity, rigid in C; so $F$ is rigid. Its actual extension is infinite: the components being complete for C, pairwise C-inequivalent closed pure sentences denote pairwise distinct root propositions, so there are infinitely many root propositions and infinitely many sets $A$. Nor is $F$ [[finite-relations|finite]] at the root: the root entity whose actual extension is the set of cardinalities that hold there only of relations with finite actual extension (and whose old values are any) holds of $\mathbf 0$ and is closed under successor. So Finite Rigidity fails at type $(tt)t$.
+
+*From the group *Coalesced sums*, shared argument `coalesced-sums#finite-rigidity-root-components`. It requires that A root entity of a relational type has a root component that is an arbitrary function of the root arguments. Here: The root domains are as full as compatibility allows. It requires that The components are a family of action models complete for C: every sentence consistent with C is true at the root of some component. Here: The source action models are a set complete for C. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-07.*
+
 ### Holds Truths are ND-necessary.
 
 For a true $p$, $a\le p$, since $a$ entails every truth. Take $q:=a$ in the definition of $\Box_{\ne}p$: at a world in $a$, $p$ holds; at a world outside $a$, $\Diamond a$ fails. So every truth is $\Box_{\ne}$-necessary.
@@ -204,6 +226,12 @@ For a true $p$, $a\le p$, since $a$ entails every truth. Take $q:=a$ in the defi
 *General argument `arguments/nd-necessity-isolated-actual-world`. It requires that The actual-world proposition $a$ is in the domain and entails every truth, and no world outside $a$ sees a world in $a$. Here: The singleton root proposition, true at the root's identity arrow and nowhere in a component, is in the domain and entails every truth; the components have no arrows back to the root (Classicism, Appendix E, p. 83, on the distinctness-preserving collapse). By Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 2026-09-23.*
 
 *Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* The finite-support, symmetric and full action models' copies (eight records) stated once for the topic; what varied, why no world outside the actual world sees back into it, is each record's reason for meeting actual-world-isolated.
+
+### Fails .2.
+
+Take two of the components, $A$ and $B$, and let $p$ be the root proposition true throughout $A$ and false throughout the other components, with either value at the root; the root domain contains it. A world inside $A$ sees only worlds of $A$, so $\Box p$ holds there, and $\Box\neg p$ holds inside $B$: $\Diamond\Box p\land\Diamond\Box\neg p$ at the root, against .2.
+
+*General argument `arguments/separate-components-dot-two`. It requires that At least two components are action models whose roots satisfy Actuality, and the root domain contains every family of component propositions with a truth value at the root (the fullest root domains). Here: The components are complete for C, so two of them satisfy Actuality at their roots; the root domains are the fullest. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
 
 
 ## Notes

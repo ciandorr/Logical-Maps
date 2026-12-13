@@ -327,27 +327,63 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
 <script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>□Self-Atomicity ∧ □Transversal Choice ∧ □Weak Rigid Comprehension ⇒ □Intensional Choice</h1></header><p class="cert">
-Result — Source: Misc.; produced by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 30 October 2026, from the unboxed result; recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 30 October 2026.
+Result — Source: Misc., Lean
+<code>Classicism.Map.necessary_self_atomicity_necessary_transversal_choice_and_necessary_weak_rigid_comprehension_imply_necessary_intensional_choice</code>;
+produced by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 30
+October 2026, from the unboxed result; recorded by Claude Opus 5.5
+(Anthropic), prompted by Cian Dorr, 30 October 2026.
 </p>
 <h2 id="premises">Premises</h2>
 <ul>
-<li><strong>□Self-Atomicity.</strong> Necessarily, at each relational type, every possible entity (one distinct from bottom) is entailed by a self-atom: a possible entity that necessarily, if instantiated, is an atom.</li>
-<li><strong>□Transversal Choice.</strong> Necessarily, every equivalence relation, at any type including e, has a transversal, that is, a property with exactly one instance in each of its cells.</li>
-<li><strong>□Weak Rigid Comprehension.</strong> Necessarily, every relation, including a proposition, is coextensive with a weakly rigid one.</li>
+<li><strong>□Self-Atomicity.</strong> Necessarily, at each relational
+type, every possible entity (one distinct from bottom) is entailed by a
+self-atom: a possible entity that necessarily, if instantiated, is an
+atom.</li>
+<li><strong>□Transversal Choice.</strong> Necessarily, every equivalence
+relation, at any type including e, has a transversal, that is, a
+property with exactly one instance in each of its cells.</li>
+<li><strong>□Weak Rigid Comprehension.</strong> Necessarily, every
+relation, including a proposition, is coextensive with a weakly rigid
+one.</li>
 </ul>
 <h2 id="conclusion">Conclusion</h2>
 <ul>
-<li><strong>□Intensional Choice.</strong> Necessarily, if a property is necessarily instantiated, then some property entailing it is necessarily uniquely instantiated.</li>
+<li><strong>□Intensional Choice.</strong> Necessarily, if a property is
+necessarily instantiated, then some property entailing it is necessarily
+uniquely instantiated.</li>
 </ul>
 <h2 id="proof">Proof</h2>
-<p>The proofs of <a class="xref" data-xref="self-atomicity-zorn-and-weak-rigid-comprehension-imply-intensional-choice" data-default="1" href="self-atomicity-zorn-and-weak-rigid-comprehension-imply-intensional-choice.html">Self-Atomicity ∧ Zorn's Lemma ∧ Weak Rigid Comprehension ⇒ Intensional Choice</a> and of <a class="xref" data-xref="transversal-choice-r-implies-zorn-r" data-default="1" href="transversal-choice-r-implies-zorn-r.html">Transversal Choice ⇒ Zorn's Lemma</a> use their premises only at finitely many closed instances and nothing beyond C. So for each closed instance of the conclusion, C proves the conditional from the corresponding instances of Self-Atomicity, Transversal Choice and Weak Rigid Comprehension. Necessitate that theorem and apply K with the boxed premise instances. Generalization over the admitted types is metalinguistic; no type quantifier is placed inside the box.</p>
+<p>The proofs of
+<a class="xref" data-xref="self-atomicity-zorn-and-weak-rigid-comprehension-imply-intensional-choice" data-default="1" href="self-atomicity-zorn-and-weak-rigid-comprehension-imply-intensional-choice.html">Self-Atomicity
+∧ Zorn's Lemma ∧ Weak Rigid Comprehension ⇒ Intensional Choice</a> and
+of
+<a class="xref" data-xref="transversal-choice-r-implies-zorn-r" data-default="1" href="transversal-choice-r-implies-zorn-r.html">Transversal
+Choice ⇒ Zorn's Lemma</a> use their premises only at finitely many
+closed instances and nothing beyond C. So for each closed instance of
+the conclusion, C proves the conditional from the corresponding
+instances of Self-Atomicity, Transversal Choice and Weak Rigid
+Comprehension. Necessitate that theorem and apply K with the boxed
+premise instances. Generalization over the admitted types is
+metalinguistic; no type quantifier is placed inside the box.</p>
 <h2 id="notes">Notes</h2>
-<p>Boxed counterpart of <a class="xref" data-xref="self-atomicity-zorn-and-weak-rigid-comprehension-imply-intensional-choice" data-default="1" href="self-atomicity-zorn-and-weak-rigid-comprehension-imply-intensional-choice.html">Self-Atomicity ∧ Zorn's Lemma ∧ Weak Rigid Comprehension ⇒ Intensional Choice</a>, with Transversal Choice for Zorn’s Lemma, since the map has no boxed Zorn. The engine also derives it, through □Transversal Choice ⇒ □Well-Ordering and <a class="xref" data-xref="necessary-well-ordering-and-intensional-choice-imply-modal-well-ordering" data-default="1" href="../index.html#result/necessary-well-ordering-and-intensional-choice-imply-modal-well-ordering">□Well-Ordering ∧ Intensional Choice ⇒ Modal Well-Ordering</a>; recorded directly at Cian Dorr’s request.</p>
+<p>Boxed counterpart of
+<a class="xref" data-xref="self-atomicity-zorn-and-weak-rigid-comprehension-imply-intensional-choice" data-default="1" href="self-atomicity-zorn-and-weak-rigid-comprehension-imply-intensional-choice.html">Self-Atomicity
+∧ Zorn's Lemma ∧ Weak Rigid Comprehension ⇒ Intensional Choice</a>, with
+Transversal Choice for Zorn’s Lemma, since the map has no boxed Zorn.
+The engine also derives it, through □Transversal Choice ⇒ □Well-Ordering
+and
+<a class="xref" data-xref="necessary-well-ordering-and-intensional-choice-imply-modal-well-ordering" data-default="1" href="../index.html#result/necessary-well-ordering-and-intensional-choice-imply-modal-well-ordering">□Well-Ordering
+∧ Intensional Choice ⇒ Modal Well-Ordering</a>; recorded directly at
+Cian Dorr’s request.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><strong>Dorr 30 Oct</strong> — Cian Dorr, argument of 30 October 2026 from Self-Atomicity, Transversal Choice and Rigid Comprehension; gap and repair by Claude Opus 5.5 (Anthropic) the same day (session transcript).</li>
+<li><strong>Dorr 30 Oct</strong> — Cian Dorr, argument of 30 October
+2026 from Self-Atomicity, Transversal Choice and Rigid Comprehension;
+gap and repair by Claude Opus 5.5 (Anthropic) the same day (session
+transcript).</li>
 </ul>
 <p class="cert">
-Record: <code>topics/classicism/results/necessary-self-atomicity-necessary-transversal-choice-and-necessary-weak-rigid-comprehension-imply-necessary-intensional-choice.yaml</code>
+Record:
+<code>topics/classicism/results/necessary-self-atomicity-necessary-transversal-choice-and-necessary-weak-rigid-comprehension-imply-necessary-intensional-choice.yaml</code>
 </p>
 </body></html>

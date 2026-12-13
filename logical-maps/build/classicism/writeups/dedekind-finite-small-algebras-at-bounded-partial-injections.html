@@ -326,14 +326,113 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Dedekind-finite carriers are revised-small</h1></header><p>A carrier is Dedekind finite at a point if there is no represented injective self-map omitting an element. In C every such carrier is small for the revised <a href="../index.html#principle/forcing-possibilism">Mathematical Possibilism</a>. This gives an instance of its failure at the finite-pin bounded partial-injection models, including the model with Logical Necessity and the atomic site with a return.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Dedekind-finite carriers are revised-small</h1></header><p>A carrier is Dedekind finite at a point if there is no represented
+injective self-map omitting an element. In C every such carrier is small
+for the revised <a
+href="../index.html#principle/forcing-possibilism">Mathematical
+Possibilism</a>. This gives an instance of its failure at the finite-pin
+bounded partial-injection models, including the model with Logical
+Necessity and the atomic site with a return.</p>
 <h2 id="smallness-in-c">Smallness in C</h2>
-<p>Suppose a carrier <span class="math inline">B</span> is Dedekind finite. Take a nonempty <span class="math inline">Y\subseteq B</span> and an element <span class="math inline">a\in Y</span>. The property <span class="math inline">A=Y\setminus\{a\}</span> is strictly smaller than <span class="math inline">Y</span>. An injection from <span class="math inline">Y</span> into <span class="math inline">A</span> could be extended by the identity on <span class="math inline">B\setminus Y</span> to give an injective endomap of <span class="math inline">B</span> omitting <span class="math inline">a</span>. The inclusion <span class="math inline">A\to Y</span> is available by equality.</p>
-<p>Suppose <span class="math inline">C\subseteq Y</span> is strictly smaller than <span class="math inline">Y</span>. Choose <span class="math inline">y\in Y\setminus C</span> and restrict the transposition of <span class="math inline">a,y</span> to <span class="math inline">C</span> to obtain an injection <span class="math inline">i:C\to A</span>. If <span class="math inline">y=a</span> use the inclusion. The graph of the transposition is a relation defined by equality cases, including at individual type. Suppose that an admitted incidence relation <span class="math inline">J(c,z)</span> codes every admitted subset of <span class="math inline">A</span> by a member of <span class="math inline">C</span>. Form the actual subset <span class="math display">D(z)=A(z)\land\neg\exists c\,[C(c)\land i(c)=z\land J(c,z)] .</span> If <span class="math inline">c</span> codes <span class="math inline">D</span>, then <span class="math inline">D(i(c))\leftrightarrow\neg J(c,i(c))</span>, by injectivity. This contradicts the coding condition. Consequently <span class="math inline">A</span> witnesses that <span class="math inline">Y</span> is not power-closed. The empty carrier cannot be strictly larger than the inexact ordinal benchmark, so there is no power-closed <span class="math inline">Y\subseteq B</span> larger than that benchmark. This proves revised smallness using current graphs and comprehension alone.</p>
-<h2 id="an-internally-complete-atomless-algebra">An internally complete atomless algebra</h2>
-<p>Let <span class="math inline">A</span> now denote the auxiliary set in <a href="bounded-partial-injections.html">bounded partial injections</a>, partitioned into infinitely many infinite classes. Let <span class="math inline">G</span> be its class automorphism group and <span class="math inline">P</span> a finite set of its points. For a finite-coordinate clopen <span class="math inline">D\subseteq 2^A</span> write <span class="math inline">p_D</span> for the scalar whose value at an ordinary arrow with partial injection <span class="math inline">f</span> says that the characteristic function of <span class="math inline">\operatorname{dom}f</span> lies in <span class="math inline">D</span>. Use bottom on all returns if the model has them. The upper tag only restricts the available partial maps. At infinite tag every finite prescription on the domain is possible, so <span class="math inline">D\mapsto p_D</span> is injective. Its finite coordinate set pins the scalar, and <span class="math inline">G</span> permutes these scalars by the corresponding coordinate permutations. Thus their carrier and the relation coding ordinary inclusion of the clopens are <span class="math inline">G</span>-invariant actual extensions. They are represented by taking the same invariant extension at ordinary arrows and empty reset extensions. This specifies the internal order without requiring that complement of a code in the ambient scalar algebra be the code of its complement.</p>
-<p>For any admitted family <span class="math inline">X</span> of these clopens there is a finite <span class="math inline">P</span> whose pointwise stabilizer preserves <span class="math inline">X</span> at the current point. Its union <span class="math inline">O</span> is dense in each cylinder on the bits in <span class="math inline">P</span> that it meets. To see this, choose a finite cylinder in <span class="math inline">O</span> meeting the indicated <span class="math inline">P</span>-cylinder and refine it by that <span class="math inline">P</span>-condition. Given any finite further extension of the <span class="math inline">P</span>-condition, move the additional coordinates of the chosen cylinder off the proposed extension, by an automorphism fixing <span class="math inline">P</span>. This is possible within each of the infinitely populated equivalence classes. The moved cylinder still lies in <span class="math inline">O</span> and is compatible with the proposed extension. Hence the closure of <span class="math inline">O</span> is the finite union of the <span class="math inline">P</span>-cylinders it meets, itself clopen. Its code is the least upper bound. Taking complements gives all greatest lower bounds. A fresh bit splits every nonempty clopen, so this is a nontrivial atomless Boolean algebra.</p>
-<p>A single clopen invariant under all automorphisms fixing <span class="math inline">P</span> is itself a union of <span class="math inline">P</span>-cylinders, by the same density argument applied to that clopen. There are only finitely many such clopens. If a represented injective self-map omitted <span class="math inline">b</span>, iterate it from <span class="math inline">b</span> externally. All iterates are distinct, while a common finite stabilizer for the graph and <span class="math inline">b</span> fixes each iterate. This contradicts the finite bound. The represented algebra is therefore Dedekind finite and, by the first argument, revised-small. The actual scalar algebra in each of these models is atomic. A nontrivial principal interval of an atomic algebra has an atom, precluding the required isomorphism.</p>
-<p>The construction uses only finitely many auxiliary points to pin each clopen and each candidate injection graph. The entire counterexample at type <span class="math inline">t</span> is a single pure sentence and passes through the compactness argument adding Logical Necessity. Separate <a href="bounded-partial-injections.html">countably pinned models</a> have the opposite possibilism verdict.</p>
-<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. Two additional GPT-6 researchers independently checked the Dedekind-finiteness argument, the diagonal and the finite-support computation of clopen joins.</p>
+<p>Suppose a carrier <span class="math inline">B</span> is Dedekind
+finite. Take a nonempty <span class="math inline">Y\subseteq B</span>
+and an element <span class="math inline">a\in Y</span>. The property
+<span class="math inline">A=Y\setminus\{a\}</span> is strictly smaller
+than <span class="math inline">Y</span>. An injection from <span
+class="math inline">Y</span> into <span class="math inline">A</span>
+could be extended by the identity on <span
+class="math inline">B\setminus Y</span> to give an injective endomap of
+<span class="math inline">B</span> omitting <span
+class="math inline">a</span>. The inclusion <span
+class="math inline">A\to Y</span> is available by equality.</p>
+<p>Suppose <span class="math inline">C\subseteq Y</span> is strictly
+smaller than <span class="math inline">Y</span>. Choose <span
+class="math inline">y\in Y\setminus C</span> and restrict the
+transposition of <span class="math inline">a,y</span> to <span
+class="math inline">C</span> to obtain an injection <span
+class="math inline">i:C\to A</span>. If <span
+class="math inline">y=a</span> use the inclusion. The graph of the
+transposition is a relation defined by equality cases, including at
+individual type. Suppose that an admitted incidence relation <span
+class="math inline">J(c,z)</span> codes every admitted subset of <span
+class="math inline">A</span> by a member of <span
+class="math inline">C</span>. Form the actual subset <span
+class="math display">D(z)=A(z)\land\neg\exists c\,[C(c)\land i(c)=z\land
+J(c,z)] .</span> If <span class="math inline">c</span> codes <span
+class="math inline">D</span>, then <span
+class="math inline">D(i(c))\leftrightarrow\neg J(c,i(c))</span>, by
+injectivity. This contradicts the coding condition. Consequently <span
+class="math inline">A</span> witnesses that <span
+class="math inline">Y</span> is not power-closed. The empty carrier
+cannot be strictly larger than the inexact ordinal benchmark, so there
+is no power-closed <span class="math inline">Y\subseteq B</span> larger
+than that benchmark. This proves revised smallness using current graphs
+and comprehension alone.</p>
+<h2 id="an-internally-complete-atomless-algebra">An internally complete
+atomless algebra</h2>
+<p>Let <span class="math inline">A</span> now denote the auxiliary set
+in <a href="bounded-partial-injections.html">bounded partial
+injections</a>, partitioned into infinitely many infinite classes. Let
+<span class="math inline">G</span> be its class automorphism group and
+<span class="math inline">P</span> a finite set of its points. For a
+finite-coordinate clopen <span class="math inline">D\subseteq 2^A</span>
+write <span class="math inline">p_D</span> for the scalar whose value at
+an ordinary arrow with partial injection <span
+class="math inline">f</span> says that the characteristic function of
+<span class="math inline">\operatorname{dom}f</span> lies in <span
+class="math inline">D</span>. Use bottom on all returns if the model has
+them. The upper tag only restricts the available partial maps. At
+infinite tag every finite prescription on the domain is possible, so
+<span class="math inline">D\mapsto p_D</span> is injective. Its finite
+coordinate set pins the scalar, and <span class="math inline">G</span>
+permutes these scalars by the corresponding coordinate permutations.
+Thus their carrier and the relation coding ordinary inclusion of the
+clopens are <span class="math inline">G</span>-invariant actual
+extensions. They are represented by taking the same invariant extension
+at ordinary arrows and empty reset extensions. This specifies the
+internal order without requiring that complement of a code in the
+ambient scalar algebra be the code of its complement.</p>
+<p>For any admitted family <span class="math inline">X</span> of these
+clopens there is a finite <span class="math inline">P</span> whose
+pointwise stabilizer preserves <span class="math inline">X</span> at the
+current point. Its union <span class="math inline">O</span> is dense in
+each cylinder on the bits in <span class="math inline">P</span> that it
+meets. To see this, choose a finite cylinder in <span
+class="math inline">O</span> meeting the indicated <span
+class="math inline">P</span>-cylinder and refine it by that <span
+class="math inline">P</span>-condition. Given any finite further
+extension of the <span class="math inline">P</span>-condition, move the
+additional coordinates of the chosen cylinder off the proposed
+extension, by an automorphism fixing <span class="math inline">P</span>.
+This is possible within each of the infinitely populated equivalence
+classes. The moved cylinder still lies in <span
+class="math inline">O</span> and is compatible with the proposed
+extension. Hence the closure of <span class="math inline">O</span> is
+the finite union of the <span class="math inline">P</span>-cylinders it
+meets, itself clopen. Its code is the least upper bound. Taking
+complements gives all greatest lower bounds. A fresh bit splits every
+nonempty clopen, so this is a nontrivial atomless Boolean algebra.</p>
+<p>A single clopen invariant under all automorphisms fixing <span
+class="math inline">P</span> is itself a union of <span
+class="math inline">P</span>-cylinders, by the same density argument
+applied to that clopen. There are only finitely many such clopens. If a
+represented injective self-map omitted <span
+class="math inline">b</span>, iterate it from <span
+class="math inline">b</span> externally. All iterates are distinct,
+while a common finite stabilizer for the graph and <span
+class="math inline">b</span> fixes each iterate. This contradicts the
+finite bound. The represented algebra is therefore Dedekind finite and,
+by the first argument, revised-small. The actual scalar algebra in each
+of these models is atomic. A nontrivial principal interval of an atomic
+algebra has an atom, precluding the required isomorphism.</p>
+<p>The construction uses only finitely many auxiliary points to pin each
+clopen and each candidate injection graph. The entire counterexample at
+type <span class="math inline">t</span> is a single pure sentence and
+passes through the compactness argument adding Logical Necessity.
+Separate <a href="bounded-partial-injections.html">countably pinned
+models</a> have the opposite possibilism verdict.</p>
+<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. Two
+additional GPT-6 researchers independently checked the
+Dedekind-finiteness argument, the diagonal and the finite-support
+computation of clopen joins.</p>
 </body></html>

@@ -326,10 +326,129 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Rigid Power at every stage</h1></header><p>For a stage <span class="math inline">n</span> and a finite type tuple, let <span class="math inline">E</span> be a set of current tuples invariant under the source symmetries fixing a set <span class="math inline">K</span> of at most <span class="math inline">\kappa</span> individuals. Include every source marker in <span class="math inline">K</span>. In each arrow kind choose a representative <span class="math inline">b:n\to m</span> which is bijective in every coordinate onto the permitted range. That range is either the entire target coordinate or its ordinary pool, so is invariant under target symmetries. Write <span class="math inline">b[E]</span> for the image under typed transport, which need not be injective on relations.</p>
-<p>There is a weakly rigid relation <span class="math inline">W(E)</span> with actual extension <span class="math inline">E</span>. Give it the extension <span class="math inline">b[E]</span> at each representative, and the extension <span class="math inline">g(b[E])</span> at an arrow <span class="math inline">f</span> of the same kind when the target symmetry <span class="math inline">g</span> satisfies <span class="math inline">gb|_K=f|_K</span>. Every target symmetry fixing <span class="math inline">bK</span> restricts on the range of <span class="math inline">b</span> to the conjugate of a source symmetry fixing <span class="math inline">K</span>. Hence each prescribed extension is independent of the interpolating symmetry and the profile is equivariant and <span class="math inline">K</span>-pinned. The identity can be taken as the representative of its kind. In fact every onto-range representative <span class="math inline">b&#39;</span> of a kind has extension <span class="math inline">b&#39;[E]</span>, since <span class="math inline">b&#39;</span> differs from <span class="math inline">b</span> by a target symmetry. For <span class="math inline">x\in E</span>, interpolate on the pin of <span class="math inline">x</span> together with <span class="math inline">K</span> to see that <span class="math inline">fx</span> belongs to the prescribed extension. This proves weak persistence. If a tester necessarily contains every current <span class="math inline">x\in E</span>, at each representative its extension contains <span class="math inline">b[E]</span>. Interpolating on the tester’s pin together with <span class="math inline">K</span> extends the inclusion to every arrow. This proves weak inextensibility. By uniqueness of weakly rigid coextensions, every weakly rigid relation with extension <span class="math inline">E</span> equals <span class="math inline">W(E)</span>.</p>
-<p>Suppose <span class="math inline">F=W(E)</span> is fully rigid and <span class="math inline">E_0\subseteq E</span> is any symmetry-supported subset. Enlarge <span class="math inline">K</span> to support both. We show <span class="math inline">W(E_0)</span> is fully rigid. Take successive onto-range kind representatives <span class="math inline">b:n\to m</span> and <span class="math inline">c:m\to l</span>. In the composite kind choose an onto-range representative <span class="math inline">d:n\to l</span> agreeing with <span class="math inline">cb</span> on <span class="math inline">K</span>, by interpolation on <span class="math inline">K</span>. On the range of <span class="math inline">d</span> define <span class="math inline">t(d a)=cb a</span> for individuals <span class="math inline">a</span>. At a coordinate where the permitted range omits the target marker, extend <span class="math inline">t</span> by fixing the marker. This gives a coordinatewise injection of the target into itself, fixes every target marker, sends ordinary points to ordinary points and fixes <span class="math inline">dK</span>. To see the marker assertion when the range includes a marker, the composite kind preserves the corresponding source marker, and so do <span class="math inline">d</span> and <span class="math inline">cb</span>.</p>
-<p>The injection <span class="math inline">t</span> acts on every target tuple by taking a genuine symmetry agreeing with it on that tuple’s individual pin. There are <span class="math inline">\kappa^+</span> ordinary points per coordinate, so the partial bijections on pins extend to permutations. The result is independent of the chosen symmetry, and this virtual action is injective since a common interpolation handles any two tuples. In particular <span class="math inline">t(dx)=(cb)x</span> by interpolating on the image under <span class="math inline">d</span> of a pin for <span class="math inline">x</span>. For the extension <span class="math inline">D=d[E]</span>, full rigidity of <span class="math inline">F</span> and the representative formula at <span class="math inline">b</span> and at <span class="math inline">c</span> give <span class="math display">t[D]=(cb)[E]=c[b[E]]=F_{cb}=F_d=D.</span> The last equality uses agreement on <span class="math inline">K</span> at the same kind. The subset <span class="math inline">S=d[E_0]</span> of <span class="math inline">D</span> is invariant under the target symmetries fixing <span class="math inline">dK</span>, by the same conjugation on the permitted range. For every target tuple <span class="math inline">z</span>, membership of <span class="math inline">z</span> in <span class="math inline">S</span> is equivalent to membership of <span class="math inline">tz</span> in <span class="math inline">S</span>. Indeed one symmetry agrees with <span class="math inline">t</span> on <span class="math inline">dK</span> and on a pin for <span class="math inline">z</span>. Since <span class="math inline">t[D]=D</span>, it follows that <span class="math inline">t[S]=S</span>. Consequently <span class="math display">c[b[E_0]]=(cb)[E_0]=d[E_0]=W(E_0)_{cb}.</span> Thus, for each representative <span class="math inline">b</span>, the transport <span class="math inline">bW(E_0)</span> has precisely the representative extensions of <span class="math inline">W(b[E_0])</span>, so is weakly rigid. Any other arrow agrees with a symmetry followed after a representative on the pin of <span class="math inline">W(E_0)</span> and gives the same whole transport there. Weak rigidity is invariant under target symmetries. This proves full rigidity of <span class="math inline">W(E_0)</span>. Its inclusion in <span class="math inline">F</span> follows from inclusion of their extensions at representatives.</p>
-<p>Finally, let <span class="math inline">Y</span> be a rigid relation entailing <span class="math inline">bF</span> at an onto-range representative <span class="math inline">b:n\to m</span>, with actual extension <span class="math inline">T\subseteq b[E]</span>. Take <span class="math display">E_0=\{x\in E:bx\in T\}.</span> This is supported at the source. Add to a pin for <span class="math inline">E</span> every source marker and the inverse image under <span class="math inline">b</span> of a pin for <span class="math inline">T</span>. For a source symmetry fixing this enlarged set, conjugate it on the range of <span class="math inline">b</span> and extend by the identity on the omitted markers. The resulting target symmetry fixes the pin of <span class="math inline">T</span>. By the preceding argument <span class="math inline">W(E_0)</span> is a rigid source subrelation of <span class="math inline">F</span>. Its transport has extension <span class="math inline">b[E_0]=T</span> and hence equals <span class="math inline">Y</span> by uniqueness.</p>
-<p>The property of being a rigid subrelation of <span class="math inline">F</span> therefore has at every representative exactly the image of its actual extension, the forward inclusion being persistence of rigidity and entailment. The characterization by representative extensions makes this property weakly rigid. This argument applies at each stage to every fully rigid bound, and the bound stays rigid under transport. Its power is thus fully rigid at each stage, proving necessary Rigid Power.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Rigid Power at every stage</h1></header><p>For a stage <span class="math inline">n</span> and a finite type
+tuple, let <span class="math inline">E</span> be a set of current tuples
+invariant under the source symmetries fixing a set <span
+class="math inline">K</span> of at most <span
+class="math inline">\kappa</span> individuals. Include every source
+marker in <span class="math inline">K</span>. In each arrow kind choose
+a representative <span class="math inline">b:n\to m</span> which is
+bijective in every coordinate onto the permitted range. That range is
+either the entire target coordinate or its ordinary pool, so is
+invariant under target symmetries. Write <span
+class="math inline">b[E]</span> for the image under typed transport,
+which need not be injective on relations.</p>
+<p>There is a weakly rigid relation <span
+class="math inline">W(E)</span> with actual extension <span
+class="math inline">E</span>. Give it the extension <span
+class="math inline">b[E]</span> at each representative, and the
+extension <span class="math inline">g(b[E])</span> at an arrow <span
+class="math inline">f</span> of the same kind when the target symmetry
+<span class="math inline">g</span> satisfies <span
+class="math inline">gb|_K=f|_K</span>. Every target symmetry fixing
+<span class="math inline">bK</span> restricts on the range of <span
+class="math inline">b</span> to the conjugate of a source symmetry
+fixing <span class="math inline">K</span>. Hence each prescribed
+extension is independent of the interpolating symmetry and the profile
+is equivariant and <span class="math inline">K</span>-pinned. The
+identity can be taken as the representative of its kind. In fact every
+onto-range representative <span class="math inline">b&#39;</span> of a
+kind has extension <span class="math inline">b&#39;[E]</span>, since
+<span class="math inline">b&#39;</span> differs from <span
+class="math inline">b</span> by a target symmetry. For <span
+class="math inline">x\in E</span>, interpolate on the pin of <span
+class="math inline">x</span> together with <span
+class="math inline">K</span> to see that <span
+class="math inline">fx</span> belongs to the prescribed extension. This
+proves weak persistence. If a tester necessarily contains every current
+<span class="math inline">x\in E</span>, at each representative its
+extension contains <span class="math inline">b[E]</span>. Interpolating
+on the tester’s pin together with <span class="math inline">K</span>
+extends the inclusion to every arrow. This proves weak inextensibility.
+By uniqueness of weakly rigid coextensions, every weakly rigid relation
+with extension <span class="math inline">E</span> equals <span
+class="math inline">W(E)</span>.</p>
+<p>Suppose <span class="math inline">F=W(E)</span> is fully rigid and
+<span class="math inline">E_0\subseteq E</span> is any
+symmetry-supported subset. Enlarge <span class="math inline">K</span> to
+support both. We show <span class="math inline">W(E_0)</span> is fully
+rigid. Take successive onto-range kind representatives <span
+class="math inline">b:n\to m</span> and <span class="math inline">c:m\to
+l</span>. In the composite kind choose an onto-range representative
+<span class="math inline">d:n\to l</span> agreeing with <span
+class="math inline">cb</span> on <span class="math inline">K</span>, by
+interpolation on <span class="math inline">K</span>. On the range of
+<span class="math inline">d</span> define <span class="math inline">t(d
+a)=cb a</span> for individuals <span class="math inline">a</span>. At a
+coordinate where the permitted range omits the target marker, extend
+<span class="math inline">t</span> by fixing the marker. This gives a
+coordinatewise injection of the target into itself, fixes every target
+marker, sends ordinary points to ordinary points and fixes <span
+class="math inline">dK</span>. To see the marker assertion when the
+range includes a marker, the composite kind preserves the corresponding
+source marker, and so do <span class="math inline">d</span> and <span
+class="math inline">cb</span>.</p>
+<p>The injection <span class="math inline">t</span> acts on every target
+tuple by taking a genuine symmetry agreeing with it on that tuple’s
+individual pin. There are <span class="math inline">\kappa^+</span>
+ordinary points per coordinate, so the partial bijections on pins extend
+to permutations. The result is independent of the chosen symmetry, and
+this virtual action is injective since a common interpolation handles
+any two tuples. In particular <span
+class="math inline">t(dx)=(cb)x</span> by interpolating on the image
+under <span class="math inline">d</span> of a pin for <span
+class="math inline">x</span>. For the extension <span
+class="math inline">D=d[E]</span>, full rigidity of <span
+class="math inline">F</span> and the representative formula at <span
+class="math inline">b</span> and at <span class="math inline">c</span>
+give <span
+class="math display">t[D]=(cb)[E]=c[b[E]]=F_{cb}=F_d=D.</span> The last
+equality uses agreement on <span class="math inline">K</span> at the
+same kind. The subset <span class="math inline">S=d[E_0]</span> of <span
+class="math inline">D</span> is invariant under the target symmetries
+fixing <span class="math inline">dK</span>, by the same conjugation on
+the permitted range. For every target tuple <span
+class="math inline">z</span>, membership of <span
+class="math inline">z</span> in <span class="math inline">S</span> is
+equivalent to membership of <span class="math inline">tz</span> in <span
+class="math inline">S</span>. Indeed one symmetry agrees with <span
+class="math inline">t</span> on <span class="math inline">dK</span> and
+on a pin for <span class="math inline">z</span>. Since <span
+class="math inline">t[D]=D</span>, it follows that <span
+class="math inline">t[S]=S</span>. Consequently <span
+class="math display">c[b[E_0]]=(cb)[E_0]=d[E_0]=W(E_0)_{cb}.</span>
+Thus, for each representative <span class="math inline">b</span>, the
+transport <span class="math inline">bW(E_0)</span> has precisely the
+representative extensions of <span class="math inline">W(b[E_0])</span>,
+so is weakly rigid. Any other arrow agrees with a symmetry followed
+after a representative on the pin of <span
+class="math inline">W(E_0)</span> and gives the same whole transport
+there. Weak rigidity is invariant under target symmetries. This proves
+full rigidity of <span class="math inline">W(E_0)</span>. Its inclusion
+in <span class="math inline">F</span> follows from inclusion of their
+extensions at representatives.</p>
+<p>Finally, let <span class="math inline">Y</span> be a rigid relation
+entailing <span class="math inline">bF</span> at an onto-range
+representative <span class="math inline">b:n\to m</span>, with actual
+extension <span class="math inline">T\subseteq b[E]</span>. Take <span
+class="math display">E_0=\{x\in E:bx\in T\}.</span> This is supported at
+the source. Add to a pin for <span class="math inline">E</span> every
+source marker and the inverse image under <span
+class="math inline">b</span> of a pin for <span
+class="math inline">T</span>. For a source symmetry fixing this enlarged
+set, conjugate it on the range of <span class="math inline">b</span> and
+extend by the identity on the omitted markers. The resulting target
+symmetry fixes the pin of <span class="math inline">T</span>. By the
+preceding argument <span class="math inline">W(E_0)</span> is a rigid
+source subrelation of <span class="math inline">F</span>. Its transport
+has extension <span class="math inline">b[E_0]=T</span> and hence equals
+<span class="math inline">Y</span> by uniqueness.</p>
+<p>The property of being a rigid subrelation of <span
+class="math inline">F</span> therefore has at every representative
+exactly the image of its actual extension, the forward inclusion being
+persistence of rigidity and entailment. The characterization by
+representative extensions makes this property weakly rigid. This
+argument applies at each stage to every fully rigid bound, and the bound
+stays rigid under transport. Its power is thus fully rigid at each
+stage, proving necessary Rigid Power.</p>
 </body></html>

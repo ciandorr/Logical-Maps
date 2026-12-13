@@ -327,56 +327,414 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
 <script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Finite-rank partial class embeddings with a glued name [countable pins and exact tags]</h1></header><p class="cert">
-Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Independent GPT-6 researchers checked the modal guards, rank saturation, countable-pin joins, choice and the two Boolean representation arguments..
+Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by
+Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel
+Kodsi; checked by Independent GPT-6 researchers checked the modal
+guards, rank saturation, countable-pin joins, choice and the two Boolean
+representation arguments..
 </p>
 <h2 id="package">Package</h2>
 <ul>
-<li><strong>□Truths are ND-necessary.</strong> Necessarily, every truth is ND-necessary. In C this is the identity <span class="math inline">\Box_{\ne}=\lambda p\, .\,p</span>.</li>
-<li><strong>□Axiom of Infinity (type t).</strong> Necessarily, there are not finitely many propositions.</li>
-<li><strong>Arithmetic Necessitism.</strong> Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at <span class="math inline">\sigma</span> form a rigid property. One sentence for each type <span class="math inline">\sigma</span>.</li>
-<li><strong>Second-Order Analytic Necessitism.</strong> If there could be a real number structure, there is a rigid one, necessarily a real number structure, together with represented powers of every arity up to <span class="math inline">n</span>: rigid properties of rigid relations among the structure’s numbers and reals that necessarily represent every relation on them. One sentence for each type <span class="math inline">\sigma</span> and each <span class="math inline">n\ge1</span>.</li>
-<li><strong>□Countable Boolean Completeness.</strong> Necessarily, every countable property of entities of a relational type has a least upper bound in that type, with countability relative to a type <span class="math inline">\sigma</span> as in Countable Boolean Completeness; one instance for each <span class="math inline">\sigma</span>.</li>
-<li><strong>Mathematical Possibilism.</strong> At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.</li>
-<li><strong>Logical Necessity.</strong> The Logical Necessity schema: necessity at distinct matching constants is equivalent to universal truth of the pure-formula. Preserve the side conditions of Witnessed Possibility.</li>
-<li><strong>¬ Actuality.</strong> There is a true proposition that entails every true proposition.</li>
-<li><strong>¬ Self-Atomicity (type t).</strong> Every possible proposition is entailed by a self-atom: a possible proposition that necessarily, if true, is an atom, that is, one that entails that it is the actual world.</li>
-<li><strong>¬ Transversal.</strong> There is a property of properties that picks out exactly one property from each coextension class, that is, exactly one property coextensive with any given property.</li>
-<li><strong>¬ Relational Choice.</strong> Every serial binary relation has a functional subrelation.</li>
-<li><strong>¬ Transversal Choice.</strong> Every equivalence relation, at any type including e, has a transversal, that is, a property with exactly one instance in each of its cells.</li>
-<li><strong>¬ Potential Infinity (type e).</strong> For every natural number, there could be at least that many individuals: each number counted at type <span class="math inline">e</span> possibly holds of some property of individuals.</li>
-<li><strong>¬ Atomicity (type t).</strong> Every non-bottom proposition has an atom below it.</li>
-<li><strong>¬ Boolean Completeness (type t).</strong> Every property of propositions has a greatest lower bound.</li>
+<li><strong>□Truths are ND-necessary.</strong> Necessarily, every truth
+is ND-necessary. In C this is the identity <span
+class="math inline">\Box_{\ne}=\lambda p\, .\,p</span>.</li>
+<li><strong>□Axiom of Infinity (type t).</strong> Necessarily, there are
+not finitely many propositions.</li>
+<li><strong>Arithmetic Necessitism.</strong> Given that necessarily zero
+is not a successor and successor is injective on numbers, the numbers at
+<span class="math inline">\sigma</span> form a rigid property. One
+sentence for each type <span class="math inline">\sigma</span>.</li>
+<li><strong>Second-Order Analytic Necessitism.</strong> If there could
+be a real number structure, there is a rigid one, necessarily a real
+number structure, together with represented powers of every arity up to
+<span class="math inline">n</span>: rigid properties of rigid relations
+among the structure’s numbers and reals that necessarily represent every
+relation on them. One sentence for each type <span
+class="math inline">\sigma</span> and each <span
+class="math inline">n\ge1</span>.</li>
+<li><strong>□Countable Boolean Completeness.</strong> Necessarily, every
+countable property of entities of a relational type has a least upper
+bound in that type, with countability relative to a type <span
+class="math inline">\sigma</span> as in Countable Boolean Completeness;
+one instance for each <span class="math inline">\sigma</span>.</li>
+<li><strong>Mathematical Possibilism.</strong> At each admitted carrier
+type, every complete Boolean algebra whose carrier contains no
+power-closed subcollection strictly larger than the inexact ordinal
+benchmark over individuals is relationally order-isomorphic to the
+propositions entailing some proposition.</li>
+<li><strong>Logical Necessity.</strong> The Logical Necessity schema:
+necessity at distinct matching constants is equivalent to universal
+truth of the pure-formula. Preserve the side conditions of Witnessed
+Possibility.</li>
+<li><strong>¬ Actuality.</strong> There is a true proposition that
+entails every true proposition.</li>
+<li><strong>¬ Self-Atomicity (type t).</strong> Every possible
+proposition is entailed by a self-atom: a possible proposition that
+necessarily, if true, is an atom, that is, one that entails that it is
+the actual world.</li>
+<li><strong>¬ Transversal.</strong> There is a property of properties
+that picks out exactly one property from each coextension class, that
+is, exactly one property coextensive with any given property.</li>
+<li><strong>¬ Relational Choice.</strong> Every serial binary relation
+has a functional subrelation.</li>
+<li><strong>¬ Transversal Choice.</strong> Every equivalence relation,
+at any type including e, has a transversal, that is, a property with
+exactly one instance in each of its cells.</li>
+<li><strong>¬ Potential Infinity (type e).</strong> For every natural
+number, there could be at least that many individuals: each number
+counted at type <span class="math inline">e</span> possibly holds of
+some property of individuals.</li>
+<li><strong>¬ Atomicity (type t).</strong> Every non-bottom proposition
+has an atom below it.</li>
+<li><strong>¬ Boolean Completeness (type t).</strong> Every property of
+propositions has a greatest lower bound.</li>
+<li><strong>¬ .3.</strong> The axiom .3: of any two propositions,
+necessarily the first is false unless settled true, or necessarily the
+second is.</li>
+<li><strong>¬ □.3.</strong> Necessarily, of any two propositions,
+necessarily the first is false unless settled true, or necessarily the
+second is.</li>
+<li><strong>¬ .2.</strong> The Geach axiom, or .2: whatever is possibly
+necessary is necessarily possible.</li>
+<li><strong>¬ □.2.</strong> Necessarily, whatever is possibly necessary
+is necessarily possible.</li>
+<li><strong>¬ Finite Rigidity.</strong> Every rigid relation, including
+a proposition, is finite.</li>
+<li><strong>¬ McKinsey.</strong> The McKinsey axiom: whatever is
+necessarily possible is possibly necessary.</li>
+<li><strong>¬ □McKinsey.</strong> Necessarily, whatever is necessarily
+possible is possibly necessary.</li>
 </ul>
 <h2 id="definition">Definition</h2>
-<p>At one object, take a <a class="xref" data-xref="words-and-coefficients" href="../index.html#background/models/words-and-coefficients">free word</a> on countably many letters and a partial injection, its <a class="xref" data-xref="words-and-coefficients" href="../index.html#background/models/words-and-coefficients">coefficient</a>, of a set of <a class="xref" data-xref="words-and-coefficients" href="../index.html#background/models/words-and-coefficients">index points</a>, which an equivalence relation divides into infinitely many infinite classes; extend it to send undefined inputs to a default point. On its live domain the partial injection must preserve and reflect the relation. Compose the partial injections and the words, taking the minimum of any rank tags. All undefined index points map to the default when the index points are individuals. Extensions depend on the <a class="xref" data-xref="words-and-coefficients" href="../index.html#background/models/words-and-coefficients">live</a> coefficient on a <a class="xref" data-xref="pins-and-supports" href="../index.html#background/models/pins-and-supports">pin</a>, the word and the available tag observations, and are equivariant under postcomposition by class automorphisms. Use aleph-one classes of size aleph-one, countable pins and singleton individuals. Keep the same bounds on rank, but allow every extension to read the exact tag. Realize Logical Necessity for the signature by finite last-letter gluing and Henkin compactness, retaining the whole pure theory.</p>
-<p>Restricts the coefficients of <a class="xref" data-xref="bounded-partial-injections-logical-necessity" data-default="1" href="bounded-partial-injections-logical-necessity.html">Logical Necessity over bounded partial injections</a> to class embeddings, adapting Dorr’s guard for <a class="xref" data-xref="symmetric-class-reflecting-surjections" data-default="1" href="symmetric-class-reflecting-surjections.html">Symmetric ideally-full model: class-reflecting surjections of infinitely many infinite classes</a>.</p>
-<p><em>A member of the group Tagged partial injections on infinite classes, which supplies this definition with the record’s settings, and the arguments marked as shared.</em></p>
+<p>At one object, take a
+<a class="xref" data-xref="words-and-coefficients" href="../index.html#background/models/words-and-coefficients">free
+word</a> on countably many letters and a partial injection, its
+<a class="xref" data-xref="words-and-coefficients" href="../index.html#background/models/words-and-coefficients">coefficient</a>,
+of a set of
+<a class="xref" data-xref="words-and-coefficients" href="../index.html#background/models/words-and-coefficients">index
+points</a>, which an equivalence relation divides into infinitely many
+infinite classes; extend it to send undefined inputs to a default point.
+On its live domain the partial injection must preserve and reflect the
+relation. Compose the partial injections and the words, taking the
+minimum of any rank tags. All undefined index points map to the default
+when the index points are individuals. Extensions depend on the
+<a class="xref" data-xref="words-and-coefficients" href="../index.html#background/models/words-and-coefficients">live</a>
+coefficient on a
+<a class="xref" data-xref="pins-and-supports" href="../index.html#background/models/pins-and-supports">pin</a>,
+the word and the available tag observations, and are equivariant under
+postcomposition by class automorphisms. Use aleph-one classes of size
+aleph-one, countable pins and singleton individuals. Keep the same
+bounds on rank, but allow every extension to read the exact tag. Realize
+Logical Necessity for the signature by finite last-letter gluing and
+Henkin compactness, retaining the whole pure theory.</p>
+<p>Restricts the coefficients of
+<a class="xref" data-xref="bounded-partial-injections-logical-necessity" data-default="1" href="bounded-partial-injections-logical-necessity.html">Logical
+Necessity over bounded partial injections</a> to class embeddings,
+adapting Dorr’s guard for
+<a class="xref" data-xref="symmetric-class-reflecting-surjections" data-default="1" href="symmetric-class-reflecting-surjections.html">Symmetric
+ideally-full model: class-reflecting surjections of infinitely many
+infinite classes</a>.</p>
+<p><em>A member of the group Tagged partial injections on infinite
+classes, which supplies this definition with the record’s settings, and
+the arguments marked as shared.</em></p>
 <h2 id="arguments">Arguments</h2>
-<h3 id="holds-truths-are-nd-necessary-axiom-of-infinity-type-t-arithmetic-necessitism-second-order-analytic-necessitism.-fails-actuality-self-atomicity-type-t-transversal-relational-choice-transversal-choice.">Holds □Truths are ND-necessary, □Axiom of Infinity (type t), Arithmetic Necessitism, Second-Order Analytic Necessitism. Fails Actuality, Self-Atomicity (type t), Transversal, Relational Choice, Transversal Choice.</h3>
-<p>The guard keeps every pinned site live with empty word and sufficient tag. Any partial embedding meeting these requirements agrees on the pin with a class automorphism. A current truth is therefore ND-necessary. A partial identity erasing the second of two pins precludes a transversal for properties representing fresh classes. The independent word coordinate supplies persistent real labels and exact representatives of all their powers.</p>
-<p><em>Write-up: <a href="partial-embeddings-of-infinite-classes.html">partial-embeddings-of-infinite-classes</a>. From the group </em>Tagged partial injections on infinite classes<em>, shared argument <code>partial-embeddings-of-infinite-classes#class-guards</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="holds-countable-boolean-completeness.">Holds □Countable Boolean Completeness.</h3>
-<p>Countably many pins have a common pin and an arbitrary countable union of whole extensions still meets the word and tag restrictions.</p>
-<p><em>Write-up: <a href="partial-embeddings-of-infinite-classes.html">partial-embeddings-of-infinite-classes</a>. From the group </em>Tagged partial injections on infinite classes<em>, shared argument <code>partial-embeddings-of-infinite-classes#countable-unions</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="fails-potential-infinity-type-e.">Fails Potential Infinity (type e).</h3>
+<h3
+id="holds-truths-are-nd-necessary-axiom-of-infinity-type-t-arithmetic-necessitism-second-order-analytic-necessitism.-fails-actuality-self-atomicity-type-t-transversal-relational-choice-transversal-choice.">Holds
+□Truths are ND-necessary, □Axiom of Infinity (type t), Arithmetic
+Necessitism, Second-Order Analytic Necessitism. Fails Actuality,
+Self-Atomicity (type t), Transversal, Relational Choice, Transversal
+Choice.</h3>
+<p>The guard keeps every pinned site live with empty word and sufficient
+tag. Any partial embedding meeting these requirements agrees on the pin
+with a class automorphism. A current truth is therefore ND-necessary. A
+partial identity erasing the second of two pins precludes a transversal
+for properties representing fresh classes. The independent word
+coordinate supplies persistent real labels and exact representatives of
+all their powers.</p>
+<p><em>Write-up: <a
+href="partial-embeddings-of-infinite-classes.html">partial-embeddings-of-infinite-classes</a>.
+From the group </em>Tagged partial injections on infinite classes<em>,
+shared argument
+<code>partial-embeddings-of-infinite-classes#class-guards</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3 id="holds-countable-boolean-completeness.">Holds □Countable Boolean
+Completeness.</h3>
+<p>Countably many pins have a common pin and an arbitrary countable
+union of whole extensions still meets the word and tag restrictions.</p>
+<p><em>Write-up: <a
+href="partial-embeddings-of-infinite-classes.html">partial-embeddings-of-infinite-classes</a>.
+From the group </em>Tagged partial injections on infinite classes<em>,
+shared argument
+<code>partial-embeddings-of-infinite-classes#countable-unions</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3 id="fails-potential-infinity-type-e.">Fails Potential Infinity (type
+e).</h3>
 <p>Exactly one individual exists at every stage.</p>
-<p><em>Write-up: <a href="partial-embeddings-of-infinite-classes.html">partial-embeddings-of-infinite-classes</a>. From the group </em>Tagged partial injections on infinite classes<em>, shared argument <code>partial-embeddings-of-infinite-classes#singleton-individuals</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="holds-mathematical-possibilism.-fails-atomicity-type-t-boolean-completeness-type-t.">Holds Mathematical Possibilism. Fails Atomicity (type t), Boolean Completeness (type t).</h3>
-<p>The zero-tag atoms supply all finite Boolean intervals, and singletons bound the ordinal benchmark. A scalar requiring infinitely many live inputs has no atom below it. The tag-one atoms labelled by one class have no least upper bound.</p>
-<p><em>Write-up: <a href="partial-embeddings-of-infinite-classes.html">partial-embeddings-of-infinite-classes</a>. From the group </em>Tagged partial injections on infinite classes<em>, shared argument <code>partial-embeddings-of-infinite-classes#exact-tag</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<p><em>Write-up: <a
+href="partial-embeddings-of-infinite-classes.html">partial-embeddings-of-infinite-classes</a>.
+From the group </em>Tagged partial injections on infinite classes<em>,
+shared argument
+<code>partial-embeddings-of-infinite-classes#singleton-individuals</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3
+id="holds-mathematical-possibilism.-fails-atomicity-type-t-boolean-completeness-type-t.">Holds
+Mathematical Possibilism. Fails Atomicity (type t), Boolean Completeness
+(type t).</h3>
+<p>The zero-tag atoms supply all finite Boolean intervals, and
+singletons bound the ordinal benchmark. A scalar requiring infinitely
+many live inputs has no atom below it. The tag-one atoms labelled by one
+class have no least upper bound.</p>
+<p><em>Write-up: <a
+href="partial-embeddings-of-infinite-classes.html">partial-embeddings-of-infinite-classes</a>.
+From the group </em>Tagged partial injections on infinite classes<em>,
+shared argument
+<code>partial-embeddings-of-infinite-classes#exact-tag</code>. By OpenAI
+Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
 <h3 id="holds-logical-necessity.">Holds Logical Necessity.</h3>
-<p>At finitely many distinct final letters prescribe whole witnessing profiles and pass to a Henkin model by compactness.</p>
-<p><em>Write-up: <a href="partial-embeddings-of-infinite-classes.html">partial-embeddings-of-infinite-classes</a>. From the group </em>Tagged partial injections on infinite classes<em>, shared argument <code>partial-embeddings-of-infinite-classes#logical-necessity</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<p>At finitely many distinct final letters prescribe whole witnessing
+profiles and pass to a Henkin model by compactness.</p>
+<p><em>Write-up: <a
+href="partial-embeddings-of-infinite-classes.html">partial-embeddings-of-infinite-classes</a>.
+From the group </em>Tagged partial injections on infinite classes<em>,
+shared argument
+<code>partial-embeddings-of-infinite-classes#logical-necessity</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3 id="fails-.3.">Fails .3.</h3>
+<p>Let <span class="math inline">h\in p\setminus q</span> and <span
+class="math inline">h^{\prime}\in q\setminus p</span>. Since <span
+class="math inline">p</span> is persistent, every world after <span
+class="math inline">h</span> is in <span class="math inline">p</span>,
+so <span class="math inline">\Box p\land\neg q</span> holds at <span
+class="math inline">h</span>; symmetrically <span
+class="math inline">\Box q\land\neg p</span> holds at <span
+class="math inline">h^{\prime}</span>. So <span
+class="math inline">\Diamond(\Box p\land\neg q)\land\Diamond(\Box
+q\land\neg p)</span> holds at the evaluation point, against .3. This is
+incomparable-dot-three without fullness: in a full model the sets of
+worlds after two incomparable arrows are such propositions, and in a
+restricted model it is enough that some persistent propositions cross,
+such as the sets of arrows identifying two given points.</p>
+<p><em>General argument
+<code>arguments/crossing-persistent-dot-three</code>. It requires that
+Two propositions <span class="math inline">p,q</span> at the evaluation
+object are persistent, <span class="math inline">h\in p</span> implying
+<span class="math inline">m\circ h\in p</span> for every arrow <span
+class="math inline">m</span> out of the target of <span
+class="math inline">h</span> (and likewise for <span
+class="math inline">q</span>), and neither includes the other. Here: The
+two propositions of disjoint-persistent-propositions. By Claude Opus 5.5
+(Anthropic), prompted by Cian Dorr, 2026-12-11.</em></p>
+<h3 id="fails-.3.-1">Fails □.3.</h3>
+<p>The argument crossing-persistent-dot-three at the identity of that
+object refutes .3 there; an arrow into it is a world at which .3
+fails.</p>
+<p><em>General argument
+<code>arguments/crossing-persistent-necessary-dot-three</code>. It
+requires that At some object reachable from the evaluation point, two
+persistent propositions neither of which includes the other, as in
+crossing-persistent-propositions. Here: At the evaluation object, as in
+crossing-persistent-propositions. By Claude Opus 5.5 (Anthropic),
+prompted by Cian Dorr, 2026-12-11.</em></p>
+<h3 id="fails-.2.">Fails .2.</h3>
+<p>At a world <span class="math inline">h</span> in <span
+class="math inline">p</span> every later world is in <span
+class="math inline">p</span>, so <span class="math inline">\Box p</span>
+holds there; at a world <span class="math inline">h^{\prime}</span> in
+<span class="math inline">q</span> every later world is in <span
+class="math inline">q</span> and so outside <span
+class="math inline">p</span>, so <span class="math inline">\Box\neg
+p</span> holds there. So <span class="math inline">\Diamond\Box
+p\land\Diamond\Box\neg p</span> holds at the evaluation point, against
+.2. This is undirected-dot-two without fullness: in a full model the
+sets of worlds after two arrows with no common later world are such
+propositions.</p>
+<p><em>General argument
+<code>arguments/disjoint-persistent-dot-two</code>. It requires that Two
+nonempty propositions <span class="math inline">p,q</span> at the
+evaluation object are disjoint and persistent: <span
+class="math inline">h\in p</span> implies <span
+class="math inline">m\circ h\in p</span> for every arrow <span
+class="math inline">m</span> out of the target of <span
+class="math inline">h</span>, and likewise for <span
+class="math inline">q</span>. Here: For distinct letters <span
+class="math inline">a,b</span>, the propositions, depending only on the
+word and so admitted with the empty pin, true at the arrows whose word
+ends in <span class="math inline">a</span>, and in <span
+class="math inline">b</span>; a later arrow’s word ends in the same
+letter. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr,
+2026-12-11.</em></p>
+<h3 id="fails-.2.-1">Fails □.2.</h3>
+<p>The argument disjoint-persistent-dot-two at the identity of that
+object refutes .2 there; an arrow into it is a world at which .2
+fails.</p>
+<p><em>General argument
+<code>arguments/disjoint-persistent-necessary-dot-two</code>. It
+requires that At some object reachable from the evaluation point, two
+nonempty disjoint persistent propositions, as in
+disjoint-persistent-propositions. Here: At the evaluation object, as in
+disjoint-persistent-propositions. By Claude Opus 5.5 (Anthropic),
+prompted by Cian Dorr, 2026-12-11.</em></p>
+<h3 id="fails-finite-rigidity.">Fails Finite Rigidity.</h3>
+<p>The argument
+<a class="xref" data-xref="finite-rigidity-pinned-size-classes" data-default="1" href="../index.html#argument/finite-rigidity-pinned-size-classes">finite-rigidity-pinned-size-classes</a>
+with propositions in place of individuals, which needs only infinitely
+many propositions and so applies with a single individual. Call an
+intension <em>codomain-constant</em> if its value at an arrow depends
+only on the arrow’s codomain; transport keeps an entity
+codomain-constant with the same values, and a codomain-constant entity
+whose values are closed under the symmetries is in the domain. Let <span
+class="math inline">V</span> be the evaluation object. Transport by a
+symmetry <span class="math inline">g</span> of <span
+class="math inline">V</span> is a bijection of each domain at <span
+class="math inline">V</span>, <span class="math inline">g^{-1}</span>
+undoing it. For a set <span class="math inline">S</span> of <span
+class="math inline">n</span> propositions at <span
+class="math inline">V</span>, the disjunction <span
+class="math inline">D_S</span> of their haecceities has extension <span
+class="math inline">S</span> at <span class="math inline">1_V</span>,
+identity being literal there; its transport by <span
+class="math inline">g</span> has extension <span
+class="math inline">(D_S)_g</span>, which is the image of <span
+class="math inline">S</span> under transport by <span
+class="math inline">g</span> (a symmetric entity has <span
+class="math inline">Y_{g}=g\cdot Y_{1}</span>), again of size <span
+class="math inline">n</span>. So the <span
+class="math inline">D_S</span> with <span
+class="math inline">|S|=n</span>, for different <span
+class="math inline">n</span>, lie in different orbits of <span
+class="math inline">G_V</span> on entities of type <span
+class="math inline">tt</span>, and since there are infinitely many
+propositions there are such <span class="math inline">S</span> of every
+finite size. For a set <span class="math inline">A</span> of positive
+integers let <span class="math inline">Y_A</span> be the
+codomain-constant intension of type <span
+class="math inline">(tt)t</span> whose value at an arrow into <span
+class="math inline">V</span> is the union of the <span
+class="math inline">G_V</span>-orbits of the <span
+class="math inline">D_S</span> with <span class="math inline">|S|\in
+A</span>, and <span class="math inline">\varnothing</span> at arrows
+into other objects: its values are closed under the symmetries, so it is
+in the domain, and the <span class="math inline">Y_A</span> are pairwise
+distinct. Let <span class="math inline">C</span> be the
+codomain-constant intension of type <span
+class="math inline">((tt)t)t</span> whose value at each arrow into <span
+class="math inline">U</span> is the set of codomain-constant entities of
+type <span class="math inline">(tt)t</span> in the domain at <span
+class="math inline">U</span>; each of these is fixed by every transport,
+so <span class="math inline">C</span>’s values are closed under the
+symmetries and <span class="math inline">C</span> is in the domain.
+<span class="math inline">C</span> is persistent, since transport keeps
+entities codomain-constant. It is inextensible: at a world <span
+class="math inline">k</span>, every member <span
+class="math inline">B</span> of <span class="math inline">C</span> at a
+later world <span class="math inline">mk</span> is <span
+class="math inline">(mk)\cdot Y</span> for the codomain-constant <span
+class="math inline">Y</span> at <span class="math inline">V</span> with
+<span class="math inline">B</span>’s values at the codomains reachable
+from <span class="math inline">mk</span>’s codomain and <span
+class="math inline">\varnothing</span> elsewhere (in the domain, as
+<span class="math inline">B</span>’s values are closed under the
+symmetries), and <span class="math inline">k\cdot Y</span> is a member
+of <span class="math inline">C</span> at <span
+class="math inline">k</span>; so a tester necessarily true at <span
+class="math inline">k</span> of the members of <span
+class="math inline">C</span> there is true at <span
+class="math inline">mk</span> of <span class="math inline">B</span>. So
+<span class="math inline">C</span> is rigid, with the infinitely many
+members <span class="math inline">Y_A</span> at <span
+class="math inline">V</span>. It is not
+<a class="xref" data-xref="finite-relations" href="../index.html#background/arithmetic/finite-relations">finite</a>
+in the model: the codomain-constant intension true at each arrow of the
+cardinalities that hold, at the identity of its codomain, only of
+relations with finite extension there has values closed under the
+symmetries (transport by a symmetry carries a symmetric relation’s
+extension at the identity bijectively onto that of its transport) and so
+is in the domain; it holds of <span class="math inline">\mathbf 0</span>
+and, identity being literal at <span class="math inline">1_V</span>, is
+closed under successor there, so a finite cardinality holding of <span
+class="math inline">C</span> would give <span
+class="math inline">C</span> a finite extension. So Finite Rigidity
+fails at type <span class="math inline">((tt)t)t</span>. No choice is
+used. In a model without symmetries this is
+<a class="xref" data-xref="finite-rigidity-codomain-constants-propositions" data-default="1" href="../index.html#argument/finite-rigidity-codomain-constants-propositions">finite-rigidity-codomain-constants-propositions</a>
+one type higher; the point of the argument is that a symmetry
+requirement does not block it, since the symmetries preserve the sizes
+of finite extensions.</p>
+<p><em>General argument
+<code>arguments/finite-rigidity-invariant-proposition-classes</code>. It
+requires that Write <span class="math inline">G_U</span> for the
+symmetry group of an object <span class="math inline">U</span> (its
+identity alone in a model without symmetries), a group of arrows <span
+class="math inline">U\to U</span> acting on the domains at <span
+class="math inline">U</span> by transport. At every object reachable
+from the evaluation point the domain of each relational type holds every
+intension whose value at an arrow depends only on the arrow’s codomain
+<span class="math inline">U</span> and is a set of tuples of entities at
+<span class="math inline">U</span> closed under transport by <span
+class="math inline">G_U</span>; and identity at every type is literal at
+the identity arrow of the evaluation object. Here: There is one object,
+and the symmetries are the units with the empty word and a class
+automorphism as coefficient (and, where tags are kept, tag <span
+class="math inline">\infty</span>). The domains hold exactly the
+extensions determined by the word, the tag information and the
+coefficient’s restriction to a pin, equivariant under postcomposition by
+the class automorphisms; the empty pin is a pin, so every constant
+intension whose value is invariant under the class automorphisms is
+admitted (as the write-up’s S5 operator is). The haecceity of an entity
+is admitted, pinned where the entity is, so identity is literal at the
+identity. It requires that There are infinitely many propositions at the
+evaluation world. Here: The propositions <span
+class="math inline">p_x</span> that the site <span
+class="math inline">x</span> is live, one for each site, are pairwise
+distinct, as the partial identity on <span
+class="math inline">\{x\}</span> shows (write-up, Selection). By Claude
+Opus 5.5 (Anthropic), prompted by Cian Dorr, 12 December 2026.</em></p>
+<h3 id="fails-mckinsey.">Fails McKinsey.</h3>
+<p>Every world sees a <span class="math inline">p</span>-world and a
+<span class="math inline">\neg p</span>-world, so <span
+class="math inline">\Box\Diamond p\land\Box\Diamond\neg p</span> holds,
+against McKinsey. This is split-by-a-point-mckinsey for a split
+proposition of any kind.</p>
+<p><em>General argument
+<code>arguments/split-proposition-mckinsey</code>. It requires that Some
+proposition <span class="math inline">p</span> at the evaluation object
+is split: after every arrow out of the evaluation object there are a
+later arrow in <span class="math inline">p</span> and a later arrow
+outside it. Here: The propositions, depending only on the word and so
+admitted with the empty pin, true at the arrows whose word has even
+length: a later arrow can add one letter or two. By Claude Opus 5.5
+(Anthropic), prompted by Cian Dorr, 2026-12-11.</em></p>
+<h3 id="fails-mckinsey.-1">Fails □McKinsey.</h3>
+<p>The argument split-proposition-mckinsey at the identity of that
+object refutes McKinsey there; an arrow into it is a world at which
+McKinsey fails.</p>
+<p><em>General argument
+<code>arguments/split-proposition-necessary-mckinsey</code>. It requires
+that At some object reachable from the evaluation point, some
+proposition is split, as in split-proposition. Here: At the evaluation
+object, as in split-proposition. By Claude Opus 5.5 (Anthropic),
+prompted by Cian Dorr, 2026-12-11.</em></p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><strong>Dorr’s class-pattern argument</strong> — Cian Dorr, the class-pattern guard in the symmetric model with class-reflecting surjections, 16 October 2026.</li>
-<li><strong>Codex via Kodsi</strong> — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, partial injections on equivalence classes and their modal comparisons, 27 November 2026.</li>
+<li><strong>Dorr’s class-pattern argument</strong> — Cian Dorr, the
+class-pattern guard in the symmetric model with class-reflecting
+surjections, 16 October 2026.</li>
+<li><strong>Codex via Kodsi</strong> — OpenAI Codex (GPT-6), prompted by
+Daniel Kodsi, partial injections on equivalence classes and their modal
+comparisons, 27 November 2026.</li>
 </ul>
 <p class="cert">
-Record: <code>topics/classicism/models/partial-embeddings-of-infinite-classes.yaml</code>
+Record:
+<code>topics/classicism/models/partial-embeddings-of-infinite-classes.yaml</code>
 </p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Boolean Completeness does not imply Rigid Comprehension.</strong> Dorr, Cian. Boolean Completeness does not imply Rigid Comprehension. Unpublished draft in progress, 30 July 2026, 27 pages. All page, proposition and lemma locators for this source refer to that draft. Parts of the draft were drafted with AI assistance; its mathematical claims are attributed to the author. — Section 3, symmetric models and finite pinning.</li>
+<li><strong>Background: Boolean Completeness does not imply Rigid
+Comprehension.</strong> Dorr, Cian. Boolean Completeness does not imply
+Rigid Comprehension. Unpublished draft in progress, 30 July 2026, 27
+pages. All page, proposition and lemma locators for this source refer to
+that draft. Parts of the draft were drafted with AI assistance; its
+mathematical claims are attributed to the author. — Section 3, symmetric
+models and finite pinning.</li>
 </ul>
 </body></html>

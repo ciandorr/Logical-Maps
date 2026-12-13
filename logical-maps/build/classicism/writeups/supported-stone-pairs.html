@@ -326,34 +326,289 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Mathematical Possibilism and both rigid powers without Relational Choice</h1></header><p>An outer Stone-sink root preserves the signature Possibility+, rigid powers and failures of choice of the <a href="supported-pairs-descriptor-powers.html">supported-pairs point</a>, while realizing revised Mathematical Possibilism. The representing factor must accommodate Boolean algebras that are complete for supported families. The construction works in ZFC.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Mathematical Possibilism and both rigid powers without Relational Choice</h1></header><p>An outer Stone-sink root preserves the signature Possibility+, rigid
+powers and failures of choice of the <a
+href="supported-pairs-descriptor-powers.html">supported-pairs point</a>,
+while realizing revised Mathematical Possibilism. The representing
+factor must accommodate Boolean algebras that are complete for supported
+families. The construction works in ZFC.</p>
 <h2 id="the-boolean-factor">The Boolean factor</h2>
-<p>Let <span class="math inline">G=\prod_{i\in\mathbb N} C_2</span> act by independently swapping the options in each pair of the old point <span class="math inline">K</span>. Write <span class="math inline">H_F=\{g:g|_F=0\}</span> for finite <span class="math inline">F\subseteq\mathbb N</span>. A set or element has finite support when some <span class="math inline">H_F</span> fixes it. The old individual domain <span class="math inline">J</span>, old point and all its carriers are chosen first.</p>
-<p>Choose a strong limit cardinal <span class="math inline">\mu</span> of uncountable cofinality exceeding the bound in the ordinal calculation below. For example iterate powersets above that bound for <span class="math inline">\omega_1</span> stages and take the limit. Form the following set of presentations: for each finite <span class="math inline">F</span> and nonzero cardinal <span class="math inline">\lambda&lt;\mu</span>, take all nontrivial Boolean algebras on <span class="math inline">\lambda</span> with an action of <span class="math inline">H_F</span> by automorphisms such that every element has finite support and every finitely supported subset has a supremum. For an <span class="math inline">H_F</span>-action, finite support means being fixed by some <span class="math inline">H_{F\cup E}</span> with <span class="math inline">E</span> finite. These conditions are conditions on ordinary sets and functions in ZFC.</p>
-<p>Write <span class="math inline">C_F=(C_2)^F</span>, so <span class="math inline">G=C_F\times H_F</span>. For each presentation <span class="math inline">A</span> include the algebra <span class="math inline">K_A=A^{C_F}</span> with its <span class="math inline">G</span>-action: <span class="math inline">C_F</span> translates coordinate indices and <span class="math inline">H_F</span> acts on their values. The product is finite. Every element is finitely supported. A supported family has a coordinatewise supremum, since each projected family is supported for the <span class="math inline">H_F</span>-action on <span class="math inline">A</span>. The factor at the identity of <span class="math inline">C_F</span> is a principal interval isomorphic to <span class="math inline">A</span> by an isomorphism equivariant under <span class="math inline">H_F</span>.</p>
-<p>Take <span class="math inline">L</span> to consist of the finitely supported elements in the product of all these <span class="math inline">K_A</span>, with the action in each coordinate just defined. Its finite Boolean operations are those of the product. For any finitely supported family in <span class="math inline">L</span>, each projection is a supported family, and the vector of coordinate suprema is fixed by every group element fixing the family. This vector belongs to <span class="math inline">L</span> and is its supremum. For each <span class="math inline">A</span> the unit concentrated on its identity coordinate, with all other components zero, has precisely <span class="math inline">A</span> as its lower interval.</p>
-<p>Use the <strong>external</strong> Stone space <span class="math inline">X=\operatorname{Ult}(L)</span>. The group acts on ultrafilters by direct image. Every clopen is <span class="math inline">\hat l</span> for a finitely supported <span class="math inline">l\in L</span>. For any supported family <span class="math inline">S\subseteq L</span> the closure of <span class="math inline">\bigcup_{l\in S}\hat l</span> is <span class="math inline">\widehat{\bigvee S}</span>. Indeed a nonempty clopen below this upper bound and disjoint from every member would contradict leastness. This restricted closure fact supplies everything required below. Individual ultrafilters need not have finite support.</p>
+<p>Let <span class="math inline">G=\prod_{i\in\mathbb N} C_2</span> act
+by independently swapping the options in each pair of the old point
+<span class="math inline">K</span>. Write <span
+class="math inline">H_F=\{g:g|_F=0\}</span> for finite <span
+class="math inline">F\subseteq\mathbb N</span>. A set or element has
+finite support when some <span class="math inline">H_F</span> fixes it.
+The old individual domain <span class="math inline">J</span>, old point
+and all its carriers are chosen first.</p>
+<p>Choose a strong limit cardinal <span class="math inline">\mu</span>
+of uncountable cofinality exceeding the bound in the ordinal calculation
+below. For example iterate powersets above that bound for <span
+class="math inline">\omega_1</span> stages and take the limit. Form the
+following set of presentations: for each finite <span
+class="math inline">F</span> and nonzero cardinal <span
+class="math inline">\lambda&lt;\mu</span>, take all nontrivial Boolean
+algebras on <span class="math inline">\lambda</span> with an action of
+<span class="math inline">H_F</span> by automorphisms such that every
+element has finite support and every finitely supported subset has a
+supremum. For an <span class="math inline">H_F</span>-action, finite
+support means being fixed by some <span class="math inline">H_{F\cup
+E}</span> with <span class="math inline">E</span> finite. These
+conditions are conditions on ordinary sets and functions in ZFC.</p>
+<p>Write <span class="math inline">C_F=(C_2)^F</span>, so <span
+class="math inline">G=C_F\times H_F</span>. For each presentation <span
+class="math inline">A</span> include the algebra <span
+class="math inline">K_A=A^{C_F}</span> with its <span
+class="math inline">G</span>-action: <span
+class="math inline">C_F</span> translates coordinate indices and <span
+class="math inline">H_F</span> acts on their values. The product is
+finite. Every element is finitely supported. A supported family has a
+coordinatewise supremum, since each projected family is supported for
+the <span class="math inline">H_F</span>-action on <span
+class="math inline">A</span>. The factor at the identity of <span
+class="math inline">C_F</span> is a principal interval isomorphic to
+<span class="math inline">A</span> by an isomorphism equivariant under
+<span class="math inline">H_F</span>.</p>
+<p>Take <span class="math inline">L</span> to consist of the finitely
+supported elements in the product of all these <span
+class="math inline">K_A</span>, with the action in each coordinate just
+defined. Its finite Boolean operations are those of the product. For any
+finitely supported family in <span class="math inline">L</span>, each
+projection is a supported family, and the vector of coordinate suprema
+is fixed by every group element fixing the family. This vector belongs
+to <span class="math inline">L</span> and is its supremum. For each
+<span class="math inline">A</span> the unit concentrated on its identity
+coordinate, with all other components zero, has precisely <span
+class="math inline">A</span> as its lower interval.</p>
+<p>Use the <strong>external</strong> Stone space <span
+class="math inline">X=\operatorname{Ult}(L)</span>. The group acts on
+ultrafilters by direct image. Every clopen is <span
+class="math inline">\hat l</span> for a finitely supported <span
+class="math inline">l\in L</span>. For any supported family <span
+class="math inline">S\subseteq L</span> the closure of <span
+class="math inline">\bigcup_{l\in S}\hat l</span> is <span
+class="math inline">\widehat{\bigvee S}</span>. Indeed a nonempty clopen
+below this upper bound and disjoint from every member would contradict
+leastness. This restricted closure fact supplies everything required
+below. Individual ultrafilters need not have finite support.</p>
 <h2 id="the-action-model">The action model</h2>
-<p>Adjoin a root with its identity as sole loop, one entrance to <span class="math inline">K</span>, and one entrance to a full one-world, single-individual hierarchy for each <span class="math inline">x\in X</span>. The old entrance is the identity on individuals <span class="math inline">J</span>; every sink entrance maps individuals to its one individual. All proper arrows include their old postcomposites. At a root relational type take three independent coordinates:</p>
+<p>Adjoin a root with its identity as sole loop, one entrance to <span
+class="math inline">K</span>, and one entrance to a full one-world,
+single-individual hierarchy for each <span class="math inline">x\in
+X</span>. The old entrance is the identity on individuals <span
+class="math inline">J</span>; every sink entrance maps individuals to
+its one individual. All proper arrows include their old postcomposites.
+At a root relational type take three independent coordinates:</p>
 <ul>
 <li>any finitely supported actual tuple extension;</li>
 <li>any whole entity at <span class="math inline">K</span>;</li>
-<li>any locally constant map <span class="math inline">X\to D^{\rm leaf}_\tau</span>.</li>
+<li>any locally constant map <span class="math inline">X\to D^{\rm
+leaf}_\tau</span>.</li>
 </ul>
-<p>Each fixed sink type is finite. A section into it therefore has finitely many clopen fibres, whose union of supports supports the whole section. The group action on old values is inherited from <span class="math inline">K</span>, and on the sink family it permutes the sink objects. Thus all root entities have finite support. Give the public names their old coordinates, invariant actual extensions and homogeneous sink values. Term closure at the current identity follows by equivariance. At the old entrance use full old evaluation. At a sink all parameters are constant on a common clopen neighbourhood, so the whole resulting section is locally constant even for abstraction and quantification. The construction is a C action model. The entrance preserving individuals transfers signature Possibility+ by composition.</p>
-<h2 id="the-ordinal-bound-and-revised-smallness">The ordinal bound and revised smallness</h2>
-<p>Let <span class="math inline">\rho=(eet)(et)t</span> be the type of the inexact ordinal entities and <span class="math inline">H</span> the root extension of the inductively generated ordinal property. Consider the invariant current test for <span class="math inline">\rho</span>-entities whose current table depends only on the actual extensions of the order and field, and whose sink section is constant. The zero ordinal has this property. The formula for current well-orderhood uses the applications of the order and field and quantifies over the same available subsets for any coextensive inputs. It therefore depends only on their actual extensions even when these subsets are restricted to supported extensions. Restriction to a strict initial segment likewise depends extensionally on the original order, field and cut point. Successor preserves the test. If a rigid family has current members passing the test, collect their constant sink values in <span class="math inline">S\subseteq D^{\rm leaf}_\rho</span>. The tester constantly <span class="math inline">S</span> at all leaves and top elsewhere necessarily accepts every current member. By weak inextensibility and persistence the sink value of the family is exactly <span class="math inline">S</span> everywhere. The limit formula checks current well-orderhood and the current members’ extensional tables, and its value at every sink is the same. Induction bounds <span class="math inline">H</span> by this test, as in the <a href="stone-terminal-maximalist.html">Stone ordinal calculation</a>. Consequently <span class="math display">|H|\le 2^{|\mathcal P(J^2)\times\mathcal P(J)|}\cdot |D_\rho(K)|\cdot |D^{\rm leaf}_\rho|.</span> All factors were fixed before choosing <span class="math inline">\mu</span>.</p>
-<p>Every member of <span class="math inline">H</span> is also fixed by all of <span class="math inline">G</span>. The collection of globally fixed ordinal-type entities is an invariant actual extension. Zero is fixed and successor sends a fixed input to a fixed output. If <span class="math inline">Y</span> is rigid and each current member is fixed, <span class="math inline">gY</span> and <span class="math inline">Y</span> are weakly rigid and currently coextensive for every <span class="math inline">g</span>. Two such relations are equal: by weak persistence the second necessarily contains every current member of the first, so weak inextensibility entails inclusion, and conversely. Thus <span class="math inline">Y</span> is fixed, and so is its limit. Ordinal induction gives the assertion. This fixedness matters because the injection in the smallness definition must be an available graph.</p>
-<p>Now take a current carrier <span class="math inline">B</span> of external size at least <span class="math inline">\mu</span>. Its elements each have one of countably many finite supports. Since <span class="math inline">\operatorname{cf}(\mu)&gt;\omega</span>, there is a finite <span class="math inline">F</span> fixing every element of some <span class="math inline">Y\subseteq B</span> of size <span class="math inline">\mu</span> individually. Every subset of <span class="math inline">Y</span> and every graph on its finite powers is an available actual extension. Since <span class="math inline">H</span> is fixed pointwise and has size below <span class="math inline">\mu</span>, an external injection from <span class="math inline">H</span> to <span class="math inline">Y</span> has supported graph and there is no injection the other way. Thus <span class="math inline">H&lt;Y</span> in the required internal sense. For a subcollection <span class="math inline">A&lt;Y</span> its cardinality <span class="math inline">\kappa</span> is externally below <span class="math inline">\mu</span>: any external bijection of these pointwise-fixed sets would be supported. Choose <span class="math inline">2^\kappa&lt;\mu</span> members of <span class="math inline">Y</span> and code all the subsets of <span class="math inline">A</span> by an incidence graph on them. The graph and the code set are supported. This supplies PowerClosed<span class="math inline">(Y)</span> for the native arbitrary-subcollection definition. Hence every revised-small <span class="math inline">B</span> has cardinality below <span class="math inline">\mu</span>.</p>
-<p>For such a small current CBA, choose a finite <span class="math inline">F</span> fixing its carrier and order. Every subset of its extension with finite <span class="math inline">H_F</span>-support is an admitted current predicate, so its external order has a supremum for every such subset and is a Boolean algebra. Transport the carrier and its <span class="math inline">H_F</span> action by a bijection to its cardinal. The resulting presentation occurs in the construction of <span class="math inline">L</span>; the isomorphism back to the original carrier is <span class="math inline">H_F</span>-equivariant by construction. The root proposition algebra has order <span class="math inline">\mathbf2\times D_t(K)\times L</span>. With zero in the current and old coordinates, the unit of the chosen presentation’s identity coordinate therefore realizes exactly the desired interval. The graph of the isomorphism is supported by <span class="math inline">F</span> and is an admitted current relation. The trivial Boolean algebra is realized below bottom. This verifies Mathematical Possibilism at every carrier type.</p>
+<p>Each fixed sink type is finite. A section into it therefore has
+finitely many clopen fibres, whose union of supports supports the whole
+section. The group action on old values is inherited from <span
+class="math inline">K</span>, and on the sink family it permutes the
+sink objects. Thus all root entities have finite support. Give the
+public names their old coordinates, invariant actual extensions and
+homogeneous sink values. Term closure at the current identity follows by
+equivariance. At the old entrance use full old evaluation. At a sink all
+parameters are constant on a common clopen neighbourhood, so the whole
+resulting section is locally constant even for abstraction and
+quantification. The construction is a C action model. The entrance
+preserving individuals transfers signature Possibility+ by
+composition.</p>
+<h2 id="the-ordinal-bound-and-revised-smallness">The ordinal bound and
+revised smallness</h2>
+<p>Let <span class="math inline">\rho=(eet)(et)t</span> be the type of
+the inexact ordinal entities and <span class="math inline">H</span> the
+root extension of the inductively generated ordinal property. Consider
+the invariant current test for <span
+class="math inline">\rho</span>-entities whose current table depends
+only on the actual extensions of the order and field, and whose sink
+section is constant. The zero ordinal has this property. The formula for
+current well-orderhood uses the applications of the order and field and
+quantifies over the same available subsets for any coextensive inputs.
+It therefore depends only on their actual extensions even when these
+subsets are restricted to supported extensions. Restriction to a strict
+initial segment likewise depends extensionally on the original order,
+field and cut point. Successor preserves the test. If a rigid family has
+current members passing the test, collect their constant sink values in
+<span class="math inline">S\subseteq D^{\rm leaf}_\rho</span>. The
+tester constantly <span class="math inline">S</span> at all leaves and
+top elsewhere necessarily accepts every current member. By weak
+inextensibility and persistence the sink value of the family is exactly
+<span class="math inline">S</span> everywhere. The limit formula checks
+current well-orderhood and the current members’ extensional tables, and
+its value at every sink is the same. Induction bounds <span
+class="math inline">H</span> by this test, as in the <a
+href="stone-terminal-maximalist.html">Stone ordinal calculation</a>.
+Consequently <span class="math display">|H|\le 2^{|\mathcal
+P(J^2)\times\mathcal P(J)|}\cdot |D_\rho(K)|\cdot |D^{\rm
+leaf}_\rho|.</span> All factors were fixed before choosing <span
+class="math inline">\mu</span>.</p>
+<p>Every member of <span class="math inline">H</span> is also fixed by
+all of <span class="math inline">G</span>. The collection of globally
+fixed ordinal-type entities is an invariant actual extension. Zero is
+fixed and successor sends a fixed input to a fixed output. If <span
+class="math inline">Y</span> is rigid and each current member is fixed,
+<span class="math inline">gY</span> and <span
+class="math inline">Y</span> are weakly rigid and currently coextensive
+for every <span class="math inline">g</span>. Two such relations are
+equal: by weak persistence the second necessarily contains every current
+member of the first, so weak inextensibility entails inclusion, and
+conversely. Thus <span class="math inline">Y</span> is fixed, and so is
+its limit. Ordinal induction gives the assertion. This fixedness matters
+because the injection in the smallness definition must be an available
+graph.</p>
+<p>Now take a current carrier <span class="math inline">B</span> of
+external size at least <span class="math inline">\mu</span>. Its
+elements each have one of countably many finite supports. Since <span
+class="math inline">\operatorname{cf}(\mu)&gt;\omega</span>, there is a
+finite <span class="math inline">F</span> fixing every element of some
+<span class="math inline">Y\subseteq B</span> of size <span
+class="math inline">\mu</span> individually. Every subset of <span
+class="math inline">Y</span> and every graph on its finite powers is an
+available actual extension. Since <span class="math inline">H</span> is
+fixed pointwise and has size below <span class="math inline">\mu</span>,
+an external injection from <span class="math inline">H</span> to <span
+class="math inline">Y</span> has supported graph and there is no
+injection the other way. Thus <span class="math inline">H&lt;Y</span> in
+the required internal sense. For a subcollection <span
+class="math inline">A&lt;Y</span> its cardinality <span
+class="math inline">\kappa</span> is externally below <span
+class="math inline">\mu</span>: any external bijection of these
+pointwise-fixed sets would be supported. Choose <span
+class="math inline">2^\kappa&lt;\mu</span> members of <span
+class="math inline">Y</span> and code all the subsets of <span
+class="math inline">A</span> by an incidence graph on them. The graph
+and the code set are supported. This supplies PowerClosed<span
+class="math inline">(Y)</span> for the native arbitrary-subcollection
+definition. Hence every revised-small <span class="math inline">B</span>
+has cardinality below <span class="math inline">\mu</span>.</p>
+<p>For such a small current CBA, choose a finite <span
+class="math inline">F</span> fixing its carrier and order. Every subset
+of its extension with finite <span
+class="math inline">H_F</span>-support is an admitted current predicate,
+so its external order has a supremum for every such subset and is a
+Boolean algebra. Transport the carrier and its <span
+class="math inline">H_F</span> action by a bijection to its cardinal.
+The resulting presentation occurs in the construction of <span
+class="math inline">L</span>; the isomorphism back to the original
+carrier is <span class="math inline">H_F</span>-equivariant by
+construction. The root proposition algebra has order <span
+class="math inline">\mathbf2\times D_t(K)\times L</span>. With zero in
+the current and old coordinates, the unit of the chosen presentation’s
+identity coordinate therefore realizes exactly the desired interval. The
+graph of the isomorphism is supported by <span
+class="math inline">F</span> and is an admitted current relation. The
+trivial Boolean algebra is realized below bottom. This verifies
+Mathematical Possibilism at every carrier type.</p>
 <h2 id="rigidity-powers-and-choice">Rigidity, powers and choice</h2>
-<p>For a weakly rigid outer bound <span class="math inline">E</span> with current tuple set <span class="math inline">U</span>, its old coordinate <span class="math inline">f</span> is weakly rigid at <span class="math inline">K</span> and <span class="math inline">f</span> has exactly the projected extension <span class="math inline">\pi(U)</span>. Indeed this image has finite support, so the old tester with precisely that actual extension and top old trace is available at <span class="math inline">K</span>. In the outer model use this old tester with top elsewhere. Weak persistence of <span class="math inline">E</span> gives <span class="math inline">\pi(U)\subseteq f_{\rm cur}</span> and weak inextensibility gives the reverse. For any old tester necessary on <span class="math inline">f_{\rm cur}</span>, give an outer tester that old value and top elsewhere; the original weak inextensibility forces <span class="math inline">f</span> below it. Weak persistence survives to the old entrance because a weakly rigid bound is necessarily weakly persistent (apply inextensibility to the test <span class="math inline">a\mapsto\Box E(a)</span>). At <span class="math inline">K</span> weakly rigid bounds are fully rigid, with both powers fully rigid. All the leaves are extensionalist sinks. Hence <span class="math inline">E</span> is fully rigid.</p>
-<p>Given a rigid old subrelation <span class="math inline">z\le f</span>, take <span class="math inline">U&#39;=U\cap\pi^{-1}(z_{\rm cur})</span>. Its image is <span class="math inline">z_{\rm cur}</span> and this extension is supported. For each of the finitely many leaf tuple values <span class="math inline">v</span>, let <span class="math inline">O_v</span> be the union of the clopens where a member of <span class="math inline">U&#39;</span> takes value <span class="math inline">v</span>. Their family has finite support, since <span class="math inline">U&#39;</span> does and the homogeneous sink tuple <span class="math inline">v</span> is fixed. Its closure is therefore clopen by the supremum property of <span class="math inline">L</span>. Give the lift actual extension <span class="math inline">U&#39;</span>, old coordinate <span class="math inline">z</span> and leaf membership for <span class="math inline">v</span> on <span class="math inline">\overline{O_v}</span>. This is an admitted relation below <span class="math inline">E</span>. Every current member persists. Any tester necessary on the current members covers <span class="math inline">z</span> on the old side by weak inextensibility and covers each closed leaf value since its corresponding clopen contains <span class="math inline">O_v</span>. Thus the lift is weakly rigid and hence fully rigid.</p>
-<p>For completeness this also tests all subrelations appearing only at a sink. For <span class="math inline">U</span> itself the membership region of <span class="math inline">v</span> at the leaves is the closure of its current-image union: persistence gives one inclusion and the supported tester using those clopen closures in each of the finitely many tuple coordinates gives the reverse by inextensibility. If an outer tester necessary on all current rigid subrelations were false of a sink subrelation, take a nonempty clopen neighbourhood on which that subrelation, the bound and the tester values are constant. Every tuple of the subrelation then has a dense open realization by a current <span class="math inline">U</span>-member in that neighbourhood. Intersect these finitely many open dense sets, choose one realization for each tuple at a common leaf, and take the finite union of their root tuple-haecceities. It is rigid and below <span class="math inline">E</span> but fails the tester at that leaf. This contradiction, and the rigid lifts at <span class="math inline">K</span> just proved, give weak inextensibility for the power. The two power predicates agree throughout: at any further old point the finite-descriptor bound is a finite union of transported tuple-haecceities, so weak and full rigidity coincide for its subrelations. At <span class="math inline">K</span> its common power is fully rigid, as it is at the sinks. It follows that both local powers are fully rigid at the outer root. <a href="stone-terminal-cantor-finite-rigid-support.html">Old lifting proof</a></p>
-<p>The fixed labels still request one of their two interchangeable options; finite current support precludes a functional choice. The representatives with the bottom old value and everywhere-bottom sink section give a supported transversal for coextension at every type. An atom of the outer relation lattice has just one nonzero coordinate. A current atom is a singleton that vanishes on every exit. An old-coordinate atom is strong by the old theorem. A pure sink-coordinate atom is concentrated on an atomic member of <span class="math inline">L</span> and one fixed sink tuple; at every leaf it becomes either bottom or that singleton, and it vanishes at the old entrance. Thus all atoms are strong. The root-only proposition is a true strong atom: at the identity it is an atom and every proper arrow sends it to bottom. It also witnesses the distinctness-preserving necessity of every root truth. The infinite root individual set and the invariant inductive test of standard numerals give the individual Infinity Axiom. The old missing propositional join remains absent in its principal interval: the witness family from <span class="math inline">K</span>, with outer current and sink coordinates bottom, is an invariant current family. Any ambient supremum could be intersected with the old-coordinate unit. At a one-world single-individual sink each standard finite-type domain is finite. Hence the necessary Peano guard fails at every fixed type, giving Arithmetic Necessitism vacuously. Necessity of Analysis fails since the old component has two successors disagreeing in the guarded analysis schema.</p>
-<p>Construction by OpenAI GPT-6, prompted by Daniel Kodsi, 27 November 2026. An independent AI reviewer checked the finite-index algebra, supported comparisons with the ordinal benchmark, clopen closure and the lift of both powers.</p>
+<p>For a weakly rigid outer bound <span class="math inline">E</span>
+with current tuple set <span class="math inline">U</span>, its old
+coordinate <span class="math inline">f</span> is weakly rigid at <span
+class="math inline">K</span> and <span class="math inline">f</span> has
+exactly the projected extension <span class="math inline">\pi(U)</span>.
+Indeed this image has finite support, so the old tester with precisely
+that actual extension and top old trace is available at <span
+class="math inline">K</span>. In the outer model use this old tester
+with top elsewhere. Weak persistence of <span
+class="math inline">E</span> gives <span
+class="math inline">\pi(U)\subseteq f_{\rm cur}</span> and weak
+inextensibility gives the reverse. For any old tester necessary on <span
+class="math inline">f_{\rm cur}</span>, give an outer tester that old
+value and top elsewhere; the original weak inextensibility forces <span
+class="math inline">f</span> below it. Weak persistence survives to the
+old entrance because a weakly rigid bound is necessarily weakly
+persistent (apply inextensibility to the test <span
+class="math inline">a\mapsto\Box E(a)</span>). At <span
+class="math inline">K</span> weakly rigid bounds are fully rigid, with
+both powers fully rigid. All the leaves are extensionalist sinks. Hence
+<span class="math inline">E</span> is fully rigid.</p>
+<p>Given a rigid old subrelation <span class="math inline">z\le
+f</span>, take <span class="math inline">U&#39;=U\cap\pi^{-1}(z_{\rm
+cur})</span>. Its image is <span class="math inline">z_{\rm cur}</span>
+and this extension is supported. For each of the finitely many leaf
+tuple values <span class="math inline">v</span>, let <span
+class="math inline">O_v</span> be the union of the clopens where a
+member of <span class="math inline">U&#39;</span> takes value <span
+class="math inline">v</span>. Their family has finite support, since
+<span class="math inline">U&#39;</span> does and the homogeneous sink
+tuple <span class="math inline">v</span> is fixed. Its closure is
+therefore clopen by the supremum property of <span
+class="math inline">L</span>. Give the lift actual extension <span
+class="math inline">U&#39;</span>, old coordinate <span
+class="math inline">z</span> and leaf membership for <span
+class="math inline">v</span> on <span
+class="math inline">\overline{O_v}</span>. This is an admitted relation
+below <span class="math inline">E</span>. Every current member persists.
+Any tester necessary on the current members covers <span
+class="math inline">z</span> on the old side by weak inextensibility and
+covers each closed leaf value since its corresponding clopen contains
+<span class="math inline">O_v</span>. Thus the lift is weakly rigid and
+hence fully rigid.</p>
+<p>For completeness this also tests all subrelations appearing only at a
+sink. For <span class="math inline">U</span> itself the membership
+region of <span class="math inline">v</span> at the leaves is the
+closure of its current-image union: persistence gives one inclusion and
+the supported tester using those clopen closures in each of the finitely
+many tuple coordinates gives the reverse by inextensibility. If an outer
+tester necessary on all current rigid subrelations were false of a sink
+subrelation, take a nonempty clopen neighbourhood on which that
+subrelation, the bound and the tester values are constant. Every tuple
+of the subrelation then has a dense open realization by a current <span
+class="math inline">U</span>-member in that neighbourhood. Intersect
+these finitely many open dense sets, choose one realization for each
+tuple at a common leaf, and take the finite union of their root
+tuple-haecceities. It is rigid and below <span
+class="math inline">E</span> but fails the tester at that leaf. This
+contradiction, and the rigid lifts at <span class="math inline">K</span>
+just proved, give weak inextensibility for the power. The two power
+predicates agree throughout: at any further old point the
+finite-descriptor bound is a finite union of transported
+tuple-haecceities, so weak and full rigidity coincide for its
+subrelations. At <span class="math inline">K</span> its common power is
+fully rigid, as it is at the sinks. It follows that both local powers
+are fully rigid at the outer root. <a
+href="stone-terminal-cantor-finite-rigid-support.html">Old lifting
+proof</a></p>
+<p>The fixed labels still request one of their two interchangeable
+options; finite current support precludes a functional choice. The
+representatives with the bottom old value and everywhere-bottom sink
+section give a supported transversal for coextension at every type. An
+atom of the outer relation lattice has just one nonzero coordinate. A
+current atom is a singleton that vanishes on every exit. An
+old-coordinate atom is strong by the old theorem. A pure sink-coordinate
+atom is concentrated on an atomic member of <span
+class="math inline">L</span> and one fixed sink tuple; at every leaf it
+becomes either bottom or that singleton, and it vanishes at the old
+entrance. Thus all atoms are strong. The root-only proposition is a true
+strong atom: at the identity it is an atom and every proper arrow sends
+it to bottom. It also witnesses the distinctness-preserving necessity of
+every root truth. The infinite root individual set and the invariant
+inductive test of standard numerals give the individual Infinity Axiom.
+The old missing propositional join remains absent in its principal
+interval: the witness family from <span class="math inline">K</span>,
+with outer current and sink coordinates bottom, is an invariant current
+family. Any ambient supremum could be intersected with the
+old-coordinate unit. At a one-world single-individual sink each standard
+finite-type domain is finite. Hence the necessary Peano guard fails at
+every fixed type, giving Arithmetic Necessitism vacuously. Necessity of
+Analysis fails since the old component has two successors disagreeing in
+the guarded analysis schema.</p>
+<p>Construction by OpenAI GPT-6, prompted by Daniel Kodsi, 27 November
+2026. An independent AI reviewer checked the finite-index algebra,
+supported comparisons with the ordinal benchmark, clopen closure and the
+lift of both powers.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — §3.6 and Appendix E, pp. 62–64 and 80–83</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. — §3.6
+and Appendix E, pp. 62–64 and 80–83</li>
 </ul>
 </body></html>

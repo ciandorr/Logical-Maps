@@ -327,56 +327,448 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
 <script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Generic labelled classes with an ultrapower entrance [labels and a fixed point as individuals]</h1></header><p class="cert">
-Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; checked by Two other OpenAI Codex agents independently reviewed the model, the support and forcing arguments and the failure of weak inextensibility, 27 November 2026..
+Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by
+Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi, 27 November 2026; checked by Two other OpenAI
+Codex agents independently reviewed the model, the support and forcing
+arguments and the failure of weak inextensibility, 27 November 2026..
 </p>
 <h2 id="package">Package</h2>
 <ul>
-<li><strong>Second-Order Analytic Necessitism.</strong> If there could be a real number structure, there is a rigid one, necessarily a real number structure, together with represented powers of every arity up to <span class="math inline">n</span>: rigid properties of rigid relations among the structure’s numbers and reals that necessarily represent every relation on them. One sentence for each type <span class="math inline">\sigma</span> and each <span class="math inline">n\ge1</span>.</li>
-<li><strong>Necessity of Arithmetic.</strong> Every arithmetical sentence is either necessarily true or necessarily false, given that possibly zero is not a successor and successor is injective on numbers, where the numbers are the finite cardinalities of properties of a type <span class="math inline">\sigma</span>. One sentence for each type <span class="math inline">\sigma</span> and each arithmetical sentence at <span class="math inline">\sigma</span>.</li>
-<li><strong>□Atomlessness.</strong> Necessarily, every possible proposition has a possible proposition strictly below it.</li>
-<li><strong>□Axiom of Infinity (type e).</strong> Necessarily, there are not finitely many individuals.</li>
-<li><strong>¬ Arithmetic Necessitism.</strong> Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at <span class="math inline">\sigma</span> form a rigid property. One sentence for each type <span class="math inline">\sigma</span>.</li>
-<li><strong>¬ Boolean Completeness (type t).</strong> Every property of propositions has a greatest lower bound.</li>
-<li><strong>¬ Countable Boolean Completeness.</strong> Every countable property of entities of a relational type has a least upper bound in that type, where a property is countable relative to a type <span class="math inline">\sigma</span> when it injects into the finite cardinalities of properties of type <span class="math inline">\sigma</span>; one instance for each <span class="math inline">\sigma</span>.</li>
-<li><strong>¬ Plenitude.</strong> Every total single-valued binary relation is represented by an operation. Its output type is relational, as required by the type system.</li>
-<li><strong>¬ Weak Rigid Comprehension.</strong> Every relation, including a proposition, is coextensive with a weakly rigid one, that is, with one that is weakly persistent and weakly inextensible.</li>
-<li><strong>¬ Relational Choice.</strong> Every serial binary relation has a functional subrelation.</li>
+<li><strong>Second-Order Analytic Necessitism.</strong> If there could
+be a real number structure, there is a rigid one, necessarily a real
+number structure, together with represented powers of every arity up to
+<span class="math inline">n</span>: rigid properties of rigid relations
+among the structure’s numbers and reals that necessarily represent every
+relation on them. One sentence for each type <span
+class="math inline">\sigma</span> and each <span
+class="math inline">n\ge1</span>.</li>
+<li><strong>Necessity of Arithmetic.</strong> Every arithmetical
+sentence is either necessarily true or necessarily false, given that
+possibly zero is not a successor and successor is injective on numbers,
+where the numbers are the finite cardinalities of properties of a type
+<span class="math inline">\sigma</span>. One sentence for each type
+<span class="math inline">\sigma</span> and each arithmetical sentence
+at <span class="math inline">\sigma</span>.</li>
+<li><strong>□Atomlessness.</strong> Necessarily, every possible
+proposition has a possible proposition strictly below it.</li>
+<li><strong>□Axiom of Infinity (type e).</strong> Necessarily, there are
+not finitely many individuals.</li>
+<li><strong>¬ Arithmetic Necessitism.</strong> Given that necessarily
+zero is not a successor and successor is injective on numbers, the
+numbers at <span class="math inline">\sigma</span> form a rigid
+property. One sentence for each type <span
+class="math inline">\sigma</span>.</li>
+<li><strong>¬ Boolean Completeness (type t).</strong> Every property of
+propositions has a greatest lower bound.</li>
+<li><strong>¬ Countable Boolean Completeness (type t).</strong> Every
+countable property of propositions has a least upper bound, where a
+property is countable relative to a type <span
+class="math inline">\sigma</span> when it injects into the finite
+cardinalities of properties of type <span
+class="math inline">\sigma</span>; one instance for each <span
+class="math inline">\sigma</span>.</li>
+<li><strong>¬ Plenitude.</strong> Every total single-valued binary
+relation is represented by an operation. Its output type is relational,
+as required by the type system.</li>
+<li><strong>¬ Weak Rigid Comprehension.</strong> Every relation,
+including a proposition, is coextensive with a weakly rigid one, that
+is, with one that is weakly persistent and weakly inextensible.</li>
+<li><strong>¬ Relational Choice.</strong> Every serial binary relation
+has a functional subrelation.</li>
+<li><strong>¬ Finite Inextensibility.</strong> Every inextensible
+relation, including a proposition, is finite.</li>
+<li><strong>¬ □Finite Rigidity.</strong> Necessarily, every rigid
+relation, including a proposition, is finite.</li>
+<li><strong>¬ Finite Rigidity.</strong> Every rigid relation, including
+a proposition, is finite.</li>
 </ul>
 <h2 id="definition">Definition</h2>
-<p>Choose a countable transitive ground by collapsing a countable elementary substructure of a large <span class="math inline">H_\kappa</span>. Finite diagrams on a countably infinite set <span class="math inline">A</span> of labels force a partition into infinitely many infinite classes with a Cohen real on each class. Take the finitely supported ground regular opens <span class="math inline">B</span>, and a ground-generic filter for current truth. The <a class="xref" data-xref="loops-and-returns" href="../index.html#background/models/loops-and-returns">loops</a> at the source, the model’s <a class="xref" data-xref="roots-and-entrances" href="../index.html#background/models/roots-and-entrances">root</a>, are the finite permutations of the labels. At a relational type a source entity has a ground finitely <a class="xref" data-xref="pins-and-supports" href="../index.html#background/models/pins-and-supports">supported</a> <a class="xref" data-xref="tagged-tuples" href="../index.html#background/models/tagged-tuples">actual extension</a> on source arguments with values in <span class="math inline">B</span>, read at the generic, on which the loops act; and further coordinates for the <a class="xref" data-xref="roots-and-entrances" href="../index.html#background/models/roots-and-entrances">entrances</a>, which the loops act on or fix as stated. In an auxiliary one-object model the finite permutations act on all supported <span class="math inline">B</span>-valued relations on the lower sorts. At the source pair an actual extension with the germ, modulo a ground nonprincipal ultrafilter <span class="math inline">U</span>, of a supported ground sequence of auxiliary relations. The proper arrows read this sequence in an external ultrapower of the auxiliary model by an ultrafilter extending <span class="math inline">U</span>, followed by any ultrapower permutation. The source and auxiliary individual sort is all labels and one fixed point. The group permutes the labels and fixes the point, and the proper map on individuals is diagonal. Individual names denote the fixed individual and relational names denote bottom. Evaluate at the source.</p>
-<p><em>A member of the group Generic labelled classes, which supplies this definition with the record’s settings, and the arguments marked as shared.</em></p>
+<p>Choose a countable transitive ground by collapsing a countable
+elementary substructure of a large <span
+class="math inline">H_\kappa</span>. Finite diagrams on a countably
+infinite set <span class="math inline">A</span> of labels force a
+partition into infinitely many infinite classes with a Cohen real on
+each class. Take the finitely supported ground regular opens <span
+class="math inline">B</span>, and a ground-generic filter for current
+truth. The
+<a class="xref" data-xref="loops-and-returns" href="../index.html#background/models/loops-and-returns">loops</a>
+at the source, the model’s
+<a class="xref" data-xref="roots-and-entrances" href="../index.html#background/models/roots-and-entrances">root</a>,
+are the finite permutations of the labels. At a relational type a source
+entity has a ground finitely
+<a class="xref" data-xref="pins-and-supports" href="../index.html#background/models/pins-and-supports">supported</a>
+<a class="xref" data-xref="tagged-tuples" href="../index.html#background/models/tagged-tuples">actual
+extension</a> on source arguments with values in <span
+class="math inline">B</span>, read at the generic, on which the loops
+act; and further coordinates for the
+<a class="xref" data-xref="roots-and-entrances" href="../index.html#background/models/roots-and-entrances">entrances</a>,
+which the loops act on or fix as stated. In an auxiliary one-object
+model the finite permutations act on all supported <span
+class="math inline">B</span>-valued relations on the lower sorts. At the
+source pair an actual extension with the germ, modulo a ground
+nonprincipal ultrafilter <span class="math inline">U</span>, of a
+supported ground sequence of auxiliary relations. The proper arrows read
+this sequence in an external ultrapower of the auxiliary model by an
+ultrafilter extending <span class="math inline">U</span>, followed by
+any ultrapower permutation. The source and auxiliary individual sort is
+all labels and one fixed point. The group permutes the labels and fixes
+the point, and the proper map on individuals is diagonal. Individual
+names denote the fixed individual and relational names denote bottom.
+Evaluate at the source.</p>
+<p><em>A member of the group Generic labelled classes, which supplies
+this definition with the record’s settings, and the arguments marked as
+shared.</em></p>
 <h2 id="arguments">Arguments</h2>
-<h3 id="holds-second-order-analytic-necessitism.">Holds Second-Order Analytic Necessitism.</h3>
-<p>If a real number structure had finite support <span class="math inline">F</span>, its standard successor orbit would be an admitted inductive actual extension. Swaps within each infinite generic class that fix <span class="math inline">F</span> fix every number, then every real by extensionality. Thus their least supports lie inside <span class="math inline">F</span>. The membership trace of any such representative belongs to the extension restricted to <span class="math inline">F</span>, by homogeneity outside <span class="math inline">F</span>. A fresh class label is an admitted numerical property outside that subextension, contradicting fullness. The argument applies at the source and auxiliary points, and the exclusion of a structure at each type transfers to the terminal by Łoś.</p>
-<p><em>Write-up: <a href="symmetric-cohen-classes-with-new-numbers.html">symmetric-cohen-classes-with-new-numbers</a>. Address: <code>symmetric-cohen-classes-with-new-numbers-individuals-labels#no-real-structures</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.</em></p>
-<h3 id="holds-necessity-of-arithmetic.-fails-arithmetic-necessitism.">Holds Necessity of Arithmetic. Fails Arithmetic Necessitism.</h3>
-<p>Standard numerals exhaust the numbers at the source and auxiliary point, where their set is an admitted inductive extension. No numeral counts the infinite proposition carrier. Each fixed guarded arithmetical sentence has its standard truth, also at the terminal by Łoś. A source tester with full actual extension and <span class="math inline">i</span>th tail excluding the <span class="math inline">i</span>th auxiliary numeral holds necessarily of every current number. The successor’s number given by the sequence of these numerals fails the tester.</p>
-<p><em>Write-up: <a href="symmetric-cohen-classes-with-new-numbers.html">symmetric-cohen-classes-with-new-numbers</a>. Address: <code>symmetric-cohen-classes-with-new-numbers-individuals-labels#new-frege-number</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.</em></p>
-<h3 id="holds-atomlessness.-fails-boolean-completeness-type-t-countable-boolean-completeness.">Holds □Atomlessness. Fails Boolean Completeness (type t), Countable Boolean Completeness.</h3>
-<p>A class bit at a label outside the support splits any nonzero supported Boolean value. The same bit splits each nonzero coordinate of a sequence with a common finite support, so the germ algebra and the source product are atomless. At the terminal atomlessness transfers by Łoś. The cylinders for the first one in a fixed label’s real form a ground disjoint sequence. Select their current subfamily by the bits of a Cohen real. The ground graph pairing each cylinder with its standard Frege numeral witnesses countability. A supremum would recover the entire sequence of selected bits by ground Boolean comparisons. At every relational type a fresh bit also splits any nonzero extension, using a witnessing tuple moved off the fresh label while fixing the extension support. One bit splits every nonzero extension of a uniformly supported sequence, hence each nonzero germ.</p>
-<p><em>Write-up: <a href="symmetric-cohen-classes-with-new-numbers.html">symmetric-cohen-classes-with-new-numbers</a>. Address: <code>symmetric-cohen-classes-with-new-numbers-individuals-labels#atomlessness</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.</em></p>
-<h3 id="fails-plenitude-weak-rigid-comprehension.">Fails Plenitude, Weak Rigid Comprehension.</h3>
-<p>A numerical property has the fresh class real as its actual trace. For the total graph assigning top or bottom according to that property, application of a representing operation to the ground numeral sequence would recover the real by equality with top. For a weakly persistent coextension, a true numeral membership must have current Boolean value one, since any nonzero complement is true after some permutation. Comparing each numeral’s Boolean value with one would again recover the real. Both failures transfer from the auxiliary point to the terminal by Łoś.</p>
-<p><em>Write-up: <a href="symmetric-cohen-classes-with-new-numbers.html">symmetric-cohen-classes-with-new-numbers</a>. Address: <code>symmetric-cohen-classes-with-new-numbers-individuals-labels#numeral-trace</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.</em></p>
+<h3 id="holds-second-order-analytic-necessitism.">Holds Second-Order
+Analytic Necessitism.</h3>
+<p>If a real number structure had finite support <span
+class="math inline">F</span>, its standard successor orbit would be an
+admitted inductive actual extension. Swaps within each infinite generic
+class that fix <span class="math inline">F</span> fix every number, then
+every real by extensionality. Thus their least supports lie inside <span
+class="math inline">F</span>. The membership trace of any such
+representative belongs to the extension restricted to <span
+class="math inline">F</span>, by homogeneity outside <span
+class="math inline">F</span>. A fresh class label is an admitted
+numerical property outside that subextension, contradicting fullness.
+The argument applies at the source and auxiliary points, and the
+exclusion of a structure at each type transfers to the terminal by
+Łoś.</p>
+<p><em>Write-up: <a
+href="symmetric-cohen-classes-with-new-numbers.html">symmetric-cohen-classes-with-new-numbers</a>.
+Address:
+<code>symmetric-cohen-classes-with-new-numbers-individuals-labels#no-real-structures</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November
+2026.</em></p>
+<h3
+id="holds-necessity-of-arithmetic.-fails-arithmetic-necessitism.">Holds
+Necessity of Arithmetic. Fails Arithmetic Necessitism.</h3>
+<p>Standard numerals exhaust the numbers at the source and auxiliary
+point, where their set is an admitted inductive extension. No numeral
+counts the infinite proposition carrier. Each fixed guarded arithmetical
+sentence has its standard truth, also at the terminal by Łoś. A source
+tester with full actual extension and <span
+class="math inline">i</span>th tail excluding the <span
+class="math inline">i</span>th auxiliary numeral holds necessarily of
+every current number. The successor’s number given by the sequence of
+these numerals fails the tester.</p>
+<p><em>Write-up: <a
+href="symmetric-cohen-classes-with-new-numbers.html">symmetric-cohen-classes-with-new-numbers</a>.
+Address:
+<code>symmetric-cohen-classes-with-new-numbers-individuals-labels#new-frege-number</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November
+2026.</em></p>
+<h3
+id="holds-atomlessness.-fails-boolean-completeness-type-t-countable-boolean-completeness-type-t.">Holds
+□Atomlessness. Fails Boolean Completeness (type t), Countable Boolean
+Completeness (type t).</h3>
+<p>A class bit at a label outside the support splits any nonzero
+supported Boolean value. The same bit splits each nonzero coordinate of
+a sequence with a common finite support, so the germ algebra and the
+source product are atomless. At the terminal atomlessness transfers by
+Łoś. The cylinders for the first one in a fixed label’s real form a
+ground disjoint sequence. Select their current subfamily by the bits of
+a Cohen real. The ground graph pairing each cylinder with its standard
+Frege numeral witnesses countability. A supremum would recover the
+entire sequence of selected bits by ground Boolean comparisons. At every
+relational type a fresh bit also splits any nonzero extension, using a
+witnessing tuple moved off the fresh label while fixing the extension
+support. One bit splits every nonzero extension of a uniformly supported
+sequence, hence each nonzero germ.</p>
+<p><em>Write-up: <a
+href="symmetric-cohen-classes-with-new-numbers.html">symmetric-cohen-classes-with-new-numbers</a>.
+Address:
+<code>symmetric-cohen-classes-with-new-numbers-individuals-labels#atomlessness</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November
+2026.</em></p>
+<h3 id="fails-plenitude-weak-rigid-comprehension.">Fails Plenitude, Weak
+Rigid Comprehension.</h3>
+<p>A numerical property has the fresh class real as its actual trace.
+For the total graph assigning top or bottom according to that property,
+application of a representing operation to the ground numeral sequence
+would recover the real by equality with top. For a weakly persistent
+coextension, a true numeral membership must have current Boolean value
+one, since any nonzero complement is true after some permutation.
+Comparing each numeral’s Boolean value with one would again recover the
+real. Both failures transfer from the auxiliary point to the terminal by
+Łoś.</p>
+<p><em>Write-up: <a
+href="symmetric-cohen-classes-with-new-numbers.html">symmetric-cohen-classes-with-new-numbers</a>.
+Address:
+<code>symmetric-cohen-classes-with-new-numbers-individuals-labels#numeral-trace</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November
+2026.</em></p>
 <h3 id="fails-relational-choice.">Fails Relational Choice.</h3>
-<p>Code each label by its first class-bit Boolean value. Relate each such code to the codes for all other labels in its generic class, and each non-code to bottom. If a supported subrelation selected one output per input, a swap in a class outside its support could move a selected output while fixing its input, the selection and the generic.</p>
-<p><em>Write-up: <a href="symmetric-cohen-classes-with-new-numbers.html">symmetric-cohen-classes-with-new-numbers</a>. Address: <code>symmetric-cohen-classes-with-new-numbers-individuals-labels#no-relational-choice</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.</em></p>
-<h3 id="holds-second-order-analytic-necessitism-axiom-of-infinity-type-e-necessity-of-arithmetic.-fails-arithmetic-necessitism.">Holds Second-Order Analytic Necessitism, □Axiom of Infinity (type e), Necessity of Arithmetic. Fails Arithmetic Necessitism.</h3>
-<p>Every individual sort is now infinite. The standard numerals exhaust the numbers at the source and auxiliary points and none counts the whole individual carrier. The corresponding guarded arithmetical truths transfer to the terminal. The terminal has new Frege numbers excluded by a tester that necessarily holds of each source number. All sorts still carry finite label supports. A real structure pinned by finitely many labels would have to represent a fresh class’s real by the trace of an object supported on those pins, contrary to relative homogeneity.</p>
-<p><em>Write-up: <a href="symmetric-cohen-classes-with-new-numbers.html">symmetric-cohen-classes-with-new-numbers</a>. Address: <code>symmetric-cohen-classes-with-new-numbers-individuals-labels#numbers-and-analysis</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.</em></p>
-<h3 id="holds-atomlessness.-fails-boolean-completeness-type-t-countable-boolean-completeness-plenitude-weak-rigid-comprehension-relational-choice.">Holds □Atomlessness. Fails Boolean Completeness (type t), Countable Boolean Completeness, Plenitude, Weak Rigid Comprehension, Relational Choice.</h3>
-<p>A fresh bit splits each nonzero supported Boolean extension and each germ. The first-one cylinders selected by a fresh real make a countable scalar family without a supremum. The same fresh numeral trace refutes Plenitude and Weak Rigid Comprehension by comparison with ground top values. A supported selection of a distinct class mate for every label code contradicts a within-class swap. The constructions use the same sorts and numerals as in the singleton case.</p>
-<p><em>Write-up: <a href="symmetric-cohen-classes-with-new-numbers.html">symmetric-cohen-classes-with-new-numbers</a>. Address: <code>symmetric-cohen-classes-with-new-numbers-individuals-labels#supported-relations</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.</em></p>
+<p>Code each label by its first class-bit Boolean value. Relate each
+such code to the codes for all other labels in its generic class, and
+each non-code to bottom. If a supported subrelation selected one output
+per input, a swap in a class outside its support could move a selected
+output while fixing its input, the selection and the generic.</p>
+<p><em>Write-up: <a
+href="symmetric-cohen-classes-with-new-numbers.html">symmetric-cohen-classes-with-new-numbers</a>.
+Address:
+<code>symmetric-cohen-classes-with-new-numbers-individuals-labels#no-relational-choice</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November
+2026.</em></p>
+<h3
+id="holds-second-order-analytic-necessitism-axiom-of-infinity-type-e-necessity-of-arithmetic.-fails-arithmetic-necessitism.">Holds
+Second-Order Analytic Necessitism, □Axiom of Infinity (type e),
+Necessity of Arithmetic. Fails Arithmetic Necessitism.</h3>
+<p>Every individual sort is now infinite. The standard numerals exhaust
+the numbers at the source and auxiliary points and none counts the whole
+individual carrier. The corresponding guarded arithmetical truths
+transfer to the terminal. The terminal has new Frege numbers excluded by
+a tester that necessarily holds of each source number. All sorts still
+carry finite label supports. A real structure pinned by finitely many
+labels would have to represent a fresh class’s real by the trace of an
+object supported on those pins, contrary to relative homogeneity.</p>
+<p><em>Write-up: <a
+href="symmetric-cohen-classes-with-new-numbers.html">symmetric-cohen-classes-with-new-numbers</a>.
+Address:
+<code>symmetric-cohen-classes-with-new-numbers-individuals-labels#numbers-and-analysis</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November
+2026.</em></p>
+<h3
+id="holds-atomlessness.-fails-boolean-completeness-type-t-countable-boolean-completeness-type-t-plenitude-weak-rigid-comprehension-relational-choice.">Holds
+□Atomlessness. Fails Boolean Completeness (type t), Countable Boolean
+Completeness (type t), Plenitude, Weak Rigid Comprehension, Relational
+Choice.</h3>
+<p>A fresh bit splits each nonzero supported Boolean extension and each
+germ. The first-one cylinders selected by a fresh real make a countable
+scalar family without a supremum. The same fresh numeral trace refutes
+Plenitude and Weak Rigid Comprehension by comparison with ground top
+values. A supported selection of a distinct class mate for every label
+code contradicts a within-class swap. The constructions use the same
+sorts and numerals as in the singleton case.</p>
+<p><em>Write-up: <a
+href="symmetric-cohen-classes-with-new-numbers.html">symmetric-cohen-classes-with-new-numbers</a>.
+Address:
+<code>symmetric-cohen-classes-with-new-numbers-individuals-labels#supported-relations</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November
+2026.</em></p>
+<h3 id="fails-finite-inextensibility.">Fails Finite
+Inextensibility.</h3>
+<p>Let <span class="math inline">s</span> be the source proposition with
+actual value top and germ bottom. The source loops fix it and the
+entrance sends it to the bottom proposition of the ultrapower, so it is
+true exactly at the source’s loops. It is what the closed sentence
+saying that <span class="math inline">\mathbb N_t</span> is not weakly
+inextensible denotes: that sentence is true at the source by the tester
+for the new Frege number, and false in the auxiliary model, where the
+numerals are fixed by the permutations, hence false at the ultrapower by
+Łoś. The property <span class="math inline">\lambda p\, .\,s</span> of
+propositions is coextensive with <span class="math inline">\lambda p\,
+.\,\top</span> at the source, so it is not finite, by the Axiom of
+Infinity at <span class="math inline">t</span>. It is weakly
+inextensible at the source. Let <span class="math inline">X</span>, with
+actual extension <span class="math inline">d</span>, necessarily hold of
+every source proposition <span class="math inline">p</span>. Then <span
+class="math inline">g(d(p))</span> belongs to the generic filter for
+every finite permutation <span class="math inline">g</span>, so <span
+class="math inline">d(p)</span> is top, since some permutation moves any
+nonzero value into the filter. So <span class="math inline">X</span>
+holds of every source proposition at every loop, and after the entrance
+<span class="math inline">\lambda p\, .\,s</span> holds of nothing. So
+<span class="math inline">\lambda p\, .\,s\le X</span>. It is
+inextensible as well. The loops fix it, so it is weakly inextensible at
+each of them. After the entrance, from which nothing returns to the
+source, it is necessarily empty, and a necessarily empty relation is
+weakly inextensible. So Finite Inextensibility fails, and with it Finite
+Weak Inextensibility. The individuals play no part.</p>
+<p><em>Address:
+<code>symmetric-cohen-classes-with-new-numbers-individuals-labels#source-loops-guard</code>.
+By Claude Fable 5.2 (Anthropic), prompted by Cian Dorr,
+2026-12-10.</em></p>
+<h3 id="fails-finite-rigidity.">Fails □Finite Rigidity.</h3>
+<p>Finite Rigidity fails in the auxiliary model <span
+class="math inline">E</span>, and so at the sink, which is accessible
+from the source. In <span class="math inline">E</span> the arrows are
+the group <span class="math inline">G</span> of finite permutations, an
+entity of type <span class="math inline">\tau t</span> is a ground
+finitely supported function to <span class="math inline">B</span>,
+identity is crisp, and <span class="math inline">\Box p</span> holds
+just when <span class="math inline">p=1</span>. Call an entity
+<em>invariant</em> if every permutation fixes it. For a finite set <span
+class="math inline">S</span> of propositions the disjunction <span
+class="math inline">D_S</span> of their haecceities has crisp values and
+extension exactly <span class="math inline">S</span>; a permutation
+carries it to <span class="math inline">D_{gS}</span>, with <span
+class="math inline">|gS|=|S|</span>. For a set <span
+class="math inline">A</span> of positive integers let <span
+class="math inline">Y_A</span> be the function on entities of type <span
+class="math inline">tt</span> with value <span
+class="math inline">1</span> at the <span class="math inline">D_S</span>
+with <span class="math inline">|S|\in A</span> and <span
+class="math inline">0</span> elsewhere: it is invariant (supported by
+<span class="math inline">\varnothing</span>), so in <span
+class="math inline">E_{(tt)t}</span>, and the <span
+class="math inline">Y_A</span> are pairwise distinct, <span
+class="math inline">B</span> being infinite. Let <span
+class="math inline">C\in E_{((tt)t)t}</span> have value <span
+class="math inline">1</span> at the invariant entities of type <span
+class="math inline">(tt)t</span> and <span class="math inline">0</span>
+elsewhere; it is invariant, and its extension is the set of invariant
+entities, among them every <span class="math inline">Y_A</span>. <span
+class="math inline">C</span> is rigid: its values are crisp and
+invariant, so it holds of the same entities at every world (each <span
+class="math inline">g\cdot X</span> with <span
+class="math inline">X</span> invariant is <span
+class="math inline">X</span>), and a tester <span
+class="math inline">Z</span> with <span class="math inline">\Box
+ZX</span> for each current member <span class="math inline">X</span> has
+<span class="math inline">Z(X)=1</span> for each of them, which gives
+<span class="math inline">\Box\forall X\, .\,CX\to ZX</span>. Its
+extension is infinite, while the Frege numbers of <span
+class="math inline">E</span> are standard (argument new-frege-number)
+and a standard numeral counts only a finite crisp extension; so <span
+class="math inline">C</span> is not
+<a class="xref" data-xref="finite-relations" href="../index.html#background/arithmetic/finite-relations">finite</a>,
+and Finite Rigidity, a closed pure sentence at type <span
+class="math inline">((tt)t)t</span>, fails in <span
+class="math inline">E</span>. The sink is the external ultrapower of
+<span class="math inline">E</span> with the same pure theory (Łoś), so
+Finite Rigidity fails there, and since the sink is reached from the
+source by the arrows <span class="math inline">h\pi</span>, □Finite
+Rigidity fails at the source. The individuals play no part. Whether
+Finite Rigidity itself holds at the source is open: the analogue of
+<span class="math inline">C</span> there is not inextensible, since a
+source tester whose germ is that of <span class="math inline">C</span>
+minus one <span class="math inline">Y_{A_n}</span> at the <span
+class="math inline">n</span>th coordinate, for distinct <span
+class="math inline">A_n</span>, holds necessarily of each current member
+but not of the new member <span class="math inline">[Y_{A_n}]</span> at
+the sink.</p>
+<p><em>Address:
+<code>symmetric-cohen-classes-with-new-numbers-individuals-labels#sink-finite-rigidity</code>.
+By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 12 December
+2026.</em></p>
+<h3 id="fails-finite-rigidity.-1">Fails Finite Rigidity.</h3>
+<p>Finite Rigidity fails at the source itself, at type <span
+class="math inline">tt</span>. For a label <span
+class="math inline">l</span> let <span class="math inline">b_l\in
+B</span> be the value of “the real of the class of <span
+class="math inline">l</span> has first bit one”, and <span
+class="math inline">u_l</span> the source proposition with actual value
+<span class="math inline">b_l</span> and the germ of the constant
+sequence <span class="math inline">b_l</span>; the <span
+class="math inline">b_l</span> are pairwise distinct, a finite
+permutation <span class="math inline">g</span> sends <span
+class="math inline">b_l</span> to <span
+class="math inline">b_{gl}</span>, and <span class="math inline">\pi
+u_l=[b_l]_V</span>. Let <span class="math inline">F</span> be the source
+property of propositions with actual extension <span
+class="math inline">1</span> at each <span
+class="math inline">u_l</span> and <span class="math inline">0</span>
+elsewhere, and germ the constant sequence of the auxiliary property
+<span class="math inline">O</span> that is <span
+class="math inline">1</span> at each <span
+class="math inline">b_l</span> and <span class="math inline">0</span>
+elsewhere. Both are fixed by every permutation, so <span
+class="math inline">F</span> is a source entity, fixed by the source
+loops, and <span class="math inline">\pi F=[O]_V</span> is fixed by the
+sink loops. Its actual instances are the <span
+class="math inline">u_l</span>, infinitely many, and no numeral counts
+them (argument new-frege-number), so <span class="math inline">F</span>
+is not
+<a class="xref" data-xref="finite-relations" href="../index.html#background/arithmetic/finite-relations">finite</a>.
+<em>Persistent:</em> at a loop <span class="math inline">g</span> the
+instances of <span class="math inline">F</span> are again the <span
+class="math inline">u_l</span>, and <span
+class="math inline">gu_l=u_{gl}</span>; after an arrow <span
+class="math inline">h\pi g</span> the value of <span
+class="math inline">F</span> at the image of <span
+class="math inline">u_l</span> is <span class="math inline">1</span>. At
+the sink, an instance of <span class="math inline">[O]_V</span> is a
+class <span class="math inline">[b_{l(n)}]_V</span>, and every sink loop
+sends it to another such class. <em>Testers at the source:</em> let
+<span class="math inline">Z</span>, with actual extension <span
+class="math inline">z</span> and germ the ground sequence <span
+class="math inline">(w_n)</span> supported as a sequence by the finite
+set <span class="math inline">S</span>, necessarily hold of every <span
+class="math inline">u_l</span>. At the loops <span
+class="math inline">g(z(u_l))</span> is in the generic filter for every
+<span class="math inline">g</span>, so <span
+class="math inline">z(u_l)=1</span>, some permutation moving any nonzero
+value into the filter. At the sink, <span
+class="math inline">h_n(w_n(b_l))</span> is in the filter for <span
+class="math inline">V</span>-most <span class="math inline">n</span>,
+for every sequence of permutations <span
+class="math inline">(h_n)</span>, so <span
+class="math inline">A_l:=\{n:w_n(b_l)=1\}\in V</span> (the set is in the
+ground, and off it the <span class="math inline">h_n</span> can move the
+complement into the filter). A permutation fixing <span
+class="math inline">S</span> fixes each <span
+class="math inline">w_n</span> and carries <span
+class="math inline">b_l</span> to <span
+class="math inline">b_{l&#39;}</span> for any two labels <span
+class="math inline">l,l&#39;</span> outside <span
+class="math inline">S</span>, so <span class="math inline">A_l</span> is
+the same set for all <span class="math inline">l\notin S</span>. With
+the finitely many <span class="math inline">A_l</span>, <span
+class="math inline">l\in S</span>, this gives one set <span
+class="math inline">A\in V</span> on which <span
+class="math inline">w_n(b_l)=1</span> for every label <span
+class="math inline">l</span> at once. So <span
+class="math inline">Z</span> holds, with value <span
+class="math inline">1</span>, of every instance of <span
+class="math inline">F</span> at every loop, and of every class <span
+class="math inline">[b_{l(n)}]_V</span> after every arrow to the sink,
+whatever the labels <span class="math inline">l(n)</span>: <span
+class="math inline">F\le Z</span>. The diagonal classes <span
+class="math inline">[b_{l(n)}]_V</span> are new instances at the sink,
+but a supported sequence cannot leave them out one index at a time, as
+the tester of new-frege-number does for the numerals, which every
+permutation fixes. <em>Testers at the sink:</em> a tester there is a
+class <span class="math inline">[w_n]_V</span> of auxiliary entities
+with any supports; it necessarily holds of every <span
+class="math inline">[b_{l(n)}]_V</span>, so for <span
+class="math inline">V</span>-most <span class="math inline">n</span>,
+<span class="math inline">w_n(b_l)=1</span> for every <span
+class="math inline">l</span> (otherwise choose <span
+class="math inline">l(n)</span> where this fails, and permutations
+moving the complements into the filter), and then <span
+class="math inline">[O]_V\le[w_n]_V</span>. So <span
+class="math inline">F</span> is weakly inextensible at the source, at
+each of its loops and at every point of the sink: <span
+class="math inline">F</span> is rigid and not finite. The individuals
+play no part, so this holds in both variants. The same <span
+class="math inline">F</span> refutes Finite Weak Rigidity (derived).
+Contrast argument sink-finite-rigidity, which left the source open.</p>
+<p><em>Write-up: <a
+href="symmetric-cohen-classes-with-new-numbers.html">symmetric-cohen-classes-with-new-numbers</a>.
+Address:
+<code>symmetric-cohen-classes-with-new-numbers-individuals-labels#class-bit-orbit</code>.
+By Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, 12 December
+2026.</em></p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><strong>Codex via Kodsi, 27 Nov</strong> — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, original construction and verification, 27 November 2026.</li>
+<li><strong>Codex via Kodsi, 27 Nov</strong> — OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi, original construction and verification, 27
+November 2026.</li>
 </ul>
 <p class="cert">
-Record: <code>topics/classicism/models/symmetric-cohen-classes-with-new-numbers.yaml</code>
+Record:
+<code>topics/classicism/models/symmetric-cohen-classes-with-new-numbers.yaml</code>
 </p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — Appendix D, Definitions D.1–D.3 and Proposition D.4</li>
-<li><strong>Background: Continuum Contingency.</strong> Barton, Neil, and Zachary Goodsell. Continuum Contingency. Draft dated 14 October 2026, 47 pages. Stitches a ground model of set theory to the canonical model of a forcing extension to show that Classicism with □Rigid Comprehension, □Relational Choice and an axiom of infinity is consistent with first- and second-order continuum contingency, together with □Atomicity at type t (Theorem 21) or with Recombination (Theorem 22, which refutes Atomicity at type t, Corollary 23); formalizes the coin-toss argument (Theorem 9). Read directly on 19 October 2026; locators refer to this draft. — §5.8, eq. (29)</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. —
+Appendix D, Definitions D.1–D.3 and Proposition D.4</li>
+<li><strong>Background: Continuum Contingency.</strong> Barton, Neil,
+and Zachary Goodsell. Continuum Contingency. Draft dated 14 October
+2026, 47 pages. Stitches a ground model of set theory to the canonical
+model of a forcing extension to show that Classicism with □Rigid
+Comprehension, □Relational Choice and an axiom of infinity is consistent
+with first- and second-order continuum contingency, together with
+□Atomicity at type t (Theorem 21) or with Recombination (Theorem 22,
+which refutes Atomicity at type t, Corollary 23); formalizes the
+coin-toss argument (Theorem 9). Read directly on 19 October 2026;
+locators refer to this draft. — §5.8, eq. (29)</li>
 </ul>
 </body></html>

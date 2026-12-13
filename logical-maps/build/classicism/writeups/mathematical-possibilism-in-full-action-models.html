@@ -326,34 +326,267 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Mathematical Possibilism in full action models</h1></header><p>In ZFC, a full intensional action model satisfies revised Mathematical Possibilism at <span class="math inline">r</span> exactly when both of the following conditions hold.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Mathematical Possibilism in full action models</h1></header><p>In ZFC, a full intensional action model satisfies revised
+Mathematical Possibilism at <span class="math inline">r</span> exactly
+when both of the following conditions hold.</p>
 <ol type="1">
-<li>There are infinitely many outgoing arrows from <span class="math inline">r</span>, counting its identity and all composites.</li>
-<li>One external finite <span class="math inline">K</span> bounds the cardinalities of the individual domains at every object reachable from <span class="math inline">r</span>.</li>
+<li>There are infinitely many outgoing arrows from <span
+class="math inline">r</span>, counting its identity and all
+composites.</li>
+<li>One external finite <span class="math inline">K</span> bounds the
+cardinalities of the individual domains at every object reachable from
+<span class="math inline">r</span>.</li>
 </ol>
-<p>The negative direction works in ZF. In particular, the individual domains may each be finite and still obstruct Mathematical Possibilism if their sizes along the cone are unbounded.</p>
-<p>If there are only <span class="math inline">j</span> outgoing arrows, there are exactly <span class="math inline">j</span> scalar atoms at <span class="math inline">r</span>, the singleton addresses. Mathematical Possibilism requires arbitrarily many. Small finite Boolean algebras with every standard finite atom count can be presented by iterating finite unions of current haecceities, increasing type when necessary. <a href="finite-scalar-atoms-exclude-mathematical-possibilism.html">The finite-atom obstruction</a></p>
-<p>If the reachable individual domains have unbounded sizes, then for each standard <span class="math inline">n</span> there is a target whose individuals contain an <span class="math inline">n</span>-element field. Fullness supplies a current well-order on that field. It distinguishes at that target the consecutive closed inexact ordinal thresholds <span class="math inline">z_n</span> and <span class="math inline">z_{n+1}</span>. This distinguishes those entities at <span class="math inline">r</span> as well. No simultaneous selection of fields and no world with an infinite individual domain is required. The standard threshold map gives <span class="math inline">\omega\hookrightarrow H</span>. The full actual extensions at <span class="math inline">r</span> now give a small complete atomless algebra of regular open sets of Cantor space. Every nonzero principal interval in the powerset of the outgoing arrows is atomic, so the required representation fails. <a href="choiceless-ordinal-obstruction-to-mathematical-possibilism.html">The choice-free coding and smallness proof</a></p>
-<p>Suppose instead that the uniform bound <span class="math inline">K</span> exists. The threshold <span class="math inline">z_n</span> holds of precisely the well-ordered fields with at least <span class="math inline">n</span> members, by induction on standard <span class="math inline">n</span> using the earlier proper cut in the successor operator. This is true at every reachable point. Thus <span class="math inline">z_{K+1}</span> is the bottom entity. The finite property <span class="math display">Z(\alpha)\equiv\bigvee_{0\le n\le K+1}\alpha=z_n</span> contains the ordinal zero and is closed under ordinal successor. For its limit clause, let <span class="math inline">Y</span> be rigid and suppose all its present members lie in that finite list. Then <span class="math inline">Y</span> is necessarily equal in membership to the union of the haecceities of its current members. Persistence gives one inclusion and weak inextensibility tested with that finite union gives the other. For a nonempty list, taking the intersection of its thresholds on well-orders gives its most restrictive threshold at every subsequent point, even if thresholds coalesce after transport. An empty list gives <span class="math inline">z_0</span> under the well-order guard. Thus the ordinal limit belongs to <span class="math inline">Z</span> as a whole entity. This finite inductive property bounds the benchmark <span class="math inline">H</span>.</p>
-<p>With choice, every infinite carrier of a presented complete Boolean algebra has a countably infinite subset <span class="math inline">Y</span>. The full current types realize the comparison <span class="math inline">H&lt;Y</span> and all current graphs on <span class="math inline">Y</span>. Since every strictly smaller subset of <span class="math inline">Y</span> is finite, its power can be coded in a finite subset of <span class="math inline">Y</span>. Hence <span class="math inline">Y</span> is power-closed and the algebra fails the revised smallness test. Every small algebra is therefore finite. With infinitely many outgoing arrows, the power set of any chosen finite set of <span class="math inline">k</span> addresses is a principal interval and represents the finite Boolean algebra with <span class="math inline">k</span> atoms. The empty set of addresses also gives the trivial interval. This proves the converse.</p>
-<p>In the full <span class="math inline">\omega</span>-chain that adds one individual at each step, all stages have finite individual domains, while the sizes <span class="math inline">1,2,3,\ldots</span> in the initial cone are unbounded. Its failure of Mathematical Possibilism follows from the second paragraph of the negative argument. <a href="../index.html#model/full-omega-chain-new-individuals">The full chain with new individuals</a></p>
-<p>For finite-pin models whose actual extensions are full, the same threshold and smallness arguments can apply even when scalar intervals are not full powersets. <a href="countable-bases-and-mathematical-possibilism.html">Countable bases and scalar intervals</a></p>
-<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. Two other OpenAI Codex researchers independently verified the equivalence, including the case of unbounded finite individual domains.</p>
-<h2 id="two-models-without-countable-choice-for-reals">Two models without countable choice for reals</h2>
-<p>Consider the full S5 action model with one individual and worlds indexed by the natural numbers. Work inside a universe of ZF and form all of its typed domains there. In Sageev’s 1975 universe this action model satisfies revised Mathematical Possibilism. In Cohen’s first symmetric universe it refutes the principle. Both universes have a countable family of nonempty sets of reals with no choice function. The same ground distinction applies to the full permutation and surjection examples on the natural numbers with a single individual.</p>
+<p>The negative direction works in ZF. In particular, the individual
+domains may each be finite and still obstruct Mathematical Possibilism
+if their sizes along the cone are unbounded.</p>
+<p>If there are only <span class="math inline">j</span> outgoing arrows,
+there are exactly <span class="math inline">j</span> scalar atoms at
+<span class="math inline">r</span>, the singleton addresses.
+Mathematical Possibilism requires arbitrarily many. Small finite Boolean
+algebras with every standard finite atom count can be presented by
+iterating finite unions of current haecceities, increasing type when
+necessary. <a
+href="finite-scalar-atoms-exclude-mathematical-possibilism.html">The
+finite-atom obstruction</a></p>
+<p>If the reachable individual domains have unbounded sizes, then for
+each standard <span class="math inline">n</span> there is a target whose
+individuals contain an <span class="math inline">n</span>-element field.
+Fullness supplies a current well-order on that field. It distinguishes
+at that target the consecutive closed inexact ordinal thresholds <span
+class="math inline">z_n</span> and <span
+class="math inline">z_{n+1}</span>. This distinguishes those entities at
+<span class="math inline">r</span> as well. No simultaneous selection of
+fields and no world with an infinite individual domain is required. The
+standard threshold map gives <span
+class="math inline">\omega\hookrightarrow H</span>. The full actual
+extensions at <span class="math inline">r</span> now give a small
+complete atomless algebra of regular open sets of Cantor space. Every
+nonzero principal interval in the powerset of the outgoing arrows is
+atomic, so the required representation fails. <a
+href="choiceless-ordinal-obstruction-to-mathematical-possibilism.html">The
+choice-free coding and smallness proof</a></p>
+<p>Suppose instead that the uniform bound <span
+class="math inline">K</span> exists. The threshold <span
+class="math inline">z_n</span> holds of precisely the well-ordered
+fields with at least <span class="math inline">n</span> members, by
+induction on standard <span class="math inline">n</span> using the
+earlier proper cut in the successor operator. This is true at every
+reachable point. Thus <span class="math inline">z_{K+1}</span> is the
+bottom entity. The finite property <span
+class="math display">Z(\alpha)\equiv\bigvee_{0\le n\le
+K+1}\alpha=z_n</span> contains the ordinal zero and is closed under
+ordinal successor. For its limit clause, let <span
+class="math inline">Y</span> be rigid and suppose all its present
+members lie in that finite list. Then <span class="math inline">Y</span>
+is necessarily equal in membership to the union of the haecceities of
+its current members. Persistence gives one inclusion and weak
+inextensibility tested with that finite union gives the other. For a
+nonempty list, taking the intersection of its thresholds on well-orders
+gives its most restrictive threshold at every subsequent point, even if
+thresholds coalesce after transport. An empty list gives <span
+class="math inline">z_0</span> under the well-order guard. Thus the
+ordinal limit belongs to <span class="math inline">Z</span> as a whole
+entity. This finite inductive property bounds the benchmark <span
+class="math inline">H</span>.</p>
+<p>With choice, every infinite carrier of a presented complete Boolean
+algebra has a countably infinite subset <span
+class="math inline">Y</span>. The full current types realize the
+comparison <span class="math inline">H&lt;Y</span> and all current
+graphs on <span class="math inline">Y</span>. Since every strictly
+smaller subset of <span class="math inline">Y</span> is finite, its
+power can be coded in a finite subset of <span
+class="math inline">Y</span>. Hence <span class="math inline">Y</span>
+is power-closed and the algebra fails the revised smallness test. Every
+small algebra is therefore finite. With infinitely many outgoing arrows,
+the power set of any chosen finite set of <span
+class="math inline">k</span> addresses is a principal interval and
+represents the finite Boolean algebra with <span
+class="math inline">k</span> atoms. The empty set of addresses also
+gives the trivial interval. This proves the converse.</p>
+<p>In the full <span class="math inline">\omega</span>-chain that adds
+one individual at each step, all stages have finite individual domains,
+while the sizes <span class="math inline">1,2,3,\ldots</span> in the
+initial cone are unbounded. Its failure of Mathematical Possibilism
+follows from the second paragraph of the negative argument. <a
+href="../index.html#model/full-omega-chain-new-individuals">The full
+chain with new individuals</a></p>
+<p>For finite-pin models whose actual extensions are full, the same
+threshold and smallness arguments can apply even when scalar intervals
+are not full powersets. <a
+href="countable-bases-and-mathematical-possibilism.html">Countable bases
+and scalar intervals</a></p>
+<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. Two
+other OpenAI Codex researchers independently verified the equivalence,
+including the case of unbounded finite individual domains.</p>
+<h2 id="two-models-without-countable-choice-for-reals">Two models
+without countable choice for reals</h2>
+<p>Consider the full S5 action model with one individual and worlds
+indexed by the natural numbers. Work inside a universe of ZF and form
+all of its typed domains there. In Sageev’s 1975 universe this action
+model satisfies revised Mathematical Possibilism. In Cohen’s first
+symmetric universe it refutes the principle. Both universes have a
+countable family of nonempty sets of reals with no choice function. The
+same ground distinction applies to the full permutation and surjection
+examples on the natural numbers with a single individual.</p>
 <h3 id="which-algebras-are-small">Which algebras are small</h3>
-<p>Write <span class="math inline">H</span> for the inexact ordinal benchmark. At a full action root with a uniform finite bound on all reachable individual domains, <span class="math inline">H</span> is finite. With a single individual throughout it contains at most the three ordered-field thresholds for cardinalities zero, one and two. The finite bound and its rigid-limit step hold in ZF.</p>
-<p>In any such model, a presented carrier <span class="math inline">B</span> is revised-small exactly when it is Dedekind-finite. If <span class="math inline">B</span> has a countably infinite subset <span class="math inline">Y</span>, then <span class="math inline">H&lt;Y</span>. Each strictly smaller subset of <span class="math inline">Y</span> is finite, and its power set can be represented in a finite subset of <span class="math inline">Y</span>. Full actual extensions realize all the graphs, so <span class="math inline">Y</span> is power-closed.</p>
-<p>For the converse, every subset <span class="math inline">Y</span> of a Dedekind-finite carrier is Dedekind-finite. If <span class="math inline">Y</span> is nonempty, choose <span class="math inline">a\in Y</span> and set <span class="math inline">A=Y\setminus\{a\}</span>. Then <span class="math inline">A&lt;Y</span>. For any <span class="math inline">C\subseteq Y</span> with <span class="math inline">C&lt;Y</span> there is a missing point <span class="math inline">y\in Y\setminus C</span>. Transposing <span class="math inline">a,y</span> sends <span class="math inline">C</span> into <span class="math inline">A</span>. A represented power of <span class="math inline">A</span> in <span class="math inline">C</span> would give an injection <span class="math inline">\mathcal P(A)\to C</span>, contradicting Cantor’s theorem after this transposition. The empty <span class="math inline">Y</span> cannot exceed <span class="math inline">H</span>. This proves the smallness of a Dedekind-finite carrier for any benchmark.</p>
-<p>Consequently, under the uniform finite individual bound, revised Mathematical Possibilism at a full root with outgoing arrow set <span class="math inline">W</span> is equivalent in ZF to the following condition. Every complete Boolean algebra on a Dedekind-finite carrier presented at a finite type is isomorphic to <span class="math inline">\mathcal P(S)</span> for some <span class="math inline">S\subseteq W</span>. Full current graphs present each such isomorphism, and <span class="math inline">\mathcal P(S)</span> is precisely the interval below the scalar <span class="math inline">S</span>.</p>
-<h3 id="an-atomless-obstruction-in-cohens-first-model">An atomless obstruction in Cohen’s first model</h3>
-<p>Suppose <span class="math inline">X</span> is an infinite set such that its set of finite subsets <span class="math inline">[X]^{&lt;\omega}</span> is Dedekind-finite. The Boolean algebra of finite unions of finite-coordinate cylinders of <span class="math inline">2^X</span> is complete, atomless and Dedekind-finite. Karagila and Schlicht establish the finite-decision and topological characterizations for this Cohen poset. Here is a direct verification of the consequence for Boolean algebras. <a href="https://doi.org/10.1098/rspa.2019.0782">Karagila and Schlicht, Theorem 6.1 and Lemma 6.11</a></p>
-<p>Give a cylinder specifying <span class="math inline">k</span> coordinates mass <span class="math inline">2^{-k}</span> and use finite additivity on unions of cylinders. For an open set <span class="math inline">O</span> let <span class="math inline">\lambda(O)</span> be the supremum of the masses of finite-coordinate clopens contained in <span class="math inline">O</span>. For a regular open <span class="math inline">U</span> and a coordinate flip <span class="math inline">\tau_i</span>, put <span class="math inline">\delta_i=\lambda(U\setminus\overline{\tau_i U})</span>. If <span class="math inline">\tau_iU\ne U</span>, the flip being involutive, <span class="math inline">U</span> is not contained in <span class="math inline">\tau_iU</span>. Regular openness then makes <span class="math inline">U\setminus\overline{\tau_iU}</span> nonempty, so <span class="math inline">\delta_i&gt;0</span>.</p>
-<p>For each positive integer <span class="math inline">n</span>, choose a finite-coordinate clopen <span class="math inline">V\subseteq U</span> with <span class="math inline">\lambda(V)&gt;\lambda(U)-1/n</span>. For <span class="math inline">i</span> outside its coordinate set, <span class="math inline">V=\tau_iV\subseteq\tau_iU</span>. Adding <span class="math inline">V</span> to a finite-coordinate clopen in <span class="math inline">U\setminus\overline{\tau_iU}</span> gives <span class="math inline">\delta_i&lt;1/n</span>. Thus each canonically defined set <span class="math inline">F_n=\{i:\delta_i\ge1/n\}</span> is finite. This argument chooses one approximant for a fixed <span class="math inline">n</span>. It never selects a sequence of approximants. The increasing sequence <span class="math inline">(F_n)</span> has finite union, since infinitely many distinct terms would give an injection of <span class="math inline">\omega</span> into <span class="math inline">[X]^{&lt;\omega}</span>.</p>
-<p>Outside that finite union every coordinate flip fixes <span class="math inline">U</span>. Within each cell determined by the union, finite compositions of the other flips give a dense orbit of any point. A cell meeting <span class="math inline">U</span> therefore lies in <span class="math inline">\operatorname{int}\overline U=U</span>. This proves that every regular open is a finite-coordinate clopen. Regular opens form a complete Boolean algebra in ZF, with supremum given by interior of closure of union. A fresh coordinate splits any nonempty cylinder, giving atomlessness. Finally, the essential coordinates of a finite-coordinate clopen form its canonical least finite support. A sequence of distinct elements would have infinitely many such supports, since only finitely many clopens use a fixed finite support. Dedekind finiteness of <span class="math inline">[X]^{&lt;\omega}</span> excludes this.</p>
-<p>Cohen’s first model contains an infinite Dedekind-finite set <span class="math inline">X</span> of reals. Its finite subsets are Dedekind-finite as a family. Otherwise a countable sequence of distinct finite subsets would have infinite union. Sorting each finite subset by the real order enumerates that union, contradicting Dedekind finiteness of <span class="math inline">X</span>. This <span class="math inline">X</span> also witnesses failure of countable choice for sets of reals. The nonempty sets of codes of increasing <span class="math inline">n</span>-tuples of distinct elements of <span class="math inline">X</span> form a countable family. A choice sequence would enumerate infinitely many members of <span class="math inline">X</span>. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7426041/">Karagila and Schlicht on Cohen’s first model and linearly orderable Dedekind-finite sets</a></p>
-<p>The obstruction applies to <strong>every</strong> full action model in this universe. Finitely many arrows already give too few scalar atoms. If the root has an infinite set <span class="math inline">W</span> of outgoing arrows, identify <span class="math inline">D_t</span> with <span class="math inline">\mathcal P(W)</span>. Code each real <span class="math inline">S\subseteq\omega</span> by a current-only unary predicate whose extension consists of the finite <span class="math inline">q\subseteq W</span> with <span class="math inline">|q|\in S</span>. Every standard finite size occurs in <span class="math inline">W</span> separately, so distinct reals receive distinct codes even when <span class="math inline">W</span> itself is Dedekind-finite. The finite-coordinate clopens over <span class="math inline">X</span> also have codes at a fixed type. For example, use the unique algebraic normal form of a Boolean function as a finite collection of squarefree monomials in its essential coordinates. This is a finite set of finite subsets of <span class="math inline">X</span>, and two successive current-only predicate lifts encode these sets. Fullness supplies the carrier, order and all current graphs. The coded algebra is revised-small and atomless. Every nonzero principal interval of <span class="math inline">\mathcal P(W)</span> contains a singleton atom, so none represents this algebra. <a href="finite-scalar-atoms-exclude-mathematical-possibilism.html">The finite-arrow obstruction</a></p>
-<h3 id="the-positive-case-in-sageevs-model">The positive case in Sageev’s model</h3>
-<p>Sageev constructed a model of ZF where every infinite cardinal <span class="math inline">m</span> satisfies <span class="math inline">m+m=m</span> and some countable family of nonempty sets of reals has no choice function. Each infinite set <span class="math inline">B</span> there has an injection into a proper subset, by restricting a cardinal-doubling bijection to one copy of <span class="math inline">B</span>. Iterating the injection from a missed element gives a countably infinite subset. Hence the only Dedekind-finite carriers are finite. Under a uniform finite individual bound, every revised-small complete Boolean algebra is finite. If there are infinitely many outgoing arrows, an interval consisting of all subsets of <span class="math inline">k</span> chosen arrows represents the algebra with <span class="math inline">k</span> atoms. This proves the positive verdict in Sageev’s model without appealing to any choice principle which fails there. <a href="https://doi.org/10.1016/0003-4843(75)90002-9">Gershon Sageev, <em>An independence result concerning the axiom of choice</em> (1975)</a></p>
+<p>Write <span class="math inline">H</span> for the inexact ordinal
+benchmark. At a full action root with a uniform finite bound on all
+reachable individual domains, <span class="math inline">H</span> is
+finite. With a single individual throughout it contains at most the
+three ordered-field thresholds for cardinalities zero, one and two. The
+finite bound and its rigid-limit step hold in ZF.</p>
+<p>In any such model, a presented carrier <span
+class="math inline">B</span> is revised-small exactly when it is
+Dedekind-finite. If <span class="math inline">B</span> has a countably
+infinite subset <span class="math inline">Y</span>, then <span
+class="math inline">H&lt;Y</span>. Each strictly smaller subset of <span
+class="math inline">Y</span> is finite, and its power set can be
+represented in a finite subset of <span class="math inline">Y</span>.
+Full actual extensions realize all the graphs, so <span
+class="math inline">Y</span> is power-closed.</p>
+<p>For the converse, every subset <span class="math inline">Y</span> of
+a Dedekind-finite carrier is Dedekind-finite. If <span
+class="math inline">Y</span> is nonempty, choose <span
+class="math inline">a\in Y</span> and set <span
+class="math inline">A=Y\setminus\{a\}</span>. Then <span
+class="math inline">A&lt;Y</span>. For any <span
+class="math inline">C\subseteq Y</span> with <span
+class="math inline">C&lt;Y</span> there is a missing point <span
+class="math inline">y\in Y\setminus C</span>. Transposing <span
+class="math inline">a,y</span> sends <span class="math inline">C</span>
+into <span class="math inline">A</span>. A represented power of <span
+class="math inline">A</span> in <span class="math inline">C</span> would
+give an injection <span class="math inline">\mathcal P(A)\to C</span>,
+contradicting Cantor’s theorem after this transposition. The empty <span
+class="math inline">Y</span> cannot exceed <span
+class="math inline">H</span>. This proves the smallness of a
+Dedekind-finite carrier for any benchmark.</p>
+<p>Consequently, under the uniform finite individual bound, revised
+Mathematical Possibilism at a full root with outgoing arrow set <span
+class="math inline">W</span> is equivalent in ZF to the following
+condition. Every complete Boolean algebra on a Dedekind-finite carrier
+presented at a finite type is isomorphic to <span
+class="math inline">\mathcal P(S)</span> for some <span
+class="math inline">S\subseteq W</span>. Full current graphs present
+each such isomorphism, and <span class="math inline">\mathcal
+P(S)</span> is precisely the interval below the scalar <span
+class="math inline">S</span>.</p>
+<h3 id="an-atomless-obstruction-in-cohens-first-model">An atomless
+obstruction in Cohen’s first model</h3>
+<p>Suppose <span class="math inline">X</span> is an infinite set such
+that its set of finite subsets <span
+class="math inline">[X]^{&lt;\omega}</span> is Dedekind-finite. The
+Boolean algebra of finite unions of finite-coordinate cylinders of <span
+class="math inline">2^X</span> is complete, atomless and
+Dedekind-finite. Karagila and Schlicht establish the finite-decision and
+topological characterizations for this Cohen poset. Here is a direct
+verification of the consequence for Boolean algebras. <a
+href="https://doi.org/10.1098/rspa.2019.0782">Karagila and Schlicht,
+Theorem 6.1 and Lemma 6.11</a></p>
+<p>Give a cylinder specifying <span class="math inline">k</span>
+coordinates mass <span class="math inline">2^{-k}</span> and use finite
+additivity on unions of cylinders. For an open set <span
+class="math inline">O</span> let <span
+class="math inline">\lambda(O)</span> be the supremum of the masses of
+finite-coordinate clopens contained in <span
+class="math inline">O</span>. For a regular open <span
+class="math inline">U</span> and a coordinate flip <span
+class="math inline">\tau_i</span>, put <span
+class="math inline">\delta_i=\lambda(U\setminus\overline{\tau_i
+U})</span>. If <span class="math inline">\tau_iU\ne U</span>, the flip
+being involutive, <span class="math inline">U</span> is not contained in
+<span class="math inline">\tau_iU</span>. Regular openness then makes
+<span class="math inline">U\setminus\overline{\tau_iU}</span> nonempty,
+so <span class="math inline">\delta_i&gt;0</span>.</p>
+<p>For each positive integer <span class="math inline">n</span>, choose
+a finite-coordinate clopen <span class="math inline">V\subseteq U</span>
+with <span class="math inline">\lambda(V)&gt;\lambda(U)-1/n</span>. For
+<span class="math inline">i</span> outside its coordinate set, <span
+class="math inline">V=\tau_iV\subseteq\tau_iU</span>. Adding <span
+class="math inline">V</span> to a finite-coordinate clopen in <span
+class="math inline">U\setminus\overline{\tau_iU}</span> gives <span
+class="math inline">\delta_i&lt;1/n</span>. Thus each canonically
+defined set <span class="math inline">F_n=\{i:\delta_i\ge1/n\}</span> is
+finite. This argument chooses one approximant for a fixed <span
+class="math inline">n</span>. It never selects a sequence of
+approximants. The increasing sequence <span
+class="math inline">(F_n)</span> has finite union, since infinitely many
+distinct terms would give an injection of <span
+class="math inline">\omega</span> into <span
+class="math inline">[X]^{&lt;\omega}</span>.</p>
+<p>Outside that finite union every coordinate flip fixes <span
+class="math inline">U</span>. Within each cell determined by the union,
+finite compositions of the other flips give a dense orbit of any point.
+A cell meeting <span class="math inline">U</span> therefore lies in
+<span class="math inline">\operatorname{int}\overline U=U</span>. This
+proves that every regular open is a finite-coordinate clopen. Regular
+opens form a complete Boolean algebra in ZF, with supremum given by
+interior of closure of union. A fresh coordinate splits any nonempty
+cylinder, giving atomlessness. Finally, the essential coordinates of a
+finite-coordinate clopen form its canonical least finite support. A
+sequence of distinct elements would have infinitely many such supports,
+since only finitely many clopens use a fixed finite support. Dedekind
+finiteness of <span class="math inline">[X]^{&lt;\omega}</span> excludes
+this.</p>
+<p>Cohen’s first model contains an infinite Dedekind-finite set <span
+class="math inline">X</span> of reals. Its finite subsets are
+Dedekind-finite as a family. Otherwise a countable sequence of distinct
+finite subsets would have infinite union. Sorting each finite subset by
+the real order enumerates that union, contradicting Dedekind finiteness
+of <span class="math inline">X</span>. This <span
+class="math inline">X</span> also witnesses failure of countable choice
+for sets of reals. The nonempty sets of codes of increasing <span
+class="math inline">n</span>-tuples of distinct elements of <span
+class="math inline">X</span> form a countable family. A choice sequence
+would enumerate infinitely many members of <span
+class="math inline">X</span>. <a
+href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7426041/">Karagila and
+Schlicht on Cohen’s first model and linearly orderable Dedekind-finite
+sets</a></p>
+<p>The obstruction applies to <strong>every</strong> full action model
+in this universe. Finitely many arrows already give too few scalar
+atoms. If the root has an infinite set <span
+class="math inline">W</span> of outgoing arrows, identify <span
+class="math inline">D_t</span> with <span class="math inline">\mathcal
+P(W)</span>. Code each real <span
+class="math inline">S\subseteq\omega</span> by a current-only unary
+predicate whose extension consists of the finite <span
+class="math inline">q\subseteq W</span> with <span
+class="math inline">|q|\in S</span>. Every standard finite size occurs
+in <span class="math inline">W</span> separately, so distinct reals
+receive distinct codes even when <span class="math inline">W</span>
+itself is Dedekind-finite. The finite-coordinate clopens over <span
+class="math inline">X</span> also have codes at a fixed type. For
+example, use the unique algebraic normal form of a Boolean function as a
+finite collection of squarefree monomials in its essential coordinates.
+This is a finite set of finite subsets of <span
+class="math inline">X</span>, and two successive current-only predicate
+lifts encode these sets. Fullness supplies the carrier, order and all
+current graphs. The coded algebra is revised-small and atomless. Every
+nonzero principal interval of <span class="math inline">\mathcal
+P(W)</span> contains a singleton atom, so none represents this algebra.
+<a href="finite-scalar-atoms-exclude-mathematical-possibilism.html">The
+finite-arrow obstruction</a></p>
+<h3 id="the-positive-case-in-sageevs-model">The positive case in
+Sageev’s model</h3>
+<p>Sageev constructed a model of ZF where every infinite cardinal <span
+class="math inline">m</span> satisfies <span
+class="math inline">m+m=m</span> and some countable family of nonempty
+sets of reals has no choice function. Each infinite set <span
+class="math inline">B</span> there has an injection into a proper
+subset, by restricting a cardinal-doubling bijection to one copy of
+<span class="math inline">B</span>. Iterating the injection from a
+missed element gives a countably infinite subset. Hence the only
+Dedekind-finite carriers are finite. Under a uniform finite individual
+bound, every revised-small complete Boolean algebra is finite. If there
+are infinitely many outgoing arrows, an interval consisting of all
+subsets of <span class="math inline">k</span> chosen arrows represents
+the algebra with <span class="math inline">k</span> atoms. This proves
+the positive verdict in Sageev’s model without appealing to any choice
+principle which fails there. <a
+href="https://doi.org/10.1016/0003-4843(75)90002-9">Gershon Sageev,
+<em>An independence result concerning the axiom of choice</em>
+(1975)</a></p>
 <p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.</p>
 </body></html>

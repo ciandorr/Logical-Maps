@@ -20,6 +20,7 @@
 - **Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
 - **□Axiom of Infinity (type t).** Necessarily, there are not finitely many propositions.
 - **Independence (signature Σ).** No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.
+- **Finite Inextensibility.** Every inextensible relation, including a proposition, is finite.
 - **¬ Tame Rigidity.** Every weakly rigid relation, including a proposition, is rigid.
 - **¬ Inextensible Comprehension.** Every relation, including a proposition, is coextensive with a inextensible one.
 - **¬ □Weak Rigid Comprehension.** Necessarily, every relation, including a proposition, is coextensive with a weakly rigid one.
@@ -35,6 +36,7 @@
 - **¬ Potential Infinity (type e).** For every natural number, there could be at least that many individuals: each number counted at type $e$ possibly holds of some property of individuals.
 - **¬ Possibly Witnessed Possibility.** For pure formulas P with free variables among a finite tuple x and distinct matching constants c, a possible witness to P entails that P at those constants is possible. Equivalently, P necessary at the constants is necessary universally.
 - **¬ □Boolean Completeness (type t).** Necessarily, every property of propositions has a greatest lower bound.
+- **¬ □Finite Inextensibility.** Necessarily, every inextensible relation, including a proposition, is finite.
 
 ## Definition
 
@@ -73,6 +75,12 @@ Root powerset coordinates are atomic. A site's return algebra is the entire corr
 Singleton individuals bound the inexact ordinals by finitely many uniform extensional tables. Every infinite carrier has a countably infinite power-closed subset, and every finite Boolean algebra is represented on ordinary entrance atoms. Their constant copies at a site give every finite interval there as well. The countably indexed family with no join can be taken at the scalar sort. The named entrance atom moves under a permutation of ordinary sites and remains nonbottom through every excursion.
 
 *Write-up: [principal-entrances-with-an-ultrafilter-return](principal-entrances-with-an-ultrafilter-return.html). From the group *Principal entrances with ultrapower returns*, shared argument `principal-entrances#sequence-possibilism`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+
+### Holds Finite Inextensibility. Fails □Finite Inextensibility.
+
+Every inextensible root relation has internally finite extension, as the arguments for the root's comprehension verdicts show (write-ups [[principal-entrances-with-generic-returns]], "Local completeness, selection and weak rigidity", and [[principal-entrances-with-an-ultrafilter-return]], "Rigid bounds and Gallin comprehension"); so every inextensible relation is [[finite-relations|finite]] at the root. At a site, by contrast, a relation with any internal actual extension and bottom return is inextensible, its proper transports being bottom. Take an internally infinite actual extension, such as all the site's propositions: the site's domains hold a relation with each internal actual extension, among them a property of cardinalities true of just those that hold only of relations with finite extension, which refutes every finite count of the relation there. A site is an entrance from the root, so Finite Inextensibility is not necessary.
+
+*From the group *Principal entrances with ultrapower returns*, shared argument `principal-entrances#finite-inextensible-root-relations`. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-07.*
 
 
 ## Sources

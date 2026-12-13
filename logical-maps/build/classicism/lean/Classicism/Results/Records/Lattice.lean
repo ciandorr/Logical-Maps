@@ -1282,4 +1282,54 @@ theorem necessary_atoms_are_strong_atoms_t_and_necessary_intensional_choice_impl
 
 end icLift
 
+/-! ### Vanishing Actuality (7 December 2026) -/
+
+/-- `vanishing-actuality-implies-actuality`: drop the last conjunct. -/
+theorem vanishing_actuality_implies_actuality : VanishingActuality → Actuality :=
+  fun va => va.elim fun n hn => ⟨n, hn.1, hn.2.1⟩
+
+/-- `□(◇n → n)` and `□(n → p)` give `□(◇n → p)`. -/
+theorem box_dia_imp_of_box_imps (n p : Prop) : □ (◇ n → n) → □ (n → p) → □ (◇ n → p) :=
+  fun h₁ h₂ => modal_K _ _ (modal_K _ _
+    (nec% (fun (f : ◇ n → n) (g : n → p) (h : ◇ n) => g (f h))) h₁) h₂
+
+/-- `vanishing-actuality-implies-truths-are-nd-necessary`: the witness `n` of Vanishing
+Actuality witnesses `□_≠p` for each truth `p`: it is true, and `□(◇n → p)`, from
+`□(◇n → n)` and `n ≤ p`. -/
+theorem vanishing_actuality_implies_truths_are_nd_necessary :
+    VanishingActuality → TruthsAreNDNecessary :=
+  fun va p hp => va.elim fun n hn =>
+    ⟨n, hn.1, box_dia_imp_of_box_imps n p hn.2.2 ((le_iff_prop _ _).1 (hn.2.1 p hp))⟩
+
+/-- `actuality-and-truths-are-nd-necessary-imply-vanishing-actuality`: let `n` be a true
+proposition entailing every truth; by Truths are ND-necessary some true `q` has
+`□(◇q → n)`; as `n ≤ q`, by `4` `□(◇n → ◇q)`, so `□(◇n → n)`. -/
+theorem actuality_and_truths_are_nd_necessary_imply_vanishing_actuality :
+    Actuality → TruthsAreNDNecessary → VanishingActuality :=
+  fun act col => act.elim fun n hn => (col n hn.1).elim fun q hq =>
+    have h₁ : □ (◇ n → ◇ q) := modal_K _ _ (nec% (dia_mono n q))
+      (modal_four _ ((le_iff_prop _ _).1 (hn.2 q hq.1)))
+    have h₂ : □ (◇ n → n) := modal_K _ _ (modal_K _ _
+      (nec% (fun (f : ◇ n → ◇ q) (g : ◇ q → n) (h : ◇ n) => g (f h))) h₁) hq.2
+    ⟨n, hn.1, hn.2, h₂⟩
+
+/-- `necessary-vanishing-actuality-implies-vanishing-actuality`: `T`. -/
+theorem necessary_vanishing_actuality_implies_vanishing_actuality :
+    NecVanishingActuality → VanishingActuality := box_elim
+/-- `necessary-vanishing-actuality-implies-necessary-actuality`: the unboxed record,
+necessitated. -/
+theorem necessary_vanishing_actuality_implies_necessary_actuality :
+    NecVanishingActuality → NecActuality :=
+  modal_K _ _ (nec% vanishing_actuality_implies_actuality)
+/-- `necessary-vanishing-actuality-implies-necessary-truths-are-nd-necessary`: the unboxed
+record, necessitated. -/
+theorem necessary_vanishing_actuality_implies_necessary_truths_are_nd_necessary :
+    NecVanishingActuality → NecTruthsAreNDNecessary :=
+  modal_K _ _ (nec% vanishing_actuality_implies_truths_are_nd_necessary)
+/-- `necessary-actuality-and-necessary-truths-are-nd-necessary-imply-necessary-vanishing-actuality`:
+the unboxed record, necessitated. -/
+theorem necessary_actuality_and_necessary_truths_are_nd_necessary_imply_necessary_vanishing_actuality :
+    NecActuality → NecTruthsAreNDNecessary → NecVanishingActuality := fun h₁ h₂ =>
+  modal_K _ _ (modal_K _ _ (nec% actuality_and_truths_are_nd_necessary_imply_vanishing_actuality) h₁) h₂
+
 end Classicism.Proofs

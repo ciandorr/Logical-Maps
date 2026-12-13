@@ -326,12 +326,71 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>The interval below a self-atom</h1></header><p>For a self-atom <span class="math inline">X</span> at any relational type, write <span class="math inline">\exists X=\exists\bar x.\,X[\bar x]</span>. The Boolean interval below <span class="math inline">X</span> is canonically order-isomorphic to the interval below <span class="math inline">\exists X</span> at propositional type. The two maps are</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>The interval below a self-atom</h1></header><p>For a self-atom <span class="math inline">X</span> at any relational
+type, write <span class="math inline">\exists X=\exists\bar x.\,X[\bar
+x]</span>. The Boolean interval below <span class="math inline">X</span>
+is canonically order-isomorphic to the interval below <span
+class="math inline">\exists X</span> at propositional type. The two maps
+are</p>
 <p><span class="math display">Y\longmapsto\exists\bar x.\,Y[\bar x],
- \qquad q\longmapsto \lambda\bar x.\,q\land X[\bar x].</span></p>
-<p>Both maps preserve entailment. For <span class="math inline">q\le\exists X</span>, <span class="math inline">(\exists\bar x.\,q\land X[\bar x])=q\land\exists X=q</span>. Conversely, fix <span class="math inline">Y\le X</span>; we show <span class="math inline">Y=\lambda\bar x.\,(\exists\bar y.\,Y[\bar y])\land X[\bar x]</span>. Necessarily, if <span class="math inline">Y</span> is instantiated, so is <span class="math inline">X</span>, which is then an atom since it is a self-atom; as <span class="math inline">Y\le X</span> and <span class="math inline">Y\ne\bot</span>, <span class="math inline">Y=X</span>, and so <span class="math inline">Y</span> and that relation are coextensive. If <span class="math inline">Y</span> is uninstantiated, so is that relation. Intensionality makes them identical. (This generalizes the argument for <a class="xref" data-xref="self-atoms-are-strong-atoms-t-implies-self-atoms-are-strong-atoms-r" href="../index.html#result/self-atoms-are-strong-atoms-t-implies-self-atoms-are-strong-atoms-r">the result that if propositional self-atoms are strong atoms, so are relational ones</a>.)</p>
-<p>In particular a self-atom <span class="math inline">X</span> whose existential generalization <span class="math inline">\exists X</span> is a strong atom is itself strong. Necessarily, if <span class="math inline">X</span> is possible, so is <span class="math inline">\exists X</span>, which is then an atom; <span class="math inline">X</span> is still a self-atom (by 4), so the interval isomorphism makes <span class="math inline">X</span> an atom. And necessarily, if <span class="math inline">X</span> is impossible, <span class="math inline">\exists X</span> is too.</p>
-<p>Now suppose atoms are self-atoms at all relational types and propositional atoms are strong. For any atom <span class="math inline">X</span>, its existential generalization is a propositional atom by the <a class="xref" data-xref="atom-instance-proposition" href="../index.html#background/atoms/atom-instance-proposition">instance-proposition lemma</a>, hence a strong atom. And <span class="math inline">X</span> is a self-atom, so it is a strong atom by what we just showed.</p>
-<p>The same calculation gives the corresponding result for the Atomicity principles, which say that there are atoms of the relevant kind below every non-bottom entity: <a class="xref" data-xref="self-atomicity-r" href="../index.html#principle/self-atomicity-r">Self-Atomicity</a> at all relational types and <a class="xref" data-xref="strong-atomicity-r" href="../index.html#principle/strong-atomicity-r">Strong Atomicity</a> at propositional type imply Strong Atomicity at all relational types. Below any non-bottom relation pick a self-atom <span class="math inline">X</span>, and below <span class="math inline">\exists X</span> pick a strong propositional atom <span class="math inline">w</span>. Let <span class="math inline">X_w:=\lambda\bar x.\,w\land X\bar x</span>; its existential generalization is <span class="math inline">w\land\exists X=w</span>, so <span class="math inline">X_w\ne\bot</span>. Necessarily, if <span class="math inline">X_w</span> is instantiated, it is a non-bottom subrelation of <span class="math inline">X</span>, which is then an atom, so <span class="math inline">X_w=X</span>. Thus <span class="math inline">X_w</span> is itself a self-atom, and since its existential generalization <span class="math inline">w</span> is a strong atom, <span class="math inline">X_w</span> is a strong atom by what we showed above. This proves Strong Atomicity at the original relation type. Each implication gives its boxed counterpart by necessitation and K.</p>
-<p>The two mixed-premise implications are by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. Cian Dorr checked the argument and did some rewriting of the prose on 30 November 2026.</p>
+\qquad q\longmapsto \lambda\bar x.\,q\land X[\bar x].</span></p>
+<p>Both maps preserve entailment. For <span
+class="math inline">q\le\exists X</span>, <span
+class="math inline">(\exists\bar x.\,q\land X[\bar x])=q\land\exists
+X=q</span>. Conversely, fix <span class="math inline">Y\le X</span>; we
+show <span class="math inline">Y=\lambda\bar x.\,(\exists\bar y.\,Y[\bar
+y])\land X[\bar x]</span>. Necessarily, if <span
+class="math inline">Y</span> is instantiated, so is <span
+class="math inline">X</span>, which is then an atom since it is a
+self-atom; as <span class="math inline">Y\le X</span> and <span
+class="math inline">Y\ne\bot</span>, <span
+class="math inline">Y=X</span>, and so <span
+class="math inline">Y</span> and that relation are coextensive. If <span
+class="math inline">Y</span> is uninstantiated, so is that relation.
+Intensionality makes them identical. (This generalizes the argument for
+<a class="xref" data-xref="self-atoms-are-strong-atoms-t-implies-self-atoms-are-strong-atoms-r" href="../index.html#result/self-atoms-are-strong-atoms-t-implies-self-atoms-are-strong-atoms-r">the
+result that if propositional self-atoms are strong atoms, so are
+relational ones</a>.)</p>
+<p>In particular a self-atom <span class="math inline">X</span> whose
+existential generalization <span class="math inline">\exists X</span> is
+a strong atom is itself strong. Necessarily, if <span
+class="math inline">X</span> is possible, so is <span
+class="math inline">\exists X</span>, which is then an atom; <span
+class="math inline">X</span> is still a self-atom (by 4), so the
+interval isomorphism makes <span class="math inline">X</span> an atom.
+And necessarily, if <span class="math inline">X</span> is impossible,
+<span class="math inline">\exists X</span> is too.</p>
+<p>Now suppose atoms are self-atoms at all relational types and
+propositional atoms are strong. For any atom <span
+class="math inline">X</span>, its existential generalization is a
+propositional atom by the
+<a class="xref" data-xref="atom-instance-proposition" href="../index.html#background/atoms/atom-instance-proposition">instance-proposition
+lemma</a>, hence a strong atom. And <span class="math inline">X</span>
+is a self-atom, so it is a strong atom by what we just showed.</p>
+<p>The same calculation gives the corresponding result for the Atomicity
+principles, which say that there are atoms of the relevant kind below
+every non-bottom entity:
+<a class="xref" data-xref="self-atomicity-r" href="../index.html#principle/self-atomicity-r">Self-Atomicity</a>
+at all relational types and
+<a class="xref" data-xref="strong-atomicity-r" href="../index.html#principle/strong-atomicity-r">Strong
+Atomicity</a> at propositional type imply Strong Atomicity at all
+relational types. Below any non-bottom relation pick a self-atom <span
+class="math inline">X</span>, and below <span
+class="math inline">\exists X</span> pick a strong propositional atom
+<span class="math inline">w</span>. Let <span
+class="math inline">X_w:=\lambda\bar x.\,w\land X\bar x</span>; its
+existential generalization is <span class="math inline">w\land\exists
+X=w</span>, so <span class="math inline">X_w\ne\bot</span>. Necessarily,
+if <span class="math inline">X_w</span> is instantiated, it is a
+non-bottom subrelation of <span class="math inline">X</span>, which is
+then an atom, so <span class="math inline">X_w=X</span>. Thus <span
+class="math inline">X_w</span> is itself a self-atom, and since its
+existential generalization <span class="math inline">w</span> is a
+strong atom, <span class="math inline">X_w</span> is a strong atom by
+what we showed above. This proves Strong Atomicity at the original
+relation type. Each implication gives its boxed counterpart by
+necessitation and K.</p>
+<p>The two mixed-premise implications are by OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi, 27 November 2026. Cian Dorr checked the
+argument and did some rewriting of the prose on 30 November 2026.</p>
 </body></html>

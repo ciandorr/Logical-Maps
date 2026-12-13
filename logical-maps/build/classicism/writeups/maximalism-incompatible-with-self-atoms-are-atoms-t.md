@@ -1,6 +1,6 @@
 # Maximalism (pure) ∧ Self-atoms are atoms (type t) ⇒ ⊥
 
-<p class='cert'>Result — Source: Misc.; produced by Cian Dorr (the argument, a pure self-atom that Maximalism splits, 28 October 2026), with Claude Opus 5.5 (Anthropic), who chose the self-atom so that one-world models witness the possibilities; recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 28 October 2026.</p>
+<p class='cert'>Result — Source: Misc., Lean `Classicism.Map.maximalism_incompatible_with_self_atoms_are_atoms_t`; produced by Cian Dorr (the argument, a pure self-atom that Maximalism splits, 28 October 2026), with Claude Opus 5.5 (Anthropic), who chose the self-atom so that one-world models witness the possibilities; recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 28 October 2026.</p>
 
 ## Premises
 

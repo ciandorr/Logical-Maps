@@ -326,18 +326,137 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>A higher-type atom that splits in a stitched forcing model</h1></header><p>At the root of each of the recorded Cohen and CH-reversing stitches, a higher-type Boolean atom has a nonatom as its instantiated sink value. This refutes both <em>Atoms are self-atoms</em> and <em>Atoms are strong atoms</em> at relational types, already without their boxes. The propositional instances still hold. The 25 October 2026 argument for all relational types treated an atom of the algebra of ground-parameter-definable sink subsets as a singleton. The following definable set has several members but admits no ground-parameter-definable split. <a href="../index.html#model/stitched-cohen-extension">Cohen stitch</a> · <a href="../index.html#model/stitched-ch-reversing">CH-reversing stitch</a></p>
-<h2 id="the-two-requirements-on-the-forcing">The two requirements on the forcing</h2>
-<p>Use the stitching construction of Barton and Goodsell, §8. Write <span class="math inline">V</span> for the ground model, <span class="math inline">P</span> for the forcing and <span class="math inline">V[G]</span> for the sink universe. Sink transports of root relations are precisely the sink relations definable from ground parameters. At the root the actual extension and the sink value can be prescribed independently. Suppose that a ground group <span class="math inline">N</span> of forcing automorphisms acts weakly homogeneously, meaning that for all <span class="math inline">p,q\in P</span>, some member of <span class="math inline">N</span> sends <span class="math inline">p</span> to a condition compatible with <span class="math inline">q</span>. Suppose also that a ground forcing automorphism <span class="math inline">a</span> satisfies <span class="math inline">aG\notin N\cdot G</span> for every ground-generic <span class="math inline">G</span>.</p>
-<p>For finite-condition Cohen forcing on <span class="math inline">J=\omega</span> or <span class="math inline">J=\omega_2\times\omega</span>, take finite bit flips. They can align the two finite prescriptions on their overlap. The all-bit flip changes infinitely many coordinates and produces a generic outside the finite-flip orbit. Ground generics related by a ground forcing automorphism generate the same extension.</p>
-<p>For <span class="math inline">\operatorname{Col}(\omega_1,\mathfrak c)\times\operatorname{Add}(\omega,1)</span>, take range permutations at countably many collapse coordinates together with finite Cohen flips. At each of the countably many shared collapse coordinates a permutation can send the first value to the second. Flip the Cohen bits on their finite set of conflicts. The all-bit Cohen flip, with identity on the collapse, sends the generic outside its orbit. These cases cover both ground-universe settings of the two recorded models. For the bare collapse over <span class="math inline">\neg\mathrm{CH}</span>, the same countably supported range permutations work. A single fixed-point-free permutation of the range applied at every coordinate separates two orbits there.</p>
-<h2 id="a-definable-family-of-indistinguishable-orbits">A definable family of indistinguishable orbits</h2>
-<p>Fix a ground cardinal <span class="math inline">\theta</span> and a ground coding of <span class="math inline">P</span> by ordinals below <span class="math inline">\theta</span>. Within <span class="math inline">V[G]</span> let <span class="math inline">\mathcal H</span> be the set of <span class="math inline">P</span>-generic filters <span class="math inline">H</span> over <span class="math inline">V</span> that generate this same extension. This set is definable from ground parameters. Use the ground set of dense subsets of <span class="math inline">P</span> to express genericity. Also use the ground set of nice <span class="math inline">P</span>-names for subsets of <span class="math inline">\theta</span> and require that every subset of <span class="math inline">\theta</span> in the present universe be the evaluation of one of these names by <span class="math inline">H</span>. If this condition holds, the code for <span class="math inline">G</span> belongs to <span class="math inline">V[H]</span>. Conversely, when <span class="math inline">V[H]=V[G]</span>, the forcing theorem supplies all the required names. This defining test quantifies only over sets.</p>
-<p>For each <span class="math inline">H\in\mathcal H</span> put <span class="math inline">Y_H=N\cdot H</span>. The canonical forcing name for the set of all translates of the generic by <span class="math inline">N</span> is fixed by <span class="math inline">N</span>: applying any <span class="math inline">n\in N</span> permutes its summands. In particular for every fixed set-theoretic formula <span class="math inline">\varphi</span> with ground parameters <span class="math inline">\bar c</span>, the top condition decides <span class="math display">\varphi(N\cdot\dot G,\check{\bar c}).</span> Indeed two conditions forcing opposite truth values would remain opposite after moving the first by any element of <span class="math inline">N</span>. This contradicts compatibility under weak homogeneity. The forcing theorem applied to each <span class="math inline">H\in\mathcal H</span> now gives the <strong>same truth value in the same universe</strong> <span class="math inline">V[G]</span> for every <span class="math inline">\varphi(Y_H,\bar c)</span>.</p>
-<p>Thus the ground-parameter-definable set <span class="math inline">D=\{Y_H:H\in\mathcal H\}</span> has no nonempty proper ground-parameter-definable subset. If a defining formula picked one <span class="math inline">Y_H</span>, the same formula would pick them all. Yet <span class="math inline">Y_G</span> and <span class="math inline">Y_{aG}</span> are distinct members, because their orbits are disjoint and <span class="math inline">V[aG]=V[G]</span>.</p>
-<p>These sets occur at a fixed finite simple type. Ground reals are properties of individuals at the sink. A ground set of reals is an element of the next sink power type, even when new reals have been added. For the forcings here, choose in <span class="math inline">V</span> an injection <span class="math inline">i:P\to\mathcal P(\mathbb R^V)</span>. Cohen forcing on <span class="math inline">\omega_2\times\omega</span> has size <span class="math inline">\aleph_2\le 2^{\mathfrak c}</span>, and a countable collapse condition can be coded by a sequence of reals, for at most <span class="math inline">\mathfrak c</span> possibilities. Code a filter by <span class="math inline">i[H]</span>, its orbit by the set of those codes for its members, and <span class="math inline">D</span> by the set of orbit codes. Each step uses one further property type. The coding and its inverse on the ranges are definable from the ground injection, so the absence of a definable proper nonempty subfamily is preserved.</p>
-<h2 id="the-root-atom-and-the-surviving-bridge-principles">The root atom and the surviving bridge principles</h2>
-<p>Take the root predicate with empty actual extension and sink value <span class="math inline">D</span>. It is nonzero. Every subpredicate still has empty actual extension, and its sink part must be a ground-parameter-definable subset of <span class="math inline">D</span>. That part is either empty or all of <span class="math inline">D</span>, so the root predicate is an atom. At the sink it is inhabited and has two distinct members; either sink singleton splits it. It is therefore neither a self-atom nor a strong atom at the root.</p>
-<p>Conversely, if a root self-atom has a current member, it is already an atom at the root. Splitting off a singleton current tuple with empty sink part shows that this is its entire profile. If it has only a sink member, its sink part must be an atom there, hence a singleton of the full sink hierarchy. In either case its transports are atoms or bottom. At the sink the three notions agree. Hence both necessary implications from self-atoms to atoms and strong atoms hold at all relational types. At <span class="math inline">t</span> the four root truth profiles and two sink truth values give the other two necessary implications as well.</p>
-<p>The forcing constructions and the stitching semantics are due to Barton and Goodsell. The correction to the higher-type bridge argument was found by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, and independently checked by two further GPT-6 agents on 26 November 2026.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>A higher-type atom that splits in a stitched forcing model</h1></header><p>At the root of each of the recorded Cohen and CH-reversing stitches,
+a higher-type Boolean atom has a nonatom as its instantiated sink value.
+This refutes both <em>Atoms are self-atoms</em> and <em>Atoms are strong
+atoms</em> at relational types, already without their boxes. The
+propositional instances still hold. The 25 October 2026 argument for all
+relational types treated an atom of the algebra of
+ground-parameter-definable sink subsets as a singleton. The following
+definable set has several members but admits no
+ground-parameter-definable split. <a
+href="../index.html#model/stitched-cohen-extension">Cohen stitch</a> ·
+<a href="../index.html#model/stitched-ch-reversing">CH-reversing
+stitch</a></p>
+<h2 id="the-two-requirements-on-the-forcing">The two requirements on the
+forcing</h2>
+<p>Use the stitching construction of Barton and Goodsell, §8. Write
+<span class="math inline">V</span> for the ground model, <span
+class="math inline">P</span> for the forcing and <span
+class="math inline">V[G]</span> for the sink universe. Sink transports
+of root relations are precisely the sink relations definable from ground
+parameters. At the root the actual extension and the sink value can be
+prescribed independently. Suppose that a ground group <span
+class="math inline">N</span> of forcing automorphisms acts weakly
+homogeneously, meaning that for all <span class="math inline">p,q\in
+P</span>, some member of <span class="math inline">N</span> sends <span
+class="math inline">p</span> to a condition compatible with <span
+class="math inline">q</span>. Suppose also that a ground forcing
+automorphism <span class="math inline">a</span> satisfies <span
+class="math inline">aG\notin N\cdot G</span> for every ground-generic
+<span class="math inline">G</span>.</p>
+<p>For finite-condition Cohen forcing on <span
+class="math inline">J=\omega</span> or <span
+class="math inline">J=\omega_2\times\omega</span>, take finite bit
+flips. They can align the two finite prescriptions on their overlap. The
+all-bit flip changes infinitely many coordinates and produces a generic
+outside the finite-flip orbit. Ground generics related by a ground
+forcing automorphism generate the same extension.</p>
+<p>For <span class="math inline">\operatorname{Col}(\omega_1,\mathfrak
+c)\times\operatorname{Add}(\omega,1)</span>, take range permutations at
+countably many collapse coordinates together with finite Cohen flips. At
+each of the countably many shared collapse coordinates a permutation can
+send the first value to the second. Flip the Cohen bits on their finite
+set of conflicts. The all-bit Cohen flip, with identity on the collapse,
+sends the generic outside its orbit. These cases cover both
+ground-universe settings of the two recorded models. For the bare
+collapse over <span class="math inline">\neg\mathrm{CH}</span>, the same
+countably supported range permutations work. A single fixed-point-free
+permutation of the range applied at every coordinate separates two
+orbits there.</p>
+<h2 id="a-definable-family-of-indistinguishable-orbits">A definable
+family of indistinguishable orbits</h2>
+<p>Fix a ground cardinal <span class="math inline">\theta</span> and a
+ground coding of <span class="math inline">P</span> by ordinals below
+<span class="math inline">\theta</span>. Within <span
+class="math inline">V[G]</span> let <span class="math inline">\mathcal
+H</span> be the set of <span class="math inline">P</span>-generic
+filters <span class="math inline">H</span> over <span
+class="math inline">V</span> that generate this same extension. This set
+is definable from ground parameters. Use the ground set of dense subsets
+of <span class="math inline">P</span> to express genericity. Also use
+the ground set of nice <span class="math inline">P</span>-names for
+subsets of <span class="math inline">\theta</span> and require that
+every subset of <span class="math inline">\theta</span> in the present
+universe be the evaluation of one of these names by <span
+class="math inline">H</span>. If this condition holds, the code for
+<span class="math inline">G</span> belongs to <span
+class="math inline">V[H]</span>. Conversely, when <span
+class="math inline">V[H]=V[G]</span>, the forcing theorem supplies all
+the required names. This defining test quantifies only over sets.</p>
+<p>For each <span class="math inline">H\in\mathcal H</span> put <span
+class="math inline">Y_H=N\cdot H</span>. The canonical forcing name for
+the set of all translates of the generic by <span
+class="math inline">N</span> is fixed by <span
+class="math inline">N</span>: applying any <span
+class="math inline">n\in N</span> permutes its summands. In particular
+for every fixed set-theoretic formula <span
+class="math inline">\varphi</span> with ground parameters <span
+class="math inline">\bar c</span>, the top condition decides <span
+class="math display">\varphi(N\cdot\dot G,\check{\bar c}).</span> Indeed
+two conditions forcing opposite truth values would remain opposite after
+moving the first by any element of <span class="math inline">N</span>.
+This contradicts compatibility under weak homogeneity. The forcing
+theorem applied to each <span class="math inline">H\in\mathcal H</span>
+now gives the <strong>same truth value in the same universe</strong>
+<span class="math inline">V[G]</span> for every <span
+class="math inline">\varphi(Y_H,\bar c)</span>.</p>
+<p>Thus the ground-parameter-definable set <span
+class="math inline">D=\{Y_H:H\in\mathcal H\}</span> has no nonempty
+proper ground-parameter-definable subset. If a defining formula picked
+one <span class="math inline">Y_H</span>, the same formula would pick
+them all. Yet <span class="math inline">Y_G</span> and <span
+class="math inline">Y_{aG}</span> are distinct members, because their
+orbits are disjoint and <span class="math inline">V[aG]=V[G]</span>.</p>
+<p>These sets occur at a fixed finite simple type. Ground reals are
+properties of individuals at the sink. A ground set of reals is an
+element of the next sink power type, even when new reals have been
+added. For the forcings here, choose in <span
+class="math inline">V</span> an injection <span
+class="math inline">i:P\to\mathcal P(\mathbb R^V)</span>. Cohen forcing
+on <span class="math inline">\omega_2\times\omega</span> has size <span
+class="math inline">\aleph_2\le 2^{\mathfrak c}</span>, and a countable
+collapse condition can be coded by a sequence of reals, for at most
+<span class="math inline">\mathfrak c</span> possibilities. Code a
+filter by <span class="math inline">i[H]</span>, its orbit by the set of
+those codes for its members, and <span class="math inline">D</span> by
+the set of orbit codes. Each step uses one further property type. The
+coding and its inverse on the ranges are definable from the ground
+injection, so the absence of a definable proper nonempty subfamily is
+preserved.</p>
+<h2 id="the-root-atom-and-the-surviving-bridge-principles">The root atom
+and the surviving bridge principles</h2>
+<p>Take the root predicate with empty actual extension and sink value
+<span class="math inline">D</span>. It is nonzero. Every subpredicate
+still has empty actual extension, and its sink part must be a
+ground-parameter-definable subset of <span class="math inline">D</span>.
+That part is either empty or all of <span class="math inline">D</span>,
+so the root predicate is an atom. At the sink it is inhabited and has
+two distinct members; either sink singleton splits it. It is therefore
+neither a self-atom nor a strong atom at the root.</p>
+<p>Conversely, if a root self-atom has a current member, it is already
+an atom at the root. Splitting off a singleton current tuple with empty
+sink part shows that this is its entire profile. If it has only a sink
+member, its sink part must be an atom there, hence a singleton of the
+full sink hierarchy. In either case its transports are atoms or bottom.
+At the sink the three notions agree. Hence both necessary implications
+from self-atoms to atoms and strong atoms hold at all relational types.
+At <span class="math inline">t</span> the four root truth profiles and
+two sink truth values give the other two necessary implications as
+well.</p>
+<p>The forcing constructions and the stitching semantics are due to
+Barton and Goodsell. The correction to the higher-type bridge argument
+was found by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, and
+independently checked by two further GPT-6 agents on 26 November
+2026.</p>
 </body></html>

@@ -1,6 +1,6 @@
 # Atomlessness ∧ Mathematical Possibilism ⇒ ⊥
 
-<p class='cert'>Result — Source: Misc.; produced by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 25 October 2026; recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 25 October 2026.</p>
+<p class='cert'>Result — Source: Misc., Lean `Classicism.Map.atomlessness_incompatible_with_forcing_possibilism`; produced by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 25 October 2026; recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 25 October 2026.</p>
 
 ## Premises
 

@@ -327,65 +327,368 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
 <script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Full Henkin model: finite individual domain [Σ independent]</h1></header><p class="cert">
-Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 22 October 2026 (two individuals, with one independent predicate); Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 29 October 2026; recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 29 October 2026.
+Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by
+Daniel Kodsi, 22 October 2026 (two individuals, with one independent
+predicate); Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 29
+October 2026; recorded by Claude Opus 5.5 (Anthropic), prompted by Cian
+Dorr, 29 October 2026.
 </p>
 <h2 id="package">Package</h2>
 <ul>
-<li><strong>Extensionality.</strong> At each relational type, coextensive relations are identical; include the nullary propositional case.</li>
-<li><strong>Functional Choice.</strong> Every serial binary relation admits a selecting operation. Its output type is relational, as required by the type system.</li>
-<li><strong>Independence (signature Σ).</strong> No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.</li>
-<li><strong>Arithmetic Necessitism.</strong> Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at <span class="math inline">\sigma</span> form a rigid property. One sentence for each type <span class="math inline">\sigma</span>.</li>
-<li><strong>Necessity of Arithmetic.</strong> Every arithmetical sentence is either necessarily true or necessarily false, given that possibly zero is not a successor and successor is injective on numbers, where the numbers are the finite cardinalities of properties of a type <span class="math inline">\sigma</span>. One sentence for each type <span class="math inline">\sigma</span> and each arithmetical sentence at <span class="math inline">\sigma</span>.</li>
-<li><strong>Necessity of Second-Order Analysis.</strong> Every second-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type <span class="math inline">\sigma</span> and each second-order analytical sentence.</li>
-<li><strong>Transversal Choice.</strong> Every equivalence relation, at any type including e, has a transversal, that is, a property with exactly one instance in each of its cells.</li>
-<li><strong>¬ Infinity Schema (type e).</strong> There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.</li>
+<li><strong>Finite Weak Inextensibility.</strong> Every weakly
+inextensible relation, including a proposition, is finite.</li>
+<li><strong>□Finite Weak Inextensibility.</strong> Necessarily, every
+weakly inextensible relation, including a proposition, is finite.</li>
+<li><strong>Extensionality.</strong> At each relational type,
+coextensive relations are identical; include the nullary propositional
+case.</li>
+<li><strong>Functional Choice.</strong> Every serial binary relation
+admits a selecting operation. Its output type is relational, as required
+by the type system.</li>
+<li><strong>Independence (signature Σ).</strong> No constant of Sigma is
+a pure operation applied to other constants: for a closed pure term A
+and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied
+to the d’s. With n = 0, no constant denotes a pure entity.</li>
+<li><strong>Arithmetic Necessitism.</strong> Given that necessarily zero
+is not a successor and successor is injective on numbers, the numbers at
+<span class="math inline">\sigma</span> form a rigid property. One
+sentence for each type <span class="math inline">\sigma</span>.</li>
+<li><strong>Necessity of Arithmetic.</strong> Every arithmetical
+sentence is either necessarily true or necessarily false, given that
+possibly zero is not a successor and successor is injective on numbers,
+where the numbers are the finite cardinalities of properties of a type
+<span class="math inline">\sigma</span>. One sentence for each type
+<span class="math inline">\sigma</span> and each arithmetical sentence
+at <span class="math inline">\sigma</span>.</li>
+<li><strong>Necessity of Second-Order Analysis.</strong> Every
+second-order analytical sentence is either true in every real number
+structure in every possible world or false in every real number
+structure in every possible world. One sentence for each type <span
+class="math inline">\sigma</span> and each second-order analytical
+sentence.</li>
+<li><strong>Transversal Choice.</strong> Every equivalence relation, at
+any type including e, has a transversal, that is, a property with
+exactly one instance in each of its cells.</li>
+<li><strong>¬ Infinity Schema (type e).</strong> There are arbitrarily
+many pairwise distinct entities of this fixed type; one sentence for
+each positive integer n.</li>
 </ul>
 <h2 id="definition">Definition</h2>
-<p>The individual domain <span class="math inline">D_e</span> is finite with at least two members (with independent constants, at least twice as many as Σ has relational constants, plus one for each individual constant), <span class="math inline">D_t=\{0,1\}</span>, and every relational type holds all functions between its domains. There is one world, so <span class="math inline">\Box p</span> is <span class="math inline">p=\top</span>, and identity is genuine identity: a full Henkin interpretation (Classicism, Definition 3.6), a model of C by Proposition 3.7. As an <a class="xref" data-xref="action-model" href="../index.html#background/models/action-model">action model</a>, it is the full one on the category with one object and one arrow.</p>
+<p>The individual domain <span class="math inline">D_e</span> is finite
+with at least two members (with independent constants, at least twice as
+many as Σ has relational constants, plus one for each individual
+constant), <span class="math inline">D_t=\{0,1\}</span>, and every
+relational type holds all functions between its domains. There is one
+world, so <span class="math inline">\Box p</span> is <span
+class="math inline">p=\top</span>, and identity is genuine identity: a
+full Henkin interpretation (Classicism, Definition 3.6), a model of C by
+Proposition 3.7. As an
+<a class="xref" data-xref="action-model" href="../index.html#background/models/action-model">action
+model</a>, it is the full one on the category with one object and one
+arrow.</p>
 <p>Metatheory, fixed for this record: ZFC.</p>
-<p>Interpretation of Σ, fixed for this record: Σ is any signature every constant of which has a type in which <span class="math inline">e</span> occurs, with individuals enough to give each individual constant one and each relational constant two of its own: any finite Σ, and any countable Σ when the individuals are <span class="math inline">\mathbb N</span>. An individual constant denotes its individual. A relational constant <span class="math inline">c</span> of type <span class="math inline">\tau</span>, with individuals <span class="math inline">a_c,b_c</span>, denotes <span class="math inline">x_\tau</span>, where <span class="math inline">x_e:=a_c</span> and, for <span class="math inline">\tau=\bar\sigma t</span> with <span class="math inline">e</span> occurring in <span class="math inline">\sigma_i</span>, <span class="math inline">x_\tau:=\{\bar y : y_i=x_{\sigma_i}\}</span>; for one predicate of type <span class="math inline">et</span>, the singleton <span class="math inline">\{a_c\}</span>.</p>
-<p><em>A member of the group Henkin models, which supplies this definition with the record’s settings, and the arguments marked as shared.</em></p>
+<p>Interpretation of Σ, fixed for this record: Σ is any signature every
+constant of which has a type in which <span class="math inline">e</span>
+occurs, with individuals enough to give each individual constant one and
+each relational constant two of its own: any finite Σ, and any countable
+Σ when the individuals are <span class="math inline">\mathbb N</span>.
+An individual constant denotes its individual. A relational constant
+<span class="math inline">c</span> of type <span
+class="math inline">\tau</span>, with individuals <span
+class="math inline">a_c,b_c</span>, denotes <span
+class="math inline">x_\tau</span>, where <span
+class="math inline">x_e:=a_c</span> and, for <span
+class="math inline">\tau=\bar\sigma t</span> with <span
+class="math inline">e</span> occurring in <span
+class="math inline">\sigma_i</span>, <span
+class="math inline">x_\tau:=\{\bar y : y_i=x_{\sigma_i}\}</span>; for
+one predicate of type <span class="math inline">et</span>, the singleton
+<span class="math inline">\{a_c\}</span>.</p>
+<p><em>A member of the group Henkin models, which supplies this
+definition with the record’s settings, and the arguments marked as
+shared.</em></p>
 <h2 id="arguments">Arguments</h2>
+<h3
+id="holds-finite-weak-inextensibility-finite-weak-inextensibility.">Holds
+Finite Weak Inextensibility, □Finite Weak Inextensibility.</h3>
+<p>There is one world and finitely many individuals, so every type is
+finite, by induction on types. So every relation has a finite extension,
+of some size <span class="math inline">n</span>, and is counted by <span
+class="math inline">\operatorname{Suc}^n\mathbf 0</span>, a finite
+cardinality; C proves this for each <span class="math inline">n</span>.
+Every relation is therefore
+<a class="xref" data-xref="finite-relations" href="../index.html#background/arithmetic/finite-relations">finite</a>,
+so Finite Weak Inextensibility holds, and since there is one world so
+does its necessitation; the other finiteness principles follow.</p>
+<p><em>By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr,
+2026-12-07.</em></p>
 <h3 id="holds-extensionality.">Holds Extensionality.</h3>
-<p>Every relation is a function between the lower domains, and identity is identity of functions, so coextensive relations are identical. With one world, the boxed principles reduce to their unboxed forms, and the comprehension, completeness and atomicity principles hold as in every two-valued full model: each relational type is the complete atomic Boolean algebra of the subsets of a domain.</p>
-<p><em>From the group </em>Henkin models<em>, shared argument <code>henkin#extensionality</code>. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-29.</em></p>
+<p>Every relation is a function between the lower domains, and identity
+is identity of functions, so coextensive relations are identical. With
+one world, the boxed principles reduce to their unboxed forms, and the
+comprehension, completeness and atomicity principles hold as in every
+two-valued full model: each relational type is the complete atomic
+Boolean algebra of the subsets of a domain.</p>
+<p><em>From the group </em>Henkin models<em>, shared argument
+<code>henkin#extensionality</code>. By Claude Opus 5.5 (Anthropic),
+prompted by Cian Dorr, 2026-10-29.</em></p>
 <h3 id="holds-functional-choice.">Holds Functional Choice.</h3>
-<p>Every function between the domains is present, so choice in the metatheory gives every serial relation a functional subrelation, and, when the output type is relational, a selecting operation.</p>
-<p><em>From the group </em>Henkin models<em>, shared argument <code>henkin#functional-choice</code>. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-29.</em></p>
-<h3 id="fails-infinity-schema-type-e.">Fails Infinity Schema (type e).</h3>
-<p>In a full model the numbers are the standard finite cardinalities, and with finitely many individuals one of them holds of the universal property of individuals.</p>
-<p><em>From the group </em>Henkin models<em>, shared argument <code>henkin#finitely-many-individuals</code>. It requires that There are finitely many individuals. Here: The individual domain is finite. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-29.</em></p>
-<h3 id="holds-independence-signature-σ.">Holds Independence (signature Σ).</h3>
-<p>Permutations of the individuals act on every type, by conjugation, preserving application, identity, the Boolean operations and the quantifiers, so every closed pure term <span class="math inline">A</span> is equivariant: <span class="math inline">\pi(A\,\bar d)=A\,(\pi\bar d)</span>. For distinct constants <span class="math inline">c,d_1,\dots,d_n</span> with <span class="math inline">c</span> relational, the transposition of <span class="math inline">a_c</span> and <span class="math inline">b_c</span> fixes the individuals of the <span class="math inline">d_i</span>, hence each <span class="math inline">d_i</span>, and so <span class="math inline">A\,\bar d</span>; but it moves <span class="math inline">c</span>, by induction on its type. So <span class="math inline">c\ne A\,\bar d</span>. For an individual constant <span class="math inline">c</span> the instance is vacuous, no term <span class="math inline">A\,\bar d</span> being of type <span class="math inline">e</span>. The restriction on Σ cannot be dropped: Extensionality and Independence (Σ) are inconsistent when Σ has a constant whose type does not contain <span class="math inline">e</span>, since such a constant is provably one of finitely many closed pure terms (write-up).</p>
-<p><em>Write-up: <a href="extensional-independent-constants.html">extensional-independent-constants</a>. From the group </em>Henkin models<em>, shared argument <code>henkin#independence</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 22 October 2026, for one predicate of type <span class="math inline">et</span>; Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, for every such Σ, 2026-10-29.</em></p>
-<h3 id="holds-arithmetic-necessitism.">Holds Arithmetic Necessitism.</h3>
-<p>The numbers at a type <span class="math inline">\sigma</span> are the instances of <span class="math inline">\mathbb N_\sigma</span>, the least property containing <span class="math inline">\mathbf 0_\sigma</span> and closed under <span class="math inline">\operatorname{Suc}_\sigma</span> (Background); the numerals <span class="math inline">\mathbf 0_\sigma</span>, <span class="math inline">\operatorname{Suc}_\sigma\mathbf 0_\sigma,\ldots</span> are closed terms, so each denotes at every object, and transport along an arrow carries its denotation at the source to its denotation at the target. At any object <span class="math inline">v</span> reachable from the evaluation point, extensional fullness gives a property whose extension at <span class="math inline">v</span> is exactly the numerals there; it contains <span class="math inline">\mathbf 0_\sigma</span> and is closed under successor, so the numbers at <span class="math inline">v</span> are exactly the numerals, every numeral being an instance of every inductive property. Persistence of <span class="math inline">\mathbb N_\sigma</span> and, given <span class="math inline">\Box I^*_\sigma</span>, the necessary distinctness of the numbers are theorems of C (the proof of necessary-rigid-comprehension-implies-arithmetic-necessitism). Inextensibility, <span class="math inline">\Box\forall X\,.\,(\forall n\,.\,\mathbb N_\sigma n\to\Box Xn)\to\mathbb N_\sigma\le X</span>: at a reachable <span class="math inline">v</span> and for an arrow <span class="math inline">j</span> from <span class="math inline">v</span> to <span class="math inline">u</span>, the numbers at <span class="math inline">u</span> are the numerals there, which are the transports along <span class="math inline">j</span> of the numbers at <span class="math inline">v</span>, so any <span class="math inline">X</span> that necessarily holds of the numbers at <span class="math inline">v</span> holds at <span class="math inline">u</span> of the numbers there. So <span class="math inline">\mathbb N_\sigma</span> is rigid, and Arithmetic Necessitism holds at every type. No choice is used.</p>
-<p><em>General argument <code>arguments/arithmetic-necessitism-extensionally-full</code>. It requires that The model is extensionally full at every object: every set of tuples from the domains at an object is the extension, at the identity arrow, of an element of the domain of the matching relational type there. Here: Every relational type holds every function between its domains, and there is one world. By Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell, 2026-10-23.</em></p>
-<h3 id="holds-necessity-of-arithmetic.">Holds Necessity of Arithmetic.</h3>
-<p>At each type <span class="math inline">\sigma</span>. At any object <span class="math inline">v</span> reachable from the evaluation point the numbers at <span class="math inline">\sigma</span> are the numerals there, as in the argument arithmetic-necessitism-extensionally-full. If the numerals are pairwise distinct at <span class="math inline">v</span>, as they are when <span class="math inline">\sigma</span> has infinitely many entities there, the <span class="math inline">n</span>th being the cardinality of the properties with <span class="math inline">n</span> instances, then <span class="math inline">\operatorname{Sum}_\sigma</span> and <span class="math inline">\operatorname{Prod}_\sigma</span> are the least relations closed under their clauses, and by extensional fullness the relations whose extensions are the graphs of addition and multiplication on the numerals are present and closed under them, so the two are standard. So an arithmetical sentence <span class="math inline">A</span> at <span class="math inline">\sigma</span> has at <span class="math inline">v</span> its truth value in the standard model. If two numerals coincide at <span class="math inline">v</span>, then <span class="math inline">I^*_\sigma</span> fails at <span class="math inline">v</span>, since zero is a numeral other than every successor and successor is injective on the numerals only when they are pairwise distinct; and then <span class="math inline">I_\sigma=\Diamond I^*_\sigma</span> is false at <span class="math inline">v</span> too, <span class="math inline">I^*_\sigma</span> being true if possible (Background, <a class="xref" data-xref="potential-infinity-forms" data-default="1" href="../index.html#background/arithmetic/potential-infinity-forms">Lemma (the forms of Potential Infinity)</a>). So <span class="math inline">\Box(I_\sigma\to A)</span> holds when <span class="math inline">A</span> is true in the standard model and <span class="math inline">\Box(I_\sigma\to\neg A)</span> when it is false. No choice is used.</p>
-<p><em>General argument <code>arguments/necessity-of-arithmetic-extensionally-full</code>. It requires that The model is extensionally full at every object: every set of tuples from the domains at an object is the extension, at the identity arrow, of an element of the domain of the matching relational type there. Here: Every relational type holds every function between its domains, and there is one world. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-30.</em></p>
-<p><em>Revised 2026-11-24 by Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell:</em> The case of a type with finitely many entities at <span class="math inline">v</span> had argued that two numerals then coincide at every object <span class="math inline">v</span> sees, the type being finite at each by the condition finite-types-stay-finite. That needs a finite bound on those objects, not only that each is finite: in <a class="xref" data-xref="full-omega-chain-new-individuals" data-default="1" href="full-omega-chain-new-individuals.html">Full action model: ω-chain, one new individual at each step</a> every object has finitely many individuals and the numerals at type <span class="math inline">e</span> are pairwise distinct at each. The cases are now divided by whether the numerals are pairwise distinct at <span class="math inline">v</span>, and the condition is no longer required: where they coincide <span class="math inline">I^*_\sigma</span> fails, and with it <span class="math inline">I_\sigma</span>, which is Potential Infinity at <span class="math inline">\sigma</span>.</p>
-<h3 id="holds-necessity-of-second-order-analysis.">Holds Necessity of Second-Order Analysis.</h3>
-<p>Let <span class="math inline">v</span> be any object reachable from the evaluation point and <span class="math inline">\mathfrak R</span> a real number structure at <span class="math inline">v</span> (Background, Analysis). Its clauses are tested against the properties present at <span class="math inline">v</span>, and by extensional fullness every set of entities of its type there is the extension at the identity of one of them. So the extension of <span class="math inline">N</span>, the least property containing <span class="math inline">0</span> and closed under <span class="math inline">S</span>, is the closure of <span class="math inline">0</span> under successor, that set being the extension of a property, and the numbers with <span class="math inline">0</span> and <span class="math inline">S</span> are a copy of the natural numbers. Every set of numbers is the set of members of exactly one real, each such set being the extension of a property, so the reals with membership are a copy of the sets of natural numbers. The structure’s sum and product are those of the natural numbers, the relations that define them being all the relations on the numbers. A second-order analytical sentence <span class="math inline">A(\mathfrak R)</span> quantifies over the relations among entities of the structure’s type at <span class="math inline">v</span>, applied to the structure’s numbers and reals, and their extensions at the identity are all the relations on these, again by extensional fullness. So <span class="math inline">A(\mathfrak R)</span> holds at <span class="math inline">v</span> exactly when <span class="math inline">A</span> holds of the natural numbers with all their sets under full semantics, which depends neither on <span class="math inline">v</span> nor on <span class="math inline">\mathfrak R</span>. Hence <span class="math inline">\Box\forall\mathfrak R\,.\,\operatorname{Real}_\sigma(\mathfrak R)\to A(\mathfrak R)</span> holds when <span class="math inline">A</span> is true of them and <span class="math inline">\Box\forall\mathfrak R\,.\,\operatorname{Real}_\sigma(\mathfrak R)\to\neg A(\mathfrak R)</span> when it is false: every instance of the Necessity of Second-Order Analysis holds, and with it the Necessity of Analysis and the Non-contingency of the Continuum Hypothesis, as recorded. No choice is used.</p>
-<p><em>General argument <code>arguments/second-order-analysis-extensionally-full</code>. It requires that The model is extensionally full at every object: every set of tuples from the domains at an object is the extension, at the identity arrow, of an element of the domain of the matching relational type there. Here: Every relational type holds every function between its domains, and there is one world. By Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell, 2026-10-23.</em></p>
-<p><em>Revised 2026-11-26 by Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell:</em> Reworded for real number structures as numbers and reals with a membership relation (Background, Analysis), in place of complete ordered fields. The verdict is unchanged. Huntington’s theorem is no longer used: the structure is standard because its numbers are the closure of zero under successor and its reals correspond to all the sets of them.</p>
+<p>Every function between the domains is present, so choice in the
+metatheory gives every serial relation a functional subrelation, and,
+when the output type is relational, a selecting operation.</p>
+<p><em>From the group </em>Henkin models<em>, shared argument
+<code>henkin#functional-choice</code>. By Claude Opus 5.5 (Anthropic),
+prompted by Cian Dorr, 2026-10-29.</em></p>
+<h3 id="fails-infinity-schema-type-e.">Fails Infinity Schema (type
+e).</h3>
+<p>In a full model the numbers are the standard finite cardinalities,
+and with finitely many individuals one of them holds of the universal
+property of individuals.</p>
+<p><em>From the group </em>Henkin models<em>, shared argument
+<code>henkin#finitely-many-individuals</code>. It requires that There
+are finitely many individuals. Here: The individual domain is finite. By
+Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-29.</em></p>
+<h3 id="holds-independence-signature-σ.">Holds Independence (signature
+Σ).</h3>
+<p>Permutations of the individuals act on every type, by conjugation,
+preserving application, identity, the Boolean operations and the
+quantifiers, so every closed pure term <span
+class="math inline">A</span> is equivariant: <span
+class="math inline">\pi(A\,\bar d)=A\,(\pi\bar d)</span>. For distinct
+constants <span class="math inline">c,d_1,\dots,d_n</span> with <span
+class="math inline">c</span> relational, the transposition of <span
+class="math inline">a_c</span> and <span class="math inline">b_c</span>
+fixes the individuals of the <span class="math inline">d_i</span>, hence
+each <span class="math inline">d_i</span>, and so <span
+class="math inline">A\,\bar d</span>; but it moves <span
+class="math inline">c</span>, by induction on its type. So <span
+class="math inline">c\ne A\,\bar d</span>. For an individual constant
+<span class="math inline">c</span> the instance is vacuous, no term
+<span class="math inline">A\,\bar d</span> being of type <span
+class="math inline">e</span>. The restriction on Σ cannot be dropped:
+Extensionality and Independence (Σ) are inconsistent when Σ has a
+constant whose type does not contain <span class="math inline">e</span>,
+since such a constant is provably one of finitely many closed pure terms
+(write-up).</p>
+<p><em>Write-up: <a
+href="extensional-independent-constants.html">extensional-independent-constants</a>.
+From the group </em>Henkin models<em>, shared argument
+<code>henkin#independence</code>. By OpenAI Codex (GPT-6), prompted by
+Daniel Kodsi, 22 October 2026, for one predicate of type <span
+class="math inline">et</span>; Claude Opus 5.5 (Anthropic), prompted by
+Cian Dorr, for every such Σ, 2026-10-29.</em></p>
+<h3 id="holds-arithmetic-necessitism.">Holds Arithmetic
+Necessitism.</h3>
+<p>The numbers at a type <span class="math inline">\sigma</span> are the
+instances of <span class="math inline">\mathbb N_\sigma</span>, the
+least property containing <span class="math inline">\mathbf
+0_\sigma</span> and closed under <span
+class="math inline">\operatorname{Suc}_\sigma</span> (Background); the
+numerals <span class="math inline">\mathbf 0_\sigma</span>, <span
+class="math inline">\operatorname{Suc}_\sigma\mathbf
+0_\sigma,\ldots</span> are closed terms, so each denotes at every
+object, and transport along an arrow carries its denotation at the
+source to its denotation at the target. At any object <span
+class="math inline">v</span> reachable from the evaluation point,
+extensional fullness gives a property whose extension at <span
+class="math inline">v</span> is exactly the numerals there; it contains
+<span class="math inline">\mathbf 0_\sigma</span> and is closed under
+successor, so the numbers at <span class="math inline">v</span> are
+exactly the numerals, every numeral being an instance of every inductive
+property. Persistence of <span class="math inline">\mathbb
+N_\sigma</span> and, given <span class="math inline">\Box
+I^*_\sigma</span>, the necessary distinctness of the numbers are
+theorems of C (the proof of
+necessary-rigid-comprehension-implies-arithmetic-necessitism).
+Inextensibility, <span class="math inline">\Box\forall X\,.\,(\forall
+n\,.\,\mathbb N_\sigma n\to\Box Xn)\to\mathbb N_\sigma\le X</span>: at a
+reachable <span class="math inline">v</span> and for an arrow <span
+class="math inline">j</span> from <span class="math inline">v</span> to
+<span class="math inline">u</span>, the numbers at <span
+class="math inline">u</span> are the numerals there, which are the
+transports along <span class="math inline">j</span> of the numbers at
+<span class="math inline">v</span>, so any <span
+class="math inline">X</span> that necessarily holds of the numbers at
+<span class="math inline">v</span> holds at <span
+class="math inline">u</span> of the numbers there. So <span
+class="math inline">\mathbb N_\sigma</span> is rigid, and Arithmetic
+Necessitism holds at every type. No choice is used.</p>
+<p><em>General argument
+<code>arguments/arithmetic-necessitism-extensionally-full</code>. It
+requires that The model is extensionally full at every object: every set
+of tuples from the domains at an object is the extension, at the
+identity arrow, of an element of the domain of the matching relational
+type there. Here: Every relational type holds every function between its
+domains, and there is one world. By Claude Fable 5.1 (Anthropic),
+prompted by Zachary Goodsell, 2026-10-23.</em></p>
+<h3 id="holds-necessity-of-arithmetic.">Holds Necessity of
+Arithmetic.</h3>
+<p>At each type <span class="math inline">\sigma</span>. At any object
+<span class="math inline">v</span> reachable from the evaluation point
+the numbers at <span class="math inline">\sigma</span> are the numerals
+there, as in the argument arithmetic-necessitism-extensionally-full. If
+the numerals are pairwise distinct at <span
+class="math inline">v</span>, as they are when <span
+class="math inline">\sigma</span> has infinitely many entities there,
+the <span class="math inline">n</span>th being the cardinality of the
+properties with <span class="math inline">n</span> instances, then <span
+class="math inline">\operatorname{Sum}_\sigma</span> and <span
+class="math inline">\operatorname{Prod}_\sigma</span> are the least
+relations closed under their clauses, and by extensional fullness the
+relations whose extensions are the graphs of addition and multiplication
+on the numerals are present and closed under them, so the two are
+standard. So an arithmetical sentence <span class="math inline">A</span>
+at <span class="math inline">\sigma</span> has at <span
+class="math inline">v</span> its truth value in the standard model. If
+two numerals coincide at <span class="math inline">v</span>, then <span
+class="math inline">I^*_\sigma</span> fails at <span
+class="math inline">v</span>, since zero is a numeral other than every
+successor and successor is injective on the numerals only when they are
+pairwise distinct; and then <span class="math inline">I_\sigma=\Diamond
+I^*_\sigma</span> is false at <span class="math inline">v</span> too,
+<span class="math inline">I^*_\sigma</span> being true if possible
+(Background,
+<a class="xref" data-xref="potential-infinity-forms" data-default="1" href="../index.html#background/arithmetic/potential-infinity-forms">Lemma
+(the forms of Potential Infinity)</a>). So <span
+class="math inline">\Box(I_\sigma\to A)</span> holds when <span
+class="math inline">A</span> is true in the standard model and <span
+class="math inline">\Box(I_\sigma\to\neg A)</span> when it is false. No
+choice is used.</p>
+<p><em>General argument
+<code>arguments/necessity-of-arithmetic-extensionally-full</code>. It
+requires that The model is extensionally full at every object: every set
+of tuples from the domains at an object is the extension, at the
+identity arrow, of an element of the domain of the matching relational
+type there. Here: Every relational type holds every function between its
+domains, and there is one world. By Claude Opus 5.5 (Anthropic),
+prompted by Cian Dorr, 2026-10-30.</em></p>
+<p><em>Revised 2026-11-24 by Claude Fable 5.2 (Anthropic), prompted by
+Zachary Goodsell:</em> The case of a type with finitely many entities at
+<span class="math inline">v</span> had argued that two numerals then
+coincide at every object <span class="math inline">v</span> sees, the
+type being finite at each by the condition finite-types-stay-finite.
+That needs a finite bound on those objects, not only that each is
+finite: in
+<a class="xref" data-xref="full-omega-chain-new-individuals" data-default="1" href="full-omega-chain-new-individuals.html">Full
+action model: ω-chain, one new individual at each step</a> every object
+has finitely many individuals and the numerals at type <span
+class="math inline">e</span> are pairwise distinct at each. The cases
+are now divided by whether the numerals are pairwise distinct at <span
+class="math inline">v</span>, and the condition is no longer required:
+where they coincide <span class="math inline">I^*_\sigma</span> fails,
+and with it <span class="math inline">I_\sigma</span>, which is
+Potential Infinity at <span class="math inline">\sigma</span>.</p>
+<h3 id="holds-necessity-of-second-order-analysis.">Holds Necessity of
+Second-Order Analysis.</h3>
+<p>Let <span class="math inline">v</span> be any object reachable from
+the evaluation point and <span class="math inline">\mathfrak R</span> a
+real number structure at <span class="math inline">v</span> (Background,
+Analysis). Its clauses are tested against the properties present at
+<span class="math inline">v</span>, and by extensional fullness every
+set of entities of its type there is the extension at the identity of
+one of them. So the extension of <span class="math inline">N</span>, the
+least property containing <span class="math inline">0</span> and closed
+under <span class="math inline">S</span>, is the closure of <span
+class="math inline">0</span> under successor, that set being the
+extension of a property, and the numbers with <span
+class="math inline">0</span> and <span class="math inline">S</span> are
+a copy of the natural numbers. Every set of numbers is the set of
+members of exactly one real, each such set being the extension of a
+property, so the reals with membership are a copy of the sets of natural
+numbers. The structure’s sum and product are those of the natural
+numbers, the relations that define them being all the relations on the
+numbers. A second-order analytical sentence <span
+class="math inline">A(\mathfrak R)</span> quantifies over the relations
+among entities of the structure’s type at <span
+class="math inline">v</span>, applied to the structure’s numbers and
+reals, and their extensions at the identity are all the relations on
+these, again by extensional fullness. So <span
+class="math inline">A(\mathfrak R)</span> holds at <span
+class="math inline">v</span> exactly when <span
+class="math inline">A</span> holds of the natural numbers with all their
+sets under full semantics, which depends neither on <span
+class="math inline">v</span> nor on <span class="math inline">\mathfrak
+R</span>. Hence <span class="math inline">\Box\forall\mathfrak
+R\,.\,\operatorname{Real}_\sigma(\mathfrak R)\to A(\mathfrak R)</span>
+holds when <span class="math inline">A</span> is true of them and <span
+class="math inline">\Box\forall\mathfrak
+R\,.\,\operatorname{Real}_\sigma(\mathfrak R)\to\neg A(\mathfrak
+R)</span> when it is false: every instance of the Necessity of
+Second-Order Analysis holds, and with it the Necessity of Analysis and
+the Non-contingency of the Continuum Hypothesis, as recorded. No choice
+is used.</p>
+<p><em>General argument
+<code>arguments/second-order-analysis-extensionally-full</code>. It
+requires that The model is extensionally full at every object: every set
+of tuples from the domains at an object is the extension, at the
+identity arrow, of an element of the domain of the matching relational
+type there. Here: Every relational type holds every function between its
+domains, and there is one world. By Claude Fable 5.1 (Anthropic),
+prompted by Zachary Goodsell, 2026-10-23.</em></p>
+<p><em>Revised 2026-11-26 by Claude Fable 5.2 (Anthropic), prompted by
+Zachary Goodsell:</em> Reworded for real number structures as numbers
+and reals with a membership relation (Background, Analysis), in place of
+complete ordered fields. The verdict is unchanged. Huntington’s theorem
+is no longer used: the structure is standard because its numbers are the
+closure of zero under successor and its reals correspond to all the sets
+of them.</p>
 <h3 id="holds-transversal-choice.">Holds Transversal Choice.</h3>
-<p>For an equivalence relation at the evaluation point, a transversal of its extension there, chosen in the metatheory, is by extensional fullness the extension of an element of the domain; the equivalence and transversal conditions are unboxed.</p>
-<p><em>General argument <code>arguments/transversal-choice-extensionally-full</code>. It requires that The model is extensionally full at every object: every set of tuples from the domains at an object is the extension, at the identity arrow, of an element of the domain of the matching relational type there. Here: Every relational type holds every function between its domains, and there is one world. By Cian Dorr (observation); recorded by Claude Fable 5.1 (Anthropic), on a question of Zachary Goodsell, after an observation of Christopher Sun, 2026-09-25.</em></p>
-<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> The Relational Choice and Transversal Choice arguments merged into one, stated for every extensionally full model.</p>
-<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> Moved from the group finite-support-one-object to the topic. Its first sentence, deriving extensional fullness from ideal fullness, is now the group’s reason for meeting extensionally-full.</p>
+<p>For an equivalence relation at the evaluation point, a transversal of
+its extension there, chosen in the metatheory, is by extensional
+fullness the extension of an element of the domain; the equivalence and
+transversal conditions are unboxed.</p>
+<p><em>General argument
+<code>arguments/transversal-choice-extensionally-full</code>. It
+requires that The model is extensionally full at every object: every set
+of tuples from the domains at an object is the extension, at the
+identity arrow, of an element of the domain of the matching relational
+type there. Here: Every relational type holds every function between its
+domains, and there is one world. By Cian Dorr (observation); recorded by
+Claude Fable 5.1 (Anthropic), on a question of Zachary Goodsell, after
+an observation of Christopher Sun, 2026-09-25.</em></p>
+<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction:</em> The Relational Choice and Transversal Choice arguments
+merged into one, stated for every extensionally full model.</p>
+<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction:</em> Moved from the group finite-support-one-object to the
+topic. Its first sentence, deriving extensional fullness from ideal
+fullness, is now the group’s reason for meeting extensionally-full.</p>
 <h2 id="notes">Notes</h2>
-<p>With independent constants (the generated variant), it witnesses the consistency of Independence (signature Σ) with Extensionality and the failure of both Infinity schemata, for every finite Σ whose constants all have types in which <span class="math inline">e</span> occurs. Codex’s model is the case Σ <span class="math inline">=\{c\}</span>, <span class="math inline">c</span> of type <span class="math inline">et</span> denoting <span class="math inline">\{0\}</span>, over <span class="math inline">\{0,1\}</span>; two individuals suffice for one relational constant only. Whether infinitely many constants are possible with finitely many individuals is open (write-up extensional-independent-constants).</p>
+<p>With independent constants (the generated variant), it witnesses the
+consistency of Independence (signature Σ) with Extensionality and the
+failure of both Infinity schemata, for every finite Σ whose constants
+all have types in which <span class="math inline">e</span> occurs.
+Codex’s model is the case Σ <span class="math inline">=\{c\}</span>,
+<span class="math inline">c</span> of type <span
+class="math inline">et</span> denoting <span
+class="math inline">\{0\}</span>, over <span
+class="math inline">\{0,1\}</span>; two individuals suffice for one
+relational constant only. Whether infinitely many constants are possible
+with finitely many individuals is open (write-up
+extensional-independent-constants).</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><strong>Codex via Kodsi 22 Oct</strong> — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, Central question audit, 22 October 2026 (unpaginated), and the model extensional-single-predicate-two-individuals in Daniel Kodsi’s pull request #21 of 28 October 2026.</li>
-<li><strong>Classicism</strong> — Andrew Bacon and Cian Dorr, Classicism, draft of 16 May 2023, §3.2, Definition 3.6 and Proposition 3.7, pp. 47–48.</li>
+<li><strong>Codex via Kodsi 22 Oct</strong> — OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi, Central question audit, 22 October 2026
+(unpaginated), and the model
+extensional-single-predicate-two-individuals in Daniel Kodsi’s pull
+request #21 of 28 October 2026.</li>
+<li><strong>Classicism</strong> — Andrew Bacon and Cian Dorr,
+Classicism, draft of 16 May 2023, §3.2, Definition 3.6 and Proposition
+3.7, pp. 47–48.</li>
 </ul>
 <p class="cert">
-Record: <code>topics/classicism/models/full-henkin-finite-base.yaml</code>
+Record:
+<code>topics/classicism/models/full-henkin-finite-base.yaml</code>
 </p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Origin: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — §3.2, Definition 3.6 and Proposition 3.7, pp. 47–48</li>
+<li><strong>Origin: Classicism.</strong> Bacon, Andrew, and Cian Dorr
+(2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. — §3.2,
+Definition 3.6 and Proposition 3.7, pp. 47–48</li>
 </ul>
 </body></html>

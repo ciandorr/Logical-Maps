@@ -326,37 +326,377 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Atomic paired stages with 5-necessity strictly above two-hat necessity</h1></header><p>Atomicity at all relational types can hold at every world while a 5-necessary proposition fails to be two-hat necessary at the evaluation world. Every truth at every stage is 5-necessary. The model also satisfies Mathematical Possibilism and both necessary rigid powers. It uses the <a href="fixed-or-collapsed-pairs.html">paired-stage modal tests</a> and the <a href="truncation-words.html">truncation method for atomicity</a>.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Atomic paired stages with 5-necessity strictly above two-hat necessity</h1></header><p>Atomicity at all relational types can hold at every world while a
+5-necessary proposition fails to be two-hat necessary at the evaluation
+world. Every truth at every stage is 5-necessary. The model also
+satisfies Mathematical Possibilism and both necessary rigid powers. It
+uses the <a href="fixed-or-collapsed-pairs.html">paired-stage modal
+tests</a> and the <a href="truncation-words.html">truncation method for
+atomicity</a>.</p>
 <h2 id="maps-cutoffs-and-pins">Maps, cutoffs and pins</h2>
-<p>At integer stage <span class="math inline">n</span>, coordinate <span class="math inline">i</span> has ordinary pairs <span class="math inline">B_\xi=\{(\xi,0),(\xi,1)\}</span> indexed by <span class="math inline">\xi&lt;\omega_1</span>. It also has one distinguished singleton <span class="math inline">a</span> when <span class="math inline">i\le n</span>. Coordinates are disjoint. These are auxiliary sites; the object-language individual domain is a singleton at every stage.</p>
-<p>For each <span class="math inline">\alpha&lt;\omega_1</span> give each coordinate a partition at resolution <span class="math inline">\alpha</span>. Every site of a pair <span class="math inline">B_\xi</span> for <span class="math inline">\xi&lt;\alpha</span> forms its own cell. The remaining ordinary sites and the distinguished singleton, if present, together form one tail cell. An ordinary coefficient <span class="math inline">g:n\to m</span> preserves coordinate labels, sends each ordinary pair either identically to itself or constantly to one point, and sends each distinguished singleton to any site in the same coordinate subject to the following condition: at each resolution <span class="math inline">\alpha</span>, inputs in a common cell have outputs in a common cell. Call such maps nonexpansive. Both this condition and the fixed-or-collapsed requirement are preserved by composition.</p>
-<p>An arrow <span class="math inline">(g,\gamma,w)</span> has a cutoff <span class="math inline">\gamma\le\omega_1</span> and a word in a countable free alphabet. Cutoff <span class="math inline">\omega_1</span> places no extra restriction. A bounded cutoff <span class="math inline">\gamma&lt;\omega_1</span> requires <span class="math inline">g</span> to be constant on every source cell at resolution <span class="math inline">\gamma</span>, separately in each coordinate. Composition takes the composite coefficient, the minimum of the cutoffs, and the concatenation of words with the later word on the left. Indeed if the first map is constant on the cells at the smaller cutoff then so is the composite. If the second map has the smaller cutoff, nonexpansiveness of the first sends each of those cells into one cell of that resolution; the second is constant on it. The identity has cutoff <span class="math inline">\omega_1</span> and empty word.</p>
-<p>A relational entity at <span class="math inline">n</span> has one extension at each arrow out of <span class="math inline">n</span>. Some countable set <span class="math inline">S</span> of source sites and some <span class="math inline">\beta&lt;\omega_1</span> support the profile in the following sense: the extension is the same for arrows with the same target and word, the same <span class="math inline">\min(\gamma,\beta)</span>, and the same values of <span class="math inline">g</span> on <span class="math inline">S</span>. There is no restriction on admissible extensions beyond this. Transport by precomposition is supported on <span class="math inline">g[S]</span> and the same <span class="math inline">\beta</span>. Arrows agreeing in the displayed data transport each whole supported parameter equally: composing either one with the same continuation preserves agreement on <span class="math inline">S</span>, on the cutoff truncated at <span class="math inline">\beta</span>, and on target and word. A common pin and bound for finitely many parameters therefore support their lambda abstract, by evaluating the matrix on all the tuples at the target. This proves the usual term-closure and quantification clauses of the action semantics of C. Any given actual extension is available, for example by assigning it on every arrow with the current target and the empty extension elsewhere.</p>
-<p>For each stage <span class="math inline">n</span> and <span class="math inline">\alpha</span> define an idempotent endomorphism <span class="math inline">t_\alpha</span> with cutoff <span class="math inline">\alpha</span> and empty word. Its coefficient fixes the sites below <span class="math inline">\alpha</span> in each coordinate. In the tail send everything to the distinguished singleton if present, and otherwise to the first member of <span class="math inline">B_\alpha</span>. This is constant on every <span class="math inline">\alpha</span>-cell. For resolutions at most <span class="math inline">\alpha</span>, sites in the common tail either remain there or move within it. For larger resolutions any common tail lies inside the old <span class="math inline">\alpha</span>-tail and is collapsed. This proves nonexpansiveness. Its image is countable across all coordinates. Given any countable pin <span class="math inline">S</span>, taking <span class="math inline">\alpha</span> greater than the levels of all its ordinary sites makes <span class="math inline">t_\alpha</span> fix <span class="math inline">S</span>, including its distinguished singletons.</p>
-<h2 id="necessary-atomicity-and-countable-completeness">Necessary Atomicity and countable completeness</h2>
-<p>Every bounded-cutoff arrow <span class="math inline">h=(g,\gamma,w)</span> is isolated. A tester can specify the word, target, and the exact cutoff using the bound <span class="math inline">\gamma+1</span>. It can specify the value of <span class="math inline">g</span> on one representative of every <span class="math inline">\gamma</span>-cell in every coordinate: there are only countably many. All maps of cutoff <span class="math inline">\gamma</span> are constant on these cells. Thus any single tuple on just this arrow, with empty other extensions, is an admitted atom.</p>
-<p>If a nonempty relation is instantiated on an unbounded-cutoff arrow <span class="math inline">h</span>, choose <span class="math inline">t_\alpha</span> fixing its pin with <span class="math inline">\alpha</span> also at least its support bound. The bounded-cutoff arrow <span class="math inline">ht_\alpha</span> has the same target, word, pin values and truncated cutoff, so the same tuple belongs to its extension. Hence every nonzero relation contains an atom. This works at each relational type and stage. Current fullness gives the standard numeral denotations as the current numbers of every counting type; an internally countable family is externally countable. The union of countably many supported profiles is supported by the union of their countable site pins and the supremum of their countably many bounds, still below <span class="math inline">\omega_1</span>. This gives Countable Boolean Completeness necessarily.</p>
+<p>At integer stage <span class="math inline">n</span>, coordinate <span
+class="math inline">i</span> has ordinary pairs <span
+class="math inline">B_\xi=\{(\xi,0),(\xi,1)\}</span> indexed by <span
+class="math inline">\xi&lt;\omega_1</span>. It also has one
+distinguished singleton <span class="math inline">a</span> when <span
+class="math inline">i\le n</span>. Coordinates are disjoint. These are
+auxiliary sites; the object-language individual domain is a singleton at
+every stage.</p>
+<p>For each <span class="math inline">\alpha&lt;\omega_1</span> give
+each coordinate a partition at resolution <span
+class="math inline">\alpha</span>. Every site of a pair <span
+class="math inline">B_\xi</span> for <span
+class="math inline">\xi&lt;\alpha</span> forms its own cell. The
+remaining ordinary sites and the distinguished singleton, if present,
+together form one tail cell. An ordinary coefficient <span
+class="math inline">g:n\to m</span> preserves coordinate labels, sends
+each ordinary pair either identically to itself or constantly to one
+point, and sends each distinguished singleton to any site in the same
+coordinate subject to the following condition: at each resolution <span
+class="math inline">\alpha</span>, inputs in a common cell have outputs
+in a common cell. Call such maps nonexpansive. Both this condition and
+the fixed-or-collapsed requirement are preserved by composition.</p>
+<p>An arrow <span class="math inline">(g,\gamma,w)</span> has a cutoff
+<span class="math inline">\gamma\le\omega_1</span> and a word in a
+countable free alphabet. Cutoff <span
+class="math inline">\omega_1</span> places no extra restriction. A
+bounded cutoff <span class="math inline">\gamma&lt;\omega_1</span>
+requires <span class="math inline">g</span> to be constant on every
+source cell at resolution <span class="math inline">\gamma</span>,
+separately in each coordinate. Composition takes the composite
+coefficient, the minimum of the cutoffs, and the concatenation of words
+with the later word on the left. Indeed if the first map is constant on
+the cells at the smaller cutoff then so is the composite. If the second
+map has the smaller cutoff, nonexpansiveness of the first sends each of
+those cells into one cell of that resolution; the second is constant on
+it. The identity has cutoff <span class="math inline">\omega_1</span>
+and empty word.</p>
+<p>A relational entity at <span class="math inline">n</span> has one
+extension at each arrow out of <span class="math inline">n</span>. Some
+countable set <span class="math inline">S</span> of source sites and
+some <span class="math inline">\beta&lt;\omega_1</span> support the
+profile in the following sense: the extension is the same for arrows
+with the same target and word, the same <span
+class="math inline">\min(\gamma,\beta)</span>, and the same values of
+<span class="math inline">g</span> on <span
+class="math inline">S</span>. There is no restriction on admissible
+extensions beyond this. Transport by precomposition is supported on
+<span class="math inline">g[S]</span> and the same <span
+class="math inline">\beta</span>. Arrows agreeing in the displayed data
+transport each whole supported parameter equally: composing either one
+with the same continuation preserves agreement on <span
+class="math inline">S</span>, on the cutoff truncated at <span
+class="math inline">\beta</span>, and on target and word. A common pin
+and bound for finitely many parameters therefore support their lambda
+abstract, by evaluating the matrix on all the tuples at the target. This
+proves the usual term-closure and quantification clauses of the action
+semantics of C. Any given actual extension is available, for example by
+assigning it on every arrow with the current target and the empty
+extension elsewhere.</p>
+<p>For each stage <span class="math inline">n</span> and <span
+class="math inline">\alpha</span> define an idempotent endomorphism
+<span class="math inline">t_\alpha</span> with cutoff <span
+class="math inline">\alpha</span> and empty word. Its coefficient fixes
+the sites below <span class="math inline">\alpha</span> in each
+coordinate. In the tail send everything to the distinguished singleton
+if present, and otherwise to the first member of <span
+class="math inline">B_\alpha</span>. This is constant on every <span
+class="math inline">\alpha</span>-cell. For resolutions at most <span
+class="math inline">\alpha</span>, sites in the common tail either
+remain there or move within it. For larger resolutions any common tail
+lies inside the old <span class="math inline">\alpha</span>-tail and is
+collapsed. This proves nonexpansiveness. Its image is countable across
+all coordinates. Given any countable pin <span
+class="math inline">S</span>, taking <span
+class="math inline">\alpha</span> greater than the levels of all its
+ordinary sites makes <span class="math inline">t_\alpha</span> fix <span
+class="math inline">S</span>, including its distinguished
+singletons.</p>
+<h2 id="necessary-atomicity-and-countable-completeness">Necessary
+Atomicity and countable completeness</h2>
+<p>Every bounded-cutoff arrow <span
+class="math inline">h=(g,\gamma,w)</span> is isolated. A tester can
+specify the word, target, and the exact cutoff using the bound <span
+class="math inline">\gamma+1</span>. It can specify the value of <span
+class="math inline">g</span> on one representative of every <span
+class="math inline">\gamma</span>-cell in every coordinate: there are
+only countably many. All maps of cutoff <span
+class="math inline">\gamma</span> are constant on these cells. Thus any
+single tuple on just this arrow, with empty other extensions, is an
+admitted atom.</p>
+<p>If a nonempty relation is instantiated on an unbounded-cutoff arrow
+<span class="math inline">h</span>, choose <span
+class="math inline">t_\alpha</span> fixing its pin with <span
+class="math inline">\alpha</span> also at least its support bound. The
+bounded-cutoff arrow <span class="math inline">ht_\alpha</span> has the
+same target, word, pin values and truncated cutoff, so the same tuple
+belongs to its extension. Hence every nonzero relation contains an atom.
+This works at each relational type and stage. Current fullness gives the
+standard numeral denotations as the current numbers of every counting
+type; an internally countable family is externally countable. The union
+of countably many supported profiles is supported by the union of their
+countable site pins and the supremum of their countably many bounds,
+still below <span class="math inline">\omega_1</span>. This gives
+Countable Boolean Completeness necessarily.</p>
 <h2 id="the-two-modal-tests">The two modal tests</h2>
-<p>Use the hat criterion from <a href="fixed-or-collapsed-pairs.html">the untruncated model</a>. At <span class="math inline">h</span>, <span class="math inline">\Diamond_{\ne}q</span> means that for every true target <span class="math inline">r</span> there are successive arrows <span class="math inline">v,x</span> with <span class="math inline">q</span> true at <span class="math inline">vh</span> and <span class="math inline">r</span> true at <span class="math inline">xv</span>.</p>
-<p>At stage <span class="math inline">n</span> let <span class="math inline">P</span> say the target <span class="math inline">m</span> satisfies <span class="math inline">m\le n</span>, i.e. coordinate <span class="math inline">n+1</span> still lacks a distinguished singleton. The ordinary inclusion <span class="math inline">u:n\to n+1</span> has empty word and unbounded cutoff. Given any true <span class="math inline">q</span> at <span class="math inline">n</span> and true <span class="math inline">r</span> at <span class="math inline">n+1</span>, choose <span class="math inline">\xi</span> beyond every ordinary site in their two pins. At coordinate <span class="math inline">n+1</span> let <span class="math inline">v:n+1\to n</span> fix all pairs below <span class="math inline">\xi</span> and send its entire tail, including the new singleton, to one member of <span class="math inline">B_\xi</span>. Let <span class="math inline">x:n\to n+1</span> fix all pairs below <span class="math inline">\xi</span> and send the entire tail to the singleton. These tail replacements are nonexpansive by the calculation for <span class="math inline">t_\alpha</span>. Give both arrows unbounded cutoff and empty word; use identities on every other coordinate. Then <span class="math inline">vu</span> fixes the pin of <span class="math inline">q</span> and <span class="math inline">xv</span> fixes the pin of <span class="math inline">r</span>, including the new singleton. Both have the identity’s word, cutoff and target. Thus <span class="math inline">\Diamond_{\ne}q</span> holds at <span class="math inline">u</span> although <span class="math inline">P</span> is false there. No true guard witnesses two-hat necessity of <span class="math inline">P</span>.</p>
-<p>For 5-necessity of <span class="math inline">P</span>, use the target-specific property <span class="math inline">Y</span> with full extensions when <span class="math inline">m\le n</span>, and otherwise containing exactly those propositions admitting a pin omitting the distinguished singleton of coordinate <span class="math inline">n+1</span>. A bound on the cutoff is permitted in such a pin. At <span class="math inline">m&gt;n</span> the test of whether an empty-word endomorphism fixes that singleton has no pin omitting it. Given any proposed pin missing the singleton and any proposed cutoff bound, choose a tail beyond its ordinary sites and collapse that tail, including the singleton, to a member of its first pair while retaining unbounded cutoff. This fails the test and agrees with the identity on the entire proposed pin. Hence <span class="math inline">\forall z\,Yz=P</span> as entities. Given a current <span class="math inline">z</span>, enlarge its site pin by the partners in coordinate <span class="math inline">n+1</span>. Use the true guard of empty-word endomorphisms fixing the enlarged pin. Suppose <span class="math inline">\Diamond_{\ne}q</span>; some return meets this guard. Therefore the outgoing coefficient is injective on the enlarged pin and cannot send one of its pinned ordinary pairs to a singleton. The image of the original site pin still supports the transported <span class="math inline">z</span> with its original cutoff bound. Thus <span class="math inline">Yz</span> is two-hat necessary for each current <span class="math inline">z</span>. It follows that each <span class="math inline">Yz</span> is 5-necessary and the C Barcan theorem for <span class="math inline">\Box_5</span> gives <span class="math inline">\Box_5P</span>.</p>
-<p>Let <span class="math inline">T</span> say that <span class="math inline">m\ge n</span>, so the coordinate-<span class="math inline">n</span> singleton <span class="math inline">a</span> is present. Use the guard consisting of empty-word endomorphisms fixing <span class="math inline">a</span>. At a false target, <span class="math inline">h(a)=b</span> has a mate <span class="math inline">b&#39;</span>. The true target test fixing <span class="math inline">b,b&#39;</span> defeats every return to the guard because such a return must collapse the pair onto <span class="math inline">a</span>. Hence <span class="math inline">\hat{\hat\Box}T</span>. For any true <span class="math inline">q</span> at <span class="math inline">n</span>, the exit <span class="math inline">n\to n-1</span> sending the tail from a fresh pair level to one member of that pair, and the return sending that tail to <span class="math inline">a</span>, have composite fixing the pin of <span class="math inline">q</span>. Use unbounded cutoffs and empty words. Thus <span class="math inline">\Diamond q</span> at the exit and <span class="math inline">T</span> is false, refuting <span class="math inline">\Box_{\ne}T</span>.</p>
-<p>The conjunction <span class="math inline">D=P\land T</span>, saying that the target stage is <span class="math inline">n</span>, is now 5-necessary. For any true <span class="math inline">p</span> with support <span class="math inline">(S,\beta)</span> use the guard of empty-word endomorphisms fixing <span class="math inline">S</span> and all its ordinary partners, with cutoff at least <span class="math inline">\beta</span>. If <span class="math inline">\Diamond_{\ne}q</span> at an endomorphism <span class="math inline">h</span> then a return meets the guard, so <span class="math inline">h</span> has empty word and cutoff at least <span class="math inline">\beta</span>. Each pinned pair must remain injective, and therefore be fixed pointwise. Moving a pinned singleton to an ordinary point would again defeat ND-possibility by testing that point and its mate. Thus <span class="math inline">h</span> agrees with the identity on every site of <span class="math inline">S</span> and on the truncated cutoff, giving <span class="math inline">p</span> at <span class="math inline">h</span>. This proves two-hat necessity of <span class="math inline">D\to p</span>, hence 5-necessity of <span class="math inline">D\to p</span> and of <span class="math inline">p</span>. All these arguments hold at every stage.</p>
+<p>Use the hat criterion from <a
+href="fixed-or-collapsed-pairs.html">the untruncated model</a>. At <span
+class="math inline">h</span>, <span
+class="math inline">\Diamond_{\ne}q</span> means that for every true
+target <span class="math inline">r</span> there are successive arrows
+<span class="math inline">v,x</span> with <span
+class="math inline">q</span> true at <span class="math inline">vh</span>
+and <span class="math inline">r</span> true at <span
+class="math inline">xv</span>.</p>
+<p>At stage <span class="math inline">n</span> let <span
+class="math inline">P</span> say the target <span
+class="math inline">m</span> satisfies <span class="math inline">m\le
+n</span>, i.e. coordinate <span class="math inline">n+1</span> still
+lacks a distinguished singleton. The ordinary inclusion <span
+class="math inline">u:n\to n+1</span> has empty word and unbounded
+cutoff. Given any true <span class="math inline">q</span> at <span
+class="math inline">n</span> and true <span class="math inline">r</span>
+at <span class="math inline">n+1</span>, choose <span
+class="math inline">\xi</span> beyond every ordinary site in their two
+pins. At coordinate <span class="math inline">n+1</span> let <span
+class="math inline">v:n+1\to n</span> fix all pairs below <span
+class="math inline">\xi</span> and send its entire tail, including the
+new singleton, to one member of <span class="math inline">B_\xi</span>.
+Let <span class="math inline">x:n\to n+1</span> fix all pairs below
+<span class="math inline">\xi</span> and send the entire tail to the
+singleton. These tail replacements are nonexpansive by the calculation
+for <span class="math inline">t_\alpha</span>. Give both arrows
+unbounded cutoff and empty word; use identities on every other
+coordinate. Then <span class="math inline">vu</span> fixes the pin of
+<span class="math inline">q</span> and <span
+class="math inline">xv</span> fixes the pin of <span
+class="math inline">r</span>, including the new singleton. Both have the
+identity’s word, cutoff and target. Thus <span
+class="math inline">\Diamond_{\ne}q</span> holds at <span
+class="math inline">u</span> although <span class="math inline">P</span>
+is false there. No true guard witnesses two-hat necessity of <span
+class="math inline">P</span>.</p>
+<p>For 5-necessity of <span class="math inline">P</span>, use the
+target-specific property <span class="math inline">Y</span> with full
+extensions when <span class="math inline">m\le n</span>, and otherwise
+containing exactly those propositions admitting a pin omitting the
+distinguished singleton of coordinate <span
+class="math inline">n+1</span>. A bound on the cutoff is permitted in
+such a pin. At <span class="math inline">m&gt;n</span> the test of
+whether an empty-word endomorphism fixes that singleton has no pin
+omitting it. Given any proposed pin missing the singleton and any
+proposed cutoff bound, choose a tail beyond its ordinary sites and
+collapse that tail, including the singleton, to a member of its first
+pair while retaining unbounded cutoff. This fails the test and agrees
+with the identity on the entire proposed pin. Hence <span
+class="math inline">\forall z\,Yz=P</span> as entities. Given a current
+<span class="math inline">z</span>, enlarge its site pin by the partners
+in coordinate <span class="math inline">n+1</span>. Use the true guard
+of empty-word endomorphisms fixing the enlarged pin. Suppose <span
+class="math inline">\Diamond_{\ne}q</span>; some return meets this
+guard. Therefore the outgoing coefficient is injective on the enlarged
+pin and cannot send one of its pinned ordinary pairs to a singleton. The
+image of the original site pin still supports the transported <span
+class="math inline">z</span> with its original cutoff bound. Thus <span
+class="math inline">Yz</span> is two-hat necessary for each current
+<span class="math inline">z</span>. It follows that each <span
+class="math inline">Yz</span> is 5-necessary and the C Barcan theorem
+for <span class="math inline">\Box_5</span> gives <span
+class="math inline">\Box_5P</span>.</p>
+<p>Let <span class="math inline">T</span> say that <span
+class="math inline">m\ge n</span>, so the coordinate-<span
+class="math inline">n</span> singleton <span
+class="math inline">a</span> is present. Use the guard consisting of
+empty-word endomorphisms fixing <span class="math inline">a</span>. At a
+false target, <span class="math inline">h(a)=b</span> has a mate <span
+class="math inline">b&#39;</span>. The true target test fixing <span
+class="math inline">b,b&#39;</span> defeats every return to the guard
+because such a return must collapse the pair onto <span
+class="math inline">a</span>. Hence <span
+class="math inline">\hat{\hat\Box}T</span>. For any true <span
+class="math inline">q</span> at <span class="math inline">n</span>, the
+exit <span class="math inline">n\to n-1</span> sending the tail from a
+fresh pair level to one member of that pair, and the return sending that
+tail to <span class="math inline">a</span>, have composite fixing the
+pin of <span class="math inline">q</span>. Use unbounded cutoffs and
+empty words. Thus <span class="math inline">\Diamond q</span> at the
+exit and <span class="math inline">T</span> is false, refuting <span
+class="math inline">\Box_{\ne}T</span>.</p>
+<p>The conjunction <span class="math inline">D=P\land T</span>, saying
+that the target stage is <span class="math inline">n</span>, is now
+5-necessary. For any true <span class="math inline">p</span> with
+support <span class="math inline">(S,\beta)</span> use the guard of
+empty-word endomorphisms fixing <span class="math inline">S</span> and
+all its ordinary partners, with cutoff at least <span
+class="math inline">\beta</span>. If <span
+class="math inline">\Diamond_{\ne}q</span> at an endomorphism <span
+class="math inline">h</span> then a return meets the guard, so <span
+class="math inline">h</span> has empty word and cutoff at least <span
+class="math inline">\beta</span>. Each pinned pair must remain
+injective, and therefore be fixed pointwise. Moving a pinned singleton
+to an ordinary point would again defeat ND-possibility by testing that
+point and its mate. Thus <span class="math inline">h</span> agrees with
+the identity on every site of <span class="math inline">S</span> and on
+the truncated cutoff, giving <span class="math inline">p</span> at <span
+class="math inline">h</span>. This proves two-hat necessity of <span
+class="math inline">D\to p</span>, hence 5-necessity of <span
+class="math inline">D\to p</span> and of <span
+class="math inline">p</span>. All these arguments hold at every
+stage.</p>
 <h2 id="rigid-powers">Rigid powers</h2>
-<p>If <span class="math inline">F</span> is weakly rigid with actual extension <span class="math inline">E</span>, then <span class="math inline">F_h=h[E]</span> for every bounded-cutoff arrow <span class="math inline">h</span>. Persistence gives the forward image inclusion. For the reverse, use a tester full except at the isolated <span class="math inline">h</span>, where its extension is precisely <span class="math inline">h[E]</span>. Each current member necessarily passes this tester, so weak inextensibility gives the required inclusion.</p>
-<p>Choose <span class="math inline">t=t_\alpha</span> fixing a site pin of <span class="math inline">F</span>, with <span class="math inline">\alpha</span> at least its bound. Then <span class="math inline">F_t=E=t[E]</span>. Since <span class="math inline">t^2=t</span>, it fixes every member of <span class="math inline">E</span>. At any arrow <span class="math inline">h</span>, the support condition gives <span class="math inline">F_h=F_{ht}</span> and the latter arrow has bounded cutoff. Thus <span class="math inline">F_h=ht[E]=h[E]</span> at every arrow. Exact image extensions make <span class="math inline">F</span> hereditarily rigid: the actual extension after <span class="math inline">h</span> is <span class="math inline">h[E]</span> and the next extension after <span class="math inline">k</span> is exactly <span class="math inline">k[h[E]]</span>. This gives necessary Tame Rigidity.</p>
-<p>For every <span class="math inline">E&#39;\subseteq E</span> the exact-image table <span class="math inline">h\mapsto h[E&#39;]</span> is admitted. Indeed <span class="math inline">h[E&#39;]=ht[E&#39;]</span>, and <span class="math inline">ht</span> depends only on the target and word, the coefficient on the countable image of <span class="math inline">t</span>, and the cutoff truncated at <span class="math inline">\alpha</span>. It is rigid by the same exact-image calculation. At <span class="math inline">h</span>, a weakly rigid or rigid <span class="math inline">G\le hF</span> is determined by its actual extension <span class="math inline">D&#39;\subseteq h[E]</span>. Take <span class="math inline">E&#39;=E\cap h^{-1}[D&#39;]</span>. The exact-image profile of <span class="math inline">E&#39;</span> entails <span class="math inline">F</span>, and after <span class="math inline">h</span> is coextensive with <span class="math inline">G</span>, hence identical to it since both are weakly rigid. Thus every possible member of either power of <span class="math inline">F</span> is already the image of a current power member, and all the current power members transport to such members by rigidity. Both power properties have exact-image extensions and are rigid. This proves both necessary rigid powers.</p>
-<h2 id="mathematical-possibilism-analysis-and-the-signature">Mathematical Possibilism, analysis and the signature</h2>
-<p>The individual domain is a singleton and all actual extensions are available. At the ordinal type consider the finite set of entities represented by a single extensional table on the current individual order and field at all arrows. Zero, successor and the inexact ordinal limit of a rigid family with actual members in this set are again of this form. For the limit use that such a rigid family, having only finitely many current members, is exactly the finite union of their haecceities by persistence and weak inextensibility. These finite tables form an available induction predicate. Thus the inexact ordinals are finite in number. Any infinite carrier has a countably infinite power-closed subcollection exceeding this benchmark, since it can code all powersets of its finite subsets by full current graphs. Each revised-small CBA is finite and is realized below the union of the requisite finite number of isolated propositional atoms. This proves Mathematical Possibilism.</p>
-<p>For each subset of the integer stage labels and each relational type take the target-specific profile full exactly on arrows whose target belongs to that subset. All stages are reachable; transport preserves the labels and carries the codes bijectively. As in <a href="symmetric-integer-paired-stages.html">the paired-stage analytic construction</a>, arbitrary sets of tuples of these codes have target-specific relations with exact-image extensions, including the entire families of such relations at each finite arity. Take continuum many codes for the standard numbers and reals and their represented powers. The resulting structure and powers are rigid and represent every current relation’s restriction everywhere. At the individual type there is no real structure. This proves Second-Order Analytic Necessitism. Independently, full current subsets and graphs give the usual standard second-order analytical theory wherever a real structure is present. Target-specific well-order extensions give Modal Well-Ordering.</p>
-<p>To refute ordinary Barcan at <span class="math inline">t</span>, choose a cutoff-zero arrow <span class="math inline">h</span> of empty word and use a tester full except at that isolated arrow, where it contains exactly the image of the source proposition domain. Every current proposition necessarily passes. At the target the proposition distinguishing cutoff zero from positive cutoffs is outside the image: compare two continuations with the same constant-per-coordinate map, target and word, but cutoffs zero and one. Their composites with <span class="math inline">h</span> are the same while the target proposition separates them.</p>
-<p>Stage and coordinate translation by one preserves the partitions, cutoffs and pins. With a single propositional name given the value top this proves No Signature Contingency. Alternatively give the name the <a href="integer-stages-paired-individuals-glued-constants.html">last-letter interpretation</a>. For each realizable pure one-variable matrix choose one witness. A distinct letter for each witness lets the name reproduce its entire profile after the corresponding loop with identity coefficient and unbounded cutoff. A countable union of witness site pins and the supremum of their countably many cutoff bounds support the name. Pure homogeneity at all stages gives the converse witnessed direction. This proves Logical Necessity in the second interpretation; use the rooted unfolding for coherent named values.</p>
-<p>Full Boolean Completeness at <span class="math inline">t</span> fails. Take the current property containing the atoms supported singly at <span class="math inline">t_\alpha</span> just for nonzero limit ordinals <span class="math inline">\alpha&lt;\omega_1</span>. These addresses are all distinct by their cutoff. A join must include each selected address, and must exclude each unselected <span class="math inline">t_\gamma</span> because the complement of its singleton atom is an upper bound. Yet every root profile is eventually constant along <span class="math inline">t_\alpha</span>: all sufficiently high <span class="math inline">t_\alpha</span> fix its site pin and exceed its cutoff bound, so agree with the identity on its support. Both the limit ordinals and their complementary successors are cofinal. Thus the join cannot exist.</p>
-<p>To see directly that Atoms are self-atoms fails, take an isolated cutoff-zero endomorphism <span class="math inline">h</span> whose coefficient sends the whole of each coordinate to a single site, using its distinguished singleton whenever present. Its singleton address is an atom. After <span class="math inline">h</span> the atom holds at the identity; it also holds at a distinct <span class="math inline">t_\alpha</span> with unboundedly many choices of <span class="math inline">\alpha</span> fixing every chosen image site, since <span class="math inline">t_\alpha h=h</span>. Those two continuation addresses are distinguishable by their cutoffs, so this transported true proposition is not an atom.</p>
-<p>At every stage all current subsets are available and the standard numeral denotations form an inductive current test at every counting type. Conversely every inductive test contains all standard numeral denotations. At each relational counting type the stage-label codes give infinitely many distinct objects, so all finite sizes occur and the standard numerals are distinct. Transport commutes with those closed terms and hence maps the current number extension bijectively to the target number extension. These are exact images after every arrow; the natural number property is rigid and the numbers necessarily distinct. At the singleton individual type the Peano guard is false. This gives Arithmetic Necessitism and the usual sentence-level Necessity of Arithmetic. In particular the Axiom of Infinity at type <span class="math inline">t</span> holds everywhere.</p>
+<p>If <span class="math inline">F</span> is weakly rigid with actual
+extension <span class="math inline">E</span>, then <span
+class="math inline">F_h=h[E]</span> for every bounded-cutoff arrow <span
+class="math inline">h</span>. Persistence gives the forward image
+inclusion. For the reverse, use a tester full except at the isolated
+<span class="math inline">h</span>, where its extension is precisely
+<span class="math inline">h[E]</span>. Each current member necessarily
+passes this tester, so weak inextensibility gives the required
+inclusion.</p>
+<p>Choose <span class="math inline">t=t_\alpha</span> fixing a site pin
+of <span class="math inline">F</span>, with <span
+class="math inline">\alpha</span> at least its bound. Then <span
+class="math inline">F_t=E=t[E]</span>. Since <span
+class="math inline">t^2=t</span>, it fixes every member of <span
+class="math inline">E</span>. At any arrow <span
+class="math inline">h</span>, the support condition gives <span
+class="math inline">F_h=F_{ht}</span> and the latter arrow has bounded
+cutoff. Thus <span class="math inline">F_h=ht[E]=h[E]</span> at every
+arrow. Exact image extensions make <span class="math inline">F</span>
+hereditarily rigid: the actual extension after <span
+class="math inline">h</span> is <span class="math inline">h[E]</span>
+and the next extension after <span class="math inline">k</span> is
+exactly <span class="math inline">k[h[E]]</span>. This gives necessary
+Tame Rigidity.</p>
+<p>For every <span class="math inline">E&#39;\subseteq E</span> the
+exact-image table <span class="math inline">h\mapsto h[E&#39;]</span> is
+admitted. Indeed <span class="math inline">h[E&#39;]=ht[E&#39;]</span>,
+and <span class="math inline">ht</span> depends only on the target and
+word, the coefficient on the countable image of <span
+class="math inline">t</span>, and the cutoff truncated at <span
+class="math inline">\alpha</span>. It is rigid by the same exact-image
+calculation. At <span class="math inline">h</span>, a weakly rigid or
+rigid <span class="math inline">G\le hF</span> is determined by its
+actual extension <span class="math inline">D&#39;\subseteq h[E]</span>.
+Take <span class="math inline">E&#39;=E\cap h^{-1}[D&#39;]</span>. The
+exact-image profile of <span class="math inline">E&#39;</span> entails
+<span class="math inline">F</span>, and after <span
+class="math inline">h</span> is coextensive with <span
+class="math inline">G</span>, hence identical to it since both are
+weakly rigid. Thus every possible member of either power of <span
+class="math inline">F</span> is already the image of a current power
+member, and all the current power members transport to such members by
+rigidity. Both power properties have exact-image extensions and are
+rigid. This proves both necessary rigid powers.</p>
+<h2
+id="mathematical-possibilism-analysis-and-the-signature">Mathematical
+Possibilism, analysis and the signature</h2>
+<p>The individual domain is a singleton and all actual extensions are
+available. At the ordinal type consider the finite set of entities
+represented by a single extensional table on the current individual
+order and field at all arrows. Zero, successor and the inexact ordinal
+limit of a rigid family with actual members in this set are again of
+this form. For the limit use that such a rigid family, having only
+finitely many current members, is exactly the finite union of their
+haecceities by persistence and weak inextensibility. These finite tables
+form an available induction predicate. Thus the inexact ordinals are
+finite in number. Any infinite carrier has a countably infinite
+power-closed subcollection exceeding this benchmark, since it can code
+all powersets of its finite subsets by full current graphs. Each
+revised-small CBA is finite and is realized below the union of the
+requisite finite number of isolated propositional atoms. This proves
+Mathematical Possibilism.</p>
+<p>For each subset of the integer stage labels and each relational type
+take the target-specific profile full exactly on arrows whose target
+belongs to that subset. All stages are reachable; transport preserves
+the labels and carries the codes bijectively. As in <a
+href="symmetric-integer-paired-stages.html">the paired-stage analytic
+construction</a>, arbitrary sets of tuples of these codes have
+target-specific relations with exact-image extensions, including the
+entire families of such relations at each finite arity. Take continuum
+many codes for the standard numbers and reals and their represented
+powers. The resulting structure and powers are rigid and represent every
+current relation’s restriction everywhere. At the individual type there
+is no real structure. This proves Second-Order Analytic Necessitism.
+Independently, full current subsets and graphs give the usual standard
+second-order analytical theory wherever a real structure is present.
+Target-specific well-order extensions give Modal Well-Ordering.</p>
+<p>To refute ordinary Barcan at <span class="math inline">t</span>,
+choose a cutoff-zero arrow <span class="math inline">h</span> of empty
+word and use a tester full except at that isolated arrow, where it
+contains exactly the image of the source proposition domain. Every
+current proposition necessarily passes. At the target the proposition
+distinguishing cutoff zero from positive cutoffs is outside the image:
+compare two continuations with the same constant-per-coordinate map,
+target and word, but cutoffs zero and one. Their composites with <span
+class="math inline">h</span> are the same while the target proposition
+separates them.</p>
+<p>Stage and coordinate translation by one preserves the partitions,
+cutoffs and pins. With a single propositional name given the value top
+this proves No Signature Contingency. Alternatively give the name the <a
+href="integer-stages-paired-individuals-glued-constants.html">last-letter
+interpretation</a>. For each realizable pure one-variable matrix choose
+one witness. A distinct letter for each witness lets the name reproduce
+its entire profile after the corresponding loop with identity
+coefficient and unbounded cutoff. A countable union of witness site pins
+and the supremum of their countably many cutoff bounds support the name.
+Pure homogeneity at all stages gives the converse witnessed direction.
+This proves Logical Necessity in the second interpretation; use the
+rooted unfolding for coherent named values.</p>
+<p>Full Boolean Completeness at <span class="math inline">t</span>
+fails. Take the current property containing the atoms supported singly
+at <span class="math inline">t_\alpha</span> just for nonzero limit
+ordinals <span class="math inline">\alpha&lt;\omega_1</span>. These
+addresses are all distinct by their cutoff. A join must include each
+selected address, and must exclude each unselected <span
+class="math inline">t_\gamma</span> because the complement of its
+singleton atom is an upper bound. Yet every root profile is eventually
+constant along <span class="math inline">t_\alpha</span>: all
+sufficiently high <span class="math inline">t_\alpha</span> fix its site
+pin and exceed its cutoff bound, so agree with the identity on its
+support. Both the limit ordinals and their complementary successors are
+cofinal. Thus the join cannot exist.</p>
+<p>To see directly that Atoms are self-atoms fails, take an isolated
+cutoff-zero endomorphism <span class="math inline">h</span> whose
+coefficient sends the whole of each coordinate to a single site, using
+its distinguished singleton whenever present. Its singleton address is
+an atom. After <span class="math inline">h</span> the atom holds at the
+identity; it also holds at a distinct <span
+class="math inline">t_\alpha</span> with unboundedly many choices of
+<span class="math inline">\alpha</span> fixing every chosen image site,
+since <span class="math inline">t_\alpha h=h</span>. Those two
+continuation addresses are distinguishable by their cutoffs, so this
+transported true proposition is not an atom.</p>
+<p>At every stage all current subsets are available and the standard
+numeral denotations form an inductive current test at every counting
+type. Conversely every inductive test contains all standard numeral
+denotations. At each relational counting type the stage-label codes give
+infinitely many distinct objects, so all finite sizes occur and the
+standard numerals are distinct. Transport commutes with those closed
+terms and hence maps the current number extension bijectively to the
+target number extension. These are exact images after every arrow; the
+natural number property is rigid and the numbers necessarily distinct.
+At the singleton individual type the Peano guard is false. This gives
+Arithmetic Necessitism and the usual sentence-level Necessity of
+Arithmetic. In particular the Axiom of Infinity at type <span
+class="math inline">t</span> holds everywhere.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — Appendices D and E, supported action models and truncations.</li>
-<li><strong>Background: The Bounds of Possibility.</strong> Dorr, Cian, John Hawthorne, and Juhani Yli-Vakkuri (2021). The Bounds of Possibility. Oxford University Press. Appendix D, Narrower Modalities in Higher-Order S4, pp. 400–409; locators follow the OUP corrected proof dated 9 May 2024. Its background logic HS4 (a primitive S4 operator over higher-order logic) is read into C by interpreting the primitive box as <span class="math inline">\lambda p\, .\,p=\top</span>, under which every theorem of HS4 is a theorem of C. — Appendix D, hats and Barcan for 5-necessity.</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. —
+Appendices D and E, supported action models and truncations.</li>
+<li><strong>Background: The Bounds of Possibility.</strong> Dorr, Cian,
+John Hawthorne, and Juhani Yli-Vakkuri (2021). The Bounds of
+Possibility. Oxford University Press. Appendix D, Narrower Modalities in
+Higher-Order S4, pp. 400–409; locators follow the OUP corrected proof
+dated 9 May 2024. Its background logic HS4 (a primitive S4 operator over
+higher-order logic) is read into C by interpreting the primitive box as
+<span class="math inline">\lambda p\, .\,p=\top</span>, under which
+every theorem of HS4 is a theorem of C. — Appendix D, hats and Barcan
+for 5-necessity.</li>
 </ul>
 </body></html>

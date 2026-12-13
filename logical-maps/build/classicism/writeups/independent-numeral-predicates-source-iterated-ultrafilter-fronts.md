@@ -13,6 +13,7 @@
 - **¬ Analytic Necessitism.** If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type $\sigma$.
 - **¬ Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
 - **¬ Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
+- **¬ Finite Weak Rigidity.** Every weakly rigid relation, including a proposition, is finite.
 
 ## Definition
 
@@ -57,6 +58,12 @@ The designated point of [[iterated-ultrafilter-fronts]] has these pure verdicts.
 Each source sees finite individual fields of every standard size and has full current coding. In the finite-pin cases there is a countably based observation in every nonzero scalar interval. In the full action models and the iterated fronts each such interval contains an atom. A presented small Cantor regular-open algebra witnesses the failure; this pure instance persists in the expansion.
 
 *Write-up: [countable-bases-and-mathematical-possibilism](countable-bases-and-mathematical-possibilism.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#ordinal-benchmark-sources-obstructing-possibilism`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+
+### Fails Finite Weak Rigidity.
+
+Finite Weak Rigidity is a pure schema, and it fails at the designated point of each of these two sources: there the map derives its failure from the source's own verdicts. The construction preserves the source's complete pure theory, and a failing schema has a failing pure instance, so it fails here too.
+
+*Write-up: [independent-numeral-predicates](independent-numeral-predicates.html). From the group *Expansions and reinterpretations of pure reducts*, shared argument `expansions-of-pure-reducts#reduct-finite-weak-rigidity`. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-12.*
 
 
 ## Sources

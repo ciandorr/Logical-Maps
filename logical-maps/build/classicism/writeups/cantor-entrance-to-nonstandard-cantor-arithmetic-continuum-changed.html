@@ -327,74 +327,337 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
 <script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Cantor entrance to nonstandard Cantor arithmetic [opposite CH]</h1></header><p class="cert">
-Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Two further OpenAI Codex (GPT-6) researchers independently checked the Cantor tables, standard and nonstandard arithmetic and the bounded subrelation lifts..
+Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by
+Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel
+Kodsi; checked by Two further OpenAI Codex (GPT-6) researchers
+independently checked the Cantor tables, standard and nonstandard
+arithmetic and the bounded subrelation lifts..
 </p>
 <h2 id="package">Package</h2>
 <ul>
-<li><strong>□BF.</strong> Necessarily, the Barcan Formula holds at every type. The predicate formulation closes the formula schema using lambda abstraction.</li>
-<li><strong>□Rigid Power.</strong> Necessarily, if a relation is rigid, so is the property of being a rigid relation that entails it.</li>
-<li><strong>□Weakly Rigid Power.</strong> Necessarily, if a relation is weakly rigid, so is the property of being a weakly rigid relation that entails it.</li>
-<li><strong>□Tame Rigidity.</strong> Necessarily, every weakly rigid relation, including a proposition, is rigid.</li>
-<li><strong>□Rigid Rigidity.</strong> Necessarily, being rigid is a rigid property of relations, including propositions.</li>
-<li><strong>□Weakly Rigid Weak Rigidity.</strong> Necessarily, being weakly rigid is a weakly rigid property of relations, including propositions.</li>
-<li><strong>□Axiom of Infinity (type t).</strong> Necessarily, there are not finitely many propositions.</li>
-<li><strong>□Atomlessness.</strong> Necessarily, every possible proposition has a possible proposition strictly below it.</li>
-<li><strong>Modal Well-Ordering.</strong> Every type, including e, has a relation that is necessarily a well-order of it.</li>
-<li><strong>□Modalized Relational Choice.</strong> Necessarily, every necessarily serial relation is entailed by a necessarily functional relation.</li>
-<li><strong>□Vicinity.</strong> Necessarily, there is a true proposition that entails the possibility of each true proposition.</li>
-<li><strong>□5-necessities are ND-necessary.</strong> Necessarily, whatever is 5-necessary is ND-necessary. In C this is the identity <span class="math inline">\Box_5=\Box_{\ne}</span>.</li>
-<li><strong>Independence (signature Σ).</strong> No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.</li>
-<li><strong>¬ Necessity of Arithmetic.</strong> Every arithmetical sentence is either necessarily true or necessarily false, given that possibly zero is not a successor and successor is injective on numbers, where the numbers are the finite cardinalities of properties of a type <span class="math inline">\sigma</span>. One sentence for each type <span class="math inline">\sigma</span> and each arithmetical sentence at <span class="math inline">\sigma</span>.</li>
-<li><strong>¬ Arithmetic Necessitism.</strong> Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at <span class="math inline">\sigma</span> form a rigid property. One sentence for each type <span class="math inline">\sigma</span>.</li>
-<li><strong>¬ Necessity of Analysis.</strong> Every first-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type <span class="math inline">\sigma</span> and each first-order analytical sentence.</li>
-<li><strong>¬ B for pure sentences.</strong> The B instance for every closed sentence in the pure language.</li>
-<li><strong>¬ Mathematical Possibilism.</strong> At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.</li>
-<li><strong>¬ Weakly Inextensible Comprehension.</strong> Every relation, including a proposition, is coextensive with a weakly inextensible one.</li>
-<li><strong>¬ Truths are 5-necessary.</strong> Every truth is 5-necessary: necessary under every S5 operator.</li>
-<li><strong>¬ Countable Boolean Completeness.</strong> Every countable property of entities of a relational type has a least upper bound in that type, where a property is countable relative to a type <span class="math inline">\sigma</span> when it injects into the finite cardinalities of properties of type <span class="math inline">\sigma</span>; one instance for each <span class="math inline">\sigma</span>.</li>
-<li><strong>¬ Witnessed Possibility.</strong> For pure-formulas P with free variables among a finite tuple x, and distinct matching nonlogical constants c, a witness to P entails that P at those constants is possible.</li>
-<li><strong>¬ Non-contingency of the Continuum Hypothesis.</strong> Either necessarily every real number structure satisfies the continuum hypothesis, or necessarily every real number structure falsifies it: that every subproperty of the continuum either injects into the natural numbers or is in bijection with the continuum. One sentence for each type <span class="math inline">\sigma</span>.</li>
-<li><strong>¬ Axiom of Infinity (type e).</strong> There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.</li>
-<li><strong>¬ Infinity Schema (type e).</strong> There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.</li>
-<li><strong>¬ Possible Infinity (type e).</strong> Possibly there are not finitely many individuals: the Axiom of Infinity at this type, under a diamond.</li>
-<li><strong>¬ Potential Infinity (type e).</strong> For every natural number, there could be at least that many individuals: each number counted at type <span class="math inline">e</span> possibly holds of some property of individuals.</li>
+<li><strong>□Irrecoverability.</strong> Necessarily, every truth could
+be true in such a way that, once it has been given up, it can be
+regained only at worlds from which everything then true is still
+possible.</li>
+<li><strong>□BF.</strong> Necessarily, the Barcan Formula holds at every
+type. The predicate formulation closes the formula schema using lambda
+abstraction.</li>
+<li><strong>□Rigid Power.</strong> Necessarily, if a relation is rigid,
+so is the property of being a rigid relation that entails it.</li>
+<li><strong>□Weakly Rigid Power.</strong> Necessarily, if a relation is
+weakly rigid, so is the property of being a weakly rigid relation that
+entails it.</li>
+<li><strong>□Tame Rigidity.</strong> Necessarily, every weakly rigid
+relation, including a proposition, is rigid.</li>
+<li><strong>□Rigid Rigidity.</strong> Necessarily, being rigid is a
+rigid property of relations, including propositions.</li>
+<li><strong>□Weakly Rigid Weak Rigidity.</strong> Necessarily, being
+weakly rigid is a weakly rigid property of relations, including
+propositions.</li>
+<li><strong>□Axiom of Infinity (type t).</strong> Necessarily, there are
+not finitely many propositions.</li>
+<li><strong>□Atomlessness.</strong> Necessarily, every possible
+proposition has a possible proposition strictly below it.</li>
+<li><strong>Modal Well-Ordering.</strong> Every type, including e, has a
+relation that is necessarily a well-order of it.</li>
+<li><strong>□Modalized Relational Choice.</strong> Necessarily, every
+necessarily serial relation is entailed by a necessarily functional
+relation.</li>
+<li><strong>□Vicinity.</strong> Necessarily, there is a true proposition
+that entails the possibility of each true proposition.</li>
+<li><strong>□5-necessities are ND-necessary.</strong> Necessarily,
+whatever is 5-necessary is ND-necessary. In C this is the identity <span
+class="math inline">\Box_5=\Box_{\ne}</span>.</li>
+<li><strong>Independence (signature Σ).</strong> No constant of Sigma is
+a pure operation applied to other constants: for a closed pure term A
+and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied
+to the d’s. With n = 0, no constant denotes a pure entity.</li>
+<li><strong>.3.</strong> The axiom .3: of any two propositions,
+necessarily the first is false unless settled true, or necessarily the
+second is.</li>
+<li><strong>□.3.</strong> Necessarily, of any two propositions,
+necessarily the first is false unless settled true, or necessarily the
+second is.</li>
+<li><strong>¬ McKinsey.</strong> The McKinsey axiom: whatever is
+necessarily possible is possibly necessary.</li>
+<li><strong>¬ Necessity of Arithmetic.</strong> Every arithmetical
+sentence is either necessarily true or necessarily false, given that
+possibly zero is not a successor and successor is injective on numbers,
+where the numbers are the finite cardinalities of properties of a type
+<span class="math inline">\sigma</span>. One sentence for each type
+<span class="math inline">\sigma</span> and each arithmetical sentence
+at <span class="math inline">\sigma</span>.</li>
+<li><strong>¬ Arithmetic Necessitism.</strong> Given that necessarily
+zero is not a successor and successor is injective on numbers, the
+numbers at <span class="math inline">\sigma</span> form a rigid
+property. One sentence for each type <span
+class="math inline">\sigma</span>.</li>
+<li><strong>¬ Necessity of Analysis.</strong> Every first-order
+analytical sentence is either true in every real number structure in
+every possible world or false in every real number structure in every
+possible world. One sentence for each type <span
+class="math inline">\sigma</span> and each first-order analytical
+sentence.</li>
+<li><strong>¬ B for pure sentences.</strong> The B instance for every
+closed sentence in the pure language.</li>
+<li><strong>¬ Mathematical Possibilism.</strong> At each admitted
+carrier type, every complete Boolean algebra whose carrier contains no
+power-closed subcollection strictly larger than the inexact ordinal
+benchmark over individuals is relationally order-isomorphic to the
+propositions entailing some proposition.</li>
+<li><strong>¬ Weakly Inextensible Comprehension.</strong> Every
+relation, including a proposition, is coextensive with a weakly
+inextensible one.</li>
+<li><strong>¬ Truths are 5-necessary.</strong> Every truth is
+5-necessary: necessary under every S5 operator.</li>
+<li><strong>¬ Countable Boolean Completeness (type t).</strong> Every
+countable property of propositions has a least upper bound, where a
+property is countable relative to a type <span
+class="math inline">\sigma</span> when it injects into the finite
+cardinalities of properties of type <span
+class="math inline">\sigma</span>; one instance for each <span
+class="math inline">\sigma</span>.</li>
+<li><strong>¬ Witnessed Possibility.</strong> For pure-formulas P with
+free variables among a finite tuple x, and distinct matching nonlogical
+constants c, a witness to P entails that P at those constants is
+possible.</li>
+<li><strong>¬ Non-contingency of the Continuum Hypothesis.</strong>
+Either necessarily every real number structure satisfies the continuum
+hypothesis, or necessarily every real number structure falsifies it:
+that every subproperty of the continuum either injects into the natural
+numbers or is in bijection with the continuum. One sentence for each
+type <span class="math inline">\sigma</span>.</li>
+<li><strong>¬ Axiom of Infinity (type e).</strong> There are not
+finitely many individuals. No finite cardinality holds of the universal
+property, so the domain of the type cannot be exhausted by finitely many
+steps from the empty property.</li>
+<li><strong>¬ Infinity Schema (type e).</strong> There are arbitrarily
+many pairwise distinct entities of this fixed type; one sentence for
+each positive integer n.</li>
+<li><strong>¬ Possible Infinity (type e).</strong> Possibly there are
+not finitely many individuals: the Axiom of Infinity at this type, under
+a diamond.</li>
+<li><strong>¬ Potential Infinity (type e).</strong> For every natural
+number, there could be at least that many individuals: each number
+counted at type <span class="math inline">e</span> possibly holds of
+some property of individuals.</li>
 </ul>
 <h2 id="definition">Definition</h2>
-<p>Work in ZFC. Take a countable model M of T + ¬Con(T), where T is Zermelo set theory with Choice and the specified sign of CH. Use one individual and the one-object model constructed inside M whose arrows are M’s Cantor group <span class="math inline">K=2^\omega</span> under coordinatewise addition: an entity of relational type is a table on <span class="math inline">K</span> with values in the internal powerset of the tuple carrier, whose whole extension depends on an internally finite initial segment of the group argument, translation shifting the table. All composites of the entrance with group elements are distinct. The sole name is a proposition whose root table reports that bit zero is zero and whose old value is bottom. Choose the sign of CH opposite to the ambient sign. Adjoin a fresh root with one generating <a class="xref" data-xref="roots-and-entrances" href="../index.html#background/models/roots-and-entrances">entrance</a> <span class="math inline">h</span> into the M-component. The <a class="xref" data-xref="loops-and-returns" href="../index.html#background/models/loops-and-returns">loops</a> at the root form the Cantor group <span class="math inline">C=2^\omega</span>, and the entrance absorbs them: <span class="math inline">hg=h</span> for <span class="math inline">g\in C</span>. Recursively, a root relation consists of a table on <span class="math inline">C</span> of actual extensions, the powerset of the tuple carrier taken as discrete, whose whole extension is determined by one finite initial segment of the group argument, together with one independent whole M-component entity. Root loops translate the table and fix the old entity; the entrance projects to the old entity. Individuals project identically. Evaluation point: the root.</p>
-<p>The Cantor-loop version of <a class="xref" data-xref="entrance-to-one-nonstandard-group" data-default="1" href="entrance-to-one-nonstandard-group.html">Entrance to one nonstandard integer-group arithmetic</a>, with the loop tables of <a class="xref" data-xref="stone-terminal-cantor" data-default="1" href="stone-terminal-cantor.html">Cantor root loops over the signature-definable point with free constants</a>.</p>
-<p><em>A member of the group Roots over hierarchies built inside countable set models, which supplies this definition with the record’s settings, and the arguments marked as shared.</em></p>
+<p>Work in ZFC. Take a countable model M of T + ¬Con(T), where T is
+Zermelo set theory with Choice and the specified sign of CH. Use one
+individual and the one-object model constructed inside M whose arrows
+are M’s Cantor group <span class="math inline">K=2^\omega</span> under
+coordinatewise addition: an entity of relational type is a table on
+<span class="math inline">K</span> with values in the internal powerset
+of the tuple carrier, whose whole extension depends on an internally
+finite initial segment of the group argument, translation shifting the
+table. All composites of the entrance with group elements are distinct.
+The sole name is a proposition whose root table reports that bit zero is
+zero and whose old value is bottom. Choose the sign of CH opposite to
+the ambient sign. Adjoin a fresh root with one generating
+<a class="xref" data-xref="roots-and-entrances" href="../index.html#background/models/roots-and-entrances">entrance</a>
+<span class="math inline">h</span> into the M-component. The
+<a class="xref" data-xref="loops-and-returns" href="../index.html#background/models/loops-and-returns">loops</a>
+at the root form the Cantor group <span
+class="math inline">C=2^\omega</span>, and the entrance absorbs them:
+<span class="math inline">hg=h</span> for <span class="math inline">g\in
+C</span>. Recursively, a root relation consists of a table on <span
+class="math inline">C</span> of actual extensions, the powerset of the
+tuple carrier taken as discrete, whose whole extension is determined by
+one finite initial segment of the group argument, together with one
+independent whole M-component entity. Root loops translate the table and
+fix the old entity; the entrance projects to the old entity. Individuals
+project identically. Evaluation point: the root.</p>
+<p>The Cantor-loop version of
+<a class="xref" data-xref="entrance-to-one-nonstandard-group" data-default="1" href="entrance-to-one-nonstandard-group.html">Entrance
+to one nonstandard integer-group arithmetic</a>, with the loop tables of
+<a class="xref" data-xref="stone-terminal-cantor" data-default="1" href="stone-terminal-cantor.html">Cantor
+root loops over the signature-definable point with free
+constants</a>.</p>
+<p><em>A member of the group Roots over hierarchies built inside
+countable set models, which supplies this definition with the record’s
+settings, and the arguments marked as shared.</em></p>
 <h2 id="arguments">Arguments</h2>
-<h3 id="holds-bf-rigid-power-weakly-rigid-power-tame-rigidity-rigid-rigidity-weakly-rigid-weak-rigidity.">Holds □BF, □Rigid Power, □Weakly Rigid Power, □Tame Rigidity, □Rigid Rigidity, □Weakly Rigid Weak Rigidity.</h3>
-<p>All maps are onto. A weakly rigid bound has hereditary persistence, hence exact images along invertible loops. If an extra old tuple occurs at the entrance, delete all its translates at their respective old loops using its internally finite prefix, with the source extensions full. This contradicts weak inextensibility. For an old rigid subbound with actual extension D, intersect the source extension and all its extensions at the loops with the inverse image of D. That intersection preserves the prefix bound and gives a rigid lift of the entire old relation. Taking the whole source inverse image also lifts arbitrary old rigid relations.</p>
-<p><em>Write-up: <a href="cantor-entrance-to-nonstandard-cantor-arithmetic.html">cantor-entrance-to-nonstandard-cantor-arithmetic</a>. Address: <code>cantor-entrance-to-nonstandard-cantor-arithmetic-continuum-changed#rigid-powers</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="holds-axiom-of-infinity-type-t.-fails-necessity-of-arithmetic-arithmetic-necessitism-necessity-of-analysis-b-for-pure-sentences.">Holds □Axiom of Infinity (type t). Fails Necessity of Arithmetic, Arithmetic Necessitism, Necessity of Analysis, B for pure sentences.</h3>
-<p>Source actual extensions select the standard numeral orbit; the old group has full actual extensions internally and its scalar Frege numbers are precisely the naturals of its ambient nonstandard model. Both satisfy the Peano guard and Infinity at scalar type. Their arithmetic disagrees about the consistency of the old base theory. At tt both modes have a current real structure and the same disagreement in its number part.</p>
-<p><em>Write-up: <a href="cantor-entrance-to-nonstandard-cantor-arithmetic.html">cantor-entrance-to-nonstandard-cantor-arithmetic</a>. Address: <code>cantor-entrance-to-nonstandard-cantor-arithmetic-continuum-changed#disjoint-arithmetics</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<p><em>Revised 2026-12-01 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr:</em> Its last sentence, on CH, is now the argument structural-ch-agrees, which applies only when the component takes the ambient sign of CH (the group’s shared argument of the same name gives the same verdict there).</p>
-<h3 id="holds-atomlessness-modal-well-ordering-modalized-relational-choice-vicinity-5-necessities-are-nd-necessary-independence-signature-σ.-fails-mathematical-possibilism-weakly-inextensible-comprehension-truths-are-5-necessary-countable-boolean-completeness-witnessed-possibility.">Holds □Atomlessness, Modal Well-Ordering, □Modalized Relational Choice, □Vicinity, □5-necessities are ND-necessary, Independence (signature Σ). Fails Mathematical Possibilism, Weakly Inextensible Comprehension, Truths are 5-necessary, Countable Boolean Completeness, Witnessed Possibility.</h3>
-<p>Split any occupied extension by a fresh bit beyond its prefix, in the appropriate universe. Current well-orders and choices of functional subrows on finitely many cells give the modal choice conclusions. Inverse loops preserve the possibility of each actual truth; the represented S5 operator testing truth throughout each mode bounds 5-necessity. The coordinate halfspaces have no common open stabilizer and hence no weakly inextensible coextension. Alternate first-one cylinders give a countable family without a join. The name moves under a loop and never becomes top.</p>
-<p><em>Write-up: <a href="cantor-entrance-to-nonstandard-cantor-arithmetic.html">cantor-entrance-to-nonstandard-cantor-arithmetic</a>. Address: <code>cantor-entrance-to-nonstandard-cantor-arithmetic-continuum-changed#atomlessness-and-choice</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="fails-non-contingency-of-the-continuum-hypothesis.">Fails Non-contingency of the Continuum Hypothesis.</h3>
-<p>At a common higher type the root has a copy of all ambient reals and the old component a copy of all its internal reals. These disagree on CH.</p>
-<p><em>Write-up: <a href="one-nonstandard-arithmetic-terminal.html">one-nonstandard-arithmetic-terminal</a>. From the group </em>Roots over hierarchies built inside countable set models<em>, shared argument <code>roots-over-internal-hierarchies#changed-continuum</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="fails-axiom-of-infinity-type-e-infinity-schema-type-e-possible-infinity-type-e.">Fails Axiom of Infinity (type e), Infinity Schema (type e), Possible Infinity (type e).</h3>
-<p>No two individuals are distinct, and the numeral <span class="math inline">\operatorname{Suc}_e\mathbf{0}_e</span> holds of the universal property at type <span class="math inline">e</span> at every world.</p>
-<p><em>General argument <code>arguments/one-individual</code>. It requires that There is exactly one individual, at every world. Here: Both individual carriers are singletons. By Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction, 2026-10-02.</em></p>
-<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> Moved from the group finite-support-one-object to the topic.</p>
-<h3 id="fails-potential-infinity-type-e.">Fails Potential Infinity (type e).</h3>
-<p>The numeral <span class="math inline">\operatorname{Suc}_e\operatorname{Suc}_e\mathbf{0}_e</span>, a finite cardinality, holds of no property at any world: a property it holds of has two distinct instances, and no two individuals are distinct. So Potential Infinity (type <span class="math inline">e</span>) fails, at that number. This is the strongest of the failures of infinity at type <span class="math inline">e</span> in such a model, the Axiom of Infinity and Possible Infinity each implying Potential Infinity.</p>
-<p><em>General argument <code>arguments/potential-infinity-one-individual</code>. It requires that There is exactly one individual, at every world. Here: Both individual carriers are singletons. By Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell, 2026-11-24.</em></p>
+<h3 id="holds-irrecoverability.-fails-mckinsey.">Holds
+□Irrecoverability. Fails McKinsey.</h3>
+<p>The worlds after the root are the loops <span
+class="math inline">g\in C</span>, a cluster, and the composites <span
+class="math inline">k\circ h</span> with <span class="math inline">k\in
+K</span>, a second cluster after the first, which does not see it. The
+root proposition with any table and whole value the internal proposition
+that bit zero of <span class="math inline">k</span> is zero splits the
+second cluster, and every world sees both of its parts, so McKinsey
+fails. Irrecoverability holds at the root: if <span
+class="math inline">p</span> holds somewhere in the second cluster, such
+a world witnesses it, every later world seeing it back; otherwise a
+<span class="math inline">p</span>-loop does, since every later <span
+class="math inline">p</span>-world is a loop and sees it back. In the
+component, a group model, every world sees every other, so
+Irrecoverability holds there too, and it is necessary.</p>
+<p><em>Address:
+<code>cantor-entrance-to-nonstandard-cantor-arithmetic-continuum-changed#clusters-after-root</code>.
+By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr,
+2026-12-11.</em></p>
+<h3
+id="holds-bf-rigid-power-weakly-rigid-power-tame-rigidity-rigid-rigidity-weakly-rigid-weak-rigidity.">Holds
+□BF, □Rigid Power, □Weakly Rigid Power, □Tame Rigidity, □Rigid Rigidity,
+□Weakly Rigid Weak Rigidity.</h3>
+<p>All maps are onto. A weakly rigid bound has hereditary persistence,
+hence exact images along invertible loops. If an extra old tuple occurs
+at the entrance, delete all its translates at their respective old loops
+using its internally finite prefix, with the source extensions full.
+This contradicts weak inextensibility. For an old rigid subbound with
+actual extension D, intersect the source extension and all its
+extensions at the loops with the inverse image of D. That intersection
+preserves the prefix bound and gives a rigid lift of the entire old
+relation. Taking the whole source inverse image also lifts arbitrary old
+rigid relations.</p>
+<p><em>Write-up: <a
+href="cantor-entrance-to-nonstandard-cantor-arithmetic.html">cantor-entrance-to-nonstandard-cantor-arithmetic</a>.
+Address:
+<code>cantor-entrance-to-nonstandard-cantor-arithmetic-continuum-changed#rigid-powers</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3
+id="holds-axiom-of-infinity-type-t.-fails-necessity-of-arithmetic-arithmetic-necessitism-necessity-of-analysis-b-for-pure-sentences.">Holds
+□Axiom of Infinity (type t). Fails Necessity of Arithmetic, Arithmetic
+Necessitism, Necessity of Analysis, B for pure sentences.</h3>
+<p>Source actual extensions select the standard numeral orbit; the old
+group has full actual extensions internally and its scalar Frege numbers
+are precisely the naturals of its ambient nonstandard model. Both
+satisfy the Peano guard and Infinity at scalar type. Their arithmetic
+disagrees about the consistency of the old base theory. At tt both modes
+have a current real structure and the same disagreement in its number
+part.</p>
+<p><em>Write-up: <a
+href="cantor-entrance-to-nonstandard-cantor-arithmetic.html">cantor-entrance-to-nonstandard-cantor-arithmetic</a>.
+Address:
+<code>cantor-entrance-to-nonstandard-cantor-arithmetic-continuum-changed#disjoint-arithmetics</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<p><em>Revised 2026-12-01 by Claude Opus 5.5 (Anthropic), prompted by
+Cian Dorr:</em> Its last sentence, on CH, is now the argument
+structural-ch-agrees, which applies only when the component takes the
+ambient sign of CH (the group’s shared argument of the same name gives
+the same verdict there).</p>
+<h3
+id="holds-atomlessness-modal-well-ordering-modalized-relational-choice-vicinity-5-necessities-are-nd-necessary-independence-signature-σ.-fails-mathematical-possibilism-weakly-inextensible-comprehension-truths-are-5-necessary-countable-boolean-completeness-type-t-witnessed-possibility.">Holds
+□Atomlessness, Modal Well-Ordering, □Modalized Relational Choice,
+□Vicinity, □5-necessities are ND-necessary, Independence (signature Σ).
+Fails Mathematical Possibilism, Weakly Inextensible Comprehension,
+Truths are 5-necessary, Countable Boolean Completeness (type t),
+Witnessed Possibility.</h3>
+<p>Split any occupied extension by a fresh bit beyond its prefix, in the
+appropriate universe. Current well-orders and choices of functional
+subrows on finitely many cells give the modal choice conclusions.
+Inverse loops preserve the possibility of each actual truth; the
+represented S5 operator testing truth throughout each mode bounds
+5-necessity. The coordinate halfspaces have no common open stabilizer
+and hence no weakly inextensible coextension. Alternate first-one
+cylinders give a countable family without a join. The name moves under a
+loop and never becomes top.</p>
+<p><em>Write-up: <a
+href="cantor-entrance-to-nonstandard-cantor-arithmetic.html">cantor-entrance-to-nonstandard-cantor-arithmetic</a>.
+Address:
+<code>cantor-entrance-to-nonstandard-cantor-arithmetic-continuum-changed#atomlessness-and-choice</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3 id="fails-non-contingency-of-the-continuum-hypothesis.">Fails
+Non-contingency of the Continuum Hypothesis.</h3>
+<p>At a common higher type the root has a copy of all ambient reals and
+the old component a copy of all its internal reals. These disagree on
+CH.</p>
+<p><em>Write-up: <a
+href="one-nonstandard-arithmetic-terminal.html">one-nonstandard-arithmetic-terminal</a>.
+From the group </em>Roots over hierarchies built inside countable set
+models<em>, shared argument
+<code>roots-over-internal-hierarchies#changed-continuum</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3 id="holds-.3.">Holds .3.</h3>
+<p>Suppose <span class="math inline">\Box p\land\neg q</span> holds at
+an arrow <span class="math inline">h</span> and <span
+class="math inline">\Box q\land\neg p</span> at <span
+class="math inline">h^{\prime}</span>. They are comparable; if <span
+class="math inline">h^{\prime}=m\circ h</span>, then <span
+class="math inline">\Box p</span> at <span class="math inline">h</span>
+gives <span class="math inline">p</span> at <span
+class="math inline">h^{\prime}</span>, and if <span
+class="math inline">h=m\circ h^{\prime}</span>, then <span
+class="math inline">\Box q</span> at <span
+class="math inline">h^{\prime}</span> gives <span
+class="math inline">q</span> at <span class="math inline">h</span>.
+Either way a contradiction, so the no-branching form of .3 holds. No
+fullness is needed.</p>
+<p><em>General argument <code>arguments/comparable-dot-three</code>. It
+requires that Any two arrows <span
+class="math inline">h,h^{\prime}</span> out of the evaluation object are
+comparable: <span class="math inline">h^{\prime}=m\circ h</span> or
+<span class="math inline">h=m\circ h^{\prime}</span> for some arrow
+<span class="math inline">m</span>. Here: The arrows out of the root are
+the loops, with <span class="math inline">g^{\prime}=(g^{\prime}-g)\circ
+g</span>, and the composites <span class="math inline">k\circ h=k\circ
+h\circ g</span>, with <span class="math inline">k^{\prime}\circ
+h=(k^{\prime}-k)\circ(k\circ h)</span>. By Claude Opus 5.5 (Anthropic),
+prompted by Cian Dorr, 2026-12-11.</em></p>
+<h3 id="holds-.3.-1">Holds □.3.</h3>
+<p>The argument comparable-dot-three at the identity of every reachable
+object gives .3 there, so .3 is necessary.</p>
+<p><em>General argument
+<code>arguments/comparable-necessary-dot-three</code>. It requires that
+At every object reachable from the evaluation point, any two arrows out
+of it are comparable, one a left multiple of the other. Here: Out of the
+root as in comparable-arrows; the component is a group. By Claude Opus
+5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.</em></p>
+<h3
+id="fails-axiom-of-infinity-type-e-infinity-schema-type-e-possible-infinity-type-e.">Fails
+Axiom of Infinity (type e), Infinity Schema (type e), Possible Infinity
+(type e).</h3>
+<p>No two individuals are distinct, and the numeral <span
+class="math inline">\operatorname{Suc}_e\mathbf{0}_e</span> holds of the
+universal property at type <span class="math inline">e</span> at every
+world.</p>
+<p><em>General argument <code>arguments/one-individual</code>. It
+requires that There is exactly one individual, at every world. Here:
+Both individual carriers are singletons. By Claude Opus 5.5 (Anthropic),
+at Cian Dorr’s direction, 2026-10-02.</em></p>
+<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction:</em> Moved from the group finite-support-one-object to the
+topic.</p>
+<h3 id="fails-potential-infinity-type-e.">Fails Potential Infinity (type
+e).</h3>
+<p>The numeral <span
+class="math inline">\operatorname{Suc}_e\operatorname{Suc}_e\mathbf{0}_e</span>,
+a finite cardinality, holds of no property at any world: a property it
+holds of has two distinct instances, and no two individuals are
+distinct. So Potential Infinity (type <span
+class="math inline">e</span>) fails, at that number. This is the
+strongest of the failures of infinity at type <span
+class="math inline">e</span> in such a model, the Axiom of Infinity and
+Possible Infinity each implying Potential Infinity.</p>
+<p><em>General argument
+<code>arguments/potential-infinity-one-individual</code>. It requires
+that There is exactly one individual, at every world. Here: Both
+individual carriers are singletons. By Claude Fable 5.2 (Anthropic),
+prompted by Zachary Goodsell, 2026-11-24.</em></p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><strong>Dorr 19 Oct</strong> — Cian Dorr’s two-component arithmetic model, 19 October 2026.</li>
-<li><strong>Cantor and arithmetic entrances</strong> — The map’s Cantor-loop profiles and entrance to one nonstandard arithmetic group.</li>
-<li><strong>Codex via Kodsi 27 Nov</strong> — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.</li>
+<li><strong>Dorr 19 Oct</strong> — Cian Dorr’s two-component arithmetic
+model, 19 October 2026.</li>
+<li><strong>Cantor and arithmetic entrances</strong> — The map’s
+Cantor-loop profiles and entrance to one nonstandard arithmetic
+group.</li>
+<li><strong>Codex via Kodsi 27 Nov</strong> — OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi, 27 November 2026.</li>
 </ul>
 <p class="cert">
-Record: <code>topics/classicism/models/cantor-entrance-to-nonstandard-cantor-arithmetic.yaml</code>
+Record:
+<code>topics/classicism/models/cantor-entrance-to-nonstandard-cantor-arithmetic.yaml</code>
 </p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — Appendices D and E, action models and coalesced sums.</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. —
+Appendices D and E, action models and coalesced sums.</li>
 </ul>
 </body></html>

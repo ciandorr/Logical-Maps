@@ -326,15 +326,74 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>A current family with no weakly inextensible coextension</h1></header><p>The <a href="integer-stages-paired-individuals-glued-constants.html">integer stages with unrestricted pinned extensions</a> and their <a href="fixed-or-collapsed-pairs.html">fixed-or-collapsed pair restriction</a> fail even local Weakly Inextensible Comprehension at the type of unary predicates on propositions. The same witness works with <a href="paired-stages-with-zero-arrows.html">isolated zero coefficients</a>, where the paired sites are external. It therefore applies to both the glued-name and constant-name interpretations.</p>
-<p>Fix a stage <span class="math inline">n</span>. In one coordinate choose a seat <span class="math inline">a_i</span> from each of <span class="math inline">\aleph_1</span> different ordinary pairs. There are at least continuum many subsets of the nonempty words. Choose distinct such subsets <span class="math inline">S_i</span> for these indices. Define the scalar <span class="math inline">p_i</span> at <span class="math inline">n</span> by the following extensions.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>A current family with no weakly inextensible coextension</h1></header><p>The <a
+href="integer-stages-paired-individuals-glued-constants.html">integer
+stages with unrestricted pinned extensions</a> and their <a
+href="fixed-or-collapsed-pairs.html">fixed-or-collapsed pair
+restriction</a> fail even local Weakly Inextensible Comprehension at the
+type of unary predicates on propositions. The same witness works with <a
+href="paired-stages-with-zero-arrows.html">isolated zero
+coefficients</a>, where the paired sites are external. It therefore
+applies to both the glued-name and constant-name interpretations.</p>
+<p>Fix a stage <span class="math inline">n</span>. In one coordinate
+choose a seat <span class="math inline">a_i</span> from each of <span
+class="math inline">\aleph_1</span> different ordinary pairs. There are
+at least continuum many subsets of the nonempty words. Choose distinct
+such subsets <span class="math inline">S_i</span> for these indices.
+Define the scalar <span class="math inline">p_i</span> at <span
+class="math inline">n</span> by the following extensions.</p>
 <ul>
-<li>On an ordinary empty-word arrow it is true exactly if the target is <span class="math inline">n</span> and the coefficient fixes <span class="math inline">a_i</span>.</li>
-<li>On an ordinary arrow with nonempty word <span class="math inline">w</span> it is true exactly if <span class="math inline">w\in S_i</span>.</li>
+<li>On an ordinary empty-word arrow it is true exactly if the target is
+<span class="math inline">n</span> and the coefficient fixes <span
+class="math inline">a_i</span>.</li>
+<li>On an ordinary arrow with nonempty word <span
+class="math inline">w</span> it is true exactly if <span
+class="math inline">w\in S_i</span>.</li>
 <li>If there are zero coefficients, use false there.</li>
 </ul>
-<p>Each <span class="math inline">p_i</span> has the singleton pin <span class="math inline">\{a_i\}</span> and is true at <span class="math inline">n</span>. For any ordinary empty-word endomorphism <span class="math inline">g:n\to n</span> and <span class="math inline">j\ne i</span>, the propositions <span class="math inline">gp_j</span> and <span class="math inline">p_i</span> differ: continue by the identity coefficient labelled with any nonempty word in the symmetric difference of <span class="math inline">S_i</span> and <span class="math inline">S_j</span>. If <span class="math inline">g</span> moves <span class="math inline">a_i</span>, then <span class="math inline">gp_i</span> is currently false, distinguishing it from <span class="math inline">p_i</span> as well.</p>
-<p>The family <span class="math inline">E=\{p_i:i&lt;\omega_1\}</span> is an admitted actual extension because an extension at each target can be chosen independently of the ordinary coefficient. Suppose <span class="math inline">Y</span> is a coextensive weakly inextensible predicate and let <span class="math inline">N</span> pin its extensions. Choose <span class="math inline">a_i</span> in a pair disjoint from <span class="math inline">N</span>. There is an ordinary empty-word endomorphism <span class="math inline">f</span> of <span class="math inline">n</span> that fixes <span class="math inline">N</span> and moves <span class="math inline">a_i</span>, by collapsing that pair onto its other seat and fixing the rest. Thus <span class="math inline">Y_f=Y_{1_n}=E</span> as extensions on the same target, so <span class="math inline">p_i\in Y_f</span>.</p>
-<p>Define a tester with full extensions except at ordinary empty-word endomorphisms <span class="math inline">g</span> of <span class="math inline">n</span> moving <span class="math inline">a_i</span>, where it excludes the single whole proposition <span class="math inline">p_i</span>. Its pin is <span class="math inline">\{a_i\}</span>. Every current member of <span class="math inline">Y</span> necessarily satisfies it, since at each restricted extension all transported <span class="math inline">gp_j</span> differ from <span class="math inline">p_i</span> by the word or current-bit test above. But the tester excludes <span class="math inline">p_i</span> at <span class="math inline">f</span>, contradicting weak inextensibility of <span class="math inline">Y</span>. The argument works at every stage.</p>
-<p>The earlier two-object paired-individuals model uses a different support argument for a related failure. Here the word profiles distinguish the source members even where the only allowed change to the selected pair is a collapse. OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.</p>
+<p>Each <span class="math inline">p_i</span> has the singleton pin <span
+class="math inline">\{a_i\}</span> and is true at <span
+class="math inline">n</span>. For any ordinary empty-word endomorphism
+<span class="math inline">g:n\to n</span> and <span
+class="math inline">j\ne i</span>, the propositions <span
+class="math inline">gp_j</span> and <span class="math inline">p_i</span>
+differ: continue by the identity coefficient labelled with any nonempty
+word in the symmetric difference of <span class="math inline">S_i</span>
+and <span class="math inline">S_j</span>. If <span
+class="math inline">g</span> moves <span class="math inline">a_i</span>,
+then <span class="math inline">gp_i</span> is currently false,
+distinguishing it from <span class="math inline">p_i</span> as well.</p>
+<p>The family <span class="math inline">E=\{p_i:i&lt;\omega_1\}</span>
+is an admitted actual extension because an extension at each target can
+be chosen independently of the ordinary coefficient. Suppose <span
+class="math inline">Y</span> is a coextensive weakly inextensible
+predicate and let <span class="math inline">N</span> pin its extensions.
+Choose <span class="math inline">a_i</span> in a pair disjoint from
+<span class="math inline">N</span>. There is an ordinary empty-word
+endomorphism <span class="math inline">f</span> of <span
+class="math inline">n</span> that fixes <span
+class="math inline">N</span> and moves <span
+class="math inline">a_i</span>, by collapsing that pair onto its other
+seat and fixing the rest. Thus <span
+class="math inline">Y_f=Y_{1_n}=E</span> as extensions on the same
+target, so <span class="math inline">p_i\in Y_f</span>.</p>
+<p>Define a tester with full extensions except at ordinary empty-word
+endomorphisms <span class="math inline">g</span> of <span
+class="math inline">n</span> moving <span
+class="math inline">a_i</span>, where it excludes the single whole
+proposition <span class="math inline">p_i</span>. Its pin is <span
+class="math inline">\{a_i\}</span>. Every current member of <span
+class="math inline">Y</span> necessarily satisfies it, since at each
+restricted extension all transported <span
+class="math inline">gp_j</span> differ from <span
+class="math inline">p_i</span> by the word or current-bit test above.
+But the tester excludes <span class="math inline">p_i</span> at <span
+class="math inline">f</span>, contradicting weak inextensibility of
+<span class="math inline">Y</span>. The argument works at every
+stage.</p>
+<p>The earlier two-object paired-individuals model uses a different
+support argument for a related failure. Here the word profiles
+distinguish the source members even where the only allowed change to the
+selected pair is a collapse. OpenAI Codex (GPT-6), prompted by Daniel
+Kodsi, 27 November 2026.</p>
 </body></html>

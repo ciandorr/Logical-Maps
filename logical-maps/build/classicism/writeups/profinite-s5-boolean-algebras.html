@@ -326,30 +326,305 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Mathematical Possibilism in S5 without Relational or Transversal Choice</h1></header><p>At one point of the same model, revised Mathematical Possibilism holds with C5, Boolean Completeness at every relational type, and Rigid Comprehension, while Relational Choice and Transversal Choice both fail. At another point, Mathematical Possibilism and C5 hold with Well-Ordering at every type, while even countable propositional joins and Actuality fail. Propositional Atomicity fails at both points. The construction uses a group action to determine which relations exist. Transport between worlds is the identity.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Mathematical Possibilism in S5 without Relational or Transversal Choice</h1></header><p>At one point of the same model, revised Mathematical Possibilism
+holds with C5, Boolean Completeness at every relational type, and Rigid
+Comprehension, while Relational Choice and Transversal Choice both fail.
+At another point, Mathematical Possibilism and C5 hold with
+Well-Ordering at every type, while even countable propositional joins
+and Actuality fail. Propositional Atomicity fails at both points. The
+construction uses a group action to determine which relations exist.
+Transport between worlds is the identity.</p>
 <h2 id="worlds-and-types">Worlds and types</h2>
-<p>Let <span class="math inline">G=(\mathbb Z/2)^{\mathbb N}</span> and let <span class="math inline">G_n</span> consist of the sequences whose first <span class="math inline">n</span> bits vanish. Use a set <span class="math inline">W</span> of worlds with an external action of <span class="math inline">G</span>. Include countably infinitely many fixed worlds <span class="math inline">A=\{a_n:n\in\mathbb N\}</span> and one copy of <span class="math inline">G</span> on which <span class="math inline">G</span> acts by translation. Additional orbits will represent the small Boolean algebras.</p>
-<p>For each <span class="math inline">n</span> list, up to equivariant isomorphism, the nontrivial at-most-countable Boolean algebras <span class="math inline">C</span> with an action of <span class="math inline">G_n</span> by automorphisms such that each element is fixed by some <span class="math inline">G_m</span>, <span class="math inline">m\ge n</span>, and <span class="math inline">C^{G_m}</span> is finite for each such <span class="math inline">m</span>. Take a set of representatives by forming structures on subsets of <span class="math inline">\mathbb N</span> and action maps on those sets. For each entry add a disjoint copy of <span class="math inline">G\times_{G_n}\operatorname{Ult}(C)</span>. This is the union of one copy of the Stone space of <span class="math inline">C</span> over each coset of <span class="math inline">G_n</span>. The identity-coset copy carries the given <span class="math inline">G_n</span>-action. For an ultrafilter, the stabilizer is closed, since membership of each algebra element is preserved on an open subgroup.</p>
-<p>Every world sees every world, with one arrow between each ordered pair. There is one individual. All worlds share the same domains and all transports are identities. At a relational type <span class="math inline">\tau=\sigma_1\cdots\sigma_k t</span> the domain consists of the subsets of <span class="math inline">W\times\prod_iD_{\sigma_i}</span> invariant under some <span class="math inline">G_n</span> acting diagonally. The case <span class="math inline">k=0</span> gives the propositions. Application at <span class="math inline">w</span> reads the extension there. Interpret relational names by top and individual names by the sole individual. The domains are <span class="math inline">G</span>-sets by simultaneous translation of worlds and arguments. Each typed term with parameters fixed by <span class="math inline">G_n</span> is equivariant under <span class="math inline">G_n</span>. The proof is by induction on the term: quantifiers range over the same entire <span class="math inline">G</span>-set at each world, and a lambda term has the jointly invariant relation on its arguments and the evaluation world given by its body. Partial application shrinks the supporting subgroup to one fixing the supplied arguments as well. Identity of relations is equality of their entire profiles, since a difference is visible with some arguments at some world. This gives an S5 Henkin action model of C, including its theoremhood clause for Logical Equivalence. Identity transport gives necessary ND at every type.</p>
-<p>At a fixed world the available current tuple sets are exactly those invariant under some <span class="math inline">G_n</span>. A supported set is the actual extension of its constant-world profile. At the identity <span class="math inline">o</span> in the regular orbit every external current tuple set <span class="math inline">E</span> is available, even when <span class="math inline">E</span> has no open stabilizer. Give it the profile <span class="math inline">R(g,\bar u)\leftrightarrow g^{-1}\bar u\in E</span> on the regular orbit and empty extensions elsewhere. This profile is invariant under the whole group.</p>
-<h2 id="small-algebras-at-a-fixed-world">Small algebras at a fixed world</h2>
-<p>The ordinal benchmark at individual type is finite. With only one individual, the zero and successive inexact ordinal predicates are the three closed thresholds well-ordered, length at least one, and impossible. A rigid family whose members are among these thresholds has the same members everywhere by identity transports and persistence in both directions. Its limit is again a threshold, including zero for an empty family. Taking the property of these three closed entities as the induction test proves the bound. This is the finite-ordinal argument already used for the map’s full singleton-individual models.</p>
-<p>Fix <span class="math inline">a\in A</span>. Let a revised-small complete Boolean algebra be presented there by a carrier <span class="math inline">B</span> and an order. Choose <span class="math inline">n</span> sufficiently large that <span class="math inline">G_n</span> preserves both of their actual extensions. Finite predicates are available on each specified finite set of inputs. The internal Boolean algebra laws in particular give an ordinary Boolean algebra with this order and with <span class="math inline">G_n</span> acting by automorphisms.</p>
-<p>We claim that <span class="math inline">B^{G_m}</span> is finite for each <span class="math inline">m\ge n</span>. If it were infinite, choose an external countably infinite subset <span class="math inline">Y</span> of its elements. Every subset of <span class="math inline">Y</span>, every enumeration, and every graph between its members is invariant under <span class="math inline">G_m</span>. These are all admitted at the fixed world. In particular <span class="math inline">Y</span> is internally larger than the finite ordinal benchmark. Any subcollection of <span class="math inline">Y</span> genuinely smaller than it has finite actual extension, since every infinite subset has an admitted bijection to <span class="math inline">Y</span>. The powerset of each finite subset can be coded bijectively inside a finite subset of <span class="math inline">Y</span> by an admitted incidence graph. This codes all subextensions, including those represented by several nonidentical predicates. Consequently <span class="math inline">Y</span> is power-closed, contrary to revised smallness. Since every member of <span class="math inline">B</span> is fixed by some <span class="math inline">G_m</span>, <span class="math inline">B</span> is an external countable union of finite sets. Its action and algebra occur in the list used to construct <span class="math inline">W</span>.</p>
-<p>Choose the corresponding component and let <span class="math inline">p</span> be its identity-coset fiber. It is a <span class="math inline">G_n</span>-invariant proposition. Its principal lower interval comprises precisely the open-subgroup-invariant subsets of this fiber, since entailment checks all worlds. We show that these are exactly its clopens. Each clopen comes from an element of <span class="math inline">C</span> and has an open stabilizer. Conversely take a <span class="math inline">G_m</span>-invariant subset with <span class="math inline">m\ge n</span>. The action of compact <span class="math inline">G_m</span> on the Stone space is continuous, because each clopen has only finitely many translates and its element has open stabilizer. Two distinct orbits are disjoint compact sets. Separate them by a clopen and take the union of its <span class="math inline">G_m</span>-translates. This is still clopen, since there are only finitely many translates. It is invariant and separates the two orbits. The finite algebra <span class="math inline">C^{G_m}</span> therefore distinguishes all the orbits, so there are finitely many and each is clopen. Every <span class="math inline">G_m</span>-invariant subset, being a union of those orbits, is clopen as claimed. <a href="https://www.ams.org/tran/1936-040-01/S0002-9947-1936-1501865-8/S0002-9947-1936-1501865-8.pdf">Stone’s representation theorem</a></p>
-<p>Compose the chosen <span class="math inline">G_n</span>-equivariant isomorphism of <span class="math inline">B</span> onto <span class="math inline">C</span> with Stone representation on this fiber. Its graph is <span class="math inline">G_n</span>-invariant and hence admitted at <span class="math inline">a</span>. This represents <span class="math inline">B</span> by a principal interval. The trivial algebra is the interval below bottom. This proves revised Mathematical Possibilism at every admitted type at <span class="math inline">a</span>.</p>
-<p>At <span class="math inline">o</span>, arbitrary current graphs are available. Every infinite carrier has a countably infinite power-closed subcollection above the finite benchmark, by the same argument. Thus every revised-small algebra there is finite. The proposition true just at any <span class="math inline">k</span> selected fixed worlds has an interval isomorphic to the powerset of <span class="math inline">k</span> atoms. Every finite Boolean algebra is represented.</p>
+<p>Let <span class="math inline">G=(\mathbb Z/2)^{\mathbb N}</span> and
+let <span class="math inline">G_n</span> consist of the sequences whose
+first <span class="math inline">n</span> bits vanish. Use a set <span
+class="math inline">W</span> of worlds with an external action of <span
+class="math inline">G</span>. Include countably infinitely many fixed
+worlds <span class="math inline">A=\{a_n:n\in\mathbb N\}</span> and one
+copy of <span class="math inline">G</span> on which <span
+class="math inline">G</span> acts by translation. Additional orbits will
+represent the small Boolean algebras.</p>
+<p>For each <span class="math inline">n</span> list, up to equivariant
+isomorphism, the nontrivial at-most-countable Boolean algebras <span
+class="math inline">C</span> with an action of <span
+class="math inline">G_n</span> by automorphisms such that each element
+is fixed by some <span class="math inline">G_m</span>, <span
+class="math inline">m\ge n</span>, and <span
+class="math inline">C^{G_m}</span> is finite for each such <span
+class="math inline">m</span>. Take a set of representatives by forming
+structures on subsets of <span class="math inline">\mathbb N</span> and
+action maps on those sets. For each entry add a disjoint copy of <span
+class="math inline">G\times_{G_n}\operatorname{Ult}(C)</span>. This is
+the union of one copy of the Stone space of <span
+class="math inline">C</span> over each coset of <span
+class="math inline">G_n</span>. The identity-coset copy carries the
+given <span class="math inline">G_n</span>-action. For an ultrafilter,
+the stabilizer is closed, since membership of each algebra element is
+preserved on an open subgroup.</p>
+<p>Every world sees every world, with one arrow between each ordered
+pair. There is one individual. All worlds share the same domains and all
+transports are identities. At a relational type <span
+class="math inline">\tau=\sigma_1\cdots\sigma_k t</span> the domain
+consists of the subsets of <span
+class="math inline">W\times\prod_iD_{\sigma_i}</span> invariant under
+some <span class="math inline">G_n</span> acting diagonally. The case
+<span class="math inline">k=0</span> gives the propositions. Application
+at <span class="math inline">w</span> reads the extension there.
+Interpret relational names by top and individual names by the sole
+individual. The domains are <span class="math inline">G</span>-sets by
+simultaneous translation of worlds and arguments. Each typed term with
+parameters fixed by <span class="math inline">G_n</span> is equivariant
+under <span class="math inline">G_n</span>. The proof is by induction on
+the term: quantifiers range over the same entire <span
+class="math inline">G</span>-set at each world, and a lambda term has
+the jointly invariant relation on its arguments and the evaluation world
+given by its body. Partial application shrinks the supporting subgroup
+to one fixing the supplied arguments as well. Identity of relations is
+equality of their entire profiles, since a difference is visible with
+some arguments at some world. This gives an S5 Henkin action model of C,
+including its theoremhood clause for Logical Equivalence. Identity
+transport gives necessary ND at every type.</p>
+<p>At a fixed world the available current tuple sets are exactly those
+invariant under some <span class="math inline">G_n</span>. A supported
+set is the actual extension of its constant-world profile. At the
+identity <span class="math inline">o</span> in the regular orbit every
+external current tuple set <span class="math inline">E</span> is
+available, even when <span class="math inline">E</span> has no open
+stabilizer. Give it the profile <span class="math inline">R(g,\bar
+u)\leftrightarrow g^{-1}\bar u\in E</span> on the regular orbit and
+empty extensions elsewhere. This profile is invariant under the whole
+group.</p>
+<h2 id="small-algebras-at-a-fixed-world">Small algebras at a fixed
+world</h2>
+<p>The ordinal benchmark at individual type is finite. With only one
+individual, the zero and successive inexact ordinal predicates are the
+three closed thresholds well-ordered, length at least one, and
+impossible. A rigid family whose members are among these thresholds has
+the same members everywhere by identity transports and persistence in
+both directions. Its limit is again a threshold, including zero for an
+empty family. Taking the property of these three closed entities as the
+induction test proves the bound. This is the finite-ordinal argument
+already used for the map’s full singleton-individual models.</p>
+<p>Fix <span class="math inline">a\in A</span>. Let a revised-small
+complete Boolean algebra be presented there by a carrier <span
+class="math inline">B</span> and an order. Choose <span
+class="math inline">n</span> sufficiently large that <span
+class="math inline">G_n</span> preserves both of their actual
+extensions. Finite predicates are available on each specified finite set
+of inputs. The internal Boolean algebra laws in particular give an
+ordinary Boolean algebra with this order and with <span
+class="math inline">G_n</span> acting by automorphisms.</p>
+<p>We claim that <span class="math inline">B^{G_m}</span> is finite for
+each <span class="math inline">m\ge n</span>. If it were infinite,
+choose an external countably infinite subset <span
+class="math inline">Y</span> of its elements. Every subset of <span
+class="math inline">Y</span>, every enumeration, and every graph between
+its members is invariant under <span class="math inline">G_m</span>.
+These are all admitted at the fixed world. In particular <span
+class="math inline">Y</span> is internally larger than the finite
+ordinal benchmark. Any subcollection of <span
+class="math inline">Y</span> genuinely smaller than it has finite actual
+extension, since every infinite subset has an admitted bijection to
+<span class="math inline">Y</span>. The powerset of each finite subset
+can be coded bijectively inside a finite subset of <span
+class="math inline">Y</span> by an admitted incidence graph. This codes
+all subextensions, including those represented by several nonidentical
+predicates. Consequently <span class="math inline">Y</span> is
+power-closed, contrary to revised smallness. Since every member of <span
+class="math inline">B</span> is fixed by some <span
+class="math inline">G_m</span>, <span class="math inline">B</span> is an
+external countable union of finite sets. Its action and algebra occur in
+the list used to construct <span class="math inline">W</span>.</p>
+<p>Choose the corresponding component and let <span
+class="math inline">p</span> be its identity-coset fiber. It is a <span
+class="math inline">G_n</span>-invariant proposition. Its principal
+lower interval comprises precisely the open-subgroup-invariant subsets
+of this fiber, since entailment checks all worlds. We show that these
+are exactly its clopens. Each clopen comes from an element of <span
+class="math inline">C</span> and has an open stabilizer. Conversely take
+a <span class="math inline">G_m</span>-invariant subset with <span
+class="math inline">m\ge n</span>. The action of compact <span
+class="math inline">G_m</span> on the Stone space is continuous, because
+each clopen has only finitely many translates and its element has open
+stabilizer. Two distinct orbits are disjoint compact sets. Separate them
+by a clopen and take the union of its <span
+class="math inline">G_m</span>-translates. This is still clopen, since
+there are only finitely many translates. It is invariant and separates
+the two orbits. The finite algebra <span
+class="math inline">C^{G_m}</span> therefore distinguishes all the
+orbits, so there are finitely many and each is clopen. Every <span
+class="math inline">G_m</span>-invariant subset, being a union of those
+orbits, is clopen as claimed. <a
+href="https://www.ams.org/tran/1936-040-01/S0002-9947-1936-1501865-8/S0002-9947-1936-1501865-8.pdf">Stone’s
+representation theorem</a></p>
+<p>Compose the chosen <span class="math inline">G_n</span>-equivariant
+isomorphism of <span class="math inline">B</span> onto <span
+class="math inline">C</span> with Stone representation on this fiber.
+Its graph is <span class="math inline">G_n</span>-invariant and hence
+admitted at <span class="math inline">a</span>. This represents <span
+class="math inline">B</span> by a principal interval. The trivial
+algebra is the interval below bottom. This proves revised Mathematical
+Possibilism at every admitted type at <span
+class="math inline">a</span>.</p>
+<p>At <span class="math inline">o</span>, arbitrary current graphs are
+available. Every infinite carrier has a countably infinite power-closed
+subcollection above the finite benchmark, by the same argument. Thus
+every revised-small algebra there is finite. The proposition true just
+at any <span class="math inline">k</span> selected fixed worlds has an
+interval isomorphic to the powerset of <span
+class="math inline">k</span> atoms. Every finite Boolean algebra is
+represented.</p>
 <h2 id="the-intermediate-orbits">The intermediate orbits</h2>
-<p>In fact the same Mathematical Possibilism schema holds at every world. For a world <span class="math inline">w</span> with stabilizer <span class="math inline">H</span>, an external tuple set <span class="math inline">E</span> is an actual extension precisely if <span class="math inline">H\cap G_n</span> preserves it for some <span class="math inline">n</span>. To realize it, prescribe extension <span class="math inline">gE</span> at <span class="math inline">gw</span> for <span class="math inline">g\in G_n</span> and empty extensions off this orbit. The prescription is independent of the choice of <span class="math inline">g</span>.</p>
-<p>For a presented small algebra choose <span class="math inline">n</span> so that <span class="math inline">K=H\cap G_n</span> preserves both carrier and order. As in the fixed-world case, its subalgebras fixed by <span class="math inline">H\cap G_m</span> must be finite for all <span class="math inline">m\ge n</span>. Otherwise all subsets and graphs on a countably infinite set of fixed elements would be available at <span class="math inline">w</span>. Every entity is fixed by some <span class="math inline">G_m</span>, so the algebra is externally countable.</p>
-<p>The closed subgroup <span class="math inline">K</span> is a continuous linear retract of <span class="math inline">G</span> over the field of two elements. Indeed every continuous linear character of <span class="math inline">K</span> factors through its projection on finitely many coordinates and extends by finite-dimensional linear algebra to a character of <span class="math inline">G</span>. Choose a linear section <span class="math inline">s</span> of restriction on these character spaces. Define <span class="math inline">\pi(g)\in K</span> by <span class="math inline">\chi(\pi(g))=s(\chi)(g)</span> simultaneously for all characters <span class="math inline">\chi</span> of <span class="math inline">K</span>. Every finite system has a solution since its proposed values satisfy the linear relations among the listed characters. Compactness gives a simultaneous solution and separation by coordinates makes it unique. These equations give linearity and <span class="math inline">\pi|_K=1_K</span>. Applying them to each restricted coordinate gives continuity.</p>
-<p>Extend the algebra action from <span class="math inline">K</span> to <span class="math inline">G</span> using <span class="math inline">\pi</span>. Each element is still fixed by an open subgroup. Since <span class="math inline">\pi(G_m)</span> contains <span class="math inline">K\cap G_m</span>, the <span class="math inline">G_m</span>-fixed subalgebra is finite for <span class="math inline">m\ge n</span>, and hence for smaller <span class="math inline">m</span> too. The list for <span class="math inline">G_0=G</span> includes this action on its carrier up to equivariant isomorphism. Its entire Stone component is a globally invariant proposition, with principal interval its clopen algebra by the orbit argument above. The representation graph is <span class="math inline">K</span>-invariant for the original action, so the actual-extension description realizes the graph at <span class="math inline">w</span>.</p>
-<p>Coextension Transversal also holds everywhere. Fix <span class="math inline">w</span> and, for each represented actual extension <span class="math inline">E</span>, choose the least <span class="math inline">n</span> for which <span class="math inline">H\cap G_n</span> preserves <span class="math inline">E</span>. Let <span class="math inline">s(E)</span> be the orbit extension given in the first paragraph of this section for that <span class="math inline">n</span>. Its extension at <span class="math inline">w</span> is exactly <span class="math inline">E</span>. The group is abelian, so <span class="math inline">hE</span> has the same least <span class="math inline">n</span> as <span class="math inline">E</span> for <span class="math inline">h\in H</span> and <span class="math inline">s(hE)=hs(E)</span> as whole profiles. The range of <span class="math inline">s</span> is therefore an <span class="math inline">H</span>-invariant actual extension and can itself be represented at <span class="math inline">w</span>. It picks exactly one relation from each current coextension class. Transversal Choice, concerning arbitrary equivalence relations, fails at the fixed worlds as shown below.</p>
-<h2 id="choice-completeness-and-atoms">Choice, completeness and atoms</h2>
-<p>Write <span class="math inline">p_{n,b}</span> for the proposition supported only on the regular orbit at words having bit <span class="math inline">n</span> equal to <span class="math inline">b</span>. Bit-flip <span class="math inline">n</span> interchanges <span class="math inline">p_{n,0}</span> and <span class="math inline">p_{n,1}</span>, and the two-element set of them is invariant. The singleton propositions <span class="math inline">d_n=\{a_n\}</span> are individually fixed by all of <span class="math inline">G</span>.</p>
-<p>At <span class="math inline">a</span> take the invariant serial relation on propositions requiring input <span class="math inline">d_n</span> to select <span class="math inline">p_{n,0}</span> or <span class="math inline">p_{n,1}</span> and giving all other inputs a fixed default output. A functional subrelation choosing everywhere would have an actual extension invariant under some <span class="math inline">G_m</span>. For <span class="math inline">n\ge m</span> the bit-flip fixes the input and interchanges its two permitted outputs, contradicting uniqueness. For Transversal Choice take the equivalence relation whose exceptional classes are these same pairs and whose other classes are singletons. The same flip prevents an invariant extension from selecting exactly one member of each pair. Thus both choice principles fail. At <span class="math inline">o</span>, arbitrary actual extensions admit all external well-orders and choice graphs. Neither at <span class="math inline">o</span> nor at <span class="math inline">a</span> can there be an intensional choice from the family whose extension at world <span class="math inline">a_n</span> is the indicated pair and whose extension is full elsewhere: it is necessarily inhabited, but every potential choice profile has a bounded support and must select exactly one at every <span class="math inline">a_n</span>.</p>
-<p>The root-world description gives full Boolean Completeness at <span class="math inline">a</span>. Any property of relations there has a <span class="math inline">G_m</span>-invariant current family at a suitable <span class="math inline">m</span>. The intersection of its members as whole global profiles is <span class="math inline">G_m</span>-invariant and is the required greatest lower bound. The constant-world profile of any admitted actual extension is rigid, giving Rigid Comprehension there. Also <span class="math inline">\{a\}</span> is a true strong atom. At <span class="math inline">o</span>, every supported proposition restricts to a clopen set of the Cantor group. Every true proposition can be split on a smaller neighbourhood of <span class="math inline">o</span>, so Actuality fails. The whole regular orbit gives a nonzero interval without an atom everywhere. For a missing countable join use the cylinders whose first <span class="math inline">1</span> occurs at an even position, all supported inside that orbit. Every clopen upper bound contains the zero sequence and a full neighbourhood of it, from which one can delete an odd-position cylinder. The countable family and its numerical counting graph exist at <span class="math inline">o</span> by current fullness. The standard Frege numerals counted at <span class="math inline">t</span> are distinct by current tests on finite sets of propositions.</p>
+<p>In fact the same Mathematical Possibilism schema holds at every
+world. For a world <span class="math inline">w</span> with stabilizer
+<span class="math inline">H</span>, an external tuple set <span
+class="math inline">E</span> is an actual extension precisely if <span
+class="math inline">H\cap G_n</span> preserves it for some <span
+class="math inline">n</span>. To realize it, prescribe extension <span
+class="math inline">gE</span> at <span class="math inline">gw</span> for
+<span class="math inline">g\in G_n</span> and empty extensions off this
+orbit. The prescription is independent of the choice of <span
+class="math inline">g</span>.</p>
+<p>For a presented small algebra choose <span
+class="math inline">n</span> so that <span class="math inline">K=H\cap
+G_n</span> preserves both carrier and order. As in the fixed-world case,
+its subalgebras fixed by <span class="math inline">H\cap G_m</span> must
+be finite for all <span class="math inline">m\ge n</span>. Otherwise all
+subsets and graphs on a countably infinite set of fixed elements would
+be available at <span class="math inline">w</span>. Every entity is
+fixed by some <span class="math inline">G_m</span>, so the algebra is
+externally countable.</p>
+<p>The closed subgroup <span class="math inline">K</span> is a
+continuous linear retract of <span class="math inline">G</span> over the
+field of two elements. Indeed every continuous linear character of <span
+class="math inline">K</span> factors through its projection on finitely
+many coordinates and extends by finite-dimensional linear algebra to a
+character of <span class="math inline">G</span>. Choose a linear section
+<span class="math inline">s</span> of restriction on these character
+spaces. Define <span class="math inline">\pi(g)\in K</span> by <span
+class="math inline">\chi(\pi(g))=s(\chi)(g)</span> simultaneously for
+all characters <span class="math inline">\chi</span> of <span
+class="math inline">K</span>. Every finite system has a solution since
+its proposed values satisfy the linear relations among the listed
+characters. Compactness gives a simultaneous solution and separation by
+coordinates makes it unique. These equations give linearity and <span
+class="math inline">\pi|_K=1_K</span>. Applying them to each restricted
+coordinate gives continuity.</p>
+<p>Extend the algebra action from <span class="math inline">K</span> to
+<span class="math inline">G</span> using <span
+class="math inline">\pi</span>. Each element is still fixed by an open
+subgroup. Since <span class="math inline">\pi(G_m)</span> contains <span
+class="math inline">K\cap G_m</span>, the <span
+class="math inline">G_m</span>-fixed subalgebra is finite for <span
+class="math inline">m\ge n</span>, and hence for smaller <span
+class="math inline">m</span> too. The list for <span
+class="math inline">G_0=G</span> includes this action on its carrier up
+to equivariant isomorphism. Its entire Stone component is a globally
+invariant proposition, with principal interval its clopen algebra by the
+orbit argument above. The representation graph is <span
+class="math inline">K</span>-invariant for the original action, so the
+actual-extension description realizes the graph at <span
+class="math inline">w</span>.</p>
+<p>Coextension Transversal also holds everywhere. Fix <span
+class="math inline">w</span> and, for each represented actual extension
+<span class="math inline">E</span>, choose the least <span
+class="math inline">n</span> for which <span class="math inline">H\cap
+G_n</span> preserves <span class="math inline">E</span>. Let <span
+class="math inline">s(E)</span> be the orbit extension given in the
+first paragraph of this section for that <span
+class="math inline">n</span>. Its extension at <span
+class="math inline">w</span> is exactly <span
+class="math inline">E</span>. The group is abelian, so <span
+class="math inline">hE</span> has the same least <span
+class="math inline">n</span> as <span class="math inline">E</span> for
+<span class="math inline">h\in H</span> and <span
+class="math inline">s(hE)=hs(E)</span> as whole profiles. The range of
+<span class="math inline">s</span> is therefore an <span
+class="math inline">H</span>-invariant actual extension and can itself
+be represented at <span class="math inline">w</span>. It picks exactly
+one relation from each current coextension class. Transversal Choice,
+concerning arbitrary equivalence relations, fails at the fixed worlds as
+shown below.</p>
+<h2 id="choice-completeness-and-atoms">Choice, completeness and
+atoms</h2>
+<p>Write <span class="math inline">p_{n,b}</span> for the proposition
+supported only on the regular orbit at words having bit <span
+class="math inline">n</span> equal to <span
+class="math inline">b</span>. Bit-flip <span
+class="math inline">n</span> interchanges <span
+class="math inline">p_{n,0}</span> and <span
+class="math inline">p_{n,1}</span>, and the two-element set of them is
+invariant. The singleton propositions <span
+class="math inline">d_n=\{a_n\}</span> are individually fixed by all of
+<span class="math inline">G</span>.</p>
+<p>At <span class="math inline">a</span> take the invariant serial
+relation on propositions requiring input <span
+class="math inline">d_n</span> to select <span
+class="math inline">p_{n,0}</span> or <span
+class="math inline">p_{n,1}</span> and giving all other inputs a fixed
+default output. A functional subrelation choosing everywhere would have
+an actual extension invariant under some <span
+class="math inline">G_m</span>. For <span class="math inline">n\ge
+m</span> the bit-flip fixes the input and interchanges its two permitted
+outputs, contradicting uniqueness. For Transversal Choice take the
+equivalence relation whose exceptional classes are these same pairs and
+whose other classes are singletons. The same flip prevents an invariant
+extension from selecting exactly one member of each pair. Thus both
+choice principles fail. At <span class="math inline">o</span>, arbitrary
+actual extensions admit all external well-orders and choice graphs.
+Neither at <span class="math inline">o</span> nor at <span
+class="math inline">a</span> can there be an intensional choice from the
+family whose extension at world <span class="math inline">a_n</span> is
+the indicated pair and whose extension is full elsewhere: it is
+necessarily inhabited, but every potential choice profile has a bounded
+support and must select exactly one at every <span
+class="math inline">a_n</span>.</p>
+<p>The root-world description gives full Boolean Completeness at <span
+class="math inline">a</span>. Any property of relations there has a
+<span class="math inline">G_m</span>-invariant current family at a
+suitable <span class="math inline">m</span>. The intersection of its
+members as whole global profiles is <span
+class="math inline">G_m</span>-invariant and is the required greatest
+lower bound. The constant-world profile of any admitted actual extension
+is rigid, giving Rigid Comprehension there. Also <span
+class="math inline">\{a\}</span> is a true strong atom. At <span
+class="math inline">o</span>, every supported proposition restricts to a
+clopen set of the Cantor group. Every true proposition can be split on a
+smaller neighbourhood of <span class="math inline">o</span>, so
+Actuality fails. The whole regular orbit gives a nonzero interval
+without an atom everywhere. For a missing countable join use the
+cylinders whose first <span class="math inline">1</span> occurs at an
+even position, all supported inside that orbit. Every clopen upper bound
+contains the zero sequence and a full neighbourhood of it, from which
+one can delete an odd-position cylinder. The countable family and its
+numerical counting graph exist at <span class="math inline">o</span> by
+current fullness. The standard Frege numerals counted at <span
+class="math inline">t</span> are distinct by current tests on finite
+sets of propositions.</p>
 <h2 id="a-represented-continuum">A represented continuum</h2>
-<p>At each relational type there are continuum many entities fixed pointwise by <span class="math inline">G</span>: for each subset of <span class="math inline">A</span> take the profile true on all tuples precisely at that subset of fixed worlds. The profiles are distinct since each tuple domain is nonempty. Use some as disjoint codes for the ordinary natural numbers and all their subsets. Give the number, successor, real and membership predicates their fixed-code extensions constantly at every world. Every subset of the fixed numbers is admitted even as a globally invariant constant profile, so this is a real number structure everywhere and is rigid. For each finite arity <span class="math inline">k</span> take the family of constant-world relations with arbitrary extensions on <span class="math inline">k</span>-tuples of these codes and empty elsewhere. Such relations are fixed and rigid, and the family itself is a fixed, rigid constant-world property. At any point, the restriction of any admitted relation to the codes is represented by the corresponding constant-world relation in this family. These are represented powers in precisely the map’s sense. Thus Second-Order Analytic Necessitism holds, including its first-order consequence. The singleton individual type has no real number structure at any point. <a href="../index.html#background/arithmetic">Represented powers</a></p>
-<p>Construction by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026. Two further GPT-6 agents independently reviewed the construction, the smallness bound, the equivariant Stone representation and the mathematical verdicts.</p>
+<p>At each relational type there are continuum many entities fixed
+pointwise by <span class="math inline">G</span>: for each subset of
+<span class="math inline">A</span> take the profile true on all tuples
+precisely at that subset of fixed worlds. The profiles are distinct
+since each tuple domain is nonempty. Use some as disjoint codes for the
+ordinary natural numbers and all their subsets. Give the number,
+successor, real and membership predicates their fixed-code extensions
+constantly at every world. Every subset of the fixed numbers is admitted
+even as a globally invariant constant profile, so this is a real number
+structure everywhere and is rigid. For each finite arity <span
+class="math inline">k</span> take the family of constant-world relations
+with arbitrary extensions on <span class="math inline">k</span>-tuples
+of these codes and empty elsewhere. Such relations are fixed and rigid,
+and the family itself is a fixed, rigid constant-world property. At any
+point, the restriction of any admitted relation to the codes is
+represented by the corresponding constant-world relation in this family.
+These are represented powers in precisely the map’s sense. Thus
+Second-Order Analytic Necessitism holds, including its first-order
+consequence. The singleton individual type has no real number structure
+at any point. <a href="../index.html#background/arithmetic">Represented
+powers</a></p>
+<p>Construction by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26
+November 2026. Two further GPT-6 agents independently reviewed the
+construction, the smallness bound, the equivariant Stone representation
+and the mathematical verdicts.</p>
 </body></html>

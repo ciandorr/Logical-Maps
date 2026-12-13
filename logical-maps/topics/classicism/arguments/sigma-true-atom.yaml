@@ -25,7 +25,7 @@ revisions:
     Dropped the closing remark that no closed pure term denotes $\lambda\bar x\, .\,a$. It is false in
     some models meeting the conditions: in the full two-object chain $W_0\to W_1$ the closed pure
     sentence $\exists p\,(\Diamond p\wedge\Diamond\neg p)$ denotes the actual-world proposition. No
-    verdict depended on it (found by the Lean work of 12 December 2026, R3_REPORT.md).
+    verdict depended on it (found by the Lean work of 12 December 2026).
 # cloud/r3-sigma-interpretations (12 December 2026): proved in Lean (Classicism/MapR3Arguments.lean),
 # for every intensional action model meeting the conditions. The other failures follow on the map.
 lean:

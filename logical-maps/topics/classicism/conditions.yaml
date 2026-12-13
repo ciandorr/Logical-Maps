@@ -52,7 +52,7 @@ conditions:
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 12 December 2026: "some arrow does not fix it"
   # read literally needs a non-identity arrow from the evaluation object to itself, which the full
   # two-object chain lacks though it claims the condition; the records' justifications show this
-  # reading, the one the Lean predicate encodes (R3_REPORT.md). No argument uses the clause.
+  # reading, the one the Lean predicate encodes. No argument uses the clause.
   # cloud/r3-sigma-interpretations (12 December 2026)
   lean: Classicism.Meta.Intensional.R3.ActualityContingent
 - id: irreversible-arrow

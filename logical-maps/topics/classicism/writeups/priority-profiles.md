@@ -1,6 +1,6 @@
 # Priority profiles
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 13 December 2026.
+GPT-6.3 Astra (OpenAI Codex), prompted by Daniel Kodsi, 13 December 2026.
 
 **Claim.** There is a model of Classicism in the relational type system in which every weakly inextensible relation at every finite tuple of types is finite, yet the type of propositions is infinite. In fact the same example satisfies the necessitation of each instance and has no actual-world proposition.
 

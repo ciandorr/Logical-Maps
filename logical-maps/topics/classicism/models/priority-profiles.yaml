@@ -2,18 +2,18 @@ id: priority-profiles
 name: Priority profiles
 certificate:
   source_id: misc
-  produced_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 13 December 2026
-  recorded_by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 13 December 2026
+  produced_by: GPT-6.3 Astra (OpenAI Codex), prompted by Daniel Kodsi, 13 December 2026
+  recorded_by: GPT-6.3 Astra (OpenAI Codex), prompted by Daniel Kodsi, 13 December 2026
   checked_by: []
   date: '2026-12-13'
 sources:
-- OpenAI Codex (GPT-6), prompted by Daniel Kodsi, priority profiles, 13 December 2026. Original
+- GPT-6.3 Astra (OpenAI Codex), prompted by Daniel Kodsi, priority profiles, 13 December 2026. Original
   construction, proofs and standalone Lean replay package in verification/priority-profiles.
 - Cian Dorr, conjecture of 10 December 2026. Analysis of earlier attempts by Claude Fable 5.2
   (Anthropic), prompted by Cian Dorr.
 - Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, reduced-power stack, 11 December 2026.
 source_names:
-- Codex via Kodsi, 13 Dec
+- GPT-6.3 Astra via Kodsi, 13 Dec
 - Dorr, 10 Dec
 - Fable 5.2, 11 Dec
 references:

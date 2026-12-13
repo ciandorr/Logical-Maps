@@ -1,6 +1,6 @@
 # Finite Weak Inextensibility without Finitude
 
-OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 13 December 2026.
+GPT-6.3 Astra (OpenAI Codex), prompted by Daniel Kodsi, 13 December 2026.
 
 [Mathematical argument](../../writeups/priority-profiles.md) · [Model](../../models/priority-profiles.yaml) · [Conjecture](../../models/finite-weak-inextensibility-without-finitude.yaml)
 
